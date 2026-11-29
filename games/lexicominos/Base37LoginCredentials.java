@@ -43,8 +43,8 @@ class Base37LoginCredentials extends LoginCredentials {
 
     final static void initializeAccountInterface(boolean param0, ResourceArchive param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          qa.field_c = AccountServiceResult.a((byte) -63, "");
-          qa.field_c.setValidationResult((byte) 121, false);
+          HuffmanCodec.field_c = AccountServiceResult.a((byte) -63, "");
+          HuffmanCodec.field_c.setValidationResult((byte) 121, false);
           RasterState.loadCommonInterfaceAssets(param1, param4, param3, (byte) 109);
           if (param2 != 40) {
             Base37LoginCredentials.clearStaticReferences(false);

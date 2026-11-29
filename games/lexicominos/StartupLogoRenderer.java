@@ -90,7 +90,7 @@ final class StartupLogoRenderer {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_pk = RadialSelectorWidget.field_J[var3];
             var4_ref_pk.ensureVertexBounds((byte) -50);
-            AccountCreationResultPanel.b(var3, -119);
+            AccountCreationResultPanel.updateStartupLogoMeshTransform(var3, -119);
             var5 = var4_ref_pk.field_v + var4_ref_pk.field_m >> 1;
             var6 = var4_ref_pk.field_G + var4_ref_pk.field_M >> 1;
             var7 = var4_ref_pk.field_O + var4_ref_pk.field_F >> 1;
@@ -135,7 +135,7 @@ final class StartupLogoRenderer {
             }
             var21[var16] = -2147483648;
             var17 = RadialSelectorWidget.field_J[var16];
-            AccountCreationResultPanel.b(var16, -114);
+            AccountCreationResultPanel.updateStartupLogoMeshTransform(var16, -114);
             for (var18 = 0; var18 < 3; var18++) {
               WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + HyperlinkWidgetPainter.field_f[var15][var18];
             }

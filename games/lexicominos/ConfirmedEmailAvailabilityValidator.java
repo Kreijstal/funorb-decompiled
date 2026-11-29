@@ -85,12 +85,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_m = null;
     }
 
-    final sc getValidationStatus(int param0, String param1) {
+    final FieldValidationState getValidationStatus(int param0, String param1) {
         LoginIdentifier var3 = null;
         RuntimeException var3_ref = null;
-        sc stackIn_3_0 = null;
-        sc stackIn_7_0 = null;
-        sc stackIn_12_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_7_0 = null;
+        FieldValidationState stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

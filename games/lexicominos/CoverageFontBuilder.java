@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl {
+final class CoverageFontBuilder {
     static String field_b;
     static RgbSprite field_c;
     static String field_d;
     static String[] field_a;
 
-    final static PalettedBitmapFont a(byte[] param0, byte param1) {
+    final static PalettedBitmapFont buildDecodedCoverageBitmapFont(byte[] param0, byte param1) {
         PalettedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         PalettedBitmapFont stackIn_6_0 = null;
@@ -22,7 +22,7 @@ final class fl {
           if (param1 != -116) {
             field_b = (String) null;
           }
-          var2 = new PalettedBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, pb.field_h, bd.field_m, DualLinkDeque.field_b, BufferedRandomAccessFile.field_f);
+          var2 = new PalettedBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, PendingLookupQuery.field_h, IntegerDequeNode.field_m, DualLinkDeque.field_b, BufferedRandomAccessFile.field_f);
           GzipDecompressor.a(12428);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -46,7 +46,7 @@ final class fl {
         field_d = null;
         field_c = null;
         if (param0) {
-          fl.clearStaticReferences(false);
+          CoverageFontBuilder.clearStaticReferences(false);
         }
     }
 

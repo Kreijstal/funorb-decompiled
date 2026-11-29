@@ -17,25 +17,25 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_l = null;
     }
 
-    final static bd a(int param0, int param1, byte param2, int param3, int param4) {
+    final static IntegerDequeNode a(int param0, int param1, byte param2, int param3, int param4) {
         param3 = -param3 + 11;
         if (param2 == 14) {
-          return new bd(-18 + 18 * ((param0 * 12 + param3) * 12 + param1) + param4 - 1);
+          return new IntegerDequeNode(-18 + 18 * ((param0 * 12 + param3) * 12 + param1) + param4 - 1);
         }
-        return (bd) null;
+        return (IntegerDequeNode) null;
     }
 
     EmailFormatValidator(EditableTextField param0) {
         super(param0);
     }
 
-    final sc getValidationStatus(int param0, String param1) {
+    final FieldValidationState getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        sc stackIn_5_0 = null;
-        sc stackIn_8_0 = null;
-        sc stackIn_10_0 = null;
+        FieldValidationState stackIn_5_0 = null;
+        FieldValidationState stackIn_8_0 = null;
+        FieldValidationState stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -44,7 +44,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (WidgetStyleProperties.validateEmailAddress((byte) -100, param1) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 0) {
-            stackIn_5_0 = (sc) null;
+            stackIn_5_0 = (FieldValidationState) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {
@@ -123,7 +123,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           try {
             if (StrongCacheEntry.field_t == param0) {
-              lj.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, fl.field_d);
+              lj.field_b = ArchiveLoadStep.field_g.requestDirectSocket(MusicPatchEnvelope.field_i, (byte) 121, CoverageFontBuilder.field_d);
               StrongCacheEntry.field_t = StrongCacheEntry.field_t + 1;
             }
             if (StrongCacheEntry.field_t == 1) {

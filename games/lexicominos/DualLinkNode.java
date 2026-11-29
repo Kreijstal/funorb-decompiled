@@ -85,7 +85,7 @@ class DualLinkNode extends IntrusiveNode {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
-        bd var5 = null;
+        IntegerDequeNode var5 = null;
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
           while (true) {
@@ -100,8 +100,8 @@ class DualLinkNode extends IntrusiveNode {
             break;
           }
           if (param1 != 15232) {
-            var5 = (bd) null;
-            DualLinkNode.decodePackedWordRectangle(23, (int[]) null, (bd) null);
+            var5 = (IntegerDequeNode) null;
+            DualLinkNode.decodePackedWordRectangle(23, (int[]) null, (IntegerDequeNode) null);
           }
           param2.setVisible(false);
           param2.dispose();
@@ -215,7 +215,7 @@ class DualLinkNode extends IntrusiveNode {
         return 1;
     }
 
-    final static void decodePackedWordRectangle(int param0, int[] param1, bd param2) {
+    final static void decodePackedWordRectangle(int param0, int[] param1, IntegerDequeNode param2) {
         int var3_int = 0;
         try {
           var3_int = param2.field_h;

@@ -71,7 +71,7 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
             this.field_v = (WidgetStateStyle[]) null;
           }
           this.field_t.drawWidgetStyleLayer(this, param3, param1, param4 ^ 3254, param0);
-          pd.a(param4 - 19665);
+          ReflectionCheckRequest.popRasterState(param4 - 19665);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb {
+final class DialogTransitionPhase {
     static IntrusiveDeque field_b;
     static byte[][] field_c;
     static ClientStateMarker field_d;
     static String field_e;
     static int field_a;
 
-    final static void a(byte param0, String param1) {
+    final static void submitIdentifierAndStartLogin(byte param0, String param1) {
         try {
           ArchiveLoadStep.setLoginIdentifier((byte) 68, param1);
           int var2_int = -34 / ((-25 - param0) / 58);
@@ -18,7 +18,7 @@ final class rb {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildBorderedNineSliceSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_11_0 = 0;
         int stackIn_22_0 = 0;
         int stackIn_24_0 = 0;
@@ -158,7 +158,7 @@ final class rb {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleControlAcknowledgment(boolean param0) {
         PendingControlRequest var1 = (PendingControlRequest) (DualLinkNode.field_n.beginForward(true));
         if (var1 == null) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-120);
@@ -167,7 +167,7 @@ final class rb {
         BitPacketBuffer var2 = ig.field_a;
         if (param0) {
           String var3 = (String) null;
-          rb.a((byte) -12, (String) null);
+          DialogTransitionPhase.submitIdentifierAndStartLogin((byte) -12, (String) null);
         }
         var2.readInt((byte) 19);
         var2.readInt((byte) 19);
@@ -190,7 +190,7 @@ final class rb {
         field_c = (byte[][]) null;
     }
 
-    final static void a(String param0, boolean param1, boolean param2, int param3) {
+    final static void openLoginPanelDialog(String param0, boolean param1, boolean param2, int param3) {
         MusicPatch.resetAccountFlow(param3 ^ -8662);
         if (param3 != 14635) {
           return;

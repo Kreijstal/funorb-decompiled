@@ -12,7 +12,7 @@ final class SectorCacheStore {
     private int field_e;
     static ResourceArchive field_d;
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, byte param2, ResourceArchive param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(int param0, ResourceArchive param1, byte param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         BinaryBitmapFont stackIn_6_0 = null;
@@ -417,14 +417,14 @@ final class SectorCacheStore {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetFrameTiming(int param0) {
         int var1_int = 0;
         int var2 = Lexicominos.field_L ? 1 : 0;
         int var1_intLifetime1;
         try {
           SecondaryNodeDeque.field_a.resetTiming((byte) 50);
           if (param0 != 5) {
-            SectorCacheStore.b(114);
+            SectorCacheStore.resetFrameTiming(114);
           }
           for (var1_int = 0; 32 > var1_int; var1_int++) {
             MusicPatchPcmStream.field_q[var1_int] = 0L;

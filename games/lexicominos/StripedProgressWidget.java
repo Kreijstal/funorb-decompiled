@@ -51,7 +51,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_I + var7, var6, this.field_I, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_I + var7, var6, this.field_I, var12Lifetime1);
         }
-        pd.a(-22949);
+        ReflectionCheckRequest.popRasterState(-22949);
         return var14;
     }
 
@@ -90,7 +90,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 << 8 | var8));
           }
         }
-        pd.a(-22949);
+        ReflectionCheckRequest.popRasterState(-22949);
         if (param0) {
           UiWidget var10 = (UiWidget) null;
           this.updatePointer((byte) 4, (UiWidget) null, -98, 94);
@@ -178,7 +178,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_K < 65536) {
           DualLinkNode.pushIntersectedClip(var5 + this.field_j, var6, var5 + (this.field_K * this.field_j >> 16), var6 + this.field_v, false);
           this.drawStripeTexture(this.field_F[1], var6, param0 + 16712050, var5);
-          pd.a(param0 ^ 22998);
+          ReflectionCheckRequest.popRasterState(param0 ^ 22998);
         }
         if (param0 != -115) {
           this.setColours(-108, -108, -95);
@@ -218,13 +218,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_y + param3; var5_int > var6; var6 = var6 + param0.field_p) {
             param0.draw(var6, param1);
           }
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           if (SoftwareRasterizer.field_g <= param3 + this.field_H.field_p) {
             ClientRuntimeException.pushSpriteRasterTarget(this.field_D, param2 - 16711929);
             param0.draw(-this.field_y, 0);
             param0.draw(-this.field_y + 2 * this.field_I, 0);
             this.field_z.drawMultiply(0, 0);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             this.field_D.draw(param3, param1);
           }
           if (SoftwareRasterizer.field_e >= var5_int - this.field_H.field_p) {
@@ -234,7 +234,7 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(-var7, 0);
             param0.draw(2 * this.field_I - var7, 0);
             this.field_H.drawMultiply(0, 0);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             this.field_D.draw(var5_int - this.field_H.field_p, param1);
           }
           if (param2 != 16711935) {

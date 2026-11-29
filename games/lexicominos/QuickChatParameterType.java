@@ -8,7 +8,7 @@ final class QuickChatParameterType {
     final static void resetMenuAndDialogState(byte param0) {
         SpriteGeometry.field_t = null;
         ArchiveProvider.field_b = null;
-        sc.field_e = false;
+        FieldValidationState.field_e = false;
         qc.field_e = null;
         if (param0 != 9) {
           return;

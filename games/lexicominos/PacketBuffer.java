@@ -480,7 +480,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - param0;
-        int var2 = oh.computeCrc32(0, this.payload, false, this.position);
+        int var2 = FullscreenFrameSupport.computeCrc32(0, this.payload, false, this.position);
         int var3 = this.readInt((byte) 19);
         if (var2 != var3) {
           return false;
@@ -638,7 +638,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, byte param1) {
-        int var3 = oh.computeCrc32(param0, this.payload, false, this.position);
+        int var3 = FullscreenFrameSupport.computeCrc32(param0, this.payload, false, this.position);
         if (param1 < 11) {
           this.position = -95;
         }

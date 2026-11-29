@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class PayloadRequestWriter {
     static int[] field_d;
     static String[] field_a;
     static long field_c;
     static String field_b;
 
-    final static void a(tg param0, int param1, byte param2) {
+    final static void writePayloadRequest(PendingPayloadRequest param0, int param1, byte param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

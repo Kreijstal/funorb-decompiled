@@ -78,13 +78,13 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleLookupResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        pb var3_ref_pb = null;
-        tg var4 = null;
+        PendingLookupQuery var3_ref_pb = null;
+        PendingPayloadRequest var4 = null;
         int var4_int = 0;
         Object var5 = null;
         int var6 = 0;
@@ -98,7 +98,7 @@ final class ArchiveSourceManager {
           var9 = ig.field_a;
           var2 = var9.readUnsignedByte(true);
           if (0 == var2) {
-            var3_ref_pb = (pb) (PieceAxisMotion.field_h.beginForward(true));
+            var3_ref_pb = (PendingLookupQuery) (PieceAxisMotion.field_h.beginForward(true));
             if (var3_ref_pb == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-116);
               return;
@@ -124,10 +124,10 @@ final class ArchiveSourceManager {
             return;
           }
           var3 = var9.readInt((byte) 19);
-          var4 = (tg) (SecondaryNodeDeque.field_c.beginForward(true));
+          var4 = (PendingPayloadRequest) (SecondaryNodeDeque.field_c.beginForward(true));
           while (var4 != null) {
             if (var4.field_k != var3) {
-              var4 = (tg) (SecondaryNodeDeque.field_c.nextForward(2));
+              var4 = (PendingPayloadRequest) (SecondaryNodeDeque.field_c.nextForward(2));
               continue;
             }
             break;
@@ -154,7 +154,7 @@ final class ArchiveSourceManager {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void initializePendingChecksQueue(byte param0) {
         ModalDialog.field_C = new IntrusiveDeque();
         if (param0 < 75) {
           ArchiveSourceManager.resetStaticState(-8);
@@ -331,7 +331,7 @@ final class ArchiveSourceManager {
             var6_int = this.field_e.readInt((byte) 19);
             var7 = this.field_e.readInt((byte) 19);
             if (param1 != 3510) {
-              ArchiveSourceManager.a(55);
+              ArchiveSourceManager.handleLookupResponse(55);
             }
             var13 = new byte[64];
             this.field_e.readBytes(106, 64, 0, var13);

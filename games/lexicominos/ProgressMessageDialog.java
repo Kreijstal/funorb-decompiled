@@ -125,7 +125,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!param0) {
           field_hb = (RgbSprite[]) null;
           if (this.field_ib) {
-            AccountCreationResultPanel.h(!param0 ? true : false);
+            AccountCreationResultPanel.switchToLoginPanel(!param0 ? true : false);
             return;
           }
           if (!this.field_db) {
@@ -135,7 +135,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_ib) {
-          AccountCreationResultPanel.h(!param0 ? true : false);
+          AccountCreationResultPanel.switchToLoginPanel(!param0 ? true : false);
           return;
         }
         if (!this.field_db) {
@@ -152,7 +152,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_ob) {
-            pd.a("tochangedisplayname.ws", -109, RichTextLayout.c(-14047));
+            ReflectionCheckRequest.openAppletRelativePage("tochangedisplayname.ws", -109, RichTextLayout.c(-14047));
           } else {
             AccountTextSupport.setAccountDialogResult(56, 3);
             this.closeDialog(true);

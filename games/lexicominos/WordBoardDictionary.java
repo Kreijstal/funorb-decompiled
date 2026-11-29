@@ -55,7 +55,7 @@ final class WordBoardDictionary {
         if (param0) {
           WordBoardDictionary.openStartupResourceArchive(false, 68);
         }
-        return il.a(true, 12317, false, param1, false, 1);
+        return CachedArchiveFactory.createCachedResourceArchive(true, 12317, false, param1, false, 1);
     }
 
     final void chooseFallingPieceLetters(WordBoard param0, int param1, char[] param2) {
@@ -107,7 +107,7 @@ final class WordBoardDictionary {
           for (var6 = 0; var4_int > var6; var6++) {
             var5[var6] = (-param0[var6] << 16) + var6;
           }
-          AwtRasterBuffer.a(var16, -23588);
+          AwtRasterBuffer.shellSortIntegers(var16, -23588);
           var19 = var5;
           for (var7 = 0; var7 < var19.length; var7++) {
             var8 = var19[var7];

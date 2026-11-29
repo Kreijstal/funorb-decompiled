@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah {
+final class EmailLocalPartValidator {
     static String field_a;
 
     public static void clearStaticReferences(byte param0) {
@@ -11,7 +11,7 @@ final class ah {
         field_a = null;
     }
 
-    final static tf a(String param0, byte param1) {
+    final static tf validateEmailLocalPart(String param0, byte param1) {
         tf stackIn_4_0 = null;
         tf stackIn_8_0 = null;
         tf stackIn_14_0 = null;
@@ -139,7 +139,7 @@ final class ah {
         }
     }
 
-    final static QuickChatParameterType[] a(byte param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(byte param0) {
         if (param0 != -55) {
           return (QuickChatParameterType[]) null;
         }

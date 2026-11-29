@@ -74,11 +74,11 @@ final class PieceAxisMotion {
           this.field_d = this.field_d + 1;
           stackIn_4_0 = (20 < this.field_d) ? 3 : 1;
           var3 = stackIn_4_0 * param1;
-          if (var3 > this.field_f / tg.field_j) {
-            var3 = this.field_f / tg.field_j;
+          if (var3 > this.field_f / PendingPayloadRequest.field_j) {
+            var3 = this.field_f / PendingPayloadRequest.field_j;
           } else {
-            if (var3 < -this.field_f / tg.field_j) {
-              var3 = -this.field_f / tg.field_j;
+            if (var3 < -this.field_f / PendingPayloadRequest.field_j) {
+              var3 = -this.field_f / PendingPayloadRequest.field_j;
             }
           }
           if (param0 > 100) {
@@ -91,11 +91,11 @@ final class PieceAxisMotion {
         this.field_d = 1;
         stackIn_21_0 = (20 < this.field_d) ? 3 : 1;
         var3Lifetime1 = stackIn_21_0 * param1;
-        if (var3Lifetime1 > this.field_f / tg.field_j) {
-          var3Lifetime1 = this.field_f / tg.field_j;
+        if (var3Lifetime1 > this.field_f / PendingPayloadRequest.field_j) {
+          var3Lifetime1 = this.field_f / PendingPayloadRequest.field_j;
         } else {
-          if (var3Lifetime1 < -this.field_f / tg.field_j) {
-            var3Lifetime1 = -this.field_f / tg.field_j;
+          if (var3Lifetime1 < -this.field_f / PendingPayloadRequest.field_j) {
+            var3Lifetime1 = -this.field_f / PendingPayloadRequest.field_j;
           }
         }
         if (param0 > 100) {

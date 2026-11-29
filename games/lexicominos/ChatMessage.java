@@ -54,7 +54,7 @@ final class ChatMessage {
         }
         var1 = new RgbSprite[BitPacketBuffer.field_t];
         for (var2 = 0; var2 < BitPacketBuffer.field_t; var2++) {
-          var3 = pb.field_h[var2] * bd.field_m[var2];
+          var3 = PendingLookupQuery.field_h[var2] * IntegerDequeNode.field_m[var2];
           var20 = BufferedRandomAccessFile.field_f[var2];
           if (!QuickChatPhrase.field_w[var2]) {
             var9 = new int[var3];
@@ -62,7 +62,7 @@ final class ChatMessage {
             for (var6_int = 0; var6_int < var3; var6_int++) {
               var9[var6_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var6_int])];
             }
-            var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], var21);
+            var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var21);
           } else {
             var22 = MidiPcmStream.field_o[var2];
             var16 = new int[var3];
@@ -71,7 +71,7 @@ final class ChatMessage {
             for (var7 = 0; var3 > var7; var7++) {
               var6[var7] = FrameTimer.bitwiseOr(vg.bitwiseAnd(255, (int) var22[var7]) << 24, DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], var16));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var16));
           }
         }
         GzipDecompressor.a(12428);

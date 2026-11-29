@@ -30,7 +30,7 @@ final class Bzip2State {
     byte[] field_t;
     int[] field_h;
     int[][] field_C;
-    static rb field_k;
+    static DialogTransitionPhase field_k;
     boolean[] field_J;
     int field_e;
     static char[] field_q;
@@ -76,7 +76,7 @@ final class Bzip2State {
     }
 
     static {
-        field_k = new rb();
+        field_k = new DialogTransitionPhase();
         field_q = new char[128];
         field_b = new IntrusiveDeque();
         field_d = "Please enter your age in years";

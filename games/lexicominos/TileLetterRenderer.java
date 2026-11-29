@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh {
+final class TileLetterRenderer {
     static String field_c;
     static int field_b;
     static boolean field_a;
     static ResourceArchive field_d;
 
-    final static void a(int param0, RgbSprite param1, int param2, int param3, String param4, int param5) {
+    final static void drawTileText(int param0, RgbSprite param1, int param2, int param3, String param4, int param5) {
         int var7 = 0;
         int var6_int = 0;
         int var8 = 0;
@@ -56,7 +56,7 @@ final class eh {
         field_d = null;
     }
 
-    final static void a(PendingAchievementSubmission param0, int param1, byte param2) {
+    final static void queueAchievementUnlock(PendingAchievementSubmission param0, int param1, byte param2) {
         if (param2 != -4) {
           return;
         }

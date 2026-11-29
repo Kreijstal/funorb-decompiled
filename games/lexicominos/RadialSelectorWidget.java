@@ -55,7 +55,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         if (param0 != 0) {
           return true;
         }
-        return pb.c(true);
+        return PendingLookupQuery.scheduleReconnectCheck(true);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

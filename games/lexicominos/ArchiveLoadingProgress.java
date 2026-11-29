@@ -84,7 +84,7 @@ final class ArchiveLoadingProgress {
             return true;
           }
           var2_long = rf.correctedCurrentTimeMillis(0);
-          if (0 != sc.field_f &&
+          if (0 != FieldValidationState.field_f &&
             0 > RichTextLayout.field_r) {
             stackIn_12_0 = PackedWordDictionary.field_f;
             stackIn_13_1 = !(param1);
@@ -97,7 +97,7 @@ final class ArchiveLoadingProgress {
               for (var5_int = 0; EmailLoginCredentials.field_c > var5_int; var5_int++) {
                 ig.field_a.payload[var5_int] = var4_ref_c.field_h[var5_int];
               }
-              vh.field_b = ChatMessage.field_a;
+              PendingGameQueryQueue.field_b = ChatMessage.field_a;
               ChatMessage.field_a = TextHotspotBounds.field_i;
               TextHotspotBounds.field_i = ArchiveSourceManager.field_d;
               ArchiveSourceManager.field_d = var4_ref_c.field_k;
@@ -117,15 +117,15 @@ final class ArchiveLoadingProgress {
             if (!NetworkArchiveRequest.d(2)) {
               return false;
             }
-            if (sc.field_f == 0) {
-              vh.field_b = ChatMessage.field_a;
+            if (FieldValidationState.field_f == 0) {
+              PendingGameQueryQueue.field_b = ChatMessage.field_a;
               ChatMessage.field_a = TextHotspotBounds.field_i;
               TextHotspotBounds.field_i = ArchiveSourceManager.field_d;
               ArchiveSourceManager.field_d = RichTextLayout.field_r;
               RichTextLayout.field_r = -1;
               return true;
             }
-            var4 = sc.field_f;
+            var4 = FieldValidationState.field_f;
             if (0.0 != CachedArchiveSource.field_u) {
               var4 = (int)((double)var4 + IndexedSpriteState.field_a.nextGaussian() * CachedArchiveSource.field_u);
               if (var4 < 0) {

@@ -5,7 +5,7 @@ final class f extends IntrusiveNode {
     static long[] field_i;
     int field_j;
     static boolean[] field_h;
-    static d[] field_l;
+    static HighScoreNameEntry[] field_l;
     int field_k;
 
     public static void clearStaticReferences(byte param0) {
@@ -13,7 +13,7 @@ final class f extends IntrusiveNode {
         field_i = null;
         field_l = null;
         if (param0 != 69) {
-          field_l = (d[]) null;
+          field_l = (HighScoreNameEntry[]) null;
         }
     }
 
@@ -58,10 +58,10 @@ final class f extends IntrusiveNode {
 
     static {
         int var0 = 0;
-        field_l = new d[255];
+        field_l = new HighScoreNameEntry[255];
         field_i = new long[32];
         for (var0 = 0; var0 < field_l.length; var0++) {
-          field_l[var0] = new d();
+          field_l[var0] = new HighScoreNameEntry();
         }
     }
 }

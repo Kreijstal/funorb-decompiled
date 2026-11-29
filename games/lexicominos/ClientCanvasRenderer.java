@@ -53,7 +53,7 @@ final class ClientCanvasRenderer {
               if (IntrusiveDequeCursor.field_g != 0) {
                 HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
-                tg.a(param1, false, param0 + 49);
+                PendingPayloadRequest.drawAccountOverlay(param1, false, param0 + 49);
                 lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {
@@ -125,7 +125,7 @@ final class ClientCanvasRenderer {
               if (IntrusiveDequeCursor.field_g != 0) {
                 HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
-                tg.a(param1, false, param0 + 49);
+                PendingPayloadRequest.drawAccountOverlay(param1, false, param0 + 49);
                 lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {

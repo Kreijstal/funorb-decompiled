@@ -92,7 +92,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               AccountCreationResultPanel.field_sb = param2;
               MenuSelectionInput.field_j = param2;
               AccountRequestState.field_f = param0;
-              tg.field_i = RichTextLayout.c(-14047);
+              PendingPayloadRequest.field_i = RichTextLayout.c(-14047);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param1, true);
               jh.field_a = dupTemp$0;
               TriangleMesh.field_n = dupTemp$0;
@@ -310,7 +310,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (this == c.field_j &&
             !MouseWheelInput.field_d) {
             SectorCacheStore.field_b = true;
-            if (eh.field_a &&
+            if (TileLetterRenderer.field_a &&
               -TileFallConstraint.field_j + rf.correctedCurrentTimeMillis(0) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
@@ -656,7 +656,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_83_0 > stackIn_83_1) {
                     break;
                   }
-                  eh.field_a = true;
+                  TileLetterRenderer.field_a = true;
                   break;
                 }
               }

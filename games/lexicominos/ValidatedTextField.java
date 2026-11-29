@@ -69,11 +69,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void replaceAccountPanelWithLogin(byte param0, String param1, String param2) {
         try {
           if (param0 != 41) {
             BitPacketBuffer var4 = (BitPacketBuffer) null;
-            ValidatedTextField.a((BitPacketBuffer) null, -73);
+            ValidatedTextField.decodeStartupLogoMaterials((BitPacketBuffer) null, -73);
           }
           if (jj.field_a != null) {
             jj.field_a.closeDialog(true);
@@ -85,7 +85,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static nj[] a(BitPacketBuffer param0, int param1) {
+    final static nj[] decodeStartupLogoMaterials(BitPacketBuffer param0, int param1) {
         int var5 = 0;
         nj[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
@@ -109,7 +109,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var3 = param0.readBits(12, 26527);
           if (param1 >= -81) {
             var8 = (String) null;
-            ValidatedTextField.a((byte) 101, (String) null, (String) null);
+            ValidatedTextField.replaceAccountPanelWithLogin((byte) 101, (String) null, (String) null);
           }
           var4 = new nj[var3];
           for (var5 = 0; var5 < var3; var5++) {
@@ -124,7 +124,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               param0.readBits(12, 26527);
               var4[var5] = var6;
             } else {
-              var6_int = param0.readBits(AwtRasterBuffer.a((byte) 34, var5 - 1), 26527);
+              var6_int = param0.readBits(AwtRasterBuffer.bitLength((byte) 34, var5 - 1), 26527);
               var4[var5] = var4[var6_int];
             }
           }
@@ -177,9 +177,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return this.field_q;
     }
 
-    final static ResourceArchive a(boolean param0, byte param1, boolean param2, int param3, int param4) {
+    final static ResourceArchive openStartupResourceArchive(boolean param0, byte param1, boolean param2, int param3, int param4) {
         int var5 = -35 % ((46 - param1) / 55);
-        return il.a(param0, 12317, false, param3, param2, param4);
+        return CachedArchiveFactory.createCachedResourceArchive(param0, 12317, false, param3, param2, param4);
     }
 
     final static byte[] encodeCp1252Bytes(byte param0, CharSequence param1) {
@@ -200,7 +200,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var2_int = param1.length();
           if (param0 != -98) {
             var7 = (BitPacketBuffer) null;
-            ValidatedTextField.a((BitPacketBuffer) null, -87);
+            ValidatedTextField.decodeStartupLogoMaterials((BitPacketBuffer) null, -87);
           }
           var3 = new byte[var2_int];
           for (var4 = 0; var2_int > var4; var4++) {
@@ -316,7 +316,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int p(int param0) {
+    final static int getConfiguredTickRate(int param0) {
         if (param0 >= -122) {
           return 47;
         }

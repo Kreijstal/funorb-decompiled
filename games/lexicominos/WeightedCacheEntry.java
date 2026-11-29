@@ -6,12 +6,12 @@ import java.util.*;
 abstract class WeightedCacheEntry extends DualLinkNode {
     int field_q;
     static ClientStateMarker field_r;
-    static sc field_p;
+    static FieldValidationState field_p;
 
     public static void clearStaticReferences(int param0) {
         field_p = null;
         if (param0 > -86) {
-          field_p = (sc) null;
+          field_p = (FieldValidationState) null;
           field_r = null;
           return;
         }
@@ -129,6 +129,6 @@ abstract class WeightedCacheEntry extends DualLinkNode {
 
     static {
         field_r = new ClientStateMarker();
-        field_p = new sc();
+        field_p = new FieldValidationState();
     }
 }

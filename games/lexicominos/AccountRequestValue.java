@@ -45,7 +45,7 @@ final class AccountRequestValue {
         int var4;
         QuickChatParameterType[] var5;
         var4 = Lexicominos.field_L ? 1 : 0;
-        var5 = ah.a((byte) -55);
+        var5 = EmailLocalPartValidator.getQuickChatParameterTypes((byte) -55);
         var2 = var5;
         if (param1 != 2121865922) {
           AccountRequestValue.findQuickChatParameterType(71, -115);

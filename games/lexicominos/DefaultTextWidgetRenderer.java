@@ -28,9 +28,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (PacketBuffer.field_i < 2) {
           return WidgetStyleProperties.field_w;
         }
-        if (eh.field_d != null) {
-          if (!eh.field_d.ensureIndexLoaded(81)) {
-            return oh.field_a;
+        if (TileLetterRenderer.field_d != null) {
+          if (!TileLetterRenderer.field_d.ensureIndexLoaded(81)) {
+            return FullscreenFrameSupport.field_a;
           }
           return DisplayMode.field_c;
         }
@@ -144,7 +144,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_19_0;
               DequeWidgetContainer.field_z.drawTranslucentWidgetRectangle(this.field_l >>> 24, -var14 + var15, var13.field_d + (param2.field_l + param0) + param2.field_o + this.field_d, var13.field_c, this.getUnalignedTextOriginX(40, param2, param1, var14), 5092, this.field_l);
             }
-            pd.a(param3 ^ -22972);
+            ReflectionCheckRequest.popRasterState(param3 ^ -22972);
           }
           if (param3 == 31) {
             return;
@@ -266,7 +266,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
           DualLinkNode.pushIntersectedClip(param1 + param3.field_t + param3.field_j, param2 + param3.field_o, param3.field_t + param1, param2 - (-param3.field_o - param3.field_v), false);
           DequeWidgetContainer.field_z.drawWidgetLine((byte) 10, var12, this.field_c, var10, var10, var11);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -469,7 +469,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_f.drawString(this.resolveDisplayText(349, param0), this.getUnalignedTextOriginX(40, param0, param6, param1), var11 + this.getUnalignedTextOriginY(param0, -4, param3, param4), param2, param5);
             }
           }
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

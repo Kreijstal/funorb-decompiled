@@ -195,7 +195,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         int var3 = Lexicominos.field_L ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[BitPacketBuffer.field_t];
         for (var2 = 0; BitPacketBuffer.field_t > var2; var2++) {
-          var1[var2] = new IndexedSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], BufferedRandomAccessFile.field_f[var2], DualLinkDeque.field_b);
+          var1[var2] = new IndexedSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], BufferedRandomAccessFile.field_f[var2], DualLinkDeque.field_b);
         }
         if (param0 <= 103) {
           field_M = -84L;
@@ -337,7 +337,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_D) {
               this.field_E.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
             } else {
-              this.field_E.field_q = il.field_a;
+              this.field_E.field_q = CachedArchiveFactory.field_a;
               this.field_E.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
             }
           } else {
@@ -351,17 +351,17 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = DequeWidgetContainer.field_y;
           var9 = LoginCredentials.readRememberedLoginMethod((byte) -31, RichTextLayout.c(-14047));
           if (var9 == NameSuggestionsPanel.field_J) {
-            var8 = fg.field_d;
+            var8 = GamePacketLengthTable.field_d;
           } else {
             if (var9 == GuestPlayConfirmationForm.field_B) {
-              var8 = ah.field_a;
+              var8 = EmailLocalPartValidator.field_a;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_o, this.field_j - 20, 25, this.field_G, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;
           this.addChild((byte) 125, dupTemp$0);
           this.field_o = this.field_o + (5 + ((UiWidget) ((Object) var12)).field_v);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_o, -20 + this.field_j, 25, this.field_B, false, 80, 3, var7, 16777215, p.field_b);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_o, -20 + this.field_j, 25, this.field_B, false, 80, 3, var7, 16777215, PayloadRequestWriter.field_b);
           var13 = dupTemp$1;
           this.addChild((byte) -100, dupTemp$1);
           this.field_N.field_r = (WidgetEventListener) (this);

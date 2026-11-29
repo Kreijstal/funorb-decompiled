@@ -126,7 +126,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = (this.field_j >> 1) + this.field_t + param2;
         int var6 = this.field_o + (param1 + (this.field_v >> 1));
-        sc var8 = this.field_E.getValidationStatus((byte) 116);
+        FieldValidationState var8 = this.field_E.getValidationStatus((byte) 116);
         if (jj.field_e == var8) {
           var15 = BufferedRandomAccessFile.field_b[0];
           var9 = var15.field_r << 1;
@@ -135,7 +135,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AwtRasterBuffer.field_f = new RgbSprite(var9, var10);
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
             var15.drawRotatedAbout(112, 144, var15.field_r << 4, var15.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var15.field_r + var5, -var15.field_x + var6, 256);
             return;
           }
@@ -143,7 +143,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AwtRasterBuffer.field_f = new RgbSprite(var9, var10);
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
             var15.drawRotatedAbout(112, 144, var15.field_r << 4, var15.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var15.field_r + var5, -var15.field_x + var6, 256);
             return;
           }
@@ -151,14 +151,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, 6);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAbout(112, 144, var15.field_r << 4, var15.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var15.field_r + var5, -var15.field_x + var6, 256);
             return;
           }
           AwtRasterBuffer.field_f = new RgbSprite(var9, var10);
           ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
           var15.drawRotatedAbout(112, 144, var15.field_r << 4, var15.field_x << 4, -this.field_F << 10, 4096);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           AwtRasterBuffer.field_f.drawAdditive(-var15.field_r + var5, -var15.field_x + var6, 256);
           return;
         }
@@ -170,7 +170,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AwtRasterBuffer.field_f = new RgbSprite(var9Lifetime1, var10Lifetime1);
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var16.field_r + var5, -var16.field_x + var6, 256);
             return;
           }
@@ -178,7 +178,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             AwtRasterBuffer.field_f = new RgbSprite(var9Lifetime1, var10Lifetime1);
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var16.field_r + var5, -var16.field_x + var6, 256);
             return;
           }
@@ -186,14 +186,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, 6);
             SoftwareRasterizer.clearRaster();
             var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_x << 4, -this.field_F << 10, 4096);
-            pd.a(-22949);
+            ReflectionCheckRequest.popRasterState(-22949);
             AwtRasterBuffer.field_f.drawAdditive(-var16.field_r + var5, -var16.field_x + var6, 256);
             return;
           }
           AwtRasterBuffer.field_f = new RgbSprite(var9Lifetime1, var10Lifetime1);
           ClientRuntimeException.pushSpriteRasterTarget(AwtRasterBuffer.field_f, param0 ^ -117);
           var16.drawRotatedAbout(112, 144, var16.field_r << 4, var16.field_x << 4, -this.field_F << 10, 4096);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           AwtRasterBuffer.field_f.drawAdditive(-var16.field_r + var5, -var16.field_x + var6, 256);
           return;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc {
+final class FieldValidationState {
     static int field_f;
     static int field_b;
     static wh field_d;
@@ -10,7 +10,7 @@ final class sc {
     static int field_g;
     static String field_c;
 
-    final static void a(int param0, byte param1, String param2) {
+    final static void showAccountLoginResult(int param0, byte param1, String param2) {
         int var4 = 0;
         try {
           AccountRequestValue.field_d = false;
@@ -57,7 +57,7 @@ final class sc {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setInterfaceThemeColors(int param0, int param1, int param2, int param3) {
         MatchingFieldValidator.field_n = param1;
         if (param0 >= -32) {
           return;

@@ -10,7 +10,7 @@ abstract class MouseWheelInput {
     static int field_a;
     static int[] field_f;
 
-    final static CoverageBitmapFont a(String param0, String param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadSpriteFontByName(String param0, String param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -69,10 +69,10 @@ abstract class MouseWheelInput {
 
     abstract int pollRotation(int param0);
 
-    final static void b(int param0) {
+    final static void runLoadingFrameHook(int param0) {
         if (param0 != 95) {
           RgbSprite var2 = (RgbSprite) null;
-          MouseWheelInput.a((byte) -44, (RgbSprite) null);
+          MouseWheelInput.padSpriteToFourPixelAlignment((byte) -44, (RgbSprite) null);
         }
     }
 
@@ -111,7 +111,7 @@ abstract class MouseWheelInput {
               var5Lifetime5 = var8;
               if (param1 != -11971) {
                 var6 = (RgbSprite) null;
-                MouseWheelInput.a((byte) -4, (RgbSprite) null);
+                MouseWheelInput.padSpriteToFourPixelAlignment((byte) -4, (RgbSprite) null);
               }
               if (param0.length() == 0) {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
@@ -159,7 +159,7 @@ abstract class MouseWheelInput {
         field_b = null;
     }
 
-    final static void a(byte param0, RgbSprite param1) {
+    final static void padSpriteToFourPixelAlignment(byte param0, RgbSprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -181,7 +181,7 @@ abstract class MouseWheelInput {
             return;
           }
           if (param0 != -102) {
-            MouseWheelInput.a(31, '\177');
+            MouseWheelInput.isDisplayNameCharacter(31, '\177');
           }
           var2_int = (3 & param1.field_s) + param1.field_p;
           var3 = (param1.field_w & 3) + param1.field_u;
@@ -224,7 +224,7 @@ abstract class MouseWheelInput {
 
     abstract void detach(int param0, java.awt.Component param1);
 
-    final static String a(byte param0, String param1, String param2, ResourceArchive param3) {
+    final static String formatArchiveLoadingProgress(byte param0, String param1, String param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         java.applet.Applet var5 = null;
         String stackIn_3_0 = null;
@@ -274,7 +274,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isDisplayNameCharacter(int param0, char param1) {
         int var2;
         if (Character.isISOControl(param1)) {
           return false;

@@ -1123,7 +1123,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "connectionlost_reconnecting");
                 if (null != var2) {
-                  eh.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  TileLetterRenderer.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "connectionlost_withreason");
                 if (var2 != null) {
@@ -1415,11 +1415,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_password");
                 if (var2 != null) {
-                  p.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  PayloadRequestWriter.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_password_confirm");
                 if (null != var2) {
-                  sc.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  FieldValidationState.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_email");
                 if (var2 != null) {
@@ -1487,11 +1487,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "login_username");
                 if (null != var2) {
-                  ah.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  EmailLocalPartValidator.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "login_email");
                 if (null != var2) {
-                  fg.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  GamePacketLengthTable.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "login_username_tooltip");
                 if (var2 != null) {
@@ -1511,7 +1511,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "login_justplay_tooltip");
                 if (null != var2) {
-                  il.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  CachedArchiveFactory.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "login_back_tooltip");
                 if (null != var2) {
@@ -1519,7 +1519,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "login_no_displayname");
                 if (var2 != null) {
-                  oh.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  FullscreenFrameSupport.field_c = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_username_tooltip");
                 if (var2 != null) {
@@ -1631,7 +1631,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passcontainsemail");
                 if (var2 != null) {
-                  rb.field_e = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  DialogTransitionPhase.field_e = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
@@ -1847,7 +1847,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "loading_languages");
                 if (null != var2) {
-                  fg.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  GamePacketLengthTable.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "loading_textures");
                 if (null != var2) {
@@ -2761,7 +2761,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "hs_friend_tip");
                 if (var2 != null) {
-                  fl.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  CoverageFontBuilder.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "hs_friend_tip_multi");
                 if (var2 != null) {
@@ -2769,15 +2769,15 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "hs_mode_name,0");
                 if (null != var2) {
-                  fl.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  CoverageFontBuilder.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "hs_mode_name,1");
                 if (var2 != null) {
-                  fl.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  CoverageFontBuilder.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "hs_mode_name,2");
                 if (null != var2) {
-                  fl.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  CoverageFontBuilder.field_a[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_name,0");
                 if (null != var2) {
@@ -2789,11 +2789,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_long_name,0");
                 if (null != var2) {
-                  p.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  PayloadRequestWriter.field_a[0] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "rating_mode_long_name,1");
                 if (var2 != null) {
-                  p.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  PayloadRequestWriter.field_a[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "graphics_config_fixed_size");
                 if (null != var2) {

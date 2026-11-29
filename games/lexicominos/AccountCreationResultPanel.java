@@ -9,7 +9,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static DiskCacheWorker field_pb;
     static int field_sb;
 
-    final static void b(int param0, int param1) {
+    final static void updateStartupLogoMeshTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -143,12 +143,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param0 <= -21) {
             return super.advanceDialogAnimation((byte) -45);
           }
-          AccountCreationResultPanel.l((byte) -108);
+          AccountCreationResultPanel.handleGameRequestResponse((byte) -108);
           return super.advanceDialogAnimation((byte) -45);
         }
         if (this.field_ub) {
           if (param0 > -21) {
-            AccountCreationResultPanel.l((byte) -108);
+            AccountCreationResultPanel.handleGameRequestResponse((byte) -108);
             return super.advanceDialogAnimation((byte) -45);
           }
           return super.advanceDialogAnimation((byte) -45);
@@ -159,19 +159,19 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param0 <= -21) {
             return super.advanceDialogAnimation((byte) -45);
           }
-          AccountCreationResultPanel.l((byte) -108);
+          AccountCreationResultPanel.handleGameRequestResponse((byte) -108);
           return super.advanceDialogAnimation((byte) -45);
         }
         if (param0 <= -21) {
           return super.advanceDialogAnimation((byte) -45);
         }
-        AccountCreationResultPanel.l((byte) -108);
+        AccountCreationResultPanel.handleGameRequestResponse((byte) -108);
         return super.advanceDialogAnimation((byte) -45);
     }
 
-    public static void j(byte param0) {
+    public static void clearArchiveServiceReference(byte param0) {
         if (param0 > -36) {
-          AccountCreationResultPanel.j(88);
+          AccountCreationResultPanel.pollKeyboardInputState(88);
           field_pb = null;
           return;
         }
@@ -258,7 +258,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void h(boolean param0) {
+    final static void switchToLoginPanel(boolean param0) {
         if (!DualLinkNode.field_k) {
           throw new IllegalStateException();
         }
@@ -272,7 +272,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         di.field_x.finishResize(!param0 ? true : false);
     }
 
-    final static void l(byte param0) {
+    final static void handleGameRequestResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -296,7 +296,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           }
           var3 = var10.readUnsignedByte(true);
           if (var2 == 0) {
-            var4 = (PendingIntArrayQuery) (vh.field_a.beginForward(true));
+            var4 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.beginForward(true));
             if (var4 == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-72);
               return;
@@ -356,7 +356,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void j(int param0) {
+    final static void pollKeyboardInputState(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -376,11 +376,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 PendingGameSubmission.field_j[var5] = false;
                 var5++;
               }
-              vg.field_b = ud.field_a;
+              vg.field_b = HighScoreTableRequests.field_a;
             } else {
-              while (vg.field_b != ud.field_a) {
-                var2 = IterableNodeHashTable.field_e[ud.field_a];
-                ud.field_a = 1 + ud.field_a & 127;
+              while (vg.field_b != HighScoreTableRequests.field_a) {
+                var2 = IterableNodeHashTable.field_e[HighScoreTableRequests.field_a];
+                HighScoreTableRequests.field_a = 1 + HighScoreTableRequests.field_a & 127;
                 if (var2 >= 0) {
                   PendingGameSubmission.field_j[var2] = true;
                   continue;

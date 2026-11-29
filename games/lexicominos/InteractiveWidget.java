@@ -132,14 +132,14 @@ class InteractiveWidget extends UiWidget {
 
     final static boolean d(boolean param0) {
         int var2 = 0;
-        pd var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        pd var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          var4 = (pd) (ModalDialog.field_C.beginForward(param0));
+          var4 = (ReflectionCheckRequest) (ModalDialog.field_C.beginForward(param0));
           var1 = var4;
           if (var1 == null) {
             return false;

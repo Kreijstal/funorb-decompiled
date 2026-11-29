@@ -22,7 +22,7 @@ final class jh {
         if (param0 != 14221) {
           return;
         }
-        oh.field_a = NameSuggestionsPanel.field_F[param1];
+        FullscreenFrameSupport.field_a = NameSuggestionsPanel.field_F[param1];
         DisplayMode.field_c = RichTextWidget.field_E[param1];
     }
 

@@ -320,7 +320,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param0 < 121) {
             field_s = (String) null;
           }
-          var5 = bd.field_l;
+          var5 = IntegerDequeNode.field_l;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

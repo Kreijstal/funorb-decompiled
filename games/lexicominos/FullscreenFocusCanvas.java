@@ -49,7 +49,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         StartupLogoRenderer.drawStartupLogoMeshes(0);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a, 0, -var5 + 256);
-          pd.a(param1 ^ -22835);
+          ReflectionCheckRequest.popRasterState(param1 ^ -22835);
           if (param1 <= PendingIntArrayQuery.field_k) {
             PendingHighScoreSubmission.field_n.drawWithOpacity(var3 + 15, var4 + 10, var5);
           } else {
@@ -90,7 +90,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           return;
         }
-        pd.a(param1 ^ -22835);
+        ReflectionCheckRequest.popRasterState(param1 ^ -22835);
         if (param1 > PendingIntArrayQuery.field_k) {
           BufferedRandomAccessFile.field_d.drawHalfSize(var3, var4);
           var6Lifetime1 = PendingIntArrayQuery.field_k - 125;
@@ -214,10 +214,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         int var7;
         int var6Lifetime1;
         int var7Lifetime1;
-        p.field_d[AlternateBase37LoginCredentials.field_o] = param4;
+        PayloadRequestWriter.field_d[AlternateBase37LoginCredentials.field_o] = param4;
         LitMeshRenderer.field_a[AlternateBase37LoginCredentials.field_o] = AlternateBase37LoginCredentials.field_o;
         DisplayMode.field_g[AlternateBase37LoginCredentials.field_o] = param2;
-        if (rb.field_a >= param2) {
+        if (DialogTransitionPhase.field_a >= param2) {
           if (param2 < DisplayNameSelectionPanel.field_D) {
             TextLayout.field_d = param2;
           }
@@ -268,9 +268,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static boolean a(int param0) {
         if (param0 != -17977) {
           field_c = (BitmapFont) null;
-          return sc.field_e;
+          return FieldValidationState.field_e;
         }
-        return sc.field_e;
+        return FieldValidationState.field_e;
     }
 
     public final void focusLost(java.awt.event.FocusEvent param0) {

@@ -10,7 +10,7 @@ final class PendingIntArrayQuery extends IntrusiveNode {
     int field_j;
 
     final static void setLoginIdentifierValidationResult(boolean param0, int param1) {
-        qa.field_c.setValidationResult((byte) 121, param0);
+        HuffmanCodec.field_c.setValidationResult((byte) 121, param0);
         if (param1 != 0) {
           field_m = (String) null;
         }

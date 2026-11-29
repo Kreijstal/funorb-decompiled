@@ -123,14 +123,14 @@ final class PackedWordDictionary {
     final static RgbSprite buildFirstDecodedRgbSprite(byte param0) {
         int var4_int = 0;
         int var6 = Lexicominos.field_L ? 1 : 0;
-        int var1 = bd.field_m[0] * pb.field_h[0];
+        int var1 = IntegerDequeNode.field_m[0] * PendingLookupQuery.field_h[0];
         byte[] var2 = BufferedRandomAccessFile.field_f[0];
         int[] var3 = new int[var1];
         int var5 = -59 % ((param0 + 55) / 54);
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = DualLinkDeque.field_b[vg.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        RgbSprite var4 = new RgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[0], StartupLogoRenderer.field_c[0], pb.field_h[0], bd.field_m[0], var3);
+        RgbSprite var4 = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[0], StartupLogoRenderer.field_c[0], PendingLookupQuery.field_h[0], IntegerDequeNode.field_m[0], var3);
         GzipDecompressor.a(12428);
         return var4;
     }

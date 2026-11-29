@@ -81,7 +81,7 @@ final class LitMeshRenderer {
           if (null != var45.field_J &&
             1 < var45.field_N) {
             var61 = var45.field_J;
-            ArchiveLoadingProgress.groupBucketedFacesByPriority(0, bd.field_l, 0, var61, 0);
+            ArchiveLoadingProgress.groupBucketedFacesByPriority(0, IntegerDequeNode.field_l, 0, var61, 0);
           } else {
             AccountServiceResult.a(0);
           }

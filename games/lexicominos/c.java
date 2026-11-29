@@ -28,10 +28,10 @@ final class c extends IntrusiveNode {
 
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
         if (param4 >= 82) {
-          return rb.a(1, 1, param0, 1, param2, 1, param3, 3, param1);
+          return DialogTransitionPhase.buildBorderedNineSliceSprites(1, 1, param0, 1, param2, 1, param3, 3, param1);
         }
         field_m = (AccountRequestState) null;
-        return rb.a(1, 1, param0, 1, param2, 1, param3, 3, param1);
+        return DialogTransitionPhase.buildBorderedNineSliceSprites(1, 1, param0, 1, param2, 1, param3, 3, param1);
     }
 
     c(long param0, int param1, byte[] param2) {

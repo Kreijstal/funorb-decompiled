@@ -65,7 +65,7 @@ final class SocialUpdateHandler {
           if (var2 == 0) {
             if (null == ValidatedTextField.field_P) {
               ValidatedTextField.field_P = new DualLinkHashTable(128);
-              sc.field_b = 0;
+              FieldValidationState.field_b = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(true) != 1) ? 0 : 1;
             var3_int = stackIn_11_0;
@@ -88,8 +88,8 @@ final class SocialUpdateHandler {
             if (null == var5_ref) {
               var5_ref = new SocialContactEntry();
               ValidatedTextField.field_P.put(var5_ref, (long)var7_ref.hashCode(), (byte) 64);
-              fieldTemp$1 = sc.field_b;
-              sc.field_b = sc.field_b + 1;
+              fieldTemp$1 = FieldValidationState.field_b;
+              FieldValidationState.field_b = FieldValidationState.field_b + 1;
               var5_ref.field_hb = fieldTemp$1;
               Base37LoginCredentials.field_i.addLast(param0 + 86, var5_ref);
             }

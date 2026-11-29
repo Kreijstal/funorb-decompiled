@@ -151,7 +151,7 @@ final class DualLinkHashTable {
                         if (param1.field_N > 0 &&
                           param1.field_J != null) {
                           dupTemp$0 = param1.field_J[var8];
-                          bd.field_l[dupTemp$0] = bd.field_l[dupTemp$0] + 1;
+                          IntegerDequeNode.field_l[dupTemp$0] = IntegerDequeNode.field_l[dupTemp$0] + 1;
                         }
                         ArchiveNetworkClient.field_i = ArchiveNetworkClient.field_i + 1;
                         break;
@@ -172,9 +172,9 @@ final class DualLinkHashTable {
             null != param1.field_J) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(bd.field_l.length <= var9Lifetime1)) {
-              var10Lifetime1 = bd.field_l[var9Lifetime1];
-              bd.field_l[var9Lifetime1] = var8Lifetime1;
+            while (!(IntegerDequeNode.field_l.length <= var9Lifetime1)) {
+              var10Lifetime1 = IntegerDequeNode.field_l[var9Lifetime1];
+              IntegerDequeNode.field_l[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

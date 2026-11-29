@@ -159,23 +159,23 @@ final class hi {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
             if (var4 >= 0) {
               if (RichTextWidget.field_H.field_d != var4) {
-                stackIn_43_0 = sc.field_d;
+                stackIn_43_0 = FieldValidationState.field_d;
               } else {
-                stackIn_43_0 = fg.field_c;
+                stackIn_43_0 = GamePacketLengthTable.field_c;
               }
               var9 = stackIn_43_0;
               var1_int = var1_int + DisplayMode.field_l;
               if (var9 != null) {
-                var9.a(var1_int, (oh.field_b << 1) + fb.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
+                var9.a(var1_int, (FullscreenFrameSupport.field_b << 1) + fb.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
               }
-              var1_int = var1_int + oh.field_b;
+              var1_int = var1_int + FullscreenFrameSupport.field_b;
             }
             if (var4 < 0) {
-              pb.field_i.drawString(var6, var8Lifetime1, var1_int + ClientConnectionSetup.field_f, var5, -1);
+              PendingLookupQuery.field_i.drawString(var6, var8Lifetime1, var1_int + ClientConnectionSetup.field_f, var5, -1);
               var1_int = var1_int + SocialContactEntry.field_fb;
             } else {
               fb.field_m.drawString(var6, var8Lifetime1, var1_int + RichTextLayout.field_o, var5, -1);
-              var1_int = var1_int + (oh.field_b + DisplayMode.field_l + fb.field_g);
+              var1_int = var1_int + (FullscreenFrameSupport.field_b + DisplayMode.field_l + fb.field_g);
             }
           }
           return;

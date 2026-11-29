@@ -83,8 +83,8 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void prepareStartupLogoAnimation(ResourceArchive param0, int param1, PcmStreamMixer param2, int param3) {
         try {
-          tf.field_c = ValidatedTextField.p(-124) * param3 / 1000;
-          SpriteGeometry.a(param1 ^ param1, param0);
+          tf.field_c = ValidatedTextField.getConfiguredTickRate(-124) * param3 / 1000;
+          SpriteGeometry.loadStartupLogoJingle(param1 ^ param1, param0);
           ClientRuntimeException.loadStartupLogoMeshesAndMaterials(0, param0);
           WordTileAnimation.loadStartupLogoFinalFrameSlices(false, param0);
           MusicPatchNode.initializeLogoSpecularTable(-110);

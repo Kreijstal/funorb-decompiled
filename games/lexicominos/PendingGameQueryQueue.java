@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh {
+final class PendingGameQueryQueue {
     static int field_b;
     static IntrusiveDeque field_a;
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingAchievementRequests(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         PendingAchievementSubmission var4 = null;
@@ -38,17 +38,17 @@ final class vh {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearGameQueryQueue(byte param0) {
         if (param0 != 119) {
           int[] var2 = (int[]) null;
-          vh.a((byte) 39, 124, (int[]) null, 22);
+          PendingGameQueryQueue.insertionSortWithStride((byte) 39, 124, (int[]) null, 22);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static void a(byte param0, int param1, int[] param2, int param3) {
+    final static void insertionSortWithStride(byte param0, int param1, int[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException var4 = null;
@@ -74,7 +74,7 @@ final class vh {
           if (param0 == -42) {
             return;
           }
-          vh.a((byte) 51);
+          PendingGameQueryQueue.clearGameQueryQueue((byte) 51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

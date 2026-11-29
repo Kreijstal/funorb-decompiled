@@ -6,7 +6,7 @@ import java.util.*;
 final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ColorModel field_k;
     static MusicTrack[] field_i;
-    static qa field_g;
+    static HuffmanCodec field_g;
     private java.awt.image.ImageConsumer field_h;
     static int field_j;
 
@@ -130,7 +130,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             }
           }
           if (param1 > -5) {
-            field_g = (qa) null;
+            field_g = (HuffmanCodec) null;
           }
           stackIn_23_0 = new String(var8);
           return stackIn_23_0;
@@ -192,14 +192,14 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           return 0;
         }
         if (DebouncedFieldValidator.field_e != 0) {
-          if (eh.field_d != null) {
-            if (!eh.field_d.ensureIndexLoaded(-43)) {
+          if (TileLetterRenderer.field_d != null) {
+            if (!TileLetterRenderer.field_d.ensureIndexLoaded(-43)) {
               return 14;
             }
-            if (!eh.field_d.hasGroupName("", (byte) -124)) {
+            if (!TileLetterRenderer.field_d.hasGroupName("", (byte) -124)) {
               return 29;
             }
-            if (!eh.field_d.tryLoadGroupByName("", 10762)) {
+            if (!TileLetterRenderer.field_d.tryLoadGroupByName("", 10762)) {
               return 29;
             }
           }

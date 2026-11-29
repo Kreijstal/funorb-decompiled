@@ -68,7 +68,7 @@ class WidgetStyleProperties extends cf {
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
-            var5 = ah.a(var3, (byte) 111);
+            var5 = EmailLocalPartValidator.validateEmailLocalPart(var3, (byte) 111);
             if (var5 == null) {
               return ArchiveIndex.a(var4, -101);
             }
@@ -115,7 +115,7 @@ class WidgetStyleProperties extends cf {
           if (KeyboardInputHandler.a((byte) -126, param0, param1)) {
             return false;
           }
-          if (pd.a(param0, param1, 95)) {
+          if (ReflectionCheckRequest.containsNameOrReverseAfterRemovingSeparator(param0, param1, 95)) {
             return false;
           }
           if (param2 != -118) {

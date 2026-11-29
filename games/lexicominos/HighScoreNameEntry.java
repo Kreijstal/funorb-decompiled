@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class HighScoreNameEntry {
     static long field_a;
     static int[] field_c;
     static int[] field_e;
@@ -17,15 +17,15 @@ final class d {
         field_c = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean shouldReconnectGameSocket(byte param0) {
         int var1;
         boolean stackIn_5_0 = false;
         var1 = 126 % ((param0 - 47) / 33);
-        stackIn_5_0 = (IntrusiveDequeCursor.field_g >= 10) && (!qg.field_d) && (!bd.c(false));
+        stackIn_5_0 = (IntrusiveDequeCursor.field_g >= 10) && (!qg.field_d) && (!IntegerDequeNode.isGameConnectionEstablished(false));
         return stackIn_5_0;
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10) {
+    final static void blendBrightnessLimitedSpritePixels(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10) {
         int var12 = 0;
         int var13 = 0;
         int incrementValue$1 = 0;

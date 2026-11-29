@@ -113,7 +113,7 @@ final class BoundedRandomAccessFile {
           if (param1 != -1) {
             field_b = 98;
           }
-          stackIn_3_0 = wd.a(false, param0, (byte) -101);
+          stackIn_3_0 = DisplayNameValidator.getDisplayNameValidationError(false, param0, (byte) -101);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

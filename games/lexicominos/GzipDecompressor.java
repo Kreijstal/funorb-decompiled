@@ -98,13 +98,13 @@ final class GzipDecompressor {
         StartupLogoRenderer.field_c = null;
         DualLinkDeque.field_b = null;
         BufferedRandomAccessFile.field_f = (byte[][]) null;
-        bd.field_m = null;
+        IntegerDequeNode.field_m = null;
         if (param0 == 12428) {
-          pb.field_h = null;
+          PendingLookupQuery.field_h = null;
           return;
         }
         GzipDecompressor.clearStaticReferences(-80);
-        pb.field_h = null;
+        PendingLookupQuery.field_h = null;
     }
 
     private GzipDecompressor(int param0, int param1, int param2) {

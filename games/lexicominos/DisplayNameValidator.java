@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd {
+final class DisplayNameValidator {
     static int[][] field_a;
 
-    final static int a(byte param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -43,7 +43,7 @@ final class wd {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1, byte param2) {
+    final static String getDisplayNameValidationError(boolean param0, CharSequence param1, byte param2) {
         int var5 = 0;
         String var3 = null;
         int var4 = 0;
@@ -64,7 +64,7 @@ final class wd {
             return stackIn_4_0;
           }
           for (var5 = 0; param1.length() > var5; var5++) {
-            if (!MouseWheelInput.a(37, param1.charAt(var5))) {
+            if (!MouseWheelInput.isDisplayNameCharacter(37, param1.charAt(var5))) {
               stackIn_11_0 = wh.field_c;
               return stackIn_11_0;
             }
@@ -84,11 +84,11 @@ final class wd {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearNameValidatorSupportArray(byte param0) {
         field_a = (int[][]) null;
         if (param0 < 1) {
           CharSequence var2 = (CharSequence) null;
-          wd.a((byte) -59, '\013', (CharSequence) null);
+          DisplayNameValidator.countCharacterOccurrences((byte) -59, '\013', (CharSequence) null);
         }
     }
 

@@ -158,7 +158,7 @@ final class LocalizedGameTextLoader {
           }
           var2Lifetime3 = ArchiveIndex.a("unpacking_animations", true);
           if (null != var2Lifetime3) {
-            qa.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime3);
+            HuffmanCodec.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2Lifetime3);
           }
           var2Lifetime4 = ArchiveIndex.a("achievement_names,0", true);
           if (var2Lifetime4 != null) {

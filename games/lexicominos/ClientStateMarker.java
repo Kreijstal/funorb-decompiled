@@ -14,7 +14,7 @@ final class ClientStateMarker {
         if (MouseWheelInput.field_c == DualLinkNode.field_i) {
           return LoginCredentialsFactory.field_b;
         }
-        if (!qa.field_c.hasValidationResult(12)) {
+        if (!HuffmanCodec.field_c.hasValidationResult(12)) {
           return LoginCredentialsFactory.field_b;
         }
         return AwtRasterBuffer.field_d;
@@ -40,7 +40,7 @@ final class ClientStateMarker {
           return false;
         }
         dupTemp$2 = rf.correctedCurrentTimeMillis(0);
-        p.field_c = dupTemp$2;
+        PayloadRequestWriter.field_c = dupTemp$2;
         IntrusiveDequeCursor.field_e = dupTemp$2;
         if (ModalDialog.field_H.status != 1) {
         }
@@ -69,7 +69,7 @@ final class ClientStateMarker {
           return;
         }
         try {
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ')');
         }

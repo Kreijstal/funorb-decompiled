@@ -14,7 +14,7 @@ final class fb implements WidgetRenderer {
     private int field_s;
     static int field_g;
     private int field_d;
-    static rb field_f;
+    static DialogTransitionPhase field_f;
     private int field_h;
     static BitmapFont field_m;
     private int field_q;
@@ -98,9 +98,9 @@ final class fb implements WidgetRenderer {
     }
 
     final static void a(byte param0, int param1, int param2) {
-        if (null == p.field_d ||
-          !(param2 <= p.field_d.length)) {
-          p.field_d = new int[param2 * 2];
+        if (null == PayloadRequestWriter.field_d ||
+          !(param2 <= PayloadRequestWriter.field_d.length)) {
+          PayloadRequestWriter.field_d = new int[param2 * 2];
         }
         if (DisplayMode.field_g == null ||
           !(DisplayMode.field_g.length >= param2)) {
@@ -136,7 +136,7 @@ final class fb implements WidgetRenderer {
         DisplayNameSelectionPanel.field_D = 2147483647;
         AlternateBase37LoginCredentials.field_o = 0;
         DropTargetWidgetContainer.field_G = -2147483648;
-        rb.field_a = -2147483648;
+        DialogTransitionPhase.field_a = -2147483648;
         TextLayout.field_d = 2147483647;
     }
 
@@ -169,7 +169,7 @@ final class fb implements WidgetRenderer {
         long var12 = 0L;
         int var14 = 0;
         field_l = new QuickChatParameterType(14, 0, 4, 1);
-        field_f = new rb();
+        field_f = new DialogTransitionPhase();
         field_o = new long[11];
         field_j = new long[8][256];
         int var0 = 0;

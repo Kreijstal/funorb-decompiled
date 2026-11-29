@@ -193,7 +193,7 @@ final class TileDropComponent extends IntrusiveNode {
               TileDropComponent.loadRgbSpriteFramesById(-74, (byte) 99, (ResourceArchive) null, 63);
             }
             var4 = new byte[var3_int];
-            param2.position = param2.position + ImageProducerRasterBuffer.field_g.a(var3_int, -1, param2.payload, 0, param2.position, var4);
+            param2.position = param2.position + ImageProducerRasterBuffer.field_g.decodeHuffmanBytes(var3_int, -1, param2.payload, 0, param2.position, var4);
             var5 = NetworkArchiveRequest.decodeCp1252String(var3_int, var4, (byte) 16, 0);
             stackIn_5_0 = var5;
             return stackIn_5_0;
@@ -232,7 +232,7 @@ final class TileDropComponent extends IntrusiveNode {
             this.addTileAndFallConstraint(param0.field_m, param1, -1009900016, param3, param4);
             return;
           }
-          this.field_s.addLast(116, new bd((param3 << 16) + param1));
+          this.field_s.addLast(116, new IntegerDequeNode((param3 << 16) + param1));
           if (param2 != -1009900016) {
             return;
           }

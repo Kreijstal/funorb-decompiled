@@ -36,7 +36,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           AccountRequestState.field_c.drawWithOpacity(param2 + this.field_t, this.field_o + param1, this.field_E);
           return;
         }
@@ -46,7 +46,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           AccountRequestState.field_c.drawWithOpacity(param2 + this.field_t, this.field_o + param1, this.field_E);
           return;
         }
@@ -55,7 +55,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 115, 0);
           super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           AccountRequestState.field_c.drawWithOpacity(param2 + this.field_t, this.field_o + param1, this.field_E);
           return;
         }
@@ -64,7 +64,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) 115, 0);
         super.drawWidget(param0, -this.field_o - param1, -param2 - this.field_t, param3);
-        pd.a(-22949);
+        ReflectionCheckRequest.popRasterState(-22949);
         AccountRequestState.field_c.drawWithOpacity(param2 + this.field_t, this.field_o + param1, this.field_E);
     }
 
@@ -166,7 +166,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     final static void a(int param0, String param1, float param2) {
         try {
-          pb.field_j = param1;
+          PendingLookupQuery.field_j = param1;
           PieceAxisMotion.field_g = param2;
           if (param0 != 16) {
             ModalDialog.e((byte) 114);

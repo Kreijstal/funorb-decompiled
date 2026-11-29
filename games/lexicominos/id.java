@@ -72,9 +72,9 @@ class id extends DefaultTextWidgetRenderer {
         var10 = Lexicominos.field_L ? 1 : 0;
         try {
           ResourceArchive.field_a = param0;
-          sc.field_e = true;
+          FieldValidationState.field_e = true;
           if (ResourceArchive.field_a == 0) {
-            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
+            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
             var4 = 3 + var3_int;
             AccountTextSupport.field_a = new int[var4];
             MouseWheelInput.field_g = new String[var4];
@@ -93,7 +93,7 @@ class id extends DefaultTextWidgetRenderer {
             AccountTextSupport.field_a[-1 + var4] = 1;
             DefaultTextWidgetRenderer.field_g[1] = 5;
           } else if (ResourceArchive.field_a == 1) {
-            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
+            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
             var4 = var3_int + 2;
             AccountTextSupport.field_a = new int[var4];
             MouseWheelInput.field_g = new String[var4];
@@ -111,9 +111,9 @@ class id extends DefaultTextWidgetRenderer {
           } else if (ResourceArchive.field_a != 2) {
             if (ResourceArchive.field_a == 3) {
               if (jh.field_a.privilegedTasksEnabled) {
-                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, GameAppletShell.field_m, DequeWidgetContainer.field_x);
+                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, GameAppletShell.field_m, DequeWidgetContainer.field_x);
               } else {
-                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, lb.field_a, DequeWidgetContainer.field_x);
+                var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, lb.field_a, DequeWidgetContainer.field_x);
               }
               var4 = var3_int + 2;
               AccountTextSupport.field_a = new int[var4];
@@ -130,7 +130,7 @@ class id extends DefaultTextWidgetRenderer {
               AccountTextSupport.field_a[var4 - 1] = 0;
               DefaultTextWidgetRenderer.field_g[0] = 5;
             } else if (ResourceArchive.field_a == 4) {
-              var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, AccountRegistrationPanel.field_B, DequeWidgetContainer.field_x);
+              var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, AccountRegistrationPanel.field_B, DequeWidgetContainer.field_x);
               var4 = var3_int + 2;
               AccountTextSupport.field_a = new int[var4];
               MouseWheelInput.field_g = new String[var4];
@@ -149,7 +149,7 @@ class id extends DefaultTextWidgetRenderer {
               if (ResourceArchive.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, StandardContentDialog.field_db, DequeWidgetContainer.field_x);
+              var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, StandardContentDialog.field_db, DequeWidgetContainer.field_x);
               var4 = 3 + var3_int;
               AccountTextSupport.field_a = new int[var4];
               MouseWheelInput.field_g = new String[var4];
@@ -169,7 +169,7 @@ class id extends DefaultTextWidgetRenderer {
               DefaultTextWidgetRenderer.field_g[1] = 5;
             }
           } else {
-            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, MouseInputHandler.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, OfflineStartupSupport.field_a, false), DequeWidgetContainer.field_x);
+            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, MouseInputHandler.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, OfflineStartupSupport.field_a, false), DequeWidgetContainer.field_x);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(CachedArchiveSource.field_r[var5])) {
@@ -186,7 +186,7 @@ class id extends DefaultTextWidgetRenderer {
             qc.field_e = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(CachedArchiveSource.field_r, 1 + var4, qc.field_e, 0, -1 + var3_int - var4);
             var4 = -1;
-            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, pb.field_i, (byte) 91, MouseInputHandler.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, SingleChildWidgetContainer.field_z, false), DequeWidgetContainer.field_x);
+            var3_int = PendingControlRequest.wrapBalancedText(CachedArchiveSource.field_r, PendingLookupQuery.field_i, (byte) 91, MouseInputHandler.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, SingleChildWidgetContainer.field_z, false), DequeWidgetContainer.field_x);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(CachedArchiveSource.field_r[var5])) {
                 continue;
@@ -286,7 +286,7 @@ class id extends DefaultTextWidgetRenderer {
           }
           QuickChatPhrase.field_v = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
           FloatingScoreLabel.field_o = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D + var3_intLifetime1;
-          ByteArrayPoolSupport.field_b = (oh.field_b + DisplayMode.field_l << 1) * RichTextWidget.field_H.field_h;
+          ByteArrayPoolSupport.field_b = (FullscreenFrameSupport.field_b + DisplayMode.field_l << 1) * RichTextWidget.field_H.field_h;
           for (var5Lifetime2 = 0; var5Lifetime2 < MouseWheelInput.field_g.length; var5Lifetime2++) {
             stackIn_112_0 = ByteArrayPoolSupport.field_b;
             if (AccountTextSupport.field_a[var5Lifetime2] < 0) {
@@ -297,7 +297,7 @@ class id extends DefaultTextWidgetRenderer {
             ByteArrayPoolSupport.field_b = stackIn_112_0 + stackIn_113_1;
           }
           rf.field_c = TileDropComponent.field_p - (ByteArrayPoolSupport.field_b >> 1);
-          wd.field_a = new int[MouseWheelInput.field_g.length][];
+          DisplayNameValidator.field_a = new int[MouseWheelInput.field_g.length][];
           var5Lifetime3 = 0;
           var6Lifetime3 = rf.field_c;
           while (MouseWheelInput.field_g.length > var5Lifetime3) {
@@ -308,12 +308,12 @@ class id extends DefaultTextWidgetRenderer {
               var8Lifetime2 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var5Lifetime3], true, 0);
               var9 = -(var8Lifetime2 >> 1) + CrossfadingMidiPcmStream.field_D;
               var6Lifetime3 = var6Lifetime3 + DisplayMode.field_l;
-              wd.field_a[var5Lifetime3] = new int[4];
-              wd.field_a[var5Lifetime3][0] = -jh.field_e + var9;
-              wd.field_a[var5Lifetime3][1] = var6Lifetime3;
-              wd.field_a[var5Lifetime3][2] = (jh.field_e << 1) + var8Lifetime2;
-              var6Lifetime3 = var6Lifetime3 + (fb.field_g + DisplayMode.field_l + (oh.field_b << 1));
-              wd.field_a[var5Lifetime3][3] = fb.field_g + (oh.field_b << 1);
+              DisplayNameValidator.field_a[var5Lifetime3] = new int[4];
+              DisplayNameValidator.field_a[var5Lifetime3][0] = -jh.field_e + var9;
+              DisplayNameValidator.field_a[var5Lifetime3][1] = var6Lifetime3;
+              DisplayNameValidator.field_a[var5Lifetime3][2] = (jh.field_e << 1) + var8Lifetime2;
+              var6Lifetime3 = var6Lifetime3 + (fb.field_g + DisplayMode.field_l + (FullscreenFrameSupport.field_b << 1));
+              DisplayNameValidator.field_a[var5Lifetime3][3] = fb.field_g + (FullscreenFrameSupport.field_b << 1);
             }
             var5Lifetime3++;
           }

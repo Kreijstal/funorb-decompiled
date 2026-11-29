@@ -129,7 +129,7 @@ final class BufferedSocket implements Runnable {
                 FullscreenFocusCanvas.a(GameMenuController.field_a, 0, BitPacketBuffer.field_s, DraggableWidgetContainer.field_I, var6_intLifetime1, AccountRequestState.field_g);
               }
             }
-            DirectByteStorage.b((byte) 83, var5);
+            DirectByteStorage.sortAndLimitRankingEntries((byte) 83, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = AlternateBase37LoginCredentials.field_o;
@@ -210,14 +210,14 @@ final class BufferedSocket implements Runnable {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          pd var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = Lexicominos.field_L ? 1 : 0;
           try {
-            var18 = new pd();
+            var18 = new ReflectionCheckRequest();
             var18.field_p = param2.readUnsignedByte(true);
             var18.field_j = param2.readInt((byte) 19);
             var18.field_n = new int[var18.field_p];

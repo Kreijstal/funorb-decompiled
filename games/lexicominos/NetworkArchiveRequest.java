@@ -23,7 +23,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           return;
         }
         String var2 = (String) null;
-        ValidatedTextField.a((byte) 41, (String) null, "");
+        ValidatedTextField.replaceAccountPanelWithLogin((byte) 41, (String) null, "");
     }
 
     final static boolean d(int param0) {
@@ -69,7 +69,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         var9 = Lexicominos.field_L ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param0);
-          var3_int = wd.a((byte) -72, param1, var10);
+          var3_int = DisplayNameValidator.countCharacterOccurrences((byte) -72, param1, var10);
           var4 = new String[1 + var3_int];
           var5 = 0;
           var6 = 0;

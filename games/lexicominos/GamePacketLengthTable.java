@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class GamePacketLengthTable {
     static RgbSprite[] field_e;
     static String field_a;
     static int[] field_f;
@@ -24,7 +24,7 @@ final class fg {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void storeClientSeedFromPacket(byte param0) {
         try {
           int var1 = 0;
           Exception var2 = null;

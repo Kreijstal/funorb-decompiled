@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class FullscreenFrameSupport {
     static String field_c;
     static String field_a;
     static int field_b;
 
-    final static java.awt.Frame a(int param0, int param1, int param2, byte param3, int param4, PlatformTaskDispatcher param5) {
+    final static java.awt.Frame enterFullscreenFrame(int param0, int param1, int param2, byte param3, int param4, PlatformTaskDispatcher param5) {
         int var8_int = 0;
         Object stackIn_33_0 = null;
         Object stackIn_36_0 = null;
@@ -80,7 +80,7 @@ final class oh {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -123,10 +123,10 @@ final class oh {
           var4_int = -1;
           if (param2) {
             var7 = (PlatformTaskDispatcher) null;
-            oh.a(-37, 109, 83, (byte) 108, 101, (PlatformTaskDispatcher) null);
+            FullscreenFrameSupport.enterFullscreenFrame(-37, 109, 83, (byte) 108, 101, (PlatformTaskDispatcher) null);
           }
           for (var5 = param0; var5 < param3; var5++) {
-            var4_int = var4_int >>> 8 ^ d.field_c[255 & (param1[var5] ^ var4_int)];
+            var4_int = var4_int >>> 8 ^ HighScoreNameEntry.field_c[255 & (param1[var5] ^ var4_int)];
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -145,13 +145,13 @@ final class oh {
         }
     }
 
-    final static void a(int param0, RgbSprite param1, boolean param2, String param3, int param4, int param5) {
+    final static void drawRightAlignedTileText(int param0, RgbSprite param1, boolean param2, String param3, int param4, int param5) {
         try {
           if (param2) {
             PlatformTaskDispatcher var7 = (PlatformTaskDispatcher) null;
-            oh.a(-85, -81, 63, (byte) 46, 52, (PlatformTaskDispatcher) null);
+            FullscreenFrameSupport.enterFullscreenFrame(-85, -81, 63, (byte) 46, 52, (PlatformTaskDispatcher) null);
           }
-          eh.a(param4, param1, param5 - 24 * (param3.length() - 1), 0, param3, param0);
+          TileLetterRenderer.drawTileText(param4, param1, param5 - 24 * (param3.length() - 1), 0, param3, param0);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "oh.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }

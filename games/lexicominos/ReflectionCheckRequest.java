@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     int field_p;
     PlatformTask[] field_k;
     int[] field_m;
@@ -12,7 +12,7 @@ final class pd extends IntrusiveNode {
     static int[] field_l;
     int[] field_h;
 
-    final static void a(String param0, int param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(String param0, int param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           RuntimeException var3_ref = null;
@@ -38,7 +38,7 @@ final class pd extends IntrusiveNode {
               return;
             }
             var4 = (java.applet.Applet) null;
-            pd.a((String) null, -123, (java.applet.Applet) null);
+            ReflectionCheckRequest.openAppletRelativePage((String) null, -123, (java.applet.Applet) null);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -65,7 +65,7 @@ final class pd extends IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsNameOrReverseAfterRemovingSeparator(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -100,7 +100,7 @@ final class pd extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void popRasterState(int param0) {
         RasterState var1 = (RasterState) (PendingAchievementSubmission.field_m.removeLast(31334));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -108,14 +108,14 @@ final class pd extends IntrusiveNode {
         SoftwareRasterizer.setRasterBuffer(var1.field_h, var1.field_j, var1.field_n);
         SoftwareRasterizer.setClip(var1.field_l, var1.field_i, var1.field_p, var1.field_m);
         var1.field_h = null;
-        pb.field_k.addLast(125, var1);
+        PendingLookupQuery.field_k.addLast(125, var1);
         if (param0 == -22949) {
           return;
         }
         field_l = (int[]) null;
     }
 
-    pd() {
+    ReflectionCheckRequest() {
     }
 
     public static void clearStaticReferences(int param0) {

@@ -50,8 +50,8 @@ final class ka {
           if (param0 != 2) {
             field_a = (String) null;
           }
-          if (il.field_c != -1) {
-            var1_int = il.field_c;
+          if (CachedArchiveFactory.field_c != -1) {
+            var1_int = CachedArchiveFactory.field_c;
             AccountTextSupport.setAccountDialogResult(-126, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
@@ -64,7 +64,7 @@ final class ka {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
-          if (!qa.field_c.hasValidationResult(12)) {
+          if (!HuffmanCodec.field_c.hasValidationResult(12)) {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }

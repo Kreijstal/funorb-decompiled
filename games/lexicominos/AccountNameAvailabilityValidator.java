@@ -13,20 +13,20 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final sc getValidationStatus(int param0, String param1) {
+    final FieldValidationState getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        sc stackIn_2_0 = null;
-        sc stackIn_8_0 = null;
-        sc stackIn_15_0 = null;
+        FieldValidationState stackIn_2_0 = null;
+        FieldValidationState stackIn_8_0 = null;
+        FieldValidationState stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!bd.a(var4, 3)) {
+          if (!IntegerDequeNode.isValidDisplayName(var4, 3)) {
             stackIn_2_0 = AccountTextSupport.field_b;
             return stackIn_2_0;
           }

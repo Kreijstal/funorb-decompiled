@@ -87,7 +87,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             return stackIn_2_0;
           }
           if (!param1) {
-            stackIn_7_0 = pb.field_i.stringWidth(param0);
+            stackIn_7_0 = PendingLookupQuery.field_i.stringWidth(param0);
             return stackIn_7_0;
           }
           stackIn_5_0 = fb.field_m.stringWidth(param0);

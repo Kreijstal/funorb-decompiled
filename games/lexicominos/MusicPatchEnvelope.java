@@ -6,7 +6,7 @@ final class MusicPatchEnvelope {
     byte[] field_c;
     int field_e;
     int field_b;
-    static sc field_a;
+    static FieldValidationState field_a;
     int field_l;
     int field_h;
     int field_k;
@@ -30,7 +30,7 @@ final class MusicPatchEnvelope {
         try {
           var3_int = 0;
           if (param1 != 29532) {
-            field_a = (sc) null;
+            field_a = (FieldValidationState) null;
           }
           var4 = rf.field_c;
           while (MouseWheelInput.field_g.length > var3_int) {
@@ -39,11 +39,11 @@ final class MusicPatchEnvelope {
               var6 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var3_int], true, 0);
               var4 = var4 + DisplayMode.field_l;
               var7 = -(var6 >> 1) + CrossfadingMidiPcmStream.field_D;
-              if (HighScoreTable.isPointInsideRectangle(param2, (oh.field_b << 1) + fb.field_g, var4, var6 + (jh.field_e << 1), param0, true, -jh.field_e + var7)) {
+              if (HighScoreTable.isPointInsideRectangle(param2, (FullscreenFrameSupport.field_b << 1) + fb.field_g, var4, var6 + (jh.field_e << 1), param0, true, -jh.field_e + var7)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (fb.field_g + (oh.field_b << 1) + DisplayMode.field_l);
+              var4 = var4 + (fb.field_g + (FullscreenFrameSupport.field_b << 1) + DisplayMode.field_l);
             } else {
               var4 = var4 + SocialContactEntry.field_fb;
             }
@@ -61,11 +61,11 @@ final class MusicPatchEnvelope {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 870040769) {
-          field_a = (sc) null;
+          field_a = (FieldValidationState) null;
         }
     }
 
     static {
-        field_a = new sc();
+        field_a = new FieldValidationState();
     }
 }

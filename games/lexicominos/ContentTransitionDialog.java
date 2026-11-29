@@ -8,7 +8,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static java.math.BigInteger field_T;
     private int field_S;
     private AlphaWidgetContainer field_U;
-    private rb field_R;
+    private DialogTransitionPhase field_R;
     static String field_cb;
     private int field_V;
     private int field_ab;
@@ -182,7 +182,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0);
           return;
         }
-        this.field_R = (rb) null;
+        this.field_R = (DialogTransitionPhase) null;
         if (this.field_R != null) {
           if (EditableTextField.field_H != this.field_R) {
             this.setCenteredSize(this.field_W.field_j + 12, -119, this.field_W.field_v + (12 + this.field_ab));

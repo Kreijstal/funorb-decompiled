@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd extends IntrusiveNode {
+final class IntegerDequeNode extends IntrusiveNode {
     static int[] field_j;
     static int[] field_k;
     static int[] field_l;
@@ -18,7 +18,7 @@ final class bd extends IntrusiveNode {
         field_k = null;
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isValidDisplayName(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -29,7 +29,7 @@ final class bd extends IntrusiveNode {
           if (param1 != 3) {
             field_i = (BufferedRandomAccessFile[]) null;
           }
-          stackIn_3_0 = DirectByteStorage.a(false, param0, -84);
+          stackIn_3_0 = DirectByteStorage.hasValidDisplayNameCharacters(false, param0, -84);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -45,29 +45,29 @@ final class bd extends IntrusiveNode {
         }
     }
 
-    bd(int param0) {
+    IntegerDequeNode(int param0) {
         this.field_h = param0;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedLookupRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        tg var4 = null;
+        PendingPayloadRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          var4 = (tg) (SecondaryNodeDeque.field_c.beginForward(true));
+          var4 = (PendingPayloadRequest) (SecondaryNodeDeque.field_c.beginForward(true));
           while (var4 != null) {
-            p.a(var4, param0, (byte) 24);
-            var4 = (tg) (SecondaryNodeDeque.field_c.nextForward(2));
+            PayloadRequestWriter.writePayloadRequest(var4, param0, (byte) 24);
+            var4 = (PendingPayloadRequest) (SecondaryNodeDeque.field_c.nextForward(2));
           }
           if (param1 != -4584) {
             return;
           }
           var2 = PieceAxisMotion.field_h.beginForward(true);
           while (var2 != null) {
-            AwtRasterBuffer.a(53, param0);
+            AwtRasterBuffer.writeSimpleLookupQuery(53, param0);
             var2 = PieceAxisMotion.field_h.nextForward(2);
           }
           return;
@@ -78,9 +78,9 @@ final class bd extends IntrusiveNode {
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean isGameConnectionEstablished(boolean param0) {
         if (param0) {
-          bd.a(110, 10);
+          IntegerDequeNode.resendQueuedLookupRequests(110, 10);
           if (DelegatingCanvas.field_b == null) {
             return false;
           }

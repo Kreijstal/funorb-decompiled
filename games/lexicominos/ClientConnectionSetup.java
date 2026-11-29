@@ -19,7 +19,7 @@ final class ClientConnectionSetup {
         if (param0 >= -121) {
           return;
         }
-        LoginMethod.showAccountLoginDialog(eh.field_c, -121, false);
+        LoginMethod.showAccountLoginDialog(TileLetterRenderer.field_c, -121, false);
     }
 
     public static void resetStaticState(int param0) {

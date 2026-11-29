@@ -25,13 +25,13 @@ final class WhirlpoolHasher {
           if (null != DelegatingCanvas.field_b && (0 > param0 ||
             gg.field_b == AgeValidator.field_m)) {
             if (SpriteGeometry.field_q.position == 0 &&
-              rf.correctedCurrentTimeMillis(0) > p.field_c + 10000L) {
+              rf.correctedCurrentTimeMillis(0) > PayloadRequestWriter.field_c + 10000L) {
               SpriteGeometry.field_q.writeCipheredByte(param0, ~param1);
             }
             if (~SpriteGeometry.field_q.position < param1) {
               try {
                 DelegatingCanvas.field_b.queueWrite(SpriteGeometry.field_q.payload, SpriteGeometry.field_q.position, 120, 0);
-                p.field_c = rf.correctedCurrentTimeMillis(0);
+                PayloadRequestWriter.field_c = rf.correctedCurrentTimeMillis(0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

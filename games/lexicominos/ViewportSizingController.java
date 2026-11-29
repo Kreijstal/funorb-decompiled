@@ -412,12 +412,12 @@ final class ViewportSizingController {
           MidiPcmStream.field_o = new byte[BitPacketBuffer.field_t][];
           QuickChatPhrase.field_w = new boolean[BitPacketBuffer.field_t];
           StartupLogoRenderer.field_c = new int[BitPacketBuffer.field_t];
-          pb.field_h = new int[BitPacketBuffer.field_t];
+          PendingLookupQuery.field_h = new int[BitPacketBuffer.field_t];
           BufferedRandomAccessFile.field_f = new byte[BitPacketBuffer.field_t][];
-          bd.field_m = new int[BitPacketBuffer.field_t];
+          IntegerDequeNode.field_m = new int[BitPacketBuffer.field_t];
           var17.position = -(8 * BitPacketBuffer.field_t) - 7 + param1.length;
           ProgressMessageDialog.field_fb = var17.readUnsignedShort(-1698573656);
-          eh.field_b = var17.readUnsignedShort(-1698573656);
+          TileLetterRenderer.field_b = var17.readUnsignedShort(-1698573656);
           var3 = (var17.readUnsignedByte(true) & 255) + 1;
           for (var4 = 0; BitPacketBuffer.field_t > var4; var4++) {
             SingleChildWidgetContainer.field_x[var4] = var16.readUnsignedShort(-1698573656);
@@ -426,13 +426,13 @@ final class ViewportSizingController {
             StartupLogoRenderer.field_c[var4Lifetime1] = var17.readUnsignedShort(-1698573656);
           }
           for (var4Lifetime2 = 0; BitPacketBuffer.field_t > var4Lifetime2; var4Lifetime2++) {
-            pb.field_h[var4Lifetime2] = var17.readUnsignedShort(param0 - 1698573762);
+            PendingLookupQuery.field_h[var4Lifetime2] = var17.readUnsignedShort(param0 - 1698573762);
           }
           if (param0 != 106) {
             field_q = (String) null;
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < BitPacketBuffer.field_t; var4Lifetime3++) {
-            bd.field_m[var4Lifetime3] = var17.readUnsignedShort(-1698573656);
+            IntegerDequeNode.field_m[var4Lifetime3] = var17.readUnsignedShort(-1698573656);
           }
           var17.position = -(BitPacketBuffer.field_t * 8) - 7 + (param1.length - 3 * (var3 - 1));
           DualLinkDeque.field_b = new int[var3];
@@ -444,8 +444,8 @@ final class ViewportSizingController {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < BitPacketBuffer.field_t; var4Lifetime5++) {
-            var5 = pb.field_h[var4Lifetime5];
-            var6 = bd.field_m[var4Lifetime5];
+            var5 = PendingLookupQuery.field_h[var4Lifetime5];
+            var6 = IntegerDequeNode.field_m[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
             var18 = var20;

@@ -76,7 +76,7 @@ final class WordTileAnimation extends IntrusiveNode {
           ConfirmedEmailAvailabilityValidator.field_m.bindAsRenderTarget();
           var2.drawOpaque(0, -PendingHighScoreSubmission.field_n.field_u);
           ConfirmedEmailAvailabilityValidator.field_m.field_w = PendingHighScoreSubmission.field_n.field_u;
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "vf.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -117,7 +117,7 @@ final class WordTileAnimation extends IntrusiveNode {
               var9 = var9 + var13;
             }
           } else {
-            eh.a(0, SocketConnector.field_c, param2 + this.field_i, 0, this.field_l, this.field_n);
+            TileLetterRenderer.drawTileText(0, SocketConnector.field_c, param2 + this.field_i, 0, this.field_l, this.field_n);
           }
           if (param0 == 17517) {
             return;

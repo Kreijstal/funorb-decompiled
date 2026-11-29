@@ -57,11 +57,11 @@ final class PendingGameSubmission extends IntrusiveNode {
                 var1 = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (null != bd.field_i) {
-              for (var1_int = 0; bd.field_i.length > var1_int; var1_int++) {
-                if (null != bd.field_i[var1_int]) {
+            if (null != IntegerDequeNode.field_i) {
+              for (var1_int = 0; IntegerDequeNode.field_i.length > var1_int; var1_int++) {
+                if (null != IntegerDequeNode.field_i[var1_int]) {
                   try {
-                    bd.field_i[var1_int].close(0);
+                    IntegerDequeNode.field_i[var1_int].close(0);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2 = (IOException) (Object) decompiledCaughtException;

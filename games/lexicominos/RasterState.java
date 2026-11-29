@@ -455,9 +455,9 @@ final class RasterState extends IntrusiveNode {
           Lexicominos.field_I = ChatMessage.loadRgbSpriteByName("commonui", "jagex_logo_grey", param0, (byte) -123);
           ProgressMessageDialog.field_hb = ArchiveLoadingProgress.loadRgbSpriteFramesByName("commonui", "button", param0, 22306);
           BufferedRandomAccessFile.field_b = ProgressDialog.a("validation", "commonui", -909811167, param0);
-          ValidatedTextField.field_T = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo12", false, param1, param0));
-          ResizableModalDialog.field_Q = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo14", false, param1, param0));
-          FullscreenFocusCanvas.field_c = (BitmapFont) ((Object) MouseWheelInput.a("commonui", "arezzo14bold", false, param1, param0));
+          ValidatedTextField.field_T = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo12", false, param1, param0));
+          ResizableModalDialog.field_Q = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo14", false, param1, param0));
+          FullscreenFocusCanvas.field_c = (BitmapFont) ((Object) MouseWheelInput.loadSpriteFontByName("commonui", "arezzo14bold", false, param1, param0));
           var18 = new RgbSprite(param2.getFileByName((byte) 127, "", "button.gif"), (java.awt.Component) ((Object) CachedArchiveSource.field_y));
           GameMusicSelector.loadIndexedSpriteByName("commonui", param0, false, "dropdown");
           var5 = PacketBuffer.a(param0, "commonui", true, "screen_options");
@@ -498,7 +498,7 @@ final class RasterState extends IntrusiveNode {
           var13 = new RgbSprite(var18.field_p - var9Lifetime1 * 2, var9Lifetime1);
           var13.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           ProgressMessageDialog.field_hb = new RgbSprite[]{var16, var13, var11};
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "ul.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

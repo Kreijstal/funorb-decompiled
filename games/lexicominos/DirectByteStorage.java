@@ -4,7 +4,7 @@
 final class DirectByteStorage extends ByteStorage {
     private java.nio.ByteBuffer buffer;
 
-    final static void a(byte param0, int param1) {
+    final static void resendQueuedControlRequests(byte param0, int param1) {
         int var2_int = 0;
         PendingControlRequest var3 = null;
         int var4 = 0;
@@ -26,12 +26,12 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawDimmedAccountOverlay(int param0, boolean param1) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          DirectByteStorage.a(true, (CharSequence) null, -76);
+          DirectByteStorage.hasValidDisplayNameCharacters(true, (CharSequence) null, -76);
         }
-        tg.a(param1, true, 114);
+        PendingPayloadRequest.drawAccountOverlay(param1, true, 114);
     }
 
     final void setBytes(byte[] param0, boolean param1) {
@@ -47,14 +47,14 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void b(byte param0, int param1) {
+    final static void sortAndLimitRankingEntries(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          ByteStorage.a(param1, 0, true, -123, rb.field_a, DisplayNameSelectionPanel.field_D, AlternateBase37LoginCredentials.field_o);
+          ByteStorage.a(param1, 0, true, -123, DialogTransitionPhase.field_a, DisplayNameSelectionPanel.field_D, AlternateBase37LoginCredentials.field_o);
           if (param0 != 83) {
             return;
           }
@@ -73,7 +73,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, int param2) {
+    final static boolean hasValidDisplayNameCharacters(boolean param0, CharSequence param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -90,7 +90,7 @@ final class DirectByteStorage extends ByteStorage {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
-            if (!MouseWheelInput.a(-125, param1.charAt(var3_int))) {
+            if (!MouseWheelInput.isDisplayNameCharacter(-125, param1.charAt(var3_int))) {
               return false;
             }
           }

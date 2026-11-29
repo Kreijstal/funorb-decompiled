@@ -92,7 +92,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         int incrementValue$3 = 0;
         int[] var2 = null;
         int var3 = 0;
-        bd var4 = null;
+        IntegerDequeNode var4 = null;
         int var5 = 0;
         int[] var6 = null;
         RuntimeException stackIn_12_0 = null;
@@ -100,7 +100,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        bd var4Lifetime1;
+        IntegerDequeNode var4Lifetime1;
         int var3Lifetime1;
         var5 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -110,21 +110,21 @@ final class EmailLoginCredentials extends LoginCredentials {
           if (param0 > -88) {
             EmailLoginCredentials.clearEmailLoginSupportStrings(false);
           }
-          var4 = (bd) (param1.beginForward(true));
+          var4 = (IntegerDequeNode) (param1.beginForward(true));
           while (var4 != null) {
             incrementValue$4 = var3;
             var3++;
             var6[incrementValue$4] = var4.field_h;
-            var4 = (bd) (param1.nextForward(2));
+            var4 = (IntegerDequeNode) (param1.nextForward(2));
           }
           var3Lifetime1 = 0;
-          AwtRasterBuffer.a(var2, -23588);
-          var4Lifetime1 = (bd) (param1.beginForward(true));
+          AwtRasterBuffer.shellSortIntegers(var2, -23588);
+          var4Lifetime1 = (IntegerDequeNode) (param1.beginForward(true));
           while (var4Lifetime1 != null) {
             incrementValue$3 = var3Lifetime1;
             var3Lifetime1++;
             var4Lifetime1.field_h = var2[incrementValue$3];
-            var4Lifetime1 = (bd) (param1.nextForward(2));
+            var4Lifetime1 = (IntegerDequeNode) (param1.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

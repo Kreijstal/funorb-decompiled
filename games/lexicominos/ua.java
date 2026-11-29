@@ -317,14 +317,14 @@ final class ua {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qa.field_c.hasValidationResult(12) &&
-            !param0.equals(qa.field_c.getIdentifier(false))) {
-            qa.field_c = AccountServiceResult.a((byte) -63, param0);
+          if (HuffmanCodec.field_c.hasValidationResult(12) &&
+            !param0.equals(HuffmanCodec.field_c.getIdentifier(false))) {
+            HuffmanCodec.field_c = AccountServiceResult.a((byte) -63, param0);
           }
           if (param1 <= 51) {
             field_a = -117;
           }
-          stackIn_6_0 = qa.field_c;
+          stackIn_6_0 = HuffmanCodec.field_c;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

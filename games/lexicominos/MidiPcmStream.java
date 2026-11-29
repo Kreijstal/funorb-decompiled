@@ -628,10 +628,10 @@ final class MidiPcmStream extends PcmStream {
             IntrusiveNodeHashTable.a((byte) -126, var4, param0);
             var4 = (PendingGameSubmission) (AccountRequestState.field_b.nextForward(2));
           } while (var3 == 0);
-          var5 = (PendingIntArrayQuery) (vh.field_a.beginForward(true));
+          var5 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.beginForward(true));
           while (var5 != null) {
             DiskArchiveRequest.a(param0, var5, false);
-            var5 = (PendingIntArrayQuery) (vh.field_a.nextForward(param1 ^ -2210));
+            var5 = (PendingIntArrayQuery) (PendingGameQueryQueue.field_a.nextForward(param1 ^ -2210));
             if (var3 != 0) {
               return;
             }
@@ -813,7 +813,7 @@ final class MidiPcmStream extends PcmStream {
             }
           }
           var3Lifetime1 = var28.readUnsignedShort(param0 - 1698573656);
-          var4 = (HighScoreTable) (il.field_b.beginForward(true));
+          var4 = (HighScoreTable) (CachedArchiveFactory.field_b.beginForward(true));
           scanLoop1: while (true) {
             if (var4 != null) {
               stackIn_27_0 = ~var3Lifetime1;
@@ -822,7 +822,7 @@ final class MidiPcmStream extends PcmStream {
               }
               if (stackIn_27_0 != ~var4.field_h ||
                 var26 != 0) {
-                var4 = (HighScoreTable) (il.field_b.nextForward(param0 + 2));
+                var4 = (HighScoreTable) (CachedArchiveFactory.field_b.nextForward(param0 + 2));
                 continue;
               }
             }

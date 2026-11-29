@@ -9,7 +9,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static String field_d;
     static int field_e;
 
-    public final sc getValidationStatus(byte param0) {
+    public final FieldValidationState getValidationStatus(byte param0) {
         if (this.hasMissingInput(-104)) {
           return MusicPatchEnvelope.field_a;
         }
@@ -115,7 +115,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[1], -32287);
           TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[2], -32287);
           TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[3], -32287);
-          SpriteGeometry.a(93, TileDropGraphBuilder.field_a);
+          SpriteGeometry.writeClientRandomSeed(93, TileDropGraphBuilder.field_a);
           TileDropGraphBuilder.field_a.writeShort(89, param4);
           param2.writeCredentials(TileDropGraphBuilder.field_a, 7895);
           SpriteGeometry.field_q.position = 0;
@@ -171,7 +171,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract sc evaluateValidationStatus(boolean param0);
+    abstract FieldValidationState evaluateValidationStatus(boolean param0);
 
     abstract String evaluateValidationMessage(int param0);
 

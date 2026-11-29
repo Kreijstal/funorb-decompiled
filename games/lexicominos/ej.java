@@ -48,11 +48,11 @@ final class ej {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          pd var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          pd var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
@@ -71,7 +71,7 @@ final class ej {
             if (param0 != -17) {
               field_b = (RgbSprite[]) null;
             }
-            var13 = (pd) (ModalDialog.field_C.beginForward(true));
+            var13 = (ReflectionCheckRequest) (ModalDialog.field_C.beginForward(true));
             var17 = var13;
             if (var17 == null) {
               return;

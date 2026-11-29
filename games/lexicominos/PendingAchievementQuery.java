@@ -25,13 +25,13 @@ final class PendingAchievementQuery extends IntrusiveNode {
         int var7 = Lexicominos.field_L ? 1 : 0;
         RgbSprite[] var1 = new RgbSprite[BitPacketBuffer.field_t];
         for (var2 = 0; var2 < BitPacketBuffer.field_t; var2++) {
-          var3 = pb.field_h[var2] * bd.field_m[var2];
+          var3 = PendingLookupQuery.field_h[var2] * IntegerDequeNode.field_m[var2];
           var4 = BufferedRandomAccessFile.field_f[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = DualLinkDeque.field_b[vg.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, eh.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], pb.field_h[var2], bd.field_m[var2], var5);
+          var1[var2] = new RgbSprite(ProgressMessageDialog.field_fb, TileLetterRenderer.field_b, SingleChildWidgetContainer.field_x[var2], StartupLogoRenderer.field_c[var2], PendingLookupQuery.field_h[var2], IntegerDequeNode.field_m[var2], var5);
         }
         GzipDecompressor.a(param0 ^ 27773);
         if (param0 != 23793) {
@@ -86,7 +86,7 @@ final class PendingAchievementQuery extends IntrusiveNode {
             stackIn_5_0 = (BinaryBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new BinaryBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, pb.field_h, bd.field_m, BufferedRandomAccessFile.field_f);
+          var2 = new BinaryBitmapFont(param0, SingleChildWidgetContainer.field_x, StartupLogoRenderer.field_c, PendingLookupQuery.field_h, IntegerDequeNode.field_m, BufferedRandomAccessFile.field_f);
           GzipDecompressor.a(12428);
           stackIn_7_0 = var2;
           return stackIn_7_0;

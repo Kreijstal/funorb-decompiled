@@ -13,7 +13,7 @@ final class BufferedRandomAccessFile {
     private byte[] field_j;
     static RgbSprite[] field_b;
     private int field_c;
-    static sc field_q;
+    static FieldValidationState field_q;
     private long field_o;
     private long field_e;
     private byte[] field_p;
@@ -417,7 +417,7 @@ final class BufferedRandomAccessFile {
 
     static {
         field_i = "Log in";
-        field_q = new sc();
+        field_q = new FieldValidationState();
         field_d = new RgbSprite(540, 140);
     }
 }

@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb extends IntrusiveNode {
+final class PendingLookupQuery extends IntrusiveNode {
     static IntrusiveDeque field_k;
     static int[] field_h;
     static String field_j;
     static BitmapFont field_i;
 
-    final static boolean c(boolean param0) {
+    final static boolean scheduleReconnectCheck(boolean param0) {
         ByteStorage.field_c = param0 ? true : false;
         PendingIntArrayQuery.field_i = 15000L + rf.correctedCurrentTimeMillis(0);
         return IntrusiveDequeCursor.field_g == 11 ? true : false;
     }
 
-    private pb() throws Throwable {
+    private PendingLookupQuery() throws Throwable {
         throw new Error();
     }
 
@@ -25,7 +25,7 @@ final class pb extends IntrusiveNode {
           field_k = null;
           return;
         }
-        pb.clearStaticReferences((byte) -113);
+        PendingLookupQuery.clearStaticReferences((byte) -113);
         field_h = null;
         field_j = null;
         field_i = null;

@@ -239,7 +239,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
           if (param0 < 97) {
             field_eb = (ResourceArchive) null;
           }
-          stackIn_6_0 = fl.a(param2.getFile(param4, -27493, param3), (byte) -116);
+          stackIn_6_0 = CoverageFontBuilder.buildDecodedCoverageBitmapFont(param2.getFile(param4, -27493, param3), (byte) -116);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

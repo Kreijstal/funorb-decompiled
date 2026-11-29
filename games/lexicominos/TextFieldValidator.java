@@ -29,7 +29,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final sc evaluateValidationStatus(boolean param0) {
+    final FieldValidationState evaluateValidationStatus(boolean param0) {
         if (param0) {
           return this.getValidationStatus(0, this.field_g.field_u);
         }
@@ -44,7 +44,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           return;
         }
         String var2 = (String) null;
-        ValidatedTextField.a((byte) 41, (String) null, Lexicominos.field_H);
+        ValidatedTextField.replaceAccountPanelWithLogin((byte) 41, (String) null, Lexicominos.field_H);
     }
 
     TextFieldValidator(EditableTextField param0) {
@@ -66,7 +66,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract sc getValidationStatus(int param0, String param1);
+    abstract FieldValidationState getValidationStatus(int param0, String param1);
 
     final String evaluateValidationMessage(int param0) {
         if (param0 > 21) {

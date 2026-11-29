@@ -3,12 +3,12 @@
  */
 import java.io.*;
 
-final class il {
+final class CachedArchiveFactory {
     static int field_c;
     static String field_a;
     static IntrusiveDeque field_b;
 
-    final static int a(int param0, String param1, String param2, String param3, boolean param4, int param5, int param6) {
+    final static int pollAccountCreation(int param0, String param1, String param2, String param3, boolean param4, int param5, int param6) {
         AccountRequestValue var7 = null;
         RuntimeException var7_ref = null;
         AccountRequestValue var8 = null;
@@ -25,7 +25,7 @@ final class il {
           var7 = new AccountRequestValue(param1);
           var8 = new AccountRequestValue(param3);
           if (param5 < 88) {
-            il.clearStaticReferences(40);
+            CachedArchiveFactory.clearStaticReferences(40);
           }
           stackIn_3_0 = SocialContactEntry.pollAccountRequest(param6, param0, var8, -30762, var7, param2, param4);
           return stackIn_3_0;
@@ -55,7 +55,7 @@ final class il {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
+    final static ResourceArchive createCachedResourceArchive(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -71,18 +71,18 @@ final class il {
               var6 = new SectorCacheStore(255, MusicPatch.field_s, new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_o, 12000, 0), 2097152);
             }
             if (null != MusicPatch.field_s) {
-              if (bd.field_i == null) {
-                bd.field_i = new BufferedRandomAccessFile[ArchiveLoadStep.field_g.field_c.length];
+              if (IntegerDequeNode.field_i == null) {
+                IntegerDequeNode.field_i = new BufferedRandomAccessFile[ArchiveLoadStep.field_g.field_c.length];
               }
-              if (null == bd.field_i[param3]) {
-                bd.field_i[param3] = new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_c[param3], 12000, 0);
+              if (null == IntegerDequeNode.field_i[param3]) {
+                IntegerDequeNode.field_i[param3] = new BufferedRandomAccessFile(ArchiveLoadStep.field_g.field_c[param3], 12000, 0);
                 ArchiveLoadStep.field_g.field_c[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, MusicPatch.field_s, bd.field_i[param3], 2097152);
+              var7 = new SectorCacheStore(param3, MusicPatch.field_s, IntegerDequeNode.field_i[param3], 2097152);
             }
             var8 = GameMusicSelector.field_a.getOrCreateArchiveSource(param3, 3510, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param2);
             if (param1 != 12317) {
-              il.a(false, -117, false, -23, true, 38);
+              CachedArchiveFactory.createCachedResourceArchive(false, -117, false, -23, true, 38);
             }
             if (param4) {
               var8.prefetchAllGroups(11002);

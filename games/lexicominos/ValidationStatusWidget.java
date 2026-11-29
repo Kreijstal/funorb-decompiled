@@ -105,7 +105,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         String var5;
-        sc var6;
+        FieldValidationState var6;
         int var13;
         TextWidgetRenderer var8;
         int var9;
@@ -118,7 +118,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RgbSprite var18;
         int var11Lifetime1;
         int var12Lifetime1;
-        sc var6Lifetime1;
+        FieldValidationState var6Lifetime1;
         var13 = Lexicominos.field_L ? 1 : 0;
         var6 = this.field_N.getValidationStatus((byte) 125);
         if (var6 != jj.field_e &&
@@ -161,7 +161,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var18.drawRotatedAbout(112, 144, var18.field_r << 4, var18.field_x << 4, -this.field_M << 10, 4096);
-          pd.a(-22949);
+          ReflectionCheckRequest.popRasterState(-22949);
           this.field_Q.drawAdditive(-(var18.field_r >> 1) + var9, var10 - var18.field_x, 256);
           return;
         }
@@ -198,7 +198,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var17.drawRotatedAbout(112, 144, var17.field_r << 4, var17.field_x << 4, -this.field_M << 10, 4096);
-        pd.a(-22949);
+        ReflectionCheckRequest.popRasterState(-22949);
         this.field_Q.drawAdditive(-(var17.field_r >> 1) + var9, var10 - var17.field_x, 256);
         return;
     }

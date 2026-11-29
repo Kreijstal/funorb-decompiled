@@ -116,9 +116,9 @@ abstract class TextLayout {
               SpriteGeometry.field_q.writeByte(14, param1 + 24);
               SpriteGeometry.field_q.writeByte(fa.field_b.getCredentialKind((byte) 45).field_b, -1);
               WhirlpoolHasher.a(-1, -1);
-              AgeValidator.field_m = rb.field_d;
+              AgeValidator.field_m = DialogTransitionPhase.field_d;
             }
-            if (AgeValidator.field_m == rb.field_d &&
+            if (AgeValidator.field_m == DialogTransitionPhase.field_d &&
               EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
               var6_int = ig.field_a.readUnsignedByte(true);
               ig.field_a.position = 0;
@@ -176,7 +176,7 @@ abstract class TextLayout {
               var6 = ig.field_a.readNullableString((byte) -90);
               var7 = ig.field_a.readUnsignedByte(true);
               if ((1 & var7) != 0) {
-                fg.a((byte) 120);
+                GamePacketLengthTable.storeClientSeedFromPacket((byte) 120);
               }
               if (!param3) {
                 stackIn_43_0 = ((var7 & 4) != 0);
@@ -415,14 +415,14 @@ abstract class TextLayout {
         if (bk.field_c == DualLinkNode.field_i) {
           return Lexicominos.field_H;
         }
-        if (!qa.field_c.hasValidationResult(param0 ^ 25590)) {
-          return qa.field_c.getIdentifier(false);
+        if (!HuffmanCodec.field_c.hasValidationResult(param0 ^ 25590)) {
+          return HuffmanCodec.field_c.getIdentifier(false);
         }
         if (param0 != 25594) {
           return (String) null;
         }
         if (DualLinkNode.field_i == MouseWheelInput.field_c) {
-          return qa.field_c.getIdentifier(false);
+          return HuffmanCodec.field_c.getIdentifier(false);
         }
         return AwtRasterBuffer.field_d;
     }

@@ -7,19 +7,19 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static AsyncUrlDownload field_m;
     static int field_o;
 
-    final sc getValidationStatus(int param0, String param1) {
+    final FieldValidationState getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        sc stackIn_2_0 = null;
-        sc stackIn_8_0 = null;
-        sc stackIn_12_0 = null;
+        FieldValidationState stackIn_2_0 = null;
+        FieldValidationState stackIn_8_0 = null;
+        FieldValidationState stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            stackIn_2_0 = (sc) null;
+            stackIn_2_0 = (FieldValidationState) null;
             return stackIn_2_0;
           }
           if (this.field_l instanceof FieldValidatorProvider) {
@@ -167,10 +167,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
             ClientCanvasRenderer.writeHighScoreSubmission(var5, param0, 74);
             var5 = (PendingHighScoreSubmission) (Bzip2State.field_b.nextForward(2));
           }
-          var4 = (HighScoreTable) (il.field_b.beginForward(true));
+          var4 = (HighScoreTable) (CachedArchiveFactory.field_b.beginForward(true));
           while (var4 != null) {
             CrossfadingMidiPcmStream.writeHighScoreTableRequest(var4, (byte) -123, param0);
-            var4 = (HighScoreTable) (il.field_b.nextForward(2));
+            var4 = (HighScoreTable) (CachedArchiveFactory.field_b.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

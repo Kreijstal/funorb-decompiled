@@ -157,7 +157,7 @@ final class WordBoard {
     }
 
     private final void scoreCompletedWords(int param0) {
-        bd var3;
+        IntegerDequeNode var3;
         int var4;
         int var5;
         int var6;
@@ -165,7 +165,7 @@ final class WordBoard {
         int[] var11;
         var7 = Lexicominos.field_L ? 1 : 0;
         var11 = new int[4];
-        var3 = (bd) (this.field_y.beginForward(true));
+        var3 = (IntegerDequeNode) (this.field_y.beginForward(true));
         var4 = 77 % ((param0 - 52) / 55);
         while (var3 != null) {
           DualLinkNode.decodePackedWordRectangle(12, var11, var3);
@@ -189,7 +189,7 @@ final class WordBoard {
           } else {
             this.recordWordAchievement((byte) -107, 255, 0);
           }
-          var3 = (bd) (this.field_y.nextForward(2));
+          var3 = (IntegerDequeNode) (this.field_y.nextForward(2));
         }
     }
 
@@ -389,7 +389,7 @@ final class WordBoard {
         boolean[] var12 = null;
         int var13 = 0;
         int[] var14 = null;
-        bd var15 = null;
+        IntegerDequeNode var15 = null;
         Object var16 = null;
         Object var17 = null;
         WordTileAnimation var18 = null;
@@ -516,7 +516,7 @@ final class WordBoard {
                 var8Lifetime1 = var6Lifetime2;
                 var14 = new int[4];
                 var9_array = new int[4];
-                var15 = (bd) (this.field_y.beginForward(true));
+                var15 = (IntegerDequeNode) (this.field_y.beginForward(true));
                 while (var15 != null) {
                   DualLinkNode.decodePackedWordRectangle(12, var14, var15);
                   stackIn_173_0 = var14[2] + var14[1] - 1;
@@ -545,7 +545,7 @@ final class WordBoard {
                   this.field_i = this.field_i ^ var14[0];
                   this.field_f = this.field_f ^ var14[0];
                   this.field_P = this.field_P + this.field_U;
-                  var15 = (bd) (this.field_y.nextForward(2));
+                  var15 = (IntegerDequeNode) (this.field_y.nextForward(2));
                 }
                 discarded$3 = this.field_X.append('|');
                 this.field_V = 416 + ((var7 + var8Lifetime1) * -24 + 24) / 2;
@@ -619,19 +619,19 @@ final class WordBoard {
                     }
                   }
                   if (var5 != 0 &&
-                    !fg.field_b) {
+                    !GamePacketLengthTable.field_b) {
                     GameMusicSelector.switchToGameMusicTrack(param0 - 1, 40000 * (this.field_d - 1) + 1000000, 5, false);
                     this.field_k = true;
                   } else {
                     if (var5 == 0 &&
-                      fg.field_b) {
+                      GamePacketLengthTable.field_b) {
                       GameMusicSelector.switchToGameMusicTrack(0, 1000000 + (this.field_d - 1) * 40000, ArchiveIndex.field_q, true);
                     }
                   }
-                  fg.field_b = var5 != 0;
-                  if ((32768 & sc.field_g) == 0 &&
+                  GamePacketLengthTable.field_b = var5 != 0;
+                  if ((32768 & FieldValidationState.field_g) == 0 &&
                     this.field_k) {
-                    if (fg.field_b) {
+                    if (GamePacketLengthTable.field_b) {
                       this.setBoardPhase((byte) 99, 1);
                       decompiledFrameCompleted3 = false;
                       break;
@@ -752,7 +752,7 @@ final class WordBoard {
         } else {
           stackIn_15_0 = 0;
           stackIn_15_1 = 1000000 + 40000 * (-1 + this.field_d);
-          if (fg.field_b) {
+          if (GamePacketLengthTable.field_b) {
             stackIn_16_2 = 5;
           } else {
             stackIn_16_2 = ArchiveIndex.field_q;
@@ -880,17 +880,17 @@ final class WordBoard {
           this.field_x = true;
         }
         int var4 = 1 << param2;
-        if ((sc.field_g & var4) != 0) {
+        if ((FieldValidationState.field_g & var4) != 0) {
           return;
         }
-        sc.field_g = sc.field_g | var4;
+        FieldValidationState.field_g = FieldValidationState.field_g | var4;
         MouseWheelInput.field_a = MouseWheelInput.field_a | var4;
-        this.field_G.addLast(127, new bd(param2));
+        this.field_G.addLast(127, new IntegerDequeNode(param2));
         if (this.field_h) {
           return;
         }
         if (AccountRequestState.a((byte) -102)) {
-          rb.field_b.addLast(104, new PendingAchievementSubmission(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
+          DialogTransitionPhase.field_b.addLast(104, new PendingAchievementSubmission(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
         } else {
           ChatPacketDecoder.queueAchievementSubmission(this.field_N, 11803, this.field_W, this.field_P, param1, param2, 4, this.field_U);
         }
@@ -911,7 +911,7 @@ final class WordBoard {
         int stackIn_20_0 = 0;
         int stackIn_20_1 = 0;
         int var3;
-        bd var4;
+        IntegerDequeNode var4;
         StringBuilder var5_ref_StringBuilder;
         int var5;
         int var6;
@@ -928,7 +928,7 @@ final class WordBoard {
         int var7Lifetime1;
         int var8Lifetime1;
         int var11Lifetime1;
-        bd var4Lifetime1;
+        IntegerDequeNode var4Lifetime1;
         int stackIn_20_0Lifetime1;
         int stackIn_20_1Lifetime1;
         var14 = Lexicominos.field_L ? 1 : 0;
@@ -936,7 +936,7 @@ final class WordBoard {
         PieceAxisMotion.reverseDequeOrder(false, this.field_y);
         var18 = new int[4];
         var3 = 0;
-        var4 = (bd) (this.field_y.beginForward(true));
+        var4 = (IntegerDequeNode) (this.field_y.beginForward(true));
         while (var4 != null) {
           DualLinkNode.decodePackedWordRectangle(12, var18, var4);
           var5_ref_StringBuilder = new StringBuilder(var18[3] * var18[2]);
@@ -982,14 +982,14 @@ final class WordBoard {
             var11Lifetime1 = var11Lifetime1 + TileFallConstraint.field_h.charWidth('1');
           }
           this.field_j.addFirst(-111, new FloatingScoreLabel(ib.field_g[var10] * this.field_l, var11Lifetime1, var12));
-          var4 = (bd) (this.field_y.nextForward(param0 - 19074));
+          var4 = (IntegerDequeNode) (this.field_y.nextForward(param0 - 19074));
         }
         stackIn_20_0Lifetime1 = param0;
         stackIn_20_1Lifetime1 = 19076;
         if (stackIn_20_0Lifetime1 != stackIn_20_1Lifetime1) {
           return;
         }
-        var4Lifetime1 = (bd) (this.field_y.beginForward(true));
+        var4Lifetime1 = (IntegerDequeNode) (this.field_y.beginForward(true));
         while (var4Lifetime1 != null) {
           DualLinkNode.decodePackedWordRectangle(param0 - 19064, var18, var4Lifetime1);
           var5 = 1 + var18[0];
@@ -999,7 +999,7 @@ final class WordBoard {
               this.field_w[var6Lifetime1][var8Lifetime1] = (char)0;
             }
           }
-          var4Lifetime1 = (bd) (this.field_y.nextForward(2));
+          var4Lifetime1 = (IntegerDequeNode) (this.field_y.nextForward(2));
         }
         cf.dropUnsupportedBoardTiles(this, (byte) 50);
         return;
@@ -1026,7 +1026,7 @@ final class WordBoard {
         int var7;
         int var9;
         WordTileAnimation var10;
-        bd var11;
+        IntegerDequeNode var11;
         FloatingScoreLabel var12;
         String var13;
         RgbSprite var14;
@@ -1053,8 +1053,8 @@ final class WordBoard {
           var6 = (-var4 + 311) / 2;
           var7 = (450 - var5) / 2;
           SoftwareRasterizer.fillRectangle(var6, var7, var4, var5, 0);
-          eh.a(0, SocketConnector.field_c, 8 + var6 + 48, 0, var13, var7 + 8);
-          eh.a(0, SocketConnector.field_c, var6 + 8, 0, var3_ref_String, 24 + (8 + var7));
+          TileLetterRenderer.drawTileText(0, SocketConnector.field_c, 8 + var6 + 48, 0, var13, var7 + 8);
+          TileLetterRenderer.drawTileText(0, SocketConnector.field_c, var6 + 8, 0, var3_ref_String, 24 + (8 + var7));
           return;
         }
         if (4 != this.field_K) {
@@ -1112,7 +1112,7 @@ final class WordBoard {
           var6Lifetime2 = 200;
           var7Lifetime2 = 4 * this.field_n - 832;
           if (255 <= var7Lifetime2) {
-            eh.a(0, SocketConnector.field_c, var5Lifetime2, 0, var15, var6Lifetime2);
+            TileLetterRenderer.drawTileText(0, SocketConnector.field_c, var5Lifetime2, 0, var15, var6Lifetime2);
           } else {
             if (var7Lifetime2 > 0) {
               for (var8 = 0; var8 < var15.length(); var8++) {
@@ -1135,11 +1135,11 @@ final class WordBoard {
         if (stackIn_38_0Lifetime1 == stackIn_38_1Lifetime1 &&
           this.field_y != null) {
           var19 = new int[4];
-          var11 = (bd) (this.field_y.beginForward(true));
+          var11 = (IntegerDequeNode) (this.field_y.beginForward(true));
           while (var11 != null) {
             DualLinkNode.decodePackedWordRectangle(12, var19, var11);
             this.drawMatchedWordFrame(var19, 371);
-            var11 = (bd) (this.field_y.nextForward(2));
+            var11 = (IntegerDequeNode) (this.field_y.nextForward(2));
           }
           if (25 < this.field_n) {
             stackIn_46_0 = 125 - this.field_n;
@@ -1269,7 +1269,7 @@ final class WordBoard {
         RgbSprite var7;
         RgbSprite[] var8;
         RgbSprite var9;
-        bd var10;
+        IntegerDequeNode var10;
         int var3Lifetime1;
         int var3Lifetime2;
         RgbSprite var9Lifetime1;
@@ -1302,14 +1302,14 @@ final class WordBoard {
           var9Lifetime1.draw(0, 0);
         }
         SoftwareRasterizer.resetClip();
-        oh.a(183, SocketConnector.field_c, false, Integer.toString(Math.abs(this.field_r)), 0, 230);
+        FullscreenFrameSupport.drawRightAlignedTileText(183, SocketConnector.field_c, false, Integer.toString(Math.abs(this.field_r)), 0, 230);
         if (this.field_s > 0 &&
           this.field_s < 30 &&
           5 > this.field_s % 10) {
           SoftwareRasterizer.fillRectangle(53, 183, 48, 24, 16777215);
         }
-        oh.a(183, SocketConnector.field_c, false, Integer.toString(this.field_d), 0, 77);
-        var10 = (bd) (this.field_G.beginForward(true));
+        FullscreenFrameSupport.drawRightAlignedTileText(183, SocketConnector.field_c, false, Integer.toString(this.field_d), 0, 77);
+        var10 = (IntegerDequeNode) (this.field_G.beginForward(true));
         if (var10 != null) {
           var4 = 0;
           if (80 > this.field_H) {
@@ -1414,7 +1414,7 @@ final class WordBoard {
         RuntimeException var4_ref = null;
         int var5 = 0;
         int var6 = 0;
-        bd var6_ref_bd = null;
+        IntegerDequeNode var6_ref_bd = null;
         int var8 = 0;
         int var9 = 0;
         int stackIn_11_0Lifetime1;
@@ -1425,10 +1425,10 @@ final class WordBoard {
           var4 = (TileDropComponent) (param0.beginForward(true));
           while (var4 != null) {
             var5 = var4.field_q;
-            var6_ref_bd = (bd) (var4.field_s.beginForward(true));
+            var6_ref_bd = (IntegerDequeNode) (var4.field_s.beginForward(true));
             while (var6_ref_bd != null) {
               param2[(var6_ref_bd.field_h >> 16) - var5][vg.bitwiseAnd(65535, var6_ref_bd.field_h)] = var5 * 24;
-              var6_ref_bd = (bd) (var4.field_s.nextForward(param3 ^ 11880));
+              var6_ref_bd = (IntegerDequeNode) (var4.field_s.nextForward(param3 ^ 11880));
             }
             var4 = (TileDropComponent) (param0.nextForward(2));
           }
@@ -1582,7 +1582,7 @@ final class WordBoard {
             this.applyScriptedBoardSetup(true);
           }
           MouseWheelInput.field_a = 0;
-          fg.field_b = false;
+          GamePacketLengthTable.field_b = false;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "fc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

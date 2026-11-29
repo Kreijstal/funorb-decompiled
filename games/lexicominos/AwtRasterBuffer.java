@@ -11,7 +11,7 @@ abstract class AwtRasterBuffer {
 
     abstract void initialize(boolean param0, int param1, int param2, java.awt.Component param3);
 
-    final static void a(int param0, int param1) {
+    final static void writeSimpleLookupQuery(int param0, int param1) {
         BitPacketBuffer var2 = SpriteGeometry.field_q;
         var2.writeCipheredByte(param1, 0);
         if (param0 <= 32) {
@@ -21,11 +21,11 @@ abstract class AwtRasterBuffer {
         var2.writeByte(0, -1);
     }
 
-    final static int a(byte param0, int param1) {
+    final static int bitLength(byte param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param0 != 34) {
-          AwtRasterBuffer.a(true, false, true, -68);
+          AwtRasterBuffer.getDiscardPrompt(true, false, true, -68);
         }
         if (0 == param1) {
           return 0;
@@ -78,7 +78,7 @@ abstract class AwtRasterBuffer {
         return var2Lifetime1;
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getDiscardPrompt(boolean param0, boolean param1, boolean param2, int param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -97,15 +97,15 @@ abstract class AwtRasterBuffer {
 
     abstract void drawImage(int param0, java.awt.Graphics param1, byte param2, int param3);
 
-    public static void a(int param0) {
+    public static void clearRasterSupportReferences(int param0) {
         field_d = null;
         if (param0 != 1) {
-          AwtRasterBuffer.a(false, false, false, -79);
+          AwtRasterBuffer.getDiscardPrompt(false, false, false, -79);
         }
         field_f = null;
     }
 
-    final static void a(int[] param0, int param1) {
+    final static void shellSortIntegers(int[] param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -122,11 +122,11 @@ abstract class AwtRasterBuffer {
           }
           var2_int = var2_int / 3;
           if (param1 != -23588) {
-            AwtRasterBuffer.a((byte) 112, 61);
+            AwtRasterBuffer.bitLength((byte) 112, 61);
           }
           while (var2_int > 0) {
             for (var3 = 0; var3 < var2_int; var3++) {
-              vh.a((byte) -42, var2_int, param0, var3);
+              PendingGameQueryQueue.insertionSortWithStride((byte) -42, var2_int, param0, var3);
             }
             var2_int = var2_int / 3;
           }

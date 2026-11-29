@@ -94,14 +94,14 @@ final class BitPacketBuffer extends PacketBuffer {
           while (param0 > var4) {
             incrementValue$0 = var3;
             var3++;
-            var5 = var5 + ((bd.field_j[var4] & this.payload[incrementValue$0]) << -var4 + param0);
+            var5 = var5 + ((IntegerDequeNode.field_j[var4] & this.payload[incrementValue$0]) << -var4 + param0);
             param0 = param0 - var4;
             var4 = 8;
           }
           if (param0 == var4) {
-            var5 = var5 + (this.payload[var3] & bd.field_j[var4]);
+            var5 = var5 + (this.payload[var3] & IntegerDequeNode.field_j[var4]);
           } else {
-            var5 = var5 + (this.payload[var3] >> var4 - param0 & bd.field_j[param0]);
+            var5 = var5 + (this.payload[var3] >> var4 - param0 & IntegerDequeNode.field_j[param0]);
           }
           return var5;
         }
@@ -111,14 +111,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (param0 > var4Lifetime1) {
           incrementValue$1 = var3;
           var3++;
-          var5Lifetime1 = var5Lifetime1 + ((bd.field_j[var4Lifetime1] & this.payload[incrementValue$1]) << -var4Lifetime1 + param0);
+          var5Lifetime1 = var5Lifetime1 + ((IntegerDequeNode.field_j[var4Lifetime1] & this.payload[incrementValue$1]) << -var4Lifetime1 + param0);
           param0 = param0 - var4Lifetime1;
           var4Lifetime1 = 8;
         }
         if (param0 == var4Lifetime1) {
-          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] & bd.field_j[var4Lifetime1]);
+          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] & IntegerDequeNode.field_j[var4Lifetime1]);
         } else {
-          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] >> var4Lifetime1 - param0 & bd.field_j[param0]);
+          var5Lifetime1 = var5Lifetime1 + (this.payload[var3] >> var4Lifetime1 - param0 & IntegerDequeNode.field_j[param0]);
         }
         return var5Lifetime1;
     }

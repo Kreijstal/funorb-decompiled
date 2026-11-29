@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg extends IntrusiveNode {
+final class PendingPayloadRequest extends IntrusiveNode {
     static java.applet.Applet field_i;
     static int field_j;
     int field_k;
     byte[] field_h;
 
-    final static void a(java.math.BigInteger param0, int param1, java.math.BigInteger param2, byte param3, PacketBuffer param4, int param5, byte[] param6) {
+    final static void writeHybridEncryptedPayload(java.math.BigInteger param0, int param1, java.math.BigInteger param2, byte param3, PacketBuffer param4, int param5, byte[] param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -99,7 +99,7 @@ final class tg extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void drawAccountOverlay(boolean param0, boolean param1, int param2) {
         if (param1) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a, 0, 192);
         } else {
@@ -109,29 +109,29 @@ final class tg extends IntrusiveNode {
         int var3 = -78 % ((param2 + 61) / 51);
     }
 
-    public static void a(int param0) {
+    public static void clearRequestSupportApplet(int param0) {
         field_i = null;
         if (param0 != 0) {
-          tg.a(true, false, 96);
+          PendingPayloadRequest.drawAccountOverlay(true, false, 96);
         }
     }
 
-    final static void a(wh param0, int param1, wh param2, int param3, int param4, int param5) {
+    final static void configureMenuFrameStyles(wh param0, int param1, wh param2, int param3, int param4, int param5) {
         try {
-          oh.field_b = param5;
+          FullscreenFrameSupport.field_b = param5;
           DisplayMode.field_l = param3;
-          fg.field_c = param2;
+          GamePacketLengthTable.field_c = param2;
           if (param4 >= -99) {
             field_j = -2;
           }
-          sc.field_d = param0;
+          FieldValidationState.field_d = param0;
           jh.field_e = param1;
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "tg.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    private tg() throws Throwable {
+    private PendingPayloadRequest() throws Throwable {
         throw new Error();
     }
 

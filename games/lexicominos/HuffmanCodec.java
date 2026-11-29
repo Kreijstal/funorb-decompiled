@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class HuffmanCodec {
     static String field_b;
     private int[] field_a;
     static LoginIdentifier field_c;
@@ -10,19 +10,19 @@ final class qa {
         field_c = null;
         field_b = null;
         if (param0 < 42) {
-          qa.clearStaticReferences(101);
+          HuffmanCodec.clearStaticReferences(101);
         }
     }
 
-    final static void b(int param0) {
+    final static void clearStartupFontReferences(int param0) {
         ArchiveNetworkClient.field_g = null;
         FullscreenExitController.field_a = null;
         if (param0 != 0) {
-          qa.b(-30);
+          HuffmanCodec.clearStartupFontReferences(-30);
         }
     }
 
-    final int a(int param0, int param1, byte[] param2, int param3, int param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, int param1, byte[] param2, int param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -225,7 +225,7 @@ final class qa {
         }
     }
 
-    private qa() throws Throwable {
+    private HuffmanCodec() throws Throwable {
         throw new Error();
     }
 

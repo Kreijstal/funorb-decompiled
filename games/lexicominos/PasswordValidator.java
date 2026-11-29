@@ -77,7 +77,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_16_0;
           }
           if (this.containsEmailComponent(param1, true)) {
-            stackIn_19_0 = rb.field_e;
+            stackIn_19_0 = DialogTransitionPhase.field_e;
             return stackIn_19_0;
           }
           if (var7.length() <= 0) {
@@ -88,7 +88,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = AgeValidator.field_l;
             return stackIn_25_0;
           }
-          if (pd.a(var7, var5, 95)) {
+          if (ReflectionCheckRequest.containsNameOrReverseAfterRemovingSeparator(var7, var5, 95)) {
             stackIn_29_0 = WordTileAnimation.field_s;
             return stackIn_29_0;
           }
@@ -163,13 +163,13 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final sc getValidationStatus(int param0, String param1) {
+    final FieldValidationState getValidationStatus(int param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        sc stackIn_3_0 = null;
-        sc stackIn_7_0 = null;
-        sc stackIn_11_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_7_0 = null;
+        FieldValidationState stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

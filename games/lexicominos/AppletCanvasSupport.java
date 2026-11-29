@@ -51,12 +51,12 @@ final class AppletCanvasSupport {
         String var4Lifetime1;
         if (param2 == 37) {
           var4 = (String) null;
-          rb.a((String) null, param1, param0, 14635);
+          DialogTransitionPhase.openLoginPanelDialog((String) null, param1, param0, 14635);
           return;
         }
         AppletCanvasSupport.resetStaticState((byte) 55);
         var4Lifetime1 = (String) null;
-        rb.a((String) null, param1, param0, 14635);
+        DialogTransitionPhase.openLoginPanelDialog((String) null, param1, param0, 14635);
     }
 
     final static java.awt.Container getClientContainer(int param0) {

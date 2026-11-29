@@ -69,7 +69,7 @@ final class SoundCache {
     }
 
     final static void pushRasterState(byte param0) {
-        RasterState var1 = (RasterState) (pb.field_k.removeLast(31334));
+        RasterState var1 = (RasterState) (PendingLookupQuery.field_k.removeLast(31334));
         if (var1 == null) {
           var1 = new RasterState();
         }
@@ -84,10 +84,10 @@ final class SoundCache {
 
     final static boolean a(int param0) {
         if (param0 == -2116060060) {
-          return !qa.field_c.hasValidationResult(12) ? true : false;
+          return !HuffmanCodec.field_c.hasValidationResult(12) ? true : false;
         }
         field_b = (int[]) null;
-        return !qa.field_c.hasValidationResult(12) ? true : false;
+        return !HuffmanCodec.field_c.hasValidationResult(12) ? true : false;
     }
 
     final PcmSample loadSoundEffectById(int param0, int[] param1, int param2) {

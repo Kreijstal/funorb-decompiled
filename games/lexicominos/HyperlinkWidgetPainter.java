@@ -29,9 +29,9 @@ final class HyperlinkWidgetPainter implements WidgetRenderer {
         try {
           int var2_int = 25 % ((param0 - 3) / 42);
           if (11 == IntrusiveDequeCursor.field_g) {
-            MouseWheelInput.b(95);
+            MouseWheelInput.runLoadingFrameHook(95);
           }
-          ClientRuntimeException.showLoadingProgressDialog(WidgetThemeAndTooltipStyle.field_i, PieceAxisMotion.field_g, pb.field_j, true);
+          ClientRuntimeException.showLoadingProgressDialog(WidgetThemeAndTooltipStyle.field_i, PieceAxisMotion.field_g, PendingLookupQuery.field_j, true);
           lj.drawRasterToCanvas(0, param1, 0, (byte) -128);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -76,14 +76,14 @@ final class HyperlinkWidgetPainter implements WidgetRenderer {
             var8 = FrameTimer.a("@", var7, true, "%40");
             var9 = FrameTimer.a("&", var8, true, "%26");
             var10 = FrameTimer.a("#", var9, true, "%23");
-            if (null == tg.field_i) {
+            if (null == PendingPayloadRequest.field_i) {
               return;
             }
             stackIn_12_0 = TriangleMesh.field_n;
             stackIn_12_1 = param2 ^ -23815;
             stackIn_12_2 = null;
             stackIn_12_3 = null;
-            stackIn_12_4 = tg.field_i.getCodeBase();
+            stackIn_12_4 = PendingPayloadRequest.field_i.getCodeBase();
             stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(AccountRequestState.field_f).append("&u=");
             if (null != GrowableIntArray.field_b) {
               stackIn_13_2 = null;
@@ -92,7 +92,7 @@ final class HyperlinkWidgetPainter implements WidgetRenderer {
             } else {
               stackIn_13_2 = null;
               stackIn_13_3 = null;
-              stackIn_13_6 = "" + d.field_a;
+              stackIn_13_6 = "" + HighScoreNameEntry.field_a;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_12_0).requestUrlStream(stackIn_12_1, new java.net.URL(stackIn_12_4, ((StringBuilder) (Object) stackIn_12_5).append(stackIn_13_6).append("&v1=").append(PlatformTaskDispatcher.field_j).append("&v2=").append(PlatformTaskDispatcher.field_v).append("&e=").append(var10).toString()));
             while (var4.status == 0) {

@@ -22,7 +22,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void writeClientRandomSeed(int param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           RuntimeException runtimeException = null;
@@ -71,7 +71,7 @@ abstract class SpriteGeometry extends DualLinkNode {
             }
             if (param0 <= 79) {
               var6 = (PacketBuffer) null;
-              SpriteGeometry.a(-106, (PacketBuffer) null);
+              SpriteGeometry.writeClientRandomSeed(-106, (PacketBuffer) null);
             }
             param1.writeBytes(0, var11, 255, 24);
             return;
@@ -94,7 +94,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoJingle(int param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param1.getFileByName((byte) 127, "", "headers.packvorbis"));
@@ -108,7 +108,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final static PackedWordDictionary[] a(ResourceArchive param0, boolean param1) {
+    final static PackedWordDictionary[] loadDictionaryIndexAndWordTables(ResourceArchive param0, boolean param1) {
         int var8 = 0;
         PackedWordDictionary[] var2 = null;
         RuntimeException var2_ref = null;

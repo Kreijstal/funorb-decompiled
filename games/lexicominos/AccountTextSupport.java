@@ -3,7 +3,7 @@
  */
 final class AccountTextSupport {
     static int field_e;
-    static sc field_b;
+    static FieldValidationState field_b;
     static int[] field_a;
     static String field_d;
     static String field_c;
@@ -112,11 +112,11 @@ final class AccountTextSupport {
 
     final static void setAccountDialogResult(int param0, int param1) {
         int var2 = 65 % ((param0 + 77) / 47);
-        il.field_c = param1;
+        CachedArchiveFactory.field_c = param1;
     }
 
     static {
-        field_b = new sc();
+        field_b = new FieldValidationState();
         field_d = "Loading music";
         field_c = "Achieved";
     }

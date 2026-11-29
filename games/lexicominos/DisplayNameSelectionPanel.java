@@ -205,7 +205,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        sc var4 = null;
+        FieldValidationState var4 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -304,7 +304,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ValidatedTextField.field_T, 0, 0, 0, 0, 16777215, -1, 3, 0, ResizableModalDialog.field_Q.field_E, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(oh.field_c, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(FullscreenFrameSupport.field_c, var1, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(PasswordValidator.field_l, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(DualLinkHashTable.field_a, (WidgetEventListener) null);
         this.field_E.field_q = ValidatedTextField.field_Q;
@@ -384,7 +384,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param0 < 108) {
           this.field_F = (NameSuggestionsPanel) null;
         }
-        rb.a((byte) 112, this.field_E.field_u);
+        DialogTransitionPhase.submitIdentifierAndStartLogin((byte) 112, this.field_E.field_u);
     }
 
     static {
