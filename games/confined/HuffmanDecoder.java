@@ -257,12 +257,12 @@ final class HuffmanDecoder {
               IntRecordWriteRequest.field_p.setAccountAndClearPassword(0, kj.field_c);
             }
             if (param0 == 10) {
-              StripedProgressWidget.c(false);
+              StripedProgressWidget.showDisplayNameForm(false);
               var3_int = 0;
             }
             if (var3_int != 0) {
               if (GameEffectAndFrameSupport.field_c) {
-                param2 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{param2}, cg.field_c, param1 + 1178);
+                param2 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{param2}, KeyboardIdleAndMenuResources.field_c, param1 + 1178);
               }
               if (DiskCacheWorker.field_f) {
                 param2 = GameCanvas.field_c;

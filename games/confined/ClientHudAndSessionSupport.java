@@ -75,7 +75,7 @@ final class ClientHudAndSessionSupport {
         if (param1 < 84) {
           field_a = (PlatformTask) null;
         }
-        cj.field_d = true;
+        BeveledCheckboxRenderer.field_d = true;
     }
 
     static {

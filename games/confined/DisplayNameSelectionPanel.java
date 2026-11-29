@@ -93,7 +93,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final void submitDisplayName(int param0) {
         int var2 = 105 % ((param0 + 68) / 53);
         if (this.canSubmitDisplayName(-112)) {
-          DisplayNameSelectionPanel.b(-121, this.field_O.field_B);
+          DisplayNameSelectionPanel.submitDisplayNameForm(-121, this.field_O.field_B);
           return;
         }
     }
@@ -142,8 +142,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_O.setFieldValidator(-18312, new AccountNameAvailabilityValidator(this.field_O));
         this.field_Q.field_L = false;
         this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
-        this.field_P.field_n = (WidgetRenderer) ((Object) new hk());
-        this.field_O.field_n = (WidgetRenderer) ((Object) new db(10000536));
+        this.field_P.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
+        this.field_O.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
@@ -180,9 +180,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         return true;
     }
 
-    private final static void b(int param0, String param1) {
+    private final static void submitDisplayNameForm(int param0, String param1) {
         try {
-          SectorCacheStore.a(param1, 0);
+          SectorCacheStore.setPendingDisplayName(param1, 0);
           if (param0 >= -14) {
             field_L = (int[][]) null;
           }

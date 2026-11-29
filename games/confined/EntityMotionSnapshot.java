@@ -57,11 +57,11 @@ final class EntityMotionSnapshot {
         RuntimeException var4_ref = null;
         var7 = Confined.field_J ? 1 : 0;
         try {
-          WidgetAppearance.field_a.drawCentred(he.field_b[param1], 320, param2 + 36, 16777215, -1);
+          WidgetAppearance.field_a.drawCentred(MeshMaterial.field_b[param1], 320, param2 + 36, 16777215, -1);
           if ((1 << param1 & param3) == 0) {
             TunnelStarfield.field_g.draw(256, param2 + 44);
           } else {
-            db.field_w[param1].draw(256, param2 + 44);
+            AccountTextFieldRenderer.field_w[param1].draw(256, param2 + 44);
           }
           if ((32800 & ~param3 & 1 << param1) != 0) {
             var4 = SocketConnector.field_e;
@@ -80,7 +80,7 @@ final class EntityMotionSnapshot {
             stackIn_12_1 = UiWidget.field_r;
           }
           ((BinaryBitmapFont) (Object) stackIn_11_0).drawString(stackIn_12_1, 80, 10 * var5 + 118 + param2, 16777215, -1);
-          WidgetAppearance.field_a.drawRightAligned(hh.field_a, 500, 103 + param2, 4243584, -1);
+          WidgetAppearance.field_a.drawRightAligned(AccountNameAndChatSupport.field_a, 500, 103 + param2, 4243584, -1);
           WidgetAppearance.field_a.drawRightAligned(FullscreenStatusDialog.field_ib, 500, 123 + param2, 4243584, -1);
           if ((32800 & ~param3 & 1 << param1) != 0) {
             WidgetAppearance.field_a.drawString("???", 500, 103 + param2, 16777215, -1);

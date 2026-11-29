@@ -33,7 +33,7 @@ abstract class ArchiveNetworkClient {
 
     public static void b(byte param0) {
         if (param0 != -88) {
-          ArchiveNetworkClient.a(97, -16, 45);
+          ArchiveNetworkClient.drawStartupLogoFrame(97, -16, 45);
           field_b = null;
           field_c = null;
           return;
@@ -81,7 +81,7 @@ abstract class ArchiveNetworkClient {
         return this.getPrefetchRequestCount((byte) -5) >= 20 ? true : false;
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, int param3, java.math.BigInteger param4) {
+    final static void writeEncryptedCredentialPayload(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, int param3, java.math.BigInteger param4) {
         try {
           EnemyShip.writeRsaXteaEnvelope(param2, param1, 44, param3, param0.payload, param4, param0.position);
         } catch (RuntimeException runtimeException) {
@@ -120,7 +120,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void attachSocket(boolean param0, Object param1, byte param2);
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawStartupLogoFrame(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = Confined.field_J ? 1 : 0;
@@ -162,7 +162,7 @@ abstract class ArchiveNetworkClient {
         StartupLogoAndDisplayOptions.drawStartupLogoMeshes(false);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_l, 0, -var5 + 256);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           if (GuestPlayConfirmationForm.field_H < 150) {
             ResourceArchive.field_a.drawHalfSize(var3, var4);
           } else {
@@ -212,7 +212,7 @@ abstract class ArchiveNetworkClient {
           }
           return;
         }
-        StripedProgressWidget.b(false);
+        StripedProgressWidget.popSpriteRasterTarget(false);
         if (GuestPlayConfirmationForm.field_H < 150) {
           ResourceArchive.field_a.drawHalfSize(var3, var4);
           var6Lifetime1 = GuestPlayConfirmationForm.field_H - 125;

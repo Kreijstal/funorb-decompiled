@@ -379,8 +379,8 @@ abstract class EnemyShip extends MovingTunnelEntity {
           if (0.1 < var23) {
             var23 = 0.1;
           }
-          hd.field_e.setFromAxisAngle(var23, var19, var15, var17, 7);
-          this.field_Eb.multiplyRotation(-100, hd.field_e);
+          AccountNameDecodingSupport.field_e.setFromAxisAngle(var23, var19, var15, var17, 7);
+          this.field_Eb.multiplyRotation(-100, AccountNameDecodingSupport.field_e);
         }
     }
 
@@ -469,8 +469,8 @@ abstract class EnemyShip extends MovingTunnelEntity {
           var22 = var22 / var28;
           var24 = var24 / var28;
           var30 = Math.atan2(var28, var19 * param3 + (param1 * var15 + var17 * param4));
-          hd.field_e.setFromAxisAngle(var30, var26, var22, var24, 7);
-          this.field_Eb.multiplyRotation(-13, hd.field_e);
+          AccountNameDecodingSupport.field_e.setFromAxisAngle(var30, var26, var22, var24, 7);
+          this.field_Eb.multiplyRotation(-13, AccountNameDecodingSupport.field_e);
         }
         var26 = param3;
         var22 = param1;
@@ -480,8 +480,8 @@ abstract class EnemyShip extends MovingTunnelEntity {
         var22 = var22 * var28;
         var26 = var26 * var28;
         var30Lifetime1 = 6.283185307179586 * Math.random();
-        hd.field_e.setFromAxisAngle(var30Lifetime1, var26, var22, var24, 7);
-        this.field_Eb.multiplyRotation(-40, hd.field_e);
+        AccountNameDecodingSupport.field_e.setFromAxisAngle(var30Lifetime1, var26, var22, var24, 7);
+        this.field_Eb.multiplyRotation(-40, AccountNameDecodingSupport.field_e);
     }
 
     EnemyShip(GameSession param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, boolean param9, int param10, double param11, double param12) {

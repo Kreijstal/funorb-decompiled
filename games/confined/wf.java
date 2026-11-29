@@ -20,12 +20,12 @@ final class wf {
               var4 = 1;
               AccountRequestState.field_f = false;
             }
-            TunnelCamera.drawLoadingProgressBar(EditableTextField.k(0), var4 != 0, StripedProgressWidget.a((byte) 109), SoundCache.field_k, false);
+            TunnelCamera.drawLoadingProgressBar(EditableTextField.k(0), var4 != 0, StripedProgressWidget.getInterfaceLoadingPercent((byte) 109), SoundCache.field_k, false);
             return;
           }
-          if (!CachedTextureProvider.a((byte) 27)) {
+          if (!CachedTextureProvider.hasStartupLogoFinished((byte) 27)) {
             SoftwareRasterizer.clearRaster();
-            ArchiveNetworkClient.a(256, 320, 240);
+            ArchiveNetworkClient.drawStartupLogoFrame(256, 320, 240);
             ll.drawRasterToCanvas(0, 0, param1, -96);
             return;
           }

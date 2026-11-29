@@ -5,7 +5,7 @@ final class AccountAndLogoSupport {
     static boolean field_c;
     static int field_b;
     static long field_d;
-    static he[] field_a;
+    static MeshMaterial[] field_a;
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
@@ -37,7 +37,7 @@ final class AccountAndLogoSupport {
         try {
           var2_int = 100 / ((param1 + 63) / 45);
           var3 = (CharSequence) ((Object) param0);
-          stackIn_1_0 = ProjectedBeam.field_J.equals(hh.a(0, var3));
+          stackIn_1_0 = ProjectedBeam.field_J.equals(AccountNameAndChatSupport.normalizeAccountName(0, var3));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class AccountAndLogoSupport {
           }
           KeyboardInput.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "im.D(" + param0 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class ShieldSirenAndHelpText {
     static PcmSample field_a;
     static String field_b;
     private static String field_z;
@@ -10,7 +10,7 @@ final class aj {
         field_b = null;
         field_a = null;
         if (param0 != -10619) {
-          aj.clearStaticReferences(-62);
+          ShieldSirenAndHelpText.clearStaticReferences(-62);
         }
     }
 

@@ -215,7 +215,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_H = false;
         if (this.field_zb) {
-          MouseInput.b(2);
+          MouseInput.showLoginFormAfterNotice(2);
           return;
         }
         if (!this.field_ub) {
@@ -255,7 +255,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearArchiveIndexLoaderReference(boolean param0) {
         if (param0) {
           HighscoresRequest var2 = (HighscoresRequest) null;
           ProgressMessageDialog.writeHighscoreQueryRequest(-49, (HighscoresRequest) null, 59);

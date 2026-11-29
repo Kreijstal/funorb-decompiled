@@ -81,7 +81,7 @@ final class MenuHitAndAudioSupport {
     }
 
     final static void playMenuSelectionSample(int param0) {
-        cb.field_a.playSample(GameCanvas.field_d, 100, CheckboxWidget.field_S * 48 >> 7);
+        GameAudioAndConnectionNotice.field_a.playSample(GameCanvas.field_d, 100, CheckboxWidget.field_S * 48 >> 7);
         if (param0 != 2026) {
           field_b = (FieldValidationStatus) null;
         }

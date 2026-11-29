@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh {
+final class AccountNameAndChatSupport {
     static PlatformTaskDispatcher field_c;
     static GameMenuDialog field_d;
     static String field_a;
@@ -14,7 +14,7 @@ final class hh {
         return IntrusiveNode.field_f;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAccountName(int param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_16_0 = null;
@@ -87,7 +87,7 @@ final class hh {
         }
     }
 
-    final static void a(IncomingChatMessage param0, int param1) {
+    final static void appendBoundedChatHistory(IncomingChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var4 = 0;
@@ -187,7 +187,7 @@ final class hh {
             return stackIn_4_0;
           }
           if (param1 <= 65) {
-            hh.clearStaticReferences((byte) -108);
+            AccountNameAndChatSupport.clearStaticReferences((byte) -108);
           }
           var8 = param0.requestDisplayModes(5);
           while (var8.status == 0) {

@@ -38,7 +38,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
           }
           var5_int = param1.getGroupIdByName(-92, param0);
           var6 = param1.getFileIdByName(var5_int, param3, -69);
-          stackIn_4_0 = cj.a(var6, var5_int, param2, param4 + 20710, param1);
+          stackIn_4_0 = BeveledCheckboxRenderer.loadBitmapFontFromArchives(var6, var5_int, param2, param4 + 20710, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,7 +72,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
         }
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean hasSecondaryContactNamed(boolean param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -99,7 +99,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, String param1, int param2, String param3) {
+    final static void beginLoginWithCredentials(boolean param0, String param1, int param2, String param3) {
         try {
           kj.field_c = param3;
           LightningArc.field_gb = param1;

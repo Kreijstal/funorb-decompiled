@@ -152,7 +152,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var1 = EntityMotionSnapshot.field_p;
           synchronized (var1) {
             BitLengthAndHudAssets.field_b = lh.field_b;
-            cg.field_d = cg.field_d + 1;
+            KeyboardIdleAndMenuResources.field_d = KeyboardIdleAndMenuResources.field_d + 1;
             if (0 > MenuHitAndAudioSupport.field_a) {
               for (var2 = 0; var2 < 112; var2++) {
                 mc.field_e[var2] = false;

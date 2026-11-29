@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ch {
+final class AnimationLoadingAndConnectionState {
     static QuickChatParameterType field_a;
     static String field_b;
     static int field_c;

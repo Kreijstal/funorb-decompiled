@@ -125,7 +125,7 @@ final class NanoFrameTimer extends FrameTimer {
           FaceNormal.field_a = param0;
           AccountServiceResult.field_h = true;
           if (FaceNormal.field_a == 0) {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 69, hd.field_c, rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 69, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = 3 + var3_int;
             ByteArrayPoolSupport.field_c = new String[var4];
             LabeledWidgetContainer.field_T = new int[var4];
@@ -144,7 +144,7 @@ final class NanoFrameTimer extends FrameTimer {
             LabeledWidgetContainer.field_T[var4 - 1] = 1;
             ClusterMine.field_ab[1] = 5;
           } else if (FaceNormal.field_a == 1) {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 21, hd.field_c, rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ri.a(PlayerEnergyBolt.field_cb, 21, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_T = new int[var4];
             ByteArrayPoolSupport.field_c = new String[var4];

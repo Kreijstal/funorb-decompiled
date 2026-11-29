@@ -206,7 +206,7 @@ final class EmailValidationError {
         if (param0 != 8) {
           field_a = 74;
         }
-        return hd.field_d;
+        return AccountNameDecodingSupport.field_d;
     }
 
     static {

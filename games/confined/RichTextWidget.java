@@ -279,7 +279,7 @@ class RichTextWidget extends InteractiveWidget {
               var5 = TextLineMetrics.field_b;
             } else {
               if (SkeletalAnimationRig.field_q.field_i == var4) {
-                var5 = cg.field_a;
+                var5 = KeyboardIdleAndMenuResources.field_a;
               } else {
                 var5 = GzipDecompressor.field_c;
               }
@@ -329,7 +329,7 @@ class RichTextWidget extends InteractiveWidget {
             if (var4 >= 0) {
               var1_int = var1_int + kb.field_b;
               if (var4 != SkeletalAnimationRig.field_q.field_i) {
-                stackIn_43_0 = db.field_v;
+                stackIn_43_0 = AccountTextFieldRenderer.field_v;
               } else {
                 stackIn_43_0 = SliderWidget.field_T;
               }

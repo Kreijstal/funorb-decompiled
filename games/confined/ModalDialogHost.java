@@ -131,7 +131,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var6 = param1;
           }
           if (param0 == 12831) {
-            stackIn_7_0 = g.createLoginCredentials(-26547, var4_long, param3, (String) (var6), param2);
+            stackIn_7_0 = LoginFactoryAndRuntimeSupport.createLoginCredentials(-26547, var4_long, param3, (String) (var6), param2);
             return stackIn_7_0;
           }
           stackIn_5_0 = (LoginCredentials) null;

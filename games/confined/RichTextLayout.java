@@ -686,86 +686,86 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime16 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,0", (byte) 127);
           if (var2Lifetime16 != null) {
-            he.field_b[0] = EmailValidationError.a(0, var2Lifetime16);
+            MeshMaterial.field_b[0] = EmailValidationError.a(0, var2Lifetime16);
           }
           var2Lifetime17 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,1", (byte) 62);
           if (null != var2Lifetime17) {
-            he.field_b[1] = EmailValidationError.a(0, var2Lifetime17);
+            MeshMaterial.field_b[1] = EmailValidationError.a(0, var2Lifetime17);
           }
           var2Lifetime18 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,2", (byte) 106);
           if (var2Lifetime18 != null) {
-            he.field_b[2] = EmailValidationError.a(0, var2Lifetime18);
+            MeshMaterial.field_b[2] = EmailValidationError.a(0, var2Lifetime18);
           }
           var2Lifetime19 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,3", (byte) 64);
           if (null != var2Lifetime19) {
-            he.field_b[3] = EmailValidationError.a(0, var2Lifetime19);
+            MeshMaterial.field_b[3] = EmailValidationError.a(0, var2Lifetime19);
           }
           var2Lifetime20 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,4", (byte) 30);
           if (null != var2Lifetime20) {
-            he.field_b[4] = EmailValidationError.a(0, var2Lifetime20);
+            MeshMaterial.field_b[4] = EmailValidationError.a(0, var2Lifetime20);
           }
           var2Lifetime21 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,5", (byte) 120);
           if (null != var2Lifetime21) {
-            he.field_b[5] = EmailValidationError.a(0, var2Lifetime21);
+            MeshMaterial.field_b[5] = EmailValidationError.a(0, var2Lifetime21);
           }
           var2Lifetime22 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,6", (byte) 94);
           if (var2Lifetime22 != null) {
-            he.field_b[6] = EmailValidationError.a(0, var2Lifetime22);
+            MeshMaterial.field_b[6] = EmailValidationError.a(0, var2Lifetime22);
           }
           var2Lifetime23 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,7", (byte) 87);
           if (null != var2Lifetime23) {
-            he.field_b[7] = EmailValidationError.a(0, var2Lifetime23);
+            MeshMaterial.field_b[7] = EmailValidationError.a(0, var2Lifetime23);
           }
           var2Lifetime24 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,8", (byte) 110);
           if (null != var2Lifetime24) {
-            he.field_b[8] = EmailValidationError.a(0, var2Lifetime24);
+            MeshMaterial.field_b[8] = EmailValidationError.a(0, var2Lifetime24);
           }
           var2Lifetime25 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,9", (byte) 28);
           if (null != var2Lifetime25) {
-            he.field_b[9] = EmailValidationError.a(0, var2Lifetime25);
+            MeshMaterial.field_b[9] = EmailValidationError.a(0, var2Lifetime25);
           }
           var2Lifetime26 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,10", (byte) 93);
           if (var2Lifetime26 != null) {
-            he.field_b[10] = EmailValidationError.a(0, var2Lifetime26);
+            MeshMaterial.field_b[10] = EmailValidationError.a(0, var2Lifetime26);
           }
           var2Lifetime27 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,11", (byte) 65);
           if (null != var2Lifetime27) {
-            he.field_b[11] = EmailValidationError.a(0, var2Lifetime27);
+            MeshMaterial.field_b[11] = EmailValidationError.a(0, var2Lifetime27);
           }
           var2Lifetime28 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,12", (byte) 61);
           if (var2Lifetime28 != null) {
-            he.field_b[12] = EmailValidationError.a(0, var2Lifetime28);
+            MeshMaterial.field_b[12] = EmailValidationError.a(0, var2Lifetime28);
           }
           var2Lifetime29 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,13", (byte) 84);
           if (var2Lifetime29 != null) {
-            he.field_b[13] = EmailValidationError.a(0, var2Lifetime29);
+            MeshMaterial.field_b[13] = EmailValidationError.a(0, var2Lifetime29);
           }
           if (!param0) {
             return;
           }
           var2Lifetime30 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,14", (byte) 122);
           if (null != var2Lifetime30) {
-            he.field_b[14] = EmailValidationError.a(0, var2Lifetime30);
+            MeshMaterial.field_b[14] = EmailValidationError.a(0, var2Lifetime30);
           }
           var2Lifetime31 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,15", (byte) 52);
           if (null != var2Lifetime31) {
-            he.field_b[15] = EmailValidationError.a(0, var2Lifetime31);
+            MeshMaterial.field_b[15] = EmailValidationError.a(0, var2Lifetime31);
           }
           var2Lifetime32 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,16", (byte) 94);
           if (var2Lifetime32 != null) {
-            he.field_b[16] = EmailValidationError.a(0, var2Lifetime32);
+            MeshMaterial.field_b[16] = EmailValidationError.a(0, var2Lifetime32);
           }
           var2Lifetime33 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,17", (byte) 91);
           if (null != var2Lifetime33) {
-            he.field_b[17] = EmailValidationError.a(0, var2Lifetime33);
+            MeshMaterial.field_b[17] = EmailValidationError.a(0, var2Lifetime33);
           }
           var2Lifetime34 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,18", (byte) 44);
           if (null != var2Lifetime34) {
-            he.field_b[18] = EmailValidationError.a(0, var2Lifetime34);
+            MeshMaterial.field_b[18] = EmailValidationError.a(0, var2Lifetime34);
           }
           var2Lifetime35 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_names,19", (byte) 47);
           if (var2Lifetime35 != null) {
-            he.field_b[19] = EmailValidationError.a(0, var2Lifetime35);
+            MeshMaterial.field_b[19] = EmailValidationError.a(0, var2Lifetime35);
           }
           var2Lifetime36 = ChargeCannonProjectile.readLocalizedGameTextBytes("achievement_criteria,0", (byte) 70);
           if (var2Lifetime36 != null) {
@@ -889,7 +889,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime66 = ChargeCannonProjectile.readLocalizedGameTextBytes("pressEscForOptions", (byte) 82);
           if (null != var2Lifetime66) {
-            hk.field_f = EmailValidationError.a(0, var2Lifetime66);
+            UnderlinedLinkRenderer.field_f = EmailValidationError.a(0, var2Lifetime66);
           }
           var2Lifetime67 = ChargeCannonProjectile.readLocalizedGameTextBytes("devQuoteIanT", (byte) 53);
           if (null != var2Lifetime67) {
@@ -965,7 +965,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime85 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro14_ThisIsTheExtentOfOurKnowledge", (byte) 127);
           if (var2Lifetime85 != null) {
-            cg.field_b = EmailValidationError.a(0, var2Lifetime85);
+            KeyboardIdleAndMenuResources.field_b = EmailValidationError.a(0, var2Lifetime85);
           }
           var2Lifetime86 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro15_GoodLuck", (byte) 87);
           if (null != var2Lifetime86) {
@@ -1161,7 +1161,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime134 = ChargeCannonProjectile.readLocalizedGameTextBytes("dataSheet_PowerUpAttractor", (byte) 75);
           if (null != var2Lifetime134) {
-            aj.field_b = EmailValidationError.a(0, var2Lifetime134);
+            ShieldSirenAndHelpText.field_b = EmailValidationError.a(0, var2Lifetime134);
           }
           var2Lifetime135 = ChargeCannonProjectile.readLocalizedGameTextBytes("dataSheet_NuclearMissiles", (byte) 77);
           if (null != var2Lifetime135) {
@@ -1409,7 +1409,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime196 = ChargeCannonProjectile.readLocalizedGameTextBytes("wingPodLost", (byte) 84);
           if (null != var2Lifetime196) {
-            db.field_u = EmailValidationError.a(0, var2Lifetime196);
+            AccountTextFieldRenderer.field_u = EmailValidationError.a(0, var2Lifetime196);
           }
           var2Lifetime197 = ChargeCannonProjectile.readLocalizedGameTextBytes("logInAsMemberToPlay", (byte) 125);
           if (null != var2Lifetime197) {

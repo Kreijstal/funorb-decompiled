@@ -41,7 +41,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void j(int param0) {
-        HighscoreSubmissionRequest.a(true, UiTheme.field_n, 14451, EnemyFighter.field_Jb);
+        HighscoreSubmissionRequest.beginLoginWithCredentials(true, UiTheme.field_n, 14451, EnemyFighter.field_Jb);
         DiskCacheWorker.field_f = true;
         if (param0 < 23) {
           LabeledWidgetContainer.j(106);

@@ -67,7 +67,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_18_0 = 0;
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;
@@ -125,14 +125,14 @@ final class CipherPacketBuffer extends PacketBuffer {
               }
             }
             BeamSoundSource.field_I = RichTextLayout.field_t;
-            he.field_f = AcceleratingProjectile.field_Q;
+            MeshMaterial.field_f = AcceleratingProjectile.field_Q;
           }
           DefaultTextWidgetRenderer.field_o = param1;
           if (!DampedProjectile.field_R &&
             LightningArc.field_qb < UiTheme.field_t &&
             GameSession.field_D) {
             LightningArc.field_qb = 0;
-            he.field_f = AcceleratingProjectile.field_Q;
+            MeshMaterial.field_f = AcceleratingProjectile.field_Q;
             BeamSoundSource.field_I = RichTextLayout.field_t;
           }
           if (DampedProjectile.field_R &&

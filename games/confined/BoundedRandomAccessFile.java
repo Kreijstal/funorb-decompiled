@@ -12,13 +12,13 @@ final class BoundedRandomAccessFile {
 
     final long length(byte param0) throws IOException {
         if (param0 != -115) {
-          BoundedRandomAccessFile.a(-61, -87);
+          BoundedRandomAccessFile.writeProgressMarkerRequest(-61, -87);
           return this.field_e.length();
         }
         return this.field_e.length();
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeProgressMarkerRequest(int param0, int param1) {
         CipherPacketBuffer var2 = CursorNodeHashTable.field_a;
         var2.writeCipheredByte(true, param1);
         var2.writeByte(87, 1);

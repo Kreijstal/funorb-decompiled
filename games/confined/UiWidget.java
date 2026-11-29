@@ -127,7 +127,7 @@ class UiWidget extends IntrusiveNode {
         this.field_F = param1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void drawHelpPage(int param0, int param1) {
         int incrementValue$13 = 0;
         int incrementValue$14 = 0;
         int incrementValue$15 = 0;
@@ -370,7 +370,7 @@ class UiWidget extends IntrusiveNode {
             WidgetAppearance.field_a.drawRightAligned(ne.field_a + ": ", 400, var2_intLifetime3 + 12, 16777215, -1);
             WidgetAppearance.field_a.drawString("55000, 95000, 135000, ...", 400, 12 + var2_intLifetime3, 4243584, -1);
             var2_intLifetime3 += 18;
-            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(aj.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
+            var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(ShieldSirenAndHelpText.field_b, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
             var2_intLifetime3 = var2_intLifetime3 + 18 * WidgetAppearance.field_a.drawParagraph(BasicMine.field_bb, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18);
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(EmailFormatValidator.field_i, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
             var2_intLifetime3 = var2_intLifetime3 + WidgetAppearance.field_a.drawParagraph(SectorCacheStore.field_c, 76, -4 + var2_intLifetime3, 488, 1000, 9805732, -1, 3, 0, 18) * 18;
@@ -405,7 +405,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = RememberedLoginMethod.getVisibleTooltipText((byte) -99);
         if (var5 != null) {
-          KeyboardInput.field_d.drawTooltip(var5, (byte) 50, BeamSoundSource.field_I, he.field_f);
+          KeyboardInput.field_d.drawTooltip(var5, (byte) 50, BeamSoundSource.field_I, MeshMaterial.field_f);
         }
         if (param0 != -47) {
           this.field_F = -77;
@@ -604,7 +604,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         NetworkGameClient.field_w = Confined.field_I;
-        CipherPacketBuffer.a((byte) 122, this.getTooltipText((byte) -108));
+        CipherPacketBuffer.updateTooltipState((byte) 122, this.getTooltipText((byte) -108));
         if (!param0) {
           this.field_B = (String) null;
         }

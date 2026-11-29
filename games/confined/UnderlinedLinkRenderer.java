@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk implements WidgetRenderer {
+final class UnderlinedLinkRenderer implements WidgetRenderer {
     private int field_c;
     static java.math.BigInteger field_a;
     private BitmapFont field_e;
@@ -55,7 +55,7 @@ final class hk implements WidgetRenderer {
             CachedArchiveSource.drawClippedDottedRectangle(var8, 1, var9 - 2, var10 + 2, var7 + 4);
           }
           if (param0 > -97) {
-            hk.a((byte) 39);
+            UnderlinedLinkRenderer.clearLinkRendererStatics((byte) 39);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -72,25 +72,25 @@ final class hk implements WidgetRenderer {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLinkRendererStatics(byte param0) {
         field_b = null;
         field_f = null;
         field_a = null;
         if (param0 > -122) {
           int[] var2 = (int[]) null;
-          hk.a((byte) -74, 14, (int[]) null, 85, (int[]) null);
+          UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) -74, 14, (int[]) null, 85, (int[]) null);
         }
     }
 
     final static int a(int param0) {
         if (param0 != -1) {
           int[] var2 = (int[]) null;
-          hk.a((byte) 1, -31, (int[]) null, 56, (int[]) null);
+          UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) 1, -31, (int[]) null, 56, (int[]) null);
         }
         return BossShip.field_Ob;
     }
 
-    final static void a(byte param0, int param1, int[] param2, int param3, int[] param4) {
+    final static void sortPairedIntArraysDescending(byte param0, int param1, int[] param2, int param3, int[] param4) {
         int var10 = 0;
         int stackIn_6_0 = 0;
         RuntimeException stackIn_17_0 = null;
@@ -136,8 +136,8 @@ final class hk implements WidgetRenderer {
             param4[var6] = var7;
             param2[param3] = param2[var6];
             param2[var6] = var8;
-            hk.a((byte) 125, param1, param2, var6 - 1, param4);
-            hk.a((byte) -71, var6 + 1, param2, param3, param4);
+            UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) 125, param1, param2, var6 - 1, param4);
+            UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) -71, var6 + 1, param2, param3, param4);
           }
           var5_intLifetime1 = -111 / ((param0 - 59) / 60);
           return;
@@ -161,13 +161,13 @@ final class hk implements WidgetRenderer {
         }
     }
 
-    public hk() {
+    public UnderlinedLinkRenderer() {
         this.field_e = HomingMissile.field_cb;
         this.field_c = 1;
         this.field_g = 1;
     }
 
-    hk(BitmapFont param0, int param1, int param2) {
+    UnderlinedLinkRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param2;
           this.field_e = param0;

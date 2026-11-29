@@ -93,18 +93,18 @@ final class HomingMissile extends AcceleratingProjectile {
           this.drawInTunnel((PrimaryNodeDeque) null, 0.183731807417079, -74, (TunnelCamera) null, (DynamicLight) null);
           if (null != this.field_eb) {
             this.field_eb.removeMissileTargetLock((byte) -125);
-            fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+            ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
             return;
           }
-          fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         if (null == this.field_eb) {
-          fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         this.field_eb.removeMissileTargetLock((byte) -125);
-        fl.a(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+        ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
     HomingMissile(GameSession param0, PlayerShip param1) {
@@ -136,7 +136,7 @@ final class HomingMissile extends AcceleratingProjectile {
         field_bb = null;
     }
 
-    final static void i(byte param0) {
+    final static void closeDisplayOptionsIfOpen(byte param0) {
         if (!ExplosionEffect.isDisplayOptionsOpen(-58)) {
           return;
         }

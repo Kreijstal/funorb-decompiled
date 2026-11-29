@@ -145,11 +145,11 @@ final class ConcussionMissile extends AcceleratingProjectile {
 
     final void handleDestruction(int param0) {
         if (param0 == 26402) {
-          fl.a(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+          ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         field_fb = (String) null;
-        fl.a(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
+        ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExpandingBlast(param0 - 28786, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
     static {

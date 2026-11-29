@@ -692,7 +692,7 @@ final class SoftwareModelMesh extends wj {
           }
         }
         if (field_X) {
-          hk.a((byte) 120, 0, field_n, var7 - 1, field_I);
+          UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) 120, 0, field_n, var7 - 1, field_I);
           if (this.field_Q == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
               this.drawFace(field_n[var8Lifetime2]);

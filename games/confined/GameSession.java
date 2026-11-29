@@ -307,8 +307,8 @@ final class GameSession {
             var13 = -190 + var11;
             var12 = var12 - 240 * var13 * var13 / 1600;
           }
-          db.field_w[var10Lifetime1].drawDownscaledAreaBlended(var12 + 4, 340, 32, 32);
-          WidgetAppearance.field_a.drawString(he.field_b[var10Lifetime1], 32 + (4 + (var12 + 4)), 362, 16777215, -1);
+          AccountTextFieldRenderer.field_w[var10Lifetime1].drawDownscaledAreaBlended(var12 + 4, 340, 32, 32);
+          WidgetAppearance.field_a.drawString(MeshMaterial.field_b[var10Lifetime1], 32 + (4 + (var12 + 4)), 362, 16777215, -1);
         }
     }
 
@@ -601,7 +601,7 @@ final class GameSession {
           var5.collectEntityLights(var8, (byte) -86);
           var5 = (TunnelEntity) (this.field_g.nextBackward((byte) -59));
         }
-        WhirlpoolHasher.c((byte) 35);
+        WhirlpoolHasher.resetAccountPacketCounter((byte) 35);
         ProjectileRay var6 = (ProjectileRay) (this.field_b.beginBackward(false));
         while (var6 != null) {
           var6.addBeamLightSamples(var8, 4);
@@ -1268,7 +1268,7 @@ final class GameSession {
           this.field_Q.field_z) {
           this.field_Q = null;
           this.field_J.field_o = this.field_J.field_o + 1;
-          d.field_a = d.field_a - 1;
+          ArchiveLoadingStateAndAssets.field_a = ArchiveLoadingStateAndAssets.field_a - 1;
           this.field_J.configureCurrentStage(12631, false);
           if (this.field_o == 0 &&
             12 >= this.field_J.field_o) {
@@ -1535,7 +1535,7 @@ final class GameSession {
         GameMenuOption.field_h = 40;
         ArchiveIndex.field_g = 120;
         rc.field_i = 1;
-        d.field_a = 256;
+        ArchiveLoadingStateAndAssets.field_a = 256;
     }
 
     static {

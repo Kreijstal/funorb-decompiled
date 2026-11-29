@@ -112,7 +112,7 @@ final class TrackerModule {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             12 >= var3_int) {
-            var4 = hh.a(0, param1);
+            var4 = AccountNameAndChatSupport.normalizeAccountName(0, param1);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!KeyboardInput.isAccountNameSeparator(175, var4.charAt(0)) &&
@@ -127,7 +127,7 @@ final class TrackerModule {
                   }
                   if (2 <= var5 &&
                     !param0) {
-                    stackIn_31_0 = hk.field_b;
+                    stackIn_31_0 = UnderlinedLinkRenderer.field_b;
                     return stackIn_31_0;
                   }
                 }

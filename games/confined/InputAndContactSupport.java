@@ -98,14 +98,14 @@ final class InputAndContactSupport {
             return (ContactEntry) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = hh.a(param1 + param1, var6);
+          var2 = AccountNameAndChatSupport.normalizeAccountName(param1 + param1, var6);
           if (var2 == null) {
             var2 = param0;
           }
           var3 = (ContactEntry) (SkeletalAnimationRig.field_t.findFirstByKey((long)var2.hashCode(), -1));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = hh.a(param1 + 0, var7);
+            var4 = AccountNameAndChatSupport.normalizeAccountName(param1 + 0, var7);
             if (var4 == null) {
               var4 = var3.field_ob;
             }

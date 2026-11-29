@@ -430,7 +430,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
           if (!param0) {
             var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-            var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+            var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
             var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
           } else {
             var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
@@ -469,7 +469,7 @@ final class ProxySocketConnector extends SocketConnector {
               ProxySocketConnector.a(38, '%');
               if (!param0) {
                 var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                 var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
               } else {
                 var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
@@ -479,7 +479,7 @@ final class ProxySocketConnector extends SocketConnector {
                 var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
               } else {
                 var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                 var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
               }
             }
@@ -513,7 +513,7 @@ final class ProxySocketConnector extends SocketConnector {
                 ProxySocketConnector.a(38, '%');
                 if (!param0) {
                   var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 } else {
                   var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
@@ -523,7 +523,7 @@ final class ProxySocketConnector extends SocketConnector {
                   var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                 } else {
                   var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 }
               }
@@ -571,7 +571,7 @@ final class ProxySocketConnector extends SocketConnector {
                   var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                 } else {
                   var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                  var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                  var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 }
               } else {
@@ -603,7 +603,7 @@ final class ProxySocketConnector extends SocketConnector {
                   ProxySocketConnector.a(38, '%');
                   if (!param0) {
                     var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                    var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                    var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                     var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                   } else {
                     var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
@@ -613,7 +613,7 @@ final class ProxySocketConnector extends SocketConnector {
                     var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                   } else {
                     var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
-                    var12.addOption((byte) -114, new GameMenuOption(12, hh.field_b, WidgetAppearance.field_a));
+                    var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                     var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                   }
                 }

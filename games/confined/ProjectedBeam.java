@@ -479,7 +479,7 @@ abstract class ProjectedBeam extends DualLinkNode {
         }
     }
 
-    final static boolean f(int param0) {
+    final static boolean isAccountAndArchiveStartupReady(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -14) {
           field_M = (String) null;
@@ -980,7 +980,7 @@ abstract class ProjectedBeam extends DualLinkNode {
         int var8 = -81 % ((-49 - param0) / 58);
     }
 
-    final static void e(byte param0) {
+    final static void runAccountConnectionCleanupHook(byte param0) {
         if (param0 >= -45) {
           ProjectedBeam.closeAccountConnection(-76);
         }
@@ -1081,7 +1081,7 @@ abstract class ProjectedBeam extends DualLinkNode {
 
     final static void closeAccountConnection(int param0) {
         if (param0 < 99) {
-          ProjectedBeam.f(-117);
+          ProjectedBeam.isAccountAndArchiveStartupReady(-117);
         }
         if (null != ParticleCloud.field_G) {
           ParticleCloud.field_G.close(1);

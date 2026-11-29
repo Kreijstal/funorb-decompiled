@@ -33,7 +33,7 @@ final class rc implements WidgetRenderer {
             rc.a(-14);
           }
           ConfirmedEmailAvailabilityValidator.field_m = QuickChatParameterType.field_c.readString(true);
-          ProjectedBeam.field_J = hh.a(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
+          ProjectedBeam.field_J = AccountNameAndChatSupport.normalizeAccountName(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -160,19 +160,19 @@ final class rc implements WidgetRenderer {
             if (var19 == 0) {
               if (stackIn_14_0) {
                 var12 = ByteStorage.field_a[var9];
-                var13 = db.field_x[var9];
+                var13 = AccountTextFieldRenderer.field_x[var9];
                 var14 = -var12 + ByteStorage.field_a[var10];
                 var15 = ByteStorage.field_a[var11] - var12;
-                var16 = -var13 + db.field_x[var10];
-                var17 = db.field_x[var11] - var13;
+                var16 = -var13 + AccountTextFieldRenderer.field_x[var10];
+                var17 = AccountTextFieldRenderer.field_x[var11] - var13;
               }
               if (!stackIn_14_0 ||
                 !(-(var16 * var15) + var17 * var14 >= 0)) {
-                var12Lifetime1 = cj.field_b[var9];
+                var12Lifetime1 = BeveledCheckboxRenderer.field_b[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = cj.field_b[var10];
+                  var13Lifetime1 = BeveledCheckboxRenderer.field_b[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = cj.field_b[var11];
+                    var14 = BeveledCheckboxRenderer.field_b[var11];
                     if (var14 != -2147483648) {
                       var15 = var12Lifetime1 + var13Lifetime1 + var14 - var6;
                       if (0 <= var7) {
@@ -344,19 +344,19 @@ final class rc implements WidgetRenderer {
             if (var19 == 0) {
               if (stackIn_14_0) {
                 var12 = ByteStorage.field_a[var9];
-                var13 = db.field_x[var9];
+                var13 = AccountTextFieldRenderer.field_x[var9];
                 var14 = -var12 + ByteStorage.field_a[var10];
                 var15 = ByteStorage.field_a[var11] - var12;
-                var16 = -var13 + db.field_x[var10];
-                var17 = db.field_x[var11] - var13;
+                var16 = -var13 + AccountTextFieldRenderer.field_x[var10];
+                var17 = AccountTextFieldRenderer.field_x[var11] - var13;
               }
               if (!stackIn_14_0 ||
                 !(-(var16 * var15) + var17 * var14 >= 0)) {
-                var12Lifetime1 = cj.field_b[var9];
+                var12Lifetime1 = BeveledCheckboxRenderer.field_b[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = cj.field_b[var10];
+                  var13Lifetime1 = BeveledCheckboxRenderer.field_b[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = cj.field_b[var11];
+                    var14 = BeveledCheckboxRenderer.field_b[var11];
                     if (var14 != -2147483648) {
                       var15 = var12Lifetime1 + var13Lifetime1 + var14 - var6;
                       if (0 <= var7) {

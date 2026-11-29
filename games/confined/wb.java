@@ -71,7 +71,7 @@ final class wb {
           CursorNodeHashTable.field_a.writeInt(param3 - 25571, ChargeCannonProjectile.field_db);
           CursorNodeHashTable.field_a.writeLong(mc.field_a, (byte) 104);
           var6 = 0;
-          if (d.field_d) {
+          if (ArchiveLoadingStateAndAssets.field_d) {
             var6 = var6 | 1;
           }
           if (RichTextWidget.field_W) {
@@ -92,7 +92,7 @@ final class wb {
           if (WeightedObjectCache.field_e != null) {
             CursorNodeHashTable.field_a.writePrefixedString(WeightedObjectCache.field_e, (byte) 113);
           }
-          ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, param3 ^ param3, AchievementUnlockEvent.field_r);
+          ArchiveNetworkClient.writeEncryptedCredentialPayload(ByteStorage.field_c, UnderlinedLinkRenderer.field_a, CursorNodeHashTable.field_a, param3 ^ param3, AchievementUnlockEvent.field_r);
           CursorNodeHashTable.field_a.backpatchShortLength(CursorNodeHashTable.field_a.position - var5_int, -20);
           PacketAndAccountNameSupport.flushOutgoingPackets(-1, 105);
           return;
@@ -178,7 +178,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("error_js5connect", (byte) 76);
                 if (null != var2) {
-                  d.field_e = EmailValidationError.a(0, var2);
+                  ArchiveLoadingStateAndAssets.field_e = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("login_gameupdated", (byte) 117);
                 if (null != var2) {
@@ -1224,7 +1224,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("connectionlost_withreason", (byte) 58);
                 if (var2 != null) {
-                  cg.field_c = EmailValidationError.a(0, var2);
+                  KeyboardIdleAndMenuResources.field_c = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("passwordverificationrequired", (byte) 45);
                 if (null != var2) {
@@ -1256,7 +1256,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("warning_ifyouquit", (byte) 75);
                 if (null != var2) {
-                  cj.field_c = EmailValidationError.a(param0 ^ 6, var2);
+                  BeveledCheckboxRenderer.field_c = EmailValidationError.a(param0 ^ 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("warning_ifyouquitorleavepage", (byte) 22);
                 if (null != var2) {
@@ -1400,7 +1400,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create", (byte) 74);
                 if (null != var2) {
-                  he.field_c = EmailValidationError.a(0, var2);
+                  MeshMaterial.field_c = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_pleasechooseapassword", (byte) 45);
                 if (var2 != null) {
@@ -1580,7 +1580,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("login_username_email", (byte) 71);
                 if (var2 != null) {
-                  hd.field_a = EmailValidationError.a(0, var2);
+                  AccountNameDecodingSupport.field_a = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("login_username", (byte) 24);
                 if (null != var2) {
@@ -1708,7 +1708,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_alert_doublespace", (byte) 101);
                 if (null != var2) {
-                  hk.field_b = EmailValidationError.a(0, var2);
+                  UnderlinedLinkRenderer.field_b = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("create_alert_passchars", (byte) 73);
                 if (null != var2) {
@@ -1908,7 +1908,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("waitingfor_animations", (byte) 125);
                 if (var2 != null) {
-                  d.field_f = EmailValidationError.a(0, var2);
+                  ArchiveLoadingStateAndAssets.field_f = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("loading_graphics", (byte) 22);
                 if (null != var2) {
@@ -1980,7 +1980,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("unpacking_animations", (byte) 116);
                 if (var2 != null) {
-                  ch.field_b = EmailValidationError.a(0, var2);
+                  AnimationLoadingAndConnectionState.field_b = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("unpacking_toolkit", (byte) 69);
                 if (null != var2) {
@@ -2024,7 +2024,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("achievements", (byte) 78);
                 if (null != var2) {
-                  hh.field_b = EmailValidationError.a(0, var2);
+                  AccountNameAndChatSupport.field_b = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("achievementsthisgame", (byte) 42);
                 if (null != var2) {
@@ -2052,7 +2052,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("returntomainmenu", (byte) 127);
                 if (null != var2) {
-                  fl.field_b = EmailValidationError.a(0, var2);
+                  ArchiveTimeoutAndEffectSupport.field_b = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("returntopausemenu", (byte) 79);
                 if (null != var2) {
@@ -2386,7 +2386,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("orbpoints_colon", (byte) 42);
                 if (null != var2) {
-                  hh.field_a = EmailValidationError.a(0, var2);
+                  AccountNameAndChatSupport.field_a = EmailValidationError.a(0, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("orbcoins_colon", (byte) 21);
                 if (null != var2) {
@@ -2785,7 +2785,7 @@ final class wb {
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("fs_nonmember", (byte) 119);
                 if (var2 != null) {
-                  hd.field_c = EmailValidationError.a(param0 - 6, var2);
+                  AccountNameDecodingSupport.field_c = EmailValidationError.a(param0 - 6, var2);
                 }
                 var2 = HighscoreGroup.readLocalizedMenuTextBytes("fs_button_close", (byte) 27);
                 if (null != var2) {
@@ -3177,7 +3177,7 @@ final class wb {
         RuntimeException var2 = null;
         try {
           if (IntrusiveNode.field_e == 11) {
-            ProjectedBeam.e((byte) -61);
+            ProjectedBeam.runAccountConnectionCleanupHook((byte) -61);
           }
           AlternateNameLoginCredentials.showLoadingProgressDialog(ui.field_b, AlternateNameLoginCredentials.field_o, ProxySocketConnector.field_h, -117);
           ll.drawRasterToCanvas(0, param1, param0, -51);

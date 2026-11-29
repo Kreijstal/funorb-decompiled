@@ -174,7 +174,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
           if (param0) {
             this.field_T = -120;
           }
-          param1.c((MovingTunnelEntity) (this), -7442);
+          param1.applyOverlapDamageAndImpulse((MovingTunnelEntity) (this), -7442);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "sa.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

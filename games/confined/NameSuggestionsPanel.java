@@ -55,7 +55,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        hk var4 = null;
+        UnderlinedLinkRenderer var4 = null;
         int var6 = 0;
         var6 = Confined.field_J ? 1 : 0;
         try {
@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_H[var4_int] = SingleChildWidgetContainer.formatCanonicalDisplayName(72, (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
             }
-            var4 = new hk(HomingMissile.field_cb, 0, 1);
+            var4 = new UnderlinedLinkRenderer(HomingMissile.field_cb, 0, 1);
             this.field_Q = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_Q[var5] = new InteractiveWidget(this.field_H[var5], (WidgetEventListener) (this));
@@ -154,7 +154,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void a(double param0, double[] param1, PlayerShip param2, int param3, DynamicLight param4, PrimaryNodeDeque param5) {
+    final static void queueShipForwardGlow(double param0, double[] param1, PlayerShip param2, int param3, DynamicLight param4, PrimaryNodeDeque param5) {
         double var7_double = 0.0;
         double var9 = 0.0;
         double var11 = 0.0;
@@ -162,7 +162,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           if (param3 != 4825) {
             PrimaryNodeDeque var15 = (PrimaryNodeDeque) null;
-            NameSuggestionsPanel.a(1.1248923326487368, (double[]) null, (PlayerShip) null, -35, (DynamicLight) null, (PrimaryNodeDeque) null);
+            NameSuggestionsPanel.queueShipForwardGlow(1.1248923326487368, (double[]) null, (PlayerShip) null, -35, (DynamicLight) null, (PrimaryNodeDeque) null);
           }
           var7_double = param2.field_E + param2.field_C * param1[9];
           var9 = param2.field_C * param1[10] + param2.field_t;

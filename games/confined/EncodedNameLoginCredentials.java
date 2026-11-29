@@ -109,7 +109,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
               CursorNodeHashTable.field_a.writeByte(110, 16);
               CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 1;
               var9 = CursorNodeHashTable.field_a.position;
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
+              ArchiveNetworkClient.writeEncryptedCredentialPayload(ByteStorage.field_c, UnderlinedLinkRenderer.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
               CursorNodeHashTable.field_a.backpatchByteLength(25859, CursorNodeHashTable.field_a.position - var9);
             } else {
               var9 = 0;
@@ -134,7 +134,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
                 var11_ref_StringLifetime4 = "";
               }
               CursorNodeHashTable.field_a.writeString(var11_ref_StringLifetime4, 123);
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
+              ArchiveNetworkClient.writeEncryptedCredentialPayload(ByteStorage.field_c, UnderlinedLinkRenderer.field_a, CursorNodeHashTable.field_a, 0, AchievementUnlockEvent.field_r);
               CursorNodeHashTable.field_a.backpatchShortLength(-var10 + CursorNodeHashTable.field_a.position, -109);
             }
             PacketAndAccountNameSupport.flushOutgoingPackets(-1, 123);
@@ -270,7 +270,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           var21_int = -30 % ((-19 - param12) / 55);
           SecondaryNodeHashTable.configureMenuFrameStyles(param13, (byte) -71, param8, param16, param10, param14);
           UiTheme.configureNoticeFrameStyle(13421772, param3, param1, param20);
-          SingleChildWidgetContainer.a(param19, (byte) -18, param6, param4);
+          SingleChildWidgetContainer.setMenuRowTextColors(param19, (byte) -18, param6, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

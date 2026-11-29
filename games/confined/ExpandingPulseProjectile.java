@@ -13,7 +13,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
     final void resolveTunnelWallContact(int param0, double param1, double param2, double param3, double param4, double param5, double param6) {
         double var14 = (this.field_D - param5) * param6 + (param4 * (-param1 + this.field_t) + param2 * (this.field_E - param3));
         if (param0 != 256) {
-          ExpandingPulseProjectile.a(29, -104, -89, 123, -104, -28, 35, -128, 22, -111, 96, 19, -44, 32);
+          ExpandingPulseProjectile.drawUpperDistortionScanline(29, -104, -89, 123, -104, -28, 35, -128, 22, -111, 96, 19, -44, 32);
         }
         if (!(0.01 >= var14)) {
           this.field_bb = this.field_bb * (var14 / this.field_C);
@@ -35,7 +35,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawUpperDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -165,7 +165,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             TunnelEntity var4 = (TunnelEntity) null;
             this.dispatchEntityCollision((TunnelEntity) null, -10);
           }
-          this.c(param1, -7442);
+          this.applyOverlapDamageAndImpulse(param1, -7442);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "il.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -176,7 +176,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           if (param0 >= -29) {
             this.resolveTunnelWallContact(-122, 0.7876643321579858, 1.110649259842214, 0.21791218678161003, -1.1153528215260917, -0.769190096817728, 0.8224237119110618);
           }
-          this.c(param1, -7442);
+          this.applyOverlapDamageAndImpulse(param1, -7442);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "il.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -197,16 +197,16 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         }
     }
 
-    public static void n(int param0) {
+    public static void clearDistortionEffectStatics(int param0) {
         if (param0 <= 99) {
-          ExpandingPulseProjectile.a(54, 93, -35, 47, 34, 98, 16, -72, 97, -113, 104, 101, 49, -98);
+          ExpandingPulseProjectile.drawUpperDistortionScanline(54, 93, -35, 47, 34, 98, 16, -72, 97, -113, 104, 101, 49, -98);
         }
         field_db = null;
         field_gb = null;
         field_fb = null;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void drawRadialDistortion(int param0, int param1, int param2, int param3) {
         int var28 = 0;
         int var4 = param2 * param2;
         int var5 = param0 - param2 >> 4;
@@ -268,7 +268,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         int var26 = var11 + var17;
         int var27 = var20;
         for (var28 = var9; var28 < var10; var28++) {
-          ExpandingPulseProjectile.b(var28, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
+          ExpandingPulseProjectile.drawLowerDistortionScanline(var28, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
           var26 = var26 + var27;
           var27 = var27 + var22;
           var25 += 640;
@@ -280,7 +280,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
           var27 = var27 - var22;
           var26 = var26 - var27;
           var25 -= 640;
-          ExpandingPulseProjectile.a(var28Lifetime1, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
+          ExpandingPulseProjectile.drawUpperDistortionScanline(var28Lifetime1, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
         }
     }
 
@@ -360,7 +360,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
             } else {
               stackIn_19_2 = 32768;
             }
-            ExpandingPulseProjectile.a(stackIn_18_0, stackIn_18_1, stackIn_19_2, var7_int);
+            ExpandingPulseProjectile.drawRadialDistortion(stackIn_18_0, stackIn_18_1, stackIn_19_2, var7_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -389,7 +389,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         }
     }
 
-    private final static void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawLowerDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -494,7 +494,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         try {
           if (param0 != -1) {
             MovingTunnelEntity var4 = (MovingTunnelEntity) null;
-            this.c((MovingTunnelEntity) null, 17);
+            this.applyOverlapDamageAndImpulse((MovingTunnelEntity) null, 17);
           }
           param1.onExpandingPulseContact(false, this);
         } catch (RuntimeException runtimeException) {
@@ -555,7 +555,7 @@ final class ExpandingPulseProjectile extends HomingProjectile {
         }
     }
 
-    final void c(MovingTunnelEntity param0, int param1) {
+    final void applyOverlapDamageAndImpulse(MovingTunnelEntity param0, int param1) {
         double stackIn_13_0 = 0.0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

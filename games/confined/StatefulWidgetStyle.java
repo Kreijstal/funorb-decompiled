@@ -74,7 +74,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_v.drawWidgetAppearance(param1, param4, param3, (byte) 100, this);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -143,7 +143,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           var10.addOption((byte) -53, var11);
         }
         var3 += 40;
-        GameMenuOption var12 = new GameMenuOption(14, fl.field_b, WidgetAppearance.field_a);
+        GameMenuOption var12 = new GameMenuOption(14, ArchiveTimeoutAndEffectSupport.field_b, WidgetAppearance.field_a);
         var12.field_b = var3;
         if (param1 < 102) {
           return (GameMenuDialog) null;
@@ -262,7 +262,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
           StatefulWidgetStyle.clearStaticReferences(89);
         }
         CheckboxWidget.detachCanvasInputListeners(dn.field_d, param0 + 65);
-        dn.field_d.a(-94, ki.field_d);
+        dn.field_d.exitFullscreen(-94, ki.field_d);
         dn.field_d = null;
         if (null != BytePayloadWriteRequest.field_m) {
           BytePayloadWriteRequest.field_m.restoreWindowedSize((byte) -127);

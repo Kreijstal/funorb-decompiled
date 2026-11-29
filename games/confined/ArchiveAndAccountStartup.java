@@ -24,9 +24,9 @@ final class ArchiveAndAccountStartup {
         ReflectionCheckRequest.field_n = new ArchiveLoadingProgress(50);
         ReflectionCheckRequest.field_n.addNamedArchiveGroup(param0, FieldValidationStatus.field_b, ByteArrayPoolSupport.field_a, SecondaryNodeHashTable.field_e, "basic");
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ExplosionEffect.field_N, EndgameTunnelEffect.field_b, NameSuggestionsPanel.field_P);
-        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, GameCanvas.field_a, d.field_f, DualLinkNode.field_n);
-        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, NetworkGameClient.field_u, d.field_f, DualLinkNode.field_n);
-        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PasswordValidator.field_j, d.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, GameCanvas.field_a, ArchiveLoadingStateAndAssets.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, NetworkGameClient.field_u, ArchiveLoadingStateAndAssets.field_f, DualLinkNode.field_n);
+        ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, PasswordValidator.field_j, ArchiveLoadingStateAndAssets.field_f, DualLinkNode.field_n);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, ProgressPromptAndTextSupport.field_d, FieldValidationStatus.field_b, ByteArrayPoolSupport.field_a);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, EditableTextField.field_U, SecondaryNodeHashTable.field_a, ByteStorage.field_d);
         ReflectionCheckRequest.field_n.addWholeArchive((byte) -6, StrongCacheEntry.field_C, PrimaryNodeDeque.field_g, TrackerModule.field_x);

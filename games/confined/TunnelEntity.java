@@ -454,9 +454,9 @@ abstract class TunnelEntity extends DualLinkNode {
                 var30 = var18 * var15 - var11 * var22;
                 var32 = var11 * var20 - var18 * var13;
                 var34 = 1.0 / Math.sqrt(var30 * var30 + var28 * var28 + var32 * var32);
-                hd.field_e.setFromAxisAngle(var26, var34 * var32, var28 * var34, var34 * var30, 7);
+                AccountNameDecodingSupport.field_e.setFromAxisAngle(var26, var34 * var32, var28 * var34, var34 * var30, 7);
                 var52 = new double[12];
-                hd.field_e.writeRotationMatrix((byte) 72, var52);
+                AccountNameDecodingSupport.field_e.writeRotationMatrix((byte) 72, var52);
                 var20 = var11 * var52[4] + var52[7] * var13 + var15 * var52[10];
                 var22 = var52[5] * var11 + var52[8] * var13 + var52[11] * var15;
                 var18 = var52[6] * var13 + var52[3] * var11 + var52[9] * var15;
@@ -1060,7 +1060,7 @@ abstract class TunnelEntity extends DualLinkNode {
             return (ContactEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = hh.a(0, var6);
+          var2 = AccountNameAndChatSupport.normalizeAccountName(0, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (ContactEntry) (stackIn_10_0);
@@ -1071,7 +1071,7 @@ abstract class TunnelEntity extends DualLinkNode {
           }
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = hh.a(0, var7);
+            var4 = AccountNameAndChatSupport.normalizeAccountName(0, var7);
             if (var4.equals(var2)) {
               stackIn_18_0 = var3;
               return stackIn_18_0;

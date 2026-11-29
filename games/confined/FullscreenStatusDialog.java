@@ -11,12 +11,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     static String field_nb;
     static int field_kb;
 
-    final static void a(int param0, boolean param1) {
+    final static void openActiveOptionsMenu(int param0, boolean param1) {
         if (param0 > -29) {
           field_ob = (AudioOutput) null;
         }
         if (UiTheme.field_o) {
-          KeyboardInput.field_a = EmailFormatValidator.a(320, true, param1, StrongCacheEntry.field_B);
+          KeyboardInput.field_a = EmailFormatValidator.createMainMenu(320, true, param1, StrongCacheEntry.field_B);
         } else {
           if (HighscoreSubmissionRequest.field_m) {
             NineSliceFrame.field_e = StatefulWidgetStyle.createDisplayOptionsMenu(param1, (byte) 108);
@@ -24,7 +24,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             Quaternion.field_e.resetPointerSelection(param1, (byte) -115);
             if (!AccountConnectionPhase.field_b) {
               AccountConnectionPhase.field_b = true;
-              he.field_d.addListener(WingPod.field_R);
+              MeshMaterial.field_d.addListener(WingPod.field_R);
             }
           }
         }
@@ -61,7 +61,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     }
 
     final static void resetTooltipState(byte param0) {
-        he.field_f = -1;
+        MeshMaterial.field_f = -1;
         DefaultTextWidgetRenderer.field_o = null;
         DampedProjectile.field_R = false;
         if (param0 > -93) {

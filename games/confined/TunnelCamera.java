@@ -428,12 +428,12 @@ final class TunnelCamera extends TunnelEntity {
             }
           }
           if (var5_int != 0) {
-            hd.field_e.setFromAxisAngle((double)var5_int * -0.002, var32[8], var32[6], var32[7], 7);
-            this.field_S.multiplyRotation(-98, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle((double)var5_int * -0.002, var32[8], var32[6], var32[7], 7);
+            this.field_S.multiplyRotation(-98, AccountNameDecodingSupport.field_e);
           }
           if (var6 != 0) {
-            hd.field_e.setFromAxisAngle(0.002 * (double)var6, var32[5], var32[3], var32[4], param0 ^ 3225);
-            this.field_S.multiplyRotation(param0 - 3255, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle(0.002 * (double)var6, var32[5], var32[3], var32[4], param0 ^ 3225);
+            this.field_S.multiplyRotation(param0 - 3255, AccountNameDecodingSupport.field_e);
           }
           this.field_S.scaleRotationAngle(0.95, (byte) -65);
           this.field_X.multiplyRotation(-83, this.field_S);
@@ -524,7 +524,7 @@ final class TunnelCamera extends TunnelEntity {
           }
           if (param1.field_h != null) {
           }
-          hh.a(param1, -101);
+          AccountNameAndChatSupport.appendBoundedChatHistory(param1, -101);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -69,8 +69,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           return var2;
         }
         if (IntrusiveNode.field_e == 11 &&
-          ch.field_c == 0) {
-          WingPod.m(-31574);
+          AnimationLoadingAndConnectionState.field_c == 0) {
+          WingPod.handleConnectionProgressNotice(-31574);
         }
         return var2;
     }
@@ -85,17 +85,17 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var2Lifetime1;
         boolean decompiledFrameRemainder0 = true;
         var3 = Confined.field_J ? 1 : 0;
-        if (!ProjectedBeam.f(-14)) {
+        if (!ProjectedBeam.isAccountAndArchiveStartupReady(-14)) {
           if (ArchiveIndex.field_c < 10) {
             var2 = -4 % ((-48 - param0) / 60);
             decompiledFrameRemainder0 = false;
           }
           else {
-            if (CachedTextureProvider.a((byte) 27)) {
+            if (CachedTextureProvider.hasStartupLogoFinished((byte) 27)) {
               if (IntrusiveNode.field_e == 0) {
                 discarded$5 = this.processAccountUiActions(false, false, (byte) -106);
               } else {
-                IntArrayReadRequest.a(ExpandingPulseProjectile.field_cb, -1856653215);
+                IntArrayReadRequest.pollAccountUiAction(ExpandingPulseProjectile.field_cb, -1856653215);
               }
             } else {
               CheckboxWidget.advanceStartupLogoTick(0);
@@ -139,7 +139,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != 110) {
           return;
         }
-        if (!DequeWidgetContainer.g(15214) &&
+        if (!DequeWidgetContainer.shouldShowStartupProgress(15214) &&
           IntrusiveNode.field_e != 11) {
           FullscreenStatusDialog.processSystemDialogInput(15102);
         }
@@ -160,29 +160,29 @@ abstract class NetworkGameClient extends GameAppletShell {
             ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;
           }
         }
-        if (-1 == ch.field_c ||
-          ch.field_c == 0) {
-          stackIn_25_0 = (-1 != ch.field_c) ? 0 : 1;
+        if (-1 == AnimationLoadingAndConnectionState.field_c ||
+          AnimationLoadingAndConnectionState.field_c == 0) {
+          stackIn_25_0 = (-1 != AnimationLoadingAndConnectionState.field_c) ? 0 : 1;
           var3Lifetime1 = stackIn_25_0;
-          ch.field_c = GameSession.pollLobbyConnection(18042);
+          AnimationLoadingAndConnectionState.field_c = GameSession.pollLobbyConnection(18042);
           if (var3Lifetime1 != 0 &&
-            ch.field_c == 0 &&
+            AnimationLoadingAndConnectionState.field_c == 0 &&
             IntrusiveNode.field_e == 11 &&
             !rj.b(28404)) {
-            WingPod.m(-31574);
+            WingPod.handleConnectionProgressNotice(-31574);
           }
-          if (ch.field_c != -1 &&
-            ch.field_c != 0) {
+          if (AnimationLoadingAndConnectionState.field_c != -1 &&
+            AnimationLoadingAndConnectionState.field_c != 0) {
             ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;
           }
         }
-        if (-1 != ch.field_c &&
-          0 != ch.field_c) {
+        if (-1 != AnimationLoadingAndConnectionState.field_c &&
+          0 != AnimationLoadingAndConnectionState.field_c) {
           if (10 > ArchiveIndex.field_c) {
-            if (ch.field_c != 3) {
-              if (ch.field_c != 4) {
-                if (ch.field_c != 2) {
-                  if (5 != ch.field_c) {
+            if (AnimationLoadingAndConnectionState.field_c != 3) {
+              if (AnimationLoadingAndConnectionState.field_c != 4) {
+                if (AnimationLoadingAndConnectionState.field_c != 2) {
+                  if (5 != AnimationLoadingAndConnectionState.field_c) {
                     this.showErrorPage("js5connect", false);
                   } else {
                     this.showErrorPage("outofdate", false);
@@ -199,17 +199,17 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else {
             if (IntrusiveNode.field_e >= 10) {
               CursorNodeHashTable.b(param0 ^ -4835);
-              if (ch.field_c == 3) {
+              if (AnimationLoadingAndConnectionState.field_c == 3) {
                 HuffmanDecoder.handleGameLoginResult(256, (byte) -1, FrameTimer.field_a);
               } else {
-                if (ch.field_c == 4) {
+                if (AnimationLoadingAndConnectionState.field_c == 4) {
                   HuffmanDecoder.handleGameLoginResult(256, (byte) -1, ViewportSizingController.field_q);
                 } else {
-                  if (ch.field_c == 2) {
+                  if (AnimationLoadingAndConnectionState.field_c == 2) {
                     HuffmanDecoder.handleGameLoginResult(256, (byte) -1, PacketAndLoadingSupport.field_a);
                   } else {
-                    if (ch.field_c != 5) {
-                      HuffmanDecoder.handleGameLoginResult(256, (byte) -1, d.field_e);
+                    if (AnimationLoadingAndConnectionState.field_c != 5) {
+                      HuffmanDecoder.handleGameLoginResult(256, (byte) -1, ArchiveLoadingStateAndAssets.field_e);
                     } else {
                       HuffmanDecoder.handleGameLoginResult(5, (byte) -1, AccountTextValue.field_d);
                     }
@@ -220,23 +220,23 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
         }
-        if ((ch.field_c != -1 &&
-          0 != ch.field_c ||
+        if ((AnimationLoadingAndConnectionState.field_c != -1 &&
+          0 != AnimationLoadingAndConnectionState.field_c ||
           rj.b(28404)) &&
           ClientException.field_e <= ri.correctedCurrentTimeMillis(param0 - 113)) {
           AnimatedStoryPanel.field_l = false;
-          if (ch.field_c != -1 &&
-            0 != ch.field_c) {
-            ch.field_c = -1;
+          if (AnimationLoadingAndConnectionState.field_c != -1 &&
+            0 != AnimationLoadingAndConnectionState.field_c) {
+            AnimationLoadingAndConnectionState.field_c = -1;
             StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) -26);
           }
         }
-        if (ch.field_c == 0 &&
+        if (AnimationLoadingAndConnectionState.field_c == 0 &&
           !rj.b(28404)) {
           AlternateNameLoginCredentials.field_o = false;
         }
         if (ArchiveIndex.field_c == 0 &&
-          ImageProducerRasterBuffer.c((byte) 6)) {
+          ImageProducerRasterBuffer.pollArchiveMasterIndex((byte) 6)) {
           ArchiveIndex.field_c = 1;
         }
         if (ArchiveIndex.field_c == 1) {
@@ -273,7 +273,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           QuickChatPhraseDefinition.clearStaticReferences(param0 - 228);
           ByteStorage.field_g = false;
           ui.field_b = ClientException.field_d;
-          FieldValidationStatus.initializeAccountInterface(EntityMotionSnapshot.field_k, 0, d.field_d, BossShip.field_Wb, field_r);
+          FieldValidationStatus.initializeAccountInterface(EntityMotionSnapshot.field_k, 0, ArchiveLoadingStateAndAssets.field_d, BossShip.field_Wb, field_r);
           if (ArchiveLoadingProgress.field_d ||
             null != je.field_v) {
             stackIn_100_0 = !(ArchiveLoadingProgress.field_d);
@@ -287,13 +287,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (TunnelCamera.field_G == null) {
             TunnelCamera.field_G = SocketConnector.a(21146);
-            LabeledWidgetContainer.field_O = hd.a(58);
+            LabeledWidgetContainer.field_O = AccountNameDecodingSupport.a(58);
           }
           ProxySocketConnector.a((byte) 122, EntityMotionSnapshot.field_k, TunnelCamera.field_G, LabeledWidgetContainer.field_O);
           EntityMotionSnapshot.field_k = null;
           field_r = null;
           BossShip.field_Wb = null;
-          ClientException.a((java.applet.Applet) (this), 3);
+          ClientException.checkAppletUsernameParameter((java.applet.Applet) (this), 3);
           SingleChildWidgetContainer.resetFrameTiming(-4258);
           ArchiveIndex.field_c = 10;
         }
@@ -413,7 +413,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 MatchStatisticsRequest.handleMatchStatisticsResponse(0);
                 break;
               case 1:
-                CachedTextureProvider.a(-251);
+                CachedTextureProvider.consumeFourWordAccountReply(-251);
                 break;
             }
           }
@@ -555,7 +555,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           NetworkGameClient.clearAppletSharedReferences((byte) -65);
         }
         DelayedServerPacket.field_m = this.field_z;
-        WhirlpoolHasher.a(30177, DelayedServerPacket.field_m);
+        WhirlpoolHasher.selectLocalizedLoadingText(30177, DelayedServerPacket.field_m);
         DisplayMode.initializeGameConnectionState(this.field_C, this.field_y, 5000, DelayedServerPacket.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
         ArchiveStartupSupport.initializeArchiveServices(this.field_A, this.field_n, 24774, this.field_B, DelayedServerPacket.field_m, this.field_C, ki.field_d, this.field_y, param1);
         ProjectileRay.initializePunctuationKeyMappings(-66);
@@ -567,7 +567,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         CanvasHostSupport.field_e = param3;
         PlayerEnergyBolt.field_ib = param2;
         this.initializePacketLengths(-1);
-        WidgetStyleProperties.d(-117);
+        WidgetStyleProperties.runWidgetStyleCleanupHook(-117);
     }
 
     final int pollAccountUiActions(boolean param0, int param1) {
@@ -753,7 +753,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (1 == var4) {
             var5_int = DropTargetWidgetContainer.pollAccountDetailsValidation(ArchiveAndAccountStartup.getAccountNameRequestValue((byte) -115), ServerResponseHandlers.getAccountIdentifierRequestValue(97), (byte) -87);
             if (-1 != var5_int) {
-              GameCanvas.a(PasswordValidator.field_k, true, TextLayout.field_g, var5_int);
+              GameCanvas.handleAccountNameResponse(PasswordValidator.field_k, true, TextLayout.field_g, var5_int);
               PasswordValidator.field_k = null;
               TextLayout.field_g = null;
             }
@@ -763,7 +763,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = EnemyFighter.pollAccountCreation(mc.getAccountServiceIdentifier(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
+            var5_intLifetime1 = EnemyFighter.pollAccountCreation(mc.getAccountServiceIdentifier(16), this.field_t, 28406, AccountNameAndFrameSupport.getAccountNameText(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), UnderlinedLinkRenderer.a(-1));
             if (var5_intLifetime1 != -1) {
               RasterStateSnapshot.publishAccountCreationResult(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -771,9 +771,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (3 == var4) {
-            if (ch.field_c != -1 &&
-              ch.field_c != 0) {
-              ch.field_c = -1;
+            if (AnimationLoadingAndConnectionState.field_c != -1 &&
+              AnimationLoadingAndConnectionState.field_c != 0) {
+              AnimationLoadingAndConnectionState.field_c = -1;
               StartupAssetAndAccountSupport.resetArchiveConnectionCounters((byte) -26);
             }
             if (!param0) {
@@ -784,7 +784,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   PasswordValidator.field_k = null;
                 } else {
                   field_p = DequeCursor.field_d;
-                  WingPod.m(-31574);
+                  WingPod.handleConnectionProgressNotice(-31574);
                   WhirlpoolHasher.field_j = false;
                   IntrusiveNode.field_e = 10;
                 }
@@ -794,7 +794,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 4) {
-            if (!d.field_d) {
+            if (!ArchiveLoadingStateAndAssets.field_d) {
               WhirlpoolHasher.field_j = true;
               IntrusiveNode.field_e = 10;
             } else {
@@ -827,15 +827,15 @@ abstract class NetworkGameClient extends GameAppletShell {
             AlphaWidgetContainer.reloadAppletPage((byte) 102, EmailLoginCredentials.getActiveApplet(false));
           }
           if (var4 == 12) {
-            li.a(EmailLoginCredentials.getActiveApplet(false), 104, FullscreenNoticeType.a((byte) -102));
+            li.a(EmailLoginCredentials.getActiveApplet(false), 104, FullscreenNoticeType.getPendingAccountPageTarget((byte) -102));
           }
           if (var4 == 13) {
             try {
-              if (cg.field_e == null) {
-                cg.field_e = new AsyncUrlDownload(ki.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (KeyboardIdleAndMenuResources.field_e == null) {
+                KeyboardIdleAndMenuResources.field_e = new AsyncUrlDownload(ki.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (cg.field_e.pollDownloadCompletion(1)) {
-                var12 = cg.field_e.getDownloadedPacket(-4);
+              if (KeyboardIdleAndMenuResources.field_e.pollDownloadCompletion(1)) {
+                var12 = KeyboardIdleAndMenuResources.field_e.getDownloadedPacket(-4);
                 if (var12 == null) {
                   var9 = (String) null;
                   ArchiveProvider.a(13, (String) null);
@@ -843,7 +843,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var7 = ProjectileRay.decodeCp1252String(var12.payload, var12.position, 0, 0);
                   ArchiveProvider.a(13, var7);
                 }
-                cg.field_e = null;
+                KeyboardIdleAndMenuResources.field_e = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -851,7 +851,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               ShockwaveBlast.reportClientError("S1", true, (Throwable) ((Object) var5));
               var10 = (String) null;
               ArchiveProvider.a(13, (String) null);
-              cg.field_e = null;
+              KeyboardIdleAndMenuResources.field_e = null;
             }
           }
           if (var4 == 15) {

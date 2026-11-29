@@ -116,15 +116,15 @@ final class ClusterMissileShell extends AcceleratingProjectile {
             var20Lifetime1 = var39[6];
           }
           var28 = Math.atan2(var26, var18Lifetime1);
-          hd.field_e.setFromAxisAngle(-var28, var24, var20Lifetime1, var22, 7);
-          this.field_ab.multiplyRotation(-43, hd.field_e);
+          AccountNameDecodingSupport.field_e.setFromAxisAngle(-var28, var24, var20Lifetime1, var22, 7);
+          this.field_ab.multiplyRotation(-43, AccountNameDecodingSupport.field_e);
           var24Lifetime1 = -0.999 + Math.random() * 1.998;
           var30 = Math.sqrt(1.0 - var24Lifetime1 * var24Lifetime1);
           var32 = 2.0 * (Math.random() * 3.141592653589793);
           var20Lifetime2 = Math.sin(var32) * var30;
           var22Lifetime1 = Math.cos(var32) * var30;
-          hd.field_e.setFromAxisAngle(0.1 * Math.random(), var24Lifetime1, var20Lifetime2, var22Lifetime1, 7);
-          this.field_ab.multiplyRotation(-60, hd.field_e);
+          AccountNameDecodingSupport.field_e.setFromAxisAngle(0.1 * Math.random(), var24Lifetime1, var20Lifetime2, var22Lifetime1, 7);
+          this.field_ab.multiplyRotation(-60, AccountNameDecodingSupport.field_e);
           this.field_ab.writeRotationMatrix((byte) 30, var39);
           var34 = 0.05 + 0.05 * Math.random();
           this.field_L = var34 * var39[11];

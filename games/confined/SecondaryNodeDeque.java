@@ -169,7 +169,7 @@ final class SecondaryNodeDeque {
           if (BossShip.isRepeatedCharacterString(param2, param0 ^ -14)) {
             return false;
           }
-          if (StandardContentDialog.a(96, param2)) {
+          if (StandardContentDialog.hasInvalidPasswordLength(96, param2)) {
             return false;
           }
           if (param1.length() == param0) {

@@ -506,8 +506,8 @@ abstract class MovingTunnelEntity extends TunnelEntity {
               var24 = 0.02;
             }
             var18 = var18 / var16Lifetime1;
-            hd.field_e.setFromAxisAngle(var24, var22, var18, var20, 7);
-            param0.multiplyRotation(-91, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle(var24, var22, var18, var20, 7);
+            param0.multiplyRotation(-91, AccountNameDecodingSupport.field_e);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -604,7 +604,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           BitLengthAndHudAssets.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -ArchiveLoadingProgress.field_b.field_w);
           BitLengthAndHudAssets.field_a.field_v = ArchiveLoadingProgress.field_b.field_w;
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

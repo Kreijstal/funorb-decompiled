@@ -115,7 +115,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             var5_ref = InputAndContactSupport.findPrimaryContactByName(var4_ref_String, 0);
             var6_ref = var1.readString(true);
-            var7_ref = hh.a(0, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = AccountNameAndChatSupport.normalizeAccountName(0, (CharSequence) ((Object) var4_ref_String));
             if (null == var7_ref) {
               var7_ref = var4_ref_String;
             }
@@ -178,12 +178,12 @@ class PacketBuffer extends IntrusiveNode {
           if (var6 == null) {
             var6 = TunnelEntity.findSecondaryContactByName(var5, true);
             if (var6 != null) {
-              AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 123);
+              AccountCreationResultPanel.field_Db.put((long)AccountNameAndChatSupport.normalizeAccountName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 123);
             }
           }
           if (var6 == null) {
             var6 = new ContactEntry();
-            AccountCreationResultPanel.field_Db.put((long)hh.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 117);
+            AccountCreationResultPanel.field_Db.put((long)AccountNameAndChatSupport.normalizeAccountName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6, 117);
             fieldTemp$0 = RichTextLayout.field_k;
             RichTextLayout.field_k = RichTextLayout.field_k + 1;
             var6.field_lb = fieldTemp$0;

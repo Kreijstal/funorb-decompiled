@@ -57,7 +57,7 @@ final class DynamicLight extends IntrusiveNode {
             if (LoginPacketMethod.field_g == AccountConnectionState.field_d) {
               if (param0) {
                 var10 = (String) null;
-                PacketBuffer.field_o = g.createLoginCredentials(-26547, DequeCursor.field_d, false, (String) null, param2);
+                PacketBuffer.field_o = LoginFactoryAndRuntimeSupport.createLoginCredentials(-26547, DequeCursor.field_d, false, (String) null, param2);
               } else {
                 PacketBuffer.field_o = ModalDialogHost.createLoginCredentialsFromText(12831, param4, param2, false);
               }
@@ -135,15 +135,15 @@ final class DynamicLight extends IntrusiveNode {
                 QuickChatParameterType.field_c.readUnsignedByte(32);
                 QuickChatParameterType.field_c.readUnsignedByte(32);
                 QuickChatParameterType.field_c.readInt((byte) 51);
-                hd.field_b = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
-                ExplosionEffect.field_F = new byte[hd.field_b];
-                for (var8 = 0; var8 < hd.field_b; var8++) {
+                AccountNameDecodingSupport.field_b = QuickChatParameterType.field_c.readUnsignedShort((byte) 25);
+                ExplosionEffect.field_F = new byte[AccountNameDecodingSupport.field_b];
+                for (var8 = 0; var8 < AccountNameDecodingSupport.field_b; var8++) {
                   ExplosionEffect.field_F[var8] = QuickChatParameterType.field_c.readByte(true);
                 }
               }
               ConfirmedEmailAvailabilityValidator.field_m = QuickChatParameterType.field_c.readString(true);
               var11 = (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m);
-              ProjectedBeam.field_J = hh.a(0, var11);
+              ProjectedBeam.field_J = AccountNameAndChatSupport.normalizeAccountName(0, var11);
               field_q = QuickChatParameterType.field_c.readUnsignedByte(32);
               AccountConnectionState.field_d = SecondaryNodeDeque.field_f;
               if (PacketBuffer.field_o.getLoginMethod((byte) -113) != IntrusiveNodeHashTable.field_a) {
@@ -167,14 +167,14 @@ final class DynamicLight extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) 53, "zap", EmailLoginCredentials.getActiveApplet(false), new Object[]{hd.decodeBase37DisplayName(DequeCursor.field_d, (byte) 62)});
+                  JavaScriptBridge.callWithArguments((byte) 53, "zap", EmailLoginCredentials.getActiveApplet(false), new Object[]{AccountNameDecodingSupport.decodeBase37DisplayName(DequeCursor.field_d, (byte) 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
               if (SkeletalAnimationFrameSet.field_x > 0) {
-                d.field_d = true;
+                ArchiveLoadingStateAndAssets.field_d = true;
               }
               CursorNodeHashTable.field_a.setCipherSeed(HighscoreGroup.field_c, -55);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {

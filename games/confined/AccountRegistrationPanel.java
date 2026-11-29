@@ -238,7 +238,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_V = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_bb = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
-        this.field_S = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
+        this.field_S = new InteractiveWidget(MeshMaterial.field_c, (WidgetEventListener) null);
         this.field_Y = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_R.field_C = DebouncedFieldValidator.field_b;
         this.field_U.field_C = p.field_a;
@@ -255,13 +255,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_V.setFieldValidator(-18312, new AgeValidator(this.field_V));
         this.field_S.field_L = false;
         this.field_S.field_n = (WidgetRenderer) ((Object) new je());
-        this.field_Y.field_n = (WidgetRenderer) ((Object) new hk());
-        this.field_R.field_n = (WidgetRenderer) ((Object) new db(10000536));
-        db dupTemp$0 = new db(10000536);
+        this.field_Y.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
+        this.field_R.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
+        AccountTextFieldRenderer dupTemp$0 = new AccountTextFieldRenderer(10000536);
         this.field_W.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_V.field_n = (WidgetRenderer) ((Object) new db(10000536));
-        this.field_bb.field_n = (WidgetRenderer) ((Object) new cj());
+        this.field_V.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
+        this.field_bb.field_n = (WidgetRenderer) ((Object) new BeveledCheckboxRenderer());
         qm dupTemp$1 = new qm(10000536);
         this.field_X.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_n = (WidgetRenderer) ((Object) dupTemp$1);

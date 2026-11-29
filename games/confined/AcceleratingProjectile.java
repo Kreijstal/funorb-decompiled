@@ -104,8 +104,8 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           var25Lifetime1 = var25Lifetime1 * var27Lifetime1;
           var23Lifetime1 = var23Lifetime1 * var27Lifetime1;
           var31 = Math.random() * 6.283185307179586;
-          hd.field_e.setFromAxisAngle(var31, var29Lifetime1, var23Lifetime1, var25Lifetime1, 7);
-          this.field_ab.multiplyRotation(-57, hd.field_e);
+          AccountNameDecodingSupport.field_e.setFromAxisAngle(var31, var29Lifetime1, var23Lifetime1, var25Lifetime1, 7);
+          this.field_ab.multiplyRotation(-57, AccountNameDecodingSupport.field_e);
           new SpatialSoundSource((TunnelEntity) (this), param9).field_w = 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ')');
@@ -285,7 +285,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
           return;
         }
         try {
-          param1.c((MovingTunnelEntity) (this), -7442);
+          param1.applyOverlapDamageAndImpulse((MovingTunnelEntity) (this), -7442);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ah.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -366,7 +366,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         if (param0 != 20253) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, li.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, ch.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
+        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, li.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, AnimationLoadingAndConnectionState.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
     }
 
     final boolean isAlliedWithPlayer(int param0) {

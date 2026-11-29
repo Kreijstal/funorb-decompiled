@@ -147,7 +147,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (StandardContentDialog.a(101, var5)) {
+          if (StandardContentDialog.hasInvalidPasswordLength(101, var5)) {
             stackIn_6_0 = EnemyEnergyBolt.field_bb;
             return stackIn_6_0;
           }

@@ -347,9 +347,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (rj.field_e == this &&
             !Quaternion.field_b) {
-            hk.field_d = ri.correctedCurrentTimeMillis(-3);
+            UnderlinedLinkRenderer.field_d = ri.correctedCurrentTimeMillis(-3);
             GameEffectAndFrameSupport.sleepMillis(1, 5000L);
-            hh.field_c = null;
+            AccountNameAndChatSupport.field_c = null;
             this.shutdownApplet(29121, false);
             return;
           }
@@ -518,15 +518,15 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                g.recordMaximumHeapMegabytes(-1);
+                LoginFactoryAndRuntimeSupport.recordMaximumHeapMegabytes(-1);
                 this.recreateGameCanvas(125);
                 RegistrationAgreementPane.field_S = CanvasRasterBufferFactory.createComponentRasterBuffer((java.awt.Component) ((Object) AccountFormAndClientSupport.field_b), AccountAndLogoSupport.field_b, ChargeCannonProjectile.field_ab, 1359);
                 this.initializeClient(-3998);
                 ProjectileRay.field_gb = ProxySocketConnector.e(1);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (hk.field_d != 0L) {
-                    stackIn_100_0 = compareLongs(~ri.correctedCurrentTimeMillis(-3), ~hk.field_d);
+                  if (UnderlinedLinkRenderer.field_d != 0L) {
+                    stackIn_100_0 = compareLongs(~ri.correctedCurrentTimeMillis(-3), ~UnderlinedLinkRenderer.field_d);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 <= 0)) {
@@ -683,7 +683,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          hk.field_d = 4000L + ri.correctedCurrentTimeMillis(-3);
+          UnderlinedLinkRenderer.field_d = 4000L + ri.correctedCurrentTimeMillis(-3);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "te.stop()");
         }
@@ -734,7 +734,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               UiTheme.field_k = EmailLoginCredentials.getActiveApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param4, true);
               ki.field_d = dupTemp$0;
-              hh.field_c = dupTemp$0;
+              AccountNameAndChatSupport.field_c = dupTemp$0;
               var8 = ki.field_d.requestThreadStart((byte) 101, (Runnable) (this), 1);
               while (true) {
                 if (var8.status == 0) {
@@ -779,7 +779,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          hk.field_d = 0L;
+          UnderlinedLinkRenderer.field_d = 0L;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "te.start()");
         }
@@ -848,7 +848,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param1 != 10) {
             field_c = (TrackerModule) null;
           }
-          stackIn_7_0 = WingPod.a(false, param0.getFile((byte) -2, param4, param2));
+          stackIn_7_0 = WingPod.buildFontFromDecodedGlyphs(false, param0.getFile((byte) -2, param4, param2));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

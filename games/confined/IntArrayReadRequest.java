@@ -36,10 +36,10 @@ final class IntArrayReadRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void pollAccountUiAction(int param0, int param1) {
         IncomingChatMessage.pollAccountUiAction(1);
         if (param1 != -1856653215) {
-          IntArrayReadRequest.a(19, -59);
+          IntArrayReadRequest.pollAccountUiAction(19, -59);
         }
     }
 

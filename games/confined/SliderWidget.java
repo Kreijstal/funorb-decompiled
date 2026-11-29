@@ -12,7 +12,7 @@ final class SliderWidget extends InteractiveWidget {
         GameMenuDialog var7 = new GameMenuDialog(3);
         GameMenuDialog var8 = var7;
         var8.addOption((byte) -128, new GameMenuOption(20, lh.field_a, WidgetAppearance.field_a));
-        var8.addOption((byte) -125, new GameMenuOption(14, !param1 ? fl.field_b : ConfirmedEmailAvailabilityValidator.field_i, WidgetAppearance.field_a));
+        var8.addOption((byte) -125, new GameMenuOption(14, !param1 ? ArchiveTimeoutAndEffectSupport.field_b : ConfirmedEmailAvailabilityValidator.field_i, WidgetAppearance.field_a));
         var8.addOption((byte) -118, new GameMenuOption(21, RichTextWidget.field_U, WidgetAppearance.field_a));
         var7.field_h[1].field_f = WidgetAppearance.field_a.stringWidth(var7.field_h[1].field_a) + 100;
         GameMenuOption var4 = var7.field_h[0];

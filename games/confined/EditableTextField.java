@@ -601,17 +601,17 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static he[] a(CipherPacketBuffer param0, int param1) {
+    final static MeshMaterial[] a(CipherPacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        he[] var4 = null;
-        he var6_ref_he = null;
+        MeshMaterial[] var4 = null;
+        MeshMaterial var6_ref_he = null;
         int var6 = 0;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        he[] stackIn_11_0 = null;
+        MeshMaterial[] stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -621,16 +621,16 @@ class EditableTextField extends InteractiveWidget {
           var2_int = param0.readBits(8, 0);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (he[]) (stackIn_3_0);
+            return (MeshMaterial[]) (stackIn_3_0);
           }
           var3 = param0.readBits(12, param1 ^ param1);
-          var4 = new he[var3];
+          var4 = new MeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!DiskArchiveRequest.readBooleanBit(param1 - 31570, param0)) {
               var6 = param0.readBits(BitLengthAndHudAssets.measureIntegerBitLength(var5 - 1, (byte) 68), 0);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_he = new he();
+              var6_ref_he = new MeshMaterial();
               param0.readBits(24, 0);
               param0.readBits(24, param1 - 31662);
               var6_ref_he.field_a = param0.readBits(24, param1 - 31662);

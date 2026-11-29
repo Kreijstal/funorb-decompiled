@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class ArchiveLoadingStateAndAssets {
     static double[] field_c;
     static PcmSample field_g;
     static String field_e;

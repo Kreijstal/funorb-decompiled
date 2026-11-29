@@ -58,7 +58,7 @@ final class ViewportSizingController {
           }
           var2 = DebouncedFieldValidator.field_d.beginForward(107);
           while (var2 != null) {
-            BoundedRandomAccessFile.a(-87, param0);
+            BoundedRandomAccessFile.writeProgressMarkerRequest(-87, param0);
             var2 = DebouncedFieldValidator.field_d.nextForward(2123);
           }
           return;

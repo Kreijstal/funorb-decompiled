@@ -42,7 +42,7 @@ final class DelayedServerPacket extends IntrusiveNode {
         return false;
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

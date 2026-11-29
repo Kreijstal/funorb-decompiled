@@ -212,7 +212,7 @@ final class UiTheme {
         try {
           ll.field_a = param3;
           TunnelStarfield.field_d = param2;
-          g.field_n = param1;
+          LoginFactoryAndRuntimeSupport.field_n = param1;
           if (param0 != 13421772) {
             NineSliceFrame var5 = (NineSliceFrame) null;
             UiTheme.configureNoticeFrameStyle(-114, -12, (NineSliceFrame) null, 16);

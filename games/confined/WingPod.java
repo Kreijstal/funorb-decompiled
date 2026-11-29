@@ -104,7 +104,7 @@ final class WingPod extends MovingTunnelEntity {
           WingPod.clearDeclaredStaticReferences(95);
         }
         StrongCacheEntry.field_B = 0;
-        DelayedServerPacket.field_u = hk.field_f;
+        DelayedServerPacket.field_u = UnderlinedLinkRenderer.field_f;
         KeyboardInput.field_f = 0;
         StandardContentDialog.field_tb = 3001;
         HighscoresRequest.field_v.field_J.field_o = 1;
@@ -159,13 +159,13 @@ final class WingPod extends MovingTunnelEntity {
           if (param1.field_Gb > 0) {
             this.field_U = 256;
           }
-          new SpatialSoundSource((TunnelEntity) (this), d.field_b).field_w = this.field_C * 2.0;
+          new SpatialSoundSource((TunnelEntity) (this), ArchiveLoadingStateAndAssets.field_b).field_w = this.field_C * 2.0;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "h.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static CoverageBitmapFont a(boolean param0, byte[] param1) {
+    final static CoverageBitmapFont buildFontFromDecodedGlyphs(boolean param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -184,7 +184,7 @@ final class WingPod extends MovingTunnelEntity {
           StageDirector.clearIndexedSpriteDecodeBuffers(param0);
           if (param0) {
             var3 = (byte[]) null;
-            WingPod.a(true, (byte[]) null);
+            WingPod.buildFontFromDecodedGlyphs(true, (byte[]) null);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -209,12 +209,12 @@ final class WingPod extends MovingTunnelEntity {
         return this.field_ab.applyDamageThroughShield(param0 ^ 14170, false, param1, param2);
     }
 
-    final static void m(int param0) {
+    final static void handleConnectionProgressNotice(int param0) {
         int var1;
         int var2;
         var2 = Confined.field_J ? 1 : 0;
         DropTargetWidgetContainer.field_K = false;
-        cb.field_b = null;
+        GameAudioAndConnectionNotice.field_b = null;
         if (param0 != -31574) {
           field_R = (TrackerPlayback) null;
         }
@@ -224,11 +224,11 @@ final class WingPod extends MovingTunnelEntity {
           var1 = DynamicLight.field_q;
           if (var1 > 0) {
             if (var1 == 1) {
-              cb.field_b = PacketAndLoadingSupport.field_b;
+              GameAudioAndConnectionNotice.field_b = PacketAndLoadingSupport.field_b;
             } else {
-              cb.field_b = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
+              GameAudioAndConnectionNotice.field_b = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
             }
-            cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
+            GameAudioAndConnectionNotice.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) GameAudioAndConnectionNotice.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
           }
           ki.field_c.closeDialog(10);
           AccountTextValue.showProgressNotice(param0 + 31574);
@@ -243,7 +243,7 @@ final class WingPod extends MovingTunnelEntity {
         ExplosionEffect var2 = this.spawnExplosionEffect((byte) -116, MouseWheelInput.field_a, 2.0);
         var2.field_M.field_w = this.field_C * 4.0;
         this.field_A.field_B.field_Nb[this.field_bb] = null;
-        UiTheme.queueEntityHudMessage(db.field_u, (TunnelEntity) (this), param0 - 26281, false);
+        UiTheme.queueEntityHudMessage(AccountTextFieldRenderer.field_u, (TunnelEntity) (this), param0 - 26281, false);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

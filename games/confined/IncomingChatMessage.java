@@ -24,11 +24,11 @@ final class IncomingChatMessage {
           return 2;
         }
         if (this.field_a != 2) {
-          if (this.field_j == he.field_e) {
+          if (this.field_j == MeshMaterial.field_e) {
             return 1;
           }
           if (IntrusiveNode.field_d == 2 &&
-            HighscoreSubmissionRequest.a(true, this.field_f)) {
+            HighscoreSubmissionRequest.hasSecondaryContactNamed(true, this.field_f)) {
             return 1;
           }
           var2 = -28 % ((9 - param0) / 60);
@@ -37,14 +37,14 @@ final class IncomingChatMessage {
         if (this.field_k > 0) {
           return 2;
         }
-        if (this.field_j == he.field_e) {
+        if (this.field_j == MeshMaterial.field_e) {
           return 1;
         }
         if (IntrusiveNode.field_d != 2) {
           var2Lifetime1 = -28 % ((9 - param0) / 60);
           return 0;
         }
-        if (HighscoreSubmissionRequest.a(true, this.field_f)) {
+        if (HighscoreSubmissionRequest.hasSecondaryContactNamed(true, this.field_f)) {
           return 1;
         }
         var2Lifetime2 = -28 % ((9 - param0) / 60);

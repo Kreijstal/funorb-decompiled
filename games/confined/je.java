@@ -35,7 +35,7 @@ final class je extends DefaultTextWidgetRenderer {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = hh.a(0, param2);
+            var4 = AccountNameAndChatSupport.normalizeAccountName(0, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!KeyboardInput.isAccountNameSeparator(175, var4.charAt(0)) &&

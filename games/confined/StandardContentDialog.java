@@ -20,7 +20,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

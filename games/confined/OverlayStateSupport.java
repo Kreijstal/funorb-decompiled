@@ -24,7 +24,7 @@ final class OverlayStateSupport {
         IntrusiveNodeHashTable.field_k = false;
         NineSliceFrame.field_e = null;
         ByteStorage.field_e = false;
-        hh.field_d = null;
+        AccountNameAndChatSupport.field_d = null;
         ValidationStatusWidget.field_X = 0;
     }
 

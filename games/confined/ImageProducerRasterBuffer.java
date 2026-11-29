@@ -29,7 +29,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         field_m = null;
     }
 
-    final static boolean c(byte param0) {
+    final static boolean pollArchiveMasterIndex(byte param0) {
         if (param0 != 6) {
           field_j = (int[]) null;
           return ProgressMessageDialog.field_vb.loadMasterIndex(false);

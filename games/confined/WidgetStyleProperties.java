@@ -46,9 +46,9 @@ class WidgetStyleProperties extends ue {
 
     final static int getTicksSinceKeyboardInput(int param0) {
         if (param0 != 0) {
-          WidgetStyleProperties.d(69);
+          WidgetStyleProperties.runWidgetStyleCleanupHook(69);
         }
-        return cg.field_d;
+        return KeyboardIdleAndMenuResources.field_d;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -59,7 +59,7 @@ class WidgetStyleProperties extends ue {
         }
     }
 
-    final static void d(int param0) {
+    final static void runWidgetStyleCleanupHook(int param0) {
         if (param0 > -104) {
           WidgetStyleProperties.clearStaticReferences(false);
         }

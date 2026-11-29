@@ -18,7 +18,7 @@ final class GrowableIntArray {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        he stackIn_40_0 = null;
+        MeshMaterial stackIn_40_0 = null;
         int stackIn_46_0 = 0;
         int stackIn_50_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -35,7 +35,7 @@ final class GrowableIntArray {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        he var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -154,11 +154,11 @@ final class GrowableIntArray {
             }
             var21 = stackIn_40_0;
             var22 = ByteStorage.field_a[var15Lifetime1];
-            var23 = db.field_x[var15Lifetime1];
+            var23 = AccountTextFieldRenderer.field_x[var15Lifetime1];
             var24 = ByteStorage.field_a[var16];
-            var25 = db.field_x[var16];
+            var25 = AccountTextFieldRenderer.field_x[var16];
             var26 = ByteStorage.field_a[var17];
-            var27 = db.field_x[var17];
+            var27 = AccountTextFieldRenderer.field_x[var17];
             if (var19 == var18 &&
               var20 == var19) {
               var28 = var55[var18];

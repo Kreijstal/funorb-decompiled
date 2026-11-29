@@ -39,7 +39,7 @@ final class Bzip2State {
     static String field_j;
     int[][] field_q;
 
-    final static void a(byte param0) {
+    final static void settleDialogAnimations(byte param0) {
         if (TunnelCamera.field_Z != null) {
           TunnelCamera.field_Z.snapAndPruneDialogs((byte) -3);
         }
@@ -50,7 +50,7 @@ final class Bzip2State {
         if (param0 < -99) {
           return;
         }
-        Bzip2State.a((byte) -85);
+        Bzip2State.settleDialogAnimations((byte) -85);
     }
 
     public static void clearStaticReferences(int param0) {

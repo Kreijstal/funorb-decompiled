@@ -43,8 +43,8 @@ final class CachedTextureProvider implements TextureProvider {
         return var5.field_t;
     }
 
-    final static void a(int param0) {
-        g var1 = (g) (IsaacRandom.field_a.beginForward(-115));
+    final static void consumeFourWordAccountReply(int param0) {
+        LoginFactoryAndRuntimeSupport var1 = (LoginFactoryAndRuntimeSupport) (IsaacRandom.field_a.beginForward(-115));
         if (var1 == null) {
           ProjectedBeam.closeAccountConnection(120);
           return;
@@ -74,7 +74,7 @@ final class CachedTextureProvider implements TextureProvider {
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
         if (param0 != -58) {
-          CachedTextureProvider.a((byte) -7);
+          CachedTextureProvider.hasStartupLogoFinished((byte) -7);
         }
         if (null == EntityMotionSnapshot.field_p) {
           return;
@@ -85,7 +85,7 @@ final class CachedTextureProvider implements TextureProvider {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasStartupLogoFinished(byte param0) {
         if (param0 != 27) {
           field_b = (String) null;
           return GuestPlayConfirmationForm.field_H > 250 ? true : false;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hd {
+final class AccountNameDecodingSupport {
     static String field_a;
     static int field_b;
     static Quaternion field_e;
@@ -32,7 +32,7 @@ final class hd {
         int var3 = 0;
         long var4 = param0;
         if (param1 <= 59) {
-          hd.a(98);
+          AccountNameDecodingSupport.a(98);
           while (var4 != 0L) {
             var4 = var4 / 37L;
             var3++;
@@ -74,11 +74,11 @@ final class hd {
         return var12.toString();
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountNameStatics(boolean param0) {
         field_a = null;
         field_c = null;
         if (!param0) {
-          hd.decodeBase37DisplayName(10L, (byte) 3);
+          AccountNameDecodingSupport.decodeBase37DisplayName(10L, (byte) 3);
           field_e = null;
           return;
         }

@@ -21,7 +21,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
         }
     }
 
-    final void a(int param0, PlatformTaskDispatcher param1) {
+    final void exitFullscreen(int param0, PlatformTaskDispatcher param1) {
         if (param0 > -76) {
           return;
         }
@@ -52,7 +52,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
     GameCanvas() {
     }
 
-    final static void a(String param0, boolean param1, String[] param2, int param3) {
+    final static void handleAccountNameResponse(String param0, boolean param1, String[] param2, int param3) {
         int var5 = 0;
         String[] var8 = null;
         int stackIn_9_0 = 0;
@@ -92,7 +92,7 @@ final class GameCanvas extends java.awt.Canvas implements java.awt.event.FocusLi
             return;
           }
           var6 = (String[]) null;
-          GameCanvas.a((String) null, false, (String[]) null, -96);
+          GameCanvas.handleAccountNameResponse((String) null, false, (String[]) null, -96);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

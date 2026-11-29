@@ -642,7 +642,7 @@ final class StageDirector {
           stackIn_83_0 = 2048;
           stackIn_83_1 = this.field_n;
           if ((stackIn_83_0 & stackIn_83_1) == 0) {
-            d.field_a = d.field_a - 1;
+            ArchiveLoadingStateAndAssets.field_a = ArchiveLoadingStateAndAssets.field_a - 1;
             this.field_o = this.field_o + 1;
             this.configureCurrentStage(12631, true);
           } else {

@@ -152,16 +152,16 @@ abstract class MouseWheelInput {
               else {
                 if (stackIn_59_0 >= stackIn_59_1) {
                   ByteStorage.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  db.field_x[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  AccountTextFieldRenderer.field_x[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
                   }
-                  cj.field_b[var23Lifetime2] = var29Lifetime1;
+                  BeveledCheckboxRenderer.field_b[var23Lifetime2] = var29Lifetime1;
                 } else {
-                  cj.field_b[var23Lifetime2] = -2147483648;
+                  BeveledCheckboxRenderer.field_b[var23Lifetime2] = -2147483648;
                 }
                 if (param2) {
                   GuestPlayConfirmationForm.field_T[var23Lifetime2] = var27Lifetime1 >> DiskCacheWorker.field_h;

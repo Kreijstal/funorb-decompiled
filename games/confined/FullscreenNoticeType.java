@@ -118,7 +118,7 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    public static void b(byte param0) {
+    public static void clearAccountArtworkStatics(byte param0) {
         if (param0 == -102) {
           field_b = null;
           field_a = null;
@@ -132,7 +132,7 @@ final class FullscreenNoticeType {
         field_d = null;
     }
 
-    final static String a(byte param0) {
+    final static String getPendingAccountPageTarget(byte param0) {
         int var1 = 59 % ((param0 - 71) / 45);
         return ArchiveRequest.field_s;
     }

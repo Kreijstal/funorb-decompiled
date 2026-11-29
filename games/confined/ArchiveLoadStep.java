@@ -23,7 +23,7 @@ final class ArchiveLoadStep {
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          PcmOutputWorker.sortRankingRowRange(0, cg.field_f, AgeValidator.field_j, mc.field_c, (byte) 92, param0, true);
+          PcmOutputWorker.sortRankingRowRange(0, KeyboardIdleAndMenuResources.field_f, AgeValidator.field_j, mc.field_c, (byte) 92, param0, true);
           if (param1 != 117) {
             ArchiveLoadStep.a(-119);
           }

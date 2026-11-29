@@ -8,7 +8,7 @@ final class ClientException extends RuntimeException {
     static long field_e;
     Throwable field_b;
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;
@@ -44,7 +44,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(GameMenuDialog param0, int param1) {
+    final static void advanceOtherMenuClosingAnimations(GameMenuDialog param0, int param1) {
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -57,10 +57,10 @@ final class ClientException extends RuntimeException {
             Quaternion.field_e.field_e > 0) {
             var2_int = var2_int != 0 & Quaternion.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
-          if (null != hh.field_d &&
-            hh.field_d != param0 &&
-            0 < hh.field_d.field_e) {
-            var2_int = var2_int != 0 & hh.field_d.advanceClosingAnimation(false) ? 1 : 0;
+          if (null != AccountNameAndChatSupport.field_d &&
+            AccountNameAndChatSupport.field_d != param0 &&
+            0 < AccountNameAndChatSupport.field_d.field_e) {
+            var2_int = var2_int != 0 & AccountNameAndChatSupport.field_d.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (null != KeyboardInput.field_a &&
             param0 != KeyboardInput.field_a &&
@@ -105,12 +105,12 @@ final class ClientException extends RuntimeException {
             EmailValidationError.field_b.field_e == 0) {
             EmailValidationError.field_b = null;
           }
-          if (null != hh.field_d &&
+          if (null != AccountNameAndChatSupport.field_d &&
             !ByteStorage.field_e) {
-            if (hh.field_d.field_e != 0) {
+            if (AccountNameAndChatSupport.field_d.field_e != 0) {
               return;
             }
-            hh.field_d = null;
+            AccountNameAndChatSupport.field_d = null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -127,17 +127,17 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearArchiveAndDialogStatics(int param0) {
         field_d = null;
         if (param0 != 3) {
-          ClientException.a((byte) -71);
+          ClientException.resetAccountDialogStack((byte) -71);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void resetAccountDialogStack(byte param0) {
         AccountAndLogoSupport.resetAccountDialogState((byte) -77);
         if (param0 == 126) {
           GameEffectAndFrameSupport.field_c = true;
@@ -243,7 +243,7 @@ final class ClientException extends RuntimeException {
                         discarded$8 = var7.append(var5.substring(var6, var5.length()));
                       }
                       if (param4 != -1) {
-                        ClientException.a((byte) -10);
+                        ClientException.resetAccountDialogStack((byte) -10);
                       }
                       try {
                         stackIn_42_0 = new java.net.URL(param2, var7.toString());

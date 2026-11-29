@@ -104,9 +104,9 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void c(byte param0) {
+    final static void resetAccountPacketCounter(byte param0) {
         if (param0 < 33) {
-          WhirlpoolHasher.c((byte) 94);
+          WhirlpoolHasher.resetAccountPacketCounter((byte) 94);
         }
         AcceleratingProjectile.field_U = 0;
     }
@@ -256,7 +256,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedLoadingText(int param0, int param1) {
         AccountFormAndClientSupport.field_c = TunnelEntity.field_B[param1];
         DelayedServerPacket.field_s = NameSuggestionsPanel.field_L[param1];
         CheckboxRenderer.field_k = ConcussionMissile.field_eb[param1];

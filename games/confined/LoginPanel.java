@@ -18,7 +18,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != -65) {
           this.field_U = (InteractiveWidget) null;
         }
-        if (hh.a(param0 ^ 13676) ||
+        if (AccountNameAndChatSupport.a(param0 ^ 13676) ||
           !(this.field_T.field_B.length() <= 0) &&
           !(this.field_X.field_B.length() <= 0)) {
           StartupLogoMesh.submitLoginFields(this.field_T.field_B, (byte) 38, this.field_X.field_B);
@@ -267,7 +267,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_U = new InteractiveWidget(RememberedLoginMethod.field_c, (WidgetEventListener) null);
             this.field_T.field_L = false;
           }
-          this.field_T.field_n = (WidgetRenderer) ((Object) new db(10000536));
+          this.field_T.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
           this.field_X.field_n = (WidgetRenderer) ((Object) new qm(10000536));
           var6 = new je();
           this.field_V.field_n = (WidgetRenderer) ((Object) var6);
@@ -284,19 +284,19 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (!this.field_W) {
             if (this.field_L) {
               this.field_U.field_C = DialogFrameAndTextSupport.field_a;
-              this.field_U.field_n = (WidgetRenderer) ((Object) new hk());
+              this.field_U.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
             } else {
-              this.field_U.field_n = (WidgetRenderer) ((Object) new hk());
+              this.field_U.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
             }
           } else {
-            this.field_U.field_C = cj.field_c;
+            this.field_U.field_C = BeveledCheckboxRenderer.field_c;
           }
           this.field_m = 15;
           var7 = HomingMissile.field_cb;
           if (this.field_H != null) {
             this.field_m = this.field_m + (5 + var7.textHeight(this.field_H, this.field_F - 40, var7.field_C));
           }
-          var8 = hd.field_a;
+          var8 = AccountNameDecodingSupport.field_a;
           var9 = SecondaryNodeDequeIterator.readRememberedLoginMethod(EmailLoginCredentials.getActiveApplet(false), -118);
           if (RegistrationAgreementPane.field_T == var9) {
             var8 = GameSession.field_p;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g extends IntrusiveNode {
+final class LoginFactoryAndRuntimeSupport extends IntrusiveNode {
     static int field_n;
     static int field_m;
 
@@ -88,7 +88,7 @@ final class g extends IntrusiveNode {
         }
     }
 
-    private g() throws Throwable {
+    private LoginFactoryAndRuntimeSupport() throws Throwable {
         throw new Error();
     }
 

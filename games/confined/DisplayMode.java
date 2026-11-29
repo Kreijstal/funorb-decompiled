@@ -34,7 +34,7 @@ final class DisplayMode {
             CursorNodeHashTable.field_a = new CipherPacketBuffer(param13);
             ProxyAuthenticationRequiredException.field_b = param7;
             RichTextWidget.field_W = param8;
-            d.field_d = param5;
+            ArchiveLoadingStateAndAssets.field_d = param5;
             IndexedSpriteState.field_k = param6;
             InteractiveWidget.field_M = param12;
             OverlayStateSupport.field_b = param11;

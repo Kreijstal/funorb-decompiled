@@ -197,7 +197,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void b(int param0) {
+    final static void showLoginFormAfterNotice(int param0) {
         String var1 = null;
         String var1Lifetime1;
         if (!IntrusiveNode.field_f) {

@@ -176,7 +176,7 @@ final class AnimatedStoryPanel {
                                     }
                                   }
                                   if (decompiledFrameRemainder0) {
-                                    var19 = SkeletalAnimationRig.splitOnCharacter(0, '#', cg.field_b);
+                                    var19 = SkeletalAnimationRig.splitOnCharacter(0, '#', KeyboardIdleAndMenuResources.field_b);
                                     this.layoutTimedTextColumn(var19[0].length() * 3 / 2, var19[1], 8 + TunnelCamera.field_I.stringWidth(var19[1]), (String) null, (String) null, 0, -79);
                                     this.layoutTimedTextColumn(0, (String) null, 8, var19[2], var19[0], 1, -94);
                                     this.configureStoryIllustration(0, 700, (RgbSprite) null, 0, 0);
@@ -1015,7 +1015,7 @@ final class AnimatedStoryPanel {
           var11 = var9;
           var13Lifetime1 = 1.5079644737231006 * Math.pow(0.996, (double)this.field_a);
           var15 = var9 * Math.cos(var13Lifetime1);
-          var17 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[4] + d.field_c[4];
+          var17 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[4] + ArchiveLoadingStateAndAssets.field_c[4];
           var17 = var17 * (-Math.pow(0.98, (double)this.field_a) + 1.0);
           var19 = -((double)DequeWidgetContainer.field_I[4] * var11) + 110.0;
           var21Lifetime1 = 0;
@@ -1051,7 +1051,7 @@ final class AnimatedStoryPanel {
           SoftwareRasterizer.addRadialGlow((int)(var19 * 16.0), 832, (int)(var9 * 5.0 * 16.0), 255, ClusterMissileShell.field_cb);
           var25Lifetime2 = 0;
           while (var25Lifetime2 < 7) {
-            var26 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[var25Lifetime2] + d.field_c[var25Lifetime2] - var17;
+            var26 = (double)this.field_a * 0.6 / (double)DequeWidgetContainer.field_I[var25Lifetime2] + ArchiveLoadingStateAndAssets.field_c[var25Lifetime2] - var17;
             var28 = var19 + var11 * (Math.cos(var26) * (double)DequeWidgetContainer.field_I[var25Lifetime2]);
             var30 = Math.sin(var26) * (double)DequeWidgetContainer.field_I[var25Lifetime2] * var15 + 52.0;
             var32 = (double)StartupLogoAndDisplayOptions.field_b[var25Lifetime2] * var9;
@@ -1399,7 +1399,7 @@ final class AnimatedStoryPanel {
                       if (var8 > 256) {
                         var8 = 256;
                       }
-                      cj.a(6, param0 ^ -1717, 1, IntHashTable.field_a, var8);
+                      BeveledCheckboxRenderer.rampScaledVolumeAndPan(6, param0 ^ -1717, 1, IntHashTable.field_a, var8);
                     }
                   }
                 }

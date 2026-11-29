@@ -83,7 +83,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var3Lifetime1;
         try {
           if (null != EntityMotionSnapshot.field_p) {
-            cg.field_d = 0;
+            KeyboardIdleAndMenuResources.field_d = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               CachedArchiveSource.field_z.length > var2_int) {
@@ -148,7 +148,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException var2 = null;
         try {
           if (EntityMotionSnapshot.field_p != null) {
-            cg.field_d = 0;
+            KeyboardIdleAndMenuResources.field_d = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
               CachedArchiveSource.field_z.length > var2_int) {

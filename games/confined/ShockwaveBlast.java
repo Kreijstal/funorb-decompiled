@@ -98,7 +98,7 @@ final class ShockwaveBlast extends ExplosionEffect {
             if (UiTheme.field_k == null) {
               return;
             }
-            stackIn_14_0 = hh.field_c;
+            stackIn_14_0 = AccountNameAndChatSupport.field_c;
             stackIn_14_1 = 0;
             stackIn_14_2 = null;
             stackIn_14_3 = null;

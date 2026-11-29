@@ -252,7 +252,7 @@ final class BeamSoundSource extends SpatialSoundSource {
         }
         ((RawPcmStream) (Object) stackIn_34_0).setSampleStepMagnitude(stackIn_35_1);
         if (this.field_x) {
-          cb.field_a.addChildStream(this.field_n);
+          GameAudioAndConnectionNotice.field_a.addChildStream(this.field_n);
           this.field_x = false;
         }
         return;

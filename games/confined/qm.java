@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qm extends db {
+final class qm extends AccountTextFieldRenderer {
     static boolean[] field_C;
     static java.awt.Image field_z;
     static String field_A;

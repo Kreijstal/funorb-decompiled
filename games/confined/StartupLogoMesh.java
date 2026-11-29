@@ -117,7 +117,7 @@ final class StartupLogoMesh {
 
     final static void submitLoginFields(String param0, byte param1, String param2) {
         try {
-          HighscoreSubmissionRequest.a(false, param2, 14451, param0);
+          HighscoreSubmissionRequest.beginLoginWithCredentials(false, param2, 14451, param0);
           if (param1 != 38) {
             field_f = (AnimatedStoryPanel) null;
           }

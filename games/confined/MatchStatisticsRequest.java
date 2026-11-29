@@ -120,7 +120,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         return ArchiveIndex.createCachedResourceArchive(param0, false, (byte) -106, true, 1, false);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isOverlayMenuSuppressed(byte param0) {
         if (param0 <= 79) {
           MatchStatisticsRequest.clearMatchStatisticsStatics(true);
         }

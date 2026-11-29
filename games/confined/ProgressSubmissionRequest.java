@@ -44,7 +44,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
             HighscoreSubmissionRequest.field_m = true;
           }
           ByteStorage.field_e = false;
-          FullscreenStatusDialog.a(-87, param0);
+          FullscreenStatusDialog.openActiveOptionsMenu(-87, param0);
         } else {
           if (StrongCacheEntry.field_B != 0) {
             ByteStorage.field_e = true;
@@ -52,7 +52,7 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
             stackIn_13_1 = param0;
             stackIn_14_2 = (StrongCacheEntry.field_B == 0) ? false : true;
             stackIn_17_3 = (null == TunnelMesh.field_J) ? false : true;
-            hh.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_13_0, stackIn_13_1, stackIn_14_2, stackIn_17_3, (byte) 120);
+            AccountNameAndChatSupport.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_13_0, stackIn_13_1, stackIn_14_2, stackIn_17_3, (byte) 120);
           } else {
             if (TunnelMesh.field_J == null) {
               if (StrongCacheEntry.field_B != 0) {
@@ -63,14 +63,14 @@ final class ProgressSubmissionRequest extends IntrusiveNode {
                 HighscoreSubmissionRequest.field_m = true;
               }
               ByteStorage.field_e = false;
-              FullscreenStatusDialog.a(-87, param0);
+              FullscreenStatusDialog.openActiveOptionsMenu(-87, param0);
             } else {
               ByteStorage.field_e = true;
               stackIn_21_0 = false;
               stackIn_21_1 = param0;
               stackIn_22_2 = (StrongCacheEntry.field_B == 0) ? false : true;
               stackIn_25_3 = (null == TunnelMesh.field_J) ? false : true;
-              hh.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_21_0, stackIn_21_1, stackIn_22_2, stackIn_25_3, (byte) 120);
+              AccountNameAndChatSupport.field_d = ProgressPromptAndTextSupport.createProgressConfirmationMenu(stackIn_21_0, stackIn_21_1, stackIn_22_2, stackIn_25_3, (byte) 120);
             }
           }
         }

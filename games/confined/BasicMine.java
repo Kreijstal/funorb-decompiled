@@ -67,7 +67,7 @@ final class BasicMine extends DampedProjectile {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param0 == 0) {
-            var10 = hh.enumerateDisplayModes(param4, 94);
+            var10 = AccountNameAndChatSupport.enumerateDisplayModes(param4, 94);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

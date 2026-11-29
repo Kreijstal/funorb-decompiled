@@ -378,7 +378,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = hd.decodeBase37DisplayName(DebouncedFieldValidator.encodeBase37AccountName(param1, 119), (byte) 112);
+          var2 = AccountNameDecodingSupport.decodeBase37DisplayName(DebouncedFieldValidator.encodeBase37AccountName(param1, 119), (byte) 112);
           if (var2 == null) {
             var2 = "";
           }
@@ -465,9 +465,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return this.field_H != null ? this.field_H.getMaximumRenderLayer(94) : 0;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void setMenuRowTextColors(int param0, byte param1, int param2, int param3) {
         TextLineMetrics.field_b = param3;
-        cg.field_a = param0;
+        KeyboardIdleAndMenuResources.field_a = param0;
         GzipDecompressor.field_c = param2;
         int var4 = 25 % ((77 - param1) / 33);
     }

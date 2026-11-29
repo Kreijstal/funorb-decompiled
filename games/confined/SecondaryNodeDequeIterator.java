@@ -155,15 +155,15 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void a(int param0, int param1) {
         ue.field_t = param1 >> 4 & 3;
-        g.field_m = (12 & param1) >> 2;
+        LoginFactoryAndRuntimeSupport.field_m = (12 & param1) >> 2;
         if (param0 > -121) {
           field_e = (String) null;
         }
         if (!(ue.field_t <= 2)) {
           ue.field_t = 2;
         }
-        if (2 < g.field_m) {
-          g.field_m = 2;
+        if (2 < LoginFactoryAndRuntimeSupport.field_m) {
+          LoginFactoryAndRuntimeSupport.field_m = 2;
         }
         SecondaryNodeDeque.field_c = 3 & param1;
         if (!(SecondaryNodeDeque.field_c <= 2)) {

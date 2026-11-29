@@ -50,7 +50,7 @@ abstract class ByteStorage {
             var8.showAccountCreationConnectionFailure(param0 - 30583);
             return true;
           }
-          hd.field_d = param2;
+          AccountNameDecodingSupport.field_d = param2;
           NineSliceFrame.field_d = null;
           ModalDialog.field_Q = ValidatedTextField.field_fb;
           BossShip.field_Ob = param6;

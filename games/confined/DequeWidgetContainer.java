@@ -374,14 +374,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean shouldShowStartupProgress(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 15214) {
           field_K = (RgbSprite) null;
         }
         boolean decompiledFrameRemainder0 = true;
         if (ArchiveIndex.field_c >= 20 &&
-          ProjectedBeam.f(-14) && (!(DynamicLight.field_q > 0) ||
+          ProjectedBeam.isAccountAndArchiveStartupReady(-14) && (!(DynamicLight.field_q > 0) ||
           ArchiveSourceManager.c((byte) -77))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
@@ -542,7 +542,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         return var2;
     }
 
-    final static int a(byte param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

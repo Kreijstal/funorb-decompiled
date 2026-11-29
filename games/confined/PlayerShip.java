@@ -582,15 +582,15 @@ final class PlayerShip extends MovingTunnelEntity {
             this.field_G = this.field_G + var6 * 0.005 * var3[4];
             this.field_L = this.field_L + var3[5] * (0.005 * var6);
             this.field_K = this.field_K + var3[3] * (var6 * 0.005);
-            hd.field_e.setFromAxisAngle(var6 * 0.001, var3[8], var3[6], var3[7], 7);
-            this.field_Jb.multiplyRotation(-117, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle(var6 * 0.001, var3[8], var3[6], var3[7], 7);
+            this.field_Jb.multiplyRotation(-117, AccountNameDecodingSupport.field_e);
           }
           if (var8 != 0.0) {
             this.field_L = this.field_L + var3[8] * (0.005 * var8);
             this.field_G = this.field_G + var8 * 0.005 * var3[7];
             this.field_K = this.field_K + 0.005 * var8 * var3[6];
-            hd.field_e.setFromAxisAngle(-0.001 * var8, var3[5], var3[3], var3[4], 7);
-            this.field_Jb.multiplyRotation(param0 - 11895, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle(-0.001 * var8, var3[5], var3[3], var3[4], 7);
+            this.field_Jb.multiplyRotation(param0 - 11895, AccountNameDecodingSupport.field_e);
           }
           this.field_Jb.scaleRotationAngle(0.9, (byte) -65);
           this.field_jb.multiplyRotation(-84, this.field_Jb);
@@ -600,8 +600,8 @@ final class PlayerShip extends MovingTunnelEntity {
             var12_double = var3[10] / var10_doubleLifetime2;
             var14 = -var3[9] / var10_doubleLifetime2;
             var16 = -Math.asin(var3[11]) + 1.0471975511965976;
-            hd.field_e.setFromAxisAngle(var16, 0.0, var12_double, var14, 7);
-            this.field_jb.multiplyRotation(-33, hd.field_e);
+            AccountNameDecodingSupport.field_e.setFromAxisAngle(var16, 0.0, var12_double, var14, 7);
+            this.field_jb.multiplyRotation(-33, AccountNameDecodingSupport.field_e);
             this.field_jb.writeRotationMatrix((byte) 75, var3);
           }
           this.field_G = (this.field_G + 0.01 * var3[10]) * 0.95;
@@ -862,7 +862,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 stackIn_205_0 = (int)(24.0 * Math.sqrt((double)var12));
                 stackIn_205_1 = 0;
                 if (this.field_U <= 0) {
-                  stackIn_206_2 = d.field_g;
+                  stackIn_206_2 = ArchiveLoadingStateAndAssets.field_g;
                 } else {
                   stackIn_206_2 = AccountNameAndFrameSupport.field_b;
                 }
@@ -924,7 +924,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 }
               }
               if (null != this.field_wb) {
-                var12_ref_Object = cb.field_a;
+                var12_ref_Object = GameAudioAndConnectionNotice.field_a;
                 synchronized (var12_ref_Object) {
                   this.field_wb.field_n.setReversePlayback(true);
                   this.field_wb.field_n.setLoopCount(0);
@@ -1006,7 +1006,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 }
               }
               if (null != this.field_Y) {
-                var12_ref_Object = cb.field_a;
+                var12_ref_Object = GameAudioAndConnectionNotice.field_a;
                 synchronized (var12_ref_Object) {
                   this.field_Y.field_n.setReversePlayback(true);
                   this.field_Y.field_n.setLoopCount(0);
@@ -1435,7 +1435,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (this.field_fb >= 16) {
             var3 = new double[12];
             this.field_jb.writeRotationMatrix((byte) 47, var3);
-            NameSuggestionsPanel.a((double)this.field_fb * 0.015625, var3, this, 4825, this.field_qb, param0);
+            NameSuggestionsPanel.queueShipForwardGlow((double)this.field_fb * 0.015625, var3, this, 4825, this.field_qb, param0);
           }
           if (this.field_lb >= 16) {
             var3Lifetime1 = new double[12];

@@ -371,7 +371,7 @@ final class SectorCacheStore {
     public static void clearValidationFactoryReferences(int param0) {
         if (param0 < 12) {
           String var2 = (String) null;
-          SectorCacheStore.a((String) null, -84);
+          SectorCacheStore.setPendingDisplayName((String) null, -84);
         }
         field_f = null;
         field_c = null;
@@ -379,11 +379,11 @@ final class SectorCacheStore {
         field_b = null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void setPendingDisplayName(String param0, int param1) {
         try {
           if (param1 != 0) {
             String var3 = (String) null;
-            SectorCacheStore.a((String) null, -38);
+            SectorCacheStore.setPendingDisplayName((String) null, -38);
           }
           WeightedObjectCache.field_e = param0;
         } catch (RuntimeException runtimeException) {

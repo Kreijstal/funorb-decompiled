@@ -290,7 +290,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var1 = GameSession.getDialogContentWidth(24860);
         if (param0 == -1101556575) {
           var2 = IntrusiveNodeHashTable.a(true);
-          TunnelStarfield.field_d.drawFrame(-ll.field_a + uh.field_c, StandardContentDialog.field_sb - g.field_n, (byte) 103, (ll.field_a << 1) + var2, var1 + (g.field_n << 1));
+          TunnelStarfield.field_d.drawFrame(-ll.field_a + uh.field_c, StandardContentDialog.field_sb - LoginFactoryAndRuntimeSupport.field_n, (byte) 103, (ll.field_a << 1) + var2, var1 + (LoginFactoryAndRuntimeSupport.field_n << 1));
           RichTextWidget.f(0);
           return;
         }

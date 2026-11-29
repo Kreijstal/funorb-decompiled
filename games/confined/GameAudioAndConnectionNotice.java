@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb {
+final class GameAudioAndConnectionNotice {
     static PcmStreamMixer field_a;
     static String field_b;
     private static String field_z;
@@ -10,7 +10,7 @@ final class cb {
         field_a = null;
         field_b = null;
         if (param0 != 26) {
-          cb.clearStaticReferences((byte) -2);
+          GameAudioAndConnectionNotice.clearStaticReferences((byte) -2);
         }
     }
 

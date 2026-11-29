@@ -154,7 +154,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-            StripedProgressWidget.b(false);
+            StripedProgressWidget.popSpriteRasterTarget(false);
             DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
             return;
           }
@@ -164,7 +164,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-            StripedProgressWidget.b(false);
+            StripedProgressWidget.popSpriteRasterTarget(false);
             DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
             return;
           }
@@ -173,7 +173,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, (byte) -90, 0);
             super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-            StripedProgressWidget.b(false);
+            StripedProgressWidget.popSpriteRasterTarget(false);
             DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
             return;
           }
@@ -182,7 +182,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
           return;
         }
@@ -192,7 +192,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
           return;
         }
@@ -202,7 +202,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
           return;
         }
@@ -211,7 +211,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) -90, 0);
           super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
           return;
         }
@@ -220,7 +220,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) -90, 0);
         super.drawWidget(-this.field_m - param0, param1, (byte) 120, -param3 - this.field_q);
-        StripedProgressWidget.b(false);
+        StripedProgressWidget.popSpriteRasterTarget(false);
         DequeWidgetContainer.field_K.drawWithOpacity(param3 + this.field_q, this.field_m + param0, this.field_V);
     }
 

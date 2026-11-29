@@ -106,11 +106,11 @@ final class PowerUpPickup extends MovingTunnelEntity {
               var2.writeInt(-103, RegistrationAgreementPane.field_L);
               SpatialSoundSource.field_u.queueWrite(13, false, var2.payload, 0);
               ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
-              fl.field_a = ri.correctedCurrentTimeMillis(-3) + 30000L;
+              ArchiveTimeoutAndEffectSupport.field_a = ri.correctedCurrentTimeMillis(-3) + 30000L;
             }
             if (ArchiveIndex.field_k == 3) {
               if (SpatialSoundSource.field_u.availableBytes((byte) -109) <= 0) {
-                if (fl.field_a < ri.correctedCurrentTimeMillis(-3)) {
+                if (ArchiveTimeoutAndEffectSupport.field_a < ri.correctedCurrentTimeMillis(-3)) {
                   stackIn_31_0 = ProgressSubmissionRequest.a(-2, (byte) -80);
                   return stackIn_31_0;
                 }
@@ -234,7 +234,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
         FullscreenNoticeType.field_a[mc.field_c] = param2;
         ContentTransitionDialog.field_rb[mc.field_c] = mc.field_c;
         AchievementUnlockEvent.field_n[mc.field_c] = param3;
-        if (cg.field_f > param3) {
+        if (KeyboardIdleAndMenuResources.field_f > param3) {
           ResourceArchive.field_f = param3;
         }
         if (param3 > AgeValidator.field_j) {
@@ -505,7 +505,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                                             if (var4 == 17) {
                                               UiTheme.queueEntityHudMessage(NanoFrameTimer.field_n, (TunnelEntity) (this), 123, true);
                                               param1.field_yb = param1.field_yb + 1;
-                                              d.field_a = d.field_a - 1;
+                                              ArchiveLoadingStateAndAssets.field_a = ArchiveLoadingStateAndAssets.field_a - 1;
                                               this.destroyEntity(10797);
                                             }
                                           }
@@ -619,7 +619,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
 
     final void onExpandingPulseContact(boolean param0, ExpandingPulseProjectile param1) {
         try {
-          param1.c((MovingTunnelEntity) (this), -7442);
+          param1.applyOverlapDamageAndImpulse((MovingTunnelEntity) (this), -7442);
           if (param0) {
             this.field_R = 69;
           }

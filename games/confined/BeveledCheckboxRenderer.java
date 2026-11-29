@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj implements WidgetRenderer {
+final class BeveledCheckboxRenderer implements WidgetRenderer {
     static int[] field_b;
     static String field_c;
     static boolean field_d;
@@ -16,14 +16,14 @@ final class cj implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, RawPcmStream param3, int param4) {
+    final static void rampScaledVolumeAndPan(int param0, int param1, int param2, RawPcmStream param3, int param4) {
         synchronized (param3) {
           param3.setScaledVolumeAndPan(AnimatedStoryPanel.field_i * param0 * CheckboxWidget.field_S >> 11, param4);
           param3.rampScaledVolumeAndPan(param2 * AudioOutput.field_k / param1, 0, 128);
         }
     }
 
-    final static BinaryBitmapFont a(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBitmapFontFromArchives(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         ResourceArchive var6 = null;
         BinaryBitmapFont stackIn_6_0 = null;
@@ -36,7 +36,7 @@ final class cj implements WidgetRenderer {
         try {
           if (param3 != 20748) {
             var6 = (ResourceArchive) null;
-            cj.a(-84, -90, (ResourceArchive) null, -34, (ResourceArchive) null);
+            BeveledCheckboxRenderer.loadBitmapFontFromArchives(-84, -90, (ResourceArchive) null, -34, (ResourceArchive) null);
           }
           if (!mc.decodeSpriteSheetFromArchive(param0, param1, param4, (byte) 119)) {
             return null;
@@ -74,7 +74,7 @@ final class cj implements WidgetRenderer {
         RgbSprite var8 = null;
         try {
           if (param0 >= -97) {
-            cj.clearStaticReferences((byte) -62);
+            BeveledCheckboxRenderer.clearStaticReferences((byte) -62);
           }
           var6_int = param3.field_q + param1;
           var7 = param4 + param3.field_m;

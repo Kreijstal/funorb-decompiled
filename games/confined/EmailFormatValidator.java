@@ -6,7 +6,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static int[] field_h;
     static PcmSample[] field_j;
 
-    final static GameMenuDialog a(int param0, boolean param1, boolean param2, int param3) {
+    final static GameMenuDialog createMainMenu(int param0, boolean param1, boolean param2, int param3) {
         GameMenuOption var8 = null;
         GameMenuOption var9 = null;
         GameMenuDialog var7 = new GameMenuDialog(3);
@@ -31,7 +31,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var5 += 40;
           var7.addOption((byte) -120, var9);
         }
-        GameMenuOption var10 = new GameMenuOption(14, fl.field_b, WidgetAppearance.field_a);
+        GameMenuOption var10 = new GameMenuOption(14, ArchiveTimeoutAndEffectSupport.field_b, WidgetAppearance.field_a);
         var10.field_j = -(var10.field_f / 2) + param0;
         var10.field_b = var5;
         var7.addOption((byte) -111, var10);

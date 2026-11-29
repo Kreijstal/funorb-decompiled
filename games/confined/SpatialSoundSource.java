@@ -18,7 +18,7 @@ class SpatialSoundSource extends IntrusiveNode {
 
     final void queueSpatialSound(int param0) {
         if (!this.field_x) {
-          cb.field_a.addChildStream(this.field_n);
+          GameAudioAndConnectionNotice.field_a.addChildStream(this.field_n);
         }
         this.field_t.field_A.field_z.addLast((IntrusiveNode) (this), (byte) -66);
         if (param0 == 209) {
@@ -131,7 +131,7 @@ class SpatialSoundSource extends IntrusiveNode {
           }
         }
         if (this.field_x) {
-          cb.field_a.addChildStream(this.field_n);
+          GameAudioAndConnectionNotice.field_a.addChildStream(this.field_n);
           this.field_x = false;
         }
         return;
@@ -162,7 +162,7 @@ class SpatialSoundSource extends IntrusiveNode {
           this.unlink(true);
           return;
         }
-        cb.field_a.removeChildStream(this.field_n);
+        GameAudioAndConnectionNotice.field_a.removeChildStream(this.field_n);
         this.unlink(true);
     }
 
@@ -229,7 +229,7 @@ class SpatialSoundSource extends IntrusiveNode {
         if (!this.field_x) {
           return;
         }
-        cb.field_a.addChildStream(this.field_n);
+        GameAudioAndConnectionNotice.field_a.addChildStream(this.field_n);
         this.field_x = false;
     }
 

@@ -42,7 +42,7 @@ final class StripedProgressWidget extends UiWidget {
         this(param0, param1, param2, param3, param4, param5, param6, 8355711 & param5 >> 1, 8355711 & param6 >> 1);
     }
 
-    final static int a(byte param0) {
+    final static int getInterfaceLoadingPercent(byte param0) {
         if (param0 != 109) {
           return 118;
         }
@@ -102,7 +102,7 @@ final class StripedProgressWidget extends UiWidget {
         return 100;
     }
 
-    final static void b(boolean param0) {
+    final static void popSpriteRasterTarget(boolean param0) {
         RasterStateSnapshot var1 = (RasterStateSnapshot) (AccountRequestState.field_b.removeLast((byte) 98));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_P + var7, var6, this.field_P, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_P, var6, this.field_P, var12Lifetime1);
         }
-        StripedProgressWidget.b(false);
+        StripedProgressWidget.popSpriteRasterTarget(false);
         return var14;
     }
 
@@ -215,13 +215,13 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(var6, param3);
           }
           var7 = -39 % ((param0 - 61) / 63);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           if (SoftwareRasterizer.field_c <= this.field_K.field_u + param2) {
             EnemyEnergyBolt.pushSpriteRasterTarget(this.field_L, -8409);
             param1.draw(-this.field_H, 0);
             param1.draw(-this.field_H + this.field_P * 2, 0);
             this.field_U.drawMultiply(0, 0);
-            StripedProgressWidget.b(false);
+            StripedProgressWidget.popSpriteRasterTarget(false);
             this.field_L.draw(param2, param3);
           }
           if (SoftwareRasterizer.field_i >= var5_int - this.field_K.field_u) {
@@ -231,7 +231,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7Lifetime1, 0);
             param1.draw(-var7Lifetime1 + 2 * this.field_P, 0);
             this.field_K.drawMultiply(0, 0);
-            StripedProgressWidget.b(false);
+            StripedProgressWidget.popSpriteRasterTarget(false);
             this.field_L.draw(var5_int - this.field_K.field_u, param3);
             return;
           }
@@ -272,11 +272,11 @@ final class StripedProgressWidget extends UiWidget {
           }
           var4++;
         }
-        StripedProgressWidget.b(false);
+        StripedProgressWidget.popSpriteRasterTarget(false);
         return var3;
     }
 
-    final static void c(boolean param0) {
+    final static void showDisplayNameForm(boolean param0) {
         if (ki.field_c != null) {
           ki.field_c.closeDialog(10);
         }
@@ -297,7 +297,7 @@ final class StripedProgressWidget extends UiWidget {
         if (65536 > this.field_R) {
           TunnelMesh.pushAndIntersectRasterClip((this.field_F * this.field_R >> 16) + var5, this.field_F + var5, var6 + this.field_z, var6, 14907);
           this.drawStripeTexture((byte) 124, this.field_X[1], var5, var6);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
         }
         if (param2 <= 36) {
           this.field_I = -41;

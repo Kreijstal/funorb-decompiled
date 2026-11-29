@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he {
+final class MeshMaterial {
     int field_a;
     static String[] field_b;
     static PcmStreamMixer field_d;
@@ -15,7 +15,7 @@ final class he {
         field_c = null;
         field_d = null;
         if (param0 <= 70) {
-          he.clearStaticReferences((byte) -66);
+          MeshMaterial.clearStaticReferences((byte) -66);
         }
     }
 

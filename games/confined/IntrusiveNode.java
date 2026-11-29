@@ -97,7 +97,7 @@ class IntrusiveNode {
           var13 = new RgbSprite(var5.field_u - 2 * var10Lifetime1, var10Lifetime1);
           var13.bindAsRenderTarget();
           var5.drawOpaque(-var10Lifetime1, 0);
-          StripedProgressWidget.b(false);
+          StripedProgressWidget.popSpriteRasterTarget(false);
           LoginCredentials.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rk.AD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
