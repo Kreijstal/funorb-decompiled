@@ -17,7 +17,7 @@ final class RankingRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void showEmptyLoginForm(int param0) {
         String var2 = (String) null;
         TextLayout.a((String) null, -32082, "");
         int var1 = 51 / ((param0 - 47) / 32);

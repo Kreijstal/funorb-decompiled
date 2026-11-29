@@ -118,7 +118,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param4);
           }
           var11 = (InteractiveWidget) (stackIn_3_0);
-          ld.a(param4.width + (param4.x + param2), param4.x + param2, param1 - (-param4.y - param4.height), param4.y + param1, (byte) -108);
+          DialWidgetRenderer.pushClippedRasterState(param4.width + (param4.x + param2), param4.x + param2, param1 - (-param4.y - param4.height), param4.y + param1, (byte) -108);
           if (param0 < 89) {
             var10 = (Sprite) null;
             this.setIconForAllStates((byte) 52, (Sprite) null);

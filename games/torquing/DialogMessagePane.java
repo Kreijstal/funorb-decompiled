@@ -173,7 +173,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param2);
-          var4.renderer = (WidgetRenderer) ((Object) new rf());
+          var4.renderer = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
           var5 = -2 + this.height;
           this.setBounds((byte) 127, param0, 0, 34 + this.height, this.width);
           var4.setBounds((byte) -42, 7, var5, 30, -14 + this.width);

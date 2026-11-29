@@ -23,7 +23,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(param0 ^ -19, param1) == VerticalCoordinateTextureOperation.field_u) {
-            stackIn_2_0 = oj.field_a;
+            stackIn_2_0 = CheckboxRenderer.field_a;
             return stackIn_2_0;
           }
           if (param0 == -121) {

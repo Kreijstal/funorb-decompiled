@@ -57,14 +57,14 @@ final class ii extends IntrusiveNode {
             RegistrationAgreementPane.drawStartupProgressBar(MeshSlotEffect.getStartupArchiveProgress((byte) 49), RandomLineTextureOperation.field_A, var3_int != 0, (byte) 21, SpriteSampleTextureOperation.getStartupLoadingStatus(-126));
             return;
           }
-          if (!ColorToGrayscaleTextureOperation.b(-109)) {
+          if (!ColorToGrayscaleTextureOperation.hasStartupLogoFinished(-109)) {
             SoftwareRasterizer.clearRaster();
             jf.a(param2 ^ -527, 320, 240);
             ChecksummedPayloadRequest.drawRasterToCanvas(param0, 0, 0, -109);
             return;
           }
           if (CachedTextureProvider.field_i != 0) {
-            ji.a((byte) -99, param0);
+            ji.drawStartupProgressFrame((byte) -99, param0);
             return;
           }
           IntrusiveDequeCursor.a(true, false, param1);

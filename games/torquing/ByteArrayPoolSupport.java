@@ -51,11 +51,11 @@ final class ByteArrayPoolSupport {
           field_b = (AccountRequestState) null;
           if (param1 != 100) {
             if (5000 == param1 &&
-              ok.field_E > 0) {
-              fieldTemp$19 = ok.field_E - 1;
-              ok.field_E = ok.field_E - 1;
+              CheckboxWidget.field_E > 0) {
+              fieldTemp$19 = CheckboxWidget.field_E - 1;
+              CheckboxWidget.field_E = CheckboxWidget.field_E - 1;
               var2_ref_byte__ = ArchiveConnectionProgress.field_b[fieldTemp$19];
-              ArchiveConnectionProgress.field_b[ok.field_E] = null;
+              ArchiveConnectionProgress.field_b[CheckboxWidget.field_E] = null;
               return var2_ref_byte__;
             }
             if (param1 == 30000 &&
@@ -69,8 +69,8 @@ final class ByteArrayPoolSupport {
             if (null == l.field_d) {
               return new byte[param1];
             }
-            for (var2 = 0; rf.field_r.length > var2; var2++) {
-              if (rf.field_r[var2] == param1 &&
+            for (var2 = 0; ThemedButtonRenderer.field_r.length > var2; var2++) {
+              if (ThemedButtonRenderer.field_r[var2] == param1 &&
                 ke.field_a[var2] > 0) {
                 dupTemp$21 = ke.field_a[var2] - 1;
                 arrayValue$22 = l.field_d[var2];
@@ -90,11 +90,11 @@ final class ByteArrayPoolSupport {
             return var2_ref_byte__Lifetime5;
           }
           if (5000 == param1 &&
-            ok.field_E > 0) {
-            fieldTemp$14 = ok.field_E - 1;
-            ok.field_E = ok.field_E - 1;
+            CheckboxWidget.field_E > 0) {
+            fieldTemp$14 = CheckboxWidget.field_E - 1;
+            CheckboxWidget.field_E = CheckboxWidget.field_E - 1;
             var2_ref_byte__Lifetime6 = ArchiveConnectionProgress.field_b[fieldTemp$14];
-            ArchiveConnectionProgress.field_b[ok.field_E] = null;
+            ArchiveConnectionProgress.field_b[CheckboxWidget.field_E] = null;
             return var2_ref_byte__Lifetime6;
           }
           if (param1 == 30000 &&
@@ -108,8 +108,8 @@ final class ByteArrayPoolSupport {
           if (null == l.field_d) {
             return new byte[param1];
           }
-          for (var2Lifetime4 = 0; rf.field_r.length > var2Lifetime4; var2Lifetime4++) {
-            if (rf.field_r[var2Lifetime4] == param1 &&
+          for (var2Lifetime4 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime4; var2Lifetime4++) {
+            if (ThemedButtonRenderer.field_r[var2Lifetime4] == param1 &&
               ke.field_a[var2Lifetime4] > 0) {
               dupTemp$16 = ke.field_a[var2Lifetime4] - 1;
               arrayValue$17 = l.field_d[var2Lifetime4];
@@ -134,8 +134,8 @@ final class ByteArrayPoolSupport {
             if (null == l.field_d) {
               return new byte[param1];
             }
-            for (var2Lifetime1 = 0; rf.field_r.length > var2Lifetime1; var2Lifetime1++) {
-              if (rf.field_r[var2Lifetime1] == param1 &&
+            for (var2Lifetime1 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime1; var2Lifetime1++) {
+              if (ThemedButtonRenderer.field_r[var2Lifetime1] == param1 &&
                 ke.field_a[var2Lifetime1] > 0) {
                 dupTemp$3 = ke.field_a[var2Lifetime1] - 1;
                 arrayValue$4 = l.field_d[var2Lifetime1];
@@ -157,8 +157,8 @@ final class ByteArrayPoolSupport {
           if (null == l.field_d) {
             return new byte[param1];
           }
-          for (var2Lifetime1Lifetime1 = 0; rf.field_r.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
-            if (rf.field_r[var2Lifetime1Lifetime1] == param1 &&
+          for (var2Lifetime1Lifetime1 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
+            if (ThemedButtonRenderer.field_r[var2Lifetime1Lifetime1] == param1 &&
               ke.field_a[var2Lifetime1Lifetime1] > 0) {
               dupTemp$6 = ke.field_a[var2Lifetime1Lifetime1] - 1;
               arrayValue$7 = l.field_d[var2Lifetime1Lifetime1];
@@ -170,19 +170,19 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (ok.field_E > 0) {
-          fieldTemp$13 = ok.field_E - 1;
-          ok.field_E = ok.field_E - 1;
+        if (CheckboxWidget.field_E > 0) {
+          fieldTemp$13 = CheckboxWidget.field_E - 1;
+          CheckboxWidget.field_E = CheckboxWidget.field_E - 1;
           var2_ref_byte__Lifetime3 = ArchiveConnectionProgress.field_b[fieldTemp$13];
-          ArchiveConnectionProgress.field_b[ok.field_E] = null;
+          ArchiveConnectionProgress.field_b[CheckboxWidget.field_E] = null;
           return var2_ref_byte__Lifetime3;
         }
         if (param1 != 30000) {
           if (null == l.field_d) {
             return new byte[param1];
           }
-          for (var2Lifetime2 = 0; rf.field_r.length > var2Lifetime2; var2Lifetime2++) {
-            if (rf.field_r[var2Lifetime2] == param1 &&
+          for (var2Lifetime2 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime2; var2Lifetime2++) {
+            if (ThemedButtonRenderer.field_r[var2Lifetime2] == param1 &&
               ke.field_a[var2Lifetime2] > 0) {
               dupTemp$8 = ke.field_a[var2Lifetime2] - 1;
               arrayValue$9 = l.field_d[var2Lifetime2];
@@ -202,8 +202,8 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime4;
         }
         if (null != l.field_d) {
-          for (var2Lifetime3 = 0; rf.field_r.length > var2Lifetime3; var2Lifetime3++) {
-            if (rf.field_r[var2Lifetime3] == param1 &&
+          for (var2Lifetime3 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime3; var2Lifetime3++) {
+            if (ThemedButtonRenderer.field_r[var2Lifetime3] == param1 &&
               ke.field_a[var2Lifetime3] > 0) {
               dupTemp$10 = ke.field_a[var2Lifetime3] - 1;
               arrayValue$11 = l.field_d[var2Lifetime3];

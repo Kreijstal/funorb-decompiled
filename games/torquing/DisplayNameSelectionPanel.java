@@ -73,7 +73,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             this.updatePointer(-56, (UiWidget) null, 62, 24);
           }
           if (this.field_E == param1) {
-            RankingRequest.a(6);
+            RankingRequest.showEmptyLoginForm(6);
             return;
           }
           if (this.field_B != param1) {
@@ -216,9 +216,9 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_H.field_n = HighscoreRetrySupport.field_d;
         this.field_H.setFieldValidator(new AccountNameAvailabilityValidator(this.field_H), 83);
         this.field_B.field_x = false;
-        this.field_B.renderer = (WidgetRenderer) ((Object) new rf());
+        this.field_B.renderer = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
         this.field_E.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
-        this.field_H.renderer = (WidgetRenderer) ((Object) new ig(10000536));
+        this.field_H.renderer = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;

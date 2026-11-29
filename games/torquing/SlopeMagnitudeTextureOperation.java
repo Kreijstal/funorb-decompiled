@@ -179,21 +179,21 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var12 = new Sprite(195, 221);
             var6 = var12.field_s / 2;
             var12.bindAsRenderTarget();
-            TrackerModule.field_O.drawCentred(ff.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, eo.field_c), var6, 40, 16777215, -1);
-            DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, ProceduralTextureGraph.field_r), var6, 60, 16777215, -1);
-            TrackerModule.field_O.drawCentred(ff.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, IndexedSpriteLayer.field_c), var6, 110, 16777215, -1);
-            DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, TiledSpriteTextureOperation.field_B), var6, 130, 16777215, -1);
-            TrackerModule.field_O.drawCentred(rn.field_a, var6, 180, 16777215, -1);
+            TrackerModule.field_O.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, eo.field_c), var6, 40, 16777215, -1);
+            DelayedPcmStream.field_o.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, ProceduralTextureGraph.field_r), var6, 60, 16777215, -1);
+            TrackerModule.field_O.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, IndexedSpriteLayer.field_c), var6, 110, 16777215, -1);
+            DelayedPcmStream.field_o.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, TiledSpriteTextureOperation.field_B), var6, 130, 16777215, -1);
+            TrackerModule.field_O.drawCentred(SliderScaleRenderer.field_a, var6, 180, 16777215, -1);
             DelayedPcmStream.field_o.drawCentred(ii.field_o, var6, 200, 16777215, -1);
             MandelbrotTextureOperation.expandSpriteOutline(0, false, var12, var12.field_t, var12.field_s, 1, 0, 3);
             mk.field_a.bindAsRenderTarget();
             var12.draw(18 - mk.field_a.field_v, -mk.field_a.field_r + 241);
-            for (var7 = 0; ik.field_k.length > var7; var7++) {
+            for (var7 = 0; ScrollingCircleCluster.field_k.length > var7; var7++) {
               ModalDialogHost.field_H[var7].bindAsRenderTarget();
-              DelayedPcmStream.field_o.drawParagraph(ik.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, fa.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
+              DelayedPcmStream.field_o.drawParagraph(ScrollingCircleCluster.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, fa.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
               MandelbrotTextureOperation.expandSpriteOutline(0, false, ModalDialogHost.field_H[var7], ModalDialogHost.field_H[var7].field_t, ModalDialogHost.field_H[var7].field_s, 1, 0, 3);
             }
-            ik.field_k = null;
+            ScrollingCircleCluster.field_k = null;
             RandomAccessCacheFile.field_f = UnderlinedTextRenderer.field_e.copy();
             RandomAccessCacheFile.field_f.bindAsRenderTarget();
             TextLineMetrics.a(SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_d / 3, 0, (byte) 16, 64, 0);
@@ -217,7 +217,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var2Lifetime1 = SoftwareRasterizer.field_j;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(HslAdjustTextureOperation.field_w);
-            var14 = ff.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, HighscoreSubmission.field_t);
+            var14 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, HighscoreSubmission.field_t);
             var5 = TrackerModule.field_O.maxLineWidth(var14, WidgetContainer.field_x);
             var6Lifetime1 = TrackerModule.field_O.textHeight(var14, WidgetContainer.field_x, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
             var7Lifetime1 = (-var5 + WidgetContainer.field_x) / 2 + EmailAvailabilityRequest.field_d;
@@ -277,15 +277,15 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
           }
-          if (null != hf.field_a &&
+          if (null != AccountNameNormalizer.field_a &&
             DelayedPcmStream.field_o != null) {
             var29 = SoftwareRasterizer.field_e;
             var2Lifetime2 = SoftwareRasterizer.field_j;
             var3Lifetime2 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(HslAdjustTextureOperation.field_w);
             var16 = new Sprite(412, 43);
-            var5_ref_String = ff.substituteIndexedPlaceholders(new String[]{hf.field_a}, 0, DiskCacheWorker.field_d);
-            hf.field_a = null;
+            var5_ref_String = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{AccountNameNormalizer.field_a}, 0, DiskCacheWorker.field_d);
+            AccountNameNormalizer.field_a = null;
             var16.bindAsRenderTarget();
             DelayedPcmStream.field_o.drawParagraph(var5_ref_String, 3, 3, var16.field_s - 6, -6 + var16.field_t, 16777215, -1, 0, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
             MandelbrotTextureOperation.expandSpriteOutline(0, false, var16, var16.field_t, var16.field_s, 1, 0, 3);

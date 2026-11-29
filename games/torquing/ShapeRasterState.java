@@ -38,7 +38,7 @@ final class ShapeRasterState {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findOverlayOptionAt(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -62,7 +62,7 @@ final class ShapeRasterState {
               var6 = MenuScreen.measureMenuText(true, -90, NormalMapTextureOperation.field_z[var3_int]);
               var4 = var4 + WidgetContainer.field_z;
               var7 = -(var6 >> 1) + CrossedWaveMaskTextureOperation.field_A;
-              if (l.a((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (aq.field_b << 1) + var6, var7 - aq.field_b, var4)) {
+              if (l.containsPointInRectangle((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (aq.field_b << 1) + var6, var7 - aq.field_b, var4)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;
               }

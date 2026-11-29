@@ -54,7 +54,7 @@ final class EmailValidationError {
     }
 
     final static void pushRasterState(byte param0) {
-        RasterState var1 = (RasterState) (rf.field_t.removeFirst((byte) -77));
+        RasterState var1 = (RasterState) (ThemedButtonRenderer.field_t.removeFirst((byte) -77));
         if (param0 >= -42) {
           EmailValidationError.clearStaticReferences(false);
         }

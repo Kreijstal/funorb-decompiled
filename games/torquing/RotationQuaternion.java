@@ -125,20 +125,20 @@ final class RotationQuaternion {
     final static void tickQueuedNotifications(int param0) {
         int incrementValue$1 = 0;
         int var1_int = 0;
-        ik var2 = null;
+        ScrollingCircleCluster var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var3 = Torquing.field_u;
         try {
           var1_int = 0;
-          var2 = (ik) (StandardContentDialog.field_Y.beginBackward(param0));
+          var2 = (ScrollingCircleCluster) (StandardContentDialog.field_Y.beginBackward(param0));
           while (var2 != null) {
-            var2.a(-2857);
+            var2.advanceScrollPosition(-2857);
             if (!var2.isLinked(17)) {
               var1_int++;
             }
-            var2 = (ik) (StandardContentDialog.field_Y.nextBackward(-24059));
+            var2 = (ScrollingCircleCluster) (StandardContentDialog.field_Y.nextBackward(-24059));
           }
           while (true) {
             incrementValue$1 = var1_int;

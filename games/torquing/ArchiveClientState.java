@@ -17,7 +17,7 @@ final class ArchiveClientState {
         }
         Js5Transport.field_n = new String[]{CrossedWaveMaskTextureOperation.field_x, to.field_r, PolarDisplacementTextureOperation.field_u, bq.field_b, w.field_gb, nc.field_b, TextureMetadata.field_f, bl.field_e};
         if (param0 < -21) {
-          NodeHashTableIterator.field_a = new String[]{ld.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
+          NodeHashTableIterator.field_a = new String[]{DialWidgetRenderer.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
           GrowableIntArray.field_d[2] = ai.field_m;
           GrowableIntArray.field_d[0] = ae.field_lb;
           GrowableIntArray.field_d[1] = qe.field_a;
@@ -59,7 +59,7 @@ final class ArchiveClientState {
           return;
         }
         field_c = (Js5Transport) null;
-        NodeHashTableIterator.field_a = new String[]{ld.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
+        NodeHashTableIterator.field_a = new String[]{DialWidgetRenderer.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
         GrowableIntArray.field_d[2] = ai.field_m;
         GrowableIntArray.field_d[0] = ae.field_lb;
         GrowableIntArray.field_d[1] = qe.field_a;

@@ -149,7 +149,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
         var5 = Torquing.field_u;
         try {
           NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E + 65536;
-          while (65536 <= rn.a(NameSuggestionsPanel.field_E, (byte) -18, CachedTextureProvider.field_k)) {
+          while (65536 <= SliderScaleRenderer.multiplyFixed16(NameSuggestionsPanel.field_E, (byte) -18, CachedTextureProvider.field_k)) {
             NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E - CachedTextureProvider.field_k;
             ke.field_c = ke.field_c + 1;
           }

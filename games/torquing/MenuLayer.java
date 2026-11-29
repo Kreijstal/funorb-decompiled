@@ -25,7 +25,7 @@ abstract class MenuLayer {
           if (!param0) {
             MenuLayer.clearDeclaredStaticReferences(-61);
           }
-          ff.field_c.bindAsRenderTarget();
+          LocalizedTextFormatter.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           RasterStateSupport.popRasterState(126);
         } catch (RuntimeException runtimeException) {

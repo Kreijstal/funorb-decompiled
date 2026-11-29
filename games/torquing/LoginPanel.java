@@ -79,7 +79,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        rf var6 = null;
+        ThemedButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -122,9 +122,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_B = new InteractiveWidget(PolygonShadowCaster.field_q, (WidgetEventListener) null);
             this.field_C.field_x = false;
           }
-          this.field_C.renderer = (WidgetRenderer) ((Object) new ig(10000536));
+          this.field_C.renderer = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
           this.field_L.renderer = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
-          var6 = new rf();
+          var6 = new ThemedButtonRenderer();
           this.field_K.renderer = (WidgetRenderer) ((Object) var6);
           if (null != this.field_B) {
             this.field_B.renderer = (WidgetRenderer) ((Object) var6);

@@ -162,7 +162,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               ViewportSizingController.openRegistrationPanel(11);
             }
           } else {
-            RankingRequest.a(9);
+            RankingRequest.showEmptyLoginForm(9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -184,7 +184,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_C = new InteractiveWidget(CubicCurveRasterizer.field_e, (WidgetEventListener) null);
         this.field_D = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(FrameTimer.field_c, (WidgetEventListener) null);
-        rf var1 = new rf();
+        ThemedButtonRenderer var1 = new ThemedButtonRenderer();
         this.field_C.renderer = (WidgetRenderer) ((Object) var1);
         this.field_D.renderer = (WidgetRenderer) ((Object) var1);
         this.field_B.renderer = (WidgetRenderer) ((Object) var1);

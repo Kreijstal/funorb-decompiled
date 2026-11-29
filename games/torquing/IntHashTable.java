@@ -68,7 +68,7 @@ final class IntHashTable {
               var6_intLifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != var6_intLifetime1) {
                 oo.field_a = -1;
-                ef.field_a = ld.field_e;
+                ef.field_a = DialWidgetRenderer.field_e;
                 fa.field_e = var6_intLifetime1;
               }
               if (0 == var6_intLifetime1 ||
@@ -98,7 +98,7 @@ final class IntHashTable {
                   stackIn_51_0 = var6_intLifetime2;
                   return stackIn_51_0;
                 }
-                ef.field_a = ld.field_e;
+                ef.field_a = DialWidgetRenderer.field_e;
                 oo.field_a = -1;
                 if (var9 != 0) {
                   ef.field_a = QuickChatPhrase.field_t;
@@ -147,7 +147,7 @@ final class IntHashTable {
               }
               if (decompiledFrameCompleted0) {
                 IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 126);
-                AchievementUnlockEvent.field_j = hf.a((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
+                AchievementUnlockEvent.field_j = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
                 pa.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
                 ef.field_a = w.field_cb;
               }
@@ -207,7 +207,7 @@ final class IntHashTable {
               stackIn_118_0 = fa.field_e;
               return stackIn_118_0;
             }
-            if (ld.field_e == ef.field_a &&
+            if (DialWidgetRenderer.field_e == ef.field_a &&
               ah.a(2)) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               if (7 == fa.field_e &&
@@ -490,7 +490,7 @@ final class IntHashTable {
                 var24 = param0.field_K[var23];
                 var25 = param0.field_D[var23];
                 var26 = param0.field_n[var23];
-                ok.field_D[var23] = var9 + (var18 * var26 + (var12 * var24 + var15 * var25) >> 16);
+                CheckboxWidget.field_D[var23] = var9 + (var18 * var26 + (var12 * var24 + var15 * var25) >> 16);
                 ColorGradientTextureOperation.field_s[var23] = var10 + (var16 * var25 + (var24 * var13 + var19 * var26) >> 16);
                 TooltipPanel.field_r[var23] = (var26 * var20 + var25 * var17 + var14 * var24 >> 16) + var11;
                 var23++;
@@ -701,7 +701,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(boolean param0, String param1, boolean param2, int param3) {
+    final static void showLoginForm(boolean param0, String param1, boolean param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -710,7 +710,7 @@ final class IntHashTable {
         try {
           km.a(30);
           DialogHostState.field_a.closeAllDialogs(63);
-          TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, ff.field_a, param0, param2);
+          TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, LocalizedTextFormatter.field_a, param0, param2);
           if (param3 != 4805) {
             IntHashTable.projectMeshAndBucketFaces((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }

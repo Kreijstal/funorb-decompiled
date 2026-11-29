@@ -346,11 +346,11 @@ final class ArchiveLoadProgress {
           if (decompiledSharedTail0) {
             bh.field_a = ByteArrayPoolSupport.field_b;
             SpriteBase.field_i = param3;
-            rf.field_u = param6;
+            ThemedButtonRenderer.field_u = param6;
             ol.field_a = param5;
             ShapeLineRasterizer.field_d = param2;
             on.field_d = param1;
-            ua.field_b = null;
+            FullscreenOverlayInput.field_b = null;
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

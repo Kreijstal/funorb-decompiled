@@ -81,7 +81,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (param1 != -25960) {
             AlphaWidgetContainer.clearStaticReferences((byte) -70);
           }
-          stackIn_6_0 = rf.buildDecodedIndexedSprites((byte) 66);
+          stackIn_6_0 = ThemedButtonRenderer.buildDecodedIndexedSprites((byte) 66);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

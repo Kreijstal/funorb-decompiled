@@ -41,7 +41,7 @@ final class DottedFocusRenderer implements WidgetRenderer {
           if (param0 < 89) {
             DottedFocusRenderer.allocateAchievementStatistics((byte) -45);
           }
-          EditableTextField.a(var7, var6_int, param4.height, param4.width, false);
+          EditableTextField.drawInsetGradientBorder(var7, var6_int, param4.height, param4.width, false);
           var8 = AlternateUsernameLoginCredentials.field_h[1];
           if (param4 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param4)).field_A) {

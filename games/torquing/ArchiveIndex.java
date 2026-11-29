@@ -102,7 +102,7 @@ final class ArchiveIndex {
             field_k = (String[]) null;
           }
           while (RasterStateSupport.field_b.length > var1_int) {
-            if (rn.field_e == RasterStateSupport.field_b[var1_int]) {
+            if (SliderScaleRenderer.field_e == RasterStateSupport.field_b[var1_int]) {
               RasterStateSupport.field_b[var1_int] = TextureMetadata.field_i;
             }
             var1_int++;

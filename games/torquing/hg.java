@@ -126,7 +126,7 @@ final class hg {
           }
           var2Lifetime1 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 117, "benefits_6worlds");
           if (var2Lifetime1 != null) {
-            ld.field_b = SecondaryNodeDeque.a(var2Lifetime1, false);
+            DialWidgetRenderer.field_b = SecondaryNodeDeque.a(var2Lifetime1, false);
           }
           var2Lifetime2 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -25, "benefits_30levels");
           if (null != var2Lifetime2) {

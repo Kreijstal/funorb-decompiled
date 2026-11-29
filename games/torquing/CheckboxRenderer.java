@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oj implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_b;
     private int field_e;
     private int field_n;
@@ -28,14 +28,14 @@ final class oj implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ok var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param4 instanceof ok) {
+          if (param4 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param4);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (ok) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param3 = param3 & var11.field_x;
           }
@@ -137,8 +137,8 @@ final class oj implements WidgetRenderer {
               if (var23 != 0) {
                 cd.a(var30, -19729, 1);
                 var24 = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                oj.a(param0, param1, param2, param3, true, param6, var24, param7, param5, param9);
-                oj.a(param0, param1, -param2 + 3, param3, true, param8, var24, param7, param6, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, param6, var24, param7, param5, param9);
+                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, true, param8, var24, param7, param6, param9);
               } else {
                 var24 = -1;
                 if ((2 & param0) != 0) {
@@ -178,11 +178,11 @@ final class oj implements WidgetRenderer {
               if (var23 != 0) {
                 cd.a(var30, -19729, 1);
                 var25 = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                oj.a(param0, param1, param2, param3, true, var25, var24, param7, param8, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, var25, var24, param7, param8, param9);
                 DefaultTextWidgetRenderer.a(param6, 5265, var24, var25, param5, param9, param7, param1, param0);
               } else {
-                oj.a(param0, param1, param2, param3, true, param5, param6, param7, var24, param9);
-                oj.a(param0, param1, -param2 + 3, param3, param4, param5, var24, param7, param8, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, param6, param7, var24, param9);
+                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, param4, param5, var24, param7, param8, param9);
               }
             }
           } else {
@@ -190,27 +190,27 @@ final class oj implements WidgetRenderer {
             var24 = var30.findOrAddVertex((var12 + var11) / 2, (var15 + var14) / 2, (var17 + var18) / 2);
             if (var22 == 0) {
               if (var23 == 0) {
-                oj.a(param0, param1, param2, param3, true, param5, var24, param7, param8, param9);
-                oj.a(param0, param1, -param2 + 3, param3, true, var24, param6, param7, param8, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, var24, param7, param8, param9);
+                CheckboxRenderer.a(param0, param1, -param2 + 3, param3, true, var24, param6, param7, param8, param9);
               } else {
                 cd.a(var30, -19729, 1);
                 var25 = var30.findOrAddVertex((var11 + var13) / 2, (var14 + var16) / 2, (var17 + var19) / 2);
-                oj.a(param0, param1, param2, param3, true, param5, var24, param7, var25, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, param5, var24, param7, var25, param9);
                 DefaultTextWidgetRenderer.a(var25, 5265, var24, param6, param8, param9, param7, param1, param0);
               }
             } else {
               cd.a(var30, -19729, 1);
               var25 = var30.findOrAddVertex((var13 + var12) / 2, (var15 + var16) / 2, (var19 + var18) / 2);
               if (var23 == 0) {
-                oj.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
                 DefaultTextWidgetRenderer.a(var24, 5265, var25, param8, param5, param9, param7, param1, param0);
               } else {
                 cd.a(var30, -19729, 1);
                 var26_int = var30.findOrAddVertex((var13 + var11) / 2, (var16 + var14) / 2, (var17 + var19) / 2);
-                oj.a(param0, param1, param2, param3, param4, param5, var24, param7, var26_int, param9);
-                oj.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
-                oj.a(param0, param1, param2, param3, true, var25, param8, param7, var26_int, param9);
-                oj.a(param0, param1, 3 - param2, param3, param4, var25, var26_int, param7, var24, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, param4, param5, var24, param7, var26_int, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, var24, param6, param7, var25, param9);
+                CheckboxRenderer.a(param0, param1, param2, param3, true, var25, param8, param7, var26_int, param9);
+                CheckboxRenderer.a(param0, param1, 3 - param2, param3, param4, var25, var26_int, param7, var24, param9);
               }
             }
           }
@@ -237,7 +237,7 @@ final class oj implements WidgetRenderer {
         field_l = null;
     }
 
-    oj(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_m = 1;
         this.field_h = 1;
         try {

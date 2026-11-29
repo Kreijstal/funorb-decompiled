@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ik extends IntrusiveNode {
+final class ScrollingCircleCluster extends IntrusiveNode {
     private int field_q;
     int[] field_s;
     int field_r;
@@ -15,7 +15,7 @@ final class ik extends IntrusiveNode {
     Sprite field_j;
     int field_n;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, byte param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -64,7 +64,7 @@ final class ik extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void rasterizeCircleCluster(int param0, boolean param1) {
         int var7 = 0;
         int var11 = 0;
         int stackIn_23_0 = 0;
@@ -123,12 +123,12 @@ final class ik extends IntrusiveNode {
         }
         this.field_p = param0;
         if (param1) {
-          ik.clearStaticReferences((byte) 45);
+          ScrollingCircleCluster.clearStaticReferences((byte) 45);
         }
         SoftwareRasterizer.setRasterBuffer(var16, var8Lifetime1, var9Lifetime1);
     }
 
-    final void a(int param0) {
+    final void advanceScrollPosition(int param0) {
         int var2;
         this.field_l = this.field_l + this.field_q;
         var2 = this.field_l >> 2;
@@ -155,7 +155,7 @@ final class ik extends IntrusiveNode {
         field_k = null;
     }
 
-    ik(int param0, int param1) {
+    ScrollingCircleCluster(int param0, int param1) {
         int var5 = 0;
         int var6 = 0;
         int var8 = 0;

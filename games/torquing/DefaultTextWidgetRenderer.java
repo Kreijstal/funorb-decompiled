@@ -114,8 +114,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             DefaultTextWidgetRenderer.a(var28Lifetime1, 5265, var27Lifetime1, param2, param3, param5, param6, param7, param8);
             return;
           }
-          oj.a(param8, param7, 2, true, true, param4, param0, param6, param2, param5);
-          oj.a(param8, param7, 1, true, true, param2, param3, param6, param4, param5);
+          CheckboxRenderer.a(param8, param7, 2, true, true, param4, param0, param6, param2, param5);
+          CheckboxRenderer.a(param8, param7, 1, true, true, param2, param3, param6, param4, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -196,7 +196,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var8.field_a;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            ld.a(param1.width + (param0 + param1.x), param0 + param1.x, param1.height + param4 + param1.y, param1.y + param4, (byte) -116);
+            DialWidgetRenderer.pushClippedRasterState(param1.width + (param0 + param1.x), param0 + param1.x, param1.height + param4 + param1.y, param1.y + param4, (byte) -116);
             ah.field_c.drawThemeDivider(var11, var12, false, var10, this.field_j, var10);
             RasterStateSupport.popRasterState(126);
           }
@@ -402,7 +402,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = Torquing.field_u;
         try {
-          ld.a(param1.width + (param1.x + param2), param2 + param1.x, param5 + param1.y + param1.height, param1.y + param5, (byte) -105);
+          DialWidgetRenderer.pushClippedRasterState(param1.width + (param1.x + param2), param2 + param1.x, param5 + param1.y + param1.height, param1.y + param5, (byte) -105);
           if (param0 != -2) {
             field_d = (int[]) null;
           }
@@ -583,7 +583,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           var10 = var18.getLineIndexForTextOffset(var8, (byte) 110);
           var11 = var18.getLineIndexForTextOffset(var9, (byte) 110);
-          ld.a(param5.width + (param5.x + param0), param5.x + param0, param5.height + param5.y + param4, param4 + param5.y, (byte) -97);
+          DialWidgetRenderer.pushClippedRasterState(param5.width + (param5.x + param0), param5.x + param0, param5.height + param5.y + param4, param4 + param5.y, (byte) -97);
           for (var12 = var10; var11 >= var12; var12++) {
             var13 = var17.field_c[var12];
             if (var12 == var10) {

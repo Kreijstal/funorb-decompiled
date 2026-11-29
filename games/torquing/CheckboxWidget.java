@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static int[] field_D;
     static int field_E;
     static int[] field_C;
 
-    final static BinaryBitmapFont a(IndexedSprite[] param0, int param1, byte[] param2) {
+    final static BinaryBitmapFont buildIndexedGlyphFont(IndexedSprite[] param0, int param1, byte[] param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
@@ -41,7 +41,7 @@ final class ok extends InteractiveWidget {
           }
           if (param1 != 256) {
             var10 = (java.math.BigInteger) null;
-            ok.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -16);
+            CheckboxWidget.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -16);
           }
           var17 = new int[256];
           var12 = var17;
@@ -94,7 +94,7 @@ final class ok extends InteractiveWidget {
         field_D = null;
     }
 
-    private ok(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.renderer = ah.field_c.field_i;
@@ -106,7 +106,7 @@ final class ok extends InteractiveWidget {
     final static void a(byte param0) {
         if (param0 >= -81) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          ok.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -34);
+          CheckboxWidget.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -34);
         }
         if (ImageProducerRasterBuffer.field_i == 3) {
           de.field_c[4] = de.field_c[4] - 5;
@@ -116,7 +116,7 @@ final class ok extends InteractiveWidget {
     final static void a(PacketBuffer param0, java.math.BigInteger param1, PacketBuffer param2, java.math.BigInteger param3, int param4) {
         try {
           if (param4 != -4) {
-            ok.clearDeclaredStaticReferences(-30);
+            CheckboxWidget.clearDeclaredStaticReferences(-30);
           }
           CachedTextureProvider.writeHybridEncryptedPayload((byte) 20, param2, param3, param1, param0.position, param0.payload, 0);
         } catch (RuntimeException runtimeException) {
@@ -124,7 +124,7 @@ final class ok extends InteractiveWidget {
         }
     }
 
-    ok(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_A = param2 ? true : false;
@@ -138,7 +138,7 @@ final class ok extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, param3);
     }
 
-    private ok(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, ah.field_c.field_k, param1);
         try {
           this.renderer = ah.field_c.field_i;

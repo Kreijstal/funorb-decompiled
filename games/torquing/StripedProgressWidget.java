@@ -253,7 +253,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Torquing.field_u;
         try {
           var5_int = param0 + this.width;
-          ld.a(var5_int - this.field_E.field_s, param0 + this.field_E.field_s, this.height + param3, param3, (byte) -99);
+          DialWidgetRenderer.pushClippedRasterState(var5_int - this.field_E.field_s, param0 + this.field_E.field_s, this.height + param3, param3, (byte) -99);
           var6 = param0 - this.field_x;
           if (param2 <= 105) {
             this.field_C = (Sprite[]) null;
@@ -327,7 +327,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.y + param2;
         this.drawStripeTexture(var5, this.field_C[0], (byte) 125, var6);
         if (this.field_L < 65536) {
-          ld.a(this.width + var5, var5 + (this.width * this.field_L >> 16), this.height + var6, var6, (byte) -98);
+          DialWidgetRenderer.pushClippedRasterState(this.width + var5, var5 + (this.width * this.field_L >> 16), this.height + var6, var6, (byte) -98);
           this.drawStripeTexture(var5, this.field_C[1], (byte) 124, var6);
           RasterStateSupport.popRasterState(125);
         }

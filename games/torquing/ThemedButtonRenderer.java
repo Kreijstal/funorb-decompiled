@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf extends DefaultTextWidgetRenderer {
+final class ThemedButtonRenderer extends DefaultTextWidgetRenderer {
     static int[][] field_q;
     private int field_y;
     static boolean[] field_x;
@@ -93,7 +93,7 @@ final class rf extends DefaultTextWidgetRenderer {
         field_u = null;
     }
 
-    final static int a(String[] args, BitmapFont param1, int param2, int param3, String param4) {
+    final static int wrapTextToBalancedLines(String[] args, BitmapFont param1, int param2, int param3, String param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -189,11 +189,11 @@ final class rf extends DefaultTextWidgetRenderer {
         }
     }
 
-    public rf() {
+    public ThemedButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    final static void a(int param0, int param1) {
+    final static void applyPackedChatFilters(int param0, int param1) {
         if (param1 <= 35) {
           field_r = (int[]) null;
         }
@@ -211,7 +211,7 @@ final class rf extends DefaultTextWidgetRenderer {
         }
     }
 
-    private rf(int param0, int param1, int param2) {
+    private ThemedButtonRenderer(int param0, int param1, int param2) {
         this.field_s = TranslucentSpriteLayer.field_g;
         this.field_y = param2;
         this.field_v = param1;

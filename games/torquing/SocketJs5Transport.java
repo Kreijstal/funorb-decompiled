@@ -2146,7 +2146,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_invalidage");
                 if (var2 != null) {
-                  oj.field_a = SecondaryNodeDeque.a(var2, false);
+                  CheckboxRenderer.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_yearrange");
                 if (var2 != null) {
@@ -3240,7 +3240,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_exclusive_1");
                 if (null != var2) {
-                  rn.field_a = SecondaryNodeDeque.a(var2, false);
+                  SliderScaleRenderer.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_exclusive_2");
                 if (null != var2) {

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf {
+final class AccountNameNormalizer {
     static String field_a;
     static double[] field_b;
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeAccountName(CharSequence param0, int param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;
@@ -56,7 +56,7 @@ final class hf {
           }
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
-            if (ik.a((char) var7, (byte) -46)) {
+            if (ScrollingCircleCluster.isAllowedDisplayNameCharacter((char) var7, (byte) -46)) {
               var8 = ClientException.normalizeAccountNameCharacter((byte) 63, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);
@@ -81,14 +81,14 @@ final class hf {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 12) {
           field_b = null;
           field_a = null;
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        hf.a((CharSequence) null, 79);
+        AccountNameNormalizer.normalizeAccountName((CharSequence) null, 79);
         field_b = null;
         field_a = null;
     }

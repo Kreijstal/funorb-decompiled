@@ -17,7 +17,7 @@ final class PerlinNoiseTextureOperation extends TextureOperation {
 
     final static void a(int param0, String param1, Sprite param2) {
         try {
-          hf.field_a = param1;
+          AccountNameNormalizer.field_a = param1;
           if (param0 >= -43) {
             Sprite var4 = (Sprite) null;
             PerlinNoiseTextureOperation.a(87, (String) null, (Sprite) null);

@@ -107,7 +107,7 @@ public final class Torquing extends NetworkGameClient {
           GameKeyHandler.clearStaticReferences(-51);
           ke.clearStaticReferences(-18242);
           vi.clearStaticReferences();
-          ua.a(param0 - 10);
+          FullscreenOverlayInput.clearStaticReferences(param0 - 10);
           MenuTransitionSupport.resetStaticState(param0 - 4);
           ClientException.resetStaticState(2712);
           MouseInputHandler.a(18133);
@@ -122,7 +122,7 @@ public final class Torquing extends NetworkGameClient {
           RankingRequestWriter.clearStaticReferences(16720);
           SpriteSheetDecoder.a((byte) 81);
           dj.clearStaticReferences((byte) -62);
-          ff.clearStaticReferences(-61);
+          LocalizedTextFormatter.clearStaticReferences(-61);
           aq.clearStaticReferences(1);
           bq.clearStaticReferences((byte) 74);
           ChatMessage.clearStaticReferences(2);
@@ -204,7 +204,7 @@ public final class Torquing extends NetworkGameClient {
           de.clearStaticReferences((byte) 113);
           TranslucentSpriteLayer.clearStaticReferences(12949);
           MeshSlotEffect.clearStaticReferences((byte) -64);
-          ik.clearStaticReferences((byte) 59);
+          ScrollingCircleCluster.clearStaticReferences((byte) 59);
           ji.clearStaticReferences(param0 - 101);
           ProceduralTextureArchive.clearStaticReferences((byte) -98);
           LruNodeCache.clearStaticReferences(1);
@@ -215,7 +215,7 @@ public final class Torquing extends NetworkGameClient {
           VorbisFloor.clearStaticReferences();
           TrackerModule.clearStaticReferences(param0 - 128);
           pn.clearStaticReferences(92);
-          hf.a(param0 ^ 8);
+          AccountNameNormalizer.clearStaticReferences(param0 ^ 8);
           DualNodeDeque.clearStaticReferences(-89);
           TextureOperation.clearStaticReferences((byte) -123);
           IsaacCipher.clearStaticReferences((byte) 126);
@@ -252,9 +252,9 @@ public final class Torquing extends NetworkGameClient {
           DelayedPcmStream.clearStaticReferences(-125);
           ByteArrayPoolSupport.a(-62);
           oc.clearStaticReferences(false);
-          oj.clearStaticReferences(param0 ^ 5);
-          ld.b((byte) -21);
-          rn.a((byte) 116);
+          CheckboxRenderer.clearStaticReferences(param0 ^ 5);
+          DialWidgetRenderer.clearStaticReferences((byte) -21);
+          SliderScaleRenderer.clearStaticReferences((byte) 116);
           TextLayout.clearStaticReferences((byte) -54);
           UiWidget.d(13509);
           InteractiveWidget.clearStaticReferences(52);
@@ -289,7 +289,7 @@ public final class Torquing extends NetworkGameClient {
           NameSuggestionsPanel.clearStaticReferences(-1);
           ValidationStatusIcon.clearStaticReferences((byte) -19);
           ValidationStatusWidget.clearStaticReferences((byte) -37);
-          ok.clearDeclaredStaticReferences(param0 + 9);
+          CheckboxWidget.clearDeclaredStaticReferences(param0 + 9);
           TextFieldValidator.clearStaticReferences(param0 - 4);
           RasterStateStack.clearStaticReferences(3);
           RadialSelectorWidget.clearStaticReferences(true);
@@ -358,9 +358,9 @@ public final class Torquing extends NetworkGameClient {
           HighscoreSubmission.clearStaticReferences(0);
           HighscorePlayerNameEntry.clearStaticReferences(false);
           ArchiveFileKeyRequest.clearStaticReferences(88);
-          rf.clearStaticReferences((byte) 61);
+          ThemedButtonRenderer.clearStaticReferences((byte) 61);
           UnderlinedTextRenderer.clearStaticReferences((byte) 86);
-          ig.clearDeclaredStaticReferences(-117);
+          AccountTextFieldRenderer.clearDeclaredStaticReferences(-117);
           PasswordFieldRenderer.clearStaticReferences((byte) -113);
           DottedFocusRenderer.clearStaticReferences(param0 ^ 6);
           AlphaWidgetContainer.clearStaticReferences((byte) -118);
@@ -492,9 +492,9 @@ public final class Torquing extends NetworkGameClient {
           if (null == this.field_t) {
             this.field_t = new TooltipPanel(FullscreenStatusDialog.field_Q, 0, 372, 286, GameKeyHandler.field_a[param1], -34, -159);
             this.field_t.addFlexibleVerticalSpace((byte) -19, 30);
-            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
+            this.field_t.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(param1 + 1)}, 0, DefaultTextWidgetRenderer.field_n));
             this.field_t.addFlexibleVerticalSpace((byte) 120, 40);
-            this.field_t.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ColorCacheRow.field_l));
+            this.field_t.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(ie.field_b.field_b[param1]), Integer.toString(MenuScreen.field_k[param1])}, 0, ColorCacheRow.field_l));
             this.field_t.addFlexibleVerticalSpace((byte) 97, 30);
             this.field_t.justifyPanelContents(0);
           }
@@ -630,11 +630,11 @@ public final class Torquing extends NetworkGameClient {
               if (ArchiveLoadStage.field_d.ensureIndexLoaded(-12749) &&
                 ArchiveLoadStage.field_d.tryLoadGroupByName(true, "basic")) {
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "benefits")) {
-                  IsaacPacketBuffer.a(1.0f, -93, c.a(param1 ^ -117, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
+                  IsaacPacketBuffer.setStartupProgress(1.0f, -93, c.a(param1 ^ -117, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
                   return false;
                 }
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "kartika13")) {
-                  IsaacPacketBuffer.a(2.0f, 117, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                  IsaacPacketBuffer.setStartupProgress(2.0f, 117, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
                   return false;
                 }
                 if (UsernameLoginCredentials.field_b.ensureIndexLoaded(-12749) &&
@@ -659,11 +659,11 @@ public final class Torquing extends NetworkGameClient {
                                     LoginMethod.field_b.tryLoadAllGroups(-19375)) {
                                     if (StripePatternTextureOperation.field_w > 0 && (!CrossGradientTextureOperation.field_t.ensureIndexLoaded(-12749) ||
                                       !CrossGradientTextureOperation.field_t.tryLoadAllGroups(param1 - 19273))) {
-                                      IsaacPacketBuffer.a(29.0f, -63, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, CrossGradientTextureOperation.field_t));
+                                      IsaacPacketBuffer.setStartupProgress(29.0f, -63, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, CrossGradientTextureOperation.field_t));
                                       return false;
                                     }
-                                    ReflectionCheckRequest.a((byte) 80);
-                                    IsaacPacketBuffer.a(30.0f, param1 + 116, jn.field_d);
+                                    ReflectionCheckRequest.refreshAccountDialogInput((byte) 80);
+                                    IsaacPacketBuffer.setStartupProgress(30.0f, param1 + 116, jn.field_d);
                                     this.renderFrame((byte) 73);
                                     if (!param0) {
                                       return false;
@@ -672,37 +672,37 @@ public final class Torquing extends NetworkGameClient {
                                     LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
                                     return false;
                                   }
-                                  IsaacPacketBuffer.a(28.0f, 101, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, LoginMethod.field_b));
+                                  IsaacPacketBuffer.setStartupProgress(28.0f, 101, c.a(17, pa.field_a, "", ArchiveConnectionProgress.field_a, LoginMethod.field_b));
                                   return false;
                                 }
-                                IsaacPacketBuffer.a(27.0f, -72, c.a(17, SpriteSheetDecoder.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
+                                IsaacPacketBuffer.setStartupProgress(27.0f, -72, c.a(17, SpriteSheetDecoder.field_a, "", NetworkArchiveRequest.field_A, DisplayNameSelectionPanel.field_C));
                                 return false;
                               }
-                              IsaacPacketBuffer.a(26.0f, param1 ^ 59, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, ClientMusicState.field_e));
+                              IsaacPacketBuffer.setStartupProgress(26.0f, param1 ^ 59, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, ClientMusicState.field_e));
                               return false;
                             }
-                            IsaacPacketBuffer.a(23.0f, param1 ^ 41, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
+                            IsaacPacketBuffer.setStartupProgress(23.0f, param1 ^ 41, c.a(17, NineSliceSprite.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
                             return false;
                           }
-                          IsaacPacketBuffer.a(20.0f, param1 + 110, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, n.field_q, mb.field_c, (byte) 33));
+                          IsaacPacketBuffer.setStartupProgress(20.0f, param1 + 110, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, n.field_q, mb.field_c, (byte) 33));
                           return false;
                         }
-                        IsaacPacketBuffer.a(20.0f, 5, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NameSuggestionsPanel.field_D, mb.field_c, (byte) 113));
+                        IsaacPacketBuffer.setStartupProgress(20.0f, 5, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NameSuggestionsPanel.field_D, mb.field_c, (byte) 113));
                         return false;
                       }
-                      IsaacPacketBuffer.a(19.0f, 28, c.a(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
+                      IsaacPacketBuffer.setStartupProgress(19.0f, 28, c.a(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
                       return false;
                     }
-                    IsaacPacketBuffer.a(10.0f, -99, c.a(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, RandomBlockTextureOperation.field_v));
+                    IsaacPacketBuffer.setStartupProgress(10.0f, -99, c.a(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, RandomBlockTextureOperation.field_v));
                     return false;
                   }
-                  IsaacPacketBuffer.a(3.0f, -102, c.a(17, ArchiveLoadProgress.field_g, "", DottedFocusRenderer.field_c, rl.field_a));
+                  IsaacPacketBuffer.setStartupProgress(3.0f, -102, c.a(17, ArchiveLoadProgress.field_g, "", DottedFocusRenderer.field_c, rl.field_a));
                   return false;
                 }
-                IsaacPacketBuffer.a(2.0f, -80, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                IsaacPacketBuffer.setStartupProgress(2.0f, -80, c.a(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
                 return false;
               }
-              IsaacPacketBuffer.a(1.0f, 84, c.a(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
+              IsaacPacketBuffer.setStartupProgress(1.0f, 84, c.a(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
               return false;
             }
             if (MouseWheelInput.field_c == null) {
@@ -821,7 +821,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (ArchiveLoadStage.field_d != null) {
-            IsaacPacketBuffer.a(32.0f, -66, k.field_h);
+            IsaacPacketBuffer.setStartupProgress(32.0f, -66, k.field_h);
             this.renderFrame((byte) 73);
             VolumeScaledPcmStream.field_o = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "unachieved", 112);
             LoginPanel.field_J = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "locked", param1 + 207);
@@ -994,7 +994,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (null != EmailValidationError.field_c) {
-            IsaacPacketBuffer.a(35.0f, param1 ^ -29, RankingRequestWriter.field_a);
+            IsaacPacketBuffer.setStartupProgress(35.0f, param1 ^ -29, RankingRequestWriter.field_a);
             this.renderFrame((byte) 73);
             LoginRequestBuilder.field_a = new SoundCache(EmailValidationError.field_c, ClientMusicState.field_e);
             DisplayNameSelectionPanel.field_F[26] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_bounce").toPcmSample();
@@ -1026,7 +1026,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (ClientMusicState.field_e != null) {
-            IsaacPacketBuffer.a(37.0f, -88, RankingRequestWriter.field_a);
+            IsaacPacketBuffer.setStartupProgress(37.0f, -88, RankingRequestWriter.field_a);
             this.renderFrame((byte) 73);
             DisplayNameSelectionPanel.field_F[7] = VorbisSample.loadByName(ClientMusicState.field_e, "", "torq_cuckoo_clock").decodeAllToPcm();
             DisplayNameSelectionPanel.field_F[8] = VorbisSample.loadByName(ClientMusicState.field_e, "", "laura_uhoh").decodeAllToPcm();
@@ -1044,7 +1044,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (DisplayNameSelectionPanel.field_C != null) {
-            IsaacPacketBuffer.a(39.0f, -87, SectorCacheStore.field_c);
+            IsaacPacketBuffer.setStartupProgress(39.0f, -87, SectorCacheStore.field_c);
             this.renderFrame((byte) 73);
             ResourceArchive.field_k[0] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(FullscreenStatusDialog.bitwiseXor((int) param1, -7922), "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/Torquing_Titlescreen"));
             ResourceArchive.field_k[1] = new TrackerMusicPlayer(TrackerModuleArchiveAccess.loadTrackerModuleByName(7828, "", LoginRequestBuilder.field_a, DisplayNameSelectionPanel.field_C, "music/torquing_nursery_slopes"));
@@ -1066,7 +1066,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (null != LoginMethod.field_b) {
-            IsaacPacketBuffer.a(40.0f, 34, StripedProgressWidget.field_D + " - 0%");
+            IsaacPacketBuffer.setStartupProgress(40.0f, 34, StripedProgressWidget.field_D + " - 0%");
             var52 = new PacketBuffer(LoginMethod.field_b.getFileByName(param1 - 18, "levels.tql", ""));
             var53 = var52.readString((byte) 126);
             var5Lifetime1 = 0;
@@ -1129,7 +1129,7 @@ public final class Torquing extends NetworkGameClient {
           }
           if (StripePatternTextureOperation.field_w > 0 &&
             CrossGradientTextureOperation.field_t != null) {
-            IsaacPacketBuffer.a(40.0f, 81, StripedProgressWidget.field_D + " - 0%");
+            IsaacPacketBuffer.setStartupProgress(40.0f, 81, StripedProgressWidget.field_D + " - 0%");
             if (cc.field_d == null) {
               cc.field_d = fa.queueArchiveFileKeyRequest(2, 13, 27375, 0);
             }
@@ -1218,7 +1218,7 @@ public final class Torquing extends NetworkGameClient {
                 var4_ref = var4_ref.field_m;
                 continue;
               }
-              IsaacPacketBuffer.a((float)(var3_intLifetime2 * 60 / hg.field_d.length + 40), 51, StripedProgressWidget.field_D + " - " + 100 * var3_intLifetime2 / hg.field_d.length + "%");
+              IsaacPacketBuffer.setStartupProgress((float)(var3_intLifetime2 * 60 / hg.field_d.length + 40), 51, StripedProgressWidget.field_D + " - " + 100 * var3_intLifetime2 / hg.field_d.length + "%");
               return false;
             }
             ol.field_f = new Level[var3_intLifetime2];
@@ -1238,12 +1238,12 @@ public final class Torquing extends NetworkGameClient {
             LruNodeCache.resetFrameTimingHistory(param1 ^ -6539);
             return false;
           }
-          if (null == ig.field_q) {
-            ig.field_q = new Level(8, "ZU##############################55555555################################################5555555555###############################################55######555#############################################555#######55#############################################55########555############################################555########55#############################################555######555##############################################55######55########################################################################################################5555####################################################5555555###########55555#################################555##5555#########55555555###############################55#####55########55#####555##############################555####55########55#######55##############################555##555#######55########55###############################555555########55#########55################################555##########55##55###555############################################5555555###55####################################5#######55555555##################################555555555################################################55555555##########5555########################################5555########555555#########################################55#######555##555#################################555555555#######55#####55################################55555555########555###555#####################################5555########55555555#######################################55#######555555555################################555555555#######55#######################################55555555########################################################################5#############################555########5########555555555############################555555555555########55555555###############################5555555555#############5555#################################55###555##############55################################55#####55#######555555555################################5555##55########55555555##################################555555##############5555###################################555#################55################################################555555555################################5555555555555###55555555##################################55555555555#################55############################################55555######55############################55555##########5555555##################################5555555########55555#555################################55555#555#######55#555#55################################55#555#55#######555#55555################################555#55555########55##555##################################55##555################################################################################################################5########################################################55##################################################555555555###############################################5555555555###############################################555####55#################################################55#################################################################################################################55555###################################################5555555#################################################55555#555################################################55#555#55################################################555#55555#################################################55##555#####################fEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfE0007wQ5Y0cw00");
+          if (null == AccountTextFieldRenderer.field_q) {
+            AccountTextFieldRenderer.field_q = new Level(8, "ZU##############################55555555################################################5555555555###############################################55######555#############################################555#######55#############################################55########555############################################555########55#############################################555######555##############################################55######55########################################################################################################5555####################################################5555555###########55555#################################555##5555#########55555555###############################55#####55########55#####555##############################555####55########55#######55##############################555##555#######55########55###############################555555########55#########55################################555##########55##55###555############################################5555555###55####################################5#######55555555##################################555555555################################################55555555##########5555########################################5555########555555#########################################55#######555##555#################################555555555#######55#####55################################55555555########555###555#####################################5555########55555555#######################################55#######555555555################################555555555#######55#######################################55555555########################################################################5#############################555########5########555555555############################555555555555########55555555###############################5555555555#############5555#################################55###555##############55################################55#####55#######555555555################################5555##55########55555555##################################555555##############5555###################################555#################55################################################555555555################################5555555555555###55555555##################################55555555555#################55############################################55555######55############################55555##########5555555##################################5555555########55555#555################################55555#555#######55#555#55################################55#555#55#######555#55555################################555#55555########55##555##################################55##555################################################################################################################5########################################################55##################################################555555555###############################################5555555555###############################################555####55#################################################55#################################################################################################################55555###################################################5555555#################################################55555#555################################################55#555#55################################################555#55555#################################################55##555#####################fEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfEfE0007wQ5Y0cw00");
             LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
-          if (!ig.field_q.processLevelDecoding(param1 ^ -102)) {
+          if (!AccountTextFieldRenderer.field_q.processLevelDecoding(param1 ^ -102)) {
             LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
@@ -1636,7 +1636,7 @@ public final class Torquing extends NetworkGameClient {
           if (param0 <= 69) {
             this.field_t = (TooltipPanel) null;
           }
-          ok.a((byte) -124);
+          CheckboxWidget.a((byte) -124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1687,7 +1687,7 @@ public final class Torquing extends NetworkGameClient {
             return;
           }
           if (!CombineTextureOperation.field_s) {
-            ji.a((byte) -99, (java.awt.Canvas) (var2));
+            ji.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
             return;
           }
           if (null == MeshSlotEffect.field_c &&
@@ -1740,8 +1740,8 @@ public final class Torquing extends NetworkGameClient {
             ChecksummedPayloadRequest.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
             return;
           }
-          IsaacPacketBuffer.a(100.0f, 11, AccountValidationSupport.field_d);
-          ji.a((byte) -99, (java.awt.Canvas) (var2));
+          IsaacPacketBuffer.setStartupProgress(100.0f, 11, AccountValidationSupport.field_d);
+          ji.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1777,7 +1777,7 @@ public final class Torquing extends NetworkGameClient {
             var4.field_e = dupTemp$0;
             var5 = dupTemp$0;
             var5.addFlexibleVerticalSpace((byte) -59, 30);
-            var5.appendCenteredText(false, ff.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, HighscorePlayerNameEntry.field_b));
+            var5.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, HighscorePlayerNameEntry.field_b));
             var5.addFlexibleVerticalSpace((byte) -50, 40);
             this.populateLevelDescription(0, var4, var5);
             var5.addVerticalSpace(30, AlternateUsernameLoginCredentials.field_k.field_d, 111);
@@ -1839,7 +1839,7 @@ public final class Torquing extends NetworkGameClient {
                 if (DottedFocusRenderer.field_f == null) {
                   if (on.b(160)) {
                     if (SectorCacheStore.field_e == -1) {
-                      var3 = ua.a(false);
+                      var3 = FullscreenOverlayInput.pollFullscreenOverlayAction(false);
                       if (var3 != 3) {
                         if (var3 != 2) {
                           if (var3 == 4) {
@@ -1897,7 +1897,7 @@ public final class Torquing extends NetworkGameClient {
                   SocketConnector.field_f = SocketConnector.field_f & ~MeshSlotEffect.field_c.field_m;
                   fa.field_b = fa.field_b | MeshSlotEffect.field_c.field_m;
                   MeshSlotEffect.field_c = null;
-                  ReflectionCheckRequest.a((byte) 102);
+                  ReflectionCheckRequest.refreshAccountDialogInput((byte) 102);
                   if (NineSliceSprite.field_c == 8 &&
                     SocketConnector.field_f == 0) {
                     NineSliceSprite.field_c = 2;
@@ -2248,7 +2248,7 @@ public final class Torquing extends NetworkGameClient {
           DirectionalLightingTextureOperation.field_s = VoronoiTextureOperation.a(UsernameLoginCredentials.field_b, ArchiveLoadStage.field_d, "kartika13", "", 255);
           var9 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -119, "", "smallfont");
           var20 = TooltipPanel.field_l.getFileByName(param0 - 116, "smallfont", "");
-          FullscreenStatusDialog.field_N = ok.a(var9, 256, var20);
+          FullscreenStatusDialog.field_N = CheckboxWidget.buildIndexedGlyphFont(var9, 256, var20);
           MatchingFieldValidator.field_m = PasswordFieldRenderer.buildTrimmedAlphaBitmapFont(var9, -1, var20);
           FullscreenStatusDialog.field_Q = ob.a(1579032, new int[]{4473924, 12632256, 13421772}, var20, true, var9);
           var15 = FullscreenStatusDialog.field_Q.field_O[0];
@@ -2284,7 +2284,7 @@ public final class Torquing extends NetworkGameClient {
           FullscreenStatusDialog.field_Q.field_O[10][1] = 16750848;
           var5 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -121, "", "minifont");
           var21 = TooltipPanel.field_l.getFileByName(-114, "minifont", "");
-          dd.field_c = ok.a(var5, 256, var21);
+          dd.field_c = CheckboxWidget.buildIndexedGlyphFont(var5, 256, var21);
           CubicCurveRasterizer.field_c = ob.a(1579032, new int[]{4473924, 8421504}, var21, true, var5);
           CubicCurveRasterizer.field_c.field_x = CubicCurveRasterizer.field_c.field_x - 1;
           var17 = CubicCurveRasterizer.field_c.field_O[0];

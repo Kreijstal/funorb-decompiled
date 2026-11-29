@@ -175,7 +175,7 @@ final class NineSliceSpriteSupport {
         }
     }
 
-    final static TooltipPanel[] a(byte param0, TooltipPanel[] param1, Sprite param2, String param3) {
+    final static TooltipPanel[] appendTooltipEntry(byte param0, TooltipPanel[] param1, Sprite param2, String param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         TooltipPanel[] var6 = null;

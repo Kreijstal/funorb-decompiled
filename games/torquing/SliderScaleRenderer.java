@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rn implements WidgetRenderer {
+final class SliderScaleRenderer implements WidgetRenderer {
     private BitmapFont field_c;
     static byte field_e;
     private int field_k;
@@ -15,9 +15,9 @@ final class rn implements WidgetRenderer {
     private int field_d;
     static volatile int field_f;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 < 104) {
-          rn.a(43);
+          SliderScaleRenderer.a(43);
           field_a = null;
           return;
         }
@@ -77,7 +77,7 @@ final class rn implements WidgetRenderer {
         }
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int multiplyFixed16(int param0, byte param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -98,7 +98,7 @@ final class rn implements WidgetRenderer {
         return var4Lifetime1 * var5Lifetime1 + (var3 * param2 + (var4Lifetime1 * var6Lifetime1 >> 16));
     }
 
-    rn(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderScaleRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_g = param3;
           this.field_l = param1;

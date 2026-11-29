@@ -108,11 +108,11 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void refreshAccountDialogInput(byte param0) {
         if (param0 < 73) {
           return;
         }
-        ShapeLineRasterizer.a((byte) 84);
+        ShapeLineRasterizer.refreshDialogAndProgressState((byte) 84);
     }
 
     public static void clearStaticReferences(int param0) {

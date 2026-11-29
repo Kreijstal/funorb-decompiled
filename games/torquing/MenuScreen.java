@@ -90,7 +90,7 @@ final class MenuScreen {
         var5 = this.getOptionLeft(param2, 1);
         var6 = var5 + this.getOptionRight((byte) -125, param2) >> 1;
         var7 = de.field_c[this.field_h];
-        var8 = rf.field_q[this.field_h][param2];
+        var8 = ThemedButtonRenderer.field_q[this.field_h][param2];
         var23 = MandelbrotTextureOperation.field_u[var8];
         var9 = var23;
         var9 = var23;
@@ -116,7 +116,7 @@ final class MenuScreen {
           var22 != 0))) {
           if (var13 == 19 &&
             var22 == 0) {
-            var13 = LevelWorldIndex.field_a[rn.field_j];
+            var13 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
             stackIn_54_0 = (param0) ? 9 : 1;
             var14 = stackIn_54_0;
             stackIn_57_0 = (param0) ? 10 : 8;
@@ -128,7 +128,7 @@ final class MenuScreen {
             }
             var16 = stackIn_60_0;
             var17 = StandardContentDialog.field_ab[var13];
-            var18 = hg.field_d[rn.field_j];
+            var18 = hg.field_d[SliderScaleRenderer.field_j];
             if (var16 > var13) {
               stackIn_63_0 = var17;
             } else {
@@ -203,7 +203,7 @@ final class MenuScreen {
                 return;
               }
               var16 = 1;
-              if (~var15 == ~ld.field_k) {
+              if (~var15 == ~DialWidgetRenderer.field_k) {
                 if (!this.field_a.field_k &&
                   param0) {
                   stackIn_105_0 = 9;
@@ -265,7 +265,7 @@ final class MenuScreen {
           decompiledFrameRemainder2 = (var22 != 0);
         }
         if (decompiledFrameRemainder2) {
-          var13 = LevelWorldIndex.field_a[rn.field_j];
+          var13 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
           if (~AchievementStateRequest.field_k != ~LevelWorldIndex.field_a.length) {
             stackIn_27_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
           } else {
@@ -357,10 +357,10 @@ final class MenuScreen {
         if (param0 != 23) {
           field_f = (String[]) null;
         }
-        if (rf.field_x[this.field_h]) {
+        if (ThemedButtonRenderer.field_x[this.field_h]) {
           return EmailValidationError.field_b[this.field_h];
         }
-        return ok.field_C[this.field_h] + de.field_c[this.field_h] * param1;
+        return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * param1;
     }
 
     private final int findOptionAt(int param0, int param1, int param2) {
@@ -405,7 +405,7 @@ final class MenuScreen {
         boolean decompiledFrameRemainder0 = true;
         var4 = EmailValidationError.field_b[this.field_h];
         var5 = EmailAvailabilityRequest.field_e[this.field_h];
-        var6 = ok.field_C[this.field_h];
+        var6 = CheckboxWidget.field_C[this.field_h];
         var7 = de.field_c[this.field_h];
         if (this.field_h != 2) {
           if (this.field_h == 3 &&
@@ -440,7 +440,7 @@ final class MenuScreen {
                 return -1;
               }
               var9 = var5 + var4 >> 1;
-              var10 = rf.field_q[this.field_h][var8];
+              var10 = ThemedButtonRenderer.field_q[this.field_h][var8];
               var11 = MatchingFieldValidator.field_m.stringWidth(MandelbrotTextureOperation.field_u[var10]);
               if ((var9 - (var11 >> 1)) <= param0 &&
                 param0 < (var9 + (var11 >> 1))) {
@@ -471,7 +471,7 @@ final class MenuScreen {
               }
               if (155 <= param2 &&
                 6 + (FullscreenStatusDialog.field_N.field_t + 181) > param2) {
-                var8Lifetime3 = LevelWorldIndex.field_a[rn.field_j];
+                var8Lifetime3 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                 var9Lifetime3 = StandardContentDialog.field_ab[var8Lifetime3];
                 var10Lifetime3 = 165;
                 var11Lifetime1 = 6 + FullscreenStatusDialog.field_N.charWidth((char)(var9Lifetime3 + 48)) + ((-1 + var9Lifetime3) * 40 + var10Lifetime3);
@@ -482,8 +482,8 @@ final class MenuScreen {
               }
               var8Lifetime4 = var6;
               var9Lifetime4 = 2;
-              while (rf.field_q[this.field_h].length > var9Lifetime4) {
-                var10Lifetime4 = rf.field_q[this.field_h][var9Lifetime4];
+              while (ThemedButtonRenderer.field_q[this.field_h].length > var9Lifetime4) {
+                var10Lifetime4 = ThemedButtonRenderer.field_q[this.field_h][var9Lifetime4];
                 var16 = MandelbrotTextureOperation.field_u[var10Lifetime4];
                 var12 = FullscreenStatusDialog.field_N.stringWidth(var16);
                 var13_int = param0 - (-(var12 >> 1) + 164) - (var4 - 2);
@@ -520,7 +520,7 @@ final class MenuScreen {
           }
         }
         if (decompiledFrameCompleted1) {
-          if (!rf.field_x[this.field_h]) {
+          if (!ThemedButtonRenderer.field_x[this.field_h]) {
             if (param0 >= var4 &&
               param0 < var5) {
               if (param2 < var6) {
@@ -543,7 +543,7 @@ final class MenuScreen {
             var8Lifetime1Lifetime1 = var6;
             var9Lifetime1 = 0;
             while (var9Lifetime1 < this.field_a.field_i) {
-              var10Lifetime1 = rf.field_q[this.field_h][var9Lifetime1];
+              var10Lifetime1 = ThemedButtonRenderer.field_q[this.field_h][var9Lifetime1];
               stackIn_104_0 = 3;
               if (var15 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -562,7 +562,7 @@ final class MenuScreen {
                       return var9Lifetime1;
                     }
                   } else {
-                    var12Lifetime1 = Model.field_p[rf.field_q[this.field_h][var9Lifetime1]];
+                    var12Lifetime1 = Model.field_p[ThemedButtonRenderer.field_q[this.field_h][var9Lifetime1]];
                     var13 = dj.field_a[var12Lifetime1];
                     if (param0 < (var8Lifetime1Lifetime1 + var13.field_v)) {
                       return -1;
@@ -690,8 +690,8 @@ final class MenuScreen {
         if (param1 != 1) {
           discarded$0 = this.getOptionRight((byte) -37, -11);
         }
-        if (rf.field_x[this.field_h]) {
-          return ok.field_C[this.field_h] + de.field_c[this.field_h] * param0;
+        if (ThemedButtonRenderer.field_x[this.field_h]) {
+          return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * param0;
         }
         return EmailValidationError.field_b[this.field_h];
     }
@@ -721,7 +721,7 @@ final class MenuScreen {
     }
 
     private final void activateOptionAtIndex(int param0, byte param1, boolean param2) {
-        this.dispatchMenuAction(rf.field_q[this.field_h][param0], param2, -73, false);
+        this.dispatchMenuAction(ThemedButtonRenderer.field_q[this.field_h][param0], param2, -73, false);
         if (param1 < 77) {
           this.drawHighlightedRoundedPanel(-36, 41, 69, 35, -99, 97, 24, 76);
         }
@@ -889,19 +889,19 @@ final class MenuScreen {
             !(NormalMapTextureOperation.field_s < (InvertTextureOperation.field_v + FullscreenStatusDialog.field_N.charWidth('<')))) &&
             (decompiledFrameRemainder0 = !(-8 + ClientMusicState.field_f >= NormalMapTextureOperation.field_s)) &&
             (decompiledFrameRemainder0 = !(NormalMapTextureOperation.field_s >= (ClientMusicState.field_f + FullscreenStatusDialog.field_N.charWidth('>'))))) {
-            fieldTemp$0 = ld.field_k + 1;
-            ld.field_k = ld.field_k + 1;
+            fieldTemp$0 = DialWidgetRenderer.field_k + 1;
+            DialWidgetRenderer.field_k = DialWidgetRenderer.field_k + 1;
             if (fieldTemp$0 == 3) {
-              ld.field_k = 0;
+              DialWidgetRenderer.field_k = 0;
             }
             DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
             decompiledFrameRemainder0 = (var9 != 0);
           }
           if (decompiledFrameRemainder0) {
-            fieldTemp$1 = ld.field_k - 1;
-            ld.field_k = ld.field_k - 1;
+            fieldTemp$1 = DialWidgetRenderer.field_k - 1;
+            DialWidgetRenderer.field_k = DialWidgetRenderer.field_k - 1;
             if (fieldTemp$1 < 0) {
-              ld.field_k = 2;
+              DialWidgetRenderer.field_k = 2;
             }
             DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
             decompiledFrameRemainder0 = (var9 != 0);
@@ -930,8 +930,8 @@ final class MenuScreen {
               }
               if (stackIn_39_0 <= stackIn_39_1 &&
                 NormalMapTextureOperation.field_s < (ArchiveLoadStage.field_b[var5].field_s + var4) &&
-                var5 != LevelWorldIndex.field_a[rn.field_j]) {
-                rn.field_j = mk.field_c[var5];
+                var5 != LevelWorldIndex.field_a[SliderScaleRenderer.field_j]) {
+                SliderScaleRenderer.field_j = mk.field_c[var5];
                 break;
               }
               var4 = var4 + (ArchiveLoadStage.field_b[var5].field_s + 10);
@@ -939,7 +939,7 @@ final class MenuScreen {
             }
           }
           if (decompiledFrameCompleted1) {
-            var4Lifetime1 = LevelWorldIndex.field_a[rn.field_j];
+            var4Lifetime1 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
             var5 = StandardContentDialog.field_ab[var4Lifetime1];
             stackIn_39_0 = var2;
             stackIn_39_1 = var4Lifetime1;
@@ -965,7 +965,7 @@ final class MenuScreen {
               }
               if (stackIn_55_0 >= stackIn_55_1 &&
                 NormalMapTextureOperation.field_s < var7 + FullscreenStatusDialog.field_N.charWidth((char)(var8 + 49)) + 3) {
-                rn.field_j = rn.field_j + (-hg.field_d[rn.field_j] + var8);
+                SliderScaleRenderer.field_j = SliderScaleRenderer.field_j + (-hg.field_d[SliderScaleRenderer.field_j] + var8);
                 break;
               }
               var7 += 40;
@@ -1145,7 +1145,7 @@ final class MenuScreen {
               boolean decompiledFrameCompleted0 = true;
               if (stackIn_71_0 >= stackIn_71_1 &&
                 6 + (FullscreenStatusDialog.field_N.field_t + 157 + FullscreenStatusDialog.field_N.field_x) > k.field_e) {
-                var4 = LevelWorldIndex.field_a[rn.field_j];
+                var4 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                 var5 = StandardContentDialog.field_ab[var4];
                 var6 = 168;
                 var7 = 0;
@@ -1757,7 +1757,7 @@ final class MenuScreen {
                               }
                               DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                               if (this.field_h == 9) {
-                                stackIn_60_0 = rn.field_j;
+                                stackIn_60_0 = SliderScaleRenderer.field_j;
                               } else {
                                 stackIn_60_0 = 0;
                               }
@@ -1948,7 +1948,7 @@ final class MenuScreen {
                     (decompiledFrameRemainder2) &&
                     (decompiledFrameRemainder1)) {
                     if (this.field_a.isRightPressed(7632)) {
-                      var7_int = LevelWorldIndex.field_a[rn.field_j];
+                      var7_int = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                       if (LevelWorldIndex.field_a.length == AchievementStateRequest.field_k) {
                         stackIn_114_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k - 1];
                       } else {
@@ -1956,15 +1956,15 @@ final class MenuScreen {
                       }
                       var8 = stackIn_114_0;
                       if (var8 > var7_int) {
-                        rn.field_j = mk.field_c[var7_int + 1];
+                        SliderScaleRenderer.field_j = mk.field_c[var7_int + 1];
                       }
                     }
                     if (!this.field_a.isLeftPressed((byte) 76)) {
                       break regionExit2;
                     }
-                    var7_int = LevelWorldIndex.field_a[rn.field_j];
+                    var7_int = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                     if (var7_int > 0) {
-                      rn.field_j = mk.field_c[-1 + var7_int];
+                      SliderScaleRenderer.field_j = mk.field_c[-1 + var7_int];
                     }
                     if (var11 == 0) {
                       break regionExit2;
@@ -1984,14 +1984,14 @@ final class MenuScreen {
                   (decompiledFrameRemainder2) &&
                   (decompiledFrameRemainder1)) {
                   if (this.field_a.isRightPressed(7632)) {
-                    var7_int = LevelWorldIndex.field_a[rn.field_j];
+                    var7_int = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                     if (LevelWorldIndex.field_a.length == AchievementStateRequest.field_k) {
                       stackIn_125_0 = LevelWorldIndex.field_a[-1 + AchievementStateRequest.field_k];
                     } else {
                       stackIn_125_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
                     }
                     var8Lifetime2 = stackIn_125_0;
-                    var9 = hg.field_d[rn.field_j];
+                    var9 = hg.field_d[SliderScaleRenderer.field_j];
                     if (var8Lifetime2 <= var7_int &&
                       LevelWorldIndex.field_a.length != AchievementStateRequest.field_k) {
                       stackIn_129_0 = hg.field_d[AchievementStateRequest.field_k];
@@ -2000,15 +2000,15 @@ final class MenuScreen {
                     }
                     var10 = stackIn_129_0;
                     if (var10 > var9) {
-                      rn.field_j = rn.field_j + 1;
+                      SliderScaleRenderer.field_j = SliderScaleRenderer.field_j + 1;
                     }
                   }
                   if (!this.field_a.isLeftPressed((byte) 68)) {
                     break regionExit1;
                   }
-                  var7_int = hg.field_d[rn.field_j];
+                  var7_int = hg.field_d[SliderScaleRenderer.field_j];
                   if (var7_int > 0) {
-                    rn.field_j = rn.field_j - 1;
+                    SliderScaleRenderer.field_j = SliderScaleRenderer.field_j - 1;
                   }
                   if (var11 == 0) {
                     break regionExit2;
@@ -2291,14 +2291,14 @@ final class MenuScreen {
                 if (var6 == on.field_c) {
                   break regionExit2;
                 }
-                if (ig.field_r[25] == null) {
-                  ig.field_r[25] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[25], 100, 96);
+                if (AccountTextFieldRenderer.field_r[25] == null) {
+                  AccountTextFieldRenderer.field_r[25] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[25], 100, 96);
                 }
-                if (ig.field_r[25].isLinked(17)) {
+                if (AccountTextFieldRenderer.field_r[25].isLinked(17)) {
                   break regionExit1;
                 }
-                ig.field_r[25].setSamplePosition(0);
-                ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[25], true);
+                AccountTextFieldRenderer.field_r[25].setSamplePosition(0);
+                ChecksummedPayloadRequest.addClientSampleStream(AccountTextFieldRenderer.field_r[25], true);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2341,18 +2341,18 @@ final class MenuScreen {
                 }
               }
               if (this.field_a.isRightPressed(7632)) {
-                fieldTemp$0 = ld.field_k + 1;
-                ld.field_k = ld.field_k + 1;
+                fieldTemp$0 = DialWidgetRenderer.field_k + 1;
+                DialWidgetRenderer.field_k = DialWidgetRenderer.field_k + 1;
                 if (fieldTemp$0 == 3) {
-                  ld.field_k = 0;
+                  DialWidgetRenderer.field_k = 0;
                 }
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
               }
               if (this.field_a.isLeftPressed((byte) 67)) {
-                fieldTemp$1 = ld.field_k - 1;
-                ld.field_k = ld.field_k - 1;
+                fieldTemp$1 = DialWidgetRenderer.field_k - 1;
+                DialWidgetRenderer.field_k = DialWidgetRenderer.field_k - 1;
                 if (0 > fieldTemp$1) {
-                  ld.field_k = 2;
+                  DialWidgetRenderer.field_k = 2;
                 }
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
               }
@@ -2373,7 +2373,7 @@ final class MenuScreen {
                 }
                 if (var9Lifetime1 <= var8Lifetime1 &&
                   var8Lifetime1 < MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var10Lifetime1]) + var9Lifetime1) {
-                  ld.field_k = var10Lifetime1;
+                  DialWidgetRenderer.field_k = var10Lifetime1;
                 }
                 var9Lifetime1 = var9Lifetime1 + (MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var10Lifetime1]) + MatchingFieldValidator.field_m.stringWidth(" / "));
                 var10Lifetime1++;
@@ -2409,8 +2409,8 @@ final class MenuScreen {
     }
 
     private final int getOptionRight(byte param0, int param1) {
-        if (rf.field_x[this.field_h]) {
-          return ok.field_C[this.field_h] + de.field_c[this.field_h] * (1 + param1);
+        if (ThemedButtonRenderer.field_x[this.field_h]) {
+          return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * (1 + param1);
         }
         if (param0 >= -118) {
           this.field_h = -8;
@@ -2588,20 +2588,20 @@ final class MenuScreen {
               SoftwareRasterizer.resetClip();
             } else {
               if (this.field_h == 9) {
-                var14 = ol.field_f[rn.field_j];
+                var14 = ol.field_f[SliderScaleRenderer.field_j];
                 if (TriangleShadowMask.field_l == null) {
                   TriangleShadowMask.field_l = new TooltipPanel[hg.field_d.length];
                 }
                 dupTemp$0 = new TooltipPanel(CubicCurveRasterizer.field_c, 0, 359, 166, (IndexedSprite) null, 0, 0);
-                TriangleShadowMask.field_l[rn.field_j] = dupTemp$0;
+                TriangleShadowMask.field_l[SliderScaleRenderer.field_j] = dupTemp$0;
                 var10 = dupTemp$0;
                 var13 = var10;
                 var13.addFlexibleVerticalSpace((byte) 85, 30);
                 this.field_c.populateLevelDescription(0, var14, var13);
                 var13.addFlexibleVerticalSpace((byte) -109, 30);
                 var10.justifyPanelContents(0);
-                TriangleShadowMask.field_l[rn.field_j].drawPanel(51, -116, 195);
-                this.renderLevelPreview(param0 ^ 733, rn.field_j).drawOpaque(414, 216);
+                TriangleShadowMask.field_l[SliderScaleRenderer.field_j].drawPanel(51, -116, 195);
+                this.renderLevelPreview(param0 ^ 733, SliderScaleRenderer.field_j).drawOpaque(414, 216);
                 SoftwareRasterizer.drawRectangleOutline(414, 216, 160, 120, 16777215);
                 SoftwareRasterizer.drawRectangleOutline(413, 215, 162, 122, 0);
                 var3 = 195;
@@ -2698,7 +2698,7 @@ final class MenuScreen {
             stackIn_115_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
           }
           var3 = stackIn_115_0;
-          var4Lifetime1 = LevelWorldIndex.field_a[rn.field_j];
+          var4Lifetime1 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
           if (var4Lifetime1 < var3) {
             stackIn_118_0 = StandardContentDialog.field_ab[var4Lifetime1];
           } else {
@@ -2729,7 +2729,7 @@ final class MenuScreen {
             }
           }
           if (var6 != null) {
-            ji.a(false, DirectionalLightingTextureOperation.field_s, 0, (String) (var6), 250, 16777120);
+            ji.drawWrappedPointerTooltip(false, DirectionalLightingTextureOperation.field_s, 0, (String) (var6), 250, 16777120);
           }
         }
         return;
@@ -2888,7 +2888,7 @@ final class MenuScreen {
               this.drawHighscoreTable(-115, (byte) 99);
             }
             var2Lifetime1 = this.field_a.field_g;
-            if (!rf.field_x[this.field_h]) {
+            if (!ThemedButtonRenderer.field_x[this.field_h]) {
               this.field_a.handleVerticalNavigation(0);
               if (var4 != 0) {
                 this.field_a.handleHorizontalNavigation(false);
@@ -2898,7 +2898,7 @@ final class MenuScreen {
             }
             if (~var2Lifetime1 != ~this.field_a.field_g &&
               !this.isMenuOptionEnabled(4, this.field_a.field_g)) {
-              if (!rf.field_x[this.field_h]) {
+              if (!ThemedButtonRenderer.field_x[this.field_h]) {
                 this.field_a.handleVerticalNavigation(0);
                 if (var4 != 0) {
                   this.field_a.handleHorizontalNavigation(false);
@@ -2989,7 +2989,7 @@ final class MenuScreen {
           if (decompiledFrameRemainder0) {
             if (null != var20.field_p) {
               var4 = RandomLineTextureOperation.field_v;
-              var5 = ld.field_k;
+              var5 = DialWidgetRenderer.field_k;
               var6 = var19.field_p[var5];
               var27 = var19.field_m[var5];
               var28 = var19.field_n[var5];
@@ -3071,7 +3071,7 @@ final class MenuScreen {
         try {
           this.field_c = param0;
           this.field_h = param1;
-          this.field_a = new MenuSelectionInput(rf.field_q[param1].length);
+          this.field_a = new MenuSelectionInput(ThemedButtonRenderer.field_q[param1].length);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "mh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

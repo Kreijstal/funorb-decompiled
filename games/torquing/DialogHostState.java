@@ -74,7 +74,7 @@ final class DialogHostState {
           if (IsaacCipher.field_m != null &&
             IsaacCipher.field_m.field_D) {
             if (param0 == 8) {
-              if (!ff.field_a) {
+              if (!LocalizedTextFormatter.field_a) {
                 param1 = LogoIntroResources.field_c;
               } else {
                 param1 = TextureMetadata.field_a;
@@ -89,7 +89,7 @@ final class DialogHostState {
             }
             if (var3_int != 0) {
               if (LruNodeCache.field_f) {
-                param1 = ff.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, ThresholdTextureOperation.field_w);
+                param1 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{param1}, param2 ^ 2, ThresholdTextureOperation.field_w);
               }
               if (ArchiveRequest.field_t) {
                 param1 = pn.field_a;
@@ -98,7 +98,7 @@ final class DialogHostState {
             }
             if (param0 != 256 &&
               param0 != 10 &&
-              !ff.field_a) {
+              !LocalizedTextFormatter.field_a) {
               TextureMetadata.field_k.clearCredentials(16180);
             }
           }

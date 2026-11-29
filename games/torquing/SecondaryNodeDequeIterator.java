@@ -72,7 +72,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     }
 
     final static void a(int param0) {
-        if (!ff.field_a) {
+        if (!LocalizedTextFormatter.field_a) {
           throw new IllegalStateException();
         }
         if (null != IsaacCipher.field_m) {

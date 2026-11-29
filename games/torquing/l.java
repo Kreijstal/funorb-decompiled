@@ -143,7 +143,7 @@ final class l {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param2 != 23273) {
           return true;
         }

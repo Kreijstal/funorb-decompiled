@@ -6,7 +6,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
     static String field_u;
     static String field_t;
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, Sprite[] param9, int param10, BitmapFont param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceThemeFromSprites(int param0, int param1, int param2, Sprite[] param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, Sprite[] param9, int param10, BitmapFont param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -23,7 +23,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
         RuntimeException var21 = null;
         try {
           var21_int = 26 / ((param20 - 15) / 46);
-          RasterState.a(param4, param0, new NineSliceSprite(param5), param12, param13, param18, param6, param17, param8, param11, param16, (byte) 120, new NineSliceSprite(param3), new NineSliceSprite(param9), param7, param14, param1, param10, param2, param15, param19);
+          RasterState.configureInterfaceTheme(param4, param0, new NineSliceSprite(param5), param12, param13, param18, param6, param17, param8, param11, param16, (byte) 120, new NineSliceSprite(param3), new NineSliceSprite(param9), param7, param14, param1, param10, param2, param15, param19);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -116,7 +116,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
         int var2 = 38 % ((-34 - param0) / 60);
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasStartupLogoFinished(int param0) {
         if (param0 > -107) {
           return true;
         }

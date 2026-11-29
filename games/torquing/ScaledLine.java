@@ -68,12 +68,12 @@ final class ScaledLine extends ScaledVectorShape {
                 if (RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] == TextureMetadata.field_i) {
                   continue;
                 }
-                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
+                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = SliderScaleRenderer.field_e;
               } else {
                 if (RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] != ArchiveClientState.field_b) {
                   continue;
                 }
-                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
+                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = SliderScaleRenderer.field_e;
               }
             }
             break;

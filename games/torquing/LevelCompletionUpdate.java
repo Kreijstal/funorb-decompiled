@@ -27,7 +27,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
           param1.removeMouseListener(ef.field_b);
           param1.removeMouseMotionListener(ef.field_b);
           param1.removeFocusListener(ef.field_b);
-          rn.field_f = 0;
+          SliderScaleRenderer.field_f = 0;
           if (param0 > -53) {
             field_r = (k) null;
           }

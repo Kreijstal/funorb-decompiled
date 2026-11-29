@@ -355,7 +355,7 @@ final class LevelRun {
             this.prepareRunScoreDisplay(param0 ^ 8);
             this.field_g = true;
             this.field_q = 9;
-            this.field_d = ig.field_q;
+            this.field_d = AccountTextFieldRenderer.field_q;
             ResourceArchive.field_k[9].setLooping(true);
             this.initializeLevelRun(-83);
             this.field_r = 0;
@@ -996,7 +996,7 @@ final class LevelRun {
           if (!TriangleShadowMask.field_k) {
             DiagonalTileMaskTextureOperation.field_w.drawWithOpacity(-DiagonalTileMaskTextureOperation.field_w.field_s + 640, 0, 162);
             var3_ref_String = NormalMapTextureOperation.a(this.field_k, (byte) -119);
-            if (this.field_d != ig.field_q) {
+            if (this.field_d != AccountTextFieldRenderer.field_q) {
               dd.field_c.drawRightAligned(var3_ref_String, 628, 23, 16711680, -1);
               if (10000 > this.field_k &&
                 !this.field_J) {
@@ -1373,7 +1373,7 @@ final class LevelRun {
             stackIn_194_3 = 0.08;
             stackIn_194_4 = var6;
             stackIn_194_5 = 0;
-            stackIn_195_6 = (this.field_d == ig.field_q);
+            stackIn_195_6 = (this.field_d == AccountTextFieldRenderer.field_q);
             var9_double = ((PlayerBall) (Object) stackIn_194_0).stepPlayerPhysics(stackIn_194_1, stackIn_194_2 != 0, stackIn_194_3, stackIn_194_4 != 0, stackIn_194_5, stackIn_195_6);
             if (this.field_y &&
               this.field_P.field_g[2] <= 1400.0 &&
@@ -1437,7 +1437,7 @@ final class LevelRun {
               this.field_P.field_h.updateTransformedMeshVertices(this.field_P.field_h.field_g[this.field_P.field_c], this.field_P.field_f);
             }
           }
-          if (ig.field_q == this.field_d) {
+          if (AccountTextFieldRenderer.field_q == this.field_d) {
             var36 = this.field_d.getStartPose(14);
             this.field_P.field_g[0] = var36[0];
             this.field_P.field_g[2] = var36[2];
@@ -1450,12 +1450,12 @@ final class LevelRun {
               if (var12_double > this.field_h + 100000.0) {
                 var14 = this.field_D[var11_int];
                 this.addMeshSlotEffect(538, 0, var14.field_h, var14.field_c);
-                if (null == ig.field_r[13]) {
-                  ig.field_r[13] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[13], 100, 96);
+                if (null == AccountTextFieldRenderer.field_r[13]) {
+                  AccountTextFieldRenderer.field_r[13] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[13], 100, 96);
                 }
-                if (!ig.field_r[13].isLinked(17)) {
-                  ig.field_r[13].setSamplePosition(0);
-                  ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[13], true);
+                if (!AccountTextFieldRenderer.field_r[13].isLinked(17)) {
+                  AccountTextFieldRenderer.field_r[13].setSamplePosition(0);
+                  ChecksummedPayloadRequest.addClientSampleStream(AccountTextFieldRenderer.field_r[13], true);
                 }
                 this.field_D[var11_int] = null;
               }
@@ -1474,7 +1474,7 @@ final class LevelRun {
           }
           if (!this.field_J) {
             this.field_k = this.field_k - 20;
-            if (this.field_d != ig.field_q &&
+            if (this.field_d != AccountTextFieldRenderer.field_q &&
               10000 >= this.field_k &&
               0 < this.field_k &&
               (20 + (this.field_k - 1)) % 1000 < 20) {
@@ -1483,7 +1483,7 @@ final class LevelRun {
           }
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_J) {
-            if (ig.field_q != this.field_d &&
+            if (AccountTextFieldRenderer.field_q != this.field_d &&
               0 >= this.field_k &&
               this.field_k > -20) {
               this.showRunResultScreen(12, 1);

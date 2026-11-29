@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PasswordFieldRenderer extends ig {
+final class PasswordFieldRenderer extends AccountTextFieldRenderer {
     static int[] field_s;
 
     final static void clearMeshPriorityCounts(byte param0) {
@@ -49,7 +49,7 @@ final class PasswordFieldRenderer extends ig {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 65) {
-            stackIn_4_0 = ff.a(param1.text.length(), '*', true);
+            stackIn_4_0 = LocalizedTextFormatter.repeatCharacter(param1.text.length(), '*', true);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

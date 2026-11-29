@@ -163,7 +163,7 @@ final class SoundCache {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_3_0 = oj.field_l;
+            stackIn_3_0 = CheckboxRenderer.field_l;
             return stackIn_3_0;
           }
           if (var2_int > 255) {
@@ -172,7 +172,7 @@ final class SoundCache {
           }
           var3 = ToneCurveTextureOperation.a('.', param1, 0);
           if (2 > var3.length) {
-            stackIn_9_0 = oj.field_l;
+            stackIn_9_0 = CheckboxRenderer.field_l;
             return stackIn_9_0;
           }
           if (param0 > -90) {

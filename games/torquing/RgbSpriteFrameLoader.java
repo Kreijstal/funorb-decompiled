@@ -24,19 +24,19 @@ final class RgbSpriteFrameLoader {
           bh.field_a = HighscoreRetrySupport.field_c;
           if (255 != param3) {
             if (param3 < 100) {
-              ua.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
+              FullscreenOverlayInput.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
               return;
             }
             if (param3 <= 105) {
-              ua.field_b = IndexedSpriteLayer.createAccountSuggestionsResult(0, param2);
+              FullscreenOverlayInput.field_b = IndexedSpriteLayer.createAccountSuggestionsResult(0, param2);
               return;
             }
-            ua.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
+            FullscreenOverlayInput.field_b = ArchiveConnectionSupport.createAccountErrorResult(param3, param1, -1);
             return;
           }
           stackIn_12_0 = 90;
           stackIn_13_1 = !(13 <= ShapeLineRasterizer.field_d);
-          ua.field_b = pa.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
+          FullscreenOverlayInput.field_b = pa.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

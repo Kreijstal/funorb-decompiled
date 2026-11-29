@@ -72,13 +72,13 @@ final class jf {
           if (50 > var6) {
             if (var6 < 20) {
               var7Lifetime8 = 256 * var6 / 20;
-              ff.field_c.drawAdditive(var3, var4, var7Lifetime8);
+              LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime8);
             } else {
               if (var6 >= 30) {
                 var7Lifetime8 = (12800 - 256 * var6) / 20;
-                ff.field_c.drawAdditive(var3, var4, var7Lifetime8);
+                LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime8);
               } else {
-                ff.field_c.drawAdditive(var3, var4, 256);
+                LocalizedTextFormatter.field_c.drawAdditive(var3, var4, 256);
               }
             }
             var6 = -140 + SingleChildWidgetContainer.field_z;
@@ -128,7 +128,7 @@ final class jf {
           }
           if (var6Lifetime1 < 20) {
             var7Lifetime1Lifetime2 = 256 * var6Lifetime1 / 20;
-            ff.field_c.drawAdditive(var3, var4, var7Lifetime1Lifetime2);
+            LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime1Lifetime2);
             var6Lifetime1 = -140 + SingleChildWidgetContainer.field_z;
             if (var6Lifetime1 > 0) {
               var7Lifetime1Lifetime2 = 256;
@@ -140,7 +140,7 @@ final class jf {
             return;
           }
           if (var6Lifetime1 < 30) {
-            ff.field_c.drawAdditive(var3, var4, 256);
+            LocalizedTextFormatter.field_c.drawAdditive(var3, var4, 256);
             var6Lifetime1 = -140 + SingleChildWidgetContainer.field_z;
             if (var6Lifetime1 > 0) {
               var7Lifetime1Lifetime3 = 256;
@@ -152,7 +152,7 @@ final class jf {
             return;
           }
           var7Lifetime1Lifetime4 = (12800 - 256 * var6Lifetime1) / 20;
-          ff.field_c.drawAdditive(var3, var4, var7Lifetime1Lifetime4);
+          LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime1Lifetime4);
           var6Lifetime1Lifetime1 = -140 + SingleChildWidgetContainer.field_z;
           if (var6Lifetime1Lifetime1 > 0) {
             var7Lifetime1Lifetime5 = 256;
@@ -189,7 +189,7 @@ final class jf {
         }
         if (var6Lifetime2 < 20) {
           var7Lifetime4 = 256 * var6Lifetime2 / 20;
-          ff.field_c.drawAdditive(var3, var4, var7Lifetime4);
+          LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime4);
           var6Lifetime2 = -140 + SingleChildWidgetContainer.field_z;
           if (var6Lifetime2 > 0) {
             var7Lifetime4Lifetime1 = 256;
@@ -201,7 +201,7 @@ final class jf {
           return;
         }
         if (var6Lifetime2 < 30) {
-          ff.field_c.drawAdditive(var3, var4, 256);
+          LocalizedTextFormatter.field_c.drawAdditive(var3, var4, 256);
           var6Lifetime2 = -140 + SingleChildWidgetContainer.field_z;
           if (var6Lifetime2 > 0) {
             var7Lifetime5 = 256;
@@ -213,7 +213,7 @@ final class jf {
           return;
         }
         var7Lifetime6 = (12800 - 256 * var6Lifetime2) / 20;
-        ff.field_c.drawAdditive(var3, var4, var7Lifetime6);
+        LocalizedTextFormatter.field_c.drawAdditive(var3, var4, var7Lifetime6);
         var6Lifetime3 = -140 + SingleChildWidgetContainer.field_z;
         if (var6Lifetime3 > 0) {
           var7Lifetime7 = 256;

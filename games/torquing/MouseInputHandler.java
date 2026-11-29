@@ -19,7 +19,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != ef.field_b) {
             jl.field_S = 0;
-            rn.field_f = 0;
+            SliderScaleRenderer.field_f = 0;
             n.field_x = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 4) != 0) {
@@ -60,7 +60,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           jl.field_S = 0;
           qi.field_b = param0.getX();
-          rn.field_b = param0.getY();
+          SliderScaleRenderer.field_b = param0.getY();
           n.field_x = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -116,10 +116,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             km.correctedCurrentTimeMillis(-1);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               PlayerBall.field_l = 1;
-              rn.field_f = 1;
+              SliderScaleRenderer.field_f = 1;
             } else {
               PlayerBall.field_l = 2;
-              rn.field_f = 2;
+              SliderScaleRenderer.field_f = 2;
             }
             var2_int = param0.getModifiers();
             n.field_x = true;
@@ -215,7 +215,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ef.field_b != null) {
             jl.field_S = 0;
             qi.field_b = -1;
-            rn.field_b = -1;
+            SliderScaleRenderer.field_b = -1;
             n.field_x = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -228,7 +228,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ef.field_b != null) {
             jl.field_S = 0;
             qi.field_b = param0.getX();
-            rn.field_b = param0.getY();
+            SliderScaleRenderer.field_b = param0.getY();
             n.field_x = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -248,7 +248,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           jl.field_S = 0;
           qi.field_b = param0.getX();
-          rn.field_b = param0.getY();
+          SliderScaleRenderer.field_b = param0.getY();
           n.field_x = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -268,7 +268,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != ef.field_b) {
-            rn.field_f = 0;
+            SliderScaleRenderer.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ul.focusLost(" + (param0 != null ? "{...}" : "null") + ')');

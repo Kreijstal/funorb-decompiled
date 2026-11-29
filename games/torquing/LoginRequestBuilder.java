@@ -63,7 +63,7 @@ final class LoginRequestBuilder {
           if (null != NormalMapTextureOperation.field_u) {
             OutgoingPacketState.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
-          ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+          CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
           OutgoingPacketState.field_d.backpatchShortLength(OutgoingPacketState.field_d.position - var5_int, 400369768);
           DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
           return;

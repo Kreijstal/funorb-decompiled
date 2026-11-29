@@ -64,12 +64,12 @@ final class oe {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void addScrollingCircleCluster(boolean param0, int param1, boolean param2) {
         if (param2) {
           return;
         }
-        ik var4 = new ik(ClampTextureOperation.field_t, bl.field_d);
-        ik var3 = var4;
+        ScrollingCircleCluster var4 = new ScrollingCircleCluster(ClampTextureOperation.field_t, bl.field_d);
+        ScrollingCircleCluster var3 = var4;
         if (param0) {
           var4.field_l = -var4.field_s[0] + param1 << 2;
           var3.field_p = -2;

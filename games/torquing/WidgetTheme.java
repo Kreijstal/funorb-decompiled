@@ -70,8 +70,8 @@ final class WidgetTheme {
         int var7_int = 0;
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
-        ld discarded$0 = null;
-        rn discarded$1 = null;
+        DialWidgetRenderer discarded$0 = null;
+        SliderScaleRenderer discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -120,9 +120,9 @@ final class WidgetTheme {
           var7.field_f = 0;
           var7.setFrameSpritesForStates(0, ProxySocketConnector.a(true, 8947848));
           var7.createStyleForState(1, 4).setFrameSprites(-2, ProxySocketConnector.a(true, 11184810)).setTextColor((byte) 119, 2236962);
-          this.field_i = (WidgetRenderer) ((Object) new oj(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new ld(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new rn(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          this.field_i = (WidgetRenderer) ((Object) new CheckboxRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          discarded$0 = new DialWidgetRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new SliderScaleRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var18.copyStyleTo(109, var8);
           var8.createStyleForState(0, 4).setFrameSprites(-2, ScaledLine.createSolidNineSlice(7829367, 10066329, 15658734, (byte) -124)).setTextColor((byte) 126, 1118481).setTextShadowColor(-1, -26249);

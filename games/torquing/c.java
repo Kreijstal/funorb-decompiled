@@ -7,19 +7,19 @@ final class c {
           return;
         }
         try {
-          rf.field_q[6] = new int[]{1};
-          ok.field_C[6] = 404;
+          ThemedButtonRenderer.field_q[6] = new int[]{1};
+          CheckboxWidget.field_C[6] = 404;
           MenuScreenState.field_f[6] = new MenuScreen(param0, 6);
-          rf.field_q[9] = new int[]{18, 19, 17, 12};
+          ThemedButtonRenderer.field_q[9] = new int[]{18, 19, 17, 12};
           de.field_c[9] = 40;
           ArchiveClientState.field_a[9][0] = (MenuLayer) ((Object) new FramedPanelLayer(27, 52, 574, 402));
           MenuScreenState.field_f[9] = new MenuScreen(param0, 9);
-          rf.field_q[3] = new int[]{8, 9, 20};
+          ThemedButtonRenderer.field_q[3] = new int[]{8, 9, 20};
           MenuScreenState.field_f[3] = new MenuScreen(param0, 3);
-          rf.field_q[2] = new int[]{20, 12};
+          ThemedButtonRenderer.field_q[2] = new int[]{20, 12};
           MenuScreenState.field_f[2] = new MenuScreen(param0, 2);
           if (StripePatternTextureOperation.field_w > 0) {
-            rf.field_q[1] = new int[]{4, 2, 13, 10, 6, 11, 5};
+            ThemedButtonRenderer.field_q[1] = new int[]{4, 2, 13, 10, 6, 11, 5};
             MenuScreenState.field_f[1] = new MenuScreen(param0, 1);
           }
         } catch (RuntimeException runtimeException) {

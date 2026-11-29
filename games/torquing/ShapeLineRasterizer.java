@@ -7,7 +7,7 @@ final class ShapeLineRasterizer {
     static String field_a;
     static int field_b;
 
-    final static void a(byte param0) {
+    final static void refreshDialogAndProgressState(byte param0) {
         if (null != DialogHostState.field_a) {
           DialogHostState.field_a.snapAndPruneDialogs(false);
         }

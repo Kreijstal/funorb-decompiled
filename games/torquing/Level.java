@@ -1152,11 +1152,11 @@ final class Level {
                   DefaultTextWidgetRenderer.a(var7, 5265, var10, var11, var8, var4, (short) var14, (short) var13, var12);
                 } else {
                   if (0 != (var6 + var9) % 2) {
-                    oj.a(var12, (short) var13, 2, param1, true, var8, var7, (short) var14, var10, var4);
-                    oj.a(var12, (short) var13, 1, param1, true, var10, var11, (short) var14, var8, var4);
+                    CheckboxRenderer.a(var12, (short) var13, 2, param1, true, var8, var7, (short) var14, var10, var4);
+                    CheckboxRenderer.a(var12, (short) var13, 1, param1, true, var10, var11, (short) var14, var8, var4);
                   } else {
-                    oj.a(var12, (short) var13, 0, param1, true, var11, var8, (short) var14, var7, var4);
-                    oj.a(var12, (short) var13, 3, param1, true, var7, var10, (short) var14, var11, var4);
+                    CheckboxRenderer.a(var12, (short) var13, 0, param1, true, var11, var8, (short) var14, var7, var4);
+                    CheckboxRenderer.a(var12, (short) var13, 3, param1, true, var7, var10, (short) var14, var11, var4);
                   }
                 }
                 var8 = var11;

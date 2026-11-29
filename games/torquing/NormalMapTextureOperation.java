@@ -303,7 +303,7 @@ final class NormalMapTextureOperation extends TextureOperation {
         this.field_A = true;
     }
 
-    final static void a(int param0, int param1, byte[] param2, int param3, int param4, int param5, int[] param6, byte param7, int param8, int param9, int param10, int[] param11) {
+    final static void drawPaletteMaskFade(int param0, int param1, byte[] param2, int param3, int param4, int param5, int[] param6, byte param7, int param8, int param9, int param10, int[] param11) {
         int var14 = 0;
         int incrementValue$1 = 0;
         RuntimeException stackIn_14_0 = null;

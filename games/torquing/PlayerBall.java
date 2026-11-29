@@ -361,7 +361,7 @@ final class PlayerBall extends LevelEntity {
         if (param0 != 0) {
           field_l = 85;
         }
-        return ff.field_a;
+        return LocalizedTextFormatter.field_a;
     }
 
     final void copyPositionTo(boolean param0, int[] param1) {

@@ -51,7 +51,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         super(param0);
     }
 
-    final static void a(float param0, int param1, String param2) {
+    final static void setStartupProgress(float param0, int param1, String param2) {
         try {
           DraggableWidgetContainer.field_E = param0;
           ob.field_b = param2;

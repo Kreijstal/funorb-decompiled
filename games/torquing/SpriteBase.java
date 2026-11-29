@@ -65,7 +65,7 @@ abstract class SpriteBase {
             field_h = -119;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_3_0 = AchievementUnlockEvent.field_j.equals(hf.a(var3, 116));
+          stackIn_3_0 = AchievementUnlockEvent.field_j.equals(AccountNameNormalizer.normalizeAccountName(var3, 116));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

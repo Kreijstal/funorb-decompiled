@@ -89,7 +89,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = hf.a(var6, 102);
+          var2 = AccountNameNormalizer.normalizeAccountName(var6, 102);
           if (var2 == null) {
             var2 = param0;
           }
@@ -102,7 +102,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = hf.a(var7, param1 ^ 118);
+            var4 = AccountNameNormalizer.normalizeAccountName(var7, param1 ^ 118);
             if (var4 == null) {
               var4 = var3.field_ob;
             }

@@ -42,7 +42,7 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = hf.a(param2, 116);
+            var4 = AccountNameNormalizer.normalizeAccountName(param2, 116);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!ra.isAccountNameSeparator(var4.charAt(0), 252) &&

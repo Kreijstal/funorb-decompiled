@@ -150,7 +150,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 var11_ref_String = "";
               }
               OutgoingPacketState.field_d.writeString((byte) 4, var11_ref_String);
-              ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchShortLength(-var10 + OutgoingPacketState.field_d.position, param2 + 400395746);
             } else {
               jb.field_c.position = 0;
@@ -173,7 +173,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               OutgoingPacketState.field_d.writeByte(90, 16);
               OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 1;
               var9 = OutgoingPacketState.field_d.position;
-              ok.a(jb.field_c, ua.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var9 + OutgoingPacketState.field_d.position);
             }
             DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -118, -1);

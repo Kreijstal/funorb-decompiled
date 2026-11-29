@@ -164,7 +164,7 @@ final class ViewportSizingController {
           for (var7 = param4; var7 < param3.length; var7++) {
             ModalDialogHost.field_H[var7] = new Sprite(317, 34);
           }
-          ik.field_k = param3;
+          ScrollingCircleCluster.field_k = param3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

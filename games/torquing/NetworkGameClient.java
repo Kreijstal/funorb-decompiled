@@ -35,7 +35,7 @@ abstract class NetworkGameClient extends GameApplet {
         ug.field_b = param4;
         MonochromeRowCache.field_g = param7;
         this.initializePacketLengths(11);
-        rn.a(-117);
+        SliderScaleRenderer.a(-117);
     }
 
     private final static void m(int param0) {
@@ -243,7 +243,7 @@ abstract class NetworkGameClient extends GameApplet {
             stackIn_100_0 = !(ra.field_a);
             stackIn_102_1 = MenuScreenState.field_c;
             stackIn_103_2 = !(ra.field_a);
-            IntHashTable.a(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
+            IntHashTable.showLoginForm(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
           }
           if (ii.field_n) {
             LevelEntity.closeValidationAndSetDialogMode((byte) 90);
@@ -270,7 +270,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (HashNoiseTextureOperation.field_x == 11) {
           if (null != RandomLineTextureOperation.field_z && (!RandomLineTextureOperation.field_z.ensureIndexLoaded(-12749) ||
             !RandomLineTextureOperation.field_z.tryLoadAllGroups(-19375))) {
-            IsaacPacketBuffer.a(0.0f, -84, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(Torquing.field_w, RandomLineTextureOperation.field_z, DelegatingCanvas.field_b, (byte) 78));
+            IsaacPacketBuffer.setStartupProgress(0.0f, -84, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(Torquing.field_w, RandomLineTextureOperation.field_z, DelegatingCanvas.field_b, (byte) 78));
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -287,7 +287,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (null != ClippedEllipseRasterizer.field_c) {
             stackIn_133_0 = (!ClippedEllipseRasterizer.field_c.pollArchiveLoadStages(param0 ^ 23)) ? 0 : 1;
             var3Lifetime2 = stackIn_133_0;
-            IsaacPacketBuffer.a(ClippedEllipseRasterizer.field_c.field_l, 75, ClippedEllipseRasterizer.field_c.field_h);
+            IsaacPacketBuffer.setStartupProgress(ClippedEllipseRasterizer.field_c.field_l, 75, ClippedEllipseRasterizer.field_c.field_h);
           }
           if (var3Lifetime2 != 0) {
             HashNoiseTextureOperation.field_x = 20;
@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameApplet {
                             if (11 != var2 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                ld.a((byte) 123);
+                                DialWidgetRenderer.a((byte) 123);
                                 return;
                               }
                               if (var2 == 17) {
@@ -555,7 +555,7 @@ abstract class NetworkGameClient extends GameApplet {
           discarded$4 = this.processAccountUiActions(stackIn_11_1, false, true);
         } else {
           if (HashNoiseTextureOperation.field_x >= 10) {
-            if (ColorToGrayscaleTextureOperation.b(-115)) {
+            if (ColorToGrayscaleTextureOperation.hasStartupLogoFinished(-115)) {
               if (CachedTextureProvider.field_i != 0) {
                 RandomAccessCacheFile.a(-16513, AccountIdentifierState.field_g);
               } else {

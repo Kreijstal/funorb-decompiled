@@ -78,7 +78,7 @@ final class IntrusiveDequeCursor {
             }
             AccountValidationSupport.field_c = param2;
             SingleChildWidgetContainer.field_A = param2 - 1;
-            ff.field_b = param2 * 32;
+            LocalizedTextFormatter.field_b = param2 * 32;
           }
           if (param0 != MatchingFieldValidator.field_o) {
             if (AccountValidationSupport.field_c != param0) {

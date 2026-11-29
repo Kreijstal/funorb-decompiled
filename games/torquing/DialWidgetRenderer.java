@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld implements WidgetRenderer {
+final class DialWidgetRenderer implements WidgetRenderer {
     static AccountConnectionPhase field_e;
     private int field_h;
     private int field_c;
@@ -119,7 +119,7 @@ final class ld implements WidgetRenderer {
             }
             var5 = NetworkArchiveRequest.a(var4_ref_String, 0);
             var6 = var1.readString((byte) 116);
-            var7 = hf.a((CharSequence) ((Object) var4_ref_String), 121);
+            var7 = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_String), 121);
             if (null == var7) {
               var7 = var4_ref_String;
             }
@@ -162,7 +162,7 @@ final class ld implements WidgetRenderer {
             var3 = var1.readString((byte) 116);
             RankingRequest.field_m = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) -101);
-            rf.a(var4, 64);
+            ThemedButtonRenderer.applyPackedChatFilters(var4, 64);
             return;
           }
           if (sh.field_a == null) {
@@ -179,12 +179,12 @@ final class ld implements WidgetRenderer {
           if (null == var6_ref) {
             var6_ref = qm.a(var5_ref, (byte) 45);
             if (var6_ref != null) {
-              sh.field_a.a(var6_ref, (long)hf.a((CharSequence) ((Object) var4_ref_StringLifetime1), 114).hashCode(), 0);
+              sh.field_a.a(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 114).hashCode(), 0);
             }
           }
           if (null == var6_ref) {
             var6_ref = new ae();
-            sh.field_a.a(var6_ref, (long)hf.a((CharSequence) ((Object) var4_ref_StringLifetime1), 118).hashCode(), 0);
+            sh.field_a.a(var6_ref, (long)AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), 118).hashCode(), 0);
             fieldTemp$1 = UrlRequest.field_g;
             UrlRequest.field_g = UrlRequest.field_g + 1;
             var6_ref.field_kb = fieldTemp$1;
@@ -221,25 +221,25 @@ final class ld implements WidgetRenderer {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         try {
           field_e = null;
           field_b = null;
           if (param0 != -21) {
-            ld.b((byte) 5);
+            DialWidgetRenderer.clearStaticReferences((byte) 5);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ld.D(" + param0 + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void pushClippedRasterState(int param0, int param1, int param2, int param3, byte param4) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
           EmailValidationError.pushRasterState((byte) -49);
           if (param4 > -90) {
-            ld.b((byte) -123);
+            DialWidgetRenderer.clearStaticReferences((byte) -123);
           }
           SoftwareRasterizer.intersectClip(param1, param3, param0, param2);
           return;
@@ -250,7 +250,7 @@ final class ld implements WidgetRenderer {
         }
     }
 
-    ld(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

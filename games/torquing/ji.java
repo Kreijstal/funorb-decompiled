@@ -4,7 +4,7 @@
 final class ji {
     static int[] field_a;
 
-    final static void a(boolean param0, BitmapFont param1, int param2, String param3, int param4, int param5) {
+    final static void drawWrappedPointerTooltip(boolean param0, BitmapFont param1, int param2, String param3, int param4, int param5) {
         int var11 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -218,7 +218,7 @@ final class ji {
         int var1 = 24 / ((param0 + 45) / 42);
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void drawStartupProgressFrame(byte param0, java.awt.Canvas param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -307,7 +307,7 @@ final class ji {
           return null;
         }
         bh.field_a = MonochromeRowCache.field_h;
-        return ua.field_b;
+        return FullscreenOverlayInput.field_b;
     }
 
     static {

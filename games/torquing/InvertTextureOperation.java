@@ -9,7 +9,7 @@ final class InvertTextureOperation extends TextureOperation {
 
     final static void a(boolean param0, byte param1, boolean param2) {
         String var4 = (String) null;
-        IntHashTable.a(param0, (String) null, param2, 4805);
+        IntHashTable.showLoginForm(param0, (String) null, param2, 4805);
         if (param1 != 126) {
           InvertTextureOperation.a(false, (byte) -96, true);
         }

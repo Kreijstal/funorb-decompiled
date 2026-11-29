@@ -122,10 +122,10 @@ final class ProxySocketConnector extends SocketConnector {
           if (param0 != 24417) {
             field_i = (int[]) null;
           }
-          MouseInputHandler.field_d = rn.field_f;
+          MouseInputHandler.field_d = SliderScaleRenderer.field_f;
           jl.field_S = jl.field_S + 1;
           n.field_t = qi.field_b;
-          k.field_e = rn.field_b;
+          k.field_e = SliderScaleRenderer.field_b;
           LoginMethod.field_a = n.field_x;
           n.field_x = false;
           DualLinkNode.field_o = PlayerBall.field_l;

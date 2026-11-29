@@ -5,7 +5,7 @@ final class km {
     static String field_a;
 
     final static void a(int param0) {
-        ff.field_a = false;
+        LocalizedTextFormatter.field_a = false;
         if (param0 > 28) {
           aq.field_c = false;
           TextureSampleOperation.b(128, -1);

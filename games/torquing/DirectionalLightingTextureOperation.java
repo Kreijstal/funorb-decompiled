@@ -36,7 +36,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
           }
           return var18;
         }
-        var7 = ff.field_b * this.field_t >> 12;
+        var7 = LocalizedTextFormatter.field_b * this.field_t >> 12;
         var26 = this.getMonochromeInputRow(0, 0, NameSuggestionsPanel.field_I & -1 + param1);
         var9 = this.getMonochromeInputRow(0, 0, param1);
         var25 = this.getMonochromeInputRow(0, 0, param1 + 1 & NameSuggestionsPanel.field_I);

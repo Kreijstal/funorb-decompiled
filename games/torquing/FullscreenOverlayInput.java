@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ua {
+abstract class FullscreenOverlayInput {
     static AccountServiceResult field_b;
     static java.math.BigInteger field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -6) {
-          ua.a(false);
+          FullscreenOverlayInput.pollFullscreenOverlayAction(false);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static int a(boolean param0) {
+    final static int pollFullscreenOverlayAction(boolean param0) {
         int stackIn_25_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -39,7 +39,7 @@ abstract class ua {
             }
             var2 = 1;
           }
-          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.a(16452, n.field_t, k.field_e), ShapeRasterState.a(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
+          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.findOverlayOptionAt(16452, n.field_t, k.field_e), ShapeRasterState.findOverlayOptionAt(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
           if (DottedFocusRenderer.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }

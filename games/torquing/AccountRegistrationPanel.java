@@ -10,7 +10,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private ValidatedTextField field_G;
     private ValidatedTextField field_B;
     private InteractiveWidget field_J;
-    private ok field_F;
+    private CheckboxWidget field_F;
     private ValidatedTextField field_L;
     private ValidatedTextField field_I;
     static Sprite field_H;
@@ -210,7 +210,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_I = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_F = new ok("", (WidgetEventListener) null, var1 != 0);
+        this.field_F = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_J = new InteractiveWidget(bq.field_a, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
         this.field_E.field_n = HighscoreRetrySupport.field_d;
@@ -227,18 +227,18 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_L.setFieldValidator(new MatchingFieldValidator(this.field_L, this.field_B), 86);
         this.field_I.setFieldValidator(new AgeValidator(this.field_I), 76);
         this.field_J.field_x = false;
-        this.field_J.renderer = (WidgetRenderer) ((Object) new rf());
+        this.field_J.renderer = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
         this.field_N.renderer = (WidgetRenderer) ((Object) new UnderlinedTextRenderer());
-        this.field_E.renderer = (WidgetRenderer) ((Object) new ig(10000536));
-        ig dupTemp$0 = new ig(10000536);
+        this.field_E.renderer = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
+        AccountTextFieldRenderer dupTemp$0 = new AccountTextFieldRenderer(10000536);
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_K.renderer = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_I.renderer = (WidgetRenderer) ((Object) new ig(10000536));
+        this.field_I.renderer = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         this.field_F.renderer = (WidgetRenderer) ((Object) new DottedFocusRenderer());
         PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_L.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_B.renderer = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ff.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
+        String var2 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) 106, ClippedEllipseRasterizer.field_b, 170, (UiWidget) (this.field_K), var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, BrickPatternTextureOperation.field_E, 170, "", 20) + 5);
@@ -421,7 +421,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
 
     final static String i(int param0) {
         if (bh.field_a == ByteArrayPoolSupport.field_b) {
-          return rf.field_u;
+          return ThemedButtonRenderer.field_u;
         }
         if (Model.field_o == ByteArrayPoolSupport.field_b) {
           return on.field_b;

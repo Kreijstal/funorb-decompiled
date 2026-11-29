@@ -24,7 +24,7 @@ final class TriangleContactSupport extends IntrusiveNode {
         var2 = Torquing.field_u;
         aq.field_c = false;
         LevelRun.field_u = null;
-        if (ff.field_a) {
+        if (LocalizedTextFormatter.field_a) {
           IsaacCipher.field_m.showConnectionFailure(-20041);
           if (param0 <= -43) {
             return;
@@ -35,7 +35,7 @@ final class TriangleContactSupport extends IntrusiveNode {
         var1 = pa.field_c;
         if (var1 > 0) {
           if (var1 != 1) {
-            LevelRun.field_u = ff.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, EmailAvailabilityRequest.field_h);
+            LevelRun.field_u = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, EmailAvailabilityRequest.field_h);
           } else {
             LevelRun.field_u = ArchiveRequest.field_q;
           }

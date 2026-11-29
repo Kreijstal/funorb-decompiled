@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff {
+final class LocalizedTextFormatter {
     static Sprite field_c;
     static boolean field_a;
     static int field_b;
@@ -116,7 +116,7 @@ final class ff {
         }
     }
 
-    final static String a(int param0, char param1, boolean param2) {
+    final static String repeatCharacter(int param0, char param1, boolean param2) {
         int var4 = 0;
         int var5 = Torquing.field_u;
         char[] var6 = new char[param0];

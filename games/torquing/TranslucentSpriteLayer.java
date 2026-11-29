@@ -58,7 +58,7 @@ final class TranslucentSpriteLayer extends MenuLayer {
           return;
         }
         if (var6 > 0) {
-          NormalMapTextureOperation.a(0, var5, this.field_k.field_l, var6, this.field_l, var8, SoftwareRasterizer.field_e, (byte) 29, var9, var4, var7, this.field_k.field_k);
+          NormalMapTextureOperation.drawPaletteMaskFade(0, var5, this.field_k.field_l, var6, this.field_l, var8, SoftwareRasterizer.field_e, (byte) 29, var9, var4, var7, this.field_k.field_k);
           return;
         }
     }

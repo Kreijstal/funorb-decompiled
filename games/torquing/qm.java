@@ -103,7 +103,7 @@ abstract class qm {
             return stackIn_10_0;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = hf.a(var6, 118);
+          var2 = AccountNameNormalizer.normalizeAccountName(var6, 118);
           if (var2 == null) {
             stackIn_13_0 = null;
             return (ae) (stackIn_13_0);
@@ -114,7 +114,7 @@ abstract class qm {
               return null;
             }
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = hf.a(var7, param1 + 68);
+            var4 = AccountNameNormalizer.normalizeAccountName(var7, param1 + 68);
             if (!var4.equals(var2)) {
               var3 = (ae) (sh.field_a.b(-1));
               continue;

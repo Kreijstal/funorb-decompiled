@@ -172,18 +172,18 @@ final class NanoFrameTimer extends FrameTimer {
             Bzip2State.field_a = null;
           }
         } else {
-          if (ig.field_r[param0] == null) {
-            ig.field_r[param0] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[param0], 100, param2);
-            ig.field_r[param0].setLoopCount(-1);
+          if (AccountTextFieldRenderer.field_r[param0] == null) {
+            AccountTextFieldRenderer.field_r[param0] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[param0], 100, param2);
+            AccountTextFieldRenderer.field_r[param0].setLoopCount(-1);
           }
-          if (Bzip2State.field_a != ig.field_r[param0]) {
+          if (Bzip2State.field_a != AccountTextFieldRenderer.field_r[param0]) {
             if (null != Bzip2State.field_a) {
               SecondaryNodeDeque.removeClientSampleStream(Bzip2State.field_a, (byte) -103);
             }
-            ChecksummedPayloadRequest.addClientSampleStream(ig.field_r[param0], true);
-            Bzip2State.field_a = ig.field_r[param0];
+            ChecksummedPayloadRequest.addClientSampleStream(AccountTextFieldRenderer.field_r[param0], true);
+            Bzip2State.field_a = AccountTextFieldRenderer.field_r[param0];
           } else {
-            ig.field_r[param0].setScaledVolume(param2);
+            AccountTextFieldRenderer.field_r[param0].setScaledVolume(param2);
           }
         }
         if (param1 != -32596) {
