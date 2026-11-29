@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd {
+final class StartupMesh {
     int[] field_b;
     int[] field_f;
     short field_u;
@@ -119,8 +119,8 @@ final class wd {
             var3 = 357 - MembershipBenefitsScreen.field_b.field_t / 2;
             var4 = 0;
             if (gi.field_e != 0 &&
-              bg.field_c > var3 &&
-              bg.field_c < MembershipBenefitsScreen.field_b.field_k + var3) {
+              MeshProjectionSupport.field_c > var3 &&
+              MeshProjectionSupport.field_c < MembershipBenefitsScreen.field_b.field_k + var3) {
               if (269 - MembershipBenefitsScreen.field_b.field_o < AccountCreationResultPanel.field_fb &&
                 AccountCreationResultPanel.field_fb < 269) {
                 LabeledWidgetContainer.field_A = ChatMessage.field_o;
@@ -149,7 +149,7 @@ final class wd {
             }
           }
           if (param0) {
-            ArchiveRequest.field_k.updatePointerSelection(ka.a(24316, AccountCreationResultPanel.field_fb, bg.field_c), -1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d));
+            ArchiveRequest.field_k.updatePointerSelection(ka.a(24316, AccountCreationResultPanel.field_fb, MeshProjectionSupport.field_c), -1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d));
             if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
               if (ArchiveRequest.field_k.field_h == 0) {
                 stackIn_60_0 = 3;
@@ -188,14 +188,14 @@ final class wd {
         }
     }
 
-    private final void a(byte param0) {
+    private final void invalidateMeshBounds(byte param0) {
         this.field_O = false;
         if (param0 > -41) {
           this.field_F = 88;
         }
     }
 
-    final static FullscreenFocusCanvas a(int param0, byte param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static FullscreenFocusCanvas createFullscreenCanvas(int param0, byte param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -207,11 +207,11 @@ final class wd {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = m.a(param5, param2, param3, -1, param0, param4);
+          var9 = m.openFullscreenFrame(param5, param2, param3, -1, param0, param4);
           var6 = var9;
           if (param1 <= 34) {
             var8 = (PlatformTaskDispatcher) null;
-            wd.a(23, (byte) -51, 117, 29, (PlatformTaskDispatcher) null, -42);
+            StartupMesh.createFullscreenCanvas(23, (byte) -51, 117, 29, (PlatformTaskDispatcher) null, -42);
           }
           if (var9 == null) {
             return null;
@@ -238,7 +238,7 @@ final class wd {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = OrbDefence.field_D ? 1 : 0;
         for (var6 = 0; var6 < this.field_c; var6++) {
@@ -246,13 +246,13 @@ final class wd {
           this.field_x[var6] = (short)(param2 * this.field_x[var6] / param4);
           this.field_Q[var6] = (short)(param3 * this.field_Q[var6] / param4);
         }
-        this.a((byte) -77);
+        this.invalidateMeshBounds((byte) -77);
         if (param0 != 3940) {
           this.field_v = -12;
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void translateVertices(byte param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = OrbDefence.field_D ? 1 : 0;
         for (var5 = 0; this.field_c > var5; var5++) {
@@ -263,7 +263,7 @@ final class wd {
         if (param0 != 7) {
           this.field_P = 39;
         }
-        this.a((byte) -64);
+        this.invalidateMeshBounds((byte) -64);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -277,7 +277,7 @@ final class wd {
         field_p = null;
     }
 
-    final void a(int param0) {
+    final void computeMeshBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -334,7 +334,7 @@ final class wd {
         this.field_d = var5;
     }
 
-    wd() {
+    StartupMesh() {
         this.field_m = (byte) 0;
         this.field_O = false;
     }

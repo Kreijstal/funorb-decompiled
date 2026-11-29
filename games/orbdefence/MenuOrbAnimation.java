@@ -87,7 +87,7 @@ final class MenuOrbAnimation {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            dk.a((byte) 15, var1);
+            LogoRotationSupport.a((byte) 15, var1);
             GameOutputPacketState.field_b.backpatchByteLength((byte) 115, var1.position - var2);
           }
           return;

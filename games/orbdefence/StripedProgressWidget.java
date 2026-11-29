@@ -35,7 +35,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
           var5_int = this.field_m + param2;
-          id.a(-this.field_L.field_o + var5_int, param2 + this.field_L.field_o, this.field_r + param1, param1, 734);
+          ConnectionDialogSupport.pushRasterClipAndIntersect(-this.field_L.field_o + var5_int, param2 + this.field_L.field_o, this.field_r + param1, param1, 734);
           var6 = param2 - this.field_A;
           if (param0 <= 100) {
             discarded$0 = this.createCapMask(114);
@@ -185,7 +185,7 @@ final class StripedProgressWidget extends UiWidget {
           return;
         }
         if (this.field_J < 65536) {
-          id.a(var5 + this.field_m, (this.field_m * this.field_J >> 16) + var5, var6 + this.field_r, var6, 734);
+          ConnectionDialogSupport.pushRasterClipAndIntersect(var5 + this.field_m, (this.field_m * this.field_J >> 16) + var5, var6 + this.field_r, var6, 734);
           this.drawStripeTexture(111, var6, var5, this.field_E[1]);
           ValidatedTextField.popRasterState((byte) -105);
         }

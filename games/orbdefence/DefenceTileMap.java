@@ -28,18 +28,18 @@ final class DefenceTileMap {
     final static RgbSprite[] buildSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = IntHashTable.a(param0, (byte) -50, param4);
+        RgbSprite dupTemp$0 = IntHashTable.createSolidSquareSprite(param0, (byte) -50, param4);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        RgbSprite dupTemp$1 = IntHashTable.a(param0, (byte) -95, param3);
+        RgbSprite dupTemp$1 = IntHashTable.createSolidSquareSprite(param0, (byte) -95, param3);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param1 != 0) {
-          var6[4] = IntHashTable.a(64, (byte) -54, param1);
+          var6[4] = IntHashTable.createSolidSquareSprite(64, (byte) -54, param1);
         }
         if (param2 < 20) {
           DefenceTileMap.clearStaticReferences((byte) 65);
@@ -102,7 +102,7 @@ final class DefenceTileMap {
             boolean decompiledFrameRemainder0 = true;
             var13 = -param2 + (var12 * DualLinkDequeIterator.field_e + 320 - DualLinkDequeIterator.field_a);
             var14 = DualLinkDequeIterator.field_e * var11 + 240 - DualLinkDequeIterator.field_a - param0;
-            if (null == mf.field_b) {
+            if (null == FixedPointCosineSupport.field_b) {
               var15_int = 0;
               if (this.field_o[var9] == 0) {
                 var15_int = 12426084;
@@ -142,13 +142,13 @@ final class DefenceTileMap {
                   this.field_o[var9] != 3 &&
                   !param3) {
                   if (192 < this.field_g[var9]) {
-                    mf.field_b[27].drawScaled(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e);
+                    FixedPointCosineSupport.field_b[27].drawScaled(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e);
                   } else {
-                    if (this.field_j[var9] < mf.field_b.length) {
-                      mf.field_b[this.field_j[var9]].drawScaled(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e);
+                    if (this.field_j[var9] < FixedPointCosineSupport.field_b.length) {
+                      FixedPointCosineSupport.field_b[this.field_j[var9]].drawScaled(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e);
                     }
                     if (!(this.field_g[var9] <= 0)) {
-                      mf.field_b[27].drawScaledAlpha(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e, 64 + this.field_g[var9]);
+                      FixedPointCosineSupport.field_b[27].drawScaledAlpha(var13, var14, DualLinkDequeIterator.field_e, DualLinkDequeIterator.field_e, 64 + this.field_g[var9]);
                     }
                   }
                   decompiledFrameRemainder0 = false;

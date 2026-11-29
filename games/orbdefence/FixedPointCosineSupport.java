@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf {
+final class FixedPointCosineSupport {
     static int field_c;
     static String field_a;
     static RgbSprite[] field_b;
@@ -15,7 +15,7 @@ final class mf {
         field_a = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int lookupFixedPointCosine8192(int param0, int param1) {
         int var2 = 12 / ((-77 - param1) / 45);
         param0 = param0 & 8191;
         if (param0 < 4096) {

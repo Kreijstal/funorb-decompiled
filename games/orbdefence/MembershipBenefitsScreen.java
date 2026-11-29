@@ -116,7 +116,7 @@ final class MembershipBenefitsScreen {
           if (null == hc.field_l) {
             return;
           }
-          if (pf.field_b != null &&
+          if (NineSliceFrame.field_b != null &&
             MidiPcmStream.field_m != null) {
             var29 = SoftwareRasterizer.field_b;
             var2Lifetime1 = SoftwareRasterizer.field_f;
@@ -132,52 +132,52 @@ final class MembershipBenefitsScreen {
             var6Lifetime1 += 6;
             if (0 > var7Lifetime1) {
               var9_int = -var7Lifetime1;
-              pf.field_b.field_p = pf.field_b.field_p + var9_int;
+              NineSliceFrame.field_b.field_p = NineSliceFrame.field_b.field_p + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               qb.field_c = qb.field_c - var9_int;
               var5 = var5 + var9_int * 2;
               PendingTurretShot.field_f = PendingTurretShot.field_f + var9_int;
-              pf.field_b.field_s = pf.field_b.field_s + var9_int * 2;
+              NineSliceFrame.field_b.field_s = NineSliceFrame.field_b.field_s + var9_int * 2;
             }
             var8 -= 3;
-            if (pf.field_b.field_s < var5 + var7Lifetime1) {
-              var9_intLifetime1 = var5 + (var7Lifetime1 - pf.field_b.field_s);
+            if (NineSliceFrame.field_b.field_s < var5 + var7Lifetime1) {
+              var9_intLifetime1 = var5 + (var7Lifetime1 - NineSliceFrame.field_b.field_s);
               var5 = var5 + var9_intLifetime1 * 2;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               qb.field_c = qb.field_c - var9_intLifetime1;
-              pf.field_b.field_p = pf.field_b.field_p + var9_intLifetime1;
-              pf.field_b.field_s = pf.field_b.field_s + 2 * var9_intLifetime1;
+              NineSliceFrame.field_b.field_p = NineSliceFrame.field_b.field_p + var9_intLifetime1;
+              NineSliceFrame.field_b.field_s = NineSliceFrame.field_b.field_s + 2 * var9_intLifetime1;
               PendingTurretShot.field_f = PendingTurretShot.field_f + var9_intLifetime1;
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
               var8 = var8 + var9_intLifetime2;
-              pf.field_b.field_u = pf.field_b.field_u + var9_intLifetime2;
+              NineSliceFrame.field_b.field_u = NineSliceFrame.field_b.field_u + var9_intLifetime2;
               ld.field_a = ld.field_a - var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
               pa.field_d = pa.field_d + var9_intLifetime2;
-              pf.field_b.field_t = pf.field_b.field_t + var9_intLifetime2 * 2;
+              NineSliceFrame.field_b.field_t = NineSliceFrame.field_b.field_t + var9_intLifetime2 * 2;
             }
-            if (pf.field_b.field_t < var6Lifetime1 + var8) {
-              var9_intLifetime3 = var6Lifetime1 + var8 - pf.field_b.field_t;
+            if (NineSliceFrame.field_b.field_t < var6Lifetime1 + var8) {
+              var9_intLifetime3 = var6Lifetime1 + var8 - NineSliceFrame.field_b.field_t;
               ld.field_a = ld.field_a - var9_intLifetime3;
-              pf.field_b.field_u = pf.field_b.field_u + var9_intLifetime3;
-              pf.field_b.field_t = pf.field_b.field_t + var9_intLifetime3 * 2;
+              NineSliceFrame.field_b.field_u = NineSliceFrame.field_b.field_u + var9_intLifetime3;
+              NineSliceFrame.field_b.field_t = NineSliceFrame.field_b.field_t + var9_intLifetime3 * 2;
               pa.field_d = pa.field_d + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
             }
-            pf.field_b.normalizeCanvas();
-            var9 = new RgbSprite(pf.field_b.field_s, pf.field_b.field_t);
+            NineSliceFrame.field_b.normalizeCanvas();
+            var9 = new RgbSprite(NineSliceFrame.field_b.field_s, NineSliceFrame.field_b.field_t);
             var9.bindAsRenderTarget();
             MidiPcmStream.field_m.drawParagraph(var14, PendingTurretShot.field_f, pa.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             ProgressDialog.a(3, var9.field_t, var9, var9.field_s, 1, 0, (byte) 88, 0);
-            pf.field_b.bindAsRenderTarget();
+            NineSliceFrame.field_b.bindAsRenderTarget();
             var9.draw(0, 0);
             DualLinkDeque.field_b = new RgbSprite(640, 480);
             DualLinkDeque.field_b.bindAsRenderTarget();
-            pf.field_b.drawRotated(qb.field_c + (pf.field_b.field_s >> 1), (pf.field_b.field_t >> 1) + ld.field_a, ba.field_c, 4096);
-            pf.field_b = null;
+            NineSliceFrame.field_b.drawRotated(qb.field_c + (NineSliceFrame.field_b.field_s >> 1), (NineSliceFrame.field_b.field_t >> 1) + ld.field_a, ba.field_c, 4096);
+            NineSliceFrame.field_b = null;
             DualLinkDeque.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(rh.field_e);
@@ -294,7 +294,7 @@ final class MembershipBenefitsScreen {
                 } else {
                   if (ua.field_a > 586) {
                     if (ua.field_a >= field_b.field_o + 586) {
-                      ei.a(-463);
+                      MembershipScreenshotPreview.drawMembershipScreenshotPreview(-463);
                       SecondaryNodeDeque.field_e[Turret.field_m].draw(269, 340);
                       return;
                     }
@@ -307,7 +307,7 @@ final class MembershipBenefitsScreen {
               }
             }
           }
-          ei.a(-463);
+          MembershipScreenshotPreview.drawMembershipScreenshotPreview(-463);
           SecondaryNodeDeque.field_e[Turret.field_m].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -411,7 +411,7 @@ final class MembershipBenefitsScreen {
         if (param1 != 2047) {
           field_d = (int[]) null;
         }
-        return wi.field_f[param0 & 2047];
+        return TriangleRasterizerState.field_f[param0 & 2047];
     }
 
     public static void clearStaticReferences(byte param0) {

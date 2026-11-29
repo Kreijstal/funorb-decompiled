@@ -4,7 +4,7 @@
 final class ui extends RuntimeException {
     String field_d;
     static int[][] field_a;
-    static pf field_b;
+    static NineSliceFrame field_b;
     Throwable field_c;
     static String field_e;
     private static String field_z;
@@ -16,7 +16,7 @@ final class ui extends RuntimeException {
           field_b = null;
           return;
         }
-        field_b = (pf) null;
+        field_b = (NineSliceFrame) null;
         field_a = (int[][]) null;
         field_e = null;
         field_b = null;
@@ -31,7 +31,7 @@ final class ui extends RuntimeException {
         if (param0) {
           return PacketBuffer.field_m == tg.field_c ? true : false;
         }
-        field_b = (pf) null;
+        field_b = (NineSliceFrame) null;
         return PacketBuffer.field_m == tg.field_c ? true : false;
     }
 

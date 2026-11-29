@@ -1438,7 +1438,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "create_password_confirm");
                 if (var2 != null) {
-                  pf.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  NineSliceFrame.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_email");
                 if (null != var2) {
@@ -1506,7 +1506,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "login_username");
                 if (var2 != null) {
-                  wd.field_k = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  StartupMesh.field_k = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "login_email");
                 if (null != var2) {
@@ -1550,7 +1550,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "create_displayname_tooltip");
                 if (null != var2) {
-                  bg.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  MeshProjectionSupport.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_displayname_hint");
                 if (var2 != null) {
@@ -1618,7 +1618,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_alert_namelength");
                 if (var2 != null) {
-                  ei.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  MembershipScreenshotPreview.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "create_alert_namechars");
                 if (null != var2) {
@@ -1646,7 +1646,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_alert_passcontainsname");
                 if (null != var2) {
-                  mf.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  FixedPointCosineSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_alert_passcontainsemail");
                 if (null != var2) {
@@ -2048,7 +2048,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "endgame");
                 if (var2 != null) {
-                  dk.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LogoRotationSupport.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "endtutorial");
                 if (var2 != null) {
@@ -2876,31 +2876,31 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,1");
                 if (var2 != null) {
-                  pf.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  NineSliceFrame.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,2");
                 if (null != var2) {
-                  pf.field_a[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  NineSliceFrame.field_a[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,3");
                 if (null != var2) {
-                  pf.field_a[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  NineSliceFrame.field_a[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,4");
                 if (null != var2) {
-                  pf.field_a[4] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  NineSliceFrame.field_a[4] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,5");
                 if (var2 != null) {
-                  pf.field_a[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  NineSliceFrame.field_a[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin2,6");
                 if (null != var2) {
-                  pf.field_a[6] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  NineSliceFrame.field_a[6] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "mustlogin2,7");
                 if (var2 != null) {
-                  pf.field_a[7] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  NineSliceFrame.field_a[7] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin3,1");
                 if (var2 != null) {

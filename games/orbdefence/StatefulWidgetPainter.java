@@ -301,7 +301,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param2);
           }
           var11 = (InteractiveWidget) (stackIn_3_0);
-          id.a(param2.field_s + (param1 + param2.field_m), param2.field_s + param1, param2.field_r + param0 + param2.field_n, param0 + param2.field_n, param3 ^ -5112);
+          ConnectionDialogSupport.pushRasterClipAndIntersect(param2.field_s + (param1 + param2.field_m), param2.field_s + param1, param2.field_r + param0 + param2.field_n, param0 + param2.field_n, param3 ^ -5112);
           if (var11 != null) {
             param4 = param4 & var11.field_F;
           }

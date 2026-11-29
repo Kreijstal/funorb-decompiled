@@ -101,7 +101,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         field_l = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawRotated(int param0, int param1, int param2, int param3, int param4) {
         int var6 = this.field_s << 3;
         if (param0 > -84) {
           return;
@@ -144,7 +144,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           String var7 = (String) null;
           SpriteGeometry.openHttpUrlOnWindows(false, (String) null);
         }
-        this.a(-102, param3, param4, param1 << 8, param2 << 5);
+        this.drawRotated(-102, param3, param4, param1 << 8, param2 << 5);
     }
 
     SpriteGeometry() {

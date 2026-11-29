@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd {
+final class WhirlpoolLookupTables {
     static long[][] field_c;
     static long[] field_d;
     static String field_f;
@@ -9,9 +9,9 @@ final class nd {
     static int[] field_a;
     static ba field_e;
 
-    final static df[] a(int param0) {
+    final static df[] getRememberedLoginMethods(int param0) {
         if (param0 != -1) {
-          nd.clearStaticReferences(91);
+          WhirlpoolLookupTables.clearStaticReferences(91);
         }
         return new df[]{mj.field_l, vh.field_s, DefaultTextWidgetRenderer.field_a};
     }
@@ -23,12 +23,12 @@ final class nd {
         field_f = null;
         field_d = null;
         if (param0 != -16996) {
-          nd.clearStaticReferences(-46);
+          WhirlpoolLookupTables.clearStaticReferences(-46);
         }
         field_b = null;
     }
 
-    final static void a(byte param0, java.awt.Canvas param1, boolean param2) {
+    final static void drawStartupOrLoginFrame(byte param0, java.awt.Canvas param1, boolean param2) {
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -51,7 +51,7 @@ final class nd {
                 CrossfadingMidiPcmStream.a(param2, true, false);
                 kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
               } else {
-                PasswordValidator.a(0, param1);
+                PasswordValidator.drawReconnectProgressFrame(0, param1);
               }
             } else {
               SoftwareRasterizer.clearRaster();
@@ -60,7 +60,7 @@ final class nd {
             }
           }
           if (param0 > -43) {
-            nd.clearStaticReferences(-113);
+            WhirlpoolLookupTables.clearStaticReferences(-113);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

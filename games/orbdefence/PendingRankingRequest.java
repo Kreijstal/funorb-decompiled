@@ -19,7 +19,7 @@ final class PendingRankingRequest extends IntrusiveNode {
           if (na.field_c != null) {
             na.field_c.freezeNormalProgressAnimation(1);
           }
-          pf.a(104);
+          NineSliceFrame.resetTooltipTracking(104);
           return;
         }
     }

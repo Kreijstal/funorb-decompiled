@@ -72,14 +72,14 @@ final class WidgetTheme {
           }
           var5[4] = (RgbSprite) ((Object) var19);
           var4.createStateStyle(4, true).setPaintBeforeApplying(true, (byte) -57).setFrameSprites(var5, 0);
-          var4.createStateStyle(5, true).setFrameSprites(ByteArrayPoolSupport.a(false, 0, 0, 0, 65793), 0).setPaintBeforeApplying(true, (byte) -57).setTextColor((byte) 114, -1);
+          var4.createStateStyle(5, true).setFrameSprites(ByteArrayPoolSupport.buildStandardBeveledFrame(false, 0, 0, 0, 65793), 0).setPaintBeforeApplying(true, (byte) -57).setTextColor((byte) 114, -1);
           this.field_l = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetPainter(var4, true);
           var6.field_h = 0;
           var7 = new StatefulWidgetPainter(var4, true);
           var7.field_h = 0;
-          var7.setAllStateFrameSprites(124, bg.buildCenterOnlyFrame(-84, 8947848));
-          var7.createStateStyle(1, true).setFrameSprites(bg.buildCenterOnlyFrame(-126, 11184810), 0).setTextColor((byte) 113, 2236962);
+          var7.setAllStateFrameSprites(124, MeshProjectionSupport.buildCenterOnlyFrame(-84, 8947848));
+          var7.createStateStyle(1, true).setFrameSprites(MeshProjectionSupport.buildCenterOnlyFrame(-126, 11184810), 0).setTextColor((byte) 113, 2236962);
           this.field_e = (WidgetRenderer) ((Object) new CrossCheckboxPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           if (param1 != -2699) {
             String var16 = (String) null;
@@ -305,7 +305,7 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[12] = StagedArchiveLoader.field_j;
         MusicPatchPcmStream.field_n[0] = k.field_e;
         MusicPatchPcmStream.field_n[4] = MusicPatchEnvelope.field_i;
-        MusicPatchPcmStream.field_n[7] = dk.field_b;
+        MusicPatchPcmStream.field_n[7] = LogoRotationSupport.field_b;
         MusicPatchPcmStream.field_n[2] = BoundedRandomAccessFile.field_f;
         MusicPatchPcmStream.field_n[1] = HighscoreSubmission.field_s;
         MusicPatchPcmStream.field_n[13] = BoundedRandomAccessFile.field_a;

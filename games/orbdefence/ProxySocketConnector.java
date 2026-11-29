@@ -262,10 +262,10 @@ final class ProxySocketConnector extends SocketConnector {
         int var1;
         if (TextFieldValidator.field_k == 10 ||
           !ld.a((byte) 85)) {
-          dk.a(-108);
+          LogoRotationSupport.showConnectionLostDialog(-108);
           TextFieldValidator.field_k = 11;
         }
-        mf.field_d = true;
+        FixedPointCosineSupport.field_d = true;
         var1 = -81 / ((param0 + 21) / 46);
     }
 

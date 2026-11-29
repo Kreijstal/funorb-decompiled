@@ -27,10 +27,10 @@ final class qk {
 
     final static ResourceArchive openGameResourceArchive(int param0, int param1) {
         if (param1 == -32585) {
-          return DelegatingCanvas.a(true, 5200, param0, 1, false, false);
+          return DelegatingCanvas.createCachedResourceArchive(true, 5200, param0, 1, false, false);
         }
         field_b = (String) null;
-        return DelegatingCanvas.a(true, 5200, param0, 1, false, false);
+        return DelegatingCanvas.createCachedResourceArchive(true, 5200, param0, 1, false, false);
     }
 
     static {

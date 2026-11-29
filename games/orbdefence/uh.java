@@ -47,7 +47,7 @@ final class uh {
         if (param0 != 4) {
           return (String) null;
         }
-        return wd.field_p;
+        return StartupMesh.field_p;
     }
 
     private uh() throws Throwable {

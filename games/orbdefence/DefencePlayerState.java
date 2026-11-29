@@ -18,7 +18,7 @@ final class DefencePlayerState {
           return;
         }
         ContentTransitionDialog.a(PacketBuffer.field_k, 125);
-        PacketBuffer.field_k.a(wc.field_c, -128);
+        PacketBuffer.field_k.exitFullscreenAndDisposeFrame(wc.field_c, -128);
         PacketBuffer.field_k = null;
         if (!param0) {
           return;

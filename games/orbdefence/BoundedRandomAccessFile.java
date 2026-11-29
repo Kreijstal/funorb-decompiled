@@ -25,7 +25,7 @@ final class BoundedRandomAccessFile {
 
     final static void a(int param0, int param1, boolean param2, RgbSprite[] param3) {
         try {
-          ui.field_b = new pf(param3);
+          ui.field_b = new NineSliceFrame(param3);
           CachedArchiveSource.field_z = param1;
           df.field_d = param0;
           jm.b(-1178583839);
@@ -63,12 +63,12 @@ final class BoundedRandomAccessFile {
           if (var1 > FrameTimer.field_c) {
             FrameTimer.field_c = var1;
             var2 = TextHotspotBounds.field_t.field_E - (-TextHotspotBounds.field_t.field_B - 4);
-            wd.field_o[6] = var2 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
+            StartupMesh.field_o[6] = var2 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
             IterableNodeHashTable.field_e[6] = 2 * var2 + 30;
             return true;
           }
           var2Lifetime3 = TextHotspotBounds.field_t.field_E - (-TextHotspotBounds.field_t.field_B - 4);
-          wd.field_o[6] = var2Lifetime3 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
+          StartupMesh.field_o[6] = var2Lifetime3 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
           IterableNodeHashTable.field_e[6] = 2 * var2Lifetime3 + 30;
           return true;
         }
@@ -76,13 +76,13 @@ final class BoundedRandomAccessFile {
         var1Lifetime1 = TextHotspotBounds.field_t.stringWidth(MusicPatchPcmStream.field_n[13]);
         if (var1Lifetime1 <= FrameTimer.field_c) {
           var2Lifetime1 = TextHotspotBounds.field_t.field_E - (-TextHotspotBounds.field_t.field_B - 4);
-          wd.field_o[6] = var2Lifetime1 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
+          StartupMesh.field_o[6] = var2Lifetime1 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
           IterableNodeHashTable.field_e[6] = 2 * var2Lifetime1 + 30;
           return true;
         }
         FrameTimer.field_c = var1Lifetime1;
         var2Lifetime2 = TextHotspotBounds.field_t.field_E - (-TextHotspotBounds.field_t.field_B - 4);
-        wd.field_o[6] = var2Lifetime2 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
+        StartupMesh.field_o[6] = var2Lifetime2 + TextHotspotBounds.field_t.field_B + (200 + TextHotspotBounds.field_t.field_H);
         IterableNodeHashTable.field_e[6] = 2 * var2Lifetime2 + 30;
         return true;
     }

@@ -5,7 +5,7 @@ final class hg extends sf {
     static int field_Z;
     static RgbSprite field_ab;
 
-    public static void c(boolean param0) {
+    public static void clearSharedSpriteReference(boolean param0) {
         field_ab = null;
         if (param0) {
           String var2 = (String) null;

@@ -17,7 +17,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendTriangle(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_75_0 = null;
         StringBuilder stackIn_75_1 = null;
         String stackIn_76_2 = null;
@@ -43,15 +43,15 @@ final class DelegatingCanvas extends java.awt.Canvas {
         var19 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param8 >= 0 &&
-            param6 < wi.field_a) {
+            param6 < TriangleRasterizerState.field_a) {
             if (0 > param5 &&
               param3 < 0 &&
               0 > param2) {
               return;
             }
-            if (wi.field_c <= param5 &&
-              param3 >= wi.field_c &&
-              param2 >= wi.field_c) {
+            if (TriangleRasterizerState.field_c <= param5 &&
+              param3 >= TriangleRasterizerState.field_c &&
+              param2 >= TriangleRasterizerState.field_c) {
               return;
             }
             var14 = -param6 + param8;
@@ -113,19 +113,19 @@ final class DelegatingCanvas extends java.awt.Canvas {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = wi.field_i[param6];
+                var16Lifetime2 = TriangleRasterizerState.field_i[param6];
                 while (param1 > param6) {
                   var17 = var9_int >> 16;
-                  if (var17 < wi.field_c) {
+                  if (var17 < TriangleRasterizerState.field_c) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 == 0) {
                       if (var17 >= 0 &&
-                        var17 < wi.field_c) {
+                        var17 < TriangleRasterizerState.field_c) {
                         WidgetThemeState.blendHalfRgbSpan(var18, var17 + var16Lifetime2, param0, param7, true);
                       }
                     } else {
-                      if (wi.field_c <= var18 + var17) {
-                        var18 = -1 + (-var17 + wi.field_c);
+                      if (TriangleRasterizerState.field_c <= var18 + var17) {
+                        var18 = -1 + (-var17 + TriangleRasterizerState.field_c);
                       }
                       if (var17 >= 0) {
                         WidgetThemeState.blendHalfRgbSpan(var18, var17 + var16Lifetime2, param0, param7, true);
@@ -135,7 +135,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                     }
                   }
                   param6++;
-                  if (param6 >= wi.field_a) {
+                  if (param6 >= TriangleRasterizerState.field_a) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -164,17 +164,17 @@ final class DelegatingCanvas extends java.awt.Canvas {
               var9_int = var9_int + var11 * param6;
               param6 = 0;
             }
-            var15Lifetime1 = wi.field_i[param6];
+            var15Lifetime1 = TriangleRasterizerState.field_i[param6];
             if (param4 != 30979) {
               field_d = (RgbSprite) null;
             }
             while (param6 < param8) {
               var16Lifetime1 = var9_int >> 16;
-              if (wi.field_c > var16Lifetime1) {
+              if (TriangleRasterizerState.field_c > var16Lifetime1) {
                 var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (wi.field_c <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = wi.field_c - var16Lifetime1 - 1;
+                  if (TriangleRasterizerState.field_c <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = TriangleRasterizerState.field_c - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 < 0) {
                     WidgetThemeState.blendHalfRgbSpan(var16Lifetime1 + var17Lifetime1, var15Lifetime1, param0, param7, true);
@@ -183,13 +183,13 @@ final class DelegatingCanvas extends java.awt.Canvas {
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < wi.field_c) {
+                    var16Lifetime1 < TriangleRasterizerState.field_c) {
                     WidgetThemeState.blendHalfRgbSpan(var17Lifetime1, var16Lifetime1 + var15Lifetime1, param0, param7, true);
                   }
                 }
               }
               param6++;
-              if (param6 >= wi.field_a) {
+              if (param6 >= TriangleRasterizerState.field_a) {
                 return;
               }
               var9_int = var9_int + var11;
@@ -227,7 +227,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1, int param2, int param3, boolean param4, boolean param5) {
+    final static ResourceArchive createCachedResourceArchive(boolean param0, int param1, int param2, int param3, boolean param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;

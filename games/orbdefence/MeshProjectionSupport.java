@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg {
+final class MeshProjectionSupport {
     static IntrusiveDeque field_a;
     static String field_b;
     static String field_d;
     static int field_c;
 
-    final static void a(int param0) {
+    final static void finishAccountDialogTransitions(int param0) {
         try {
           PendingRankingRequest.snapAccountDialogsToRest((byte) -102);
           if (param0 != -2027485778) {
-            bg.a((byte) -85);
+            MeshProjectionSupport.clearMeshAndAccountResources((byte) -85);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bg.B(" + param0 + ')');
@@ -27,7 +27,7 @@ final class bg {
         try {
           var3 = -9 / ((-1 - param0) / 56);
           var2 = new RgbSprite[9];
-          var2[4] = IntHashTable.a(64, (byte) -51, param1);
+          var2[4] = IntHashTable.createSolidSquareSprite(64, (byte) -51, param1);
           stackIn_1_0 = var2;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -37,7 +37,7 @@ final class bg {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void resetAccountDialogState(boolean param0) {
         try {
           QuickChatPhrase.field_p = param0;
           vh.field_j = false;
@@ -49,7 +49,7 @@ final class bg {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearMeshAndAccountResources(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -67,7 +67,7 @@ final class bg {
         }
     }
 
-    final static void a(int[] param0, wd param1, int param2, boolean param3, boolean param4, boolean param5, int[] param6) {
+    final static void projectMeshAndQueueFaces(int[] param0, StartupMesh param1, int param2, boolean param3, boolean param4, boolean param5, int[] param6) {
         int stackIn_68_0 = 0;
         int stackIn_68_1 = 0;
         RuntimeException stackIn_73_0 = null;
@@ -120,7 +120,7 @@ final class bg {
           var7_int = 2147483647;
           var8 = -2147483648;
           if (param2 <= 49) {
-            bg.a((byte) -95);
+            MeshProjectionSupport.clearMeshAndAccountResources((byte) -95);
           }
           var21 = param6[3] >> 2;
           var22 = param6[4] >> 2;
@@ -146,8 +146,8 @@ final class bg {
           var9 = param6[5] * var23Lifetime1 + var22Lifetime1 * param6[4] + var21Lifetime1 * param6[3] >> -sf.field_O + 16;
           var10 = var23Lifetime1 * param6[8] + (var21Lifetime1 * param6[6] + var22Lifetime1 * param6[7]) >> 16 - sf.field_O;
           var11 = param6[10] * var22Lifetime1 + param6[9] * var21Lifetime1 + var23Lifetime1 * param6[11] >> 16;
-          var21Lifetime2 = wi.field_h;
-          var22Lifetime2 = wi.field_d;
+          var21Lifetime2 = TriangleRasterizerState.field_h;
+          var22Lifetime2 = TriangleRasterizerState.field_d;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (var23Lifetime2 < param1.field_c) {
@@ -251,7 +251,7 @@ final class bg {
             }
             break;
           }
-          MidiNoteMask.a(stackIn_68_0, stackIn_68_1, param1, param4, var8);
+          MidiNoteMask.bucketVisibleMeshFacesByDepth(stackIn_68_0, stackIn_68_1, param1, param4, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ei {
+final class MembershipScreenshotPreview {
     static String field_b;
     static String field_a;
 
-    public static void b(int param0) {
+    public static void clearScreenshotPreviewText(int param0) {
         field_a = null;
         field_b = null;
         if (param0 != 139) {
-          ei.a(102);
+          MembershipScreenshotPreview.drawMembershipScreenshotPreview(102);
         }
     }
 
-    final static IndexedSprite[] a(byte param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(byte param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite[] stackIn_5_0 = null;
@@ -47,7 +47,7 @@ final class ei {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawMembershipScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -72,7 +72,7 @@ final class ei {
           }
           if (param0 != -463) {
             var5 = (ResourceArchive) null;
-            ei.a((byte) 4, -62, 74, (ResourceArchive) null);
+            MembershipScreenshotPreview.loadIndexedSpriteFramesById((byte) 4, -62, 74, (ResourceArchive) null);
           }
           var7 = TextLayout.field_b[Turret.field_m];
           if (var7 != null) {

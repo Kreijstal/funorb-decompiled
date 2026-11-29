@@ -14,7 +14,7 @@ final class TilePathCandidate {
         String stackIn_27_0 = null;
         int stackIn_31_0 = 0;
         String stackIn_36_0 = null;
-        pf stackIn_46_0 = null;
+        NineSliceFrame stackIn_46_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -25,7 +25,7 @@ final class TilePathCandidate {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        pf var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -51,7 +51,7 @@ final class TilePathCandidate {
               if (CircularSliderPainter.field_j.field_h == var4) {
                 var5 = lf.field_e;
               } else {
-                var5 = mf.field_c;
+                var5 = FixedPointCosineSupport.field_c;
               }
             }
             var6 = FullscreenFocusCanvas.field_d[var3];
@@ -102,7 +102,7 @@ final class TilePathCandidate {
               var9 = stackIn_46_0;
               var1_int = var1_int + FullscreenStatusDialog.field_N;
               if (var9 != null) {
-                var9.a(-123, -mj.field_f + var8Lifetime1, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1), var1_int, var7Lifetime1 + (mj.field_f << 1));
+                var9.drawFrame(-123, -mj.field_f + var8Lifetime1, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1), var1_int, var7Lifetime1 + (mj.field_f << 1));
               }
               var1_int = var1_int + DualLinkDequeIterator.field_b;
             }

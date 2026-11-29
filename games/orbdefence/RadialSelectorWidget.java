@@ -16,7 +16,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        wd var4_ref_wd = null;
+        StartupMesh var4_ref_wd = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -30,7 +30,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        wd var17 = null;
+        StartupMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -57,8 +57,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_wd = tc.field_a[var3];
-            var4_ref_wd.a(2);
-            pf.a((byte) 123, var3);
+            var4_ref_wd.computeMeshBoundsIfNeeded(2);
+            NineSliceFrame.updateStartupMeshTransform((byte) 123, var3);
             var5 = var4_ref_wd.field_P + var4_ref_wd.field_d >> 1;
             var6 = var4_ref_wd.field_F + var4_ref_wd.field_J >> 1;
             var7 = var4_ref_wd.field_z + var4_ref_wd.field_v >> 1;
@@ -76,7 +76,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var6Lifetime1 = ji.field_b << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = SharedInterfaceResources.sampleFixedPointSine(var6Lifetime1, (byte) -118) >> 8;
-          var9Lifetime1 = mf.a(var6Lifetime1, -126) >> 8;
+          var9Lifetime1 = FixedPointCosineSupport.lookupFixedPointCosine8192(var6Lifetime1, -126) >> 8;
           if (-1 != ua.field_a &&
             -1 != DiskCacheWorker.field_d) {
             var7Lifetime1 = -320 + ua.field_a;
@@ -103,11 +103,11 @@ final class RadialSelectorWidget extends InteractiveWidget {
             }
             var21[var16] = -2147483648;
             var17 = tc.field_a[var16];
-            pf.a((byte) 114, var16);
+            NineSliceFrame.updateStartupMeshTransform((byte) 114, var16);
             for (var18 = 0; 3 > var18; var18++) {
               kg.field_i[var18] = kg.field_i[var18] + ne.field_a[var15][var18];
             }
-            bg.a(kg.field_i, var17, 90, true, false, false, ProgressDialog.field_V);
+            MeshProjectionSupport.projectMeshAndQueueFaces(kg.field_i, var17, 90, true, false, false, ProgressDialog.field_V);
             DequeWidgetContainer.a(var8Lifetime1, var17, var12Lifetime1, var9Lifetime1, var14, var13Lifetime1, var7Lifetime1, (byte) 23);
           }
           return;

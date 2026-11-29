@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi {
+final class TriangleRasterizerState {
     private static int[] field_g;
     static int field_h;
     static int field_d;
@@ -12,16 +12,16 @@ final class wi {
     static int[] field_f;
     static int field_c;
 
-    private final static void a() {
+    private final static void centerProjection() {
         field_h = field_c / 2;
         field_d = field_a / 2;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_c = param2 - param0;
         field_a = param3 - param1;
-        wi.a();
+        TriangleRasterizerState.centerProjection();
         if (field_i.length < field_a) {
           field_i = new int[ua.roundUpPowerOfTwo(field_a, 0)];
         }
@@ -32,8 +32,8 @@ final class wi {
         }
     }
 
-    final static void c() {
-        wi.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e, SoftwareRasterizer.field_a);
+    final static void syncViewportToRasterClip() {
+        TriangleRasterizerState.setViewportBounds(SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e, SoftwareRasterizer.field_a);
     }
 
     public static void clearStaticReferences() {

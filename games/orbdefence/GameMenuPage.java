@@ -250,16 +250,16 @@ final class GameMenuPage {
         if (this.field_a == 2 &&
           !n.b((byte) -120)) {
           if (param0 < 3) {
-            return -6 + wd.field_o[this.field_a];
+            return -6 + StartupMesh.field_o[this.field_a];
           }
-          return -6 + (wd.field_o[this.field_a] + IterableNodeHashTable.field_e[this.field_a]);
+          return -6 + (StartupMesh.field_o[this.field_a] + IterableNodeHashTable.field_e[this.field_a]);
         }
         if (2 == this.field_a &&
           n.b((byte) 108)) {
-          return -6 + (IterableNodeHashTable.field_e[this.field_a] * param0 + wd.field_o[this.field_a]);
+          return -6 + (IterableNodeHashTable.field_e[this.field_a] * param0 + StartupMesh.field_o[this.field_a]);
         }
         if (this.field_a == 3) {
-          return wd.field_o[this.field_a] - 32;
+          return StartupMesh.field_o[this.field_a] - 32;
         }
         if (4 != this.field_a &&
           this.field_a != 5) {
@@ -292,7 +292,7 @@ final class GameMenuPage {
               return 415;
             }
           }
-          return wd.field_o[this.field_a] + param0 * IterableNodeHashTable.field_e[this.field_a];
+          return StartupMesh.field_o[this.field_a] + param0 * IterableNodeHashTable.field_e[this.field_a];
         }
         if (vh.field_q[this.field_a].length <= 1) {
           return -4 + (IterableNodeHashTable.field_e[this.field_a] * param0 + 430);
@@ -341,7 +341,7 @@ final class GameMenuPage {
         }
         if (this.field_a == 7) {
           stackIn_13_0 = !(ResourceArchive.refreshReconnectDeadline(-116));
-          var2 = wd.updateMembershipSlides(stackIn_13_0, false);
+          var2 = StartupMesh.updateMembershipSlides(stackIn_13_0, false);
           if (var2 == 3) {
             if (PacketBuffer.field_k != null) {
               DefencePlayerState.exitFullscreen(true);
@@ -386,7 +386,7 @@ final class GameMenuPage {
           break;
         }
         if (decompiledNaturalLoopExit0) {
-          this.field_f.updatePointerSelection(this.findOptionAt(bg.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.findOptionAt(DiskCacheWorker.field_d, -21016, ua.field_a));
+          this.field_f.updatePointerSelection(this.findOptionAt(MeshProjectionSupport.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.findOptionAt(DiskCacheWorker.field_d, -21016, ua.field_a));
           stackIn_37_0 = this.field_f.field_h;
           stackIn_37_1 = -1;
         }
@@ -395,7 +395,7 @@ final class GameMenuPage {
         }
         if (0 != gi.field_e) {
           this.field_i = AccountCreationResultPanel.field_fb;
-          this.field_c = bg.field_c;
+          this.field_c = MeshProjectionSupport.field_c;
         }
         return;
     }
@@ -934,7 +934,7 @@ final class GameMenuPage {
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.isLeftPressed(106)) {
-              id.a(74);
+              ConnectionDialogSupport.decreaseSoundEffectsVolume(74);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.isRightPressed((byte) 127)) {
@@ -1429,7 +1429,7 @@ final class GameMenuPage {
               if (~var2 == ~var14) {
                 var22 = 16759807;
               }
-              var10_ref_sc.drawString(bg.field_d, var18Lifetime1, var15, var22, -1);
+              var10_ref_sc.drawString(MeshProjectionSupport.field_d, var18Lifetime1, var15, var22, -1);
               var10_ref_sc.drawCentred(QuickChatPhraseLoader.field_e, var16 + (var19Lifetime1 - 320) / 4, var15, var22, -1);
               var10_ref_sc.drawRightAligned(NameSuggestionsPanel.field_F, var19Lifetime1, var15, var22, -1);
               var15 += 20;
@@ -2143,7 +2143,7 @@ final class GameMenuPage {
                 }
                 else {
                   TrackedSoundEffect.field_g[0 + 7 * var2].drawHalfSize(var12Lifetime1, var13);
-                  TrackedSoundEffect.field_g[2 + 7 * var2].a(-92, var12Lifetime1 + 20, 12 + var13, 10000, 2048);
+                  TrackedSoundEffect.field_g[2 + 7 * var2].drawRotated(-92, var12Lifetime1 + 20, 12 + var13, 10000, 2048);
                   var14 = var13;
                   if (var2 == 2) {
                     var13 -= 4;
@@ -2257,7 +2257,7 @@ final class GameMenuPage {
                           TrackedSoundEffect.field_g[0 + 7 * var2].drawHalfSize(16 + var12Lifetime1Lifetime3, var13Lifetime3);
                           TrackedSoundEffect.field_g[0 + var2 * 7].drawHalfSize(var12Lifetime1Lifetime3 - 16, var13Lifetime3);
                         }
-                        TrackedSoundEffect.field_g[2 + 7 * var2].a(-89, var12Lifetime1Lifetime3 + 20, var13Lifetime3 + 12, 38000, 2048);
+                        TrackedSoundEffect.field_g[2 + 7 * var2].drawRotated(-89, var12Lifetime1Lifetime3 + 20, var13Lifetime3 + 12, 38000, 2048);
                         var14Lifetime1 = var13Lifetime3;
                         if (2 == var2) {
                           var13Lifetime3 -= 4;
@@ -2313,7 +2313,7 @@ final class GameMenuPage {
                     var14Lifetime1Lifetime1 = 80;
                     var15Lifetime1Lifetime1 = 240;
                     TrackedSoundEffect.field_g[0].drawHalfSize(var14Lifetime1Lifetime1, var15Lifetime1Lifetime1);
-                    TrackedSoundEffect.field_g[2].a(-89, 20 + var14Lifetime1Lifetime1, 12 + var15Lifetime1Lifetime1, 10000, 2048);
+                    TrackedSoundEffect.field_g[2].drawRotated(-89, 20 + var14Lifetime1Lifetime1, 12 + var15Lifetime1Lifetime1, 10000, 2048);
                     TrackedSoundEffect.field_g[1].drawHalfSize(var14Lifetime1Lifetime1, var15Lifetime1Lifetime1);
                     var16Lifetime1 = (int)(Math.sin((double)var12_long * 0.01) * 48.0) + 64;
                     SoftwareRasterizer.addRadialGlow(15 + var14Lifetime1Lifetime1 << 4, 2 + var15Lifetime1Lifetime1 << 4, var16Lifetime1, 255, ResourceArchive.field_f);
@@ -2421,7 +2421,7 @@ final class GameMenuPage {
           }
           var3 = this.drawMenuBackdrop((byte) -12);
           var4 = IntrusiveDeque.field_a[this.field_a];
-          var5 = wd.field_o[this.field_a] - 24;
+          var5 = StartupMesh.field_o[this.field_a] - 24;
           var6 = PendingBinarySubmission.field_g[this.field_a] - IntrusiveDeque.field_a[this.field_a];
           var7 = 48 + vh.field_q[this.field_a].length * IterableNodeHashTable.field_e[this.field_a] - 16;
           var2 = 0;
@@ -2454,7 +2454,7 @@ final class GameMenuPage {
           IntrusiveDeque.field_a[this.field_a] = IntrusiveDeque.field_a[0];
           PendingBinarySubmission.field_g[this.field_a] = PendingBinarySubmission.field_g[0];
           var3Lifetime2 = IntrusiveDeque.field_a[this.field_a];
-          var4Lifetime1 = wd.field_o[this.field_a] - 24;
+          var4Lifetime1 = StartupMesh.field_o[this.field_a] - 24;
           var5Lifetime1 = -IntrusiveDeque.field_a[this.field_a] + PendingBinarySubmission.field_g[this.field_a];
           var6Lifetime1 = 48 + vh.field_q[this.field_a].length * IterableNodeHashTable.field_e[this.field_a];
           var7Lifetime1 = 0;
@@ -2512,7 +2512,7 @@ final class GameMenuPage {
                   }
                   if (decompiledFrameRemainder0) {
                     discarded$0 = this.drawMenuBackdrop((byte) -12);
-                    wd.field_o[this.field_a] = 230;
+                    StartupMesh.field_o[this.field_a] = 230;
                     SecondaryNodeDeque.field_f.field_i = ActiveDefenceRunState.field_c.field_e[0].field_d;
                     var2Lifetime1 = RegistrationAgreementPane.field_I.field_H + 160;
                     var3Lifetime1 = RegistrationAgreementPane.field_I.field_B + (RegistrationAgreementPane.field_I.field_E + 4);
@@ -2761,7 +2761,7 @@ final class GameMenuPage {
         RegistrationAgreementPane.field_I.drawCentred(BufferedRandomAccessFile.field_e, var5Lifetime2, -1 + var14Lifetime1, 0, 0);
         RegistrationAgreementPane.field_I.drawCentred(BufferedRandomAccessFile.field_e, var5Lifetime2, var14Lifetime1, 11154431, -1);
         var14Lifetime1 += 24;
-        var20 = Integer.toString(100 * wd.field_D[var17]);
+        var20 = Integer.toString(100 * StartupMesh.field_D[var17]);
         if (var11[var17] &&
           (var16 & 1 << var17) == 0) {
           var20 = OrbDefence.field_E;
@@ -2786,9 +2786,9 @@ final class GameMenuPage {
           decompiledFrameRemainder0 = (var24 != 0);
         }
         if (decompiledFrameRemainder0) {
-          var5Lifetime2 = var5Lifetime2 - (ba.field_e.field_o / 2 + (-1 + wd.field_D[var17]) * ba.field_e.field_o / 6);
+          var5Lifetime2 = var5Lifetime2 - (ba.field_e.field_o / 2 + (-1 + StartupMesh.field_D[var17]) * ba.field_e.field_o / 6);
           var3Lifetime1 = 0;
-          while (!(wd.field_D[var17] <= var3Lifetime1)) {
+          while (!(StartupMesh.field_D[var17] <= var3Lifetime1)) {
             ba.field_e.draw(var5Lifetime2, 12 + var14Lifetime1);
             var5Lifetime2 = var5Lifetime2 + ba.field_e.field_o / 3;
             var3Lifetime1++;

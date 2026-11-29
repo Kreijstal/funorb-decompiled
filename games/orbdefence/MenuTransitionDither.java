@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class MenuTransitionDither {
     static int[] field_a;
 
     public static void clearStaticReferences() {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int[] param2) {
+    final static void drawDitheredTransition(int param0, int param1, int[] param2) {
         int var13 = 0;
         int var14 = 0;
         int var3;

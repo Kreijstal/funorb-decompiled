@@ -19,7 +19,7 @@ final class GameReadinessSupport {
         return false;
     }
 
-    final static void configureNoticeFrameStyle(int param0, int param1, pf param2, pf param3, int param4, int param5) {
+    final static void configureNoticeFrameStyle(int param0, int param1, NineSliceFrame param2, NineSliceFrame param3, int param4, int param5) {
         try {
           HighscoreTable.field_g = param3;
           DualLinkDequeIterator.field_b = param1;

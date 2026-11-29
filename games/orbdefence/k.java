@@ -27,28 +27,28 @@ final class k {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        nd.field_a[61] = 27;
-        nd.field_a[92] = 74;
-        nd.field_a[91] = 42;
-        nd.field_a[93] = 43;
-        nd.field_a[44] = 71;
-        nd.field_a[45] = 26;
+        WhirlpoolLookupTables.field_a[61] = 27;
+        WhirlpoolLookupTables.field_a[92] = 74;
+        WhirlpoolLookupTables.field_a[91] = 42;
+        WhirlpoolLookupTables.field_a[93] = 43;
+        WhirlpoolLookupTables.field_a[44] = 71;
+        WhirlpoolLookupTables.field_a[45] = 26;
         if (param0 != 0) {
           k.b((byte) 21);
-          nd.field_a[520] = 59;
-          nd.field_a[222] = 58;
-          nd.field_a[192] = 28;
-          nd.field_a[59] = 57;
-          nd.field_a[47] = 73;
-          nd.field_a[46] = 72;
+          WhirlpoolLookupTables.field_a[520] = 59;
+          WhirlpoolLookupTables.field_a[222] = 58;
+          WhirlpoolLookupTables.field_a[192] = 28;
+          WhirlpoolLookupTables.field_a[59] = 57;
+          WhirlpoolLookupTables.field_a[47] = 73;
+          WhirlpoolLookupTables.field_a[46] = 72;
           return;
         }
-        nd.field_a[520] = 59;
-        nd.field_a[222] = 58;
-        nd.field_a[192] = 28;
-        nd.field_a[59] = 57;
-        nd.field_a[47] = 73;
-        nd.field_a[46] = 72;
+        WhirlpoolLookupTables.field_a[520] = 59;
+        WhirlpoolLookupTables.field_a[222] = 58;
+        WhirlpoolLookupTables.field_a[192] = 28;
+        WhirlpoolLookupTables.field_a[59] = 57;
+        WhirlpoolLookupTables.field_a[47] = 73;
+        WhirlpoolLookupTables.field_a[46] = 72;
     }
 
     final static Boolean b(byte param0) {

@@ -298,7 +298,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (param1 > -88) {
-            UiWidget.a(-49, (RgbSprite) null);
+            UiWidget.setMembershipGameLogo(-49, (RgbSprite) null);
           }
           if (this.field_h != null) {
             discarded$6 = param3.append(" listener=");
@@ -352,7 +352,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void setMembershipGameLogo(int param0, RgbSprite param1) {
         try {
           if (param0 != 0) {
             field_o = (String[]) null;
@@ -501,7 +501,7 @@ class UiWidget extends IntrusiveNode {
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
+          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
             param2 = false;
           } else {
             if (var5 != 0) {
@@ -585,7 +585,7 @@ class UiWidget extends IntrusiveNode {
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
+          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
             param2 = false;
           } else {
             this.blur(0);
@@ -666,7 +666,7 @@ class UiWidget extends IntrusiveNode {
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
-        if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
+        if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
           param2 = false;
         } else {
         }

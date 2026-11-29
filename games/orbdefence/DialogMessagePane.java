@@ -172,7 +172,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             TilePathCandidate.field_e = param3;
             PasswordTextPainter.field_v = param6;
             ArchiveProvider.field_e = param0;
-            dk.field_a = param10;
+            LogoRotationSupport.field_a = param10;
             DisplayNameSelectionPanel.field_G = param9;
             ti.field_eb = param5;
             StatefulWidgetPainter.field_x = param8;

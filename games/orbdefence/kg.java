@@ -30,7 +30,7 @@ final class kg extends IntrusiveNode {
           vh.field_q[param5] = param4;
           IntrusiveDeque.field_a[param5] = param0;
           PendingBinarySubmission.field_g[param5] = param1;
-          wd.field_o[param5] = param6;
+          StartupMesh.field_o[param5] = param6;
           IterableNodeHashTable.field_e[param5] = param2;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "kg.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ')');

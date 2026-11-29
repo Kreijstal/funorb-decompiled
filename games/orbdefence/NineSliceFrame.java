@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf {
+final class NineSliceFrame {
     static String[] field_a;
     static String field_c;
     private RgbSprite[] field_d;
     static RgbSprite field_b;
 
-    final static PalettedBitmapFont a(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static PalettedBitmapFont loadAlphaBitmapFontById(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         PalettedBitmapFont stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -21,7 +21,7 @@ final class pf {
             return null;
           }
           if (param1 != -6) {
-            pf.a((byte) 9, 16);
+            NineSliceFrame.updateStartupMeshTransform((byte) 9, 16);
           }
           stackIn_6_0 = FullscreenNoticeType.a(false, param2.getFile(param0, false, param4));
           return stackIn_6_0;
@@ -58,7 +58,7 @@ final class pf {
         field_c = null;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void updateStartupMeshTransform(byte param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -129,7 +129,7 @@ final class pf {
             var4 = 1;
             var5 = 1;
           }
-          kg.field_i = dk.a(var4 * var2, var2 * var5, false);
+          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4 * var2, var2 * var5, false);
           return;
         }
         if (105 > var3) {
@@ -179,7 +179,7 @@ final class pf {
             var4Lifetime1 = 1;
             var5Lifetime1 = 1;
           }
-          kg.field_i = dk.a(var4Lifetime1 * var2, var2 * var5Lifetime1, false);
+          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime1 * var2, var2 * var5Lifetime1, false);
           return;
         }
         if (var3 >= 120) {
@@ -228,7 +228,7 @@ final class pf {
             var4Lifetime2 = 1;
             var5Lifetime2 = 1;
           }
-          kg.field_i = dk.a(var4Lifetime2 * var2, var2 * var5Lifetime2, false);
+          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime2 * var2, var2 * var5Lifetime2, false);
           return;
         }
         var3 = -var3 + 120;
@@ -278,11 +278,11 @@ final class pf {
           var4Lifetime3 = 1;
           var5Lifetime3 = 1;
         }
-        kg.field_i = dk.a(var4Lifetime3 * var2Lifetime1, var2Lifetime1 * var5Lifetime3, false);
+        kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime3 * var2Lifetime1, var2Lifetime1 * var5Lifetime3, false);
         return;
     }
 
-    pf(RgbSprite[] param0) {
+    NineSliceFrame(RgbSprite[] param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -290,7 +290,7 @@ final class pf {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetTooltipTracking(int param0) {
         bm.field_e = false;
         if (param0 >= 73) {
           sl.field_ab = -1;
@@ -306,10 +306,10 @@ final class pf {
         AccountInterfaceSupport.field_g = 0;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        ti.a(param2, 6, param4, this.field_d, param1, param3);
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
+        ti.drawNineSliceFrame(param2, 6, param4, this.field_d, param1, param3);
         if (param0 >= -63) {
-          pf.clearStaticReferences(false);
+          NineSliceFrame.clearStaticReferences(false);
         }
     }
 

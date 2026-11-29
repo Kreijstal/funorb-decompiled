@@ -17,7 +17,7 @@ final class m {
         field_d = null;
     }
 
-    final static java.awt.Frame a(int param0, int param1, int param2, int param3, int param4, PlatformTaskDispatcher param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, int param1, int param2, int param3, int param4, PlatformTaskDispatcher param5) {
         int var8 = 0;
         Object stackIn_3_0 = null;
         Object stackIn_8_0 = null;
@@ -93,7 +93,7 @@ final class m {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAccountDialogLayers(boolean param0, int param1) {
         bm.field_d.drawAllLayers((byte) 82, param1, 0);
     }
 

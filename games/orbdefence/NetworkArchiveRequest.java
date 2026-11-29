@@ -142,7 +142,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var5 = (250 - ji.field_b << 8) / 50;
         }
         CanvasRenderingSupport.bindSpriteRasterBuffer(-121, kf.field_a);
-        wi.c();
+        TriangleRasterizerState.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         RadialSelectorWidget.drawStartupLogoMeshes(97);
         if (var5 < 256) {

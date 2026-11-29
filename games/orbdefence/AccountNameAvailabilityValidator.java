@@ -23,7 +23,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!dk.a(var4, 5408)) {
+          if (!LogoRotationSupport.a(var4, 5408)) {
             stackIn_3_0 = vh.field_h;
             return stackIn_3_0;
           }

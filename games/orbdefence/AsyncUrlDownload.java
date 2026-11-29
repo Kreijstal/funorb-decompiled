@@ -62,7 +62,7 @@ final class AsyncUrlDownload implements Runnable {
         }
         fd.clearSharedInputHandler(-82);
         IntrusiveDequeCursor.clearKeyboardInputReference(-100);
-        IntHashTable.a(109);
+        IntHashTable.closeArchiveServices(109);
         if (AsyncUrlDownload.a((byte) -36)) {
           GameOutputPacketState.field_b.writeCipheredByte(1, -53);
           bh.flushOutgoingGamePackets(0, -1);

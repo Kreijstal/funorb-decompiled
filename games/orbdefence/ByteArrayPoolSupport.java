@@ -10,7 +10,7 @@ final class ByteArrayPoolSupport {
         field_a = null;
         field_c = null;
         if (param0 <= 96) {
-          ByteArrayPoolSupport.a(false, -77, -89, 87, 85);
+          ByteArrayPoolSupport.buildStandardBeveledFrame(false, -77, -89, 87, 85);
         }
     }
 
@@ -226,11 +226,11 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    final static RgbSprite[] a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] buildStandardBeveledFrame(boolean param0, int param1, int param2, int param3, int param4) {
         if (param0) {
           return (RgbSprite[]) null;
         }
-        return ValidationStatusWidget.a(3, 1, param1, 1, (byte) 123, param3, 1, param2, param4);
+        return ValidationStatusWidget.buildBeveledNineSliceFrame(3, 1, param1, 1, (byte) 123, param3, 1, param2, param4);
     }
 
     static {

@@ -39,7 +39,7 @@ final class PendingTurretShot {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          FullscreenStatusDialog.configureClientNoticeTheme(param9, param12, param1, param18, param8, param5, param17, param19, param20, param16, param6, param2, new pf(param11), param14, param10, new pf(param3), -90, new pf(param15), param4, param13, param0);
+          FullscreenStatusDialog.configureClientNoticeTheme(param9, param12, param1, param18, param8, param5, param17, param19, param20, param16, param6, param2, new NineSliceFrame(param11), param14, param10, new NineSliceFrame(param3), -90, new NineSliceFrame(param15), param4, param13, param0);
           if (param7 != -1) {
             field_a = (BufferedRandomAccessFile[]) null;
           }

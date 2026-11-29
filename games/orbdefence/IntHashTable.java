@@ -6,7 +6,7 @@ import java.io.*;
 final class IntHashTable {
     private int[] field_a;
 
-    final static void a(int param0) {
+    final static void closeArchiveServices(int param0) {
         try {
           int var1_int = 0;
           int var3 = OrbDefence.field_D ? 1 : 0;
@@ -86,7 +86,7 @@ final class IntHashTable {
         }
     }
 
-    final static RgbSprite a(int param0, byte param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, byte param1, int param2) {
         int var4 = 0;
         int var5 = OrbDefence.field_D ? 1 : 0;
         RgbSprite var6 = new RgbSprite(param0, param0);
@@ -222,7 +222,7 @@ final class IntHashTable {
         int var4;
         int var5;
         if (param1 >= -56) {
-          IntHashTable.a(63, (byte) -86, 25);
+          IntHashTable.createSolidSquareSprite(63, (byte) -86, 25);
         }
         var3 = (this.field_a.length >> 1) - 1;
         var4 = var3 & param0;

@@ -177,7 +177,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 pa.a(true);
               } else {
                 if (!this.field_D) {
-                  dk.a((byte) 19);
+                  LogoRotationSupport.queueGuestPlayAction((byte) 19);
                 } else {
                   qd.a((byte) 127);
                 }
@@ -322,7 +322,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var8 = BoundedRandomAccessFile.field_h;
           } else {
             if (var9 == vh.field_s) {
-              var8 = wd.field_k;
+              var8 = StartupMesh.field_k;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_n, -20 + this.field_m, 25, this.field_N, false, 80, 3, var7, 16777215, var8);

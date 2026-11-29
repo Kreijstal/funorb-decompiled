@@ -36,14 +36,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (MenuSelectionInput.field_a != var8 &&
           var8 != AsyncUrlDownload.field_b) {
           if (vh.field_h == var8) {
-            var13 = wd.field_C[2];
+            var13 = StartupMesh.field_C[2];
             var13.drawAdditive(-(var13.field_o >> 1) + var5, var6 - (var13.field_k >> 1), 256);
           } else if (GameMenuState.field_bb == var8) {
-            var14 = wd.field_C[1];
+            var14 = StartupMesh.field_C[1];
             var14.drawAdditive(-(var14.field_o >> 1) + var5, -(var14.field_k >> 1) + var6, 256);
           }
         } else {
-          var12 = wd.field_C[0];
+          var12 = StartupMesh.field_C[0];
           var9 = var12.field_s << 1;
           var10 = var12.field_t << 1;
           if (null != MidiPcmStream.field_N &&

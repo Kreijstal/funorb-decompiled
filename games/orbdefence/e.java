@@ -66,7 +66,7 @@ final class e {
         throw new IllegalStateException();
     }
 
-    final static void a(boolean param0, int param1, int param2, pf param3) {
+    final static void a(boolean param0, int param1, int param2, NineSliceFrame param3) {
         ui.field_b = param3;
         if (param0) {
           return;

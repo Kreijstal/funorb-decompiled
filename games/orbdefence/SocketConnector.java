@@ -37,7 +37,7 @@ abstract class SocketConnector {
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param1 == null) {
-            stackIn_4_0 = ei.field_a;
+            stackIn_4_0 = MembershipScreenshotPreview.field_a;
             return stackIn_4_0;
           }
           var3_int = param1.length();
@@ -71,10 +71,10 @@ abstract class SocketConnector {
               stackIn_19_0 = rl.field_c;
               return stackIn_19_0;
             }
-            stackIn_14_0 = ei.field_a;
+            stackIn_14_0 = MembershipScreenshotPreview.field_a;
             return stackIn_14_0;
           }
-          stackIn_9_0 = ei.field_a;
+          stackIn_9_0 = MembershipScreenshotPreview.field_a;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

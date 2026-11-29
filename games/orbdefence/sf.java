@@ -68,7 +68,7 @@ class sf extends AccountCreationSupport {
           var5_int = param4.getGroupIdByName(param0, 0);
           var6 = param4.getFileIdByName(param3, 5187, var5_int);
           if (param2 == -1) {
-            stackIn_4_0 = pf.a(var5_int, -6, param1, param4, var6);
+            stackIn_4_0 = NineSliceFrame.loadAlphaBitmapFontById(var5_int, -6, param1, param4, var6);
             return stackIn_4_0;
           }
           stackIn_2_0 = (PalettedBitmapFont) null;

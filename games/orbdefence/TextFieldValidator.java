@@ -223,7 +223,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             var2 = 1;
           }
-          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.a(AccountCreationResultPanel.field_fb, (byte) 81, bg.field_c), ~param0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 37, DiskCacheWorker.field_d));
+          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.a(AccountCreationResultPanel.field_fb, (byte) 81, MeshProjectionSupport.field_c), ~param0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 37, DiskCacheWorker.field_d));
           if (CircularSliderPainter.field_j.isActivationRequested((byte) -1)) {
             var1_int = 1;
           }

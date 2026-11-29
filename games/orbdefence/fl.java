@@ -9,7 +9,7 @@ final class fl {
         field_a = (byte[][]) null;
     }
 
-    final static IndexedSprite[] a(int param0, ResourceArchive param1, String param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(int param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -30,7 +30,7 @@ final class fl {
           }
           var4_int = param1.getGroupIdByName(param2, 0);
           var5 = param1.getFileIdByName(param3, 5187, var4_int);
-          stackIn_4_0 = ei.a((byte) 97, var5, var4_int, param1);
+          stackIn_4_0 = MembershipScreenshotPreview.loadIndexedSpriteFramesById((byte) 97, var5, var4_int, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

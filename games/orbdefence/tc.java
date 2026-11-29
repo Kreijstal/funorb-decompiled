@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tc {
-    static wd[] field_a;
+    static StartupMesh[] field_a;
     static int field_b;
 
     final static boolean a(byte param0, char param1) {
@@ -65,7 +65,7 @@ final class tc {
     }
 
     final static void a(int param0) {
-        mj var1 = (mj) (nd.field_b.beginForward((byte) -58));
+        mj var1 = (mj) (WhirlpoolLookupTables.field_b.beginForward((byte) -58));
         if (var1 == null) {
           th.a(109);
           return;

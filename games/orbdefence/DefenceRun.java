@@ -977,10 +977,10 @@ final class DefenceRun {
         }
     }
 
-    final static wd readPackedAppletSettings(BitPacketBuffer param0, int param1) {
+    final static StartupMesh readPackedAppletSettings(BitPacketBuffer param0, int param1) {
         int stackIn_25_0 = 0;
         int stackIn_25_1 = 0;
-        wd stackIn_32_0 = null;
+        StartupMesh stackIn_32_0 = null;
         RuntimeException stackIn_36_0 = null;
         StringBuilder stackIn_36_1 = null;
         String stackIn_37_2 = null;
@@ -989,7 +989,7 @@ final class DefenceRun {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        wd var5 = null;
+        StartupMesh var5 = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -1001,7 +1001,7 @@ final class DefenceRun {
           }
           var3 = PasswordTextPainter.readBitFlag(param0, 26678) ? 1 : 0;
           var4 = PasswordTextPainter.readBitFlag(param0, param1 + 26662) ? 1 : 0;
-          var5 = new wd();
+          var5 = new StartupMesh();
           var5.field_c = (short)param0.readBits(16, param1 ^ 24);
           var5.field_R = IntrusiveNode.a(var5.field_R, 16, false, param0);
           var5.field_x = IntrusiveNode.a(var5.field_x, 16, false, param0);

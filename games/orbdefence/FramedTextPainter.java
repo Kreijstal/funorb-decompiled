@@ -48,7 +48,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
               ce.field_d = stackIn_13_0;
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
-              nl.a(20994, gi.field_a, ti.field_eb, GameOutputPacketState.field_b, dk.field_a);
+              nl.a(20994, gi.field_a, ti.field_eb, GameOutputPacketState.field_b, LogoRotationSupport.field_a);
               bh.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

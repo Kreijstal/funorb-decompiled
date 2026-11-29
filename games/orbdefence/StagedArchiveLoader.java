@@ -90,13 +90,13 @@ final class StagedArchiveLoader {
         if (param0 == 0) {
           lf.field_e = param3;
           MusicPatchNode.field_C = param1;
-          mf.field_c = param2;
+          FixedPointCosineSupport.field_c = param2;
           return;
         }
         StagedArchiveLoader.pollAccountCreationResult((byte) 0);
         lf.field_e = param3;
         MusicPatchNode.field_C = param1;
-        mf.field_c = param2;
+        FixedPointCosineSupport.field_c = param2;
     }
 
     final static void attachCanvasInputListeners(java.awt.Canvas param0, int param1) {

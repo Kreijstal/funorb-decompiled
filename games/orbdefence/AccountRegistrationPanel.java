@@ -89,7 +89,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_P = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_K = new InteractiveWidget(SoundCache.field_f, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(bi.field_b, (WidgetEventListener) null);
-        this.field_B.field_i = bg.field_b;
+        this.field_B.field_i = MeshProjectionSupport.field_b;
         this.field_O.field_i = ce.field_b;
         this.field_G.field_i = AccountNameAvailabilityValidator.field_s;
         this.field_D.field_i = ba.field_g;
@@ -119,7 +119,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(var3, this.field_O, 170, (byte) -82, ef.field_h);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);
         var3 = var3 + this.addLabeledField(var3, this.field_D, 170, (byte) -82, TextFieldValidator.field_h);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, pf.field_c, SharedInterfaceResources.field_b, this.field_J, false) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, NineSliceFrame.field_c, SharedInterfaceResources.field_b, this.field_J, false) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, bh.field_a, GameMenuPage.field_b, this.field_B, false) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 170, ArchiveSourceManager.field_c, this.field_E, 25);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_m, 25, this.field_P, true, this.field_m - 120, 5, StandardContentDialog.field_bb, 11579568, rh.field_d);

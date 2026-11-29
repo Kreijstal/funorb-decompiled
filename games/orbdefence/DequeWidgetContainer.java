@@ -263,7 +263,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var1 = new RgbSprite(540, 140);
           CanvasRenderingSupport.bindSpriteRasterBuffer(-128, var1);
-          wi.c();
+          TriangleRasterizerState.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           ji.field_b = 0;
           RadialSelectorWidget.drawStartupLogoMeshes(92);
@@ -406,7 +406,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(int param0, wd param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
+    final static void a(int param0, StartupMesh param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -451,7 +451,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        wd var44 = null;
+        StartupMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -501,7 +501,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             }
             var14Lifetime2 = stackIn_18_0;
             var15 = param4 * var63[var13] + (var62[var13] * param2 + param5 * var61[var13]) >> 8;
-            stackIn_20_0 = dk.field_c;
+            stackIn_20_0 = LogoRotationSupport.field_c;
             if (var15 >= 0) {
               stackIn_21_1 = var15;
             } else {

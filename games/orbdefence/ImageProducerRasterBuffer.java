@@ -19,10 +19,10 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (param0 != -34) {
             ImageProducerRasterBuffer.a((byte) -53, 0);
           }
-          var4 = (mj) (nd.field_b.beginForward((byte) -77));
+          var4 = (mj) (WhirlpoolLookupTables.field_b.beginForward((byte) -77));
           while (var4 != null) {
             DefenceGameView.a(param1, var4, 14);
-            var4 = (mj) (nd.field_b.nextForward(853));
+            var4 = (mj) (WhirlpoolLookupTables.field_b.nextForward(853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -64,7 +64,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void b(int param0) {
+    final static void initializeUnlockedMenuPages(int param0) {
         vh.field_q[4] = new int[]{5};
         GameMenuState.field_cb[4] = new GameMenuPage(4);
         kg.defineMenuPageLayout(30, 468, 32, (byte) -128, new int[]{8, 9, 10, 5}, 2, 400);
@@ -114,7 +114,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(int param0, String param1, RgbSprite param2) {
+    final static void configureMembershipBenefitsHeader(int param0, String param1, RgbSprite param2) {
         try {
           if (param0 > -26) {
             field_h = (byte[]) null;
@@ -129,9 +129,9 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {
     }
 
-    public static void b(byte param0) {
+    public static void clearRasterBufferSupportReference(byte param0) {
         if (param0 <= 49) {
-          ImageProducerRasterBuffer.b(87);
+          ImageProducerRasterBuffer.initializeUnlockedMenuPages(87);
           field_h = null;
           return;
         }

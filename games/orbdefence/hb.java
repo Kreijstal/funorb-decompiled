@@ -18,7 +18,7 @@ final class hb {
             PacketBuffer.field_k = ne.field_b.enterFullscreen(126);
             RasterBuffer.notifyAppletResize(17489, 2);
           } else {
-            PacketBuffer.field_k = wd.a(480, (byte) 109, 0, 0, wc.field_c, 640);
+            PacketBuffer.field_k = StartupMesh.createFullscreenCanvas(480, (byte) 109, 0, 0, wc.field_c, 640);
           }
           if (PacketBuffer.field_k != null) {
             var2 = 2;

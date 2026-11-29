@@ -253,7 +253,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
           if (null != DefenceGameView.field_q) {
             nl.field_d = 0;
             HighscoreSubmission.field_p = param0.getX();
-            id.field_b = param0.getY();
+            ConnectionDialogSupport.field_b = param0.getY();
             ji.correctedCurrentTimeMillis(108);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               SectorCacheStore.field_c = 1;

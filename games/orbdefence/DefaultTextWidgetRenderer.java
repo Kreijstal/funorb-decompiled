@@ -39,7 +39,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var13 = OrbDefence.field_D ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          id.a(param7.field_m + param7.field_s + param2, param7.field_s + param2, param6 + param7.field_n + param7.field_r, param6 + param7.field_n, 734);
+          ConnectionDialogSupport.pushRasterClipAndIntersect(param7.field_m + param7.field_s + param2, param7.field_s + param2, param6 + param7.field_n + param7.field_r, param6 + param7.field_n, 734);
           var9_int = this.getTextAreaWidth(param7, -125);
           var10 = this.getTextAreaHeight(param7, false);
           if (!this.field_e) {
@@ -408,7 +408,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var8.field_c;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            id.a(param1.field_m + param1.field_s + param2, param1.field_s + param2, param1.field_r + (param1.field_n + param0), param0 + param1.field_n, 734);
+            ConnectionDialogSupport.pushRasterClipAndIntersect(param1.field_m + param1.field_s + param2, param1.field_s + param2, param1.field_r + (param1.field_n + param0), param0 + param1.field_n, 734);
             WidgetThemeState.field_a.drawWidgetLine(var10, false, var12, this.field_m, var10, var11);
             ValidatedTextField.popRasterState((byte) -105);
           }
@@ -466,7 +466,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var11 = var8.getLineIndexForTextOffset(var9, (byte) 107);
             var12 = var8.getLineIndexForTextOffset(var10, (byte) 107);
-            id.a(param3 + (param2.field_s + param2.field_m), param2.field_s + param3, param2.field_r + param2.field_n + param5, param2.field_n + param5, 734);
+            ConnectionDialogSupport.pushRasterClipAndIntersect(param3 + (param2.field_s + param2.field_m), param2.field_s + param3, param2.field_r + param2.field_n + param5, param2.field_n + param5, 734);
             for (var13 = var11; var12 >= var13; var13++) {
               var14 = var8.field_c[var13];
               if (var11 != var13) {

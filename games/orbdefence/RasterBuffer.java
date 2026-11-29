@@ -75,7 +75,7 @@ abstract class RasterBuffer {
     final static void loadStartupLogoMeshesAndMaterials(ResourceArchive param0, int param1) {
         int var3 = 0;
         int var4 = 0;
-        wd var5 = null;
+        StartupMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -93,11 +93,11 @@ abstract class RasterBuffer {
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) 90);
           var10.beginBitAccess(9471);
-          TilePathMinHeap.field_c = MidiNoteMask.a(12, var10);
+          TilePathMinHeap.field_c = MidiNoteMask.readPackedMeshMaterials(12, var10);
           if (param1 != -237) {
             RasterBuffer.resetStaticState((byte) -39);
           }
-          tc.field_a = new wd[var3];
+          tc.field_a = new StartupMesh[var3];
           ne.field_a = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             tc.field_a[var4] = DefenceRun.readPackedAppletSettings(var8, 16);
@@ -107,11 +107,11 @@ abstract class RasterBuffer {
           var4Lifetime1 = var9;
           while (var3 > var9) {
             var5 = tc.field_a[var9];
-            var5.a(3940, 6, 6, 6, 1);
-            var5.a(2);
+            var5.scaleVertices(3940, 6, 6, 6, 1);
+            var5.computeMeshBoundsIfNeeded(2);
             var6 = new int[]{var5.field_d + var5.field_P >> 1, var5.field_J + var5.field_F >> 1, var5.field_v + var5.field_z >> 1};
             ne.field_a[var9] = var6;
-            var5.a((byte) 7, -var6[1], -var6[2], -var6[0]);
+            var5.translateVertices((byte) 7, -var6[1], -var6[2], -var6[0]);
             var9++;
           }
           return;

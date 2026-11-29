@@ -174,7 +174,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(AccountRegistrationPanel.field_A, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(qk.field_b, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(RegistrationAgreementPane.field_D, (WidgetEventListener) null);
-        this.field_C.field_i = bg.field_b;
+        this.field_C.field_i = MeshProjectionSupport.field_b;
         this.field_C.setFieldValidator(new AccountNameAvailabilityValidator(this.field_C), 22);
         this.field_J.field_F = false;
         this.field_J.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());

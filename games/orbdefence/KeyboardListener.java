@@ -54,8 +54,8 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
             ji.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              nd.field_a.length > var2_int) {
-              var2_int = nd.field_a[var2_int] & -129;
+              WhirlpoolLookupTables.field_a.length > var2_int) {
+              var2_int = WhirlpoolLookupTables.field_a[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -98,8 +98,8 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
             ji.field_c = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
-              nd.field_a.length > var2_int) {
-              var2_int = nd.field_a[var2_int];
+              WhirlpoolLookupTables.field_a.length > var2_int) {
+              var2_int = WhirlpoolLookupTables.field_a[var2_int];
               if ((var2_int & 128) != 0) {
                 var2_int = -1;
               }

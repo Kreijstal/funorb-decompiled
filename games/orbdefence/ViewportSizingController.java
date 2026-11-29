@@ -31,7 +31,7 @@ final class ViewportSizingController {
         this.field_q.resizeViewport((byte) 14, this.field_c, this.field_f);
         int var2 = -96 / ((-34 - param0) / 57);
         WhirlpoolHasher.field_a = false;
-        FullscreenFocusCanvas var3 = wd.a(this.field_c, (byte) 77, 0, 0, wc.field_c, this.field_f);
+        FullscreenFocusCanvas var3 = StartupMesh.createFullscreenCanvas(this.field_c, (byte) 77, 0, 0, wc.field_c, this.field_f);
         if (var3 == null) {
           this.restoreWindowedSize((byte) -91);
         }

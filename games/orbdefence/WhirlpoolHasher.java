@@ -390,7 +390,7 @@ final class WhirlpoolHasher {
                 stackIn_33_0 = 56;
                 var5 = stackIn_33_0;
                 while (var4 < 8) {
-                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], nd.field_c[var4][EditableTextField.bitwiseAnd((int)(this.field_o[EditableTextField.bitwiseAnd(-var4 + var3, 7)] >>> var5), 255)]);
+                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], WhirlpoolLookupTables.field_c[var4][EditableTextField.bitwiseAnd((int)(this.field_o[EditableTextField.bitwiseAnd(-var4 + var3, 7)] >>> var5), 255)]);
                   var4++;
                   var5 -= 8;
                 }
@@ -402,7 +402,7 @@ final class WhirlpoolHasher {
                 this.field_o[var3] = this.field_f[var3];
                 var3++;
               }
-              this.field_o[0] = TilePathCandidate.bitwiseXor(this.field_o[0], nd.field_d[var2_int]);
+              this.field_o[0] = TilePathCandidate.bitwiseXor(this.field_o[0], WhirlpoolLookupTables.field_d[var2_int]);
               var3 = 0;
               while (var3 < 8) {
                 this.field_f[var3] = this.field_o[var3];
@@ -410,7 +410,7 @@ final class WhirlpoolHasher {
                 stackIn_52_0 = 56;
                 var5Lifetime1 = stackIn_52_0;
                 while (var4Lifetime1 < 8) {
-                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], nd.field_c[var4Lifetime1][EditableTextField.bitwiseAnd((int)(this.field_c[EditableTextField.bitwiseAnd(var3 - var4Lifetime1, 7)] >>> var5Lifetime1), 255)]);
+                  this.field_f[var3] = TilePathCandidate.bitwiseXor(this.field_f[var3], WhirlpoolLookupTables.field_c[var4Lifetime1][EditableTextField.bitwiseAnd((int)(this.field_c[EditableTextField.bitwiseAnd(var3 - var4Lifetime1, 7)] >>> var5Lifetime1), 255)]);
                   var5Lifetime1 -= 8;
                   var4Lifetime1++;
                 }

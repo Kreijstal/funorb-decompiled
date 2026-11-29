@@ -5,7 +5,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static int field_t;
     static int field_q;
     static int field_o;
-    static pf field_v;
+    static NineSliceFrame field_v;
     static int field_x;
     static int field_r;
     static String field_u;

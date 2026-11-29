@@ -143,7 +143,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   ValidationStatusWidget.field_Y = null;
                 } else {
                   DisplayNameSelectionPanel.field_F = GameSocketState.field_c;
-                  id.a(false);
+                  ConnectionDialogSupport.a(false);
                   PendingRankingRequest.field_k = false;
                   TextFieldValidator.field_k = 10;
                 }
@@ -486,7 +486,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             DualLinkNode.field_j == 0 &&
             TextFieldValidator.field_k == 11 &&
             !ModalDialog.c(true)) {
-            id.a(false);
+            ConnectionDialogSupport.a(false);
           }
           if (-1 != DualLinkNode.field_j &&
             DualLinkNode.field_j != 0) {
@@ -550,7 +550,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (0 == DualLinkNode.field_j &&
           !ModalDialog.c(true)) {
-          mf.field_d = false;
+          FixedPointCosineSupport.field_d = false;
         }
         if (vh.field_n == 0 &&
           LoginPacketSupport.tryLoadArchiveMasterIndex((byte) -2)) {
@@ -585,7 +585,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (vh.field_n == 3 &&
-          dk.areStartupUiAssetsReady(1, ChatMessage.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
+          LogoRotationSupport.areStartupUiAssetsReady(1, ChatMessage.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
           SpriteGeometry.tryLoadAllArchiveGroups(DebouncedFieldValidator.field_b, 26810)) {
           CachedArchiveSource.b(22176);
           IterableNodeHashTable.a(-96);
@@ -745,7 +745,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 discarded$5 = this.processAccountUiActions(false, -1, false);
               }
             } else {
-              id.b(false);
+              ConnectionDialogSupport.advanceStartupLogoTick(false);
             }
           }
         }
@@ -769,13 +769,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (var2 == 0) {
           if (TextFieldValidator.field_k == 11 &&
             DualLinkNode.field_j == 0) {
-            id.a(false);
+            ConnectionDialogSupport.a(false);
           }
         } else {
           if (1 == var2) {
             if (TextFieldValidator.field_k == 11 &&
               DualLinkNode.field_j == 0) {
-              id.a(false);
+              ConnectionDialogSupport.a(false);
             }
           } else {
             if (!StandardContentDialog.field_Y) {

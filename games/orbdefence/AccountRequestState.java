@@ -361,7 +361,7 @@ final class AccountRequestState {
           }
           var2Lifetime10 = ViewportSizingController.loadGameTextBytes(1, "aoetext");
           if (var2Lifetime10 != null) {
-            ei.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime10, -12465);
+            MembershipScreenshotPreview.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime10, -12465);
           }
           var2Lifetime11 = ViewportSizingController.loadGameTextBytes(1, "damtxt");
           if (null != var2Lifetime11) {
@@ -685,7 +685,7 @@ final class AccountRequestState {
           }
           var2Lifetime91 = ViewportSizingController.loadGameTextBytes(1, "nametitle");
           if (null != var2Lifetime91) {
-            bg.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime91, -12465);
+            MeshProjectionSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime91, -12465);
           }
           var2Lifetime92 = ViewportSizingController.loadGameTextBytes(1, "bsths");
           if (null != var2Lifetime92) {
@@ -773,7 +773,7 @@ final class AccountRequestState {
           }
           var2Lifetime113 = ViewportSizingController.loadGameTextBytes(1, "fb4");
           if (null != var2Lifetime113) {
-            nd.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime113, -12465);
+            WhirlpoolLookupTables.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime113, -12465);
           }
           var2Lifetime114 = ViewportSizingController.loadGameTextBytes(1, "levellocked");
           if (var2Lifetime114 != null) {

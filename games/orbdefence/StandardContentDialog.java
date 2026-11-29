@@ -35,7 +35,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     final static void showLoginProgressForCredentials(int param0, String param1, String param2, boolean param3) {
         try {
           vh.field_k = param1;
-          wd.field_p = param2;
+          StartupMesh.field_p = param2;
           SoundCache.a(param3, -536866817, ResourceArchive.field_d);
           if (param0 != -1) {
             String var5 = (String) null;

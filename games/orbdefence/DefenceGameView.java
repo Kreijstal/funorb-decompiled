@@ -410,7 +410,7 @@ final class DefenceGameView {
           break;
         }
         if (decompiledNaturalLoopExit2) {
-          PasswordValidator.c((byte) 67);
+          PasswordValidator.drawPlayfieldGlow((byte) 67);
           FullscreenNoticeType.field_a.drawOpaque(0, 0);
           hc.field_i.drawOpaque(0, 358);
           SoftwareRasterizer.setClip(0, 0, param0, 480);
@@ -534,7 +534,7 @@ final class DefenceGameView {
         if (decompiledSharedTail3) {
           RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, AppletBrowserSupport.field_a), 400, 32, 16777215, -1);
         }
-        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", nd.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", CanvasRenderingSupport.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
+        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", WhirlpoolLookupTables.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", CanvasRenderingSupport.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
         var6 = 0;
         var7 = uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c + SectorCacheStore.field_a;
@@ -895,7 +895,7 @@ final class DefenceGameView {
           }
           var16 = var11 + 465;
           var17 = 405 + var12;
-          TrackedSoundEffect.field_g[var15].a(-85, var16, var17, var14_int, 4096);
+          TrackedSoundEffect.field_g[var15].drawRotated(-85, var16, var17, var14_int, 4096);
         }
         TrackedSoundEffect.field_g[7 * var5 + 1].draw(469, 405 + var13);
         if (var5 != 6) {
@@ -903,7 +903,7 @@ final class DefenceGameView {
             jd.field_c.drawString(AccountInterfaceSupport.field_d, 530, 420, 16777215, 0);
           }
           if (1 == var7) {
-            jd.field_c.drawString(ei.field_b, 530, 420, 16777215, 0);
+            jd.field_c.drawString(MembershipScreenshotPreview.field_b, 530, 420, 16777215, 0);
           }
           if (var7 == 2) {
             jd.field_c.drawString(CrossfadingMidiPcmStream.field_k, 530, 420, 16777215, 0);

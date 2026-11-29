@@ -456,7 +456,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         } else {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 192);
         }
-        m.a(param2, 0);
+        m.drawAccountDialogLayers(param2, 0);
         if (!param1) {
           field_q = (IntrusiveDeque) null;
         }

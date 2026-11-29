@@ -64,15 +64,15 @@ final class AppletBrowserSupport {
         var42 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param12 >= 0 &&
-            wi.field_a > param14) {
+            TriangleRasterizerState.field_a > param14) {
             if (0 > param6 &&
               param0 < 0 &&
               param1 < 0) {
               return;
             }
-            if (wi.field_c <= param6 &&
-              param0 >= wi.field_c &&
-              param1 >= wi.field_c) {
+            if (TriangleRasterizerState.field_c <= param6 &&
+              param0 >= TriangleRasterizerState.field_c &&
+              param1 >= TriangleRasterizerState.field_c) {
               return;
             }
             var34 = -param14 + param12;
@@ -206,17 +206,17 @@ final class AppletBrowserSupport {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = wi.field_i[param14];
+                var36Lifetime2 = TriangleRasterizerState.field_i[param14];
                 while (param14 < param2) {
                   var37 = var17_int >> 16;
-                  if (wi.field_c > var37) {
+                  if (TriangleRasterizerState.field_c > var37) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (var38 != 0) {
                       var39 = (-var21 + var22) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (wi.field_c <= var38 + var37) {
-                        var38 = wi.field_c - var37 - 1;
+                      if (TriangleRasterizerState.field_c <= var38 + var37) {
+                        var38 = TriangleRasterizerState.field_c - var37 - 1;
                       }
                       if (0 > var37) {
                         MusicPatch.a(var37 + var38, var36Lifetime2, -(var40 * var37) + var25, var40, -73, var39, var21 - var37 * var39, param9, -(var41 * var37) + var29, var41);
@@ -225,13 +225,13 @@ final class AppletBrowserSupport {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        wi.field_c > var37) {
+                        TriangleRasterizerState.field_c > var37) {
                         MusicPatch.a(var38, var36Lifetime2 + var37, var25, 0, -84, 0, var21, param9, var29, 0);
                       }
                     }
                   }
                   param14++;
-                  if (param14 >= wi.field_a) {
+                  if (param14 >= TriangleRasterizerState.field_a) {
                     return;
                   }
                   var22 = var22 + var24;
@@ -296,17 +296,17 @@ final class AppletBrowserSupport {
               var25 = var25 + var27 * param14;
               param14 = 0;
             }
-            var35Lifetime1 = wi.field_i[param14];
+            var35Lifetime1 = TriangleRasterizerState.field_i[param14];
             while (param14 < param12) {
               var36Lifetime1 = var17_int >> 16;
-              if (var36Lifetime1 < wi.field_c) {
+              if (var36Lifetime1 < TriangleRasterizerState.field_c) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 != 0) {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (wi.field_c <= var37Lifetime1 + var36Lifetime1) {
-                    var37Lifetime1 = -var36Lifetime1 + (wi.field_c - 1);
+                  if (TriangleRasterizerState.field_c <= var37Lifetime1 + var36Lifetime1) {
+                    var37Lifetime1 = -var36Lifetime1 + (TriangleRasterizerState.field_c - 1);
                   }
                   if (var36Lifetime1 >= 0) {
                     MusicPatch.a(var37Lifetime1, var36Lifetime1 + var35Lifetime1, var25, var39Lifetime1, -62, var38Lifetime1, var21, param9, var29, var40Lifetime1);
@@ -315,13 +315,13 @@ final class AppletBrowserSupport {
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
-                    wi.field_c > var36Lifetime1) {
+                    TriangleRasterizerState.field_c > var36Lifetime1) {
                     MusicPatch.a(var37Lifetime1, var36Lifetime1 + var35Lifetime1, var25, 0, param16 ^ -1551567530, 0, var21, param9, var29, 0);
                   }
                 }
               }
               param14++;
-              if (wi.field_a <= param14) {
+              if (TriangleRasterizerState.field_a <= param14) {
                 return;
               }
               var18 = var18 + var20;

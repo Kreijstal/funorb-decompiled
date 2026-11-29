@@ -40,7 +40,7 @@ final class PcmOutputWorker implements Runnable {
             stackIn_3_0 = DefaultTextWidgetRenderer.field_a;
             return stackIn_3_0;
           }
-          var3 = nd.a(-1);
+          var3 = WhirlpoolLookupTables.getRememberedLoginMethods(-1);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
             if (var5.a(-68, var2)) {

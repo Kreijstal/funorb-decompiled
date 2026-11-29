@@ -9,7 +9,7 @@ final class PasswordValidator extends TextFieldValidator {
     static int field_o;
     static int field_q;
 
-    final static void c(byte param0) {
+    final static void drawPlayfieldGlow(byte param0) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -115,12 +115,12 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawReconnectProgressFrame(int param0, java.awt.Canvas param1) {
         try {
           if (TextFieldValidator.field_k == 11) {
             ProxySocketConnector.c(32);
           }
-          LoadingDialogSupport.showLoadingProgressDialog(tl.field_e, 0, ByteArrayPoolSupport.field_b, mf.field_d);
+          LoadingDialogSupport.showLoadingProgressDialog(tl.field_e, 0, ByteArrayPoolSupport.field_b, FixedPointCosineSupport.field_d);
           kg.drawRasterToCanvas(0, (byte) -83, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -236,7 +236,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_34_0;
           }
           if (df.a(var5, (byte) 126, var6)) {
-            stackIn_23_0 = mf.field_a;
+            stackIn_23_0 = FixedPointCosineSupport.field_a;
             return stackIn_23_0;
           }
           if (vh.a(false, var6, var5)) {
@@ -247,7 +247,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_32_0 = ModalDialog.field_F;
             return stackIn_32_0;
           }
-          stackIn_30_0 = mf.field_a;
+          stackIn_30_0 = FixedPointCosineSupport.field_a;
           return stackIn_30_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

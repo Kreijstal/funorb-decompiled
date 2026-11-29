@@ -144,14 +144,14 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (var6Lifetime1 != MenuSelectionInput.field_a &&
           AsyncUrlDownload.field_b != var6Lifetime1) {
           if (vh.field_h == var6Lifetime1) {
-            var14 = wd.field_C[2];
+            var14 = StartupMesh.field_C[2];
             var14.drawAdditive(var9, var10 - (var14.field_k >> 1), 256);
           } else if (var6Lifetime1 == GameMenuState.field_bb) {
-            var15 = wd.field_C[1];
+            var15 = StartupMesh.field_C[1];
             var15.drawAdditive(var9, -(var15.field_k >> 1) + var10, 256);
           }
         } else {
-          var16 = wd.field_C[0];
+          var16 = StartupMesh.field_C[0];
           var11 = var16.field_s << 1;
           var12 = var16.field_t << 1;
           if (null != this.field_W &&
@@ -169,7 +169,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildBeveledNineSliceFrame(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;

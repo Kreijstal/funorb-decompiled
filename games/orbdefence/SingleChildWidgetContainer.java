@@ -416,7 +416,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           PendingLookupUpdate.field_m = param1;
           HighscoreSubmission.field_l = param6;
-          pf.field_b = param0;
+          NineSliceFrame.field_b = param0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "kj.SA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

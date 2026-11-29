@@ -30,8 +30,8 @@ final class ce {
             }
             var2 = (TrackedSoundEffect) (ba.field_b.nextForward(853));
           }
-          if (null != bg.field_a) {
-            var2Lifetime1 = (TrackedSoundEffect) (bg.field_a.beginForward((byte) 116));
+          if (null != MeshProjectionSupport.field_a) {
+            var2Lifetime1 = (TrackedSoundEffect) (MeshProjectionSupport.field_a.beginForward((byte) 116));
             while (var2Lifetime1 != null) {
               stackIn_14_0 = var2Lifetime1.field_f.isLinked(true);
               if (stackIn_14_0) {
@@ -39,7 +39,7 @@ final class ce {
               } else {
                 var2Lifetime1.unlink(57);
               }
-              var2Lifetime1 = (TrackedSoundEffect) (bg.field_a.nextForward(853));
+              var2Lifetime1 = (TrackedSoundEffect) (MeshProjectionSupport.field_a.nextForward(853));
             }
             return;
           }

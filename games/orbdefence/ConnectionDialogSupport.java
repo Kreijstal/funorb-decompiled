@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class id {
+final class ConnectionDialogSupport {
     static ba field_a;
     static volatile int field_b;
 
-    final static void a(int param0) {
+    final static void decreaseSoundEffectsVolume(int param0) {
         int var1 = 0;
         if (TickSliderPainter.field_f > 32) {
           var1 = TickSliderPainter.field_f % 32;
@@ -56,7 +56,7 @@ final class id {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void advanceStartupLogoTick(boolean param0) {
         if (ji.field_b == -DualLinkDequeIterator.field_h + 0) {
           if (!param0) {
             ji.field_b = ji.field_b + 1;
@@ -83,13 +83,13 @@ final class id {
         ji.field_b = ji.field_b + 1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void pushRasterClipAndIntersect(int param0, int param1, int param2, int param3, int param4) {
         if (param4 == 734) {
           LabeledWidgetContainer.pushRasterState(125);
           SoftwareRasterizer.intersectClip(param1, param3, param0, param2);
           return;
         }
-        id.a(92, -81, -78, 79, -42);
+        ConnectionDialogSupport.pushRasterClipAndIntersect(92, -81, -78, 79, -42);
         LabeledWidgetContainer.pushRasterState(125);
         SoftwareRasterizer.intersectClip(param1, param3, param0, param2);
     }

@@ -8,7 +8,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static String field_f;
     static int field_i;
 
-    final static fa[] a(int param0, BitPacketBuffer param1) {
+    final static fa[] readPackedMeshMaterials(int param0, BitPacketBuffer param1) {
         Object stackIn_3_0 = null;
         fa[] stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
@@ -73,7 +73,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void setMembershipBenefitsArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -131,12 +131,12 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearMidiMaskSupportReference(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 != 12) {
-            MidiNoteMask.a((ResourceArchive) null, (String) null, (String) null, 2, -19);
+            MidiNoteMask.formatArchiveGroupProgressById((ResourceArchive) null, (String) null, (String) null, 2, -19);
           }
           field_f = null;
           return;
@@ -147,7 +147,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, wd param2, boolean param3, int param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, int param1, StartupMesh param2, boolean param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_27_0 = 0;
@@ -300,7 +300,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, String param2, int param3, int param4) {
+    final static String formatArchiveGroupProgressById(ResourceArchive param0, String param1, String param2, int param3, int param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -314,7 +314,7 @@ final class MidiNoteMask extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 >= -56) {
-            MidiNoteMask.a((ResourceArchive) null, (String) null, (String) null, -91, -6);
+            MidiNoteMask.formatArchiveGroupProgressById((ResourceArchive) null, (String) null, (String) null, -91, -6);
           }
           if (param0.ensureIndexLoaded(-1)) {
             stackIn_7_0 = param1 + " - " + param0.getGroupLoadPercent((byte) -97, param3) + "%";

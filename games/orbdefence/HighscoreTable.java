@@ -6,7 +6,7 @@ final class HighscoreTable extends IntrusiveNode {
     long[][] field_p;
     int field_o;
     boolean field_h;
-    static pf field_g;
+    static NineSliceFrame field_g;
     String[][] field_i;
     static boolean field_k;
     static String[] field_j;

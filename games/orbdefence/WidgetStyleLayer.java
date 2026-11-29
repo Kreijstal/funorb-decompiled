@@ -48,7 +48,7 @@ final class WidgetStyleLayer {
           if (param4 != 24183) {
             this.setContentVerticalOffset(-93, -102);
           }
-          ti.a(param3.field_r, 6, param3.field_m, this.field_b, param3.field_s + param2, param3.field_n + param1);
+          ti.drawNineSliceFrame(param3.field_r, 6, param3.field_m, this.field_b, param3.field_s + param2, param3.field_n + param1);
           if (this.field_e != null) {
             var6_int = param2 + param3.field_s + this.field_c;
             if (param0.field_h == 1) {
@@ -176,24 +176,24 @@ final class WidgetStyleLayer {
             if (param1) {
               var4++;
             }
-            return pf.field_a[var4];
+            return NineSliceFrame.field_a[var4];
           }
           if (param1) {
             var4++;
           }
-          return pf.field_a[var4];
+          return NineSliceFrame.field_a[var4];
         }
         if (!param2) {
           if (param1) {
             var4++;
           }
-          return pf.field_a[var4];
+          return NineSliceFrame.field_a[var4];
         }
         var4 += 2;
         if (param1) {
           var4++;
         }
-        return pf.field_a[var4];
+        return NineSliceFrame.field_a[var4];
     }
 
     final WidgetStyleLayer setFrameSprites(RgbSprite[] param0, int param1) {
@@ -381,23 +381,23 @@ final class WidgetStyleLayer {
             if (param1) {
               var4++;
             }
-            return pf.field_a[var4];
+            return NineSliceFrame.field_a[var4];
           }
           if (param1) {
             var4++;
           }
-          return pf.field_a[var4];
+          return NineSliceFrame.field_a[var4];
         }
         if (!param2) {
           if (param1) {
             var4++;
           }
-          return pf.field_a[var4];
+          return NineSliceFrame.field_a[var4];
         }
         var4 += 2;
         if (param1) {
           var4++;
         }
-        return pf.field_a[var4];
+        return NineSliceFrame.field_a[var4];
     }
 }

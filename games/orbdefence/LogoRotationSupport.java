@@ -3,19 +3,19 @@
  */
 import java.io.*;
 
-final class dk {
+final class LogoRotationSupport {
     static int field_a;
     static String field_b;
     static int[] field_c;
 
-    final static int[] a(int param0, int param1, boolean param2) {
+    final static int[] createPitchYawTransform(int param0, int param1, boolean param2) {
         if (param2) {
           field_c = (int[]) null;
         }
         int var3 = SharedInterfaceResources.sampleFixedPointSine(param0, (byte) -125);
-        int var4 = mf.a(param0, -128);
+        int var4 = FixedPointCosineSupport.lookupFixedPointCosine8192(param0, -128);
         int var5 = SharedInterfaceResources.sampleFixedPointSine(param1, (byte) -118);
-        int var6 = mf.a(param1, -19);
+        int var6 = FixedPointCosineSupport.lookupFixedPointCosine8192(param1, -19);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);
         int var9 = (int)((long)var5 * (long)var4 >> 16);
@@ -23,13 +23,13 @@ final class dk {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static void a(byte param0) {
+    final static void queueGuestPlayAction(byte param0) {
         SecondaryNodeDeque.queueAccountDialogAction(4, 0);
         int var1 = 68 / ((-63 - param0) / 54);
     }
 
-    final static void a(int param0) {
-        bg.a(false);
+    final static void showConnectionLostDialog(int param0) {
+        MeshProjectionSupport.resetAccountDialogState(false);
         int var1 = -84 / ((15 - param0) / 63);
         vh.field_j = true;
         IntrusiveNode.field_b = true;
@@ -263,7 +263,7 @@ final class dk {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 5408) {
-            dk.a(-113);
+            LogoRotationSupport.showConnectionLostDialog(-113);
           }
           stackIn_3_0 = GrowableIntArray.a(false, param1 - 5408, param0);
           return stackIn_3_0;

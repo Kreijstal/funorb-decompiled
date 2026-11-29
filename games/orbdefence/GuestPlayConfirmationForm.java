@@ -41,16 +41,16 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     final static ResourceArchive a(int param0, boolean param1, boolean param2, int param3, int param4) {
         if (param0 == 48) {
-          return DelegatingCanvas.a(param1, 5200, param3, param4, param2, false);
+          return DelegatingCanvas.createCachedResourceArchive(param1, 5200, param3, param4, param2, false);
         }
         String var6 = (String) null;
         GuestPlayConfirmationForm.showLoginDialogWithIntGuard((String) null, 56, false, true);
-        return DelegatingCanvas.a(param1, 5200, param3, param4, param2, false);
+        return DelegatingCanvas.createCachedResourceArchive(param1, 5200, param3, param4, param2, false);
     }
 
     final static void showLoginDialog(String param0, byte param1, boolean param2, boolean param3) {
         try {
-          bg.a(false);
+          MeshProjectionSupport.resetAccountDialogState(false);
           bm.field_d.closeAllDialogs(7920);
           AccountCreationResultPanel.field_ib = new LoginPanel(vh.field_k, (String) null, vh.field_j, param3, param2);
           kg.field_j = new StandardContentDialog(bm.field_d, AccountCreationResultPanel.field_ib);
@@ -171,7 +171,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void showLoginDialogWithIntGuard(String param0, int param1, boolean param2, boolean param3) {
         try {
-          bg.a(false);
+          MeshProjectionSupport.resetAccountDialogState(false);
           bm.field_d.closeAllDialogs(7920);
           AccountCreationResultPanel.field_ib = new LoginPanel(vh.field_k, (String) null, vh.field_j, param3, param2);
           kg.field_j = new StandardContentDialog(bm.field_d, AccountCreationResultPanel.field_ib);
