@@ -3,7 +3,7 @@
  */
 final class me {
     static String[] field_a;
-    static vk[] field_b;
+    static ChatMessage[] field_b;
     static String[] field_d;
     static BitmapFont field_c;
 

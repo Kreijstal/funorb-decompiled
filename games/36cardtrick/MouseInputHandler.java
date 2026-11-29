@@ -99,7 +99,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         if (null != Crc32Table.field_a) {
           Crc32Table.field_a.closeDialog(2);
         }
-        String var1 = hh.b((byte) 23);
+        String var1 = AchievementNotification.getPlayerDisplayName((byte) 23);
         i.field_a = new LoginPanel(var1, (String) null, true, false, false);
         sd.field_c.showDialog(IntrusiveNodeHashTable.field_h, (byte) -71);
         if (param0 == -9145) {

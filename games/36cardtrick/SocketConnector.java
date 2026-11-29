@@ -29,7 +29,7 @@ abstract class SocketConnector {
         }
     }
 
-    final static vk a(int param0, boolean param1) {
+    final static ChatMessage readChatMessage(int param0, boolean param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -44,7 +44,7 @@ abstract class SocketConnector {
         QuickChatPhraseDefinition var9 = null;
         var7 = Main.field_T;
         if (param0 != 24881) {
-          return (vk) null;
+          return (ChatMessage) null;
         }
         var8 = EmailFormatValidator.field_j;
         var2 = var8;
@@ -81,11 +81,11 @@ abstract class SocketConnector {
         if (!param1) {
           hi.field_b = DiskArchiveRequest.readHuffmanCompressedText(var8, param0 ^ 24921, 80);
           bl.field_c = null;
-          return new vk(param1);
+          return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort((byte) 72);
         try {
-          var9 = mh.field_d.a(var5, -32769);
+          var9 = mh.field_d.getPhraseDefinition(var5, -32769);
           hi.field_b = var9.getTemplatePreview((byte) 28);
           if (!GameApplet.field_c.equals(ri.field_c)) {
             stackIn_24_0 = var9.field_m;
@@ -99,9 +99,9 @@ abstract class SocketConnector {
           DebouncedFieldValidator.a((Throwable) ((Object) var6), (byte) 111, "CC1");
           bl.field_c = null;
           hi.field_b = null;
-          return new vk(param1);
+          return new ChatMessage(param1);
         }
-        return new vk(param1);
+        return new ChatMessage(param1);
     }
 
     final java.net.Socket openDirectSocket(boolean param0) throws IOException {

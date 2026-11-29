@@ -100,7 +100,7 @@ final class NanoFrameTimer extends FrameTimer {
           }
           var5_int = param4.getGroupIdByName(18659, param0);
           var6 = param4.getFileIdByName(var5_int, param3, (byte) 7);
-          stackIn_4_0 = kf.a(param4, 0, var6, var5_int, param1);
+          stackIn_4_0 = DelayedIncomingPacket.loadFontWithSpriteData(param4, 0, var6, var5_int, param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

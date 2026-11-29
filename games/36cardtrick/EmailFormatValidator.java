@@ -90,16 +90,16 @@ final class EmailFormatValidator extends TextFieldValidator {
         int var1 = 0;
         int var1Lifetime1;
         if (sd.field_c == null) {
-          if (null != ji.field_a) {
-            ji.field_a.freezeNormalProgressAnimation(true);
+          if (null != CardModelRenderer.field_a) {
+            CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
           }
           var1 = -127 / ((param0 - 12) / 41);
           IntrusiveNodeHashTable.a((byte) 44);
           return;
         }
         sd.field_c.snapAndPruneDialogs(true);
-        if (null != ji.field_a) {
-          ji.field_a.freezeNormalProgressAnimation(true);
+        if (null != CardModelRenderer.field_a) {
+          CardModelRenderer.field_a.freezeNormalProgressAnimation(true);
         }
         var1Lifetime1 = -127 / ((param0 - 12) / 41);
         IntrusiveNodeHashTable.a((byte) 44);
@@ -121,7 +121,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param1) {
             field_k = (byte[][]) null;
           }
-          stackIn_6_0 = gi.field_g;
+          stackIn_6_0 = SoundPlaybackNode.field_g;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

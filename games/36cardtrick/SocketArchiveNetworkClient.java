@@ -12,7 +12,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 != 48) {
           field_n = (sg) null;
         }
-        return new jk(ja.a(-7705), oj.a(104));
+        return new jk(QuickChatPhraseLoader.a(-7705), oj.a(104));
     }
 
     public static void resetStaticState(int param0) {

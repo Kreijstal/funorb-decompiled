@@ -15,10 +15,10 @@ final class e {
     final static void a(byte param0) {
         if (param0 == 112) {
           sd.field_c.closeAllDialogs(119);
-          if (ji.field_a == null) {
-            ji.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
+          if (CardModelRenderer.field_a == null) {
+            CardModelRenderer.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
           }
-          sd.field_c.showDialog(ji.field_a, (byte) 6);
+          sd.field_c.showDialog(CardModelRenderer.field_a, (byte) 6);
           return;
         }
     }
@@ -233,7 +233,7 @@ final class e {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         TriangleRasterizer.field_i > var37) {
-                        gi.a(var36Lifetime2 + var37, var25, var21, 8355711, var29, 0, param7, var38, 0, 0);
+                        SoundPlaybackNode.drawHalfBlendedColorSpan(var36Lifetime2 + var37, var25, var21, 8355711, var29, 0, param7, var38, 0, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -243,9 +243,9 @@ final class e {
                         var38 = TriangleRasterizer.field_i - var37 - 1;
                       }
                       if (var37 < 0) {
-                        gi.a(var36Lifetime2, -(var37 * var40) + var25, var21 - var39 * var37, 8355711, -(var37 * var41) + var29, var40, param7, var37 + var38, var39, var41);
+                        SoundPlaybackNode.drawHalfBlendedColorSpan(var36Lifetime2, -(var37 * var40) + var25, var21 - var39 * var37, 8355711, -(var37 * var41) + var29, var40, param7, var37 + var38, var39, var41);
                       } else {
-                        gi.a(var37 + var36Lifetime2, var25, var21, 8355711, var29, var40, param7, var38, var39, var41);
+                        SoundPlaybackNode.drawHalfBlendedColorSpan(var37 + var36Lifetime2, var25, var21, 8355711, var29, var40, param7, var38, var39, var41);
                       }
                     }
                   }
@@ -325,14 +325,14 @@ final class e {
                     var37Lifetime1 = -var36Lifetime1 + (TriangleRasterizer.field_i - 1);
                   }
                   if (var36Lifetime1 < 0) {
-                    gi.a(var35Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, 8355711, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, param7, var36Lifetime1 + var37Lifetime1, var38Lifetime1, var40Lifetime1);
+                    SoundPlaybackNode.drawHalfBlendedColorSpan(var35Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, 8355711, -(var40Lifetime1 * var36Lifetime1) + var29, var39Lifetime1, param7, var36Lifetime1 + var37Lifetime1, var38Lifetime1, var40Lifetime1);
                   } else {
-                    gi.a(var35Lifetime1 + var36Lifetime1, var25, var21, 8355711, var29, var39Lifetime1, param7, var37Lifetime1, var38Lifetime1, var40Lifetime1);
+                    SoundPlaybackNode.drawHalfBlendedColorSpan(var35Lifetime1 + var36Lifetime1, var25, var21, 8355711, var29, var39Lifetime1, param7, var37Lifetime1, var38Lifetime1, var40Lifetime1);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     TriangleRasterizer.field_i > var36Lifetime1) {
-                    gi.a(var35Lifetime1 + var36Lifetime1, var25, var21, 8355711, var29, 0, param7, var37Lifetime1, 0, 0);
+                    SoundPlaybackNode.drawHalfBlendedColorSpan(var35Lifetime1 + var36Lifetime1, var25, var21, 8355711, var29, 0, param7, var37Lifetime1, 0, 0);
                   }
                 }
               }

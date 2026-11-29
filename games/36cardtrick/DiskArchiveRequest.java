@@ -30,7 +30,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var2 = new RgbSprite(param0.getFileByName((byte) 7, "", "final_frame.jpg"), (java.awt.Component) ((Object) tb.field_c));
           var3 = var2.field_p;
           var4 = var2.field_o;
-          ji.a(true);
+          CardModelRenderer.pushRasterState(true);
           sg.field_d = new RgbSprite(var3, 3 * var4 / 4);
           sg.field_d.bindAsRenderTarget();
           var2.drawOpaque(param1, 0);

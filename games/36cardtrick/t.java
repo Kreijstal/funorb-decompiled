@@ -98,7 +98,7 @@ final class t {
         }
         ri.field_c = EmailFormatValidator.field_j.readString(false);
         CharSequence var2 = (CharSequence) ((Object) ri.field_c);
-        aa.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var2);
+        ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var2);
     }
 
     private t() throws Throwable {

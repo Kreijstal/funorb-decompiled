@@ -142,7 +142,7 @@ final class GameMenuScreen {
 
     private final void drawHighscores(int param0) {
         String var2;
-        uh var3;
+        HighscoreRequest var3;
         int var4;
         String[][] var5;
         int[][] var6;
@@ -693,7 +693,7 @@ final class GameMenuScreen {
                                           if (!MenuSelectionState.field_d.isLinked(66)) {
                                             MenuSelectionState.field_d.setSamplePosition(0);
                                             MenuSelectionState.field_d.setScaledVolume(96);
-                                            gh.a(MenuSelectionState.field_d, (byte) -67);
+                                            gh.addAudioPlaybackStream(MenuSelectionState.field_d, (byte) -67);
                                           }
                                         }
                                       }

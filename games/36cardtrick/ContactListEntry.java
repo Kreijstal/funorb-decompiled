@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa extends kj {
+final class ContactListEntry extends kj {
     String field_gb;
     static ResourceArchive field_db;
     String field_cb;
     static String field_fb;
     int field_eb;
 
-    aa() {
+    ContactListEntry() {
         super(0L, (kj) null);
     }
 
@@ -46,12 +46,12 @@ final class aa extends kj {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearContactStaticReferences(byte param0) {
         field_fb = null;
         field_db = null;
         if (param0 != -49) {
           ad var2 = (ad) null;
-          aa.a((ad) null, 19, 27);
+          ContactListEntry.a((ad) null, 19, 27);
         }
     }
 

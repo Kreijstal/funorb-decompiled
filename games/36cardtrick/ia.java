@@ -9,7 +9,7 @@ final class ia {
     static String[] field_d;
     static int field_e;
 
-    final static boolean a(byte param0) {
+    final static boolean hasOpenDialog(byte param0) {
         if (param0 != -79) {
           ia.bitLength(-122, 113);
           if (TextJustification.field_d == null) {

@@ -89,9 +89,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (uh.field_i != null &&
-            this != uh.field_i) {
-            stackIn_12_0 = uh.field_i.getAppletContext();
+          if (HighscoreRequest.field_i != null &&
+            this != HighscoreRequest.field_i) {
+            stackIn_12_0 = HighscoreRequest.field_i.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -118,8 +118,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
             BufferedRandomAccessFile.field_q = true;
           }
-          if (uh.field_i != null) {
-            uh.field_i.destroy();
+          if (HighscoreRequest.field_i != null) {
+            HighscoreRequest.field_i.destroy();
           }
           try {
             this.disposeClient(-58);
@@ -268,8 +268,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (decompiledFrameRemainder3) {
                 var1 = jj.field_a;
-                if (null != uh.field_i) {
-                  var1 = uh.field_i;
+                if (null != HighscoreRequest.field_i) {
+                  var1 = HighscoreRequest.field_i;
                 }
                 var2_ref = PlatformTaskDispatcher.field_g;
                 if (var2_ref != null) {
@@ -282,7 +282,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 ClientException.detectMaxHeapMegabytes(7400);
                 this.d(-1775094552);
-                gf.field_e = ij.a(-114, (java.awt.Component) ((Object) tb.field_c), AccountNameAvailabilityValidator.field_j, gg.field_d);
+                ArchiveLoadProgress.field_e = ij.a(-114, (java.awt.Component) ((Object) tb.field_c), AccountNameAvailabilityValidator.field_j, gg.field_d);
                 this.initializeClient(4405028);
                 MouseInputHandler.field_b = ca.a(false);
                 do {
@@ -363,9 +363,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (uh.field_i != null &&
-            this != uh.field_i) {
-            stackIn_12_0 = uh.field_i.getParameter(param0);
+          if (HighscoreRequest.field_i != null &&
+            this != HighscoreRequest.field_i) {
+            stackIn_12_0 = HighscoreRequest.field_i.getParameter(param0);
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getParameter(param0);
@@ -455,8 +455,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (null != uh.field_i) {
-                var2 = uh.field_i;
+              if (null != HighscoreRequest.field_i) {
+                var2 = HighscoreRequest.field_i;
                 if (var4 != 0) {
                   var2 = jj.field_a;
                   var2 = MatchingFieldValidator.field_n;
@@ -588,9 +588,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (ProxySocketConnector.field_g != null) {
           return null;
         }
-        if (null != uh.field_i &&
-          uh.field_i != this) {
-          return uh.field_i.getCodeBase();
+        if (null != HighscoreRequest.field_i &&
+          HighscoreRequest.field_i != this) {
+          return HighscoreRequest.field_i.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -654,7 +654,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               -StandardContentDialog.field_jb + id.correctedCurrentTimeMillis(124) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (vk.field_b > var2.width) {
+                if (ChatMessage.field_b > var2.width) {
                   return;
                 }
                 if (var2.height < RegistrationAgreementPane.field_I) {
@@ -742,7 +742,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          uh.field_i = param0;
+          HighscoreRequest.field_i = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -771,9 +771,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
-          if (uh.field_i != null &&
-            this != uh.field_i) {
-            stackIn_10_0 = uh.field_i.getDocumentBase();
+          if (HighscoreRequest.field_i != null &&
+            this != HighscoreRequest.field_i) {
+            stackIn_10_0 = HighscoreRequest.field_i.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();
@@ -990,7 +990,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var39 = var35 * var30 >>> 8 & 469696767 | (var36 * var30 & 16711689) >>> 8;
               var38 = var38 + var32 * 65793;
               var39 = var39 + var33 * 65793;
-              gi.a(var39 >> 16, var38 & 255, (65465 & var39) >> 8, var39 & 255, var37 >> 16, var38 >> 16, var22, var23, 255 & var38 >> 8, 0, var25, var27, (65354 & var37) >> 8, var26, var24, var37 & 255);
+              SoundPlaybackNode.drawGouraudShadedTriangle(var39 >> 16, var38 & 255, (65465 & var39) >> 8, var39 & 255, var37 >> 16, var38 >> 16, var22, var23, 255 & var38 >> 8, 0, var25, var27, (65354 & var37) >> 8, var26, var24, var37 & 255);
             }
             var13Lifetime1++;
           }
@@ -1036,7 +1036,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 return;
               }
               gg.field_d = param5;
-              vk.field_b = param5;
+              ChatMessage.field_b = param5;
               AccountNameAvailabilityValidator.field_j = param4;
               RegistrationAgreementPane.field_I = param4;
               ca.field_d = param3;

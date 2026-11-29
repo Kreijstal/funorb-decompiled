@@ -205,7 +205,7 @@ final class AccountRequestState {
             me.field_a[1] = IntrusiveDequeIterator.field_b;
             WhirlpoolHasher.field_j = new int[2];
             me.field_a[0] = oa.field_c;
-            me.field_a[3] = gf.field_a;
+            me.field_a[3] = ArchiveLoadProgress.field_a;
             wd.field_d[3] = 1;
             WhirlpoolHasher.field_j[1] = 2;
             me.field_a[4] = ll.field_b;

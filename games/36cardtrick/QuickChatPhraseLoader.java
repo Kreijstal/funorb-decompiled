@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja {
+final class QuickChatPhraseLoader {
     static ArchiveSourceManager field_b;
     static String field_d;
     private ResourceArchive field_e;
@@ -11,19 +11,19 @@ final class ja {
     private WeightedObjectCache field_f;
 
     final static String a(int param0) {
-        if (hh.field_g == ResizableModalDialog.field_P) {
+        if (AchievementNotification.field_g == ResizableModalDialog.field_P) {
           return MenuSelectionState.field_c;
         }
         if (!wh.field_a.hasValidationResult(640)) {
           return wh.field_a.getRequestedName(640);
         }
-        if (hh.field_g == DirectByteArrayStore.field_d) {
+        if (AchievementNotification.field_g == DirectByteArrayStore.field_d) {
           return wh.field_a.getRequestedName(640);
         }
         if (param0 == -7705) {
           return StripedProgressWidget.field_y;
         }
-        ja.clearStaticReferences((byte) -105);
+        QuickChatPhraseLoader.clearStaticReferences((byte) -105);
         return StripedProgressWidget.field_y;
     }
 
@@ -33,11 +33,11 @@ final class ja {
         field_b = null;
         field_a = null;
         if (param0 >= -69) {
-          ja.clearStaticReferences((byte) 55);
+          QuickChatPhraseLoader.clearStaticReferences((byte) 55);
         }
     }
 
-    final QuickChatPhraseDefinition a(int param0, int param1) {
+    final QuickChatPhraseDefinition getPhraseDefinition(int param0, int param1) {
         byte[] var4 = null;
         QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_f.get((long)param0, -1));
         if (var3 != null) {
@@ -61,7 +61,7 @@ final class ja {
         return var3;
     }
 
-    private ja() throws Throwable {
+    private QuickChatPhraseLoader() throws Throwable {
         throw new Error();
     }
 

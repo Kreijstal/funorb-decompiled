@@ -202,7 +202,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static de[] v(int param0) {
         int var1 = 5 / ((param0 - 40) / 58);
-        return new de[]{uh.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, vk.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
+        return new de[]{HighscoreRequest.field_n, ArchiveSourceManager.field_l, NetworkGameClient.field_k, kg.field_b, RegistrationAgreementPane.field_H, RegistrationAgreementPane.field_J, nf.field_d, DraggableWidgetContainer.field_A, rc.field_g, MenuSelectionState.field_a, ra.field_a, ChatMessage.field_e, RichTextWidget.field_G, EmailLoginCredentials.field_g};
     }
 
     final static int a(int param0, int param1, IsaacRandom param2) {

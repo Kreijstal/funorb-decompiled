@@ -178,17 +178,17 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static aa a(int param0, String param1) {
+    final static ContactListEntry a(int param0, String param1) {
         String var2 = null;
-        aa var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_7_0 = null;
         Object stackIn_10_0 = null;
-        aa stackIn_13_0 = null;
-        aa stackIn_19_0 = null;
+        ContactListEntry stackIn_13_0 = null;
+        ContactListEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -204,17 +204,17 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           }
           if (0 == param1.length()) {
             stackIn_7_0 = null;
-            return (aa) (stackIn_7_0);
+            return (ContactListEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param1);
           var2 = LoginCredentials.normalizeAccountName((byte) 116, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
-            return (aa) (stackIn_10_0);
+            return (ContactListEntry) (stackIn_10_0);
           }
-          var3 = (aa) (AsyncUrlDownload.field_d.findFirstByKey(-78, (long)var2.hashCode()));
+          var3 = (ContactListEntry) (AsyncUrlDownload.field_d.findFirstByKey(-78, (long)var2.hashCode()));
           if (param0 != 0) {
-            stackIn_13_0 = (aa) null;
+            stackIn_13_0 = (ContactListEntry) null;
             return stackIn_13_0;
           }
           while (var3 != null) {
@@ -224,7 +224,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (aa) (AsyncUrlDownload.field_d.findNextByKey(26847));
+            var3 = (ContactListEntry) (AsyncUrlDownload.field_d.findNextByKey(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

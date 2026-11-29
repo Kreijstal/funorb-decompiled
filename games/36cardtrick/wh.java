@@ -33,7 +33,7 @@ final class wh {
         }
     }
 
-    final static int a(uh param0, int param1, int param2, ad param3) {
+    final static int a(HighscoreRequest param0, int param1, int param2, ad param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;

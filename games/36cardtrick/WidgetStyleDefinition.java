@@ -229,11 +229,11 @@ final class WidgetStyleDefinition {
             return true;
           }
           MenuSelectionState.field_c = param0;
-          ResizableModalDialog.field_P = hh.field_g;
+          ResizableModalDialog.field_P = AchievementNotification.field_g;
           mh.field_a = null;
           ri.field_b = param3;
           lf.field_b = param4;
-          ji.field_b = param2;
+          CardModelRenderer.field_b = param2;
           ok.field_c = param6;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

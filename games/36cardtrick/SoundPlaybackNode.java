@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi extends IntrusiveNode {
+final class SoundPlaybackNode extends IntrusiveNode {
     int field_j;
     static String field_g;
     IntrusiveNode field_i;
@@ -14,7 +14,7 @@ final class gi extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
+    final static void drawHalfBlendedColorSpan(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -76,7 +76,7 @@ final class gi extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = gi.reverseString(124, param2);
+          var3 = SoundPlaybackNode.reverseString(124, param2);
           if (param1 >= -122) {
             return false;
           }
@@ -147,7 +147,7 @@ final class gi extends IntrusiveNode {
         }
     }
 
-    gi(RawPcmStream param0, IntrusiveNode param1) {
+    SoundPlaybackNode(RawPcmStream param0, IntrusiveNode param1) {
         try {
           this.field_h = param0;
           this.field_j = param0.getTargetVolume();
@@ -158,7 +158,7 @@ final class gi extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawGouraudShadedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = Main.field_T;
         if (param9 != 0) {

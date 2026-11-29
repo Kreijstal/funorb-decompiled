@@ -8,7 +8,7 @@ final class nf {
     static int field_c;
 
     final static void a(boolean param0, byte param1, boolean param2) {
-        mb.a((String) null, param1 ^ -1026, param0, param2);
+        mb.openLoginDialog((String) null, param1 ^ -1026, param0, param2);
         if (param1 != -2) {
           field_d = (de) null;
         }

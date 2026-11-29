@@ -107,11 +107,11 @@ final class ti {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == ji.field_a) {
-            ji.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
-            sd.field_c.showDialog(ji.field_a, (byte) 117);
+          if (null == CardModelRenderer.field_a) {
+            CardModelRenderer.field_a = new ProgressDialog(sd.field_c, ProgressDialog.field_ab);
+            sd.field_c.showDialog(CardModelRenderer.field_a, (byte) 117);
           }
-          ji.field_a.setProgress(param2, param3, param0, (byte) -63);
+          CardModelRenderer.field_a.setProgress(param2, param3, param0, (byte) -63);
           SoftwareRasterizer.clearRaster();
           PcmOutputWorker.a(true, 40);
           if (param1 == 54) {

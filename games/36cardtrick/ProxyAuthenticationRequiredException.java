@@ -34,7 +34,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           var4_int = param3.getGroupIdByName(param2 ^ 18659, param1);
           var5 = param3.getFileIdByName(var4_int, param0, (byte) 7);
-          stackIn_4_0 = uh.a(var5, param3, var4_int, (byte) -73);
+          stackIn_4_0 = HighscoreRequest.loadRgbSpritesFromArchive(var5, param3, var4_int, (byte) -73);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

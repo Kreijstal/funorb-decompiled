@@ -63,7 +63,7 @@ final class fd extends IntrusiveNode {
 
     final static void a(int param0, PcmSample param1, boolean param2) {
         try {
-          gh.a(RawPcmStream.createForPlaybackRate(param1, 100, param0), (byte) -109);
+          gh.addAudioPlaybackStream(RawPcmStream.createForPlaybackRate(param1, 100, param0), (byte) -109);
           if (param2) {
             field_h = 107;
           }

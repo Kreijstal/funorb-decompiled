@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-final class kf extends IntrusiveNode {
+final class DelayedIncomingPacket extends IntrusiveNode {
     long field_g;
     int field_h;
     byte[] field_i;
     static String field_j;
 
-    final static int a(int param0) {
+    final static int pollArchiveConnectionHandshake(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_24_0 = 0;
@@ -34,7 +34,7 @@ final class kf extends IntrusiveNode {
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
             }
             if (param0 <= 58) {
-              kf.clearStaticReferences((byte) 115);
+              DelayedIncomingPacket.clearStaticReferences((byte) 115);
             }
             if (IterableNodeHashTable.field_c == 1) {
               if (ArchiveIndex.field_a.status == 2) {
@@ -48,7 +48,7 @@ final class kf extends IntrusiveNode {
             if (2 == IterableNodeHashTable.field_c) {
               StrongCacheEntry.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), bi.field_b);
               var2 = new PacketBuffer(13);
-              nf.a(var2, false, cc.field_c, eh.field_l, pf.field_h);
+              nf.a(var2, false, cc.field_c, RasterStateSnapshot.field_l, pf.field_h);
               var2.writeByte(-9469, 15);
               var2.writeInt(-246, oj.field_d);
               StrongCacheEntry.field_r.queueWrite(0, (byte) -89, 13, var2.payload);
@@ -106,7 +106,7 @@ final class kf extends IntrusiveNode {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadFontWithSpriteData(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -155,7 +155,7 @@ final class kf extends IntrusiveNode {
         }
     }
 
-    kf(long param0, int param1, byte[] param2) {
+    DelayedIncomingPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_h = param1;
           this.field_i = param2;

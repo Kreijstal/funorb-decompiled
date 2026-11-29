@@ -312,7 +312,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, dj.b(31959));
+        super(param1, dj.getDefaultLabelRenderer(31959));
         try {
           this.field_O = param0;
           this.field_P = param1;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     int field_i;
     int field_j;
     int field_m;
@@ -11,15 +11,15 @@ final class eh extends IntrusiveNode {
     int field_n;
     int field_k;
 
-    final static boolean a(int param0) {
+    final static boolean isMasterIndexLoaded(int param0) {
         if (param0 != 37) {
           field_l = 28;
-          return ja.field_b.loadMasterIndex(2);
+          return QuickChatPhraseLoader.field_b.loadMasterIndex(2);
         }
-        return ja.field_b.loadMasterIndex(2);
+        return QuickChatPhraseLoader.field_b.loadMasterIndex(2);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7) {
+    final void captureRasterState(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7) {
         if (param3 <= 102) {
           return;
         }
@@ -79,13 +79,13 @@ final class eh extends IntrusiveNode {
 
     final static boolean d(int param0) {
         if (param0 != 19314) {
-          eh.d(-9);
+          RasterStateSnapshot.d(-9);
           return gh.field_g;
         }
         return gh.field_g;
     }
 
-    eh() {
+    RasterStateSnapshot() {
     }
 
     static {

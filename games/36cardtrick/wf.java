@@ -32,7 +32,7 @@ final class wf {
     }
 
     final static void setMusicVolume(int param0, int param1) {
-        gi var2 = null;
+        SoundPlaybackNode var2 = null;
         int var3 = 0;
         java.applet.Applet var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -40,7 +40,7 @@ final class wf {
         var3 = Main.field_T;
         try {
           mf.field_i = param0;
-          var2 = (gi) (TooltipStyle.field_s.beginForward((byte) 74));
+          var2 = (SoundPlaybackNode) (TooltipStyle.field_s.beginForward((byte) 74));
           if (param1 >= -9) {
             var4 = (java.applet.Applet) null;
             wf.setAppletStartupMarker((byte) -32, (java.applet.Applet) null);
@@ -51,7 +51,7 @@ final class wf {
             } else {
               var2.unlink(103);
             }
-            var2 = (gi) (TooltipStyle.field_s.nextForward((byte) -111));
+            var2 = (SoundPlaybackNode) (TooltipStyle.field_s.nextForward((byte) -111));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -74,7 +74,7 @@ final class wf {
             String var6 = (String) null;
             wf.getNamedTextResource((String) null, -37);
           }
-          uh.a(var4, 100, var2, var3, param1);
+          HighscoreRequest.a(var4, 100, var2, var3, param1);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "wf.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

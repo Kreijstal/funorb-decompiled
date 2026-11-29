@@ -45,7 +45,7 @@ final class th {
 
     final static boolean a(int param0, int param1, int param2) {
         BufferedRandomAccessFile.field_c = BufferedRandomAccessFile.field_c + 1;
-        rj.field_p = rj.field_p - ProgressMessageDialog.field_ob;
+        SampledMusicTrack.field_p = SampledMusicTrack.field_p - ProgressMessageDialog.field_ob;
         ByteArrayStore.field_b = ByteArrayStore.field_b + ProgressMessageDialog.field_ob;
         int var3 = param1 << param2;
         if ((var3 & db.field_m) != 0) {
@@ -58,7 +58,7 @@ final class th {
           return true;
         }
         if (!dl.d(0)) {
-          uh.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, bc.field_a);
+          HighscoreRequest.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, EmailLoginCredentials.field_h, bc.field_a);
           return true;
         }
         ij.field_h.addLast(new AchievementSubmission(param2, param0, BufferedRandomAccessFile.field_a, EmailLoginCredentials.field_h, FullscreenStatusDialog.field_W, bc.field_a), 27362);

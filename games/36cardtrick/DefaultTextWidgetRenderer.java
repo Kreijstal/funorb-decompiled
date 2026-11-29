@@ -665,7 +665,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param3 < 15) {
           DefaultTextWidgetRenderer.clearStaticReferences((byte) 49);
         }
-        ji.a(true);
+        CardModelRenderer.pushRasterState(true);
         SoftwareRasterizer.intersectClip(param2, param0, param1, param4);
     }
 

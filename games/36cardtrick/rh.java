@@ -6,7 +6,7 @@ final class rh extends IntrusiveNode {
     static int field_k;
     static String field_g;
     static boolean field_j;
-    static gf field_l;
+    static ArchiveLoadProgress field_l;
     static int[] field_h;
 
     final static void a(int param0) {
@@ -22,10 +22,10 @@ final class rh extends IntrusiveNode {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        aa var5_ref = null;
-        aa var6 = null;
+        ContactListEntry var5_ref = null;
+        ContactListEntry var6 = null;
         String var6_ref = null;
-        aa var7 = null;
+        ContactListEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -61,7 +61,7 @@ final class rh extends IntrusiveNode {
               }
             }
             if (var5_ref == null) {
-              var5_ref = new aa();
+              var5_ref = new ContactListEntry();
               sl.field_b.put(var5_ref, (long)var7_ref.hashCode(), 6144);
               fieldTemp$1 = de.field_b;
               de.field_b = de.field_b + 1;
@@ -114,7 +114,7 @@ final class rh extends IntrusiveNode {
             }
           }
           if (var6 == null) {
-            var6 = new aa();
+            var6 = new ContactListEntry();
             AsyncUrlDownload.field_d.put(var6, (long)LoginCredentials.normalizeAccountName((byte) 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 6144);
             fieldTemp$0 = ok.field_b;
             ok.field_b = ok.field_b + 1;
@@ -127,10 +127,10 @@ final class rh extends IntrusiveNode {
           var6.field_gb = var4_ref_StringLifetime1;
           var6.field_cb = (String) (var3Lifetime1);
           var6.unlink(82);
-          var7 = (aa) (AwtRasterBuffer.field_c.beginForward((byte) 74));
+          var7 = (ContactListEntry) (AwtRasterBuffer.field_c.beginForward((byte) 74));
           while (null != var7) {
             if (UiFontTextWidgetRenderer.isContactSortedBefore((byte) 127, var7, var6)) {
-              var7 = (aa) (AwtRasterBuffer.field_c.nextForward((byte) -109));
+              var7 = (ContactListEntry) (AwtRasterBuffer.field_c.nextForward((byte) -109));
               if (var8 == 0) {
                 continue;
               }
@@ -269,7 +269,7 @@ final class rh extends IntrusiveNode {
             stackIn_7_0 = null;
             return (RgbSprite) (stackIn_7_0);
           }
-          stackIn_9_0 = sj.b((byte) 35);
+          stackIn_9_0 = sj.createFirstRgbSprite((byte) 35);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

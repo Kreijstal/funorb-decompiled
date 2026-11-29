@@ -46,17 +46,17 @@ final class DirectByteArrayStore extends ByteArrayStore {
         if (param0 != 0) {
           return 57;
         }
-        ja.field_b.pollArchiveSources((byte) -50);
+        QuickChatPhraseLoader.field_b.pollArchiveSources((byte) -50);
         if (RichTextWidget.field_H.pollNetwork((byte) -125)) {
           return 0;
         }
-        return kf.a(76);
+        return DelayedIncomingPacket.pollArchiveConnectionHandshake(76);
     }
 
     DirectByteArrayStore() {
     }
 
-    final static void a(int param0, uh param1, int param2) {
+    final static void a(int param0, HighscoreRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param0 >= -40) {

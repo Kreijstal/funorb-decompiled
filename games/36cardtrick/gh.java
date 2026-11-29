@@ -39,12 +39,12 @@ final class gh extends IntrusiveNode {
         }
     }
 
-    final static void a(RawPcmStream param0, byte param1) {
+    final static void addAudioPlaybackStream(RawPcmStream param0, byte param1) {
         try {
           if (param1 > -59) {
             gh.clearStaticReferences(-108);
           }
-          TooltipStyle.field_s.addLast(new gi(param0, param0), 27362);
+          TooltipStyle.field_s.addLast(new SoundPlaybackNode(param0, param0), 27362);
           AccountCreationResultPanel.field_tb.addChildStream(param0);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "gh.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

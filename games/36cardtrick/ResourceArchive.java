@@ -137,7 +137,7 @@ final class ResourceArchive {
             stackIn_37_0 = var11_ref_RuntimeException;
             stackIn_37_1 = new StringBuilder();
             stackIn_38_2 = (param2 != null);
-            throw ma.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(uh.computeCrc32Prefix((byte) 124, var9.length, var9)).append(" ").append(uh.computeCrc32Prefix((byte) 114, -2 + var9.length, var9)).append(" ").append(this.field_c.field_i[param1]).append(" ").append(this.field_c.field_g).toString());
+            throw ma.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(HighscoreRequest.computeCrc32Prefix((byte) 124, var9.length, var9)).append(" ").append(HighscoreRequest.computeCrc32Prefix((byte) 114, -2 + var9.length, var9)).append(" ").append(this.field_c.field_i[param1]).append(" ").append(this.field_c.field_g).toString());
           }
           if (this.field_e) {
             this.field_g[param1] = null;

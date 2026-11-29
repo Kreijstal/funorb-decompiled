@@ -65,8 +65,8 @@ final class UiFontTextWidgetRenderer extends r {
 
     public static void clearRendererStaticText(byte param0) {
         if (param0 > -65) {
-          aa var2 = (aa) null;
-          UiFontTextWidgetRenderer.isContactSortedBefore((byte) -120, (aa) null, (aa) null);
+          ContactListEntry var2 = (ContactListEntry) null;
+          UiFontTextWidgetRenderer.isContactSortedBefore((byte) -120, (ContactListEntry) null, (ContactListEntry) null);
         }
         field_t = null;
     }
@@ -145,7 +145,7 @@ final class UiFontTextWidgetRenderer extends r {
         }
     }
 
-    final static boolean isContactSortedBefore(byte param0, aa param1, aa param2) {
+    final static boolean isContactSortedBefore(byte param0, ContactListEntry param1, ContactListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

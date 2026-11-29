@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj {
+final class SampledMusicTrack {
     int[] field_E;
     int[] field_h;
     int[] field_J;
@@ -41,7 +41,7 @@ final class rj {
     int[][] field_y;
     int[] field_K;
 
-    private final void a(int param0) {
+    private final void loadPendingSamples(int param0) {
         int var3 = 0;
         int var2;
         int var5;
@@ -76,7 +76,7 @@ final class rj {
         }
     }
 
-    rj(PacketBuffer param0, SoundCache param1) {
+    SampledMusicTrack(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;
@@ -248,7 +248,7 @@ final class rj {
               }
             }
           }
-          this.a(15);
+          this.loadPendingSamples(15);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "rj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

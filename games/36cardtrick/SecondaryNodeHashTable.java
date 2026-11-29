@@ -63,7 +63,7 @@ final class SecondaryNodeHashTable {
         if (tb.field_c != null) {
           AccountCreationResultPanel.a(tb.field_c, (byte) -76);
           r.b((byte) 123);
-          kf.d(param0 ^ param0);
+          DelayedIncomingPacket.d(param0 ^ param0);
           DialogMessagePane.d((byte) -122);
           if (BoundedRandomAccessFile.b((byte) -112)) {
             NetworkArchiveRequest.field_r.writeCipheredByte(1, 0);
@@ -75,7 +75,7 @@ final class SecondaryNodeHashTable {
           return;
         }
         r.b((byte) 123);
-        kf.d(param0 ^ param0);
+        DelayedIncomingPacket.d(param0 ^ param0);
         DialogMessagePane.d((byte) -122);
         if (!BoundedRandomAccessFile.b((byte) -112)) {
           mc.a((byte) -126);

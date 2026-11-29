@@ -4,7 +4,7 @@
 class mh {
     static AccountServiceResult field_a;
     static ResourceArchive field_c;
-    static ja field_d;
+    static QuickChatPhraseLoader field_d;
     static volatile int field_b;
 
     public static void clearStaticReferences(byte param0) {
@@ -153,7 +153,7 @@ class mh {
           if (param0 != -63) {
             mh.a(125, true);
           }
-          if (DirectByteArrayStore.field_d == hh.field_g) {
+          if (DirectByteArrayStore.field_d == AchievementNotification.field_g) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
@@ -163,7 +163,7 @@ class mh {
             stackIn_8_0 = StrongCacheEntry.field_s;
             return stackIn_8_0;
           }
-          DirectByteArrayStore.field_d = hh.field_g;
+          DirectByteArrayStore.field_d = AchievementNotification.field_g;
           StrongCacheEntry.field_s = null;
           dj.field_e = param1;
           stackIn_10_0 = null;

@@ -38,10 +38,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
             return 57;
           }
-          if (!aa.field_db.ensureIndexLoaded(4)) {
+          if (!ContactListEntry.field_db.ensureIndexLoaded(4)) {
             return 71;
           }
-          if (!aa.field_db.tryLoadGroupByName(4, "commonui")) {
+          if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
             return 80;
           }
           if (!sg.field_a.ensureIndexLoaded(4)) {
@@ -57,10 +57,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
             return 40;
           }
-          if (!aa.field_db.ensureIndexLoaded(param0 ^ -6549)) {
+          if (!ContactListEntry.field_db.ensureIndexLoaded(param0 ^ -6549)) {
             return 50;
           }
-          if (!aa.field_db.tryLoadGroupByName(4, "commonui")) {
+          if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
             return 60;
           }
           if (!sg.field_a.ensureIndexLoaded(4)) {
@@ -102,7 +102,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return null;
           }
           if (0 == param4) {
-            var10 = gf.enumerateDisplayModes(-2, param2);
+            var10 = ArchiveLoadProgress.enumerateDisplayModes(-2, param2);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -158,7 +158,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     final static void a(byte param0, String param1, String param2, boolean param3) {
         try {
           StripedProgressWidget.field_y = param1;
-          ja.field_a = param2;
+          QuickChatPhraseLoader.field_a = param2;
           ca.a(kj.field_q, param3, 16777215);
           if (param0 > -112) {
             String var5 = (String) null;

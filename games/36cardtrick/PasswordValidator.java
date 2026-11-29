@@ -94,7 +94,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_34_0 = ll.field_g;
             return stackIn_34_0;
           }
-          if (gi.a(var5, -123, var6)) {
+          if (SoundPlaybackNode.a(var5, -123, var6)) {
             stackIn_23_0 = DraggableWidgetContainer.field_F;
             return stackIn_23_0;
           }
@@ -123,8 +123,8 @@ final class PasswordValidator extends TextFieldValidator {
     }
 
     final static java.applet.Applet g(int param0) {
-        if (uh.field_i != null) {
-          return uh.field_i;
+        if (HighscoreRequest.field_i != null) {
+          return HighscoreRequest.field_i;
         }
         if (param0 >= -116) {
           PasswordValidator.a(-119, false, true, false);

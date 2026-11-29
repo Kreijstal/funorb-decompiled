@@ -169,7 +169,7 @@ final class BoundedRandomAccessFile {
         RuntimeException var1 = null;
         var2 = Main.field_T;
         try {
-          if (!ia.a((byte) -79)) {
+          if (!ia.hasOpenDialog((byte) -79)) {
             if (null != DiskCacheWorker.field_a &&
               DiskCacheWorker.field_a.focusLost) {
               PcmOutputWorker.exitFullscreenAndRestoreFocus(true);

@@ -35,16 +35,16 @@ final class NodeHashTableIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static uh a(int param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreRequest a(int param0, int param1, int param2, int param3, int param4) {
         int var6 = Main.field_T;
-        uh var5 = (uh) (SocketConnector.field_a.beginForward((byte) 74));
+        HighscoreRequest var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
         while (var5 != null) {
           if (var5.field_g == param3) {
             return var5;
           }
-          var5 = (uh) (SocketConnector.field_a.nextForward((byte) -123));
+          var5 = (HighscoreRequest) (SocketConnector.field_a.nextForward((byte) -123));
         }
-        uh var7 = new uh();
+        HighscoreRequest var7 = new HighscoreRequest();
         var5 = var7;
         var7.field_g = param3;
         var7.field_h = param4;

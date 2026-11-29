@@ -125,7 +125,7 @@ class kj extends cj {
         nl.field_c = lf.a(var2 * var4, var5 * var2, true);
     }
 
-    private final void a(kj param0, int param1) {
+    private final void copySpecifiedStyleOverrides(kj param0, int param1) {
         RuntimeException stackIn_100_0 = null;
         StringBuilder stackIn_100_1 = null;
         String stackIn_101_2 = null;
@@ -291,7 +291,7 @@ class kj extends cj {
         this.field_G = -1;
         try {
           this.key = param0;
-          this.a(param1, 1);
+          this.copySpecifiedStyleOverrides(param1, 1);
           if (param6 != null) {
             this.field_Z = param6;
           }

@@ -64,7 +64,7 @@ abstract class ByteArrayStore {
             stackIn_14_0 = 3;
             return stackIn_14_0;
           }
-          if (DirectByteArrayStore.field_d == hh.field_g) {
+          if (DirectByteArrayStore.field_d == AchievementNotification.field_g) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
@@ -72,7 +72,7 @@ abstract class ByteArrayStore {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }
-          if (hh.field_g != ResizableModalDialog.field_P) {
+          if (AchievementNotification.field_g != ResizableModalDialog.field_P) {
             stackIn_26_0 = -1;
             return stackIn_26_0;
           }

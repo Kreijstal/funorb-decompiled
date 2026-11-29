@@ -25,7 +25,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final static void k(int param0) {
-        if (!eh.d(19314)) {
+        if (!RasterStateSnapshot.d(19314)) {
           return;
         }
         AccountRequestState.a(param0, (byte) 122, false);
@@ -492,7 +492,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             return true;
           }
           param0 = BoundedRandomAccessFile.replaceCharacter('_', 58, param0, "");
-          var3 = gi.reverseString(100, param0);
+          var3 = SoundPlaybackNode.reverseString(100, param0);
           stackIn_8_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

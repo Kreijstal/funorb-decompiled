@@ -114,7 +114,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param0 != 0) {
           return false;
         }
-        return hh.field_g == DirectByteArrayStore.field_d ? true : false;
+        return AchievementNotification.field_g == DirectByteArrayStore.field_d ? true : false;
     }
 
     void drawWidget(int param0, int param1, int param2, int param3) {

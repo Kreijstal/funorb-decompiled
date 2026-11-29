@@ -214,7 +214,7 @@ final class ArchiveSourceManager {
         try {
           cc.field_c = param4;
           al.field_c = param3;
-          eh.field_l = param2;
+          RasterStateSnapshot.field_l = param2;
           bi.field_b = param0;
           oj.field_d = param1;
           LoginPanel.field_O = param8;
@@ -225,7 +225,7 @@ final class ArchiveSourceManager {
           }
           RichTextWidget.field_H = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           AccountRequestState.field_b = new DiskCacheWorker(param0);
-          ja.field_b = new ArchiveSourceManager(RichTextWidget.field_H, AccountRequestState.field_b);
+          QuickChatPhraseLoader.field_b = new ArchiveSourceManager(RichTextWidget.field_H, AccountRequestState.field_b);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "eb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

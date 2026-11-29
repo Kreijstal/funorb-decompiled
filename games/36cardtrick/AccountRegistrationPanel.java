@@ -507,7 +507,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.field_n = pf.field_g;
         this.field_J.field_n = MouseWheelInput.field_b;
         this.field_G.field_n = db.field_f;
-        this.field_K.field_n = ja.field_c;
+        this.field_K.field_n = QuickChatPhraseLoader.field_c;
         this.field_I.field_n = cc.field_b;
         this.field_N.field_n = EmailValidationError.field_c;
         this.field_D.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_D));

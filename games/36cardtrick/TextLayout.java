@@ -41,22 +41,22 @@ abstract class TextLayout {
           return MatchingFieldValidator.field_j;
         }
         if (!jk.field_c.ensureIndexLoaded(4)) {
-          return kf.field_j;
+          return DelayedIncomingPacket.field_j;
         }
         if (!jk.field_c.tryLoadGroupByName(4, "commonui")) {
           return IntrusiveDeque.field_f + " - " + jk.field_c.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!aa.field_db.ensureIndexLoaded(4)) {
+        if (!ContactListEntry.field_db.ensureIndexLoaded(4)) {
           return LoginPanel.field_L;
         }
-        if (!aa.field_db.tryLoadGroupByName(4, "commonui")) {
-          return EmailValidationError.field_b + " - " + aa.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
+        if (!ContactListEntry.field_db.tryLoadGroupByName(4, "commonui")) {
+          return EmailValidationError.field_b + " - " + ContactListEntry.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!sg.field_a.ensureIndexLoaded(4)) {
           return tb.field_e;
         }
         if (!sg.field_a.tryLoadAllGroups((byte) 88)) {
-          return rj.field_w + " - " + sg.field_a.getArchiveLoadPercent(2) + "%";
+          return SampledMusicTrack.field_w + " - " + sg.field_a.getArchiveLoadPercent(2) + "%";
         }
         return GuestPlayConfirmationForm.field_H;
     }

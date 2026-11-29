@@ -190,7 +190,7 @@ final class SoftwareMeshGeometry {
             var4Lifetime1 = 120 - var3Lifetime1 >> 1;
             SocketArchiveNetworkClient.a(16777214, var7, param0 ^ -97, var4Lifetime1, 16777215, 23);
           }
-          gf.field_e.setAsRasterTarget(200);
+          ArchiveLoadProgress.field_e.setAsRasterTarget(200);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "mg.B(" + param0 + ')');
         }
@@ -210,7 +210,7 @@ final class SoftwareMeshGeometry {
         int var2 = 0;
         int var3 = 0;
         long var4 = 0L;
-        uh var4_ref_uh = null;
+        HighscoreRequest var4_ref_uh = null;
         int var5 = 0;
         ad var6 = null;
         int var6_int = 0;
@@ -245,10 +245,10 @@ final class SoftwareMeshGeometry {
           var2 = var27.readUnsignedByte(-121);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) 72);
-            var4_ref_uh = (uh) (SocketConnector.field_a.beginForward((byte) 74));
+            var4_ref_uh = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
             while (var4_ref_uh != null) {
               if (var3 != var4_ref_uh.field_g) {
-                var4_ref_uh = (uh) (SocketConnector.field_a.nextForward((byte) -119));
+                var4_ref_uh = (HighscoreRequest) (SocketConnector.field_a.nextForward((byte) -119));
                 continue;
               }
               break;

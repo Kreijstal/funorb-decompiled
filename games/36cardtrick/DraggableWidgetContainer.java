@@ -242,7 +242,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           var2Lifetime33 = wf.getNamedTextResource("level", -19073);
           if (null != var2Lifetime33) {
-            vk.field_j = GzipInflater.a(var2Lifetime33, (byte) 93);
+            ChatMessage.field_j = GzipInflater.a(var2Lifetime33, (byte) 93);
           }
           var2Lifetime34 = wf.getNamedTextResource("misses", -19073);
           if (null != var2Lifetime34) {

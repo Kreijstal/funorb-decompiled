@@ -6,7 +6,7 @@ final class mb {
     static BitmapFont field_a;
     static String field_b;
 
-    final static void a(String param0, int param1, boolean param2, boolean param3) {
+    final static void openLoginDialog(String param0, int param1, boolean param2, boolean param3) {
         try {
           ModalDialogHost.j(-23687);
           if (param1 != 1024) {

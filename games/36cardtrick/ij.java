@@ -13,10 +13,10 @@ final class ij {
     static vg field_f;
 
     final static String a(byte param0) {
-        if (ResizableModalDialog.field_P == hh.field_g) {
-          return ji.field_b;
+        if (ResizableModalDialog.field_P == AchievementNotification.field_g) {
+          return CardModelRenderer.field_b;
         }
-        if (hh.field_g == DirectByteArrayStore.field_d) {
+        if (AchievementNotification.field_g == DirectByteArrayStore.field_d) {
           return dj.field_e;
         }
         if (!wh.field_a.hasValidationResult(640)) {

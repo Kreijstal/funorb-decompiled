@@ -15,7 +15,7 @@ final class WeightedObjectCache {
     final static void a(boolean param0, int param1) {
         int var3 = 0;
         ad var4 = null;
-        uh var5 = null;
+        HighscoreRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Main.field_T;
@@ -25,13 +25,13 @@ final class WeightedObjectCache {
           }
           var4 = (ad) (od.field_b.beginForward((byte) 74));
           while (var4 != null) {
-            aa.a(var4, 3298, param1);
+            ContactListEntry.a(var4, 3298, param1);
             var4 = (ad) (od.field_b.nextForward((byte) -103));
           }
-          var5 = (uh) (SocketConnector.field_a.beginForward((byte) 74));
+          var5 = (HighscoreRequest) (SocketConnector.field_a.beginForward((byte) 74));
           while (var5 != null) {
             DirectByteArrayStore.a(-64, var5, param1);
-            var5 = (uh) (SocketConnector.field_a.nextForward((byte) -113));
+            var5 = (HighscoreRequest) (SocketConnector.field_a.nextForward((byte) -113));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

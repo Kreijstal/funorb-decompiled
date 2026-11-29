@@ -9,7 +9,7 @@ final class dl extends IntrusiveNode {
 
     final static void a(int param0, RgbSprite param1) {
         try {
-          ji.a(true);
+          CardModelRenderer.pushRasterState(true);
           SoftwareRasterizer.setRasterBuffer(param1.field_r, param1.field_l, param1.field_k);
           int var2_int = -40 % ((param0 - 27) / 52);
         } catch (RuntimeException runtimeException) {

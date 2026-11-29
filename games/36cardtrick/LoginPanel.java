@@ -166,7 +166,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = LabeledWidgetContainer.field_F;
           var9 = ma.readRememberedLoginMethod(PasswordValidator.g(-122), -3825);
           if (IntHashTable.field_c == var9) {
-            var8 = ja.field_d;
+            var8 = QuickChatPhraseLoader.field_d;
           } else {
             if (oj.field_e == var9) {
               var8 = DiskArchiveRequest.field_q;

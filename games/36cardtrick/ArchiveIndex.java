@@ -265,7 +265,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_g = uh.computeCrc32Prefix((byte) 124, param0.length, param0);
+          this.field_g = HighscoreRequest.computeCrc32Prefix((byte) 124, param0.length, param0);
           if (this.field_g != param1) {
             throw new RuntimeException();
           }

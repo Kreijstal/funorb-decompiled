@@ -167,13 +167,13 @@ final class td {
     }
 
     final static String a(int param0) {
-        if (ResizableModalDialog.field_P == hh.field_g) {
+        if (ResizableModalDialog.field_P == AchievementNotification.field_g) {
           return ri.field_b;
         }
         if (param0 != -2) {
           return (String) null;
         }
-        return ja.field_a;
+        return QuickChatPhraseLoader.field_a;
     }
 
     final static void a(byte param0) {

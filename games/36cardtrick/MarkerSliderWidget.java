@@ -67,7 +67,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     }
 
     final static void serviceAudioOutputs(byte param0) {
-        gi var1 = null;
+        SoundPlaybackNode var1 = null;
         int var2 = Main.field_T;
         try {
           wd.field_e.serviceOutput();
@@ -78,12 +78,12 @@ final class MarkerSliderWidget extends InteractiveWidget {
           bi.field_d = bi.field_d - 1;
           if (bi.field_d == 0) {
             bi.field_d = 200;
-            var1 = (gi) (TooltipStyle.field_s.beginForward((byte) 74));
+            var1 = (SoundPlaybackNode) (TooltipStyle.field_s.beginForward((byte) 74));
             while (var1 != null) {
               if (!var1.field_i.isLinked(125)) {
                 var1.unlink(84);
               }
-              var1 = (gi) (TooltipStyle.field_s.nextForward((byte) -92));
+              var1 = (SoundPlaybackNode) (TooltipStyle.field_s.nextForward((byte) -92));
             }
           }
         } catch (RuntimeException runtimeException) {

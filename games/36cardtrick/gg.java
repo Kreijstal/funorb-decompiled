@@ -15,12 +15,12 @@ final class gg {
         }
     }
 
-    final static rj a(String param0, SoundCache param1, ResourceArchive param2, int param3, String param4) {
+    final static SampledMusicTrack a(String param0, SoundCache param1, ResourceArchive param2, int param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
-        rj stackIn_2_0 = null;
-        rj stackIn_4_0 = null;
+        SampledMusicTrack stackIn_2_0 = null;
+        SampledMusicTrack stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -33,7 +33,7 @@ final class gg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != -16351) {
-            stackIn_2_0 = (rj) null;
+            stackIn_2_0 = (SampledMusicTrack) null;
             return stackIn_2_0;
           }
           var5_int = param2.getGroupIdByName(param3 ^ -30526, param4);
@@ -73,7 +73,7 @@ final class gg {
     }
 
     final static void a(int param0) {
-        eh var1 = (eh) (AgeValidator.field_k.removeLast(-114));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (AgeValidator.field_k.removeLast(-114));
         if (var1 == null) {
           throw new IllegalStateException();
         }

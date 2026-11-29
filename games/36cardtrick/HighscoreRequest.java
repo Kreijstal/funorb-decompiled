@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class uh extends IntrusiveNode {
+final class HighscoreRequest extends IntrusiveNode {
     static de field_n;
     long[][] field_j;
     String[][] field_m;
@@ -57,7 +57,7 @@ final class uh extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, ResourceArchive param1, int param2, byte param3) {
+    final static RgbSprite[] loadRgbSpritesFromArchive(int param0, ResourceArchive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         RgbSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -227,7 +227,7 @@ final class uh extends IntrusiveNode {
         }
     }
 
-    uh() {
+    HighscoreRequest() {
     }
 
     static {

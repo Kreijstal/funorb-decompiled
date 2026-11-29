@@ -168,7 +168,7 @@ final class MenuSelectionState {
         }
     }
 
-    final static void a(int param0, vk param1) {
+    final static void a(int param0, ChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

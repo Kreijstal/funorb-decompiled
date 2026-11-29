@@ -23,11 +23,11 @@ final class ni {
         field_b = null;
     }
 
-    final static rj a(byte param0, int param1, ResourceArchive param2, int param3, SoundCache param4) {
+    final static SampledMusicTrack a(byte param0, int param1, ResourceArchive param2, int param3, SoundCache param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
-        rj stackIn_6_0 = null;
+        SampledMusicTrack stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -43,7 +43,7 @@ final class ni {
           if (var6 == null) {
             return null;
           }
-          stackIn_6_0 = new rj(new PacketBuffer(var6), param4);
+          stackIn_6_0 = new SampledMusicTrack(new PacketBuffer(var6), param4);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

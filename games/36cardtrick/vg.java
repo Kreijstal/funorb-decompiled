@@ -10,8 +10,8 @@ final class vg {
     final void a(byte param0, int param1, int param2, int param3, int param4) {
         IndexedSpriteState.a(this.field_b, (byte) -104, param2, param1, param4, param3);
         if (param0 > -69) {
-          vk var7 = (vk) null;
-          vg.a((vk) null, 11);
+          ChatMessage var7 = (ChatMessage) null;
+          vg.a((ChatMessage) null, 11);
         }
     }
 
@@ -31,9 +31,9 @@ final class vg {
         field_c = null;
     }
 
-    final static void a(vk param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         int var2_int = 0;
-        vk var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;

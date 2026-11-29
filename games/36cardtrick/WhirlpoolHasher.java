@@ -349,7 +349,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_d[var2] = ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 7]), ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[6 + var3], 255L) << 8, ji.bitwiseXor(ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(4278190080L, (long)this.field_k[var3 + 4] << 24), ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor((long)this.field_k[var3] << 56, UiFontTextWidgetRenderer.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48)), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 2]) << 40), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[3 + var3]) << 32)), UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))));
+          this.field_d[var2] = CardModelRenderer.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 7]), CardModelRenderer.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[6 + var3], 255L) << 8, CardModelRenderer.bitwiseXor(CardModelRenderer.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(4278190080L, (long)this.field_k[var3 + 4] << 24), CardModelRenderer.bitwiseXor(CardModelRenderer.bitwiseXor(CardModelRenderer.bitwiseXor((long)this.field_k[var3] << 56, UiFontTextWidgetRenderer.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48)), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 2]) << 40), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[3 + var3]) << 32)), UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))));
           var2++;
           var3 += 8;
         }
@@ -357,7 +357,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_f[var2Lifetime1];
           arrayValue$1 = this.field_d[var2Lifetime1];
           this.field_c[var2Lifetime1] = dupTemp$0;
-          this.field_i[var2Lifetime1] = ji.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_i[var2Lifetime1] = CardModelRenderer.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; 8 > var3Lifetime1; var3Lifetime1++) {
@@ -365,7 +365,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_l[var3Lifetime1] = ji.bitwiseXor(this.field_l[var3Lifetime1], AccountNameAvailabilityValidator.field_k[var4][bc.bitwiseAnd((int)(this.field_c[bc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_l[var3Lifetime1] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1], AccountNameAvailabilityValidator.field_k[var4][bc.bitwiseAnd((int)(this.field_c[bc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -373,14 +373,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_c[var3Lifetime1Lifetime1] = this.field_l[var3Lifetime1Lifetime1];
           }
-          this.field_c[0] = ji.bitwiseXor(this.field_c[0], AccountNameAvailabilityValidator.field_o[var2Lifetime2]);
+          this.field_c[0] = CardModelRenderer.bitwiseXor(this.field_c[0], AccountNameAvailabilityValidator.field_o[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_l[var3Lifetime1Lifetime2] = this.field_c[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_l[var3Lifetime1Lifetime2] = ji.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], AccountNameAvailabilityValidator.field_k[var7][bc.bitwiseAnd((int)(this.field_i[bc.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1), 255)]);
+              this.field_l[var3Lifetime1Lifetime2] = CardModelRenderer.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], AccountNameAvailabilityValidator.field_k[var7][bc.bitwiseAnd((int)(this.field_i[bc.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1), 255)]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -393,7 +393,7 @@ final class WhirlpoolHasher {
           this.processBlock(-54);
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
-          this.field_f[var2Lifetime3] = ji.bitwiseXor(this.field_f[var2Lifetime3], ji.bitwiseXor(this.field_i[var2Lifetime3], this.field_d[var2Lifetime3]));
+          this.field_f[var2Lifetime3] = CardModelRenderer.bitwiseXor(this.field_f[var2Lifetime3], CardModelRenderer.bitwiseXor(this.field_i[var2Lifetime3], this.field_d[var2Lifetime3]));
         }
     }
 

@@ -92,7 +92,7 @@ final class ca {
             }
           }
           var9Lifetime1 = var17.field_o;
-          ji.a(true);
+          CardModelRenderer.pushRasterState(true);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);

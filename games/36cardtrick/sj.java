@@ -9,7 +9,7 @@ final class sj {
     static IntrusiveDeque field_a;
     static Calendar field_b;
 
-    final static int a(int param0, int param1, Random param2) {
+    final static int nextBoundedRandomInt(int param0, int param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -94,7 +94,7 @@ final class sj {
         }
     }
 
-    final static RgbSprite b(byte param0) {
+    final static RgbSprite createFirstRgbSprite(byte param0) {
         int var5_int = 0;
         int var6 = Main.field_T;
         int var1 = hb.field_a[0] * NetworkArchiveRequest.field_q[0];
@@ -299,7 +299,7 @@ final class sj {
         }
     }
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void setAccountCreationResponse(int param0, String param1, String[] param2, int param3) {
         int var5 = 0;
         int stackIn_6_0 = 0;
         boolean stackIn_7_1 = false;

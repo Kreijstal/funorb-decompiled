@@ -64,7 +64,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (this.getValidationStatus(param0, -99) != ArchiveProvider.field_b) {
-            stackIn_10_0 = gi.field_g;
+            stackIn_10_0 = SoundPlaybackNode.field_g;
             return stackIn_10_0;
           }
           stackIn_8_0 = IntrusiveDeque.field_b;

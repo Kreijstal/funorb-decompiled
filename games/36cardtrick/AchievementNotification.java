@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh extends IntrusiveNode {
+final class AchievementNotification extends IntrusiveNode {
     static AccountRequestState field_g;
     int field_h;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 20364) {
-          hh.b((byte) -87);
+          AchievementNotification.getPlayerDisplayName((byte) -87);
           field_g = null;
           return;
         }
         field_g = null;
     }
 
-    final static String b(byte param0) {
+    final static String getPlayerDisplayName(byte param0) {
         String var1;
         String var1Lifetime1;
         if (param0 == 23) {
@@ -44,7 +44,7 @@ final class hh extends IntrusiveNode {
         return var1Lifetime1;
     }
 
-    hh(int param0) {
+    AchievementNotification(int param0) {
         this.field_h = param0;
     }
 

@@ -17,16 +17,16 @@ final class hb {
         field_c = null;
     }
 
-    final static aa a(byte param0, String param1) {
+    final static ContactListEntry a(byte param0, String param1) {
         int var2_int = 0;
         String var3 = null;
-        aa var4 = null;
+        ContactListEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_3_0 = null;
-        aa stackIn_15_0 = null;
+        ContactListEntry stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -36,7 +36,7 @@ final class hb {
         try {
           if (sl.field_b == null) {
             stackIn_3_0 = null;
-            return (aa) (stackIn_3_0);
+            return (ContactListEntry) (stackIn_3_0);
           }
           var2_int = -89 / ((param0 - 27) / 60);
           var7 = (CharSequence) ((Object) param1);
@@ -44,7 +44,7 @@ final class hb {
           if (var3 == null) {
             var3 = param1;
           }
-          var4 = (aa) (sl.field_b.findFirstByKey(-126, (long)var3.hashCode()));
+          var4 = (ContactListEntry) (sl.field_b.findFirstByKey(-126, (long)var3.hashCode()));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_gb);
             var5 = LoginCredentials.normalizeAccountName((byte) 116, var8);
@@ -55,7 +55,7 @@ final class hb {
               stackIn_15_0 = var4;
               return stackIn_15_0;
             }
-            var4 = (aa) (sl.field_b.findNextByKey(26847));
+            var4 = (ContactListEntry) (sl.field_b.findNextByKey(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

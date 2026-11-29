@@ -19,7 +19,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
     private int field_G;
     private int[] field_C;
     private int field_k;
-    private rj field_J;
+    private SampledMusicTrack field_J;
     private RawPcmStream[] field_O;
     private int[] field_eb;
     private boolean field_P;
@@ -39,7 +39,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
     private int[] field_S;
     private int field_B;
     private int[] field_n;
-    private rj field_Z;
+    private SampledMusicTrack field_Z;
     private int[] field_F;
     private int field_kb;
     private int[] field_x;
@@ -1086,7 +1086,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
         this.resetPlaybackState();
     }
 
-    TrackerMusicPlayer(rj param0) {
+    TrackerMusicPlayer(SampledMusicTrack param0) {
         this.field_hb = 256;
         this.field_Y = -1;
         this.field_k = -1;

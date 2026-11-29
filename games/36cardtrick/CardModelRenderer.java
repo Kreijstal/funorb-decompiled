@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class CardModelRenderer {
     static ProgressDialog field_a;
     static String field_b;
 
-    final static void a(boolean param0) {
-        eh var1 = (eh) (UiWidget.field_g.removeLast(-48));
+    final static void pushRasterState(boolean param0) {
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (UiWidget.field_g.removeLast(-48));
         if (var1 == null) {
-          var1 = new eh();
+          var1 = new RasterStateSnapshot();
         }
         if (param0) {
-          var1.a(SoftwareRasterizer.field_l, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 107, SoftwareRasterizer.field_a, SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f);
+          var1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 107, SoftwareRasterizer.field_a, SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f);
           AgeValidator.field_k.addLast(var1, 27362);
           return;
         }
-        ji.a(false);
-        var1.a(SoftwareRasterizer.field_l, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 107, SoftwareRasterizer.field_a, SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f);
+        CardModelRenderer.pushRasterState(false);
+        var1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 107, SoftwareRasterizer.field_a, SoftwareRasterizer.field_b, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f);
         AgeValidator.field_k.addLast(var1, 27362);
     }
 
@@ -24,7 +24,7 @@ final class ji {
         return param0 ^ param1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setCardFaceAppearance(int param0, int param1) {
         byte dupTemp$0 = 0;
         ResizableModalDialog.field_O.field_l[oj.field_c] = (short)(param0 >> 1);
         ResizableModalDialog.field_O.field_l[ArchiveSourceManager.field_d] = (short)(param0 >> 1);
@@ -40,7 +40,7 @@ final class ji {
         ResizableModalDialog.field_O.field_O[oj.field_c] = dupTemp$1;
     }
 
-    final static void a(byte param0, RgbSprite[] param1) {
+    final static void initializeCardModel(byte param0, RgbSprite[] param1) {
         MeshData var19 = null;
         int var3 = 0;
         int var4 = 0;
@@ -90,7 +90,7 @@ final class ji {
           StripedProgressWidget.field_H = var19.addTextureTriangle((short) var14, (short) var17, (short) var10);
           ModalDialog.field_F = var19.addFace(var3, var5, var7, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           if (param0 >= -87) {
-            ji.a(-42);
+            CardModelRenderer.clearStaticReferences(-42);
           }
           od.field_a = var19.addFace(var7, var5, var9, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           ArchiveSourceManager.field_d = var19.addFace(var4, var10, var6, (byte) 1, db.field_p, (short) 1, (short) 1);
@@ -105,11 +105,11 @@ final class ji {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 >= -15) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          ji.a((byte) -45, (RgbSprite[]) null);
+          CardModelRenderer.initializeCardModel((byte) -45, (RgbSprite[]) null);
           field_a = null;
           return;
         }

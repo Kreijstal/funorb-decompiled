@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk {
+final class ChatMessage {
     static int field_b;
     private String field_g;
     int field_h;
@@ -20,7 +20,7 @@ final class vk {
           return 2;
         }
         if (this.field_k != 2) {
-          if (~this.field_d == ~uh.field_p) {
+          if (~this.field_d == ~HighscoreRequest.field_p) {
             return 1;
           }
           if (ii.field_c != param0) {
@@ -34,7 +34,7 @@ final class vk {
         if (this.field_l > 0) {
           return 2;
         }
-        if (~this.field_d == ~uh.field_p) {
+        if (~this.field_d == ~HighscoreRequest.field_p) {
           return 1;
         }
         if (ii.field_c != param0) {
@@ -57,7 +57,7 @@ final class vk {
         field_e = null;
     }
 
-    vk(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_d = LoginCredentials.field_a;
         this.field_l = KeyboardInputHandler.field_a;
         this.field_f = gg.field_a;

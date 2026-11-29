@@ -182,7 +182,7 @@ final class ha {
               }
               ri.field_c = EmailFormatValidator.field_j.readString(false);
               var12 = (CharSequence) ((Object) ri.field_c);
-              aa.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var12);
+              ContactListEntry.field_fb = LoginCredentials.normalizeAccountName((byte) 116, var12);
               IntrusiveNode.field_b = EmailFormatValidator.field_j.readUnsignedByte(-117);
               ra.field_b = ad.field_q;
               if (sh.field_k.getCredentialType((byte) -24) != StrongCacheEntry.field_o) {
@@ -206,7 +206,7 @@ final class ha {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{eh.decodeBase37DisplayName(0, SecondaryLinkDeque.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
+                  JavaScriptBridge.callWithArguments(new Object[]{RasterStateSnapshot.decodeBase37DisplayName(0, SecondaryLinkDeque.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
