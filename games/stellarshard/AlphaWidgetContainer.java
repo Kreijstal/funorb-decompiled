@@ -5,7 +5,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_A;
     static boolean field_D;
     static String field_B;
-    static th field_C;
+    static LoginHandshakeStage field_C;
     static String field_F;
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
@@ -88,7 +88,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static {
         field_D = true;
         field_B = "Click";
-        field_C = new th();
+        field_C = new LoginHandshakeStage();
         field_F = "Connection lost. <%0>";
     }
 }

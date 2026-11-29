@@ -42,10 +42,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static void a(boolean param0, int param1) {
         if (param1 != -844) {
           FullscreenFocusCanvas.a(false, 19);
-          th.a(param0, false, 4);
+          LoginHandshakeStage.showLoginPanel(param0, false, 4);
           return;
         }
-        th.a(param0, false, 4);
+        LoginHandshakeStage.showLoginPanel(param0, false, 4);
     }
 
     public final void paint(java.awt.Graphics param0) {

@@ -91,9 +91,9 @@ abstract class RasterBuffer {
           var22Lifetime1 = param2[0] - param5[0];
           var23Lifetime1 = -param5[1] + param2[1];
           var24Lifetime1 = param2[2] - param5[2];
-          var10 = param5[3] * var22Lifetime1 + (param5[4] * var23Lifetime1 + param5[5] * var24Lifetime1) >> 16 - fc.field_e;
+          var10 = param5[3] * var22Lifetime1 + (param5[4] * var23Lifetime1 + param5[5] * var24Lifetime1) >> 16 - IndexedSpriteLoader.field_e;
           var12 = var23Lifetime1 * param5[10] + (param5[9] * var22Lifetime1 + var24Lifetime1 * param5[11]) >> 16;
-          var11 = param5[8] * var24Lifetime1 + param5[7] * var23Lifetime1 + param5[6] * var22Lifetime1 >> 16 - fc.field_e;
+          var11 = param5[8] * var24Lifetime1 + param5[7] * var23Lifetime1 + param5[6] * var22Lifetime1 >> 16 - IndexedSpriteLoader.field_e;
           var22Lifetime2 = TriangleRasterizer.field_n;
           var23Lifetime2 = TriangleRasterizer.field_p;
           var24Lifetime2 = 0;
@@ -103,8 +103,8 @@ abstract class RasterBuffer {
               var25Lifetime1 = param0.field_f[var24Lifetime2];
               var26Lifetime1 = param0.field_b[var24Lifetime2];
               var27Lifetime1 = param0.field_a[var24Lifetime2];
-              var28Lifetime1 = (var27Lifetime1 * var19 + var26Lifetime1 * var16 + var25Lifetime1 * var13 >> 16 - fc.field_e) + var10;
-              var29Lifetime1 = var11 + (var27Lifetime1 * var20 + var14 * var25Lifetime1 + var17 * var26Lifetime1 >> 16 - fc.field_e);
+              var28Lifetime1 = (var27Lifetime1 * var19 + var26Lifetime1 * var16 + var25Lifetime1 * var13 >> 16 - IndexedSpriteLoader.field_e) + var10;
+              var29Lifetime1 = var11 + (var27Lifetime1 * var20 + var14 * var25Lifetime1 + var17 * var26Lifetime1 >> 16 - IndexedSpriteLoader.field_e);
               var30Lifetime1 = (var21 * var27Lifetime1 + var18 * var26Lifetime1 + var25Lifetime1 * var15 >> 16) + var12;
               stackIn_60_0 = 50;
               stackIn_60_1 = var30Lifetime1;
@@ -130,8 +130,8 @@ abstract class RasterBuffer {
                   ContentTransitionDialog.field_P[var24Lifetime2] = var30Lifetime1;
                 }
                 if (param4) {
-                  aa.field_c[var24Lifetime2] = var28Lifetime1 >> fc.field_e;
-                  kf.field_b[var24Lifetime2] = var29Lifetime1 >> fc.field_e;
+                  aa.field_c[var24Lifetime2] = var28Lifetime1 >> IndexedSpriteLoader.field_e;
+                  kf.field_b[var24Lifetime2] = var29Lifetime1 >> IndexedSpriteLoader.field_e;
                   MouseHandler.field_b[var24Lifetime2] = var30Lifetime1;
                 }
                 var24Lifetime2++;

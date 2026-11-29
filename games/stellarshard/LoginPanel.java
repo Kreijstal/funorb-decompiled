@@ -3,7 +3,7 @@
  */
 final class LoginPanel extends WidgetContainer implements TextFieldListener, WidgetActivationListener {
     private boolean field_N;
-    static th field_O;
+    static LoginHandshakeStage field_O;
     private InteractiveWidget field_E;
     static IntrusiveDeque field_I;
     private boolean field_P;
@@ -34,7 +34,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        b var6 = null;
+        SpriteButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -79,7 +79,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           this.field_Q.field_u = (WidgetRenderer) ((Object) new vg(10000536));
           this.field_K.field_u = (WidgetRenderer) ((Object) new il(10000536));
-          var6 = new b();
+          var6 = new SpriteButtonRenderer();
           this.field_D.field_u = (WidgetRenderer) ((Object) var6);
           if (this.field_J != null) {
             this.field_J.field_u = (WidgetRenderer) ((Object) var6);
@@ -119,7 +119,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var12 = dupTemp$0;
           this.addChild(4, dupTemp$0);
           this.field_k = this.field_k + (5 + ((UiWidget) ((Object) var12)).field_t);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_k, -20 + this.field_p, 25, this.field_K, false, 80, 3, var7, 16777215, th.field_b);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_k, -20 + this.field_p, 25, this.field_K, false, 80, 3, var7, 16777215, LoginHandshakeStage.field_b);
           var13 = dupTemp$1;
           this.addChild(4, dupTemp$1);
           this.field_D.field_v = (WidgetEventListener) (this);
@@ -316,7 +316,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     public final void onTextChanged(EditableTextField param0, int param1) {
         try {
           if (param1 != 0) {
-            field_O = (th) null;
+            field_O = (LoginHandshakeStage) null;
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "la.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -432,7 +432,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     static {
-        field_O = new th();
+        field_O = new LoginHandshakeStage();
         IntrusiveDeque discarded$0 = new IntrusiveDeque();
     }
 }

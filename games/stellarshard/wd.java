@@ -35,7 +35,7 @@ final class wd {
             return true;
           }
           sb.field_a = param3;
-          IndexedSpriteState.field_l = dj.field_a;
+          IndexedSpriteState.field_l = AccountUiStep.field_a;
           u.field_k = param0;
           PasswordValidator.field_p = param5;
           DelegatingCanvas.field_d = null;

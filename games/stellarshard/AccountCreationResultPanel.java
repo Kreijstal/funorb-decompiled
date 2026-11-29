@@ -38,7 +38,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, InteractiveWidget param2, boolean param3, int param4) {
         if (this.field_lb) {
-          th.a(false, true, 4);
+          LoginHandshakeStage.showLoginPanel(false, true, 4);
           return;
         }
         if (param3) {

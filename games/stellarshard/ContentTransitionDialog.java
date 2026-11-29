@@ -67,12 +67,12 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         RichTextLayout.field_g = null;
         PcmResampler.field_g = false;
         if (param0 == -12128) {
-          bb.field_k = null;
+          CheckboxRenderer.field_k = null;
           ArchiveNetworkClient.field_e = null;
           return;
         }
         field_ab = false;
-        bb.field_k = null;
+        CheckboxRenderer.field_k = null;
         ArchiveNetworkClient.field_e = null;
     }
 

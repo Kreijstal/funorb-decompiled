@@ -36,9 +36,9 @@ final class BufferedSocket implements Runnable {
         NameSuggestionsPanel.field_B = MenuSelectionState.loadNamedRgbSprite(param2, "jagex_logo_grey", "commonui", (byte) 55);
         ImageProducerRasterBuffer.field_i = AccountServiceResult.a("commonui", (byte) 85, param2, "button");
         DualLinkNode.field_p = ResourceArchive.loadSpriteArrayByName("commonui", (byte) -98, "validation", param2);
-        de.field_c = (BitmapFont) ((Object) eh.a("arezzo12", "commonui", param1, param2, (byte) 63));
-        si.field_V = (BitmapFont) ((Object) eh.a("arezzo14", "commonui", param1, param2, (byte) 63));
-        DualLinkDequeIterator.field_c = (BitmapFont) ((Object) eh.a("arezzo14bold", "commonui", param1, param2, (byte) 63));
+        RankingRowSorter.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo12", "commonui", param1, param2, (byte) 63));
+        si.field_V = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14", "commonui", param1, param2, (byte) 63));
+        DualLinkDequeIterator.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14bold", "commonui", param1, param2, (byte) 63));
         Sprite var17 = new Sprite(param0.getFileByName("button.gif", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
         DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
         IndexedSprite[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
@@ -273,9 +273,9 @@ final class BufferedSocket implements Runnable {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        fa var4_ref_fa = null;
+        DelayedInboundPacket var4_ref_fa = null;
         int var4 = 0;
-        fa var5 = null;
+        DelayedInboundPacket var5 = null;
         int var7 = 0;
         var7 = stellarshard.field_B;
         try {
@@ -285,7 +285,7 @@ final class BufferedSocket implements Runnable {
           var2_long = ih.correctedCurrentTimeMillis((byte) -98);
           if (PendingRankingTableRequest.field_n != 0 &&
             PendingRankingTableRequest.field_k < 0) {
-            var4_ref_fa = (fa) (TextLineMetrics.field_e.beginForward(-103));
+            var4_ref_fa = (DelayedInboundPacket) (TextLineMetrics.field_e.beginForward(-103));
             if (var4_ref_fa != null &&
               var2_long > var4_ref_fa.field_m) {
               var4_ref_fa.unlink(20);
@@ -326,13 +326,13 @@ final class BufferedSocket implements Runnable {
               return true;
             }
             var4 = PendingRankingTableRequest.field_n;
-            if (ed.field_c != 0.0) {
-              var4 = (int)((double)var4 + ValidatedTextField.field_P.nextGaussian() * ed.field_c);
+            if (NineSliceRenderer.field_c != 0.0) {
+              var4 = (int)((double)var4 + ValidatedTextField.field_P.nextGaussian() * NineSliceRenderer.field_c);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new fa(var2_long + (long)var4, PendingRankingTableRequest.field_k, new byte[ue.field_b]);
+            var5 = new DelayedInboundPacket(var2_long + (long)var4, PendingRankingTableRequest.field_k, new byte[ue.field_b]);
             for (var6 = 0; ue.field_b > var6; var6++) {
               var5.field_l[var6] = EditableTextField.field_N.payload[var6];
             }

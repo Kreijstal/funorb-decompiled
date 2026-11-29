@@ -128,7 +128,7 @@ final class NanoFrameTimer extends FrameTimer {
             return stackIn_7_0;
           }
           for (var4 = 0; var4 < param2.length(); var4++) {
-            if (!b.a(param2.charAt(var4), (byte) -123)) {
+            if (!SpriteButtonRenderer.isAllowedAccountNameCharacter(param2.charAt(var4), (byte) -123)) {
               stackIn_14_0 = ob.field_d;
               return stackIn_14_0;
             }

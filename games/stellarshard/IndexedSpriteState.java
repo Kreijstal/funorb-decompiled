@@ -199,10 +199,10 @@ abstract class IndexedSpriteState {
             !(param0.field_c >= 16)) && MouseWheelInput.field_e) {
             ll.field_c.playSample(sb.field_e[32], 100, 2 * pk.field_h);
           }
-          b.a(param0.field_c, 6);
-          if (0 <= e.field_e &&
+          SpriteButtonRenderer.recordCollectedComponent(param0.field_c, 6);
+          if (0 <= TooltipState.field_e &&
             GameEntity.field_e < 2047) {
-            GameEntity.field_e = GameEntity.field_e | 1 << e.field_e;
+            GameEntity.field_e = GameEntity.field_e | 1 << TooltipState.field_e;
             if (GameEntity.field_e == 2047) {
               hj.a(250, 5, 1);
             }
@@ -239,7 +239,7 @@ abstract class IndexedSpriteState {
               var8.field_n = -3;
               var8.field_q = 16777215;
               var6.field_d = 65280;
-              wk.field_b[eg.a(-30)] = var6;
+              wk.field_b[RankingRequestState.findFreeParticleSlot(-30)] = var6;
             }
             stellarshard.field_U[12] = stellarshard.field_U[12] + 1;
           }
@@ -273,14 +273,14 @@ abstract class IndexedSpriteState {
             }
           }
           if (param0.field_c == 13) {
-            e.field_e = 8;
+            TooltipState.field_e = 8;
           }
           if (14 == param0.field_c) {
-            e.field_e = 9;
+            TooltipState.field_e = 9;
             stellarshard.field_U[15] = stellarshard.field_U[15] + 1;
           }
           if (param0.field_c == 15) {
-            e.field_e = 10;
+            TooltipState.field_e = 10;
           }
           if (param0.field_c == 16) {
             EmailDomainLabelValidator.field_a = 0;

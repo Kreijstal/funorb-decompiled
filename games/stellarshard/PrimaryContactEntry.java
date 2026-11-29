@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fd extends si {
+final class PrimaryContactEntry extends si {
     static int[] field_qb;
     static int field_nb;
     static boolean field_mb;
@@ -42,7 +42,7 @@ final class fd extends si {
         }
     }
 
-    fd() {
+    PrimaryContactEntry() {
         super(0L, (si) null);
     }
 
@@ -53,7 +53,7 @@ final class fd extends si {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean isSessionMenuActive(byte param0) {
         if (param0 != -21) {
           field_mb = false;
           return PcmResampler.field_g;

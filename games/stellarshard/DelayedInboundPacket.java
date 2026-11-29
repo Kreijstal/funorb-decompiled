@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa extends IntrusiveNode {
+final class DelayedInboundPacket extends IntrusiveNode {
     static fj field_n;
     static PlatformTaskDispatcher field_p;
     long field_m;
@@ -9,18 +9,18 @@ final class fa extends IntrusiveNode {
     static Sprite[] field_k;
     int field_o;
 
-    final static boolean a(int param0) {
+    final static boolean isLoginStartupAllowed(int param0) {
         if (param0 > -10) {
-          fa.d(-118);
+          DelayedInboundPacket.pollArchiveServices(-118);
           return true;
         }
         return true;
     }
 
-    public static void a(boolean param0) {
+    public static void clearPacketSupportReferences(boolean param0) {
         field_p = null;
         if (param0) {
-          fa.d(64);
+          DelayedInboundPacket.pollArchiveServices(64);
           field_k = null;
           field_n = null;
           return;
@@ -29,7 +29,7 @@ final class fa extends IntrusiveNode {
         field_n = null;
     }
 
-    final static int d(int param0) {
+    final static int pollArchiveServices(int param0) {
         mc.field_c.pollArchiveSources((byte) -123);
         if (param0 != 0) {
           field_p = (PlatformTaskDispatcher) null;
@@ -44,7 +44,7 @@ final class fa extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedRankingRequests(int param0, int param1) {
         int var3 = 0;
         u var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -67,7 +67,7 @@ final class fa extends IntrusiveNode {
         }
     }
 
-    fa(long param0, int param1, byte[] param2) {
+    DelayedInboundPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_m = param0;
           this.field_l = param2;

@@ -109,10 +109,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               StandardContentDialog.field_fb.writeByte(false, 14);
               StandardContentDialog.field_fb.writeByte(false, le.field_n.getCredentialKind(160).field_h);
               ue.a((byte) 114, -1);
-              GzipDecompressor.field_d = de.field_a;
+              GzipDecompressor.field_d = RankingRowSorter.field_a;
             }
             var6_int = 119 / ((param4 + 28) / 43);
-            if (GzipDecompressor.field_d == de.field_a &&
+            if (GzipDecompressor.field_d == RankingRowSorter.field_a &&
               GameEntity.readPendingGameSocketBytes(64, 1)) {
               var7 = EditableTextField.field_N.readUnsignedByte(4);
               EditableTextField.field_N.position = 0;
@@ -200,7 +200,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               ta.field_u = false;
               if (var7_ref_String != null) {
-                dj.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -112), var7_ref_String);
+                AccountUiStep.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -112), var7_ref_String);
               }
               if (0 >= mk.field_k &&
                 !ta.field_n) {
@@ -221,11 +221,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               if (0 < mk.field_k) {
                 TextLineMetrics.field_f = true;
               }
-              StandardContentDialog.field_fb.initializeCipher(dj.field_b, -1001);
+              StandardContentDialog.field_fb.initializeCipher(AccountUiStep.field_b, -1001);
               for (var9Lifetime1 = 0; 4 > var9Lifetime1; var9Lifetime1++) {
-                dj.field_b[var9Lifetime1] = dj.field_b[var9Lifetime1] + 50;
+                AccountUiStep.field_b[var9Lifetime1] = AccountUiStep.field_b[var9Lifetime1] + 50;
               }
-              EditableTextField.field_N.initializeCipher(dj.field_b, -1001);
+              EditableTextField.field_N.initializeCipher(AccountUiStep.field_b, -1001);
               stackIn_72_0 = TextHotspotBounds.field_t;
               return stackIn_72_0;
             }
@@ -554,7 +554,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
         PcmResampler.field_d = true;
         FullscreenFocusCanvas.a(false, -844);
-        eg.field_d = 0;
+        RankingRequestState.field_d = 0;
     }
 
     final void attachSocket(boolean param0, Object param1, int param2) {
@@ -851,24 +851,24 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(pk.field_i);
           }
-          if (null != eh.field_f &&
+          if (null != HighscoreResponseHandler.field_f &&
             null != fj.field_f) {
             var30 = SoftwareRasterizer.field_a;
             var2Lifetime3 = SoftwareRasterizer.field_i;
             var3Lifetime3 = SoftwareRasterizer.field_b;
             SoftwareRasterizer.saveClip(pk.field_i);
             var4 = 6 + fj.field_f.maxLineWidth(li.field_a, 640);
-            var5Lifetime1 = 20 + eh.field_f.field_w + var4;
+            var5Lifetime1 = 20 + HighscoreResponseHandler.field_f.field_w + var4;
             var6Lifetime2 = 427 - var5Lifetime1 / 2;
-            var7Lifetime2 = 20 + (var6Lifetime2 + eh.field_f.field_w);
+            var7Lifetime2 = 20 + (var6Lifetime2 + HighscoreResponseHandler.field_f.field_w);
             ve.field_a.bindAsRenderTarget();
             fj.field_f.drawString(li.field_a, var7Lifetime2 - ve.field_a.field_t, fj.field_f.field_r - ve.field_a.field_s + (155 + fj.field_f.field_N), 16777215, -1);
             IntrusiveDeque.a(ve.field_a, 1, -4 + (var7Lifetime2 - ve.field_a.field_t), 50, 3, 155 - ve.field_a.field_s, var4, true);
-            var8Lifetime1 = -ve.field_a.field_s + (155 - (-fj.field_f.field_r - fj.field_f.field_N + (-3 + eh.field_f.field_x)) / 2);
-            eh.field_f.draw(-ve.field_a.field_t + var6Lifetime2, var8Lifetime1);
+            var8Lifetime1 = -ve.field_a.field_s + (155 - (-fj.field_f.field_r - fj.field_f.field_N + (-3 + HighscoreResponseHandler.field_f.field_x)) / 2);
+            HighscoreResponseHandler.field_f.draw(-ve.field_a.field_t + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(pk.field_i);
-            eh.field_f = null;
+            HighscoreResponseHandler.field_f = null;
           }
           SoftwareRasterizer.saveClip(pk.field_i);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ArchiveRequest.field_t, ViewportSizingController.field_a);

@@ -587,7 +587,7 @@ final class LevelScreen extends MenuRowController {
                     if (decompiledFrameRemainder0) {
                       nf.field_r = true;
                       stellarshard.field_K = true;
-                      e.field_c = false;
+                      TooltipState.field_c = false;
                       decompiledFrameRemainder0 = (var4 != 0);
                     }
                   }
@@ -712,7 +712,7 @@ final class LevelScreen extends MenuRowController {
                               DualLinkDequeIterator.field_e = null;
                               MenuSelectionState.field_j.requestFocus();
                             }
-                            df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
+                            SliderRenderer.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                           }
                         }
                       } else {
@@ -726,7 +726,7 @@ final class LevelScreen extends MenuRowController {
                             DualLinkDequeIterator.field_e = null;
                             MenuSelectionState.field_j.requestFocus();
                           }
-                          df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
+                          SliderRenderer.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
                         }
                       }
                     }
@@ -739,7 +739,7 @@ final class LevelScreen extends MenuRowController {
                   DualLinkDequeIterator.field_e = null;
                   MenuSelectionState.field_j.requestFocus();
                 }
-                df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
+                SliderRenderer.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -93));
               }
               if (var4 == 0) {
                 return;
@@ -865,7 +865,7 @@ final class LevelScreen extends MenuRowController {
             if (param2 == 0) {
               if (DisplayMode.entities[0] != null &&
                 DisplayMode.entities[0].kind == -1) {
-                DebouncedFieldValidator.a(dj.field_c, param2, -1, false, 320, var5_int, param3);
+                DebouncedFieldValidator.a(AccountUiStep.field_c, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
                 }
@@ -907,7 +907,7 @@ final class LevelScreen extends MenuRowController {
                   return;
                 }
               }
-              DebouncedFieldValidator.a(eh.field_b, param2, -1, false, 320, var5_int, param3);
+              DebouncedFieldValidator.a(HighscoreResponseHandler.field_b, param2, -1, false, 320, var5_int, param3);
               BufferedSocket.field_k[0].draw(316, 2 + param3);
               BufferedSocket.field_k[2].draw(418, 2 + param3);
               BufferedSocket.field_k[1].draw(320 + pk.field_h - 3, 2 + param3);
@@ -1397,12 +1397,12 @@ final class LevelScreen extends MenuRowController {
             if (decompiledFrameCompleted1) {
               var2_int = 5883647;
               if (0 >= ProxyAuthenticationRequiredException.field_a) {
-                DebouncedFieldValidator.a(dj.field_c, 8, -1, false, 320, var2_int, 415);
+                DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
                 if (var14 != 0) {
-                  DebouncedFieldValidator.a(dj.field_c, 8, -1, false, 320, var2_int, 415);
+                  DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
                 }
               } else {
-                DebouncedFieldValidator.a(dj.field_c, 8, -1, false, 320, var2_int, 415);
+                DebouncedFieldValidator.a(AccountUiStep.field_c, 8, -1, false, 320, var2_int, 415);
               }
               var3_ref_String = sg.field_d + qi.level + CachedArchiveSource.field_l + ue.field_a;
               l.field_f.drawParagraph(var3_ref_String, -1, 260, 640, 180, 0, -1, 1, 1, l.field_f.field_N);
@@ -1419,7 +1419,7 @@ final class LevelScreen extends MenuRowController {
             var3 = var2.field_N + 200;
             var4 = 4 + (var2.field_x + var2.field_r);
             SoftwareRasterizer.fillRectangleAlpha(112, 190, 416, 20 + 5 * var4 + 60, 0, 192);
-            ed.a(-6313, 103, 183, RadialSelectorWidget.field_P, 434, 80 + var4 * 5 + 14);
+            NineSliceRenderer.drawNineSliceFrame(-6313, 103, 183, RadialSelectorWidget.field_P, 434, 80 + var4 * 5 + 14);
             var2.drawCentred(qj.field_b, 320, var3, 10742263, -1);
             stackIn_104_0 = var2;
             stackIn_105_1 = !(tf.field_a.isEmpty(0));
@@ -1473,7 +1473,7 @@ final class LevelScreen extends MenuRowController {
           if (ProxyAuthenticationRequiredException.field_c == 1) {
             PendingRankingTableRequest.field_l[1].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 0, 192);
-            ed.a(-6313, 3, 89, RadialSelectorWidget.field_P, 634, 343);
+            NineSliceRenderer.drawNineSliceFrame(-6313, 3, 89, RadialSelectorWidget.field_P, 634, 343);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
             var2_intLifetime1 = 84;
             var3Lifetime1 = 104;
@@ -1482,57 +1482,57 @@ final class LevelScreen extends MenuRowController {
             qj.field_a.drawCentred(hj.field_c, 320, var3Lifetime1 + 12, 10742263, -1);
             var3Lifetime1 += 22;
             qj.field_a.drawParagraph(ValidatedTextField.field_V, 160, var3Lifetime1 - 6, 416, 32, 10742263, -1, 0, 0, 13);
-            e.field_g[8].draw(var2_intLifetime1, -36 + (var3Lifetime1 + 4));
+            TooltipState.field_g[8].draw(var2_intLifetime1, -36 + (var3Lifetime1 + 4));
             var3Lifetime1 += 12;
             var2_intLifetime1 -= 64;
             var4Lifetime1 = var3Lifetime1;
-            e.field_g[0].draw(var2_intLifetime1, var3Lifetime1);
+            TooltipState.field_g[0].draw(var2_intLifetime1, var3Lifetime1);
             var3Lifetime1 += 40;
             qj.field_a.drawString(ModalDialogHost.field_A, var2_intLifetime1 + 68, 12 + var3Lifetime1, 16777215, -1);
-            e.field_g[1].draw(var2_intLifetime1, var3Lifetime1);
+            TooltipState.field_g[1].draw(var2_intLifetime1, var3Lifetime1);
             var3Lifetime1 += 40;
             qj.field_a.drawString(gf.field_a, var2_intLifetime1 + 68, 12 + var3Lifetime1, 16777215, -1);
-            e.field_g[2].draw(var2_intLifetime1, var3Lifetime1);
+            TooltipState.field_g[2].draw(var2_intLifetime1, var3Lifetime1);
             var3Lifetime1 += 40;
             qj.field_a.drawString(PacketBuffer.field_l, var2_intLifetime1 + 68, var3Lifetime1 + 12, 16777215, -1);
-            e.field_g[3].draw(var2_intLifetime1, var3Lifetime1);
+            TooltipState.field_g[3].draw(var2_intLifetime1, var3Lifetime1);
             var3Lifetime1 += 40;
             qj.field_a.drawString(he.field_l, 68 + var2_intLifetime1, 12 + var3Lifetime1, 16777215, -1);
-            e.field_g[4].draw(var2_intLifetime1, var3Lifetime1);
+            TooltipState.field_g[4].draw(var2_intLifetime1, var3Lifetime1);
             var3Lifetime1 += 40;
             qj.field_a.drawString(td.field_e, var2_intLifetime1 + 68, var3Lifetime1 + 12, 16777215, -1);
             var2_intLifetime1 += 192;
             var3Lifetime1Lifetime1 = var4Lifetime1;
-            e.field_g[5].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
+            TooltipState.field_g[5].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(SocketConnector.field_f, 68 + var2_intLifetime1, var3Lifetime1Lifetime1 + 12, 16777215, -1);
-            e.field_g[6].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
+            TooltipState.field_g[6].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(PcmResampler.field_h, 68 + var2_intLifetime1, 12 + var3Lifetime1Lifetime1, 16777215, -1);
-            e.field_g[7].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
+            TooltipState.field_g[7].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(WhirlpoolHasher.field_e, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
-            e.field_g[9].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
+            TooltipState.field_g[9].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(te.field_b, 68 + var2_intLifetime1, var3Lifetime1Lifetime1 + 12, 16777215, -1);
-            e.field_g[10].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
+            TooltipState.field_g[10].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(CipheredBitPacketBuffer.field_x, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
             var2_intLifetime1 += 192;
             var3Lifetime1Lifetime2 = var4Lifetime1;
-            e.field_g[11].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
+            TooltipState.field_g[11].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
             var3Lifetime1Lifetime2 += 40;
-            qj.field_a.drawString(fc.field_c, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime2, 16777215, -1);
-            e.field_g[12].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
+            qj.field_a.drawString(IndexedSpriteLoader.field_c, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime2, 16777215, -1);
+            TooltipState.field_g[12].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
             var3Lifetime1Lifetime2 += 40;
             qj.field_a.drawString(ClientException.field_e, var2_intLifetime1 + 68, var3Lifetime1Lifetime2 + 12, 16777215, -1);
-            e.field_g[13].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
+            TooltipState.field_g[13].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
             var3Lifetime1Lifetime2 += 40;
             qj.field_a.drawString(nb.field_O, 68 + var2_intLifetime1, var3Lifetime1Lifetime2 + 12, 16777215, -1);
-            e.field_g[14].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
+            TooltipState.field_g[14].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
             var3Lifetime1Lifetime2 += 40;
             qj.field_a.drawString(TextHotspotBounds.field_k, var2_intLifetime1 + 68, var3Lifetime1Lifetime2 + 12, 16777215, -1);
-            e.field_g[15].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
+            TooltipState.field_g[15].draw(var2_intLifetime1, var3Lifetime1Lifetime2);
             var3Lifetime1Lifetime2 += 40;
             qj.field_a.drawString(rd.field_b, 68 + var2_intLifetime1, 12 + var3Lifetime1Lifetime2, 16777215, -1);
             var2_intLifetime1 += 144;
@@ -1559,7 +1559,7 @@ final class LevelScreen extends MenuRowController {
             boolean decompiledFrameRemainder1 = true;
             PendingRankingTableRequest.field_l[0].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 0, 192);
-            ed.a(-6313, 119, 98, RadialSelectorWidget.field_P, 402, 302);
+            NineSliceRenderer.drawNineSliceFrame(-6313, 119, 98, RadialSelectorWidget.field_P, 402, 302);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
             if (DualLinkNode.a(-1)) {
               qj.field_a.drawCentred(RichTextLayout.field_p, 320, 159, 0, -1);
@@ -1719,9 +1719,9 @@ final class LevelScreen extends MenuRowController {
           if (ProxyAuthenticationRequiredException.field_c == 3) {
             this.field_r = -1;
             SoftwareRasterizer.fillRectangleAlpha(108, 112, 424, 296, 0, 192);
-            ed.a(-6313, 99, 105, RadialSelectorWidget.field_P, 442, 303);
+            NineSliceRenderer.drawNineSliceFrame(-6313, 99, 105, RadialSelectorWidget.field_P, 442, 303);
             SoftwareRasterizer.drawRoundedRectangleOutline(175, 129, 282, 82, 4, 2387345);
-            boolean decompiledSharedTail0 = (3 == bb.field_d);
+            boolean decompiledSharedTail0 = (3 == CheckboxRenderer.field_d);
             if (!decompiledSharedTail0) {
               SoftwareRasterizer.drawRoundedRectangleOutline(130, -96 + (qj.field_a.field_N * 5 / 2 + 321), 380, 132, 4, 2387345);
               decompiledSharedTail0 = (var14 != 0);
@@ -1824,7 +1824,7 @@ final class LevelScreen extends MenuRowController {
                           uf.field_g.draw(132, var9Lifetime2);
                         }
                         var9Lifetime2 = var9Lifetime2 + qj.field_a.field_N;
-                        qj.field_a.drawParagraph(WidgetThemeAndTooltipStyle.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + HuffmanTextDecoder.field_b + LoginIdentifier.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
+                        qj.field_a.drawParagraph(WidgetThemeAndTooltipStyle.field_t[var7Lifetime2] + "<br><br>" + CheckboxRenderer.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + HuffmanTextDecoder.field_b + LoginIdentifier.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
                         var10Lifetime1 = LoginIdentifier.field_d[var7Lifetime2];
                         var11 = 0;
                         while (var10Lifetime1 > var11) {

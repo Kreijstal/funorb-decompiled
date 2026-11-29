@@ -75,19 +75,19 @@ final class pk {
     }
 
     final static void a(int param0) {
-        if (10 == eg.field_d) {
+        if (10 == RankingRequestState.field_d) {
           ArchiveRequest.f(107);
-          eg.field_d = 11;
+          RankingRequestState.field_d = 11;
         } else {
-          if (!fa.a(-72)) {
+          if (!DelayedInboundPacket.isLoginStartupAllowed(-72)) {
             ArchiveRequest.f(107);
-            eg.field_d = 11;
+            RankingRequestState.field_d = 11;
           }
         }
         if (param0 != 4) {
           pk.a(105, -118);
         }
-        b.field_v = true;
+        SpriteButtonRenderer.field_v = true;
     }
 
     public static void a(byte param0) {

@@ -27,7 +27,7 @@ final class ViewportSizingController {
           int var4_int = -23 % ((param3 + 27) / 50);
           DirectByteStorage.field_h = param1;
           PacketBuffer.field_q = param0;
-          eh.field_a = param2;
+          HighscoreResponseHandler.field_a = param2;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "jb.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

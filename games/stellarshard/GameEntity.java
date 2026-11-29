@@ -69,7 +69,7 @@ final class GameEntity {
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawUpperDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -315,7 +315,7 @@ final class GameEntity {
             var9.field_j = var2_doubleLifetime6Lifetime1 * 4.0 / var7;
             var9.field_c = this.x + 8.0 * var9.field_j;
             var9.field_k = this.y + var9.field_a * 8.0;
-            wk.field_b[eg.a(-79)] = var9;
+            wk.field_b[RankingRequestState.findFreeParticleSlot(-79)] = var9;
           }
         }
         if (this.kind == 7 &&
@@ -428,7 +428,7 @@ final class GameEntity {
             var13.field_k = this.y + Math.random() * 64.0 - 32.0;
             var13.field_a = (-var13.field_c + this.x) / 100.0;
             var13.field_j = (this.y - var13.field_k) / 100.0;
-            var3_int = eg.a(-88);
+            var3_int = RankingRequestState.findFreeParticleSlot(-88);
             if (-1 != var3_int) {
               wk.field_b[var3_int] = var13;
             }
@@ -448,7 +448,7 @@ final class GameEntity {
               var14.field_a = var14.field_a - Math.cos(2.0 * (3.141592653589793 * (double)var3_intLifetime1) / 256.0) * 4.0;
               var14.field_c = 2.0 * var14.field_j + this.x;
               var14.field_k = 2.0 * var14.field_a + this.y;
-              var4_int = eg.a(-101);
+              var4_int = RankingRequestState.findFreeParticleSlot(-101);
               if (var4_int != -1) {
                 wk.field_b[var4_int] = var14;
               }
@@ -546,7 +546,7 @@ final class GameEntity {
                 var15.field_c = var15.field_a * 4.0 + (var15.field_j * 4.0 + this.x);
                 var15.field_j = var15.field_j + this.velocityX;
                 var15.field_a = var15.field_a + this.velocityY;
-                wk.field_b[eg.a(-88)] = var15;
+                wk.field_b[RankingRequestState.findFreeParticleSlot(-88)] = var15;
               }
             }
             if (this.field_i % 10 == 5 &&
@@ -571,7 +571,7 @@ final class GameEntity {
               var16.field_c = var16.field_a * 4.0 + (4.0 * var16.field_j + this.x);
               var16.field_a = var16.field_a + this.velocityY;
               var16.field_j = var16.field_j + this.velocityX;
-              wk.field_b[eg.a(-56)] = var16;
+              wk.field_b[RankingRequestState.findFreeParticleSlot(-56)] = var16;
             }
             if (200 < this.field_i) {
               this.field_i = 0;
@@ -624,7 +624,7 @@ final class GameEntity {
               var4Lifetime6 = 6.28 * Math.random();
               var3.field_c = this.x + (double)(int)(16.0 * Math.random() * Math.sin(var4Lifetime6));
               var3.field_k = this.y + (double)(int)(16.0 * Math.random() * Math.cos(var4Lifetime6));
-              wk.field_b[eg.a(-90)] = var3;
+              wk.field_b[RankingRequestState.findFreeParticleSlot(-90)] = var3;
             }
             this.field_g = this.field_g - 1;
             if (this.field_g < -200 &&
@@ -718,7 +718,7 @@ final class GameEntity {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayFontMetrics(int param0, int param1, int param2, int param3, int param4) {
         RadialSelectorWidget.field_M = param0;
         mc.field_a = param3;
         if (param1 != -29770) {
@@ -729,7 +729,7 @@ final class GameEntity {
         IsaacRandom.field_a = param4;
     }
 
-    private final static void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawLowerDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -1000,7 +1000,7 @@ final class GameEntity {
             var30 = var15 + var21;
             var31 = var24;
             for (var32 = var13_int; var14_int > var32; var32++) {
-              GameEntity.b(var32, var30, var18, var20, var27, var8, var28, var9, var10, var11, var7, var29, var4, var5);
+              GameEntity.drawLowerDistortionScanline(var32, var30, var18, var20, var27, var8, var28, var9, var10, var11, var7, var29, var4, var5);
               var30 = var30 + var31;
               var31 = var31 + var26;
               var29 += 640;
@@ -1012,13 +1012,13 @@ final class GameEntity {
               var31Lifetime2 = var31Lifetime2 - var26;
               var30Lifetime2 = var30Lifetime2 - var31Lifetime2;
               var29Lifetime2 -= 640;
-              GameEntity.a(var32Lifetime2, var30Lifetime2, var18, var20, var27, var8, var28, var9, var10, var11, var7, var29Lifetime2, var4, var5);
+              GameEntity.drawUpperDistortionScanline(var32Lifetime2, var30Lifetime2, var18, var20, var27, var8, var28, var9, var10, var11, var7, var29Lifetime2, var4, var5);
             }
           }
           if (4 != this.kind &&
             10 != this.kind &&
             this.kind != 5) {
-            if (!this.a((byte) -51)) {
+            if (!this.isSpecialPickup((byte) -51)) {
               this.currentSprite(640).draw(var2, var3);
             } else {
               var4 = 48 + var2 << 4;
@@ -1084,7 +1084,7 @@ final class GameEntity {
               var30Lifetime1 = var15 + var21Lifetime1;
               var31Lifetime1 = var24Lifetime1;
               for (var32Lifetime1 = var13_int; var32Lifetime1 < var14_int; var32Lifetime1++) {
-                GameEntity.b(var32Lifetime1, var30Lifetime1, var18, var20Lifetime1, var27Lifetime1, var8, var28Lifetime1, var9, var10, var11, var7, var29Lifetime1, var4, var5);
+                GameEntity.drawLowerDistortionScanline(var32Lifetime1, var30Lifetime1, var18, var20Lifetime1, var27Lifetime1, var8, var28Lifetime1, var9, var10, var11, var7, var29Lifetime1, var4, var5);
                 var30Lifetime1 = var30Lifetime1 + var31Lifetime1;
                 var29Lifetime1 += 640;
                 var31Lifetime1 = var31Lifetime1 + var26Lifetime1;
@@ -1096,7 +1096,7 @@ final class GameEntity {
                 var31Lifetime1Lifetime1 = var31Lifetime1Lifetime1 - var26Lifetime1;
                 var30Lifetime1Lifetime1 = var30Lifetime1Lifetime1 - var31Lifetime1Lifetime1;
                 var29Lifetime1Lifetime1 -= 640;
-                GameEntity.a(var32Lifetime1Lifetime1, var30Lifetime1Lifetime1, var18, var20Lifetime1, var27Lifetime1, var8, var28Lifetime1, var9, var10, var11, var7, var29Lifetime1Lifetime1, var4, var5);
+                GameEntity.drawUpperDistortionScanline(var32Lifetime1Lifetime1, var30Lifetime1Lifetime1, var18, var20Lifetime1, var27Lifetime1, var8, var28Lifetime1, var9, var10, var11, var7, var29Lifetime1Lifetime1, var4, var5);
               }
             }
           } else {
@@ -1397,7 +1397,7 @@ final class GameEntity {
         }
         if (NetworkArchiveRequest.field_D >= 2 &&
           this.kind != -1 &&
-          !this.a((byte) -59)) {
+          !this.isSpecialPickup((byte) -59)) {
           qj.field_a.drawCentred("" + this.field_g, var2 + 30, 34 + var3, 16711680, -1);
         }
         if (param0 <= 96) {
@@ -1489,11 +1489,11 @@ final class GameEntity {
           }
         }
         if (param0) {
-          this.a((byte) -62);
+          this.isSpecialPickup((byte) -62);
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isSpecialPickup(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 > -36) {
           return true;
@@ -1524,8 +1524,8 @@ final class GameEntity {
         var30 = stellarshard.field_B;
         for (var2 = 0; var2 < 1000; var2++) {
           boolean decompiledFrameRemainder0 = true;
-          if (DisplayMode.entities[var2] != null && (!DisplayMode.entities[var2].a((byte) -109) ||
-            this.kind == -1) && (!this.a((byte) -48) ||
+          if (DisplayMode.entities[var2] != null && (!DisplayMode.entities[var2].isSpecialPickup((byte) -109) ||
+            this.kind == -1) && (!this.isSpecialPickup((byte) -48) ||
             DisplayMode.entities[var2].kind == -1) && ObjectCacheEntry.entitySpriteBoundsOverlap(DisplayMode.entities[var2], 0, false, this)) {
             if ((DisplayMode.entities[var2].kind == -1) &&
               (decompiledFrameRemainder0 = !(DisplayMode.entities[var2].field_g <= 0)) &&
@@ -1546,8 +1546,8 @@ final class GameEntity {
                 var18 = var12 * this.velocityY + var10 * this.velocityX;
                 var20 = var3.velocityY * var12 + var3.velocityX * var10;
                 if (var20 > var18) {
-                  if (!this.a((byte) -113) &&
-                    !DisplayMode.entities[var2].a((byte) -41)) {
+                  if (!this.isSpecialPickup((byte) -113) &&
+                    !DisplayMode.entities[var2].isSpecialPickup((byte) -41)) {
                     this.playCollisionSound(100, this.kind);
                     this.playCollisionSound(100, DisplayMode.entities[var2].kind);
                     var22 = (double)var3.mass * var20 + (double)this.mass * var18;
@@ -1603,8 +1603,8 @@ final class GameEntity {
                     0 <= this.field_g) {
                     IndexedSpriteState.a(var3, false);
                   }
-                  if (!this.a((byte) -85) &&
-                    !DisplayMode.entities[var2].a((byte) -105)) {
+                  if (!this.isSpecialPickup((byte) -85) &&
+                    !DisplayMode.entities[var2].isSpecialPickup((byte) -105)) {
                     if (0.0 < var14) {
                       this.field_j = this.field_j - 1;
                     }
@@ -1632,10 +1632,10 @@ final class GameEntity {
         int var2 = 0;
         if (this.kind == 11) {
           var2 = this.field_c;
-          if (var2 >= e.field_g.length) {
-            var2 = -1 + e.field_g.length;
+          if (var2 >= TooltipState.field_g.length) {
+            var2 = -1 + TooltipState.field_g.length;
           }
-          return e.field_g[var2];
+          return TooltipState.field_g[var2];
         }
         if (this.heading < 0) {
           this.heading = this.heading + 256;
@@ -1938,7 +1938,7 @@ final class GameEntity {
           var2 = 12;
           var3 = 4;
         }
-        if (!this.a((byte) -91)) {
+        if (!this.isSpecialPickup((byte) -91)) {
           var14 = new ProjectileAndImpactEffect(2, this);
           var7_ref_vl = var14;
           var7_ref_vl.field_j = 0.0;
@@ -1946,7 +1946,7 @@ final class GameEntity {
           var7_ref_vl.field_a = 0.0;
           var7_ref_vl.field_c = this.x;
           var14.field_q = 16711680;
-          wk.field_b[eg.a(-71)] = var14;
+          wk.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var14;
         }
         if (var4 > 0) {
           dupTemp$4 = new ScorePopup(var4, this, var5);
@@ -1978,7 +1978,7 @@ final class GameEntity {
                 for (var10_int = 0; var10_int < 1000; var10_int++) {
                   if (DisplayMode.entities[var10_int] != null) {
                     var9_int++;
-                    if (DisplayMode.entities[var10_int].a((byte) -55)) {
+                    if (DisplayMode.entities[var10_int].isSpecialPickup((byte) -55)) {
                       var8 = 0;
                     }
                   }
@@ -2012,8 +2012,8 @@ final class GameEntity {
             var8_ref_qe.field_c = var7_int;
             var8_ref_qe.y = this.y;
             var8_ref_qe.x = this.x;
-            if (var8_ref_qe.field_c == e.field_e) {
-              b.a(var8_ref_qe.field_c, 6);
+            if (var8_ref_qe.field_c == TooltipState.field_e) {
+              SpriteButtonRenderer.recordCollectedComponent(var8_ref_qe.field_c, 6);
               var8_ref_qe.field_c = 8;
             }
             DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var8_ref_qe;

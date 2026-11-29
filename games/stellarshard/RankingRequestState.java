@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg {
+final class RankingRequestState {
     static String[] field_a;
     static int field_d;
     static String field_c;
@@ -9,14 +9,14 @@ final class eg {
 
     public static void clearStaticReferences(int param0) {
         if (param0 > -85) {
-          eg.clearStaticReferences(42);
+          RankingRequestState.clearStaticReferences(42);
         }
         field_b = null;
         field_c = null;
         field_a = null;
     }
 
-    final static int a(int param0) {
+    final static int findFreeParticleSlot(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -26,7 +26,7 @@ final class eg {
         var2 = stellarshard.field_B;
         try {
           if (param0 > -26) {
-            eg.clearStaticReferences(12);
+            RankingRequestState.clearStaticReferences(12);
           }
           for (var1_int = 0; var1_int < 3000; var1_int++) {
             if (null == wk.field_b[var1_int]) {

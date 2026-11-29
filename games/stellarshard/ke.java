@@ -7,7 +7,7 @@ final class ke {
     static int field_a;
 
     final static void a(int param0) {
-        if (!fd.d((byte) -21)) {
+        if (!PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
           return;
         }
         NineSliceFrame.configureSessionMenu(param0, false, 0);
@@ -42,7 +42,7 @@ final class ke {
     final static void a(int param0, int param1) {
         IntrusiveDequeCursor.field_d = MenuRowController.field_h[param1];
         RichTextWidget.field_I = GuestPlayConfirmationForm.field_E[param1];
-        kf.field_d = e.field_f[param1];
+        kf.field_d = TooltipState.field_f[param1];
         if (param0 <= 33) {
           ke.a(110, 60);
         }

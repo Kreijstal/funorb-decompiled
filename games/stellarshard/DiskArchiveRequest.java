@@ -58,7 +58,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var4_int = param1.getGroupIdByName(param3, (byte) -118);
           var6 = -52 % ((param2 - 71) / 55);
           var5 = param1.getFileIdByName(var4_int, param0, (byte) -11);
-          stackIn_1_0 = fc.a(var4_int, param1, var5, true);
+          stackIn_1_0 = IndexedSpriteLoader.loadFirstIndexedSpriteById(var4_int, param1, var5, true);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

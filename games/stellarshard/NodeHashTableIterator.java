@@ -23,7 +23,7 @@ final class NodeHashTableIterator implements Iterator {
           if (param0 != -8039) {
             field_a = (String) null;
           }
-          eh.field_f = param1;
+          HighscoreResponseHandler.field_f = param1;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ga.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

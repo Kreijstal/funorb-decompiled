@@ -3,7 +3,7 @@
  */
 final class lb extends IntrusiveNode {
     int field_s;
-    static th field_o;
+    static LoginHandshakeStage field_o;
     PlatformTask[] field_r;
     int[] field_n;
     int field_l;
@@ -16,7 +16,7 @@ final class lb extends IntrusiveNode {
     public static void clearStaticReferences(byte param0) {
         field_o = null;
         if (param0 < 81) {
-          field_o = (th) null;
+          field_o = (LoginHandshakeStage) null;
         }
     }
 
@@ -25,6 +25,6 @@ final class lb extends IntrusiveNode {
 
     static {
         field_z = "lb.A(";
-        field_o = new th();
+        field_o = new LoginHandshakeStage();
     }
 }

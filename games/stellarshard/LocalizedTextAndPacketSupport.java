@@ -126,10 +126,10 @@ final class LocalizedTextAndPacketSupport {
           try {
             var6 = new byte[24];
             var2 = var6;
-            if (e.field_a != null) {
+            if (TooltipState.field_a != null) {
               try {
-                e.field_a.seek(0L, 0);
-                e.field_a.readFully(0, var6);
+                TooltipState.field_a.seek(0L, 0);
+                TooltipState.field_a.readFully(0, var6);
                 for (var3_int = 0; 24 > var3_int; var3_int++) {
                   if (0 == var6[var3_int]) {
                     continue;

@@ -223,11 +223,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         ResourceArchive.field_c = true;
         if (param0 == -4) {
           vc.field_a = 15000L + ih.correctedCurrentTimeMillis((byte) -98);
-          return eg.field_d == 11 ? true : false;
+          return RankingRequestState.field_d == 11 ? true : false;
         }
         field_l = (String) null;
         vc.field_a = 15000L + ih.correctedCurrentTimeMillis((byte) -98);
-        return eg.field_d == 11 ? true : false;
+        return RankingRequestState.field_d == 11 ? true : false;
     }
 
     public final int getPreferredWidth(UiWidget param0, byte param1) {
@@ -486,11 +486,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 var1 = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (null != df.field_d) {
-              for (var1_int = 0; df.field_d.length > var1_int; var1_int++) {
-                if (df.field_d[var1_int] != null) {
+            if (null != SliderRenderer.field_d) {
+              for (var1_int = 0; SliderRenderer.field_d.length > var1_int; var1_int++) {
+                if (SliderRenderer.field_d[var1_int] != null) {
                   try {
-                    df.field_d[var1_int].close(-4506);
+                    SliderRenderer.field_d[var1_int].close(-4506);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2 = (IOException) (Object) decompiledCaughtException;

@@ -82,7 +82,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          cg.a(param5, eh.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), kl.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
+          cg.a(param5, HighscoreResponseHandler.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), kl.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
           NineSliceFrame.configureSessionMenu(param3, param13, 0);
           if (param12 != 260) {
             field_F = -126;
@@ -134,7 +134,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param0);
-          var4.field_u = (WidgetRenderer) ((Object) new b());
+          var4.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
           var5 = -2 + this.field_t;
           var6 = -121 / ((15 - param2) / 46);
           this.setBounds(this.field_p, 0, 0, this.field_t + 34, 23987);
@@ -230,7 +230,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
           DialogMessagePane.clearStaticReferences(true);
         }
         if (null == mk.field_l) {
-          mk.field_l = new DefaultTextWidgetRenderer(de.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, de.field_c.field_N, -1, 2147483647, true);
+          mk.field_l = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, RankingRowSorter.field_c.field_N, -1, 2147483647, true);
         }
         return mk.field_l;
     }

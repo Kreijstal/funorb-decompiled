@@ -46,7 +46,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               td.field_d = param2;
               HuffmanTextDecoder.field_d = param2;
               ProxySocketConnector.field_j = this;
-              df.field_c = 0;
+              SliderRenderer.field_c = 0;
               ArchiveNetworkClient.field_f = 0;
               TextFieldValidator.field_j = param5;
               LabeledWidgetContainer.field_H = param5;
@@ -165,7 +165,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void b(int param0) {
+    public static void clearAppletStaticReferences(int param0) {
         field_k = null;
         if (param0 >= -25) {
           return;
@@ -303,7 +303,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static int[] d(byte param0) {
+    final static int[] newProgressReplyValues(byte param0) {
         RuntimeException var1 = null;
         int[] stackIn_2_0 = null;
         int[] stackIn_4_0 = null;
@@ -491,7 +491,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 k.recordMaximumHeapMegabytes(3);
-                this.c(31178);
+                this.recreateGameCanvas(31178);
                 RichTextLayout.field_h = cg.a((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, td.field_d);
                 this.initializeClient(true);
                 NetworkGameClient.field_u = EmailFormatValidator.f(-17887);
@@ -541,13 +541,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isAdaptiveCanvasResizeAvailable(byte param0) {
         RuntimeException var1 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 107) {
-            GameApplet.b(-49);
+            GameApplet.clearAppletStaticReferences(-49);
           }
           stackIn_10_0 = (TextHotspotBounds.field_m != null) && (TextHotspotBounds.field_m.canUseAdaptiveSize(2));
           return stackIn_10_0;
@@ -558,7 +558,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void c(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -600,12 +600,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           MenuSelectionState.field_j.setVisible(true);
           if (DualLinkNode.field_q == var2) {
             var3 = DualLinkNode.field_q.getInsets();
-            MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f + var3.left, df.field_c + var3.top);
+            MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f + var3.left, SliderRenderer.field_c + var3.top);
             if (var4 != 0) {
-              MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, df.field_c);
+              MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, SliderRenderer.field_c);
             }
           } else {
-            MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, df.field_c);
+            MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, SliderRenderer.field_c);
           }
           MenuSelectionState.field_j.addFocusListener((java.awt.event.FocusListener) (this));
           MenuSelectionState.field_j.requestFocus();
@@ -843,12 +843,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             boolean decompiledSharedTail0 = (null != DualLinkNode.field_q &&
               LoginPanel.field_L == null);
             if (!decompiledSharedTail0) {
-              MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, df.field_c);
+              MenuSelectionState.field_j.setLocation(ArchiveNetworkClient.field_f, SliderRenderer.field_c);
               decompiledSharedTail0 = (stellarshard.field_B != 0);
             }
             if (decompiledSharedTail0) {
               var6 = DualLinkNode.field_q.getInsets();
-              MenuSelectionState.field_j.setLocation(var6.left + ArchiveNetworkClient.field_f, var6.top + df.field_c);
+              MenuSelectionState.field_j.setLocation(var6.left + ArchiveNetworkClient.field_f, var6.top + SliderRenderer.field_c);
             }
           }
           this.renderClientFrame(-20880);

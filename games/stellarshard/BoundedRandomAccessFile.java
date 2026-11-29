@@ -26,14 +26,14 @@ final class BoundedRandomAccessFile {
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          de.a(0, 1, ta.field_q, BufferedSocket.field_b, param0, true, oe.field_c);
+          RankingRowSorter.sortRankingRowRange(0, 1, ta.field_q, BufferedSocket.field_b, param0, true, oe.field_c);
           if (param1 < 7) {
             field_f = (String[]) null;
           }
           for (var2_int = 0; var2_int < BufferedSocket.field_b; var2_int++) {
             fj.field_b[param0 + var2_int] = var2_int;
           }
-          de.a(param0, 1, PendingProgressQuery.field_k, BufferedSocket.field_b + param0, param0 + param0, false, FrameTimingHistory.field_b);
+          RankingRowSorter.sortRankingRowRange(param0, 1, PendingProgressQuery.field_k, BufferedSocket.field_b + param0, param0 + param0, false, FrameTimingHistory.field_b);
           if (param0 < BufferedSocket.field_b) {
             BufferedSocket.field_b = param0;
           }

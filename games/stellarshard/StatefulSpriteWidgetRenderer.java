@@ -13,10 +13,10 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
     static String field_q;
 
     final static String getAccountLoginIdentifier(int param0) {
-        if (dj.field_a == IndexedSpriteState.field_l) {
+        if (AccountUiStep.field_a == IndexedSpriteState.field_l) {
           return PasswordValidator.field_p;
         }
-        if (dj.field_a == DiskArchiveRequest.field_E) {
+        if (AccountUiStep.field_a == DiskArchiveRequest.field_E) {
           return SoundCache.field_c;
         }
         if (param0 != -5) {
@@ -35,7 +35,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         return dupTemp$0;
     }
 
-    final static void a(kl param0, int param1, boolean param2) {
+    final static void requeueProgressSubmission(kl param0, int param1, boolean param2) {
         try {
           SocketConnector.field_e.addLast(-104, param0);
           if (param2) {
@@ -110,7 +110,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int recordArchiveConnectionFailure(int param0, byte param1) {
         int var2;
         int var3;
         var3 = stellarshard.field_B;

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class DualLinkDeque implements Iterable {
     DualLinkNode field_b;
-    static th field_c;
+    static LoginHandshakeStage field_c;
     static wb field_a;
 
     private DualLinkDeque() throws Throwable {
@@ -25,7 +25,7 @@ final class DualLinkDeque implements Iterable {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 > -74) {
-          field_c = (th) null;
+          field_c = (LoginHandshakeStage) null;
           field_c = null;
           return;
         }
@@ -146,11 +146,11 @@ final class DualLinkDeque implements Iterable {
           StartupLogoMesh.field_d = param1;
           StrongObjectCacheEntry.field_C = param2;
           ll.field_b = param3;
-          fd.field_nb = param5;
+          PrimaryContactEntry.field_nb = param5;
           LoginCredentials.field_b = param7;
           l.field_b = param8;
           vc.field_g = param6;
-          fa.field_p = param4;
+          DelayedInboundPacket.field_p = param4;
           if (param0 < 39) {
             byte[] var10 = (byte[]) null;
             DualLinkDeque.computeCrc32Prefix(7, (byte[]) null, -15);
@@ -215,7 +215,7 @@ final class DualLinkDeque implements Iterable {
     }
 
     static {
-        field_c = new th();
+        field_c = new LoginHandshakeStage();
         field_a = new wb();
     }
 }

@@ -71,7 +71,7 @@ abstract class ObjectCacheEntry extends DualLinkNode {
             if (param2) {
               return true;
             }
-            if (dk.a(param3.currentSprite(640), (int)param3.x, (int)param3.y, param0.currentSprite(640), (int)param0.x, (int)param0.y)) {
+            if (SpriteCollision.hasNontransparentPixelOverlap(param3.currentSprite(640), (int)param3.x, (int)param3.y, param0.currentSprite(640), (int)param0.x, (int)param0.y)) {
               return true;
             }
           }

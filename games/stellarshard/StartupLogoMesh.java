@@ -409,10 +409,10 @@ final class StartupLogoMesh {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        fd var5_ref = null;
-        fd var6 = null;
+        PrimaryContactEntry var5_ref = null;
+        PrimaryContactEntry var6 = null;
         String var6_ref = null;
-        fd var7 = null;
+        PrimaryContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -445,7 +445,7 @@ final class StartupLogoMesh {
               }
             }
             if (null == var5_ref) {
-              var5_ref = new fd();
+              var5_ref = new PrimaryContactEntry();
               GameApplet.field_n.a(var5_ref, (long)var7_ref.hashCode(), 1);
               fieldTemp$1 = stellarshard.field_T;
               stellarshard.field_T = stellarshard.field_T + 1;
@@ -501,7 +501,7 @@ final class StartupLogoMesh {
             }
           }
           if (null == var6) {
-            var6 = new fd();
+            var6 = new PrimaryContactEntry();
             GameApplet.field_k.a(var6, (long)Base37LoginCredentials.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), false).hashCode(), 1);
             fieldTemp$0 = ProxySocketConnector.field_i;
             ProxySocketConnector.field_i = ProxySocketConnector.field_i + 1;
@@ -514,7 +514,7 @@ final class StartupLogoMesh {
           var6.field_pb = (String) (var3Lifetime1);
           var6.field_rb = var4_ref_StringLifetime1;
           var6.unlink(param0 ^ 16);
-          var7 = (fd) (FlightControlTextAndShipSprites.field_c.beginForward(param0 - 95));
+          var7 = (PrimaryContactEntry) (FlightControlTextAndShipSprites.field_c.beginForward(param0 - 95));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
@@ -524,7 +524,7 @@ final class StartupLogoMesh {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (stackIn_54_0)) {
-                var7 = (fd) (FlightControlTextAndShipSprites.field_c.nextForward((byte) -35));
+                var7 = (PrimaryContactEntry) (FlightControlTextAndShipSprites.field_c.nextForward((byte) -35));
                 continue;
               }
             }

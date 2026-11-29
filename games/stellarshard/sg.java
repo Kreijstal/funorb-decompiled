@@ -33,19 +33,19 @@ final class sg {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -9 / ((-76 - param0) / 46);
-          if (dj.field_a == DiskArchiveRequest.field_E) {
+          if (AccountUiStep.field_a == DiskArchiveRequest.field_E) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
           if (ta.field_m == DiskArchiveRequest.field_E &&
             param1.equals(SoundCache.field_c)) {
             DiskArchiveRequest.field_E = ok.field_a;
-            stackIn_9_0 = ed.field_d;
+            stackIn_9_0 = NineSliceRenderer.field_d;
             return stackIn_9_0;
           }
-          DiskArchiveRequest.field_E = dj.field_a;
+          DiskArchiveRequest.field_E = AccountUiStep.field_a;
           SoundCache.field_c = param1;
-          ed.field_d = null;
+          NineSliceRenderer.field_d = null;
           stackIn_7_0 = null;
           return (AccountServiceResult) (stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -94,7 +94,7 @@ final class sg {
             TextLineMetrics.field_f = param13;
             ue.field_d = param10;
             h.field_d = param3;
-            df.field_j = param2;
+            SliderRenderer.field_j = param2;
             od.field_z = param8;
             LabeledWidgetContainer.field_E = param5;
             ByteStorage.field_b = param11;
@@ -106,7 +106,7 @@ final class sg {
               return;
             }
             try {
-              e.field_a = new BufferedRandomAccessFile(il.field_v.field_e, 64, 0);
+              TooltipState.field_a = new BufferedRandomAccessFile(il.field_v.field_e, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

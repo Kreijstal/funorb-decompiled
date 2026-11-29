@@ -85,15 +85,15 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var7 = 0;
         String var8 = null;
         try {
-          dj.field_b[0] = ValidatedTextField.field_P.nextInt();
-          dj.field_b[1] = ValidatedTextField.field_P.nextInt();
-          dj.field_b[3] = (int)ob.field_a;
+          AccountUiStep.field_b[0] = ValidatedTextField.field_P.nextInt();
+          AccountUiStep.field_b[1] = ValidatedTextField.field_P.nextInt();
+          AccountUiStep.field_b[3] = (int)ob.field_a;
           AccountRequestState.field_c.position = 0;
-          dj.field_b[2] = (int)(ob.field_a >> 32);
-          AccountRequestState.field_c.writeInt(0, dj.field_b[0]);
-          AccountRequestState.field_c.writeInt(0, dj.field_b[1]);
-          AccountRequestState.field_c.writeInt(0, dj.field_b[2]);
-          AccountRequestState.field_c.writeInt(0, dj.field_b[3]);
+          AccountUiStep.field_b[2] = (int)(ob.field_a >> 32);
+          AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[0]);
+          AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[1]);
+          AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[2]);
+          AccountRequestState.field_c.writeInt(0, AccountUiStep.field_b[3]);
           LocalizedTextAndPacketSupport.writeClientRandomSeed(AccountRequestState.field_c, -23074);
           AccountRequestState.field_c.writeShort(param3, -113);
           param2.writeCredentials(95, AccountRequestState.field_c);
@@ -213,7 +213,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var36 = null;
         var13 = stellarshard.field_B;
         var6 = this.field_R.getValidationStatus(-28036);
-        if (var6 == eh.field_c) {
+        if (var6 == HighscoreResponseHandler.field_c) {
           var17 = ModalDialog.field_D;
           if (!var17.equals(this.field_m)) {
             this.field_m = var17;
@@ -224,7 +224,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var41 = (TextWidgetRenderer) ((Object) this.field_u);
           var9 = this.field_w + param3;
           var10 = var41.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var41.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
-          if (eh.field_c != var6 &&
+          if (HighscoreResponseHandler.field_c != var6 &&
             var6 != TextLayout.field_d) {
             if (var6 == qj.field_c) {
               var21 = DualLinkNode.field_p[2];
@@ -274,7 +274,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var42 = (TextWidgetRenderer) ((Object) this.field_u);
           var9Lifetime1 = this.field_w + param3;
           var10Lifetime1 = var42.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var42.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
-          if (eh.field_c != var6 &&
+          if (HighscoreResponseHandler.field_c != var6 &&
             var6 != TextLayout.field_d) {
             if (var6 == qj.field_c) {
               var26 = DualLinkNode.field_p[2];
@@ -326,7 +326,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var43 = (TextWidgetRenderer) ((Object) this.field_u);
           var9Lifetime2 = this.field_w + param3;
           var10Lifetime2 = var43.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var43.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
-          if (eh.field_c != var6Lifetime1 &&
+          if (HighscoreResponseHandler.field_c != var6Lifetime1 &&
             var6Lifetime1 != TextLayout.field_d) {
             if (var6Lifetime1 == qj.field_c) {
               var31 = DualLinkNode.field_p[2];
@@ -373,7 +373,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var44 = (TextWidgetRenderer) ((Object) this.field_u);
           var9Lifetime3 = this.field_w + param3;
           var10Lifetime3 = var44.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var44.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
-          if (eh.field_c != var6Lifetime2 &&
+          if (HighscoreResponseHandler.field_c != var6Lifetime2 &&
             var6Lifetime2 != TextLayout.field_d) {
             if (var6Lifetime2 == qj.field_c) {
               var35 = DualLinkNode.field_p[2];
@@ -417,7 +417,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var45 = (TextWidgetRenderer) ((Object) this.field_u);
         var9Lifetime4 = this.field_w + param3;
         var10Lifetime4 = var45.getTextOriginY((byte) 117, (UiWidget) (this), param2) + (var45.getTextLayout((UiWidget) (this), (byte) 111).getLayoutHeight(17201) >> 1);
-        if (eh.field_c == var6Lifetime3) {
+        if (HighscoreResponseHandler.field_c == var6Lifetime3) {
           var38 = DualLinkNode.field_p[0];
           var11Lifetime4 = var38.field_w << 1;
           var12Lifetime4 = var38.field_x << 1;

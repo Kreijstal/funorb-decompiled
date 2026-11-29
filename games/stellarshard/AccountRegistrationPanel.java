@@ -406,7 +406,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_D = new nd("", (WidgetEventListener) null, var1 != 0);
         this.field_I = new InteractiveWidget(ta.field_k, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(ProxySocketConnector.field_h, (WidgetEventListener) null);
-        this.field_N.field_x = fc.field_d;
+        this.field_N.field_x = IndexedSpriteLoader.field_d;
         this.field_H.field_x = fk.field_r;
         this.field_K.field_x = MenuRowController.field_m;
         this.field_G.field_x = ClientException.field_d;
@@ -420,7 +420,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_B.setFieldValidator((byte) -2, new MatchingFieldValidator(this.field_B, this.field_G));
         this.field_C.setFieldValidator((byte) -2, new AgeValidator(this.field_C));
         this.field_I.field_E = false;
-        this.field_I.field_u = (WidgetRenderer) ((Object) new b());
+        this.field_I.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
         this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
         this.field_N.field_u = (WidgetRenderer) ((Object) new vg(10000536));
         vg dupTemp$0 = new vg(10000536);
@@ -435,11 +435,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, LocalizedTextAndPacketSupport.field_a, this.field_K, 170, 20, -2) + 5);
-        var3 = var3 + this.addLabeledField(-31909, th.field_b, this.field_G, var3, 170);
+        var3 = var3 + this.addLabeledField(-31909, LoginHandshakeStage.field_b, this.field_G, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, u.field_l, ta.field_l) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, si.field_I));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(-17073, var3, this.field_C, vd.field_c, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, de.field_c, 11579568, nf.field_o);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, RankingRowSorter.field_c, 11579568, nf.field_o);
         this.addChild(4, var4);
         var3 = var3 + var4.field_t;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(si.field_V, 0, 0, 0, 0, 16777215, -1, 0, 0, si.field_V.field_N, -1, 2147483647, true);
@@ -552,7 +552,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (qj.field_c == var4) {
             return false;
           }
-          if (var4 == eh.field_c) {
+          if (var4 == HighscoreResponseHandler.field_c) {
             return false;
           }
           if (var4 != sf.field_a) {

@@ -17,7 +17,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (350L + this.field_c <= ih.correctedCurrentTimeMillis((byte) -98)) {
           return this.evaluateValidationStatus((byte) -119);
         }
-        return eh.field_c;
+        return HighscoreResponseHandler.field_c;
     }
 
     abstract String evaluateValidationMessage(byte param0);
@@ -109,7 +109,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         try {
           var4 = (fk) (MenuRowController.field_c.beginForward(-88));
           while (var4 != null) {
-            th.a(param0, var4, 1);
+            LoginHandshakeStage.writeAchievementUnlockPacket(param0, var4, 1);
             var4 = (fk) (MenuRowController.field_c.nextForward((byte) 106));
           }
           if (param1 < 30) {

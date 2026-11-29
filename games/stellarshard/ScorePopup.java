@@ -174,7 +174,7 @@ final class ScorePopup {
             var4 = CipheredBitPacketBuffer.field_x;
           }
           if (this.value == -11) {
-            var4 = fc.field_c;
+            var4 = IndexedSpriteLoader.field_c;
           }
           if (this.value == -12) {
             var4 = ClientException.field_e;

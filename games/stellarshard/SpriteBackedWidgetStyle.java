@@ -278,7 +278,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          ed.a(param3 - 6315, param4 + param2.field_w, param0 + param2.field_k, this.field_d, param2.field_p, param2.field_t);
+          NineSliceRenderer.drawNineSliceFrame(param3 - 6315, param4 + param2.field_w, param0 + param2.field_k, this.field_d, param2.field_p, param2.field_t);
           if (this.field_b != null) {
             var6_int = param4 + param2.field_w + this.field_i;
             if (param1.field_h == 1) {

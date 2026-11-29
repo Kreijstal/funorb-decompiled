@@ -165,7 +165,7 @@ final class WidgetThemeAndTooltipStyle {
 
     final static void initializeAccountInterface(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3, byte param4) {
         try {
-          SecondaryNodeQueue.field_f = de.a("", -47);
+          SecondaryNodeQueue.field_f = RankingRowSorter.createAccountNameValidationResult("", -47);
           SecondaryNodeQueue.field_f.setValidationResponse(false, true);
           BufferedSocket.a(param0, param2, param1, (byte) -108);
           int var5_int = 37 % ((param4 + 36) / 42);
@@ -219,7 +219,7 @@ final class WidgetThemeAndTooltipStyle {
         StatefulSpriteWidgetRenderer var6 = null;
         StatefulSpriteWidgetRenderer var7 = null;
         hh discarded$0 = null;
-        df discarded$1 = null;
+        SliderRenderer discarded$1 = null;
         StatefulSpriteWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -268,9 +268,9 @@ final class WidgetThemeAndTooltipStyle {
           var7.field_h = 0;
           var7.setFrameSpritesForAllStates(-74, he.a((byte) -121, 8947848));
           var7.createStateStyle((byte) 120, 1).setFrameSprites((byte) 89, he.a((byte) -120, 11184810)).setTextColor(-1, 2236962);
-          this.field_j = (WidgetRenderer) ((Object) new bb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_j = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new hh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new df(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulSpriteWidgetRenderer();
           var17.copyStyleTo(var8, (byte) -34);
           var8.createStateStyle((byte) -104, 0).setFrameSprites((byte) 108, cj.a(10066329, 7829367, 15658734, -17768)).setTextColor(-1, 1118481).setTextShadow(false, -1);

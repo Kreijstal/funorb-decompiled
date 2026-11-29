@@ -100,7 +100,7 @@ final class IntHashTable {
     final static boolean isMainUiReady(int param0) {
         if (param0 != 25424) {
           IntHashTable.queueProgressSubmission(-81, 22, (byte) -98, 70, -85, -21, -31, 59);
-          if (10 > eg.field_d) {
+          if (10 > RankingRequestState.field_d) {
             return false;
           }
           if (DiskCacheWorker.field_f >= 13) {
@@ -108,7 +108,7 @@ final class IntHashTable {
           }
           return false;
         }
-        if (10 > eg.field_d) {
+        if (10 > RankingRequestState.field_d) {
           return false;
         }
         if (DiskCacheWorker.field_f >= 13) {

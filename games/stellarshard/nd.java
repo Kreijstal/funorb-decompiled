@@ -214,10 +214,10 @@ final class nd extends InteractiveWidget {
 
     final static void g(int param0) {
         try {
-          if (null != e.field_a) {
+          if (null != TooltipState.field_a) {
             try {
-              e.field_a.seek(0L, 0);
-              e.field_a.write(24, EditableTextField.field_N.position, -1, EditableTextField.field_N.payload);
+              TooltipState.field_a.seek(0L, 0);
+              TooltipState.field_a.write(24, EditableTextField.field_N.position, -1, EditableTextField.field_N.payload);
             } catch (Exception exception) {
             }
           }

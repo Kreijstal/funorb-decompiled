@@ -70,7 +70,7 @@ final class wh {
     }
 
     final static String a(byte param0) {
-        if (IndexedSpriteState.field_l == dj.field_a) {
+        if (IndexedSpriteState.field_l == AccountUiStep.field_a) {
           return kc.field_c;
         }
         if (param0 < 79) {

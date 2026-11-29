@@ -58,7 +58,7 @@ final class il extends vg {
     final static boolean e(int param0) {
         if (param0 != 32525) {
           field_x = (String) null;
-          if (eg.field_d < 10) {
+          if (RankingRequestState.field_d < 10) {
             return false;
           }
           if (!cg.field_a) {
@@ -66,7 +66,7 @@ final class il extends vg {
           }
           return false;
         }
-        if (eg.field_d < 10) {
+        if (RankingRequestState.field_d < 10) {
           return false;
         }
         if (!cg.field_a) {

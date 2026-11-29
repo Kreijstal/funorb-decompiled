@@ -117,7 +117,7 @@ final class rl {
             NetworkArchiveRequest.drawStartupProgressBar(ValidationStatusWidget.h(-1064120735), 2, PcmOutputWorker.field_a, FullscreenStatusDialog.l(50), var3_int != 0);
           } else {
             if (gh.b((byte) 105)) {
-              if (eg.field_d == 0) {
+              if (RankingRequestState.field_d == 0) {
                 vc.a((byte) -121, param2, false);
                 RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -24);
               } else {

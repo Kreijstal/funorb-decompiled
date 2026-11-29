@@ -61,7 +61,7 @@ final class hj {
 
     final static void a(int param0, int param1, int param2) {
         ArchiveIndex.field_d = ArchiveIndex.field_d + param1;
-        lg.field_f = lg.field_f + ed.field_b * param1;
+        lg.field_f = lg.field_f + NineSliceRenderer.field_b * param1;
         int var3 = param2 << param1;
         if ((var3 & ScorePopup.field_d) != 0) {
           return;
@@ -69,14 +69,14 @@ final class hj {
         ScorePopup.field_d = ScorePopup.field_d | var3;
         ProxyAuthenticationRequiredException.field_a = ProxyAuthenticationRequiredException.field_a | var3;
         EmailLoginCredentials.field_i.addLast(-46, new jf(param1));
-        if (e.field_c) {
+        if (TooltipState.field_c) {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          ue.field_c.addLast(-47, new kl(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, ed.field_b));
+          ue.field_c.addLast(-47, new kl(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
           return;
         }
-        IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, ed.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
+        IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, NineSliceRenderer.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
     }
 
     public static void clearStaticReferences(int param0) {

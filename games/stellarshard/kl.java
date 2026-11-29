@@ -72,8 +72,8 @@ final class kl extends IntrusiveNode {
             var6 = stellarshard.field_L[var3];
             if (2 == NetworkGameClient.field_s &&
               var2 == 1) {
-              if (RichTextLayout.field_g.length < bb.field_k.length) {
-                stackIn_19_0 = bb.field_k.length;
+              if (RichTextLayout.field_g.length < CheckboxRenderer.field_k.length) {
+                stackIn_19_0 = CheckboxRenderer.field_k.length;
               } else {
                 stackIn_19_0 = RichTextLayout.field_g.length;
               }

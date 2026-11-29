@@ -142,7 +142,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     final static li[] e(byte param0) {
         if (param0 == 33) {
-          return new li[]{LoginCredentialKind.field_a, de.field_d, il.field_u, WidgetContainer.field_z, WidgetContainer.field_A, ok.field_c, bb.field_m, FullscreenFocusCanvas.field_b, kf.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, tf.field_b};
+          return new li[]{LoginCredentialKind.field_a, RankingRowSorter.field_d, il.field_u, WidgetContainer.field_z, WidgetContainer.field_A, ok.field_c, CheckboxRenderer.field_m, FullscreenFocusCanvas.field_b, kf.field_a, ConfirmedEmailAvailabilityValidator.field_n, ModalDialog.field_C, DualLinkDequeIterator.field_f, MouseHandler.field_c, tf.field_b};
         }
         return (li[]) null;
     }
@@ -234,7 +234,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_20_0 = k.field_e;
             return stackIn_20_0;
           }
-          if (NetworkGameClient.a(var6, -85, var4)) {
+          if (NetworkGameClient.containsTextOrReverse(var6, -85, var4)) {
             stackIn_23_0 = DialogMessagePane.field_D;
             return stackIn_23_0;
           }

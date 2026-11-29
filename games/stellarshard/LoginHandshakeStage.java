@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th {
+final class LoginHandshakeStage {
     static int[] field_a;
     static String field_b;
 
-    final boolean b(int param0) {
+    final boolean isAtOrPastLoginReply(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 48) {
           field_b = (String) null;
@@ -14,11 +14,11 @@ final class th {
         return stackIn_8_0;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void showLoginPanel(boolean param0, boolean param1, int param2) {
         String var4 = (String) null;
         IterableNodeHashTable.a(param1, -1, (String) null, param0);
         if (param2 != 4) {
-          th.a(false, true, -6);
+          LoginHandshakeStage.showLoginPanel(false, true, -6);
         }
     }
 
@@ -105,17 +105,17 @@ final class th {
         }
     }
 
-    final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
+    final static void configureOverlayFonts(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           pe.field_c = param1;
           AccountRegistrationPanel.field_E = param0;
           if (param3 >= -99) {
             CharSequence var5 = (CharSequence) null;
-            th.canParseIntInRadix(-70, false, 43, (CharSequence) null);
+            LoginHandshakeStage.canParseIntInRadix(-70, false, 43, (CharSequence) null);
           }
           IntrusiveNode.field_d = param2;
           ArchiveRequest.a(SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_b / 2, -116);
-          GameEntity.a(param0.field_x, -29770, param1.field_r + param1.field_x, param1.field_x, param0.field_r + param0.field_x);
+          GameEntity.setOverlayFontMetrics(param0.field_x, -29770, param1.field_r + param1.field_x, param1.field_x, param0.field_r + param0.field_x);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "th.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -133,7 +133,7 @@ final class th {
         }
     }
 
-    final static void a(int param0, fk param1, int param2) {
+    final static void writeAchievementUnlockPacket(int param0, fk param1, int param2) {
         CipheredBitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -155,7 +155,7 @@ final class th {
         }
     }
 
-    final static void a(byte param0) {
+    final static void buildStartupLogoGlowSprite(byte param0) {
         Sprite var1 = null;
         Sprite var3 = null;
         int var4 = 0;

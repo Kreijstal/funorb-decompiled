@@ -17,7 +17,7 @@ final class ArchiveIndex {
     int[][] field_b;
     int field_r;
     private int[] field_i;
-    static th field_n;
+    static LoginHandshakeStage field_n;
     int[] field_g;
     static volatile boolean field_f;
     static int field_d;
@@ -291,7 +291,7 @@ final class ArchiveIndex {
     }
 
     static {
-        field_n = new th();
+        field_n = new LoginHandshakeStage();
         field_d = 1;
         field_f = true;
     }

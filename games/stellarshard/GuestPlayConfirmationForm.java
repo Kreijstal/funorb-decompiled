@@ -42,7 +42,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_D = new InteractiveWidget(SoundCache.field_g, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(ProxySocketConnector.field_h, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(IndexedSpriteState.field_c, (WidgetEventListener) null);
-        b var1 = new b();
+        SpriteButtonRenderer var1 = new SpriteButtonRenderer();
         this.field_D.field_u = (WidgetRenderer) ((Object) var1);
         this.field_F.field_u = (WidgetRenderer) ((Object) var1);
         this.field_I.field_u = (WidgetRenderer) ((Object) var1);
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         int var5 = param3 + this.field_w;
         int var6 = param2 + this.field_k;
-        si.field_V.drawParagraph(e.field_b, 20 + var5, 20 + var6, -40 + this.field_p, this.field_t - 50, 16777215, -1, 1, 0, si.field_V.field_N);
+        si.field_V.drawParagraph(TooltipState.field_b, 20 + var5, 20 + var6, -40 + this.field_p, this.field_t - 50, 16777215, -1, 1, 0, si.field_V.field_N);
         super.drawWidget(param0, param1, param2, param3);
     }
 

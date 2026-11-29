@@ -3,7 +3,7 @@
  */
 final class AccountNameAvailabilityValidator extends TextFieldValidator {
     private boolean nameAvailable;
-    static th field_m;
+    static LoginHandshakeStage field_m;
     static String field_l;
     static int[] field_n;
     private String checkedName;
@@ -105,7 +105,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_l = null;
         field_n = null;
         if (param0) {
-          field_m = (th) null;
+          field_m = (LoginHandshakeStage) null;
         }
     }
 
@@ -220,7 +220,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     }
 
     static {
-        field_m = new th();
+        field_m = new LoginHandshakeStage();
         field_l = "This password is part of your Player Name, and would be easy to guess";
     }
 }

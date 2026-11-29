@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class TooltipState {
     static BufferedRandomAccessFile field_a;
     static wh[] field_d;
     static String field_b;
@@ -10,9 +10,9 @@ final class e {
     static boolean field_c;
     static int field_e;
 
-    final static String b(int param0) {
+    final static String getVisibleTooltip(int param0) {
         if (param0 != -1) {
-          e.b(31);
+          TooltipState.getVisibleTooltip(31);
           if (wk.field_c) {
             return null;
           }

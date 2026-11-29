@@ -11,8 +11,8 @@ final class IntrusiveNodeHashTable {
     final static void a(int param0, int param1, int param2, int param3) {
         lg.field_b = param3;
         if (param0 != 11130) {
-          fd var5 = (fd) null;
-          IntrusiveNodeHashTable.a((fd) null, -29, (fd) null);
+          PrimaryContactEntry var5 = (PrimaryContactEntry) null;
+          IntrusiveNodeHashTable.a((PrimaryContactEntry) null, -29, (PrimaryContactEntry) null);
         }
         NameSuggestionsPanel.field_G = param1;
         kl.field_k = param2;
@@ -36,11 +36,11 @@ final class IntrusiveNodeHashTable {
         return null;
     }
 
-    final static boolean a(fd param0, int param1, fd param2) {
+    final static boolean a(PrimaryContactEntry param0, int param1, PrimaryContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
-        fd var5 = null;
+        PrimaryContactEntry var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -58,8 +58,8 @@ final class IntrusiveNodeHashTable {
             var3_int -= 200;
           }
           if (param1 != 200) {
-            var5 = (fd) null;
-            IntrusiveNodeHashTable.a((fd) null, 15, (fd) null);
+            var5 = (PrimaryContactEntry) null;
+            IntrusiveNodeHashTable.a((PrimaryContactEntry) null, 15, (PrimaryContactEntry) null);
           }
           if (uf.field_f != param0.field_pb) {
             if (param0.field_pb == null) {
@@ -147,7 +147,7 @@ final class IntrusiveNodeHashTable {
           var4 = new wh[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!ImageProducerRasterBuffer.a(param0, (byte) -77)) {
-              var6 = param0.readBits(eh.a(var5 - 1, (byte) -109), param1 ^ -9);
+              var6 = param0.readBits(HighscoreResponseHandler.signedBitLength(var5 - 1, (byte) -109), param1 ^ -9);
               var4[var5] = var4[var6];
             } else {
               var6_ref_wh = new wh();

@@ -229,10 +229,10 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static LoginIdentifier g(byte param0) {
         if (param0 == 118) {
-          return new LoginIdentifier(NetworkGameClient.j(5), IntHashTable.shouldIncludeLoginIdentifier(18596));
+          return new LoginIdentifier(NetworkGameClient.getPendingAccountIdentifier(5), IntHashTable.shouldIncludeLoginIdentifier(18596));
         }
         field_K = 94;
-        return new LoginIdentifier(NetworkGameClient.j(5), IntHashTable.shouldIncludeLoginIdentifier(18596));
+        return new LoginIdentifier(NetworkGameClient.getPendingAccountIdentifier(5), IntHashTable.shouldIncludeLoginIdentifier(18596));
     }
 
     static {

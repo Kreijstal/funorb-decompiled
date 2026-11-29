@@ -44,11 +44,11 @@ final class cg {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          th.a(param8, param19, param17, -128);
+          LoginHandshakeStage.configureOverlayFonts(param8, param19, param17, -128);
           if (param9 != 45) {
             return;
           }
-          GameEntity.a(param4, -29770, param10, param12, param5);
+          GameEntity.setOverlayFontMetrics(param4, -29770, param10, param12, param5);
           ArchiveRequest.a(param0, param3, -126);
           NetworkArchiveRequest.a(14835, param13, param20, param11, param2, param7);
           ViewportSizingController.configurePanelFrame(param16, param6, param1, -100);

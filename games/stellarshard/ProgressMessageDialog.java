@@ -82,7 +82,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               if (param1 != 6) {
                 if (param1 == 9) {
-                  var6.addListenerButton((WidgetEventListener) (this), eg.field_c, (byte) 72);
+                  var6.addListenerButton((WidgetEventListener) (this), RankingRequestState.field_c, (byte) 72);
                 }
               } else {
                 var6.addActionButton(param2 - 31882, 9, DisplayMode.field_d);
@@ -254,15 +254,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         return td.a((byte) -103);
     }
 
-    final static fd a(boolean param0, String param1) {
+    final static PrimaryContactEntry a(boolean param0, String param1) {
         String var2 = null;
-        fd var3 = null;
+        PrimaryContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_9_0 = null;
-        fd stackIn_19_0 = null;
+        PrimaryContactEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -281,14 +281,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (0 == param1.length()) {
             stackIn_9_0 = null;
-            return (fd) (stackIn_9_0);
+            return (PrimaryContactEntry) (stackIn_9_0);
           }
           var6 = (CharSequence) ((Object) param1);
           var2 = Base37LoginCredentials.normalizeAccountName(var6, false);
           if (var2 == null) {
             return null;
           }
-          var3 = (fd) (GameApplet.field_k.a((long)var2.hashCode(), -119));
+          var3 = (PrimaryContactEntry) (GameApplet.field_k.a((long)var2.hashCode(), -119));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
             var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
@@ -296,7 +296,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (fd) (GameApplet.field_k.a(true));
+            var3 = (PrimaryContactEntry) (GameApplet.field_k.a(true));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

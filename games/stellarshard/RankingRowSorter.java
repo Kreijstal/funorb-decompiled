@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de {
+final class RankingRowSorter {
     static BitmapFont field_c;
     static li field_d;
-    static th field_a;
+    static LoginHandshakeStage field_a;
     static int[] field_b;
 
     public static void clearStaticReferences(int param0) {
         field_c = null;
         field_b = null;
         if (param0 != 4) {
-          de.clearStaticReferences(57);
+          RankingRowSorter.clearStaticReferences(57);
         }
         field_a = null;
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -70,8 +70,8 @@ final class de {
                 fj.field_b[incrementValue$0] = var12;
               }
             }
-            de.a(param0, param1 ^ 0, var9, var8, param4, param5, param6);
-            de.a(var8, param1 + 0, param2, param3, param4, param5, var10);
+            RankingRowSorter.sortRankingRowRange(param0, param1 ^ 0, var9, var8, param4, param5, param6);
+            RankingRowSorter.sortRankingRowRange(var8, param1 + 0, param2, param3, param4, param5, var10);
             return;
           }
           for (var7_intLifetime1 = param3 - 1; var7_intLifetime1 > param0; var7_intLifetime1--) {
@@ -92,7 +92,7 @@ final class de {
         }
     }
 
-    final static AccountNameValidationResult a(String param0, int param1) {
+    final static AccountNameValidationResult createAccountNameValidationResult(String param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
         AccountNameValidationResult stackIn_3_0 = null;
@@ -103,7 +103,7 @@ final class de {
         try {
           if (param1 >= -16) {
             var3 = (String) null;
-            de.a((String) null, 4);
+            RankingRowSorter.createAccountNameValidationResult((String) null, 4);
           }
           stackIn_3_0 = new AccountNameValidationResult(param0);
           return stackIn_3_0;
@@ -123,7 +123,7 @@ final class de {
 
     static {
         field_d = new li(1, 2, 2, 0);
-        field_a = new th();
+        field_a = new LoginHandshakeStage();
         field_b = new int[4];
     }
 }

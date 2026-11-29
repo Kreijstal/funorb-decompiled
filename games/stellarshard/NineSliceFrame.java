@@ -33,8 +33,8 @@ final class NineSliceFrame {
             return stackIn_6_0;
           }
           var2_int = -1;
-          if (null != ed.field_a) {
-            var2_int = ed.field_a.length;
+          if (null != NineSliceRenderer.field_a) {
+            var2_int = NineSliceRenderer.field_a.length;
           } else {
             if (null != DraggableWidgetContainer.field_C) {
               var2_int = DraggableWidgetContainer.field_C.length;
@@ -44,14 +44,14 @@ final class NineSliceFrame {
             boolean decompiledFrameRemainder0 = true;
             if (CipheredBitPacketBuffer.field_w < cj.field_a) {
               CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w + 1;
-              if (cj.field_c < CipheredBitPacketBuffer.field_w && (ed.field_a == null ||
-                null == ed.field_a[nk.field_c])) {
+              if (cj.field_c < CipheredBitPacketBuffer.field_w && (NineSliceRenderer.field_a == null ||
+                null == NineSliceRenderer.field_a[nk.field_c])) {
                 CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (CipheredBitPacketBuffer.field_w >= cj.field_a &&
-                  ed.field_a[(1 + nk.field_c) % var2_int] == null) {
+                  NineSliceRenderer.field_a[(1 + nk.field_c) % var2_int] == null) {
                   CipheredBitPacketBuffer.field_w = CipheredBitPacketBuffer.field_w - 1;
                 }
               }
@@ -277,7 +277,7 @@ final class NineSliceFrame {
               if (NetworkGameClient.field_s != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, df.field_k);
+              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, SliderRenderer.field_k);
               var4 = var3_int + 3;
               stellarshard.field_L = new String[var4];
               RegistrationAgreementPane.field_J = new int[var4];
@@ -325,12 +325,12 @@ final class NineSliceFrame {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            bb.field_k = new String[var4];
-            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 0, bb.field_k, 0, var4);
+            CheckboxRenderer.field_k = new String[var4];
+            ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 0, CheckboxRenderer.field_k, 0, var4);
             IndexedSpriteState.field_g = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(WidgetThemeAndTooltipStyle.field_m, 1 + var4, IndexedSpriteState.field_g, 0, -var4 + (var3_int - 1));
-            if (RichTextLayout.field_g.length < bb.field_k.length) {
-              stackIn_50_0 = bb.field_k.length;
+            if (RichTextLayout.field_g.length < CheckboxRenderer.field_k.length) {
+              stackIn_50_0 = CheckboxRenderer.field_k.length;
             } else {
               stackIn_50_0 = RichTextLayout.field_g.length;
             }
@@ -361,8 +361,8 @@ final class NineSliceFrame {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_60_0 = stellarshard.field_L;
               stackIn_60_1 = var8Lifetime2 + 6;
-              if (-var5 + (bb.field_k.length + var8Lifetime2) >= 0) {
-                stackIn_61_2 = bb.field_k[-var5 + bb.field_k.length + var8Lifetime2];
+              if (-var5 + (CheckboxRenderer.field_k.length + var8Lifetime2) >= 0) {
+                stackIn_61_2 = CheckboxRenderer.field_k[-var5 + CheckboxRenderer.field_k.length + var8Lifetime2];
               } else {
                 stackIn_61_2 = "";
               }
@@ -424,7 +424,7 @@ final class NineSliceFrame {
             }
             fl.field_a = stackIn_110_0 + stackIn_111_1;
           }
-          RichTextWidget.field_F = -(fl.field_a >> 1) + eh.field_g;
+          RichTextWidget.field_F = -(fl.field_a >> 1) + HighscoreResponseHandler.field_g;
           ProjectileAndImpactEffect.field_o = new int[stellarshard.field_L.length][];
           var4Lifetime3 = param2;
           var5Lifetime3 = RichTextWidget.field_F;
@@ -462,7 +462,7 @@ final class NineSliceFrame {
         if (!param0) {
           field_b = false;
         }
-        ed.a(-6313, param4, param3, this.field_c, param1, param2);
+        NineSliceRenderer.drawNineSliceFrame(-6313, param4, param3, this.field_c, param1, param2);
     }
 
     final static int getStartupLogoLeadInMillis(int param0) {

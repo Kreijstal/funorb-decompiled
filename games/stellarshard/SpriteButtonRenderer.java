@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b extends DefaultTextWidgetRenderer {
+final class SpriteButtonRenderer extends DefaultTextWidgetRenderer {
     static int field_t;
     static boolean field_v;
     private int field_r;
@@ -10,7 +10,7 @@ final class b extends DefaultTextWidgetRenderer {
     private Sprite[] field_s;
     static ResourceArchive field_u;
 
-    final static IndexedSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
@@ -22,7 +22,7 @@ final class b extends DefaultTextWidgetRenderer {
         try {
           var4_int = -9 / ((param0 + 59) / 44);
           if (ProxyAuthenticationRequiredException.a(param3, (byte) -5, param2, param1)) {
-            stackIn_4_0 = NetworkGameClient.g(1851);
+            stackIn_4_0 = NetworkGameClient.buildDecodedIndexedSpriteFrames(1851);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;
@@ -41,7 +41,7 @@ final class b extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, byte param1) {
         if (param1 == -123) {
           if (Character.isISOControl(param0)) {
             return false;
@@ -86,7 +86,7 @@ final class b extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(String param0, byte param1, long param2, String param3, java.applet.Applet param4) {
+    final static void writeBrowserCookie(String param0, byte param1, long param2, String param3, java.applet.Applet param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -119,7 +119,7 @@ final class b extends DefaultTextWidgetRenderer {
                 var7Lifetime4 = var9 + "; Expires=" + od.formatCookieExpiryDate(10, param2 * 1000L + ih.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + param2;
               }
               if (param1 != 38) {
-                b.a(58, 43);
+                SpriteButtonRenderer.recordCollectedComponent(58, 43);
               }
               JavaScriptBridge.evaluate(-13847, "document.cookie=\"" + var7Lifetime4 + "\"", param4);
               return;
@@ -159,42 +159,42 @@ final class b extends DefaultTextWidgetRenderer {
         }
     }
 
-    public b() {
+    public SpriteButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    final static void a(int param0, int param1) {
+    final static void recordCollectedComponent(int param0, int param1) {
         if (param0 == 0) {
-          e.field_e = 0;
+          TooltipState.field_e = 0;
           stellarshard.field_U[2] = stellarshard.field_U[2] + 1;
         }
         if (param0 == 1) {
-          e.field_e = 1;
+          TooltipState.field_e = 1;
           stellarshard.field_U[6] = stellarshard.field_U[6] + 1;
         }
         if (2 == param0) {
-          e.field_e = 2;
+          TooltipState.field_e = 2;
         }
         if (3 == param0) {
-          e.field_e = 3;
+          TooltipState.field_e = 3;
           stellarshard.field_U[7] = stellarshard.field_U[7] + 1;
         }
         if (param0 == 4) {
-          e.field_e = 4;
+          TooltipState.field_e = 4;
           stellarshard.field_U[14] = stellarshard.field_U[14] + 1;
         }
         if (param0 == 5) {
-          e.field_e = 5;
+          TooltipState.field_e = 5;
         }
         if (param0 == param1) {
-          e.field_e = 6;
+          TooltipState.field_e = 6;
         }
         if (param0 == 7) {
-          e.field_e = 7;
+          TooltipState.field_e = 7;
         }
     }
 
-    private b(int param0, int param1, int param2) {
+    private SpriteButtonRenderer(int param0, int param1, int param2) {
         this.field_a = DualLinkDequeIterator.field_c;
         this.field_r = param0;
         this.field_p = param2;

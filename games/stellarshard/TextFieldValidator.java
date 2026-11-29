@@ -132,7 +132,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         var4 = stellarshard.field_B;
         try {
           TriangleRasterizer.useRasterClip();
-          fc.field_e = 11;
+          IndexedSpriteLoader.field_e = 11;
           GrowableIntArray.field_g = new int[260];
           if (param0 != 25536) {
             field_e = (DraggableWidgetContainer) null;

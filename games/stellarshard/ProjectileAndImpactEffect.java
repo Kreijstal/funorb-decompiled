@@ -55,7 +55,7 @@ final class ProjectileAndImpactEffect {
             StripedProgressWidget.field_H != 2)) {
             var3 = DisplayMode.entities[var2];
             if (var3 != this.field_g &&
-              !var3.a((byte) -47)) {
+              !var3.isSpecialPickup((byte) -47)) {
               var4 = -var3.x + this.field_c;
               var6 = this.field_k - var3.y;
               if (0.0 != var4 ||
@@ -83,7 +83,7 @@ final class ProjectileAndImpactEffect {
                   var30 = new ProjectileAndImpactEffect(this);
                   var30.field_b = 0;
                   var30.field_f = 6;
-                  wk.field_b[eg.a(-101)] = var30;
+                  wk.field_b[RankingRequestState.findFreeParticleSlot(-101)] = var30;
                   this.field_a = (var12 * (var26Lifetime1 / var10) - var14) / (var12 * var12 / var10 + var10);
                   var3.velocityY = (var28Lifetime1 / var10 * var12 - var16) / (var12 * var12 / var10 + var10);
                   this.field_j = (-(this.field_a * var12) + var26Lifetime1) / var10;

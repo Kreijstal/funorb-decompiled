@@ -618,7 +618,7 @@ final class bf {
             bf.a((String) null, (byte) -24, (String) null, (ResourceArchive) null);
           }
           var5 = param3.getFileIdByName(var4_int, param0, (byte) -11);
-          stackIn_3_0 = b.a(-127, var5, var4_int, param3);
+          stackIn_3_0 = SpriteButtonRenderer.loadIndexedSpriteFramesById(-127, var5, var4_int, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

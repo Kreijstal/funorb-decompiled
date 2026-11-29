@@ -206,12 +206,12 @@ final class kf implements WidgetRenderer {
               stackIn_30_0 = -1;
             }
             var20 = stackIn_30_0;
-            if (e.field_d != null &&
+            if (TooltipState.field_d != null &&
               param6.field_c != null &&
               param6.field_c.length > var14Lifetime2 &&
               param6.field_c[var14Lifetime2] != -1 &&
-              param6.field_c[var14Lifetime2] < e.field_d.length) {
-              stackIn_37_0 = e.field_d[param6.field_c[var14Lifetime2]];
+              param6.field_c[var14Lifetime2] < TooltipState.field_d.length) {
+              stackIn_37_0 = TooltipState.field_d[param6.field_c[var14Lifetime2]];
             } else {
               stackIn_37_0 = null;
             }

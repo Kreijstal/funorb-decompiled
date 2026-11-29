@@ -39,7 +39,7 @@ final class td {
             stackIn_12_0 = 3;
             return stackIn_12_0;
           }
-          if (dj.field_a == DiskArchiveRequest.field_E) {
+          if (AccountUiStep.field_a == DiskArchiveRequest.field_E) {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
@@ -47,7 +47,7 @@ final class td {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (dj.field_a != IndexedSpriteState.field_l) {
+          if (AccountUiStep.field_a != IndexedSpriteState.field_l) {
             stackIn_23_0 = -1;
             return stackIn_23_0;
           }

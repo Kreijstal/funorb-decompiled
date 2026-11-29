@@ -37,7 +37,7 @@ abstract class LoginCredentials {
             return false;
           }
           for (var3_int = param1; var3_int < param2.length(); var3_int++) {
-            if (!b.a(param2.charAt(var3_int), (byte) -123)) {
+            if (!SpriteButtonRenderer.isAllowedAccountNameCharacter(param2.charAt(var3_int), (byte) -123)) {
               return false;
             }
           }

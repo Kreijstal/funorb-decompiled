@@ -12,14 +12,14 @@ final class ByteArrayPoolSupport {
         od.field_v.field_g = 0;
     }
 
-    final static fd findPrimaryContactByName(String param0, byte param1) {
+    final static PrimaryContactEntry findPrimaryContactByName(String param0, byte param1) {
         String var2 = null;
-        fd var3 = null;
+        PrimaryContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        fd stackIn_17_0 = null;
+        PrimaryContactEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -38,7 +38,7 @@ final class ByteArrayPoolSupport {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (fd) (GameApplet.field_n.a((long)var2.hashCode(), param1 - 18));
+          var3 = (PrimaryContactEntry) (GameApplet.field_n.a((long)var2.hashCode(), param1 - 18));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_rb);
             var4 = Base37LoginCredentials.normalizeAccountName(var7, false);
@@ -49,7 +49,7 @@ final class ByteArrayPoolSupport {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (fd) (GameApplet.field_n.a(true));
+            var3 = (PrimaryContactEntry) (GameApplet.field_n.a(true));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -127,7 +127,7 @@ final class ByteArrayPoolSupport {
         var1 = -125 / ((-2 - param0) / 47);
         if (DiskCacheWorker.field_f >= 20 &&
           IntHashTable.isMainUiReady(25424) && (!(EmailDomainLabelValidator.field_c > 0) ||
-          fa.a(-54))) {
+          DelayedInboundPacket.isLoginStartupAllowed(-54))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;
         }

@@ -4,7 +4,7 @@
 class vg extends DefaultTextWidgetRenderer {
     static long[] field_t;
     static String field_q;
-    static th field_p;
+    static LoginHandshakeStage field_p;
     static String field_s;
     static String field_r;
 
@@ -63,6 +63,6 @@ class vg extends DefaultTextWidgetRenderer {
         field_t = new long[32];
         field_q = "Return to game";
         field_s = "Last score: ";
-        field_p = new th();
+        field_p = new LoginHandshakeStage();
     }
 }

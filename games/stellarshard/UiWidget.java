@@ -578,7 +578,7 @@ class UiWidget extends IntrusiveNode {
           if (cg.field_a) {
             PcmResampler.field_d = true;
             FullscreenFocusCanvas.a(true, -844);
-            eg.field_d = 0;
+            RankingRequestState.field_d = 0;
             return;
           }
           throw new IllegalStateException();
@@ -586,7 +586,7 @@ class UiWidget extends IntrusiveNode {
         if (cg.field_a) {
           PcmResampler.field_d = true;
           FullscreenFocusCanvas.a(true, -844);
-          eg.field_d = 0;
+          RankingRequestState.field_d = 0;
           return;
         }
         throw new IllegalStateException();
@@ -715,7 +715,7 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var5 = e.b(-1);
+        var5 = TooltipState.getVisibleTooltip(-1);
         if (var5 == null) {
           return;
         }

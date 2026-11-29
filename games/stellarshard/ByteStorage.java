@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ByteStorage {
-    static th field_d;
+    static LoginHandshakeStage field_d;
     static IntrusiveDeque field_c;
     static int field_a;
     static int[] field_e;
@@ -10,13 +10,13 @@ abstract class ByteStorage {
 
     final static void a(java.awt.Canvas param0, int param1) {
         try {
-          if (11 == eg.field_d) {
+          if (11 == RankingRequestState.field_d) {
             StatefulSpriteWidgetRenderer.checkRendererInitializationGuard(1);
           }
           if (param1 >= -96) {
             field_a = 100;
           }
-          nb.a(b.field_v, RadialSelectorWidget.field_K, LoginIdentifier.field_i, (byte) -120);
+          nb.a(SpriteButtonRenderer.field_v, RadialSelectorWidget.field_K, LoginIdentifier.field_i, (byte) -120);
           RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -79);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -86,7 +86,7 @@ abstract class ByteStorage {
     }
 
     static {
-        field_d = new th();
+        field_d = new LoginHandshakeStage();
         field_e = new int[256];
         field_c = new IntrusiveDeque();
     }

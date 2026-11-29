@@ -97,14 +97,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(de.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, si.field_V.field_N, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, si.field_V.field_N, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(l.field_d, var1, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(sf.field_e, (WidgetEventListener) null);
-        this.field_G = new InteractiveWidget(bb.field_l, (WidgetEventListener) null);
-        this.field_E.field_x = fc.field_d;
+        this.field_G = new InteractiveWidget(CheckboxRenderer.field_l, (WidgetEventListener) null);
+        this.field_E.field_x = IndexedSpriteLoader.field_d;
         this.field_E.setFieldValidator((byte) -2, new AccountNameAvailabilityValidator(this.field_E));
         this.field_H.field_E = false;
-        this.field_H.field_u = (WidgetRenderer) ((Object) new b());
+        this.field_H.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
         this.field_G.field_u = (WidgetRenderer) ((Object) new ll());
         this.field_E.field_u = (WidgetRenderer) ((Object) new vg(10000536));
         int var3 = 20;

@@ -59,7 +59,7 @@ final class aa {
         try {
           var3 = "rvnadlm";
           var4 = -1L;
-          b.a(var3, (byte) 38, var4, var2, param0);
+          SpriteButtonRenderer.writeBrowserCookie(var3, (byte) 38, var4, var2, param0);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "aa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

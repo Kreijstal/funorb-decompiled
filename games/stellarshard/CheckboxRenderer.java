@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_r;
     private int field_j;
     private int field_p;
@@ -27,7 +27,7 @@ final class bb implements WidgetRenderer {
         field_l = null;
         field_k = null;
         if (param0) {
-          bb.clearStaticReferences(true);
+          CheckboxRenderer.clearStaticReferences(true);
           field_m = null;
           return;
         }
@@ -91,7 +91,7 @@ final class bb implements WidgetRenderer {
         }
     }
 
-    final static nf a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
+    final static nf queueAndSendHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
         nf var9 = null;
         RuntimeException var9_ref = null;
         nf stackIn_2_0 = null;
@@ -124,7 +124,7 @@ final class bb implements WidgetRenderer {
         }
     }
 
-    bb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_p = 1;
         this.field_n = 1;
         try {

@@ -22,13 +22,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == nb.field_K) {
               this.field_t = this.field_t + 10;
               var3 = wh.field_d;
-              if (GameApplet.b((byte) 124)) {
+              if (GameApplet.isAdaptiveCanvasResizeAvailable((byte) 124)) {
                 this.field_t = this.field_t + 20;
                 var3 = DraggableWidgetContainer.field_B;
               }
             } else {
               if (param1 == jj.field_k) {
-                var3 = df.field_k;
+                var3 = SliderRenderer.field_k;
                 this.field_t = this.field_t + 30;
               }
             }
@@ -38,7 +38,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_k = 50;
           var4.field_t = 80;
           var4.field_w = 0;
-          var4.field_u = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(de.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_u = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(4, var4);
           this.field_P = this.createCloseButton(-120, (WidgetEventListener) (this), td.field_a);
           return;
@@ -66,7 +66,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (DiskCacheWorker.field_f < 2) {
           return 0;
         }
-        if (bb.field_d == 0) {
+        if (CheckboxRenderer.field_d == 0) {
           if (!TextFieldValidator.field_i.ensureIndexLoaded((byte) -36)) {
             return 20;
           }
@@ -180,7 +180,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_u = (WidgetRenderer) ((Object) new b());
+          var4.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
           var5 = -6 + this.field_t;
           this.field_t = this.field_t + 38;
           var4.setBounds(-30 + this.field_p, 15, var5, 30, 23987);

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class NineSliceRenderer {
     static double field_c;
     static AccountServiceResult field_d;
     static Sprite[] field_a;
     static int field_b;
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, Sprite[] param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -90,26 +90,26 @@ final class ed {
               var19 = var8 * param5 / (var9 + var8) + param2;
               var18 = var8 * param5 / (var9 + var8) + param2;
             }
-            SoftwareRasterizer.saveClip(de.field_b);
+            SoftwareRasterizer.saveClip(RankingRowSorter.field_b);
             if (param3[0] != null) {
               SoftwareRasterizer.intersectClip(param1, param2, var16, var18);
               param3[0].draw(param1, param2);
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (param3[2] != null) {
               SoftwareRasterizer.intersectClip(var17, param2, var10, var18);
               param3[2].draw(var13, param2);
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (null != param3[6]) {
               SoftwareRasterizer.intersectClip(param1, var19, var16, var11);
               param3[6].draw(param1, var15);
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (null != param3[8]) {
               SoftwareRasterizer.intersectClip(var17, var19, var10, var11);
               param3[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (param3[1] != null &&
               param3[1].field_w != 0) {
@@ -117,7 +117,7 @@ final class ed {
               for (var20 = var12; var13 > var20; var20 = var20 + param3[1].field_w) {
                 param3[1].draw(var20, param2);
               }
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (null != param3[7] &&
               param3[7].field_w != 0) {
@@ -125,7 +125,7 @@ final class ed {
               for (var20Lifetime1 = var12; var13 > var20Lifetime1; var20Lifetime1 = var20Lifetime1 + param3[7].field_w) {
                 param3[7].draw(var20Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (null != param3[3] &&
               param3[3].field_x != 0) {
@@ -133,7 +133,7 @@ final class ed {
               for (var20Lifetime2 = var14; var20Lifetime2 < var15; var20Lifetime2 = var20Lifetime2 + param3[3].field_x) {
                 param3[3].draw(param1, var20Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (param3[5] != null &&
               param3[5].field_x != 0) {
@@ -141,7 +141,7 @@ final class ed {
               for (var20Lifetime3 = var14; var15 > var20Lifetime3; var20Lifetime3 = var20Lifetime3 + param3[5].field_x) {
                 param3[5].draw(var13, var20Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             if (param3[4] != null &&
               param3[4].field_w != 0) {
@@ -154,7 +154,7 @@ final class ed {
                   param3[4].draw(var21, var20Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(de.field_b);
+              SoftwareRasterizer.restoreClip(RankingRowSorter.field_b);
             }
             return;
           }

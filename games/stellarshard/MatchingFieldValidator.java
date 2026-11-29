@@ -125,7 +125,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             EmailLoginCredentials.field_e[var1_intLifetime2] = null;
           }
           gh.field_b = 0;
-          e.field_e = -1;
+          TooltipState.field_e = -1;
           StripedProgressWidget.field_H = 0;
           DualLinkDequeIterator.field_i = false;
         } catch (RuntimeException runtimeException) {

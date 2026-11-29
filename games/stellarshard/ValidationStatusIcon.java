@@ -25,7 +25,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var5 = param3 + this.field_w + (this.field_p >> 1);
         int var6 = (this.field_t >> 1) + (param2 + this.field_k);
         cg var8 = this.field_H.getValidationStatus(-28036);
-        if (eh.field_c == var8) {
+        if (HighscoreResponseHandler.field_c == var8) {
           var15 = DualLinkNode.field_p[0];
           var9 = var15.field_w << 1;
           var10 = var15.field_x << 1;

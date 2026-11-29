@@ -94,7 +94,7 @@ final class bh {
           if (param1 != 73) {
             field_a = (ResourceArchive) null;
           }
-          b.a(this.field_b, (byte) 38, 31536000L, "jagex-last-login-method", param0);
+          SpriteButtonRenderer.writeBrowserCookie(this.field_b, (byte) 38, 31536000L, "jagex-last-login-method", param0);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "bh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

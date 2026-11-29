@@ -17,7 +17,7 @@ final class IsaacRandom {
 
     final static void a(int param0, int param1, int param2, Sprite[] param3) {
         try {
-          eh.field_a = new NineSliceFrame(param3);
+          HighscoreResponseHandler.field_a = new NineSliceFrame(param3);
           DirectByteStorage.field_h = param2;
           if (param1 != 256) {
             IsaacRandom.a(67, 84, 117, false, true, true);
@@ -209,21 +209,21 @@ final class IsaacRandom {
           Throwable decompiledCaughtException = null;
           try {
             var6 = null;
-            if (null != fa.field_p.field_f) {
-              SavedRasterState.field_s = new BufferedRandomAccessFile(fa.field_p.field_f, 5200, 0);
-              fa.field_p.field_f = null;
-              var6 = new SectorCacheStore(255, SavedRasterState.field_s, new BufferedRandomAccessFile(fa.field_p.field_d, 12000, 0), 2097152);
+            if (null != DelayedInboundPacket.field_p.field_f) {
+              SavedRasterState.field_s = new BufferedRandomAccessFile(DelayedInboundPacket.field_p.field_f, 5200, 0);
+              DelayedInboundPacket.field_p.field_f = null;
+              var6 = new SectorCacheStore(255, SavedRasterState.field_s, new BufferedRandomAccessFile(DelayedInboundPacket.field_p.field_d, 12000, 0), 2097152);
             }
             var7 = null;
             if (null != SavedRasterState.field_s) {
-              if (df.field_d == null) {
-                df.field_d = new BufferedRandomAccessFile[fa.field_p.field_l.length];
+              if (SliderRenderer.field_d == null) {
+                SliderRenderer.field_d = new BufferedRandomAccessFile[DelayedInboundPacket.field_p.field_l.length];
               }
-              if (null == df.field_d[param2]) {
-                df.field_d[param2] = new BufferedRandomAccessFile(fa.field_p.field_l[param2], 12000, 0);
-                fa.field_p.field_l[param2] = null;
+              if (null == SliderRenderer.field_d[param2]) {
+                SliderRenderer.field_d[param2] = new BufferedRandomAccessFile(DelayedInboundPacket.field_p.field_l[param2], 12000, 0);
+                DelayedInboundPacket.field_p.field_l[param2] = null;
               }
-              var7 = new SectorCacheStore(param2, SavedRasterState.field_s, df.field_d[param2], 2097152);
+              var7 = new SectorCacheStore(param2, SavedRasterState.field_s, SliderRenderer.field_d[param2], 2097152);
             }
             if (param1 != 255) {
               field_e = (Sprite) null;

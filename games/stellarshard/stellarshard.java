@@ -10,7 +10,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
     private int[] field_N;
     private int field_R;
     private int field_J;
-    static th field_E;
+    static LoginHandshakeStage field_E;
     private Sprite field_F;
     private int[] field_S;
     static int[] field_U;
@@ -145,7 +145,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
           }
           if (param0 != 50) {
-            field_E = (th) null;
+            field_E = (LoginHandshakeStage) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -233,7 +233,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               var21 = EmailDomainLabelValidator.field_b[var20];
               var22 = og.field_d[var20];
               var23 = wd.field_e[var20];
-              var24 = th.field_a[var20];
+              var24 = LoginHandshakeStage.field_a[var20];
               var25 = DiskArchiveRequest.field_F[var20];
               var26 = lg.field_a[var20];
               if (var42 != 0) {
@@ -249,7 +249,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var38 = var34 * var30_double;
                 var40 = var32_double * var34;
                 uf.field_c[var27] = (int)(var40 * var14 + (var38 * (var8 * 1.0 + -var2_double * 0.0) + (var8 * 0.0 + 1.0 * var2_double) * var36));
-                fd.field_qb[var27] = (int)((var10 * 0.0 + var4 * 1.0) * var36 + (0.0 * -var4 + var10 * 1.0) * var38 + var40 * var16);
+                PrimaryContactEntry.field_qb[var27] = (int)((var10 * 0.0 + var4 * 1.0) * var36 + (0.0 * -var4 + var10 * 1.0) * var38 + var40 * var16);
                 AccountRequestState.field_a[var27] = (int)((var38 * (1.0 * var12 + -var6 * 0.0) + var36 * (var6 * 1.0 + 0.0 * var12) + var18 * var40) * 0.8);
                 var27++;
               }
@@ -277,13 +277,13 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     var30 = 5 * var28 + var27Lifetime1;
                     var31 = var28 * 5 + (var27Lifetime1 + 1);
                     var32 = 1 + var27Lifetime1 + 5 * (1 + var28);
-                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, var21, var22, var26, var23, var24);
-                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32, var30, var31, 128, 128, 128);
+                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, PrimaryContactEntry.field_qb, AccountRequestState.field_a, var32, var30, var31, var21, var22, var26, var23, var24);
+                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, PrimaryContactEntry.field_qb, AccountRequestState.field_a, var32, var30, var31, 128, 128, 128);
                     var30Lifetime1 = var27Lifetime1 + 5 * var28;
                     var32Lifetime1 = (1 + var28) * 5 + var27Lifetime1;
                     var31Lifetime1 = (1 + var28) * 5 + (var27Lifetime1 + 1);
-                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, var21, var22, var25, var23, var26);
-                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, fd.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, 128, 128, 128);
+                    ClippedTriangleRenderer.computeTriangleTextureBasis(uf.field_c, PrimaryContactEntry.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, var21, var22, var25, var23, var26);
+                    ClippedTriangleRenderer.projectAndDrawTriangle(0, 2, var29, uf.field_c, PrimaryContactEntry.field_qb, AccountRequestState.field_a, var32Lifetime1, var30Lifetime1, var31Lifetime1, 128, 128, 128);
                     var28++;
                   }
                   var27Lifetime1++;
@@ -337,7 +337,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             DualLinkDequeIterator.field_e = null;
           }
           if (ByteArrayPoolSupport.shouldContinueClientStartup(122)) {
-            this.k(-11);
+            this.updateStartupAndAccountUi(-11);
             if (!IntHashTable.isMainUiReady(25424)) {
               return;
             }
@@ -346,11 +346,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               return;
             }
           }
-          if (fd.field_mb) {
-            if (fd.d((byte) -21)) {
+          if (PrimaryContactEntry.field_mb) {
+            if (PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
               this.enterFullscreen((byte) -124);
             }
-            fd.field_mb = false;
+            PrimaryContactEntry.field_mb = false;
           }
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted0 = true;
@@ -367,7 +367,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               DelegatingCanvas.b((byte) 109);
               var2 = (kl) (ue.field_c.beginForward(-91));
               while (var2 != null) {
-                StatefulSpriteWidgetRenderer.a(var2, 4, false);
+                StatefulSpriteWidgetRenderer.requeueProgressSubmission(var2, 4, false);
                 var2 = (kl) (ue.field_c.nextForward((byte) -128));
                 if (var3 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -389,7 +389,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 decompiledFrameRemainder0 = (var3 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (!fd.d((byte) -21)) {
+                if (!PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
                   if (wk.a(113)) {
                     stackIn_81_1 = 0;
                     stackIn_82_2 = (null != DualLinkDequeIterator.field_e);
@@ -417,7 +417,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           DualLinkDequeIterator.field_e = null;
                           MenuSelectionState.field_j.requestFocus();
                         }
-                        df.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -84));
+                        SliderRenderer.openQuitPage(false, EmailLoginCredentials.getActiveApplet((byte) -84));
                         break;
                     }
                     decompiledFrameRemainder0 = (var3 != 0);
@@ -441,7 +441,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   }
                   if (4 == var2_int) {
                     SocketArchiveNetworkClient.h(-128);
-                    fd.field_mb = true;
+                    PrimaryContactEntry.field_mb = true;
                   }
                   if (var3 != 0) {
                     this.loadPendingGameResources(true, (byte) -111);
@@ -484,10 +484,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           }
           if (bi.field_u == null) {
             if (param1 > 0 &&
-              !e.field_c &&
+              !TooltipState.field_c &&
               !DualLinkNode.a(-1)) {
               ue.field_a = param1;
-              bi.field_u = bb.a(5, IntrusiveNode.field_i, cl.field_a, si.field_gb, 3, new int[]{param1}, 65530, 0, EmailFormatValidator.field_k);
+              bi.field_u = CheckboxRenderer.queueAndSendHighscoreSubmission(5, IntrusiveNode.field_i, cl.field_a, si.field_gb, 3, new int[]{param1}, 65530, 0, EmailFormatValidator.field_k);
               if (field_B == 0) {
                 return;
               }
@@ -532,13 +532,13 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           TriangleRasterizer.rebuildPaletteWithGamma(0.800000011920929f);
           TriangleRasterizer.useRasterClip();
           TriangleRasterizer.field_f = false;
-          eh.field_e = new int[256];
+          HighscoreResponseHandler.field_e = new int[256];
           var2 = new int[256];
           var3 = new int[256];
           var4 = new int[256];
           var5 = 0;
           do {
-            if (!(var5 < eh.field_e.length)) {
+            if (!(var5 < HighscoreResponseHandler.field_e.length)) {
               this.field_H = new Quaternion();
               sg.field_a.setAxisAngle(1.0, 0.0, 0.0, (byte) -20, 1.0);
               this.field_H.a(sg.field_a, 19);
@@ -549,7 +549,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               var5 = 0;
               break;
             }
-            eh.field_e[var5] = 65793 * var5;
+            HighscoreResponseHandler.field_e[var5] = 65793 * var5;
             var2[var5] = var5 * 256;
             var3[var5] = var5 * 1;
             var4[var5] = 65536 * var5;
@@ -594,7 +594,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var7 = (int)(64.0 * Math.random() + 64.0);
                 var8 = (int)(Math.random() * (double)((128 - var7) * 2) + (double)var7);
                 var9_int = (int)(Math.random() * (double)(2 * (-var7 + 128)) + (double)var7);
-                SoftwareRasterizer.addRadialGlow(var8 << 4, var9_int << 4, var7 << 4, -var7 + 128, eh.field_e);
+                SoftwareRasterizer.addRadialGlow(var8 << 4, var9_int << 4, var7 << 4, -var7 + 128, HighscoreResponseHandler.field_e);
                 var6++;
               }
               var5++;
@@ -613,7 +613,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               var6Lifetime1 = (int)(Math.random() * 112.0 + 16.0);
               var7Lifetime1 = (int)(640.0 * Math.random() - (double)var6Lifetime1);
               var8Lifetime1 = (int)(480.0 * Math.random() - (double)var6Lifetime1);
-              var9 = eh.field_e;
+              var9 = HighscoreResponseHandler.field_e;
               var10 = (int)(4.0 * Math.random());
               stackIn_62_0 = 1;
               stackIn_62_1 = var10;
@@ -689,7 +689,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           cl.field_a = cl.field_a + te.field_c;
           DualLinkDequeIterator.field_i = true;
           if (qi.level > 10) {
-            e.field_e = 0;
+            TooltipState.field_e = 0;
           }
           if (param0 != 127) {
             this.initializeClient(false);
@@ -708,20 +708,20 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ResizableModalDialog.field_K = 0;
           ScorePopup.field_b = 0;
           if (qi.level > 20) {
-            e.field_e = 2;
+            TooltipState.field_e = 2;
           }
           if (qi.level > 30) {
-            e.field_e = 1;
+            TooltipState.field_e = 1;
           }
           gf.field_c = 0;
           ArchiveIndex.field_d = ArchiveIndex.field_d - 1;
           if (qi.level > 40) {
-            e.field_e = 3;
+            TooltipState.field_e = 3;
           }
           AccountServiceResult.field_h = 0;
           q.field_a = qi.level;
           EmailDomainLabelValidator.field_a = 0;
-          PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p - ed.field_b;
+          PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p - NineSliceRenderer.field_b;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -888,7 +888,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             EmailFormatValidator.field_k = EmailFormatValidator.field_k - IntrusiveNode.field_i;
             si.field_gb = si.field_gb + 1;
             PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p + ArchiveIndex.field_d;
-            ed.field_b = ed.field_b + 1;
+            NineSliceRenderer.field_b = NineSliceRenderer.field_b + 1;
           }
           if (null != EmailLoginCredentials.field_i.beginForward(-97)) {
             fieldTemp$0 = this.field_I + 1;
@@ -1333,7 +1333,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   var4_ref_vl.field_k = DisplayMode.entities[0].y + var4_ref_vl.field_a * 4.0;
                   var4_ref_vl.field_a = var4_ref_vl.field_a + DisplayMode.entities[0].velocityY;
                   var4_ref_vl.field_j = var4_ref_vl.field_j + DisplayMode.entities[0].velocityX;
-                  wk.field_b[eg.a(-71)] = var4_ref_vl;
+                  wk.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var4_ref_vl;
                   var5++;
                   if (var15 == 0) {
                     continue;
@@ -1352,7 +1352,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var4_ref_vlLifetime2.field_k = 4.0 * var4_ref_vlLifetime2.field_a + DisplayMode.entities[0].y;
                 var4_ref_vlLifetime2.field_j = var4_ref_vlLifetime2.field_j + DisplayMode.entities[0].velocityX;
                 var4_ref_vlLifetime2.field_a = var4_ref_vlLifetime2.field_a + DisplayMode.entities[0].velocityY;
-                wk.field_b[eg.a(-53)] = var4_ref_vlLifetime2;
+                wk.field_b[RankingRequestState.findFreeParticleSlot(-53)] = var4_ref_vlLifetime2;
                 var5++;
                 if (var15 != 0) {
                   decompiledFrameCompleted12 = false;
@@ -1369,7 +1369,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               stackIn_415_0 = dupTemp$5;
               stackIn_415_1 = dupTemp$5.velocityY;
               stackIn_415_2 = Math.cos(2.0 * (3.141592653589793 * (double)DisplayMode.entities[0].heading) / 256.0);
-              if (8 != e.field_e) {
+              if (8 != TooltipState.field_e) {
                 stackIn_416_3 = 0.1;
               } else {
                 stackIn_416_3 = 0.15;
@@ -1379,7 +1379,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               stackIn_419_0 = dupTemp$6;
               stackIn_419_1 = dupTemp$6.velocityX;
               stackIn_419_2 = Math.sin(2.0 * (3.141592653589793 * (double)DisplayMode.entities[0].heading) / 256.0);
-              if (e.field_e == 8) {
+              if (TooltipState.field_e == 8) {
                 stackIn_420_3 = 0.15;
               } else {
                 stackIn_420_3 = 0.1;
@@ -1431,7 +1431,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var4_ref_vlLifetime1.field_k = var4_ref_vlLifetime1.field_a * 4.0 + DisplayMode.entities[0].y;
                 var4_ref_vlLifetime1.field_a = var4_ref_vlLifetime1.field_a + DisplayMode.entities[0].velocityY;
                 var4_ref_vlLifetime1.field_j = var4_ref_vlLifetime1.field_j + DisplayMode.entities[0].velocityX;
-                wk.field_b[eg.a(-87)] = var4_ref_vlLifetime1;
+                wk.field_b[RankingRequestState.findFreeParticleSlot(-87)] = var4_ref_vlLifetime1;
                 var5++;
               }
               if ((decompiledFrameCompleted11) &&
@@ -1465,7 +1465,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   var4_ref_vlLifetime1Lifetime1.field_j = var4_ref_vlLifetime1Lifetime1.field_j + DisplayMode.entities[0].velocityX * 0.8;
                   var4_ref_vlLifetime1Lifetime1.field_c = DisplayMode.entities[0].x;
                   var4_ref_vlLifetime1Lifetime1.field_k = DisplayMode.entities[0].y;
-                  wk.field_b[eg.a(-67)] = var4_ref_vlLifetime1Lifetime1;
+                  wk.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var4_ref_vlLifetime1Lifetime1;
                   var5 += 32;
                 }
               }
@@ -1529,7 +1529,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             dupTemp$11.velocityY = dupTemp$11.velocityY * 0.99;
             if (si.field_jb[97] &&
               DisplayMode.entities[0].field_g > 0) {
-              stackIn_503_0 = (8 != e.field_e) ? -75 : -150;
+              stackIn_503_0 = (8 != TooltipState.field_e) ? -75 : -150;
               var2_int = stackIn_503_0;
               if (this.field_M > var2_int / 3) {
                 this.field_M = var2_int / 3;
@@ -1556,7 +1556,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             dupTemp$12.velocityX = dupTemp$12.velocityX * 0.99;
             if (si.field_jb[96] &&
               DisplayMode.entities[0].field_g > 0) {
-              stackIn_529_0 = (e.field_e != 8) ? 75 : 150;
+              stackIn_529_0 = (TooltipState.field_e != 8) ? 75 : 150;
               var2_int = stackIn_529_0;
               if ((var2_int / 3) > this.field_M) {
                 this.field_M = var2_int / 3;
@@ -1582,7 +1582,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             DisplayMode.entities[0].field_j = this.field_M;
             if ((!si.field_jb[83] &&
               !si.field_jb[82]) &&
-              (decompiledFrameRemainder20 = (10 == e.field_e))) {
+              (decompiledFrameRemainder20 = (10 == TooltipState.field_e))) {
               decompiledFrameRemainder20 = !(DisplayMode.entities[0].field_i >= 0);
             }
             if (decompiledFrameRemainder20) {
@@ -1599,7 +1599,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   boolean decompiledFrameRemainder6 = true;
                   boolean decompiledFrameRemainder5 = true;
                   boolean decompiledFrameRemainder4 = true;
-                  var2_int = e.field_e;
+                  var2_int = TooltipState.field_e;
                   if ((var2_int != -1) &&
                     (decompiledFrameRemainder4 = (var2_int != 0)) &&
                     (decompiledFrameRemainder5 = (var2_int != 1 ||
@@ -1816,7 +1816,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 }
                 if (DisplayMode.entities[0].field_i <= 0) {
                   boolean decompiledFrameRemainder3 = true;
-                  var4 = e.field_e;
+                  var4 = TooltipState.field_e;
                   if (var4 != -1 ||
                     var15 != 0) {
                     boolean decompiledFrameCompleted9 = true;
@@ -1837,7 +1837,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                         var2_ref.field_c = var2_ref.field_a * (double)var4 / 4.0 + (DisplayMode.entities[0].x + 2.0 * var2_ref.field_j);
                         var2_ref.field_q = 255;
                         var2_ref.field_a = var2_ref.field_a + DisplayMode.entities[0].velocityY;
-                        var2_ref.field_n = e.field_e;
+                        var2_ref.field_n = TooltipState.field_e;
                         var2_ref.field_p = 2;
                         var2_ref.field_j = var2_ref.field_j + DisplayMode.entities[0].velocityX;
                         stackIn_993_0 = ~var4;
@@ -1852,7 +1852,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           1 == AccountRegistrationPanel.field_F) {
                           var2_ref.field_q = 8421631;
                         }
-                        wk.field_b[eg.a(-109)] = var2_ref;
+                        wk.field_b[RankingRequestState.findFreeParticleSlot(-109)] = var2_ref;
                         var4 += 4;
                       }
                       decompiledFrameRemainder20 = !(decompiledFrameCompleted9);
@@ -1876,9 +1876,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX;
                           var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                           var2_refLifetime2.field_p = 1;
-                          wk.field_b[eg.a(-91)] = var2_refLifetime2;
+                          wk.field_b[RankingRequestState.findFreeParticleSlot(-91)] = var2_refLifetime2;
                           var2_refLifetime2.field_q = 16728128;
-                          var2_refLifetime2.field_n = e.field_e;
+                          var2_refLifetime2.field_n = TooltipState.field_e;
                           stackIn_993_0 = ~Math.abs(var4);
                           stackIn_993_1 = -2;
                           if (var15 != 0) {
@@ -1923,14 +1923,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                             var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                             var2_refLifetime2.field_q = 255;
                             var2_refLifetime2.field_p = 4;
-                            var2_refLifetime2.field_n = e.field_e;
+                            var2_refLifetime2.field_n = TooltipState.field_e;
                             if (var4 == 0 &&
                               0 == AccountRegistrationPanel.field_F % 2 ||
                               var4 != 0 &&
                               AccountRegistrationPanel.field_F % 2 == 1) {
                               var2_refLifetime2.field_q = 8421631;
                             }
-                            wk.field_b[eg.a(-51)] = var2_refLifetime2;
+                            wk.field_b[RankingRequestState.findFreeParticleSlot(-51)] = var2_refLifetime2;
                             var4 += 2;
                           }
                           decompiledFrameRemainder20 = false;
@@ -1972,8 +1972,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                 var2_refLifetime2.field_q = 16711680;
                                 var2_refLifetime2.field_d = 16777088;
                               }
-                              wk.field_b[eg.a(-67)] = var2_refLifetime2;
-                              var2_refLifetime2.field_n = e.field_e;
+                              wk.field_b[RankingRequestState.findFreeParticleSlot(-67)] = var2_refLifetime2;
+                              var2_refLifetime2.field_n = TooltipState.field_e;
                               var2_refLifetime2.field_l = 5;
                               var4++;
                             }
@@ -1993,11 +1993,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                               var2_refLifetime2.field_c = 2.0 * var2_refLifetime2.field_j + DisplayMode.entities[0].x;
                               var2_refLifetime2.field_l = 1000;
                               var2_refLifetime2.field_p = 1;
-                              var4 = eg.a(-36);
+                              var4 = RankingRequestState.findFreeParticleSlot(-36);
                               if (var4 != -1) {
                                 wk.field_b[var4] = var2_refLifetime2;
                               }
-                              var2_refLifetime2.field_n = e.field_e;
+                              var2_refLifetime2.field_n = TooltipState.field_e;
                               decompiledFrameRemainder20 = false;
                             }
                             else {
@@ -2015,8 +2015,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                   var2_refLifetime2.field_p = 1;
                                   var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                                   var2_refLifetime2.field_q = 65280 + (Math.abs(var4) * 255 / 30 << 16 & 16771312);
-                                  wk.field_b[eg.a(-54)] = var2_refLifetime2;
-                                  var2_refLifetime2.field_n = e.field_e;
+                                  wk.field_b[RankingRequestState.findFreeParticleSlot(-54)] = var2_refLifetime2;
+                                  var2_refLifetime2.field_n = TooltipState.field_e;
                                   var4++;
                                 }
                                 decompiledFrameRemainder20 = false;
@@ -2036,8 +2036,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                     var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
                                     var2_refLifetime2.field_q = 16776960;
                                     var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX;
-                                    wk.field_b[eg.a(-113)] = var2_refLifetime2;
-                                    var2_refLifetime2.field_n = e.field_e;
+                                    wk.field_b[RankingRequestState.findFreeParticleSlot(-113)] = var2_refLifetime2;
+                                    var2_refLifetime2.field_n = TooltipState.field_e;
                                     var4 += 4;
                                     if (var15 != 0) {
                                       decompiledFrameCompleted7 = false;
@@ -2073,8 +2073,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_q = 255;
                                       var2_refLifetime2.field_p = 2;
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
-                                      wk.field_b[eg.a(-71)] = var2_refLifetime2;
-                                      var2_refLifetime2.field_n = e.field_e;
+                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-71)] = var2_refLifetime2;
+                                      var2_refLifetime2.field_n = TooltipState.field_e;
                                       var4++;
                                     }
                                     var4 = -3;
@@ -2103,8 +2103,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_q = 49407;
                                       var2_refLifetime2.field_d = 8454143;
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
-                                      wk.field_b[eg.a(-40)] = var2_refLifetime2;
-                                      var2_refLifetime2.field_n = e.field_e;
+                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-40)] = var2_refLifetime2;
+                                      var2_refLifetime2.field_n = TooltipState.field_e;
                                       var2_refLifetime2.field_l = 5;
                                       var4++;
                                     }
@@ -2134,8 +2134,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                       var2_refLifetime2.field_j = var2_refLifetime2.field_j + DisplayMode.entities[0].velocityX / 5.0;
                                       var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY / 5.0;
                                       var2_refLifetime2.field_d = 8454143;
-                                      wk.field_b[eg.a(-112)] = var2_refLifetime2;
-                                      var2_refLifetime2.field_n = e.field_e;
+                                      wk.field_b[RankingRequestState.findFreeParticleSlot(-112)] = var2_refLifetime2;
+                                      var2_refLifetime2.field_n = TooltipState.field_e;
                                       var2_refLifetime2.field_l = 5;
                                       var4++;
                                     }
@@ -2158,7 +2158,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                         var2_refLifetime2.field_p = 2;
                                         var2_refLifetime2.field_m = 1;
                                         var2_refLifetime2.field_a = var2_refLifetime2.field_a + DisplayMode.entities[0].velocityY;
-                                        wk.field_b[eg.a(-80)] = var2_refLifetime2;
+                                        wk.field_b[RankingRequestState.findFreeParticleSlot(-80)] = var2_refLifetime2;
                                         var4++;
                                       }
                                       decompiledFrameRemainder20 = false;
@@ -2177,9 +2177,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                           var2_refLifetime2.field_k = 8.0 * var2_refLifetime2.field_a + DisplayMode.entities[0].y;
                                           var2_refLifetime2.field_p = 1;
                                           var2_refLifetime2.field_c = 8.0 * var2_refLifetime2.field_j + DisplayMode.entities[0].x;
-                                          wk.field_b[eg.a(-70)] = var2_refLifetime2;
+                                          wk.field_b[RankingRequestState.findFreeParticleSlot(-70)] = var2_refLifetime2;
                                           var2_refLifetime2.field_l = 1001;
-                                          var2_refLifetime2.field_n = e.field_e;
+                                          var2_refLifetime2.field_n = TooltipState.field_e;
                                           var4 += 4;
                                           if (var15 != 0) {
                                             decompiledFrameCompleted6 = false;
@@ -2217,9 +2217,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                                           var2_refLifetime2.field_d = 16777215;
                                           var2_refLifetime2.field_c = (double)var4 * var2_refLifetime2.field_a * (double)var3 / 10.0 + (var2_refLifetime2.field_j * 2.0 + DisplayMode.entities[0].x);
                                           var2_refLifetime2.field_k = DisplayMode.entities[0].y + var2_refLifetime2.field_a * 2.0 - var2_refLifetime2.field_j * (double)var4 * (double)var3 / 10.0;
-                                          wk.field_b[eg.a(-75)] = var2_refLifetime2;
+                                          wk.field_b[RankingRequestState.findFreeParticleSlot(-75)] = var2_refLifetime2;
                                           var2_refLifetime2.field_l = 6;
-                                          var2_refLifetime2.field_n = e.field_e;
+                                          var2_refLifetime2.field_n = TooltipState.field_e;
                                           stackIn_981_0Lifetime2 = var4;
                                           if (stackIn_981_0Lifetime2 != 0) {
                                             var2_refLifetime2.field_n = 11;
@@ -2244,10 +2244,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                       while (true) {
                         if (stackIn_993_0 == stackIn_993_1 &&
                           NetworkArchiveRequest.field_D >= 2) {
-                          e.field_e = e.field_e + 1;
-                          e.field_c = true;
-                          if (e.field_e > 10) {
-                            e.field_e = -1;
+                          TooltipState.field_e = TooltipState.field_e + 1;
+                          TooltipState.field_c = true;
+                          if (TooltipState.field_e > 10) {
+                            TooltipState.field_e = -1;
                           }
                         }
                         if (41 == SectorCacheStore.field_f &&
@@ -2303,14 +2303,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                     var2_refLifetime1.field_c = DisplayMode.entities[0].x + var2_refLifetime1.field_j * 2.0;
                     var2_refLifetime1.field_q = 255;
                     var2_refLifetime1.field_p = 1;
-                    var2_refLifetime1.field_n = e.field_e;
+                    var2_refLifetime1.field_n = TooltipState.field_e;
                     var2_refLifetime1.field_j = var2_refLifetime1.field_j + DisplayMode.entities[0].velocityX;
                     var2_refLifetime1.field_a = var2_refLifetime1.field_a + DisplayMode.entities[0].velocityY;
                     if (0 == var4) {
                       var2_refLifetime1.field_q = 8421631;
                       var2_refLifetime1.field_p = 2;
                     }
-                    wk.field_b[eg.a(-27)] = var2_refLifetime1;
+                    wk.field_b[RankingRequestState.findFreeParticleSlot(-27)] = var2_refLifetime1;
                   }
                 }
               }
@@ -2333,10 +2333,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 stackIn_993_1Lifetime1 = -34;
                 if (stackIn_993_0Lifetime1 == stackIn_993_1Lifetime1 &&
                   NetworkArchiveRequest.field_D >= 2) {
-                  e.field_e = e.field_e + 1;
-                  e.field_c = true;
-                  if (e.field_e > 10) {
-                    e.field_e = -1;
+                  TooltipState.field_e = TooltipState.field_e + 1;
+                  TooltipState.field_c = true;
+                  if (TooltipState.field_e > 10) {
+                    TooltipState.field_e = -1;
                   }
                 }
                 if (41 == SectorCacheStore.field_f &&
@@ -2468,7 +2468,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 }
                 if (var10 != null &&
                   var10.kind != -1 &&
-                  var10.a((byte) -102)) {
+                  var10.isSpecialPickup((byte) -102)) {
                   var11 = -(int)var10.x + var2_int;
                   var12 = var3 - (int)var10.y;
                   var13 = Math.sqrt((double)(var12 * var12 + var11 * var11));
@@ -2852,7 +2852,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           rl.resetStaticState((byte) -84);
           NetworkGameClient.clearStaticReferences(-12);
           ClientException.clearStaticReferences((byte) -107);
-          GameApplet.b(-53);
+          GameApplet.clearAppletStaticReferences(-53);
           MouseHandler.clearStaticReferences((byte) -20);
           MouseWheelInput.clearStaticReferences(31147);
           SoftwareRasterizer.clearStaticReferences();
@@ -2870,7 +2870,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           hd.clearStaticReferences((byte) -41);
           nj.a(param0 ^ 49);
           cj.clearStaticReferences(0);
-          ed.clearStaticReferences(param0 + 30);
+          NineSliceRenderer.clearStaticReferences(param0 + 30);
           KeyboardMappingSupport.clearKeyboardMappingReferences(false);
           sf.clearStaticReferences(false);
           FrameTimer.clearStaticReferences(-1);
@@ -2900,10 +2900,10 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           PcmOutputWorker.clearStaticReferences(-15967);
           gf.clearStaticReferences(-118);
           BitmapFont.clearStaticReferences();
-          de.clearStaticReferences(4);
+          RankingRowSorter.clearStaticReferences(4);
           bf.resetStaticState(2);
           MenuSelectionState.clearStaticReferences(54);
-          eh.clearStaticReferences((byte) 5);
+          HighscoreResponseHandler.clearStaticReferences((byte) 5);
           k.clearStaticReferences((byte) 98);
           h.resetStaticState((byte) 45);
           ModalDialogHost.clearStaticReferences((byte) 77);
@@ -2925,7 +2925,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           SoundCache.resetStaticState(param0 + 129);
-          fc.clearStaticReferences((byte) 86);
+          IndexedSpriteLoader.clearStaticReferences((byte) 86);
           tf.clearStaticReferences(param0 + 22);
           l.clearStaticReferences(0);
           nk.clearStaticReferences((byte) 52);
@@ -2958,29 +2958,29 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ArchiveRequest.e(param0 + 16512);
           IsaacRandom.clearStaticReferences(124);
           tg.clearStaticReferences((byte) 0);
-          dj.clearStaticReferences(4);
+          AccountUiStep.clearStaticReferences(4);
           DefaultTextWidgetRenderer.clearStaticReferences(param0 + 1392322593);
           wh.b(-1);
           StartupLogoMesh.clearLogoMeshSupportReferences((byte) -11);
           fl.clearStaticReferences(43);
           ke.clearStaticReferences(false);
           ng.clearStaticReferences((byte) -60);
-          eg.clearStaticReferences(-89);
+          RankingRequestState.clearStaticReferences(-89);
           aa.clearStaticReferences((byte) 77);
           si.clearDeclaredStaticReferences(-16412);
           sb.clearStaticReferences((byte) 105);
           DelegatingCanvas.clearStaticReferences((byte) -92);
-          e.clearStaticReferences(186);
+          TooltipState.clearStaticReferences(186);
           IntHashTable.clearIntHashTableSupportReferences((byte) 104);
           ByteStorage.b(64);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(true);
           lb.clearStaticReferences((byte) 122);
           og.clearStaticReferences((byte) 78);
-          bb.clearStaticReferences(false);
+          CheckboxRenderer.clearStaticReferences(false);
           StatefulSpriteWidgetRenderer.clearDeclaredStaticReferences(-64);
           hh.clearStaticReferences(25434);
-          df.clearStaticReferences(11324);
+          SliderRenderer.clearStaticReferences(11324);
           TextLayout.clearDeclaredStaticReferences((byte) 112);
           UiWidget.b(true);
           InteractiveWidget.clearDeclaredStaticReferences(-8278);
@@ -3036,7 +3036,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           NodeHashTableIterator.clearStaticReferences((byte) 3);
           DualLinkDequeIterator.a(false);
           u.clearStaticReferences(540);
-          b.resetStaticState(true);
+          SpriteButtonRenderer.resetStaticState(true);
           ll.b(512);
           vg.clearDeclaredStaticReferences(-7392);
           il.resetStaticState(param0 ^ 5634);
@@ -3045,7 +3045,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           PendingRankingTableRequest.clearStaticReferences(false);
           nf.a(65535);
           uf.clearStaticReferences((byte) 43);
-          fd.releaseDeclaredStaticReferences(-30900);
+          PrimaryContactEntry.releaseDeclaredStaticReferences(-30900);
           ta.clearStaticReferences(true);
           vc.clearStaticReferences(-1);
           he.clearStaticReferences((byte) -82);
@@ -3055,8 +3055,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           AccountRequestState.releaseStatics(-8749);
           AccountServiceResult.resetStaticState((byte) -102);
           AccountNameValidationResult.clearStaticReferences(-127);
-          th.clearStaticReferences(-116);
-          fa.a(false);
+          LoginHandshakeStage.clearStaticReferences(-116);
+          DelayedInboundPacket.clearPacketSupportReferences(false);
           DialogMessagePane.clearStaticReferences(false);
           bh.clearStaticReferences((byte) -120);
           Base37LoginCredentials.clearStaticReferences(245);
@@ -3143,8 +3143,8 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   PacketBuffer.field_n.tryLoadAllGroups((byte) -111)) {
                   if (bh.field_a.ensureIndexLoaded((byte) -36) &&
                     bh.field_a.tryLoadAllGroups((byte) -111)) {
-                    if (fc.field_a.ensureIndexLoaded((byte) -36) &&
-                      fc.field_a.tryLoadGroupByName("basic", (byte) -109)) {
+                    if (IndexedSpriteLoader.field_a.ensureIndexLoaded((byte) -36) &&
+                      IndexedSpriteLoader.field_a.tryLoadGroupByName("basic", (byte) -109)) {
                       if (MouseHandler.field_d.ensureIndexLoaded((byte) -36) &&
                         MouseHandler.field_d.tryLoadAllGroups((byte) -111)) {
                         if (jf.field_m.ensureIndexLoaded((byte) -36) &&
@@ -3248,7 +3248,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                       rd.a((byte) -105, 50.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", mb.field_c, MouseHandler.field_d, (byte) 51, le.field_l));
                       return;
                     }
-                    rd.a((byte) -96, 40.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("basic", lg.field_e, fc.field_a, (byte) 51, LoginIdentifier.field_e));
+                    rd.a((byte) -96, 40.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("basic", lg.field_e, IndexedSpriteLoader.field_a, (byte) 51, LoginIdentifier.field_e));
                     return;
                   }
                   rd.a((byte) -89, 30.0f, ArchiveGroupLoadingStatus.formatArchiveGroupLoadingProgress("", lg.field_e, bh.field_a, (byte) 51, LoginIdentifier.field_e));
@@ -3300,9 +3300,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             wh.field_e = AccountServiceResult.a("", (byte) 83, bh.field_a, "achievements_lrg");
             StandardContentDialog.field_hb = AccountServiceResult.a("", (byte) -88, bh.field_a, "explosion");
             PendingRankingTableRequest.field_l = AccountServiceResult.a("", (byte) 107, bh.field_a, "titlepics");
-            uf.field_g = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "unachieved", "basic", (byte) 106);
-            FrameTimingHistory.field_a = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "locked", "basic", (byte) 60);
-            PendingProgressQuery.field_n = MenuSelectionState.loadNamedRgbSprite(fc.field_a, "orbcoin", "basic", (byte) 111);
+            uf.field_g = MenuSelectionState.loadNamedRgbSprite(IndexedSpriteLoader.field_a, "unachieved", "basic", (byte) 106);
+            FrameTimingHistory.field_a = MenuSelectionState.loadNamedRgbSprite(IndexedSpriteLoader.field_a, "locked", "basic", (byte) 60);
+            PendingProgressQuery.field_n = MenuSelectionState.loadNamedRgbSprite(IndexedSpriteLoader.field_a, "orbcoin", "basic", (byte) 111);
             var4 = new Sprite[16];
             var4 = AccountServiceResult.a("", (byte) 85, bh.field_a, "powerups");
             var5 = 0;
@@ -3314,7 +3314,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               var3 = new Sprite(96, 96);
               ((Sprite) (var3)).bindAsRenderTarget();
               var4[var5].drawRotated(48, 48, 0, 4096);
-              e.field_g[var5] = (Sprite) (var3);
+              TooltipState.field_g[var5] = (Sprite) (var3);
               var5++;
             } while (var11 == 0);
             while (64 > var5) {
@@ -3520,7 +3520,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               break;
             }
             if (decompiledNaturalLoopExit1) {
-              fa.field_k = new Sprite[15];
+              DelayedInboundPacket.field_k = new Sprite[15];
               stackIn_202_0 = 0;
             }
             var4_intLifetime1Lifetime1 = stackIn_202_0;
@@ -3543,12 +3543,12 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 if (var4_intLifetime1Lifetime1 == 12) {
                   var3 = AccountServiceResult.a("", (byte) -25, bh.field_a, "anim_shine5");
                 }
-                fa.field_k[var4_intLifetime1Lifetime1 + 0] = (Sprite) (((Object[]) (var3))[0]);
-                fa.field_k[1 + var4_intLifetime1Lifetime1] = (Sprite) (((Object[]) (var3))[1]);
-                fa.field_k[2 + var4_intLifetime1Lifetime1] = (Sprite) (((Object[]) (var3))[2]);
-                fa.field_k[0 + var4_intLifetime1Lifetime1].trimTransparentBorders();
-                fa.field_k[1 + var4_intLifetime1Lifetime1].trimTransparentBorders();
-                fa.field_k[2 + var4_intLifetime1Lifetime1].trimTransparentBorders();
+                DelayedInboundPacket.field_k[var4_intLifetime1Lifetime1 + 0] = (Sprite) (((Object[]) (var3))[0]);
+                DelayedInboundPacket.field_k[1 + var4_intLifetime1Lifetime1] = (Sprite) (((Object[]) (var3))[1]);
+                DelayedInboundPacket.field_k[2 + var4_intLifetime1Lifetime1] = (Sprite) (((Object[]) (var3))[2]);
+                DelayedInboundPacket.field_k[0 + var4_intLifetime1Lifetime1].trimTransparentBorders();
+                DelayedInboundPacket.field_k[1 + var4_intLifetime1Lifetime1].trimTransparentBorders();
+                DelayedInboundPacket.field_k[2 + var4_intLifetime1Lifetime1].trimTransparentBorders();
                 var4_intLifetime1Lifetime1 += 3;
                 continue;
               }
@@ -3707,28 +3707,28 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           IntrusiveNode.field_i = IntrusiveNode.field_i + 1;
           lg.field_f = lg.field_f - 127;
           PendingRankingTableRequest.field_p = PendingRankingTableRequest.field_p + 127;
-          if (7 == e.field_e) {
+          if (7 == TooltipState.field_e) {
             fieldTemp$0 = ArchiveSourceManager.field_e;
             ArchiveSourceManager.field_e = ArchiveSourceManager.field_e + 1;
             if (fieldTemp$0 == 5) {
               hj.a(255, 0, 1);
             }
           }
-          if (e.field_e == 8) {
+          if (TooltipState.field_e == 8) {
             fieldTemp$1 = sf.field_b;
             sf.field_b = sf.field_b + 1;
             if (fieldTemp$1 == 5) {
               hj.a(253, 2, 1);
             }
           }
-          if (e.field_e == 9) {
+          if (TooltipState.field_e == 9) {
             fieldTemp$2 = RegistrationAgreementPane.field_K;
             RegistrationAgreementPane.field_K = RegistrationAgreementPane.field_K + 1;
             if (fieldTemp$2 == 5) {
               hj.a(252, 3, 1);
             }
           }
-          if (e.field_e == 10) {
+          if (TooltipState.field_e == 10) {
             fieldTemp$3 = LoginCredentialKind.field_d;
             LoginCredentialKind.field_d = LoginCredentialKind.field_d + 1;
             if (fieldTemp$3 == 5) {
@@ -3736,7 +3736,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
           }
           qi.level = qi.level + 1;
-          if (e.field_e == -1) {
+          if (TooltipState.field_e == -1) {
             field_U[0] = 5;
           }
           if (qi.level > (-1 + Bzip2State.field_t)) {
@@ -4155,7 +4155,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               if (decompiledFrameCompleted5) {
                 if (stackIn_126_0 != DisplayMode.entities[var3] &&
                   DisplayMode.entities[var3].kind != 14 &&
-                  !DisplayMode.entities[var3].a((byte) -96)) {
+                  !DisplayMode.entities[var3].isSpecialPickup((byte) -96)) {
                   DisplayMode.entities[var3].drawEntity(106);
                 }
                 var3++;
@@ -4275,7 +4275,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   break;
                 }
                 if (DisplayMode.entities[var5_int] != null && (14 == DisplayMode.entities[var5_int].kind ||
-                  DisplayMode.entities[var5_int].a((byte) -83))) {
+                  DisplayMode.entities[var5_int].isSpecialPickup((byte) -83))) {
                   DisplayMode.entities[var5_int].drawEntity(122);
                 }
                 var5_int++;
@@ -4427,11 +4427,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
               if (wh.field_c == 2) {
                 rh.field_a = null;
-                fa.field_k[0].a(0, 128, 310, (byte) -120, 90);
-                fa.field_k[AccountCreationResultPanel.field_pb / 2].a(0, 128, 310, (byte) 37, 90);
+                DelayedInboundPacket.field_k[0].a(0, 128, 310, (byte) -120, 90);
+                DelayedInboundPacket.field_k[AccountCreationResultPanel.field_pb / 2].a(0, 128, 310, (byte) 37, 90);
               }
               if (wh.field_c == 3) {
-                fa.field_k[0].a(0, 128, 310, (byte) 54, 90);
+                DelayedInboundPacket.field_k[0].a(0, 128, 310, (byte) 54, 90);
               }
             }
             if (DualLinkDequeIterator.field_i) {
@@ -4448,42 +4448,42 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 nj.field_f[0] = 63;
               }
               DebouncedFieldValidator.a(var5Lifetime2, 0, -1, false, 160, 16777215, 0);
-              var5Lifetime3 = bb.field_f;
+              var5Lifetime3 = CheckboxRenderer.field_f;
               var7_ref = null;
-              var8Lifetime3 = e.field_e;
-              if (0 == e.field_e) {
+              var8Lifetime3 = TooltipState.field_e;
+              if (0 == TooltipState.field_e) {
                 var7_ref = ModalDialogHost.field_A;
               }
-              if (e.field_e == 1) {
+              if (TooltipState.field_e == 1) {
                 var7_ref = gf.field_a;
               }
-              if (e.field_e == 2) {
+              if (TooltipState.field_e == 2) {
                 var7_ref = PacketBuffer.field_l;
               }
-              if (3 == e.field_e) {
+              if (3 == TooltipState.field_e) {
                 var7_ref = he.field_l;
               }
-              if (4 == e.field_e) {
+              if (4 == TooltipState.field_e) {
                 var7_ref = td.field_e;
               }
-              if (e.field_e == 5) {
+              if (TooltipState.field_e == 5) {
                 var7_ref = SocketConnector.field_f;
               }
-              if (e.field_e == 6) {
+              if (TooltipState.field_e == 6) {
                 var7_ref = PcmResampler.field_h;
               }
-              if (e.field_e == 7) {
+              if (TooltipState.field_e == 7) {
                 var7_ref = WhirlpoolHasher.field_e;
               }
-              if (e.field_e == 8) {
+              if (TooltipState.field_e == 8) {
                 var7_ref = nb.field_O;
                 var8Lifetime3 += 5;
               }
-              if (e.field_e == 9) {
+              if (TooltipState.field_e == 9) {
                 var7_ref = TextHotspotBounds.field_k;
                 var8Lifetime3 += 5;
               }
-              if (10 == e.field_e) {
+              if (10 == TooltipState.field_e) {
                 var8Lifetime3 += 5;
                 var7_ref = rd.field_b;
               }
@@ -4495,14 +4495,14 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 SoftwareRasterizer.fillRoundedRectangle(-2 + var10_intLifetime1 - var9Lifetime3, 435, var9Lifetime3 + 4 + 19, 26, 12, 0);
                 SoftwareRasterizer.fillRoundedRectangle(var10_intLifetime1 - var9Lifetime3, 437, 19 + var9Lifetime3, 22, 10, 11186350);
                 SoftwareRasterizer.fillRoundedRectangle(var10_intLifetime1 - 18, 429, 38, 38, 18, 11186350);
-                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 - 20 << 4, 7152, 200, 100, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 + 10 - var9Lifetime3 << 4, 7152, 200, 150, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(-var9Lifetime3 + var10_intLifetime1 + 40 << 4, 7152, 200, 150, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 + 10 << 4, 7152, 200, 200, eh.field_e);
+                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 - 20 << 4, 7152, 200, 100, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 + 10 - var9Lifetime3 << 4, 7152, 200, 150, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(-var9Lifetime3 + var10_intLifetime1 + 40 << 4, 7152, 200, 150, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(var10_intLifetime1 + 10 << 4, 7152, 200, 200, HighscoreResponseHandler.field_e);
                 SoftwareRasterizer.fillRoundedRectangle(-var9Lifetime3 + 2 + var10_intLifetime1, 439, 21 - (-var9Lifetime3 - 96) - 140, 18, 8, 0);
                 qj.field_a.drawRightAligned((String) (var7_ref), -63 + var10_intLifetime1 + 33, 453, 16777215, -1);
                 SoftwareRasterizer.fillRoundedRectangleAlpha(var10_intLifetime1 - 15, 432, 32, 32, 14, 0, 192);
-                e.field_g[var8Lifetime3].draw(var10_intLifetime1 + 33 - 80, 400);
+                TooltipState.field_g[var8Lifetime3].draw(var10_intLifetime1 + 33 - 80, 400);
               }
               var9Lifetime3Lifetime1 = 250;
               var10 = null;
@@ -4517,7 +4517,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               }
               if (3 == StripedProgressWidget.field_H) {
                 var11 = 11;
-                var10 = fc.field_c;
+                var10 = IndexedSpriteLoader.field_c;
               }
               if (4 == StripedProgressWidget.field_H) {
                 var11 = 12;
@@ -4538,12 +4538,12 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   SoftwareRasterizer.fillRoundedRectangle(var9Lifetime3Lifetime1, 437, var13 + 21, 22, 10, 11186350);
                 }
                 SoftwareRasterizer.fillRoundedRectangle(-1 + (-18 + var9Lifetime3Lifetime1), 429, 38, 38, 18, 11186350);
-                SoftwareRasterizer.addRadialGlow(-20 + var9Lifetime3Lifetime1 << 4, 7152, 200, 100, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(var9Lifetime3Lifetime1 + 10 << 4, 7152, 200, 150, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(40 + (-var12 + var9Lifetime3Lifetime1) << 4, 7152, 200, 150, eh.field_e);
-                SoftwareRasterizer.addRadialGlow(-var12 - (-20 - var9Lifetime3Lifetime1) << 4, 7152, 200, 200, eh.field_e);
+                SoftwareRasterizer.addRadialGlow(-20 + var9Lifetime3Lifetime1 << 4, 7152, 200, 100, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(var9Lifetime3Lifetime1 + 10 << 4, 7152, 200, 150, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(40 + (-var12 + var9Lifetime3Lifetime1) << 4, 7152, 200, 150, HighscoreResponseHandler.field_e);
+                SoftwareRasterizer.addRadialGlow(-var12 - (-20 - var9Lifetime3Lifetime1) << 4, 7152, 200, 200, HighscoreResponseHandler.field_e);
                 if (0 < var13) {
-                  SoftwareRasterizer.addRadialGlow(var13 + var9Lifetime3Lifetime1 << 4, 7152, 200, 200, eh.field_e);
+                  SoftwareRasterizer.addRadialGlow(var13 + var9Lifetime3Lifetime1 << 4, 7152, 200, 200, HighscoreResponseHandler.field_e);
                 }
                 boolean decompiledFrameCompleted2 = true;
                 boolean decompiledFrameCompleted0 = true;
@@ -4633,9 +4633,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                       var18 = 10 - var18;
                     }
                     if (StripedProgressWidget.field_H == 2) {
-                      SoftwareRasterizer.addRadialGlow((var13 - 35) * (10 * var19) / 10 + (136 + var16), (var18 << 2) + (136 + var17), -var18 + 9 << 4, 50, eh.field_e);
+                      SoftwareRasterizer.addRadialGlow((var13 - 35) * (10 * var19) / 10 + (136 + var16), (var18 << 2) + (136 + var17), -var18 + 9 << 4, 50, HighscoreResponseHandler.field_e);
                     } else {
-                      SoftwareRasterizer.addRadialGlow((var13 - 35) * (var18 + var19 * 10) / 10 + var16 + 136, 136 + var17, 144, 50, eh.field_e);
+                      SoftwareRasterizer.addRadialGlow((var13 - 35) * (var18 + var19 * 10) / 10 + var16 + 136, 136 + var17, 144, 50, HighscoreResponseHandler.field_e);
                     }
                     var19++;
                   }
@@ -4672,7 +4672,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                   stackIn_447_1 = 432;
                 }
                 SoftwareRasterizer.fillRoundedRectangleAlpha(stackIn_447_0, stackIn_447_1, 32, 32, 14, 0, 192);
-                e.field_g[var11].draw(var9Lifetime3Lifetime1, 400);
+                TooltipState.field_g[var11].draw(var9Lifetime3Lifetime1, 400);
                 qj.field_a.drawRightAligned((String) (var10), 18 + var9Lifetime3Lifetime1, 453, 16777215, -1);
               }
               nj.field_f[0] = var6_intLifetime3;
@@ -4747,7 +4747,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               qj.field_a.drawCentred(var5Lifetime1, var9Lifetime4 / 2 + 2, 356, 0, -1);
               qj.field_a.drawCentred(var5Lifetime1, var9Lifetime4 / 2 + 1, 356, 16777215, -1);
             }
-            if (fd.d((byte) -21)) {
+            if (PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
               SoftwareRasterizer.fillRectangle(-(ok.a((byte) 126) / 2) + 320 - 19, -16 - BoundedRandomAccessFile.b((byte) -114) / 2 + 240 - 5, ok.a((byte) 125) + 6 + 32, BoundedRandomAccessFile.b((byte) 121) + 10 + 32, 0);
               IsaacRandom.a(28, 256, 28, RadialSelectorWidget.field_P);
@@ -4757,7 +4757,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               SoftwareRasterizer.drawRectangleOutline(0, 0, 150, 480, 16777215);
             }
             if (DefaultTextWidgetRenderer.b(param0 ^ 20876) &&
-              !fd.d((byte) -21)) {
+              !PrimaryContactEntry.isSessionMenuActive((byte) -21)) {
               if (null != DualLinkDequeIterator.field_e) {
                 stackIn_511_0 = true;
               } else {
@@ -4829,7 +4829,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           PacketBuffer.field_n = ContentTransitionDialog.a(1, 4);
           MouseHandler.field_d = ContentTransitionDialog.a(1, 5);
           jf.field_m = ContentTransitionDialog.a(1, 7);
-          AccountCreationResultPanel.a(SpriteState.field_u, fc.field_a, (byte) 118);
+          AccountCreationResultPanel.a(SpriteState.field_u, IndexedSpriteLoader.field_a, (byte) 118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4840,6 +4840,6 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
 
     static {
         field_U = new int[16];
-        field_E = new th();
+        field_E = new LoginHandshakeStage();
     }
 }

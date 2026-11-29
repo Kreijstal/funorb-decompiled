@@ -9,7 +9,7 @@ final class pe {
     final static void b(int param0) {
         StartupLogoMesh.field_i = nk.a(-20);
         IsaacRandom.field_d = new ModalDialogHost();
-        th.a(true, true, param0);
+        LoginHandshakeStage.showLoginPanel(true, true, param0);
     }
 
     final static void c(int param0) {

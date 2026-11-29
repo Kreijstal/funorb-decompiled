@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class df implements WidgetRenderer {
+final class SliderRenderer implements WidgetRenderer {
     private int field_i;
     static int field_c;
     private int field_b;
@@ -14,11 +14,11 @@ final class df implements WidgetRenderer {
     private BitmapFont field_f;
     static String field_j;
 
-    final static void a(int param0) {
+    final static void clearSessionFlags(int param0) {
         ValidatedTextField.field_U = 0;
         if (param0 != -3) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          df.openQuitPage(true, (java.applet.Applet) null);
+          SliderRenderer.openQuitPage(true, (java.applet.Applet) null);
         }
     }
 
@@ -51,7 +51,7 @@ final class df implements WidgetRenderer {
           var9 = param3.field_k + param2 + var12.field_I;
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_a);
           if (param4 != 4549) {
-            df.a(-24);
+            SliderRenderer.clearSessionFlags(-24);
           }
           for (var10 = -1 + var12.d(true); 0 <= var10; var10--) {
             SoftwareRasterizer.fillCircle(var7 * var12.b((byte) 95, var10) / var12.g(92) + var8, var9, this.field_h, this.field_g);
@@ -88,7 +88,7 @@ final class df implements WidgetRenderer {
           java.net.URL var2 = null;
           if (param0) {
             String var3 = (String) null;
-            df.a(-95, (String) null);
+            SliderRenderer.setOptionalLoginText(-95, (String) null);
           }
           try {
             var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
@@ -103,7 +103,7 @@ final class df implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void setOptionalLoginText(int param0, String param1) {
         try {
           pk.field_b = param1;
           if (param0 > -93) {
@@ -114,7 +114,7 @@ final class df implements WidgetRenderer {
         }
     }
 
-    final static void c(int param0) {
+    final static void handleRankingListResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -141,15 +141,15 @@ final class df implements WidgetRenderer {
         try {
           if (param0 > -66) {
             var13 = (String) null;
-            df.a(31, (String) null);
+            SliderRenderer.setOptionalLoginText(31, (String) null);
           }
           var14 = EditableTextField.field_N;
           var16 = var14;
           var2 = var16.readUnsignedByte(4);
-          var3 = (ta) (eg.field_b.beginForward(-97));
+          var3 = (ta) (RankingRequestState.field_b.beginForward(-97));
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (ta) (eg.field_b.nextForward((byte) -48));
+              var3 = (ta) (RankingRequestState.field_b.nextForward((byte) -48));
               continue;
             }
             break;
@@ -169,9 +169,9 @@ final class df implements WidgetRenderer {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               MouseWheelInput.readPackedScoreRow(var16, 12726);
               if (var6_intLifetime1 != 0) {
-                DualLinkDeque.appendRankingWorkspaceRow((byte) 79, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
+                DualLinkDeque.appendRankingWorkspaceRow((byte) 79, NetworkGameClient.field_w, SpriteButtonRenderer.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
               } else {
-                DualLinkDeque.appendRankingWorkspaceRow((byte) 78, NetworkGameClient.field_w, b.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
+                DualLinkDeque.appendRankingWorkspaceRow((byte) 78, NetworkGameClient.field_w, SpriteButtonRenderer.field_t, NanoFrameTimer.field_h, FrameTimer.field_b, var6_intLifetime1);
               }
             }
             BoundedRandomAccessFile.a(var5, (byte) 47);
@@ -225,7 +225,7 @@ final class df implements WidgetRenderer {
         }
     }
 
-    df(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_i = param1;
           this.field_a = param3;

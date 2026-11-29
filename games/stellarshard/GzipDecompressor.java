@@ -9,7 +9,7 @@ final class GzipDecompressor {
     private static GzipDecompressor field_e;
     private java.util.zip.Inflater field_f;
     static int field_b;
-    static th field_d;
+    static LoginHandshakeStage field_d;
 
     public GzipDecompressor() {
         this(-1, 1000000, 1000000);
@@ -33,10 +33,10 @@ final class GzipDecompressor {
         ta var5 = null;
         int var4 = stellarshard.field_B;
         try {
-          var5 = (ta) (eg.field_b.beginForward(-86));
+          var5 = (ta) (RankingRequestState.field_b.beginForward(-86));
           while (var5 != null) {
             ArchiveNetworkClient.a(param0, (byte) -118, var5);
-            var5 = (ta) (eg.field_b.nextForward((byte) 55));
+            var5 = (ta) (RankingRequestState.field_b.nextForward((byte) 55));
           }
           int var3 = -66 % ((param1 - 25) / 54);
         } catch (RuntimeException runtimeException) {
@@ -136,22 +136,22 @@ final class GzipDecompressor {
           }
           if (param1 == 255) {
             stackIn_13_0 = !(u.field_k >= 13);
-            ed.field_d = SingleChildWidgetContainer.createAccountSuccessResult(stackIn_13_0, 0);
+            NineSliceRenderer.field_d = SingleChildWidgetContainer.createAccountSuccessResult(stackIn_13_0, 0);
             var6 = (String[]) null;
             mk.a((String[]) null, true);
             return;
           }
           if (param1 < 100) {
-            ed.field_d = ArchiveNetworkClient.createAccountErrorResult(param1, true, param0);
+            NineSliceRenderer.field_d = ArchiveNetworkClient.createAccountErrorResult(param1, true, param0);
             return;
           }
           if (param1 > 105) {
-            ed.field_d = ArchiveNetworkClient.createAccountErrorResult(param1, true, param0);
+            NineSliceRenderer.field_d = ArchiveNetworkClient.createAccountErrorResult(param1, true, param0);
             return;
           }
           var4 = param3;
           mk.a(var4, true);
-          ed.field_d = ObjectCacheEntry.createAccountSuggestionsResult(true, param3);
+          NineSliceRenderer.field_d = ObjectCacheEntry.createAccountSuggestionsResult(true, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

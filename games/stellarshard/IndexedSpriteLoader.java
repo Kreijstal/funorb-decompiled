@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc {
+final class IndexedSpriteLoader {
     static String field_d;
     static String field_c;
     static int field_e;
     static ResourceArchive field_a;
     static String[] field_b;
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, boolean param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, ResourceArchive param1, int param2, boolean param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite stackIn_6_0 = null;

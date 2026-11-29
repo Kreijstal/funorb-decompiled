@@ -22,7 +22,7 @@ final class nk {
           ue.field_e.field_e = 4;
           ue.field_e.field_q = 14;
           ue.field_e.field_l = 6;
-          ue.field_e.field_g = de.field_c;
+          ue.field_e.field_g = RankingRowSorter.field_c;
         }
         int var1 = -61 % ((param0 - 39) / 41);
         return ue.field_e;

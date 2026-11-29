@@ -80,11 +80,11 @@ abstract class MouseWheelInput {
           NanoFrameTimer.field_h = NanoFrameTimer.field_h + (param0.readUnsignedShort((byte) 60) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(4);
           NanoFrameTimer.field_h = NanoFrameTimer.field_h + (var2_intLifetime1 >> 6);
-          b.field_t = var2_intLifetime1 << 15 & 2064384;
-          b.field_t = b.field_t + (param0.readUnsignedByte(param1 - 12722) << 7);
+          SpriteButtonRenderer.field_t = var2_intLifetime1 << 15 & 2064384;
+          SpriteButtonRenderer.field_t = SpriteButtonRenderer.field_t + (param0.readUnsignedByte(param1 - 12722) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(4);
           NetworkGameClient.field_w = 65536 & var2_intLifetime2 << 16;
-          b.field_t = b.field_t + (var2_intLifetime2 >> 1);
+          SpriteButtonRenderer.field_t = SpriteButtonRenderer.field_t + (var2_intLifetime2 >> 1);
           NetworkGameClient.field_w = NetworkGameClient.field_w + param0.readUnsignedShort((byte) 25);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "fe.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

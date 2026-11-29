@@ -98,12 +98,12 @@ final class q {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ed.field_a = param1;
+          NineSliceRenderer.field_a = param1;
           if (param0 <= 58) {
             var3 = (int[]) null;
             q.a(84, -14, (int[]) null, (int[]) null, 119);
           }
-          if (ed.field_a != null &&
+          if (NineSliceRenderer.field_a != null &&
             param1.length < 3) {
             throw new IllegalArgumentException("");
           }

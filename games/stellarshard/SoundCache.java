@@ -143,7 +143,7 @@ final class SoundCache {
             EditableTextField.field_N.position = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
-              fc.field_b = new String[-100 + var9Lifetime1];
+              IndexedSpriteLoader.field_b = new String[-100 + var9Lifetime1];
               GzipDecompressor.field_d = stellarshard.field_E;
             } else {
               if (var9Lifetime1 == 248) {
@@ -171,9 +171,9 @@ final class SoundCache {
               var10Lifetime1 = EditableTextField.field_N.readUnsignedShort((byte) 74);
               EditableTextField.field_N.position = 0;
               if (GameEntity.readPendingGameSocketBytes(64, var10Lifetime1)) {
-                var11 = fc.field_b.length;
+                var11 = IndexedSpriteLoader.field_b.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  fc.field_b[var12] = EditableTextField.field_N.readPrefixedString((byte) 94);
+                  IndexedSpriteLoader.field_b[var12] = EditableTextField.field_N.readPrefixedString((byte) 94);
                 }
                 IntrusiveDeque.c(-2290);
                 ta.field_u = false;
@@ -187,7 +187,7 @@ final class SoundCache {
             if (TextHotspotBounds.field_t == 255) {
               var9_ref_String = EditableTextField.field_N.readNullableString(0);
               if (var9_ref_String != null) {
-                dj.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -101), var9_ref_String);
+                AccountUiStep.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -101), var9_ref_String);
               }
             } else {
               NodeHashTableIterator.field_a = EditableTextField.field_N.readString((byte) 96);

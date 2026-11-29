@@ -44,11 +44,11 @@ abstract class ArchiveRequest extends DualLinkNode {
     final static void a(int param0, int param1, int param2) {
         if (param2 > -115) {
           ArchiveRequest.a(-70, -86, 61);
-          eh.field_g = param1;
+          HighscoreResponseHandler.field_g = param1;
           DualLinkDequeIterator.field_b = param0;
           return;
         }
-        eh.field_g = param1;
+        HighscoreResponseHandler.field_g = param1;
         DualLinkDequeIterator.field_b = param0;
     }
 

@@ -32,7 +32,7 @@ final class jf extends IntrusiveNode {
           var14 = EditableTextField.field_N;
           var2 = var14.readUnsignedByte(4);
           if (var2 == 0) {
-            var11 = GameApplet.d((byte) 127);
+            var11 = GameApplet.newProgressReplyValues((byte) 127);
             var3 = var11;
             var10 = var11;
             var4 = var10;
@@ -61,7 +61,7 @@ final class jf extends IntrusiveNode {
                 IntrusiveDeque.c(-2290);
                 return;
               }
-              var15.field_m = GameApplet.d((byte) 126);
+              var15.field_m = GameApplet.newProgressReplyValues((byte) 126);
               var15.field_n = true;
               var15.unlink(20);
             }

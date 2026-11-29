@@ -77,7 +77,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           if (SecondaryNodeQueue.field_f.hasValidationResponse(param1) &&
             !param0.equals(SecondaryNodeQueue.field_f.getRequestedName(-112))) {
-            SecondaryNodeQueue.field_f = de.a(param0, -49);
+            SecondaryNodeQueue.field_f = RankingRowSorter.createAccountNameValidationResult(param0, -49);
           }
           stackIn_4_0 = SecondaryNodeQueue.field_f;
           return stackIn_4_0;

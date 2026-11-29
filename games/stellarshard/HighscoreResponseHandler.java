@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh {
+final class HighscoreResponseHandler {
     static cg field_c;
     static NineSliceFrame field_a;
     static String field_b;
@@ -10,7 +10,7 @@ final class eh {
     static int[] field_e;
     static boolean field_d;
 
-    final static CoverageBitmapFont a(String param0, String param1, ResourceArchive param2, ResourceArchive param3, byte param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(String param0, String param1, ResourceArchive param2, ResourceArchive param3, byte param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -65,7 +65,7 @@ final class eh {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleHighscoreResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -236,7 +236,7 @@ final class eh {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int signedBitLength(int param0, byte param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {
@@ -267,7 +267,7 @@ final class eh {
           return var2;
         }
         if (param1 > -33) {
-          eh.clearStaticReferences((byte) -13);
+          HighscoreResponseHandler.clearStaticReferences((byte) -13);
         }
         var2Lifetime1 = 2;
         if (param0 < -65536) {

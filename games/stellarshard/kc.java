@@ -32,13 +32,13 @@ final class kc {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
-          if (ed.field_a == null) {
+          if (NineSliceRenderer.field_a == null) {
             if (fj.field_f != null) {
               fj.field_f.drawParagraph(fl.field_c, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = ed.field_a[nk.field_c];
+          var6 = NineSliceRenderer.field_a[nk.field_c];
           var7 = var6;
           var7Lifetime1 = var6;
           if (var6 == null) {
@@ -52,7 +52,7 @@ final class kc {
             return;
           }
           if (cj.field_c > CipheredBitPacketBuffer.field_w) {
-            var7Lifetime2 = ed.field_a[StatefulSpriteWidgetRenderer.field_w];
+            var7Lifetime2 = NineSliceRenderer.field_a[StatefulSpriteWidgetRenderer.field_w];
             if (var7Lifetime2 != null) {
               var2_int = (var7Lifetime2.field_w + 60) * CipheredBitPacketBuffer.field_w / cj.field_c;
               var3 = -30 + var2_int;
@@ -67,8 +67,8 @@ final class kc {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (var5 < ed.field_a.length) {
-              var8 = ed.field_a[var5];
+            while (var5 < NineSliceRenderer.field_a.length) {
+              var8 = NineSliceRenderer.field_a[var5];
               if (var8 != null && (var8.field_w != 365 ||
                 var8.field_x != 139)) {
                 if (var2 == null) {

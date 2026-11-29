@@ -40,7 +40,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
         try {
           MenuRowController.field_c.addLast(-45, param0);
-          th.a(param2, param0, 1);
+          LoginHandshakeStage.writeAchievementUnlockPacket(param2, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "hf.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

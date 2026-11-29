@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dj {
+final class AccountUiStep {
     static AccountRequestState field_a;
     static int[] field_b;
     static String field_c;
 
-    final static boolean a(ResourceArchive param0, byte param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -74,7 +74,7 @@ final class dj {
               var5Lifetime3 = var4;
               if (param0) {
                 var6 = (String) null;
-                dj.writeAppletSettingsCookie(true, (java.applet.Applet) null, (String) null);
+                AccountUiStep.writeAppletSettingsCookie(true, (java.applet.Applet) null, (String) null);
               }
               var8 = var7 + "settings=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var8;
