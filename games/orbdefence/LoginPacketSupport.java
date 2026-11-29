@@ -52,7 +52,7 @@ final class LoginPacketSupport {
             var6 = var6 | 16;
           }
           GameOutputPacketState.field_b.writeByte(var6, -37);
-          var7 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
+          var7 = StartupMeshAndSettingsSupport.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
           if (var7 == null) {
             var7 = "";
           }
@@ -62,7 +62,7 @@ final class LoginPacketSupport {
           }
           TilePathMinHeap.writeEncryptedCredentialPayload(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, GameMenuState.field_ab, CredentialPacketBuffer.field_c);
           GameOutputPacketState.field_b.backpatchShortLength(GameOutputPacketState.field_b.position - var5_int, -2);
-          bh.flushOutgoingGamePackets(-1, param0 - 4);
+          ClientNetworkPump.flushOutgoingGamePackets(-1, param0 - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -80,7 +80,7 @@ final class LoginPacketSupport {
 
     final static SavedAchievementRequest requestSavedAchievements(int param0, boolean param1) {
         SavedAchievementRequest var2 = new SavedAchievementRequest();
-        mj.field_m.addLast(-125, var2);
+        PendingValueRequest.field_m.addLast(-125, var2);
         if (param1) {
           return (SavedAchievementRequest) null;
         }

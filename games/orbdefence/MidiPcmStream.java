@@ -271,7 +271,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(int param0, int param1) {
+    final synchronized void setMasterVolume(int param0, int param1) {
         if (param1 < 103) {
           MusicTrack var4 = (MusicTrack) null;
           this.prepareTrackSamples((ResourceArchive) null, (SoundCache) null, (byte) -88, (MusicTrack) null, 47);
@@ -617,7 +617,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(boolean param0, MusicTrack param1, int param2, boolean param3, int param4, int param5) {
+    final synchronized void scheduleMidiTrackSwitch(boolean param0, MusicTrack param1, int param2, boolean param3, int param4, int param5) {
         int var7_int = 0;
         int var8 = 0;
         if (!this.field_S.hasMidiData()) {
@@ -961,7 +961,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void serviceAudioAndPruneFinishedEffects(boolean param0) {
         TrackedSoundEffect var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -971,9 +971,9 @@ final class MidiPcmStream extends PcmStream {
         try {
           NetworkArchiveRequest.field_w.serviceOutput();
           ActiveDefenceRunState.field_b.serviceOutput();
-          kg.field_f = kg.field_f - 1;
-          if (kg.field_f == 0) {
-            kg.field_f = 200;
+          AchievementNotification.field_f = AchievementNotification.field_f - 1;
+          if (AchievementNotification.field_f == 0) {
+            AchievementNotification.field_f = 200;
             var1 = (TrackedSoundEffect) (QuickChatParameterType.field_b.beginForward((byte) -28));
             while (var1 != null) {
               if (!var1.field_f.isLinked(true)) {

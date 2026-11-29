@@ -88,7 +88,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_p = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawGameplayPanelFrame(int param0, int param1, int param2, int param3, int param4) {
         SoftwareRasterizer.drawRectangleOutline(param2, param1, param4, param3, 0);
         param1++;
         param3 -= 2;
@@ -131,7 +131,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator((byte) 22);
             if (var3 != null &&
               var3.getValidationStatus(-7847) != GameMenuState.field_bb) {
-              stackIn_6_0 = vh.field_h;
+              stackIn_6_0 = RasterStateSnapshot.field_h;
               return stackIn_6_0;
             }
           }
@@ -140,7 +140,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             return stackIn_9_0;
           }
           if (!param0.equals(this.field_n.field_l)) {
-            stackIn_13_0 = vh.field_h;
+            stackIn_13_0 = RasterStateSnapshot.field_h;
           } else {
             stackIn_13_0 = GameMenuState.field_bb;
           }

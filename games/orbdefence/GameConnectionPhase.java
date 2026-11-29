@@ -193,9 +193,9 @@ final class GameConnectionPhase {
           !(param0 <= ld.field_b.length)) {
           ld.field_b = new int[param0 * 2];
         }
-        if (rh.field_c == null ||
-          !(param0 <= rh.field_c.length)) {
-          rh.field_c = new int[param0 * 2];
+        if (MenuPageTransitionSupport.field_c == null ||
+          !(param0 <= MenuPageTransitionSupport.field_c.length)) {
+          MenuPageTransitionSupport.field_c = new int[param0 * 2];
         }
         if (AccountNameAvailabilityValidator.field_o == null ||
           !(AccountNameAvailabilityValidator.field_o.length >= param2 + param0)) {
@@ -207,7 +207,7 @@ final class GameConnectionPhase {
         }
         KeyboardListener.field_a = 2147483647;
         ArchiveProvider.field_d = -2147483648;
-        am.field_e = 2147483647;
+        ClientResourceSupport.field_e = 2147483647;
         TimedIncomingPacket.field_j = -2147483648;
         MusicPatchEnvelope.field_d = 0;
     }

@@ -48,9 +48,9 @@ final class Bzip2State {
         }
     }
 
-    final static String a(int param0) {
+    final static String getStartupStatusText(int param0) {
         if (param0 > -79) {
-          Bzip2State.a(-50);
+          Bzip2State.getStartupStatusText(-50);
           return GrowableIntArray.field_a;
         }
         return GrowableIntArray.field_a;

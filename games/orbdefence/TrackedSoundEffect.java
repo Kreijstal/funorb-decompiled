@@ -41,7 +41,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
           RasterBuffer.loadStartupLogoMeshesAndMaterials(param1, -237);
           DefenceRun.loadFinalFrameArtwork(param1, -17763);
           OrbDefence.initializeLogoRasterization(false);
-          DequeWidgetContainer.j(0);
+          DequeWidgetContainer.buildStartupLogoGlowSprite(0);
           ji.field_b = -DualLinkDequeIterator.field_h + 0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hf.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

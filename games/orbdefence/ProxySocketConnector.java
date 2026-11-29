@@ -119,15 +119,15 @@ final class ProxySocketConnector extends SocketConnector {
     }
 
     final static void clearIndexedSpriteDecodeBuffers(byte param0) {
-        fl.field_a = (byte[][]) null;
-        jd.field_g = null;
-        m.field_a = null;
+        IndexedSpritePixelPlanes.field_a = (byte[][]) null;
+        ClientFontResources.field_g = null;
+        FullscreenAndDialogSupport.field_a = null;
         if (param0 >= -102) {
           ProxySocketConnector.clearStaticReferences(89);
         }
         WhirlpoolHasher.field_g = null;
-        wc.field_a = null;
-        wh.field_b = null;
+        SpriteDecodeOffsetsAndPlatformState.field_a = null;
+        SpriteFrameWidths.field_b = null;
     }
 
     private final java.net.Socket openSocketThroughProxy(int param0, java.net.Proxy param1) throws IOException {
@@ -392,15 +392,15 @@ final class ProxySocketConnector extends SocketConnector {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void clearIndexedSpriteDecodeBuffersWithIntGuard(int param0) {
-        fl.field_a = (byte[][]) null;
-        jd.field_g = null;
-        m.field_a = null;
+        IndexedSpritePixelPlanes.field_a = (byte[][]) null;
+        ClientFontResources.field_g = null;
+        FullscreenAndDialogSupport.field_a = null;
         if (param0 >= -102) {
           ProxySocketConnector.clearStaticReferences(89);
         }
         WhirlpoolHasher.field_g = null;
-        wc.field_a = null;
-        wh.field_b = null;
+        SpriteDecodeOffsetsAndPlatformState.field_a = null;
+        SpriteFrameWidths.field_b = null;
     }
 
     @SuppressWarnings("unchecked")

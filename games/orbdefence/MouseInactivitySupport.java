@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb {
+final class MouseInactivitySupport {
     private static String field_z;
 
     final static int getTicksSinceMouseInput(int param0) {

@@ -40,7 +40,7 @@ final class MeshProjectionSupport {
     final static void resetAccountDialogState(boolean param0) {
         try {
           QuickChatPhrase.field_p = param0;
-          vh.field_j = false;
+          RasterStateSnapshot.field_j = false;
           SecondaryNodeDeque.queueAccountDialogAction(-1, 0);
           ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
           tg.field_c = GameConnectionPhase.field_h;
@@ -143,8 +143,8 @@ final class MeshProjectionSupport {
           var21Lifetime1 = -param6[0] + param0[0];
           var22Lifetime1 = -param6[1] + param0[1];
           var23Lifetime1 = -param6[2] + param0[2];
-          var9 = param6[5] * var23Lifetime1 + var22Lifetime1 * param6[4] + var21Lifetime1 * param6[3] >> -sf.field_O + 16;
-          var10 = var23Lifetime1 * param6[8] + (var21Lifetime1 * param6[6] + var22Lifetime1 * param6[7]) >> 16 - sf.field_O;
+          var9 = param6[5] * var23Lifetime1 + var22Lifetime1 * param6[4] + var21Lifetime1 * param6[3] >> -WidgetStyleProperties.field_O + 16;
+          var10 = var23Lifetime1 * param6[8] + (var21Lifetime1 * param6[6] + var22Lifetime1 * param6[7]) >> 16 - WidgetStyleProperties.field_O;
           var11 = param6[10] * var22Lifetime1 + param6[9] * var21Lifetime1 + var23Lifetime1 * param6[11] >> 16;
           var21Lifetime2 = TriangleRasterizerState.field_h;
           var22Lifetime2 = TriangleRasterizerState.field_d;
@@ -154,8 +154,8 @@ final class MeshProjectionSupport {
               var24Lifetime1 = param1.field_R[var23Lifetime2];
               var25Lifetime1 = param1.field_x[var23Lifetime2];
               var26Lifetime1 = param1.field_Q[var23Lifetime2];
-              var27Lifetime1 = var9 + (var12 * var24Lifetime1 - (-(var15 * var25Lifetime1) - var18 * var26Lifetime1) >> -sf.field_O + 16);
-              var28Lifetime1 = (var16 * var25Lifetime1 + var24Lifetime1 * var13 + var26Lifetime1 * var19 >> -sf.field_O + 16) + var10;
+              var27Lifetime1 = var9 + (var12 * var24Lifetime1 - (-(var15 * var25Lifetime1) - var18 * var26Lifetime1) >> -WidgetStyleProperties.field_O + 16);
+              var28Lifetime1 = (var16 * var25Lifetime1 + var24Lifetime1 * var13 + var26Lifetime1 * var19 >> -WidgetStyleProperties.field_O + 16) + var10;
               var29Lifetime1 = var11 + (var20 * var26Lifetime1 + (var17 * var25Lifetime1 + var24Lifetime1 * var14) >> 16);
               stackIn_68_0 = var29Lifetime1;
               stackIn_68_1 = 50;
@@ -174,8 +174,8 @@ final class MeshProjectionSupport {
                   StripedProgressWidget.field_B[var23Lifetime2] = var29Lifetime1;
                 }
                 if (param5) {
-                  gi.field_c[var23Lifetime2] = var27Lifetime1 >> sf.field_O;
-                  DisplayNameSelectionPanel.field_A[var23Lifetime2] = var28Lifetime1 >> sf.field_O;
+                  gi.field_c[var23Lifetime2] = var27Lifetime1 >> WidgetStyleProperties.field_O;
+                  DisplayNameSelectionPanel.field_A[var23Lifetime2] = var28Lifetime1 >> WidgetStyleProperties.field_O;
                   TextFieldValidator.field_i[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;

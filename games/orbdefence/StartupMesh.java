@@ -68,7 +68,7 @@ final class StartupMesh {
             return stackIn_3_0;
           }
           SpriteGeometry.field_n = SpriteGeometry.field_n + 65536;
-          while (tb.multiplyFixedPoint16(ChatMessage.field_a, 723204176, SpriteGeometry.field_n) >= 65536) {
+          while (ActiveCanvasSupport.multiplyFixedPoint16(ChatMessage.field_a, 723204176, SpriteGeometry.field_n) >= 65536) {
             GzipDecompressor.field_c = GzipDecompressor.field_c + 1;
             SpriteGeometry.field_n = SpriteGeometry.field_n - ChatMessage.field_a;
           }
@@ -98,7 +98,7 @@ final class StartupMesh {
             }
             if (LabeledWidgetContainer.field_A >= ChatMessage.field_o) {
               MidiPcmStream.field_u = Turret.field_m;
-              if (!bh.field_b) {
+              if (!ClientNetworkPump.field_b) {
                 Turret.field_m = Turret.field_m - 1;
                 if (Turret.field_m < 0) {
                   Turret.field_m = Turret.field_m + var2_int;
@@ -112,7 +112,7 @@ final class StartupMesh {
               LabeledWidgetContainer.field_A = LabeledWidgetContainer.field_A - ChatMessage.field_o;
             }
             if (ChatMessage.field_b < LabeledWidgetContainer.field_A) {
-              bh.field_b = true;
+              ClientNetworkPump.field_b = true;
             }
           }
           if (null != MembershipBenefitsScreen.field_b) {
@@ -124,13 +124,13 @@ final class StartupMesh {
               if (269 - MembershipBenefitsScreen.field_b.field_o < AccountCreationResultPanel.field_fb &&
                 AccountCreationResultPanel.field_fb < 269) {
                 LabeledWidgetContainer.field_A = ChatMessage.field_o;
-                bh.field_b = false;
+                ClientNetworkPump.field_b = false;
                 var4 = 1;
               }
               if (AccountCreationResultPanel.field_fb > 586 &&
                 MembershipBenefitsScreen.field_b.field_o + 586 > AccountCreationResultPanel.field_fb) {
                 LabeledWidgetContainer.field_A = ChatMessage.field_o;
-                bh.field_b = true;
+                ClientNetworkPump.field_b = true;
                 var4 = 1;
               }
             }
@@ -149,7 +149,7 @@ final class StartupMesh {
             }
           }
           if (param0) {
-            ArchiveRequest.field_k.updatePointerSelection(ka.a(24316, AccountCreationResultPanel.field_fb, MeshProjectionSupport.field_c), -1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d));
+            ArchiveRequest.field_k.updatePointerSelection(MembershipAndSupportLinks.findMembershipButtonAt(24316, AccountCreationResultPanel.field_fb, MeshProjectionSupport.field_c), -1, MembershipAndSupportLinks.findMembershipButtonAt(24316, ua.field_a, DiskCacheWorker.field_d));
             if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
               if (ArchiveRequest.field_k.field_h == 0) {
                 stackIn_60_0 = 3;
@@ -207,7 +207,7 @@ final class StartupMesh {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = m.openFullscreenFrame(param5, param2, param3, -1, param0, param4);
+          var9 = FullscreenAndDialogSupport.openFullscreenFrame(param5, param2, param3, -1, param0, param4);
           var6 = var9;
           if (param1 <= 34) {
             var8 = (PlatformTaskDispatcher) null;

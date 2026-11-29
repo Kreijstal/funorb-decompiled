@@ -58,7 +58,7 @@ abstract class ArchiveNetworkClient {
         field_c = null;
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int bitLength(boolean param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {

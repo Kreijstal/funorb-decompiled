@@ -20,7 +20,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     static RgbSprite field_j;
     private MidiPcmStream field_v;
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readNamedLoginTextResource(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -98,7 +98,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 continue;
               }
               var5++;
-              var8 = th.a(116, (CharSequence) ((Object) var7_ref_String));
+              var8 = th.parseDecimalInt(116, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param1[var8].length() + var6_int - var5);
               continue;
             }
@@ -135,7 +135,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               continue;
             }
             var5Lifetime1++;
-            var10 = th.a(113, (CharSequence) ((Object) var9));
+            var10 = th.parseDecimalInt(113, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(param1[var10]);
             var7 = var5Lifetime1;
@@ -173,7 +173,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return 2;
     }
 
-    final static RgbSprite[] a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static RgbSprite[] loadAlphaBitmapSpriteFramesByName(String param0, ResourceArchive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -192,7 +192,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             field_q = (IntrusiveDeque) null;
           }
           var5 = param1.getFileIdByName(param2, 5187, var4_int);
-          stackIn_3_0 = ua.a(param1, var4_int, 91, var5);
+          stackIn_3_0 = ua.loadAlphaBitmapSpriteFramesById(param1, var4_int, 91, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -456,7 +456,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         } else {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 192);
         }
-        m.drawAccountDialogLayers(param2, 0);
+        FullscreenAndDialogSupport.drawAccountDialogLayers(param2, 0);
         if (!param1) {
           field_q = (IntrusiveDeque) null;
         }

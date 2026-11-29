@@ -130,16 +130,16 @@ final class BitPacketBuffer extends PacketBuffer {
         try {
           QuickChatPhrase.field_p = false;
           IntrusiveNode.field_b = false;
-          if (oj.field_q != null &&
-            oj.field_q.field_A) {
+          if (ResourceOrb.field_q != null &&
+            ResourceOrb.field_q.field_A) {
             if (param2 == 8) {
-              if (vh.field_j) {
+              if (RasterStateSnapshot.field_j) {
                 param0 = IntrusiveDequeCursor.field_b;
               } else {
                 param0 = UsernameLoginCredentials.field_e;
               }
               param2 = 2;
-              AccountCreationResultPanel.field_ib.setAccountAndClearPassword(127, vh.field_k);
+              AccountCreationResultPanel.field_ib.setAccountAndClearPassword(127, RasterStateSnapshot.field_k);
             }
             var3_int = 1;
             if (param2 == 10) {
@@ -148,19 +148,19 @@ final class BitPacketBuffer extends PacketBuffer {
             }
             if (var3_int != 0) {
               if (IntrusiveNode.field_b) {
-                param0 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{param0}, kg.field_g);
+                param0 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{param0}, AchievementNotification.field_g);
               }
               if (DefaultTextWidgetRenderer.field_j) {
                 param0 = IntrusiveNodeHashTable.field_f;
               }
-              oj.field_q.showResult(-92, param2, param0);
+              ResourceOrb.field_q.showResult(-92, param2, param0);
             }
             if (256 != param2) {
               if (param2 == 10) {
                 var3_intLifetime2 = -102 % ((param1 + 27) / 52);
                 return;
               }
-              if (!vh.field_j) {
+              if (!RasterStateSnapshot.field_j) {
                 AccountCreationResultPanel.field_ib.clearCredentials(-114);
               }
             }

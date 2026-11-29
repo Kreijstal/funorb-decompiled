@@ -56,9 +56,9 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         this.refreshChildLayouts(0);
     }
 
-    final static void a(int param0, BitmapFont param1, BitmapFont param2, int param3) {
+    final static void configureNoticeTextMetrics(int param0, BitmapFont param1, BitmapFont param2, int param3) {
         EditableTextField.field_I = param3;
-        jd.field_a = param1;
+        ClientFontResources.field_a = param1;
         TickSliderPainter.field_g = param2;
         ViewportSizingController.setDrawingCenter(SoftwareRasterizer.field_l / 2, SoftwareRasterizer.field_f / 2, param0 ^ 249);
         if (param0 != 0) {
@@ -255,7 +255,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void j(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -406,7 +406,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(int param0, StartupMesh param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
+    final static void drawLitMeshFaces(int param0, StartupMesh param1, int param2, int param3, int param4, int param5, int param6, byte param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -565,7 +565,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               var32 = var30 & 65280;
               var33 = (var28 * var32 & 16711902) >>> 8 | var31 * var28 >>> 8 & 1878982911;
               var33 = var33 + 65793 * var29;
-              gi.a((var33 & 16711422) >> 1, var27, var26, var23, param7 ^ -35, var24, var25, var22);
+              gi.drawHalfBlendedFlatTriangle((var33 & 16711422) >> 1, var27, var26, var23, param7 ^ -35, var24, var25, var22);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];
@@ -587,7 +587,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               var38 = var38 + var32 * 65793;
               var37 = var37 + 65793 * var31;
               var39 = var39 + var33 * 65793;
-              DraggableWidgetContainer.a(var37 >> 8 & 255, var37 >> 16, var38 >> 16, 255 & var37, (65431 & var38) >> 8, var27, var23, var26, var38 & 255, var24, false, 255 & var39, var39 >> 16, (var39 & 65535) >> 8, var25, var22);
+              DraggableWidgetContainer.drawHalfBlendedRgbTriangle(var37 >> 8 & 255, var37 >> 16, var38 >> 16, 255 & var37, (65431 & var38) >> 8, var27, var23, var26, var38 & 255, var24, false, 255 & var39, var39 >> 16, (var39 & 65535) >> 8, var25, var22);
             }
           }
           return;
@@ -705,7 +705,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           if (param3 != 0) {
             var8 = (BitmapFont) null;
-            DequeWidgetContainer.a(5, (BitmapFont) null, (BitmapFont) null, -95);
+            DequeWidgetContainer.configureNoticeTextMetrics(5, (BitmapFont) null, (BitmapFont) null, -95);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

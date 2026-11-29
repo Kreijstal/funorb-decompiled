@@ -17,16 +17,16 @@ final class RichTextLayout extends TextLayout {
     static String field_m;
     private int field_i;
 
-    final static IndexedSprite b(boolean param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(boolean param0) {
         IndexedSprite var1 = null;
         IndexedSprite var1Lifetime1;
         if (param0) {
-          var1 = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[0], wc.field_a[0], wh.field_b[0], m.field_a[0], fl.field_a[0], WhirlpoolHasher.field_g);
+          var1 = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[0], SpriteDecodeOffsetsAndPlatformState.field_a[0], SpriteFrameWidths.field_b[0], FullscreenAndDialogSupport.field_a[0], IndexedSpritePixelPlanes.field_a[0], WhirlpoolHasher.field_g);
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-128);
           return var1;
         }
         RichTextLayout.clearDeclaredStaticReferences(-19);
-        var1Lifetime1 = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[0], wc.field_a[0], wh.field_b[0], m.field_a[0], fl.field_a[0], WhirlpoolHasher.field_g);
+        var1Lifetime1 = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[0], SpriteDecodeOffsetsAndPlatformState.field_a[0], SpriteFrameWidths.field_b[0], FullscreenAndDialogSupport.field_a[0], IndexedSpritePixelPlanes.field_a[0], WhirlpoolHasher.field_g);
         ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-128);
         return var1Lifetime1;
     }
@@ -57,7 +57,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_g[0] = -param1.stringWidth(param3) + param0;
           var9.field_g[param3.length()] = param0;
-          ByteStorage.a(var9, 0, param3, param1, 404465128);
+          ByteStorage.computeJustifiedCaretPositions(var9, 0, param3, param1, 404465128);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bd.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -84,7 +84,7 @@ final class RichTextLayout extends TextLayout {
           int var7 = -66 / ((8 - param2) / 61);
           var8.field_g[0] = param0;
           var9.field_g[param1.length()] = param4.stringWidth(param1) + param0;
-          ByteStorage.a(var9, 0, param1, param4, 404465128);
+          ByteStorage.computeJustifiedCaretPositions(var9, 0, param1, param4, 404465128);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bd.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -112,7 +112,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param4.stringWidth(param3);
           var8.field_g[0] = param0 - (var7 >> 1);
           var8.field_g[param3.length()] = (var7 >> 1) + param0;
-          ByteStorage.a(var8, 0, param3, param4, 404465128);
+          ByteStorage.computeJustifiedCaretPositions(var8, 0, param3, param4, 404465128);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bd.O(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -223,7 +223,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_1 = this.computeJustificationStep(var13, param4, param3.stringWidth(var13), (byte) 74);
               }
-              ByteStorage.a(stackIn_40_0, stackIn_41_1, var13, param3, 404465128);
+              ByteStorage.computeJustifiedCaretPositions(stackIn_40_0, stackIn_41_1, var13, param3, 404465128);
             }
             this.field_c[var12Lifetime1] = var14;
             var11 = var11 + param6;

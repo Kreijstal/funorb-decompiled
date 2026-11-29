@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc {
+final class StartupMeshAndSettingsSupport {
     static StartupMesh[] field_a;
     static int field_b;
 
@@ -33,7 +33,7 @@ final class tc {
           var2 = var7;
           if (param0 != -20) {
             var6 = (java.applet.Applet) null;
-            tc.readSavedAppletSettings((byte) -96, (java.applet.Applet) null);
+            StartupMeshAndSettingsSupport.readSavedAppletSettings((byte) -96, (java.applet.Applet) null);
           }
           for (var3 = 0; var3 < var9.length; var3++) {
             var4 = var9[var3];
@@ -56,16 +56,16 @@ final class tc {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStartupMeshReferences(boolean param0) {
         field_a = null;
         if (!param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          tc.readSavedAppletSettings((byte) -85, (java.applet.Applet) null);
+          StartupMeshAndSettingsSupport.readSavedAppletSettings((byte) -85, (java.applet.Applet) null);
         }
     }
 
-    final static void a(int param0) {
-        mj var1 = (mj) (WhirlpoolLookupTables.field_b.beginForward((byte) -58));
+    final static void handleValueAcknowledgement(int param0) {
+        PendingValueRequest var1 = (PendingValueRequest) (WhirlpoolLookupTables.field_b.beginForward((byte) -58));
         if (var1 == null) {
           th.closeGameSocket(109);
           return;

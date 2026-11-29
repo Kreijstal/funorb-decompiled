@@ -447,11 +447,11 @@ final class Turret extends IntrusiveNode {
           if (-param1.field_h + param1.field_o <= 0) {
             boolean decompiledSharedTail0 = !(param1.field_n);
             if (!decompiledSharedTail0) {
-              FullscreenFocusCanvas.a(53, IntrusiveNodeHashTable.field_a[54], (int)(96.0 * param1.field_v));
+              FullscreenFocusCanvas.playSoundEffectAtRate(53, IntrusiveNodeHashTable.field_a[54], (int)(96.0 * param1.field_v));
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
-              FullscreenFocusCanvas.a(11, IntrusiveNodeHashTable.field_a[(int)(Math.random() * 5.0) + 49], (int)(96.0 * param1.field_v));
+              FullscreenFocusCanvas.playSoundEffectAtRate(11, IntrusiveNodeHashTable.field_a[(int)(Math.random() * 5.0) + 49], (int)(96.0 * param1.field_v));
             }
             param1.field_h = param1.field_h - param1.field_o;
             param1.field_o = 0;
@@ -491,7 +491,7 @@ final class Turret extends IntrusiveNode {
               }
               var6Lifetime1 = 0;
               while (var6Lifetime1 < var5) {
-                this.field_f.field_b.addLast(-91, new oj(param1.field_u, param1.field_z, this.field_p, var6Lifetime1));
+                this.field_f.field_b.addLast(-91, new ResourceOrb(param1.field_u, param1.field_z, this.field_p, var6Lifetime1));
                 var6Lifetime1++;
                 if (var10 != 0) {
                   decompiledFrameCompleted1 = false;
@@ -1300,7 +1300,7 @@ final class Turret extends IntrusiveNode {
                 do {
                   if (var4 == var6) {
                     this.field_f.spawnParticleBurst(3, this.field_g, (byte) -38, this.field_h);
-                    FullscreenFocusCanvas.a(113, IntrusiveNodeHashTable.field_a[59], (int)(96.0 * this.field_u));
+                    FullscreenFocusCanvas.playSoundEffectAtRate(113, IntrusiveNodeHashTable.field_a[59], (int)(96.0 * this.field_u));
                     this.clearTurretFootprint(9);
                     this.field_C = -1;
                     break;
@@ -1666,7 +1666,7 @@ final class Turret extends IntrusiveNode {
               boolean decompiledFrameRemainder3 = true;
               boolean decompiledFrameRemainder2 = true;
               boolean decompiledFrameRemainder1 = true;
-              FullscreenFocusCanvas.a(46, IntrusiveNodeHashTable.field_a[var4], (int)(this.field_u * 96.0));
+              FullscreenFocusCanvas.playSoundEffectAtRate(46, IntrusiveNodeHashTable.field_a[var4], (int)(this.field_u * 96.0));
               this.field_v = this.field_v - 1;
               this.field_z = true;
               this.field_q = (int)(Math.atan2((double)(this.field_g - ((EnemyOrb) (var2)).field_u), (double)(-((EnemyOrb) (var2)).field_z + this.field_h)) * 65536.0 / 6.283185307179586);
@@ -1985,7 +1985,7 @@ final class Turret extends IntrusiveNode {
             this.field_j = -82;
           }
           if (this.field_C != -1) {
-            var2_int = oj.a((byte) 47, this.field_C);
+            var2_int = ResourceOrb.getTurretFootprintSize((byte) 47, this.field_C);
             var3 = this.field_g;
             while (true) {
               if ((var2_int + this.field_g) <= var3) {

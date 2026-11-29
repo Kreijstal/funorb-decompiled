@@ -29,7 +29,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           var5_int = param4.getGroupIdByName(param1, 0);
           var7 = -47 / ((param2 + 46) / 46);
           var6 = param4.getFileIdByName(param0, 5187, var5_int);
-          stackIn_1_0 = EditableTextField.a(-13449, param3, param4, var6, var5_int);
+          stackIn_1_0 = EditableTextField.loadBinaryBitmapFontById(-13449, param3, param4, var6, var5_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,11 +97,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param1, (byte) -99) == vh.field_h) {
+          if (this.field_o.getValidationStatus(param1, (byte) -99) == RasterStateSnapshot.field_h) {
             stackIn_2_0 = this.field_o.getValidationMessage(-11300, param1);
             return stackIn_2_0;
           }
-          if (this.getValidationStatus(param1, (byte) -99) == vh.field_h) {
+          if (this.getValidationStatus(param1, (byte) -99) == RasterStateSnapshot.field_h) {
             stackIn_6_0 = LoginPanel.field_G;
             return stackIn_6_0;
           }
@@ -145,8 +145,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param0, param1) == vh.field_h) {
-            stackIn_2_0 = vh.field_h;
+          if (this.field_o.getValidationStatus(param0, param1) == RasterStateSnapshot.field_h) {
+            stackIn_2_0 = RasterStateSnapshot.field_h;
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_s)) {
@@ -161,7 +161,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_r) {
             stackIn_12_0 = GameMenuState.field_bb;
           } else {
-            stackIn_12_0 = vh.field_h;
+            stackIn_12_0 = RasterStateSnapshot.field_h;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

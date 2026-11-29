@@ -34,7 +34,7 @@ final class lf {
             stackIn_5_0 = null;
             return (AccountServiceResult) (stackIn_5_0);
           }
-          if (kf.field_d == tg.field_c &&
+          if (MenuPageState.field_d == tg.field_c &&
             param0.equals(CredentialPacketBuffer.field_a)) {
             tg.field_c = GameConnectionPhase.field_h;
             stackIn_9_0 = DiskArchiveRequest.field_q;

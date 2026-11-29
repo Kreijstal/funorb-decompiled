@@ -207,10 +207,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (GameConnectionPhase.field_d[param2] < GameConnectionPhase.field_d[param3]) {
             return false;
           }
-          if (rh.field_c[param3] < rh.field_c[param2]) {
+          if (MenuPageTransitionSupport.field_c[param3] < MenuPageTransitionSupport.field_c[param2]) {
             return true;
           }
-          if (rh.field_c[param3] > rh.field_c[param2]) {
+          if (MenuPageTransitionSupport.field_c[param3] > MenuPageTransitionSupport.field_c[param2]) {
             return false;
           }
           if (param1 >= -91) {
@@ -226,10 +226,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return !(param3 >= param2);
         }
-        if (rh.field_c[param3] < rh.field_c[param2]) {
+        if (MenuPageTransitionSupport.field_c[param3] < MenuPageTransitionSupport.field_c[param2]) {
           return true;
         }
-        if (rh.field_c[param3] > rh.field_c[param2]) {
+        if (MenuPageTransitionSupport.field_c[param3] > MenuPageTransitionSupport.field_c[param2]) {
           return false;
         }
         if (GameConnectionPhase.field_d[param3] < GameConnectionPhase.field_d[param2]) {
@@ -267,10 +267,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             field_N = (ResourceArchive) null;
           }
           BufferedSocket.detachMouseListeners(5000, (java.awt.Component) ((Object) param0));
-          if (mj.field_i == null) {
+          if (PendingValueRequest.field_i == null) {
             return;
           }
-          mj.field_i.detach(108, (java.awt.Component) ((Object) param0));
+          PendingValueRequest.field_i.detach(108, (java.awt.Component) ((Object) param0));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

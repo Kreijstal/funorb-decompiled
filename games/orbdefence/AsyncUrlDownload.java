@@ -65,7 +65,7 @@ final class AsyncUrlDownload implements Runnable {
         IntHashTable.closeArchiveServices(109);
         if (AsyncUrlDownload.hasUsableGameConnection((byte) -36)) {
           GameOutputPacketState.field_b.writeCipheredByte(1, -53);
-          bh.flushOutgoingGamePackets(0, -1);
+          ClientNetworkPump.flushOutgoingGamePackets(0, -1);
         }
         th.closeGameSocket(106);
         if (param0 != 63) {
@@ -119,8 +119,8 @@ final class AsyncUrlDownload implements Runnable {
         if (param0 != -120) {
           AsyncUrlDownload.getActiveApplet((byte) 89);
         }
-        if (mj.field_j != null) {
-          return mj.field_j;
+        if (PendingValueRequest.field_j != null) {
+          return PendingValueRequest.field_j;
         }
         return (java.applet.Applet) ((Object) AppletRuntimeState.field_b);
     }
@@ -158,8 +158,8 @@ final class AsyncUrlDownload implements Runnable {
                 NetworkArchiveRequest.field_t.payload[var6_int] = var5_ref_hc.field_m[var6_int];
               }
               lh.field_c = GameReadinessSupport.field_b;
-              GameReadinessSupport.field_b = ce.field_d;
-              ce.field_d = CircularSliderPainter.field_l;
+              GameReadinessSupport.field_b = GamePacketAndEffectsSupport.field_d;
+              GamePacketAndEffectsSupport.field_d = CircularSliderPainter.field_l;
               CircularSliderPainter.field_l = var5_ref_hc.field_g;
               return true;
             }
@@ -174,13 +174,13 @@ final class AsyncUrlDownload implements Runnable {
               NetworkArchiveRequest.field_t.position = 0;
               GameAppletShell.field_c = param0[PendingBinarySubmission.field_i];
             }
-            if (!ce.hasCompleteIncomingPacket(-106)) {
+            if (!GamePacketAndEffectsSupport.hasCompleteIncomingPacket(-106)) {
               return false;
             }
             if (TrackedSoundEffect.field_i == 0) {
               lh.field_c = GameReadinessSupport.field_b;
-              GameReadinessSupport.field_b = ce.field_d;
-              ce.field_d = CircularSliderPainter.field_l;
+              GameReadinessSupport.field_b = GamePacketAndEffectsSupport.field_d;
+              GamePacketAndEffectsSupport.field_d = CircularSliderPainter.field_l;
               CircularSliderPainter.field_l = PendingBinarySubmission.field_i;
               PendingBinarySubmission.field_i = -1;
               return true;

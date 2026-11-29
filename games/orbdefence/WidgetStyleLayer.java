@@ -48,7 +48,7 @@ final class WidgetStyleLayer {
           if (param4 != 24183) {
             this.setContentVerticalOffset(-93, -102);
           }
-          ti.drawNineSliceFrame(param3.field_r, 6, param3.field_m, this.field_b, param3.field_s + param2, param3.field_n + param1);
+          SocialContactEntry.drawNineSliceFrame(param3.field_r, 6, param3.field_m, this.field_b, param3.field_s + param2, param3.field_n + param1);
           if (this.field_e != null) {
             var6_int = param2 + param3.field_s + this.field_c;
             if (param0.field_h == 1) {

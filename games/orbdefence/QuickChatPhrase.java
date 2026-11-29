@@ -163,7 +163,7 @@ final class QuickChatPhrase extends DualLinkNode {
         stackIn_3_0 = ((128 & var3) != 0);
         GameMenuPage.field_e = stackIn_3_0;
         DebouncedFieldValidator.field_d = var3 & 127;
-        bh.field_c = var8.readUnsignedByte((byte) 90);
+        ClientNetworkPump.field_c = var8.readUnsignedByte((byte) 90);
         GameAppletShell.field_l = var8.readLong((byte) -89);
         if (DebouncedFieldValidator.field_d == 2) {
           StandardContentDialog.field_X = var8.readUnsignedShort(98203176);

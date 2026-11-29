@@ -18,13 +18,13 @@ final class DefencePlayerState {
           return;
         }
         ContentTransitionDialog.detachCanvasInputListeners(PacketBuffer.field_k, 125);
-        PacketBuffer.field_k.exitFullscreenAndDisposeFrame(wc.field_c, -128);
+        PacketBuffer.field_k.exitFullscreenAndDisposeFrame(SpriteDecodeOffsetsAndPlatformState.field_c, -128);
         PacketBuffer.field_k = null;
         if (!param0) {
           return;
         }
-        if (ne.field_b != null) {
-          ne.field_b.restoreWindowedSize((byte) -113);
+        if (StartupMeshesAndDisplayCapabilities.field_b != null) {
+          StartupMeshesAndDisplayCapabilities.field_b.restoreWindowedSize((byte) -113);
         }
         GameAppletShell.field_f.requestFocus();
     }
@@ -78,7 +78,7 @@ final class DefencePlayerState {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(0);
             }
-            var14 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 117));
+            var14 = (SavedAchievementRequest) (PendingValueRequest.field_m.beginForward((byte) 117));
             if (var14 == null) {
               th.closeGameSocket(124);
               return;
@@ -100,7 +100,7 @@ final class DefencePlayerState {
                 MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
                 th.closeGameSocket(107);
               } else {
-                var15 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 118));
+                var15 = (SavedAchievementRequest) (PendingValueRequest.field_m.beginForward((byte) 118));
                 if (var15 == null) {
                   th.closeGameSocket(121);
                   return;

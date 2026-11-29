@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class ClientFontResources {
     static String[] field_e;
     static BinaryBitmapFont field_c;
     static BitmapFont field_a;

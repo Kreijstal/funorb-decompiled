@@ -36,7 +36,7 @@ final class MidiNoteMask extends IntrusiveNode {
           while (var5 < var3) {
             boolean decompiledFrameRemainder0 = true;
             if (!PasswordTextPainter.readBitFlag(param1, 26678)) {
-              var6_int = param1.readBits(ArchiveNetworkClient.a(false, var5 - 1), 8);
+              var6_int = param1.readBits(ArchiveNetworkClient.bitLength(false, var5 - 1), 8);
               var4[var5] = var4[var6_int];
               decompiledFrameRemainder0 = (var7 != 0);
             }
@@ -86,7 +86,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param1 != -29608) {
             return;
           }
-          sf.field_q = param2;
+          WidgetStyleProperties.field_q = param2;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -195,7 +195,7 @@ final class MidiNoteMask extends IntrusiveNode {
           TextFieldValidator.clearMeshFaceBucketCounts(false);
           if (param2.field_m > 0 &&
             null != param2.field_t) {
-            DialogMessagePane.l(102);
+            DialogMessagePane.clearMeshFaceDepthBuckets(102);
           }
           FramedTextPainter.field_u = 0;
           var8 = 0;

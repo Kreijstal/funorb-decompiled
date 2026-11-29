@@ -174,7 +174,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             ArchiveProvider.field_e = param0;
             LogoRotationSupport.field_a = param10;
             DisplayNameSelectionPanel.field_G = param9;
-            ti.field_eb = param5;
+            SocialContactEntry.field_eb = param5;
             StatefulWidgetPainter.field_x = param8;
             if (param13 <= 23) {
               return;
@@ -218,7 +218,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void l(int param0) {
+    final static void clearMeshFaceDepthBuckets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -252,13 +252,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         field_E = null;
         field_F = null;
         field_H = null;
         field_J = null;
         if (param0 != 122) {
-          DialogMessagePane.l(20);
+          DialogMessagePane.clearMeshFaceDepthBuckets(20);
         }
     }
 

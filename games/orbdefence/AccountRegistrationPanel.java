@@ -90,7 +90,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K = new InteractiveWidget(SoundCache.field_f, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(SpritePaletteDecodeState.field_b, (WidgetEventListener) null);
         this.field_B.field_i = MeshProjectionSupport.field_b;
-        this.field_O.field_i = ce.field_b;
+        this.field_O.field_i = GamePacketAndEffectsSupport.field_b;
         this.field_G.field_i = AccountNameAvailabilityValidator.field_s;
         this.field_D.field_i = QuickChatParameterType.field_g;
         this.field_J.field_i = LoginCredentialKind.field_a;
@@ -120,9 +120,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(20, var3, "", 170, SocketArchiveNetworkClient.field_u, (byte) -81, this.field_G) + 5);
         var3 = var3 + this.addLabeledField(var3, this.field_D, 170, (byte) -82, TextFieldValidator.field_h);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, NineSliceFrame.field_c, SharedInterfaceResources.field_b, this.field_J, false) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, bh.field_a, GameMenuPage.field_b, this.field_B, false) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, var3, ClientNetworkPump.field_a, GameMenuPage.field_b, this.field_B, false) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 170, ArchiveSourceManager.field_c, this.field_E, 25);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_m, 25, this.field_P, true, this.field_m - 120, 5, StandardContentDialog.field_bb, 11579568, rh.field_d);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_m, 25, this.field_P, true, this.field_m - 120, 5, StandardContentDialog.field_bb, 11579568, MenuPageTransitionSupport.field_d);
         this.addChild(var4, (byte) 74);
         var3 = var3 + var4.field_r;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(SharedInterfaceResources.field_f, 0, 0, 0, 0, 16777215, -1, 0, 0, SharedInterfaceResources.field_f.field_H, -1, 2147483647, true);
@@ -188,7 +188,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static boolean l(int param0) {
+    final static boolean hasStartupIntroFinished(int param0) {
         int var1 = 68 % ((param0 - 46) / 52);
         return 250 < ji.field_b ? true : false;
     }
@@ -445,7 +445,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           }
           var4 = var3.getValidationStatus(-7847);
           var5 = -60 % ((-34 - param1) / 60);
-          if (var4 == vh.field_h) {
+          if (var4 == RasterStateSnapshot.field_h) {
             return false;
           }
           if (var4 == MenuSelectionInput.field_a) {

@@ -79,7 +79,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           return null;
         }
         CharSequence var5 = (CharSequence) null;
-        ModalDialogHost.a((byte) -126, (CharSequence) null);
+        ModalDialogHost.hashCp1252Text((byte) -126, (CharSequence) null);
         return null;
     }
 
@@ -147,7 +147,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.takeFocus(-81, (UiWidget) (this));
           if (param0 != 74) {
             var4 = (CharSequence) null;
-            ModalDialogHost.a((byte) 48, (CharSequence) null);
+            ModalDialogHost.hashCp1252Text((byte) 48, (CharSequence) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -164,7 +164,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -180,7 +180,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           if (param0 != 76) {
             var6 = (CharSequence) null;
-            ModalDialogHost.a((byte) 9, (CharSequence) null);
+            ModalDialogHost.hashCp1252Text((byte) 9, (CharSequence) null);
           }
           var2_int = param1.length();
           var3 = 0;

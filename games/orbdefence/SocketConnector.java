@@ -65,10 +65,10 @@ abstract class SocketConnector {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_33_0 = rl.field_c;
+                stackIn_33_0 = MembershipArtworkSupport.field_c;
                 return stackIn_33_0;
               }
-              stackIn_19_0 = rl.field_c;
+              stackIn_19_0 = MembershipArtworkSupport.field_c;
               return stackIn_19_0;
             }
             stackIn_14_0 = MembershipScreenshotPreview.field_a;

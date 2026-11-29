@@ -12,14 +12,14 @@ final class ConnectionDialogSupport {
           if (var1 == 0) {
             var1 = 32;
           }
-          ce.setSoundEffectsVolume(TickSliderPainter.field_f - var1, (byte) -122);
+          GamePacketAndEffectsSupport.setSoundEffectsVolume(TickSliderPainter.field_f - var1, (byte) -122);
           if (param0 < 64) {
             field_b = -78;
             return;
           }
           return;
         }
-        ce.setSoundEffectsVolume(0, (byte) -120);
+        GamePacketAndEffectsSupport.setSoundEffectsVolume(0, (byte) -120);
         if (param0 < 64) {
           field_b = -78;
           return;
@@ -39,8 +39,8 @@ final class ConnectionDialogSupport {
         var2 = OrbDefence.field_D ? 1 : 0;
         QuickChatPhrase.field_p = param0;
         AccountModalState.field_a = null;
-        if (vh.field_j) {
-          oj.field_q.showConnectionFailure((byte) -62);
+        if (RasterStateSnapshot.field_j) {
+          ResourceOrb.field_q.showConnectionFailure((byte) -62);
         } else {
           var1 = BufferedSocket.field_j;
           if (var1 > 0) {
@@ -51,7 +51,7 @@ final class ConnectionDialogSupport {
             }
             AccountModalState.field_a = DebouncedFieldValidator.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) AccountModalState.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
           }
-          oj.field_q.closeDialog(4210752);
+          ResourceOrb.field_q.closeDialog(4210752);
           DualLinkNode.d(-1);
         }
     }

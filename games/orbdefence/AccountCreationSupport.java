@@ -29,7 +29,7 @@ class AccountCreationSupport extends DualLinkNode {
             return true;
           }
           AccountCreationAgeState.field_a = param0;
-          bh.field_e = param2;
+          ClientNetworkPump.field_e = param2;
           GameConnectionPhase.field_g = null;
           CheckboxWidget.field_H = param6;
           ParagraphTextPainter.field_g = PacketBuffer.field_m;

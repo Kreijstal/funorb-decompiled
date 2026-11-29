@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class MenuPageState {
     static AccountRequestState field_d;
     static int field_e;
     static RgbSprite field_a;

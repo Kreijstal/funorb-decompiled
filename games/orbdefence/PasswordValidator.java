@@ -35,7 +35,7 @@ final class PasswordValidator extends TextFieldValidator {
           return;
         }
         try {
-          GuestPlayConfirmationForm.a(TilePathMinHeap.field_d.field_v, 3, param0 - 67, 3);
+          GuestPlayConfirmationForm.drawBlurredStartupSprite(TilePathMinHeap.field_d.field_v, 3, param0 - 67, 3);
           BufferedSocket.field_a.setAsRasterTarget(param0 ^ -101);
           ClientNoticeText.field_a.drawScaledAdditive(0, 0, 640, 480, PendingServiceRequest.field_k);
         } catch (RuntimeException runtimeException) {
@@ -82,17 +82,17 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_n.field_l.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_6_0 = vh.field_h;
+            stackIn_6_0 = RasterStateSnapshot.field_h;
             return stackIn_6_0;
           }
           if (!ValidationStatusWidget.isAcceptablePassword(var3, var4, -1)) {
-            stackIn_10_0 = vh.field_h;
+            stackIn_10_0 = RasterStateSnapshot.field_h;
             return stackIn_10_0;
           }
           if (!this.containsEmailComponent(param0, (byte) -36)) {
             return GameMenuState.field_bb;
           }
-          stackIn_14_0 = vh.field_h;
+          stackIn_14_0 = RasterStateSnapshot.field_h;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -121,7 +121,7 @@ final class PasswordValidator extends TextFieldValidator {
             ProxySocketConnector.c(32);
           }
           LoadingDialogSupport.showLoadingProgressDialog(GameConnectionPhase.field_e, 0, ByteArrayPoolSupport.field_b, FixedPointCosineSupport.field_d);
-          kg.drawRasterToCanvas(0, (byte) -83, param0, param1);
+          AchievementNotification.drawRasterToCanvas(0, (byte) -83, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -239,8 +239,8 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = FixedPointCosineSupport.field_a;
             return stackIn_23_0;
           }
-          if (vh.a(false, var6, var5)) {
-            stackIn_27_0 = am.field_f;
+          if (RasterStateSnapshot.a(false, var6, var5)) {
+            stackIn_27_0 = ClientResourceSupport.field_f;
             return stackIn_27_0;
           }
           if (!StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(122, var5, var6)) {

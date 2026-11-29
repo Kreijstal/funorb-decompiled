@@ -36,13 +36,13 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void resetArchiveSocketRetryCounters(int param0) {
-        kg.field_h.field_b = 0;
+        AchievementNotification.field_h.field_b = 0;
         if (param0 != 24060) {
           EmailLoginCredentials.resetArchiveSocketRetryCounters(-57);
-          kg.field_h.field_n = 0;
+          AchievementNotification.field_h.field_n = 0;
           return;
         }
-        kg.field_h.field_n = 0;
+        AchievementNotification.field_h.field_n = 0;
     }
 
     final void writeCredentialPayload(PacketBuffer param0, int param1) {

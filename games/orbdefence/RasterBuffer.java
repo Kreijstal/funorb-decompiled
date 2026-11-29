@@ -97,20 +97,20 @@ abstract class RasterBuffer {
           if (param1 != -237) {
             RasterBuffer.resetStaticState((byte) -39);
           }
-          tc.field_a = new StartupMesh[var3];
-          ne.field_a = new int[var3][];
+          StartupMeshAndSettingsSupport.field_a = new StartupMesh[var3];
+          StartupMeshesAndDisplayCapabilities.field_a = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            tc.field_a[var4] = DefenceRun.readPackedAppletSettings(var8, 16);
+            StartupMeshAndSettingsSupport.field_a[var4] = DefenceRun.readPackedAppletSettings(var8, 16);
           }
           var10.endBitAccess(param1 ^ -236);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = tc.field_a[var9];
+            var5 = StartupMeshAndSettingsSupport.field_a[var9];
             var5.scaleVertices(3940, 6, 6, 6, 1);
             var5.computeMeshBoundsIfNeeded(2);
             var6 = new int[]{var5.field_d + var5.field_P >> 1, var5.field_J + var5.field_F >> 1, var5.field_v + var5.field_z >> 1};
-            ne.field_a[var9] = var6;
+            StartupMeshesAndDisplayCapabilities.field_a[var9] = var6;
             var5.translateVertices((byte) 7, -var6[1], -var6[2], -var6[0]);
             var9++;
           }

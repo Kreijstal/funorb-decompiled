@@ -602,7 +602,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         return this.field_g.field_B + this.field_g.field_H;
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findNoticeActionAt(int param0, byte param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -630,7 +630,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var6 = hg.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var3_int], 0);
               var4 = var4 + FullscreenStatusDialog.field_N;
               var7 = fd.field_c - (var6 >> 1);
-              if (MembershipBenefitsScreen.containsPointInRectangle(var4, param2, -mj.field_f + var7, (mj.field_f << 1) + var6, 102, param0, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1))) {
+              if (MembershipBenefitsScreen.containsPointInRectangle(var4, param2, -PendingValueRequest.field_f + var7, (PendingValueRequest.field_f << 1) + var6, 102, param0, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1))) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

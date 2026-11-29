@@ -20,7 +20,7 @@ final class StagedArchiveLoader {
         if (param0 != -20) {
           return (AccountServiceResult) null;
         }
-        if (kf.field_d == ParagraphTextPainter.field_g) {
+        if (MenuPageState.field_d == ParagraphTextPainter.field_g) {
           ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
           return GameConnectionPhase.field_g;
         }
@@ -110,10 +110,10 @@ final class StagedArchiveLoader {
           var2_int = 47 % ((param1 + 27) / 42);
           TrackedSoundEffect.attachKeyboardListeners(false, (java.awt.Component) ((Object) param0));
           FullscreenStatusDialog.attachMouseListeners((byte) -56, (java.awt.Component) ((Object) param0));
-          if (mj.field_i == null) {
+          if (PendingValueRequest.field_i == null) {
             return;
           }
-          mj.field_i.attach((java.awt.Component) ((Object) param0), 23678);
+          PendingValueRequest.field_i.attach((java.awt.Component) ((Object) param0), 23678);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

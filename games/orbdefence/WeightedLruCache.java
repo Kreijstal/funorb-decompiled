@@ -53,12 +53,12 @@ final class WeightedLruCache {
           this.removeValueByKey(2, param3);
           this.field_f = this.field_f - param2;
           while (this.field_f < 0) {
-            var6 = (WeightedCacheEntry) (this.field_c.a(-39));
+            var6 = (WeightedCacheEntry) (this.field_c.removeFirst(-39));
             this.removeEntry(var6, param0 ^ 0);
           }
           var6_ref = new StrongCacheEntry(param1, param2);
           this.field_i.put(var6_ref, param0 - 124, param3);
-          this.field_c.a(var6_ref, 21693);
+          this.field_c.addLast(var6_ref, 21693);
           ((WeightedCacheEntry) ((Object) var6_ref)).field_h = (long)param0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -81,12 +81,12 @@ final class WeightedLruCache {
         if (var7.isSoftReference(param1 ^ 9)) {
           var6 = new StrongCacheEntry(var5, var7.field_m);
           this.field_i.put(var6, -128, var7.field_d);
-          this.field_c.a(var6, 21693);
+          this.field_c.addLast(var6, 21693);
           ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
           var7.unlink(57);
           var7.unlinkSecondary(-1);
         } else {
-          this.field_c.a(var7, 21693);
+          this.field_c.addLast(var7, 21693);
           var7.field_h = 0L;
         }
         return var5;
@@ -155,11 +155,11 @@ final class WeightedLruCache {
         int var7Lifetime1Lifetime1;
         var9 = OrbDefence.field_D ? 1 : 0;
         try {
-          kg.field_m = param1;
+          AchievementNotification.field_m = param1;
           stackIn_4_0 = param0;
           StandardContentDialog.field_db = stackIn_4_0;
-          if (kg.field_m == 0) {
-            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -60);
+          if (AchievementNotification.field_m == 0) {
+            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -60);
             var4 = var3_int + 3;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -177,8 +177,8 @@ final class WeightedLruCache {
             FullscreenFocusCanvas.field_d[-1 + var4] = th.field_d;
             DraggableWidgetContainer.field_B[var4 - 1] = 1;
             FullscreenStatusDialog.field_O[1] = 5;
-          } else if (kg.field_m == 1) {
-            var3_int = th.a(jd.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -77);
+          } else if (AchievementNotification.field_m == 1) {
+            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -77);
             var4 = var3_int + 2;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -193,12 +193,12 @@ final class WeightedLruCache {
             FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
             DraggableWidgetContainer.field_B[-1 + var4] = 0;
             FullscreenStatusDialog.field_O[0] = 5;
-          } else if (kg.field_m != 2) {
-            if (3 == kg.field_m) {
-              if (wc.field_c.privilegedTasksEnabled) {
-                var3_int = th.a(jd.field_a, am.field_c, ClientNoticeText.field_c, EditableTextField.field_I, -62);
+          } else if (AchievementNotification.field_m != 2) {
+            if (3 == AchievementNotification.field_m) {
+              if (SpriteDecodeOffsetsAndPlatformState.field_c.privilegedTasksEnabled) {
+                var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, ClientResourceSupport.field_c, ClientNoticeText.field_c, EditableTextField.field_I, -62);
               } else {
-                var3_int = th.a(jd.field_a, StripedProgressWidget.field_C, ClientNoticeText.field_c, EditableTextField.field_I, -98);
+                var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, StripedProgressWidget.field_C, ClientNoticeText.field_c, EditableTextField.field_I, -98);
               }
               var4 = 2 + var3_int;
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -214,8 +214,8 @@ final class WeightedLruCache {
               FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
               DraggableWidgetContainer.field_B[-1 + var4] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
-            } else if (4 == kg.field_m) {
-              var3_int = th.a(jd.field_a, FocusedCheckboxPainter.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -89);
+            } else if (4 == AchievementNotification.field_m) {
+              var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, FocusedCheckboxPainter.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -89);
               var4 = var3_int + 2;
               FullscreenFocusCanvas.field_d = new String[var4];
               DraggableWidgetContainer.field_B = new int[var4];
@@ -231,10 +231,10 @@ final class WeightedLruCache {
               DraggableWidgetContainer.field_B[var4 - 1] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
             } else {
-              if (kg.field_m != 5) {
+              if (AchievementNotification.field_m != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = th.a(jd.field_a, lh.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -52);
+              var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, lh.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -52);
               var4 = var3_int + 3;
               DraggableWidgetContainer.field_B = new int[var4];
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -254,7 +254,7 @@ final class WeightedLruCache {
               FullscreenStatusDialog.field_O[1] = 5;
             }
           } else {
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), ClientNoticeText.field_c, EditableTextField.field_I, -105);
+            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), ClientNoticeText.field_c, EditableTextField.field_I, -105);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
@@ -271,7 +271,7 @@ final class WeightedLruCache {
             AccountNameAvailabilityValidator.field_t = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 1 + var4, AccountNameAvailabilityValidator.field_t, 0, var3_int + (-var4 - 1));
             var4 = -1;
-            var3_int = th.a(jd.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), ClientNoticeText.field_c, EditableTextField.field_I, -108);
+            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), ClientNoticeText.field_c, EditableTextField.field_I, -108);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
                 continue;
@@ -308,7 +308,7 @@ final class WeightedLruCache {
             DraggableWidgetContainer.field_B[1] = 0;
             FullscreenFocusCanvas.field_d[1] = StrongCacheEntry.field_s;
             FullscreenStatusDialog.field_O = new int[2];
-            FullscreenFocusCanvas.field_d[3] = mj.field_k;
+            FullscreenFocusCanvas.field_d[3] = PendingValueRequest.field_k;
             DraggableWidgetContainer.field_B[3] = 1;
             FullscreenFocusCanvas.field_d[4] = RichTextWidget.field_J;
             FullscreenFocusCanvas.field_d[2] = UsernameLoginCredentials.field_a;
@@ -339,7 +339,7 @@ final class WeightedLruCache {
               }
               stackIn_48_0[stackIn_48_1] = stackIn_51_2;
             }
-            am.field_a = ji.correctedCurrentTimeMillis(111);
+            ClientResourceSupport.field_a = ji.correctedCurrentTimeMillis(111);
           }
           CircularSliderPainter.field_j.field_i = FullscreenStatusDialog.field_O.length;
           var3_intLifetime1 = 0;
@@ -350,7 +350,7 @@ final class WeightedLruCache {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
-          if (kg.field_m == 2) {
+          if (AchievementNotification.field_m == 2) {
             var10 = UiWidget.field_o;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
@@ -381,7 +381,7 @@ final class WeightedLruCache {
             }
             AccountRegistrationPanel.field_C = stackIn_116_0 + stackIn_117_1;
           }
-          AccountInterfaceSupport.field_h = sf.field_T - (AccountRegistrationPanel.field_C >> 1);
+          AccountInterfaceSupport.field_h = WidgetStyleProperties.field_T - (AccountRegistrationPanel.field_C >> 1);
           qd.field_d = new int[FullscreenFocusCanvas.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = AccountInterfaceSupport.field_h;
@@ -394,18 +394,18 @@ final class WeightedLruCache {
               var8Lifetime1 = fd.field_c - (var7Lifetime2 >> 1);
               var5Lifetime3 = var5Lifetime3 + FullscreenStatusDialog.field_N;
               qd.field_d[var4Lifetime3] = new int[4];
-              qd.field_d[var4Lifetime3][0] = var8Lifetime1 - mj.field_f;
+              qd.field_d[var4Lifetime3][0] = var8Lifetime1 - PendingValueRequest.field_f;
               qd.field_d[var4Lifetime3][1] = var5Lifetime3;
-              qd.field_d[var4Lifetime3][2] = var7Lifetime2 + (mj.field_f << 1);
+              qd.field_d[var4Lifetime3][2] = var7Lifetime2 + (PendingValueRequest.field_f << 1);
               var5Lifetime3 = var5Lifetime3 + ((DualLinkDequeIterator.field_b << 1) + FullscreenStatusDialog.field_N + DisplayNameSelectionPanel.field_D);
               qd.field_d[var4Lifetime3][3] = DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1);
             }
             var4Lifetime3++;
           }
-          if (kg.field_m == 2) {
+          if (AchievementNotification.field_m == 2) {
             CircularSliderPainter.field_j.initializeSelection(-1, -1, 0, param2);
           } else {
-            CircularSliderPainter.field_j.initializeSelection(0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
+            CircularSliderPainter.field_j.initializeSelection(0, DefaultTextWidgetRenderer.findNoticeActionAt(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -94,7 +94,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = ArchiveRequest.getActiveTooltipText(param0 ^ -16392);
         if (var5 != null) {
-          WidgetThemeState.field_a.drawTooltip(sl.field_ab, GameOutputPacketState.field_c, 0, var5);
+          WidgetThemeState.field_a.drawTooltip(WidgetTooltipState.field_ab, GameOutputPacketState.field_c, 0, var5);
         }
         if (param0 == 82) {
           return;

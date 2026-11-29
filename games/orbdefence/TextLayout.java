@@ -15,7 +15,7 @@ abstract class TextLayout {
         TextLineMetrics var4 = null;
         int var5 = OrbDefence.field_D ? 1 : 0;
         if (param1 != 107) {
-          TextLayout.a(43, -63, -39);
+          TextLayout.setTooltipAnchor(43, -63, -39);
         }
         for (var3 = 0; this.field_c.length > var3; var3++) {
           var4 = this.field_c[var3];
@@ -27,18 +27,18 @@ abstract class TextLayout {
         return this.field_c.length;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         if (param0 != 1) {
-          TextLayout.a(-96, -106, true, 45, 11, -128, -46);
+          TextLayout.sortRankingRowRange(-96, -106, true, 45, 11, -128, -46);
         }
         SharedInterfaceResources.field_a = param2;
-        kf.field_e = param1;
+        MenuPageState.field_e = param1;
     }
 
     final int getLayoutHeight(int param0) {
         int stackIn_6_0 = 0;
         if (param0 <= 105) {
-          TextLayout.a(-11, -7, false, 50, 72, -55, -61);
+          TextLayout.sortRankingRowRange(-11, -7, false, 50, 72, -55, -61);
         }
         if (null != this.field_c &&
           0 < this.field_c.length) {
@@ -188,7 +188,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {
         int var12 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -224,7 +224,7 @@ abstract class TextLayout {
             for (var12 = param5; param4 > var12; var12++) {
               var13 = AccountNameAvailabilityValidator.field_o[var12];
               if (!param2) {
-                stackIn_23_0 = rh.field_c[var13];
+                stackIn_23_0 = MenuPageTransitionSupport.field_c[var13];
               } else {
                 stackIn_23_0 = GameConnectionPhase.field_d[var13];
               }
@@ -243,8 +243,8 @@ abstract class TextLayout {
                 }
               }
             }
-            TextLayout.a(param0, var9, param2, param3, var8, param5, 28);
-            TextLayout.a(param0, param1, param2, var10, param4, var8, 126);
+            TextLayout.sortRankingRowRange(param0, var9, param2, param3, var8, param5, 28);
+            TextLayout.sortRankingRowRange(param0, param1, param2, var10, param4, var8, 126);
             return;
           }
           for (var7_intLifetime1 = -1 + param4; param5 < var7_intLifetime1; var7_intLifetime1--) {

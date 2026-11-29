@@ -21,7 +21,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           if (param1 > -85) {
             PcmSample var4 = (PcmSample) null;
-            FullscreenFocusCanvas.a(7, (PcmSample) null, 115);
+            FullscreenFocusCanvas.playSoundEffectAtRate(7, (PcmSample) null, 115);
           }
           GrowableIntArray.exitFullscreenAndDisposeFrame(param0, this.field_c, -23144);
         } catch (RuntimeException runtimeException) {
@@ -32,7 +32,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static TrackedSoundEffect a(int param0, PcmSample param1, int param2) {
+    final static TrackedSoundEffect playSoundEffectAtRate(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
         TrackedSoundEffect stackIn_2_0 = null;
         TrackedSoundEffect stackIn_4_0 = null;

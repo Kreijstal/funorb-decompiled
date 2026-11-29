@@ -38,11 +38,11 @@ final class PendingRankingRequest extends IntrusiveNode {
           if (param0 > -86) {
             return 21;
           }
-          if (kg.field_h.field_b >= 4) {
-            if (-1 == kg.field_h.field_n) {
+          if (AchievementNotification.field_h.field_b >= 4) {
+            if (-1 == AchievementNotification.field_h.field_n) {
               return 3;
             }
-            if (-2 == kg.field_h.field_n) {
+            if (-2 == AchievementNotification.field_h.field_n) {
               return 4;
             }
             return 1;
@@ -66,7 +66,7 @@ final class PendingRankingRequest extends IntrusiveNode {
               var2 = new PacketBuffer(13);
               nl.writeConnectionHandshakeHeader(20994, TimedIncomingPacket.field_f, SpriteGeometry.field_m, var2, InteractiveWidget.field_x);
               var2.writeByte(15, -49);
-              var2.writeInt(m.field_b, -1);
+              var2.writeInt(FullscreenAndDialogSupport.field_b, -1);
               DraggableWidgetContainer.field_A.queueWrite((byte) 30, var2.payload, 0, 13);
               MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
               GuestPlayState.field_b = 30000L + ji.correctedCurrentTimeMillis(-75);
@@ -90,7 +90,7 @@ final class PendingRankingRequest extends IntrusiveNode {
               stackIn_36_0 = -1;
               return stackIn_36_0;
             }
-            kg.field_h.attachSocket(DraggableWidgetContainer.field_A, 20, SecondaryNodeDeque.field_a);
+            AchievementNotification.field_h.attachSocket(DraggableWidgetContainer.field_A, 20, SecondaryNodeDeque.field_a);
             DraggableWidgetContainer.field_A = null;
             HuffmanDecoder.field_a = null;
             MidiNoteMask.field_j = 0;
@@ -117,7 +117,7 @@ final class PendingRankingRequest extends IntrusiveNode {
 
     final static void showAccountRegistrationForm(byte param0) {
         TickSliderPainter.field_j = new AccountRegistrationPanel();
-        kg.field_j.replaceContent(false, TickSliderPainter.field_j);
+        AchievementNotification.field_j.replaceContent(false, TickSliderPainter.field_j);
         if (param0 >= -65) {
           field_h = (String) null;
         }

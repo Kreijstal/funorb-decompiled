@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl extends sf {
+final class WidgetTooltipState extends WidgetStyleProperties {
     static int field_ab;
     static String field_Z;
 
@@ -44,7 +44,7 @@ final class sl extends sf {
             var6 = var6 + (var2_int - param1.field_o);
           }
           if (param0 != 2408) {
-            sl.buildDecodedAlphaBitmapSprites((byte) -106);
+            WidgetTooltipState.buildDecodedAlphaBitmapSprites((byte) -106);
           }
           param1.field_u = param1.field_u & -4;
           param1.field_p = param1.field_p & -4;
@@ -66,11 +66,11 @@ final class sl extends sf {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearVictoryMessage(byte param0) {
         field_Z = null;
         if (param0 < 118) {
           RgbSprite var2 = (RgbSprite) null;
-          sl.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
+          WidgetTooltipState.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
         }
     }
 
@@ -97,18 +97,18 @@ final class sl extends sf {
         var2 = 0;
         if (param0 >= -82) {
           var9 = (RgbSprite) null;
-          sl.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
+          WidgetTooltipState.alignSpriteCanvasToFourPixels(16, (RgbSprite) null);
         }
         while (var2 < DialogMessagePane.field_K) {
-          var3 = wh.field_b[var2] * m.field_a[var2];
-          var22 = fl.field_a[var2];
+          var3 = SpriteFrameWidths.field_b[var2] * FullscreenAndDialogSupport.field_a[var2];
+          var22 = IndexedSpritePixelPlanes.field_a[var2];
           if (!AchievementSubmission.field_g[var2]) {
             var11 = new int[var3];
             var23 = var11;
             for (var6 = 0; var6 < var3; var6++) {
               var11[var6] = WhirlpoolHasher.field_g[EditableTextField.bitwiseAnd(255, (int) var22[var6])];
             }
-            var1[var2] = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], var23);
+            var1[var2] = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[var2], SpriteDecodeOffsetsAndPlatformState.field_a[var2], SpriteFrameWidths.field_b[var2], FullscreenAndDialogSupport.field_a[var2], var23);
           } else {
             var17 = ProxySocketConnector.field_i[var2];
             var13 = var17;
@@ -120,7 +120,7 @@ final class sl extends sf {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = ArchiveNetworkClient.bitwiseOr(WhirlpoolHasher.field_g[EditableTextField.bitwiseAnd(255, (int) var22[var7])], EditableTextField.bitwiseAnd(-16777216, var17[var7] << 24));
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], var18));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[var2], SpriteDecodeOffsetsAndPlatformState.field_a[var2], SpriteFrameWidths.field_b[var2], FullscreenAndDialogSupport.field_a[var2], var18));
           }
           var2++;
         }
@@ -128,8 +128,8 @@ final class sl extends sf {
         return var1;
     }
 
-    private sl() throws Throwable {
-        super(0L, (sf) null);
+    private WidgetTooltipState() throws Throwable {
+        super(0L, (WidgetStyleProperties) null);
         throw new Error();
     }
 

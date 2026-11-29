@@ -105,7 +105,7 @@ final class PendingTurretShot {
           if (param1 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, WhirlpoolHasher.field_g, fl.field_a);
+          var2 = new CoverageBitmapFont(param1, ClientFontResources.field_g, SpriteDecodeOffsetsAndPlatformState.field_a, SpriteFrameWidths.field_b, FullscreenAndDialogSupport.field_a, WhirlpoolHasher.field_g, IndexedSpritePixelPlanes.field_a);
           if (param0 != -3362) {
             var3 = (BitmapFont) null;
             PendingTurretShot.configureNoticeThemeFromSprites(-59, 87, -24, (RgbSprite[]) null, 6, 29, -83, 20, 104, 36, 30, (RgbSprite[]) null, 1, -123, 74, (RgbSprite[]) null, 86, 93, -3, (BitmapFont) null, (BitmapFont) null);

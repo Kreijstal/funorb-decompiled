@@ -130,17 +130,17 @@ final class GameOutputPacketState {
             var5 = var27.readUnsignedByte((byte) 90);
             if (var5 != 0) {
               var6 = var4.field_m;
-              ce.field_e[0].field_a = null;
-              ce.field_e[0].field_c = false;
+              GamePacketAndEffectsSupport.field_e[0].field_a = null;
+              GamePacketAndEffectsSupport.field_e[0].field_c = false;
               var7 = var4.field_n;
-              ce.field_e[0].field_d = WeightedLruCache.field_h;
+              GamePacketAndEffectsSupport.field_e[0].field_d = WeightedLruCache.field_h;
               for (var8_int = 1; var8_int < var5; var8_int++) {
-                ce.field_e[var8_int].field_d = var27.readString(2);
-                ce.field_e[var8_int].field_c = false;
+                GamePacketAndEffectsSupport.field_e[var8_int].field_d = var27.readString(2);
+                GamePacketAndEffectsSupport.field_e[var8_int].field_c = false;
                 if (var27.readUnsignedByte((byte) 90) == 1) {
-                  ce.field_e[var8_int].field_a = var27.readString(2);
+                  GamePacketAndEffectsSupport.field_e[var8_int].field_a = var27.readString(2);
                 } else {
-                  ce.field_e[var8_int].field_a = null;
+                  GamePacketAndEffectsSupport.field_e[var8_int].field_a = null;
                 }
               }
               dupTemp$0 = new String[3][var6];
@@ -163,12 +163,12 @@ final class GameOutputPacketState {
               if (var18 > 0) {
                 for (var19 = 0; var18 > var19; var19++) {
                   var20 = var27.readUnsignedByte((byte) 90);
-                  var21 = ce.field_e[var20].field_d;
+                  var21 = GamePacketAndEffectsSupport.field_e[var20].field_d;
                   var22 = var27.readLong((byte) -89);
                   var24 = var27.position;
                   if (var6 > var19) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = ce.field_e[var20].field_a;
+                    var9[0][var12] = GamePacketAndEffectsSupport.field_e[var20].field_a;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var7 > var25; var25++) {
@@ -191,10 +191,10 @@ final class GameOutputPacketState {
                     }
                   }
                   if (var6 > var14 &&
-                    !ce.field_e[var20].field_c) {
-                    ce.field_e[var20].field_c = true;
+                    !GamePacketAndEffectsSupport.field_e[var20].field_c) {
+                    GamePacketAndEffectsSupport.field_e[var20].field_c = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = ce.field_e[var20].field_a;
+                    var9[2][var14] = GamePacketAndEffectsSupport.field_e[var20].field_a;
                     var10[2][var14] = var22;
                     var14++;
                     var27.position = var24;

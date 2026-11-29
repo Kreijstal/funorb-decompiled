@@ -126,13 +126,13 @@ final class DefenceRun {
         RuntimeException var2 = null;
         int var3 = 0;
         IntrusiveNode var3_ref_ca = null;
-        oj var3_ref_oj = null;
+        ResourceOrb var3_ref_oj = null;
         int var4 = 0;
         EnemyOrb var4_ref_pd = null;
         int var5_int = 0;
         EnemyOrb var5 = null;
         Turret var5_ref = null;
-        oj var5_ref2 = null;
+        ResourceOrb var5_ref2 = null;
         int var6 = 0;
         int var7_int = 0;
         EnemyOrb var7 = null;
@@ -556,14 +556,14 @@ final class DefenceRun {
             stackIn_421_0 = this.field_b.beginForward((byte) -112);
             break;
           }
-          var3_ref_oj = (oj) (stackIn_421_0);
+          var3_ref_oj = (ResourceOrb) (stackIn_421_0);
           do {
             if (var3_ref_oj == null) {
               DefaultWidgetThemeSupport.field_c = 0;
               break;
             }
-            var3_ref_oj.a((byte) 44);
-            var3_ref_oj = (oj) (this.field_b.nextForward(853));
+            var3_ref_oj.tickResourceOrb((byte) 44);
+            var3_ref_oj = (ResourceOrb) (this.field_b.nextForward(853));
           } while (var12 == 0);
           var3Lifetime1 = 0;
           var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.beginForward((byte) 114));
@@ -722,7 +722,7 @@ final class DefenceRun {
           if (decompiledNaturalLoopExit0) {
             stackIn_527_0 = this.field_b.beginBackward((byte) -122);
           }
-          var5_ref2 = (oj) (stackIn_527_0);
+          var5_ref2 = (ResourceOrb) (stackIn_527_0);
           while (var5_ref2 != null) {
             if (var12 != 0) {
               return;
@@ -730,7 +730,7 @@ final class DefenceRun {
             if (200 <= var5_ref2.field_g) {
               var5_ref2.unlink(57);
             }
-            var5_ref2 = (oj) (this.field_b.nextBackward(10708));
+            var5_ref2 = (ResourceOrb) (this.field_b.nextBackward(10708));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -764,7 +764,7 @@ final class DefenceRun {
             return;
           }
           DefencePlayerState.field_g = DefencePlayerState.field_g | var3_int;
-          oj.field_r.addLast(-74, new kg(param0));
+          ResourceOrb.field_r.addLast(-74, new AchievementNotification(param0));
           if (!DirectByteStorage.field_d) {
             MouseWheelInput.field_b.addLast(-105, new AchievementSubmission(param0, param1, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b - ActiveDefenceRunState.field_c.field_e[0].field_d));
           }
@@ -866,7 +866,7 @@ final class DefenceRun {
                     stackIn_15_1 = var2;
                     while (true) {
                       stackIn_15_0.field_F = stackIn_15_1.field_F - 1;
-                      var3 = oj.a((byte) 47, var2.field_C);
+                      var3 = ResourceOrb.getTurretFootprintSize((byte) 47, var2.field_C);
                       var4 = 0;
                       while (var4 < var3) {
                         stackIn_65_0Lifetime1 = 0;
@@ -1162,7 +1162,7 @@ final class DefenceRun {
           var4 = -127 % ((-2 - param1) / 44);
           while (true) {
             if (null != var3) {
-              var5 = oj.a((byte) 47, var3.field_C);
+              var5 = ResourceOrb.getTurretFootprintSize((byte) 47, var3.field_C);
               stackIn_4_0 = ~var3.field_C;
               scanLoop1: while (true) {
                 if (stackIn_4_0 != 0) {
@@ -1353,7 +1353,7 @@ final class DefenceRun {
         this.field_v = 4;
         try {
           this.field_m = param0;
-          this.field_f = new DefenceTileMap(am.field_d[param0]);
+          this.field_f = new DefenceTileMap(ClientResourceSupport.field_d[param0]);
           this.field_r = new IntrusiveDeque();
           this.field_o = new IntrusiveDeque();
           this.field_h = new IntrusiveDeque();

@@ -31,7 +31,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             ByteStorage.field_a = param0;
             if (ByteStorage.field_a != null) {
-              MenuSelectionInput.field_c.a(param2, ByteStorage.field_a, param5, param4, param3, -107);
+              MenuSelectionInput.field_c.scheduleMidiTrackSwitch(param2, ByteStorage.field_a, param5, param4, param3, -107);
             }
           }
           return;
@@ -223,7 +223,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             var2 = 1;
           }
-          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.a(AccountCreationResultPanel.field_fb, (byte) 81, MeshProjectionSupport.field_c), ~param0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 37, DiskCacheWorker.field_d));
+          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.findNoticeActionAt(AccountCreationResultPanel.field_fb, (byte) 81, MeshProjectionSupport.field_c), ~param0, DefaultTextWidgetRenderer.findNoticeActionAt(ua.field_a, (byte) 37, DiskCacheWorker.field_d));
           if (CircularSliderPainter.field_j.isActivationRequested((byte) -1)) {
             var1_int = 1;
           }
@@ -238,13 +238,13 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
           } else {
             if (var2 != 0 &&
-              kg.field_m != 2) {
+              AchievementNotification.field_m != 2) {
               WorldParticle.c(true);
             }
           }
           if (var3 == 0 &&
-            kg.field_m == 2) {
-            var4 = ji.correctedCurrentTimeMillis(107) - am.field_a;
+            AchievementNotification.field_m == 2) {
+            var4 = ji.correctedCurrentTimeMillis(107) - ClientResourceSupport.field_a;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;

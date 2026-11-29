@@ -194,12 +194,12 @@ final class PendingIntegerLookup extends IntrusiveNode {
         if (param0 >= -9) {
           field_i = (QuickChatParameterType) null;
         }
-        String var1 = am.getAccountServiceIdentifier(114);
+        String var1 = ClientResourceSupport.getAccountServiceIdentifier(114);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountLookupText(am.getAccountServiceIdentifier(-31), ContextualClientException.a(true));
+        return new AccountLookupText(ClientResourceSupport.getAccountServiceIdentifier(-31), ContextualClientException.a(true));
     }
 
     private PendingIntegerLookup() throws Throwable {

@@ -156,7 +156,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         return var2;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, boolean param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, boolean param10, int param11, int param12, int param13, int param14, int param15) {
         int var17 = OrbDefence.field_D ? 1 : 0;
         if (!param10) {
           if (param14 > param6) {

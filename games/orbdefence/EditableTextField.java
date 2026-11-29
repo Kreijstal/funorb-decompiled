@@ -264,7 +264,7 @@ class EditableTextField extends InteractiveWidget {
         return var2Lifetime5;
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(int param0, ResourceArchive param1, ResourceArchive param2, int param3, int param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_5_0 = null;
         BinaryBitmapFont stackIn_7_0 = null;
@@ -279,7 +279,7 @@ class EditableTextField extends InteractiveWidget {
             return null;
           }
           if (param0 == -13449) {
-            stackIn_7_0 = DirectByteStorage.a(param1.getFile(param4, false, param3), -62);
+            stackIn_7_0 = DirectByteStorage.buildDecodedBinaryBitmapFont(param1.getFile(param4, false, param3), -62);
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;
@@ -916,7 +916,7 @@ class EditableTextField extends InteractiveWidget {
         return;
     }
 
-    public static void n(int param0) {
+    public static void clearRasterSupportReferences(int param0) {
         field_O = null;
         if (param0 == 1) {
           field_H = null;

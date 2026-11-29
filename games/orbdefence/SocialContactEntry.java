@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti extends sf {
+final class SocialContactEntry extends WidgetStyleProperties {
     static DisplayNameSelectionPanel field_bb;
     String field_db;
     static int field_eb;
@@ -88,7 +88,7 @@ final class ti extends sf {
             if (param1 != 6) {
               return;
             }
-            SoftwareRasterizer.saveClip(sf.field_K);
+            SoftwareRasterizer.saveClip(WidgetStyleProperties.field_K);
             if (var18 > var19) {
               var19 = param0 * var8 / (var9 + var8) + param5;
               var18 = param0 * var8 / (var9 + var8) + param5;
@@ -96,22 +96,22 @@ final class ti extends sf {
             if (null != param3[0]) {
               SoftwareRasterizer.intersectClip(param4, param5, var16, var18);
               param3[0].draw(param4, param5);
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (null != param3[2]) {
               SoftwareRasterizer.intersectClip(var17, param5, var10, var18);
               param3[2].draw(var13, param5);
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (param3[6] != null) {
               SoftwareRasterizer.intersectClip(param4, var19, var16, var11);
               param3[6].draw(param4, var15);
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (param3[8] != null) {
               SoftwareRasterizer.intersectClip(var17, var19, var10, var11);
               param3[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (param3[1] != null &&
               0 != param3[1].field_s) {
@@ -119,7 +119,7 @@ final class ti extends sf {
               for (var20 = var12; var13 > var20; var20 = var20 + param3[1].field_s) {
                 param3[1].draw(var20, param5);
               }
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (param3[7] != null &&
               param3[7].field_s != 0) {
@@ -127,7 +127,7 @@ final class ti extends sf {
               for (var20Lifetime1 = var12; var13 > var20Lifetime1; var20Lifetime1 = var20Lifetime1 + param3[7].field_s) {
                 param3[7].draw(var20Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (null != param3[3] &&
               0 != param3[3].field_t) {
@@ -135,7 +135,7 @@ final class ti extends sf {
               for (var20Lifetime2 = var14; var20Lifetime2 < var15; var20Lifetime2 = var20Lifetime2 + param3[3].field_t) {
                 param3[3].draw(param4, var20Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (null != param3[5] &&
               param3[5].field_t != 0) {
@@ -143,7 +143,7 @@ final class ti extends sf {
               for (var20Lifetime3 = var14; var15 > var20Lifetime3; var20Lifetime3 = var20Lifetime3 + param3[5].field_t) {
                 param3[5].draw(var13, var20Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
             }
             if (param3[4] != null &&
               0 != param3[4].field_s &&
@@ -154,7 +154,7 @@ final class ti extends sf {
                   param3[4].draw(var21, var20Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(sf.field_K);
+              SoftwareRasterizer.restoreClip(WidgetStyleProperties.field_K);
               return;
             }
             return;
@@ -174,16 +174,16 @@ final class ti extends sf {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearSharedLoginDialogReference(int param0) {
         if (param0 < 49) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          ti.drawNineSliceFrame(-39, -56, -76, (RgbSprite[]) null, -29, -35);
+          SocialContactEntry.drawNineSliceFrame(-39, -56, -76, (RgbSprite[]) null, -29, -35);
         }
         field_bb = null;
     }
 
-    ti() {
-        super(0L, (sf) null);
+    SocialContactEntry() {
+        super(0L, (WidgetStyleProperties) null);
     }
 
     static {

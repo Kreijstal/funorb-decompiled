@@ -13,7 +13,7 @@ final class qb {
         if (GuestPlayState.isGuestPlay((byte) 111)) {
           return true;
         }
-        if (tc.field_b > 0) {
+        if (StartupMeshAndSettingsSupport.field_b > 0) {
           return false;
         }
         return true;

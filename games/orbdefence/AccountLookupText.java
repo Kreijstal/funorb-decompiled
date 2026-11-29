@@ -70,7 +70,7 @@ final class AccountLookupText {
     }
 
     final static void showOfflineNotice(int param0) {
-        if (!rl.a((byte) 109)) {
+        if (!MembershipArtworkSupport.a((byte) 109)) {
           return;
         }
         WeightedLruCache.showClientNotice(true, param0, false);

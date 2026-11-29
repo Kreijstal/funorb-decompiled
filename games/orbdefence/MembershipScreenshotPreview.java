@@ -28,7 +28,7 @@ final class MembershipScreenshotPreview {
             return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param0 == 97) {
-            stackIn_7_0 = QuickChatParameterType.a(17867);
+            stackIn_7_0 = QuickChatParameterType.buildDecodedIndexedSprites(17867);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite[]) null;
@@ -87,10 +87,10 @@ final class MembershipScreenshotPreview {
             if (var8 != null) {
               var2_int = LabeledWidgetContainer.field_A * (var8.field_s + 60) / ChatMessage.field_b;
               var3 = -30 + var2_int;
-              if (bh.field_b) {
-                ValidationStatusIcon.a((byte) -20, var3 * -256 / 30, var8, 256 * (var8.field_s - var3) / 30, 199, 245);
+              if (ClientNetworkPump.field_b) {
+                ValidationStatusIcon.drawSpriteWithHorizontalAlphaGradient((byte) -20, var3 * -256 / 30, var8, 256 * (var8.field_s - var3) / 30, 199, 245);
               } else {
-                ValidationStatusIcon.a((byte) -20, 256 * (-var3 + var8.field_s) / 30, var8, -256 * var3 / 30, 199, 245);
+                ValidationStatusIcon.drawSpriteWithHorizontalAlphaGradient((byte) -20, 256 * (-var3 + var8.field_s) / 30, var8, -256 * var3 / 30, 199, 245);
               }
             }
           }

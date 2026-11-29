@@ -36,7 +36,7 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         String[] var3 = (String[]) null;
-        DualLinkNode.a(5, (byte) -99, (java.applet.Applet) null, (String[]) null, 44, -56);
+        DualLinkNode.readMembershipOfferParameters(5, (byte) -99, (java.applet.Applet) null, (String[]) null, 44, -56);
         this.field_g = null;
     }
 
@@ -70,7 +70,7 @@ class DualLinkNode extends IntrusiveNode {
         field_j = -61;
     }
 
-    final static void a(int param0, byte param1, java.applet.Applet param2, String[] param3, int param4, int param5) {
+    final static void readMembershipOfferParameters(int param0, byte param1, java.applet.Applet param2, String[] param3, int param4, int param5) {
         int var8 = 0;
         String var6 = null;
         int var9 = 0;
@@ -99,7 +99,7 @@ class DualLinkNode extends IntrusiveNode {
             if (!SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var6))) {
               MenuSelectionInput.field_j = 2;
             } else {
-              MenuSelectionInput.field_j = th.a(103, (CharSequence) ((Object) var6));
+              MenuSelectionInput.field_j = th.parseDecimalInt(103, (CharSequence) ((Object) var6));
             }
           }
           ArchiveIndex.field_t = param0;
@@ -110,7 +110,7 @@ class DualLinkNode extends IntrusiveNode {
           for (var8 = 0; param3.length > var8; var8++) {
             SecondaryNodeDeque.field_e[var8] = new RgbSprite(317, 34);
           }
-          tb.field_c = param3;
+          ActiveCanvasSupport.field_c = param3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

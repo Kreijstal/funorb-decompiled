@@ -41,7 +41,7 @@ final class MeshMaterial {
         RuntimeException decompiledCaughtException = null;
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
-          ParagraphTextPainter.field_g = kf.field_d;
+          ParagraphTextPainter.field_g = MenuPageState.field_d;
           if (param0 > -103) {
             field_a = true;
           }

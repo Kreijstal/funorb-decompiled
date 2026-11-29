@@ -18,7 +18,7 @@ final class AccountServiceResult {
         field_g = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendHighscoreSubmissionsAndLeaderboardRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         HighscoreSubmission var4 = null;

@@ -24,14 +24,14 @@ final class SavedAchievementRequest extends IntrusiveNode {
 
     final static void showAccountNameForm(byte param0) {
         int var1 = 114 % ((-46 - param0) / 61);
-        if (null == oj.field_q) {
-          ti.field_bb = new DisplayNameSelectionPanel();
-          kg.field_j.replaceContent(false, ti.field_bb);
+        if (null == ResourceOrb.field_q) {
+          SocialContactEntry.field_bb = new DisplayNameSelectionPanel();
+          AchievementNotification.field_j.replaceContent(false, SocialContactEntry.field_bb);
           return;
         }
-        oj.field_q.closeDialog(4210752);
-        ti.field_bb = new DisplayNameSelectionPanel();
-        kg.field_j.replaceContent(false, ti.field_bb);
+        ResourceOrb.field_q.closeDialog(4210752);
+        SocialContactEntry.field_bb = new DisplayNameSelectionPanel();
+        AchievementNotification.field_j.replaceContent(false, SocialContactEntry.field_bb);
     }
 
     SavedAchievementRequest() {

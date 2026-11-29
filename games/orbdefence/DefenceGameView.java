@@ -95,7 +95,7 @@ final class DefenceGameView {
         EnemyOrb var34 = null;
         EnemyOrb var35 = null;
         WorldParticle var36 = null;
-        oj var37 = null;
+        ResourceOrb var37 = null;
         var21 = null;
         var22 = null;
         var23 = null;
@@ -131,7 +131,7 @@ final class DefenceGameView {
         var4 = uh.field_b * DualLinkDequeIterator.field_e + 240 - DualLinkDequeIterator.field_e / 2 - this.field_h;
         var5 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
         var6 = 16724787;
-        var7 = oj.a((byte) 47, this.field_f);
+        var7 = ResourceOrb.getTurretFootprintSize((byte) 47, this.field_f);
         if (var5 >= 0 &&
           ActiveDefenceRunState.field_c.field_f.field_i > var5) {
           if (this.canPlaceTurretAtTile(var7, param0 + 22725, var5) && (6 != this.field_f ||
@@ -183,7 +183,7 @@ final class DefenceGameView {
             var3_int = -(DualLinkDequeIterator.field_e / 2) + DualLinkDequeIterator.field_e * var25.field_g + 320 - this.field_t;
             var8 = var25.field_l;
             var5 = ActiveDefenceRunState.field_c.field_f.field_c * var25.field_h + var25.field_g;
-            var7 = oj.a((byte) 47, var25.field_C);
+            var7 = ResourceOrb.getTurretFootprintSize((byte) 47, var25.field_C);
           }
         }
         var26 = new RgbSprite(64, 64);
@@ -376,7 +376,7 @@ final class DefenceGameView {
               if ((4 & StagedArchiveLoader.field_c) == 0) {
                 var3_int = 16729156;
               }
-              var4 = 8 + jd.field_c.stringWidth(ArchiveIndex.field_j);
+              var4 = 8 + ClientFontResources.field_c.stringWidth(ArchiveIndex.field_j);
               if ((var4 / 2) > wl.field_a) {
                 wl.field_a = var4 / 2;
               }
@@ -385,9 +385,9 @@ final class DefenceGameView {
               }
               SoftwareRasterizer.drawRectangleOutlineAlpha(-8 + wl.field_a - var4 / 2, ProxySocketConnector.field_f - 16, 16 + var4, 24, 16777215, 192);
               SoftwareRasterizer.fillRectangleAlpha(wl.field_a - (var4 / 2 + 8), ProxySocketConnector.field_f - 16, var4 + 16, 24, 0, 192);
-              jd.field_c.drawCentred(ArchiveIndex.field_j, -1 + wl.field_a, ProxySocketConnector.field_f, 0, 0);
-              jd.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f - 1, 0, 0);
-              jd.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f, var3_int, -1);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, -1 + wl.field_a, ProxySocketConnector.field_f, 0, 0);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f - 1, 0, 0);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f, var3_int, -1);
               break;
             }
           }
@@ -528,13 +528,13 @@ final class DefenceGameView {
             var5 = 465;
             var4 = 48;
           }
-          jd.field_c.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_f)}, rl.field_d), var5, var4, 16777215, -1);
+          ClientFontResources.field_c.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_f)}, MembershipArtworkSupport.field_d), var5, var4, 16777215, -1);
           decompiledSharedTail3 = (var20 != 0);
         }
         if (decompiledSharedTail3) {
           RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, AppletBrowserSupport.field_a), 400, 32, 16777215, -1);
         }
-        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", WhirlpoolLookupTables.field_f, RegistrationAgreementPane.field_L}, new String[]{am.field_g, am.field_g + " I", am.field_g + " II", am.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{oj.field_o, oj.field_o + " I", oj.field_o + " II", oj.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{kg.field_l, kg.field_l + " I", kg.field_l + " II", kg.field_l + " III", CanvasRenderingSupport.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
+        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", WhirlpoolLookupTables.field_f, RegistrationAgreementPane.field_L}, new String[]{ClientResourceSupport.field_g, ClientResourceSupport.field_g + " I", ClientResourceSupport.field_g + " II", ClientResourceSupport.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{ResourceOrb.field_o, ResourceOrb.field_o + " I", ResourceOrb.field_o + " II", ResourceOrb.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{AchievementNotification.field_l, AchievementNotification.field_l + " I", AchievementNotification.field_l + " II", AchievementNotification.field_l + " III", CanvasRenderingSupport.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
         var6 = 0;
         var7 = uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c + SectorCacheStore.field_a;
@@ -900,43 +900,43 @@ final class DefenceGameView {
         TrackedSoundEffect.field_g[7 * var5 + 1].draw(469, 405 + var13);
         if (var5 != 6) {
           if (var7 == 0) {
-            jd.field_c.drawString(AccountInterfaceSupport.field_d, 530, 420, 16777215, 0);
+            ClientFontResources.field_c.drawString(AccountInterfaceSupport.field_d, 530, 420, 16777215, 0);
           }
           if (1 == var7) {
-            jd.field_c.drawString(MembershipScreenshotPreview.field_b, 530, 420, 16777215, 0);
+            ClientFontResources.field_c.drawString(MembershipScreenshotPreview.field_b, 530, 420, 16777215, 0);
           }
           if (var7 == 2) {
-            jd.field_c.drawString(CrossfadingMidiPcmStream.field_k, 530, 420, 16777215, 0);
+            ClientFontResources.field_c.drawString(CrossfadingMidiPcmStream.field_k, 530, 420, 16777215, 0);
           }
-          jd.field_c.drawRightAligned(Integer.toString(var8), 625, 420, 16777215, 0);
+          ClientFontResources.field_c.drawRightAligned(Integer.toString(var8), 625, 420, 16777215, 0);
           if (var5 == 5) {
-            jd.field_c.drawString(IntrusiveNode.field_a, 530, 440, 16777215, 0);
-            jd.field_c.drawRightAligned(Integer.toString(var10), 625, 440, 16777215, 0);
+            ClientFontResources.field_c.drawString(IntrusiveNode.field_a, 530, 440, 16777215, 0);
+            ClientFontResources.field_c.drawRightAligned(Integer.toString(var10), 625, 440, 16777215, 0);
             if (var20 != 0) {
-              jd.field_c.drawString(TextLineMetrics.field_e, 530, 440, 16777215, 0);
-              jd.field_c.drawRightAligned(Integer.toString(var9), 625, 440, 16777215, 0);
-              jd.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
-              jd.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
+              ClientFontResources.field_c.drawString(TextLineMetrics.field_e, 530, 440, 16777215, 0);
+              ClientFontResources.field_c.drawRightAligned(Integer.toString(var9), 625, 440, 16777215, 0);
+              ClientFontResources.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
+              ClientFontResources.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
             }
           } else {
-            jd.field_c.drawString(TextLineMetrics.field_e, 530, 440, 16777215, 0);
-            jd.field_c.drawRightAligned(Integer.toString(var9), 625, 440, 16777215, 0);
+            ClientFontResources.field_c.drawString(TextLineMetrics.field_e, 530, 440, 16777215, 0);
+            ClientFontResources.field_c.drawRightAligned(Integer.toString(var9), 625, 440, 16777215, 0);
             if (var20 != 0) {
-              jd.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
-              jd.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
+              ClientFontResources.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
+              ClientFontResources.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
             }
           }
         } else {
-          jd.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
-          jd.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
+          ClientFontResources.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
+          ClientFontResources.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
         }
         if (var6 <= ViewportSizingController.field_j[var5]) {
           var14_int = 16777215;
           if (ActiveDefenceRunState.field_c.field_e[0].getAvailableResources(true) < ContextualClientException.field_a[var5][var6]) {
             var14_int = 16711680;
           }
-          jd.field_c.drawRightAligned(Integer.toString(ContextualClientException.field_a[var5][var6]), 625, 460, var14_int, 0);
-          jd.field_c.drawString(rh.field_a, 530, 460, var14_int, 0);
+          ClientFontResources.field_c.drawRightAligned(Integer.toString(ContextualClientException.field_a[var5][var6]), 625, 460, var14_int, 0);
+          ClientFontResources.field_c.drawString(MenuPageTransitionSupport.field_a, 530, 460, var14_int, 0);
         }
         if (var6 >= 5) {
         }
@@ -951,7 +951,7 @@ final class DefenceGameView {
           if (0 <= this.field_a &&
             this.field_a <= 11) {
             var15 = PacketBuffer.a(this.field_a, (byte) -114);
-            CircularSliderPainter.field_g[var15 * 12 + Bzip2State.field_b / 10 % wh.field_a[var15]].draw(TextFieldValidator.field_m + 43, 363);
+            CircularSliderPainter.field_g[var15 * 12 + Bzip2State.field_b / 10 % SpriteFrameWidths.field_a[var15]].draw(TextFieldValidator.field_m + 43, 363);
           }
           var15_ref = null;
           if (var3_int > 0) {
@@ -1028,7 +1028,7 @@ final class DefenceGameView {
           decompiledFrameRemainder1 = (var20 != 0);
         }
         if (decompiledFrameRemainder1) {
-          var32 = jm.field_c;
+          var32 = ClientNoticeArtwork.field_c;
           var14 = var32;
           var14 = var32;
           RegistrationAgreementPane.field_I.drawParagraph(var32, 14, 332, 158, 105, 0, 0, 1, 2, 18);
@@ -1040,10 +1040,10 @@ final class DefenceGameView {
           }
           var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var15)}, AgeValidator.field_p);
         }
-        var37 = (oj) (ActiveDefenceRunState.field_c.field_b.beginForward((byte) 126));
+        var37 = (ResourceOrb) (ActiveDefenceRunState.field_c.field_b.beginForward((byte) 126));
         while (var37 != null) {
-          var37.a((byte) 54, this.field_t, this.field_h);
-          var37 = (oj) (ActiveDefenceRunState.field_c.field_b.nextForward(param0 ^ 855));
+          var37.drawResourceOrb((byte) 54, this.field_t, this.field_h);
+          var37 = (ResourceOrb) (ActiveDefenceRunState.field_c.field_b.nextForward(param0 ^ 855));
           if (var20 == 0) {
             continue;
           }
@@ -1096,12 +1096,12 @@ final class DefenceGameView {
             !(this.field_m >= 16)));
           if (!decompiledSharedTail1) {
             var15 = 300;
-            var16 = jd.field_c.textHeight(WidgetStyleLayer.field_d[this.field_m], var15, 16);
+            var16 = ClientFontResources.field_c.textHeight(WidgetStyleLayer.field_d[this.field_m], var15, 16);
             var17 = -var15 + 640;
             var18 = -var16 + 480 - 120;
             var19 = 8;
-            MatchingFieldValidator.a(101, -(2 * var19) + var18, -(2 * var19) + var17, var16 + 2 * var19, var15 + var19 * 2);
-            jd.field_c.drawParagraph(WidgetStyleLayer.field_d[this.field_m], var17 - var19, -var19 + var18, var15, var16, 16777215, 0, 0, 1, 16);
+            MatchingFieldValidator.drawGameplayPanelFrame(101, -(2 * var19) + var18, -(2 * var19) + var17, var16 + 2 * var19, var15 + var19 * 2);
+            ClientFontResources.field_c.drawParagraph(WidgetStyleLayer.field_d[this.field_m], var17 - var19, -var19 + var18, var15, var16, 16777215, 0, 0, 1, 16);
             if (ua.field_a >= var17 - 2 * var19 &&
               DiskCacheWorker.field_d >= (-(var19 * 2) + var18) &&
               ua.field_a < (var15 + var17) &&
@@ -1157,14 +1157,14 @@ final class DefenceGameView {
               }
               UiWidget.field_u[2].drawWithVerticalOpacityGradient(0, 0, var15, var16);
               if (this.field_o <= 300) {
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 149, -this.field_o + 500, 340, 200, 0, 0, 1, 1, 14);
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 150, -this.field_o + 499, 340, 200, 0, 0, 1, 1, 14);
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 150, -this.field_o + 500, 340, 200, 16777215, -1, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 149, -this.field_o + 500, 340, 200, 0, 0, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, -this.field_o + 499, 340, 200, 0, 0, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, -this.field_o + 500, 340, 200, 16777215, -1, 1, 1, 14);
               }
               if (this.field_o > 300) {
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 149, 200, 340, 200, 0, 0, 1, 1, 14);
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 150, 199, 340, 200, 0, 0, 1, 1, 14);
-                RegistrationAgreementPane.field_I.drawParagraph(sl.field_Z, 150, 200, 340, 200, 16777215, -1, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 149, 200, 340, 200, 0, 0, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, 199, 340, 200, 0, 0, 1, 1, 14);
+                RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, 200, 340, 200, 16777215, -1, 1, 1, 14);
                 RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 319, 450, 0, 0);
                 RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 320, 449, 0, 0);
                 RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 320, 450, 16777215, -1);
@@ -2019,30 +2019,30 @@ final class DefenceGameView {
             return;
           }
           if (GuestPlayState.isGuestPlay((byte) 93)) {
-            rh.a((byte) -91, 6, true);
+            MenuPageTransitionSupport.transitionToMenuPage((byte) -91, 6, true);
             if (var19 != 0) {
               SecondaryNodeDeque.field_f.queueRunHighscore(-1);
               SingleChildWidgetContainer.field_x = null;
               if (TextLayout.field_f != 0) {
-                rh.a((byte) 113, 5, true);
-                rh.a((byte) -45, 2, true);
+                MenuPageTransitionSupport.transitionToMenuPage((byte) 113, 5, true);
+                MenuPageTransitionSupport.transitionToMenuPage((byte) -45, 2, true);
               } else {
-                rh.a((byte) -45, 2, true);
+                MenuPageTransitionSupport.transitionToMenuPage((byte) -45, 2, true);
               }
             }
           } else {
             SecondaryNodeDeque.field_f.queueRunHighscore(-1);
             SingleChildWidgetContainer.field_x = null;
             if (TextLayout.field_f != 0) {
-              rh.a((byte) 113, 5, true);
+              MenuPageTransitionSupport.transitionToMenuPage((byte) 113, 5, true);
               if (var19 != 0) {
-                rh.a((byte) -45, 2, true);
+                MenuPageTransitionSupport.transitionToMenuPage((byte) -45, 2, true);
               }
             } else {
-              rh.a((byte) -45, 2, true);
+              MenuPageTransitionSupport.transitionToMenuPage((byte) -45, 2, true);
             }
           }
-          stackIn_110_0 = (tc.field_b > 0) ? 0 : 7;
+          stackIn_110_0 = (StartupMeshAndSettingsSupport.field_b > 0) ? 0 : 7;
           ProxyAuthenticationRequiredException.field_e = stackIn_110_0;
           return;
         }
@@ -2492,7 +2492,7 @@ final class DefenceGameView {
                       var4Lifetime3Lifetime1 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
                       var5Lifetime1Lifetime1 = this.field_s.getAvailableResources(true);
                       var6Lifetime1 = ContextualClientException.field_a[this.field_f][0];
-                      var7_intLifetime1Lifetime1 = oj.a((byte) 47, this.field_f);
+                      var7_intLifetime1Lifetime1 = ResourceOrb.getTurretFootprintSize((byte) 47, this.field_f);
                       var8Lifetime1 = 0;
                       if (var4Lifetime3Lifetime1 >= 0 &&
                         var4Lifetime3Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i &&
@@ -2687,10 +2687,10 @@ final class DefenceGameView {
                             if (this.field_f != 6) {
                               MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[1], (byte) -11);
                               if (var19 != 0) {
-                                FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
+                                FullscreenFocusCanvas.playSoundEffectAtRate(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                               }
                             } else {
-                              FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
+                              FullscreenFocusCanvas.playSoundEffectAtRate(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                             }
                             ActiveDefenceRunState.field_c.field_o.addLast(-117, var11_ref_kb);
                             var12_ref_im = new IntrusiveDeque();
@@ -2861,7 +2861,7 @@ final class DefenceGameView {
                     stackIn_546_0 = ActiveDefenceRunState.field_c.field_f.field_o[var9];
                     stackIn_546_1 = 6;
                     if (stackIn_546_0 == stackIn_546_1) {
-                      ActiveDefenceRunState.field_c.field_b.addLast(-123, new oj(var9 % ActiveDefenceRunState.field_c.field_f.field_c, var9 / ActiveDefenceRunState.field_c.field_f.field_c, var7, var9 / ActiveDefenceRunState.field_c.field_f.field_c + var9 % ActiveDefenceRunState.field_c.field_f.field_c, var4Lifetime3Lifetime2));
+                      ActiveDefenceRunState.field_c.field_b.addLast(-123, new ResourceOrb(var9 % ActiveDefenceRunState.field_c.field_f.field_c, var9 / ActiveDefenceRunState.field_c.field_f.field_c, var7, var9 / ActiveDefenceRunState.field_c.field_f.field_c + var9 % ActiveDefenceRunState.field_c.field_f.field_c, var4Lifetime3Lifetime2));
                       if ((var9 % ActiveDefenceRunState.field_c.field_f.field_c) > var8Lifetime1Lifetime1) {
                         var8Lifetime1Lifetime1 = var9 % ActiveDefenceRunState.field_c.field_f.field_c;
                       }
@@ -3047,7 +3047,7 @@ final class DefenceGameView {
         }
     }
 
-    final static void a(int param0, mj param1, int param2) {
+    final static void writeValueRequest(int param0, PendingValueRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = GameOutputPacketState.field_b;

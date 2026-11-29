@@ -45,11 +45,11 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
               stackIn_13_0 = (param0) ? -2 : -1;
               lh.field_c = stackIn_13_0;
               GameReadinessSupport.field_b = stackIn_13_0;
-              ce.field_d = stackIn_13_0;
+              GamePacketAndEffectsSupport.field_d = stackIn_13_0;
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
-              nl.writeConnectionHandshakeHeader(20994, gi.field_a, ti.field_eb, GameOutputPacketState.field_b, LogoRotationSupport.field_a);
-              bh.flushOutgoingGamePackets(-1, -1);
+              nl.writeConnectionHandshakeHeader(20994, gi.field_a, SocialContactEntry.field_eb, GameOutputPacketState.field_b, LogoRotationSupport.field_a);
+              ClientNetworkPump.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
@@ -82,7 +82,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
           LabeledWidgetContainer.field_H = param1 * 1000 / param2;
           ActiveDefenceRunState.field_b.setRootStream(PendingBinarySubmission.field_f);
           MenuSelectionInput.field_c = param6;
-          MenuSelectionInput.field_c.b(ImageProducerRasterBuffer.field_g, 106);
+          MenuSelectionInput.field_c.setMasterVolume(ImageProducerRasterBuffer.field_g, 106);
           if (!param5) {
             field_u = -24;
           }
@@ -118,16 +118,16 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
           AccountInterfaceSupport.field_g = AccountInterfaceSupport.field_g + 1;
-          if (kf.field_e == -1 &&
+          if (MenuPageState.field_e == -1 &&
             SharedInterfaceResources.field_a == -1) {
-            kf.field_e = ua.field_a;
+            MenuPageState.field_e = ua.field_a;
             SharedInterfaceResources.field_a = DiskCacheWorker.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(ce.field_c));
+            decompiledFrameRemainder0 = !(param1.equals(GamePacketAndEffectsSupport.field_c));
           } else {
-            decompiledFrameRemainder0 = (ce.field_c == null);
+            decompiledFrameRemainder0 = (GamePacketAndEffectsSupport.field_c == null);
           }
           if (decompiledFrameRemainder0) {
             if (!AccountModalState.field_e) {
@@ -153,7 +153,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
                 }
               }
             }
-            GameOutputPacketState.field_c = kf.field_e;
+            GameOutputPacketState.field_c = MenuPageState.field_e;
             if (param1 == null) {
               if (var2_int != 0) {
                 AccountModalState.field_e = true;
@@ -161,18 +161,18 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
             } else {
               AccountModalState.field_e = false;
             }
-            sl.field_ab = SharedInterfaceResources.field_a;
+            WidgetTooltipState.field_ab = SharedInterfaceResources.field_a;
           }
           if (!AccountModalState.field_e &&
             MouseInputListener.field_b > AccountInterfaceSupport.field_g &&
             DefenceTileMap.field_d) {
             AccountInterfaceSupport.field_g = 0;
-            sl.field_ab = SharedInterfaceResources.field_a;
-            GameOutputPacketState.field_c = kf.field_e;
+            WidgetTooltipState.field_ab = SharedInterfaceResources.field_a;
+            GameOutputPacketState.field_c = MenuPageState.field_e;
           }
-          ce.field_c = param1;
+          GamePacketAndEffectsSupport.field_c = param1;
           SharedInterfaceResources.field_a = -1;
-          kf.field_e = -1;
+          MenuPageState.field_e = -1;
           if (AccountModalState.field_e &&
             ValidationStatusIcon.field_H == AccountInterfaceSupport.field_g) {
             AccountInterfaceSupport.field_g = 0;

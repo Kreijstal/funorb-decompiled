@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class am {
-    static sl field_h;
+final class ClientResourceSupport {
+    static WidgetTooltipState field_h;
     static RgbSprite[] field_d;
     static int field_e;
     static String field_g;
@@ -21,7 +21,7 @@ final class am {
           field_d = null;
           return;
         }
-        am.getAccountServiceIdentifier(-56);
+        ClientResourceSupport.getAccountServiceIdentifier(-56);
         field_f = null;
         field_c = null;
         field_d = null;
@@ -29,7 +29,7 @@ final class am {
 
     final static void disposeAudioOutputs(int param0) {
         if (param0 != -4062) {
-          am.disposeAudioOutputs(-120);
+          ClientResourceSupport.disposeAudioOutputs(-120);
           if (null == NetworkArchiveRequest.field_w) {
             if (null == ActiveDefenceRunState.field_b) {
               return;
@@ -60,14 +60,14 @@ final class am {
 
     final static String getAccountServiceIdentifier(int param0) {
         if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
-          return bh.field_e;
+          return ClientNetworkPump.field_e;
         }
         if (tg.field_c == PacketBuffer.field_m) {
           return CredentialPacketBuffer.field_a;
         }
         if (RichTextLayout.field_u.hasValidationResponse(false)) {
           int var1 = 8 % ((55 - param0) / 40);
-          return vh.field_k;
+          return RasterStateSnapshot.field_k;
         }
         return CredentialPacketBuffer.field_a;
     }
@@ -87,10 +87,10 @@ final class am {
             GameConnectionPhase.writeAchievementSubmission(-128, var3, param0);
             var3 = (AchievementSubmission) (PcmOutputWorker.field_d.nextForward(853));
           }
-          var2 = mj.field_m.beginForward((byte) -123);
+          var2 = PendingValueRequest.field_m.beginForward((byte) -123);
           while (var2 != null) {
             tg.writeAwardListRequest(-126, param0);
-            var2 = mj.field_m.nextForward(853);
+            var2 = PendingValueRequest.field_m.nextForward(853);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

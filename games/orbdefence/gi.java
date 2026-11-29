@@ -9,16 +9,16 @@ final class gi {
     static int field_e;
     static String field_d;
 
-    final static ti findIgnoredPlayer(String param0, int param1) {
+    final static SocialContactEntry findIgnoredPlayer(String param0, int param1) {
         int var2_int = 0;
         String var3 = null;
-        ti var4 = null;
+        SocialContactEntry var4 = null;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_10_0 = null;
-        ti stackIn_16_0 = null;
+        SocialContactEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -40,9 +40,9 @@ final class gi {
           var3 = ua.normalizeAccountName(-28, var7);
           if (var3 == null) {
             stackIn_10_0 = null;
-            return (ti) (stackIn_10_0);
+            return (SocialContactEntry) (stackIn_10_0);
           }
-          var4 = (ti) (ArchiveNetworkClient.field_c.findByKey((byte) 125, (long)var3.hashCode()));
+          var4 = (SocialContactEntry) (ArchiveNetworkClient.field_c.findByKey((byte) 125, (long)var3.hashCode()));
           while (true) {
             if (var4 == null) {
               return null;
@@ -50,7 +50,7 @@ final class gi {
             var8 = (CharSequence) ((Object) var4.field_db);
             var5 = ua.normalizeAccountName(-102, var8);
             if (!var5.equals(var3)) {
-              var4 = (ti) (ArchiveNetworkClient.field_c.findNextByKey((byte) -33));
+              var4 = (SocialContactEntry) (ArchiveNetworkClient.field_c.findNextByKey((byte) -33));
               continue;
             }
             break;
@@ -98,10 +98,10 @@ final class gi {
           if (TickSliderPainter.field_j != null) {
             TickSliderPainter.field_j.field_M.setNameSuggestions(args, (byte) -34);
           }
-          if (ti.field_bb == null) {
+          if (SocialContactEntry.field_bb == null) {
             return;
           }
-          ti.field_bb.field_I.setNameSuggestions(args, (byte) -34);
+          SocialContactEntry.field_bb.field_I.setNameSuggestions(args, (byte) -34);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -117,7 +117,7 @@ final class gi {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = OrbDefence.field_D ? 1 : 0;
         if (param4 < -7) {
           if (param3 >= param6) {

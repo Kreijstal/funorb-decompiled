@@ -295,7 +295,7 @@ final class WidgetTheme {
           return;
         }
         MusicPatchPcmStream.field_n = new String[27];
-        MusicPatchPcmStream.field_n[3] = vh.field_i;
+        MusicPatchPcmStream.field_n[3] = RasterStateSnapshot.field_i;
         MusicPatchPcmStream.field_n[11] = PendingLookupUpdate.field_h;
         MusicPatchPcmStream.field_n[15] = AchievementSubmission.field_j;
         MusicPatchPcmStream.field_n[6] = ArchiveProvider.field_a;
@@ -321,7 +321,7 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[10] = PasswordTextPainter.field_w[2];
         MusicPatchPcmStream.field_n[8] = PasswordTextPainter.field_w[0];
         MusicPatchPcmStream.field_n[19] = WeightedLruCache.field_g[0];
-        MusicPatchPcmStream.field_n[26] = wh.field_d;
+        MusicPatchPcmStream.field_n[26] = SpriteFrameWidths.field_d;
         MusicPatchPcmStream.field_n[17] = AccountNameValidationResult.field_d;
         MusicPatchPcmStream.field_n[22] = WeightedLruCache.field_g[3];
         MusicPatchPcmStream.field_n[25] = TextHotspotBounds.field_m;

@@ -89,11 +89,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (param0) {
-                  var4 = tb.field_a;
+                  var4 = ActiveCanvasSupport.field_a;
                   this.field_kb = true;
                 } else {
                   IntrusiveDequeCursor.markAppletStarted(16711935);
-                  var4 = tb.field_a;
+                  var4 = ActiveCanvasSupport.field_a;
                   this.field_kb = true;
                 }
               }
@@ -145,7 +145,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, ParagraphTextPainter.field_b, bh.field_f, false, false);
+        super(param0, ParagraphTextPainter.field_b, ClientNetworkPump.field_f, false, false);
         try {
           this.field_jb = param1;
         } catch (RuntimeException runtimeException) {
@@ -155,7 +155,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         int var2 = -19 % ((-21 - param0) / 42);
-        this.showAccountCreationResult(true, (byte) 122, QuickChatPhrase.createAccountErrorResult(248, tb.field_a, -3));
+        this.showAccountCreationResult(true, (byte) 122, QuickChatPhrase.createAccountErrorResult(248, ActiveCanvasSupport.field_a, -3));
     }
 
     static {

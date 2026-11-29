@@ -6,7 +6,7 @@ final class ByteArrayPoolSupport {
     static String field_a;
     static String field_c;
 
-    public static void a(int param0) {
+    public static void clearProgressSupportReferences(int param0) {
         field_a = null;
         field_c = null;
         if (param0 <= 96) {

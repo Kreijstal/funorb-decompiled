@@ -36,7 +36,7 @@ final class PasswordTextPainter extends FramedTextPainter {
     final static boolean shouldShowStartupOrLogin(byte param0) {
         if (param0 != -126) {
           field_w = (String[]) null;
-          if (vh.field_n < 20) {
+          if (RasterStateSnapshot.field_n < 20) {
             return true;
           }
           if (!GameReadinessSupport.isGameViewReady((byte) -121)) {
@@ -50,7 +50,7 @@ final class PasswordTextPainter extends FramedTextPainter {
           }
           return false;
         }
-        if (vh.field_n < 20) {
+        if (RasterStateSnapshot.field_n < 20) {
           return true;
         }
         if (!GameReadinessSupport.isGameViewReady((byte) -121)) {

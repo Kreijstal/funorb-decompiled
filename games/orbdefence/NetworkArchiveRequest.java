@@ -141,7 +141,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (200 < ji.field_b) {
           var5 = (250 - ji.field_b << 8) / 50;
         }
-        CanvasRenderingSupport.bindSpriteRasterBuffer(-121, kf.field_a);
+        CanvasRenderingSupport.bindSpriteRasterBuffer(-121, MenuPageState.field_a);
         TriangleRasterizerState.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         RadialSelectorWidget.drawStartupLogoMeshes(97);
@@ -151,7 +151,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (150 <= ji.field_b) {
             CrossfadingMidiPcmStream.field_j.drawWithOpacity(15 + var3, var4 + 10, var5);
           } else {
-            kf.field_a.drawHalfSize(var3, var4);
+            MenuPageState.field_a.drawHalfSize(var3, var4);
           }
           var6 = ji.field_b - 125;
           if (param1) {
@@ -261,7 +261,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
             return;
           }
-          kf.field_a.drawHalfSize(var3, var4);
+          MenuPageState.field_a.drawHalfSize(var3, var4);
           var6 = ji.field_b - 125;
           if (param1) {
             field_w = (AudioOutput) null;

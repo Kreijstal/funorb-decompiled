@@ -101,7 +101,7 @@ final class CircularSliderPainter implements WidgetRenderer {
                 IterableNodeHashTable.field_a[~var3] = false;
               }
             }
-            LoginPanel.field_H = uf.field_a;
+            LoginPanel.field_H = KeyboardEventWriteCursor.field_a;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -36,9 +36,9 @@ class UsernameLoginCredentials extends LoginCredentials {
     LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 10277) {
           UsernameLoginCredentials.clearStaticReferences(77);
-          return oj.field_j;
+          return ResourceOrb.field_j;
         }
-        return oj.field_j;
+        return ResourceOrb.field_j;
     }
 
     UsernameLoginCredentials(long param0, String param1) {

@@ -35,7 +35,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var8 = this.field_I.getValidationStatus(param2 ^ -1040730);
         if (MenuSelectionInput.field_a != var8 &&
           var8 != AsyncUrlDownload.field_b) {
-          if (vh.field_h == var8) {
+          if (RasterStateSnapshot.field_h == var8) {
             var13 = StartupMesh.field_C[2];
             var13.drawAdditive(-(var13.field_o >> 1) + var5, var6 - (var13.field_k >> 1), 256);
           } else if (GameMenuState.field_bb == var8) {
@@ -97,7 +97,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final static boolean j(int param0) {
         if (param0 != 989270945) {
           RgbSprite var2 = (RgbSprite) null;
-          ValidationStatusIcon.a((byte) 68, 27, (RgbSprite) null, 15, -89, 88);
+          ValidationStatusIcon.drawSpriteWithHorizontalAlphaGradient((byte) 68, 27, (RgbSprite) null, 15, -89, 88);
         }
         return WidgetThemeState.field_c;
     }
@@ -112,7 +112,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static void a(byte param0, int param1, RgbSprite param2, int param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(byte param0, int param1, RgbSprite param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;

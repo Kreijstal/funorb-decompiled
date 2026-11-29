@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc {
+final class SpriteDecodeOffsetsAndPlatformState {
     static int[] field_a;
     static String field_b;
     static PlatformTaskDispatcher field_c;
@@ -11,7 +11,7 @@ final class wc {
         field_a = null;
         field_c = null;
         if (param0 > -68) {
-          wc.clearStaticReferences((byte) 74);
+          SpriteDecodeOffsetsAndPlatformState.clearStaticReferences((byte) 74);
           field_b = null;
           return;
         }

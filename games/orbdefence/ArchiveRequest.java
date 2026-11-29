@@ -21,7 +21,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             return null;
           }
           if (MouseInputListener.field_b + RememberedLoginMethod.field_i > AccountInterfaceSupport.field_g) {
-            return ce.field_c;
+            return GamePacketAndEffectsSupport.field_c;
           }
           return null;
         }
@@ -32,7 +32,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           return null;
         }
         if (MouseInputListener.field_b + RememberedLoginMethod.field_i > AccountInterfaceSupport.field_g) {
-          return ce.field_c;
+          return GamePacketAndEffectsSupport.field_c;
         }
         return null;
     }

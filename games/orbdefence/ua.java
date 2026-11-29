@@ -55,7 +55,7 @@ final class ua {
           var6 = new StringBuilder(var4);
           for (var7 = var2_int; var3 > var7; var7++) {
             var8 = param1.charAt(var7);
-            if (tc.isSupportedDisplayNameCharacter((byte) -20, (char) var8)) {
+            if (StartupMeshAndSettingsSupport.isSupportedDisplayNameCharacter((byte) -20, (char) var8)) {
               var9 = GameSocketState.normalizeAccountNameCharacter((char) var8, 33);
               if (0 != var9) {
                 discarded$0 = var6.append((char) var9);
@@ -94,7 +94,7 @@ final class ua {
         return param0 + 1;
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static RgbSprite[] loadAlphaBitmapSpriteFramesById(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         RgbSprite[] stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -109,7 +109,7 @@ final class ua {
             return stackIn_2_0;
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(-52, param1, param0, param3)) {
-            stackIn_7_0 = sl.buildDecodedAlphaBitmapSprites((byte) -85);
+            stackIn_7_0 = WidgetTooltipState.buildDecodedAlphaBitmapSprites((byte) -85);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

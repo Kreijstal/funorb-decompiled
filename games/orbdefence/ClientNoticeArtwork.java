@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jm {
+final class ClientNoticeArtwork {
     static FullscreenNoticeType field_a;
     static String field_c;
     static RgbSprite field_b;
 
-    final static void b(int param0) {
-        int var1 = WorldParticle.b((byte) -18);
+    final static void drawClientNoticeFrame(int param0) {
+        int var1 = WorldParticle.getNoticeContentWidth((byte) -18);
         int var2 = SavedAchievementRequest.getNoticeContentHeight(0);
         if (param0 == -1178583839) {
           ContextualClientException.field_b.drawFrame(-123, -RememberedLoginMethod.field_d + AchievementSubmission.field_o, var2 + (CachedArchiveSource.field_z << 1), AccountInterfaceSupport.field_h - CachedArchiveSource.field_z, (RememberedLoginMethod.field_d << 1) + var1);

@@ -24,7 +24,7 @@ final class AccountRequestState {
             return stackIn_2_0;
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(-117, param0, param2, param1)) {
-            stackIn_7_0 = GrowableIntArray.c(117);
+            stackIn_7_0 = GrowableIntArray.buildFirstDecodedRgbSprite(117);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
@@ -345,7 +345,7 @@ final class AccountRequestState {
           }
           var2Lifetime6 = ViewportSizingController.loadGameTextBytes(1, "wonthegame");
           if (var2Lifetime6 != null) {
-            sl.field_Z = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime6, -12465);
+            WidgetTooltipState.field_Z = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime6, -12465);
           }
           var2Lifetime7 = ViewportSizingController.loadGameTextBytes(1, "spacenextwave");
           if (var2Lifetime7 != null) {
@@ -353,7 +353,7 @@ final class AccountRequestState {
           }
           var2Lifetime8 = ViewportSizingController.loadGameTextBytes(1, "costtext");
           if (null != var2Lifetime8) {
-            rh.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime8, -12465);
+            MenuPageTransitionSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime8, -12465);
           }
           var2Lifetime9 = ViewportSizingController.loadGameTextBytes(1, "frztext");
           if (var2Lifetime9 != null) {
@@ -537,7 +537,7 @@ final class AccountRequestState {
           }
           var2Lifetime54 = ViewportSizingController.loadGameTextBytes(1, "prepyourdef");
           if (var2Lifetime54 != null) {
-            jm.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime54, -12465);
+            ClientNoticeArtwork.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime54, -12465);
           }
           var2Lifetime55 = ViewportSizingController.loadGameTextBytes(1, "nextwavein");
           if (var2Lifetime55 != null) {
@@ -561,11 +561,11 @@ final class AccountRequestState {
           }
           var2Lifetime60 = ViewportSizingController.loadGameTextBytes(1, "bigshotname");
           if (var2Lifetime60 != null) {
-            oj.field_o = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime60, -12465);
+            ResourceOrb.field_o = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime60, -12465);
           }
           var2Lifetime61 = ViewportSizingController.loadGameTextBytes(1, "chainshotname");
           if (var2Lifetime61 != null) {
-            am.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime61, -12465);
+            ClientResourceSupport.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime61, -12465);
           }
           var2Lifetime62 = ViewportSizingController.loadGameTextBytes(1, "fastblastname");
           if (var2Lifetime62 != null) {
@@ -573,7 +573,7 @@ final class AccountRequestState {
           }
           var2Lifetime63 = ViewportSizingController.loadGameTextBytes(1, "electroshockername");
           if (var2Lifetime63 != null) {
-            kg.field_l = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime63, -12465);
+            AchievementNotification.field_l = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime63, -12465);
           }
           var2Lifetime64 = ViewportSizingController.loadGameTextBytes(1, "barriername");
           if (null != var2Lifetime64) {
@@ -581,7 +581,7 @@ final class AccountRequestState {
           }
           var2Lifetime65 = ViewportSizingController.loadGameTextBytes(1, "bonusscore");
           if (var2Lifetime65 != null) {
-            rl.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime65, -12465);
+            MembershipArtworkSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime65, -12465);
           }
           var2Lifetime66 = ViewportSizingController.loadGameTextBytes(1, "scoreis");
           if (var2Lifetime66 != null) {
@@ -629,7 +629,7 @@ final class AccountRequestState {
           }
           var2Lifetime77 = ViewportSizingController.loadGameTextBytes(1, "bomboname");
           if (null != var2Lifetime77) {
-            jd.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime77, -12465);
+            ClientFontResources.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime77, -12465);
           }
           var2Lifetime78 = ViewportSizingController.loadGameTextBytes(1, "flyboname");
           if (var2Lifetime78 != null) {
@@ -721,7 +721,7 @@ final class AccountRequestState {
           }
           var2Lifetime100 = ViewportSizingController.loadGameTextBytes(1, "achieve");
           if (var2Lifetime100 != null) {
-            wc.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime100, -12465);
+            SpriteDecodeOffsetsAndPlatformState.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime100, -12465);
           }
           var2Lifetime101 = ViewportSizingController.loadGameTextBytes(1, "thousandseperator");
           if (var2Lifetime101 != null) {
@@ -789,7 +789,7 @@ final class AccountRequestState {
           }
           var2Lifetime117 = ViewportSizingController.loadGameTextBytes(1, "startfreegame");
           if (var2Lifetime117 != null) {
-            wh.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime117, -12465);
+            SpriteFrameWidths.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime117, -12465);
           }
           var2Lifetime118 = ViewportSizingController.loadGameTextBytes(1, "startmembersgame");
           if (null != var2Lifetime118) {

@@ -18,7 +18,7 @@ abstract class IndexedSpriteState {
         if (param0 != 0) {
           field_j = (int[]) null;
         }
-        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (HighscoreTable.c(1024)) || (am.field_h != null) || (StagedArchiveLoader.a(-1));
+        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (HighscoreTable.c(1024)) || (ClientResourceSupport.field_h != null) || (StagedArchiveLoader.a(-1));
         return stackIn_9_0;
     }
 
@@ -33,7 +33,7 @@ abstract class IndexedSpriteState {
     final static void setMusicVolume(int param0, int param1) {
         ImageProducerRasterBuffer.field_g = param0;
         if (MenuSelectionInput.field_c != null) {
-          MenuSelectionInput.field_c.b(param0, 111);
+          MenuSelectionInput.field_c.setMasterVolume(param0, 111);
         }
         if (gi.field_f != null) {
           gi.field_f.setVolume(0, param0);

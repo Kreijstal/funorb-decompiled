@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class GamePacketAndEffectsSupport {
     static String field_b;
     static hb[] field_e;
     static String field_c;

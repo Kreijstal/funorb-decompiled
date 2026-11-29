@@ -231,7 +231,7 @@ final class WorldParticle extends IntrusiveNode {
         }
     }
 
-    final static int b(byte param0) {
+    final static int getNoticeContentWidth(byte param0) {
         if (param0 >= -4) {
           return -53;
         }

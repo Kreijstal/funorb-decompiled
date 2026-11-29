@@ -97,7 +97,7 @@ abstract class BitmapFont extends DualLinkNode {
         if (param0 == null) {
           return 0;
         }
-        sf.resizeBuilderWithPadding(0, field_w, ' ', (byte) -91);
+        WidgetStyleProperties.resizeBuilderWithPadding(0, field_w, ' ', (byte) -91);
         var4 = 0;
         var5 = 0;
         var6 = -1;
@@ -129,7 +129,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = th.a(126, var18);
+                                    var16_int = th.parseDecimalInt(126, var18);
                                     var4 = var4 + this.field_t[var16_int].field_c;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -318,7 +318,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = th.a(116, var10);
+                                  var9_int = th.parseDecimalInt(116, var10);
                                   var4 = var4 + this.field_t[var9_int].field_c;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -573,7 +573,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = th.a(109, var13);
+                                  var10 = th.parseDecimalInt(109, var13);
                                   var11_ref_ia = this.field_t[var10];
                                   if (this.field_q == null) {
                                     stackIn_27_0 = var11_ref_ia.field_g;
@@ -885,7 +885,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_u = th.a(107, var4);
+                field_u = th.parseDecimalInt(107, var4);
               }
             } else {
               field_l = field_F;

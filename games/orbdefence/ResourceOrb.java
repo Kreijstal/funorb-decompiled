@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oj extends IntrusiveNode {
+final class ResourceOrb extends IntrusiveNode {
     private int field_i;
     private int field_n;
     private int field_h;
@@ -17,7 +17,7 @@ final class oj extends IntrusiveNode {
     static LoginCredentialKind field_j;
     static IntrusiveDeque field_r;
 
-    final void a(byte param0) {
+    final void tickResourceOrb(byte param0) {
         if (0 > this.field_g) {
           if (param0 == 44) {
             if (this.field_p) {
@@ -86,7 +86,7 @@ final class oj extends IntrusiveNode {
         this.field_s.adjustAvailableResources((byte) -6, this.field_i);
     }
 
-    final static int a(byte param0, int param1) {
+    final static int getTurretFootprintSize(byte param0, int param1) {
         int var2Lifetime1;
         if (param0 != 47) {
           return 15;
@@ -119,7 +119,7 @@ final class oj extends IntrusiveNode {
         return var2Lifetime1;
     }
 
-    final static boolean a(ti param0, int param1, ti param2) {
+    final static boolean sortsAfterContact(SocialContactEntry param0, int param1, SocialContactEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_20_0 = null;
@@ -170,7 +170,7 @@ final class oj extends IntrusiveNode {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawResourceOrb(byte param0, int param1, int param2) {
         int var11 = OrbDefence.field_D ? 1 : 0;
         int var4 = -param1 + ((this.field_f >> 4) + 320);
         int var5 = 240 + ((this.field_k >> 4) - param2);
@@ -180,7 +180,7 @@ final class oj extends IntrusiveNode {
         }
         int var6 = 255;
         if (param0 != 54) {
-          this.a((byte) 2, -56, 109);
+          this.drawResourceOrb((byte) 2, -56, 109);
         }
         int var7 = this.field_i + 3 << 4;
         int var8 = this.field_g;
@@ -234,7 +234,7 @@ final class oj extends IntrusiveNode {
         }
     }
 
-    oj(int param0, int param1, DefencePlayerState param2, int param3) {
+    ResourceOrb(int param0, int param1, DefencePlayerState param2, int param3) {
         try {
           this.field_k = param1 * DualLinkDequeIterator.field_e << 4;
           this.field_f = DualLinkDequeIterator.field_e * param0 << 4;
@@ -256,12 +256,12 @@ final class oj extends IntrusiveNode {
           field_r = null;
           return;
         }
-        oj.clearDeclaredStaticReferences(100);
+        ResourceOrb.clearDeclaredStaticReferences(100);
         field_q = null;
         field_r = null;
     }
 
-    oj(int param0, int param1, DefencePlayerState param2, int param3, int param4) {
+    ResourceOrb(int param0, int param1, DefencePlayerState param2, int param3, int param4) {
         try {
           this.field_k = param1 * DualLinkDequeIterator.field_e << 4;
           this.field_f = param0 * DualLinkDequeIterator.field_e << 4;

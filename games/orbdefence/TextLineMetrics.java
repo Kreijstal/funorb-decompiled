@@ -16,11 +16,11 @@ final class TextLineMetrics {
           return;
         }
         try {
-          if (oj.field_q != null) {
-            oj.field_q.closeDialog(param1 + 4210752);
+          if (ResourceOrb.field_q != null) {
+            ResourceOrb.field_q.closeDialog(param1 + 4210752);
           }
           AccountCreationResultPanel.field_ib = new LoginPanel(param2, param0, false, true, true);
-          kg.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
+          AchievementNotification.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ed.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

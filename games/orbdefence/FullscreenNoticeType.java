@@ -21,9 +21,9 @@ final class FullscreenNoticeType {
         try {
           if (param0 > -11) {
             var6 = (byte[]) null;
-            FullscreenNoticeType.a(true, (byte[]) null);
+            FullscreenNoticeType.buildDecodedAlphaBitmapFont(true, (byte[]) null);
           }
-          tg.field_c = kf.field_d;
+          tg.field_c = MenuPageState.field_d;
           if (param3 == 255) {
             stackIn_7_0 = !(13 <= AccountCreationAgeState.field_a);
             DiskArchiveRequest.field_q = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
@@ -74,7 +74,7 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static PalettedBitmapFont a(boolean param0, byte[] param1) {
+    final static PalettedBitmapFont buildDecodedAlphaBitmapFont(boolean param0, byte[] param1) {
         PalettedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -87,11 +87,11 @@ final class FullscreenNoticeType {
           if (param1 == null) {
             return null;
           }
-          var2 = new PalettedBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, WhirlpoolHasher.field_g, fl.field_a);
+          var2 = new PalettedBitmapFont(param1, ClientFontResources.field_g, SpriteDecodeOffsetsAndPlatformState.field_a, SpriteFrameWidths.field_b, FullscreenAndDialogSupport.field_a, WhirlpoolHasher.field_g, IndexedSpritePixelPlanes.field_a);
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-118);
           if (param0) {
             var3 = (byte[]) null;
-            FullscreenNoticeType.a(true, (byte[]) null);
+            FullscreenNoticeType.buildDecodedAlphaBitmapFont(true, (byte[]) null);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;

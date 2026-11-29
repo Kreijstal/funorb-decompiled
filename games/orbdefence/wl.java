@@ -5,7 +5,7 @@ final class wl {
     static int field_a;
     static String field_b;
 
-    public static void b(int param0) {
+    public static void clearLockedLevelMessage(int param0) {
         field_b = null;
         if (param0 != -25829) {
           wl.isPendingReflectionCheckReady(8);

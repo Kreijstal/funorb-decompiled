@@ -115,11 +115,11 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & 1 + uf.field_a;
+              var3 = 127 & 1 + KeyboardEventWriteCursor.field_a;
               if (var3 != ProxySocketConnector.field_g) {
-                NanoFrameTimer.field_g[uf.field_a] = var2_int;
-                ByteStorage.field_b[uf.field_a] = (char)0;
-                uf.field_a = var3;
+                NanoFrameTimer.field_g[KeyboardEventWriteCursor.field_a] = var2_int;
+                ByteStorage.field_b[KeyboardEventWriteCursor.field_a] = (char)0;
+                KeyboardEventWriteCursor.field_a = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -154,7 +154,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         }
         int var1 = -5 % ((29 - param0) / 53);
         if (tg.field_c != PacketBuffer.field_m) {
-          return vh.field_k;
+          return RasterStateSnapshot.field_k;
         }
         return RichTextLayout.field_u.getCheckedName(-118);
     }
@@ -168,11 +168,11 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
             if (var2_int != 0 &&
               var2_int != 65535 &&
               ValidatedTextField.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
-              var3 = 127 & 1 + uf.field_a;
+              var3 = 127 & 1 + KeyboardEventWriteCursor.field_a;
               if (var3 != ProxySocketConnector.field_g) {
-                NanoFrameTimer.field_g[uf.field_a] = -1;
-                ByteStorage.field_b[uf.field_a] = (char)var2_int;
-                uf.field_a = var3;
+                NanoFrameTimer.field_g[KeyboardEventWriteCursor.field_a] = -1;
+                ByteStorage.field_b[KeyboardEventWriteCursor.field_a] = (char)var2_int;
+                KeyboardEventWriteCursor.field_a = var3;
               }
             }
           }

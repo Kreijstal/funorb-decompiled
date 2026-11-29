@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka {
-    final static int a(int param0, int param1, int param2) {
+final class MembershipAndSupportLinks {
+    final static int findMembershipButtonAt(int param0, int param1, int param2) {
         if (param0 != 24316) {
           return -37;
         }
@@ -10,10 +10,10 @@ final class ka {
           return -1;
         }
         if (WeightedLruCache.field_d > param1) {
-          if (ce.field_a > param1) {
+          if (GamePacketAndEffectsSupport.field_a > param1) {
             return -1;
           }
-          if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
+          if (param1 >= WidgetTheme.field_n.field_o + GamePacketAndEffectsSupport.field_a) {
             return -1;
           }
           if (param2 < MatchingFieldValidator.field_q) {
@@ -25,10 +25,10 @@ final class ka {
           return 1;
         }
         if (param1 >= WeightedLruCache.field_d + WidgetTheme.field_n.field_o) {
-          if (ce.field_a > param1) {
+          if (GamePacketAndEffectsSupport.field_a > param1) {
             return -1;
           }
-          if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
+          if (param1 >= WidgetTheme.field_n.field_o + GamePacketAndEffectsSupport.field_a) {
             return -1;
           }
           if (param2 < MatchingFieldValidator.field_q) {
@@ -43,10 +43,10 @@ final class ka {
           WidgetTheme.field_n.field_k + ua.field_c > param2) {
           return 0;
         }
-        if (ce.field_a > param1) {
+        if (GamePacketAndEffectsSupport.field_a > param1) {
           return -1;
         }
-        if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
+        if (param1 >= WidgetTheme.field_n.field_o + GamePacketAndEffectsSupport.field_a) {
           return -1;
         }
         if (param2 < MatchingFieldValidator.field_q) {
@@ -79,7 +79,7 @@ final class ka {
             if (param1 == 1) {
               return;
             }
-            ka.a(-76, -42, -14);
+            MembershipAndSupportLinks.findMembershipButtonAt(-76, -42, -14);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

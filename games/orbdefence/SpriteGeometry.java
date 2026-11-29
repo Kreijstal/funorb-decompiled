@@ -139,7 +139,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         }
     }
 
-    final void b(int param0, int param1, int param2, int param3, int param4) {
+    final void drawRotatedFromCompactUnits(int param0, int param1, int param2, int param3, int param4) {
         if (param0 != 2093920872) {
           String var7 = (String) null;
           SpriteGeometry.openHttpUrlOnWindows(false, (String) null);

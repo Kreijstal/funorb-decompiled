@@ -96,7 +96,7 @@ final class th {
         field_b = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInt(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -125,7 +125,7 @@ final class th {
         }
     }
 
-    final static int a(BitmapFont param0, String param1, String[] param2, int param3, int param4) {
+    final static int wrapBalancedNoticeText(BitmapFont param0, String param1, String[] param2, int param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

@@ -25,12 +25,12 @@ final class DirectByteStorage extends ByteStorage {
           return var4;
         }
         byte[] var3 = (byte[]) null;
-        DirectByteStorage.a((byte[]) null, -5);
+        DirectByteStorage.buildDecodedBinaryBitmapFont((byte[]) null, -5);
         this.buffer.get(var4);
         return var4;
     }
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont buildDecodedBinaryBitmapFont(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -44,7 +44,7 @@ final class DirectByteStorage extends ByteStorage {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param0, jd.field_g, wc.field_a, wh.field_b, m.field_a, fl.field_a);
+          var2 = new BinaryBitmapFont(param0, ClientFontResources.field_g, SpriteDecodeOffsetsAndPlatformState.field_a, SpriteFrameWidths.field_b, FullscreenAndDialogSupport.field_a, IndexedSpritePixelPlanes.field_a);
           if (param1 >= -19) {
             field_d = false;
           }

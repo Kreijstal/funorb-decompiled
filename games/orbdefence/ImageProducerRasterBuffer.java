@@ -9,20 +9,20 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     static int field_g;
     private java.awt.image.ColorModel field_j;
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingValueRequests(byte param0, int param1) {
         int var3 = 0;
-        mj var4 = null;
+        PendingValueRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != -34) {
-            ImageProducerRasterBuffer.a((byte) -53, 0);
+            ImageProducerRasterBuffer.resendPendingValueRequests((byte) -53, 0);
           }
-          var4 = (mj) (WhirlpoolLookupTables.field_b.beginForward((byte) -77));
+          var4 = (PendingValueRequest) (WhirlpoolLookupTables.field_b.beginForward((byte) -77));
           while (var4 != null) {
-            DefenceGameView.a(param1, var4, 14);
-            var4 = (mj) (WhirlpoolLookupTables.field_b.nextForward(853));
+            DefenceGameView.writeValueRequest(param1, var4, 14);
+            var4 = (PendingValueRequest) (WhirlpoolLookupTables.field_b.nextForward(853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -65,14 +65,14 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     }
 
     final static void initializeUnlockedMenuPages(int param0) {
-        vh.field_q[4] = new int[]{5};
+        RasterStateSnapshot.field_q[4] = new int[]{5};
         GameMenuState.field_cb[4] = new GameMenuPage(4);
-        kg.defineMenuPageLayout(30, 468, 32, (byte) -128, new int[]{8, 9, 10, 5}, 2, 400);
+        AchievementNotification.defineMenuPageLayout(30, 468, 32, (byte) -128, new int[]{8, 9, 10, 5}, 2, 400);
         GameMenuState.field_cb[2] = new GameMenuPage(2);
-        if (param0 >= tc.field_b) {
-          vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
+        if (param0 >= StartupMeshAndSettingsSupport.field_b) {
+          RasterStateSnapshot.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
           GameMenuState.field_cb[8] = new GameMenuPage(8);
-          if (tc.field_b <= 0) {
+          if (StartupMeshAndSettingsSupport.field_b <= 0) {
             return;
           }
           if (ProxyAuthenticationRequiredException.field_e == 7) {
@@ -81,10 +81,10 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           return;
         }
-        if (!MatchingFieldValidator.a((byte) 94, wc.field_c)) {
-          vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
+        if (!MatchingFieldValidator.a((byte) 94, SpriteDecodeOffsetsAndPlatformState.field_c)) {
+          RasterStateSnapshot.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
           GameMenuState.field_cb[8] = new GameMenuPage(8);
-          if (tc.field_b <= 0) {
+          if (StartupMeshAndSettingsSupport.field_b <= 0) {
             return;
           }
           if (ProxyAuthenticationRequiredException.field_e == 7) {
@@ -93,11 +93,11 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           return;
         }
-        kg.defineMenuPageLayout(50, 288, 32, (byte) -96, new int[]{1, 12, 13, 4, 3, 25, 7}, 1, 200);
+        AchievementNotification.defineMenuPageLayout(50, 288, 32, (byte) -96, new int[]{1, 12, 13, 4, 3, 25, 7}, 1, 200);
         GameMenuState.field_cb[1] = new GameMenuPage(1);
-        vh.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
+        RasterStateSnapshot.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
         GameMenuState.field_cb[8] = new GameMenuPage(8);
-        if (tc.field_b <= 0) {
+        if (StartupMeshAndSettingsSupport.field_b <= 0) {
           return;
         }
         if (ProxyAuthenticationRequiredException.field_e == 7) {

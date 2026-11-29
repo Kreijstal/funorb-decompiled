@@ -12,7 +12,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static void selectLocalizedStartupMessages(int param0, byte param1) {
-        GameMenuState.field_Z = tb.field_b[param0];
+        GameMenuState.field_Z = ActiveCanvasSupport.field_b[param0];
         if (param1 <= -100) {
           CanvasRenderingSupport.field_b = ViewportSizingController.field_r[param0];
           AccountNameValidationResult.field_e = TextHotspotBounds.field_h[param0];
@@ -35,7 +35,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 != -11300) {
             field_o = true;
           }
-          if (this.getValidationStatus(param1, (byte) -99) != vh.field_h) {
+          if (this.getValidationStatus(param1, (byte) -99) != RasterStateSnapshot.field_h) {
             stackIn_6_0 = DebouncedFieldValidator.field_c;
             return stackIn_6_0;
           }
@@ -69,7 +69,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (null != GameOutputPacketState.validateEmailAddress(false, param0)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (var3_int == 0) {
-            stackIn_5_0 = vh.field_h;
+            stackIn_5_0 = RasterStateSnapshot.field_h;
             return stackIn_5_0;
           }
           if (param1 != -99) {
@@ -98,7 +98,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         QuickChatParameterType[] var5;
         int var3Lifetime1;
         var4 = OrbDefence.field_D ? 1 : 0;
-        var5 = ArchiveProvider.a((byte) 60);
+        var5 = ArchiveProvider.getQuickChatParameterTypes((byte) 60);
         var2 = var5;
         for (var3 = 0; var5.length > var3; var3++) {
           if (var5[var3].field_d == param0) {

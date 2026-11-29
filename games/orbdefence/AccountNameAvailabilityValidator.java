@@ -24,7 +24,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!LogoRotationSupport.a(var4, 5408)) {
-            stackIn_3_0 = vh.field_h;
+            stackIn_3_0 = RasterStateSnapshot.field_h;
             return stackIn_3_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -44,7 +44,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_16_0 = GameMenuState.field_bb;
           } else {
-            stackIn_16_0 = vh.field_h;
+            stackIn_16_0 = RasterStateSnapshot.field_h;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -94,7 +94,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = param1;
           }
           if (this.nameAvailable) {
-            return kf.field_b;
+            return MenuPageState.field_b;
           }
           stackIn_15_0 = TilePathCandidate.field_c;
           return stackIn_15_0;

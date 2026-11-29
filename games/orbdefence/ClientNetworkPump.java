@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class bh {
+final class ClientNetworkPump {
     static boolean field_b;
     static String field_a;
     static String field_f;
@@ -45,7 +45,7 @@ final class bh {
     final static int pollArchiveNetwork(byte param0) {
         TextLineMetrics.field_b.pollArchiveSources(0);
         int var1 = -118 / ((param0 - 30) / 59);
-        if (!kg.field_h.pollNetwork(255)) {
+        if (!AchievementNotification.field_h.pollNetwork(255)) {
           return PendingRankingRequest.pollArchiveConnectionHandshake((byte) -123);
         }
         return 0;

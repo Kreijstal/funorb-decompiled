@@ -66,7 +66,7 @@ final class EmailValidationError {
         throw new IllegalStateException();
     }
 
-    final static void a(boolean param0, int param1, int param2, NineSliceFrame param3) {
+    final static void configureNoticeFrameLayout(boolean param0, int param1, int param2, NineSliceFrame param3) {
         ContextualClientException.field_b = param3;
         if (param0) {
           return;
@@ -79,7 +79,7 @@ final class EmailValidationError {
         }
     }
 
-    final static IndexedSprite a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -90,7 +90,7 @@ final class EmailValidationError {
             field_b = (IntrusiveDeque) null;
           }
           if (LoginPanel.decodeSpriteSheetFromArchive(param3 - 26108, param0, param2, param1)) {
-            return RichTextLayout.b(true);
+            return RichTextLayout.buildFirstDecodedIndexedSprite(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

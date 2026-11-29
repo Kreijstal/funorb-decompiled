@@ -15,17 +15,17 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static String field_L;
 
     final static void pushRasterState(int param0) {
-        vh var1 = (vh) (MenuSelectionInput.field_f.removeLast((byte) 42));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (MenuSelectionInput.field_f.removeLast((byte) 42));
         if (var1 == null) {
-          var1 = new vh();
+          var1 = new RasterStateSnapshot();
         }
         if (param0 > 120) {
-          var1.a(SoftwareRasterizer.field_b, 95, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e);
+          var1.captureRasterState(SoftwareRasterizer.field_b, 95, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e);
           GzipDecompressor.field_a.addLast(-115, var1);
           return;
         }
         LabeledWidgetContainer.releaseDeclaredStaticReferences(-54);
-        var1.a(SoftwareRasterizer.field_b, 95, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e);
+        var1.captureRasterState(SoftwareRasterizer.field_b, 95, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, SoftwareRasterizer.field_e);
         GzipDecompressor.field_a.addLast(-115, var1);
     }
 

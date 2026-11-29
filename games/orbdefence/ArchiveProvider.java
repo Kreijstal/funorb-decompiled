@@ -9,11 +9,11 @@ abstract class ArchiveProvider {
     static String field_f;
     static String field_e;
 
-    final static QuickChatParameterType[] a(byte param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(byte param0) {
         if (param0 <= 25) {
           field_e = (String) null;
         }
-        return new QuickChatParameterType[]{MusicPatchEnvelope.field_m, PendingIntegerLookup.field_i, IndexedSpriteState.field_a, AccountNameAndLevelPreviewSupport.field_a, AppletRuntimeState.field_a, GameConnectionPhase.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, ConnectionDialogSupport.field_a, jd.field_d, DualLinkDequeIterator.field_f, TickSliderWidget.field_G, WhirlpoolLookupTables.field_e, RichTextLayout.field_q};
+        return new QuickChatParameterType[]{MusicPatchEnvelope.field_m, PendingIntegerLookup.field_i, IndexedSpriteState.field_a, AccountNameAndLevelPreviewSupport.field_a, AppletRuntimeState.field_a, GameConnectionPhase.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, ConnectionDialogSupport.field_a, ClientFontResources.field_d, DualLinkDequeIterator.field_f, TickSliderWidget.field_G, WhirlpoolLookupTables.field_e, RichTextLayout.field_q};
     }
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
@@ -22,7 +22,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, int param1);
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9) {
+    final static void blurRasterVertically(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9) {
         int incrementValue$7 = 0;
         int incrementValue$6 = 0;
         int incrementValue$2 = 0;

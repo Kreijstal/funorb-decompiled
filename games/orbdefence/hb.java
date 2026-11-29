@@ -11,14 +11,14 @@ final class hb {
         int var2;
         int var3;
         var3 = OrbDefence.field_D ? 1 : 0;
-        if (0 >= tc.field_b) {
+        if (0 >= StartupMeshAndSettingsSupport.field_b) {
           var2 = (GuestPlayState.isGuestPlay((byte) 127)) ? 0 : 1;
         } else {
-          if (null != ne.field_b) {
-            PacketBuffer.field_k = ne.field_b.enterFullscreen(126);
+          if (null != StartupMeshesAndDisplayCapabilities.field_b) {
+            PacketBuffer.field_k = StartupMeshesAndDisplayCapabilities.field_b.enterFullscreen(126);
             RasterBuffer.notifyAppletResize(17489, 2);
           } else {
-            PacketBuffer.field_k = StartupMesh.createFullscreenCanvas(480, (byte) 109, 0, 0, wc.field_c, 640);
+            PacketBuffer.field_k = StartupMesh.createFullscreenCanvas(480, (byte) 109, 0, 0, SpriteDecodeOffsetsAndPlatformState.field_c, 640);
           }
           if (PacketBuffer.field_k != null) {
             var2 = 2;
@@ -27,7 +27,7 @@ final class hb {
             var2 = 3;
           }
         }
-        if (null == ne.field_b &&
+        if (null == StartupMeshesAndDisplayCapabilities.field_b &&
           RasterBuffer.field_c) {
           WeightedLruCache.showClientNotice(true, var2, param0);
         }
@@ -119,21 +119,21 @@ final class hb {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, param2 + var11);
           param8.drawAdditive(param5 + param4, param7 - 1, param3);
           param8.drawAdditive(-1 + param5, param7 + 1, param3);
-          SoftwareRasterizer.restoreClip(rh.field_e);
+          SoftwareRasterizer.restoreClip(MenuPageTransitionSupport.field_e);
           SoftwareRasterizer.intersectClip(1 + var9_int, 0, var10 + 1, param2 + var11);
           param8.drawAdditive(param5 + 1, -1 + param7, param3);
           param8.drawAdditive(param5 + 1, 1 + param7, param3);
-          SoftwareRasterizer.restoreClip(rh.field_e);
+          SoftwareRasterizer.restoreClip(MenuPageTransitionSupport.field_e);
           var9_intLifetime1 = -param6 + param8.field_o + param8.field_p + (param5 - param1);
           var10Lifetime1 = -param0 + (-param1 + (param5 + param8.field_o + param8.field_p));
           SoftwareRasterizer.intersectClip(var9_intLifetime1, var11 - param2, var10Lifetime1, 480);
           param8.drawAdditive(-1 + param5, -1 + param7, param3);
           param8.drawAdditive(-1 + param5, param7 + 1, param3);
-          SoftwareRasterizer.restoreClip(rh.field_e);
+          SoftwareRasterizer.restoreClip(MenuPageTransitionSupport.field_e);
           SoftwareRasterizer.intersectClip(var9_intLifetime1 + 1, var11 - param2, var10Lifetime1 + 1, 480);
           param8.drawAdditive(1 + param5, param7 - 1, param3);
           param8.drawAdditive(1 + param5, param7 + 1, param3);
-          SoftwareRasterizer.restoreClip(rh.field_e);
+          SoftwareRasterizer.restoreClip(MenuPageTransitionSupport.field_e);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hb.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

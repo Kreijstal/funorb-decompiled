@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kg extends IntrusiveNode {
+final class AchievementNotification extends IntrusiveNode {
     static String field_g;
     static ArchiveNetworkClient field_h;
     static StandardContentDialog field_j;
@@ -27,7 +27,7 @@ final class kg extends IntrusiveNode {
           if (param3 >= -73) {
             field_h = (ArchiveNetworkClient) null;
           }
-          vh.field_q[param5] = param4;
+          RasterStateSnapshot.field_q[param5] = param4;
           IntrusiveDeque.field_a[param5] = param0;
           PendingBinarySubmission.field_g[param5] = param1;
           StartupMesh.field_o[param5] = param6;
@@ -93,7 +93,7 @@ final class kg extends IntrusiveNode {
           var8 = new AccountLookupText(param4);
           if (param5 != 200) {
             var9 = (java.awt.Canvas) null;
-            kg.drawRasterToCanvas(-118, (byte) 38, -74, (java.awt.Canvas) null);
+            AchievementNotification.drawRasterToCanvas(-118, (byte) 38, -74, (java.awt.Canvas) null);
           }
           stackIn_3_0 = ViewportSizingController.pollLoginOrRegistration(param3, param2, var8, param1, var7, param6, -23739);
           return stackIn_3_0;
@@ -123,7 +123,7 @@ final class kg extends IntrusiveNode {
         }
     }
 
-    kg(int param0) {
+    AchievementNotification(int param0) {
         this.field_k = param0;
     }
 

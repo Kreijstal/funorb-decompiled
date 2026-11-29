@@ -31,7 +31,7 @@ final class ViewportSizingController {
         this.field_q.resizeViewport((byte) 14, this.field_c, this.field_f);
         int var2 = -96 / ((-34 - param0) / 57);
         WhirlpoolHasher.field_a = false;
-        FullscreenFocusCanvas var3 = StartupMesh.createFullscreenCanvas(this.field_c, (byte) 77, 0, 0, wc.field_c, this.field_f);
+        FullscreenFocusCanvas var3 = StartupMesh.createFullscreenCanvas(this.field_c, (byte) 77, 0, 0, SpriteDecodeOffsetsAndPlatformState.field_c, this.field_f);
         if (var3 == null) {
           this.restoreWindowedSize((byte) -91);
         }
@@ -40,16 +40,16 @@ final class ViewportSizingController {
 
     final static void showLoginPanel(int param0) {
         String var1 = null;
-        if (vh.field_j) {
-          if (oj.field_q != null) {
-            oj.field_q.closeDialog(4210752);
+        if (RasterStateSnapshot.field_j) {
+          if (ResourceOrb.field_q != null) {
+            ResourceOrb.field_q.closeDialog(4210752);
           }
           int var2 = -45 / ((26 - param0) / 52);
           var1 = GameReadinessSupport.getCurrentAccountIdentifier((byte) -127);
           AccountCreationResultPanel.field_ib = new LoginPanel(var1, (String) null, true, false, false);
-          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
-          kg.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
-          kg.field_j.finishResize(0);
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (AchievementNotification.field_j));
+          AchievementNotification.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
+          AchievementNotification.field_j.finishResize(0);
           return;
         }
         throw new IllegalStateException();
@@ -115,7 +115,7 @@ final class ViewportSizingController {
         if (null != PacketBuffer.field_k) {
           return;
         }
-        if (!(0 < tc.field_b)) {
+        if (!(0 < StartupMeshAndSettingsSupport.field_b)) {
           this.field_l = false;
         }
         if (this.field_l) {
@@ -153,7 +153,7 @@ final class ViewportSizingController {
           PendingServiceRequest var4 = (PendingServiceRequest) null;
           ViewportSizingController.writeServiceRequestPacket(-96, (PendingServiceRequest) null, false);
         }
-        sf.field_T = param0;
+        WidgetStyleProperties.field_T = param0;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -268,7 +268,7 @@ final class ViewportSizingController {
               GameOutputPacketState.field_b.writeByte(18, -126);
               GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
               var10 = GameOutputPacketState.field_b.position;
-              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
+              var11_ref_StringLifetime4 = StartupMeshAndSettingsSupport.readSavedAppletSettings((byte) -41, AsyncUrlDownload.getActiveApplet((byte) -120));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -276,7 +276,7 @@ final class ViewportSizingController {
               TilePathMinHeap.writeEncryptedCredentialPayload(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, GameMenuState.field_ab, CredentialPacketBuffer.field_c);
               GameOutputPacketState.field_b.backpatchShortLength(-var10 + GameOutputPacketState.field_b.position, -2);
             }
-            bh.flushOutgoingGamePackets(-1, -1);
+            ClientNetworkPump.flushOutgoingGamePackets(-1, -1);
             ProgressMessageDialog.field_bb = FullscreenFocusCanvas.field_f;
           }
           if (ProgressMessageDialog.field_bb == FullscreenFocusCanvas.field_f &&
@@ -325,7 +325,7 @@ final class ViewportSizingController {
             }
           }
           if (ProgressMessageDialog.field_bb == DefenceGameView.field_w &&
-            ce.hasCompleteIncomingPacket(-68)) {
+            GamePacketAndEffectsSupport.hasCompleteIncomingPacket(-68)) {
             if (CircularSliderPainter.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
@@ -396,7 +396,7 @@ final class ViewportSizingController {
         if (param0 <= 28) {
           field_r = (String[]) null;
         }
-        stackIn_6_0 = (PacketBuffer.field_f >= this.field_o) && (0 < tc.field_b);
+        stackIn_6_0 = (PacketBuffer.field_f >= this.field_o) && (0 < StartupMeshAndSettingsSupport.field_b);
         return stackIn_6_0;
     }
 

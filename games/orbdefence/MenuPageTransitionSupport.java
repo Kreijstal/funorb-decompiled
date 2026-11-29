@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class MenuPageTransitionSupport {
     static String field_d;
     static String field_a;
     static int[] field_c;
     static int[] field_e;
     static RgbSprite field_b;
 
-    final static void a(byte param0, int param1, boolean param2) {
+    final static void transitionToMenuPage(byte param0, int param1, boolean param2) {
         int var3 = 99 / ((param0 - 75) / 33);
         RichTextWidget.field_O = 0;
         ValidationStatusWidget.field_S = param1;
@@ -27,7 +27,7 @@ final class rh {
           field_d = null;
           return;
         }
-        rh.clearStaticReferences((byte) -94);
+        MenuPageTransitionSupport.clearStaticReferences((byte) -94);
         field_b = null;
         field_a = null;
         field_c = null;

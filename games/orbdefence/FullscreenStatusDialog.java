@@ -22,14 +22,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          DequeWidgetContainer.a(0, param8, param7, param13);
+          DequeWidgetContainer.configureNoticeTextMetrics(0, param8, param7, param13);
           GameMenuState.setNoticeTextMetrics(-101, param3, param10, param9, param1);
           ViewportSizingController.setDrawingCenter(param11, param18, 249);
           if (param16 >= -78) {
             return;
           }
           GameReadinessSupport.configureNoticeFrameStyle(param2, param5, param12, param15, param20, -81);
-          EmailValidationError.a(false, param4, param6, param17);
+          EmailValidationError.configureNoticeFrameLayout(false, param4, param6, param17);
           StagedArchiveLoader.setNoticeTextColors(0, param14, param19, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -95,13 +95,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (jm.field_a == param1) {
+          if (ClientNoticeArtwork.field_a == param1) {
             var3 = StripedProgressWidget.field_C;
           } else {
             if (EmailLoginCredentials.field_d == param1) {
               this.field_r = this.field_r + 10;
               var3 = FocusedCheckboxPainter.field_a;
-              if (MusicPatchEnvelope.b(-38)) {
+              if (MusicPatchEnvelope.canUseAdaptiveCanvasSize(-38)) {
                 var3 = AccountRequestState.field_a;
                 this.field_r = this.field_r + 20;
               }

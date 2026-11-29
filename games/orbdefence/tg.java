@@ -7,15 +7,15 @@ final class tg {
     static int[] field_b;
     static AccountRequestState field_c;
 
-    final static ti findFriendByName(String param0, int param1) {
+    final static SocialContactEntry findFriendByName(String param0, int param1) {
         String var2 = null;
-        ti var3 = null;
+        SocialContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        ti stackIn_17_0 = null;
+        SocialContactEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -25,7 +25,7 @@ final class tg {
         try {
           if (qb.field_a == null) {
             stackIn_3_0 = null;
-            return (ti) (stackIn_3_0);
+            return (SocialContactEntry) (stackIn_3_0);
           }
           if (param1 != 256) {
             field_c = (AccountRequestState) null;
@@ -35,7 +35,7 @@ final class tg {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (ti) (qb.field_a.findByKey((byte) 109, (long)var2.hashCode()));
+          var3 = (SocialContactEntry) (qb.field_a.findByKey((byte) 109, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
             var4 = ua.normalizeAccountName(param1 ^ 346, var7);
@@ -46,7 +46,7 @@ final class tg {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ti) (qb.field_a.findNextByKey((byte) -97));
+            var3 = (SocialContactEntry) (qb.field_a.findNextByKey((byte) -97));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

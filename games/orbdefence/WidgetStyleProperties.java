@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class sf extends AccountCreationSupport {
+class WidgetStyleProperties extends AccountCreationSupport {
     private int field_w;
     private RgbSprite field_D;
     private int field_R;
@@ -44,11 +44,11 @@ class sf extends AccountCreationSupport {
     private boolean field_P;
     private boolean field_F;
 
-    sf(long param0, sf param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static PalettedBitmapFont a(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
+    final static PalettedBitmapFont loadAlphaBitmapFontByName(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -140,7 +140,7 @@ class sf extends AccountCreationSupport {
         }
     }
 
-    private final void a(sf param0, byte param1) {
+    private final void inheritDefinedStyleProperties(WidgetStyleProperties param0, byte param1) {
         RuntimeException stackIn_99_0 = null;
         StringBuilder stackIn_99_1 = null;
         String stackIn_100_2 = null;
@@ -278,16 +278,16 @@ class sf extends AccountCreationSupport {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearStyleSupportReferences(byte param0) {
         if (param0 != 7) {
           StringBuilder var2 = (StringBuilder) null;
-          sf.resizeBuilderWithPadding(-50, (StringBuilder) null, '}', (byte) -73);
+          WidgetStyleProperties.resizeBuilderWithPadding(-50, (StringBuilder) null, '}', (byte) -73);
         }
         field_q = null;
         field_K = null;
     }
 
-    private sf(long param0, sf param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_x = -2147483648;
         this.field_H = -2147483648;
         this.field_m = -1;
@@ -303,7 +303,7 @@ class sf extends AccountCreationSupport {
         this.field_P = true;
         try {
           this.field_d = param0;
-          this.a(param1, (byte) -117);
+          this.inheritDefinedStyleProperties(param1, (byte) -117);
           if (param6 != null) {
             this.field_r = param6;
           }

@@ -20,7 +20,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     final static void popRasterState(byte param0) {
-        vh var1 = (vh) (GzipDecompressor.field_a.removeLast((byte) 38));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (GzipDecompressor.field_a.removeLast((byte) 38));
         if (param0 != -105) {
           return;
         }
@@ -241,7 +241,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null == this.field_i) {
           return null;
         }
-        TextLayout.a(1, this.field_m - this.field_T + ua.field_a, DiskCacheWorker.field_d);
+        TextLayout.setTooltipAnchor(1, this.field_m - this.field_T + ua.field_a, DiskCacheWorker.field_d);
         return this.field_i;
     }
 
@@ -258,7 +258,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    public static void q(int param0) {
+    public static void clearHighscoreDialogReferences(int param0) {
         if (param0 <= 85) {
           HighscoreTable var2 = (HighscoreTable) null;
           ValidatedTextField.findSubmittedHighscoreRow(-84, -74, (HighscoreSubmission) null, (HighscoreTable) null);

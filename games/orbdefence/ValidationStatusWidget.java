@@ -61,25 +61,25 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var2 = DequeWidgetContainer.field_z;
         DequeWidgetContainer.field_z = TrackedSoundEffect.field_k;
         TrackedSoundEffect.field_k = var2;
-        kg.field_h.field_b = kg.field_h.field_b + 1;
+        AchievementNotification.field_h.field_b = AchievementNotification.field_h.field_b + 1;
         if (param1 == 51) {
-          kg.field_h.field_n = 2;
+          AchievementNotification.field_h.field_n = 2;
         } else {
           if (param1 == 50) {
-            kg.field_h.field_n = 5;
+            AchievementNotification.field_h.field_n = 5;
           } else {
-            kg.field_h.field_n = 1;
+            AchievementNotification.field_h.field_n = 1;
           }
         }
-        if (2 <= kg.field_h.field_b &&
+        if (2 <= AchievementNotification.field_h.field_b &&
           param1 == 51) {
           return 2;
         }
-        if (kg.field_h.field_b >= 2 &&
+        if (AchievementNotification.field_h.field_b >= 2 &&
           param1 == 50) {
           return 5;
         }
-        if (4 <= kg.field_h.field_b) {
+        if (4 <= AchievementNotification.field_h.field_b) {
           return 1;
         }
         return -1;
@@ -143,7 +143,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10 = var8.getTextOriginY((UiWidget) (this), 9534, param0) + (var8.getTextLayout((UiWidget) (this), true).getLayoutHeight(122) >> 1);
         if (var6Lifetime1 != MenuSelectionInput.field_a &&
           AsyncUrlDownload.field_b != var6Lifetime1) {
-          if (vh.field_h == var6Lifetime1) {
+          if (RasterStateSnapshot.field_h == var6Lifetime1) {
             var14 = StartupMesh.field_C[2];
             var14.drawAdditive(var9, var10 - (var14.field_k >> 1), 256);
           } else if (var6Lifetime1 == GameMenuState.field_bb) {
@@ -261,7 +261,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (RememberedLoginMethod.excludesTextAndItsReverse(param1, (byte) 117, param0)) {
             return false;
           }
-          if (vh.a(false, param0, param1)) {
+          if (RasterStateSnapshot.a(false, param0, param1)) {
             return false;
           }
           if (!StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(117, param1, param0)) {

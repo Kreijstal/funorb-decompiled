@@ -31,7 +31,7 @@ final class LogoRotationSupport {
     final static void showConnectionLostDialog(int param0) {
         MeshProjectionSupport.resetAccountDialogState(false);
         int var1 = -84 / ((15 - param0) / 63);
-        vh.field_j = true;
+        RasterStateSnapshot.field_j = true;
         IntrusiveNode.field_b = true;
         AccountModalState.field_d.closeAllDialogs(7920);
         SoundCache.a(false, -536866817, TextFieldValidator.field_f);

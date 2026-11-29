@@ -23,7 +23,7 @@ final class NineSliceFrame {
           if (param1 != -6) {
             NineSliceFrame.updateStartupMeshTransform((byte) 9, 16);
           }
-          stackIn_6_0 = FullscreenNoticeType.a(false, param2.getFile(param0, false, param4));
+          stackIn_6_0 = FullscreenNoticeType.buildDecodedAlphaBitmapFont(false, param2.getFile(param0, false, param4));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -129,7 +129,7 @@ final class NineSliceFrame {
             var4 = 1;
             var5 = 1;
           }
-          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4 * var2, var2 * var5, false);
+          AchievementNotification.field_i = LogoRotationSupport.createPitchYawTransform(var4 * var2, var2 * var5, false);
           return;
         }
         if (105 > var3) {
@@ -179,7 +179,7 @@ final class NineSliceFrame {
             var4Lifetime1 = 1;
             var5Lifetime1 = 1;
           }
-          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime1 * var2, var2 * var5Lifetime1, false);
+          AchievementNotification.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime1 * var2, var2 * var5Lifetime1, false);
           return;
         }
         if (var3 >= 120) {
@@ -228,7 +228,7 @@ final class NineSliceFrame {
             var4Lifetime2 = 1;
             var5Lifetime2 = 1;
           }
-          kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime2 * var2, var2 * var5Lifetime2, false);
+          AchievementNotification.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime2 * var2, var2 * var5Lifetime2, false);
           return;
         }
         var3 = -var3 + 120;
@@ -278,7 +278,7 @@ final class NineSliceFrame {
           var4Lifetime3 = 1;
           var5Lifetime3 = 1;
         }
-        kg.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime3 * var2Lifetime1, var2Lifetime1 * var5Lifetime3, false);
+        AchievementNotification.field_i = LogoRotationSupport.createPitchYawTransform(var4Lifetime3 * var2Lifetime1, var2Lifetime1 * var5Lifetime3, false);
         return;
     }
 
@@ -293,21 +293,21 @@ final class NineSliceFrame {
     final static void resetTooltipTracking(int param0) {
         AccountModalState.field_e = false;
         if (param0 >= 73) {
-          sl.field_ab = -1;
-          ce.field_c = null;
+          WidgetTooltipState.field_ab = -1;
+          GamePacketAndEffectsSupport.field_c = null;
           GameOutputPacketState.field_c = -1;
           AccountInterfaceSupport.field_g = 0;
           return;
         }
         field_c = (String) null;
-        sl.field_ab = -1;
-        ce.field_c = null;
+        WidgetTooltipState.field_ab = -1;
+        GamePacketAndEffectsSupport.field_c = null;
         GameOutputPacketState.field_c = -1;
         AccountInterfaceSupport.field_g = 0;
     }
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
-        ti.drawNineSliceFrame(param2, 6, param4, this.field_d, param1, param3);
+        SocialContactEntry.drawNineSliceFrame(param2, 6, param4, this.field_d, param1, param3);
         if (param0 >= -63) {
           NineSliceFrame.clearStaticReferences(false);
         }

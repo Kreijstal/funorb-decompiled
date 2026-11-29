@@ -13,7 +13,7 @@ final class GameReadinessSupport {
         if (TextFieldValidator.field_k < 10) {
           return false;
         }
-        if (vh.field_n >= 13) {
+        if (RasterStateSnapshot.field_n >= 13) {
           return true;
         }
         return false;
@@ -23,7 +23,7 @@ final class GameReadinessSupport {
         try {
           HighscoreTable.field_g = param3;
           DualLinkDequeIterator.field_b = param1;
-          mj.field_f = param4;
+          PendingValueRequest.field_f = param4;
           FullscreenStatusDialog.field_N = param0;
           StrongCacheEntry.field_v = param2;
           if (param5 > -36) {
@@ -61,18 +61,18 @@ final class GameReadinessSupport {
         int var1 = -55 % ((88 - param0) / 35);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void sortAndLimitRankingRows(int param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          TextLayout.a(param0, am.field_e, param1, TimedIncomingPacket.field_j, MusicPatchEnvelope.field_d, 0, -128);
+          TextLayout.sortRankingRowRange(param0, ClientResourceSupport.field_e, param1, TimedIncomingPacket.field_j, MusicPatchEnvelope.field_d, 0, -128);
           for (var2_int = 0; MusicPatchEnvelope.field_d > var2_int; var2_int++) {
             AccountNameAvailabilityValidator.field_o[var2_int + param0] = var2_int;
           }
-          TextLayout.a(param0 + param0, KeyboardListener.field_a, false, ArchiveProvider.field_d, param0 + MusicPatchEnvelope.field_d, param0, -116);
+          TextLayout.sortRankingRowRange(param0 + param0, KeyboardListener.field_a, false, ArchiveProvider.field_d, param0 + MusicPatchEnvelope.field_d, param0, -116);
           if (MusicPatchEnvelope.field_d <= param0) {
             return;
           }

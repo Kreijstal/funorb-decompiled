@@ -92,7 +92,7 @@ final class AccountNameAndLevelPreviewSupport {
         hg.field_ab.drawQuarterSizeAveraged(110, 25);
         CircularSliderPainter.field_g[99].drawHalfSize(20, 20);
         TrackedSoundEffect.field_g[0].drawHalfSize(75, 55);
-        TrackedSoundEffect.field_g[2].b(2093920872, 3000, 50, 85, 62);
+        TrackedSoundEffect.field_g[2].drawRotatedFromCompactUnits(2093920872, 3000, 50, 85, 62);
         TrackedSoundEffect.field_g[1].drawHalfSize(75, 55);
         BufferedSocket.field_a.setAsRasterTarget(-40);
         TextFieldValidator.field_g[5].bindAsRenderTarget();

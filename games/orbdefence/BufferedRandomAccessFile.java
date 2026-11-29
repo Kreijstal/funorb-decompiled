@@ -106,7 +106,7 @@ final class BufferedRandomAccessFile {
           MusicPatchNode.field_y = GameSocketState.loadBitmapSpriteFramesByName(13863, "commonui", param2, "frame_bottom");
           DualLinkDeque.field_c = LoginCredentialKind.loadFirstBitmapSpriteByName(param2, "jagex_logo_grey", 91, "commonui");
           FullscreenFocusCanvas.field_b = GameSocketState.loadBitmapSpriteFramesByName(13863, "commonui", param2, "button");
-          StartupMesh.field_C = CrossfadingMidiPcmStream.a("commonui", param2, "validation", -69);
+          StartupMesh.field_C = CrossfadingMidiPcmStream.loadAlphaBitmapSpriteFramesByName("commonui", param2, "validation", -69);
           StandardContentDialog.field_bb = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo12", (byte) -124, "commonui", param2, param3));
           SharedInterfaceResources.field_f = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
           if (param1 <= 91) {
@@ -115,8 +115,8 @@ final class BufferedRandomAccessFile {
           }
           ParagraphTextPainter.field_b = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14bold", (byte) -120, "commonui", param2, param3));
           var18 = new RgbSprite(param0.getFileByName("", 1, "button.gif"), (java.awt.Component) ((Object) GameAppletShell.field_f));
-          DiskArchiveRequest.a(false, "commonui", param2, "dropdown");
-          var5 = fl.loadIndexedSpriteFramesByName(-9945, param2, "commonui", "screen_options");
+          DiskArchiveRequest.loadFirstIndexedSpriteByName(false, "commonui", param2, "dropdown");
+          var5 = IndexedSpritePixelPlanes.loadIndexedSpriteFramesByName(-9945, param2, "commonui", "screen_options");
           ValidationStatusWidget.field_P = new IndexedSprite[4];
           SavedAchievementRequest.field_h = new IndexedSprite[4];
           TickSliderPainter.field_n = new IndexedSprite[4];

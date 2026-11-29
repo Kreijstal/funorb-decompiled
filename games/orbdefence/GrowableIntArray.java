@@ -9,8 +9,8 @@ final class GrowableIntArray {
     private int field_d;
     private int[] field_c;
 
-    final static String a(int param0) {
-        if (!(vh.field_n >= 2)) {
+    final static String getStartupLoadingStatus(int param0) {
+        if (!(RasterStateSnapshot.field_n >= 2)) {
           return GameMenuState.field_Z;
         }
         if (null != lf.field_a) {
@@ -25,11 +25,11 @@ final class GrowableIntArray {
         if (!ChatMessage.field_g.tryLoadGroupByName((byte) 91, "commonui")) {
           return SingleChildWidgetContainer.field_z + " - " + ChatMessage.field_g.getGroupLoadPercentByName((byte) -41, "commonui") + "%";
         }
-        if (!am.field_b.ensureIndexLoaded(-1)) {
+        if (!ClientResourceSupport.field_b.ensureIndexLoaded(-1)) {
           return ProxyAuthenticationRequiredException.field_a;
         }
-        if (!am.field_b.tryLoadGroupByName((byte) -103, "commonui")) {
-          return TextFieldValidator.field_e + " - " + am.field_b.getGroupLoadPercentByName((byte) -97, "commonui") + "%";
+        if (!ClientResourceSupport.field_b.tryLoadGroupByName((byte) -103, "commonui")) {
+          return TextFieldValidator.field_e + " - " + ClientResourceSupport.field_b.getGroupLoadPercentByName((byte) -97, "commonui") + "%";
         }
         int var1 = 87 % ((param0 + 3) / 57);
         if (!DebouncedFieldValidator.field_b.ensureIndexLoaded(-1)) {
@@ -171,11 +171,11 @@ final class GrowableIntArray {
         this.field_c = var4;
     }
 
-    public static void a(byte param0) {
+    public static void clearStartupStatusReferences(byte param0) {
         field_e = null;
         field_a = null;
         if (param0 != -58) {
-          GrowableIntArray.a(28);
+          GrowableIntArray.getStartupLoadingStatus(28);
         }
     }
 
@@ -266,11 +266,11 @@ final class GrowableIntArray {
         this.set(this.field_b + param0, param1, param0 ^ -11783);
     }
 
-    final static RgbSprite c(int param0) {
+    final static RgbSprite buildFirstDecodedRgbSprite(int param0) {
         int var4_int = 0;
         int var5 = OrbDefence.field_D ? 1 : 0;
-        int var1 = wh.field_b[0] * m.field_a[0];
-        byte[] var2 = fl.field_a[0];
+        int var1 = SpriteFrameWidths.field_b[0] * FullscreenAndDialogSupport.field_a[0];
+        byte[] var2 = IndexedSpritePixelPlanes.field_a[0];
         int[] var3 = new int[var1];
         if (param0 < 95) {
           field_a = (String) null;
@@ -278,7 +278,7 @@ final class GrowableIntArray {
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = WhirlpoolHasher.field_g[EditableTextField.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        RgbSprite var4 = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[0], wc.field_a[0], wh.field_b[0], m.field_a[0], var3);
+        RgbSprite var4 = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[0], SpriteDecodeOffsetsAndPlatformState.field_a[0], SpriteFrameWidths.field_b[0], FullscreenAndDialogSupport.field_a[0], var3);
         ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-125);
         return var4;
     }
@@ -291,7 +291,7 @@ final class GrowableIntArray {
         if (param0 >= 0 &&
           this.field_b >= param0) {
           if (param1 != -3344) {
-            GrowableIntArray.a(-117);
+            GrowableIntArray.getStartupLoadingStatus(-117);
           }
           if (param0 != this.field_b) {
             ArrayBlockSupport.copyIntRange(this.field_c, 1 + param0, this.field_c, param0, this.field_b - param0);

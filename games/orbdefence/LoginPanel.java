@@ -294,7 +294,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_A != null) {
             this.field_A.field_j = (WidgetRenderer) ((Object) var6);
           }
-          this.field_N.field_i = rl.field_b;
+          this.field_N.field_i = MembershipArtworkSupport.field_b;
           if (this.field_K != null) {
             this.field_K.field_j = (WidgetRenderer) ((Object) var6);
           }
@@ -318,10 +318,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = GzipDecompressor.field_d;
           var9 = PcmOutputWorker.readRememberedLoginMethod(true, AsyncUrlDownload.getActiveApplet((byte) -120));
-          if (mj.field_l == var9) {
+          if (PendingValueRequest.field_l == var9) {
             var8 = BoundedRandomAccessFile.field_h;
           } else {
-            if (var9 == vh.field_s) {
+            if (var9 == RasterStateSnapshot.field_s) {
               var8 = StartupMesh.field_k;
             }
           }

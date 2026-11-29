@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg extends sf {
+final class hg extends WidgetStyleProperties {
     static int field_Z;
     static RgbSprite field_ab;
 
@@ -28,7 +28,7 @@ final class hg extends sf {
             hg.createAccountNameValidationResult((String) null, (byte) 106);
           }
           if (!param0) {
-            stackIn_6_0 = jd.field_a.stringWidth(param1);
+            stackIn_6_0 = ClientFontResources.field_a.stringWidth(param1);
             return stackIn_6_0;
           }
           stackIn_4_0 = TickSliderPainter.field_g.stringWidth(param1);
@@ -119,7 +119,7 @@ final class hg extends sf {
     }
 
     private hg() throws Throwable {
-        super(0L, (sf) null);
+        super(0L, (WidgetStyleProperties) null);
         throw new Error();
     }
 

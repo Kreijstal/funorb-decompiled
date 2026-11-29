@@ -16,7 +16,7 @@ final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
         LabeledWidgetContainer.field_A = ChatMessage.field_b;
         GzipDecompressor.field_c = param0;
         ArchiveRequest.field_k = new MenuSelectionInput(2);
-        ArchiveRequest.field_k.initializeSelection(-1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d), 0, param1);
+        ArchiveRequest.field_k.initializeSelection(-1, MembershipAndSupportLinks.findMembershipButtonAt(24316, ua.field_a, DiskCacheWorker.field_d), 0, param1);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -70,7 +70,7 @@ final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
             }
           }
           var7 = stackIn_15_0;
-          rl.drawTintedHorizontalThreeSlice(this.field_A, param2.field_m, 2, param0 + param2.field_n + (param2.field_r - this.field_A[0].field_t >> 1), var7, param1 + param2.field_s);
+          MembershipArtworkSupport.drawTintedHorizontalThreeSlice(this.field_A, param2.field_m, 2, param0 + param2.field_n + (param2.field_r - this.field_A[0].field_t >> 1), var7, param1 + param2.field_s);
           stackIn_18_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_18_0;
           this.field_g.drawParagraph(param2.field_l, param2.field_s + param1, param2.field_n + param0 - 2, param2.field_m, param2.field_r, var8, -1, 1, 1, this.field_g.field_H);

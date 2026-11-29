@@ -13,7 +13,7 @@ final class WhirlpoolLookupTables {
         if (param0 != -1) {
           WhirlpoolLookupTables.clearStaticReferences(91);
         }
-        return new RememberedLoginMethod[]{mj.field_l, vh.field_s, DefaultTextWidgetRenderer.field_a};
+        return new RememberedLoginMethod[]{PendingValueRequest.field_l, RasterStateSnapshot.field_s, DefaultTextWidgetRenderer.field_a};
     }
 
     public static void clearStaticReferences(int param0) {
@@ -38,25 +38,25 @@ final class WhirlpoolLookupTables {
         RuntimeException var3 = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (vh.field_n < 10) {
+          if (RasterStateSnapshot.field_n < 10) {
             var3_int = 0;
             if (EmailLoginCredentials.field_c) {
               var3_int = 1;
               EmailLoginCredentials.field_c = false;
             }
-            TimedIncomingPacket.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.getStartupLoadingPercent(false), ModalDialogHost.field_H);
+            TimedIncomingPacket.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.getStartupLoadingStatus(-112), IntrusiveNode.getStartupLoadingPercent(false), ModalDialogHost.field_H);
           } else {
-            if (AccountRegistrationPanel.l(-28)) {
+            if (AccountRegistrationPanel.hasStartupIntroFinished(-28)) {
               if (TextFieldValidator.field_k == 0) {
                 CrossfadingMidiPcmStream.a(param2, true, false);
-                kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
+                AchievementNotification.drawRasterToCanvas(0, (byte) -83, 0, param1);
               } else {
                 PasswordValidator.drawReconnectProgressFrame(0, param1);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               NetworkArchiveRequest.drawStartupLogoFrame(320, false, 240);
-              kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
+              AchievementNotification.drawRasterToCanvas(0, (byte) -83, 0, param1);
             }
           }
           if (param0 > -43) {

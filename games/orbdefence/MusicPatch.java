@@ -21,7 +21,7 @@ final class MusicPatch extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -129) {
-            MusicPatch.a((byte) -6, 55);
+            MusicPatch.resendPendingServiceAndAwardRequests((byte) -6, 55);
           }
           var2 = new TrackedSoundEffect(param0, param0);
           QuickChatParameterType.field_b.addLast(-85, var2);
@@ -42,7 +42,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9) {
+    final static void blendHalfRgbGradientSpan(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9) {
         int var16 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -91,7 +91,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingServiceAndAwardRequests(byte param0, int param1) {
         int var2_int = 0;
         IntrusiveNode var2 = null;
         PendingServiceRequest var3 = null;
@@ -131,7 +131,7 @@ final class MusicPatch extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 0) {
-            MusicPatch.a((byte) -2, 76);
+            MusicPatch.resendPendingServiceAndAwardRequests((byte) -2, 76);
           }
           var4 = (String) null;
           stackIn_3_0 = ViewportSizingController.pollLoginOrRegistration(0, 0, param0, (String) null, param1, false, -23739);

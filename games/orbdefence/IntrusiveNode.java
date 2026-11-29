@@ -78,7 +78,7 @@ class IntrusiveNode {
     }
 
     final static int getStartupLoadingPercent(boolean param0) {
-        if (vh.field_n < 2) {
+        if (RasterStateSnapshot.field_n < 2) {
           return 0;
         }
         if (param0) {
@@ -91,10 +91,10 @@ class IntrusiveNode {
           if (!ChatMessage.field_g.tryLoadGroupByName((byte) 112, "commonui")) {
             return 40;
           }
-          if (!am.field_b.ensureIndexLoaded(-1)) {
+          if (!ClientResourceSupport.field_b.ensureIndexLoaded(-1)) {
             return 50;
           }
-          if (!am.field_b.tryLoadGroupByName((byte) 111, "commonui")) {
+          if (!ClientResourceSupport.field_b.tryLoadGroupByName((byte) 111, "commonui")) {
             return 60;
           }
           if (!DebouncedFieldValidator.field_b.ensureIndexLoaded(-1)) {
@@ -121,10 +121,10 @@ class IntrusiveNode {
           if (!ChatMessage.field_g.tryLoadGroupByName((byte) 58, "commonui")) {
             return 57;
           }
-          if (!am.field_b.ensureIndexLoaded(-1)) {
+          if (!ClientResourceSupport.field_b.ensureIndexLoaded(-1)) {
             return 71;
           }
-          if (!am.field_b.tryLoadGroupByName((byte) 94, "commonui")) {
+          if (!ClientResourceSupport.field_b.tryLoadGroupByName((byte) 94, "commonui")) {
             return 80;
           }
           if (!DebouncedFieldValidator.field_b.ensureIndexLoaded(-1)) {

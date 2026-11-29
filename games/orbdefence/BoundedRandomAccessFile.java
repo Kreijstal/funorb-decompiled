@@ -23,12 +23,12 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, RgbSprite[] param3) {
+    final static void drawNoticeWithSpriteFrame(int param0, int param1, boolean param2, RgbSprite[] param3) {
         try {
           ContextualClientException.field_b = new NineSliceFrame(param3);
           CachedArchiveSource.field_z = param1;
           RememberedLoginMethod.field_d = param0;
-          jm.b(-1178583839);
+          ClientNoticeArtwork.drawClientNoticeFrame(-1178583839);
           if (param2) {
             BoundedRandomAccessFile.clearStaticReferences(74);
           }
@@ -37,25 +37,25 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean initializeMenuPageLayouts(int param0) {
         int var1 = 0;
         int var2 = 0;
         int var1Lifetime1;
         int var2Lifetime1;
         int var2Lifetime2;
         int var2Lifetime3;
-        if (vh.field_q[0] != null) {
+        if (RasterStateSnapshot.field_q[0] != null) {
           return false;
         }
-        kg.defineMenuPageLayout(170, 470, 34, (byte) -92, new int[]{26, 0, 3, 12, 13, 4, 2, 14, 11}, 0, 160);
-        kg.defineMenuPageLayout(50, 288, 32, (byte) -87, new int[]{1, 12, 13, 3, 25, 7}, 1, 200);
-        kg.defineMenuPageLayout(200, 440, 32, (byte) -90, new int[]{15, 5}, 2, 400);
-        kg.defineMenuPageLayout(170, 470, 32, (byte) -79, new int[]{17, 6, 18}, 3, 430);
-        kg.defineMenuPageLayout(260, 512, 32, (byte) -103, new int[]{15, 5}, 4, 400);
-        kg.defineMenuPageLayout(260, 498, 32, (byte) -121, new int[]{2, 5}, 5, 400);
-        kg.defineMenuPageLayout(170, 470, 32, (byte) -96, new int[]{15, 16}, 6, 200);
-        kg.defineMenuPageLayout(50, 288, 32, (byte) -116, new int[]{}, 7, 400);
-        kg.defineMenuPageLayout(100, 540, 32, (byte) -122, new int[]{19, 20, 21, 22, 23, 24, 15, 5}, 8, 300);
+        AchievementNotification.defineMenuPageLayout(170, 470, 34, (byte) -92, new int[]{26, 0, 3, 12, 13, 4, 2, 14, 11}, 0, 160);
+        AchievementNotification.defineMenuPageLayout(50, 288, 32, (byte) -87, new int[]{1, 12, 13, 3, 25, 7}, 1, 200);
+        AchievementNotification.defineMenuPageLayout(200, 440, 32, (byte) -90, new int[]{15, 5}, 2, 400);
+        AchievementNotification.defineMenuPageLayout(170, 470, 32, (byte) -79, new int[]{17, 6, 18}, 3, 430);
+        AchievementNotification.defineMenuPageLayout(260, 512, 32, (byte) -103, new int[]{15, 5}, 4, 400);
+        AchievementNotification.defineMenuPageLayout(260, 498, 32, (byte) -121, new int[]{2, 5}, 5, 400);
+        AchievementNotification.defineMenuPageLayout(170, 470, 32, (byte) -96, new int[]{15, 16}, 6, 200);
+        AchievementNotification.defineMenuPageLayout(50, 288, 32, (byte) -116, new int[]{}, 7, 400);
+        AchievementNotification.defineMenuPageLayout(100, 540, 32, (byte) -122, new int[]{19, 20, 21, 22, 23, 24, 15, 5}, 8, 300);
         if (param0 != 10489) {
           field_h = (String) null;
           FrameTimer.field_c = TextHotspotBounds.field_t.stringWidth(MusicPatchPcmStream.field_n[12]);
@@ -172,7 +172,7 @@ final class BoundedRandomAccessFile {
           this.field_g = param1;
           return;
         }
-        BoundedRandomAccessFile.b(-115);
+        BoundedRandomAccessFile.initializeMenuPageLayouts(-115);
         this.field_d.seek(param1);
         this.field_g = param1;
     }

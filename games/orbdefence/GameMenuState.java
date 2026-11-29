@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class GameMenuState extends sf {
+final class GameMenuState extends WidgetStyleProperties {
     static String field_Z;
     static java.math.BigInteger field_ab;
     static qd field_bb;
@@ -19,7 +19,7 @@ final class GameMenuState extends sf {
         try {
           SpriteGeometry.field_m = param2;
           DequeWidgetContainer.field_z = param5;
-          m.field_b = param6;
+          FullscreenAndDialogSupport.field_b = param6;
           TimedIncomingPacket.field_f = param1;
           lh.field_b = param7;
           InteractiveWidget.field_x = param0;
@@ -29,16 +29,16 @@ final class GameMenuState extends sf {
             GameMenuState.initializeArchiveServices(13, 122, -103, (String) null, (byte) 38, 59, -112, (PlatformTaskDispatcher) null, -9);
           }
           TrackedSoundEffect.field_k = param8;
-          kg.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          AchievementNotification.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ArchiveRequest.field_o = new DiskCacheWorker(param7);
-          TextLineMetrics.field_b = new ArchiveSourceManager(kg.field_h, ArchiveRequest.field_o);
+          TextLineMetrics.field_b = new ArchiveSourceManager(AchievementNotification.field_h, ArchiveRequest.field_o);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "nc.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }
     }
 
     private GameMenuState() throws Throwable {
-        super(0L, (sf) null);
+        super(0L, (WidgetStyleProperties) null);
         throw new Error();
     }
 

@@ -54,7 +54,7 @@ final class ParagraphTextPainter implements WidgetRenderer {
             } else {
               var10 = var10 + (-var8 + param2.field_r);
             }
-            wh.drawClippedDottedRectangle(4 + var7, false, var9 - 2, var8, var10 + 2);
+            SpriteFrameWidths.drawClippedDottedRectangle(4 + var7, false, var9 - 2, var8, var10 + 2);
           }
           if (param3 == -4394) {
             return;

@@ -19,12 +19,12 @@ final class DualLinkDeque implements Iterable {
     final static boolean b(int param0) {
         if (param0 != 14388) {
           DualLinkDeque.b(106);
-          return vh.field_j;
+          return RasterStateSnapshot.field_j;
         }
-        return vh.field_j;
+        return RasterStateSnapshot.field_j;
     }
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         try {
           if (param1 != 21693) {
             DualLinkDeque.b(92);
@@ -45,7 +45,7 @@ final class DualLinkDeque implements Iterable {
         return (Iterator) ((Object) new DualLinkDequeIterator(this));
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         int var2 = 13 % ((21 - param0) / 47);
         DualLinkNode var3 = this.field_a.field_f;
         if (this.field_a != var3) {

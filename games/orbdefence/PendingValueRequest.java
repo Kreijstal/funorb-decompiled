@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj extends IntrusiveNode {
+final class PendingValueRequest extends IntrusiveNode {
     static java.applet.Applet field_j;
     static MouseWheelInput field_i;
     int field_g;
@@ -11,7 +11,7 @@ final class mj extends IntrusiveNode {
     static int field_f;
     static IntrusiveDeque field_m;
 
-    public static void a(byte param0) {
+    public static void clearValueRequestSupportReferences(byte param0) {
         field_i = null;
         field_l = null;
         field_k = null;
@@ -20,7 +20,7 @@ final class mj extends IntrusiveNode {
           field_m = null;
           return;
         }
-        mj.advanceMenuOrbIfPresent(-85);
+        PendingValueRequest.advanceMenuOrbIfPresent(-85);
         field_j = null;
         field_m = null;
     }
@@ -35,7 +35,7 @@ final class mj extends IntrusiveNode {
         }
     }
 
-    private mj() throws Throwable {
+    private PendingValueRequest() throws Throwable {
         throw new Error();
     }
 

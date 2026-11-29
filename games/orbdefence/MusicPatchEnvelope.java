@@ -16,21 +16,21 @@ final class MusicPatchEnvelope {
     int field_b;
     static String field_i;
 
-    final static boolean b(int param0) {
+    final static boolean canUseAdaptiveCanvasSize(int param0) {
         int var1 = 51 % ((-1 - param0) / 32);
-        if (ne.field_b == null) {
+        if (StartupMeshesAndDisplayCapabilities.field_b == null) {
           return false;
         }
-        if (ne.field_b.canUseAdaptiveSize(95)) {
+        if (StartupMeshesAndDisplayCapabilities.field_b.canUseAdaptiveSize(95)) {
           return true;
         }
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearSharedTileResources(int param0) {
         field_a = null;
         if (param0 >= -116) {
-          MusicPatchEnvelope.b(7);
+          MusicPatchEnvelope.canUseAdaptiveCanvasSize(7);
           field_m = null;
           field_i = null;
           return;

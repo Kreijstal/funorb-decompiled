@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb {
+final class ActiveCanvasSupport {
     static String field_a;
     static String[] field_b;
     static String[] field_c;
@@ -28,7 +28,7 @@ final class tb {
           var6 = 65535 & param0;
           return param0 * var3 + (var5 * var4 + (var4 * var6 >> 16));
         }
-        tb.getActiveCanvas((byte) -5);
+        ActiveCanvasSupport.getActiveCanvas((byte) -5);
         var4Lifetime1 = 65535 & param2;
         var5Lifetime1 = param0 >> 16;
         var6Lifetime1 = 65535 & param0;

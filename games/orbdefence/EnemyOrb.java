@@ -133,7 +133,7 @@ final class EnemyOrb extends IntrusiveNode {
           var7 += 100;
         }
         var8 = PacketBuffer.a(this.field_y, (byte) -86);
-        var9 = wh.field_a[var8];
+        var9 = SpriteFrameWidths.field_a[var8];
         var10 = 12 * var8;
         var11 = var10 + this.field_A / 2 % var9;
         var5 = var5 - (-2 + CircularSliderPainter.field_g[var10].field_k / 2 * var7 / 4096);
@@ -299,7 +299,7 @@ final class EnemyOrb extends IntrusiveNode {
         if (this.field_y != 12 &&
           this.field_s.field_f.field_e[this.field_t]) {
           if (this.field_f == 0) {
-            FullscreenFocusCanvas.a(param0 ^ 11, IntrusiveNodeHashTable.field_a[57], (int)(this.field_v * 96.0));
+            FullscreenFocusCanvas.playSoundEffectAtRate(param0 ^ 11, IntrusiveNodeHashTable.field_a[57], (int)(this.field_v * 96.0));
           }
           DefaultWidgetThemeSupport.field_c = DefaultWidgetThemeSupport.field_c + 1;
           this.field_f = 2;

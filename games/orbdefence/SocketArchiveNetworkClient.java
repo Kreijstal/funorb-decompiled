@@ -537,7 +537,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (!(param3 <= TimedIncomingPacket.field_j)) {
           ArchiveProvider.field_d = param3;
         }
-        if (am.field_e > param3) {
+        if (ClientResourceSupport.field_e > param3) {
           KeyboardListener.field_a = param3;
         }
         DiskCacheWorker.field_g[MusicPatchEnvelope.field_d] = param5;
@@ -545,7 +545,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         ld.field_b[MusicPatchEnvelope.field_d] = param4;
         int var6 = param4 + (param5 + param1);
         int var7 = var6 == 0 ? 0 : 1000 * param5 / var6;
-        rh.field_c[MusicPatchEnvelope.field_d] = var7;
+        MenuPageTransitionSupport.field_c[MusicPatchEnvelope.field_d] = var7;
         if (param2 != 9664) {
           field_t = (int[]) null;
         }

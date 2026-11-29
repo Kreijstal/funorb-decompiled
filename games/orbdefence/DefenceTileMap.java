@@ -335,7 +335,7 @@ final class DefenceTileMap {
         if (param1 <= 38) {
           DefenceTileMap.getDefaultTextWidgetRenderer(false);
         }
-        return m.field_d[this.field_o[param0]] + (!this.field_e[param0] ? 0 : 25000) + (this.field_v[param0] + this.field_g[param0]) * this.field_n;
+        return FullscreenAndDialogSupport.field_d[this.field_o[param0]] + (!this.field_e[param0] ? 0 : 25000) + (this.field_v[param0] + this.field_g[param0]) * this.field_n;
     }
 
     public static void clearStaticReferences(byte param0) {

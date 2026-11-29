@@ -10,7 +10,7 @@ final class QuickChatParameterType {
     int field_d;
     static IntrusiveDeque field_b;
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         IndexedSprite[] var1 = null;
         int var2 = 0;
         int var3 = OrbDefence.field_D ? 1 : 0;
@@ -21,20 +21,20 @@ final class QuickChatParameterType {
         } else {
           var1 = new IndexedSprite[DialogMessagePane.field_K];
           for (var2 = 0; DialogMessagePane.field_K > var2; var2++) {
-            var1[var2] = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], fl.field_a[var2], WhirlpoolHasher.field_g);
+            var1[var2] = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[var2], SpriteDecodeOffsetsAndPlatformState.field_a[var2], SpriteFrameWidths.field_b[var2], FullscreenAndDialogSupport.field_a[var2], IndexedSpritePixelPlanes.field_a[var2], WhirlpoolHasher.field_g);
           }
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-127);
           return var1;
         }
         var1Lifetime1 = new IndexedSprite[DialogMessagePane.field_K];
         for (var2Lifetime1 = 0; DialogMessagePane.field_K > var2Lifetime1; var2Lifetime1++) {
-          var1Lifetime1[var2Lifetime1] = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2Lifetime1], wc.field_a[var2Lifetime1], wh.field_b[var2Lifetime1], m.field_a[var2Lifetime1], fl.field_a[var2Lifetime1], WhirlpoolHasher.field_g);
+          var1Lifetime1[var2Lifetime1] = new IndexedSprite(ModalDialog.field_B, MusicPatchNode.field_r, ClientFontResources.field_g[var2Lifetime1], SpriteDecodeOffsetsAndPlatformState.field_a[var2Lifetime1], SpriteFrameWidths.field_b[var2Lifetime1], FullscreenAndDialogSupport.field_a[var2Lifetime1], IndexedSpritePixelPlanes.field_a[var2Lifetime1], WhirlpoolHasher.field_g);
         }
         ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-127);
         return var1Lifetime1;
     }
 
-    final static void a(byte param0) {
+    final static void buildGameplayPanelSprites(byte param0) {
         int var1_int = 0;
         int var2 = OrbDefence.field_D ? 1 : 0;
         try {
@@ -55,7 +55,7 @@ final class QuickChatParameterType {
           SoftwareRasterizer.drawVerticalLineAlpha(391, 2, 50, 8947848, 32);
           MouseInputListener.field_a.drawScaledAdditive(2, 2, 636, 50, 32);
           if (param0 != -27) {
-            QuickChatParameterType.a(-15);
+            QuickChatParameterType.buildDecodedIndexedSprites(-15);
           }
           SoftwareRasterizer.drawHorizontalLine(3, 53, 634, 0);
           SoftwareRasterizer.drawHorizontalLine(2, 54, 636, 13749446);
@@ -70,7 +70,7 @@ final class QuickChatParameterType {
           ProgressMessageDialog.field_X.draw(210 - ProgressMessageDialog.field_X.field_s / 2, 0);
           SoftwareRasterizer.resetClip();
           RegistrationAgreementPane.field_I.drawRightAligned(WeightedLruCache.field_e, 85, 30, 16777215, -1);
-          jd.field_c.drawRightAligned(HuffmanDecoder.field_g, 200, 40, 16777215, -1);
+          ClientFontResources.field_c.drawRightAligned(HuffmanDecoder.field_g, 200, 40, 16777215, -1);
           RegistrationAgreementPane.field_I.drawRightAligned(QuickChatPhraseLoader.field_a, 339, 30, 16777215, -1);
           SoftwareRasterizer.setClip(0, 0, 640, 2);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 480, 11184810, 4605510);
@@ -80,9 +80,9 @@ final class QuickChatParameterType {
           SoftwareRasterizer.setClip(0, 120, 640, 480);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, -358, 640, 480, 11184810, 4605510);
           SoftwareRasterizer.resetClip();
-          MatchingFieldValidator.a(param0 + 90, 39, 172, 72, 295);
-          MatchingFieldValidator.a(42, 0, 2, 120, 175);
-          MatchingFieldValidator.a(42, 0, 462, 120, 176);
+          MatchingFieldValidator.drawGameplayPanelFrame(param0 + 90, 39, 172, 72, 295);
+          MatchingFieldValidator.drawGameplayPanelFrame(42, 0, 2, 120, 175);
+          MatchingFieldValidator.drawGameplayPanelFrame(42, 0, 462, 120, 176);
           SoftwareRasterizer.fillRectangleVerticalGradient(468, 6, 164, 24, 5132630, 1644825);
           SoftwareRasterizer.drawRectangleOutline(468, 6, 164, 24, 8947848);
           BufferedSocket.field_a.setAsRasterTarget(-40);

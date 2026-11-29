@@ -24,7 +24,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param1, (byte) -99) == vh.field_h) {
+          if (this.getValidationStatus(param1, (byte) -99) == RasterStateSnapshot.field_h) {
             stackIn_3_0 = RichTextWidget.field_L;
             return stackIn_3_0;
           }
@@ -63,7 +63,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!SpriteGeometry.isDecimalInteger(param1 + 109, var4)) {
-            stackIn_2_0 = vh.field_h;
+            stackIn_2_0 = RasterStateSnapshot.field_h;
             return stackIn_2_0;
           }
           if (param1 != -99) {
@@ -71,13 +71,13 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = th.a(103, var5);
+          var3_int = th.parseDecimalInt(103, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
             stackIn_12_0 = GameMenuState.field_bb;
             return stackIn_12_0;
           }
-          stackIn_10_0 = vh.field_h;
+          stackIn_10_0 = RasterStateSnapshot.field_h;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

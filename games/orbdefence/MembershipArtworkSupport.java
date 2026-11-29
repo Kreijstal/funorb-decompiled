@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rl {
+final class MembershipArtworkSupport {
     static String field_b;
     static String field_d;
     static RgbSprite field_a;
