@@ -92,14 +92,14 @@ final class ViewportSizingController {
         int var6;
         int var7;
         var5 = -42 % ((param3 - 70) / 47);
-        if (!be.field_b) {
+        if (!MenuAndAccountSupport.field_b) {
           var7 = ea.field_e;
           if (gh.field_x) {
             var7 = -12 + var7 * 2 + 1;
           }
           ba.field_i.rebuildTowerColumnProjection((byte) 121);
           ba.field_i.buildCroppedTowerSpriteCache(2, var7);
-          be.field_b = true;
+          MenuAndAccountSupport.field_b = true;
         }
         var6 = 0;
         if (!param2) {

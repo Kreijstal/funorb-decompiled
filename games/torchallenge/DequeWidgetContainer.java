@@ -273,9 +273,9 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
 
     final static void attachMouseListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.addMouseListener(te.field_b);
-          param1.addMouseMotionListener(te.field_b);
-          param1.addFocusListener(te.field_b);
+          param1.addMouseListener(KeyboardAndLoginSupport.field_b);
+          param1.addMouseMotionListener(KeyboardAndLoginSupport.field_b);
+          param1.addFocusListener(KeyboardAndLoginSupport.field_b);
           int var2_int = -85 % ((param0 + 48) / 57);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kj.CC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -637,7 +637,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
             var4 = (CharSequence) null;
             DequeWidgetContainer.a((byte) 70, (CharSequence) null, 37);
           }
-          stackIn_3_0 = vh.parseIntInRadix((byte) 86, true, param2, param1);
+          stackIn_3_0 = EmailAvailabilityResult.parseIntInRadix((byte) 86, true, param2, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

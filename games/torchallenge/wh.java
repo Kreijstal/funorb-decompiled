@@ -27,7 +27,7 @@ final class wh {
         ol.playSoundEffectAtRate(-127, var3, var4);
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -48,7 +48,7 @@ final class wh {
           }
           if (param0 != 68) {
             var6 = (CharSequence) null;
-            wh.a((byte) -60, (CharSequence) null);
+            wh.hashCp1252Text((byte) -60, (CharSequence) null);
           }
           stackIn_7_0 = var3;
           return stackIn_7_0;

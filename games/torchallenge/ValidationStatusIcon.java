@@ -141,9 +141,9 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = var10;
           var7 = var8;
           var1 = var7;
-          var2 = mh.a(122, SingleChildWidgetContainer.field_C, "font", "");
-          ProxySocketConnector.field_p = id.createBitmapFontFromGlyphSprites(var10, var2, 256);
-          var3 = vh.a(var2, 2, 33, var10, 16301089, 8015912);
+          var2 = mh.loadNamedIndexedSpriteFrames(122, SingleChildWidgetContainer.field_C, "font", "");
+          ProxySocketConnector.field_p = ClientTimingAndPacketState.createBitmapFontFromGlyphSprites(var10, var2, 256);
+          var3 = EmailAvailabilityResult.buildOutlinedBitmapFont(var2, 2, 33, var10, 16301089, 8015912);
           ArchiveIndex.field_x = (BitmapFont) ((Object) var3);
           if (param0 < 101) {
             ValidationStatusIcon.clearDeclaredStaticReferences((byte) 15);

@@ -48,9 +48,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static void a(ResourceArchive param0, byte param1, boolean param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          HighscoreSubmission.field_k = MouseWheelInput.a("", true);
-          HighscoreSubmission.field_k.a((byte) 56, false);
-          vj.a(param4, param3, param1 + 23104, param0);
+          HighscoreSubmission.field_k = MouseWheelInput.createEmailAvailabilityResult("", true);
+          HighscoreSubmission.field_k.completeAvailabilityCheck((byte) 56, false);
+          CommonInterfaceAssets.loadCommonInterfaceAssets(param4, param3, param1 + 23104, param0);
           ul.c(-1247);
           if (param1 != -23) {
             ResourceArchive var6 = (ResourceArchive) null;

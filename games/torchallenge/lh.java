@@ -49,7 +49,7 @@ final class lh extends DualLinkNode {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!HighscoreSubmission.field_k.b(param0)) {
+          if (!HighscoreSubmission.field_k.hasAvailabilityReply(param0)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
@@ -193,7 +193,7 @@ final class lh extends DualLinkNode {
           ob.b(-103);
           return;
         }
-        IsaacPacketBuffer var2 = id.field_b;
+        IsaacPacketBuffer var2 = ClientTimingAndPacketState.field_b;
         var2.readInt(67);
         var2.readInt(54);
         var2.readInt(65);

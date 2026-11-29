@@ -139,12 +139,12 @@ final class MidiPcmStream extends PcmStream {
 
     final static void detachMouseListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.removeMouseListener(te.field_b);
-          param1.removeMouseMotionListener(te.field_b);
+          param1.removeMouseListener(KeyboardAndLoginSupport.field_b);
+          param1.removeMouseMotionListener(KeyboardAndLoginSupport.field_b);
           if (param0 != -25) {
             field_O = (LoginPanel) null;
           }
-          param1.removeFocusListener(te.field_b);
+          param1.removeFocusListener(KeyboardAndLoginSupport.field_b);
           IndexedSpriteState.field_h = 0;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -425,7 +425,7 @@ final class MidiPcmStream extends PcmStream {
             java.awt.Component var7 = (java.awt.Component) null;
             MidiPcmStream.detachMouseListeners((byte) 92, (java.awt.Component) null);
           }
-          LabeledWidgetContainer.a(param5, param0, 1024, param0, param4, param2, -118, param3);
+          LabeledWidgetContainer.initializeClientAudioOutputs(param5, param0, 1024, param0, param4, param2, -118, param3);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

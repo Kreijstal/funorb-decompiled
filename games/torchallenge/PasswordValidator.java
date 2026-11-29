@@ -30,7 +30,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = SpriteLoader.field_c;
             return stackIn_3_0;
           }
-          if (!mh.a(var3, true, var4)) {
+          if (!mh.passesPasswordRestrictions(var3, true, var4)) {
             stackIn_6_0 = SpriteLoader.field_c;
             return stackIn_6_0;
           }
@@ -219,12 +219,12 @@ final class PasswordValidator extends TextFieldValidator {
             wj.field_e = var10;
             break;
           }
-          var5Lifetime1 = qk.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][1];
+          var5Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][1];
           var9 = -var6 + var7;
-          var3Lifetime1 = qk.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][0];
-          var4Lifetime1 = qk.field_nb[ValidatedTextField.field_ib][wj.field_e][1];
+          var3Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][0];
+          var4Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e][1];
           var8 = RandomAccessCacheFile.field_e - var6;
-          var2Lifetime1 = qk.field_nb[ValidatedTextField.field_ib][wj.field_e][0];
+          var2Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e][0];
           if (var9 != 0) {
             cg.field_e[1] = (var4Lifetime1 << 4) + ((var5Lifetime1 - var4Lifetime1) * var8 << 4) / var9;
             cg.field_e[0] = (var2Lifetime1 << 4) + ((-var2Lifetime1 + var3Lifetime1) * var8 << 4) / var9;
@@ -270,7 +270,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = oh.field_c;
             return stackIn_6_0;
           }
-          if (NameSuggestionsPanel.a((byte) -82, var5)) {
+          if (NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -82, var5)) {
             stackIn_10_0 = AchievementSubmission.field_j;
             return stackIn_10_0;
           }
@@ -290,11 +290,11 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_35_0 = ol.field_i;
             return stackIn_35_0;
           }
-          if (ConfirmedEmailAvailabilityValidator.a(var6, (byte) 59, var5)) {
+          if (ConfirmedEmailAvailabilityValidator.excludesTextAndItsReverse(var6, (byte) 59, var5)) {
             stackIn_25_0 = wc.field_f;
             return stackIn_25_0;
           }
-          if (DefaultTextWidgetRenderer.a((byte) -127, var5, var6)) {
+          if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -127, var5, var6)) {
             stackIn_28_0 = k.field_k;
             return stackIn_28_0;
           }

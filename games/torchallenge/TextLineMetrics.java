@@ -46,7 +46,7 @@ final class TextLineMetrics {
 
     final static void a(boolean param0) {
         int var1 = 0;
-        int var2 = vj.field_c;
+        int var2 = CommonInterfaceAssets.field_c;
         int var3 = param0 ? 1 : 0;
         if (!gh.field_x) {
           var1 = ea.field_e;

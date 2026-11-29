@@ -168,24 +168,24 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static String h(int param0) {
+    final static String getLoginIdentifier(int param0) {
         if (qc.field_i == WidgetStyleLayer.field_a) {
           return ArchiveNetworkClient.field_m;
         }
         if (SavedGameUpdate.field_p == qc.field_i) {
           return AccountCreationResultPanel.field_zb;
         }
-        if (!HighscoreSubmission.field_k.b(0)) {
+        if (!HighscoreSubmission.field_k.hasAvailabilityReply(0)) {
           return AccountCreationResultPanel.field_zb;
         }
         int var1 = -6 % ((78 - param0) / 36);
         return TextLayout.field_b;
     }
 
-    final static vh a(String param0, int param1) {
+    final static EmailAvailabilityResult getEmailAvailabilityResult(String param0, int param1) {
         RuntimeException var2 = null;
         Sprite[] var3 = null;
-        vh stackIn_7_0 = null;
+        EmailAvailabilityResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -195,9 +195,9 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var3 = (Sprite[]) null;
             ModalDialogHost.a(true, (Sprite[]) null, -120, -97);
           }
-          if (HighscoreSubmission.field_k.b(0) &&
-            !param0.equals(HighscoreSubmission.field_k.a(0))) {
-            HighscoreSubmission.field_k = MouseWheelInput.a(param0, true);
+          if (HighscoreSubmission.field_k.hasAvailabilityReply(0) &&
+            !param0.equals(HighscoreSubmission.field_k.getEmailAddress(0))) {
+            HighscoreSubmission.field_k = MouseWheelInput.createEmailAvailabilityResult(param0, true);
           }
           stackIn_7_0 = HighscoreSubmission.field_k;
           return stackIn_7_0;

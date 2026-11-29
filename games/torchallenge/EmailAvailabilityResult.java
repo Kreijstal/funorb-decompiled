@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh {
+final class EmailAvailabilityResult {
     private boolean field_f;
     static int field_h;
     private boolean field_e;
@@ -11,7 +11,7 @@ final class vh {
     static LevelProgressRequest[] field_d;
     static boolean field_a;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingShortValueRequests(int param0, int param1) {
         int var3 = 0;
         CharSequence var4 = null;
         o var5 = null;
@@ -21,11 +21,11 @@ final class vh {
         try {
           if (param1 > -26) {
             var4 = (CharSequence) null;
-            vh.parseIntInRadix((byte) -81, false, -106, (CharSequence) null);
+            EmailAvailabilityResult.parseIntInRadix((byte) -81, false, -106, (CharSequence) null);
           }
           var5 = (o) (ve.field_c.first((byte) -72));
           while (var5 != null) {
-            te.a(param0, 9082, var5);
+            KeyboardAndLoginSupport.writeShortValueRequest(param0, 9082, var5);
             var5 = (o) (ve.field_c.next(-270));
           }
           return;
@@ -36,22 +36,22 @@ final class vh {
         }
     }
 
-    final String a(int param0) {
+    final String getEmailAddress(int param0) {
         if (param0 != 0) {
           return (String) null;
         }
         return this.field_c;
     }
 
-    final void a(byte param0, boolean param1) {
+    final void completeAvailabilityCheck(byte param0, boolean param1) {
         this.field_f = true;
         this.field_e = param1 ? true : false;
         if (param0 < 39) {
-          vh.a(32, -4);
+          EmailAvailabilityResult.resendPendingShortValueRequests(32, -4);
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean isEmailAvailable(boolean param0) {
         if (param0) {
           return true;
         }
@@ -140,7 +140,7 @@ final class vh {
         }
     }
 
-    final static PalettedBitmapFont a(IndexedSprite[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
+    final static PalettedBitmapFont buildOutlinedBitmapFont(IndexedSprite[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
         int var16_int = 0;
         byte[] array$0 = null;
         int var26 = 0;
@@ -285,10 +285,10 @@ final class vh {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean hasAvailabilityReply(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          vh.parseIntInRadix((byte) 57, true, 84, (CharSequence) null);
+          EmailAvailabilityResult.parseIntInRadix((byte) 57, true, 84, (CharSequence) null);
         }
         return this.field_f;
     }
@@ -302,7 +302,7 @@ final class vh {
         field_g = null;
     }
 
-    vh(String param0) {
+    EmailAvailabilityResult(String param0) {
         this.field_f = false;
         this.field_e = false;
         try {

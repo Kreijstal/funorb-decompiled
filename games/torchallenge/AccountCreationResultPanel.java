@@ -142,11 +142,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param1.statusCode != 5) {
                 var5.addActionButton(-1, 2083, ModalDialog.field_R);
               } else {
-                var5.addActionButton(11, 2083, te.field_c);
+                var5.addActionButton(11, 2083, KeyboardAndLoginSupport.field_c);
                 var5.addActionButton(17, 2083, ph.field_f);
               }
             } else {
-              var5.addListenerButton((byte) 46, (WidgetEventListener) (this), be.field_a);
+              var5.addListenerButton((byte) 46, (WidgetEventListener) (this), MenuAndAccountSupport.field_a);
             }
             if (param1.statusCode != 3) {
               if (6 == param1.statusCode) {
@@ -160,7 +160,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(0, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton((byte) 46, (WidgetEventListener) (this), be.field_a);
+            var5.addListenerButton((byte) 46, (WidgetEventListener) (this), MenuAndAccountSupport.field_a);
           }
           this.replaceContent(0, var5);
           return;

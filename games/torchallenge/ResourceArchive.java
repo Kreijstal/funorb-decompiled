@@ -51,7 +51,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.findIndex((byte) 90, wh.a((byte) 68, var4));
+          var3_int = this.field_l.field_p.findIndex((byte) 90, wh.hashCp1252Text((byte) 68, var4));
           if (var3_int >= 0) {
             return true;
           }
@@ -154,7 +154,7 @@ final class ResourceArchive {
             this.tryLoadFileByName(79, (String) null, (String) null);
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.findIndex((byte) 126, wh.a((byte) 68, var5));
+          var3_int = this.field_l.field_p.findIndex((byte) 126, wh.hashCp1252Text((byte) 68, var5));
           stackIn_7_0 = this.tryLoadGroup(true, var3_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -181,7 +181,7 @@ final class ResourceArchive {
         if (0 > param1 ||
           param1 >= this.field_l.field_g.length ||
           this.field_l.field_g[param1] == 0) {
-          if (!vh.field_a) {
+          if (!EmailAvailabilityResult.field_a) {
             return false;
           }
           throw new IllegalArgumentException(Integer.toString(param1));
@@ -208,7 +208,7 @@ final class ResourceArchive {
           var3_int = -64 % ((param1 + 10) / 36);
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4 = this.field_l.field_p.findIndex((byte) 116, wh.a((byte) 68, var5));
+          var4 = this.field_l.field_p.findIndex((byte) 116, wh.hashCp1252Text((byte) 68, var5));
           if (this.validateGroupId((byte) 27, var4)) {
             return var4;
           }
@@ -282,12 +282,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_l.field_p.findIndex((byte) -39, wh.a((byte) 68, var6));
+          var4_int = this.field_l.field_p.findIndex((byte) -39, wh.hashCp1252Text((byte) 68, var6));
           if (!this.validateGroupId((byte) 27, var4_int)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_l.field_s[var4_int].findIndex((byte) 101, wh.a((byte) 68, var7));
+          var5 = this.field_l.field_s[var4_int].findIndex((byte) 101, wh.hashCp1252Text((byte) 68, var7));
           stackIn_10_0 = this.getFile(var4_int, var5, 0);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -354,7 +354,7 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_l.field_p.findIndex((byte) -57, wh.a((byte) 68, var6));
+          var4_int = this.field_l.field_p.findIndex((byte) -57, wh.hashCp1252Text((byte) 68, var6));
           if (!this.validateGroupId((byte) 27, var4_int)) {
             return false;
           }
@@ -362,7 +362,7 @@ final class ResourceArchive {
             this.getFileCapacity(((int[]) (this.field_c[4]))[6], ((int[]) (this.field_c[1]))[0]);
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_l.field_s[var4_int].findIndex((byte) 87, wh.a((byte) 68, var7));
+          var5 = this.field_l.field_s[var4_int].findIndex((byte) 87, wh.hashCp1252Text((byte) 68, var7));
           stackIn_11_0 = this.tryLoadFile(var5, -109, var4_int);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -402,7 +402,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.findIndex((byte) -120, wh.a((byte) 68, var4));
+          var3_int = this.field_l.field_p.findIndex((byte) -120, wh.hashCp1252Text((byte) 68, var4));
           if (param0 < 99) {
             ResourceArchive.clearStaticReferences(30);
           }
@@ -729,7 +729,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_l.field_s[param0].findIndex((byte) 116, wh.a((byte) 68, var5));
+          var4_int = this.field_l.field_s[param0].findIndex((byte) 116, wh.hashCp1252Text((byte) 68, var5));
           if (param2 < 81) {
             this.getGroupCapacity((byte) 106);
           }
@@ -828,7 +828,7 @@ final class ResourceArchive {
           0 > param1 ||
           this.field_l.field_g.length <= param0 ||
           param1 >= this.field_l.field_g[param0]) {
-          if (vh.field_a) {
+          if (EmailAvailabilityResult.field_a) {
             throw new IllegalArgumentException(param0 + " " + param1);
           }
           return false;

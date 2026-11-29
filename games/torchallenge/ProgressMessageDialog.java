@@ -155,7 +155,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var6 = new DialogMessagePane(this, this.field_yb, param1);
           var4 = var6;
           if (param2 == 5) {
-            var6.addActionButton(11, 2083, te.field_c);
+            var6.addActionButton(11, 2083, KeyboardAndLoginSupport.field_c);
             var6.addActionButton(17, 2083, ph.field_f);
           } else {
             if (param2 != 256) {
@@ -178,7 +178,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addActionButton(9, 2083, qc.field_b);
               } else {
                 if (param2 == 9) {
-                  var6.addListenerButton((byte) 46, (WidgetEventListener) (this), vj.field_e);
+                  var6.addListenerButton((byte) 46, (WidgetEventListener) (this), CommonInterfaceAssets.field_e);
                 }
               }
             } else {

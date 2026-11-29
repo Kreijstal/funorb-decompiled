@@ -377,7 +377,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   ProxyAuthenticationRequiredException.a(!param4);
                 } else {
                   if (this.field_K) {
-                    IterableNodeHashTable.a(-2068);
+                    IterableNodeHashTable.showGuestPlayConfirmation(-2068);
                   } else {
                     StripedProgressWidget.h(1);
                   }

@@ -67,7 +67,7 @@ abstract class LoginCredentials {
         AsyncUrlDownload.field_c[31] = new String[]{gh.field_i, o.field_n};
         AsyncUrlDownload.field_c[18] = new String[]{hl.field_a};
         AsyncUrlDownload.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
-        AsyncUrlDownload.field_c[36] = new String[]{be.field_a};
+        AsyncUrlDownload.field_c[36] = new String[]{MenuAndAccountSupport.field_a};
         AsyncUrlDownload.field_c[29] = new String[]{me.field_a[1]};
         AsyncUrlDownload.field_c[30] = new String[]{me.field_a[2]};
         AsyncUrlDownload.field_c[28] = new String[]{me.field_a[0]};

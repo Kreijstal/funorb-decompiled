@@ -87,7 +87,7 @@ final class MidiNoteMask extends IntrusiveNode {
             try {
               MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), vl.field_a);
               TooltipAndWidgetTheme.field_s.position = 0;
-              var4 = id.field_b;
+              var4 = ClientTimingAndPacketState.field_b;
               var5 = var4;
               AccountAndRankingSupport.field_c = InteractiveWidget.field_A;
               var5.position = 0;
@@ -95,7 +95,7 @@ final class MidiNoteMask extends IntrusiveNode {
               ul.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
-              hl.a(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
+              hl.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
               nb.a(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -43,7 +43,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             if (param0 != -6620) {
               var7 = (String) null;
-              NameSuggestionsPanel.a((byte) -109, (String) null);
+              NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -109, (String) null);
             }
             this.field_L[var3_int] = new InteractiveWidget(UiComponent.field_y, (WidgetEventListener) (this));
             this.field_L[var3_int].field_q = (WidgetRenderer) ((Object) var4);
@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           }
           while (var2_int < param1.length()) {
             var3 = param1.charAt(var2_int);
-            if (!LevelResultSubmission.a(32191, (char) var3) &&
+            if (!LevelResultSubmission.isAsciiLetter(32191, (char) var3) &&
               !qb.isAsciiDigit((char) var3, true)) {
               return true;
             }
@@ -144,7 +144,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     public static void c(boolean param0) {
         if (!param0) {
           String var2 = (String) null;
-          NameSuggestionsPanel.a((byte) -66, (String) null);
+          NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -66, (String) null);
         }
         field_O = null;
         field_J = null;

@@ -13,7 +13,7 @@ final class HighscoreSubmission extends IntrusiveNode {
     static Sprite[] field_p;
     int field_j;
     static ResourceArchive field_r;
-    static vh field_k;
+    static EmailAvailabilityResult field_k;
     int[] field_w;
     int field_v;
     static String[] field_u;

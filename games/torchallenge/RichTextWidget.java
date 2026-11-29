@@ -87,7 +87,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static int c(byte param0) {
+    final static int pollArchiveConnection(byte param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_22_0 = 0;
@@ -124,7 +124,7 @@ class RichTextWidget extends InteractiveWidget {
             if (FullscreenStatusDialog.field_jb == 2) {
               MarkerSliderWidget.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), rc.field_t);
               var2 = new PacketBuffer(13);
-              hl.a(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
+              hl.writeUpdateServerHandshake(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
               var2.writeByte(15, (byte) 122);
               var2.writeInt(mg.field_e, false);
               MarkerSliderWidget.field_V.enqueueWrite(13, 0, (byte) 120, var2.payload);
@@ -212,7 +212,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (param3 < 124) {
             var12 = (CharSequence) null;
-            RichTextWidget.a(-50, true, (CharSequence) null);
+            RichTextWidget.getDisplayNameValidationError(-50, true, (CharSequence) null);
           }
           var8 = new StringBuilder(var6);
           var9 = 0;
@@ -315,7 +315,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static String a(int param0, boolean param1, CharSequence param2) {
+    final static String getDisplayNameValidationError(int param0, boolean param1, CharSequence param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -331,7 +331,7 @@ class RichTextWidget extends InteractiveWidget {
           if (param0 != -2184) {
             field_R = -55;
           }
-          var3 = GameApplet.a(param2, param1, -107);
+          var3 = GameApplet.getAccountNameStructureError(param2, param1, -107);
           if (var3 != null) {
             stackIn_5_0 = var3;
             return stackIn_5_0;
@@ -341,7 +341,7 @@ class RichTextWidget extends InteractiveWidget {
             if (var4 >= param2.length()) {
               return null;
             }
-            if (DefaultTextWidgetRenderer.a(param0 ^ -2283, param2.charAt(var4))) {
+            if (DefaultTextWidgetRenderer.isDisplayNameCharacter(param0 ^ -2283, param2.charAt(var4))) {
               var4++;
               continue;
             }
@@ -437,7 +437,7 @@ class RichTextWidget extends InteractiveWidget {
         field_P = null;
     }
 
-    final static boolean a(CharSequence param0, int param1, boolean param2) {
+    final static boolean isValidDisplayName(CharSequence param0, int param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -447,7 +447,7 @@ class RichTextWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (!LevelResultSubmission.a(param0, param2, (byte) -125)) {
+          if (!LevelResultSubmission.hasValidAccountNameStructure(param0, param2, (byte) -125)) {
             return false;
           }
           var3_int = param1;
@@ -455,7 +455,7 @@ class RichTextWidget extends InteractiveWidget {
             if (var3_int >= param0.length()) {
               return true;
             }
-            if (DefaultTextWidgetRenderer.a(105, param0.charAt(var3_int))) {
+            if (DefaultTextWidgetRenderer.isDisplayNameCharacter(105, param0.charAt(var3_int))) {
               var3_int++;
               continue;
             }

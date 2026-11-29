@@ -115,7 +115,7 @@ final class ba {
           field_h = (int[]) null;
         }
         NumericLoginCredentials.field_e = false;
-        id.field_b.readUnsignedByte(-117);
+        ClientTimingAndPacketState.field_b.readUnsignedByte(-117);
     }
 
     final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {

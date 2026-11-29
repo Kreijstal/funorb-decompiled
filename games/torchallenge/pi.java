@@ -23,7 +23,7 @@ final class pi {
     }
 
     final static void a(byte param0) {
-        LevelDecoder.field_a = id.field_b.readString(false);
+        LevelDecoder.field_a = ClientTimingAndPacketState.field_b.readString(false);
         CharSequence var2 = (CharSequence) ((Object) LevelDecoder.field_a);
         WhirlpoolHasher.field_i = EmailFormatValidator.normalizeAccountName(var2, (byte) 21);
         if (param0 != 7) {

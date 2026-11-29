@@ -245,7 +245,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var4_int = param0.getGroupIdByName(param1, 50);
           var5 = param0.getFileIdByName(var4_int, param3, (byte) 86);
-          stackIn_3_0 = DualLinkNode.a((byte) 61, var4_int, var5, param0);
+          stackIn_3_0 = DualLinkNode.loadFirstIndexedSpriteById((byte) 61, var4_int, var5, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

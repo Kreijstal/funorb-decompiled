@@ -20,7 +20,7 @@ final class PcmOutputWorker implements Runnable {
         if (param0 != 6) {
           field_g = (int[]) null;
         }
-        return id.field_b.readString(false);
+        return ClientTimingAndPacketState.field_b.readString(false);
     }
 
     final static ResourceArchive createResourceArchiveWithDiskCache(int param0, boolean param1, int param2, byte param3, boolean param4, boolean param5) {

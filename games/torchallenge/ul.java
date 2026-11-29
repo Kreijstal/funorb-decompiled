@@ -259,7 +259,7 @@ final class ul extends IntrusiveNode {
         UiComponent.a(true, 1, true);
     }
 
-    final static boolean a(int param0) {
+    final static boolean loadArchiveMasterIndex(int param0) {
         if (param0 != -1) {
           return false;
         }

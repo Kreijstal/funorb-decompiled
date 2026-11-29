@@ -109,7 +109,7 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final static boolean a(byte param0, int param1) {
         try {
-          if (!(id.field_b.position < param1)) {
+          if (!(ClientTimingAndPacketState.field_b.position < param1)) {
             return true;
           }
           if (param0 < 58) {
@@ -120,16 +120,16 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           int var2_int = MenuFontResources.field_a.availableBytes(0);
           if (var2_int > 0) {
-            if (!(-id.field_b.position + param1 >= var2_int)) {
-              var2_int = param1 - id.field_b.position;
+            if (!(-ClientTimingAndPacketState.field_b.position + param1 >= var2_int)) {
+              var2_int = param1 - ClientTimingAndPacketState.field_b.position;
             }
-            MenuFontResources.field_a.readFully(-1, id.field_b.position, var2_int, id.field_b.payload);
+            MenuFontResources.field_a.readFully(-1, ClientTimingAndPacketState.field_b.position, var2_int, ClientTimingAndPacketState.field_b.payload);
             LoginAndClientSupport.field_e = ol.correctedCurrentTimeMillis(256);
-            id.field_b.position = id.field_b.position + var2_int;
-            if (!(param1 <= id.field_b.position)) {
+            ClientTimingAndPacketState.field_b.position = ClientTimingAndPacketState.field_b.position + var2_int;
+            if (!(param1 <= ClientTimingAndPacketState.field_b.position)) {
               return false;
             }
-            id.field_b.position = 0;
+            ClientTimingAndPacketState.field_b.position = 0;
             return true;
           }
           try {

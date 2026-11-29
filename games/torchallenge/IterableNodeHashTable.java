@@ -40,7 +40,7 @@ final class IterableNodeHashTable implements Iterable {
         field_h = null;
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void padSpriteToFourPixelAlignment(byte param0, Sprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -101,14 +101,14 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(int param0) {
+    final static void showGuestPlayConfirmation(int param0) {
         LabeledWidgetContainer.field_K.replaceContent(0, new GuestPlayConfirmationForm());
         if (param0 != -2068) {
           field_h = (Sprite) null;
         }
     }
 
-    final static boolean a(qk param0, int param1, qk param2) {
+    final static boolean contactSortsAfter(ContactEntry param0, int param1, ContactEntry param2) {
         int var3_int = 0;
         int var4 = 0;
         Sprite var5 = null;
@@ -123,7 +123,7 @@ final class IterableNodeHashTable implements Iterable {
         try {
           if (param1 <= 49) {
             var5 = (Sprite) null;
-            IterableNodeHashTable.a((byte) -65, (Sprite) null);
+            IterableNodeHashTable.padSpriteToFourPixelAlignment((byte) -65, (Sprite) null);
           }
           var3_int = param0.field_ob - param2.field_ob;
           if (param0.field_mb == me.field_d) {
@@ -165,7 +165,7 @@ final class IterableNodeHashTable implements Iterable {
         IntrusiveNode var4;
         IntrusiveNode var5;
         int var6;
-        qk var7;
+        ContactEntry var7;
         IntrusiveNode var5Lifetime1;
         var6 = TorChallenge.field_F ? 1 : 0;
         var4 = this.buckets[(int)(param1 & (long)(-1 + this.bucketCount))];
@@ -186,8 +186,8 @@ final class IterableNodeHashTable implements Iterable {
           this.field_b = this.field_b.next;
           return var5;
         }
-        var7 = (qk) null;
-        IterableNodeHashTable.a((qk) null, -124, (qk) null);
+        var7 = (ContactEntry) null;
+        IterableNodeHashTable.contactSortsAfter((ContactEntry) null, -124, (ContactEntry) null);
         this.field_b = var4.next;
         while (true) {
           if (this.field_b == var4) {

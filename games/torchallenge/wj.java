@@ -41,7 +41,7 @@ final class wj {
           if (param0 != 260) {
             return;
           }
-          var10 = id.field_b;
+          var10 = ClientTimingAndPacketState.field_b;
           var2 = var10.readUnsignedByte(-123);
           var3 = var10.readUnsignedByte(param0 ^ -361);
           if (0 == var2) {

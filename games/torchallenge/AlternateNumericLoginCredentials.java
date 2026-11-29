@@ -14,15 +14,15 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         }
     }
 
-    final static qk a(int param0, String param1) {
+    final static ContactEntry a(int param0, String param1) {
         String var2 = null;
-        qk var3 = null;
+        ContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        qk stackIn_10_0 = null;
-        qk stackIn_19_0 = null;
+        ContactEntry stackIn_10_0 = null;
+        ContactEntry stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -42,13 +42,13 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
           var6 = (CharSequence) ((Object) param1);
           var2 = EmailFormatValidator.normalizeAccountName(var6, (byte) 21);
           if (param0 != 0) {
-            stackIn_10_0 = (qk) null;
+            stackIn_10_0 = (ContactEntry) null;
             return stackIn_10_0;
           }
           if (var2 == null) {
             return null;
           }
-          var3 = (qk) (SocketConnector.field_e.findFirstForKey(true, (long)var2.hashCode()));
+          var3 = (ContactEntry) (SocketConnector.field_e.findFirstForKey(true, (long)var2.hashCode()));
           while (true) {
             if (var3 == null) {
               return null;
@@ -56,7 +56,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
             var7 = (CharSequence) ((Object) var3.field_F);
             var4 = EmailFormatValidator.normalizeAccountName(var7, (byte) 21);
             if (!var4.equals(var2)) {
-              var3 = (qk) (SocketConnector.field_e.findNextForKey((byte) 125));
+              var3 = (ContactEntry) (SocketConnector.field_e.findNextForKey((byte) 125));
               continue;
             }
             break;

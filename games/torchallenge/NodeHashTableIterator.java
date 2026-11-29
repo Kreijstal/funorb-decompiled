@@ -83,15 +83,15 @@ final class NodeHashTableIterator implements Iterator {
             if (!ProgressDialog.a((byte) 81, 1)) {
               return false;
             }
-            PcmOutputWorker.field_i = id.field_b.readUnsignedByte(-116);
-            id.field_b.position = 0;
+            PcmOutputWorker.field_i = ClientTimingAndPacketState.field_b.readUnsignedByte(-116);
+            ClientTimingAndPacketState.field_b.position = 0;
           }
           if (PcmOutputWorker.field_i == -2) {
             if (!ProgressDialog.a((byte) 102, 2)) {
               return false;
             }
-            PcmOutputWorker.field_i = id.field_b.readUnsignedShort(false);
-            id.field_b.position = 0;
+            PcmOutputWorker.field_i = ClientTimingAndPacketState.field_b.readUnsignedShort(false);
+            ClientTimingAndPacketState.field_b.position = 0;
           }
           stackIn_18_0 = ProgressDialog.a((byte) 75, PcmOutputWorker.field_i);
           return stackIn_18_0;

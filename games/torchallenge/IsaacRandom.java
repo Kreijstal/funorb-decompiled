@@ -241,7 +241,7 @@ final class IsaacRandom {
           if (DualLinkNodeDeque.field_i > 0) {
             DualLinkNodeDeque.field_i = DualLinkNodeDeque.field_i - 1;
             if (DualLinkNodeDeque.field_i == 0) {
-              be.field_d = 0;
+              MenuAndAccountSupport.field_d = 0;
             }
           }
           if (AsyncUrlDownload.field_f < 0) {

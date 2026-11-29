@@ -43,21 +43,21 @@ final class e extends IntrusiveNode {
         int var5 = 0;
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
-          vj.field_d = new Sprite[3];
+          CommonInterfaceAssets.field_d = new Sprite[3];
           if (param0 > -20) {
             e.b((byte) 64);
           }
           var2_int = 0;
           var3 = 0;
           for (var4 = 0; var4 < 3; var4++) {
-            vj.field_d[var4] = new Sprite(AsyncUrlDownload.field_m[1 + var4].fullWidth + param1 * 2, 2 * param1 + AsyncUrlDownload.field_m[var4 + 1].fullHeight);
+            CommonInterfaceAssets.field_d[var4] = new Sprite(AsyncUrlDownload.field_m[1 + var4].fullWidth + param1 * 2, 2 * param1 + AsyncUrlDownload.field_m[var4 + 1].fullHeight);
             if (AsyncUrlDownload.field_m[1 + var4].fullWidth > var2_int) {
               var2_int = AsyncUrlDownload.field_m[var4 + 1].fullWidth;
             }
             if (var3 < AsyncUrlDownload.field_m[var4 + 1].fullHeight) {
               var3 = AsyncUrlDownload.field_m[1 + var4].fullHeight;
             }
-            vj.field_d[var4].bindAsRenderTarget();
+            CommonInterfaceAssets.field_d[var4].bindAsRenderTarget();
             if (0 == var4) {
               SoftwareRasterizer.saveClip(DebouncedFieldValidator.field_f);
               SoftwareRasterizer.intersectClip(0, 0, -(2 * param1) + SoftwareRasterizer.width, SoftwareRasterizer.height);
@@ -68,7 +68,7 @@ final class e extends IntrusiveNode {
             }
             SoftwareRasterizer.blurRectangle(param1, param1, 0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height);
             SectorCacheStore.field_f.bindAsTarget(-32);
-            vj.field_d[var4].trimTransparentBorders();
+            CommonInterfaceAssets.field_d[var4].trimTransparentBorders();
           }
           cg.field_g = new Sprite(var2_int, var3);
           return;

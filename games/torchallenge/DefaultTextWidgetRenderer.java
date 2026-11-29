@@ -59,7 +59,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           this.drawText(param0, param1, 0, param2, 0, this.field_k, 3, this.field_m);
           if (param3 != 1703945953) {
-            DefaultTextWidgetRenderer.a(6, 'ﾓ');
+            DefaultTextWidgetRenderer.isDisplayNameCharacter(6, 'ﾓ');
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "bc.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -228,7 +228,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -502,7 +502,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         SoftwareRasterizer.intersectClip(param1, param2, param3, param0);
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isDisplayNameCharacter(int param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -624,7 +624,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         field_h = (boolean[][][]) null;
         field_l = null;
         if (param0 != 46) {
-          DefaultTextWidgetRenderer.a(58, 'j');
+          DefaultTextWidgetRenderer.isDisplayNameCharacter(58, 'j');
         }
     }
 

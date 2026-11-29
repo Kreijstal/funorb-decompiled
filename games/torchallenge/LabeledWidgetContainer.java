@@ -59,7 +59,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             while (var6 < var5) {
               boolean decompiledFrameCompleted0 = true;
               if (param1.field_x == param3.field_t[param0][var6] &&
-                IndexedSpriteState.a(param3.field_i[param0][var6], 26691)) {
+                IndexedSpriteState.matchesLocalDisplayName(param3.field_i[param0][var6], 26691)) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param3.field_l[param0][var7 + var6 * var4_int] != param1.field_w[var7]) {
                     decompiledFrameCompleted0 = false;
@@ -115,7 +115,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(MidiPcmStream param0, int param1, int param2, int param3, java.awt.Component param4, PlatformTaskDispatcher param5, int param6, boolean param7) {
+    final static void initializeClientAudioOutputs(MidiPcmStream param0, int param1, int param2, int param3, java.awt.Component param4, PlatformTaskDispatcher param5, int param6, boolean param7) {
         try {
           AudioOutput.configureAudio(param1, param7, 10);
           PasswordValidator.field_o = AudioOutput.createOutput(param5, param4, 0, param3);

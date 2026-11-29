@@ -15,7 +15,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static IndexedSprite[] b(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = TorChallenge.field_F ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[vl.field_b];
@@ -177,7 +177,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean matchesLocalDisplayName(String param0, int param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;

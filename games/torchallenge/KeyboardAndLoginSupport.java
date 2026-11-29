@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class te {
+final class KeyboardAndLoginSupport {
     static Sprite field_e;
     static MouseInputHandler field_b;
     static String field_a;
     static String field_c;
     static byte[] field_d;
 
-    public static void a(byte param0) {
+    public static void clearKeyboardAndLoginResources(byte param0) {
         if (param0 != -50) {
           o var2 = (o) null;
-          te.a(-56, 39, (o) null);
+          KeyboardAndLoginSupport.writeShortValueRequest(-56, 39, (o) null);
         }
         field_d = null;
         field_c = null;
@@ -20,7 +20,7 @@ final class te {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void handleGameLoginResult(int param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
@@ -48,7 +48,7 @@ final class te {
               MidiPcmStream.field_O.setAccountAndClearPassword(TextLayout.field_b, 10);
             }
             if (param1 == 10) {
-              qk.d((byte) -80);
+              ContactEntry.showDisplayNameSelection((byte) -80);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -82,7 +82,7 @@ final class te {
         }
     }
 
-    final static void a(int param0) {
+    final static void consumeKeyboardQueue(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -94,7 +94,7 @@ final class te {
           synchronized (var1) {
             DisplayMode.field_f = ConfirmedEmailAvailabilityValidator.field_n;
             if (param0 != -11) {
-              te.a(-52);
+              KeyboardAndLoginSupport.consumeKeyboardQueue(-52);
             }
             MouseInputHandler.field_a = MouseInputHandler.field_a + 1;
             if (RichTextWidget.field_Q < 0) {
@@ -123,7 +123,7 @@ final class te {
         }
     }
 
-    final static void a(int param0, int param1, o param2) {
+    final static void writeShortValueRequest(int param0, int param1, o param2) {
         IsaacPacketBuffer var3 = null;
         if (param1 != 9082) {
           return;

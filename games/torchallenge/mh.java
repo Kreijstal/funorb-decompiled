@@ -9,7 +9,7 @@ final class mh {
     static DualLinkNodeHashTable field_e;
     static long field_f;
 
-    final static IndexedSprite[] a(int param0, ResourceArchive param1, String param2, String param3) {
+    final static IndexedSprite[] loadNamedIndexedSpriteFrames(int param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -27,7 +27,7 @@ final class mh {
           var4_int = param1.getGroupIdByName(param3, -80);
           if (param0 <= 27) {
             var6 = (String) null;
-            mh.a((String) null, (byte) -125, 0.009368140250444412f);
+            mh.setLoadingProgress((String) null, (byte) -125, 0.009368140250444412f);
           }
           var5 = param1.getFileIdByName(var4_int, param2, (byte) 85);
           stackIn_3_0 = GrowableIntArray.a(param1, var4_int, (byte) 6, var5);
@@ -58,7 +58,7 @@ final class mh {
         }
     }
 
-    final static void a(String param0, byte param1, float param2) {
+    final static void setLoadingProgress(String param0, byte param1, float param2) {
         LabeledWidgetContainer.field_G = param2;
         if (param1 != -125) {
           return;
@@ -133,7 +133,7 @@ final class mh {
         }
     }
 
-    final static boolean a(String param0, boolean param1, String param2) {
+    final static boolean passesPasswordRestrictions(String param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_30_0 = null;
@@ -143,7 +143,7 @@ final class mh {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (NameSuggestionsPanel.a((byte) -82, param2)) {
+          if (NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -82, param2)) {
             return false;
           }
           if (MenuFontResources.a(-8503, param2)) {
@@ -155,14 +155,14 @@ final class mh {
           if (param0.length() == 0) {
             return true;
           }
-          if (ConfirmedEmailAvailabilityValidator.a(param0, (byte) -52, param2)) {
+          if (ConfirmedEmailAvailabilityValidator.excludesTextAndItsReverse(param0, (byte) -52, param2)) {
             return false;
           }
           if (!param1) {
             var4 = (String) null;
-            mh.a(66, (ResourceArchive) null, (String) null, (String) null);
+            mh.loadNamedIndexedSpriteFrames(66, (ResourceArchive) null, (String) null, (String) null);
           }
-          if (DefaultTextWidgetRenderer.a((byte) -128, param2, param0)) {
+          if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -128, param2, param0)) {
             return false;
           }
           if (!DisplayMode.a(param2, 119, param0)) {

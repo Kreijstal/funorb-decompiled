@@ -260,7 +260,7 @@ final class GrowableIntArray {
             GrowableIntArray.a((ResourceArchive) null, -92, (byte) -64, 66);
           }
           if (SpriteLoader.decodeSpriteSheetFromArchive(160, param0, param1, param3)) {
-            stackIn_6_0 = IndexedSpriteState.b(-125);
+            stackIn_6_0 = IndexedSpriteState.buildDecodedIndexedSpriteFrames(-125);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -336,7 +336,7 @@ final class GrowableIntArray {
           } else {
             stackIn_6_0 = -115;
             stackIn_7_1 = !(cf.field_f >= 13);
-            MatchingFieldValidator.field_w = be.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
+            MatchingFieldValidator.field_w = MenuAndAccountSupport.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
             var7 = (String[]) null;
             HighscoreQuery.publishAccountNameSuggestions((byte) 73, (String[]) null);
           }

@@ -118,13 +118,13 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         ValidationStatusIcon.field_P = false;
         NanoFrameTimer.field_l = false;
         AccountNameAvailabilityValidator.field_r = 0;
-        qk.field_lb = 0;
+        ContactEntry.field_lb = 0;
         FieldValidationStatus.field_d = null;
         PacketBuffer.field_k = false;
         hf.field_c = 0;
         SocketConnector.field_f = false;
         pi.field_c = null;
-        id.field_d = (int[][]) null;
+        ClientTimingAndPacketState.field_d = (int[][]) null;
         wj.field_a = 0;
         SavedGameLoadRequest.field_n = false;
         DropTargetWidgetContainer.field_F = 0;

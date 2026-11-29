@@ -117,9 +117,9 @@ final class p {
               var2_long > var4_ref_lc.field_l) {
               var4_ref_lc.unlink(true);
               PcmOutputWorker.field_i = var4_ref_lc.field_q.length;
-              id.field_b.position = 0;
+              ClientTimingAndPacketState.field_b.position = 0;
               for (var5_int = 0; var5_int < PcmOutputWorker.field_i; var5_int++) {
-                id.field_b.payload[var5_int] = var4_ref_lc.field_q[var5_int];
+                ClientTimingAndPacketState.field_b.payload[var5_int] = var4_ref_lc.field_q[var5_int];
               }
               ul.field_j = RadialSelectorWidget.field_X;
               RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
@@ -130,12 +130,12 @@ final class p {
           }
           while (true) {
             if (StandardContentDialog.field_tb < 0) {
-              id.field_b.position = 0;
+              ClientTimingAndPacketState.field_b.position = 0;
               if (!ProgressDialog.a((byte) 119, 1)) {
                 return false;
               }
-              StandardContentDialog.field_tb = id.field_b.readCipheredOpcode(11650);
-              id.field_b.position = 0;
+              StandardContentDialog.field_tb = ClientTimingAndPacketState.field_b.readCipheredOpcode(11650);
+              ClientTimingAndPacketState.field_b.position = 0;
               PcmOutputWorker.field_i = param1[StandardContentDialog.field_tb];
             }
             if (!NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 124)) {
@@ -151,14 +151,14 @@ final class p {
             }
             var4 = IntrusiveDeque.field_b;
             if (0.0 != ArchiveIndex.field_i) {
-              var4 = (int)((double)var4 + id.field_a.nextGaussian() * ArchiveIndex.field_i);
+              var4 = (int)((double)var4 + ClientTimingAndPacketState.field_a.nextGaussian() * ArchiveIndex.field_i);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
             var5 = new lc((long)var4 + var2_long, StandardContentDialog.field_tb, new byte[PcmOutputWorker.field_i]);
             for (var6 = 0; var6 < PcmOutputWorker.field_i; var6++) {
-              var5.field_q[var6] = id.field_b.payload[var6];
+              var5.field_q[var6] = ClientTimingAndPacketState.field_b.payload[var6];
             }
             ba.field_a.addLast(var5, -111);
             StandardContentDialog.field_tb = -1;

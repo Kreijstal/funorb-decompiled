@@ -33,7 +33,7 @@ final class ah {
           StandardContentDialog.m(115);
         }
         if (null == ResourceArchive.field_j) {
-          hl.a((byte) 50);
+          hl.initializeFixedPointReciprocals((byte) 50);
         }
         if (null != WeightedLruCache.field_c[param0] &&
           !ol.field_a) {
@@ -43,11 +43,11 @@ final class ah {
         kd.field_m.buildCroppedTowerSpriteCache(param1 + 22083, param0);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isEmailAvailabilityPending(byte param0) {
         if (param0 > -44) {
           return false;
         }
-        return !HighscoreSubmission.field_k.b(0) ? true : false;
+        return !HighscoreSubmission.field_k.hasAvailabilityReply(0) ? true : false;
     }
 
     final static int countSetBits(int param0, int param1) {

@@ -54,7 +54,7 @@ final class jh {
           if (!GameClientBase.isOfflineMode(-67)) {
             return false;
           }
-          if (vh.field_d == null) {
+          if (EmailAvailabilityResult.field_d == null) {
             return true;
           }
           return false;
@@ -62,7 +62,7 @@ final class jh {
         if (!GameClientBase.isOfflineMode(-67)) {
           return false;
         }
-        if (vh.field_d != null) {
+        if (EmailAvailabilityResult.field_d != null) {
           return false;
         }
         return true;

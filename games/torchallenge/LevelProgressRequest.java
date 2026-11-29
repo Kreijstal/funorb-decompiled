@@ -31,12 +31,12 @@ final class LevelProgressRequest extends IntrusiveNode {
         Throwable var3 = null;
         Throwable decompiledCaughtException = null;
         var1 = 124 % ((param0 + 32) / 63);
-        if (null == te.field_b) {
+        if (null == KeyboardAndLoginSupport.field_b) {
           return;
         }
-        var2 = te.field_b;
+        var2 = KeyboardAndLoginSupport.field_b;
         synchronized (var2) {
-          te.field_b = null;
+          KeyboardAndLoginSupport.field_b = null;
         }
     }
 

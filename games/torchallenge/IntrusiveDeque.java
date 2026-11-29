@@ -126,13 +126,13 @@ final class IntrusiveDeque {
             null != sf.field_a &&
             sf.field_a.ensureIndexLoaded(-7957) &&
             sf.field_a.tryLoadGroupByName(5, "benefits")) {
-            IntrusiveNode.field_b = qk.loadRgbSpriteByName("benefits", "headline", IterableNodeHashTable.field_c, 0);
-            me.field_e = qk.loadRgbSpriteByName("benefits", "blurbpane", IterableNodeHashTable.field_c, 0);
-            NodeHashTableIterator.field_b = qk.loadRgbSpriteByName("benefits", "button", IterableNodeHashTable.field_c, 0);
-            GzipDecoder.field_b = qk.loadRgbSpriteByName("benefits", "signup_text", IterableNodeHashTable.field_c, 0);
-            SocketConnector.field_h = qk.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
-            ub.field_e = qk.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
-            le.field_e = qk.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
+            IntrusiveNode.field_b = ContactEntry.loadRgbSpriteByName("benefits", "headline", IterableNodeHashTable.field_c, 0);
+            me.field_e = ContactEntry.loadRgbSpriteByName("benefits", "blurbpane", IterableNodeHashTable.field_c, 0);
+            NodeHashTableIterator.field_b = ContactEntry.loadRgbSpriteByName("benefits", "button", IterableNodeHashTable.field_c, 0);
+            GzipDecoder.field_b = ContactEntry.loadRgbSpriteByName("benefits", "signup_text", IterableNodeHashTable.field_c, 0);
+            SocketConnector.field_h = ContactEntry.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
+            ub.field_e = ContactEntry.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
+            le.field_e = ContactEntry.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
             ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "large_font", false));
             StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, sf.field_a, "benefits", "small_font", false));
             var28 = SoftwareRasterizer.pixels;
@@ -141,7 +141,7 @@ final class IntrusiveDeque {
             SoftwareRasterizer.saveClip(ck.field_c);
             var11 = new Sprite(4 + le.field_e.storedWidth, le.field_e.storedHeight + 4);
             var11.bindAsRenderTarget();
-            le.field_e.drawTinted(2, 2, vh.field_h);
+            le.field_e.drawTinted(2, 2, EmailAvailabilityResult.field_h);
             GuestPlayConfirmationForm.a(var11.storedWidth, 0, 4, var11.storedHeight, 2, var11, 0, 1);
             le.field_e = var11;
             ValidationStatusWidget.field_ab = le.field_e.copyMirroredHorizontally();
@@ -159,7 +159,7 @@ final class IntrusiveDeque {
             var12.drawTransparent(-me.field_e.offsetX + 18, -me.field_e.offsetY + 241);
             for (var7 = 0; hb.field_g.length > var7; var7++) {
               SecondaryNodeDeque.field_i[var7].bindAsRenderTarget();
-              StripedProgressWidget.field_G.drawParagraph(hb.field_g[var7], 3, 3, SecondaryNodeDeque.field_i[var7].storedWidth - 6, SecondaryNodeDeque.field_i[var7].storedHeight - 6, vh.field_h, -1, 1, 1, StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K);
+              StripedProgressWidget.field_G.drawParagraph(hb.field_g[var7], 3, 3, SecondaryNodeDeque.field_i[var7].storedWidth - 6, SecondaryNodeDeque.field_i[var7].storedHeight - 6, EmailAvailabilityResult.field_h, -1, 1, 1, StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K);
               GuestPlayConfirmationForm.a(SecondaryNodeDeque.field_i[var7].storedWidth, 0, 4, SecondaryNodeDeque.field_i[var7].storedHeight, 3, SecondaryNodeDeque.field_i[var7], 0, 1);
             }
             hb.field_g = null;

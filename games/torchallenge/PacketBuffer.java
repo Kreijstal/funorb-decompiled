@@ -221,7 +221,7 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (TextLineMetrics.field_a == AccountAndRankingSupport.field_c &&
               ProgressDialog.a((byte) 124, 1)) {
-              var6_int = id.field_b.readUnsignedByte(-115);
+              var6_int = ClientTimingAndPacketState.field_b.readUnsignedByte(-115);
               if (var6_int != 0) {
                 TowerPassageAndCombatState.field_g = var6_int;
                 PcmOutputWorker.field_i = -1;
@@ -229,7 +229,7 @@ class PacketBuffer extends IntrusiveNode {
               } else {
                 AccountAndRankingSupport.field_c = BufferedCacheFile.field_n;
               }
-              id.field_b.position = 0;
+              ClientTimingAndPacketState.field_b.position = 0;
             }
             if (param5) {
               stackIn_20_0 = -1;
@@ -237,18 +237,18 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (AccountAndRankingSupport.field_c == BufferedCacheFile.field_n &&
               ProgressDialog.a((byte) 105, 8)) {
-              lh.field_u = id.field_b.readLong(-125);
-              id.field_b.position = 0;
+              lh.field_u = ClientTimingAndPacketState.field_b.readLong(-125);
+              ClientTimingAndPacketState.field_b.position = 0;
               DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
               AccountAndRankingSupport.field_c = ViewportSizingController.field_s;
             }
             boolean decompiledFrameRemainder0 = true;
             if (ViewportSizingController.field_s == AccountAndRankingSupport.field_c &&
               ProgressDialog.a((byte) 80, 1)) {
-              var6_intLifetime1 = id.field_b.readUnsignedByte(-97);
+              var6_intLifetime1 = ClientTimingAndPacketState.field_b.readUnsignedByte(-97);
               le.field_c = null;
               TowerPassageAndCombatState.field_g = var6_intLifetime1;
-              id.field_b.position = 0;
+              ClientTimingAndPacketState.field_b.position = 0;
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
                 if (8 != var6_intLifetime1) {
@@ -270,12 +270,12 @@ class PacketBuffer extends IntrusiveNode {
             }
             if (le.field_a == AccountAndRankingSupport.field_c &&
               NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 113)) {
-              IsaacRandom.field_j = id.field_b.readLong(-87);
-              RichTextLayout.field_g = id.field_b.readUnsignedByte(-108);
-              id.field_b.readUnsignedByte(-109);
-              UiComponent.field_o = id.field_b.readUnsignedShort(param5);
-              var11 = id.field_b.readOptionalString(-29648475);
-              var7 = id.field_b.readUnsignedByte(-107);
+              IsaacRandom.field_j = ClientTimingAndPacketState.field_b.readLong(-87);
+              RichTextLayout.field_g = ClientTimingAndPacketState.field_b.readUnsignedByte(-108);
+              ClientTimingAndPacketState.field_b.readUnsignedByte(-109);
+              UiComponent.field_o = ClientTimingAndPacketState.field_b.readUnsignedShort(param5);
+              var11 = ClientTimingAndPacketState.field_b.readOptionalString(-29648475);
+              var7 = ClientTimingAndPacketState.field_b.readUnsignedByte(-107);
               if ((1 & var7) != 0) {
                 me.a(!param5);
               }
@@ -288,19 +288,19 @@ class PacketBuffer extends IntrusiveNode {
                 }
               }
               if (IsaacRandom.field_e) {
-                id.field_b.readUnsignedByte(-127);
-                id.field_b.readUnsignedByte(-121);
-                id.field_b.readInt(81);
-                DropTargetWidgetContainer.field_G = id.field_b.readUnsignedShort(param5);
-                te.field_d = new byte[DropTargetWidgetContainer.field_G];
+                ClientTimingAndPacketState.field_b.readUnsignedByte(-127);
+                ClientTimingAndPacketState.field_b.readUnsignedByte(-121);
+                ClientTimingAndPacketState.field_b.readInt(81);
+                DropTargetWidgetContainer.field_G = ClientTimingAndPacketState.field_b.readUnsignedShort(param5);
+                KeyboardAndLoginSupport.field_d = new byte[DropTargetWidgetContainer.field_G];
                 for (var8 = 0; DropTargetWidgetContainer.field_G > var8; var8++) {
-                  te.field_d[var8] = id.field_b.readByte((byte) -22);
+                  KeyboardAndLoginSupport.field_d[var8] = ClientTimingAndPacketState.field_b.readByte((byte) -22);
                 }
               }
-              LevelDecoder.field_a = id.field_b.readString(param5);
+              LevelDecoder.field_a = ClientTimingAndPacketState.field_b.readString(param5);
               var12 = (CharSequence) ((Object) LevelDecoder.field_a);
               WhirlpoolHasher.field_i = EmailFormatValidator.normalizeAccountName(var12, (byte) 21);
-              DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
+              DraggableWidgetContainer.field_H = ClientTimingAndPacketState.field_b.readUnsignedByte(-89);
               AccountAndRankingSupport.field_c = qc.field_d;
               if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
                 sd.field_e.rememberLoginMethod(gi.b(12476), param5);
@@ -336,7 +336,7 @@ class PacketBuffer extends IntrusiveNode {
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 ProgressMessageDialog.field_rb[var8Lifetime1] = ProgressMessageDialog.field_rb[var8Lifetime1] + 50;
               }
-              id.field_b.setCipherSeed((byte) 61, ProgressMessageDialog.field_rb);
+              ClientTimingAndPacketState.field_b.setCipherSeed((byte) 61, ProgressMessageDialog.field_rb);
               stackIn_79_0 = TowerPassageAndCombatState.field_g;
               return stackIn_79_0;
             }
@@ -352,7 +352,7 @@ class PacketBuffer extends IntrusiveNode {
               if (TowerPassageAndCombatState.field_g == 7) {
                 TowerPassageAndCombatState.field_g = 3;
               }
-              SecondaryNodeDequeIterator.field_c = id.field_b.readString(false);
+              SecondaryNodeDequeIterator.field_c = ClientTimingAndPacketState.field_b.readString(false);
               ck.field_b = false;
               stackIn_90_0 = TowerPassageAndCombatState.field_g;
               return stackIn_90_0;

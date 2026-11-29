@@ -205,10 +205,10 @@ class rc extends DualLinkNode {
         int var4 = 0;
         String var4_ref_String = null;
         String var5 = null;
-        qk var5_ref = null;
-        qk var6 = null;
+        ContactEntry var5_ref = null;
+        ContactEntry var6 = null;
         String var6_ref = null;
-        qk var7 = null;
+        ContactEntry var7 = null;
         String var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
@@ -218,7 +218,7 @@ class rc extends DualLinkNode {
           if (param0 < 68) {
             rc.b(true);
           }
-          var1 = id.field_b;
+          var1 = ClientTimingAndPacketState.field_b;
           var2 = var1.readUnsignedByte(-126);
           if (var2 == 0) {
             if (mh.field_e == null) {
@@ -231,20 +231,20 @@ class rc extends DualLinkNode {
             if (var3_int != 0) {
               var1.readString(false);
             }
-            var5_ref = wf.a((byte) -123, var4_ref_String);
+            var5_ref = wf.findContactByName((byte) -123, var4_ref_String);
             var6_ref = var1.readString(false);
             var7_ref = EmailFormatValidator.normalizeAccountName((CharSequence) ((Object) var4_ref_String), (byte) 21);
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
             if (null == var5_ref) {
-              var5_ref = wf.a((byte) -123, var6_ref);
+              var5_ref = wf.findContactByName((byte) -123, var6_ref);
               if (var5_ref != null) {
                 mh.field_e.put((long)var7_ref.hashCode(), var5_ref, -102);
               }
             }
             if (null == var5_ref) {
-              var5_ref = new qk();
+              var5_ref = new ContactEntry();
               mh.field_e.put((long)var7_ref.hashCode(), var5_ref, 118);
               fieldTemp$1 = MouseWheelInput.field_a;
               MouseWheelInput.field_a = MouseWheelInput.field_a + 1;
@@ -297,7 +297,7 @@ class rc extends DualLinkNode {
             }
           }
           if (var6 == null) {
-            var6 = new qk();
+            var6 = new ContactEntry();
             SocketConnector.field_e.put((long)EmailFormatValidator.normalizeAccountName((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) 21).hashCode(), var6, 121);
             fieldTemp$0 = kf.field_c;
             kf.field_c = kf.field_c + 1;
@@ -310,17 +310,17 @@ class rc extends DualLinkNode {
           var6.field_mb = (String) (var3Lifetime1);
           var6.field_F = var4_ref_StringLifetime1;
           var6.unlink(true);
-          var7 = (qk) (BufferedCacheFile.field_g.first((byte) -7));
+          var7 = (ContactEntry) (BufferedCacheFile.field_g.first((byte) -7));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
-              stackOut_57_0 = IterableNodeHashTable.a(var6, 116, var7);
+              stackOut_57_0 = IterableNodeHashTable.contactSortsAfter(var6, 116, var7);
               stackIn_65_0 = stackOut_57_0 ? 1 : 0;
               stackIn_58_0 = stackOut_57_0;
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (stackIn_58_0)) {
-                var7 = (qk) (BufferedCacheFile.field_g.next(-270));
+                var7 = (ContactEntry) (BufferedCacheFile.field_g.next(-270));
                 continue;
               }
             }
@@ -392,7 +392,7 @@ class rc extends DualLinkNode {
             0 < LoginPanel.field_N &&
             0 < ByteStorage.field_f &&
             !gh.field_x &&
-            qk.field_lb >= ByteStorage.field_f + LoginPanel.field_N) {
+            ContactEntry.field_lb >= ByteStorage.field_f + LoginPanel.field_N) {
             hf.unlockAchievement(255, param0 + 110, 0);
           }
           if (!LoginCredentials.isBitSet(1, var4, 117) &&
@@ -403,11 +403,11 @@ class rc extends DualLinkNode {
             hf.unlockAchievement(254, 89, 1);
           }
           if (!LoginCredentials.isBitSet(2, var4, 126) &&
-            0 < MatchingFieldValidator.a(GzipDecoder.field_c[vj.field_c], (byte) 78)) {
+            0 < MatchingFieldValidator.a(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78)) {
             hf.unlockAchievement(253, 13, 2);
           }
           if (!LoginCredentials.isBitSet(3, var4, 121) &&
-            MatchingFieldValidator.a(GzipDecoder.field_c[vj.field_c], (byte) 78) >= 3) {
+            MatchingFieldValidator.a(GzipDecoder.field_c[CommonInterfaceAssets.field_c], (byte) 78) >= 3) {
             hf.unlockAchievement(252, param0 ^ -62, 3);
           }
           if (!LoginCredentials.isBitSet(4, var4, 117)) {
@@ -450,7 +450,7 @@ class rc extends DualLinkNode {
           if (!LoginCredentials.isBitSet(8, var4, 116)) {
             var5Lifetime1 = 0;
             while (3 > var5Lifetime1) {
-              stackIn_96_0 = ~(1 << var5Lifetime1 & hk.field_c[vj.field_c]);
+              stackIn_96_0 = ~(1 << var5Lifetime1 & hk.field_c[CommonInterfaceAssets.field_c]);
               stackIn_96_1 = -1;
               if (var7 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -476,7 +476,7 @@ class rc extends DualLinkNode {
             var5Lifetime2 = 0;
             while (true) {
               if (var5Lifetime2 < 3) {
-                stackIn_108_0 = ~(1 << var5Lifetime2 & hk.field_c[vj.field_c]);
+                stackIn_108_0 = ~(1 << var5Lifetime2 & hk.field_c[CommonInterfaceAssets.field_c]);
                 stackIn_108_1 = -1;
                 if (var7 == 0) {
                   if (stackIn_108_0 < stackIn_108_1) {
@@ -501,7 +501,7 @@ class rc extends DualLinkNode {
             while (true) {
               if (var5Lifetime3 < 3) {
                 stackIn_122_0 = 0;
-                stackIn_122_1 = 1 << var5Lifetime3 & hk.field_c[vj.field_c];
+                stackIn_122_1 = 1 << var5Lifetime3 & hk.field_c[CommonInterfaceAssets.field_c];
                 if (var7 == 0) {
                   if (stackIn_122_0 < stackIn_122_1) {
                     var2++;
@@ -554,11 +554,11 @@ class rc extends DualLinkNode {
             }
           }
           if (!LoginCredentials.isBitSet(12, var4, 117) &&
-            BufferedCacheFile.a((byte) -119, pi.field_d[vj.field_c]) >= 20) {
+            BufferedCacheFile.a((byte) -119, pi.field_d[CommonInterfaceAssets.field_c]) >= 20) {
             hf.unlockAchievement(243, param0 + 172, 12);
           }
           if (!LoginCredentials.isBitSet(13, var4, 113) &&
-            30 <= BufferedCacheFile.a((byte) 118, pi.field_d[vj.field_c])) {
+            30 <= BufferedCacheFile.a((byte) 118, pi.field_d[CommonInterfaceAssets.field_c])) {
             hf.unlockAchievement(242, 101, 13);
           }
           if (!LoginCredentials.isBitSet(14, var4, 121)) {

@@ -418,7 +418,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     final static void a(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
           vk.field_h = param2 * ol.getConfiguredTickRate(-128) / 1000;
-          GameApplet.a(0, param3);
+          GameApplet.decodeStartupLogoAudio(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
           AccountRegistrationPanel.k(-50);

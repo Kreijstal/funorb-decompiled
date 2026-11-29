@@ -30,13 +30,13 @@ final class me implements WidgetRenderer {
           if (cf.field_d != null) {
             try {
               cf.field_d.seek(0L, 0);
-              cf.field_d.write(-4573, id.field_b.position, id.field_b.payload, 24);
+              cf.field_d.write(-4573, ClientTimingAndPacketState.field_b.position, ClientTimingAndPacketState.field_b.payload, 24);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
             }
           }
-          id.field_b.position = id.field_b.position + 24;
+          ClientTimingAndPacketState.field_b.position = ClientTimingAndPacketState.field_b.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

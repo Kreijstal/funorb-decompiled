@@ -489,7 +489,7 @@ final class SectorCacheStore {
         var16 = null;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          var13 = id.field_b;
+          var13 = ClientTimingAndPacketState.field_b;
           if (param0 >= -29) {
             SectorCacheStore.readAchievementResponse((byte) 70);
           }

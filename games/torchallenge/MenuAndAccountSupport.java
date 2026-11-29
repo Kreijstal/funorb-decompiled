@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class MenuAndAccountSupport {
     static Sprite[] field_f;
     static String field_a;
     static boolean[] field_c;
@@ -13,7 +13,7 @@ final class be {
         if (param1 != 86) {
           return;
         }
-        HighscoreSubmission.field_k.a((byte) 80, param0);
+        HighscoreSubmission.field_k.completeAvailabilityCheck((byte) 80, param0);
     }
 
     final static AccountServiceResult createAccountSuccessResult(int param0, boolean param1) {
@@ -25,10 +25,10 @@ final class be {
         return var2;
     }
 
-    final static void a(int param0, byte param1, boolean param2) {
+    final static void selectGameMenu(int param0, byte param1, boolean param2) {
         PcmOutputWorker.activeScreenId = param0;
         if (param1 >= -101) {
-          be.a(19, (byte) -122, true);
+          MenuAndAccountSupport.selectGameMenu(19, (byte) -122, true);
         }
         hk.field_e = 0;
         if (!(PcmOutputWorker.activeScreenId < 0)) {
@@ -36,7 +36,7 @@ final class be {
         }
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static int drawPlayerEnergyMeter(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
@@ -158,16 +158,16 @@ final class be {
         field_a = null;
     }
 
-    final static AccountInputValue a(boolean param0) {
+    final static AccountInputValue getLoginIdentifierState(boolean param0) {
         if (!param0) {
           return (AccountInputValue) null;
         }
-        String var1 = ModalDialogHost.h(-118);
+        String var1 = ModalDialogHost.getLoginIdentifier(-118);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new AccountInputValue(ModalDialogHost.h(16), ProxySocketConnector.d(125));
+        return new AccountInputValue(ModalDialogHost.getLoginIdentifier(16), ProxySocketConnector.isLoginIdentifierValidationPending(125));
     }
 
     final static AchievementStateRequest requestAchievementState(int param0, int param1) {

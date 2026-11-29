@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj {
+final class CommonInterfaceAssets {
     static Sprite[] field_d;
     static int field_c;
     static String field_a;
@@ -18,7 +18,7 @@ final class vj {
         field_d = null;
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
         Sprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -39,7 +39,7 @@ final class vj {
         try {
           SocketArchiveNetworkClient.field_s = SpriteLoader.loadSpriteFramesByName(-128, "frame_top", "commonui", param3);
           AccountInputValue.field_e = SpriteLoader.loadSpriteFramesByName(-127, "frame_bottom", "commonui", param3);
-          FieldValidationStatus.field_a = qk.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
+          FieldValidationStatus.field_a = ContactEntry.loadRgbSpriteByName("commonui", "jagex_logo_grey", param3, 0);
           HighscoreQuery.field_v = SpriteLoader.loadSpriteFramesByName(param2 ^ -23127, "button", "commonui", param3);
           ub.field_f = MidiNoteMask.loadRgbOrArgbSpriteFramesByName(param3, "commonui", 0, "validation");
           GameApplet.field_f = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo12", 0));
@@ -47,7 +47,7 @@ final class vj {
           MusicPatchNode.field_H = (BitmapFont) ((Object) TextLineMetrics.a(param0, "commonui", param3, "arezzo14bold", param2 - 23081));
           var17 = new Sprite(param1.getFileByName(-2, "", "button.gif"), (java.awt.Component) ((Object) LabeledWidgetContainer.field_P));
           DiskCacheWorker.a(param3, "commonui", (byte) -114, "dropdown");
-          var5 = mh.a(32, param3, "screen_options", "commonui");
+          var5 = mh.loadNamedIndexedSpriteFrames(32, param3, "screen_options", "commonui");
           c.field_d = new IndexedSprite[4];
           AsyncUrlDownload.field_o = new IndexedSprite[4];
           lc.field_o = new IndexedSprite[4];

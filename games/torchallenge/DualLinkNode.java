@@ -56,7 +56,7 @@ class DualLinkNode extends IntrusiveNode {
         field_j = null;
     }
 
-    final static IndexedSprite a(byte param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(byte param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -70,7 +70,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != 61) {
             field_n = (String) null;
           }
-          stackIn_6_0 = ArchiveRequest.d(-128);
+          stackIn_6_0 = ArchiveRequest.buildFirstDecodedIndexedSprite(-128);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

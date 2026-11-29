@@ -33,14 +33,14 @@ final class TowerLevelSession {
         var7 = TorChallenge.field_F ? 1 : 0;
         if (DefaultTextWidgetRenderer.field_o != 13 &&
           !cj.field_b) {
-          if (!be.field_b) {
+          if (!MenuAndAccountSupport.field_b) {
             var2 = ea.field_e;
             if (gh.field_x) {
               var2 = (var2 - 6) * 2 + 1;
             }
             ba.field_i.rebuildTowerColumnProjection((byte) 119);
             ba.field_i.buildCroppedTowerSpriteCache(param0 - 46, var2);
-            be.field_b = true;
+            MenuAndAccountSupport.field_b = true;
           }
           if (ub.field_i) {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
@@ -250,7 +250,7 @@ final class TowerLevelSession {
             PasswordValidator.field_p = true;
           }
           if (ModalDialog.field_J == 13) {
-            be.a(1, (byte) -110, false);
+            MenuAndAccountSupport.selectGameMenu(1, (byte) -110, false);
             FullscreenFocusCanvas.field_j = true;
             return;
           }
@@ -414,7 +414,7 @@ final class TowerLevelSession {
           if ((BufferedSocket.field_p.field_eb &&
             !this.field_g ||
             this.field_g &&
-            this.field_a <= 10) && (vj.field_c == 2 &&
+            this.field_a <= 10) && (CommonInterfaceAssets.field_c == 2 &&
             BufferedSocket.field_p.field_h == 0)) {
             if (this.field_g &&
               this.field_a <= 10) {
@@ -622,7 +622,7 @@ final class TowerLevelSession {
         LoginAndClientSupport.field_d = 8;
         AccountServiceResult.field_k = 0;
         GameScreen.field_c = -1089027477;
-        vj.field_c = param1;
+        CommonInterfaceAssets.field_c = param1;
         MusicPatchEnvelope.field_d = 1;
         this.field_i = param0;
         IsaacPacketBuffer.field_x = 32;
@@ -633,7 +633,7 @@ final class TowerLevelSession {
         var4 = 5;
         for (var5 = 0; var5 < 6; var5++) {
           for (var6 = 0; var4 > var6; var6++) {
-            if ((pi.field_d[vj.field_c][var5] & 1 << var6) > 0) {
+            if ((pi.field_d[CommonInterfaceAssets.field_c][var5] & 1 << var6) > 0) {
               GzipDecoder.field_d = GzipDecoder.field_d + 1;
             }
           }
@@ -655,7 +655,7 @@ final class TowerLevelSession {
           StandardContentDialog.m(104);
         }
         if (ResourceArchive.field_j == null) {
-          hl.a((byte) 50);
+          hl.initializeFixedPointReciprocals((byte) 50);
         }
         ve.field_a = this;
         vk.field_i = null;
@@ -674,7 +674,7 @@ final class TowerLevelSession {
             DualLinkNodeHashTable.field_g = -480 + 64 * ba.field_i.field_a;
           }
         }
-        be.field_b = false;
+        MenuAndAccountSupport.field_b = false;
         for (var7 = 0; 3 > var7; var7++) {
           vd.field_d[var7] = new Sprite(lh.field_C[var7], lh.field_q[var7]);
           FrameTimer.field_a[var7] = new Sprite(lh.field_C[var7], lh.field_q[var7]);

@@ -23,15 +23,15 @@ final class vd {
         RuntimeException decompiledCaughtException = null;
         var2 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (vj.field_d != null) {
-            for (var1_int = 0; vj.field_d.length > var1_int; var1_int++) {
-              vj.field_d[var1_int] = null;
+          if (CommonInterfaceAssets.field_d != null) {
+            for (var1_int = 0; CommonInterfaceAssets.field_d.length > var1_int; var1_int++) {
+              CommonInterfaceAssets.field_d[var1_int] = null;
             }
           }
           if (param0 != 0) {
             vd.c(-60);
           }
-          vj.field_d = null;
+          CommonInterfaceAssets.field_d = null;
           cg.field_g = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

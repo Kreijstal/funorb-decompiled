@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk extends kg {
+final class ContactEntry extends kg {
     static int field_lb;
     String field_mb;
     static int[][][] field_nb;
     String field_F;
     int field_ob;
 
-    qk() {
+    ContactEntry() {
         super(0L, (kg) null);
     }
 
-    final static int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static int getDistanceAttenuatedVolume(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_14_0 = 0;
         int stackIn_17_0 = 0;
         int stackIn_21_0 = 0;
@@ -94,7 +94,7 @@ final class qk extends kg {
         try {
           var4_int = param2.getGroupIdByName(param0, param3 ^ -117);
           if (param3 != 0) {
-            qk.d((byte) -119);
+            ContactEntry.showDisplayNameSelection((byte) -119);
           }
           var5 = param2.getFileIdByName(var4_int, param1, (byte) 115);
           stackIn_3_0 = jj.loadFirstRgbSpriteById((byte) 62, param2, var4_int, var5);
@@ -125,7 +125,7 @@ final class qk extends kg {
         }
     }
 
-    final static void d(byte param0) {
+    final static void showDisplayNameSelection(byte param0) {
         if (null != IntrusiveNode.field_c) {
           IntrusiveNode.field_c.closeDialog(77);
         }

@@ -1111,7 +1111,7 @@ final class TowerSceneRenderer {
         FieldValidationStatus.field_b[0] = TowerWallArtwork.field_a[param1 * 2];
         FieldValidationStatus.field_b[1] = TowerWallArtwork.field_a[1 + 2 * param1];
         for (var3_intLifetime1 = 0; var3_intLifetime1 < 2; var3_intLifetime1++) {
-          AccountServiceResult.field_a[var3_intLifetime1] = be.field_f[param1 * 4 + var3_intLifetime1];
+          AccountServiceResult.field_a[var3_intLifetime1] = MenuAndAccountSupport.field_f[param1 * 4 + var3_intLifetime1];
         }
         this.field_r = new int[64][this.field_a];
         for (var3_intLifetime2 = 0; var3_intLifetime2 < 64; var3_intLifetime2++) {
@@ -1133,7 +1133,7 @@ final class TowerSceneRenderer {
         }
         var3 = 1.2217304763960306;
         Math.tan(var3);
-        be.field_b = false;
+        MenuAndAccountSupport.field_b = false;
         RichTextWidget.field_O = false;
         bi.field_g = new int[64][this.field_a][3][];
         this.b(28026);

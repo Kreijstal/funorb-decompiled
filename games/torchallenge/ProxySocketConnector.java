@@ -109,7 +109,7 @@ final class ProxySocketConnector extends SocketConnector {
         return PcmOutputWorker.createResourceArchiveWithDiskCache(param3, param4, param1, (byte) 92, false, param0);
     }
 
-    final static boolean d(int param0) {
+    final static boolean isLoginIdentifierValidationPending(int param0) {
         if (param0 <= 121) {
           return true;
         }

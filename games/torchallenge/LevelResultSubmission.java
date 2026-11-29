@@ -18,7 +18,7 @@ final class LevelResultSubmission extends IntrusiveNode {
     static int[] field_q;
     static int[] field_s;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         if (param0 != 32191) {
           field_q = (int[]) null;
           if (param1 < 65) {
@@ -71,7 +71,7 @@ final class LevelResultSubmission extends IntrusiveNode {
         this.field_m = param2;
     }
 
-    final static boolean a(CharSequence param0, boolean param1, byte param2) {
+    final static boolean hasValidAccountNameStructure(CharSequence param0, boolean param1, byte param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;

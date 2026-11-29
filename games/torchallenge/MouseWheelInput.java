@@ -94,20 +94,20 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static vh a(String param0, boolean param1) {
+    final static EmailAvailabilityResult createEmailAvailabilityResult(String param0, boolean param1) {
         RuntimeException var2 = null;
-        vh stackIn_2_0 = null;
-        vh stackIn_4_0 = null;
+        EmailAvailabilityResult stackIn_2_0 = null;
+        EmailAvailabilityResult stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            stackIn_4_0 = new vh(param0);
+            stackIn_4_0 = new EmailAvailabilityResult(param0);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (vh) null;
+          stackIn_2_0 = (EmailAvailabilityResult) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

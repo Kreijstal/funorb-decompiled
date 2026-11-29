@@ -37,16 +37,16 @@ final class DirectByteStorage extends ByteStorage {
         var15 = TorChallenge.field_F ? 1 : 0;
         try {
           if (!gh.field_x) {
-            pi.field_d[vj.field_c][ea.field_e] = p.bitwiseOr(pi.field_d[vj.field_c][ea.field_e], vi.field_a);
+            pi.field_d[CommonInterfaceAssets.field_c][ea.field_e] = p.bitwiseOr(pi.field_d[CommonInterfaceAssets.field_c][ea.field_e], vi.field_a);
           }
           if (!gh.field_x &&
             !param0) {
-            k.field_b[vj.field_c] = p.bitwiseOr(k.field_b[vj.field_c], 1 << ea.field_e);
+            k.field_b[CommonInterfaceAssets.field_c] = p.bitwiseOr(k.field_b[CommonInterfaceAssets.field_c], 1 << ea.field_e);
             TextLineMetrics.a(false);
           }
           if (gh.field_x &&
             !param0) {
-            hk.field_c[vj.field_c] = p.bitwiseOr(hk.field_c[vj.field_c], 1 << -6 + ea.field_e);
+            hk.field_c[CommonInterfaceAssets.field_c] = p.bitwiseOr(hk.field_c[CommonInterfaceAssets.field_c], 1 << -6 + ea.field_e);
             TextLineMetrics.a(false);
           }
           var3_int = 28;
@@ -55,7 +55,7 @@ final class DirectByteStorage extends ByteStorage {
             hf.field_d = null;
             hf.field_d = new byte[var3_int];
           }
-          var4 = vj.field_c;
+          var4 = CommonInterfaceAssets.field_c;
           var5 = 8 * var4;
           var6 = 0;
           if (!param1) {

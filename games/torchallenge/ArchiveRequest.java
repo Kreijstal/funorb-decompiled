@@ -112,14 +112,14 @@ abstract class ArchiveRequest extends DualLinkNode {
         field_t = null;
         field_w = null;
         if (!param0) {
-          ArchiveRequest.d(99);
+          ArchiveRequest.buildFirstDecodedIndexedSprite(99);
         }
         field_u = null;
     }
 
     abstract int getProgressPercent(int param0);
 
-    final static IndexedSprite d(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         if (param0 >= -121) {
           field_r = 30;
         }

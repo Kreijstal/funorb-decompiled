@@ -96,7 +96,7 @@ final class AccountAndRankingSupport {
             stackIn_13_0 = var5;
             return stackIn_13_0;
           }
-          stackIn_4_0 = vh.field_b;
+          stackIn_4_0 = EmailAvailabilityResult.field_b;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -136,7 +136,7 @@ final class AccountAndRankingSupport {
         int var11Lifetime1;
         var12 = TorChallenge.field_F ? 1 : 0;
         try {
-          var13 = id.field_b;
+          var13 = ClientTimingAndPacketState.field_b;
           var15 = var13;
           var2 = var15.readUnsignedByte(-87);
           var3 = (RankingQuery) (TowerLevelSession.field_b.first((byte) -63));
@@ -180,7 +180,7 @@ final class AccountAndRankingSupport {
               var19[0][var10 * 4 + 1] = BufferedCacheFile.field_p[var11];
               var19[0][var10 * 4 + 2] = ea.field_a[var11];
               var19[0][3 + var10 * 4] = TowerPassageAndCombatState.field_e[var11];
-              if (IndexedSpriteState.a(LevelDecoder.field_b[var11], 26691) &&
+              if (IndexedSpriteState.matchesLocalDisplayName(LevelDecoder.field_b[var11], 26691) &&
                 ea.field_a[var11] + (BufferedCacheFile.field_p[var11] + TowerPassageAndCombatState.field_e[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -198,7 +198,7 @@ final class AccountAndRankingSupport {
               var19[1][1 + 4 * var14] = BufferedCacheFile.field_p[var11Lifetime1];
               var19[1][2 + var14 * 4] = ea.field_a[var11Lifetime1];
               var19[1][3 + 4 * var14] = TowerPassageAndCombatState.field_e[var11Lifetime1];
-              if (IndexedSpriteState.a(LevelDecoder.field_b[var11Lifetime1], 26691) &&
+              if (IndexedSpriteState.matchesLocalDisplayName(LevelDecoder.field_b[var11Lifetime1], 26691) &&
                 BufferedCacheFile.field_p[var11Lifetime1] + (ea.field_a[var11Lifetime1] + TowerPassageAndCombatState.field_e[var11Lifetime1]) == 0) {
                 var6[1][var14] = null;
                 var14--;
@@ -247,7 +247,7 @@ final class AccountAndRankingSupport {
           if (!GameClientBase.isOfflineMode(-82)) {
             if (!NameSuggestionsPanel.field_N) {
               if (null == AccountInputValue.field_g) {
-                AccountInputValue.field_g = be.requestAchievementState(4, 31315);
+                AccountInputValue.field_g = MenuAndAccountSupport.requestAchievementState(4, 31315);
               }
               if (AccountInputValue.field_g.field_i) {
                 SavedGameUpdate.field_l = SavedGameUpdate.field_l & ~AccountInputValue.field_g.field_m;
@@ -269,7 +269,7 @@ final class AccountAndRankingSupport {
                   !GameClientBase.isOfflineMode(param0 ^ -99)) {
                   wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -55);
                 }
-                if (vh.field_d == null) {
+                if (EmailAvailabilityResult.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else if (SocketConnector.field_a &&
@@ -280,7 +280,7 @@ final class AccountAndRankingSupport {
                   !GameClientBase.isOfflineMode(-86)) {
                   wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -82);
                 }
-                if (vh.field_d == null) {
+                if (EmailAvailabilityResult.field_d == null) {
                   SocketConnector.field_a = false;
                 }
               } else {
@@ -290,7 +290,7 @@ final class AccountAndRankingSupport {
                 }
                 if (null != hf.field_d) {
                   FrameTimer.a((byte) 114);
-                  if (vh.field_d == null) {
+                  if (EmailAvailabilityResult.field_d == null) {
                     MouseInputHandler.b((byte) 109);
                   }
                 }
@@ -298,21 +298,21 @@ final class AccountAndRankingSupport {
               SavedGameLoadRequest.field_l = null;
             }
           }
-          if (vh.field_d != null) {
+          if (EmailAvailabilityResult.field_d != null) {
             for (var1_int = 0; var1_int < 3; var1_int++) {
-              if (vh.field_d[var1_int].field_i) {
-                DualLinkNodeDeque.field_f[var1_int] = vh.field_d[var1_int].field_n;
-                vh.field_d[var1_int] = null;
+              if (EmailAvailabilityResult.field_d[var1_int].field_i) {
+                DualLinkNodeDeque.field_f[var1_int] = EmailAvailabilityResult.field_d[var1_int].field_n;
+                EmailAvailabilityResult.field_d[var1_int] = null;
               }
             }
             var1_intLifetime1 = 1;
             for (var2 = 0; var2 < 3; var2++) {
-              if (vh.field_d[var2] != null) {
+              if (EmailAvailabilityResult.field_d[var2] != null) {
                 var1_intLifetime1 = 0;
               }
             }
             if (var1_intLifetime1 != 0) {
-              vh.field_d = null;
+              EmailAvailabilityResult.field_d = null;
               if (SavedGameLoadRequest.field_l == null &&
                 !SocketConnector.field_a) {
                 MouseInputHandler.b((byte) 115);

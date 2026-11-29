@@ -105,7 +105,7 @@ final class ArchiveSourceManager {
         IsaacPacketBuffer var9 = null;
         lh var10 = null;
         var7 = TorChallenge.field_F ? 1 : 0;
-        var9 = id.field_b;
+        var9 = ClientTimingAndPacketState.field_b;
         var3 = var9.readUnsignedByte(-98);
         stackIn_3_0 = (0 != (128 & var3));
         o.field_m = stackIn_3_0;

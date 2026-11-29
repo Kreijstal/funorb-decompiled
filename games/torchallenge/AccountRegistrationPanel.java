@@ -144,7 +144,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param8 != -72) {
           AccountRegistrationPanel.a(-29, 81, -13, -54, 74, -112, 103, -2, (byte) -114, 60);
         }
-        int var10 = qk.a(param3, param0, param6, param2, -65, param7, param1, param9);
+        int var10 = ContactEntry.getDistanceAttenuatedVolume(param3, param0, param6, param2, -65, param7, param1, param9);
         int var11 = ProxyAuthenticationRequiredException.a(param9, false, param7, param6, param0);
         if (var11 < 0) {
           var11 = 128;
@@ -247,7 +247,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (param0 == this.field_V) {
-            IterableNodeHashTable.a(-2068);
+            IterableNodeHashTable.showGuestPlayConfirmation(-2068);
           } else {
             if (param0 == this.field_Z) {
               discarded$1 = this.submitRegistration(-1);
@@ -468,7 +468,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_W = new hc("", (WidgetEventListener) null, var1 != 0);
-        this.field_Z = new InteractiveWidget(id.field_c, (WidgetEventListener) null);
+        this.field_Z = new InteractiveWidget(ClientTimingAndPacketState.field_c, (WidgetEventListener) null);
         this.field_V = new InteractiveWidget(DraggableWidgetContainer.field_Q, (WidgetEventListener) null);
         this.field_Q.field_r = AgeValidator.field_o;
         this.field_cb.field_r = SecondaryNodeDeque.field_c;
@@ -495,13 +495,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ij dupTemp$1 = new ij(10000536);
         this.field_K.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_X.field_q = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ni.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, vh.field_g);
+        String var2 = ni.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, EmailAvailabilityResult.field_g);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) -110, var3, SocketConnector.field_j, 170, this.field_cb);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));
         var3 = var3 + this.addLabeledField((byte) 127, var3, NanoFrameTimer.field_n, 170, this.field_X);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(false, this.field_K, var3, AlternateNumericLoginCredentials.field_k, 170, ua.field_b));
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, IsaacPacketBuffer.field_t, 170, te.field_a) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(false, this.field_Q, var3, IsaacPacketBuffer.field_t, 170, KeyboardAndLoginSupport.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_S, MusicPatchEnvelope.field_m, 170, 124);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_W, true, this.field_p - 120, 5, GameApplet.field_f, 11579568, LogoMeshMaterial.field_a);
         this.addChild(0, var4);

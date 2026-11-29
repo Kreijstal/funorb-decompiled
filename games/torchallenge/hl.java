@@ -58,7 +58,7 @@ final class hl {
         }
     }
 
-    final static void a(byte param0) {
+    final static void initializeFixedPointReciprocals(byte param0) {
         int var7 = 0;
         double var1_double = 0.0;
         double var3 = 0.0;
@@ -152,7 +152,7 @@ final class hl {
           wc.a(true, true, TextHotspotBounds.field_q, 0, ol.field_d, param1, PcmOutputWorker.field_c);
           var2_int = 0;
           if (param0 != -44) {
-            hl.a((byte) 99);
+            hl.initializeFixedPointReciprocals((byte) 99);
           }
           while (var2_int < PcmOutputWorker.field_c) {
             AlphaWidgetContainer.field_G[param1 + var2_int] = var2_int;
@@ -170,7 +170,7 @@ final class hl {
         }
     }
 
-    final static void a(int param0, int param1, String[] param2, String param3) {
+    final static void completeAccountCreationRequest(int param0, int param1, String[] param2, String param3) {
         int var5 = 0;
         IndexedSprite var6 = null;
         int stackIn_10_0 = 0;
@@ -192,7 +192,7 @@ final class hl {
           if (255 == param1) {
             stackIn_10_0 = -114;
             stackIn_11_1 = !(13 <= cf.field_f);
-            GameScreen.field_h = be.createAccountSuccessResult(stackIn_10_0, stackIn_11_1);
+            GameScreen.field_h = MenuAndAccountSupport.createAccountSuccessResult(stackIn_10_0, stackIn_11_1);
           } else {
             if (param1 >= 100 &&
               param1 <= 105) {
@@ -222,7 +222,7 @@ final class hl {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, int param3, int param4) {
+    final static void writeUpdateServerHandshake(PacketBuffer param0, int param1, int param2, int param3, int param4) {
         try {
           param0.writeByte(param1, (byte) 122);
           param0.writeShort(17, (byte) 106);

@@ -28,7 +28,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (null != AccountAndRankingSupport.validateEmailAddress(param1, true)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 24) {
-            EmailFormatValidator.f(-25);
+            EmailFormatValidator.getAccountEmailInput(-25);
           }
           if (var3_int != 0) {
             stackIn_9_0 = ArchiveIndex.field_w;
@@ -50,15 +50,15 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static String f(int param0) {
+    final static String getAccountEmailInput(int param0) {
         if (qc.field_i == WidgetStyleLayer.field_a) {
           return GameKeyHandler.field_d;
         }
-        if (!HighscoreSubmission.field_k.b(param0 ^ param0)) {
-          return HighscoreSubmission.field_k.a(0);
+        if (!HighscoreSubmission.field_k.hasAvailabilityReply(param0 ^ param0)) {
+          return HighscoreSubmission.field_k.getEmailAddress(0);
         }
         if (qc.field_i == SavedGameUpdate.field_p) {
-          return HighscoreSubmission.field_k.a(0);
+          return HighscoreSubmission.field_k.getEmailAddress(0);
         }
         return TextLayout.field_b;
     }

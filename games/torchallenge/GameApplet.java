@@ -19,7 +19,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public static boolean field_m;
     public static boolean field_h;
 
-    final synchronized void e(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -212,7 +212,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 AccountServiceResult.recordMaximumHeapMegabytes((byte) 88);
-                this.e(-87);
+                this.recreateGameCanvas(-87);
                 SectorCacheStore.field_f = TooltipAndWidgetTheme.createComponentRasterBuffer(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
                 this.initializeGame(-117);
                 hl.field_b = LoginAndClientSupport.createGameClock(true);
@@ -354,7 +354,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowOpened(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void decodeStartupLogoAudio(int param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -787,7 +787,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             break;
           }
           if (param1 >= -26) {
-            GameApplet.a(-77, (ResourceArchive) null);
+            GameApplet.decodeStartupLogoAudio(-77, (ResourceArchive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -961,7 +961,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowDeiconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static String a(CharSequence param0, boolean param1, int param2) {
+    final static String getAccountNameStructureError(CharSequence param0, boolean param1, int param2) {
         String stackIn_5_0 = null;
         String stackIn_13_0 = null;
         String stackIn_21_0 = null;

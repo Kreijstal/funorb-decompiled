@@ -39,7 +39,7 @@ final class ck {
         for (var2 = 0; PcmOutputWorker.field_i > var2; var2++) {
           var7 = var1Lifetime1 + ' ';
           var1Lifetime1 = var7;
-          var3 = 255 & id.field_b.payload[var2];
+          var3 = 255 & ClientTimingAndPacketState.field_b.payload[var2];
           var4 = var3 >> 4;
           if (var4 < 10) {
             var4 += 48;

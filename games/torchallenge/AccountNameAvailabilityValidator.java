@@ -104,7 +104,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3 = id.getDisplayNameCandidateError(var5, false);
+          var3 = ClientTimingAndPacketState.getDisplayNameCandidateError(var5, false);
           if (var3 != null) {
             stackIn_6_0 = var3;
             return stackIn_6_0;

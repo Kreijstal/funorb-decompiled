@@ -112,7 +112,7 @@ final class jj {
             field_a = (Sprite[]) null;
           }
           for (var4 = 0; var4 < 6; var4++) {
-            var3Lifetime1 = pi.field_d[vj.field_c][var4];
+            var3Lifetime1 = pi.field_d[CommonInterfaceAssets.field_c][var4];
             if (var4 == ea.field_e) {
               var3Lifetime1 = var3Lifetime1 | vi.field_a;
             }

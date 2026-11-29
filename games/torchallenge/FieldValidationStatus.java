@@ -283,7 +283,7 @@ final class FieldValidationStatus {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            id.field_b = new IsaacPacketBuffer(param5);
+            ClientTimingAndPacketState.field_b = new IsaacPacketBuffer(param5);
             TooltipAndWidgetTheme.field_s = new IsaacPacketBuffer(param1);
             vl.field_a = param13;
             LoginPanel.field_S = param2;

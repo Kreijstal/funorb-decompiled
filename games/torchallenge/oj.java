@@ -1053,7 +1053,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("reloadgame", false);
                 if (var2 != null) {
-                  te.field_c = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
+                  KeyboardAndLoginSupport.field_c = StrongCacheEntry.decodeCp1252Bytes(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("toserverlist", false);
                 if (null != var2) {
@@ -1065,7 +1065,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("changedisplayname", false);
                 if (var2 != null) {
-                  vj.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  CommonInterfaceAssets.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("returntohomepage", false);
                 if (var2 != null) {
@@ -1305,7 +1305,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create", false);
                 if (var2 != null) {
-                  id.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ClientTimingAndPacketState.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_pleasechooseapassword", false);
                 if (var2 != null) {
@@ -1477,7 +1477,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_agreeterms", false);
                 if (var2 != null) {
-                  vh.field_g = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  EmailAvailabilityResult.field_g = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_u13terms", false);
                 if (var2 != null) {
@@ -1537,7 +1537,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_displayname_hint", false);
                 if (null != var2) {
-                  te.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  KeyboardAndLoginSupport.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_password_tooltip", false);
                 if (var2 != null) {
@@ -2107,7 +2107,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("cont", false);
                 if (var2 != null) {
-                  be.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  MenuAndAccountSupport.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("continue_spectating", false);
                 if (var2 != null) {
@@ -2283,7 +2283,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("orbpoints", false);
                 if (var2 != null) {
-                  vj.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  CommonInterfaceAssets.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("orbcoins", false);
                 if (null != var2) {
@@ -3107,7 +3107,7 @@ final class oj {
           }
           MatchingFieldValidator.field_u = param1;
           ea.field_c = param2;
-          vh.field_h = param5;
+          EmailAvailabilityResult.field_h = param5;
           SecondaryNodeDeque.field_i = new Sprite[param4.length];
           var7 = 0;
           while (var7 < param4.length) {

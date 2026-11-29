@@ -66,7 +66,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         var6 = TorChallenge.field_F ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var10 = id.field_b;
+          var10 = ClientTimingAndPacketState.field_b;
           var2 = var10.readUnsignedByte(-99);
           if (var2 == 0) {
             var9 = (SavedGameLoadRequest) (StatefulWidgetStyle.field_w.first((byte) -71));
@@ -154,7 +154,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             SavedGameLoadRequest.field_n) {
             var7 = vk.field_i;
             var9 = var7;
-            var1_int = qk.a(-1, var9.x, var9.y, -1, 123, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
+            var1_int = ContactEntry.getDistanceAttenuatedVolume(-1, var9.x, var9.y, -1, 123, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
             var1_int = ArchiveRequest.field_r * var1_int / 256;
             fh.field_h[1] = var1_int;
             CrossfadingMidiPcmStream.field_p[1] = var7.field_y;
@@ -165,7 +165,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               ie.field_e[var5].field_nb) {
               var8 = ie.field_e[var5];
               var10 = var8;
-              var1_intLifetime1 = qk.a(-1, var10.x, var10.y, -1, -3, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
+              var1_intLifetime1 = ContactEntry.getDistanceAttenuatedVolume(-1, var10.x, var10.y, -1, -3, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
               var1_intLifetime1 = var1_intLifetime1 * ArchiveRequest.field_r / 256;
               if (fh.field_h[0] <= var1_intLifetime1) {
                 fh.field_h[0] = var1_intLifetime1;

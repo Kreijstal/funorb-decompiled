@@ -27,15 +27,15 @@ final class wf {
         }
     }
 
-    final static qk a(byte param0, String param1) {
+    final static ContactEntry findContactByName(byte param0, String param1) {
         String var2 = null;
-        qk var3 = null;
+        ContactEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         String var6 = null;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        qk stackIn_15_0 = null;
+        ContactEntry stackIn_15_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -51,10 +51,10 @@ final class wf {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (qk) (mh.field_e.findFirstForKey(true, (long)var2.hashCode()));
+          var3 = (ContactEntry) (mh.field_e.findFirstForKey(true, (long)var2.hashCode()));
           if (param0 != -123) {
             var6 = (String) null;
-            wf.a((byte) -81, (String) null);
+            wf.findContactByName((byte) -81, (String) null);
           }
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_F);
@@ -66,7 +66,7 @@ final class wf {
               stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (qk) (mh.field_e.findNextForKey((byte) 126));
+            var3 = (ContactEntry) (mh.field_e.findNextForKey((byte) 126));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

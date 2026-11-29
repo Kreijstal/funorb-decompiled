@@ -91,7 +91,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   var5 = var5 + var6 / 256;
                   var6 = var6 % 256;
                   qb.a(var4, var5, param1, param0, var3_int, var6, -2140919664);
-                  var14 = SecondaryNodeDeque.field_a[vj.field_c][var12];
+                  var14 = SecondaryNodeDeque.field_a[CommonInterfaceAssets.field_c][var12];
                   var7 = MusicPatchNode.field_n[0];
                   var8 = MusicPatchNode.field_n[2];
                   var14.drawTransparentWithOpacity(var7, var8, 160);

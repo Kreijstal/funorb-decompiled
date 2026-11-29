@@ -113,7 +113,7 @@ final class AccountInputValue {
             param3.field_x = param8;
           }
           if (~param3.field_x > param5) {
-            hc.a(54, param1, param9, param6, param7, param2, param4, param0);
+            hc.playPositionalSoundEffect(54, param1, param9, param6, param7, param2, param4, param0);
             param3.field_x = param8;
           }
           return;

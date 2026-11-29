@@ -310,7 +310,7 @@ abstract class ByteStorage {
             for (var24 = 0; var24 < var20Lifetime2Lifetime1; var24++) {
               if (FullscreenFocusCanvas.field_b.length > var24) {
                 if (0 < var23 &&
-                  var24 >= be.field_d) {
+                  var24 >= MenuAndAccountSupport.field_d) {
                   mb.field_d[0].drawBlendedTowardColor(var10Lifetime1 + param0, param1 + var11Lifetime1, var23, 16777215);
                 } else {
                   mb.field_d[0].drawTransparent(var10Lifetime1 + param0, var11Lifetime1 + param1);
@@ -453,7 +453,7 @@ abstract class ByteStorage {
             ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5 + param0, param1 + var11Lifetime5 + (var13Lifetime3 - var18Lifetime1 >> 1) + 18, 0, -1);
             if (1 < var22Lifetime2Lifetime1) {
               var11Lifetime5 = SecondaryNodeDequeIterator.field_e.field_x + ((var13Lifetime3 - SecondaryNodeDequeIterator.field_e.field_K - SecondaryNodeDequeIterator.field_e.field_x >> 1) + var11Lifetime5);
-              var29 = vj.field_b + var22Lifetime2Lifetime1;
+              var29 = CommonInterfaceAssets.field_b + var22Lifetime2Lifetime1;
               var10Lifetime5 = var12Lifetime5 + var10Lifetime5;
               SecondaryNodeDequeIterator.field_e.drawRightAligned(var29, var10Lifetime5 + (param0 - 13), param1 + var11Lifetime5, 0, -1);
             }
@@ -461,7 +461,7 @@ abstract class ByteStorage {
           if ((0 == param4 ||
             param4 == 2) &&
             param3) {
-            TorChallenge.field_E = be.a(GameKeyHandler.field_b, TooltipAndWidgetTheme.field_a, vj.field_c, param1 + ValidatedTextField.field_eb[vj.field_c][1], ValidatedTextField.field_eb[vj.field_c][0] + param0, 25, TorChallenge.field_E, hf.field_c);
+            TorChallenge.field_E = MenuAndAccountSupport.drawPlayerEnergyMeter(GameKeyHandler.field_b, TooltipAndWidgetTheme.field_a, CommonInterfaceAssets.field_c, param1 + ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1], ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][0] + param0, 25, TorChallenge.field_E, hf.field_c);
             return;
           }
           return;

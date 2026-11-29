@@ -20,9 +20,9 @@ final class hc extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void playPositionalSoundEffect(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         PcmSample var8 = TextHotspotBounds.field_i[param3][param5][param2];
-        int var9 = qk.a(param3, param7, param6, param2, 125, param1, param5, param4);
+        int var9 = ContactEntry.getDistanceAttenuatedVolume(param3, param7, param6, param2, 125, param1, param5, param4);
         if (param0 < 20) {
           hc.readHighscoreResponse((byte) -55);
         }
@@ -159,7 +159,7 @@ final class hc extends InteractiveWidget {
         int var25Lifetime2;
         var26 = TorChallenge.field_F ? 1 : 0;
         try {
-          var28 = id.field_b;
+          var28 = ClientTimingAndPacketState.field_b;
           var2 = var28.readUnsignedByte(-105);
           if (param0 != -117) {
             hc.c((byte) -46);
@@ -229,7 +229,7 @@ final class hc extends InteractiveWidget {
                     }
                   }
                   if (var21 != null &&
-                    IndexedSpriteState.a(var21, 26691)) {
+                    IndexedSpriteState.matchesLocalDisplayName(var21, 26691)) {
                     var8[1][var13] = LevelDecoder.field_a;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

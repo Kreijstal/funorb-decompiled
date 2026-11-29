@@ -298,7 +298,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               StandardContentDialog.m(96);
             }
             if (ResourceArchive.field_j == null) {
-              hl.a((byte) 50);
+              hl.initializeFixedPointReciprocals((byte) 50);
             }
             var2 = WeightedLruCache.field_c[ea.field_e];
             if (null == WeightedLruCache.field_c[ea.field_e]) {
@@ -348,7 +348,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 StandardContentDialog.m(106);
               }
               if (ResourceArchive.field_j == null) {
-                hl.a((byte) 50);
+                hl.initializeFixedPointReciprocals((byte) 50);
               }
               ol.field_g = ba.field_i;
               ea.field_g = null;

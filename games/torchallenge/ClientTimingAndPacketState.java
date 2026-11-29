@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class id {
+final class ClientTimingAndPacketState {
     static int[][] field_d;
     static String field_c;
     static IsaacPacketBuffer field_b;
@@ -20,7 +20,7 @@ final class id {
           if (param1) {
             field_d = (int[][]) null;
           }
-          stackIn_3_0 = RichTextWidget.a(-2184, false, param0);
+          stackIn_3_0 = RichTextWidget.getDisplayNameValidationError(-2184, false, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -33,7 +33,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           bi.field_f = false;
           vi.field_a = 0;
           jj.field_d = false;
-          qk.field_lb = 0;
+          ContactEntry.field_lb = 0;
           wj.field_a = 0;
           GuestPlayConfirmationForm.a(param0 ^ 55);
         } catch (RuntimeException runtimeException) {

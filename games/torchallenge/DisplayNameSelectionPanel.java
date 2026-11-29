@@ -372,7 +372,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds((byte) 119, 20, 50, 270, var3);
         this.addChild(0, var2);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(IsaacPacketBuffer.field_t, 170, var3, -114, te.field_a, this.field_P));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(IsaacPacketBuffer.field_t, 170, var3, -114, KeyboardAndLoginSupport.field_a, this.field_P));
         this.field_J.setBounds((byte) 120, 496 - var5 >> 1, 40, var5, var3);
         this.field_K.setBounds((byte) 118, 3 + var4, 40, 60, var3 + 15);
         this.field_K.field_k = (WidgetEventListener) (this);
@@ -507,8 +507,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var6 = 0;
         String var7 = null;
         try {
-          ProgressMessageDialog.field_rb[0] = id.field_a.nextInt();
-          ProgressMessageDialog.field_rb[1] = id.field_a.nextInt();
+          ProgressMessageDialog.field_rb[0] = ClientTimingAndPacketState.field_a.nextInt();
+          ProgressMessageDialog.field_rb[1] = ClientTimingAndPacketState.field_a.nextInt();
           ProgressMessageDialog.field_rb[2] = (int)(lh.field_u >> 32);
           ProgressMessageDialog.field_rb[3] = (int)lh.field_u;
           DelegatingCanvas.field_e.position = 0;

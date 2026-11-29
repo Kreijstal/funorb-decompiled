@@ -9,7 +9,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (te.field_b != null) {
+          if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = -1;
             qb.mouseY = -1;
@@ -35,7 +35,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (null != te.field_b) {
+          if (null != KeyboardAndLoginSupport.field_b) {
             IndexedSpriteState.field_h = 0;
           }
         } catch (RuntimeException runtimeException) {
@@ -50,7 +50,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (te.field_b != null) {
+          if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
             qb.mouseY = param0.getY();
@@ -78,7 +78,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (te.field_b != null) {
+          if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
             qb.mouseY = param0.getY();
@@ -214,7 +214,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
-          if (null != te.field_b) {
+          if (null != KeyboardAndLoginSupport.field_b) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
             qb.mouseY = param0.getY();
@@ -233,7 +233,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (te.field_b != null) {
+          if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             DualLinkNodeHashTable.pressX = param0.getX();
             FullscreenNoticeType.pressY = param0.getY();
@@ -280,7 +280,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != te.field_b) {
+          if (null != KeyboardAndLoginSupport.field_b) {
             DialogMessagePane.field_L = 0;
             IndexedSpriteState.field_h = 0;
             ua.field_c = true;
@@ -310,7 +310,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readLocalizedTextResource(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

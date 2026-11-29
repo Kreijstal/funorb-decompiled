@@ -155,13 +155,13 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             AchievementStateRequest.field_l[1] = var4;
           }
-          stackIn_14_0 = (null != vj.field_d) ? 0 : 1;
+          stackIn_14_0 = (null != CommonInterfaceAssets.field_d) ? 0 : 1;
           var8Lifetime1 = stackIn_14_0;
           if (var8Lifetime1 == 0) {
             var12 = 0;
             var9Lifetime1 = var12;
-            while (vj.field_d.length > var12) {
-              if (vj.field_d[var12] == null) {
+            while (CommonInterfaceAssets.field_d.length > var12) {
+              if (CommonInterfaceAssets.field_d[var12] == null) {
                 var8Lifetime1 = 1;
               }
               var12++;
@@ -171,7 +171,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             e.a((byte) -99, var6);
           }
           var3Lifetime1 = AchievementStateRequest.field_l[0];
-          var13 = vj.field_d[var3Lifetime1];
+          var13 = CommonInterfaceAssets.field_d[var3Lifetime1];
           var15 = var13;
           var7 = var15;
           var15Lifetime1 = var13;
@@ -198,7 +198,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var4Lifetime1 = AchievementStateRequest.field_l[1];
           var2Lifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][1];
           var1_intLifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][0];
-          var15Lifetime2 = vj.field_d[var4Lifetime1];
+          var15Lifetime2 = CommonInterfaceAssets.field_d[var4Lifetime1];
           var7Lifetime4 = var15Lifetime2;
           var5Lifetime1 = AccountRegistrationPanel.field_M[var4Lifetime1][1][2];
           if (var5Lifetime1 < 0) {

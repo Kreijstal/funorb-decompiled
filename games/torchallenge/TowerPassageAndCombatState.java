@@ -13,7 +13,7 @@ final class TowerPassageAndCombatState {
     final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = te.field_b;
+        var1 = KeyboardAndLoginSupport.field_b;
         synchronized (var1) {
           DialogMessagePane.field_L = DialogMessagePane.field_L + 1;
           wh.field_e = IndexedSpriteState.field_h;

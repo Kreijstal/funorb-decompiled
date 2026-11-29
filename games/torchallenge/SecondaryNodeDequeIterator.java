@@ -15,7 +15,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_e = null;
         field_c = null;
         if (param0 != 640) {
-          SecondaryNodeDequeIterator.a(-73);
+          SecondaryNodeDequeIterator.drawMenuBorder(-73);
         }
     }
 
@@ -43,7 +43,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         this.field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void drawMenuBorder(int param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = DualLinkNodeDeque.field_h[0].fullWidth;

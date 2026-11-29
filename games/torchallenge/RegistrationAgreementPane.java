@@ -54,7 +54,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (DualLinkNodeDeque.field_h == null) {
             RankingQuery.b((byte) 102);
           }
-          SecondaryNodeDequeIterator.a(52);
+          SecondaryNodeDequeIterator.drawMenuBorder(52);
         } else {
           param0 = 0;
         }
@@ -91,10 +91,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         DraggableWidgetContainer.field_N.bindAsRenderTarget();
         var10.drawTransparent(var2Lifetime2, var3Lifetime2);
         var10.drawFlippedHorizontal(var2Lifetime2 + var4Lifetime2 / 2 - 2, var3Lifetime2);
-        var7 = CachedArchiveSource.field_t[vj.field_c].fullHeight;
-        var6 = CachedArchiveSource.field_t[vj.field_c].fullWidth;
+        var7 = CachedArchiveSource.field_t[CommonInterfaceAssets.field_c].fullHeight;
+        var6 = CachedArchiveSource.field_t[CommonInterfaceAssets.field_c].fullWidth;
         var8 = null;
-        CachedArchiveSource.field_t[vj.field_c].drawTransparent(var2Lifetime2 + (-var6 + var4Lifetime2 / 2) / 2 + 2, (var5Lifetime2 - var7) / 2 + var3Lifetime2);
+        CachedArchiveSource.field_t[CommonInterfaceAssets.field_c].drawTransparent(var2Lifetime2 + (-var6 + var4Lifetime2 / 2) / 2 + 2, (var5Lifetime2 - var7) / 2 + var3Lifetime2);
         if (0 != param0 &&
           param0 != 2) {
           if (param0 == 1) {
@@ -105,14 +105,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             sf.a(DraggableWidgetContainer.field_N, InteractiveWidget.field_L, var3Lifetime3, var5Lifetime3, var2Lifetime3, var4Lifetime3, (byte) -55);
           }
         } else {
-          var3Lifetime3 = ValidatedTextField.field_eb[vj.field_c][1];
-          var2Lifetime3 = ValidatedTextField.field_eb[vj.field_c][0];
+          var3Lifetime3 = ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1];
+          var2Lifetime3 = ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][0];
           DraggableWidgetContainer.field_N.bindAsRenderTarget();
-          ie.field_f[vj.field_c][0].drawTransparent(var2Lifetime3, var3Lifetime3);
-          IterableNodeHashTable.field_h = new Sprite(ie.field_f[vj.field_c][1].fullWidth, ie.field_f[vj.field_c][1].fullHeight);
-          LoginAndClientSupport.field_a = new Sprite(ie.field_f[vj.field_c][1].fullWidth, ie.field_f[vj.field_c][1].fullHeight);
+          ie.field_f[CommonInterfaceAssets.field_c][0].drawTransparent(var2Lifetime3, var3Lifetime3);
+          IterableNodeHashTable.field_h = new Sprite(ie.field_f[CommonInterfaceAssets.field_c][1].fullWidth, ie.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
+          LoginAndClientSupport.field_a = new Sprite(ie.field_f[CommonInterfaceAssets.field_c][1].fullWidth, ie.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
           IterableNodeHashTable.field_h.bindAsRenderTarget();
-          ie.field_f[vj.field_c][1].drawBlendedTowardColor(0, 0, 0, 47211);
+          ie.field_f[CommonInterfaceAssets.field_c][1].drawBlendedTowardColor(0, 0, 0, 47211);
         }
         if (param0 == 0 ||
           2 == param0) {
@@ -221,7 +221,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < -60) {
-            stackIn_4_0 = vh.parseIntInRadix((byte) -128, true, 10, param0);
+            stackIn_4_0 = EmailAvailabilityResult.parseIntInRadix((byte) -128, true, 10, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = 109;
@@ -406,7 +406,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_Q = param0;
-          this.field_K = new InteractiveWidget(be.field_a, (WidgetEventListener) null);
+          this.field_K = new InteractiveWidget(MenuAndAccountSupport.field_a, (WidgetEventListener) null);
           this.field_K.field_q = (WidgetRenderer) ((Object) new cl());
           var7 = ni.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(109)}, 0, lc.field_m);
           var3 = 20;
