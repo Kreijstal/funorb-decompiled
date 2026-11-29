@@ -321,7 +321,7 @@ final class PowerUpPickup {
         var8 = -1;
         var9 = 1;
         while (var9 != 0) {
-          var8 = hi.a(100, 4, TooltipAndWidgetTheme.field_d);
+          var8 = ActorParticleTrail.nextBoundedRandomInt(100, 4, TooltipAndWidgetTheme.field_d);
           var9 = 0;
           if (var8 < 0) {
             var9 = 1;

@@ -28,7 +28,7 @@ final class BranchingArcEffect {
           RgbSprite[] var3 = (RgbSprite[]) null;
           BranchingArcEffect.setMembershipSlideshowSprites(38, (RgbSprite[]) null);
         }
-        return (double)hi.a(1000, param0 ^ 1769212224, this.field_r) / 1000.0;
+        return (double)ActorParticleTrail.nextBoundedRandomInt(1000, param0 ^ 1769212224, this.field_r) / 1000.0;
     }
 
     public static void clearArcEffectStatics(int param0) {
@@ -87,7 +87,7 @@ final class BranchingArcEffect {
           }
           var11 = (int)((double)param7 * ji.a(65535, param8)) + param1;
           var12 = param6 + (int)(DequeWidgetContainer.a(param8, 32768) * (double)param7);
-          var13 = hi.a((int)(2.0 * this.field_k), 4, this.field_r);
+          var13 = ActorParticleTrail.nextBoundedRandomInt((int)(2.0 * this.field_k), 4, this.field_r);
           var14 = 126 * param7 / this.field_c + 60;
           if (param2) {
             SoftwareRasterizer.addRadialGlow(var11 << 4, var12 << 4, param7 << 4, var14, this.field_q);

@@ -290,7 +290,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                   this.advanceGameScreenTransition(-8755);
                 }
                 if (!BoundedRandomAccessFile.a((byte) 97)) {
-                  th.field_a[CursorBackedSecondaryDeque.field_f].a(true, (byte) 98);
+                  th.field_a[CursorBackedSecondaryDeque.field_f].initializeMenuPageSelection(true, (byte) 98);
                 }
                 decompiledFrameRemainder0 = (var5 != 0);
               }
@@ -366,7 +366,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               StandardContentDialog.a(false, 2);
               ProxySocketConnector.a(3, (byte) -40);
               i.a(4, 0);
-              DialogMessagePane.a(false, 5);
+              DialogMessagePane.resendPendingProgressRequests(false, 5);
             }
             if (var2_int == 2) {
               MusicPatchPcmStream.e(11);
@@ -584,7 +584,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ha.clearStaticReferences((byte) 69);
           IndexedSpriteState.clearStaticReferences(0);
           SpriteAndRasterEffects.clearStaticReferences();
-          hi.resetStaticState(109);
+          ActorParticleTrail.resetStaticState(109);
           aa.clearStaticReferences(1);
           ee.resetStaticState(1);
           ii.clearStaticReferences(110);
@@ -689,7 +689,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NodeHashTableIterator.clearStaticReferences(967);
           SecondaryNodeDequeIterator.a(71);
           vb.resetStaticState(4);
-          bg.resetStaticState((byte) 102);
+          HighscoreSubmissionRequest.resetStaticState((byte) 102);
           sj.a(true);
           kc.a((byte) -1);
           ie.c(78);
@@ -1847,7 +1847,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           do {
             if (!(ph.field_a.length > var2_int)) {
               PowerUpPickup.field_u = ij.a("alienprobe", (byte) 77, kf.field_d, "");
-              bg.field_t = ij.a("aliendeathprobe", (byte) 73, kf.field_d, "");
+              HighscoreSubmissionRequest.field_t = ij.a("aliendeathprobe", (byte) 73, kf.field_d, "");
               LabeledWidgetContainer.field_S = ij.a("aliendeathglider", (byte) 113, kf.field_d, "");
               mj.field_w = this.copyHorizontallyFlippedFrames((byte) -105, LabeledWidgetContainer.field_S);
               ArchiveProvider.field_f = ij.a("aliendoomglider", (byte) 114, kf.field_d, "");
@@ -2104,8 +2104,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             s.field_a.prepareTrackSamples(0, ui.field_a, 0, PasswordValidator.field_q, SoundCache.field_c);
             ki.field_c = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Earth");
             s.field_a.prepareTrackSamples(0, ui.field_a, 0, ki.field_c, SoundCache.field_c);
-            hi.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Space");
-            s.field_a.prepareTrackSamples(0, ui.field_a, 0, hi.field_l, SoundCache.field_c);
+            ActorParticleTrail.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Space");
+            s.field_a.prepareTrackSamples(0, ui.field_a, 0, ActorParticleTrail.field_l, SoundCache.field_c);
             le.field_e = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Alien");
             s.field_a.prepareTrackSamples(0, ui.field_a, 0, le.field_e, SoundCache.field_c);
             BitPacketBuffer.field_l = MusicTrack.load(ArchiveSourceManager.field_a, "", "Dr_Phlogiston_Boss_Break");
@@ -2238,7 +2238,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[hi.a(var4, param0 + 11670, pd.field_c)] = 65793 * (hi.a(254, 4, pd.field_c) + 1);
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(var4, param0 + 11670, pd.field_c)] = 65793 * (ActorParticleTrail.nextBoundedRandomInt(254, 4, pd.field_c) + 1);
             var5++;
           } while (var6 == 0);
           do {
@@ -2257,7 +2257,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[hi.a(SoftwareRasterizer.field_l.length, ProxyAuthenticationRequiredException.bitwiseXor(param0, -11670), pd.field_c)] = hi.a(256, 4, pd.field_c) * 65793;
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, ProxyAuthenticationRequiredException.bitwiseXor(param0, -11670), pd.field_c)] = ActorParticleTrail.nextBoundedRandomInt(256, 4, pd.field_c) * 65793;
             var5++;
           } while (var6 == 0);
           do {
@@ -2265,7 +2265,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               var5 = 0;
               break;
             }
-            SoftwareRasterizer.field_l[hi.a(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = 131329 * hi.a(128, 4, pd.field_c);
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = 131329 * ActorParticleTrail.nextBoundedRandomInt(128, 4, pd.field_c);
             var5++;
           } while (var6 == 0);
           do {
@@ -2280,7 +2280,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               dupTemp$1.field_D = dupTemp$1.field_D + 800;
               break;
             }
-            SoftwareRasterizer.field_l[hi.a(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = hi.a(128, 4, pd.field_c) * 65794;
+            SoftwareRasterizer.field_l[ActorParticleTrail.nextBoundedRandomInt(SoftwareRasterizer.field_l.length, 4, pd.field_c)] = ActorParticleTrail.nextBoundedRandomInt(128, 4, pd.field_c) * 65794;
             var5++;
           } while (var6 == 0);
           if (param0 != -11666) {

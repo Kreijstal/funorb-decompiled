@@ -111,7 +111,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("ticketing_xunread", 0);
                 if (var2 != null) {
-                  hi.field_i = mj.a((byte) -100, var2);
+                  ActorParticleTrail.field_i = mj.a((byte) -100, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("ticketing_gotowebsite", 0);
                 if (var2 != null) {
@@ -1909,7 +1909,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("highscores", param0 - 7);
                 if (var2 != null) {
-                  bg.field_p = mj.a((byte) 68, var2);
+                  HighscoreSubmissionRequest.field_p = mj.a((byte) 68, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("rankings", 0);
                 if (null != var2) {
@@ -2707,7 +2707,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("fs_button_tryagain", 0);
                 if (var2 != null) {
-                  hi.field_h = mj.a((byte) 61, var2);
+                  ActorParticleTrail.field_h = mj.a((byte) 61, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("graphics_ui_fs_countdown", param0 - 7);
                 if (var2 != null) {

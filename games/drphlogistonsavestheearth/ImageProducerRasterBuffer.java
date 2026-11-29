@@ -144,7 +144,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     }
 
     final static void a(boolean param0, int param1, int param2, int param3, int param4) {
-        hi.field_g = param2;
+        ActorParticleTrail.field_g = param2;
         s.field_g = param1;
         if (param0) {
           ImageProducerRasterBuffer.a(false);

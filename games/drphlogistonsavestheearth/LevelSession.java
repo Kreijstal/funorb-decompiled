@@ -232,13 +232,13 @@ final class LevelSession {
           AccountRegistrationPanel.field_O.drawOpaque(0, 0);
           var3 = MouseWheelInput.field_f.field_d;
           if (sd.field_e == 2) {
-            this.b((byte) -51);
+            this.drawBackgroundStreaksAndImpacts((byte) -51);
           }
           var4 = (int)((double)(-var9 * (var3 - 640)) / var7);
           if (sd.field_e != 0) {
-            this.b((byte) 51, var4);
+            this.drawCloudSilhouetteAndLightning((byte) 51, var4);
           }
-          this.a((byte) 0, var4);
+          this.drawAdditiveBackgroundGlows((byte) 0, var4);
           MouseWheelInput.field_f.drawWithIndexedSkipRuns(var4, 0);
           var3 = 2 * WhirlpoolHasher.field_o.field_d;
           WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)((var3 - 640) * -var9) / var7), 0);
@@ -252,12 +252,12 @@ final class LevelSession {
           var3 = sg.field_e.field_d;
           var4 = (int)((double)((var3 - 640) * -var9) / var7);
           if (sd.field_e == 2) {
-            this.b((byte) -101);
+            this.drawBackgroundStreaksAndImpacts((byte) -101);
           }
           if (sd.field_e != 0) {
-            this.b((byte) -120, var4);
+            this.drawCloudSilhouetteAndLightning((byte) -120, var4);
           }
-          this.a((byte) 0, var4);
+          this.drawAdditiveBackgroundGlows((byte) 0, var4);
           sg.field_e.drawWithIndexedSkipRuns(var4, 0);
           var3 = WhirlpoolHasher.field_o.field_d * 2;
           WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)(-var9 * (-640 + var3)) / var7), 0);
@@ -288,9 +288,9 @@ final class LevelSession {
         var3 = uk.field_h.field_d;
         var4 = (int)((double)((var3 - 640) * -var9) / var7);
         if (sd.field_e != 0) {
-          this.b((byte) -105, var4);
+          this.drawCloudSilhouetteAndLightning((byte) -105, var4);
         }
-        this.a((byte) 0, var4);
+        this.drawAdditiveBackgroundGlows((byte) 0, var4);
         uk.field_h.drawWithIndexedSkipRuns(var4, 0);
         var3 = 2 * WhirlpoolHasher.field_o.field_d;
         WhirlpoolHasher.field_o.drawWithIndexedSkipRuns((int)((double)((var3 - 640) * -var9) / var7), 0);
@@ -343,7 +343,7 @@ final class LevelSession {
         }
     }
 
-    final void d(byte param0) {
+    final void returnToMenuWithRunResults(byte param0) {
         int var2;
         int var3;
         int stackIn_3_0 = 0;
@@ -373,7 +373,7 @@ final class LevelSession {
         if (param0 <= 35) {
           this.integratePlayerMovement(-104);
         }
-        if (this.C(31578)) {
+        if (this.requiresLoginForRunResults(31578)) {
           r.field_d = 5;
         }
         if (!oh.a(0)) {
@@ -509,7 +509,7 @@ final class LevelSession {
         fc.field_a = 0;
         this.field_b = 0;
         bc.field_f = 0;
-        bg.field_k = 0;
+        HighscoreSubmissionRequest.field_k = 0;
         this.field_U = false;
         MatchingFieldValidator.field_u = 0;
         this.field_J = 0;
@@ -558,7 +558,7 @@ final class LevelSession {
           }
           var6_int = this.findOrResetImpactEffectSlot((byte) 105);
           var7 = new LevelImpactEffect(param3.field_w, param0, param1, param2);
-          if (param3.h(-83)) {
+          if (param3.isBossActor(-83)) {
             IndexedSpriteState.field_e = var7;
           }
           this.field_B[var6_int] = var7;
@@ -599,7 +599,7 @@ final class LevelSession {
         }
     }
 
-    private final void b(LevelActor param0, int param1) {
+    private final void recordDefeatedActor(LevelActor param0, int param1) {
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
@@ -679,7 +679,7 @@ final class LevelSession {
           return;
         }
         this.field_w = this.field_w - 1;
-        this.a(255, 0);
+        this.setPlayerShieldStrength(255, 0);
         IntrusiveNode.a(this.field_M, param0 ^ -6799);
         if (this.levelNumber >= 0) {
           fc.field_a = fc.field_a | 1 << this.levelNumber;
@@ -739,7 +739,7 @@ final class LevelSession {
             ByteArrayPoolSupport.a(param0 + 6110, false, dm.field_x);
             this.field_eb = true;
             th.a(-27610, 64, var2, nl.field_r[9]);
-            this.o(param0 ^ -6049);
+            this.checkLevelPerformanceAchievements(param0 ^ -6049);
             break;
           }
           this.field_s = this.field_J;
@@ -753,7 +753,7 @@ final class LevelSession {
         return;
     }
 
-    private final void g(int param0) {
+    private final void drawLevelHud(int param0) {
         int stackIn_11_0 = 0;
         int stackIn_24_1 = 0;
         IndexedSprite stackIn_26_0 = null;
@@ -913,7 +913,7 @@ final class LevelSession {
         return;
     }
 
-    private final void i(int param0) {
+    private final void updateBackgroundGlowTexture(int param0) {
         if (sd.field_e != 2) {
           return;
         }
@@ -926,7 +926,7 @@ final class LevelSession {
         bc.field_d = ValidationStatusIcon.a(bc.field_d, 65280, (-8096 + this.field_J) / 20, FullscreenFocusCanvas.field_f, 16711680, true);
     }
 
-    private final void p(int param0) {
+    private final void drawPlayerProjectilesAndArc(int param0) {
         int var2_int;
         BranchingArcEffect var2;
         int var3;
@@ -961,7 +961,7 @@ final class LevelSession {
         return;
     }
 
-    private final void B(int param0) {
+    private final void drawPlayerShipAndEffects(int param0) {
         int stackIn_16_0;
         int stackIn_16_1;
         int stackIn_16_2;
@@ -1128,15 +1128,15 @@ final class LevelSession {
               }
               if ((decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
-                this.a(this.field_gb + 64, 0);
+                this.setPlayerShieldStrength(this.field_gb + 64, 0);
                 decompiledFrameRemainder2 = false;
               }
               if (decompiledFrameRemainder2) {
                 this.field_A = this.field_A + 1;
               }
-              this.a(this.field_gb, 0);
+              this.setPlayerShieldStrength(this.field_gb, 0);
               this.field_d[var2] = null;
-              bg.field_k = bg.field_k | 1 << this.levelNumber;
+              HighscoreSubmissionRequest.field_k = HighscoreSubmissionRequest.field_k | 1 << this.levelNumber;
               DisplayNameSelectionPanel.a(nl.field_r[70], ConfirmedEmailAvailabilityValidator.a(118, (int)this.field_N), -1321705304);
             }
             var2++;
@@ -1172,7 +1172,7 @@ final class LevelSession {
           System.gc();
         }
         if (~ab.field_b != ~this.levelNumber) {
-          this.c((byte) 111);
+          this.initializeBackgroundGlowPositions((byte) 111);
         }
         if (null != this.field_I.beginForward(-11151)) {
           fieldTemp$0 = this.field_bb + 1;
@@ -1208,29 +1208,29 @@ final class LevelSession {
             break;
           }
           this.integratePlayerMovement(-8499);
-          this.i((byte) -1);
-          this.A(1052688);
+          this.advanceTutorialHints((byte) -1);
+          this.advanceBackgroundStreaksAndImpacts(1052688);
           this.updateRainAndLightning(0);
           if (BufferedSocket.field_a > 0) {
             this.processPlayerControls(215);
             this.spawnScheduledLevelActors(114);
-            this.a(true);
+            this.advanceProjectilesAndQueuedBursts(true);
             this.advancePowerUpPickups(19);
             this.advanceImpactEffects(0);
-            this.i(215);
+            this.updateBackgroundGlowTexture(215);
             this.updateActorsAndRemoveExpired(0);
             this.collectOverlappingPowerUps(114);
             if (ValidationStatusIcon.field_J == 0) {
-              this.c(-6718);
+              this.resolveActorTerrainAndPickupCollisions(-6718);
               this.resolveProjectileActorCollisions(true);
               if (!this.field_eb) {
                 this.resolvePlayerActorCollisions((byte) 123);
               }
             }
-            this.F(-125);
+            this.advanceRunEndingSequence(-125);
             this.field_fb = this.field_fb - 1;
             if (this.field_fb > 0) {
-              this.queueImpactEffect(11, (int)this.field_D + hi.a(MusicPatchEnvelope.field_e, 4, this.field_l), -1, (int)this.field_N + hi.a(MusicPatchPcmStream.field_l, 4, this.field_l), 27396);
+              this.queueImpactEffect(11, (int)this.field_D + ActorParticleTrail.nextBoundedRandomInt(MusicPatchEnvelope.field_e, 4, this.field_l), -1, (int)this.field_N + ActorParticleTrail.nextBoundedRandomInt(MusicPatchPcmStream.field_l, 4, this.field_l), 27396);
             }
             this.field_Z = this.field_Z - 1;
             if (this.canContinueLevelScroll(115)) {
@@ -1270,7 +1270,7 @@ final class LevelSession {
                     continue;
                   }
                 } else {
-                  this.H(1);
+                  this.advanceLevelCompletion(1);
                 }
                 break;
               }
@@ -1286,7 +1286,7 @@ final class LevelSession {
               if (this.field_J % 298 != 0) {
                 return;
               }
-              var2_intLifetime1 = hi.a(9, 4, this.field_l) + 19;
+              var2_intLifetime1 = ActorParticleTrail.nextBoundedRandomInt(9, 4, this.field_l) + 19;
               if (var2_intLifetime1 >= 21) {
                 var2_intLifetime1 += 2;
               }
@@ -1363,18 +1363,18 @@ final class LevelSession {
               if (!WeightedCacheEntry.field_v[var3.field_Q]) {
                 stackIn_18_0 = (!var3.field_s) ? 16 : 1;
                 var5 = stackIn_18_0;
-                this.a(-var5 + this.field_gb, 0);
+                this.setPlayerShieldStrength(-var5 + this.field_gb, 0);
               } else {
-                this.a(this.field_gb - 8, 0);
+                this.setPlayerShieldStrength(this.field_gb - 8, 0);
               }
             } else {
               var4 = 1;
-              this.a(-100 + this.field_gb, 0);
+              this.setPlayerShieldStrength(-100 + this.field_gb, 0);
             }
             if (var4 == 0) {
               this.resolvePlayerActorContact(var3, -128);
             } else {
-              this.b(var3, 122);
+              this.recordDefeatedActor(var3, 122);
               this.addDifficultyScaledScore((byte) -82, WeightedCacheEntry.field_x[var3.field_Q]);
               if (var3.a(false)) {
               }
@@ -1383,8 +1383,8 @@ final class LevelSession {
                 this.field_n[var2].detachActorAudio(7769);
                 this.field_n[var2] = null;
               }
-              if (var3.h(40)) {
-                this.a(var3, 0);
+              if (var3.isBossActor(40)) {
+                this.startBossDestructionSequence(var3, 0);
               }
             }
           }
@@ -1394,7 +1394,7 @@ final class LevelSession {
         return;
     }
 
-    private final void o(int param0) {
+    private final void checkLevelPerformanceAchievements(int param0) {
         int var2;
         if ((BitPacketBuffer.field_m >> this.levelNumber & 1) == 0 &&
           this.field_w > 0) {
@@ -1413,7 +1413,7 @@ final class LevelSession {
           this.unlockAchievement(7, 248, (byte) -125);
         }
         if ((bc.field_f >> this.levelNumber & 1) != 0 &&
-          0 == (1 & bg.field_k >> this.levelNumber) &&
+          0 == (1 & HighscoreSubmissionRequest.field_k >> this.levelNumber) &&
           this.field_w > 0) {
           this.unlockAchievement(8, 247, (byte) -90);
         }
@@ -1460,7 +1460,7 @@ final class LevelSession {
         return var2;
     }
 
-    final bg buildRunScoreSubmission(byte param0) {
+    final HighscoreSubmissionRequest buildRunScoreSubmission(byte param0) {
         if (0 < this.field_H &&
           !this.field_W) {
           return UiWidget.a(true, this.field_f, this.field_x, 3, this.field_i, 65514, this.field_g, new int[]{this.field_H}, 21);
@@ -1468,10 +1468,10 @@ final class LevelSession {
         if (param0 == -68) {
           return null;
         }
-        return (bg) null;
+        return (HighscoreSubmissionRequest) null;
     }
 
-    private final void b(byte param0, int param1) {
+    private final void drawCloudSilhouetteAndLightning(byte param0, int param1) {
         FullscreenFocusCanvas.field_e.drawSilhouette(0, 0, 1907987);
         int var3 = -87 / ((-57 - param0) / 40);
         if (RadialSelectorWidget.field_M >= 0) {
@@ -1479,9 +1479,9 @@ final class LevelSession {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void setPlayerShieldStrength(int param0, int param1) {
         if (param1 != 0) {
-          this.A(-84);
+          this.advanceBackgroundStreaksAndImpacts(-84);
         }
         if (this.field_fb < 0) {
           if (this.levelNumber >= 0 &&
@@ -1504,7 +1504,7 @@ final class LevelSession {
         }
     }
 
-    private final void F(int param0) {
+    private final void advanceRunEndingSequence(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -1537,7 +1537,7 @@ final class LevelSession {
               var3 = 0;
             }
             while (var3 < this.field_k.length) {
-              this.field_k[var3].advanceAndEmitTrailParticle((int)this.field_D + hi.a(MusicPatchEnvelope.field_e, 4, this.field_l), var2 / 4, 1049600, -104, 1, (int)this.field_N + hi.a(MusicPatchPcmStream.field_l, 4, this.field_l));
+              this.field_k[var3].advanceAndEmitTrailParticle((int)this.field_D + ActorParticleTrail.nextBoundedRandomInt(MusicPatchEnvelope.field_e, 4, this.field_l), var2 / 4, 1049600, -104, 1, (int)this.field_N + ActorParticleTrail.nextBoundedRandomInt(MusicPatchPcmStream.field_l, 4, this.field_l));
               var3++;
               if (var4 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -1547,17 +1547,17 @@ final class LevelSession {
             if ((decompiledFrameCompleted0) &&
               (var4 != 0)) {
               this.resetLevelSession(87);
-              this.d((byte) 76);
+              this.returnToMenuWithRunResults((byte) 76);
             }
           } else {
             this.resetLevelSession(87);
-            this.d((byte) 76);
+            this.returnToMenuWithRunResults((byte) 76);
           }
         }
 
     }
 
-    private final void c(boolean param0) {
+    private final void drawGetReadyOverlay(boolean param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -1839,11 +1839,11 @@ final class LevelSession {
             if (0 == (this.field_J & 15)) {
               if (ParticleTrail.field_f[90]) {
                 this.field_W = true;
-                this.spawnPowerUpPickup(119, (double)hi.a(430, 4, this.field_l), 640.0, false, false);
+                this.spawnPowerUpPickup(119, (double)ActorParticleTrail.nextBoundedRandomInt(430, 4, this.field_l), 640.0, false, false);
               }
               if (ParticleTrail.field_f[89]) {
                 this.field_W = true;
-                this.spawnLevelActor(hi.a(430, 4, this.field_l), false, hi.a(77, 4, this.field_l), 640, 0, true);
+                this.spawnLevelActor(ActorParticleTrail.nextBoundedRandomInt(430, 4, this.field_l), false, ActorParticleTrail.nextBoundedRandomInt(77, 4, this.field_l), 640, 0, true);
               }
               if (ParticleTrail.field_f[80] &&
                 ParticleTrail.field_f[86]) {
@@ -2167,74 +2167,74 @@ final class LevelSession {
             if (ParticleTrail.field_f[87]) {
               this.field_ab = true;
               this.field_W = true;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[2]) {
               this.field_ab = true;
               this.levelNumber = 0;
               this.field_W = true;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[3]) {
               this.field_W = true;
               this.levelNumber = 1;
               this.field_ab = true;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[4]) {
               this.field_ab = true;
               this.field_W = true;
               this.levelNumber = 2;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[5]) {
               this.levelNumber = 3;
               this.field_ab = true;
               this.field_W = true;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[6]) {
               this.field_ab = true;
               this.levelNumber = 4;
               this.field_W = true;
-              this.H(param0 ^ 214);
+              this.advanceLevelCompletion(param0 ^ 214);
             }
             if (ParticleTrail.field_f[7]) {
               this.field_ab = true;
               this.field_W = true;
               this.levelNumber = 5;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
             if (ParticleTrail.field_f[8]) {
               this.field_ab = true;
               this.levelNumber = 6;
               this.field_W = true;
-              this.H(param0 ^ 214);
+              this.advanceLevelCompletion(param0 ^ 214);
             }
             if (ParticleTrail.field_f[9]) {
               this.field_W = true;
               this.levelNumber = 7;
               this.field_ab = true;
-              this.H(1);
+              this.advanceLevelCompletion(1);
             }
           }
         }
 
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void queueBackgroundImpactEffect(int param0, int param1, int param2) {
         int var5 = 97 % ((50 - param1) / 52);
         int var4 = this.findFreeBackgroundEffectSlot(1280);
         this.field_hb[var4] = new LevelImpactEffect(13, param2, param0, -1);
     }
 
-    private final void i(byte param0) {
+    private final void advanceTutorialHints(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != -1) {
-          this.v(-22);
+          this.drawRainOverlay(-22);
         }
         if (this.levelNumber == 0 ||
           this.levelNumber == 3) {
@@ -2295,7 +2295,7 @@ final class LevelSession {
 
     }
 
-    private final void a(boolean param0) {
+    private final void advanceProjectilesAndQueuedBursts(boolean param0) {
         int stackIn_17_0 = 0;
         int stackIn_21_0 = 0;
         Object stackIn_57_0 = null;
@@ -2400,7 +2400,7 @@ final class LevelSession {
             } else {
               var4Lifetime1 = 65793 * (this.field_u >> 4);
             }
-            this.field_h[var3].advanceAndEmitTrailParticle((int)(this.field_D + (double)hi.a((int)(1.5 * (double)MusicPatchEnvelope.field_e), 4, this.field_l) - (double)(MusicPatchEnvelope.field_e / 3)), 15, var4Lifetime1, -5, 1, (int)(this.field_N + (double)hi.a((int)((double)MusicPatchPcmStream.field_l * 1.5), 4, this.field_l) - (double)(MusicPatchPcmStream.field_l / 3)));
+            this.field_h[var3].advanceAndEmitTrailParticle((int)(this.field_D + (double)ActorParticleTrail.nextBoundedRandomInt((int)(1.5 * (double)MusicPatchEnvelope.field_e), 4, this.field_l) - (double)(MusicPatchEnvelope.field_e / 3)), 15, var4Lifetime1, -5, 1, (int)(this.field_N + (double)ActorParticleTrail.nextBoundedRandomInt((int)((double)MusicPatchPcmStream.field_l * 1.5), 4, this.field_l) - (double)(MusicPatchPcmStream.field_l / 3)));
             var3++;
             continue;
           }
@@ -2417,7 +2417,7 @@ final class LevelSession {
         do {
           if (this.field_m[var2] == null) {
             if (param0 != 119) {
-              this.i((byte) -102);
+              this.advanceTutorialHints((byte) -102);
             }
             break;
           }
@@ -2426,7 +2426,7 @@ final class LevelSession {
         return var2;
     }
 
-    private final void c(byte param0) {
+    private final void initializeBackgroundGlowPositions(byte param0) {
         Object var2;
         int var3;
         int var4;
@@ -2453,7 +2453,7 @@ final class LevelSession {
         var3 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (var3 >= 20))) {
-          al.field_g[var3] = hi.a(640, 4, this.field_l);
+          al.field_g[var3] = ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l);
           stackOut_14_0 = ((IndexedSprite) (var2)).isOpaqueAt(0, 0, al.field_g[var3], 305);
           stackIn_20_0 = stackOut_14_0 ? 1 : 0;
           stackIn_15_0 = stackOut_14_0;
@@ -2476,19 +2476,19 @@ final class LevelSession {
         return;
     }
 
-    private final void c(byte param0, int param1) {
+    private final void addPendingBonusPoints(byte param0, int param1) {
         if (0 < param1) {
           this.field_R = this.field_R + param1;
         }
         if (param0 != -61) {
-          this.a(-77, -76);
+          this.setPlayerShieldStrength(-77, -76);
         }
     }
 
-    final void a(int param0, LevelProjectile param1) {
+    final void queueEnemyProjectile(int param0, LevelProjectile param1) {
         try {
           if (param0 != 24) {
-            this.c(69);
+            this.resolveActorTerrainAndPickupCollisions(69);
           }
           this.field_v[this.findFreeEnemyProjectileSlot((byte) -111)] = param1;
         } catch (RuntimeException runtimeException) {
@@ -2496,7 +2496,7 @@ final class LevelSession {
         }
     }
 
-    private final void H(int param0) {
+    private final void advanceLevelCompletion(int param0) {
         int var2 = 0;
         int var3 = 0;
         nl var4 = null;
@@ -2548,12 +2548,12 @@ final class LevelSession {
             this.field_R == 0) {
             ValidationStatusIcon.field_J = ValidationStatusIcon.field_J + 1;
           }
-          this.o(param0 + 122);
+          this.checkLevelPerformanceAchievements(param0 + 122);
         }
 
     }
 
-    private final void u(int param0) {
+    private final void drawLevelEndOverlay(int param0) {
         int var2;
         int var3;
         String var4;
@@ -2629,7 +2629,7 @@ final class LevelSession {
         }
     }
 
-    private final void v(int param0) {
+    private final void drawRainOverlay(int param0) {
         int var2 = 0;
         int var3 = 0;
         boolean decompiledFrameCompleted0 = true;
@@ -2714,7 +2714,7 @@ final class LevelSession {
         }
     }
 
-    private final void c(int param0) {
+    private final void resolveActorTerrainAndPickupCollisions(int param0) {
         int stackIn_5_0 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -2932,7 +2932,7 @@ final class LevelSession {
         }
         if ((decompiledFrameRemainder6) &&
           (decompiledFrameRemainder5)) {
-          var9 = (double)(hi.a(this.field_S * 4, 4, this.field_l) - this.field_S * 2);
+          var9 = (double)(ActorParticleTrail.nextBoundedRandomInt(this.field_S * 4, 4, this.field_l) - this.field_S * 2);
           var7 = 10.0;
           decompiledFrameRemainder6 = (var38 != 0);
         }
@@ -3062,7 +3062,7 @@ final class LevelSession {
                       !var41.a(false) &&
                       !var41.field_s &&
                       !WeightedCacheEntry.field_v[var39.field_Q] && (0 == var20 ||
-                      var41.h(63))) {
+                      var41.isBossActor(63))) {
                       var24 = AlphaWidgetContainer.a(true, -var41.field_o - (double)var41.field_I - (double)var20 + (double)var18, -var41.field_N - (double)var41.field_t + (double)var19);
                       stackIn_99_0 = var24;
                       if (var41.field_Q == 36) {
@@ -3108,7 +3108,7 @@ final class LevelSession {
                   var32_ref_gf.field_l = this.field_J;
                   this.field_m[this.findFreePlayerProjectileSlot((byte) 119)] = var32_ref_gf;
                   if (var42.applyDamageAndCheckDestruction(var32_ref_gf.field_t, 10)) {
-                    this.b(var42, 57);
+                    this.recordDefeatedActor(var42, 57);
                     this.addDifficultyScaledScore((byte) -63, WeightedCacheEntry.field_x[var40.field_Q]);
                     if (!var42.a(false) &&
                       RichTextWidget.field_I[var40.field_Q] != 0) {
@@ -3116,10 +3116,10 @@ final class LevelSession {
                     }
                     if (0 == this.field_o ||
                       !(RichTextWidget.field_I[var40.field_Q] >= 0)) {
-                      this.field_o = 5 + hi.a(10, 4, this.field_l);
+                      this.field_o = 5 + ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l);
                       var34 = Math.abs(RichTextWidget.field_I[var40.field_Q]);
                       while (var34 > 0) {
-                        this.spawnPowerUpPickup(121, var42.field_N + (double)hi.a(var42.field_O / 2, 4, this.field_l), var42.field_o + (double)hi.a(var42.field_m, 4, this.field_l), false, cj.field_c[var40.field_Q]);
+                        this.spawnPowerUpPickup(121, var42.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_O / 2, 4, this.field_l), var42.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var42.field_m, 4, this.field_l), false, cj.field_c[var40.field_Q]);
                         var34--;
                       }
                     }
@@ -3128,8 +3128,8 @@ final class LevelSession {
                       this.field_n[var23].detachActorAudio(7769);
                       this.field_n[var23] = null;
                     }
-                    if (var42.h(-120)) {
-                      this.a(var42, 0);
+                    if (var42.isBossActor(-120)) {
+                      this.startBossDestructionSequence(var42, 0);
                     }
                   }
                 }
@@ -3283,7 +3283,7 @@ final class LevelSession {
         if (!param5) {
           this.field_d = (PowerUpPickup[]) null;
         }
-        if (var8.h(49)) {
+        if (var8.isBossActor(49)) {
           ByteArrayPoolSupport.a(-1, true, BitPacketBuffer.field_l);
           this.field_U = true;
         }
@@ -3314,7 +3314,7 @@ final class LevelSession {
         return var8;
     }
 
-    private final void A(int param0) {
+    private final void advanceBackgroundStreaksAndImpacts(int param0) {
         int stackIn_8_0 = 0;
         int stackIn_24_0 = 0;
         int var2 = 0;
@@ -3345,10 +3345,10 @@ final class LevelSession {
               stackIn_8_0 = compareDoublesNaNResultNegative(ResourceArchive.field_f[var2], 305.0);
               if (stackIn_8_0 > 0) {
                 RadialSelectorWidget.field_M = 256;
-                this.a((int)ResourceArchive.field_f[var2], -84, (int)IterableNodeHashTable.field_f[var2]);
-                IterableNodeHashTable.field_f[var2] = (double)(hi.a(640, 4, this.field_l) - 100);
-                ResourceArchive.field_f[var2] = (double)(-hi.a(1720, 4, this.field_l));
-                if (hi.a(5, 4, this.field_l) >= 4) {
+                this.queueBackgroundImpactEffect((int)ResourceArchive.field_f[var2], -84, (int)IterableNodeHashTable.field_f[var2]);
+                IterableNodeHashTable.field_f[var2] = (double)(ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l) - 100);
+                ResourceArchive.field_f[var2] = (double)(-ActorParticleTrail.nextBoundedRandomInt(1720, 4, this.field_l));
+                if (ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_l) >= 4) {
                   BitPacketBuffer.field_n[var2] = 2102528;
                 } else {
                   BitPacketBuffer.field_n[var2] = 1052688;
@@ -3385,7 +3385,7 @@ final class LevelSession {
         return;
     }
 
-    private final void a(LevelActor param0, int param1) {
+    private final void startBossDestructionSequence(LevelActor param0, int param1) {
         boolean stackIn_17_1 = false;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -3405,7 +3405,7 @@ final class LevelSession {
               this.field_U = false;
               break;
             }
-            ParticleTrail.field_j[var3_int] = new LevelImpactEffect(hi.a(6, param1 + 4, this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, 4, this.field_l), -1);
+            ParticleTrail.field_j[var3_int] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, param1 + 4, this.field_l), lc.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, 4, this.field_l), -1);
             var3_int++;
           } while (var4 == 0);
           var3_int = param1;
@@ -3413,7 +3413,7 @@ final class LevelSession {
           while (!(decompiledNaturalLoopExit0 = (this.field_n.length <= var3_int))) {
             if (var4 == 0) {
               if (null != this.field_n[var3_int]) {
-                this.field_U = this.field_U | this.field_n[var3_int].h(param1 ^ 80);
+                this.field_U = this.field_U | this.field_n[var3_int].isBossActor(param1 ^ 80);
               }
               var3_int++;
               continue;
@@ -3425,7 +3425,7 @@ final class LevelSession {
             this.field_ab = stackIn_17_1;
           }
           if (this.field_ab) {
-            this.H(1);
+            this.advanceLevelCompletion(1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3454,19 +3454,19 @@ final class LevelSession {
         this.drawEnemyProjectiles((byte) 97);
         this.drawLevelActors(-1601);
         this.drawPowerUpPickups((byte) -125);
-        this.p(-3);
-        this.B(-5651);
+        this.drawPlayerProjectilesAndArc(-3);
+        this.drawPlayerShipAndEffects(-5651);
         this.drawActiveImpactEffects(-64);
-        this.v(-122);
+        this.drawRainOverlay(-122);
         if (BufferedSocket.field_a <= 0) {
-          this.c(true);
+          this.drawGetReadyOverlay(true);
         }
-        this.u(7);
+        this.drawLevelEndOverlay(7);
         this.drawAchievementNotification((byte) 123);
-        this.t(1);
-        this.g(param0 ^ -4619);
+        this.drawInLevelTutorialHints(1);
+        this.drawLevelHud(param0 ^ -4619);
         if (param0 != 6212) {
-          this.i(-74);
+          this.updateBackgroundGlowTexture(-74);
         }
         if (this.field_W) {
           cb.field_b.drawCentredAlpha("Cheating!", 270, 465, 16777215, -1, (int)(ji.a(65535, (double)this.field_J / 50.0) * 128.0 + 128.0));
@@ -3510,15 +3510,15 @@ final class LevelSession {
         }
         boolean decompiledFrameRemainder0 = true;
         if (stackIn_7_0 == stackIn_7_1 &&
-          hi.a(100, 4, this.field_l) < 1) {
+          ActorParticleTrail.nextBoundedRandomInt(100, 4, this.field_l) < 1) {
           RadialSelectorWidget.field_M = 255;
           DrPhlogistonSavesTheEarth.field_K = 255;
           var2 = 0;
           var3 = 0;
           scanLoop1: while (true) {
-            PowerUpPickup.field_a = hi.a(640, 4, this.field_l);
+            PowerUpPickup.field_a = ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l);
             var3++;
-            StatefulWidgetStyle.field_y = hi.a(75, param0 + 4, this.field_l);
+            StatefulWidgetStyle.field_y = ActorParticleTrail.nextBoundedRandomInt(75, param0 + 4, this.field_l);
             var2 = var2 != 0 | FullscreenFocusCanvas.field_e.isOpaqueAtScreenPosition(0, 0, PowerUpPickup.field_a, StatefulWidgetStyle.field_y) ? 1 : 0;
             do {
               if (var3 < 100 &&
@@ -3623,7 +3623,7 @@ final class LevelSession {
                       var6_int = var12.field_t;
                     }
                     if (var4.applyDamageAndCheckDestruction(var6_int, 10)) {
-                      this.b(var4, 64);
+                      this.recordDefeatedActor(var4, 64);
                       this.addDifficultyScaledScore((byte) -126, WeightedCacheEntry.field_x[var4.field_Q]);
                       if (!var4.a(false) &&
                         0 != RichTextWidget.field_I[var4.field_Q]) {
@@ -3631,10 +3631,10 @@ final class LevelSession {
                       }
                       if (this.field_o == 0 ||
                         !(RichTextWidget.field_I[var4.field_Q] >= 0)) {
-                        this.field_o = hi.a(10, 4, this.field_l) + 5;
+                        this.field_o = ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l) + 5;
                         var8 = Math.abs(RichTextWidget.field_I[var4.field_Q]);
                         while (var8 > 0) {
-                          this.spawnPowerUpPickup(123, var4.field_N + (double)hi.a(var4.field_O / 2, 4, this.field_l), var4.field_o + (double)hi.a(var4.field_m, 4, this.field_l), false, cj.field_c[var4.field_Q]);
+                          this.spawnPowerUpPickup(123, var4.field_N + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_O / 2, 4, this.field_l), var4.field_o + (double)ActorParticleTrail.nextBoundedRandomInt(var4.field_m, 4, this.field_l), false, cj.field_c[var4.field_Q]);
                           var8--;
                         }
                       }
@@ -3643,8 +3643,8 @@ final class LevelSession {
                         this.field_n[var5].detachActorAudio(7769);
                         this.field_n[var5] = null;
                       }
-                      if (var4.h(-65)) {
-                        this.a(var4, 0);
+                      if (var4.isBossActor(-65)) {
+                        this.startBossDestructionSequence(var4, 0);
                       }
                       stackIn_39_0 = var4;
                       stackIn_40_1 = !(param0);
@@ -3688,7 +3688,7 @@ final class LevelSession {
               }
               if (stackIn_124_0 != null &&
                 ne.a(var13.field_g, (int)var13.field_i, (int)var13.field_m, le.field_c, (int)this.field_N, (int)this.field_D)) {
-                this.a(this.field_gb - var13.field_t, 0);
+                this.setPlayerShieldStrength(this.field_gb - var13.field_t, 0);
                 this.queueImpactEffect(GameMenuPage.field_h[var11.field_I], (int)var13.field_m, LevelProjectile.field_k[var11.field_I], (int)var13.field_i, 27396);
                 if (!uf.field_f[var11.field_I]) {
                   this.field_v[var2] = null;
@@ -3803,7 +3803,7 @@ final class LevelSession {
         return;
     }
 
-    private final void a(byte param0, int param1) {
+    private final void drawAdditiveBackgroundGlows(byte param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -3823,7 +3823,7 @@ final class LevelSession {
           }
         }
         if (param0 != 0) {
-          this.a(-86, -83);
+          this.setPlayerShieldStrength(-86, -83);
         }
         return;
     }
@@ -3846,7 +3846,7 @@ final class LevelSession {
                 if (IndexedSpriteState.field_e.field_j) {
                   ParticleTrail.field_j[var2] = null;
                 }
-                ParticleTrail.field_j[var2] = new LevelImpactEffect(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+                ParticleTrail.field_j[var2] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
               }
               var2++;
               return;
@@ -3880,7 +3880,7 @@ final class LevelSession {
             if (IndexedSpriteState.field_e.field_j) {
               ParticleTrail.field_j[var2Lifetime1] = null;
             } else {
-              ParticleTrail.field_j[var2Lifetime1] = new LevelImpactEffect(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
+              ParticleTrail.field_j[var2Lifetime1] = new LevelImpactEffect(ActorParticleTrail.nextBoundedRandomInt(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_h, 4, this.field_l), ti.field_a + ActorParticleTrail.nextBoundedRandomInt(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
             }
           }
           var2Lifetime1++;
@@ -4003,7 +4003,7 @@ final class LevelSession {
               var4 = var3.field_Q;
               if (WeightedCacheEntry.field_x[var4] < 0) {
                 if (0 < var3.field_H) {
-                  this.c((byte) -61, -WeightedCacheEntry.field_x[var4]);
+                  this.addPendingBonusPoints((byte) -61, -WeightedCacheEntry.field_x[var4]);
                   this.field_T = this.field_T + 1;
                 }
                 this.field_X = this.field_X + 1;
@@ -4081,10 +4081,10 @@ final class LevelSession {
         }
     }
 
-    final boolean C(int param0) {
+    final boolean requiresLoginForRunResults(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 31578) {
-          this.b((byte) 45, -85);
+          this.drawCloudSilhouetteAndLightning((byte) 45, -85);
         }
         boolean decompiledFrameRemainder0 = true;
         if (oh.a(param0 ^ 31578) && (0 != ej.field_h ||
@@ -4099,13 +4099,13 @@ final class LevelSession {
         return stackIn_9_0;
     }
 
-    private final void t(int param0) {
+    private final void drawInLevelTutorialHints(int param0) {
         int var2;
         int stackIn_5_0 = 0;
         if (ue.field_b != 0) {
           return;
         }
-        this.i((byte) -1);
+        this.advanceTutorialHints((byte) -1);
         if (we.field_f >= 96) {
           stackIn_5_0 = 96;
         } else {
@@ -4140,10 +4140,10 @@ final class LevelSession {
           return;
         }
         int var4 = 1 << param0;
-        if ((var4 & hi.field_j) != 0) {
+        if ((var4 & ActorParticleTrail.field_j) != 0) {
           return;
         }
-        hi.field_j = hi.field_j | var4;
+        ActorParticleTrail.field_j = ActorParticleTrail.field_j | var4;
         ej.field_h = ej.field_h | var4;
         this.field_I.addLast(new fj(param0), 255);
         if (!this.field_W) {
@@ -4151,7 +4151,7 @@ final class LevelSession {
         }
     }
 
-    private final void b(byte param0) {
+    private final void drawBackgroundStreaksAndImpacts(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -4255,13 +4255,13 @@ final class LevelSession {
             var2 = 0;
             break;
           }
-          i.field_c[var2] = hi.a(430, 4, this.field_l);
+          i.field_c[var2] = ActorParticleTrail.nextBoundedRandomInt(430, 4, this.field_l);
           var2++;
         } while (var4 == 0);
         scanLoop1: while (true) {
           if (var2 < 2) {
-            IterableNodeHashTable.field_f[var2] = (double)(hi.a(640, 4, this.field_l) - 100);
-            ResourceArchive.field_f[var2] = (double)(-hi.a(1720, 4, this.field_l));
+            IterableNodeHashTable.field_f[var2] = (double)(ActorParticleTrail.nextBoundedRandomInt(640, 4, this.field_l) - 100);
+            ResourceArchive.field_f[var2] = (double)(-ActorParticleTrail.nextBoundedRandomInt(1720, 4, this.field_l));
             stackIn_16_0 = 0;
             if (var4 != 0) {
               break scanLoop1;
@@ -4273,7 +4273,7 @@ final class LevelSession {
                 var3++;
                 continue;
               }
-              if (hi.a(5, 4, this.field_l) >= 4) {
+              if (ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_l) >= 4) {
                 BitPacketBuffer.field_n[var2] = 2102528;
               } else {
                 BitPacketBuffer.field_n[var2] = 1052688;
@@ -4301,12 +4301,12 @@ final class LevelSession {
             this.field_z = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[7], 256, 48);
             break;
           }
-          LoginPanel.field_Q[var2] = hi.a(1280, 4, this.field_l);
-          we.field_e[var2] = 107 + hi.a(215, 4, this.field_l);
-          ContentTransitionDialog.field_ib[var2] = hi.a(65535, 4, this.field_l);
-          hh.field_a[var2] = hi.a(4096, 4, this.field_l) * hi.a(2048, 4, this.field_l) >> 12;
-          AccountAndArchiveServices.field_f[var2] = hi.a(5, 4, this.field_l);
-          md.field_c[var2] = 15 + hi.a(10, 4, this.field_l);
+          LoginPanel.field_Q[var2] = ActorParticleTrail.nextBoundedRandomInt(1280, 4, this.field_l);
+          we.field_e[var2] = 107 + ActorParticleTrail.nextBoundedRandomInt(215, 4, this.field_l);
+          ContentTransitionDialog.field_ib[var2] = ActorParticleTrail.nextBoundedRandomInt(65535, 4, this.field_l);
+          hh.field_a[var2] = ActorParticleTrail.nextBoundedRandomInt(4096, 4, this.field_l) * ActorParticleTrail.nextBoundedRandomInt(2048, 4, this.field_l) >> 12;
+          AccountAndArchiveServices.field_f[var2] = ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_l);
+          md.field_c[var2] = 15 + ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_l);
           var2++;
         } while (var4 == 0);
         var2 = 0;
@@ -4317,7 +4317,7 @@ final class LevelSession {
             return;
           }
         }
-        this.a(255, 0);
+        this.setPlayerShieldStrength(255, 0);
         return;
     }
 

@@ -254,7 +254,7 @@ final class TooltipAndWidgetTheme {
         long var4 = 0L;
         vb var4_ref_vb = null;
         int var5 = 0;
-        bg var6 = null;
+        HighscoreSubmissionRequest var6 = null;
         int var6_int = 0;
         int var7 = 0;
         String[][] var8 = null;
@@ -386,10 +386,10 @@ final class TooltipAndWidgetTheme {
           if (1 == var2) {
             var3Lifetime1 = var27.readUnsignedShort(-788751192);
             var4 = var27.readLong((byte) -53);
-            var6 = (bg) (LevelProjectile.field_h.beginForward(param0 ^ 11149));
+            var6 = (HighscoreSubmissionRequest) (LevelProjectile.field_h.beginForward(param0 ^ 11149));
             while (var6 != null) {
               if (var6.field_i != var3Lifetime1) {
-                var6 = (bg) (LevelProjectile.field_h.nextForward(param0 + 4));
+                var6 = (HighscoreSubmissionRequest) (LevelProjectile.field_h.nextForward(param0 + 4));
                 continue;
               }
               break;

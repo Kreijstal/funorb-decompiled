@@ -157,7 +157,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var1_int = var1_int + LoginPanel.field_N;
             }
             if (var4 >= 0) {
-              cj.field_a.drawString(var6, var8Lifetime1, var1_int + hi.field_g, var5, -1);
+              cj.field_a.drawString(var6, var8Lifetime1, var1_int + ActorParticleTrail.field_g, var5, -1);
               var1_int = var1_int + (LoginPanel.field_N + MusicPatch.field_h + EmailFormatValidator.field_p);
             } else {
               uj.field_i.drawString(var6, var8Lifetime1, ha.field_a + var1_int, var5, -1);

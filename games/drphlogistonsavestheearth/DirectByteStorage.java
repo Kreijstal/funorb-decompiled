@@ -97,7 +97,7 @@ final class DirectByteStorage extends ByteStorage {
         return var3;
     }
 
-    final static void a(int param0, bg param1, int param2) {
+    final static void a(int param0, HighscoreSubmissionRequest param1, int param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;

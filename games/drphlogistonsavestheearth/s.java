@@ -379,7 +379,7 @@ final class s {
         hg.field_ob[10] = sh.field_d;
         hg.field_ob[7] = StripedProgressWidget.field_L;
         hg.field_ob[13] = AccountCreationResultPanel.field_Db;
-        hg.field_ob[2] = bg.field_p;
+        hg.field_ob[2] = HighscoreSubmissionRequest.field_p;
         hg.field_ob[0] = LevelProjectile.field_s;
         hg.field_ob[4] = ij.field_c;
         hg.field_ob[9] = DequeCursor.field_k;

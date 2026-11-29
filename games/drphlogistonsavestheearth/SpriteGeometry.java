@@ -62,7 +62,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         ParticleTrail.field_j = new LevelImpactEffect[3];
         if (param0 == -8372) {
           pa.field_c = -100;
-          sd.field_a.a(255, 0);
+          sd.field_a.setPlayerShieldStrength(255, 0);
           sd.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
           sd.field_a.field_D = 190.0;
           sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
@@ -90,10 +90,10 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(-1, true, ki.field_c);
               break;
             case 3:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               break;
             case 4:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               break;
             default:
               if (7 != var1 &&
@@ -103,10 +103,10 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               if (sd.field_a.levelNumber >= 3) {
                 if (oh.a(param0 ^ -8372)) {
-                  sd.field_a.d((byte) 69);
+                  sd.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
-                    sd.field_a.d((byte) 69);
+                    sd.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
@@ -115,7 +115,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.d((byte) 98);
+                sd.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
               }
@@ -127,7 +127,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               break;
             case 5:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
               ByteArrayPoolSupport.a(-1, true, ki.field_c);
@@ -139,13 +139,13 @@ abstract class SpriteGeometry extends DualLinkNode {
           boolean decompiledFrameRemainder0 = true;
           if (sd.field_a.levelNumber >= 3) {
             if (oh.a(param0 ^ -8372)) {
-              sd.field_a.d((byte) 69);
+              sd.field_a.returnToMenuWithRunResults((byte) 69);
               if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                 PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.d((byte) 98);
+                sd.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
               }
@@ -153,13 +153,13 @@ abstract class SpriteGeometry extends DualLinkNode {
             }
             else {
               if (0 >= hb.field_g) {
-                sd.field_a.d((byte) 69);
+                sd.field_a.returnToMenuWithRunResults((byte) 69);
                 if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                   PowerUpPickup.field_t = 0;
                 }
                 if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                   ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                  sd.field_a.d((byte) 98);
+                  sd.field_a.returnToMenuWithRunResults((byte) 98);
                 } else {
                   sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
                 }
@@ -172,7 +172,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               PowerUpPickup.field_t = 0;
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.d((byte) 98);
+                sd.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
               }
@@ -181,14 +181,14 @@ abstract class SpriteGeometry extends DualLinkNode {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
               } else {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.d((byte) 98);
+                sd.field_a.returnToMenuWithRunResults((byte) 98);
               }
             }
           }
         } else {
           SpriteGeometry.h(85);
           pa.field_c = -100;
-          sd.field_a.a(255, 0);
+          sd.field_a.setPlayerShieldStrength(255, 0);
           sd.field_a.field_N = (double)(-MusicPatchPcmStream.field_l);
           sd.field_a.field_D = 190.0;
           sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
@@ -216,16 +216,16 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(-1, true, ki.field_c);
               break;
             case 3:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               if (sd.field_a.levelNumber >= 3) {
                 if (oh.a(param0 ^ -8372)) {
-                  sd.field_a.d((byte) 69);
+                  sd.field_a.returnToMenuWithRunResults((byte) 69);
                   if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                     ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                    sd.field_a.d((byte) 98);
+                    sd.field_a.returnToMenuWithRunResults((byte) 98);
                   } else {
                     sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
                   }
@@ -235,13 +235,13 @@ abstract class SpriteGeometry extends DualLinkNode {
                   return;
                 }
                 if (0 >= hb.field_g) {
-                  sd.field_a.d((byte) 69);
+                  sd.field_a.returnToMenuWithRunResults((byte) 69);
                   if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
                     PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                     ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                    sd.field_a.d((byte) 98);
+                    sd.field_a.returnToMenuWithRunResults((byte) 98);
                   } else {
                     sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
                   }
@@ -255,7 +255,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                 PowerUpPickup.field_t = 0;
                 if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                   ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                  sd.field_a.d((byte) 98);
+                  sd.field_a.returnToMenuWithRunResults((byte) 98);
                 } else {
                   sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
                 }
@@ -272,13 +272,13 @@ abstract class SpriteGeometry extends DualLinkNode {
                 return;
               }
               ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-              sd.field_a.d((byte) 98);
+              sd.field_a.returnToMenuWithRunResults((byte) 98);
               BufferedSocket.field_a = -150;
               sd.field_a.field_J = 0;
               sd.field_a.resetLevelSession(86);
               return;
             case 4:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               break;
             default:
               if (7 != var1 &&
@@ -288,10 +288,10 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               if (sd.field_a.levelNumber >= 3) {
                 if (oh.a(param0 ^ -8372)) {
-                  sd.field_a.d((byte) 69);
+                  sd.field_a.returnToMenuWithRunResults((byte) 69);
                 } else {
                   if (0 >= hb.field_g) {
-                    sd.field_a.d((byte) 69);
+                    sd.field_a.returnToMenuWithRunResults((byte) 69);
                   }
                 }
               }
@@ -300,7 +300,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-                sd.field_a.d((byte) 98);
+                sd.field_a.returnToMenuWithRunResults((byte) 98);
               } else {
                 sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
               }
@@ -312,7 +312,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               ByteArrayPoolSupport.a(param0 + 8371, true, le.field_e);
               break;
             case 5:
-              ByteArrayPoolSupport.a(-1, true, hi.field_l);
+              ByteArrayPoolSupport.a(-1, true, ActorParticleTrail.field_l);
               break;
             case 2:
               ByteArrayPoolSupport.a(-1, true, ki.field_c);
@@ -323,10 +323,10 @@ abstract class SpriteGeometry extends DualLinkNode {
           }
           if (sd.field_a.levelNumber >= 3) {
             if (oh.a(param0 ^ -8372)) {
-              sd.field_a.d((byte) 69);
+              sd.field_a.returnToMenuWithRunResults((byte) 69);
             } else {
               if (0 >= hb.field_g) {
-                sd.field_a.d((byte) 69);
+                sd.field_a.returnToMenuWithRunResults((byte) 69);
               }
             }
           }
@@ -337,7 +337,7 @@ abstract class SpriteGeometry extends DualLinkNode {
             sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];
           } else {
             ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
-            sd.field_a.d((byte) 98);
+            sd.field_a.returnToMenuWithRunResults((byte) 98);
           }
         }
         BufferedSocket.field_a = -150;

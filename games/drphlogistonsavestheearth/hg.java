@@ -42,7 +42,7 @@ final class hg extends hc {
           }
           WeightedReferenceCache.field_j = param0;
           jj.field_d = null;
-          bg.field_q = param4;
+          HighscoreSubmissionRequest.field_q = param4;
           DequeCursor.field_i = param1;
           ue.field_d = param5;
           StrongCacheEntry.field_z = param2;
@@ -137,7 +137,7 @@ final class hg extends hc {
     }
 
     final static void e(byte param0) {
-        cd.a(bg.field_q, param0 - 170, (String) null);
+        cd.a(HighscoreSubmissionRequest.field_q, param0 - 170, (String) null);
         if (param0 != 47) {
           hg.releaseDeclaredStaticReferences(105);
         }

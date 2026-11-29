@@ -42,13 +42,13 @@ final class CursorBackedSecondaryDeque {
         try {
           var1_int = uk.field_e - hg.field_rb;
           hg.field_rb = ProgressMessageDialog.field_wb - (var1_int >> 1);
-          DirectByteStorage.field_i = -(hi.field_a >> 1) + StrongCacheEntry.field_B;
+          DirectByteStorage.field_i = -(ActorParticleTrail.field_a >> 1) + StrongCacheEntry.field_B;
           uk.field_e = var1_int + hg.field_rb;
           var2 = DirectByteStorage.field_i;
           for (var3 = param0; var3 < bc.field_e.length; var3++) {
             var4 = vh.field_c[var3];
             if (0 > var4) {
-              var5 = bg.field_r;
+              var5 = HighscoreSubmissionRequest.field_r;
             } else {
               if (ProgressMessageDialog.field_tb.field_f != var4) {
                 var5 = LabeledWidgetContainer.field_M;

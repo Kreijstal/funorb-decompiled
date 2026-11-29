@@ -599,10 +599,10 @@ class UiWidget extends IntrusiveNode {
         return this.takeFocus(false, this);
     }
 
-    final static bg a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
-        bg var9 = null;
+    final static HighscoreSubmissionRequest a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
+        HighscoreSubmissionRequest var9 = null;
         RuntimeException var9_ref = null;
-        bg stackIn_3_0 = null;
+        HighscoreSubmissionRequest stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -611,7 +611,7 @@ class UiWidget extends IntrusiveNode {
           if (!param0) {
             field_j = (SecondaryNodeHashTable) null;
           }
-          var9 = new bg(param8, param5, param2, param6, param1, param4, param7);
+          var9 = new HighscoreSubmissionRequest(param8, param5, param2, param6, param1, param4, param7);
           LevelProjectile.field_h.addLast(var9, 255);
           DirectByteStorage.a(param3, var9, -121);
           stackIn_3_0 = var9;

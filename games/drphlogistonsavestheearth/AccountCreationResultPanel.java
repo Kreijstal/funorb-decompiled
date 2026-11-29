@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   this.field_Hb = true;
                   var4 = MusicPatch.field_i;
                 } else {
-                  bg.a(false);
+                  HighscoreSubmissionRequest.setActiveAppletStartupMarker(false);
                   this.field_Hb = true;
                   var4 = MusicPatch.field_i;
                 }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class hi {
+final class ActorParticleTrail {
     private double[] field_c;
     static MusicTrack field_l;
     static String field_i;
@@ -29,7 +29,7 @@ final class hi {
         field_l = null;
     }
 
-    final void a(int param0) {
+    final void drawTrailParticles(int param0) {
         int var2 = 0;
         int var4;
         int var3;
@@ -45,7 +45,7 @@ final class hi {
         var3 = 39 / ((param0 - 56) / 63);
     }
 
-    final void a(int param0, int param1, double param2, double param3, int param4, double param5, double param6, double param7, int param8) {
+    final void advanceTrailAndAddParticle(int param0, int param1, double param2, double param3, int param4, double param5, double param6, double param7, int param8) {
         int var15;
         int var16;
         var16 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -80,7 +80,7 @@ final class hi {
         this.field_k[29] = param8;
     }
 
-    final static int a(int param0, int param1, Random param2) {
+    final static int nextBoundedRandomInt(int param0, int param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -123,7 +123,7 @@ final class hi {
         }
     }
 
-    hi(int param0) {
+    ActorParticleTrail(int param0) {
         int var2 = 0;
         this.field_c = new double[30];
         this.field_k = new int[30];

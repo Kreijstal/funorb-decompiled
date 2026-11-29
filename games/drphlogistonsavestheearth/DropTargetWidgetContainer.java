@@ -259,7 +259,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 sg.field_f[var5] = DequeWidgetContainer.field_A[var5];
               }
               sg.field_f[var4 - 3] = "";
-              sg.field_f[var4 - 2] = hi.field_h;
+              sg.field_f[var4 - 2] = ActorParticleTrail.field_h;
               lg.field_a[-2 + var4] = 0;
               TextLineMetrics.field_g[0] = 3;
               sg.field_f[var4 - 1] = TextFieldValidator.field_h;

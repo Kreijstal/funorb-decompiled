@@ -52,7 +52,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         this.field_O.drawParagraph(this.field_L, param0 - (-this.field_o - 14), this.field_m + (param3 + 10), this.field_w - 28, this.field_k, 16777215, -1, 0, 0, this.field_O.field_x);
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4) {
+    final static void drawExpandingMenuPanel(int param0, int param1, int param2, boolean param3, int param4) {
         int var5 = param2 * 5;
         if (var5 < 0) {
           var5 = 0;
@@ -78,7 +78,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         tb.field_d.drawScaled(-InterfaceThemeAndRosterSupport.field_a.field_h + 388 + var5, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingProgressRequests(boolean param0, int param1) {
         int var3 = 0;
         ProgressLoadRequest var4 = null;
         nl var5 = null;

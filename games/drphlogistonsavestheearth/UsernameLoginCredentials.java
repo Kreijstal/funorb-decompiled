@@ -33,7 +33,7 @@ class UsernameLoginCredentials extends LoginCredentials {
     }
 
     final static void restartLoginWithSavedCredentials(int param0) {
-        ValidatedTextField.a(true, bg.field_q, WeightedReferenceCache.field_j, (byte) -11);
+        ValidatedTextField.a(true, HighscoreSubmissionRequest.field_q, WeightedReferenceCache.field_j, (byte) -11);
         CursorBackedSecondaryDeque.field_b = true;
         if (param0 != 1) {
           UsernameLoginCredentials.allocateProgressSectionArray((byte) -37);

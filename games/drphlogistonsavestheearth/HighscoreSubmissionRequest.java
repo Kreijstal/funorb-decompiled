@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg extends IntrusiveNode {
+final class HighscoreSubmissionRequest extends IntrusiveNode {
     int field_m;
     static IndexedSprite[] field_t;
     int field_i;
@@ -17,14 +17,14 @@ final class bg extends IntrusiveNode {
     int field_j;
     long field_n;
 
-    final static void a(boolean param0) {
+    final static void setActiveAppletStartupMarker(boolean param0) {
         EmailLoginCredentials.setAppletStartupMarker((byte) 123, nb.a(-100));
         if (param0) {
           field_t = (IndexedSprite[]) null;
         }
     }
 
-    final static void d(int param0) {
+    final static void drawMembershipBenefitsPage(int param0) {
         int stackIn_51_0 = 0;
         int stackIn_51_1 = 0;
         int stackIn_51_2 = 0;
@@ -336,7 +336,7 @@ final class bg extends IntrusiveNode {
         field_q = null;
     }
 
-    final static vb a(int param0, int param1, int param2, byte param3, int param4) {
+    final static vb requestHighscoreTable(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param3 > -104) {
           return (vb) null;
@@ -357,7 +357,7 @@ final class bg extends IntrusiveNode {
         return var5;
     }
 
-    bg(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmissionRequest(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_o = param2;

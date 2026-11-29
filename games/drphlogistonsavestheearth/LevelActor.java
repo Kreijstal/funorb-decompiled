@@ -29,7 +29,7 @@ final class LevelActor {
     private Random field_T;
     private int field_g;
     private IndexedSprite[] field_n;
-    static bg field_h;
+    static HighscoreSubmissionRequest field_h;
     private int field_M;
     private int field_c;
     double field_o;
@@ -46,7 +46,7 @@ final class LevelActor {
     int field_J;
     private LevelProjectile field_b;
     private boolean field_A;
-    private hi[] field_i;
+    private ActorParticleTrail[] field_i;
     int field_k;
     private int field_P;
     int field_H;
@@ -143,7 +143,7 @@ final class LevelActor {
               var6_intLifetime1 = 0;
               while (true) {
                 if (var6_intLifetime1 < 3) {
-                  sd.field_a.spawnLevelActor(hi.a(32, 4, this.field_T) + (var5 - 16), true, var3, hi.a(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
+                  sd.field_a.spawnLevelActor(ActorParticleTrail.nextBoundedRandomInt(32, 4, this.field_T) + (var5 - 16), true, var3, ActorParticleTrail.nextBoundedRandomInt(64, param0 + 4, this.field_T) + (var4 - 32), 0, true);
                   var6_intLifetime1++;
                   if (var7 == 0) {
                     continue;
@@ -305,7 +305,7 @@ final class LevelActor {
               var5 = 0;
               while (this.field_L.length > var5) {
                 var4 += 256;
-                this.field_L[var5].advanceAndEmitTrailParticle(-var3 + (int)this.field_N + this.field_t + hi.a(var3 * 2, 4, this.field_T), var3 / 2, var4, 112, 1, (int)this.field_o + hi.a(2 * var3, 4, this.field_T) - var3);
+                this.field_L[var5].advanceAndEmitTrailParticle(-var3 + (int)this.field_N + this.field_t + ActorParticleTrail.nextBoundedRandomInt(var3 * 2, 4, this.field_T), var3 / 2, var4, 112, 1, (int)this.field_o + ActorParticleTrail.nextBoundedRandomInt(2 * var3, 4, this.field_T) - var3);
                 var5++;
                 if (var6 != 0) {
                   break regionExit1;
@@ -387,7 +387,7 @@ final class LevelActor {
             UiWidget.field_r[this.field_Q] != -1) {
             var3 = 0;
             while (this.field_i.length > var3) {
-              this.field_i[var3].a(ArchiveRequest.field_B[this.field_Q], 30, (double)UiWidget.field_r[this.field_Q], (double)(int)((double)EmailLoginCredentials.field_h[this.field_Q] + this.field_N), 0, -1.0, 1.0, (double)(int)((double)nc.field_L[this.field_Q] + this.field_o), 64);
+              this.field_i[var3].advanceTrailAndAddParticle(ArchiveRequest.field_B[this.field_Q], 30, (double)UiWidget.field_r[this.field_Q], (double)(int)((double)EmailLoginCredentials.field_h[this.field_Q] + this.field_N), 0, -1.0, 1.0, (double)(int)((double)nc.field_L[this.field_Q] + this.field_o), 64);
               var3++;
               if (var6 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -550,7 +550,7 @@ final class LevelActor {
             this.field_N = 0.0;
           }
           if (param0 != -39) {
-            this.field_i = (hi[]) null;
+            this.field_i = (ActorParticleTrail[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -602,7 +602,7 @@ final class LevelActor {
         }
     }
 
-    final boolean h(int param0) {
+    final boolean isBossActor(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_13_0 = false;
@@ -709,7 +709,7 @@ final class LevelActor {
               this.field_U <= 0 &&
               Math.random() < (double)(sd.field_a.levelNumber + 1) / 100.0) {
               this.field_c = this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q);
-              this.field_U = 5 + hi.a(8, 4, this.field_T);
+              this.field_U = 5 + ActorParticleTrail.nextBoundedRandomInt(8, 4, this.field_T);
             }
             this.field_c = this.field_c - 1;
             if (0 > this.field_c &&
@@ -1039,7 +1039,7 @@ final class LevelActor {
             IsaacRandom.field_j[this.field_Q] >= 0) {
             var2_int = 0;
             while (this.field_i.length > var2_int) {
-              this.field_i[var2_int].a(param0 ^ 30217);
+              this.field_i[var2_int].drawTrailParticles(param0 ^ 30217);
               var2_int++;
               if (var13 != 0) {
                 decompiledFrameCompleted1 = false;
@@ -1171,7 +1171,7 @@ final class LevelActor {
               var5Lifetime1 = this.getProjectedImpactVerticalOffset((byte) 116);
               if (var5Lifetime1 > 0) {
                 var6 = new Random((long)(this.field_V / this.getDifficultyScaledAttackInterval((byte) -120, this.field_Q)));
-                var7Lifetime1 = hi.a(3, 4, var6);
+                var7Lifetime1 = ActorParticleTrail.nextBoundedRandomInt(3, 4, var6);
                 if (var7Lifetime1 == 0) {
                   var8 = AccountServiceResult.field_e;
                   if (var13 != 0) {
@@ -1201,7 +1201,7 @@ final class LevelActor {
               this.drawActorSpriteLayers((byte) 34, var2);
             }
           }
-          if (this.h(-76) &&
+          if (this.isBossActor(-76) &&
             !this.field_s) {
             var3Lifetime1 = (double)this.field_H / (double)MenuSelectionInput.field_b[this.field_Q];
             stackIn_143_0 = (this.field_Q == 18) ? 30 : 10;
@@ -1373,8 +1373,8 @@ final class LevelActor {
                 return;
               }
             }
-            this.field_g = this.field_m + hi.a(-(this.field_m * 4) + 640, 4, this.field_T);
-            this.field_M = hi.a(-this.field_O + 425, param0 - 1, this.field_T) + 5;
+            this.field_g = this.field_m + ActorParticleTrail.nextBoundedRandomInt(-(this.field_m * 4) + 640, 4, this.field_T);
+            this.field_M = ActorParticleTrail.nextBoundedRandomInt(-this.field_O + 425, param0 - 1, this.field_T) + 5;
             if (var4 == 0) {
               return;
             }
@@ -1386,8 +1386,8 @@ final class LevelActor {
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2) &&
             (decompiledFrameRemainder1)) {
-            this.field_g = hi.a(-this.field_m + 640, 4, this.field_T);
-            this.field_M = hi.a(-this.field_O + 425, 4, this.field_T) + 5;
+            this.field_g = ActorParticleTrail.nextBoundedRandomInt(-this.field_m + 640, 4, this.field_T);
+            this.field_M = ActorParticleTrail.nextBoundedRandomInt(-this.field_O + 425, 4, this.field_T) + 5;
             if (!this.field_C) {
               return;
             }
@@ -1409,13 +1409,13 @@ final class LevelActor {
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2)) {
             if (this.field_V >= 0) {
-              this.field_g = hi.a(-this.field_m + 640, 4, this.field_T);
-              this.field_M = 5 + hi.a(425 - this.field_O, param0 - 1, this.field_T);
+              this.field_g = ActorParticleTrail.nextBoundedRandomInt(-this.field_m + 640, 4, this.field_T);
+              this.field_M = 5 + ActorParticleTrail.nextBoundedRandomInt(425 - this.field_O, param0 - 1, this.field_T);
               if (var4 == 0) {
                 return;
               }
             }
-            this.field_g = (int)this.field_o - (50 - hi.a(100, 4, this.field_T));
+            this.field_g = (int)this.field_o - (50 - ActorParticleTrail.nextBoundedRandomInt(100, 4, this.field_T));
             this.field_M = 200;
             if (var4 == 0) {
               return;
@@ -1426,8 +1426,8 @@ final class LevelActor {
             (decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3)) {
-            this.field_g = hi.a(640 - this.field_m, 4, this.field_T);
-            this.field_M = 5 + hi.a(-this.field_O + 210, 4, this.field_T);
+            this.field_g = ActorParticleTrail.nextBoundedRandomInt(640 - this.field_m, 4, this.field_T);
+            this.field_M = 5 + ActorParticleTrail.nextBoundedRandomInt(-this.field_O + 210, 4, this.field_T);
             if (var4 == 0) {
               return;
             }
@@ -1437,7 +1437,7 @@ final class LevelActor {
             (decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4)) {
             this.field_g = 0;
-            this.field_M = hi.a(430 - this.field_O, 4, this.field_T);
+            this.field_M = ActorParticleTrail.nextBoundedRandomInt(430 - this.field_O, 4, this.field_T);
             if (hc.field_G != 2) {
               return;
             }
@@ -1449,13 +1449,13 @@ final class LevelActor {
           if ((decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
-            if (hc.field_G > hi.a(3, 4, this.field_T)) {
+            if (hc.field_G > ActorParticleTrail.nextBoundedRandomInt(3, 4, this.field_T)) {
               this.field_M = (int)sd.field_a.field_D + MusicPatchEnvelope.field_q;
               if (var4 == 0) {
                 return;
               }
             }
-            this.field_M = hi.a(-this.field_O + 425, 4, this.field_T) + 5;
+            this.field_M = ActorParticleTrail.nextBoundedRandomInt(-this.field_O + 425, 4, this.field_T) + 5;
             if (var4 == 0) {
               return;
             }
@@ -1529,12 +1529,12 @@ final class LevelActor {
               var16 = 18;
               var10 = (double)this.field_V / 100.0;
               var12 = var10 + 3.141592653589793;
-              var10 = var10 + (double)hi.a(10, 4, this.field_T) / 30.0;
-              var12 = var12 + (double)hi.a(10, param0 ^ 4, this.field_T) / 30.0;
-              sd.field_a.a(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
-              sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
-              sd.field_a.a(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
-              sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
+              var10 = var10 + (double)ActorParticleTrail.nextBoundedRandomInt(10, 4, this.field_T) / 30.0;
+              var12 = var12 + (double)ActorParticleTrail.nextBoundedRandomInt(10, param0 ^ 4, this.field_T) / 30.0;
+              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
+              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
+              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
+              sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
               return;
             }
             if ((var23 == 18)) {
@@ -1579,12 +1579,12 @@ final class LevelActor {
             var10Lifetime1 = (double)this.field_V / 10.0;
             var16 = 18;
             var10Lifetime1 = var10Lifetime1 + 1.5707963267948966;
-            sd.field_a.a(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
-            sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
             return;
           }
           if (var16 != -1) {
-            sd.field_a.a(24, new LevelProjectile(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
+            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1709,7 +1709,7 @@ final class LevelActor {
                       var10 = 0.0;
                       var8 = 0.0;
                       this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, (double)MusicPatchPcmStream.field_p + sd.field_a.field_N, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
-                      sd.field_a.a(24, this.field_b);
+                      sd.field_a.queueEnemyProjectile(24, this.field_b);
                       if (var24 == 0) {
                         break regionExit1;
                       }
@@ -1728,8 +1728,8 @@ final class LevelActor {
                       }
                       this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, sd.field_a.field_N + (double)MusicPatchPcmStream.field_p, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
                       this.field_b.field_l = this.field_V;
-                      sd.field_a.a(-2 + sd.field_a.field_gb, param0 - 63);
-                      sd.field_a.a(24, this.field_b);
+                      sd.field_a.setPlayerShieldStrength(-2 + sd.field_a.field_gb, param0 - 63);
+                      sd.field_a.queueEnemyProjectile(24, this.field_b);
                     }
                     return;
                   }
@@ -1796,9 +1796,9 @@ final class LevelActor {
             if ((decompiledFrameRemainder6) &&
               (decompiledFrameRemainder5) &&
               (decompiledFrameRemainder4)) {
-              var8 = (double)(-(15 + hi.a(5, 4, this.field_T)));
-              var10 = (double)(hi.a(40, 4, this.field_T) - 20);
-              var4 = var4 + (double)(hi.a(100, 4, this.field_T) - 50);
+              var8 = (double)(-(15 + ActorParticleTrail.nextBoundedRandomInt(5, 4, this.field_T)));
+              var10 = (double)(ActorParticleTrail.nextBoundedRandomInt(40, 4, this.field_T) - 20);
+              var4 = var4 + (double)(ActorParticleTrail.nextBoundedRandomInt(100, 4, this.field_T) - 50);
               this.field_G = (int)(aa.field_c[this.field_Q] - 128.0);
               if (var24 == 0) {
                 break regionExit1;
@@ -1862,12 +1862,12 @@ final class LevelActor {
             var19 = -3.0 * var8;
             var4 = var4 - var17 / 2.0;
             var6 = var6 - var19 / 2.0;
-            sd.field_a.a(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6, 2));
-            sd.field_a.a(param0 ^ 39, new LevelProjectile(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
-            sd.field_a.a(param0 - 39, new LevelProjectile(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
+            sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6, 2));
+            sd.field_a.queueEnemyProjectile(param0 ^ 39, new LevelProjectile(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
+            sd.field_a.queueEnemyProjectile(param0 - 39, new LevelProjectile(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
             return;
           }
-          sd.field_a.a(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6));
+          sd.field_a.queueEnemyProjectile(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1901,7 +1901,7 @@ final class LevelActor {
             discarded$0 = this.nextCyclicSpawnSlot((byte) -7);
           }
           if (sd.field_a.field_fb > 0 &&
-            this.h(-78)) {
+            this.isBossActor(-78)) {
             return false;
           }
           this.field_A = true;
@@ -2108,7 +2108,7 @@ final class LevelActor {
     final static void clearActorReferenceWhenGuarded(int param0) {
         try {
           if (param0 != 128) {
-            field_h = (bg) null;
+            field_h = (HighscoreSubmissionRequest) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "bf.E(" + param0 + ')');
@@ -2329,7 +2329,7 @@ final class LevelActor {
         this.field_u = -1;
         this.field_R = 0;
         this.field_c = 0;
-        this.field_i = new hi[1];
+        this.field_i = new ActorParticleTrail[1];
         this.field_D = null;
         this.field_K = 0;
         this.field_U = 0;
@@ -2352,9 +2352,9 @@ final class LevelActor {
             if (var11 != 0) {
               if (ModalDialogHost.field_M[this.field_Q] == 0) {
                 this.field_V = 0;
-                this.field_V = hi.a(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
+                this.field_V = ActorParticleTrail.nextBoundedRandomInt(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
               } else {
-                this.field_V = hi.a(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
+                this.field_V = ActorParticleTrail.nextBoundedRandomInt(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
               }
             }
           } else {
@@ -2364,7 +2364,7 @@ final class LevelActor {
               decompiledSharedTail1 = (var11 != 0);
             }
             if (decompiledSharedTail1) {
-              this.field_V = hi.a(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
+              this.field_V = ActorParticleTrail.nextBoundedRandomInt(ModalDialogHost.field_M[this.field_Q], 4, this.field_T);
             }
           }
           boolean decompiledFrameRemainder1 = true;
@@ -2423,7 +2423,7 @@ final class LevelActor {
             this.field_q.setLoopCount(-1);
             this.field_q.setLoopBounds(0, nl.field_r[ac.field_j[this.field_Q]].field_i.length);
           }
-          this.field_i[0] = new hi(IsaacRandom.field_j[this.field_Q]);
+          this.field_i[0] = new ActorParticleTrail(IsaacRandom.field_j[this.field_Q]);
           this.field_o = 640.0;
           this.field_e = 0;
           this.field_N = (double)param4;
@@ -2482,7 +2482,7 @@ final class LevelActor {
                 break;
               }
             case 12:
-              if (0 != hi.a(2, 4, this.field_T)) {
+              if (0 != ActorParticleTrail.nextBoundedRandomInt(2, 4, this.field_T)) {
                 this.field_J = 0;
                 if (var11 == 0) {
                   break;
@@ -2497,7 +2497,7 @@ final class LevelActor {
               if (param5) {
                 break;
               }
-              this.field_o = (double)(50 + hi.a(-100 - (this.field_m - 640), 4, this.field_T));
+              this.field_o = (double)(50 + ActorParticleTrail.nextBoundedRandomInt(-100 - (this.field_m - 640), 4, this.field_T));
               this.field_N = (double)(5 - this.field_O);
               this.field_j = 2.0 * -GuestPlayConfirmationForm.field_N[this.field_Q];
               this.field_l = 0.0;

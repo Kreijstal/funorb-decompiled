@@ -25,7 +25,7 @@ final class GameMenuPage {
         this.drawMenuBackgroundGlows(200 + var2 / 2, param0 ^ -66);
         MouseWheelInput.field_f.drawWithIndexedSkipRuns(0, 200 + var2 / 2);
         this.drawMenuHeaderAndPanel(DropTargetWidgetContainer.field_L, 220, var2, -50);
-        DialogMessagePane.a(NodeHashTableIterator.field_e, 75, lf.field_b, false, 380);
+        DialogMessagePane.drawExpandingMenuPanel(NodeHashTableIterator.field_e, 75, lf.field_b, false, 380);
         for (var3 = 0; var3 < 3; var3++) {
           for (var4 = 0; var4 < 3; var4++) {
             var5 = 40 + var4 * 70;
@@ -273,7 +273,7 @@ final class GameMenuPage {
         return 30;
     }
 
-    private final void c(int param0, boolean param1) {
+    private final void returnToMainMenuOrMembershipPage(int param0, boolean param1) {
         int var3;
         boolean decompiledFrameRemainder0 = true;
         IterableNodeHashTable.field_d = 0;
@@ -396,7 +396,7 @@ final class GameMenuPage {
             this.drawMenuBackgroundGlows(0, param0 + 8367);
             ph.field_h.draw(0, 0);
             uk.field_h.drawWithIndexedSkipRuns(-43, 35);
-            DialogMessagePane.a(NodeHashTableIterator.field_e, 311, lf.field_b, false, 155);
+            DialogMessagePane.drawExpandingMenuPanel(NodeHashTableIterator.field_e, 311, lf.field_b, false, 155);
             qj.field_f.draw(0, 0);
             break;
           case 5:
@@ -422,7 +422,7 @@ final class GameMenuPage {
               }
               if (var3 == 8) {
                 this.drawActTransitionBackground(-128);
-                DialogMessagePane.a(NodeHashTableIterator.field_e, 70, lf.field_b, false, 370);
+                DialogMessagePane.drawExpandingMenuPanel(NodeHashTableIterator.field_e, 70, lf.field_b, false, 370);
                 break;
               }
               if (var3 == 10) {
@@ -435,7 +435,7 @@ final class GameMenuPage {
               AccountRegistrationPanel.field_O.drawOpaque(0, 0);
               this.drawMenuBackgroundGlows(0, -93);
               uk.field_h.drawWithIndexedSkipRuns(-120, 35);
-              bg.d(param0 ^ 2947);
+              HighscoreSubmissionRequest.drawMembershipBenefitsPage(param0 ^ 2947);
               return;
             }
             stackIn_36_1 = (9 == this.field_c);
@@ -446,7 +446,7 @@ final class GameMenuPage {
             break;
           case 2:
             this.drawLevelHighscoresPage((byte) -74);
-            DialogMessagePane.a(NodeHashTableIterator.field_e + 20, 80, lf.field_b, false, 375);
+            DialogMessagePane.drawExpandingMenuPanel(NodeHashTableIterator.field_e + 20, 80, lf.field_b, false, 375);
             break;
           case 1:
             DequeCursor.field_b.draw(0, 0);
@@ -456,7 +456,7 @@ final class GameMenuPage {
               !(hb.field_g > 0)) {
               var2 -= 30;
             }
-            DialogMessagePane.a(NodeHashTableIterator.field_e, var2, lf.field_b, false, 190);
+            DialogMessagePane.drawExpandingMenuPanel(NodeHashTableIterator.field_e, var2, lf.field_b, false, 190);
             break;
         }
         for (var2 = 0; this.field_e.field_e > var2; var2++) {
@@ -525,7 +525,7 @@ final class GameMenuPage {
         var6 = "<br><br>" + gd.field_e + " " + RegistrationAgreementPane.field_P + " " + var4Lifetime1;
         var3.drawParagraph(var5 + " " + var6, 50, 130 + var2, 540, 480, 0, -1, 1, 0, var3.field_E);
         var7 = NodeHashTableIterator.field_e;
-        DialogMessagePane.a(var7, 75, lf.field_b, param0, 385);
+        DialogMessagePane.drawExpandingMenuPanel(var7, 75, lf.field_b, param0, 385);
         return;
     }
 
@@ -803,7 +803,7 @@ final class GameMenuPage {
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void initializeMenuPageSelection(boolean param0, byte param1) {
         int var3 = 0;
         if (11 == this.field_c) {
           var3 = -1;
@@ -938,7 +938,7 @@ final class GameMenuPage {
           stackIn_16_0 = 56;
         }
         var12 = stackIn_16_0;
-        DialogMessagePane.a(56, 80, var12, false, -10 + ul.field_e[this.field_c]);
+        DialogMessagePane.drawExpandingMenuPanel(56, 80, var12, false, -10 + ul.field_e[this.field_c]);
     }
 
     private final void resetMenuPointerSelection(boolean param0, int param1) {
@@ -959,7 +959,7 @@ final class GameMenuPage {
         }
     }
 
-    private final int g(int param0) {
+    private final int getLockedLevelWarningColor(int param0) {
         if (param0 != 0) {
           this.field_a = -108;
         }
@@ -1180,13 +1180,13 @@ final class GameMenuPage {
             var20 = 0;
             if (hb.field_g <= 0 &&
               var14Lifetime1 >= 3) {
-              var20 = this.g(0);
+              var20 = this.getLockedLevelWarningColor(0);
               var9Lifetime1Lifetime1 = s.field_h;
             } else {
               if (LevelProjectile.field_D >= var14Lifetime1) {
                 var9Lifetime1Lifetime1 = le.field_a[var14Lifetime1];
               } else {
-                var20 = this.g(0);
+                var20 = this.getLockedLevelWarningColor(0);
                 var9Lifetime1Lifetime1 = IndexedSpriteState.field_i;
               }
             }
@@ -1400,7 +1400,7 @@ final class GameMenuPage {
                   if (4 != var7) {
                     if (var7 == 5) {
                       if (this.field_e.isActivationRequested(-748)) {
-                        this.c(-109, param2);
+                        this.returnToMainMenuOrMembershipPage(-109, param2);
                       }
                     } else {
                       if (var7 == 14) {
@@ -1408,14 +1408,14 @@ final class GameMenuPage {
                           ek.a(param1 ^ -48, param2, 11);
                           ej.field_h = 0;
                           LevelProjectile.field_D = 0;
-                          hi.field_j = 0;
+                          ActorParticleTrail.field_j = 0;
                           MatchingFieldValidator.field_x.clear(255);
                         }
                       } else {
                         if (var7 == 6) {
                           if (this.field_e.isActivationRequested(param1 ^ -700)) {
                             if (IterableNodeHashTable.field_d == 5) {
-                              this.c(79, param2);
+                              this.returnToMainMenuOrMembershipPage(79, param2);
                             } else {
                               ek.a(-48, param2, IterableNodeHashTable.field_d);
                             }
@@ -1757,8 +1757,8 @@ final class GameMenuPage {
                             }
                           } else {
                             if (this.field_e.isActivationRequested(-748)) {
-                              if (!sd.field_a.C(31578)) {
-                                sd.field_a.d((byte) 120);
+                              if (!sd.field_a.requiresLoginForRunResults(31578)) {
+                                sd.field_a.returnToMenuWithRunResults((byte) 120);
                               } else {
                                 ek.a(param1 - 190, param2, 5);
                               }
@@ -1886,11 +1886,11 @@ final class GameMenuPage {
         if (5 == this.field_c) {
           var8 += 140;
         }
-        DialogMessagePane.a(var8, 75, lf.field_b, false, 385);
+        DialogMessagePane.drawExpandingMenuPanel(var8, 75, lf.field_b, false, 385);
         var9 = 34;
         var10 = 133 + var4;
         if (!param0) {
-          stackIn_13_0 = hi.field_j;
+          stackIn_13_0 = ActorParticleTrail.field_j;
         } else {
           stackIn_13_0 = ej.field_h;
         }
@@ -2070,7 +2070,7 @@ final class GameMenuPage {
         SoftwareRasterizer.drawRectangleOutline(85, var10 + 140 - var5, 465, 14 * var5, 0);
         if (!oh.a(0)) {
           if (ob.field_b == null) {
-            ob.field_b = bg.a(10, 21, 3, (byte) -105, 1);
+            ob.field_b = HighscoreSubmissionRequest.requestHighscoreTable(10, 21, 3, (byte) -105, 1);
           }
           var11_ref_vb = ob.field_b;
           var12 = pa.field_d;

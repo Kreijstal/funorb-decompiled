@@ -207,7 +207,7 @@ class hc extends of {
             }
             if (MusicPatchEnvelope.field_f.field_l) {
               ej.field_h = ej.field_h & ~MusicPatchEnvelope.field_f.field_j;
-              hi.field_j = hi.field_j | MusicPatchEnvelope.field_f.field_j;
+              ActorParticleTrail.field_j = ActorParticleTrail.field_j | MusicPatchEnvelope.field_f.field_j;
               MusicPatchEnvelope.field_f = null;
               MouseInput.field_e = true;
             }

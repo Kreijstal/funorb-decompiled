@@ -26,7 +26,7 @@ final class ek extends IntrusiveNode {
         ue.field_b = 0;
         r.field_d = param2;
         if (r.field_d >= 0) {
-          th.field_a[r.field_d].a(param1, (byte) 89);
+          th.field_a[r.field_d].initializeMenuPageSelection(param1, (byte) 89);
         }
         if (0 == r.field_d) {
           ByteArrayPoolSupport.a(-1, true, PasswordValidator.field_q);

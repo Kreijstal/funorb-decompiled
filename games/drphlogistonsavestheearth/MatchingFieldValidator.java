@@ -74,7 +74,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static String e(byte param0) {
         if (hg.field_ub == TextHotspotBounds.field_q) {
-          return bg.field_q;
+          return HighscoreSubmissionRequest.field_q;
         }
         if (!PowerUpPickup.field_f.isAvailabilityCheckComplete(false)) {
           return PowerUpPickup.field_f.getEmailAddress((byte) -58);
