@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ci implements WidgetRenderer {
+final class SliderTrackRenderer implements WidgetRenderer {
     private BitmapFont field_h;
     static lb[] field_g;
     private int field_e;
@@ -16,7 +16,7 @@ final class ci implements WidgetRenderer {
     final static void a(String param0, int param1) {
         try {
           if (param1 != 0) {
-            ci.clearStaticReferences(-63);
+            SliderTrackRenderer.clearStaticReferences(-63);
           }
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ci.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -98,7 +98,7 @@ final class ci implements WidgetRenderer {
             }
             if (param4 != -27746) {
               var9 = (String) null;
-              ci.drawStartupProgressBar(9, (java.awt.Color) null, (String) null, true, -93);
+              SliderTrackRenderer.drawStartupProgressBar(9, (java.awt.Color) null, (String) null, true, -93);
             }
             if (param3) {
               var10.setColor(java.awt.Color.black);
@@ -173,14 +173,14 @@ final class ci implements WidgetRenderer {
     public static void clearStaticReferences(int param0) {
         field_d = null;
         if (param0 > -114) {
-          ci.clearStaticReferences(47);
+          SliderTrackRenderer.clearStaticReferences(47);
           field_g = null;
           return;
         }
         field_g = null;
     }
 
-    ci(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderTrackRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_i = param5;
           this.field_h = param0;

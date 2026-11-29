@@ -18,9 +18,9 @@ final class EmailValidationAndDialogState {
         }
         if (param0 <= 103) {
           field_a = (String) null;
-          return (java.awt.Container) ((Object) ll.b(78));
+          return (java.awt.Container) ((Object) DelayedPacketAndLoginHelpers.getActiveApplet(78));
         }
-        return (java.awt.Container) ((Object) ll.b(78));
+        return (java.awt.Container) ((Object) DelayedPacketAndLoginHelpers.getActiveApplet(78));
     }
 
     final static boolean a(int param0) {

@@ -60,7 +60,7 @@ final class AccountServiceResult {
             field_b = 5;
           }
           if (0 == SecondaryNodeDeque.field_a) {
-            var3_int = lb.a(qa.field_c, gi.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -80);
+            var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -80);
             var4 = 3 + var3_int;
             eg.field_a = new int[var4];
             DualLinkNode.field_h = new String[var4];
@@ -69,7 +69,7 @@ final class AccountServiceResult {
             }
             UsernameLoginCredentials.field_h = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              DualLinkNode.field_h[var5] = gi.field_f[var5];
+              DualLinkNode.field_h[var5] = HighscoreAndBackdropResources.field_f[var5];
             }
             DualLinkNode.field_h[var4 - 3] = "";
             DualLinkNode.field_h[-2 + var4] = TextHotspotBounds.field_j;
@@ -79,7 +79,7 @@ final class AccountServiceResult {
             eg.field_a[var4 - 1] = 1;
             UsernameLoginCredentials.field_h[1] = 5;
           } else if (1 == SecondaryNodeDeque.field_a) {
-            var3_int = lb.a(qa.field_c, gi.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -128);
+            var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ImageProducerRasterBuffer.field_m, rh.field_h, -128);
             var4 = var3_int + 2;
             DualLinkNode.field_h = new String[var4];
             eg.field_a = new int[var4];
@@ -88,7 +88,7 @@ final class AccountServiceResult {
             }
             UsernameLoginCredentials.field_h = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              DualLinkNode.field_h[var5] = gi.field_f[var5];
+              DualLinkNode.field_h[var5] = HighscoreAndBackdropResources.field_f[var5];
             }
             DualLinkNode.field_h[-2 + var4] = "";
             DualLinkNode.field_h[var4 - 1] = ByteArrayPoolSupport.field_e;
@@ -97,9 +97,9 @@ final class AccountServiceResult {
           } else if (SecondaryNodeDeque.field_a != 2) {
             if (SecondaryNodeDeque.field_a == 3) {
               if (!nb.field_e.privilegedTasksEnabled) {
-                var3_int = lb.a(qa.field_c, gi.field_f, GameTitleAndFullscreenText.field_h, rh.field_h, -110);
+                var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, GameTitleAndFullscreenText.field_h, rh.field_h, -110);
               } else {
-                var3_int = lb.a(qa.field_c, gi.field_f, StandardContentDialog.field_fb, rh.field_h, -101);
+                var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, StandardContentDialog.field_fb, rh.field_h, -101);
               }
               var4 = 2 + var3_int;
               DualLinkNode.field_h = new String[var4];
@@ -109,14 +109,14 @@ final class AccountServiceResult {
               }
               UsernameLoginCredentials.field_h = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                DualLinkNode.field_h[var5] = gi.field_f[var5];
+                DualLinkNode.field_h[var5] = HighscoreAndBackdropResources.field_f[var5];
               }
               DualLinkNode.field_h[var4 - 2] = "";
               DualLinkNode.field_h[-1 + var4] = ByteArrayPoolSupport.field_e;
               eg.field_a[-1 + var4] = 0;
               UsernameLoginCredentials.field_h[0] = 5;
             } else if (SecondaryNodeDeque.field_a == 4) {
-              var3_int = lb.a(qa.field_c, gi.field_f, NameSuggestionsPanel.field_D, rh.field_h, -62);
+              var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, NameSuggestionsPanel.field_D, rh.field_h, -62);
               var4 = 2 + var3_int;
               eg.field_a = new int[var4];
               DualLinkNode.field_h = new String[var4];
@@ -125,7 +125,7 @@ final class AccountServiceResult {
               }
               UsernameLoginCredentials.field_h = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                DualLinkNode.field_h[var5] = gi.field_f[var5];
+                DualLinkNode.field_h[var5] = HighscoreAndBackdropResources.field_f[var5];
               }
               DualLinkNode.field_h[-2 + var4] = "";
               DualLinkNode.field_h[var4 - 1] = ByteArrayPoolSupport.field_e;
@@ -135,7 +135,7 @@ final class AccountServiceResult {
               if (SecondaryNodeDeque.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = lb.a(qa.field_c, gi.field_f, ByteArrayPoolSupport.field_a, rh.field_h, -105);
+              var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, ByteArrayPoolSupport.field_a, rh.field_h, -105);
               var4 = var3_int + 3;
               DualLinkNode.field_h = new String[var4];
               eg.field_a = new int[var4];
@@ -144,7 +144,7 @@ final class AccountServiceResult {
               }
               UsernameLoginCredentials.field_h = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
-                DualLinkNode.field_h[var5] = gi.field_f[var5];
+                DualLinkNode.field_h[var5] = HighscoreAndBackdropResources.field_f[var5];
               }
               DualLinkNode.field_h[-3 + var4] = "";
               DualLinkNode.field_h[var4 - 2] = o.field_c;
@@ -155,10 +155,10 @@ final class AccountServiceResult {
               UsernameLoginCredentials.field_h[1] = 5;
             }
           } else {
-            var3_int = lb.a(qa.field_c, gi.field_f, fb.substituteIndexedPlaceholders(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), rh.field_h, -82);
+            var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, fb.substituteIndexedPlaceholders(ProgressMessageDialog.field_gb, 110, new String[]{"<br><%0><br>"}), rh.field_h, -82);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(gi.field_f[var5])) {
+              if (!"<%0>".equals(HighscoreAndBackdropResources.field_f[var5])) {
                 continue;
               }
               var4 = var5;
@@ -168,13 +168,13 @@ final class AccountServiceResult {
               throw new IllegalStateException();
             }
             RichTextLayout.field_n = new String[var4];
-            ArrayBlockSupport.copyObjectRange(gi.field_f, 0, RichTextLayout.field_n, 0, var4);
+            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 0, RichTextLayout.field_n, 0, var4);
             fb.field_c = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(gi.field_f, 1 + var4, fb.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = lb.a(qa.field_c, gi.field_f, fb.substituteIndexedPlaceholders(dg.field_j, 125, new String[]{"<br><%0><br>"}), rh.field_h, -64);
+            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 1 + var4, fb.field_c, 0, -1 + (-var4 + var3_int));
+            var3_int = lb.a(LoadingTextAndDialogState.field_c, HighscoreAndBackdropResources.field_f, fb.substituteIndexedPlaceholders(dg.field_j, 125, new String[]{"<br><%0><br>"}), rh.field_h, -64);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(gi.field_f[var5])) {
+              if (!"<%0>".equals(HighscoreAndBackdropResources.field_f[var5])) {
                 continue;
               }
               var4 = var5;
@@ -184,9 +184,9 @@ final class AccountServiceResult {
               throw new IllegalStateException();
             }
             ri.field_b = new String[var4];
-            ArrayBlockSupport.copyObjectRange(gi.field_f, 0, ri.field_b, 0, var4);
+            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 0, ri.field_b, 0, var4);
             rd.field_q = new String[var3_int - var4 - 1];
-            ArrayBlockSupport.copyObjectRange(gi.field_f, 1 + var4, rd.field_q, 0, var3_int + (-var4 - 1));
+            ArrayBlockSupport.copyObjectRange(HighscoreAndBackdropResources.field_f, 1 + var4, rd.field_q, 0, var3_int + (-var4 - 1));
             if (RichTextLayout.field_n.length < ri.field_b.length) {
               stackIn_30_0 = ri.field_b.length;
             } else {
@@ -269,7 +269,7 @@ final class AccountServiceResult {
               }
             }
           }
-          kl.field_d = ee.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          LastLoginAndArchiveState.field_d = ee.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           DiskCacheWorker.field_b = SoundCache.field_c.field_b * (ByteArrayPoolSupport.field_h + ResizableModalDialog.field_S << 1);
           p.field_g = -(var3_intLifetime1 >> 1) + ee.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < DualLinkNode.field_h.length; var4Lifetime2++) {

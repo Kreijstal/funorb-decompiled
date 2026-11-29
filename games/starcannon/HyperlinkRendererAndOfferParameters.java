@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa implements WidgetRenderer {
+final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
     private BitmapFont field_b;
     private int field_d;
     static long field_a;
@@ -82,7 +82,7 @@ final class wa implements WidgetRenderer {
         ArchiveProvider.field_b.drawAllLayers(0, (byte) -98, 0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String[] param4, java.applet.Applet param5) {
+    final static void readMembershipOfferParameters(int param0, int param1, int param2, int param3, String[] param4, java.applet.Applet param5) {
         int var8 = 0;
         int var6_int = 0;
         String var7 = null;
@@ -109,7 +109,7 @@ final class wa implements WidgetRenderer {
           if (var7 == null) {
             DialogFrameAndLogoTiming.field_c = 2;
           } else {
-            if (ba.a(6, (CharSequence) ((Object) var7))) {
+            if (IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var7))) {
               DialogFrameAndLogoTiming.field_c = pd.a((CharSequence) ((Object) var7), 10);
             } else {
               DialogFrameAndLogoTiming.field_c = 2;
@@ -168,7 +168,7 @@ final class wa implements WidgetRenderer {
           if (var2 == 0) {
             var4_ref_we = (we) (LoginIdentifier.field_h.beginForward(param0 - 3804));
             if (var4_ref_we == null) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
             var5_int = -var9.position + SpriteBackedWidgetStyle.field_g;
@@ -195,15 +195,15 @@ final class wa implements WidgetRenderer {
                 break;
               }
               if (var5 == null) {
-                ec.a((byte) 27);
+                SignupAndLowGraphicsResources.a((byte) 27);
                 return;
               }
               var5.unlink(4);
               decompiledFrameRemainder0 = false;
             }
             else {
-              hc.a((Throwable) null, "LR1: " + SocketConnector.a(59), (byte) 85);
-              ec.a((byte) 27);
+              ClientErrorReportingAndSignupText.a((Throwable) null, "LR1: " + SocketConnector.a(59), (byte) 85);
+              SignupAndLowGraphicsResources.a((byte) 27);
             }
           }
           if (param0 == -101) {
@@ -218,13 +218,13 @@ final class wa implements WidgetRenderer {
         }
     }
 
-    public wa() {
+    public HyperlinkRendererAndOfferParameters() {
         this.field_c = 1;
         this.field_d = 1;
         this.field_b = nb.field_c;
     }
 
-    wa(BitmapFont param0, int param1, int param2) {
+    HyperlinkRendererAndOfferParameters(BitmapFont param0, int param1, int param2) {
         try {
           this.field_b = param0;
           this.field_d = param1;

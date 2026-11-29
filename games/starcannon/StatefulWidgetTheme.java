@@ -234,7 +234,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           }
           GrowableIntArray.field_f.setProgress(param0, param2, param3, true);
           SoftwareRasterizer.clearRaster();
-          wa.a(true, true);
+          HyperlinkRendererAndOfferParameters.a(true, true);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "w.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

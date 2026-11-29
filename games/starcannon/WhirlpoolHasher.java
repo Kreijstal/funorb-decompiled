@@ -49,7 +49,7 @@ final class WhirlpoolHasher {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                ec.a((byte) 27);
+                SignupAndLowGraphicsResources.a((byte) 27);
               }
               d.field_b.position = 0;
             }
@@ -164,7 +164,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (8 > var2) {
-          this.field_c[var2] = ba.bitwiseXor(r.bitwiseAnd((long)this.field_f[7 + var3], 255L), ba.bitwiseXor(r.bitwiseAnd(65280L, (long)this.field_f[6 + var3] << 8), ba.bitwiseXor(r.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16), ba.bitwiseXor(r.bitwiseAnd(255L, (long)this.field_f[var3 + 4]) << 24, ba.bitwiseXor(r.bitwiseAnd((long)this.field_f[3 + var3] << 32, 1095216660480L), ba.bitwiseXor(ba.bitwiseXor(r.bitwiseAnd((long)this.field_f[var3 + 1], 255L) << 48, (long)this.field_f[var3] << 56), r.bitwiseAnd((long)this.field_f[var3 + 2], 255L) << 40))))));
+          this.field_c[var2] = IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[7 + var3], 255L), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(65280L, (long)this.field_f[6 + var3] << 8), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(255L, (long)this.field_f[var3 + 4]) << 24, IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[3 + var3] << 32, 1095216660480L), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[var3 + 1], 255L) << 48, (long)this.field_f[var3] << 56), r.bitwiseAnd((long)this.field_f[var3 + 2], 255L) << 40))))));
           var3 += 8;
           var2++;
         }
@@ -172,7 +172,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_a[var2Lifetime1];
           arrayValue$1 = this.field_c[var2Lifetime1];
           this.field_n[var2Lifetime1] = dupTemp$0;
-          this.field_m[var2Lifetime1] = ba.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_m[var2Lifetime1] = IntrusiveDequeIterator.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -180,7 +180,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_d[var3Lifetime1] = ba.bitwiseXor(this.field_d[var3Lifetime1], RegistrationAndArchiveErrorText.field_e[var4][StatefulWidgetTheme.bitwiseAnd(255, (int)(this.field_n[StatefulWidgetTheme.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
+              this.field_d[var3Lifetime1] = IntrusiveDequeIterator.bitwiseXor(this.field_d[var3Lifetime1], RegistrationAndArchiveErrorText.field_e[var4][StatefulWidgetTheme.bitwiseAnd(255, (int)(this.field_n[StatefulWidgetTheme.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -188,14 +188,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_n[var3Lifetime1Lifetime1] = this.field_d[var3Lifetime1Lifetime1];
           }
-          this.field_n[0] = ba.bitwiseXor(this.field_n[0], RegistrationAndArchiveErrorText.field_b[var2Lifetime2]);
+          this.field_n[0] = IntrusiveDequeIterator.bitwiseXor(this.field_n[0], RegistrationAndArchiveErrorText.field_b[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_d[var3Lifetime1Lifetime2] = this.field_n[var3Lifetime1Lifetime2];
             var6 = 0;
             var4Lifetime1 = var6;
             var5Lifetime1 = 56;
             while (8 > var6) {
-              this.field_d[var3Lifetime1Lifetime2] = ba.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], RegistrationAndArchiveErrorText.field_e[var6][StatefulWidgetTheme.bitwiseAnd((int)(this.field_m[StatefulWidgetTheme.bitwiseAnd(var3Lifetime1Lifetime2 - var6, 7)] >>> var5Lifetime1), 255)]);
+              this.field_d[var3Lifetime1Lifetime2] = IntrusiveDequeIterator.bitwiseXor(this.field_d[var3Lifetime1Lifetime2], RegistrationAndArchiveErrorText.field_e[var6][StatefulWidgetTheme.bitwiseAnd((int)(this.field_m[StatefulWidgetTheme.bitwiseAnd(var3Lifetime1Lifetime2 - var6, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var6++;
             }
@@ -208,7 +208,7 @@ final class WhirlpoolHasher {
           WhirlpoolHasher.clearStaticReferences(-86);
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
-          this.field_a[var2Lifetime3] = ba.bitwiseXor(this.field_a[var2Lifetime3], ba.bitwiseXor(this.field_m[var2Lifetime3], this.field_c[var2Lifetime3]));
+          this.field_a[var2Lifetime3] = IntrusiveDequeIterator.bitwiseXor(this.field_a[var2Lifetime3], IntrusiveDequeIterator.bitwiseXor(this.field_m[var2Lifetime3], this.field_c[var2Lifetime3]));
         }
     }
 
@@ -244,7 +244,7 @@ final class WhirlpoolHasher {
           LoginAccountCreationResources.field_c = param4;
           MouseWheelSource.field_a = null;
           lh.field_D = param1;
-          sk.field_b = param0;
+          PasswordRuleResultAndLinePainter.field_b = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

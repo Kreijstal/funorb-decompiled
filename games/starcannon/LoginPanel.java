@@ -161,10 +161,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_F.field_p = ModalDialog.field_B;
           } else {
             if (!this.field_A) {
-              this.field_F.field_o = (WidgetRenderer) ((Object) new wa());
+              this.field_F.field_o = (WidgetRenderer) ((Object) new HyperlinkRendererAndOfferParameters());
             } else {
               this.field_F.field_p = StrongCacheEntry.field_t;
-              this.field_F.field_o = (WidgetRenderer) ((Object) new wa());
+              this.field_F.field_o = (WidgetRenderer) ((Object) new HyperlinkRendererAndOfferParameters());
             }
           }
           this.field_j = 15;
@@ -173,7 +173,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_j = this.field_j + (var7.textHeight(this.field_J, -40 + this.field_i, var7.field_p) + 5);
           }
           var8 = AccountRequestState.field_b;
-          var9 = kl.readRememberedLoginMethod(ll.b(95), (byte) 84);
+          var9 = LastLoginAndArchiveState.readRememberedLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(95), (byte) 84);
           if (var9 != p.field_a) {
             if (SecondaryNodeDeque.field_b == var9) {
               var8 = UsernameAndConfirmationResources.field_c;

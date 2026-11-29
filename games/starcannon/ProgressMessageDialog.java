@@ -90,7 +90,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             GraphicsAndResumeMenuLabels.a(3, 0);
             this.closeDialog(125);
           } else {
-            DiskCacheWorker.a("tochangedisplayname.ws", ll.b(90), 100);
+            DiskCacheWorker.a("tochangedisplayname.ws", DelayedPacketAndLoginHelpers.getActiveApplet(90), 100);
           }
           if (!param2) {
             return;

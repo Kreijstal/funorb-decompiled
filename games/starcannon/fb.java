@@ -234,7 +234,7 @@ final class fb {
                 break;
               }
               var8_ref_String = param0.substring(var7_int + 2, var6);
-              if (!ba.a(6, (CharSequence) ((Object) var8_ref_String))) {
+              if (!IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var8_ref_String))) {
                 continue;
               }
               if (var3_int <= var6) {
@@ -267,7 +267,7 @@ final class fb {
               break;
             }
             var10 = param0.substring(2 + var9Lifetime1, var6Lifetime1);
-            if (!ba.a(6, (CharSequence) ((Object) var10))) {
+            if (!IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var10))) {
               continue;
             }
             if (var6Lifetime1 >= var3_int) {

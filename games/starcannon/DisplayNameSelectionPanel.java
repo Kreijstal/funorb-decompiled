@@ -142,14 +142,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             DisplayNameSelectionPanel.clearStaticReferences(false);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = ni.a(param0 ^ 21, var6);
+          var2 = CheckBoxRenderer.a(param0 ^ 21, var6);
           if (var2 == null) {
             return null;
           }
           var3 = (ContactListEntry) (m.field_d.a((long)var2.hashCode(), 26));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
-            var4 = ni.a(108, var7);
+            var4 = CheckBoxRenderer.a(108, var7);
             if (var4.equals(var2)) {
               stackIn_19_0 = var3;
               return stackIn_19_0;
@@ -245,7 +245,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_A.setFieldValidator(new AccountNameAvailabilityValidator(this.field_A), 0);
         this.field_E.field_u = false;
         this.field_E.field_o = (WidgetRenderer) ((Object) new gb());
-        this.field_C.field_o = (WidgetRenderer) ((Object) new wa());
+        this.field_C.field_o = (WidgetRenderer) ((Object) new HyperlinkRendererAndOfferParameters());
         this.field_A.field_o = (WidgetRenderer) ((Object) new LoginFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;

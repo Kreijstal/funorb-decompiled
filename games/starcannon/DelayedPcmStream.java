@@ -41,7 +41,7 @@ final class DelayedPcmStream extends PcmStream {
           AccountNameAvailabilityValidator.field_k = param2;
           StatefulWidgetTheme.field_v = param6;
           BoundedRandomAccessFile.field_f = param9;
-          gi.field_e = param7;
+          HighscoreAndBackdropResources.field_e = param7;
           BufferedRandomAccessFile.field_p = param1;
           ArchiveNetworkClient.field_h = param4;
           re.field_l = param10;

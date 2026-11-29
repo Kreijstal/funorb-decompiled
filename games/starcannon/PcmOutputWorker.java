@@ -31,7 +31,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          hc.a((Throwable) ((Object) exception), (String) null, (byte) 99);
+          ClientErrorReportingAndSignupText.a((Throwable) ((Object) exception), (String) null, (byte) 99);
         } finally {
           this.field_c = false;
         }

@@ -85,7 +85,7 @@ final class kb {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        kl stackIn_40_0 = null;
+        LastLoginAndArchiveState stackIn_40_0 = null;
         int stackIn_46_0 = 0;
         int stackIn_50_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -102,7 +102,7 @@ final class kb {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        kl var21 = null;
+        LastLoginAndArchiveState var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -305,7 +305,7 @@ final class kb {
           if (0 == param0.length()) {
             return true;
           }
-          if (k.containsTextOrReverse(param2 ^ -9537, param1, param0)) {
+          if (PasswordPatternChecks.containsTextOrReverse(param2 ^ -9537, param1, param0)) {
             return false;
           }
           if (BitPacketBuffer.containsNameOrReverse(param1, (byte) -113, param0)) {

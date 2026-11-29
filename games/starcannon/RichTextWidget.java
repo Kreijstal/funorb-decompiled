@@ -72,8 +72,8 @@ class RichTextWidget extends InteractiveWidget {
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           var1_int = 34 % ((38 - param0) / 32);
           if (FullscreenAndMenuSpriteState.field_d == null) {
-            if (ah.field_d != null) {
-              ah.field_d.drawParagraph(ValidationStatusWidget.field_J, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (QuickChatHelpAndProjection.field_d != null) {
+              QuickChatHelpAndProjection.field_d.drawParagraph(ValidationStatusWidget.field_J, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -81,8 +81,8 @@ class RichTextWidget extends InteractiveWidget {
           var8 = var7;
           var8Lifetime1 = var7;
           if (var7 == null) {
-            if (ah.field_d != null) {
-              ah.field_d.drawParagraph(ValidationStatusWidget.field_J, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (QuickChatHelpAndProjection.field_d != null) {
+              QuickChatHelpAndProjection.field_d.drawParagraph(ValidationStatusWidget.field_J, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           } else {
             var7.draw(245, 199);
@@ -99,7 +99,7 @@ class RichTextWidget extends InteractiveWidget {
               }
             }
           }
-          if (ah.field_d != null) {
+          if (QuickChatHelpAndProjection.field_d != null) {
             var3 = null;
             var6 = 0;
             var4Lifetime1 = var6;
@@ -118,7 +118,7 @@ class RichTextWidget extends InteractiveWidget {
             if (var3 == null) {
               return;
             }
-            ah.field_d.drawParagraph("Screenshot(s) " + (String) (var3) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
+            QuickChatHelpAndProjection.field_d.drawParagraph("Screenshot(s) " + (String) (var3) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

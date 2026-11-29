@@ -71,11 +71,11 @@ final class bf extends IntrusiveNode {
                 var10.field_p = 0;
                 if (this.field_k <= 0) {
                   if (2 == this.field_q) {
-                    wg.field_e = wg.field_e + 1;
-                    if (wg.field_e == 50) {
+                    BrowserCookieAndGameResources.field_e = BrowserCookieAndGameResources.field_e + 1;
+                    if (BrowserCookieAndGameResources.field_e == 50) {
                       ProgressMessageDialog.a(246, false, 9);
                     }
-                    if (wg.field_e == 150) {
+                    if (BrowserCookieAndGameResources.field_e == 150) {
                       ProgressMessageDialog.a(245, false, 10);
                     }
                   }
@@ -362,9 +362,9 @@ final class bf extends IntrusiveNode {
                 }
               }
             }
-            if (ah.field_a != null) {
-              ah.field_a.fadeOutAndUnlink(6000);
-              ah.field_a = null;
+            if (QuickChatHelpAndProjection.field_a != null) {
+              QuickChatHelpAndProjection.field_a.fadeOutAndUnlink(6000);
+              QuickChatHelpAndProjection.field_a = null;
             }
             if (null != AccountCreationResultPanel.field_tb) {
               param0.removeChildStream(AccountCreationResultPanel.field_tb);
@@ -990,7 +990,7 @@ final class bf extends IntrusiveNode {
 
     final static void a(byte param0, String param1) {
         try {
-          kl.a(param1, 8192);
+          LastLoginAndArchiveState.a(param1, 8192);
           int var2_int = -81 / ((-14 - param0) / 60);
           AccountSessionAndAchievementIconState.a(false, (byte) 106, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
@@ -1422,7 +1422,7 @@ final class bf extends IntrusiveNode {
           }
           if (r.field_c == ua.field_b) {
             d.field_b.position = 0;
-            oj.field_g = null;
+            SolidSpriteFactoryAndAppletState.field_g = null;
             if (param2 != null) {
               var9 = 0;
               if (param1) {
@@ -1441,7 +1441,7 @@ final class bf extends IntrusiveNode {
               d.field_b.writeByte(18, -116);
               d.field_b.position = d.field_b.position + 2;
               var10 = d.field_b.position;
-              var11_ref_String = UiWidget.readSavedAppletSettings(ll.b(112), 61);
+              var11_ref_String = UiWidget.readSavedAppletSettings(DelayedPacketAndLoginHelpers.getActiveApplet(112), 61);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -1487,9 +1487,9 @@ final class bf extends IntrusiveNode {
               ProgressMessageDialog.field_nb = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                WeightedCacheEntry.setAppletStartupMarker(param3 ^ 1048582, ll.b(param3 ^ 109));
+                WeightedCacheEntry.setAppletStartupMarker(param3 ^ 1048582, DelayedPacketAndLoginHelpers.getActiveApplet(param3 ^ 109));
                 UiWidget.field_r = DequeWidgetContainer.field_x;
-                ec.a((byte) 27);
+                SignupAndLowGraphicsResources.a((byte) 27);
                 BenefitsScreenResources.field_f = false;
                 stackIn_31_0 = var9Lifetime1;
                 return stackIn_31_0;
@@ -1500,7 +1500,7 @@ final class bf extends IntrusiveNode {
                 SocketArchiveNetworkClient.field_t = var9Lifetime1;
               } else {
                 NetworkGameClient.a(124, WeightedObjectCache.a(true));
-                oj.field_g = new Boolean(vf.a(RichTextLayout.field_p, param3 - 6));
+                SolidSpriteFactoryAndAppletState.field_g = new Boolean(vf.a(RichTextLayout.field_p, param3 - 6));
                 RichTextLayout.field_p.position = 0;
               }
             }
@@ -1515,7 +1515,7 @@ final class bf extends IntrusiveNode {
                 for (var12 = 0; var12 < var11; var12++) {
                   ProgressMessageDialog.field_nb[var12] = RichTextLayout.field_p.readPrefixedString(-12287);
                 }
-                ec.a((byte) 27);
+                SignupAndLowGraphicsResources.a((byte) 27);
                 BenefitsScreenResources.field_f = false;
                 stackIn_41_0 = var11 + 100;
                 return stackIn_41_0;
@@ -1530,12 +1530,12 @@ final class bf extends IntrusiveNode {
             if (255 == SocketArchiveNetworkClient.field_t) {
               var9_ref_String = RichTextLayout.field_p.readNullableString((byte) -86);
               if (var9_ref_String != null) {
-                RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var9_ref_String, param3 ^ 121, ll.b(111));
+                RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var9_ref_String, param3 ^ 121, DelayedPacketAndLoginHelpers.getActiveApplet(111));
               }
             } else {
               UiWidget.field_r = RichTextLayout.field_p.readString(-125);
             }
-            ec.a((byte) 27);
+            SignupAndLowGraphicsResources.a((byte) 27);
             BenefitsScreenResources.field_f = false;
             stackIn_52_0 = SocketArchiveNetworkClient.field_t;
             return stackIn_52_0;

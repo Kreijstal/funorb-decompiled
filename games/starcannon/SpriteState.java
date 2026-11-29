@@ -54,9 +54,9 @@ abstract class SpriteState extends DualLinkNode {
     final static int a(boolean param0) {
         if (!param0) {
           field_z = (Sprite) null;
-          return wg.field_c;
+          return BrowserCookieAndGameResources.field_c;
         }
-        return wg.field_c;
+        return BrowserCookieAndGameResources.field_c;
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4) {
@@ -77,7 +77,7 @@ abstract class SpriteState extends DualLinkNode {
         try {
           rh.field_h = param2;
           ai.field_h = param3;
-          qa.field_c = param1;
+          LoadingTextAndDialogState.field_c = param1;
           if (param0 != 640) {
             field_o = -116;
           }

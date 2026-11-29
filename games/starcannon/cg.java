@@ -5,7 +5,7 @@ final class cg {
     float field_i;
     String field_h;
     private int field_c;
-    private ah[] field_d;
+    private QuickChatHelpAndProjection[] field_d;
     static int field_e;
     private int field_f;
     static int[] field_j;
@@ -14,9 +14,9 @@ final class cg {
     private int field_a;
 
     final boolean a(byte param0) {
-        ah var2;
+        QuickChatHelpAndProjection var2;
         int var3;
-        ah var4;
+        QuickChatHelpAndProjection var4;
         var3 = StarCannon.field_A;
         if (param0 != 15) {
           this.a((byte) -63);
@@ -56,7 +56,7 @@ final class cg {
         field_g = null;
     }
 
-    private final void a(byte param0, ah param1, int param2) {
+    private final void a(byte param0, QuickChatHelpAndProjection param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         int var5 = 0;

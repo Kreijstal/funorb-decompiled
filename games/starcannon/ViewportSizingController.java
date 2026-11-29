@@ -59,7 +59,7 @@ final class ViewportSizingController {
                   if (DiskCacheWorker.field_d != var3) {
                     this.field_s.resizeViewport((byte) 61, var2, var3);
                     if (this.field_b > 0) {
-                      k.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
+                      PasswordPatternChecks.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
                     }
                     return;
                   }
@@ -90,7 +90,7 @@ final class ViewportSizingController {
             if (this.field_b <= 0) {
               return;
             }
-            k.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
+            PasswordPatternChecks.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
             return;
           }
           var3 = (int)((float)var2 / this.field_d);
@@ -108,7 +108,7 @@ final class ViewportSizingController {
         if (this.field_b <= 0) {
           return;
         }
-        k.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
+        PasswordPatternChecks.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
     }
 
     final boolean canUseAdaptiveSize(int param0) {
@@ -157,10 +157,10 @@ final class ViewportSizingController {
           return;
         }
         if (ArchiveNetworkClient.field_n < this.field_b) {
-          k.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
+          PasswordPatternChecks.field_a = (this.field_b - ArchiveNetworkClient.field_n) / 2;
         } else {
           if (this.field_b > 0) {
-            k.field_a = 0;
+            PasswordPatternChecks.field_a = 0;
           }
         }
         if (this.field_g == ArchiveNetworkClient.field_n &&

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah {
+final class QuickChatHelpAndProjection {
     static int field_c;
     static PlatformTask field_e;
     int field_j;
@@ -42,7 +42,7 @@ final class ah {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    private ah() throws Throwable {
+    private QuickChatHelpAndProjection() throws Throwable {
         throw new Error();
     }
 

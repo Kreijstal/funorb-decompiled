@@ -39,7 +39,7 @@ final class ea {
           if (var2 == 0) {
             var8 = (pg) (RichTextWidget.field_H.beginForward(-3905));
             if (var8 == null) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
             var4 = var9.readUnsignedByte(7909);
@@ -51,7 +51,7 @@ final class ea {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(0)) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
             var8.unlink(4);
@@ -70,11 +70,11 @@ final class ea {
                 var4_ref_of.unlink(4);
                 return;
               }
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
-            hc.a((Throwable) null, "A1: " + SocketConnector.a(-121), (byte) 74);
-            ec.a((byte) 27);
+            ClientErrorReportingAndSignupText.a((Throwable) null, "A1: " + SocketConnector.a(-121), (byte) 74);
+            SignupAndLowGraphicsResources.a((byte) 27);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

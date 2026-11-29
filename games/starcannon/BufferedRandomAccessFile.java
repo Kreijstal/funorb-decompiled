@@ -262,7 +262,7 @@ final class BufferedRandomAccessFile {
     final static void b(int param0) {
         ArchiveNetworkClient.field_j = SocketConnector.c(param0 - 35671);
         ArchiveProvider.field_b = new ModalDialogHost();
-        ba.a(true, true, 2);
+        IntrusiveDequeIterator.a(true, true, 2);
         if (param0 != 30000) {
           BufferedRandomAccessFile.a(105, -112, false);
         }

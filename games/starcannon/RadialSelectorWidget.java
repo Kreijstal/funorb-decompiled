@@ -24,7 +24,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_D = (boolean[]) null;
     }
 
-    final static void a(gi param0, int param1, int param2, boolean param3) {
+    final static void a(HighscoreAndBackdropResources param0, int param1, int param2, boolean param3) {
         try {
           FullscreenFocusCanvas.field_g = param1;
           u.field_c = param0;
@@ -50,7 +50,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         int[] var3 = null;
         DisplayMode[] var4 = null;
         DisplayMode var6 = null;
-        gi var7 = null;
+        HighscoreAndBackdropResources var7 = null;
         PlatformTask var8 = null;
         int[] var9 = null;
         int[] var10 = null;
@@ -71,8 +71,8 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var9 = var10;
           var3 = var9;
           if (param0) {
-            var7 = (gi) null;
-            RadialSelectorWidget.a((gi) null, 30, 44, true);
+            var7 = (HighscoreAndBackdropResources) null;
+            RadialSelectorWidget.a((HighscoreAndBackdropResources) null, 30, 44, true);
           }
           var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
@@ -103,7 +103,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         if (param1 != 22396) {
           return (Sprite[]) null;
         }
-        return oj.a(-1, param0, 1, param2, param3);
+        return SolidSpriteFactoryAndAppletState.a(-1, param0, 1, param2, param3);
     }
 
     final boolean pointerPressed(UiWidget param0, int param1, int param2, int param3, byte param4, int param5, int param6) {

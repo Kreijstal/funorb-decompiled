@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class j {
+final class LoadingTextAndAchievementArtwork {
     static LoginCredentialType field_d;
     static int[] field_b;
     static Sprite[] field_c;
@@ -14,19 +14,19 @@ final class j {
         field_c = null;
         field_d = null;
         if (param0 != -3) {
-          j.b(-90);
+          LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(-90);
         }
     }
 
-    final static String b(int param0) {
+    final static String formatAssetLoadingStatus(int param0) {
         if (IntrusiveDeque.field_d < 2) {
           return AccountRequestState.field_c;
         }
-        if (null != kl.field_b) {
-          if (!kl.field_b.ensureIndexLoaded((byte) 125)) {
+        if (null != LastLoginAndArchiveState.field_b) {
+          if (!LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 125)) {
             return lb.field_L;
           }
-          return b.field_e;
+          return HuffmanDecoder.field_e;
         }
         if (!bf.field_y.ensureIndexLoaded((byte) 110)) {
           return MenuSelectionInput.field_f;
@@ -41,15 +41,15 @@ final class j {
           return CollisionAndStartupResources.field_D + " - " + Bzip2State.field_k.getGroupLoadPercentByName("commonui", (byte) 116) + "%";
         }
         if (!li.field_b.ensureIndexLoaded((byte) 105)) {
-          return q.field_i;
+          return DelayedIncomingPacket.field_i;
         }
         if (param0 > -125) {
-          j.b(69);
+          LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(69);
         }
         if (!li.field_b.tryLoadAllGroups(29741)) {
           return MouseWheelSource.field_b + " - " + li.field_b.getArchiveLoadPercent((byte) 116) + "%";
         }
-        return ba.field_a;
+        return IntrusiveDequeIterator.field_a;
     }
 
     static {

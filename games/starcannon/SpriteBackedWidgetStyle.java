@@ -162,7 +162,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          ba.a(param4.field_f, this.field_c, (byte) 86, param4.field_s + param0, param4.field_i, param4.field_j + param2);
+          IntrusiveDequeIterator.a(param4.field_f, this.field_c, (byte) 86, param4.field_s + param0, param4.field_i, param4.field_j + param2);
           if (null != this.field_d) {
             var6_int = param0 + param4.field_s + this.field_h;
             if (param3.field_h == 1) {

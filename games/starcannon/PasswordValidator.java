@@ -110,7 +110,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_19_0 = GzipDecompressor.field_a;
             return stackIn_19_0;
           }
-          if (k.containsTextOrReverse(19272, var5, var3)) {
+          if (PasswordPatternChecks.containsTextOrReverse(19272, var5, var3)) {
             stackIn_22_0 = StripedProgressWidget.field_t;
             return stackIn_22_0;
           }

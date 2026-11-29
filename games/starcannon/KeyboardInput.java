@@ -19,7 +19,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               65535 != var2_int &&
               ua.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
               var3 = 127 & pd.field_b + 1;
-              if (wg.field_b != var3) {
+              if (BrowserCookieAndGameResources.field_b != var3) {
                 AgeAndAchievementMenuResources.field_e[pd.field_b] = -1;
                 ArchiveRequest.field_s[pd.field_b] = (char)var2_int;
                 pd.field_b = var3;
@@ -57,12 +57,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (ah.field_c >= 0 &&
+            if (QuickChatHelpAndProjection.field_c >= 0 &&
               var2_int >= 0) {
-              RichTextWidget.field_A[ah.field_c] = ~var2_int;
-              ah.field_c = 127 & ah.field_c + 1;
-              if (ec.field_a == ah.field_c) {
-                ah.field_c = -1;
+              RichTextWidget.field_A[QuickChatHelpAndProjection.field_c] = ~var2_int;
+              QuickChatHelpAndProjection.field_c = 127 & QuickChatHelpAndProjection.field_c + 1;
+              if (SignupAndLowGraphicsResources.field_a == QuickChatHelpAndProjection.field_c) {
+                QuickChatHelpAndProjection.field_c = -1;
               }
             }
           }
@@ -104,17 +104,17 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (ah.field_c >= 0 &&
+            if (QuickChatHelpAndProjection.field_c >= 0 &&
               var2_int >= 0) {
-              RichTextWidget.field_A[ah.field_c] = var2_int;
-              ah.field_c = 1 + ah.field_c & 127;
-              if (ah.field_c == ec.field_a) {
-                ah.field_c = -1;
+              RichTextWidget.field_A[QuickChatHelpAndProjection.field_c] = var2_int;
+              QuickChatHelpAndProjection.field_c = 1 + QuickChatHelpAndProjection.field_c & 127;
+              if (QuickChatHelpAndProjection.field_c == SignupAndLowGraphicsResources.field_a) {
+                QuickChatHelpAndProjection.field_c = -1;
               }
             }
             if (var2_int >= 0) {
               var3 = 127 & pd.field_b + 1;
-              if (wg.field_b != var3) {
+              if (BrowserCookieAndGameResources.field_b != var3) {
                 AgeAndAchievementMenuResources.field_e[pd.field_b] = var2_int;
                 ArchiveRequest.field_s[pd.field_b] = (char)0;
                 pd.field_b = var3;
@@ -152,7 +152,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != LeaderboardFilterAndInputState.field_c) {
-            ah.field_c = -1;
+            QuickChatHelpAndProjection.field_c = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "bg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -168,7 +168,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         String stackIn_40_0 = null;
         int stackIn_40_1 = 0;
         boolean stackIn_41_2 = false;
-        gi stackIn_45_0 = null;
+        HighscoreAndBackdropResources stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -179,7 +179,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        gi var9 = null;
+        HighscoreAndBackdropResources var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;

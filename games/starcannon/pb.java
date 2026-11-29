@@ -77,7 +77,7 @@ final class pb {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          hc.a((Throwable) ((Object) var6), "CC1", (byte) 81);
+          ClientErrorReportingAndSignupText.a((Throwable) ((Object) var6), "CC1", (byte) 81);
           RichTextLayout.field_o = null;
           EmailLoginCredentials.field_e = null;
           return new fb(param1);

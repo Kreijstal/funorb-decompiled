@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sk {
+final class PasswordRuleResultAndLinePainter {
     static String field_a;
     static boolean field_b;
     static FullscreenAndMenuSpriteState field_c;
@@ -52,7 +52,7 @@ final class sk {
         field_a = null;
         field_c = null;
         if (param0) {
-          sk.a(89, -5, -15, false, 94);
+          PasswordRuleResultAndLinePainter.a(89, -5, -15, false, 94);
         }
     }
 

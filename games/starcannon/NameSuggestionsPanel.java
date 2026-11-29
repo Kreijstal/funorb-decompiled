@@ -19,7 +19,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        wa var4 = null;
+        HyperlinkRendererAndOfferParameters var4 = null;
         try {
           this.field_u.clear(23505);
           if (param1 != null &&
@@ -29,7 +29,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_z[var4_int] = NanoFrameTimer.a((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
             }
-            var4 = new wa(nb.field_c, 0, 1);
+            var4 = new HyperlinkRendererAndOfferParameters(nb.field_c, 0, 1);
             this.field_y = new InteractiveWidget[1 + var3_int];
             if (param0 != 1891) {
               field_C = -29;
@@ -41,7 +41,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_y[var5].setBounds(0, 80, (byte) 119, 15, 20 + var5 * 16);
               this.addChild(true, this.field_y[var5]);
             }
-            this.field_y[var3_int] = new InteractiveWidget(ci.field_d, (WidgetEventListener) (this));
+            this.field_y[var3_int] = new InteractiveWidget(SliderTrackRenderer.field_d, (WidgetEventListener) (this));
             this.field_y[var3_int].field_o = (WidgetRenderer) ((Object) var4);
             this.field_y[var3_int].setBounds(0, 100, (byte) 118, 15, 20 + var3_int * 16 + 16);
             this.addChild(true, this.field_y[var3_int]);

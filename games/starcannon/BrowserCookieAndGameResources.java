@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg {
+final class BrowserCookieAndGameResources {
     static int field_e;
     static int field_c;
     static String field_a;
@@ -12,7 +12,7 @@ final class wg {
         field_d = null;
         field_a = null;
         if (param0 > -20) {
-          wg.clearStaticReferences((byte) -100);
+          BrowserCookieAndGameResources.clearStaticReferences((byte) -100);
         }
     }
 
@@ -47,7 +47,7 @@ final class wg {
           return var2;
         }
         if (param0) {
-          wg.a(false, -64);
+          BrowserCookieAndGameResources.a(false, -64);
         }
         var2Lifetime1 = 2;
         if (-65536 > param1) {
@@ -73,7 +73,7 @@ final class wg {
         return var2Lifetime1;
     }
 
-    final static void a(byte param0, String param1, java.applet.Applet param2, String param3, long param4) {
+    final static void writeBrowserCookie(byte param0, String param1, java.applet.Applet param2, String param3, long param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -113,7 +113,7 @@ final class wg {
             if (param0 >= 82) {
               return;
             }
-            wg.a(true, -125);
+            BrowserCookieAndGameResources.a(true, -125);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

@@ -28,7 +28,7 @@ class rd extends DualLinkNode {
     rd() {
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] loadNamedTextResourceBytes(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         byte[] stackIn_1_0 = null;

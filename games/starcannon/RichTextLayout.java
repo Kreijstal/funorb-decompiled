@@ -105,10 +105,10 @@ final class RichTextLayout extends TextLayout {
           d.field_b.writeInt((byte) -123, ce.field_b);
           d.field_b.writeLong(true, gh.field_B);
           var6 = 0;
-          if (ah.field_i) {
+          if (QuickChatHelpAndProjection.field_i) {
             var6 = var6 | 1;
           }
-          if (qa.field_e) {
+          if (LoadingTextAndDialogState.field_e) {
             var6 = var6 | 4;
           }
           if (param4) {
@@ -118,7 +118,7 @@ final class RichTextLayout extends TextLayout {
             var6 = var6 | 16;
           }
           d.field_b.writeByte(var6, param2 - 93);
-          var7 = UiWidget.readSavedAppletSettings(ll.b(125), 61);
+          var7 = UiWidget.readSavedAppletSettings(DelayedPacketAndLoginHelpers.getActiveApplet(125), 61);
           if (var7 == null) {
             var7 = "";
           }

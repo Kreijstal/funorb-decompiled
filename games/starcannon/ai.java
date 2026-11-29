@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ai {
-    static sk field_a;
+    static PasswordRuleResultAndLinePainter field_a;
     static Sprite field_g;
     private long field_d;
     private DualLinkNode field_e;
@@ -16,7 +16,7 @@ final class ai {
         BitmapFont var4Lifetime1;
         if (!param1) {
           SoftwareRasterizer.clearRaster();
-          wa.a(true, param1);
+          HyperlinkRendererAndOfferParameters.a(true, param1);
           if (param2 <= 83) {
             var4 = (BitmapFont) null;
             ai.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
@@ -25,7 +25,7 @@ final class ai {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, 0, 192);
-        wa.a(true, param1);
+        HyperlinkRendererAndOfferParameters.a(true, param1);
         if (param2 <= 83) {
           var4Lifetime1 = (BitmapFont) null;
           ai.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
@@ -523,6 +523,6 @@ final class ai {
 
     static {
         field_c = true;
-        field_a = new sk();
+        field_a = new PasswordRuleResultAndLinePainter();
     }
 }

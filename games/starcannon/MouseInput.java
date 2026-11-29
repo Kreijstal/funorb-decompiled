@@ -338,7 +338,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = ni.a(114, var6);
+          var2 = CheckBoxRenderer.a(114, var6);
           if (var2 == null) {
             var2 = param0;
           }
@@ -349,7 +349,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           }
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_kb);
-            var4 = ni.a(117, var7);
+            var4 = CheckBoxRenderer.a(117, var7);
             if (var4 == null) {
               var4 = var3.field_kb;
             }

@@ -23,9 +23,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final LoginCredentialType getCredentialType(byte param0) {
         if (param0 != 1) {
           field_g = (long[]) null;
-          return j.field_d;
+          return LoadingTextAndAchievementArtwork.field_d;
         }
-        return j.field_d;
+        return LoadingTextAndAchievementArtwork.field_d;
     }
 
     EmailLoginCredentials(String param0, String param1) {

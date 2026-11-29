@@ -118,7 +118,7 @@ final class BoundedRandomAccessFile {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        oj var3 = null;
+        SolidSpriteFactoryAndAppletState var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -140,16 +140,16 @@ final class BoundedRandomAccessFile {
           var12 = RichTextLayout.field_p;
           var15 = var12;
           var2 = var15.readUnsignedByte(7909);
-          var3 = (oj) (DebouncedFieldValidator.field_b.beginForward(-3905));
+          var3 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.beginForward(-3905));
           while (var3 != null) {
             if (var3.field_i != var2) {
-              var3 = (oj) (DebouncedFieldValidator.field_b.nextForward(-16913));
+              var3 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.nextForward(-16913));
               continue;
             }
             break;
           }
           if (var3 == null) {
-            ec.a((byte) 27);
+            SignupAndLowGraphicsResources.a((byte) 27);
             return;
           }
           if (param0 > -93) {

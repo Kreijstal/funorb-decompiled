@@ -153,7 +153,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var4.success;
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = ll.field_a;
+            stackIn_17_0 = DelayedPacketAndLoginHelpers.field_a;
             return stackIn_17_0;
           }
           stackIn_15_0 = ConfirmedEmailAvailabilityValidator.field_s;
@@ -174,7 +174,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
 
     final static boolean b(boolean param0) {
         DefaultTextWidgetRenderer.field_p = param0 ? true : false;
-        wa.field_a = 15000L + dd.correctedCurrentTimeMillis(109);
+        HyperlinkRendererAndOfferParameters.field_a = 15000L + dd.correctedCurrentTimeMillis(109);
         return LoginScreenState.field_a == 11 ? true : false;
     }
 

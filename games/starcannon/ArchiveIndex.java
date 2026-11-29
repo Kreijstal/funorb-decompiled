@@ -74,7 +74,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = StarCannon.field_A;
         try {
-          var17 = new PacketBuffer(hc.decompressArchiveContainer((byte) 51, param0));
+          var17 = new PacketBuffer(ClientErrorReportingAndSignupText.decompressArchiveContainer((byte) 51, param0));
           var4 = var17.readUnsignedByte(7909);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -300,7 +300,7 @@ final class ArchiveIndex {
               break;
             }
             if (var5 == null) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
             var6 = var2.readUnsignedByte(7909);
@@ -399,15 +399,15 @@ final class ArchiveIndex {
               break;
             }
             if (var7_ref_re == null) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               return;
             }
             var7_ref_re.field_k = var5_long;
             var7_ref_re.unlink(4);
             return;
           }
-          hc.a((Throwable) null, "HS1: " + SocketConnector.a(-109), (byte) 70);
-          ec.a((byte) 27);
+          ClientErrorReportingAndSignupText.a((Throwable) null, "HS1: " + SocketConnector.a(-109), (byte) 70);
+          SignupAndLowGraphicsResources.a((byte) 27);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class PasswordPatternChecks {
     static int field_a;
 
     final static boolean containsTextOrReverse(int param0, String param1, String param2) {

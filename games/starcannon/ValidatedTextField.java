@@ -96,16 +96,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static sk validateEmailAddress(byte param0, String param1) {
+    final static PasswordRuleResultAndLinePainter validateEmailAddress(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        sk var5 = null;
-        sk stackIn_4_0 = null;
-        sk stackIn_7_0 = null;
-        sk stackIn_10_0 = null;
-        sk stackIn_14_0 = null;
+        PasswordRuleResultAndLinePainter var5 = null;
+        PasswordRuleResultAndLinePainter stackIn_4_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_7_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_10_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -114,7 +114,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (param1 != null &&
             param1.length() != 0) {
             if (param0 < 94) {
-              stackIn_7_0 = (sk) null;
+              stackIn_7_0 = (PasswordRuleResultAndLinePainter) null;
               return stackIn_7_0;
             }
             var2_int = param1.indexOf('@');
@@ -126,7 +126,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var4 = param1.substring(var2_int + 1);
             var5 = DequeWidgetContainer.a((byte) 63, var3);
             if (var5 == null) {
-              return b.a(var4, 112);
+              return HuffmanDecoder.a(var4, 112);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;

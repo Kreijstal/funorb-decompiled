@@ -3,7 +3,7 @@
  */
 final class DiskArchiveRequest extends ArchiveRequest {
     int field_v;
-    static sk field_x;
+    static PasswordRuleResultAndLinePainter field_x;
     SectorCacheStore field_t;
     static int field_y;
     static String field_w;
@@ -24,7 +24,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         if (param0 == 10) {
           return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
         }
-        field_x = (sk) null;
+        field_x = (PasswordRuleResultAndLinePainter) null;
         return new LoginIdentifier(we.a(29084), IterableNodeHashTable.a(-86));
     }
 
@@ -94,7 +94,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     }
 
     static {
-        field_x = new sk();
+        field_x = new PasswordRuleResultAndLinePainter();
         field_w = "Player names can be up to 12 letters, numbers and underscores";
     }
 }

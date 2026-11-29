@@ -36,7 +36,7 @@ final class LoginAndLeaderboardMenuState {
         if (!param1) {
           return;
         }
-        b.field_e = qa.field_d[param0];
+        HuffmanDecoder.field_e = LoadingTextAndDialogState.field_d[param0];
     }
 
     final void a(int param0, DualLinkNode param1) {
@@ -64,10 +64,10 @@ final class LoginAndLeaderboardMenuState {
           BitPacketBuffer var5 = null;
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == ah.field_e) {
-            ah.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(CollisionAndStartupResources.field_I, -115, kl.field_a);
+          if (null == QuickChatHelpAndProjection.field_e) {
+            QuickChatHelpAndProjection.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(CollisionAndStartupResources.field_I, -115, LastLoginAndArchiveState.field_a);
           }
-          if (0 == ah.field_e.status) {
+          if (0 == QuickChatHelpAndProjection.field_e.status) {
             return false;
           }
           if (param0 != -68) {
@@ -76,11 +76,11 @@ final class LoginAndLeaderboardMenuState {
           dupTemp$1 = dd.correctedCurrentTimeMillis(71);
           InheritableWidgetStyle.field_Y = dupTemp$1;
           ArchiveRequest.field_p = dupTemp$1;
-          if (ah.field_e.status != 1) {
+          if (QuickChatHelpAndProjection.field_e.status != 1) {
             r.field_c = PacketBuffer.field_h;
           } else {
             try {
-              m.field_b = new BufferedSocket((java.net.Socket) (ah.field_e.result), FullscreenAndMenuSpriteState.field_a);
+              m.field_b = new BufferedSocket((java.net.Socket) (QuickChatHelpAndProjection.field_e.result), FullscreenAndMenuSpriteState.field_a);
               d.field_b.position = 0;
               var4 = RichTextLayout.field_p;
               var5 = var4;
@@ -96,11 +96,11 @@ final class LoginAndLeaderboardMenuState {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
               r.field_c = PacketBuffer.field_h;
-              ah.field_e = null;
+              QuickChatHelpAndProjection.field_e = null;
               return true;
             }
           }
-          ah.field_e = null;
+          QuickChatHelpAndProjection.field_e = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

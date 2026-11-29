@@ -96,13 +96,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         Throwable decompiledCaughtException = null;
         var1 = LeaderboardFilterAndInputState.field_c;
         synchronized (var1) {
-          if (wg.field_b == hc.field_b) {
+          if (BrowserCookieAndGameResources.field_b == ClientErrorReportingAndSignupText.field_b) {
             return false;
           }
           var2 = -107 % ((11 - param0) / 48);
-          lb.field_B = AgeAndAchievementMenuResources.field_e[wg.field_b];
-          StarCannon.field_E = ArchiveRequest.field_s[wg.field_b];
-          wg.field_b = 127 & wg.field_b + 1;
+          lb.field_B = AgeAndAchievementMenuResources.field_e[BrowserCookieAndGameResources.field_b];
+          StarCannon.field_E = ArchiveRequest.field_s[BrowserCookieAndGameResources.field_b];
+          BrowserCookieAndGameResources.field_b = 127 & BrowserCookieAndGameResources.field_b + 1;
           stackIn_6_0 = true;
         }
         return stackIn_6_0;
@@ -180,7 +180,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   }
                 }
               } else {
-                var9 = var4.stringWidth(ec.field_d);
+                var9 = var4.stringWidth(SignupAndLowGraphicsResources.field_d);
                 if (var3_int < var9) {
                   var3_int = var9;
                 }
@@ -212,7 +212,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           bj.field_c[param0] = -var5 + 320;
           bi.field_c[param0] = 320 + var5;
           qi.field_a[param0] = -(param1.length * 15) + 272;
-          b.field_c[param0] = 30;
+          HuffmanDecoder.field_c[param0] = 30;
           if (4 == param0 ||
             param0 == 5) {
             qi.field_a[param0] = 400;
@@ -226,7 +226,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           if (param0 == 2) {
             if (MouseInput.a(54)) {
-              qi.field_a[param0] = 360 + b.field_c[param0];
+              qi.field_a[param0] = 360 + HuffmanDecoder.field_c[param0];
               bj.field_c[param0] = 120;
               return;
             }
@@ -234,7 +234,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             bj.field_c[param0] = 120;
             bi.field_c[param0] = bi.field_c[param0] + (bj.field_c[param0] - var6Lifetime1);
             qi.field_a[param0] = 350;
-            b.field_c[param0] = b.field_c[param0] + 10;
+            HuffmanDecoder.field_c[param0] = HuffmanDecoder.field_c[param0] + 10;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -251,15 +251,15 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static sk a(int param0, String param1) {
+    final static PasswordRuleResultAndLinePainter a(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        sk stackIn_4_0 = null;
-        sk stackIn_8_0 = null;
-        sk stackIn_19_0 = null;
-        sk stackIn_22_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_4_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_8_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_19_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_22_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;

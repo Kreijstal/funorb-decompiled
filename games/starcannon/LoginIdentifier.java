@@ -43,7 +43,7 @@ final class LoginIdentifier {
     }
 
     final static void a(boolean param0, int param1) {
-        ba.a(false, param0, param1 ^ 2);
+        IntrusiveDequeIterator.a(false, param0, param1 ^ 2);
         if (param1 != 0) {
           LoginIdentifier.a(-10);
         }

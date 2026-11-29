@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni implements WidgetRenderer {
+final class CheckBoxRenderer implements WidgetRenderer {
     static int field_k;
     private int field_n;
     private int field_c;
@@ -160,7 +160,7 @@ final class ni implements WidgetRenderer {
         }
     }
 
-    ni(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckBoxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_n = 1;
         this.field_h = 1;
         try {

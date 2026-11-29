@@ -3,7 +3,7 @@
  */
 final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static int field_z;
-    static gi field_y;
+    static HighscoreAndBackdropResources field_y;
     static Sprite[] field_B;
     static int field_C;
     static volatile int field_D;
@@ -88,7 +88,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             param3 <= 105) {
             var4 = param2;
             IntHashTable.a((byte) -12, var4);
-            mf.field_a = hc.createAccountSuggestionsResult(param2, 0);
+            mf.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param2, 0);
             return;
           }
           mf.field_a = fb.createAccountErrorResult(param1, param3, 0);
@@ -115,7 +115,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static void clearStaticReferences(int param0) {
         if (param0 != -1) {
-          field_y = (gi) null;
+          field_y = (HighscoreAndBackdropResources) null;
         }
     }
 

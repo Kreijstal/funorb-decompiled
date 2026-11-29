@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class LoadingTextAndDialogState {
     static String[] field_d;
     static qb field_a;
     static AsyncUrlDownload field_b;
@@ -29,7 +29,7 @@ final class qa {
               if (105 < param0) {
                 MouseWheelSource.field_a = fb.createAccountErrorResult(param2, param0, 0);
               } else {
-                MouseWheelSource.field_a = hc.createAccountSuggestionsResult(param1, 0);
+                MouseWheelSource.field_a = ClientErrorReportingAndSignupText.createAccountSuggestionsResult(param1, 0);
               }
             }
           }
@@ -65,17 +65,17 @@ final class qa {
           field_d = null;
           return;
         }
-        qa.clearStaticReferences(100);
+        LoadingTextAndDialogState.clearStaticReferences(100);
         field_b = null;
         field_a = null;
         field_d = null;
     }
 
-    final static void a(byte param0, String param1) {
+    final static void showClientNotice(byte param0, String param1) {
         try {
           if (param0 >= -101) {
             String var3 = (String) null;
-            qa.a((byte) 93, (String) null);
+            LoadingTextAndDialogState.showClientNotice((byte) 93, (String) null);
           }
           DisplayMode.field_b = param1;
           GraphicsAndResumeMenuLabels.a(12, 0);

@@ -5,7 +5,7 @@ final class u {
     static int field_d;
     static String field_a;
     static int field_b;
-    static gi field_c;
+    static HighscoreAndBackdropResources field_c;
 
     final static boolean isAsciiLetterOrDigit(int param0, char param1) {
         boolean stackIn_28_0 = false;
@@ -127,7 +127,7 @@ final class u {
         if (!param0) {
           return;
         }
-        WeightedCacheEntry.setAppletStartupMarker(1048576, ll.b(108));
+        WeightedCacheEntry.setAppletStartupMarker(1048576, DelayedPacketAndLoginHelpers.getActiveApplet(108));
     }
 
     static {

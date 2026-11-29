@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class PulsePowerAndExclusiveText {
     static String field_b;
     static String field_a;
     static int[] field_c;
@@ -14,7 +14,7 @@ final class be {
           field_a = null;
           return;
         }
-        be.clearStaticReferences(85);
+        PulsePowerAndExclusiveText.clearStaticReferences(85);
         field_b = null;
         field_c = null;
         field_a = null;

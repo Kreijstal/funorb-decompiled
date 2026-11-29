@@ -38,13 +38,13 @@ abstract class ByteStorage {
 
     final static boolean b(byte param0) {
         int var1 = -38 / ((param0 + 9) / 44);
-        return sk.field_b;
+        return PasswordRuleResultAndLinePainter.field_b;
     }
 
     final static Boolean c(byte param0) {
-        Boolean var1 = oj.field_g;
+        Boolean var1 = SolidSpriteFactoryAndAppletState.field_g;
         int var2 = -38 % ((param0 - 14) / 60);
-        oj.field_g = null;
+        SolidSpriteFactoryAndAppletState.field_g = null;
         return var1;
     }
 
@@ -56,7 +56,7 @@ abstract class ByteStorage {
     }
 
     final static void a(Sprite param0, int param1, String param2) {
-        ba.field_c = param0;
+        IntrusiveDequeIterator.field_c = param0;
         if (param1 > -54) {
           return;
         }

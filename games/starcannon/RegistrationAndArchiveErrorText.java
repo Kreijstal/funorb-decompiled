@@ -248,7 +248,7 @@ final class RegistrationAndArchiveErrorText {
           var5 = 1;
           var4 = 1;
         }
-        la.field_d = ah.a(var5 * var2, (byte) 61, var2 * var4);
+        la.field_d = QuickChatHelpAndProjection.a(var5 * var2, (byte) 61, var2 * var4);
     }
 
     static {
@@ -292,7 +292,7 @@ final class RegistrationAndArchiveErrorText {
         field_b[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = 8 * var0 - 8;
-            field_b[var0] = ba.bitwiseXor(r.bitwiseAnd(255L, field_e[7][var1 + 7]), ba.bitwiseXor(r.bitwiseAnd(65280L, field_e[6][var1 + 6]), ba.bitwiseXor(ba.bitwiseXor(r.bitwiseAnd(4278190080L, field_e[4][var1 + 4]), ba.bitwiseXor(ba.bitwiseXor(ba.bitwiseXor(r.bitwiseAnd(71776119061217280L, field_e[1][var1 + 1]), r.bitwiseAnd(-72057594037927936L, field_e[0][var1])), r.bitwiseAnd(field_e[2][2 + var1], 280375465082880L)), r.bitwiseAnd(field_e[3][var1 + 3], 1095216660480L))), r.bitwiseAnd(field_e[5][5 + var1], 16711680L))));
+            field_b[var0] = IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(255L, field_e[7][var1 + 7]), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(65280L, field_e[6][var1 + 6]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(4278190080L, field_e[4][var1 + 4]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(71776119061217280L, field_e[1][var1 + 1]), r.bitwiseAnd(-72057594037927936L, field_e[0][var1])), r.bitwiseAnd(field_e[2][2 + var1], 280375465082880L)), r.bitwiseAnd(field_e[3][var1 + 3], 1095216660480L))), r.bitwiseAnd(field_e[5][5 + var1], 16711680L))));
         }
         field_f = "Age:";
     }

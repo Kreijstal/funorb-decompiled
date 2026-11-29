@@ -65,7 +65,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException var6 = null;
         try {
           if (this.field_ub) {
-            ba.a(true, false, 2);
+            IntrusiveDequeIterator.a(true, false, 2);
             return;
           }
           StrongCacheEntry.f((byte) -80);

@@ -35,9 +35,9 @@ final class ClientException extends RuntimeException {
     final static int a(int param0) {
         if (param0 != 6940) {
           field_c = (String) null;
-          return -p.field_g + kl.field_d;
+          return -p.field_g + LastLoginAndArchiveState.field_d;
         }
-        return -p.field_g + kl.field_d;
+        return -p.field_g + LastLoginAndArchiveState.field_d;
     }
 
     static {

@@ -59,7 +59,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var17 = var16;
           var17.position = -2 + param0.length;
           bj.field_b = var17.readUnsignedShort(-1174051992);
-          hc.field_a = new boolean[bj.field_b];
+          ClientErrorReportingAndSignupText.field_a = new boolean[bj.field_b];
           gh.field_C = new int[bj.field_b];
           AsyncUrlDownload.field_d = new int[bj.field_b];
           PowerOrbAndMembershipResources.field_d = new byte[bj.field_b][];
@@ -146,7 +146,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                 }
               }
             }
-            hc.field_a[var4Lifetime5] = var10 != 0;
+            ClientErrorReportingAndSignupText.field_a[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

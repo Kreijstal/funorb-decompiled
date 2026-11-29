@@ -64,7 +64,7 @@ final class la {
           d.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.a(0, (byte) 95);
         }
-        ec.a((byte) 27);
+        SignupAndLowGraphicsResources.a((byte) 27);
     }
 
     public static void clearStaticReferences(byte param0) {

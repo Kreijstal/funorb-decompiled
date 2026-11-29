@@ -93,11 +93,11 @@ final class jl {
         int var12Lifetime2;
         var21 = StarCannon.field_A;
         if (this.field_f == 7) {
-          SoftwareRasterizer.saveClip(j.field_b);
+          SoftwareRasterizer.saveClip(LoadingTextAndAchievementArtwork.field_b);
           var3_int = 480 * param1 / 100;
           SoftwareRasterizer.intersectClip(0, -var3_int + 480 >> 1, 640, var3_int + 480 >> 1);
           BenefitsScreenResources.a(74);
-          SoftwareRasterizer.restoreClip(j.field_b);
+          SoftwareRasterizer.restoreClip(LoadingTextAndAchievementArtwork.field_b);
           return;
         }
         var22 = LoginFieldRenderer.field_r[this.field_f];
@@ -244,10 +244,10 @@ final class jl {
         var7 = (var9Lifetime1 * (100 - param1) + var7 * param1) / 100;
         var6 = (param1 * var6 + var9Lifetime1 * (100 - param1)) / 100;
         var10Lifetime1 = 5 - var6 + var7;
-        SoftwareRasterizer.saveClip(j.field_b);
+        SoftwareRasterizer.saveClip(LoadingTextAndAchievementArtwork.field_b);
         SoftwareRasterizer.intersectClip(var4Lifetime1, var6, var8Lifetime2 + var4Lifetime1, var10Lifetime1 + var6);
         SoftwareRasterizer.fillRectangleAlpha(19 + var4Lifetime1, var6 + 14, -38 + var8Lifetime2, var10Lifetime1 - 28, 0, 128);
-        ba.a(var10Lifetime1, rd.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
+        IntrusiveDequeIterator.a(var10Lifetime1, rd.field_p, (byte) 28, var4Lifetime1, var8Lifetime2, var6);
         BufferedSocket.a(true, var8Lifetime2, 10596798, 0, var6, 16711680, var4Lifetime1, var10Lifetime1 >> 1);
         BufferedSocket.a(true, var8Lifetime2, 0, 10596798, (var10Lifetime1 >> 1) + var6, 16711680, var4Lifetime1, var10Lifetime1 - (var10Lifetime1 >> 1));
         SoftwareRasterizer.intersectClip(var4Lifetime1 + 19, var6 + 14, var8Lifetime2 + var4Lifetime1 - 19, var6 + var10Lifetime1 - 14);
@@ -304,7 +304,7 @@ final class jl {
           }
           var11Lifetime2++;
         }
-        SoftwareRasterizer.restoreClip(j.field_b);
+        SoftwareRasterizer.restoreClip(LoadingTextAndAchievementArtwork.field_b);
         stackIn_140_0Lifetime1 = -1;
         if (stackIn_140_0Lifetime1 > ~var10Lifetime1 && (this.field_f == 0 ||
           this.field_f == 1)) {
@@ -566,7 +566,7 @@ final class jl {
         }
         if (var7 == 20) {
           if (FullscreenFocusCanvas.field_d == 0) {
-            var8 = ec.field_d;
+            var8 = SignupAndLowGraphicsResources.field_d;
           }
           if (FullscreenFocusCanvas.field_d == 1) {
             var8 = GraphicsAndResumeMenuLabels.field_d;
@@ -812,9 +812,9 @@ final class jl {
                                   FrameTimer.field_e.field_k = 0;
                                   MouseWheelSource.field_c = 0;
                                   DraggableWidgetContainer.field_G = 0;
-                                  if (null != ah.field_a) {
-                                    ah.field_a.fadeOutAndUnlink(6000);
-                                    ah.field_a = null;
+                                  if (null != QuickChatHelpAndProjection.field_a) {
+                                    QuickChatHelpAndProjection.field_a.fadeOutAndUnlink(6000);
+                                    QuickChatHelpAndProjection.field_a = null;
                                   }
                                   if (AccountCreationResultPanel.field_tb != null) {
                                     DisplayMode.field_k.removeChildStream(AccountCreationResultPanel.field_tb);
@@ -861,7 +861,7 @@ final class jl {
                                 if (MenuSelectionInput.field_a != null) {
                                   re.a(0);
                                 }
-                                TextLineMetrics.openQuitPage(ll.b(113), 337033697);
+                                TextLineMetrics.openQuitPage(DelayedPacketAndLoginHelpers.getActiveApplet(113), 337033697);
                                 mj.a(255, 12, 0, 12, 50);
                                 break;
                               default:
@@ -871,7 +871,7 @@ final class jl {
                                   if (MenuSelectionInput.field_a != null) {
                                     re.a(0);
                                   }
-                                  LoginScreenState.openSubscriptionPage(false, ll.b(94));
+                                  LoginScreenState.openSubscriptionPage(false, DelayedPacketAndLoginHelpers.getActiveApplet(94));
                                   mj.a(255, 12, 0, 12, 50);
                                 }
                                 break;
@@ -930,7 +930,7 @@ final class jl {
             }
           } else {
             if (this.field_e.isActivationRequested(-84)) {
-              j.field_a = null;
+              LoadingTextAndAchievementArtwork.field_a = null;
               m.field_f = null;
               UsernameLoginCredentials.a(-98, -1, param1);
               stackIn_42_0 = (u.field_d <= 0) ? 7 : 0;
@@ -941,7 +941,7 @@ final class jl {
               cg.field_e = 0;
               na.field_a = 0;
               TextFieldValidator.field_h = 0;
-              wg.field_e = 0;
+              BrowserCookieAndGameResources.field_e = 0;
               AccountRequestState.field_d = WhirlpoolHasher.field_l + 1;
               if (a.field_a) {
                 SpriteBackedWidgetStyle.field_i = SpriteBackedWidgetStyle.field_i - 1;
@@ -949,7 +949,7 @@ final class jl {
                 DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e - 1;
               }
               DisplayMode.field_j = 0;
-              gi.field_g = true;
+              HighscoreAndBackdropResources.field_g = true;
               m.field_f = null;
               ValidationStatusIcon.field_H = 0;
               if (WhirlpoolHasher.field_l == 2) {
@@ -973,7 +973,7 @@ final class jl {
               FrameTimer.field_e.field_z = 0;
               SpriteState.field_p = 0;
               stackIn_51_0 = (rj.field_h == 0);
-              q.field_j = stackIn_51_0;
+              DelayedIncomingPacket.field_j = stackIn_51_0;
               FrameTimer.field_e.field_k = 1;
               FrameTimer.field_e.field_n = 0;
               DraggableWidgetContainer.field_G = 0;
@@ -1013,7 +1013,7 @@ final class jl {
         }
     }
 
-    final static void a(gi param0, gi param1, int param2, int param3, int param4, int param5) {
+    final static void a(HighscoreAndBackdropResources param0, HighscoreAndBackdropResources param1, int param2, int param3, int param4, int param5) {
         ResizableModalDialog.field_S = param4;
         AlphaWidgetContainer.field_y = param0;
         ByteArrayPoolSupport.field_h = param2;
@@ -1048,7 +1048,7 @@ final class jl {
         int stackIn_40_0Lifetime1;
         int stackIn_40_1Lifetime1;
         var12 = StarCannon.field_A;
-        ba.a(95, DisplayMode.field_f, (byte) 44, 136, 368, 122);
+        IntrusiveDequeIterator.a(95, DisplayMode.field_f, (byte) 44, 136, 368, 122);
         var3 = 164;
         var4 = 134;
         if (param0) {
@@ -1087,7 +1087,7 @@ final class jl {
               }
             }
           } else {
-            j.field_c[var7].drawQuarterSizeAveraged(var3, var4);
+            LoadingTextAndAchievementArtwork.field_c[var7].drawQuarterSizeAveraged(var3, var4);
           }
           if (decompiledFrameRemainder0) {
             if (var3 <= AgeAndAchievementMenuResources.field_d &&
@@ -1119,7 +1119,7 @@ final class jl {
         if (stackIn_40_0Lifetime1 >= stackIn_40_1Lifetime1) {
           var6 = this.field_g;
         }
-        ba.a(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), DisplayMode.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
+        IntrusiveDequeIterator.a(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), DisplayMode.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
         if (var6 != -1) {
           var7Lifetime1 = DropTargetWidgetContainer.field_y.field_q + DropTargetWidgetContainer.field_y.field_r;
           DropTargetWidgetContainer.field_y.drawCentred(AgeValidator.field_j[var6], 320, 247, 16777215, -1);
@@ -1140,7 +1140,7 @@ final class jl {
               ProgressDialog.field_V.draw(128, var10 - 18);
             }
           } else {
-            j.field_c[var6].draw(128, var10 - 18);
+            LoadingTextAndAchievementArtwork.field_c[var6].draw(128, var10 - 18);
           }
           var10 = var10 + DropTargetWidgetContainer.field_y.field_p;
           var10 = var10 + ((var8 >> 1) + DropTargetWidgetContainer.field_y.drawParagraph(EmailLoginCredentials.field_h[var6], 276, var10 - DropTargetWidgetContainer.field_y.field_p, 236, 1000, 65535, -1, 0, 0, var8) * var8);
@@ -1183,7 +1183,7 @@ final class jl {
         this.field_e.initializeSelection(false, param0, var3, this.a(AgeAndAchievementMenuResources.field_d, la.field_c, param1 ^ -24332));
         this.field_g = -1;
         if (this.field_f == 2) {
-          j.field_a = null;
+          LoadingTextAndAchievementArtwork.field_a = null;
         }
     }
 
@@ -1264,7 +1264,7 @@ final class jl {
         if (param0 > -49) {
           discarded$0 = this.b(34, -114);
         }
-        return b.field_c[this.field_f] <= 30 ? b.field_c[this.field_f] : 30;
+        return HuffmanDecoder.field_c[this.field_f] <= 30 ? HuffmanDecoder.field_c[this.field_f] : 30;
     }
 
     private final boolean b(byte param0, int param1) {
@@ -1292,14 +1292,14 @@ final class jl {
           if (param1 < 3) {
             return qi.field_a[this.field_f];
           }
-          return qi.field_a[this.field_f] + b.field_c[this.field_f];
+          return qi.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f];
         }
         if (2 != this.field_f &&
           this.field_f != 3 &&
           this.field_f != 4 &&
           this.field_f != 5) {
           if (param0 <= -107) {
-            return qi.field_a[this.field_f] + b.field_c[this.field_f] * param1;
+            return qi.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f] * param1;
           }
           return 104;
         }
@@ -1367,15 +1367,15 @@ final class jl {
         }
         regionExit1: {
           if (!MouseInput.a(73)) {
-            if (j.field_a == null) {
-              j.field_a = DisplayNameSelectionPanel.b(3, 1, 1, -84, 10);
+            if (LoadingTextAndAchievementArtwork.field_a == null) {
+              LoadingTextAndAchievementArtwork.field_a = DisplayNameSelectionPanel.b(3, 1, 1, -84, 10);
             }
-            var4_ref_vc = j.field_a;
+            var4_ref_vc = LoadingTextAndAchievementArtwork.field_a;
             if (!var4_ref_vc.field_j) {
-              var3 = ba.field_a;
+              var3 = IntrusiveDequeIterator.field_a;
             } else {
               if (null != var4_ref_vc.field_n) {
-                var3 = b.field_a;
+                var3 = HuffmanDecoder.field_a;
                 var5 = var4_ref_vc.field_n[ji.field_a];
                 var20 = var4_ref_vc.field_o[ji.field_a];
                 var7 = DraggableWidgetContainer.a(ji.field_a, -1, m.field_f, var4_ref_vc);
@@ -1431,7 +1431,7 @@ final class jl {
               var3 = StatefulWidgetTheme.field_q;
             }
           } else {
-            var3 = b.field_a;
+            var3 = HuffmanDecoder.field_a;
           }
         }
         var4 = 120 - (-var16.field_p - 100);
@@ -1439,7 +1439,7 @@ final class jl {
         if (MouseInput.a(89)) {
           var16.drawCentred(MenuSelectionInput.field_g, 320, 140 + var16.field_p + 120, 33023, -1);
         } else {
-          var16.drawParagraph(va.field_u, this.a(true, 0), qi.field_a[this.field_f] + b.field_c[this.field_f], -bj.field_c[this.field_f] + (620 - bi.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
+          var16.drawParagraph(va.field_u, this.a(true, 0), qi.field_a[this.field_f] + HuffmanDecoder.field_c[this.field_f], -bj.field_c[this.field_f] + (620 - bi.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
         }
         return;
     }
@@ -1456,7 +1456,7 @@ final class jl {
         if (this.field_f == 7) {
           var2 = GzipDecompressor.updateMembershipSlides(true, param0 + 0);
           if (var2 == 3) {
-            LoginScreenState.openSubscriptionPage(false, ll.b(94));
+            LoginScreenState.openSubscriptionPage(false, DelayedPacketAndLoginHelpers.getActiveApplet(94));
           }
           if (var2 == 1) {
             UsernameLoginCredentials.a(-102, 0, false);

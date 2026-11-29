@@ -193,7 +193,7 @@ final class WidgetThemeAndAccountAlphabet {
         StatefulWidgetTheme var6 = null;
         StatefulWidgetTheme var7 = null;
         eg discarded$0 = null;
-        ci discarded$1 = null;
+        SliderTrackRenderer discarded$1 = null;
         StatefulWidgetTheme var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -244,11 +244,11 @@ final class WidgetThemeAndAccountAlphabet {
           var6.field_h = 0;
           var7 = new StatefulWidgetTheme(var4, true);
           var7.field_h = 0;
-          var7.a((byte) 68, gi.a(4477, 8947848));
-          var7.a(1, (byte) -76).a(gi.a(4477, 11184810), (byte) -74).c(2236962, 2);
-          this.field_p = (WidgetRenderer) ((Object) new ni(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          var7.a((byte) 68, HighscoreAndBackdropResources.a(4477, 8947848));
+          var7.a(1, (byte) -76).a(HighscoreAndBackdropResources.a(4477, 11184810), (byte) -74).c(2236962, 2);
+          this.field_p = (WidgetRenderer) ((Object) new CheckBoxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new eg(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new ci(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new SliderTrackRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var18.copyStyleTo(-121, var8);
           var8.a(0, (byte) -76).a(RadialSelectorWidget.b(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);

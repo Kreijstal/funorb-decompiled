@@ -5,7 +5,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     private long field_c;
     static AccountCreationPhaseAndText field_a;
     static IntrusiveDeque field_b;
-    static kl[] field_d;
+    static LastLoginAndArchiveState[] field_d;
 
     public final String getValidationMessage(int param0) {
         if (param0 != 26162) {

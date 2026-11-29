@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b {
+final class HuffmanDecoder {
     static int[] field_c;
     static String field_d;
     static String field_a;
@@ -218,7 +218,7 @@ final class b {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          b.clearStaticReferences(true);
+          HuffmanDecoder.clearStaticReferences(true);
         }
         field_c = null;
         field_a = null;
@@ -228,29 +228,29 @@ final class b {
 
     final static ResourceArchive a(boolean param0, int param1) {
         if (param0) {
-          b.clearStaticReferences(true);
+          HuffmanDecoder.clearStaticReferences(true);
         }
         return ri.a(true, false, 1, param1, false, true);
     }
 
-    private b() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final static sk a(String param0, int param1) {
+    final static PasswordRuleResultAndLinePainter a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        sk var7 = null;
+        PasswordRuleResultAndLinePainter var7 = null;
         int var8 = 0;
-        sk stackIn_3_0 = null;
-        sk stackIn_7_0 = null;
-        sk stackIn_10_0 = null;
-        sk stackIn_15_0 = null;
-        sk stackIn_20_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_3_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_7_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_10_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_15_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

@@ -55,7 +55,7 @@ final class mj {
           if (!param1) {
             field_b = (GzipDecompressor) null;
           }
-          wg.a((byte) 100, this.field_a, param0, "jagex-last-login-method", 31536000L);
+          BrowserCookieAndGameResources.writeBrowserCookie((byte) 100, this.field_a, param0, "jagex-last-login-method", 31536000L);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "mj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

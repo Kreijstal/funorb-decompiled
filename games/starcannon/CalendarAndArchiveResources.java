@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g {
+final class CalendarAndArchiveResources {
     static ResourceArchive field_a;
     static String[] field_b;
 
@@ -9,7 +9,7 @@ final class g {
         if (null != ArchiveProvider.field_b) {
           ArchiveProvider.field_b.snapAndPruneDialogs(param0 - 21975);
           if (param0 != 21975) {
-            g.a(99);
+            CalendarAndArchiveResources.a(99);
             if (null != GrowableIntArray.field_f) {
               GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
             }
@@ -29,7 +29,7 @@ final class g {
           dg.a(11199);
           return;
         }
-        g.a(99);
+        CalendarAndArchiveResources.a(99);
         if (null != GrowableIntArray.field_f) {
           GrowableIntArray.field_f.freezeNormalProgressAnimation(260);
         }

@@ -83,7 +83,7 @@ final class o {
         mj.field_c = new String[22];
         mj.field_c[12] = vc.field_f;
         mj.field_c[6] = StarCannon.field_C;
-        mj.field_c[2] = gi.field_c;
+        mj.field_c[2] = HighscoreAndBackdropResources.field_c;
         mj.field_c[14] = AgeAndAchievementMenuResources.field_b;
         mj.field_c[5] = StarCannon.field_C;
         mj.field_c[1] = rd.field_n;

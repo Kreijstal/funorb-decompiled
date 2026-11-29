@@ -13,11 +13,11 @@ final class we extends IntrusiveNode {
         if (DualLinkNode.field_k == jl.field_a) {
           return LoginAccountCreationResources.field_c;
         }
-        if (!qa.field_a.b(false)) {
-          return qa.field_a.a((byte) 2);
+        if (!LoadingTextAndDialogState.field_a.b(false)) {
+          return LoadingTextAndDialogState.field_a.a((byte) 2);
         }
         if (AlphaWidgetContainer.field_x == jl.field_a) {
-          return qa.field_a.a((byte) 2);
+          return LoadingTextAndDialogState.field_a.a((byte) 2);
         }
         if (param0 != 29084) {
           CharSequence var2 = (CharSequence) null;

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll {
+final class DelayedPacketAndLoginHelpers {
     static String field_a;
 
-    final static boolean a(int[] param0, byte param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, byte param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -13,9 +13,9 @@ final class ll {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        q var4_ref_q = null;
+        DelayedIncomingPacket var4_ref_q = null;
         int var4 = 0;
-        q var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = StarCannon.field_A;
         try {
@@ -25,7 +25,7 @@ final class ll {
           var2_long = dd.correctedCurrentTimeMillis(param1 + 198);
           if (jl.field_h != 0 &&
             0 > CachedArchiveSource.field_C) {
-            var4_ref_q = (q) (ProxyAuthenticationRequiredException.field_e.beginForward(-3905));
+            var4_ref_q = (DelayedIncomingPacket) (ProxyAuthenticationRequiredException.field_e.beginForward(-3905));
             if (var4_ref_q != null &&
               var2_long > var4_ref_q.field_g) {
               var4_ref_q.unlink(4);
@@ -72,7 +72,7 @@ final class ll {
                 var4 = 0;
               }
             }
-            var5 = new q(var2_long + (long)var4, CachedArchiveSource.field_C, new byte[SpriteBackedWidgetStyle.field_g]);
+            var5 = new DelayedIncomingPacket(var2_long + (long)var4, CachedArchiveSource.field_C, new byte[SpriteBackedWidgetStyle.field_g]);
             for (var6 = 0; var6 < SpriteBackedWidgetStyle.field_g; var6++) {
               var5.field_k[var6] = RichTextLayout.field_p.payload[var6];
             }
@@ -93,12 +93,12 @@ final class ll {
         }
     }
 
-    final static java.applet.Applet b(int param0) {
-        if (oj.field_f != null) {
-          return oj.field_f;
+    final static java.applet.Applet getActiveApplet(int param0) {
+        if (SolidSpriteFactoryAndAppletState.field_f != null) {
+          return SolidSpriteFactoryAndAppletState.field_f;
         }
         if (param0 < 67) {
-          ll.b(8);
+          DelayedPacketAndLoginHelpers.getActiveApplet(8);
         }
         return (java.applet.Applet) ((Object) AppletWindowAndBenefitsState.field_b);
     }

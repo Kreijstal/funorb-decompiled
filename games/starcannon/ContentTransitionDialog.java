@@ -24,7 +24,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0 != 20317) {
             return;
           }
-          if (this.field_Z == sk.field_c) {
+          if (this.field_Z == PasswordRuleResultAndLinePainter.field_c) {
             this.resizeDialog(12 + this.field_X.field_i, this.field_db + 12 + this.field_X.field_f, (byte) 120, this.field_cb);
             this.field_ab = 0;
             return;
@@ -167,7 +167,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             return super.advanceDialogAnimation((byte) -124);
           }
-          this.field_Z = sk.field_c;
+          this.field_Z = PasswordRuleResultAndLinePainter.field_c;
           this.resizeDialog(this.field_X.field_i + 12, this.field_X.field_f + this.field_db + 12, (byte) 120, this.field_cb);
           this.field_Y.field_w = 0;
           this.field_ab = 0;

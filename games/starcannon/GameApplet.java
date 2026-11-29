@@ -27,9 +27,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (oj.field_f != null &&
-            oj.field_f != this) {
-            stackIn_10_0 = oj.field_f.getParameter(param0);
+          if (SolidSpriteFactoryAndAppletState.field_f != null &&
+            SolidSpriteFactoryAndAppletState.field_f != this) {
+            stackIn_10_0 = SolidSpriteFactoryAndAppletState.field_f.getParameter(param0);
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getParameter(param0);
@@ -73,7 +73,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.showErrorPage("alreadyloaded", false);
                 return;
               }
-              k.field_a = 0;
+              PasswordPatternChecks.field_a = 0;
               PowerOrbAndMembershipResources.field_f = param2;
               ProgressDialog.field_ab = 0;
               ArchiveNetworkClient.field_n = param5;
@@ -81,7 +81,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               AppletWindowAndBenefitsState.field_b = this;
               DiskCacheWorker.field_d = param4;
               AccountServiceResult.field_i = param4;
-              IterableNodeHashTable.field_b = ll.b(125);
+              IterableNodeHashTable.field_b = DelayedPacketAndLoginHelpers.getActiveApplet(125);
               if (param0 <= 125) {
                 this.paint((java.awt.Graphics) null);
               }
@@ -101,7 +101,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              hc.a(var8_ref, (String) null, (byte) 126);
+              ClientErrorReportingAndSignupText.a(var8_ref, (String) null, (byte) 126);
               this.showErrorPage("crash", false);
             }
             return;
@@ -168,7 +168,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_b = true;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments(ll.b(104), "loggedout", true);
+              JavaScriptBridge.callWithoutArguments(DelayedPacketAndLoginHelpers.getActiveApplet(104), "loggedout", true);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -265,7 +265,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ba.a(6, (CharSequence) ((Object) var4)) &&
+                      if (IntrusiveDequeIterator.a(6, (CharSequence) ((Object) var4)) &&
                         !(pd.a((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", false);
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -310,8 +310,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               if (decompiledFrameRemainder3) {
                 var1 = AppletWindowAndBenefitsState.field_b;
-                if (oj.field_f != null) {
-                  var1 = oj.field_f;
+                if (SolidSpriteFactoryAndAppletState.field_f != null) {
+                  var1 = SolidSpriteFactoryAndAppletState.field_f;
                 }
                 var2_ref = PlatformTaskDispatcher.field_p;
                 if (null != var2_ref) {
@@ -329,8 +329,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 p.field_d = qb.a(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (0L != ci.field_b) {
-                    stackIn_98_0 = compareLongs(~dd.correctedCurrentTimeMillis(72), ~ci.field_b);
+                  if (0L != SliderTrackRenderer.field_b) {
+                    stackIn_98_0 = compareLongs(~dd.correctedCurrentTimeMillis(72), ~SliderTrackRenderer.field_b);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_98_0 <= 0)) {
@@ -356,7 +356,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              hc.a((Throwable) (var1), (String) null, (byte) 118);
+              ClientErrorReportingAndSignupText.a((Throwable) (var1), (String) null, (byte) 118);
               this.showErrorPage("crash", false);
             }
             this.shutdownApplet(22865, true);
@@ -434,8 +434,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
             NameSuggestionsPanel.field_E = true;
           }
-          if (oj.field_f != null) {
-            oj.field_f.destroy();
+          if (SolidSpriteFactoryAndAppletState.field_f != null) {
+            SolidSpriteFactoryAndAppletState.field_f.destroy();
           }
           try {
             this.disposeClient(-25109);
@@ -509,9 +509,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         if (null != AppletWindowAndBenefitsState.field_d) {
           return null;
         }
-        if (null != oj.field_f &&
-          this != oj.field_f) {
-          return oj.field_f.getCodeBase();
+        if (null != SolidSpriteFactoryAndAppletState.field_f &&
+          this != SolidSpriteFactoryAndAppletState.field_f) {
+          return SolidSpriteFactoryAndAppletState.field_f.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -558,12 +558,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (AppletWindowAndBenefitsState.field_d != null &&
               null == WidgetThemeAndAccountAlphabet.field_i) {
               var6 = AppletWindowAndBenefitsState.field_d.getInsets();
-              DialogMessagePane.field_E.setLocation(k.field_a + var6.left, ProgressDialog.field_ab + var6.top);
+              DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a + var6.left, ProgressDialog.field_ab + var6.top);
               if (StarCannon.field_A != 0) {
-                DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
+                DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a, ProgressDialog.field_ab);
               }
             } else {
-              DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
+              DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a, ProgressDialog.field_ab);
             }
           }
           this.renderClientFrame((byte) 22);
@@ -584,7 +584,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          ci.field_b = 0L;
+          SliderTrackRenderer.field_b = 0L;
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "th.start()");
         }
@@ -639,16 +639,16 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (null != AppletWindowAndBenefitsState.field_d) {
               var2 = AppletWindowAndBenefitsState.field_d;
               if (var4 != 0) {
-                if (null != oj.field_f) {
-                  var2 = oj.field_f;
+                if (null != SolidSpriteFactoryAndAppletState.field_f) {
+                  var2 = SolidSpriteFactoryAndAppletState.field_f;
                   var2 = AppletWindowAndBenefitsState.field_b;
                 } else {
                   var2 = AppletWindowAndBenefitsState.field_b;
                 }
               }
             } else {
-              if (null != oj.field_f) {
-                var2 = oj.field_f;
+              if (null != SolidSpriteFactoryAndAppletState.field_f) {
+                var2 = SolidSpriteFactoryAndAppletState.field_f;
                 if (var4 != 0) {
                   var2 = AppletWindowAndBenefitsState.field_b;
                 }
@@ -664,12 +664,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DialogMessagePane.field_E.setVisible(true);
           if (AppletWindowAndBenefitsState.field_d == var2) {
             var3_ref_java_awt_Insets = AppletWindowAndBenefitsState.field_d.getInsets();
-            DialogMessagePane.field_E.setLocation(k.field_a + var3_ref_java_awt_Insets.left, var3_ref_java_awt_Insets.top + ProgressDialog.field_ab);
+            DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a + var3_ref_java_awt_Insets.left, var3_ref_java_awt_Insets.top + ProgressDialog.field_ab);
             if (var4 != 0) {
-              DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
+              DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a, ProgressDialog.field_ab);
             }
           } else {
-            DialogMessagePane.field_E.setLocation(k.field_a, ProgressDialog.field_ab);
+            DialogMessagePane.field_E.setLocation(PasswordPatternChecks.field_a, ProgressDialog.field_ab);
           }
           DialogMessagePane.field_E.addFocusListener((java.awt.event.FocusListener) (this));
           DialogMessagePane.field_E.requestFocus();
@@ -700,9 +700,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
-          if (null != oj.field_f &&
-            oj.field_f != this) {
-            stackIn_8_0 = oj.field_f.getAppletContext();
+          if (null != SolidSpriteFactoryAndAppletState.field_f &&
+            SolidSpriteFactoryAndAppletState.field_f != this) {
+            stackIn_8_0 = SolidSpriteFactoryAndAppletState.field_f.getAppletContext();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getAppletContext();
@@ -754,9 +754,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
-          if (oj.field_f != null &&
-            this != oj.field_f) {
-            stackIn_8_0 = oj.field_f.getDocumentBase();
+          if (SolidSpriteFactoryAndAppletState.field_f != null &&
+            this != SolidSpriteFactoryAndAppletState.field_f) {
+            stackIn_8_0 = SolidSpriteFactoryAndAppletState.field_f.getDocumentBase();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getDocumentBase();
@@ -774,7 +774,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          ci.field_b = dd.correctedCurrentTimeMillis(100);
+          SliderTrackRenderer.field_b = dd.correctedCurrentTimeMillis(100);
           DebouncedFieldValidator.sleepMillis(-118, 5000L);
           kg.field_d = null;
           this.shutdownApplet(22865, false);
@@ -789,7 +789,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          ci.field_b = dd.correctedCurrentTimeMillis(111) + 4000L;
+          SliderTrackRenderer.field_b = dd.correctedCurrentTimeMillis(111) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "th.stop()");
         }
@@ -836,7 +836,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          oj.field_f = param0;
+          SolidSpriteFactoryAndAppletState.field_f = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

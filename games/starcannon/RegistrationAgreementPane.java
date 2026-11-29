@@ -59,7 +59,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void i(int param0) {
         int var1 = -33 % ((58 - param0) / 42);
-        g.a(21975);
+        CalendarAndArchiveResources.a(21975);
     }
 
     public final void onTextHotspotActivated(int param0, byte param1, int param2, RichTextWidget param3) {
@@ -73,14 +73,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var6 = StarCannon.field_A;
         try {
           if (param0 == 0) {
-            qa.a((byte) -108, "terms.ws");
+            LoadingTextAndDialogState.showClientNotice((byte) -108, "terms.ws");
           } else {
             if (param0 != 1) {
               if (param0 == 2) {
-                qa.a((byte) -119, "conduct.ws");
+                LoadingTextAndDialogState.showClientNotice((byte) -119, "conduct.ws");
               }
             } else {
-              qa.a((byte) -113, "privacy.ws");
+              LoadingTextAndDialogState.showClientNotice((byte) -113, "privacy.ws");
             }
           }
           if (param1 == -123) {

@@ -291,7 +291,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             if (param0 > -58) {
               field_C = 43;
             }
-            var4 = ni.a(127, param2);
+            var4 = CheckBoxRenderer.a(127, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!InteractiveWidget.a((byte) -121, var4.charAt(0)) &&

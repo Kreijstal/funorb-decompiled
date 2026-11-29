@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl {
+final class LastLoginAndArchiveState {
     static int[] field_c;
     static int field_d;
     static ResourceArchive field_b;
@@ -50,7 +50,7 @@ final class kl {
           }
           if (param1 != 84) {
             var6 = (java.applet.Applet) null;
-            kl.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
+            LastLoginAndArchiveState.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
           }
           var3 = AccountCreationPhaseAndText.listLoginMethodPreferences((byte) 35);
           var4 = 0;

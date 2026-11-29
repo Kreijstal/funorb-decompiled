@@ -70,12 +70,12 @@ final class ri {
         we.field_i = RichTextLayout.field_p.readString(-104);
         if (param0 == 12000) {
           var3 = (CharSequence) ((Object) we.field_i);
-          ba.field_e = ni.a(param0 - 11877, var3);
+          IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var3);
           return;
         }
         field_b = (String[]) null;
         CharSequence var2 = (CharSequence) ((Object) we.field_i);
-        ba.field_e = ni.a(param0 - 11877, var2);
+        IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param0 - 11877, var2);
     }
 
     static {

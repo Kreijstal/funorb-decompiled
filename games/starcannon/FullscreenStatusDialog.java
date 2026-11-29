@@ -156,7 +156,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == oj.field_j) {
+          if (param1 == SolidSpriteFactoryAndAppletState.field_j) {
             var3 = GameTitleAndFullscreenText.field_h;
           } else {
             if (BoundedRandomAccessFile.field_d == param1) {

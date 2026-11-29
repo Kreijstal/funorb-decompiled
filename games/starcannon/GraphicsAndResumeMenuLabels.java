@@ -6,7 +6,7 @@ import java.io.*;
 final class GraphicsAndResumeMenuLabels {
     static String field_d;
     static String field_b;
-    static b field_a;
+    static HuffmanDecoder field_a;
     static long field_c;
 
     final static void a(int param0, int param1, byte[] param2, int[] param3, int param4) {
@@ -27,7 +27,7 @@ final class GraphicsAndResumeMenuLabels {
         var7 = StarCannon.field_A;
         try {
           if (param4 > -93) {
-            field_a = (b) null;
+            field_a = (HuffmanDecoder) null;
           }
           var5_int = 0;
           while (true) {

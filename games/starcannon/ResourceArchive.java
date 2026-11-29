@@ -567,7 +567,7 @@ final class ResourceArchive {
             var9 = InteractiveWidget.extractBytes((byte) 90, this.field_h[param0], false);
           }
           try {
-            var36 = hc.decompressArchiveContainer((byte) 74, var9);
+            var36 = ClientErrorReportingAndSignupText.decompressArchiveContainer((byte) 74, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;

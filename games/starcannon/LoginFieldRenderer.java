@@ -112,7 +112,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, boolean param1, int param2, int param3, UiWidget param4) {
         try {
           if (param1) {
-            sk.a(param0 + param4.field_s, param4.field_i, param4.field_f, true, param4.field_j + param3);
+            PasswordRuleResultAndLinePainter.a(param0 + param4.field_s, param4.field_i, param4.field_f, true, param4.field_j + param3);
           }
           int var6_int = -54 / ((param2 - 2) / 54);
           super.paintWidget(param0, param1, 66, param3, param4);

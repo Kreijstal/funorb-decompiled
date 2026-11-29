@@ -6,7 +6,7 @@ final class qb {
     static byte[] field_m;
     static int field_e;
     private boolean field_f;
-    static sk field_b;
+    static PasswordRuleResultAndLinePainter field_b;
     private boolean field_k;
     static String field_g;
     static String field_l;
@@ -119,7 +119,7 @@ final class qb {
 
     static {
         field_e = 0;
-        field_b = new sk();
+        field_b = new PasswordRuleResultAndLinePainter();
         field_c = "Not yet achieved";
         field_d = "This entry doesn't match";
         field_l = "Discard";

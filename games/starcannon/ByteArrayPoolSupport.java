@@ -39,7 +39,7 @@ final class ByteArrayPoolSupport {
             field_d = (String) null;
           }
           var3 = (CharSequence) ((Object) param0);
-          stackIn_3_0 = ba.field_e.equals(ni.a(125, var3));
+          stackIn_3_0 = IntrusiveDequeIterator.field_e.equals(CheckBoxRenderer.a(125, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -67,11 +67,11 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (100 == param1 &&
-          ni.field_k > 0) {
-          fieldTemp$3 = ni.field_k - 1;
-          ni.field_k = ni.field_k - 1;
+          CheckBoxRenderer.field_k > 0) {
+          fieldTemp$3 = CheckBoxRenderer.field_k - 1;
+          CheckBoxRenderer.field_k = CheckBoxRenderer.field_k - 1;
           var2_ref_byte__ = li.field_a[fieldTemp$3];
-          li.field_a[ni.field_k] = null;
+          li.field_a[CheckBoxRenderer.field_k] = null;
           return var2_ref_byte__;
         }
         if (param0 != 65536) {
@@ -133,14 +133,14 @@ final class ByteArrayPoolSupport {
             }
             param1[0].drawTintedGray(param3, param5, param4);
             param1[2].drawTintedGray(param2 + (param3 - var7), param5, param4);
-            SoftwareRasterizer.saveClip(be.field_c);
+            SoftwareRasterizer.saveClip(PulsePowerAndExclusiveText.field_c);
             SoftwareRasterizer.intersectClip(var6_int + param3, param5, -var7 + (param3 + param2), param1[1].field_q + param5);
             var9 = var6_int + param3;
             var10 = param3 + (param2 - var7);
             for (param3 = var9; param3 < var10; param3 = param3 + var8) {
               param1[1].drawTintedGray(param3, param5, param4);
             }
-            SoftwareRasterizer.restoreClip(be.field_c);
+            SoftwareRasterizer.restoreClip(PulsePowerAndExclusiveText.field_c);
             return;
           }
           return;

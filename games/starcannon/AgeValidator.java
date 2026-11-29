@@ -88,7 +88,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!ba.a(6, var4)) {
+          if (!IntrusiveDequeIterator.a(6, var4)) {
             stackIn_3_0 = BufferedSocket.field_n;
             return stackIn_3_0;
           }

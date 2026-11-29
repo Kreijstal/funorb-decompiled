@@ -4,7 +4,7 @@
 final class LoginAccountCreationResources {
     static String field_c;
     static String field_f;
-    static gi field_d;
+    static HighscoreAndBackdropResources field_d;
     static Sprite field_g;
     static int field_b;
     static int field_e;
@@ -30,7 +30,7 @@ final class LoginAccountCreationResources {
             var7 = param1[1].field_x;
             param1[0].draw(param2, param3);
             param1[2].draw(param2 + param4 - var6, param3);
-            SoftwareRasterizer.saveClip(be.field_c);
+            SoftwareRasterizer.saveClip(PulsePowerAndExclusiveText.field_c);
             SoftwareRasterizer.intersectClip(var5_int + param2, param3, -var6 + param2 + param4, param1[1].field_q + param3);
             var8 = param2 + var5_int;
             var9 = 80 % ((param0 - 53) / 32);
@@ -38,7 +38,7 @@ final class LoginAccountCreationResources {
             for (param2 = var8; var10 > param2; param2 = param2 + var7) {
               param1[1].draw(param2, param3);
             }
-            SoftwareRasterizer.restoreClip(be.field_c);
+            SoftwareRasterizer.restoreClip(PulsePowerAndExclusiveText.field_c);
             return;
           }
           return;
@@ -135,13 +135,13 @@ final class LoginAccountCreationResources {
         }
         if (param0) {
           var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
-          gi.field_a.addLast(70, var1);
+          HighscoreAndBackdropResources.field_a.addLast(70, var1);
           return;
         }
         Sprite[] var2 = (Sprite[]) null;
         LoginAccountCreationResources.a(-47, (Sprite[]) null, 85, -18, 75);
         var1.a(SoftwareRasterizer.field_j, SoftwareRasterizer.field_g, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, SoftwareRasterizer.field_l, SoftwareRasterizer.field_e, SoftwareRasterizer.field_f, false);
-        gi.field_a.addLast(70, var1);
+        HighscoreAndBackdropResources.field_a.addLast(70, var1);
     }
 
     static {

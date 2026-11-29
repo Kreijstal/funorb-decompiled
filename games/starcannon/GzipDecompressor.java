@@ -52,12 +52,12 @@ final class GzipDecompressor {
           if (param0 != -1196777214) {
             return;
           }
-          var1_int = ci.field_g.length;
+          var1_int = SliderTrackRenderer.field_g.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
-            var4_ref_lb = ci.field_g[var3];
+            var4_ref_lb = SliderTrackRenderer.field_g[var3];
             var4_ref_lb.c((byte) -3);
             RegistrationAndArchiveErrorText.a(var3, 8710);
             var5 = var4_ref_lb.field_p + var4_ref_lb.field_M >> 1;
@@ -95,15 +95,15 @@ final class GzipDecompressor {
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var14 = (int)((double)var14 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
-          for (var15 = 0; ci.field_g.length > var15; var15++) {
+          for (var15 = 0; SliderTrackRenderer.field_g.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; ci.field_g.length > var17_int; var17_int++) {
+            for (var17_int = 1; SliderTrackRenderer.field_g.length > var17_int; var17_int++) {
               if (var21[var16] < var21[var17_int]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = ci.field_g[var16];
+            var17 = SliderTrackRenderer.field_g[var16];
             RegistrationAndArchiveErrorText.a(var16, 8710);
             for (var18 = 0; var18 < 3; var18++) {
               la.field_d[var18] = la.field_d[var18] + PcmOutputWorker.field_h[var15][var18];

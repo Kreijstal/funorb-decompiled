@@ -67,7 +67,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M = new InteractiveWidget(MouseInput.field_a, (WidgetEventListener) null);
         this.field_I = new InteractiveWidget(Bzip2State.field_v, (WidgetEventListener) null);
         this.field_J.field_p = ContactListEntry.field_jb;
-        this.field_z.field_p = q.field_h;
+        this.field_z.field_p = DelayedIncomingPacket.field_h;
         this.field_E.field_p = InheritableWidgetStyle.field_M;
         this.field_L.field_p = mf.field_e;
         this.field_G.field_p = lh.field_n;
@@ -81,7 +81,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.setFieldValidator(new AgeValidator(this.field_K), 0);
         this.field_M.field_u = false;
         this.field_M.field_o = (WidgetRenderer) ((Object) new gb());
-        this.field_I.field_o = (WidgetRenderer) ((Object) new wa());
+        this.field_I.field_o = (WidgetRenderer) ((Object) new HyperlinkRendererAndOfferParameters());
         this.field_J.field_o = (WidgetRenderer) ((Object) new LoginFieldRenderer(10000536));
         LoginFieldRenderer dupTemp$0 = new LoginFieldRenderer(10000536);
         this.field_E.field_o = (WidgetRenderer) ((Object) dupTemp$0);
@@ -96,10 +96,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(170, QuickChatPhraseDefinition.field_q, false, var3, this.field_z);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage((byte) 33, var3, ProgressMessageDialog.field_mb, "", 20, 170, this.field_E) + 5);
         var3 = var3 + this.addLabeledField(170, DraggableWidgetContainer.field_y, false, var3, this.field_L);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_G, 170, sk.field_a, 37, ByteArrayPoolSupport.field_d, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_G, 170, PasswordRuleResultAndLinePainter.field_a, 37, ByteArrayPoolSupport.field_d, var3));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_J, 170, DiskArchiveRequest.field_w, 119, d.field_c, var3) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, this.field_K, RegistrationAndArchiveErrorText.field_f, -113, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_i - 90, 25, this.field_D, true, -120 + this.field_i, 5, nb.field_b, 11579568, hc.field_d);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_i - 90, 25, this.field_D, true, -120 + this.field_i, 5, nb.field_b, 11579568, ClientErrorReportingAndSignupText.field_d);
         this.addChild(true, var4);
         var3 = var3 + var4.field_f;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(nb.field_c, 0, 0, 0, 0, 16777215, -1, 0, 0, nb.field_c.field_p, -1, 2147483647, true);
@@ -203,7 +203,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        oj var4 = null;
+        SolidSpriteFactoryAndAppletState var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = StarCannon.field_A;
@@ -211,10 +211,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param0 != -1143) {
             AccountRegistrationPanel.a(-96, 60);
           }
-          var4 = (oj) (DebouncedFieldValidator.field_b.beginForward(param0 - 2762));
+          var4 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.beginForward(param0 - 2762));
           while (var4 != null) {
             ImageProducerRasterBuffer.a(true, var4, param1);
-            var4 = (oj) (DebouncedFieldValidator.field_b.nextForward(param0 - 15770));
+            var4 = (SolidSpriteFactoryAndAppletState) (DebouncedFieldValidator.field_b.nextForward(param0 - 15770));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -675,13 +675,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param0 != 0) {
             if (1 != param0) {
               if (param0 == 2) {
-                qa.a((byte) -117, "conduct.ws");
+                LoadingTextAndDialogState.showClientNotice((byte) -117, "conduct.ws");
               }
             } else {
-              qa.a((byte) -113, "privacy.ws");
+              LoadingTextAndDialogState.showClientNotice((byte) -113, "privacy.ws");
             }
           } else {
-            qa.a((byte) -107, "terms.ws");
+            LoadingTextAndDialogState.showClientNotice((byte) -107, "terms.ws");
           }
           if (param1 != -123) {
             var7 = (InteractiveWidget) null;

@@ -150,9 +150,9 @@ final class BufferedSocket implements Runnable {
         return this.field_d.read();
     }
 
-    final static kl[] a(BitPacketBuffer param0, byte param1) {
+    final static LastLoginAndArchiveState[] a(BitPacketBuffer param0, byte param1) {
         int var5 = 0;
-        kl[] stackIn_13_0 = null;
+        LastLoginAndArchiveState[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -160,8 +160,8 @@ final class BufferedSocket implements Runnable {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        kl[] var4 = null;
-        kl var6 = null;
+        LastLoginAndArchiveState[] var4 = null;
+        LastLoginAndArchiveState var6 = null;
         int var6_int = 0;
         int var7 = 0;
         var7 = StarCannon.field_A;
@@ -171,13 +171,13 @@ final class BufferedSocket implements Runnable {
             return null;
           }
           var3 = param0.readBits(param1 - 99, 12);
-          var4 = new kl[var3];
+          var4 = new LastLoginAndArchiveState[var3];
           if (param1 != 107) {
             field_o = (String) null;
           }
           for (var5 = 0; var3 > var5; var5++) {
             if (UsernameLoginCredentials.a(-2, param0)) {
-              var6 = new kl();
+              var6 = new LastLoginAndArchiveState();
               param0.readBits(8, 24);
               param0.readBits(8, 24);
               var6.field_e = param0.readBits(8, 24);
@@ -187,7 +187,7 @@ final class BufferedSocket implements Runnable {
               param0.readBits(param1 ^ 99, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param0.readBits(8, wg.a(false, -1 + var5));
+              var6_int = param0.readBits(8, BrowserCookieAndGameResources.a(false, -1 + var5));
               var4[var5] = var4[var6_int];
             }
           }
@@ -293,7 +293,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            hc.a((Throwable) ((Object) var1_ref), (String) null, (byte) 126);
+            ClientErrorReportingAndSignupText.a((Throwable) ((Object) var1_ref), (String) null, (byte) 126);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -355,7 +355,7 @@ final class BufferedSocket implements Runnable {
         if (param1 < 93) {
           field_f = (String) null;
         }
-        qa.field_a.a(param0, false);
+        LoadingTextAndDialogState.field_a.a(param0, false);
     }
 
     final void enqueueWrite(int param0, byte[] param1, byte param2, int param3) throws IOException {

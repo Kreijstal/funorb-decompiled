@@ -83,7 +83,7 @@ final class DiskCacheWorker implements Runnable {
     final static void b(byte param0) {
         rh var1 = (rh) (a.field_f.beginForward(param0 - 3848));
         if (var1 == null) {
-          ec.a((byte) 27);
+          SignupAndLowGraphicsResources.a((byte) 27);
           return;
         }
         BitPacketBuffer var2 = RichTextLayout.field_p;
@@ -144,7 +144,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              hc.a((Throwable) ((Object) var2_ref), (String) null, (byte) 127);
+              ClientErrorReportingAndSignupText.a((Throwable) ((Object) var2_ref), (String) null, (byte) 127);
               var7.field_r = false;
             }
           }

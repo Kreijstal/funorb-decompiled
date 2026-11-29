@@ -157,7 +157,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             if (r.field_c == ua.field_b) {
               if (!param3) {
-                LoginAndLeaderboardMenuState.field_h = ll.a(false, (byte) -49, param5, param0);
+                LoginAndLeaderboardMenuState.field_h = DelayedPacketAndLoginHelpers.a(false, (byte) -49, param5, param0);
               } else {
                 var10 = (String) null;
                 LoginAndLeaderboardMenuState.field_h = ArchiveRequest.createLoginCredentials(param0, -66, BoundedRandomAccessFile.field_a, (String) null, false);
@@ -206,7 +206,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  ec.a((byte) 27);
+                  SignupAndLowGraphicsResources.a((byte) 27);
                   BenefitsScreenResources.field_f = false;
                   stackIn_30_0 = var6_intLifetime1;
                   return stackIn_30_0;
@@ -236,7 +236,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
                 if (!WeightedObjectCache.field_g) {
                 }
               }
-              if (qa.field_e) {
+              if (LoadingTextAndDialogState.field_e) {
                 RichTextLayout.field_p.readUnsignedByte(param4 ^ -7910);
                 RichTextLayout.field_p.readUnsignedByte(param4 ^ -7910);
                 RichTextLayout.field_p.readInt((byte) -105);
@@ -248,38 +248,38 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               }
               we.field_i = RichTextLayout.field_p.readString(-110);
               var11 = (CharSequence) ((Object) we.field_i);
-              ba.field_e = ni.a(param4 ^ -117, var11);
+              IntrusiveDequeIterator.field_e = CheckBoxRenderer.a(param4 ^ -117, var11);
               RegistrationAgreementPane.field_F = RichTextLayout.field_p.readUnsignedByte(7909);
               r.field_c = pb.field_a;
-              if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != j.field_d) {
+              if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) != LoadingTextAndAchievementArtwork.field_d) {
                 if (LoginAndLeaderboardMenuState.field_h.getCredentialType((byte) 1) == na.field_b) {
-                  SecondaryNodeDeque.field_b.rememberLoginMethod(ll.b(119), true);
+                  SecondaryNodeDeque.field_b.rememberLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(119), true);
                 }
               } else {
-                p.field_a.rememberLoginMethod(ll.b(100), true);
+                p.field_a.rememberLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(100), true);
               }
               BenefitsScreenResources.field_f = false;
               if (var6 != null) {
-                RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var6, 118, ll.b(param4 + 81));
+                RegistrationAndArchiveErrorText.writeAppletSettingsCookie(var6, 118, DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 81));
               }
               if (u.field_d <= 0 &&
                 !LoginAndLeaderboardMenuState.field_d) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(ll.b(param4 + 89), "unzap", true);
+                  JavaScriptBridge.callWithoutArguments(DelayedPacketAndLoginHelpers.getActiveApplet(param4 + 89), "unzap", true);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{ResourceArchive.decodeBase37DisplayName(BoundedRandomAccessFile.field_a, param4 + 16779)}, ll.b(114), "zap", -27504);
+                  JavaScriptBridge.callWithArguments(new Object[]{ResourceArchive.decodeBase37DisplayName(BoundedRandomAccessFile.field_a, param4 + 16779)}, DelayedPacketAndLoginHelpers.getActiveApplet(114), "zap", -27504);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
               if (u.field_d > 0) {
-                ah.field_i = true;
+                QuickChatHelpAndProjection.field_i = true;
               }
               d.field_b.setCipherSeed(jl.field_b, (byte) 122);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
@@ -291,7 +291,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             if (ImageProducerRasterBuffer.field_i == r.field_c &&
               Bzip2State.a(false)) {
-              ec.a((byte) 27);
+              SignupAndLowGraphicsResources.a((byte) 27);
               if (SocketArchiveNetworkClient.field_t == 7 &&
                 !BenefitsScreenResources.field_f) {
                 BenefitsScreenResources.field_f = true;

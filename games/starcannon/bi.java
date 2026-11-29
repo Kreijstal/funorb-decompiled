@@ -18,16 +18,16 @@ final class bi {
           var1 = LeaderboardFilterAndInputState.field_c;
           synchronized (var1) {
             AlphaWidgetContainer.field_D = AlphaWidgetContainer.field_D + 1;
-            wg.field_b = hc.field_b;
-            if (ah.field_c < 0) {
+            BrowserCookieAndGameResources.field_b = ClientErrorReportingAndSignupText.field_b;
+            if (QuickChatHelpAndProjection.field_c < 0) {
               for (var2 = 0; var2 < 112; var2++) {
                 GameTitleAndFullscreenText.field_c[var2] = false;
               }
-              ah.field_c = ec.field_a;
+              QuickChatHelpAndProjection.field_c = SignupAndLowGraphicsResources.field_a;
             } else {
-              while (ec.field_a != ah.field_c) {
-                var2 = RichTextWidget.field_A[ec.field_a];
-                ec.field_a = 127 & 1 + ec.field_a;
+              while (SignupAndLowGraphicsResources.field_a != QuickChatHelpAndProjection.field_c) {
+                var2 = RichTextWidget.field_A[SignupAndLowGraphicsResources.field_a];
+                SignupAndLowGraphicsResources.field_a = 127 & 1 + SignupAndLowGraphicsResources.field_a;
                 if (var2 < 0) {
                   GameTitleAndFullscreenText.field_c[~var2] = false;
                   continue;
@@ -35,7 +35,7 @@ final class bi {
                 GameTitleAndFullscreenText.field_c[var2] = true;
               }
             }
-            hc.field_b = pd.field_b;
+            ClientErrorReportingAndSignupText.field_b = pd.field_b;
           }
           var1_int = -111 % ((param0 - 35) / 57);
           return;

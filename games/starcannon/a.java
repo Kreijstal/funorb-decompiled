@@ -11,7 +11,7 @@ final class a {
 
     final static o[] b(int param0) {
         if (param0 == -23508) {
-          return new o[]{va.field_m, NetworkGameClient.field_m, ModalDialog.field_D, IntrusiveNode.field_e, PowerOrbAndMembershipResources.field_a, IntHashTable.field_b, ce.field_a, ua.field_d, KeyboardInput.field_f, wg.field_d, ViewportSizingController.field_j, DialogFrameAndLogoTiming.field_a, AsyncUrlDownload.field_i, AgeAndAchievementMenuResources.field_a};
+          return new o[]{va.field_m, NetworkGameClient.field_m, ModalDialog.field_D, IntrusiveNode.field_e, PowerOrbAndMembershipResources.field_a, IntHashTable.field_b, ce.field_a, ua.field_d, KeyboardInput.field_f, BrowserCookieAndGameResources.field_d, ViewportSizingController.field_j, DialogFrameAndLogoTiming.field_a, AsyncUrlDownload.field_i, AgeAndAchievementMenuResources.field_a};
         }
         return (o[]) null;
     }

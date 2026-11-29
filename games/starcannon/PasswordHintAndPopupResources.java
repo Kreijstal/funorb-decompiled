@@ -24,7 +24,7 @@ final class PasswordHintAndPopupResources {
           var2 = a.field_b.field_q + a.field_b.field_r + 4;
           if (param0 == -5695) {
             qi.field_a[6] = a.field_b.field_q + (a.field_b.field_p + 200) + var2;
-            b.field_c[6] = var2 * 2 + 24;
+            HuffmanDecoder.field_c[6] = var2 * 2 + 24;
             return;
           }
           return;
@@ -40,7 +40,7 @@ final class PasswordHintAndPopupResources {
         var2Lifetime1 = a.field_b.field_q + a.field_b.field_r + 4;
         if (param0 == -5695) {
           qi.field_a[6] = a.field_b.field_q + (a.field_b.field_p + 200) + var2Lifetime1;
-          b.field_c[6] = var2Lifetime1 * 2 + 24;
+          HuffmanDecoder.field_c[6] = var2Lifetime1 * 2 + 24;
           return;
         }
     }

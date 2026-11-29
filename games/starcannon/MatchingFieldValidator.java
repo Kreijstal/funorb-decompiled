@@ -396,11 +396,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime48 = BoundedRandomAccessFile.a("helixpower", (byte) -124);
           if (null != var2Lifetime48) {
-            b.field_d = DualLinkNode.a(param1 - 30838, var2Lifetime48);
+            HuffmanDecoder.field_d = DualLinkNode.a(param1 - 30838, var2Lifetime48);
           }
           var2Lifetime49 = BoundedRandomAccessFile.a("pulsepower", (byte) -124);
           if (null != var2Lifetime49) {
-            be.field_b = DualLinkNode.a(119, var2Lifetime49);
+            PulsePowerAndExclusiveText.field_b = DualLinkNode.a(119, var2Lifetime49);
           }
           var2Lifetime50 = BoundedRandomAccessFile.a("livescapscolon", (byte) -124);
           if (var2Lifetime50 != null) {
@@ -440,7 +440,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime59 = BoundedRandomAccessFile.a("gfxlow", (byte) -124);
           if (var2Lifetime59 != null) {
-            ec.field_d = DualLinkNode.a(121, var2Lifetime59);
+            SignupAndLowGraphicsResources.field_d = DualLinkNode.a(121, var2Lifetime59);
           }
           var2Lifetime60 = BoundedRandomAccessFile.a("maxpowtext", (byte) -124);
           if (var2Lifetime60 != null) {

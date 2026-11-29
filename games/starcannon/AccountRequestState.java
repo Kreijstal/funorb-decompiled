@@ -79,7 +79,7 @@ final class AccountRequestState {
         for (var2 = 0; bj.field_b > var2; var2++) {
           var3 = AsyncUrlDownload.field_d[var2] * gh.field_C[var2];
           var20 = FullscreenAndMenuSpriteState.field_c[var2];
-          if (!hc.field_a[var2]) {
+          if (!ClientErrorReportingAndSignupText.field_a[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {

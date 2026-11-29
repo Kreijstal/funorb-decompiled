@@ -32,10 +32,10 @@ final class nb {
           var3 = var10.readUnsignedByte(7909);
           var10.beginBitAccess(true);
           DebouncedFieldValidator.field_d = BufferedSocket.a(var10, (byte) 107);
-          ci.field_g = new lb[var3];
+          SliderTrackRenderer.field_g = new lb[var3];
           PcmOutputWorker.field_h = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
-            ci.field_g[var4] = SocketArchiveNetworkClient.a(var8, 102);
+            SliderTrackRenderer.field_g[var4] = SocketArchiveNetworkClient.a(var8, 102);
           }
           var10.endBitAccess(118);
           if (param1 <= 87) {
@@ -44,7 +44,7 @@ final class nb {
           var9 = 0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = ci.field_g[var9];
+            var5 = SliderTrackRenderer.field_g[var9];
             var5.a(1, 6, 6, 6, (byte) -72);
             var5.c((byte) -3);
             var6 = new int[]{var5.field_p + var5.field_M >> 1, var5.field_w + var5.field_F >> 1, var5.field_k + var5.field_v >> 1};

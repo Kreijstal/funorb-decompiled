@@ -38,7 +38,7 @@ final class md {
               var9 = (String) null;
               md.hasInvalidPasswordLength(-31, (String) null);
             }
-            var4 = ni.a(116, param1);
+            var4 = CheckBoxRenderer.a(116, param1);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!InteractiveWidget.a((byte) -123, var4.charAt(0)) &&

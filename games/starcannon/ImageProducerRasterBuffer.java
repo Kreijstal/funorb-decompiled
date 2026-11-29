@@ -143,7 +143,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void a(boolean param0, oj param1, int param2) {
+    final static void a(boolean param0, SolidSpriteFactoryAndAppletState param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (!param0) {
@@ -230,7 +230,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!qa.field_a.b(false)) {
+          if (!LoadingTextAndDialogState.field_a.b(false)) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }

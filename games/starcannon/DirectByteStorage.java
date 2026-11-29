@@ -36,12 +36,12 @@ final class DirectByteStorage extends ByteStorage {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qa.field_a.b(false) &&
-            !param0.equals(qa.field_a.a((byte) 2))) {
-            qa.field_a = SectorCacheStore.a(param0, 17);
+          if (LoadingTextAndDialogState.field_a.b(false) &&
+            !param0.equals(LoadingTextAndDialogState.field_a.a((byte) 2))) {
+            LoadingTextAndDialogState.field_a = SectorCacheStore.a(param0, 17);
           }
           if (param1 == -51) {
-            stackIn_7_0 = qa.field_a;
+            stackIn_7_0 = LoadingTextAndDialogState.field_a;
             return stackIn_7_0;
           }
           stackIn_5_0 = (qb) null;

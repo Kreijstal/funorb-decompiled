@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class HighscoreAndBackdropResources {
     static String field_c;
     private Sprite[] field_d;
     static IntrusiveDeque field_a;
@@ -18,13 +18,13 @@ final class gi {
         if (param0 == 4477) {
           var3 = new Sprite[9];
           var2 = var3;
-          var3[4] = oj.a(0, param1, 64);
+          var3[4] = SolidSpriteFactoryAndAppletState.createSolidSquareSprite(0, param1, 64);
           return var2;
         }
         field_g = false;
         var3Lifetime1 = new Sprite[9];
         var2Lifetime1 = var3Lifetime1;
-        var3Lifetime1[4] = oj.a(0, param1, 64);
+        var3Lifetime1[4] = SolidSpriteFactoryAndAppletState.createSolidSquareSprite(0, param1, 64);
         return var2Lifetime1;
     }
 
@@ -68,11 +68,11 @@ final class gi {
         field_b = null;
         field_a = null;
         if (param0 != 640) {
-          gi.a(-22, -65);
+          HighscoreAndBackdropResources.a(-22, -65);
         }
     }
 
-    gi(Sprite[] param0) {
+    HighscoreAndBackdropResources(Sprite[] param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -82,7 +82,7 @@ final class gi {
 
     final void a(int param0, int param1, int param2, int param3, int param4) {
         int var6 = -49 % ((param2 - 30) / 40);
-        ba.a(param4, this.field_d, (byte) 43, param0, param1, param3);
+        IntrusiveDequeIterator.a(param4, this.field_d, (byte) 43, param0, param1, param3);
     }
 
     static {

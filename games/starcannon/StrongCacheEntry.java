@@ -149,7 +149,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, int param2) {
         try {
-          g.field_a = param0;
+          CalendarAndArchiveResources.field_a = param0;
           AccountRequestState.field_a = param1;
           if (param2 >= -73) {
             field_q = (String) null;

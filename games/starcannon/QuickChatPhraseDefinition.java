@@ -18,7 +18,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         if (jl.field_a == AlphaWidgetContainer.field_x) {
           return NameValidationAndMenuSelection.field_a;
         }
-        if (!qa.field_a.b(false)) {
+        if (!LoadingTextAndDialogState.field_a.b(false)) {
           return NameValidationAndMenuSelection.field_a;
         }
         return StandardContentDialog.field_hb;
@@ -37,7 +37,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         var4 = StarCannon.field_A;
         try {
           var3_int = -param2.field_hb + param1.field_hb;
-          if (param1.field_gb != wg.field_a) {
+          if (param1.field_gb != BrowserCookieAndGameResources.field_a) {
             if (param1.field_gb == null) {
               var3_int += 200;
             }
@@ -47,7 +47,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           if (param0 != 80) {
             return false;
           }
-          if (wg.field_a == param2.field_gb) {
+          if (BrowserCookieAndGameResources.field_a == param2.field_gb) {
             var3_int += 200;
           } else {
             if (null == param2.field_gb) {

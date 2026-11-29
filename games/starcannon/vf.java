@@ -7,14 +7,14 @@ final class vf {
     static boolean field_b;
     static String field_a;
 
-    final static sk a(String param0, byte param1) {
+    final static PasswordRuleResultAndLinePainter a(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
         PacketBuffer var6 = null;
-        sk stackIn_13_0 = null;
+        PasswordRuleResultAndLinePainter stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

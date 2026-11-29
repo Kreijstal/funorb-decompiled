@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class NetworkArchiveRequest extends ArchiveRequest {
-    static sk field_t;
+    static PasswordRuleResultAndLinePainter field_t;
     PacketBuffer field_u;
     byte field_w;
     int field_v;
@@ -77,7 +77,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     static {
-        field_t = new sk();
+        field_t = new PasswordRuleResultAndLinePainter();
         field_y = "SIDE GUNS - Provides extra fire platforms for the Nova Ray's main gun, which support the front of the ship.";
         field_x = "FULL ACCESS";
     }

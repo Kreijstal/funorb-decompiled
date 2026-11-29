@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec {
+final class SignupAndLowGraphicsResources {
     static String field_c;
     static String field_d;
     static int field_a;
@@ -11,11 +11,11 @@ final class ec {
         field_d = null;
         field_c = null;
         if (param0 != 82) {
-          ec.clearStaticReferences(39);
+          SignupAndLowGraphicsResources.clearStaticReferences(39);
         }
     }
 
-    final static int b(byte param0) {
+    final static int getCommonUiLoadProgress(byte param0) {
         int var1;
         var1 = -49 % ((param0 + 82) / 43);
         if (2 > IntrusiveDeque.field_d) {
@@ -42,14 +42,14 @@ final class ec {
           }
           return 100;
         }
-        if (kl.field_b != null) {
-          if (!kl.field_b.ensureIndexLoaded((byte) 100)) {
+        if (LastLoginAndArchiveState.field_b != null) {
+          if (!LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 100)) {
             return 14;
           }
-          if (!kl.field_b.hasGroupName(-20955, "")) {
+          if (!LastLoginAndArchiveState.field_b.hasGroupName(-20955, "")) {
             return 29;
           }
-          if (!kl.field_b.tryLoadGroupByName("", -9883)) {
+          if (!LastLoginAndArchiveState.field_b.tryLoadGroupByName("", -9883)) {
             return 29;
           }
         }
@@ -79,7 +79,7 @@ final class ec {
           m.field_b.close((byte) -52);
           m.field_b = null;
           if (param0 != 27) {
-            ec.clearStaticReferences(72);
+            SignupAndLowGraphicsResources.clearStaticReferences(72);
             return;
           }
           return;
@@ -87,7 +87,7 @@ final class ec {
         if (param0 == 27) {
           return;
         }
-        ec.clearStaticReferences(72);
+        SignupAndLowGraphicsResources.clearStaticReferences(72);
     }
 
     static {

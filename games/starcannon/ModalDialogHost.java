@@ -50,22 +50,22 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
-        ba var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
-        var2 = new ba(this.field_w);
-        var3 = (ModalDialog) (var2.a(param0 ^ param0));
+        var2 = new IntrusiveDequeIterator(this.field_w);
+        var3 = (ModalDialog) (var2.firstForwardNode(param0 ^ param0));
         while (var3 != null) {
           if (var3.field_G) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.b(param0 ^ 97));
+          var3 = (ModalDialog) (var2.nextForwardNode(param0 ^ 97));
         }
         return null;
     }
 
     final void advanceDialogs(int param0) {
-        ba var2 = new ba(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.a(0));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.firstForwardNode(0));
         if (param0 != -10597) {
           field_x = false;
         }
@@ -73,17 +73,17 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.advanceDialogAnimation((byte) -124)) {
             var3.unlink(4);
           }
-          var3 = (ModalDialog) (var2.b(param0 + 10679));
+          var3 = (ModalDialog) (var2.nextForwardNode(param0 + 10679));
         }
         this.field_t = (UiWidget) ((Object) this.getTopOpenDialog(0));
     }
 
     final void closeAllDialogs(int param0) {
-        ba var2 = new ba(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.a(0));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.firstForwardNode(0));
         while (var3 != null) {
           var3.field_G = false;
-          var3 = (ModalDialog) (var2.b(102));
+          var3 = (ModalDialog) (var2.nextForwardNode(102));
         }
         this.field_t = null;
         if (param0 != 26756) {
@@ -92,15 +92,15 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final UiWidget getFocusedChild(int param0) {
-        ba var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
-        var2 = new ba(this.field_w);
-        var3 = (ModalDialog) (var2.a(param0 + param0));
+        var2 = new IntrusiveDequeIterator(this.field_w);
+        var3 = (ModalDialog) (var2.firstForwardNode(param0 + param0));
         while (var3 != null) {
           if (var3.field_G) {
             return var3.getFocusedChild(1);
           }
-          var3 = (ModalDialog) (var2.b(99));
+          var3 = (ModalDialog) (var2.nextForwardNode(99));
         }
         return null;
     }
@@ -110,26 +110,26 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_o != null) {
           this.field_o.paintWidget(param1, true, -93, param3, (UiWidget) (this));
         }
-        ba var5 = new ba(this.field_w);
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_w);
         if (param2 != 49) {
           return;
         }
-        UiWidget var6 = (UiWidget) (var5.a(false));
+        UiWidget var6 = (UiWidget) (var5.firstReverseNode(false));
         while (var6 != null) {
           var6.drawWidget(param0, this.field_s + param1, (byte) 49, param3 + this.field_j);
-          var6 = (UiWidget) (var5.a((byte) -34));
+          var6 = (UiWidget) (var5.nextReverseNode((byte) -34));
         }
     }
 
     final void snapAndPruneDialogs(int param0) {
         int var4 = StarCannon.field_A;
-        ba var2 = new ba(this.field_w);
-        ModalDialog var3 = (ModalDialog) (var2.a(param0 ^ param0));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_w);
+        ModalDialog var3 = (ModalDialog) (var2.firstForwardNode(param0 ^ param0));
         while (var3 != null) {
           if (var3.snapDialogAnimation(-126)) {
             var3.unlink(4);
           }
-          var3 = (ModalDialog) (var2.b(99));
+          var3 = (ModalDialog) (var2.nextForwardNode(99));
         }
     }
 

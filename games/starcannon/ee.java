@@ -30,7 +30,7 @@ final class ee {
               BossSpritesAndAccountHints.field_b = false;
               var3_int = 1;
             }
-            ci.drawStartupProgressBar(ec.b((byte) -128), nb.field_d, j.b(-127), var3_int != 0, param0 - 28066);
+            SliderTrackRenderer.drawStartupProgressBar(SignupAndLowGraphicsResources.getCommonUiLoadProgress((byte) -128), nb.field_d, LoadingTextAndAchievementArtwork.formatAssetLoadingStatus(-127), var3_int != 0, param0 - 28066);
           } else {
             if (m.a(param0 - 436)) {
               if (LoginScreenState.field_a != 0) {

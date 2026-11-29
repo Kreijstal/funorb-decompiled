@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba {
+final class IntrusiveDequeIterator {
     static String field_a;
     static Sprite field_c;
     private IntrusiveDeque field_d;
@@ -50,10 +50,10 @@ final class ba {
         }
     }
 
-    final IntrusiveNode a(boolean param0) {
+    final IntrusiveNode firstReverseNode(boolean param0) {
         IntrusiveNode var2 = this.field_d.sentinel.previous;
         if (param0) {
-          ba.a(true, false, 62);
+          IntrusiveDequeIterator.a(true, false, 62);
         }
         if (var2 == this.field_d.sentinel) {
           this.field_b = null;
@@ -63,7 +63,7 @@ final class ba {
         return var2;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode firstForwardNode(int param0) {
         if (param0 != 0) {
           return (IntrusiveNode) null;
         }
@@ -111,7 +111,7 @@ final class ba {
         }
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextReverseNode(byte param0) {
         IntrusiveNode var2 = this.field_b;
         if (param0 != -34) {
           field_a = (String) null;
@@ -177,7 +177,7 @@ final class ba {
         }
     }
 
-    ba(IntrusiveDeque param0) {
+    IntrusiveDequeIterator(IntrusiveDeque param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -350,9 +350,9 @@ final class ba {
         }
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode nextForwardNode(int param0) {
         if (param0 <= 64) {
-          this.a(56);
+          this.firstForwardNode(56);
         }
         IntrusiveNode var2 = this.field_b;
         if (this.field_d.sentinel == var2) {
