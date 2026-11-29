@@ -46,7 +46,7 @@ final class li {
           for (var7 = 0; param1.length > var7; var7++) {
             ArchiveLoadProgress.field_l[var7] = new Sprite(317, 34);
           }
-          vi.field_j = param1;
+          ProgressSubmission.field_j = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

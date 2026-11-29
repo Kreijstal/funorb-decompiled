@@ -76,36 +76,36 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
-            if (ByteStorage.field_f > vi.field_p) {
-              vi.field_p = vi.field_p + 1;
-              if (ByteStorage.field_c < vi.field_p && (null == SquadInventory.field_f ||
-                null == SquadInventory.field_f[vi.field_q])) {
-                vi.field_p = vi.field_p - 1;
+            if (ByteStorage.field_f > ProgressSubmission.field_p) {
+              ProgressSubmission.field_p = ProgressSubmission.field_p + 1;
+              if (ByteStorage.field_c < ProgressSubmission.field_p && (null == SquadInventory.field_f ||
+                null == SquadInventory.field_f[ProgressSubmission.field_q])) {
+                ProgressSubmission.field_p = ProgressSubmission.field_p - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (vi.field_p >= ByteStorage.field_f &&
-                  SquadInventory.field_f[(1 + vi.field_q) % var2_int] == null) {
-                  vi.field_p = vi.field_p - 1;
+                if (ProgressSubmission.field_p >= ByteStorage.field_f &&
+                  SquadInventory.field_f[(1 + ProgressSubmission.field_q) % var2_int] == null) {
+                  ProgressSubmission.field_p = ProgressSubmission.field_p - 1;
                 }
               }
             }
-            if (ByteStorage.field_f <= vi.field_p) {
-              AchievementNotification.field_h = vi.field_q;
+            if (ByteStorage.field_f <= ProgressSubmission.field_p) {
+              AchievementNotification.field_h = ProgressSubmission.field_q;
               if (ve.field_c) {
-                vi.field_q = vi.field_q + 1;
-                if (var2_int <= vi.field_q) {
-                  vi.field_q = vi.field_q - var2_int;
+                ProgressSubmission.field_q = ProgressSubmission.field_q + 1;
+                if (var2_int <= ProgressSubmission.field_q) {
+                  ProgressSubmission.field_q = ProgressSubmission.field_q - var2_int;
                 }
               } else {
-                vi.field_q = vi.field_q - 1;
-                if (vi.field_q < 0) {
-                  vi.field_q = vi.field_q + var2_int;
+                ProgressSubmission.field_q = ProgressSubmission.field_q - 1;
+                if (ProgressSubmission.field_q < 0) {
+                  ProgressSubmission.field_q = ProgressSubmission.field_q + var2_int;
                 }
               }
-              vi.field_p = vi.field_p - ByteStorage.field_f;
+              ProgressSubmission.field_p = ProgressSubmission.field_p - ByteStorage.field_f;
             }
-            if (ByteStorage.field_c < vi.field_p) {
+            if (ByteStorage.field_c < ProgressSubmission.field_p) {
               ve.field_c = true;
             }
           }
@@ -119,26 +119,26 @@ abstract class ResizableModalDialog extends ModalDialog {
                 mm.field_c < 269) {
                 var4 = 1;
                 ve.field_c = false;
-                vi.field_p = ByteStorage.field_f;
+                ProgressSubmission.field_p = ByteStorage.field_f;
               }
               if (586 < mm.field_c &&
                 AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
                 ve.field_c = true;
-                vi.field_p = ByteStorage.field_f;
+                ProgressSubmission.field_p = ByteStorage.field_f;
                 var4 = 1;
               }
             }
             if (var4 == 0 &&
-              ByteStorage.field_c < vi.field_p &&
+              ByteStorage.field_c < ProgressSubmission.field_p &&
               MouseWheelInput.field_b > var3 &&
               AccountConnectionState.field_a.field_t + var3 > MouseWheelInput.field_b) {
               if (DisplayMode.field_j > 269 - AccountConnectionState.field_a.field_r &&
                 269 > DisplayMode.field_j) {
-                vi.field_p = ByteStorage.field_c;
+                ProgressSubmission.field_p = ByteStorage.field_c;
               }
               if (586 < DisplayMode.field_j &&
                 DisplayMode.field_j < AccountConnectionState.field_a.field_r + 586) {
-                vi.field_p = ByteStorage.field_c;
+                ProgressSubmission.field_p = ByteStorage.field_c;
               }
             }
           }
@@ -514,36 +514,36 @@ abstract class ResizableModalDialog extends ModalDialog {
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
-            if (ByteStorage.field_f > vi.field_p) {
-              vi.field_p = vi.field_p + 1;
-              if (ByteStorage.field_c < vi.field_p && (null == SquadInventory.field_f ||
-                null == SquadInventory.field_f[vi.field_q])) {
-                vi.field_p = vi.field_p - 1;
+            if (ByteStorage.field_f > ProgressSubmission.field_p) {
+              ProgressSubmission.field_p = ProgressSubmission.field_p + 1;
+              if (ByteStorage.field_c < ProgressSubmission.field_p && (null == SquadInventory.field_f ||
+                null == SquadInventory.field_f[ProgressSubmission.field_q])) {
+                ProgressSubmission.field_p = ProgressSubmission.field_p - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (vi.field_p >= ByteStorage.field_f &&
-                  SquadInventory.field_f[(1 + vi.field_q) % var2_int] == null) {
-                  vi.field_p = vi.field_p - 1;
+                if (ProgressSubmission.field_p >= ByteStorage.field_f &&
+                  SquadInventory.field_f[(1 + ProgressSubmission.field_q) % var2_int] == null) {
+                  ProgressSubmission.field_p = ProgressSubmission.field_p - 1;
                 }
               }
             }
-            if (ByteStorage.field_f <= vi.field_p) {
-              AchievementNotification.field_h = vi.field_q;
+            if (ByteStorage.field_f <= ProgressSubmission.field_p) {
+              AchievementNotification.field_h = ProgressSubmission.field_q;
               if (ve.field_c) {
-                vi.field_q = vi.field_q + 1;
-                if (var2_int <= vi.field_q) {
-                  vi.field_q = vi.field_q - var2_int;
+                ProgressSubmission.field_q = ProgressSubmission.field_q + 1;
+                if (var2_int <= ProgressSubmission.field_q) {
+                  ProgressSubmission.field_q = ProgressSubmission.field_q - var2_int;
                 }
               } else {
-                vi.field_q = vi.field_q - 1;
-                if (vi.field_q < 0) {
-                  vi.field_q = vi.field_q + var2_int;
+                ProgressSubmission.field_q = ProgressSubmission.field_q - 1;
+                if (ProgressSubmission.field_q < 0) {
+                  ProgressSubmission.field_q = ProgressSubmission.field_q + var2_int;
                 }
               }
-              vi.field_p = vi.field_p - ByteStorage.field_f;
+              ProgressSubmission.field_p = ProgressSubmission.field_p - ByteStorage.field_f;
             }
-            if (ByteStorage.field_c < vi.field_p) {
+            if (ByteStorage.field_c < ProgressSubmission.field_p) {
               ve.field_c = true;
             }
           }
@@ -557,26 +557,26 @@ abstract class ResizableModalDialog extends ModalDialog {
                 mm.field_c < 269) {
                 var4 = 1;
                 ve.field_c = false;
-                vi.field_p = ByteStorage.field_f;
+                ProgressSubmission.field_p = ByteStorage.field_f;
               }
               if (586 < mm.field_c &&
                 AccountConnectionState.field_a.field_r + 586 > mm.field_c) {
                 ve.field_c = true;
-                vi.field_p = ByteStorage.field_f;
+                ProgressSubmission.field_p = ByteStorage.field_f;
                 var4 = 1;
               }
             }
             if (var4 == 0 &&
-              ByteStorage.field_c < vi.field_p &&
+              ByteStorage.field_c < ProgressSubmission.field_p &&
               MouseWheelInput.field_b > var3 &&
               AccountConnectionState.field_a.field_t + var3 > MouseWheelInput.field_b) {
               if (DisplayMode.field_j > 269 - AccountConnectionState.field_a.field_r &&
                 269 > DisplayMode.field_j) {
-                vi.field_p = ByteStorage.field_c;
+                ProgressSubmission.field_p = ByteStorage.field_c;
               }
               if (586 < DisplayMode.field_j &&
                 DisplayMode.field_j < AccountConnectionState.field_a.field_r + 586) {
-                vi.field_p = ByteStorage.field_c;
+                ProgressSubmission.field_p = ByteStorage.field_c;
               }
             }
           }

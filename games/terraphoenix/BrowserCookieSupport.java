@@ -37,8 +37,8 @@ final class BrowserCookieSupport {
     }
 
     final static void initializeHighscoreMenuSelection(byte param0, boolean param1) {
-        vi.field_q = 0;
-        vi.field_p = ByteStorage.field_c;
+        ProgressSubmission.field_q = 0;
+        ProgressSubmission.field_p = ByteStorage.field_c;
         ClientException.field_e = 0;
         ArchiveProvider.field_d = 0;
         ProgressMessageDialog.field_ob = new QuickChatMenu(2);

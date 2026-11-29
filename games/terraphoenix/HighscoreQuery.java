@@ -15,7 +15,7 @@ final class HighscoreQuery extends IntrusiveNode {
     int field_j;
     int[][] field_q;
 
-    public static void c(int param0) {
+    public static void clearHighscoreQueryStatics(int param0) {
         try {
           field_h = null;
           field_o = null;

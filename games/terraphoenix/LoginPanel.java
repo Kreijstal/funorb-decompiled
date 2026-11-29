@@ -24,7 +24,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(NineSliceFrame param0, NineSliceFrame param1, int param2, int param3, int param4, int param5) {
+    final static void configureNoticeButtonFrames(NineSliceFrame param0, NineSliceFrame param1, int param2, int param3, int param4, int param5) {
         FullscreenStatusDialog.field_ab = param3;
         if (param4 >= -125) {
           return;
@@ -118,10 +118,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_R = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_O) {
             this.field_F = new InteractiveWidget(rb.field_c, (WidgetEventListener) null);
-            this.field_G = new InteractiveWidget(ed.field_c, (WidgetEventListener) null);
+            this.field_G = new InteractiveWidget(LoadingProgressState.field_c, (WidgetEventListener) null);
             this.field_N.field_A = false;
           } else {
-            this.field_F = new InteractiveWidget(ik.field_a, (WidgetEventListener) null);
+            this.field_F = new InteractiveWidget(StartupLogoResources.field_a, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (!this.field_Q) {
@@ -170,7 +170,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = WidgetContainer.field_D;
           var9 = vk.readRememberedLoginMethod(false, dg.getHostApplet(false));
           if (var9 == RasterBuffer.field_g) {
-            var8 = ed.field_b;
+            var8 = LoadingProgressState.field_b;
           } else {
             if (GameShell.field_u == var9) {
               var8 = mm.field_a;
@@ -245,7 +245,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         field_L = null;
         if (param0 != 8) {
           NineSliceFrame var2 = (NineSliceFrame) null;
-          LoginPanel.a((NineSliceFrame) null, (NineSliceFrame) null, 103, -96, 28, 84);
+          LoginPanel.configureNoticeButtonFrames((NineSliceFrame) null, (NineSliceFrame) null, 103, -96, 28, 84);
         }
         field_J = null;
     }
@@ -380,7 +380,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (this.field_Q) {
                     DefaultTextWidgetRenderer.showAccountPrompt(-24);
                   } else {
-                    ie.a(4);
+                    ie.setLoginWorkflowStage(4);
                   }
                 }
               }

@@ -60,7 +60,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearClientPaneStatics(int param0) {
         field_O = null;
         if (param0 >= -46) {
           RadialSelectorWidget.countVisibleClientPanes(-50);

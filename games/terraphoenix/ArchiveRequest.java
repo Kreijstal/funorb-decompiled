@@ -17,7 +17,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     static QuickChatParameterType field_z;
     static String field_q;
 
-    public static void a(boolean param0) {
+    public static void clearClientUiAndSpriteStatics(boolean param0) {
         field_t = null;
         field_s = null;
         field_z = null;

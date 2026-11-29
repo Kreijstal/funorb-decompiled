@@ -33,22 +33,22 @@ final class CampaignDataRequest extends IntrusiveNode {
           String var2 = (String) null;
           CampaignDataRequest.validateEmailLocalPart((byte) 14, (String) null);
         }
-        ProgressDialog.a(true, QuickChatPhraseRepository.field_a, 89, GuestPlayConfirmationForm.field_H);
+        ProgressDialog.stageCredentialsAndOpenLogin(true, QuickChatPhraseRepository.field_a, 89, GuestPlayConfirmationForm.field_H);
         AchievementProgressRequest.field_h = true;
     }
 
     final static void resendPendingProgressRequests(int param0, int param1) {
         int var3 = 0;
-        vi var4 = null;
+        ProgressSubmission var4 = null;
         me var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
         try {
-          var4 = (vi) (AccountServiceResult.field_g.beginBackward(9272));
+          var4 = (ProgressSubmission) (AccountServiceResult.field_g.beginBackward(9272));
           while (var4 != null) {
-            MusicPatch.a(param0, param1 ^ 24621, var4);
-            var4 = (vi) (AccountServiceResult.field_g.nextBackward((byte) -119));
+            MusicPatch.writeProgressSubmission(param0, param1 ^ 24621, var4);
+            var4 = (ProgressSubmission) (AccountServiceResult.field_g.nextBackward((byte) -119));
           }
           if (param1 != -31890) {
             field_l = (String[]) null;

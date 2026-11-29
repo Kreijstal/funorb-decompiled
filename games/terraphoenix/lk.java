@@ -8,7 +8,7 @@ final class lk {
     static int[] field_a;
     static MouseWheelInput field_d;
 
-    public static void a(int param0) {
+    public static void clearPlatformInputStatics(int param0) {
         field_c = null;
         field_e = null;
         if (param0 == 5540) {
@@ -17,13 +17,13 @@ final class lk {
           field_d = null;
           return;
         }
-        lk.b(23);
+        lk.settleDialogsForLoading(23);
         field_b = null;
         field_a = null;
         field_d = null;
     }
 
-    final static void b(int param0) {
+    final static void settleDialogsForLoading(int param0) {
         if (param0 != 9407) {
           field_c = (String) null;
           AccountNameAvailabilityValidator.settleClientDialogs((byte) 113);
@@ -48,7 +48,7 @@ final class lk {
           }
           return var1;
         }
-        lk.b(-99);
+        lk.settleDialogsForLoading(-99);
         var1Lifetime1 = "";
         if (QuickChatPhrase.field_s != null) {
           var1Lifetime1 = QuickChatPhrase.field_s.getAccountIdentifier(false);

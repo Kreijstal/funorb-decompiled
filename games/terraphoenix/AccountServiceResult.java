@@ -12,7 +12,7 @@ final class AccountServiceResult {
     static String field_e;
     boolean field_a;
 
-    public static void a(byte param0) {
+    public static void clearMouseSupportStatics(byte param0) {
         field_f = null;
         field_e = null;
         field_g = null;
@@ -108,7 +108,7 @@ final class AccountServiceResult {
         return stackIn_50_0;
     }
 
-    final static int a(boolean param0) {
+    final static int pollClientNoticeInput(boolean param0) {
         int stackIn_31_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

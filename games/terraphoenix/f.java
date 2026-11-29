@@ -93,7 +93,7 @@ final class f implements WidgetActionListener {
           }
           if (param0 != null &&
             param0.length() >= ProgressDialog.field_Y) {
-            if (param0.length() > sl.field_e) {
+            if (param0.length() > StartupFrameRenderer.field_e) {
               return true;
             }
             return false;

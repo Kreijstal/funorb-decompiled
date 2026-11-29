@@ -78,7 +78,7 @@ final class IncomingPacketState implements WidgetActionListener {
               var10 = var10 + (param1.height - var8 >> 1);
             }
           }
-          ed.drawClippedDottedRectangle(4 + var7, var8, 2 + var10, 52, -2 + var9);
+          LoadingProgressState.drawClippedDottedRectangle(4 + var7, var8, 2 + var10, 52, -2 + var9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,7 +100,7 @@ final class IncomingPacketState implements WidgetActionListener {
         this.field_f = 1;
     }
 
-    public static void a(byte param0) {
+    public static void clearIncomingPacketStatics(byte param0) {
         field_b = null;
         field_c = null;
         if (param0 != -25) {

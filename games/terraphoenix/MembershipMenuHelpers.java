@@ -43,8 +43,8 @@ final class MembershipMenuHelpers {
           }
           return -1;
         }
-        if (sl.field_d <= param2 &&
-          IntrusiveNode.field_f.field_t + sl.field_d > param2) {
+        if (StartupFrameRenderer.field_d <= param2 &&
+          IntrusiveNode.field_f.field_t + StartupFrameRenderer.field_d > param2) {
           return 0;
         }
         if (param1 < DirectByteStorage.field_j) {
@@ -68,7 +68,7 @@ final class MembershipMenuHelpers {
         ByteStorage.field_f = param0 * 400 / 150;
     }
 
-    public static void a(byte param0) {
+    public static void clearMembershipMenuStatics(byte param0) {
         field_a = null;
         if (param0 < 67) {
           MembershipMenuHelpers.configureMenuAnimationProgress(-26, -65);

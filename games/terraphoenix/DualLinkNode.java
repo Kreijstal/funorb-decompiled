@@ -48,7 +48,7 @@ class DualLinkNode extends IntrusiveNode {
         try {
           TutorialController.field_e = param0;
           int var3_int = -44 % ((-15 - param1) / 53);
-          ed.field_d = param2;
+          LoadingProgressState.field_d = param2;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "vh.WA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

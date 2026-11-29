@@ -51,7 +51,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearConfirmationFieldStatics(byte param0) {
         field_m = null;
         field_p = null;
         if (param0 != -27) {

@@ -212,7 +212,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             mh.field_a = ConfirmedEmailAvailabilityValidator.field_n;
           }
           if (mh.field_a == ConfirmedEmailAvailabilityValidator.field_n &&
-            FrameTimer.a(param5 - 213, 1)) {
+            FrameTimer.tryReadGameConnectionBytes(param5 - 213, 1)) {
             var9Lifetime1 = LevelEditor.field_j.readUnsignedByte(-16384);
             LevelEditor.field_j.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -233,7 +233,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 IncomingPacketState.field_d = -1;
                 WeightedObjectCache.field_b = var9Lifetime1;
               } else {
-                FrameTimer.a(-111, ChatMessage.b((byte) 30));
+                FrameTimer.tryReadGameConnectionBytes(-111, ChatMessage.b((byte) 30));
                 CampaignScoreState.field_d = new Boolean(DraggableWidgetContainer.readBooleanByte(LevelEditor.field_j, 102));
                 LevelEditor.field_j.position = 0;
               }
@@ -241,10 +241,10 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           if (mh.field_a == SecondaryNodeDeque.field_f) {
             var9Lifetime2 = 2;
-            if (FrameTimer.a(-99, var9Lifetime2)) {
+            if (FrameTimer.tryReadGameConnectionBytes(-99, var9Lifetime2)) {
               var10Lifetime1 = LevelEditor.field_j.readUnsignedShort(-25578);
               LevelEditor.field_j.position = 0;
-              if (FrameTimer.a(param5 ^ -32, var10Lifetime1)) {
+              if (FrameTimer.tryReadGameConnectionBytes(param5 ^ -32, var10Lifetime1)) {
                 var11 = RasterBuffer.field_a.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   RasterBuffer.field_a[var12] = LevelEditor.field_j.readPrefixedString((byte) 46);

@@ -182,7 +182,7 @@ final class NanoFrameTimer extends FrameTimer {
               var4 = -40 + IntrusiveNode.field_f.field_r;
             }
           }
-          StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
+          StartupMeshRenderer.drawClippedSpriteGlow(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
           return;
         }
         NanoFrameTimer.resendPendingCampaignDataRequests(false, -74);
@@ -205,7 +205,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime1 = -40 + IntrusiveNode.field_f.field_r;
           }
         }
-        StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
+        StartupMeshRenderer.drawClippedSpriteGlow(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
     }
 
     final void resetTiming(int param0) {
@@ -225,7 +225,7 @@ final class NanoFrameTimer extends FrameTimer {
         field_i = null;
     }
 
-    final static void a(ChatMessage param0, byte param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, byte param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int incrementValue$2 = 0;
@@ -266,7 +266,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               else {
                 if (stackIn_11_0 == stackIn_11_1) {
-                  dupTemp$0 = DelayedGamePacket.field_i[var2_int].a(2);
+                  dupTemp$0 = DelayedGamePacket.field_i[var2_int].getChatVisibilityCategory(2);
                   je.field_a[dupTemp$0] = je.field_a[dupTemp$0] + 1;
                 }
                 var2_int++;
@@ -280,7 +280,7 @@ final class NanoFrameTimer extends FrameTimer {
             field_i = (String) null;
             break;
           }
-          dupTemp$1 = param0.a(2);
+          dupTemp$1 = param0.getChatVisibilityCategory(2);
           je.field_a[dupTemp$1] = je.field_a[dupTemp$1] + 1;
           var2_int = 0;
           var3 = 0;
@@ -290,7 +290,7 @@ final class NanoFrameTimer extends FrameTimer {
             if (var5 == 0) {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_27_0 == ~DelayedGamePacket.field_i[var3].field_l) {
-                var4 = DelayedGamePacket.field_i[var3].a(2);
+                var4 = DelayedGamePacket.field_i[var3].getChatVisibilityCategory(2);
                 if (GameTextArchiveLoader.field_f < je.field_a[var4]) {
                   je.field_a[var4] = je.field_a[var4] - 1;
                   decompiledFrameRemainder0 = false;
@@ -367,7 +367,7 @@ final class NanoFrameTimer extends FrameTimer {
               var4 = -40 + IntrusiveNode.field_f.field_r;
             }
           }
-          StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
+          StartupMeshRenderer.drawClippedSpriteGlow(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4, 0, 80);
           return;
         }
         NanoFrameTimer.resendPendingCampaignDataRequests(false, -74);
@@ -390,7 +390,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime1 = -40 + IntrusiveNode.field_f.field_r;
           }
         }
-        StartupMeshRenderer.a(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
+        StartupMeshRenderer.drawClippedSpriteGlow(param3, 30, IntrusiveNode.field_f, 0, (byte) 126, param0, var4Lifetime1, 0, 80);
     }
 
     private static int compareLongs(long left, long right) {

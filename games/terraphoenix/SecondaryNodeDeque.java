@@ -41,7 +41,7 @@ final class SecondaryNodeDeque implements Iterable {
         return var2;
     }
 
-    final static void b(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -156,7 +156,7 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static int squaredScreenDistance(boolean param0, int param1, int param2, int param3, int param4) {
         if (param0) {
           field_d = (String) null;
         }

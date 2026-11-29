@@ -6,9 +6,9 @@ final class AccountConnectionPhase {
     static String[] field_a;
     static IndexedSprite[] field_c;
 
-    final static void a(int param0, int param1, int param2, BitmapFont param3, int param4, int param5) {
+    final static void requestLoginScreenRefresh(int param0, int param1, int param2, BitmapFont param3, int param4, int param5) {
         try {
-          UiWidget.c((byte) 123);
+          UiWidget.advanceToAccountLoginStage((byte) 123);
           if (param0 != 50) {
             field_b = -25;
           }

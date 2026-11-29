@@ -21,7 +21,7 @@ final class ArmorSelection {
 
     final static void setMembershipLogoSprite(Sprite param0, int param1) {
         try {
-          vi.field_h = param0;
+          ProgressSubmission.field_h = param0;
           if (param1 != 40) {
             field_c = (IndexedSprite[]) null;
           }

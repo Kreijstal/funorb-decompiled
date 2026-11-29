@@ -159,7 +159,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static void settleClientDialogs(byte param0) {
         if (AlphaWidgetContainer.field_I != null) {
           AlphaWidgetContainer.field_I.snapAndPruneDialogs((byte) -28);
-          if (vi.field_n == null) {
+          if (ProgressSubmission.field_n == null) {
             if (param0 >= 29) {
               ProxyAuthenticationRequiredException.b(107);
               return;
@@ -168,7 +168,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             ProxyAuthenticationRequiredException.b(107);
             return;
           }
-          vi.field_n.freezeNormalProgressAnimation((byte) -81);
+          ProgressSubmission.field_n.freezeNormalProgressAnimation((byte) -81);
           if (param0 < 29) {
             field_r = (String[]) null;
             ProxyAuthenticationRequiredException.b(107);
@@ -177,8 +177,8 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           ProxyAuthenticationRequiredException.b(107);
           return;
         }
-        if (vi.field_n != null) {
-          vi.field_n.freezeNormalProgressAnimation((byte) -81);
+        if (ProgressSubmission.field_n != null) {
+          ProgressSubmission.field_n.freezeNormalProgressAnimation((byte) -81);
           if (param0 >= 29) {
             ProxyAuthenticationRequiredException.b(107);
             return;

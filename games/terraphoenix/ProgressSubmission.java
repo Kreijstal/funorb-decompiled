@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi extends IntrusiveNode {
+final class ProgressSubmission extends IntrusiveNode {
     int field_m;
     static ProgressDialog field_n;
     int field_i;
@@ -26,7 +26,7 @@ final class vi extends IntrusiveNode {
         field_n = null;
     }
 
-    private vi() throws Throwable {
+    private ProgressSubmission() throws Throwable {
         throw new Error();
     }
 

@@ -65,13 +65,13 @@ final class nc {
         }
         wd.field_b = true;
         if (param0 == 0) {
-          LoginCredentials.a(false, (byte) -126);
+          LoginCredentials.showOfflineLoginDialog(false, (byte) -126);
           ContactListEntry.field_Jb = 0;
           return;
         }
         ServiceLookupRequest var2 = (ServiceLookupRequest) null;
         nc.writeServiceLookupRequest((ServiceLookupRequest) null, -19, -66);
-        LoginCredentials.a(false, (byte) -126);
+        LoginCredentials.showOfflineLoginDialog(false, (byte) -126);
         ContactListEntry.field_Jb = 0;
     }
 

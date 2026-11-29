@@ -140,10 +140,10 @@ class RichTextWidget extends InteractiveWidget {
           field_L = (String) null;
         }
         AlphaWidgetContainer.field_I.closeAllDialogs(false);
-        if (null == vi.field_n) {
-          vi.field_n = new ProgressDialog(AlphaWidgetContainer.field_I, PcmResampler.field_e);
+        if (null == ProgressSubmission.field_n) {
+          ProgressSubmission.field_n = new ProgressDialog(AlphaWidgetContainer.field_I, PcmResampler.field_e);
         }
-        AlphaWidgetContainer.field_I.showDialog((UiWidget) (vi.field_n), (byte) -1);
+        AlphaWidgetContainer.field_I.showDialog((UiWidget) (ProgressSubmission.field_n), (byte) -1);
     }
 
     final void rebuildHotspotBounds(boolean param0) {
@@ -266,7 +266,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var9.getTextOriginX((UiWidget) (this), -37, param0);
           var8 = var9.getTextOriginY((UiWidget) (this), param3, (byte) -72);
           do {
-            ed.drawClippedDottedRectangle(var6.field_q + 2, var6.field_h + 2, var8 + (var6.field_o - 2), 52, var7 - (-var6.field_n + 2));
+            LoadingProgressState.drawClippedDottedRectangle(var6.field_q + 2, var6.field_h + 2, var8 + (var6.field_o - 2), 52, var7 - (-var6.field_n + 2));
             var6 = var6.field_j;
           } while (var6 != null);
         }

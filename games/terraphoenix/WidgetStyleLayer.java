@@ -164,7 +164,7 @@ final class WidgetStyleLayer {
               }
               var3 = var3 + context;
             }
-            u.a(var3, 113);
+            u.printClientError(var3, 113);
             var8 = FullscreenNoticeType.replaceLiteralText(var3, 0, ":", "%3a");
             var9 = FullscreenNoticeType.replaceLiteralText(var8, 0, "@", "%40");
             var4 = -44 % ((3 - obfuscationGuard) / 63);

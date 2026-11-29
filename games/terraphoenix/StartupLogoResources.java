@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik {
+final class StartupLogoResources {
     static int[] field_c;
     static int field_b;
     static String field_a;

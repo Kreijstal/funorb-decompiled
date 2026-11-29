@@ -300,7 +300,7 @@ final class AgeValidator extends TextFieldValidator {
           GameAssetState.clearMouseListenerReference((byte) -128);
           ArchiveRequest.releasePointerInputLock((byte) 93);
           KeyboardState.closeArchiveAndCacheServices(param0);
-          if (EquipmentCatalog.b(255)) {
+          if (EquipmentCatalog.isAccountConnectionEstablished(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
             IntHashTable.flushGameConnectionOutput(0, 0);
             WidgetContainer.closeAccountConnection(-17464);
@@ -316,7 +316,7 @@ final class AgeValidator extends TextFieldValidator {
         GameAssetState.clearMouseListenerReference((byte) -128);
         ArchiveRequest.releasePointerInputLock((byte) 93);
         KeyboardState.closeArchiveAndCacheServices(param0);
-        if (!EquipmentCatalog.b(255)) {
+        if (!EquipmentCatalog.isAccountConnectionEstablished(255)) {
           WidgetContainer.closeAccountConnection(-17464);
           return;
         }

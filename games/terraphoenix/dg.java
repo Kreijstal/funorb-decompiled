@@ -17,13 +17,13 @@ final class dg {
           return AgeValidator.field_r;
         }
         if (param0) {
-          dg.b(false);
+          dg.clearAppletSupportStatics(false);
           return (java.applet.Applet) ((Object) MusicPatchEnvelope.field_f);
         }
         return (java.applet.Applet) ((Object) MusicPatchEnvelope.field_f);
     }
 
-    public static void b(boolean param0) {
+    public static void clearAppletSupportStatics(boolean param0) {
         if (param0) {
           field_e = (byte[][]) null;
           field_a = null;

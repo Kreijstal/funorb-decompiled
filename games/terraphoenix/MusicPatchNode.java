@@ -38,7 +38,7 @@ final class MusicPatchNode extends IntrusiveNode {
         field_q = null;
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void setTooltipPointerAnchor(byte param0, int param1, int param2) {
         BrowserCookieSupport.field_a = param1;
         BufferedSocket.field_k = param2;
         if (param0 > -110) {
@@ -46,7 +46,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawClientNoticeContents(int param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
@@ -81,7 +81,7 @@ final class MusicPatchNode extends IntrusiveNode {
             }
           }
           if (param0 != -1) {
-            MusicPatchNode.a(-70);
+            MusicPatchNode.drawClientNoticeContents(-70);
           }
           for (var3 = 0; var3 < rb.field_d.length; var3++) {
             var4 = f.field_a[var3];

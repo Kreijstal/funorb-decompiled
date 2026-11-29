@@ -22,7 +22,7 @@ final class BattleIndicator {
         field_c = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, BattleUnit param4) {
+    final void setBattleIndicator(int param0, int param1, int param2, int param3, BattleUnit param4) {
         this.field_d = param4;
         this.field_b = param1;
         this.field_a = param0;

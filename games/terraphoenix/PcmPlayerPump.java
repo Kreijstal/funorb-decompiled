@@ -66,9 +66,9 @@ final class PcmPlayerPump implements Runnable {
         field_a = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAccountDialogOverlay(boolean param0, int param1) {
         if (param1 != -1260) {
-          PcmPlayerPump.a(true, 64);
+          PcmPlayerPump.drawAccountDialogOverlay(true, 64);
           TutorialController.drawIntroOverlay(param0, 0, true);
           return;
         }

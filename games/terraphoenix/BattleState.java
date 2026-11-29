@@ -3948,7 +3948,7 @@ final class BattleState {
             var8 += 304;
             var9 = -240 + var7 - 32;
             var9 += 224;
-            AdminCheatOverlay.field_f.field_g.a(var9, 4, var8, -22899, AdminCheatOverlay.field_f);
+            AdminCheatOverlay.field_f.field_g.setBattleIndicator(var9, 4, var8, -22899, AdminCheatOverlay.field_f);
             FullscreenFocusCanvas.queueBattleIndicator(AdminCheatOverlay.field_f.field_g, -31661);
           }
           boolean decompiledFrameRemainder0 = true;
@@ -4854,7 +4854,7 @@ final class BattleState {
           SecondaryNodeHashTable.field_i = 25;
           CampaignScoreState.field_b = 610;
           if (this.field_J) {
-            BufferedSocket.a(SecondaryNodeHashTable.field_i, (byte) 29, 390, CampaignScoreState.field_b, true, 89);
+            BufferedSocket.hitTestBattleButton(SecondaryNodeHashTable.field_i, (byte) 29, 390, CampaignScoreState.field_b, true, 89);
           }
           boolean decompiledFrameCompleted0 = true;
           if (!this.field_w ||
@@ -5458,7 +5458,7 @@ final class BattleState {
                       if (this.field_J) {
                         this.units[var5].resetUnitForTurn(60);
                       } else {
-                        this.units[var5].f(100);
+                        this.units[var5].reserveReactionActionPoints(100);
                       }
                       decompiledFrameRemainder1 = false;
                     }
@@ -5469,7 +5469,7 @@ final class BattleState {
                       if (!this.field_J) {
                         this.units[var5].resetUnitForTurn(60);
                       } else {
-                        this.units[var5].f(106);
+                        this.units[var5].reserveReactionActionPoints(106);
                       }
                       this.units[var5].field_k = false;
                       var6Lifetime1 = 0;

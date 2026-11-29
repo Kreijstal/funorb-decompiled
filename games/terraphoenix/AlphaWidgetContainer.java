@@ -81,10 +81,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_36_0 = vi.field_t;
+                stackIn_36_0 = ProgressSubmission.field_t;
                 return stackIn_36_0;
               }
-              stackIn_22_0 = vi.field_t;
+              stackIn_22_0 = ProgressSubmission.field_t;
               return stackIn_22_0;
             }
             stackIn_17_0 = ArchiveIndex.field_m;
@@ -121,7 +121,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
           for (var2 = 1; var2 < RichTextLayout.field_t; var2++) {
             for (var3 = RichTextLayout.field_t - 1; var2 <= var3; var3--) {
-              if (SecondaryNodeDeque.a(false, BattleIndicatorBuffer.field_a[var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[var3].field_g) > SecondaryNodeDeque.a(false, BattleIndicatorBuffer.field_a[-1 + var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[-1 + var3].field_g)) {
+              if (SecondaryNodeDeque.squaredScreenDistance(false, BattleIndicatorBuffer.field_a[var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[var3].field_g) > SecondaryNodeDeque.squaredScreenDistance(false, BattleIndicatorBuffer.field_a[-1 + var3].field_a, 320, 240, BattleIndicatorBuffer.field_a[-1 + var3].field_g)) {
                 var5 = BattleIndicatorBuffer.field_a[var3];
                 var1 = var5;
                 BattleIndicatorBuffer.field_a[var3] = BattleIndicatorBuffer.field_a[var3 - 1];

@@ -34,7 +34,7 @@ abstract class FrameTimer {
         field_c = null;
         field_f = null;
         if (param0 != 0) {
-          FrameTimer.a(83, 26);
+          FrameTimer.tryReadGameConnectionBytes(83, 26);
         }
         field_e = null;
         field_b = null;
@@ -42,7 +42,7 @@ abstract class FrameTimer {
         field_a = null;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean tryReadGameConnectionBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -92,7 +92,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void renderStartupLogoGlow(boolean param0) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = Terraphoenix.field_V;

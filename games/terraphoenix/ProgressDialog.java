@@ -12,7 +12,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean field_ab;
     static String field_X;
 
-    final static void a(boolean param0, String param1, int param2, String param3) {
+    final static void stageCredentialsAndOpenLogin(boolean param0, String param1, int param2, String param3) {
         try {
           NetworkArchiveRequest.field_D = param3;
           VerticalScrollbar.field_Hb = param1;
@@ -55,7 +55,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           if (param0 != 60) {
             var6 = (String) null;
-            ProgressDialog.a(true, (String) null, 41, (String) null);
+            ProgressDialog.stageCredentialsAndOpenLogin(true, (String) null, 41, (String) null);
           }
           this.field_cb.field_M = (int)(65536.0f * (param3 / 100.0f));
           this.field_eb = param2;

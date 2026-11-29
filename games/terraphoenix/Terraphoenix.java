@@ -915,12 +915,12 @@ public final class Terraphoenix extends GameShell {
             var3_ref_g = new WidgetNode(0L, (WidgetNode) null);
             var3_ref_g.field_X = SingleChildWidgetContainer.field_G;
             var4_ref_g = new WidgetNode(0L, (WidgetNode) null);
-            var4_ref_g.field_X = sl.field_b;
+            var4_ref_g.field_X = StartupFrameRenderer.field_b;
             var5 = new WidgetNode(0L, (WidgetNode) null);
             var5.field_V = sj.field_e;
             var5.field_X = SingleChildWidgetContainer.field_G;
             var5.field_eb = sj.field_e;
-            var6 = sl.field_b[4];
+            var6 = StartupFrameRenderer.field_b[4];
             var7 = sj.field_e[4];
             this.field_S = new VerticalScrollbar(0L, var3_ref_g, var6, var7, var4_ref_g, var5);
             this.field_S.setScrollbarBoundsAndRange(416, ByteArrayPoolSupport.field_a, 11, PcmPlayerPump.field_h, -689, 511, ProxyAuthenticationRequiredException.field_f, ProxyAuthenticationRequiredException.field_f);
@@ -1645,7 +1645,7 @@ public final class Terraphoenix extends GameShell {
                             if (!param0) {
                               return;
                             }
-                            lk.b(9407);
+                            lk.settleDialogsForLoading(9407);
                             this.loadMenuAndBattleSprites(-2020);
                             ea.resetFrameTimingHistory((byte) 47);
                             return;
@@ -4276,16 +4276,16 @@ public final class Terraphoenix extends GameShell {
           GameShell.clearStaticReferences(-119);
           ClientException.resetStaticState(0);
           GameApplet.clearAppletShellStatics(-25);
-          AsyncUrlDownload.b((byte) 67);
+          AsyncUrlDownload.clearSharedShutdownReferences((byte) 67);
           MouseInputHandler.clearStaticReferences((byte) 110);
           MouseWheelInput.resetStaticState(false);
           SoftwareRasterizer.clearStaticReferences();
-          dg.b(true);
+          dg.clearAppletSupportStatics(true);
           BrowserCookieSupport.clearMenuLayoutReferences(1000);
           i.clearStaticReferences(-21307);
           CampaignSaveQueue.clearStaticReferences(-115);
           fg.clearStaticReferences((byte) -67);
-          ed.clearStaticReferences((byte) 63);
+          LoadingProgressState.clearStaticReferences((byte) 63);
           qc.clearClientServiceStatics(16711680);
           ai.clearStaticReferences(134217727);
           ChatMessage.clearStaticReferences((byte) -117);
@@ -4312,7 +4312,7 @@ public final class Terraphoenix extends GameShell {
           SpriteState.clearStaticReferences((byte) -55);
           DualLinkNode.clearStaticReferences(7229);
           BitPacketBuffer.clearStaticReferences(-113);
-          MembershipMenuHelpers.a((byte) 121);
+          MembershipMenuHelpers.clearMembershipMenuStatics((byte) 121);
           EquipmentInstance.clearStaticReferences(6);
           ArmorSelection.clearStaticReferences(12653);
           BattleUnit.clearStaticReferences(1);
@@ -4362,7 +4362,7 @@ public final class Terraphoenix extends GameShell {
           GameAssetState.clearStaticReferences(0);
           wa.releaseDeclaredStaticReferences(21834);
           NineSliceFrame.clearFrameSharedText((byte) 73);
-          sl.clearStaticReferences((byte) -58);
+          StartupFrameRenderer.clearStaticReferences((byte) -58);
           je.clearStaticReferences((byte) -123);
           WidgetNode.resetStaticState(-1);
           MidiNoteMask.clearStaticReferences((byte) 29);
@@ -4378,8 +4378,8 @@ public final class Terraphoenix extends GameShell {
           NetworkArchiveRequest.clearCredentialSupportStatics(30937);
           SectorCacheStore.clearStaticReferences(8);
           CachedArchiveSource.clearStaticReferences(-18440);
-          mc.b((byte) 53);
-          ArchiveRequest.a(true);
+          mc.clearPanelAndSpriteStatics((byte) 53);
+          ArchiveRequest.clearClientUiAndSpriteStatics(true);
           IsaacCipher.clearLogoSupportStatics(true);
           SocketConnector.clearStaticReferences(11147);
           ProxyAuthenticationRequiredException.clearStaticReferences(-122);
@@ -4389,7 +4389,7 @@ public final class Terraphoenix extends GameShell {
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -105);
           MessageKeys.clearClientTextReferences(77);
-          FullscreenStatusDialog.l(0);
+          FullscreenStatusDialog.clearDisplayNameSupportStatics(0);
           kd.clearStaticReferences(true);
           DefaultTextWidgetRenderer.resetStaticState(69);
           RasterViewport.clearStaticReferences();
@@ -4397,14 +4397,14 @@ public final class Terraphoenix extends GameShell {
           MeshMaterial.resetStaticState(-81);
           StartupMesh.clearStartupMeshStatics((byte) 20);
           aj.clearStaticReferences(false);
-          ik.clearStaticReferences((byte) 118);
+          StartupLogoResources.clearStaticReferences((byte) 118);
           uk.resetStaticState(-84);
           s.clearStaticReferences((byte) 47);
           vk.clearStaticReferences(10417);
           dm.clearSharedAccountAndGlyphStatics(false);
           SecondaryNodeHashTable.clearStaticReferences((byte) 79);
           DelegatingCanvas.resetStaticState(6453);
-          lk.a(5540);
+          lk.clearPlatformInputStatics(5540);
           ea.clearStaticReferences(true);
           StatefulWidgetStyle.clearStaticReferences((byte) 54);
           f.resetStaticState(-108911807);
@@ -4417,7 +4417,7 @@ public final class Terraphoenix extends GameShell {
           WidgetContainer.clearStaticReferences(false);
           DequeCursor.clearStaticReferences(false);
           va.clearStaticReferences(-65);
-          EquipmentCatalog.a(21);
+          EquipmentCatalog.clearEquipmentCatalogStatics(21);
           QuickChatPhrase.clearStaticReferences(true);
           vf.clearAccountFormStatics(29227);
           QuickChatPhraseRepository.clearStaticReferences(-82);
@@ -4431,7 +4431,7 @@ public final class Terraphoenix extends GameShell {
           ve.clearStaticReferences(0);
           DisplayMode.clearStaticReferences(31955);
           LabeledWidgetContainer.resetStaticState(-5981);
-          ValidatedTextField.b(false);
+          ValidatedTextField.clearNoticeControlStatics(false);
           EditableTextField.clearArchiveAndUiReferences(14653);
           ContentTransitionDialog.releaseDeclaredStaticReferences(-22);
           StripedProgressWidget.clearStaticReferences(true);
@@ -4442,8 +4442,8 @@ public final class Terraphoenix extends GameShell {
           df.clearDeclaredStaticReferences((byte) -106);
           TextFieldValidator.clearStaticReferences((byte) 125);
           fm.clearStaticReferences(-19266);
-          RegistrationAgreementPane.g((byte) 123);
-          RadialSelectorWidget.a(-58);
+          RegistrationAgreementPane.clearClientDialogStatics((byte) 123);
+          RadialSelectorWidget.clearClientPaneStatics(-58);
           AccountConnectionState.clearStaticReferences(123);
           SoundFilter.clearStaticReferences();
           ProxySocketConnector.b(-5);
@@ -4457,14 +4457,14 @@ public final class Terraphoenix extends GameShell {
           SecondaryNodeDeque.clearStaticReferences(-112);
           StrongCacheEntry.clearStaticReferences((byte) 100);
           GameTextArchiveLoader.clearGameTextLoaderStatics(false);
-          NodeHashTableIterator.a(1);
+          NodeHashTableIterator.clearNodeIteratorStatics(1);
           SecondaryNodeDequeIterator.clearStaticReferences(55);
           ServiceLookupRequest.clearStaticReferences(19061);
-          HighscoreQuery.c(105);
+          HighscoreQuery.clearHighscoreQueryStatics(105);
           ScoreSubmission.clearStaticReferences(6);
           HighscorePlayerEntry.clearStaticReferences(-113);
           ActionButtonStyle.clearStaticReferences(true);
-          IncomingPacketState.a((byte) -25);
+          IncomingPacketState.clearIncomingPacketStatics((byte) -25);
           BeveledTextFieldStyle.clearStaticReferences(48);
           PasswordFieldStyle.clearTextFieldStyleStatics(false);
           kj.clearStaticReferences(-122);
@@ -4477,7 +4477,7 @@ public final class Terraphoenix extends GameShell {
           CampaignSaveRequest.clearStaticReferences((byte) -17);
           BattleMessage.clearStaticReferences(102);
           AccountRequestState.clearStaticReferences(8934);
-          AccountServiceResult.a((byte) 122);
+          AccountServiceResult.clearMouseSupportStatics((byte) 122);
           TextValidationResult.clearStaticReferences((byte) -82);
           AccountConnectionPhase.resetStaticState(0);
           DelayedGamePacket.clearStaticReferences(7876);
@@ -4489,16 +4489,16 @@ public final class Terraphoenix extends GameShell {
           FullscreenNoticeType.a(127);
           RasterStateSnapshot.clearStaticReferences(true);
           me.resetStaticState(true);
-          vi.clearStaticReferences((byte) -113);
+          ProgressSubmission.clearStaticReferences((byte) -113);
           WidgetStyleLayer.clearStaticReferences(-103);
           TextLineMetrics.clearStaticReferences(-119);
           AccountNameAvailabilityValidator.clearClientPacketStatics((byte) -48);
           PasswordValidator.clearStaticReferences(104682000);
           EmailFormatValidator.clearStaticReferences(true);
-          ConfirmedEmailAvailabilityValidator.g(0);
+          ConfirmedEmailAvailabilityValidator.clearDisplayModeReferences(0);
           AgeValidator.clearDeclaredStaticReferences((byte) -76);
-          MatchingFieldValidator.e((byte) -27);
-          rj.b(0);
+          MatchingFieldValidator.clearConfirmationFieldStatics((byte) -27);
+          rj.clearSessionPacketStatics(0);
           TextHotspotBounds.clearStaticReferences(255);
           im.clearStaticReferences(false);
           DebouncedFieldValidator.clearTimingSupportStatics(8191);
@@ -5436,7 +5436,7 @@ public final class Terraphoenix extends GameShell {
               }
               if (decompiledFrameCompleted1) {
                 if (var7 != 0) {
-                  AccountRequestState.field_f.drawCentred(sl.field_a, 320, 400, 16777215, 0);
+                  AccountRequestState.field_f.drawCentred(StartupFrameRenderer.field_a, 320, 400, 16777215, 0);
                   var8_intLifetime1 = 0;
                   while (3 > var8_intLifetime1) {
                     var9_ref_String = rb.field_b[var8_intLifetime1];
@@ -5892,7 +5892,7 @@ public final class Terraphoenix extends GameShell {
             }
             if ((decompiledFrameCompleted0) &&
               (this.field_X.field_J)) {
-              if (BufferedSocket.a(70, (byte) -110, 7, 7, false, 28)) {
+              if (BufferedSocket.hitTestBattleButton(70, (byte) -110, 7, 7, false, 28)) {
                 this.field_Eb = new String[1];
                 this.field_Eb[0] = StartupMesh.field_z;
                 if (DiskArchiveRequest.field_I == 1) {
@@ -5905,7 +5905,7 @@ public final class Terraphoenix extends GameShell {
                   MusicPatch.playIndexedSoundEffectWithIntGuard(22, 33);
                 }
               }
-              if (BufferedSocket.a(70, (byte) 110, 7, 85, false, 28)) {
+              if (BufferedSocket.hitTestBattleButton(70, (byte) 110, 7, 85, false, 28)) {
                 this.field_Eb = new String[1];
                 if (this.field_X.field_w) {
                   this.field_Eb[0] = EquipmentCatalog.field_d;
@@ -5929,7 +5929,7 @@ public final class Terraphoenix extends GameShell {
                   }
                 }
               }
-              if (BufferedSocket.a(100, (byte) -123, 7, 533, false, 28)) {
+              if (BufferedSocket.hitTestBattleButton(100, (byte) -123, 7, 533, false, 28)) {
                 this.field_Eb = new String[1];
                 this.field_Eb[0] = ClientScreenState.field_h;
                 if (DiskArchiveRequest.field_I == 1) {
@@ -7314,12 +7314,12 @@ public final class Terraphoenix extends GameShell {
               var10_ref_g = new WidgetNode(0L, (WidgetNode) null);
               var10_ref_g.field_X = SingleChildWidgetContainer.field_G;
               var11 = new WidgetNode(0L, (WidgetNode) null);
-              var11.field_X = sl.field_b;
+              var11.field_X = StartupFrameRenderer.field_b;
               var12 = new WidgetNode(0L, (WidgetNode) null);
               var12.field_eb = sj.field_e;
               var12.field_X = SingleChildWidgetContainer.field_G;
               var12.field_V = sj.field_e;
-              var13 = sl.field_b[4];
+              var13 = StartupFrameRenderer.field_b[4];
               var14 = sj.field_e[4];
               this.field_F = new VerticalScrollbar(0L, var10_ref_g, var13, var14, var11, var12);
               this.field_F.setScrollbarBoundsAndRange(96, BattleProjectile.field_h, 11, IntHashTable.field_a, -689, 420, EditableTextField.field_V, EditableTextField.field_V);
@@ -7936,7 +7936,7 @@ public final class Terraphoenix extends GameShell {
         try {
           var2 = QuickChatPhrase.getActiveGameCanvas(param0 + 160);
           if (NodeHashTableIterator.isIntroOrAccountScreenActive(-127)) {
-            sl.drawStartupFrame(var2, qc.useFullscreenStartupPresentation((byte) -128), (byte) 80);
+            StartupFrameRenderer.drawStartupFrame(var2, qc.useFullscreenStartupPresentation((byte) -128), (byte) 80);
             return;
           }
           if (!HighscorePlayerEntry.field_h) {
@@ -8237,9 +8237,9 @@ public final class Terraphoenix extends GameShell {
             (decompiledFrameRemainder2)) {
             this.field_X.drawBattleView(true, false);
             if (this.field_X.field_J) {
-              BufferedSocket.a(70, (byte) -108, 7, 7, true, 28);
-              BufferedSocket.a(70, (byte) -103, 7, 85, true, 28);
-              BufferedSocket.a(100, (byte) -70, 7, 533, true, 28);
+              BufferedSocket.hitTestBattleButton(70, (byte) -108, 7, 7, true, 28);
+              BufferedSocket.hitTestBattleButton(70, (byte) -103, 7, 85, true, 28);
+              BufferedSocket.hitTestBattleButton(100, (byte) -70, 7, 533, true, 28);
             }
             this.field_Eb = null;
             decompiledFrameRemainder12 = (var10 != 0);
@@ -8533,7 +8533,7 @@ public final class Terraphoenix extends GameShell {
           if (!ValidatedTextField.isClientNoticeVisible(param0 ^ -44)) {
             if (rl.b(0)) {
               stackIn_571_0 = (null != ClientSharedState.field_b);
-              PcmPlayerPump.a(stackIn_571_0, -1260);
+              PcmPlayerPump.drawAccountDialogOverlay(stackIn_571_0, -1260);
               if (var10 != 0) {
                 SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
                 SoftwareRasterizer.fillRectangle(320 - (LevelEditor.getSharedPanelWidth(-1) / 2 + 12), 240 - mc.getSharedPanelHeight(param0 ^ 45) / 2 - 12, LevelEditor.getSharedPanelWidth(param0 ^ 88) + 24, mc.getSharedPanelHeight(40) + 24, 0);
@@ -8740,7 +8740,7 @@ public final class Terraphoenix extends GameShell {
           this.field_Q = IntrusiveNodeHashTable.loadNamedSprite("icon_beginmission", "", GameAssetState.field_a, param0 ^ 2019);
           pf.field_a = new Sprite[8];
           pf.field_a[0] = IntrusiveNodeHashTable.loadNamedSprite("instr0", "", GameAssetState.field_a, -1);
-          pf.field_a[1] = IntrusiveNodeHashTable.loadNamedSprite("instr1", "", GameAssetState.field_a, sl.bitwiseXor(param0, 2019));
+          pf.field_a[1] = IntrusiveNodeHashTable.loadNamedSprite("instr1", "", GameAssetState.field_a, StartupFrameRenderer.bitwiseXor(param0, 2019));
           pf.field_a[2] = IntrusiveNodeHashTable.loadNamedSprite("instr2", "", GameAssetState.field_a, param0 + 2019);
           pf.field_a[3] = IntrusiveNodeHashTable.loadNamedSprite("instr3", "", GameAssetState.field_a, -1);
           pf.field_a[7] = IntrusiveNodeHashTable.loadNamedSprite("instr7", "", GameAssetState.field_a, -1);
@@ -8767,7 +8767,7 @@ public final class Terraphoenix extends GameShell {
           NumericNameCredentials.field_p = AccountConnectionState.loadNamedRgbSpriteFrames(GameAssetState.field_a, 0, "selectors", "");
           WhirlpoolHasher.field_e = IntrusiveNodeHashTable.loadNamedSprite("equipbar", "menu_graphics", GameAssetState.field_a, -1);
           SingleChildWidgetContainer.field_G = AccountConnectionState.loadNamedRgbSpriteFrames(GameAssetState.field_a, 0, "frame", "");
-          sl.field_b = AccountConnectionState.loadNamedRgbSpriteFrames(GameAssetState.field_a, 0, "framedark", "");
+          StartupFrameRenderer.field_b = AccountConnectionState.loadNamedRgbSpriteFrames(GameAssetState.field_a, 0, "framedark", "");
           sj.field_e = AccountConnectionState.loadNamedRgbSpriteFrames(GameAssetState.field_a, param0 ^ -2020, "framelight", "");
           wa.field_r = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "armour0", GameAssetState.field_a);
           f.field_i = KeyboardState.loadNamedIndexedSpriteFrames(true, "", "armour1", GameAssetState.field_a);
@@ -8864,7 +8864,7 @@ public final class Terraphoenix extends GameShell {
                   DisplayMode.field_i = DisplayMode.field_i | GuestPlayConfirmationForm.field_K.field_m;
                   TutorialText.field_a = TutorialText.field_a & ~GuestPlayConfirmationForm.field_K.field_m;
                   GuestPlayConfirmationForm.field_K = null;
-                  lk.b(9407);
+                  lk.settleDialogsForLoading(9407);
                   var2 = (AchievementUpdateRequest) (u.field_c.beginBackward(9272));
                   while (var2 != null) {
                     ConfirmedEmailAvailabilityValidator.queuePendingAchievementUpdate(var2, 4, (byte) 80);
@@ -8899,7 +8899,7 @@ public final class Terraphoenix extends GameShell {
                     }
                     this.field_zb = null;
                     EditableTextField.field_M = null;
-                    lk.b(9407);
+                    lk.settleDialogsForLoading(9407);
                     decompiledFrameRemainder0 = (var3 != 0);
                   }
                 }
@@ -8936,7 +8936,7 @@ public final class Terraphoenix extends GameShell {
                           break;
                       }
                       if (var3 != 0) {
-                        var2_int = AccountServiceResult.a(false);
+                        var2_int = AccountServiceResult.pollClientNoticeInput(false);
                         if (var2_int == 2 &&
                           null != ClientSharedState.field_b) {
                           SquadMemberProfile.exitFullscreen((byte) 121);
@@ -8952,7 +8952,7 @@ public final class Terraphoenix extends GameShell {
                       }
                     }
                   } else {
-                    var2_int = AccountServiceResult.a(false);
+                    var2_int = AccountServiceResult.pollClientNoticeInput(false);
                     if (var2_int == 2 &&
                       null != ClientSharedState.field_b) {
                       SquadMemberProfile.exitFullscreen((byte) 121);
@@ -8987,7 +8987,7 @@ public final class Terraphoenix extends GameShell {
             if (FullscreenNoticeType.canAttemptAutomaticReconnect((byte) 76)) {
               var2_int = this.reconnectAndResendRequests((byte) -13);
               if (2 == var2_int) {
-                AccountConnectionPhase.a(50, 320, 240, AccountRequestState.field_f, 10, 12);
+                AccountConnectionPhase.requestLoginScreenRefresh(50, 320, 240, AccountRequestState.field_f, 10, 12);
               }
               if (var3 != 0) {
                 this.updateLoginFlow(-20858);

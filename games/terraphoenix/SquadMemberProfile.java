@@ -246,11 +246,11 @@ final class SquadMemberProfile {
     final static void drawSharedPanelFrame(int param0) {
         int var1 = LevelEditor.getSharedPanelWidth(-1);
         int var2 = mc.getSharedPanelHeight(55);
-        FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), vi.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + CampaignDataRequest.field_m);
+        FullscreenFocusCanvas.field_a.drawFrame(var1 + (LoginCredentials.field_e << 1), ProgressSubmission.field_o - LoginCredentials.field_e, var2 + (InteractiveWidget.field_D << 1), 0, -InteractiveWidget.field_D + CampaignDataRequest.field_m);
         if (param0 != -6513) {
           field_p = (String) null;
         }
-        MusicPatchNode.a(param0 ^ 6512);
+        MusicPatchNode.drawClientNoticeContents(param0 ^ 6512);
     }
 
     private final void generateRecruitName(byte param0) {

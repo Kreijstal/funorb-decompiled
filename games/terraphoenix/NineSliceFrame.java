@@ -13,7 +13,7 @@ final class NineSliceFrame {
         }
     }
 
-    final static void a(int param0) {
+    final static void showAccountProgressState(int param0) {
         RichTextWidget.showPostLoginMessageDialog(-24517);
         int var1 = -35 / ((-83 - param0) / 35);
         NineSliceFrame.setAccountWorkflowState(4, (byte) 1);

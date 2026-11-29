@@ -33,7 +33,7 @@ final class kj implements WidgetActionListener {
           if (!param1.isFocused(-118)) {
             return;
           }
-          ed.drawClippedDottedRectangle(-4 + param1.width, -4 + param1.height, 2 + var7, 52, var6_int + 2);
+          LoadingProgressState.drawClippedDottedRectangle(-4 + param1.width, -4 + param1.height, 2 + var7, 52, var6_int + 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

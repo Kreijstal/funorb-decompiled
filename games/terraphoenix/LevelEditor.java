@@ -375,7 +375,7 @@ final class LevelEditor {
         if (param0 != -1) {
           field_f = (String) null;
         }
-        return -vi.field_o + ProxySocketConnector.field_g;
+        return -ProgressSubmission.field_o + ProxySocketConnector.field_g;
     }
 
     private final void drawOutlinedEditorLabel(boolean param0, String param1, int param2, int param3, int param4) {

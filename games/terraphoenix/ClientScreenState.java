@@ -334,7 +334,7 @@ final class ClientScreenState extends IntrusiveNode {
               }
             }
           }
-          vi.field_o = HighscoreQuery.field_r - (var4Lifetime1 >> 1);
+          ProgressSubmission.field_o = HighscoreQuery.field_r - (var4Lifetime1 >> 1);
           ProxySocketConnector.field_g = -(var4Lifetime1 >> 1) + (var4Lifetime1 + HighscoreQuery.field_r);
           BufferedRandomAccessFile.field_e = (ChatMessage.field_b + FullscreenStatusDialog.field_ab << 1) * ai.field_i.field_g;
           for (var5Lifetime2 = 0; var5Lifetime2 < rb.field_d.length; var5Lifetime2++) {

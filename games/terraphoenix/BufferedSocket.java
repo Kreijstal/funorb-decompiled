@@ -256,7 +256,7 @@ final class BufferedSocket implements Runnable {
         field_k = 18;
     }
 
-    final static boolean a(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
+    final static boolean hitTestBattleButton(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
         int var6 = 72 / ((-25 - param1) / 34);
         if (param3 > DisplayMode.field_j) {
           return false;

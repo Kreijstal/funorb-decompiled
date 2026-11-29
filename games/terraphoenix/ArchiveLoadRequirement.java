@@ -104,9 +104,9 @@ final class ArchiveLoadRequirement {
           if (param1 >= -60) {
             ArchiveLoadRequirement.clearNoticeMenuStatics(2);
           }
-          ik.loadStartupFinalFrameSlices(param0, (byte) 100);
+          StartupLogoResources.loadStartupFinalFrameSlices(param0, (byte) 100);
           GuestPlayConfirmationForm.initializeLogoLightingTable((byte) -75);
-          FrameTimer.a(true);
+          FrameTimer.renderStartupLogoGlow(true);
           LoginMethodPreference.field_f = 0 - IntrusiveNode.field_e;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "bb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

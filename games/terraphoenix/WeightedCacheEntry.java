@@ -385,7 +385,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         this.field_q = param0;
     }
 
-    final static int c(int param0) {
+    final static int pollArchiveSources(int param0) {
         i.field_a.pollArchiveSources(param0);
         if (!StandardContentDialog.field_kb.pollNetwork(true)) {
           return SquadMemberProfile.pollArchiveConnection(param0 ^ -108);

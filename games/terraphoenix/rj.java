@@ -13,7 +13,7 @@ final class rj {
         throw new IllegalStateException();
     }
 
-    public static void b(int param0) {
+    public static void clearSessionPacketStatics(int param0) {
         field_f = null;
         field_d = null;
         field_a = null;
@@ -69,7 +69,7 @@ final class rj {
           while (true) {
             if (fg.field_d < 0) {
               LevelEditor.field_j.position = 0;
-              if (!FrameTimer.a(-125, 1)) {
+              if (!FrameTimer.tryReadGameConnectionBytes(-125, 1)) {
                 return false;
               }
               fg.field_d = LevelEditor.field_j.readCipheredByte(false);
@@ -124,7 +124,7 @@ final class rj {
         me var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        vi var5_ref_vi = null;
+        ProgressSubmission var5_ref_vi = null;
         int[] var6 = null;
         int var8 = 0;
         int[] var9 = null;
@@ -161,11 +161,11 @@ final class rj {
           }
           if (var2 == 1) {
             var4_int = var10.readSignedSmart((byte) 118);
-            var5_ref_vi = (vi) (AccountServiceResult.field_g.beginBackward(9272));
+            var5_ref_vi = (ProgressSubmission) (AccountServiceResult.field_g.beginBackward(9272));
             while (var5_ref_vi != null) {
               if (var3 != var5_ref_vi.field_l ||
                 var5_ref_vi.field_s != var4_int) {
-                var5_ref_vi = (vi) (AccountServiceResult.field_g.nextBackward((byte) -119));
+                var5_ref_vi = (ProgressSubmission) (AccountServiceResult.field_g.nextBackward((byte) -119));
                 continue;
               }
               break;

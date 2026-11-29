@@ -105,7 +105,7 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearNodeIteratorStatics(int param0) {
         field_c = null;
         field_b = null;
         field_a = null;

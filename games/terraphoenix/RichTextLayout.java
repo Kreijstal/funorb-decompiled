@@ -309,7 +309,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static Boolean b(byte param0) {
+    final static Boolean takeAccountValidationReply(byte param0) {
         Boolean var1 = CampaignScoreState.field_d;
         if (param0 < 14) {
           field_k = (IntrusiveDeque) null;

@@ -100,23 +100,23 @@ final class ValidationStatusWidget extends RichTextWidget {
             ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, SquadMemberProfile.field_a), var6, 60, 16777215, -1);
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
             ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, WidgetStyleLayer.field_j), var6, 130, 16777215, -1);
-            Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
+            Archive.field_i.drawCentred(StartupFrameRenderer.field_c, var6, 180, 16777215, -1);
             ClientScreenState.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
             wa.expandSpriteOutline(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
             NumericNameCredentials.field_m.bindAsRenderTarget();
             var12.draw(18 - NumericNameCredentials.field_m.field_p, 241 - NumericNameCredentials.field_m.field_v);
-            for (var7 = 0; var7 < vi.field_j.length; var7++) {
+            for (var7 = 0; var7 < ProgressSubmission.field_j.length; var7++) {
               ArchiveLoadProgress.field_l[var7].bindAsRenderTarget();
-              ClientScreenState.field_m.drawParagraph(vi.field_j[var7], 3, 3, -6 + ArchiveLoadProgress.field_l[var7].field_r, ArchiveLoadProgress.field_l[var7].field_t - 6, me.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
+              ClientScreenState.field_m.drawParagraph(ProgressSubmission.field_j[var7], 3, 3, -6 + ArchiveLoadProgress.field_l[var7].field_r, ArchiveLoadProgress.field_l[var7].field_t - 6, me.field_k, -1, 1, 1, ClientScreenState.field_m.field_s + ClientScreenState.field_m.field_p);
               wa.expandSpriteOutline(ArchiveLoadProgress.field_l[var7], 0, ArchiveLoadProgress.field_l[var7].field_t, 69, 1, 0, 3, ArchiveLoadProgress.field_l[var7].field_r);
             }
-            vi.field_j = null;
+            ProgressSubmission.field_j = null;
             Bzip2State.field_s = MidiNoteMask.field_p.copy();
             Bzip2State.field_s.bindAsRenderTarget();
             TextHotspotBounds.a(SoftwareRasterizer.field_k, (byte) -2, 2 * SoftwareRasterizer.field_j / 3, 0, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(rb.field_a);
-            sl.field_d = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
+            StartupFrameRenderer.field_d = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
             sj.field_f = null;
             GameShell.field_C = (-IntrusiveNode.field_f.field_t + StartupMeshRenderer.field_e.field_t) / 2 + 390;
             DirectByteStorage.field_j = (StartupMeshRenderer.field_e.field_r - IntrusiveNode.field_f.field_r) / 2 + 434;
@@ -208,24 +208,24 @@ final class ValidationStatusWidget extends RichTextWidget {
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(rb.field_a);
           }
-          if (vi.field_h != null &&
+          if (ProgressSubmission.field_h != null &&
             ClientScreenState.field_m != null) {
             var30 = SoftwareRasterizer.field_i;
             var2Lifetime3 = SoftwareRasterizer.field_k;
             var3Lifetime3 = SoftwareRasterizer.field_j;
             SoftwareRasterizer.saveClip(rb.field_a);
             var4 = ClientScreenState.field_m.maxLineWidth(MidiNoteMask.field_l, 640) + 6;
-            var5Lifetime1 = 20 + (vi.field_h.field_q + var4);
+            var5Lifetime1 = 20 + (ProgressSubmission.field_h.field_q + var4);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
-            var7Lifetime2 = var6Lifetime2 - (-vi.field_h.field_q - 20);
+            var7Lifetime2 = var6Lifetime2 - (-ProgressSubmission.field_h.field_q - 20);
             Archive.field_d.bindAsRenderTarget();
             ClientScreenState.field_m.drawString(MidiNoteMask.field_l, var7Lifetime2 - Archive.field_d.field_p, ClientScreenState.field_m.field_p + 155 - (Archive.field_d.field_v - ClientScreenState.field_m.field_s), 16777215, -1);
             wa.expandSpriteOutline(Archive.field_d, -4 + var7Lifetime2 - Archive.field_d.field_p, 50, 58, 1, 155 - Archive.field_d.field_v, 3, var4);
-            var8Lifetime1 = -Archive.field_d.field_v + (155 - (-ClientScreenState.field_m.field_p + (-ClientScreenState.field_m.field_s - 3 + vi.field_h.field_u)) / 2);
-            vi.field_h.draw(var6Lifetime2 - Archive.field_d.field_p, var8Lifetime1);
+            var8Lifetime1 = -Archive.field_d.field_v + (155 - (-ClientScreenState.field_m.field_p + (-ClientScreenState.field_m.field_s - 3 + ProgressSubmission.field_h.field_u)) / 2);
+            ProgressSubmission.field_h.draw(var6Lifetime2 - Archive.field_d.field_p, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(rb.field_a);
-            vi.field_h = null;
+            ProgressSubmission.field_h = null;
           }
           SoftwareRasterizer.saveClip(rb.field_a);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, PacketBuffer.field_h, SoundCache.field_b);
@@ -256,7 +256,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             } else {
               stackIn_52_3 = 4;
             }
-            var2Lifetime4 = (stackIn_51_0 * MessageKeys.a(stackIn_51_1, stackIn_51_2 << stackIn_52_3) >> 16) + 40;
+            var2Lifetime4 = (stackIn_51_0 * MessageKeys.sampleMenuSineTable(stackIn_51_1, stackIn_51_2 << stackIn_52_3) >> 16) + 40;
             if (var2Lifetime4 > 0) {
               StartupMeshRenderer.field_e.drawAdditive(230, 389, var2Lifetime4);
               StartupMeshRenderer.field_e.drawAdditive(232, 389, var2Lifetime4);
@@ -267,7 +267,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var1.drawAdditive(1, -1, var2Lifetime4);
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
-            stackIn_56_0 = sl.field_d;
+            stackIn_56_0 = StartupFrameRenderer.field_d;
             stackIn_56_1 = -106;
             stackIn_57_2 = (ProgressMessageDialog.field_ob.field_h == 0);
             NanoFrameTimer.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_57_2, WeightedObjectCache.field_i);
@@ -290,7 +290,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             ve.field_a.draw(586, var1_int);
             if (var1_int < MouseWheelInput.field_b &&
               MouseWheelInput.field_b < var1_int + AccountConnectionState.field_a.field_t) {
-              var2Lifetime5 = (40 * MessageKeys.a(2, ClientException.field_e << 4) >> 16) + 40;
+              var2Lifetime5 = (40 * MessageKeys.sampleMenuSineTable(2, ClientException.field_e << 4) >> 16) + 40;
               if (0 < var2Lifetime5) {
                 if (DisplayMode.field_j > -AccountConnectionState.field_a.field_r + 269 &&
                   DisplayMode.field_j < 269) {
@@ -302,7 +302,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                   if (DisplayMode.field_j > 586) {
                     if (DisplayMode.field_j >= AccountConnectionState.field_a.field_r + 586) {
                       mh.drawBenefitsScreenshotPreview((byte) -85);
-                      ArchiveLoadProgress.field_l[vi.field_q].draw(269, 340);
+                      ArchiveLoadProgress.field_l[ProgressSubmission.field_q].draw(269, 340);
                       return;
                     }
                     ve.field_a.drawAdditive(585, -1 + var1_int, var2Lifetime5);
@@ -315,7 +315,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           mh.drawBenefitsScreenshotPreview((byte) -85);
-          ArchiveLoadProgress.field_l[vi.field_q].draw(269, 340);
+          ArchiveLoadProgress.field_l[ProgressSubmission.field_q].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -64,7 +64,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(11, StatefulWidgetStyle.field_u, (byte) -84);
-            var6.addActionButton(17, ed.field_c, (byte) -58);
+            var6.addActionButton(17, LoadingProgressState.field_c, (byte) -58);
           }
           if (param2 != 3) {
             if (param2 != 4) {
@@ -179,7 +179,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         field_ib = null;
     }
 
-    final static boolean o(int param0) {
+    final static boolean hasOpenAccountDialog(int param0) {
         if (param0 != 10) {
           field_nb = (LoginMethodCode) null;
           if (null == RegistrationAgreementPane.field_J) {

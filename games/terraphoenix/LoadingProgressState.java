@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class LoadingProgressState {
     static String field_c;
     static String field_b;
     static char[] field_a;
@@ -181,7 +181,7 @@ final class ed {
           var5_int = param0 + param4;
           if (param3 != 52) {
             var14 = (byte[]) null;
-            ed.encodeCp1252Subsequence(49, (byte) 110, (CharSequence) null, (byte[]) null, -127, -124);
+            LoadingProgressState.encodeCp1252Subsequence(49, (byte) 110, (CharSequence) null, (byte[]) null, -127, -124);
           }
           var6 = param1 + param2;
           if (param4 <= SoftwareRasterizer.field_b) {

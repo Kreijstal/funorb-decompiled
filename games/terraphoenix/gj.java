@@ -178,7 +178,7 @@ final class gj {
           pe.configureNoticeFonts(param3, param4, 48, param17);
           aj.configureNoticeTextMetrics(param7, -19605, param5, param15, param12);
           CachedArchiveSource.setNoticeCenter(param8, param2 ^ 21361, param19);
-          LoginPanel.a(param0, param1, param13, param9, -128, param11);
+          LoginPanel.configureNoticeButtonFrames(param0, param1, param13, param9, -128, param11);
           PasswordValidator.configureNoticePanelFrame(param10, param14, param16, -1);
           if (param2 != 0) {
             return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl {
+final class StartupFrameRenderer {
     static Sprite[] field_b;
     static int field_d;
     static String field_c;
@@ -27,7 +27,7 @@ final class sl {
             }
             HuffmanDecoder.drawStartupProgressBar(-26, SecondaryNodeHashTable.getStartupLoadingMessage((byte) -27), GrowableIntArray.getStartupLoadingPercent(-1), DialogMessagePane.field_H, var3_int != 0);
           } else {
-            if (!sl.isStartupLogoAnimationFinished((byte) -40)) {
+            if (!StartupFrameRenderer.isStartupLogoAnimationFinished((byte) -40)) {
               SoftwareRasterizer.clearRaster();
               ResearchScreen.drawStartupLogoAnimation((byte) -79, 240, 320);
               AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 113);

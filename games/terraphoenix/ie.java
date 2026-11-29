@@ -47,7 +47,7 @@ final class ie {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void setLoginWorkflowStage(int param0) {
         NineSliceFrame.setAccountWorkflowState(param0, (byte) 1);
     }
 

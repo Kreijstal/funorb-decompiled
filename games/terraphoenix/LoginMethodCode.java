@@ -36,21 +36,21 @@ final class LoginMethodCode {
           LoginMethodCode.clearStaticReferences((byte) 60);
         }
         if (IncomingPacketState.field_d == -1) {
-          if (!FrameTimer.a(-127, 1)) {
+          if (!FrameTimer.tryReadGameConnectionBytes(-127, 1)) {
             return false;
           }
           IncomingPacketState.field_d = LevelEditor.field_j.readUnsignedByte(-16384);
           LevelEditor.field_j.position = 0;
         }
         if (IncomingPacketState.field_d != -2) {
-          return FrameTimer.a(-122, IncomingPacketState.field_d);
+          return FrameTimer.tryReadGameConnectionBytes(-122, IncomingPacketState.field_d);
         }
-        if (!FrameTimer.a(-104, 2)) {
+        if (!FrameTimer.tryReadGameConnectionBytes(-104, 2)) {
           return false;
         }
         IncomingPacketState.field_d = LevelEditor.field_j.readUnsignedShort(-25578);
         LevelEditor.field_j.position = 0;
-        return FrameTimer.a(-122, IncomingPacketState.field_d);
+        return FrameTimer.tryReadGameConnectionBytes(-122, IncomingPacketState.field_d);
     }
 
     LoginMethodCode(int param0) {

@@ -132,7 +132,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearDisplayModeReferences(int param0) {
         field_n = null;
         field_m = null;
         field_s = null;

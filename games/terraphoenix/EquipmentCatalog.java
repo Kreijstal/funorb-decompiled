@@ -11,18 +11,18 @@ final class EquipmentCatalog {
     static AccountConnectionPhase field_g;
     static String field_d;
 
-    final static boolean b(int param0) {
+    final static boolean isAccountConnectionEstablished(int param0) {
         ChatMessage var2;
         boolean stackIn_6_0 = false;
         if (param0 != 255) {
           var2 = (ChatMessage) null;
-          EquipmentCatalog.a((ChatMessage) null, (byte) -95);
+          EquipmentCatalog.appendUniqueChatMessage((ChatMessage) null, (byte) -95);
         }
         stackIn_6_0 = (AccountConnectionState.field_e != null) && (mh.field_a.isEstablishedAccountConnectionPhase(true));
         return stackIn_6_0;
     }
 
-    final static void a(ChatMessage param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, byte param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;
@@ -52,7 +52,7 @@ final class EquipmentCatalog {
           if (param1 > -92) {
             field_b = (String) null;
           }
-          NanoFrameTimer.a(param0, (byte) -119);
+          NanoFrameTimer.appendBoundedChatHistory(param0, (byte) -119);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -68,7 +68,7 @@ final class EquipmentCatalog {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearEquipmentCatalogStatics(int param0) {
         field_e = null;
         field_b = null;
         field_f = null;
@@ -76,7 +76,7 @@ final class EquipmentCatalog {
         field_g = null;
         field_h = null;
         if (param0 != 21) {
-          EquipmentCatalog.b(-64);
+          EquipmentCatalog.isAccountConnectionEstablished(-64);
         }
         field_c = null;
     }

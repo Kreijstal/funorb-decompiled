@@ -24,7 +24,7 @@ abstract class LoginCredentials {
         return (Sprite) null;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void showOfflineLoginDialog(boolean param0, byte param1) {
         if (param1 != -126) {
           field_e = 80;
           qc.showLoginDialog(param0, false, 115);
@@ -38,7 +38,7 @@ abstract class LoginCredentials {
           throw new IllegalStateException();
         }
         wd.field_b = true;
-        LoginCredentials.a(true, (byte) -126);
+        LoginCredentials.showOfflineLoginDialog(true, (byte) -126);
         ContactListEntry.field_Jb = param0;
     }
 

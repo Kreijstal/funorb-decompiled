@@ -9,7 +9,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static int field_sb;
     private AccountRegistrationPanel field_tb;
 
-    final static String a(CharSequence param0, int param1) {
+    final static String canonicalizeDisplayName(CharSequence param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           if (param1 <= 9) {
             var3 = (CharSequence) null;
-            AccountCreationResultPanel.a((CharSequence) null, 66);
+            AccountCreationResultPanel.canonicalizeDisplayName((CharSequence) null, 66);
           }
           var2 = FullscreenStatusDialog.decodeBase37DisplayName(MusicPatch.encodeBase37AccountName(-113, param0), -12382);
           if (var2 == null) {
@@ -56,7 +56,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_ub = null;
         if (param0 <= 29) {
           CharSequence var2 = (CharSequence) null;
-          AccountCreationResultPanel.a((CharSequence) null, 112);
+          AccountCreationResultPanel.canonicalizeDisplayName((CharSequence) null, 112);
         }
     }
 
@@ -66,7 +66,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         CharSequence var3 = (CharSequence) null;
-        AccountCreationResultPanel.a((CharSequence) null, -117);
+        AccountCreationResultPanel.canonicalizeDisplayName((CharSequence) null, -117);
         this.showAccountCreationResult(aj.createAccountErrorResult(248, (byte) -47, ValidatedTextField.field_ab), (byte) -110, true);
     }
 
@@ -118,7 +118,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (!this.field_xb) {
               if (param0.statusCode == 5) {
                 var5.addActionButton(11, StatefulWidgetStyle.field_u, (byte) -65);
-                var5.addActionButton(17, ed.field_c, (byte) 54);
+                var5.addActionButton(17, LoadingProgressState.field_c, (byte) 54);
               } else {
                 var5.addActionButton(-1, AccountIdentifier.field_b, (byte) -120);
               }

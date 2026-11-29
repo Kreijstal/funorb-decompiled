@@ -102,7 +102,7 @@ final class GameLoginFlow {
               GameLoginFlow.getDialogBottom(-111);
             }
             if (mh.field_a == s.field_c &&
-              FrameTimer.a(-113, 1)) {
+              FrameTimer.tryReadGameConnectionBytes(-113, 1)) {
               var6_int = LevelEditor.field_j.readUnsignedByte(-16384);
               LevelEditor.field_j.position = 0;
               if (0 != var6_int) {
@@ -114,7 +114,7 @@ final class GameLoginFlow {
               }
             }
             if (mh.field_a == DraggableWidgetContainer.field_J &&
-              FrameTimer.a(-110, 8)) {
+              FrameTimer.tryReadGameConnectionBytes(-110, 8)) {
               kd.field_c = LevelEditor.field_j.readLong((byte) 78);
               LevelEditor.field_j.position = 0;
               gj.writeGameLoginPacket(param0, param4, 1, NameSuggestionsPanel.field_K, param5);
@@ -122,7 +122,7 @@ final class GameLoginFlow {
             }
             boolean decompiledFrameRemainder0 = true;
             if (mh.field_a == DebouncedFieldValidator.field_b &&
-              FrameTimer.a(-115, 1)) {
+              FrameTimer.tryReadGameConnectionBytes(-115, 1)) {
               var6_intLifetime1 = LevelEditor.field_j.readUnsignedByte(param1 - 45782);
               AccountRequestState.field_e = null;
               WeightedObjectCache.field_b = var6_intLifetime1;

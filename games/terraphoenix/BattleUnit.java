@@ -1386,7 +1386,7 @@ final class BattleUnit {
           }
         }
         if (param0 != 32) {
-          this.f(93);
+          this.reserveReactionActionPoints(93);
         }
         if (IntrusiveNode.field_c == this.field_F &&
           this.field_H == vf.field_a &&
@@ -1918,7 +1918,7 @@ final class BattleUnit {
             stackIn_15_0 = this.field_g;
             stackIn_15_1 = var6_int;
             stackIn_16_2 = (this.field_s) ? 5 : 3;
-            ((BattleIndicator) (Object) stackIn_15_0).a(stackIn_15_1, stackIn_16_2, var5, -22899, this);
+            ((BattleIndicator) (Object) stackIn_15_0).setBattleIndicator(stackIn_15_1, stackIn_16_2, var5, -22899, this);
             FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
           }
           if (!this.field_k &&
@@ -2041,7 +2041,7 @@ final class BattleUnit {
             } else {
               stackIn_96_2 = 4;
             }
-            ((BattleIndicator) (Object) stackIn_93_0).a(stackIn_93_1, stackIn_96_2, var8, -22899, this);
+            ((BattleIndicator) (Object) stackIn_93_0).setBattleIndicator(stackIn_93_1, stackIn_96_2, var8, -22899, this);
             FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
             if (var10 == 0) {
               return;
@@ -2074,7 +2074,7 @@ final class BattleUnit {
           } else {
             stackIn_110_2 = 5;
           }
-          ((BattleIndicator) (Object) stackIn_107_0).a(stackIn_107_1, stackIn_110_2, var8Lifetime1, -22899, this);
+          ((BattleIndicator) (Object) stackIn_107_0).setBattleIndicator(stackIn_107_1, stackIn_110_2, var8Lifetime1, -22899, this);
           if (this.field_t == 9) {
             this.field_g.field_b = 12;
           }
@@ -3341,7 +3341,7 @@ final class BattleUnit {
         }
     }
 
-    final void f(int param0) {
+    final void reserveReactionActionPoints(int param0) {
         int var2;
         this.field_l = false;
         if (this.field_q < 0) {

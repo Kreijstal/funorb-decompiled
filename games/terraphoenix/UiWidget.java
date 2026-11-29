@@ -656,7 +656,7 @@ class UiWidget extends IntrusiveNode {
         FrameTimer.field_c.drawTooltip(lb.field_b, var5, ea.field_m, 4473924);
     }
 
-    final static void c(byte param0) {
+    final static void advanceToAccountLoginStage(byte param0) {
         if (ContactListEntry.field_Jb == 10) {
           ag.openSavedAccountLogin(8468);
           ContactListEntry.field_Jb = 11;
@@ -670,7 +670,7 @@ class UiWidget extends IntrusiveNode {
         if (param0 > 107) {
           return;
         }
-        UiWidget.c((byte) -35);
+        UiWidget.advanceToAccountLoginStage((byte) -35);
     }
 
     final boolean containsPointer(int param0, int param1, boolean param2, int param3, int param4) {

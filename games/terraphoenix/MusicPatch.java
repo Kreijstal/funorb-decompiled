@@ -18,12 +18,12 @@ final class MusicPatch extends IntrusiveNode {
     final void releaseSampleIds(byte param0) {
         this.field_o = null;
         if (param0 <= 35) {
-          vi var3 = (vi) null;
-          MusicPatch.a(-83, 2, (vi) null);
+          ProgressSubmission var3 = (ProgressSubmission) null;
+          MusicPatch.writeProgressSubmission(-83, 2, (ProgressSubmission) null);
         }
     }
 
-    final static void a(int param0, int param1, vi param2) {
+    final static void writeProgressSubmission(int param0, int param1, ProgressSubmission param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

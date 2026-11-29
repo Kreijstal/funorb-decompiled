@@ -10,7 +10,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static int field_cb;
     static String field_bb;
 
-    public static void b(boolean param0) {
+    public static void clearNoticeControlStatics(boolean param0) {
         field_ab = null;
         if (!param0) {
           field_X = null;
@@ -32,7 +32,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 > 70) {
-          MusicPatchNode.a((byte) -122, MouseWheelInput.field_b, -this.field_Z + this.width + DisplayMode.field_j);
+          MusicPatchNode.setTooltipPointerAnchor((byte) -122, MouseWheelInput.field_b, -this.field_Z + this.width + DisplayMode.field_j);
           return this.field_x;
         }
         return (String) null;
@@ -90,7 +90,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static boolean isClientNoticeVisible(int param0) {
         if (param0 <= 70) {
-          ValidatedTextField.b(false);
+          ValidatedTextField.clearNoticeControlStatics(false);
           return dg.field_d;
         }
         return dg.field_d;

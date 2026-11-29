@@ -86,7 +86,7 @@ final class mh {
             }
             return;
           }
-          var6 = SquadInventory.field_f[vi.field_q];
+          var6 = SquadInventory.field_f[ProgressSubmission.field_q];
           if (var6 == null) {
             if (null != ClientScreenState.field_m) {
               ClientScreenState.field_m.drawParagraph(TextHotspotBounds.field_k, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
@@ -94,10 +94,10 @@ final class mh {
           } else {
             var6.draw(245, 199);
           }
-          if (vi.field_p < ByteStorage.field_c) {
+          if (ProgressSubmission.field_p < ByteStorage.field_c) {
             var7 = SquadInventory.field_f[AchievementNotification.field_h];
             if (var7 != null) {
-              var2_int = vi.field_p * (60 + var7.field_q) / ByteStorage.field_c;
+              var2_int = ProgressSubmission.field_p * (60 + var7.field_q) / ByteStorage.field_c;
               var3 = var2_int - 30;
               if (!ve.field_c) {
                 RegistrationAgreementPane.drawSpriteWithHorizontalOpacityGradient(var3 * -256 / 30, 245, (byte) -51, var7, 199, (var7.field_q - var3) * 256 / 30);

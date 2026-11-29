@@ -13,7 +13,7 @@ final class vk {
         RuntimeException var1 = null;
         var2 = Terraphoenix.field_V;
         try {
-          if (!ProgressMessageDialog.o(param0 + 8187)) {
+          if (!ProgressMessageDialog.hasOpenAccountDialog(param0 + 8187)) {
             if (null != ClientSharedState.field_b &&
               ClientSharedState.field_b.field_d) {
               SquadMemberProfile.exitFullscreen((byte) 82);

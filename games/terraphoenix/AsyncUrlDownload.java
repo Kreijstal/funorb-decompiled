@@ -28,7 +28,7 @@ final class AsyncUrlDownload implements Runnable {
         return null;
     }
 
-    final static void b(int param0) {
+    final static void handleClientModeResetPacket(int param0) {
         TooltipTheme.field_g = false;
         if (param0 >= -22) {
           return;
@@ -209,7 +209,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearSharedShutdownReferences(byte param0) {
         if (param0 >= 29) {
           field_d = null;
           field_e = null;
@@ -218,7 +218,7 @@ final class AsyncUrlDownload implements Runnable {
           field_h = null;
           return;
         }
-        AsyncUrlDownload.b(115);
+        AsyncUrlDownload.handleClientModeResetPacket(115);
         field_d = null;
         field_e = null;
         field_b = null;

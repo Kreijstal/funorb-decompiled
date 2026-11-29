@@ -47,7 +47,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         return "<u=2164A2><col=2164A2>";
     }
 
-    public static void g(byte param0) {
+    public static void clearClientDialogStatics(byte param0) {
         field_I = null;
         field_J = null;
         if (param0 <= 110) {
@@ -106,7 +106,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
 
     private final String getAgreementLinkClosingTag(boolean param0) {
         if (param0) {
-          RegistrationAgreementPane.g((byte) -109);
+          RegistrationAgreementPane.clearClientDialogStatics((byte) -109);
         }
         return "</col></u>";
     }

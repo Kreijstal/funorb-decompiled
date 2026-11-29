@@ -78,7 +78,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               QuickChatPhraseRepository.showRegistrationForm(-47);
             } else {
               if (this.field_J == param0) {
-                NineSliceFrame.a(-126);
+                NineSliceFrame.showAccountProgressState(-126);
               }
             }
           } else {
@@ -137,7 +137,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetActionListener) null);
         this.field_F = new InteractiveWidget(IndexedSpriteState.field_j, (WidgetEventListener) null);
-        this.field_G = new InteractiveWidget(sl.field_f, (WidgetEventListener) null);
+        this.field_G = new InteractiveWidget(StartupFrameRenderer.field_f, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(aj.field_c, (WidgetEventListener) null);
         ActionButtonStyle var1 = new ActionButtonStyle();
         this.field_F.listener = (WidgetActionListener) ((Object) var1);

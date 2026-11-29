@@ -5,7 +5,7 @@ final class mc {
     static String field_a;
     static PlatformTaskDispatcher field_b;
 
-    public static void b(byte param0) {
+    public static void clearPanelAndSpriteStatics(byte param0) {
         field_a = null;
         if (param0 != 53) {
           mc.buildFirstDecodedRgbSprite((byte) 52);
@@ -36,7 +36,7 @@ final class mc {
           SocketConnector.clearDecodedSpriteSheet((byte) 69);
           return var4;
         }
-        mc.b((byte) -126);
+        mc.clearPanelAndSpriteStatics((byte) -126);
         var4Lifetime1 = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[0], DropTargetWidgetContainer.field_K[0], MidiNoteMask.field_m[0], ArchiveRequest.field_p[0], var3);
         SocketConnector.clearDecodedSpriteSheet((byte) 69);
         return var4Lifetime1;
