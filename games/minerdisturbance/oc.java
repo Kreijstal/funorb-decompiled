@@ -38,7 +38,7 @@ final class oc extends hn {
             return;
           }
           tl.field_q = tl.field_q + 1;
-          if (tk.field_a) {
+          if (PlaceEffluviumOreEditorTool.field_a) {
             if (-1 == AlphaWidgetContainer.field_J ||
               nb.field_i[AlphaWidgetContainer.field_J].c(-41)) {
               stackIn_13_0 = (11 >= MineGridAndClientState.field_c) ? 0 : 1;
@@ -49,12 +49,12 @@ final class oc extends hn {
               if (!(-640 <= EditableTextField.field_L) ||
                 var1_int != 0) {
                 EditableTextField.field_L = -640;
-                tk.field_a = false;
+                PlaceEffluviumOreEditorTool.field_a = false;
                 if (el.field_c) {
                   TextHotspotBounds.field_q = false;
                   fl.field_d = true;
                   mc.field_w = -1;
-                  tb.field_e = true;
+                  PlaceGoldOreEditorTool.field_e = true;
                   if (null != GzipDecompressor.field_b) {
                     GzipDecompressor.field_b.field_K = false;
                     MouseInputHandler.a((byte) 92);
@@ -79,7 +79,7 @@ final class oc extends hn {
           } else {
             EditableTextField.field_L = EditableTextField.field_L + 32;
             if (EditableTextField.field_L > 0) {
-              tb.field_e = false;
+              PlaceGoldOreEditorTool.field_e = false;
               EditableTextField.field_L = 0;
             }
           }
@@ -95,7 +95,7 @@ final class oc extends hn {
           }
           var2 = stackIn_40_0;
           if (AlphaWidgetContainer.field_J != 11) {
-            while (mm.b((byte) 70)) {
+            while (PrintMineValueAction.b((byte) 70)) {
               if (lj.field_t == 13 &&
                 AlphaWidgetContainer.field_J != 4 &&
                 AlphaWidgetContainer.field_J != 6) {
@@ -155,7 +155,7 @@ final class oc extends hn {
           if (var1_intLifetime1 > -2 &&
             AlphaWidgetContainer.field_J != var1_intLifetime1) {
             MineGridAndClientState.field_c = var1_intLifetime1;
-            tk.field_a = true;
+            PlaceEffluviumOreEditorTool.field_a = true;
           }
           boolean decompiledFrameRemainder0 = true;
           if (ContentTransitionDialog.field_ab != 0) {

@@ -83,7 +83,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_19_0;
           }
           if (im.a(var5, 0, var7)) {
-            stackIn_22_0 = tc.field_r;
+            stackIn_22_0 = MineEditorShortcut.field_r;
             return stackIn_22_0;
           }
           if (a.a((byte) 121, var5, var7)) {
@@ -93,7 +93,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (!DisplayNameSelectionPanel.a(var7, var5, 14965)) {
             return MineGridAndClientState.field_a;
           }
-          stackIn_30_0 = tc.field_r;
+          stackIn_30_0 = MineEditorShortcut.field_r;
           return stackIn_30_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -26,7 +26,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             field_L = (String) null;
           }
           param0 = ValidatedTextField.replaceCharacter('_', (byte) 75, param0, "");
-          var3 = re.a(param0, 0);
+          var3 = PlaceIronOreEditorTool.a(param0, 0);
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_N = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(sl.field_q, 0, 0, 0, 0, 16777215, -1, 3, 0, bn.field_d.field_I, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(sl.field_q, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(BufferedRandomAccessFile.field_l, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(he.field_c, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(u.field_b, (WidgetEventListener) null);
@@ -264,7 +264,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param0, 120 + param6, 25, param1, param3, 120, 3, bn.field_d, 16777215, param5);
+          var10 = new LabeledWidgetContainer(20, param0, 120 + param6, 25, param1, param3, 120, 3, FinishEditingAction.field_d, 16777215, param5);
           this.addChild(-1, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param1)).getFieldValidator(35), param2, 126, var10.field_q + param0, param6 + 25, param4);
           var9.field_y = (WidgetEventListener) (this);

@@ -51,10 +51,10 @@ final class kj {
     final static void a(int param0, int param1) {
         if (param1 != -22156) {
           field_b = (String) null;
-          pj.field_b = param0 ^ -1422590333;
+          PlaceMythEditorTool.field_b = param0 ^ -1422590333;
           return;
         }
-        pj.field_b = param0 ^ -1422590333;
+        PlaceMythEditorTool.field_b = param0 ^ -1422590333;
     }
 
     final static void a(byte param0) {
@@ -65,32 +65,32 @@ final class kj {
     }
 
     final static boolean b(int param0) {
-        if (-1 == rj.field_d) {
+        if (-1 == PlaceRockEditorTool.field_d) {
           if (!IntrusiveDeque.a(0, 1)) {
             return false;
           }
-          rj.field_d = field_a.readUnsignedByte((byte) -54);
+          PlaceRockEditorTool.field_d = field_a.readUnsignedByte((byte) -54);
           field_a.position = 0;
         }
         if (param0 != -9319) {
           field_b = (String) null;
-          if (-2 != rj.field_d) {
-            return IntrusiveDeque.a(0, rj.field_d);
+          if (-2 != PlaceRockEditorTool.field_d) {
+            return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
           }
           if (IntrusiveDeque.a(0, 2)) {
-            rj.field_d = field_a.readUnsignedShort(-81);
+            PlaceRockEditorTool.field_d = field_a.readUnsignedShort(-81);
             field_a.position = 0;
-            return IntrusiveDeque.a(0, rj.field_d);
+            return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
           }
           return false;
         }
-        if (-2 != rj.field_d) {
-          return IntrusiveDeque.a(0, rj.field_d);
+        if (-2 != PlaceRockEditorTool.field_d) {
+          return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
         }
         if (IntrusiveDeque.a(0, 2)) {
-          rj.field_d = field_a.readUnsignedShort(-81);
+          PlaceRockEditorTool.field_d = field_a.readUnsignedShort(-81);
           field_a.position = 0;
-          return IntrusiveDeque.a(0, rj.field_d);
+          return IntrusiveDeque.a(0, PlaceRockEditorTool.field_d);
         }
         return false;
     }

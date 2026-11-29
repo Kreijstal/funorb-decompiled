@@ -128,8 +128,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           var1 = kj.field_a;
           var2 = var1.readUnsignedByte((byte) -54);
           if (var2 == 0) {
-            if (tc.field_o == null) {
-              tc.field_o = new om(128);
+            if (MineEditorShortcut.field_o == null) {
+              MineEditorShortcut.field_o = new om(128);
               wd.field_c = 0;
             }
             stackIn_12_0 = (var1.readUnsignedByte((byte) -54) != 1) ? 0 : 1;
@@ -147,12 +147,12 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (var5_ref == null) {
               var5_ref = BoundedRandomAccessFile.a((byte) 126, var6_ref);
               if (null != var5_ref) {
-                tc.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
+                MineEditorShortcut.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
               }
             }
             if (null == var5_ref) {
               var5_ref = new pe();
-              tc.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
+              MineEditorShortcut.field_o.a((long)var7_ref.hashCode(), true, var5_ref);
               fieldTemp$1 = wd.field_c;
               wd.field_c = wd.field_c + 1;
               var5_ref.field_tb = fieldTemp$1;
@@ -379,7 +379,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_f[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
           var1 = -8 + 8 * var0;
-          field_f[var0] = te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[6][6 + var1], 65280L), te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[4][4 + var1], 4278190080L), te.bitwiseXor(te.bitwiseXor(te.bitwiseXor(MineEditorTools.bitwiseAnd(-72057594037927936L, field_h[0][var1]), MineEditorTools.bitwiseAnd(field_h[1][var1 + 1], 71776119061217280L)), MineEditorTools.bitwiseAnd(field_h[2][2 + var1], 280375465082880L)), MineEditorTools.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L))), MineEditorTools.bitwiseAnd(16711680L, field_h[5][5 + var1]))), MineEditorTools.bitwiseAnd(255L, field_h[7][7 + var1]));
+          field_f[var0] = PlaceWalrusEditorTool.bitwiseXor(PlaceWalrusEditorTool.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[6][6 + var1], 65280L), PlaceWalrusEditorTool.bitwiseXor(PlaceWalrusEditorTool.bitwiseXor(MineEditorTools.bitwiseAnd(field_h[4][4 + var1], 4278190080L), PlaceWalrusEditorTool.bitwiseXor(PlaceWalrusEditorTool.bitwiseXor(PlaceWalrusEditorTool.bitwiseXor(MineEditorTools.bitwiseAnd(-72057594037927936L, field_h[0][var1]), MineEditorTools.bitwiseAnd(field_h[1][var1 + 1], 71776119061217280L)), MineEditorTools.bitwiseAnd(field_h[2][2 + var1], 280375465082880L)), MineEditorTools.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L))), MineEditorTools.bitwiseAnd(16711680L, field_h[5][5 + var1]))), MineEditorTools.bitwiseAnd(255L, field_h[7][7 + var1]));
         }
     }
 }

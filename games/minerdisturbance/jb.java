@@ -70,7 +70,7 @@ final class jb extends IntrusiveNode {
               !param0 &&
               !IntrusiveNode.field_k[var9] &&
               (!IntrusiveNode.field_e[var9] ||
-              !(pj.field_a <= 0))) {
+              !(PlaceMythEditorTool.field_a <= 0))) {
               var8++;
             }
           }
@@ -86,7 +86,7 @@ final class jb extends IntrusiveNode {
           }
           ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
-            !mh.a(var30, -1)) {
+            !PlaceSilverOreEditorTool.a(var30, -1)) {
             pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
@@ -101,7 +101,7 @@ final class jb extends IntrusiveNode {
               decompiledFrameRemainder0 = !(param0);
               if ((decompiledFrameRemainder0) &&
                 (decompiledFrameRemainder0 = !(IntrusiveNode.field_k[var18]))) {
-                if (pj.field_a <= 0) {
+                if (PlaceMythEditorTool.field_a <= 0) {
                   decompiledFrameRemainder0 = !(IntrusiveNode.field_e[var18]);
                   if (decompiledFrameRemainder0) {
                     ha.field_c.drawQuarterSize(var12, var13);
@@ -117,9 +117,9 @@ final class jb extends IntrusiveNode {
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
                 if (qh.field_c < 0) {
-                  te.field_d[0].draw(var12 - 16, -8 + var13);
+                  PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
                   if (qh.field_c < 10) {
-                    te.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
@@ -127,10 +127,10 @@ final class jb extends IntrusiveNode {
               if (ah.field_e == var18) {
                 if (qh.field_c >= 0) {
                   if (qh.field_c >= 5) {
-                    te.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
                   } else {
-                    te.field_d[0].draw(-16 + var12, var13 - 8);
-                    te.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[0].draw(-16 + var12, var13 - 8);
+                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
                   mb.field_d[4].draw(var12 - 1, -4 + var13);
@@ -166,11 +166,11 @@ final class jb extends IntrusiveNode {
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
-              mm.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
             } else {
               nj.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
-              mm.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
             }
             var21 += 23;
             var23 = 440 - var11;
@@ -240,7 +240,7 @@ final class jb extends IntrusiveNode {
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
@@ -268,7 +268,7 @@ final class jb extends IntrusiveNode {
             ce.field_d.drawRightAligned(fn.field_q, -130 + (var19 + 505), var23 + (-ce.field_d.field_I - ce.field_d.field_E), 1, -1);
             ce.field_d.drawCentred(Integer.toString(IntrusiveNode.field_i[var15]), -31 + (-130 + var19) + 505, var23, 1, -1);
           } else {
-            ce.field_d.drawCentred(i.field_d, param3 + 320, var18Lifetime1, 0, -1);
+            ce.field_d.drawCentred(PlaceDiamondOreEditorTool.field_d, param3 + 320, var18Lifetime1, 0, -1);
           }
           return !(0 > var15);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -357,7 +357,7 @@ final class jb extends IntrusiveNode {
               !param0 &&
               !IntrusiveNode.field_k[var9] &&
               (!IntrusiveNode.field_e[var9] ||
-              !(pj.field_a <= 0))) {
+              !(PlaceMythEditorTool.field_a <= 0))) {
               var8++;
             }
           }
@@ -373,7 +373,7 @@ final class jb extends IntrusiveNode {
           }
           ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
-            !mh.a(var30, -1)) {
+            !PlaceSilverOreEditorTool.a(var30, -1)) {
             pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
             return false;
           }
@@ -388,7 +388,7 @@ final class jb extends IntrusiveNode {
               decompiledFrameRemainder0 = !(param0);
               if ((decompiledFrameRemainder0) &&
                 (decompiledFrameRemainder0 = !(IntrusiveNode.field_k[var18]))) {
-                if (pj.field_a <= 0) {
+                if (PlaceMythEditorTool.field_a <= 0) {
                   decompiledFrameRemainder0 = !(IntrusiveNode.field_e[var18]);
                   if (decompiledFrameRemainder0) {
                     ha.field_c.drawQuarterSize(var12, var13);
@@ -404,9 +404,9 @@ final class jb extends IntrusiveNode {
                 var13 <= NodeHashTableIterator.field_e &&
                 NodeHashTableIterator.field_e <= 32 + var13) {
                 if (qh.field_c < 0) {
-                  te.field_d[0].draw(var12 - 16, -8 + var13);
+                  PlaceWalrusEditorTool.field_d[0].draw(var12 - 16, -8 + var13);
                   if (qh.field_c < 10) {
-                    te.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[ph.field_c / 4 % 5].draw(-16 + var12, -8 + var13);
                   }
                 }
                 var15 = var18;
@@ -414,10 +414,10 @@ final class jb extends IntrusiveNode {
               if (ah.field_e == var18) {
                 if (qh.field_c >= 0) {
                   if (qh.field_c >= 5) {
-                    te.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
                   } else {
-                    te.field_d[0].draw(-16 + var12, var13 - 8);
-                    te.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
+                    PlaceWalrusEditorTool.field_d[0].draw(-16 + var12, var13 - 8);
+                    PlaceWalrusEditorTool.field_d[qh.field_c].draw(var12 - 16, -8 + var13);
                   }
                 } else {
                   mb.field_d[4].draw(var12 - 1, -4 + var13);
@@ -453,11 +453,11 @@ final class jb extends IntrusiveNode {
             if (var22 == 0) {
               ha.field_c.draw(30 + var19, var21 + 7);
               var21 += 30;
-              mm.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(mc.field_e, 150 + var19, var21, 33023, -1);
             } else {
               nj.field_c[var15].draw(var19 + 30, 7 + var21);
               var21 += 30;
-              mm.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
+              PrintMineValueAction.field_a.drawString(dl.field_f, 50 + (var19 + 150), var21, 33023, -1);
             }
             var21 += 23;
             var23 = 440 - var11;
@@ -527,7 +527,7 @@ final class jb extends IntrusiveNode {
                 }
                 if (var16 != 0 &&
                   28 == var15) {
-                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + re.field_d});
+                  var25_ref = oa.substituteIndexedPlaceholders((byte) -124, en.field_a[var15], new String[]{"" + PlaceIronOreEditorTool.field_d});
                 }
                 if (var16 != 0 &&
                   var15 == 27) {
@@ -555,7 +555,7 @@ final class jb extends IntrusiveNode {
             ce.field_d.drawRightAligned(fn.field_q, -130 + (var19 + 505), var23 + (-ce.field_d.field_I - ce.field_d.field_E), 1, -1);
             ce.field_d.drawCentred(Integer.toString(IntrusiveNode.field_i[var15]), -31 + (-130 + var19) + 505, var23, 1, -1);
           } else {
-            ce.field_d.drawCentred(i.field_d, param3 + 320, var18Lifetime1, 0, -1);
+            ce.field_d.drawCentred(PlaceDiamondOreEditorTool.field_d, param3 + 320, var18Lifetime1, 0, -1);
           }
           return !(0 > var15);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

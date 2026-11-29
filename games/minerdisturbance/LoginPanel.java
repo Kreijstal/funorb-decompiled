@@ -195,7 +195,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           this.field_t = 15;
-          var7 = bn.field_d;
+          var7 = FinishEditingAction.field_d;
           if (null != this.field_R) {
             this.field_t = this.field_t + (5 + var7.textHeight(this.field_R, this.field_v - 40, var7.field_I));
           }
@@ -212,7 +212,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild(-1, dupTemp$0);
           this.field_t = this.field_t + (((UiWidget) ((Object) var12)).field_q + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_t, this.field_v - 20, 25, this.field_L, false, 80, 3, var7, 16777215, tk.field_c);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_t, this.field_v - 20, 25, this.field_L, false, 80, 3, var7, 16777215, PlaceEffluviumOreEditorTool.field_c);
           var13 = dupTemp$1;
           this.addChild(-1, dupTemp$1);
           this.field_S.field_y = (WidgetEventListener) (this);
@@ -326,7 +326,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     final static void q(int param0) {
-        pj.a(u.b(-4440) < mk.b(45) ? true : false, (byte) -119);
+        PlaceMythEditorTool.a(u.b(-4440) < mk.b(45) ? true : false, (byte) -119);
         if (param0 > -59) {
           field_I = 80;
         }
@@ -458,7 +458,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         if (this.field_R != null) {
-          bn.field_d.drawParagraph(this.field_R, 20 + param1 + this.field_u, 15 + this.field_t + param2, this.field_v - 40, this.field_q, 16777215, -1, 1, 0, bn.field_d.field_I);
+          FinishEditingAction.field_d.drawParagraph(this.field_R, 20 + param1 + this.field_u, 15 + this.field_t + param2, this.field_v - 40, this.field_q, 16777215, -1, 1, 0, FinishEditingAction.field_d.field_I);
         }
         if (null != this.field_J) {
           SoftwareRasterizer.drawHorizontalLine(10 + param1, 134 + param2, -20 + this.field_v, 4210752);

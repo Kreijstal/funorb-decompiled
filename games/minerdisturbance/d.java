@@ -15,7 +15,7 @@ final class d {
             if (null != GrowableIntArray.field_j) {
               return false;
             }
-            if (pj.field_c.a(param0, param1, (byte) -120)) {
+            if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
               return true;
             }
             return false;
@@ -26,7 +26,7 @@ final class d {
           if (null != GrowableIntArray.field_j) {
             return false;
           }
-          if (pj.field_c.a(param0, param1, (byte) -120)) {
+          if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
             return true;
           }
           return false;
@@ -38,7 +38,7 @@ final class d {
           if (null != GrowableIntArray.field_j) {
             return false;
           }
-          if (pj.field_c.a(param0, param1, (byte) -120)) {
+          if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
             return true;
           }
           return false;
@@ -46,7 +46,7 @@ final class d {
         if (null != GrowableIntArray.field_j) {
           return false;
         }
-        if (pj.field_c.a(param0, param1, (byte) -120)) {
+        if (PlaceMythEditorTool.field_c.a(param0, param1, (byte) -120)) {
           return true;
         }
         return false;

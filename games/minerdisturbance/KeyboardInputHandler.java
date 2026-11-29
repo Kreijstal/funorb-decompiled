@@ -105,7 +105,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (null != MidiPcmStream.field_O) {
             var2_int = param0.getKeyChar();
             if (0 != var2_int && var2_int != 65535 &&
-              bn.isSupportedCp1252KeyCharacter(93, (char) var2_int)) {
+              FinishEditingAction.isSupportedCp1252KeyCharacter(93, (char) var2_int)) {
               var3 = 127 & 1 + MidiNoteMask.field_n;
               if (var3 != dn.field_w) {
                 ContentTransitionDialog.field_ib[MidiNoteMask.field_n] = -1;

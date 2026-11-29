@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj implements uj {
+final class CenterCameraOnMinerAction implements MineEditorAction {
     static java.applet.Applet field_d;
     static String field_a;
     static pb[] field_b;
     static ArchiveNetworkClient field_c;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -82 % ((-33 - param0) / 62);
         return "Scroll Camera to Player";
     }
@@ -22,9 +22,9 @@ final class aj implements uj {
         }
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
-          aj.clearStaticReferences(-107);
+          CenterCameraOnMinerAction.clearStaticReferences(-107);
           ClientException.field_d = 0;
           kd.field_i = true;
           return;

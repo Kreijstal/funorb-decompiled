@@ -66,7 +66,7 @@ abstract class ArchiveRequest extends DualLinkNode {
               si.a(-36);
               return;
             }
-            var5 = rj.field_d - var9.position;
+            var5 = PlaceRockEditorTool.field_d - var9.position;
             var11 = var4.field_r;
             var10 = var11;
             var6 = var10;

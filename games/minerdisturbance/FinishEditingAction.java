@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bn implements uj {
+final class FinishEditingAction implements MineEditorAction {
     static boolean[] field_b;
     static BitmapFont field_d;
     static int field_c;
     static String field_a;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -71 / ((-33 - param0) / 62);
         return "Done Editing";
     }
 
-    public final void a(boolean param0) {
-        tb.field_a = 0;
+    public final void activateEditorAction(boolean param0) {
+        PlaceGoldOreEditorTool.field_a = 0;
         if (param0) {
-          bn.isSupportedCp1252KeyCharacter(126, 'ﾂ');
+          FinishEditingAction.isSupportedCp1252KeyCharacter(126, 'ﾂ');
         }
     }
 
@@ -24,7 +24,7 @@ final class bn implements uj {
         field_b = null;
         field_a = null;
         if (param0 != 160) {
-          bn.isSupportedCp1252KeyCharacter(-15, '￬');
+          FinishEditingAction.isSupportedCp1252KeyCharacter(-15, '￬');
         }
     }
 
@@ -46,7 +46,7 @@ final class bn implements uj {
             if (param1 == 0) {
               return false;
             }
-            var3 = tk.field_e;
+            var3 = PlaceEffluviumOreEditorTool.field_e;
             var4 = 0;
             while (true) {
               if (var4 >= var3.length) {

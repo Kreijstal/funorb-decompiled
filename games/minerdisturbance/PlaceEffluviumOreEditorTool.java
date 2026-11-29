@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tk implements uj {
+final class PlaceEffluviumOreEditorTool implements MineEditorAction {
     static boolean field_a;
     static char[] field_e;
     static String field_f;
@@ -22,7 +22,7 @@ final class tk implements uj {
         ah.field_g.addLast((byte) 91, var1);
         if (!param0) {
           bi var2 = (bi) null;
-          tk.a((bi) null, -86, (byte) -122);
+          PlaceEffluviumOreEditorTool.a((bi) null, -86, (byte) -122);
         }
     }
 
@@ -70,7 +70,7 @@ final class tk implements uj {
           var3.writeCipheredByte((byte) -82, param1);
           var3.writeByte(param0.field_o, 25564);
           if (param2 != -102) {
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
           }
           var3.writeShort((byte) 124, param0.field_n);
         } catch (RuntimeException runtimeException) {
@@ -156,11 +156,11 @@ final class tk implements uj {
         }
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           return;
         }
-        tb.field_a = 1;
+        PlaceGoldOreEditorTool.field_a = 1;
         MusicPatchPcmStream.field_x = 3;
     }
 
@@ -222,7 +222,7 @@ final class tk implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 70 % ((param0 + 33) / 62);
         return "Make Ore Effluvium";
     }

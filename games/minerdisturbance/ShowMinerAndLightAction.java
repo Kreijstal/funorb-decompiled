@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub implements uj {
+final class ShowMinerAndLightAction implements MineEditorAction {
     static String field_b;
     static String field_c;
     static String[] field_a;
@@ -15,7 +15,7 @@ final class ub implements uj {
         field_c = null;
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         PcmResampler.field_e = true;
         if (param0) {
           field_a = (String[]) null;
@@ -40,7 +40,7 @@ final class ub implements uj {
             return false;
           }
           if (param0 != 14921) {
-            ub.clearStaticReferences(20);
+            ShowMinerAndLightAction.clearStaticReferences(20);
           }
           for (var2 = 0; var1.field_y > var2; var2++) {
             if (var4.field_r[var2] != null &&
@@ -106,7 +106,7 @@ final class ub implements uj {
         return -44;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -85 / ((param0 + 33) / 62);
         return "Just render player and light";
     }

@@ -54,7 +54,7 @@ final class ce {
             } else {
               if (!IntrusiveNode.field_k[var7]) {
                 if (IntrusiveNode.field_e[var7]) {
-                  stackIn_21_0 = (0 < pj.field_a) ? 1 : 0;
+                  stackIn_21_0 = (0 < PlaceMythEditorTool.field_a) ? 1 : 0;
                 } else {
                   stackIn_21_0 = 1;
                 }
@@ -80,7 +80,7 @@ final class ce {
             if (DiskCacheWorker.a(var12, var21, -827843803) ||
               !IntrusiveNode.field_k[var12] &&
               !param3 &&
-              (!(0 >= pj.field_a) ||
+              (!(0 >= PlaceMythEditorTool.field_a) ||
               !IntrusiveNode.field_e[var12])) {
               if (var8Lifetime1 <= wi.field_w &&
                 wi.field_w <= var8Lifetime1 + 32 &&

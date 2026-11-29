@@ -159,7 +159,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           var4 = (bi) (bb.field_a.beginForward(92));
           while (var4 != null) {
-            tk.a(var4, param1, (byte) -102);
+            PlaceEffluviumOreEditorTool.a(var4, param1, (byte) -102);
             var4 = (bi) (bb.field_a.nextForward((byte) 56));
           }
           return;
@@ -233,7 +233,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_g == im.field_a[var3].field_g) {
               var4 = im.field_a[var3].a(60);
-              if (bn.field_c < c.field_c[var4]) {
+              if (FinishEditingAction.field_c < c.field_c[var4]) {
                 c.field_c[var4] = c.field_c[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc extends IntrusiveNode {
+final class MineEditorShortcut extends IntrusiveNode {
     static IntrusiveDeque field_v;
     int field_w;
     static int field_s;
-    uj field_u;
+    MineEditorAction field_u;
     static int field_t;
     static om field_o;
     static String field_r;
@@ -42,10 +42,10 @@ final class tc extends IntrusiveNode {
         var2.writeByte(2, 25564);
     }
 
-    tc(uj param0, int param1, int param2) {
+    MineEditorShortcut(MineEditorAction param0, int param1, int param2) {
         try {
           this.field_u = param0;
-          this.field_n = param0.a((byte) -115);
+          this.field_n = param0.getEditorActionLabel((byte) -115);
           this.field_q = param1;
           this.field_w = param2;
         } catch (RuntimeException runtimeException) {

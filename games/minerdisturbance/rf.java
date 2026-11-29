@@ -54,7 +54,7 @@ final class rf {
         if (param0 != 13) {
           return false;
         }
-        if (rj.field_f == 13) {
+        if (PlaceRockEditorTool.field_f == 13) {
           stackIn_7_0 = true;
         } else {
           if (ul.field_b > 0) {

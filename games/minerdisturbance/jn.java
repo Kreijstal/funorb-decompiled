@@ -11,7 +11,7 @@ final class jn extends IntrusiveNode {
     static String[][] field_t;
 
     final static void a(int param0) {
-        pj.field_c = new th();
+        PlaceMythEditorTool.field_c = new th();
         if (null == GrowableIntArray.field_j) {
           return;
         }
@@ -69,13 +69,13 @@ final class jn extends IntrusiveNode {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               fl.field_b[var6_int] = var14.readString(false);
             }
-            pn.a(var4, 11760, var5);
+            PlaceIceEditorTool.a(var4, 11760, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               fg.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
-                WhirlpoolHasher.a(fl.field_c, tk.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.a(fl.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               } else {
-                WhirlpoolHasher.a(fl.field_c, tk.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.a(fl.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               }
             }
             si.a(var5, -14391);
@@ -90,9 +90,9 @@ final class jn extends IntrusiveNode {
               var18[0][var10 * 4] = IntrusiveNode.field_h[var11];
               var18[0][4 * var10 + 1] = ContentTransitionDialog.field_db[var11];
               var18[0][2 + 4 * var10] = qa.field_c[var11];
-              var18[0][var10 * 4 + 3] = li.field_a[var11];
+              var18[0][var10 * 4 + 3] = ToggleEndGameScreenAction.field_a[var11];
               if (AwtRasterBuffer.a(-27933, fl.field_b[var11]) &&
-                li.field_a[var11] + (ContentTransitionDialog.field_db[var11] + qa.field_c[var11]) == 0) {
+                ToggleEndGameScreenAction.field_a[var11] + (ContentTransitionDialog.field_db[var11] + qa.field_c[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -108,9 +108,9 @@ final class jn extends IntrusiveNode {
               var18[1][4 * var13] = IntrusiveNode.field_h[var11Lifetime1];
               var18[1][4 * var13 + 1] = ContentTransitionDialog.field_db[var11Lifetime1];
               var18[1][var13 * 4 + 2] = qa.field_c[var11Lifetime1];
-              var18[1][3 + var13 * 4] = li.field_a[var11Lifetime1];
+              var18[1][3 + var13 * 4] = ToggleEndGameScreenAction.field_a[var11Lifetime1];
               if (AwtRasterBuffer.a(-27933, fl.field_b[var11Lifetime1]) &&
-                li.field_a[var11Lifetime1] + qa.field_c[var11Lifetime1] + ContentTransitionDialog.field_db[var11Lifetime1] == 0) {
+                ToggleEndGameScreenAction.field_a[var11Lifetime1] + qa.field_c[var11Lifetime1] + ContentTransitionDialog.field_db[var11Lifetime1] == 0) {
                 var6[1][var13] = null;
                 var13--;
               }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pn implements uj {
+final class PlaceIceEditorTool implements MineEditorAction {
     static MenuSelectionInput field_a;
     static IndexedSprite field_c;
     static String field_f;
@@ -9,7 +9,7 @@ final class pn implements uj {
     static String field_d;
     static int field_e;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 1 % ((param0 + 33) / 62);
         return "Make Rock Ice";
     }
@@ -29,8 +29,8 @@ final class pn implements uj {
             !(qa.field_c.length >= param0)) {
             qa.field_c = new int[2 * param0];
           }
-          if (null == li.field_a) {
-            li.field_a = new int[2 * param0];
+          if (null == ToggleEndGameScreenAction.field_a) {
+            ToggleEndGameScreenAction.field_a = new int[2 * param0];
             if (ModalDialog.field_L == null ||
               !(param0 <= ModalDialog.field_L.length)) {
               ModalDialog.field_L = new int[param0 * 2];
@@ -44,8 +44,8 @@ final class pn implements uj {
               ProgressMessageDialog.field_ub = new boolean[2 * param0];
             }
           } else {
-            if (li.field_a.length < param0) {
-              li.field_a = new int[2 * param0];
+            if (ToggleEndGameScreenAction.field_a.length < param0) {
+              ToggleEndGameScreenAction.field_a = new int[2 * param0];
               if (ModalDialog.field_L == null ||
                 !(param0 <= ModalDialog.field_L.length)) {
                 ModalDialog.field_L = new int[param0 * 2];
@@ -107,8 +107,8 @@ final class pn implements uj {
               !(qa.field_c.length >= param0)) {
               qa.field_c = new int[2 * param0];
             }
-            if (null == li.field_a) {
-              li.field_a = new int[2 * param0];
+            if (null == ToggleEndGameScreenAction.field_a) {
+              ToggleEndGameScreenAction.field_a = new int[2 * param0];
               if (ModalDialog.field_L == null ||
                 !(param0 <= ModalDialog.field_L.length)) {
                 ModalDialog.field_L = new int[param0 * 2];
@@ -122,8 +122,8 @@ final class pn implements uj {
                 ProgressMessageDialog.field_ub = new boolean[2 * param0];
               }
             } else {
-              if (li.field_a.length < param0) {
-                li.field_a = new int[2 * param0];
+              if (ToggleEndGameScreenAction.field_a.length < param0) {
+                ToggleEndGameScreenAction.field_a = new int[2 * param0];
                 if (ModalDialog.field_L == null ||
                   !(param0 <= ModalDialog.field_L.length)) {
                   ModalDialog.field_L = new int[param0 * 2];
@@ -183,8 +183,8 @@ final class pn implements uj {
               !(qa.field_c.length >= param0)) {
               qa.field_c = new int[2 * param0];
             }
-            if (null == li.field_a) {
-              li.field_a = new int[2 * param0];
+            if (null == ToggleEndGameScreenAction.field_a) {
+              ToggleEndGameScreenAction.field_a = new int[2 * param0];
               if (ModalDialog.field_L == null ||
                 !(param0 <= ModalDialog.field_L.length)) {
                 ModalDialog.field_L = new int[param0 * 2];
@@ -201,8 +201,8 @@ final class pn implements uj {
                 }
               }
             } else {
-              if (li.field_a.length < param0) {
-                li.field_a = new int[2 * param0];
+              if (ToggleEndGameScreenAction.field_a.length < param0) {
+                ToggleEndGameScreenAction.field_a = new int[2 * param0];
                 if (ModalDialog.field_L == null ||
                   !(param0 <= ModalDialog.field_L.length)) {
                   ModalDialog.field_L = new int[param0 * 2];
@@ -254,7 +254,7 @@ final class pn implements uj {
         if (param1 != 11760) {
           return;
         }
-        v.field_c = -2147483648;
+        PlaceBonesEditorTool.field_c = -2147483648;
     }
 
     final static void b(int param0) {
@@ -263,14 +263,14 @@ final class pn implements uj {
           var1 = oc.field_f % 32;
           DraggableWidgetContainer.a(param0 - 181, 32 + oc.field_f - var1);
           if (param0 != 60) {
-            pn.a(-31, -49, 109);
+            PlaceIceEditorTool.a(-31, -49, 109);
             return;
           }
           return;
         }
         DraggableWidgetContainer.a(-121, 256);
         if (param0 != 60) {
-          pn.a(-31, -49, 109);
+          PlaceIceEditorTool.a(-31, -49, 109);
           return;
         }
     }
@@ -282,7 +282,7 @@ final class pn implements uj {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        tc var5 = null;
+        MineEditorShortcut var5 = null;
         Object var6 = null;
         int var7 = 0;
         int var8 = 0;
@@ -302,7 +302,7 @@ final class pn implements uj {
           wi.field_A.drawString("Press 'H' to close this screen", var3, var2, 16777215, -1);
           var2 = var2 + var1_int;
           var4 = var2;
-          var5 = (tc) (ii.field_b.beginForward(80));
+          var5 = (MineEditorShortcut) (ii.field_b.beginForward(80));
           while (var5 != null) {
             var7 = var5.field_q;
             if (var7 == 2) {
@@ -330,7 +330,7 @@ final class pn implements uj {
               var3 += 220;
               var2 = var4;
             }
-            var5 = (tc) (ii.field_b.nextForward((byte) 56));
+            var5 = (MineEditorShortcut) (ii.field_b.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -346,18 +346,18 @@ final class pn implements uj {
         field_a = null;
         field_f = null;
         if (param0 != 16777215) {
-          pn.a(-105, -121, -58);
+          PlaceIceEditorTool.a(-105, -121, -58);
         }
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_c = (IndexedSprite) null;
-          tb.field_a = 2;
+          PlaceGoldOreEditorTool.field_a = 2;
           SecondaryNodeDequeIterator.field_a = 3;
           return;
         }
-        tb.field_a = 2;
+        PlaceGoldOreEditorTool.field_a = 2;
         SecondaryNodeDequeIterator.field_a = 3;
     }
 

@@ -78,7 +78,7 @@ final class ViewportSizingController {
           if (ec.field_e < this.field_s) {
             return false;
           }
-          if (pj.field_a > 0) {
+          if (PlaceMythEditorTool.field_a > 0) {
             return true;
           }
           return false;
@@ -86,7 +86,7 @@ final class ViewportSizingController {
         if (ec.field_e < this.field_s) {
           return false;
         }
-        if (pj.field_a > 0) {
+        if (PlaceMythEditorTool.field_a > 0) {
           return true;
         }
         return false;
@@ -253,7 +253,7 @@ final class ViewportSizingController {
         if (null != kf.field_d) {
           return;
         }
-        if (pj.field_a > 0) {
+        if (PlaceMythEditorTool.field_a > 0) {
           if (this.field_n) {
             fieldTemp$0 = this.field_m - 1;
             this.field_m = this.field_m - 1;
@@ -323,9 +323,9 @@ final class ViewportSizingController {
     final static int getTickRate(byte param0) {
         if (param0 != -116) {
           field_a = (String) null;
-          return (int)(1000000000L / rj.field_c);
+          return (int)(1000000000L / PlaceRockEditorTool.field_c);
         }
-        return (int)(1000000000L / rj.field_c);
+        return (int)(1000000000L / PlaceRockEditorTool.field_c);
     }
 
     public static void clearStaticReferences(int param0) {

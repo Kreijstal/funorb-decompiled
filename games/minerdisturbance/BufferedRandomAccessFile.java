@@ -457,10 +457,10 @@ final class BufferedRandomAccessFile {
 
     final static void a(int param0, boolean param1) {
         if (param0 == 0) {
-          mm.a(false, df.field_b, 2, 1, true, 2);
+          PrintMineValueAction.a(false, df.field_b, 2, 1, true, 2);
         }
         if (1 == param0) {
-          mm.a(false, hl.field_a, 2, 1, true, 2);
+          PrintMineValueAction.a(false, PlaceBouldersEditorTool.field_a, 2, 1, true, 2);
         }
         if (param1) {
           BufferedRandomAccessFile.a(7, false);

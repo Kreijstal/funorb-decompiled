@@ -163,15 +163,15 @@ final class MineTile {
         int var15Lifetime2;
         int var15Lifetime3;
         if (field_T >= 0) {
-          var2 = field_o * 32 - li.field_c;
+          var2 = field_o * 32 - ToggleEndGameScreenAction.field_c;
           var3 = field_f * 32 - ClientException.field_d;
           MineTile.getHiddenRelicSprite().draw(var2, var3);
         }
         if (cm.field_o == 0) {
           return;
         }
-        var2Lifetime1 = li.field_c / 32;
-        var3Lifetime1 = (640 + li.field_c) / 32;
+        var2Lifetime1 = ToggleEndGameScreenAction.field_c / 32;
+        var3Lifetime1 = (640 + ToggleEndGameScreenAction.field_c) / 32;
         var4 = ClientException.field_d / 32 - 1;
         var5 = (640 + ClientException.field_d) / 32;
         if (var2Lifetime1 < 1) {
@@ -188,7 +188,7 @@ final class MineTile {
         }
         for (var9 = var4 - 1; var9 <= var5 + 1; var9++) {
           for (var10 = var2Lifetime1 - 1; var10 <= var3Lifetime1 + 1; var10++) {
-            var7 = var10 * 32 - li.field_c;
+            var7 = var10 * 32 - ToggleEndGameScreenAction.field_c;
             var8 = var9 * 32 - ClientException.field_d;
             if (var7 > -64 &&
               var8 > -64 &&
@@ -260,7 +260,7 @@ final class MineTile {
                   var15 = stackIn_77_0 - stackIn_78_1;
                 }
                 if (var15 >= 0) {
-                  pj.field_e[var15].draw(var7, var8);
+                  PlaceMythEditorTool.field_e[var15].draw(var7, var8);
                 }
                 var15Lifetime1 = -1;
                 if (var12 == 0 &&
@@ -285,7 +285,7 @@ final class MineTile {
                   var15Lifetime1 = stackIn_92_0 - stackIn_93_1;
                 }
                 if (var15Lifetime1 >= 0) {
-                  pj.field_e[var15Lifetime1].draw(var7 + 16, var8);
+                  PlaceMythEditorTool.field_e[var15Lifetime1].draw(var7 + 16, var8);
                 }
                 var15Lifetime2 = -1;
                 if (var12 == 0 &&
@@ -310,7 +310,7 @@ final class MineTile {
                   var15Lifetime2 = stackIn_107_0 - stackIn_108_1;
                 }
                 if (var15Lifetime2 >= 0) {
-                  pj.field_e[var15Lifetime2].draw(var7 + 16, var8 + 16);
+                  PlaceMythEditorTool.field_e[var15Lifetime2].draw(var7 + 16, var8 + 16);
                 }
                 var15Lifetime3 = -1;
                 if (var11 == 0 &&
@@ -335,7 +335,7 @@ final class MineTile {
                   var15Lifetime3 = stackIn_122_0 - stackIn_123_1;
                 }
                 if (var15Lifetime3 >= 0) {
-                  pj.field_e[var15Lifetime3].draw(var7, var8 + 16);
+                  PlaceMythEditorTool.field_e[var15Lifetime3].draw(var7, var8 + 16);
                 }
                 if (var11 != 0) {
                   SoftwareRasterizer.fillRectangle(var7 - 8, var8, 8, 32, 1642509);
@@ -520,8 +520,8 @@ final class MineTile {
         stackIn_3_0 = (cm.field_o != 1) ? 0 : 1;
         var2 = stackIn_3_0;
         var3 = MineTile.selectAndDrawMinerSprite(param0, param1, var2 != 0);
-        var4 = li.field_c / 32;
-        var5 = (640 + li.field_c) / 32;
+        var4 = ToggleEndGameScreenAction.field_c / 32;
+        var5 = (640 + ToggleEndGameScreenAction.field_c) / 32;
         var6 = ClientException.field_d / 32 - 1;
         var7 = (640 + ClientException.field_d) / 32;
         if (var4 < 1) {
@@ -536,7 +536,7 @@ final class MineTile {
         if (var7 > field_t - 2) {
           var7 = field_t - 2;
         }
-        var8 = 512 - li.field_c;
+        var8 = 512 - ToggleEndGameScreenAction.field_c;
         var9 = -ClientException.field_d;
         hj.field_h.draw(var8, var9);
         field_O.drawVisibleMineFluids(var5, var6, var4, var7, 17761, field_I);
@@ -582,7 +582,7 @@ final class MineTile {
           var31 = stackIn_22_0;
           for (var32 = var4 - 1; var32 <= var5 + 1; var32++) {
             var15 = field_I[var32][var16];
-            var8Lifetime1 = var32 * 32 - li.field_c;
+            var8Lifetime1 = var32 * 32 - ToggleEndGameScreenAction.field_c;
             var9Lifetime1 = var16 * 32 - ClientException.field_d;
             if (var8Lifetime1 > -64 &&
               var9Lifetime1 > -64 &&
@@ -1086,11 +1086,11 @@ final class MineTile {
           var3 = field_D + param1 - ClientException.field_d;
           var4 = 0;
           var5 = (int)(Math.sin(field_l) * 80.0);
-          var6 = te.field_c[0].field_x * 80 / 100;
-          var7 = te.field_c[0].field_A * 80 / 100;
-          var8 = te.field_c[0].field_A - var7 >> 1;
+          var6 = PlaceWalrusEditorTool.field_c[0].field_x * 80 / 100;
+          var7 = PlaceWalrusEditorTool.field_c[0].field_A * 80 / 100;
+          var8 = PlaceWalrusEditorTool.field_c[0].field_A - var7 >> 1;
           if (!param2) {
-            for (var9 = var5 - var6; var9 < 640; var9 = var9 + te.field_c[0].field_x) {
+            for (var9 = var5 - var6; var9 < 640; var9 = var9 + PlaceWalrusEditorTool.field_c[0].field_x) {
               incrementValue$1 = var4;
               var4++;
               nb.field_a[field_K[incrementValue$1 % field_K.length]].drawScaled(var9, var3 + var8 * 2, (int)((double)var6 * 0.8), (int)((double)var7 * 0.8));
@@ -1101,7 +1101,7 @@ final class MineTile {
           for (var9Lifetime1 = -var5 - var6; var9Lifetime1 < 640; var9Lifetime1 = var9Lifetime1 + var6) {
             incrementValue$0 = var4Lifetime1;
             var4Lifetime1++;
-            te.field_c[field_K[incrementValue$0 % field_K.length]].drawScaled(var9Lifetime1, var3 + var8, var6, var7);
+            PlaceWalrusEditorTool.field_c[field_K[incrementValue$0 % field_K.length]].drawScaled(var9Lifetime1, var3 + var8, var6, var7);
           }
           var3 = var3 + (60 + (int)(Math.sin(field_l) * 2.0));
           for (var9Lifetime2 = -var5 - ValidationStatusIcon.field_J.field_x; var9Lifetime2 < 640; var9Lifetime2 = var9Lifetime2 + ValidationStatusIcon.field_J.field_x) {
@@ -1139,11 +1139,11 @@ final class MineTile {
         Object var12;
         Sprite var12_ref;
         Sprite var13;
-        var3 = NanoFrameTimer.field_k * 32 - li.field_c + sk.field_d / 10;
+        var3 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
         var4 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         var5 = NanoFrameTimer.c(-2302) ? 1 : 0;
         if (var5 == 0) {
-          stackIn_6_0 = (tb.field_c >= 0) ? 1 : 0;
+          stackIn_6_0 = (PlaceGoldOreEditorTool.field_c >= 0) ? 1 : 0;
         } else {
           stackIn_6_0 = 0;
         }
@@ -1161,29 +1161,29 @@ final class MineTile {
           var10 = rf.a(13) ? 1 : 0;
           if (var6 == 0) {
             if (var5 == 0) {
-              var7 = ag.field_a[-tb.field_c];
+              var7 = ag.field_a[-PlaceGoldOreEditorTool.field_c];
             } else {
               if (var10 == 0) {
-                if (!(tb.field_c >= 0) ||
-                  !(tb.field_c < ProgressMessageDialog.field_tb.length)) {
-                  tb.field_c = 0;
+                if (!(PlaceGoldOreEditorTool.field_c >= 0) ||
+                  !(PlaceGoldOreEditorTool.field_c < ProgressMessageDialog.field_tb.length)) {
+                  PlaceGoldOreEditorTool.field_c = 0;
                 }
-                var7 = ProgressMessageDialog.field_tb[tb.field_c];
+                var7 = ProgressMessageDialog.field_tb[PlaceGoldOreEditorTool.field_c];
               } else {
-                if (!(tb.field_c >= 0) ||
-                  !(tb.field_c < pc.field_f.length)) {
-                  tb.field_c = 0;
+                if (!(PlaceGoldOreEditorTool.field_c >= 0) ||
+                  !(PlaceGoldOreEditorTool.field_c < pc.field_f.length)) {
+                  PlaceGoldOreEditorTool.field_c = 0;
                 }
-                var7 = pc.field_f[tb.field_c];
+                var7 = pc.field_f[PlaceGoldOreEditorTool.field_c];
               }
             }
           } else {
             if (ArchiveNetworkClient.field_h == 5) {
-              var7 = NetworkGameClient.field_w[tb.field_c];
+              var7 = NetworkGameClient.field_w[PlaceGoldOreEditorTool.field_c];
               var12 = var7;
               var7 = var12;
             } else {
-              var7 = a.field_a[tb.field_c];
+              var7 = a.field_a[PlaceGoldOreEditorTool.field_c];
             }
           }
           if (MidiPcmStream.field_K != 1) {
@@ -1202,16 +1202,16 @@ final class MineTile {
                 var13.drawTransparentWithIntensity(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4, 160);
               }
             }
-            if (tc.field_s > 0) {
+            if (MineEditorShortcut.field_s > 0) {
               if (var6 == 0) {
                 if (var5 == 0) {
-                  fg.field_c[-tb.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  fg.field_c[-PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               } else {
                 if (ArchiveNetworkClient.field_h == 5) {
-                  tf.field_c[tb.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  tf.field_c[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
-                  rd.field_b[tb.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  rd.field_b[PlaceGoldOreEditorTool.field_c].drawHorizontalFlip(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               }
             }
@@ -1231,21 +1231,21 @@ final class MineTile {
                 var12_ref.drawTransparentWithIntensity(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4, 160);
               }
             }
-            if (tc.field_s > 0) {
+            if (MineEditorShortcut.field_s > 0) {
               if (var6 == 0) {
                 if (var5 == 0) {
-                  fg.field_c[-tb.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  fg.field_c[-PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               } else {
                 if (ArchiveNetworkClient.field_h == 5) {
-                  tf.field_c[tb.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  tf.field_c[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 } else {
-                  rd.field_b[tb.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
+                  rd.field_b[PlaceGoldOreEditorTool.field_c].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
                 }
               }
             }
           }
-          if (tc.field_s > 0 &&
+          if (MineEditorShortcut.field_s > 0 &&
             (field_m & 127) < 30) {
             var11 = (field_m & 127) / 5 % 6;
             pf.field_a[var11].draw(var3 + param0 / 2 - 4, var4 + param1 / 2 - 4);
@@ -1253,10 +1253,10 @@ final class MineTile {
           if (var5 == 0 &&
             var10 != 0) {
             SoftwareRasterizer.fillCircleAlpha(var3 + BufferedSocket.a((byte) -73, 32), var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4), 8, 16711680, 110);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, re.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, re.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, re.field_c);
-            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, re.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 64, 6, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
+            SoftwareRasterizer.addRadialGlow(var3 + BufferedSocket.a((byte) -73, 32) << 4, var4 + BufferedSocket.a((byte) -73, 32) - BufferedSocket.a((byte) -73, 4) << 4, 80, 4, PlaceIronOreEditorTool.field_c);
           }
         }
         return (Sprite) (var7);
@@ -1312,8 +1312,8 @@ final class MineTile {
         int var6Lifetime1;
         int var7Lifetime1;
         int var25Lifetime1;
-        var2 = li.field_c / 32;
-        var3 = (640 + li.field_c) / 32;
+        var2 = ToggleEndGameScreenAction.field_c / 32;
+        var3 = (640 + ToggleEndGameScreenAction.field_c) / 32;
         var4 = ClientException.field_d / 32 - 1;
         var5 = (640 + ClientException.field_d) / 32;
         if (var2 < 1) {
@@ -1328,7 +1328,7 @@ final class MineTile {
         if (var5 > field_t - 2) {
           var5 = field_t - 2;
         }
-        var6 = NanoFrameTimer.field_k * 32 - li.field_c + sk.field_d / 10;
+        var6 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
         var7 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (!PcmResampler.field_e) {
           stackIn_14_0 = (!vi.field_h) ? 1 : 0;
@@ -1339,7 +1339,7 @@ final class MineTile {
         for (var10 = var4 - 1; var10 <= var5 + 1; var10++) {
           for (var11 = var2 - 1; var11 <= var3 + 1; var11++) {
             var9 = field_I[var11][var10];
-            var6Lifetime1 = var11 * 32 - li.field_c;
+            var6Lifetime1 = var11 * 32 - ToggleEndGameScreenAction.field_c;
             var7Lifetime1 = var10 * 32 - ClientException.field_d;
             if (var6Lifetime1 > -64 &&
               var7Lifetime1 > -64 &&
@@ -1695,28 +1695,28 @@ final class MineTile {
         var3 = stackIn_3_0;
         var4 = NanoFrameTimer.c(-2302) ? 1 : 0;
         if (var4 == 0) {
-          stackIn_9_0 = (tb.field_c >= 0) ? 1 : 0;
+          stackIn_9_0 = (PlaceGoldOreEditorTool.field_c >= 0) ? 1 : 0;
         } else {
           stackIn_9_0 = 0;
         }
         var5 = stackIn_9_0;
-        var6 = NanoFrameTimer.field_k * 32 - li.field_c + sk.field_d / 10;
+        var6 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
         var7 = hf.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (var3 != 0 &&
           var4 == 0) {
           if (fn.a(true)) {
-            var8 = NanoFrameTimer.field_k * 4 + sk.field_d / 80 - 1;
+            var8 = NanoFrameTimer.field_k * 4 + PlaceSnowEditorTool.field_d / 80 - 1;
             var9 = hf.field_t * 4 + IsaacRandom.field_i / 80 - 1;
-            var10 = var8 * 8 - li.field_c;
+            var10 = var8 * 8 - ToggleEndGameScreenAction.field_c;
             var11 = var9 * 8 - ClientException.field_d;
             if (ArchiveNetworkClient.field_h != 5) {
               if (var5 == 0) {
-                var12_ref_ea = DefaultTextWidgetRenderer.field_m[-tb.field_c];
+                var12_ref_ea = DefaultTextWidgetRenderer.field_m[-PlaceGoldOreEditorTool.field_c];
               } else {
-                var12_ref_ea = pk.field_h[tb.field_c];
+                var12_ref_ea = pk.field_h[PlaceGoldOreEditorTool.field_c];
               }
             } else {
-              var12_ref_ea = TextHotspotBounds.field_x[tb.field_c];
+              var12_ref_ea = TextHotspotBounds.field_x[PlaceGoldOreEditorTool.field_c];
             }
             for (var13 = 0; var13 <= 5; var13++) {
               var14 = var9;
@@ -1744,9 +1744,9 @@ final class MineTile {
               var5 != 0 &&
               field_I[NanoFrameTimer.field_k][hf.field_t].field_A) {
               if (ArchiveNetworkClient.field_h != 5) {
-                var8_ref_ea = pk.field_h[tb.field_c];
+                var8_ref_ea = pk.field_h[PlaceGoldOreEditorTool.field_c];
               } else {
-                var8_ref_ea = TextHotspotBounds.field_x[tb.field_c];
+                var8_ref_ea = TextHotspotBounds.field_x[PlaceGoldOreEditorTool.field_c];
               }
               if (MidiPcmStream.field_K < 0) {
                 var8_ref_ea.copyMirroredHorizontally().drawGrayModulated(var6 - 4, var7 - 4, 9348351);
@@ -1863,8 +1863,8 @@ final class MineTile {
                 rf.field_d.draw(0, 0);
               }
               ResourceArchive.field_e.setAsRasterTarget((byte) -45);
-              SoftwareRasterizer.setClip(var12Lifetime1, var13Lifetime1, var12Lifetime1 + pn.field_c.field_a, var13Lifetime1 + pn.field_c.field_f);
-              kc.field_a.drawMasked(pn.field_c, var12Lifetime1, var13Lifetime1);
+              SoftwareRasterizer.setClip(var12Lifetime1, var13Lifetime1, var12Lifetime1 + PlaceIceEditorTool.field_c.field_a, var13Lifetime1 + PlaceIceEditorTool.field_c.field_f);
+              kc.field_a.drawMasked(PlaceIceEditorTool.field_c, var12Lifetime1, var13Lifetime1);
               SoftwareRasterizer.resetClip();
             }
           }
@@ -1883,8 +1883,8 @@ final class MineTile {
         int var6;
         int var0Lifetime1;
         int var1Lifetime1;
-        var0 = li.field_c / 32;
-        var1 = (640 + li.field_c) / 32;
+        var0 = ToggleEndGameScreenAction.field_c / 32;
+        var1 = (640 + ToggleEndGameScreenAction.field_c) / 32;
         var2 = ClientException.field_d / 32 - field_W;
         var3 = (640 + ClientException.field_d) / 32 + field_M;
         if (var0 < 1) {
@@ -2011,7 +2011,7 @@ final class MineTile {
     }
 
     final static boolean hasBurningOilNearMiner() {
-        return field_O.hasBurningOilInSubtileArea(121, (hf.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (sk.field_d + 160) / 80);
+        return field_O.hasBurningOilInSubtileArea(121, (hf.field_t << 2) + (IsaacRandom.field_i + 160) / 80, (NanoFrameTimer.field_k << 2) + (PlaceSnowEditorTool.field_d + 160) / 80);
     }
 
     private final void resetTileForGeneration() {
@@ -2074,7 +2074,7 @@ final class MineTile {
         var1 = field_t;
         field_t = field_t + 24;
         MineTile.populateGeneratedMineRows(var1);
-        mh.field_e = field_I;
+        PlaceSilverOreEditorTool.field_e = field_I;
         MineGridAndClientState.field_b = field_I;
         if (field_u != field_N[cm.field_o] &&
           d.field_b &&
@@ -2806,7 +2806,7 @@ final class MineTile {
             field_D = field_D - 1;
           }
           if (hf.field_t > var0) {
-            rj.a((byte) -38, 14);
+            PlaceRockEditorTool.a((byte) -38, 14);
           }
           var1 = 0;
           for (var2 = 1; var2 <= 30; var2++) {
@@ -3064,7 +3064,7 @@ final class MineTile {
         for (var6Lifetime2 = 0; var6Lifetime2 < field_t; var6Lifetime2++) {
           var2Lifetime4 = 0;
           for (var7 = 0; var7 < 32; var7++) {
-            var3 = mh.field_e[var7][var6Lifetime2];
+            var3 = PlaceSilverOreEditorTool.field_e[var7][var6Lifetime2];
             if (!var3.field_V) {
               if (MineTile.getLavaLevelAtTileOffset(var7, var6Lifetime2, 1, 1) > 0) {
                 var2Lifetime4++;

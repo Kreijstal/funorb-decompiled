@@ -104,7 +104,7 @@ final class nj {
             if (var1 >= 255) {
               IsaacRandom.field_c.drawOpaque(0, 0);
             } else {
-              if (tb.field_e) {
+              if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
               } else {
                 if (el.field_c) {
@@ -136,7 +136,7 @@ final class nj {
             if (var1 >= 255) {
               IsaacRandom.field_c.drawOpaque(0, 0);
             } else {
-              if (tb.field_e) {
+              if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1);
               } else {
                 if (el.field_c) {
@@ -166,7 +166,7 @@ final class nj {
             var1Lifetime1 = 255 + (-255 + var1Lifetime1);
           }
           if (var1Lifetime1 < 255) {
-            if (tb.field_e) {
+            if (PlaceGoldOreEditorTool.field_e) {
               IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
             } else {
               if (el.field_c) {
@@ -191,7 +191,7 @@ final class nj {
               var1Lifetime1 = 255 + (-255 + var1Lifetime1);
             }
             if (var1Lifetime1 < 255) {
-              if (tb.field_e) {
+              if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
               } else {
                 if (el.field_c) {
@@ -223,7 +223,7 @@ final class nj {
             if (var1Lifetime1 >= 255) {
               IsaacRandom.field_c.drawOpaque(0, 0);
             } else {
-              if (tb.field_e) {
+              if (PlaceGoldOreEditorTool.field_e) {
                 IsaacRandom.field_c.drawWithOpacity(0, 0, var1Lifetime1);
               } else {
                 if (el.field_c) {

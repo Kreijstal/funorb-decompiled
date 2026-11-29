@@ -28,7 +28,7 @@ final class ti extends InteractiveWidget {
 
     final static void a(byte param0, int param1, int param2) {
         GrowableIntArray.field_d = param1;
-        rj.field_e = param2;
+        PlaceRockEditorTool.field_e = param2;
         if (param0 < 74) {
           ti.a((byte) 82);
         }

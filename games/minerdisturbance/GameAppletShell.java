@@ -101,9 +101,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = sf.correctedCurrentTimeMillis((byte) 100);
-          var4 = si.field_f[pn.field_e];
-          si.field_f[pn.field_e] = var2_long;
-          pn.field_e = 31 & 1 + pn.field_e;
+          var4 = si.field_f[PlaceIceEditorTool.field_e];
+          si.field_f[PlaceIceEditorTool.field_e] = var2_long;
+          PlaceIceEditorTool.field_e = 31 & 1 + PlaceIceEditorTool.field_e;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
@@ -373,7 +373,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ig.field_b = eb.field_d.waitAndCountTicks(rj.field_c, -114);
+                    ig.field_b = eb.field_d.waitAndCountTicks(PlaceRockEditorTool.field_c, -114);
                     stackIn_101_0 = 0;
                   }
                   var3 = stackIn_101_0;
@@ -815,7 +815,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.showErrorPage((byte) -31, "alreadyloaded");
                 return;
               }
-              tb.field_h = param2;
+              PlaceGoldOreEditorTool.field_h = param2;
               ml.field_a = param5;
               BoundedRandomAccessFile.field_h = param5;
               nk.field_x = param0;
@@ -826,7 +826,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 field_m = (Sprite) null;
               }
               PcmOutputWorker.field_h = this;
-              aj.field_d = RichTextLayout.c(-108);
+              CenterCameraOnMinerAction.field_d = RichTextLayout.c(-108);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param4, param1, true);
               qa.field_a = dupTemp$0;
               IndexedSpriteState.field_g = dupTemp$0;

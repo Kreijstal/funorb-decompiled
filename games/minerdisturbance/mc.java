@@ -61,7 +61,7 @@ final class mc {
           if (this.field_f == 0 &&
             !this.a(-7)) {
             for (var5 = 0; var5 < 21; var5++) {
-              bn.field_b[var5] = qe.field_b[var5];
+              FinishEditingAction.field_b[var5] = qe.field_b[var5];
             }
             this.field_o = true;
             ValidatedTextField.field_V = true;
@@ -277,7 +277,7 @@ final class mc {
         RuntimeException var9 = null;
         var12 = MinerDisturbance.field_ab;
         try {
-          var13 = mm.field_a;
+          var13 = PrintMineValueAction.field_a;
           var10 = this.field_v + param7;
           if (!param5) {
             var13.drawString(param2, var10 - 2, param3 + var13.field_I, 2829610, -1);
@@ -655,7 +655,7 @@ final class mc {
           }
         }
         var12Lifetime2 = 0;
-        while (mm.b((byte) 108)) {
+        while (PrintMineValueAction.b((byte) 108)) {
           if (13 == lj.field_t) {
             var10 = 1;
             this.field_a = -3;
@@ -906,7 +906,7 @@ final class mc {
             var12 = var11Lifetime1 + var3Lifetime1;
             var13_int = this.field_i[var9_intLifetime1] ? 1 : 0;
             var22 = ClearFluidEditorTool.field_c[ah.field_f][var9_intLifetime1];
-            var15 = te.field_e[ah.field_f][var9_intLifetime1];
+            var15 = PlaceWalrusEditorTool.field_e[ah.field_f][var9_intLifetime1];
             var16 = this.field_v + (var8_intLifetime1 * (16 + var3Lifetime1) + 40);
             var17 = 80 + var7Lifetime1 * (var2Lifetime1 + 4);
             var18 = -(var11Lifetime1 >> 1) + var16;
@@ -1018,7 +1018,7 @@ final class mc {
         if (this.field_i[21]) {
           var8 = DropTargetWidgetContainer.field_L;
         }
-        var9 = mm.field_a;
+        var9 = PrintMineValueAction.field_a;
         this.field_r.bindAsRenderTarget();
         kd.field_r.drawOpaque(0, 0);
         var10Lifetime2 = 3 + (var9.field_E + var9.field_I);
@@ -1062,7 +1062,7 @@ final class mc {
                       if (var12 != 1) {
                         if (var12 == 11) {
                           RichTextWidget.field_K[11].drawOpaque(487, 326);
-                          var13_ref = tc.field_p;
+                          var13_ref = MineEditorShortcut.field_p;
                         } else {
                           if (8 != var12) {
                             if (4 == var12) {
@@ -1166,7 +1166,7 @@ final class mc {
             }
             ((BinaryBitmapFont) (Object) stackIn_155_0).drawParagraph(stackIn_155_1, stackIn_155_2, stackIn_155_3, stackIn_155_4 - stackIn_156_5, 90, 3550242, -1, 3, 0, 0);
           }
-          var14 = mm.field_a;
+          var14 = PrintMineValueAction.field_a;
           if (var12 >= 0) {
             var14.drawRightAligned(oa.substituteIndexedPlaceholders((byte) -77, af.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
           }
@@ -1223,7 +1223,7 @@ final class mc {
             var5 = 0;
             var3_int = var5;
             while (21 > var5) {
-              qe.field_b[var5] = bn.field_b[var5];
+              qe.field_b[var5] = FinishEditingAction.field_b[var5];
               if (qe.field_b[var5]) {
                 this.field_f = this.field_f - this.field_g[var5];
                 if (var5 == 12) {

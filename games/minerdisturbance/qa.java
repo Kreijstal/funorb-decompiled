@@ -10,18 +10,18 @@ final class qa {
         if (param0 > -103) {
           return -13L;
         }
-        return sf.correctedCurrentTimeMillis((byte) -23) - sk.field_c;
+        return sf.correctedCurrentTimeMillis((byte) -23) - PlaceSnowEditorTool.field_c;
     }
 
     final static sl a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7) {
         sl var8 = new sl(param2, param6, param3, param0, param7, param1);
         if (param4 == 56) {
-          tc.field_v.addLast((byte) -98, var8);
+          MineEditorShortcut.field_v.addLast((byte) -98, var8);
           fg.a((byte) 5, var8, param5);
           return var8;
         }
         field_a = (PlatformTaskDispatcher) null;
-        tc.field_v.addLast((byte) -98, var8);
+        MineEditorShortcut.field_v.addLast((byte) -98, var8);
         fg.a((byte) 5, var8, param5);
         return var8;
     }

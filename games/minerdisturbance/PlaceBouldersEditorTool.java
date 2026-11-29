@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl implements uj {
+final class PlaceBouldersEditorTool implements MineEditorAction {
     static String field_c;
     static int field_b;
     static MusicTrack field_a;
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_a = (MusicTrack) null;
           SecondaryNodeDequeIterator.field_a = 4;
-          tb.field_a = 2;
+          PlaceGoldOreEditorTool.field_a = 2;
           return;
         }
         SecondaryNodeDequeIterator.field_a = 4;
-        tb.field_a = 2;
+        PlaceGoldOreEditorTool.field_a = 2;
     }
 
     final static int a(String param0, boolean param1, int param2) {
@@ -27,7 +27,7 @@ final class hl implements uj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != -15388) {
-            hl.b((byte) 12);
+            PlaceBouldersEditorTool.b((byte) 12);
           }
           if (param1) {
             stackIn_6_0 = IntrusiveDeque.field_b.stringWidth(param0);
@@ -66,7 +66,7 @@ final class hl implements uj {
         return false;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 29 / ((param0 + 33) / 62);
         return "Make Boulders";
     }

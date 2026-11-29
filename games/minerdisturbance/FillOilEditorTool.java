@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FillOilEditorTool implements uj {
+final class FillOilEditorTool implements MineEditorAction {
     static String field_e;
     static EmailValidationError field_f;
     static Sprite field_c;
@@ -12,7 +12,7 @@ final class FillOilEditorTool implements uj {
     static String field_d;
     static String[] field_i;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -60 / ((param0 + 33) / 62);
         return "Fill Cell Oil";
     }
@@ -45,15 +45,15 @@ final class FillOilEditorTool implements uj {
         fa.c(-9);
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_d = (String) null;
           ha.field_e = 3;
-          tb.field_a = 3;
+          PlaceGoldOreEditorTool.field_a = 3;
           return;
         }
         ha.field_e = 3;
-        tb.field_a = 3;
+        PlaceGoldOreEditorTool.field_a = 3;
     }
 
     final static void a(int param0, IndexedSprite[] param1) {

@@ -54,14 +54,14 @@ final class ql {
 
     final static void a(int param0) {
         if (param0 < -64) {
-          aj.field_c.field_o = 0;
-          aj.field_c.field_j = 0;
+          CenterCameraOnMinerAction.field_c.field_o = 0;
+          CenterCameraOnMinerAction.field_c.field_j = 0;
           return;
         }
         CipherPacketBuffer var2 = (CipherPacketBuffer) null;
         ql.a((CipherPacketBuffer) null, (byte) 45);
-        aj.field_c.field_o = 0;
-        aj.field_c.field_j = 0;
+        CenterCameraOnMinerAction.field_c.field_o = 0;
+        CenterCameraOnMinerAction.field_c.field_j = 0;
     }
 
     final static EmailValidationError a(boolean param0, String param1) {

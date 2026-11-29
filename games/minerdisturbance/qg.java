@@ -150,21 +150,21 @@ final class qg implements WidgetRenderer {
             cm.field_q = param3;
             NameSuggestionsPanel.field_L = param11;
             sj.field_c = param13;
-            mm.field_b = param0;
+            PrintMineValueAction.field_b = param0;
             ResizableModalDialog.field_U = param7;
             ii.field_a = param1;
-            v.field_e = param8;
+            PlaceBonesEditorTool.field_e = param8;
             if (!param10) {
               return;
             }
             ResourceArchive.field_a = param5;
             SingleChildWidgetContainer.field_E = param4;
-            mh.field_c = param2;
-            if (mm.field_b.field_i == null) {
+            PlaceSilverOreEditorTool.field_c = param2;
+            if (PrintMineValueAction.field_b.field_i == null) {
               return;
             }
             try {
-              ValidationStatusWidget.field_W = new BufferedRandomAccessFile(mm.field_b.field_i, 64, 0);
+              ValidationStatusWidget.field_W = new BufferedRandomAccessFile(PrintMineValueAction.field_b.field_i, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

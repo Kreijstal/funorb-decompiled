@@ -14,10 +14,10 @@ final class el {
             el.a(53, -55);
           }
           if (param0 == 0) {
-            mm.a(false, h.field_d, 2, param1 + 5630, true, 2);
+            PrintMineValueAction.a(false, h.field_d, 2, param1 + 5630, true, 2);
           }
           if (param0 == 1) {
-            mm.a(false, DefaultTextWidgetRenderer.field_p, 2, 1, true, 2);
+            PrintMineValueAction.a(false, DefaultTextWidgetRenderer.field_p, 2, 1, true, 2);
           }
           return;
         }

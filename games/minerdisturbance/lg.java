@@ -699,7 +699,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMiner");
                 if (null != var2) {
-                  v.field_a = FullscreenStatusDialog.a(var2, 23);
+                  PlaceBonesEditorTool.field_a = FullscreenStatusDialog.a(var2, 23);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingSplasher");
                 if (null != var2) {
@@ -719,7 +719,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMega");
                 if (var2 != null) {
-                  bn.field_a = FullscreenStatusDialog.a(var2, -119);
+                  FinishEditingAction.field_a = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMagma");
                 if (null != var2) {
@@ -743,7 +743,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingCaver");
                 if (null != var2) {
-                  te.field_b = FullscreenStatusDialog.a(var2, 81);
+                  PlaceWalrusEditorTool.field_b = FullscreenStatusDialog.a(var2, 81);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingDiver");
                 if (null != var2) {
@@ -763,7 +763,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingIceman");
                 if (null != var2) {
-                  le.field_c = FullscreenStatusDialog.a(var2, 88);
+                  ClearRockEditorTool.field_c = FullscreenStatusDialog.a(var2, 88);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingPolarPrince");
                 if (null != var2) {
@@ -771,7 +771,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingKingOfTheSnowMen");
                 if (null != var2) {
-                  ug.field_b = FullscreenStatusDialog.a(var2, -118);
+                  PlaceFreeziumOreEditorTool.field_b = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathstrings,0,0");
                 if (null != var2) {
@@ -1341,7 +1341,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseFried");
                 if (null != var2) {
-                  hl.field_c = FullscreenStatusDialog.a(var2, -119);
+                  PlaceBouldersEditorTool.field_c = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseExplodedJetpack");
                 if (null != var2) {
@@ -1389,7 +1389,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "enterToClose");
                 if (var2 != null) {
-                  aj.field_a = FullscreenStatusDialog.a(var2, 23);
+                  CenterCameraOnMinerAction.field_a = FullscreenStatusDialog.a(var2, 23);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "disapearIn");
                 if (var2 != null) {
@@ -1593,7 +1593,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialSnow,1,0");
                 if (var2 != null) {
-                  i.field_b[1][0] = FullscreenStatusDialog.a(var2, -3);
+                  PlaceDiamondOreEditorTool.field_b[1][0] = FullscreenStatusDialog.a(var2, -3);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOilFire,1,0");
                 if (null != var2) {
@@ -1653,7 +1653,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipShaft");
                 if (null != var2) {
-                  tb.field_g = FullscreenStatusDialog.a(var2, 123);
+                  PlaceGoldOreEditorTool.field_g = FullscreenStatusDialog.a(var2, 123);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipDrill");
                 if (null != var2) {
@@ -1757,7 +1757,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopFist");
                 if (null != var2) {
-                  tc.field_p = FullscreenStatusDialog.a(var2, -6);
+                  MineEditorShortcut.field_p = FullscreenStatusDialog.a(var2, -6);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopGun");
                 if (null != var2) {
@@ -1885,7 +1885,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "highscoreSuperVolcano");
                 if (var2 != null) {
-                  rj.field_a = FullscreenStatusDialog.a(var2, -121);
+                  PlaceRockEditorTool.field_a = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "stillLoadingVolcano");
             }
@@ -1923,7 +1923,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_down_left");
                 if (var2 != null) {
-                  tk.field_g = 255 & var2[0];
+                  PlaceEffluviumOreEditorTool.field_g = 255 & var2[0];
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_down");
                 if (var2 != null) {

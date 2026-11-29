@@ -74,7 +74,7 @@ final class PcmOutputWorker implements Runnable {
               rf.field_c.writePrefixedString(8, var14);
               rf.field_c.writePrefixedString(8, var8);
               var15 = (CharSequence) ((Object) param5);
-              rf.field_c.writePrefixedString(8, tk.a(732, var15));
+              rf.field_c.writePrefixedString(8, PlaceEffluviumOreEditorTool.a(732, var15));
               rf.field_c.writeShort((byte) 123, param3);
               rf.field_c.writeByte(param0, 25564);
               rf.field_c.writeByte(var9, 25564);
@@ -135,11 +135,11 @@ final class PcmOutputWorker implements Runnable {
                 return stackIn_35_0;
               }
               if (var9Lifetime1 != 99) {
-                rj.field_d = -1;
+                PlaceRockEditorTool.field_d = -1;
                 AlphaWidgetContainer.field_K = var9Lifetime1;
                 GuestPlayConfirmationForm.field_Q = GrowableIntArray.field_l;
               } else {
-                IntrusiveDeque.a(0, hl.a(-92));
+                IntrusiveDeque.a(0, PlaceBouldersEditorTool.a(-92));
                 IsaacRandom.field_a = new Boolean(FullscreenStatusDialog.a(kj.field_a, -29320));
                 kj.field_a.position = 0;
               }

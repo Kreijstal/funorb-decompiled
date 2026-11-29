@@ -33,7 +33,7 @@ final class AccountRequestState {
         int var6 = MinerDisturbance.field_ab;
         try {
           PacketBuffer.field_n.field_T[0][bi.field_p] = 0;
-          PacketBuffer.field_n.field_T[0][re.field_b] = 14540253;
+          PacketBuffer.field_n.field_T[0][PlaceIronOreEditorTool.field_b] = 14540253;
           for (var4_int = param2; var4_int < PacketBuffer.field_n.field_G; var4_int++) {
             var5 = 169 + -76 * var4_int / PacketBuffer.field_n.field_G;
             PacketBuffer.field_n.field_T[0][wd.field_e] = SpriteState.bitwiseOr(SpriteState.bitwiseOr(var5 << 8, var5 << 16), var5);

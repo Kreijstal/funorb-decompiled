@@ -152,7 +152,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 !wi.field_v.isSamplePositionOutOfRange()) {
                 return;
               }
-              wi.field_v = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(re.field_a[param1], 100, param2, param0);
+              wi.field_v = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
               TextLineMetrics.a(1963987425, wi.field_v);
             } else {
               if (param1 != 42) {
@@ -160,8 +160,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   var4_int = 4;
                   boolean decompiledNaturalLoopExit1 = false;
                   while (!(decompiledNaturalLoopExit1 = (var4_int < 0))) {
-                    if (mh.field_b[var4_int] != null &&
-                      !mh.field_b[var4_int].isSamplePositionOutOfRange()) {
+                    if (PlaceSilverOreEditorTool.field_b[var4_int] != null &&
+                      !PlaceSilverOreEditorTool.field_b[var4_int].isSamplePositionOutOfRange()) {
                       var4_int--;
                       continue;
                     }
@@ -171,8 +171,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     decompiledFrameCompleted1 = false;
                   }
                   if (decompiledFrameCompleted1) {
-                    mh.field_b[var4_int] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(re.field_a[param1], 100, param2, param0);
-                    TextLineMetrics.a(param3 + 1963987421, mh.field_b[var4_int]);
+                    PlaceSilverOreEditorTool.field_b[var4_int] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
+                    TextLineMetrics.a(param3 + 1963987421, PlaceSilverOreEditorTool.field_b[var4_int]);
                     decompiledFrameRemainder0 = false;
                   }
                 }
@@ -194,14 +194,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       decompiledFrameCompleted0 = false;
                     }
                     if (decompiledFrameCompleted0) {
-                      si.field_b[var6] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(re.field_a[param1], 100, param2, param0);
+                      si.field_b[var6] = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
                       TextLineMetrics.a(1963987425, si.field_b[var6]);
                       decompiledFrameRemainder0 = false;
                     }
                   }
                   if ((decompiledFrameRemainder0) &&
                     (decompiledFrameCompleted0)) {
-                    ii.a(re.field_a[param1], false);
+                    ii.a(PlaceIronOreEditorTool.field_a[param1], false);
                   }
                 }
               } else {
@@ -209,7 +209,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   !df.field_a.isSamplePositionOutOfRange()) {
                   return;
                 }
-                df.field_a = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(re.field_a[param1], 100, param2, param0);
+                df.field_a = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
                 TextLineMetrics.a(1963987425, df.field_a);
               }
             }
@@ -218,7 +218,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               !qg.field_b.isSamplePositionOutOfRange()) {
               return;
             }
-            qg.field_b = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(re.field_a[param1], 100, param2, param0);
+            qg.field_b = RawPcmStream.createForPlaybackRateWithScaledVolumeAndPan(PlaceIronOreEditorTool.field_a[param1], 100, param2, param0);
             TextLineMetrics.a(param3 + 1963987421, qg.field_b);
           }
           if (param3 == 4) {

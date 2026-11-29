@@ -35,7 +35,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           mb.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
           mb.field_b.advanceDialogs(param0 + 27655);
-          while (mm.b((byte) 76)) {
+          while (PrintMineValueAction.b((byte) 76)) {
             mb.field_b.processKeyInput((byte) -65, lj.field_t, ud.field_c);
           }
           if (dm.field_j != -1) {
@@ -89,7 +89,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (var8_int * var8_int + var9 * var9 >= this.field_J * this.field_J) {
             return true;
           }
-          var10 = Math.atan2((double)var9, (double)var8_int) - mh.field_a;
+          var10 = Math.atan2((double)var9, (double)var8_int) - PlaceSilverOreEditorTool.field_a;
           if (!(0.0 > var10)) {
             if (0.0 < var10) {
               var10 = var10 + 3.141592653589793 / (double)this.field_N;

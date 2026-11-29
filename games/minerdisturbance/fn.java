@@ -24,11 +24,11 @@ final class fn extends IntrusiveNode {
           if (!param0) {
             fn.a(-74, -57);
           }
-          if (4 <= aj.field_c.field_o) {
-            if (aj.field_c.field_j == -1) {
+          if (4 <= CenterCameraOnMinerAction.field_c.field_o) {
+            if (CenterCameraOnMinerAction.field_c.field_j == -1) {
               return 3;
             }
-            if (aj.field_c.field_j != -2) {
+            if (CenterCameraOnMinerAction.field_c.field_j != -2) {
               return 1;
             }
             return 4;
@@ -50,12 +50,12 @@ final class fn extends IntrusiveNode {
             if (tl.field_m == 2) {
               mb.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
               var2 = new PacketBuffer(13);
-              le.a(IntHashTable.field_a, var2, ph.field_f, i.field_a, -91);
+              ClearRockEditorTool.a(IntHashTable.field_a, var2, ph.field_f, PlaceDiamondOreEditorTool.field_a, -91);
               var2.writeByte(15, 25564);
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
               mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
               tl.field_m = tl.field_m + 1;
-              sk.field_a = 30000L + sf.correctedCurrentTimeMillis((byte) -54);
+              PlaceSnowEditorTool.field_a = 30000L + sf.correctedCurrentTimeMillis((byte) -54);
             }
             if (tl.field_m == 3) {
               if (mb.field_c.availableBytes(0) > 0) {
@@ -66,7 +66,7 @@ final class fn extends IntrusiveNode {
                 }
                 tl.field_m = tl.field_m + 1;
               } else {
-                if (sf.correctedCurrentTimeMillis((byte) -5) > sk.field_a) {
+                if (sf.correctedCurrentTimeMillis((byte) -5) > PlaceSnowEditorTool.field_a) {
                   stackIn_26_0 = IntrusiveNodeHashTable.a(-2, -115);
                   return stackIn_26_0;
                 }
@@ -76,7 +76,7 @@ final class fn extends IntrusiveNode {
               stackIn_35_0 = -1;
               return stackIn_35_0;
             }
-            aj.field_c.attachSocket(mb.field_c, gl.field_o, 24458);
+            CenterCameraOnMinerAction.field_c.attachSocket(mb.field_c, gl.field_o, 24458);
             tl.field_m = 0;
             ArchiveRequest.field_B = null;
             mb.field_c = null;
@@ -290,7 +290,7 @@ final class fn extends IntrusiveNode {
         if (var4 == 0) {
           var5 = pe.field_sb ^ 1633100126;
           pe.field_sb = (var5 | 1 << var3_int) ^ 1633100126;
-          pn.field_b = pn.field_b - (1 << var3_int);
+          PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - (1 << var3_int);
         }
         var6 = sj.field_d;
         var3 = var6;
@@ -303,11 +303,11 @@ final class fn extends IntrusiveNode {
         ce.field_a.addLast((byte) 40, new cm(param0));
         if (!kj.a(false) &&
           ResizableModalDialog.q(89)) {
-          qa.a(pn.field_b, hl.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
+          qa.a(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, pe.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
           FullscreenNoticeType.field_d = gk.b(4, 1);
           return;
         }
-        ArchiveProvider.field_c.addLast((byte) -116, new sl(param0, param1, pe.field_sb, pn.field_b, GrowableIntArray.field_b, hl.field_b));
+        ArchiveProvider.field_c.addLast((byte) -116, new sl(param0, param1, pe.field_sb, PlaceIceEditorTool.field_b, GrowableIntArray.field_b, PlaceBouldersEditorTool.field_b));
         return;
     }
 
@@ -324,7 +324,7 @@ final class fn extends IntrusiveNode {
         if (25 == sj.field_f) {
           sj.field_f = 0;
         }
-        dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(re.field_a[18], param1, oc.field_f);
+        dn.field_t[sj.field_f] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[18], param1, oc.field_f);
         TextLineMetrics.a(1963987425, dn.field_t[sj.field_f]);
         MineFluidGrid.field_l[sj.field_f] = param0;
     }

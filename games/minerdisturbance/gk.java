@@ -21,13 +21,13 @@ class gk extends DefaultTextWidgetRenderer {
         if (param1 == 1) {
           var2 = new ki();
           on.field_v.addLast((byte) 103, var2);
-          tc.a(param1 + 0, param0);
+          MineEditorShortcut.a(param1 + 0, param0);
           return var2;
         }
         gk.b(-117, -125);
         var2Lifetime1 = new ki();
         on.field_v.addLast((byte) 103, var2Lifetime1);
-        tc.a(param1 + 0, param0);
+        MineEditorShortcut.a(param1 + 0, param0);
         return var2Lifetime1;
     }
 
@@ -41,7 +41,7 @@ class gk extends DefaultTextWidgetRenderer {
     }
 
     gk(int param0) {
-        this(bn.field_d, param0);
+        this(FinishEditingAction.field_d, param0);
     }
 
     gk(BitmapFont param0, int param1) {

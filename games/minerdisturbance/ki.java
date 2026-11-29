@@ -50,7 +50,7 @@ final class ki extends IntrusiveNode {
             return;
           }
           if (var2 == 1) {
-            var11 = (sl) (tc.field_v.beginForward(101));
+            var11 = (sl) (MineEditorShortcut.field_v.beginForward(101));
             if (var11 == null) {
               si.a(param0 + 14908);
               return;

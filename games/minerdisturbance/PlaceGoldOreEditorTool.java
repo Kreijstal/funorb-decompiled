@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb implements uj {
+final class PlaceGoldOreEditorTool implements MineEditorAction {
     static String field_b;
     static int field_c;
     static hn field_d;
@@ -11,7 +11,7 @@ final class tb implements uj {
     static String field_g;
     static int field_f;
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_d = (hn) null;
           MusicPatchPcmStream.field_x = 2;
@@ -101,7 +101,7 @@ final class tb implements uj {
         field_g = null;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -97 % ((-33 - param0) / 62);
         return "Make Ore Gold";
     }

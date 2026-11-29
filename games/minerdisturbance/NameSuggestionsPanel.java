@@ -45,7 +45,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_O[var4_int] = dn.a((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
             }
-            var4 = new nc(bn.field_d, 0, 1);
+            var4 = new nc(FinishEditingAction.field_d, 0, 1);
             var5 = -58 % ((-20 - param0) / 54);
             this.field_N = new InteractiveWidget[1 + var3_int];
             for (var6 = 0; var6 < var3_int; var6++) {
@@ -89,7 +89,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param3 != 0) {
           return;
         }
-        BitmapFont var5 = bn.field_d;
+        BitmapFont var5 = FinishEditingAction.field_d;
         if (null != this.field_O) {
           var5.drawParagraph(AgeValidator.field_i, param1 + this.field_u, this.field_t + param2, this.field_v, 20, 16777215, -1, 0, 0, var5.field_E + var5.field_I);
         }

@@ -17,16 +17,16 @@ final class jf {
         int var8Lifetime1;
         int var9Lifetime1;
         DisplayMode.field_e = td.a("frame_top", param0, "commonui", (byte) 126);
-        v.field_d = td.a("frame_bottom", param0, "commonui", (byte) 118);
+        PlaceBonesEditorTool.field_d = td.a("frame_bottom", param0, "commonui", (byte) 118);
         fh.field_a = jn.a("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = td.a("button", param0, "commonui", (byte) 109);
         AccountServiceResult.field_g = md.a("validation", param0, 10, "commonui");
         sl.field_q = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo12", param0));
-        bn.field_d = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14", param0));
+        FinishEditingAction.field_d = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14", param0));
         Bzip2State.field_g = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14bold", param0));
         Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));
         pb.a("commonui", param0, "dropdown", (byte) -77);
-        IndexedSprite[] var5 = tb.a("screen_options", "commonui", param0, 1);
+        IndexedSprite[] var5 = PlaceGoldOreEditorTool.a("screen_options", "commonui", param0, 1);
         DequeWidgetContainer.field_F = new IndexedSprite[4];
         kc.field_f = new IndexedSprite[4];
         qe.field_c = new IndexedSprite[4];
@@ -63,7 +63,7 @@ final class jf {
         Sprite var12 = new Sprite(-(var9Lifetime1 * 2) + var17.field_y, var9Lifetime1);
         var12.bindAsRenderTarget();
         var17.drawOpaque(-var9Lifetime1, 0);
-        tk.b(true);
+        PlaceEffluviumOreEditorTool.b(true);
         if (param2 != 18) {
           return;
         }

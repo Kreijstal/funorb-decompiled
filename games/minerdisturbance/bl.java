@@ -21,8 +21,8 @@ abstract class bl extends DualLinkNode {
           int var3 = 0;
           var3 = MinerDisturbance.field_ab;
           try {
-            if (aj.field_c != null) {
-              aj.field_c.close((byte) 35);
+            if (CenterCameraOnMinerAction.field_c != null) {
+              CenterCameraOnMinerAction.field_c.close((byte) 35);
             }
             if (SocketArchiveNetworkClient.field_r != null) {
               SocketArchiveNetworkClient.field_r.shutdown((byte) -32);
@@ -75,21 +75,21 @@ abstract class bl extends DualLinkNode {
           if (GuestPlayConfirmationForm.field_O[99]) {
             return false;
           }
-          if (2 == rj.field_f) {
+          if (2 == PlaceRockEditorTool.field_f) {
             return false;
           }
           if (!qe.field_b[4]) {
             return false;
           }
-          if (sk.field_d < -30 &&
-            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
+          if (PlaceSnowEditorTool.field_d < -30 &&
+            PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
             if (MidiPcmStream.field_K == -1) {
               return true;
             }
-            if (sk.field_d <= 30) {
+            if (PlaceSnowEditorTool.field_d <= 30) {
               return false;
             }
-            if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
+            if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
               return false;
             }
             if (MidiPcmStream.field_K == 1) {
@@ -97,10 +97,10 @@ abstract class bl extends DualLinkNode {
             }
             return false;
           }
-          if (sk.field_d <= 30) {
+          if (PlaceSnowEditorTool.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
+          if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -109,35 +109,35 @@ abstract class bl extends DualLinkNode {
           return true;
         }
         if (AccountRequestState.field_k >= 0) {
-          if (mh.field_e[NanoFrameTimer.field_k][hf.field_t + 1].isSolidTile()) {
+          if (PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k][hf.field_t + 1].isSolidTile()) {
             return true;
           }
-          if (-80 > sk.field_d &&
-            mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t + 1].isSolidTile()) {
+          if (-80 > PlaceSnowEditorTool.field_d &&
+            PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][hf.field_t + 1].isSolidTile()) {
             return true;
           }
-          if (sk.field_d > 80 &&
-            mh.field_e[1 + NanoFrameTimer.field_k][1 + hf.field_t].isSolidTile()) {
+          if (PlaceSnowEditorTool.field_d > 80 &&
+            PlaceSilverOreEditorTool.field_e[1 + NanoFrameTimer.field_k][1 + hf.field_t].isSolidTile()) {
             return true;
           }
           if (AccountRequestState.field_k >= 0 &&
             !GuestPlayConfirmationForm.field_O[99] &&
-            2 != rj.field_f &&
+            2 != PlaceRockEditorTool.field_f &&
             qe.field_b[4]) {
-            if (sk.field_d < -30 &&
-              mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
+            if (PlaceSnowEditorTool.field_d < -30 &&
+              PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
               if (MidiPcmStream.field_K == -1) {
                 return true;
               }
-              if (sk.field_d > 30 &&
-                mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
+              if (PlaceSnowEditorTool.field_d > 30 &&
+                PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
                 MidiPcmStream.field_K == 1) {
                 return true;
               }
               return false;
             }
-            if (sk.field_d > 30 &&
-              mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
+            if (PlaceSnowEditorTool.field_d > 30 &&
+              PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile() &&
               MidiPcmStream.field_K == 1) {
               return true;
             }
@@ -150,17 +150,17 @@ abstract class bl extends DualLinkNode {
         if (GuestPlayConfirmationForm.field_O[99]) {
           return false;
         }
-        if (2 == rj.field_f) {
+        if (2 == PlaceRockEditorTool.field_f) {
           return false;
         }
         if (!qe.field_b[4]) {
           return false;
         }
-        if (sk.field_d >= -30) {
-          if (sk.field_d <= 30) {
+        if (PlaceSnowEditorTool.field_d >= -30) {
+          if (PlaceSnowEditorTool.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
+          if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -168,11 +168,11 @@ abstract class bl extends DualLinkNode {
           }
           return true;
         }
-        if (!mh.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
-          if (sk.field_d <= 30) {
+        if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k - 1][hf.field_t].isSolidTile()) {
+          if (PlaceSnowEditorTool.field_d <= 30) {
             return false;
           }
-          if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
+          if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
             return false;
           }
           if (MidiPcmStream.field_K != 1) {
@@ -183,10 +183,10 @@ abstract class bl extends DualLinkNode {
         if (MidiPcmStream.field_K == -1) {
           return true;
         }
-        if (sk.field_d <= 30) {
+        if (PlaceSnowEditorTool.field_d <= 30) {
           return false;
         }
-        if (!mh.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
+        if (!PlaceSilverOreEditorTool.field_e[NanoFrameTimer.field_k + 1][hf.field_t].isSolidTile()) {
           return false;
         }
         if (MidiPcmStream.field_K == 1) {

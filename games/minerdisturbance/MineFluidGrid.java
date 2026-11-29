@@ -1427,7 +1427,7 @@ final class MineFluidGrid {
             !PcmResampler.field_e) {
             for (var10 = param2 * 4; var10 <= 4 + 4 * param0; var10++) {
               for (var11 = param3 * 4; var11 >= 4 + param1 * 4; var11--) {
-                var7_int = 8 * var10 - li.field_c;
+                var7_int = 8 * var10 - ToggleEndGameScreenAction.field_c;
                 var8 = 8 * var11 - ClientException.field_d;
                 if (var7_int > -64 &&
                   var8 > -64 &&
@@ -1485,10 +1485,10 @@ final class MineFluidGrid {
               MineFluidGrid.clearStaticReferences(-117);
             }
             var10Lifetime1 = jb.field_o[cm.field_o];
-            var11Lifetime1 = sk.field_b[cm.field_o];
+            var11Lifetime1 = PlaceSnowEditorTool.field_b[cm.field_o];
             for (var12Lifetime1 = param2 * 4; var12Lifetime1 <= 4 + 4 * param0; var12Lifetime1++) {
               for (var13Lifetime1 = param3 * 4; var13Lifetime1 >= 4 * param1 + 4; var13Lifetime1--) {
-                var7_intLifetime1 = -li.field_c + var12Lifetime1 * 8;
+                var7_intLifetime1 = -ToggleEndGameScreenAction.field_c + var12Lifetime1 * 8;
                 var8Lifetime1 = -ClientException.field_d + var13Lifetime1 * 8;
                 if (-64 < var7_intLifetime1 &&
                   var8Lifetime1 > -64 &&
@@ -1556,7 +1556,7 @@ final class MineFluidGrid {
             }
             for (var12Lifetime2 = 4 * param2; 4 * param0 + 4 >= var12Lifetime2; var12Lifetime2++) {
               for (var13Lifetime2 = param3 * 4; var13Lifetime2 >= 4 * param1 + 4; var13Lifetime2--) {
-                var7_intLifetime2 = -li.field_c + 8 * var12Lifetime2;
+                var7_intLifetime2 = -ToggleEndGameScreenAction.field_c + 8 * var12Lifetime2;
                 var8Lifetime2 = -ClientException.field_d + var13Lifetime2 * 8;
                 if (-64 < var7_intLifetime2 &&
                   -64 < var8Lifetime2 &&
@@ -1572,10 +1572,10 @@ final class MineFluidGrid {
                       if (8 < var16Lifetime2 + (8 - var15Lifetime2)) {
                         var16Lifetime2 = -var15Lifetime2 + 8;
                       }
-                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, -BufferedSocket.a((byte) -73, 4) + var8Lifetime2 - (var15Lifetime2 - 1) << 4, 64, 4, re.field_c);
-                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, -var15Lifetime2 + var8Lifetime2 + (-BufferedSocket.a((byte) -73, 4) + 1) << 4, 64, 4, re.field_c);
-                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, 1 + (-BufferedSocket.a((byte) -73, 6) + (var8Lifetime2 - var15Lifetime2)) << 4, 80, 5, re.field_c);
-                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, 1 + var8Lifetime2 - var15Lifetime2 - BufferedSocket.a((byte) -73, 6) << 4, 80, 5, re.field_c);
+                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, -BufferedSocket.a((byte) -73, 4) + var8Lifetime2 - (var15Lifetime2 - 1) << 4, 64, 4, PlaceIronOreEditorTool.field_c);
+                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, -var15Lifetime2 + var8Lifetime2 + (-BufferedSocket.a((byte) -73, 4) + 1) << 4, 64, 4, PlaceIronOreEditorTool.field_c);
+                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, 1 + (-BufferedSocket.a((byte) -73, 6) + (var8Lifetime2 - var15Lifetime2)) << 4, 80, 5, PlaceIronOreEditorTool.field_c);
+                      SoftwareRasterizer.addRadialGlow(var7_intLifetime2 + BufferedSocket.a((byte) -73, 8) << 4, 1 + var8Lifetime2 - var15Lifetime2 - BufferedSocket.a((byte) -73, 6) << 4, 80, 5, PlaceIronOreEditorTool.field_c);
                     }
                   }
                 }

@@ -62,7 +62,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_N, var6, this.field_N, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_N + var7, var6, this.field_N, var12Lifetime1);
         }
-        tk.b(true);
+        PlaceEffluviumOreEditorTool.b(true);
         return var14;
     }
 
@@ -108,7 +108,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        tk.b(true);
+        PlaceEffluviumOreEditorTool.b(true);
         if (param0 >= -105) {
           this.refreshTextures(65);
         }
@@ -180,13 +180,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = param2 - this.field_D; var5_int > var6; var6 = var6 + param3.field_y) {
             param3.draw(var6, param1);
           }
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           if (SoftwareRasterizer.field_a <= this.field_F.field_y + param2) {
             ArchiveProvider.a(this.field_M, 126);
             param3.draw(-this.field_D, 0);
             param3.draw(-this.field_D + this.field_N * 2, 0);
             this.field_I.drawMultiply(0, 0);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             this.field_M.draw(param2, param1);
           }
           if (var5_int - this.field_F.field_y <= SoftwareRasterizer.field_k) {
@@ -196,7 +196,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var7, 0);
             param3.draw(-var7 + 2 * this.field_N, 0);
             this.field_F.drawMultiply(0, 0);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             this.field_M.draw(-this.field_F.field_y + var5_int, param1);
             return;
           }
@@ -229,7 +229,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_R < 65536) {
           ResizableModalDialog.a(var6, (this.field_v * this.field_R >> 16) + var5, (byte) 8, this.field_v + var5, var6 + this.field_q);
           this.drawStripeTexture(21984, var6, var5, this.field_E[1]);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
         }
     }
 

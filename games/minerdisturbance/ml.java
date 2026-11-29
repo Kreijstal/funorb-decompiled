@@ -83,22 +83,22 @@ final class ml {
         var5 = (lj.field_t + (ProgressMessageDialog.field_sb + (nk.field_w + GameAppletShell.field_e))) % 4;
         if (var5 != 0) {
           if (1 == var5) {
-            pn.field_b = pn.field_b - GrowableIntArray.field_b;
-            hl.field_b = hl.field_b - 1;
+            PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - GrowableIntArray.field_b;
+            PlaceBouldersEditorTool.field_b = PlaceBouldersEditorTool.field_b - 1;
           } else {
             if (var5 != 2) {
               if (var5 == 3) {
                 GrowableIntArray.field_b = GrowableIntArray.field_b - 1;
-                pn.field_b = pn.field_b - hl.field_b;
+                PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b - PlaceBouldersEditorTool.field_b;
               }
             } else {
               GrowableIntArray.field_b = GrowableIntArray.field_b + 1;
-              pn.field_b = pn.field_b + hl.field_b;
+              PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b + PlaceBouldersEditorTool.field_b;
             }
           }
         } else {
-          pn.field_b = pn.field_b + GrowableIntArray.field_b;
-          hl.field_b = hl.field_b + 1;
+          PlaceIceEditorTool.field_b = PlaceIceEditorTool.field_b + GrowableIntArray.field_b;
+          PlaceBouldersEditorTool.field_b = PlaceBouldersEditorTool.field_b + 1;
         }
         boolean decompiledFrameRemainder0 = true;
         var5 = var3;
@@ -110,7 +110,7 @@ final class ml {
             } else {
               var4 = 3;
             }
-            tk.field_a = true;
+            PlaceEffluviumOreEditorTool.field_a = true;
           }
         } else {
           if (17 != var5) {
@@ -136,7 +136,7 @@ final class ml {
                                   if (var5 != 15) {
                                     if (0 == var5) {
                                       if (this.field_o.isActivationRequested((byte) 15)) {
-                                        tk.field_a = true;
+                                        PlaceEffluviumOreEditorTool.field_a = true;
                                         if (0 == mc.field_w &&
                                           AlphaWidgetContainer.field_J != 2 &&
                                           AlphaWidgetContainer.field_J != 5) {
@@ -198,7 +198,7 @@ final class ml {
                                         } else {
                                           if (22 == var5) {
                                             if (this.field_o.isActivationRequested((byte) -87)) {
-                                              tk.field_a = true;
+                                              PlaceEffluviumOreEditorTool.field_a = true;
                                               var4 = 10;
                                             }
                                           } else {
@@ -252,7 +252,7 @@ final class ml {
                                                             fc.a(false);
                                                           }
                                                           if (!(!this.field_o.isRightPressed((byte) 127))) {
-                                                            pn.b(60);
+                                                            PlaceIceEditorTool.b(60);
                                                           }
                                                         }
                                                       }
@@ -260,7 +260,7 @@ final class ml {
                                                     decompiledFrameRemainder0 = false;
                                                   }
                                                 } else {
-                                                  decompiledFrameRemainder0 = !(pj.field_a <= 0);
+                                                  decompiledFrameRemainder0 = !(PlaceMythEditorTool.field_a <= 0);
                                                   if (decompiledFrameRemainder0) {
                                                     decompiledFrameRemainder0 = !(!AwtRasterBuffer.field_b);
                                                   }
@@ -269,7 +269,7 @@ final class ml {
                                                   (this.field_o.isActivationRequested((byte) 122))) {
                                                   if (var3 != 20 &&
                                                     24 != var3 &&
-                                                    0 < pj.field_a) {
+                                                    0 < PlaceMythEditorTool.field_a) {
                                                     if (21 == var3) {
                                                       ah.field_f = 1;
                                                     }
@@ -309,13 +309,13 @@ final class ml {
                                                 }
                                               } else {
                                                 if (this.field_o.isActivationRequested((byte) 125)) {
-                                                  tk.field_a = true;
+                                                  PlaceEffluviumOreEditorTool.field_a = true;
                                                   var4 = 9;
                                                 }
                                               }
                                             } else {
                                               if (this.field_o.isActivationRequested((byte) -72)) {
-                                                tk.field_a = true;
+                                                PlaceEffluviumOreEditorTool.field_a = true;
                                                 var4 = 11;
                                               }
                                             }
@@ -326,7 +326,7 @@ final class ml {
                                   } else {
                                     if (this.field_o.isActivationRequested((byte) -46)) {
                                       var4 = 4;
-                                      tk.field_a = true;
+                                      PlaceEffluviumOreEditorTool.field_a = true;
                                       stackIn_142_0 = wk.field_a;
                                       stackIn_143_1 = !(u.b(-4440) >= mk.b(58));
                                       ((kd) (Object) stackIn_142_0).a(stackIn_143_1, true);
@@ -345,7 +345,7 @@ final class ml {
                               }
                             } else {
                               if (this.field_o.isActivationRequested((byte) 108)) {
-                                tk.field_a = true;
+                                PlaceEffluviumOreEditorTool.field_a = true;
                                 var4 = 1;
                               }
                             }
@@ -366,7 +366,7 @@ final class ml {
                               var4 = 2;
                               kd.a(cm.field_o, (byte) -93);
                             }
-                            tk.field_a = true;
+                            PlaceEffluviumOreEditorTool.field_a = true;
                           }
                         }
                       } else {
@@ -422,7 +422,7 @@ final class ml {
             }
           } else {
             if (this.field_o.isActivationRequested((byte) -3)) {
-              rj.a((byte) -38, 6);
+              PlaceRockEditorTool.a((byte) -38, 6);
               GzipDecompressor.field_b.s(param0 ^ 428);
               var4 = -1;
               el.field_c = true;
@@ -928,7 +928,7 @@ final class ml {
         ha.field_a.draw(param3 - (-320 + (ha.field_a.field_x >> 1)), 15);
         var7Lifetime1 = 390;
         var8 = ce.field_d.field_E + ce.field_d.field_I - 2;
-        var9 = mm.field_a.field_E + mm.field_a.field_I;
+        var9 = PrintMineValueAction.field_a.field_E + PrintMineValueAction.field_a.field_I;
         var10 = param1;
         for (var11 = 0; var19.length > var11; var11++) {
           var10 = var10 + ce.field_d.lineCount(var19[var11], var7Lifetime1);
@@ -953,7 +953,7 @@ final class ml {
         }
         regionExit1: {
           var11Lifetime1 = 130;
-          mm.field_a.drawString(pf.field_f[param0], var6, var11Lifetime1, 1, -1);
+          PrintMineValueAction.field_a.drawString(pf.field_f[param0], var6, var11Lifetime1, 1, -1);
           var11Lifetime1 = var11Lifetime1 + var9;
           if (param0 == 1) {
             for (var12 = 0; var19.length > var12; var12++) {
@@ -1054,7 +1054,7 @@ final class ml {
           } else {
             if (param0 != 5) {
               var26 = param0 + 1 + "/" + 7;
-              var25 = mm.field_a;
+              var25 = PrintMineValueAction.field_a;
               var14 = 345 + var6;
               var15 = var25.field_E + var25.field_I + 90;
               var25.drawString(var26, var14, var25.field_N + var15, 1, -1);
@@ -1087,7 +1087,7 @@ final class ml {
             fl.field_j[15].c(-1 + var6, var23[3]);
           }
           var29 = param0 + 1 + "/" + 7;
-          var28 = mm.field_a;
+          var28 = PrintMineValueAction.field_a;
           var14Lifetime1 = 345 + var6;
           var15Lifetime1 = var28.field_E + var28.field_I + 90;
           var28.drawString(var29, var14Lifetime1, var28.field_N + var15Lifetime1, 1, -1);
@@ -1157,7 +1157,7 @@ final class ml {
                 if (this.field_o.field_e == 3) {
                   this.field_o.selectOption(1, 0);
                 } else {
-                  if (0 >= pj.field_a) {
+                  if (0 >= PlaceMythEditorTool.field_a) {
                     this.field_o.selectOption(3, param0 ^ 1);
                   } else {
                     if (this.field_o.field_e >= 4) {
@@ -1201,7 +1201,7 @@ final class ml {
                       this.field_o.selectOption(3, param0 - 1);
                     } else {
                       if ((this.field_o.field_e == 3)) {
-                        if (pj.field_a <= 0) {
+                        if (PlaceMythEditorTool.field_a <= 0) {
                           this.field_o.selectOption(1, param0 ^ 1);
                         } else {
                           this.field_o.selectOption(4, 0);
@@ -1347,7 +1347,7 @@ final class ml {
         if (this.field_n != 1) {
           if (this.field_n == 2) {
             var7--;
-            if (0 < pj.field_a) {
+            if (0 < PlaceMythEditorTool.field_a) {
               var7--;
             }
           }
@@ -1669,7 +1669,7 @@ final class ml {
         stackIn_3_0 = (this.field_n != 2) ? 0 : 1;
         var4 = stackIn_3_0;
         if (var4 != 0 &&
-          0 < pj.field_a &&
+          0 < PlaceMythEditorTool.field_a &&
           83 < param2 &&
           111 > param2) {
           if ((param1 <= 120 ||
@@ -1698,7 +1698,7 @@ final class ml {
           } else {
             if (var4 != 0) {
               var5--;
-              if (pj.field_a > 0) {
+              if (PlaceMythEditorTool.field_a > 0) {
                 var5--;
               }
             }
@@ -1792,7 +1792,7 @@ final class ml {
           on.field_x.draw(640 + (-(on.field_x.field_x >> 1) + (320 + (-param0 - 640)) + var7), 6);
         } else {
           if (param2 == 2) {
-            sk.field_e.draw(var7 + 640 + (-(sk.field_e.field_x >> 1) - param0 - 320), 6);
+            PlaceSnowEditorTool.field_e.draw(var7 + 640 + (-(PlaceSnowEditorTool.field_e.field_x >> 1) - param0 - 320), 6);
           } else {
             if (param2 == 1) {
               CipherPacketBuffer.field_x.draw(var7 - (CipherPacketBuffer.field_x.field_x >> 1) + (320 - param0) + 0, 6);
@@ -1821,7 +1821,7 @@ final class ml {
         ArchiveIndex.a(80, var11, var9 + (var8 - var10) / 2, var10, (byte) 113, ak.field_a);
         ff.field_f.draw(var9 + (var8 - ff.field_f.field_x) / 2, 85);
         if (0 != var5) {
-          stackIn_46_0 = rj.field_a;
+          stackIn_46_0 = PlaceRockEditorTool.field_a;
         } else {
           stackIn_46_0 = gn.field_a;
         }
@@ -1986,11 +1986,11 @@ final class ml {
           } else {
             var4 = wk.field_a.a(true, 1);
             if (1 == var4) {
-              tk.field_a = true;
+              PlaceEffluviumOreEditorTool.field_a = true;
               return 4;
             }
             if (var4 == 2) {
-              tk.field_a = true;
+              PlaceEffluviumOreEditorTool.field_a = true;
               return 4;
             }
           }

@@ -49,7 +49,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param1, param0 + 120, 25, param3, false, 120, 3, bn.field_d, 16777215, param2);
+          var6 = new LabeledWidgetContainer(20, param1, param0 + 120, 25, param3, false, 120, 3, FinishEditingAction.field_d, 16777215, param2);
           if (param4 != -2791) {
             stackIn_2_0 = -15;
             return stackIn_2_0;
@@ -168,7 +168,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new LabeledWidgetContainer(20, param3, param2 + 120, 25, param1, false, 120, 3, bn.field_d, 16777215, param0);
+          var9 = new LabeledWidgetContainer(20, param3, param2 + 120, 25, param1, false, 120, 3, FinishEditingAction.field_d, 16777215, param0);
           var8 = -5 % ((param4 - 51) / 37);
           this.addChild(-1, var9);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param1)).getFieldValidator(35));
@@ -217,7 +217,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param4, 120 + param6, 25, param3, false, 120, 3, bn.field_d, 16777215, param1);
+          var11 = new LabeledWidgetContainer(20, param4, 120 + param6, 25, param3, false, 120, 3, FinishEditingAction.field_d, 16777215, param1);
           if (param5 > -53) {
             var10 = (UiWidget) null;
             discarded$1 = this.addLabeledField(-80, -80, (String) null, (UiWidget) null, 39);
@@ -398,14 +398,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, var3, id.field_i, this.field_P, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, MidiPcmStream.field_cb, "", this.field_M, var3, (byte) -116, 170));
-        var3 = var3 + this.addLabeledField(170, var3, tk.field_c, this.field_J, -2791);
+        var3 = var3 + this.addLabeledField(170, var3, PlaceEffluviumOreEditorTool.field_c, this.field_J, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, MidiPcmStream.field_E, var3, this.field_O, -100, DirectByteStorage.field_d));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, SpriteState.field_w, var3, this.field_I, -100, PcmResampler.field_c));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(oc.field_j, this.field_Q, 170, var3, 105);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_v - 90, 25, this.field_V, true, -120 + this.field_v, 5, sl.field_q, 11579568, mc.field_x);
         this.addChild(-1, var4);
         var3 = var3 + var4.field_q;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(bn.field_d, 0, 0, 0, 0, 16777215, -1, 0, 0, bn.field_d.field_I, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 0, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
         this.field_L = new RichTextWidget(var2, var5);
         this.field_L.field_n = "";
         this.field_L.setHotspotTooltip(-115, 0, wk.field_d);
@@ -494,7 +494,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           for (var3 = 0; var3 < ne.field_K.length; var3++) {
             var4 = IsaacRandom.field_m[var3];
             if (0 <= var4) {
-              if (var4 == pn.field_a.field_e) {
+              if (var4 == PlaceIceEditorTool.field_a.field_e) {
                 var5 = fg.field_b;
               } else {
                 var5 = LabeledWidgetContainer.field_J;
@@ -541,11 +541,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             }
             stackIn_40_0 = var6;
             stackIn_41_1 = !(0 > var4);
-            var7Lifetime1 = hl.a(stackIn_40_0, stackIn_41_1, -15388);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + rj.field_e;
+            var7Lifetime1 = PlaceBouldersEditorTool.a(stackIn_40_0, stackIn_41_1, -15388);
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + PlaceRockEditorTool.field_e;
             if (0 <= var4) {
               var1_int = var1_int + SpriteState.field_z;
-              if (var4 != pn.field_a.field_e) {
+              if (var4 != PlaceIceEditorTool.field_a.field_e) {
                 stackIn_45_0 = IsaacRandom.field_j;
               } else {
                 stackIn_45_0 = RadialSelectorWidget.field_O;

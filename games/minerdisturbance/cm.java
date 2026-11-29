@@ -19,15 +19,15 @@ final class cm extends IntrusiveNode {
         int var6 = 0;
         String var7 = null;
         try {
-          v.field_b[0] = dk.field_a.nextInt();
-          v.field_b[1] = dk.field_a.nextInt();
+          PlaceBonesEditorTool.field_b[0] = dk.field_a.nextInt();
+          PlaceBonesEditorTool.field_b[1] = dk.field_a.nextInt();
           rf.field_c.position = 0;
-          v.field_b[2] = (int)(MusicPatchPcmStream.field_s >> 32);
-          v.field_b[3] = (int)MusicPatchPcmStream.field_s;
-          rf.field_c.writeInt((byte) 81, v.field_b[0]);
-          rf.field_c.writeInt((byte) 125, v.field_b[1]);
-          rf.field_c.writeInt((byte) 119, v.field_b[2]);
-          rf.field_c.writeInt((byte) 114, v.field_b[3]);
+          PlaceBonesEditorTool.field_b[2] = (int)(MusicPatchPcmStream.field_s >> 32);
+          PlaceBonesEditorTool.field_b[3] = (int)MusicPatchPcmStream.field_s;
+          rf.field_c.writeInt((byte) 81, PlaceBonesEditorTool.field_b[0]);
+          rf.field_c.writeInt((byte) 125, PlaceBonesEditorTool.field_b[1]);
+          rf.field_c.writeInt((byte) 119, PlaceBonesEditorTool.field_b[2]);
+          rf.field_c.writeInt((byte) 114, PlaceBonesEditorTool.field_b[3]);
           CachedArchiveSource.a(true, rf.field_c);
           rf.field_c.writeShort((byte) 125, param2);
           param3.a(rf.field_c, (byte) -87);
@@ -39,10 +39,10 @@ final class cm extends IntrusiveNode {
           }
           sn.field_c.position = sn.field_c.position + 2;
           var5_int = sn.field_c.position;
-          sn.field_c.writeInt((byte) 106, mh.field_c);
+          sn.field_c.writeInt((byte) 106, PlaceSilverOreEditorTool.field_c);
           sn.field_c.writeLong(-1, ResourceArchive.field_a);
           var6 = 0;
-          if (v.field_e) {
+          if (PlaceBonesEditorTool.field_e) {
             var6 = var6 | 1;
           }
           if (NameSuggestionsPanel.field_L) {
@@ -109,12 +109,12 @@ final class cm extends IntrusiveNode {
             return;
           }
           var1 = sn.field_c;
-          while (ub.a(14921)) {
+          while (ShowMinerAndLightAction.a(14921)) {
             var1.writeCipheredByte((byte) -51, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            pj.a((byte) 119, var1);
+            PlaceMythEditorTool.a((byte) 119, var1);
             sn.field_c.backpatchByteLength(-1, var1.position - var2);
           }
           return;

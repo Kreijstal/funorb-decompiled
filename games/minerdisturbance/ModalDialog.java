@@ -26,7 +26,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -36,7 +36,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -45,7 +45,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(21533, 0, 0);
           super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
           return;
         }
@@ -54,7 +54,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(21533, 0, 0);
         super.drawWidget(param0, -param1 - this.field_u, -param2 - this.field_t, param3);
-        tk.b(true);
+        PlaceEffluviumOreEditorTool.b(true);
         mn.field_t.drawWithOpacity(this.field_u + param1, this.field_t + param2, this.field_J);
     }
 
@@ -63,7 +63,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (25 == dk.field_e) {
           dk.field_e = 0;
         }
-        gl.field_u[dk.field_e] = RawPcmStream.createForPlaybackRate(re.field_a[17], 100, oc.field_f);
+        gl.field_u[dk.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, oc.field_f);
         TextLineMetrics.a(1963987425, gl.field_u[dk.field_e]);
         IterableNodeHashTable.field_c[dk.field_e] = param0;
         if (param1 == 136989569) {

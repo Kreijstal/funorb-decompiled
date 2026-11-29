@@ -178,7 +178,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(uj param0, byte param1) {
+    final static void registerMineEditorShortcut(MineEditorAction param0, byte param1) {
         int var4 = 0;
         int var2_int = ii.field_b.size((byte) 66);
         int var3 = var2_int / 12;
@@ -191,7 +191,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
         try {
           var4 = var2_int + (1 - var3 * 12);
-          ii.field_b.addLast((byte) -105, new tc(param0, var3, var4));
+          ii.field_b.addLast((byte) -105, new MineEditorShortcut(param0, var3, var4));
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "bh.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -243,7 +243,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 == MenuSelectionInput.field_r) {
-            var3 = pn.field_d;
+            var3 = PlaceIceEditorTool.field_d;
           } else {
             if (ConfirmedEmailAvailabilityValidator.field_k != param1) {
               if (param1 == ge.field_a) {

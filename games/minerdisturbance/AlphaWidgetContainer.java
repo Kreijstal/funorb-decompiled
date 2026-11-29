@@ -46,12 +46,12 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var19 = MinerDisturbance.field_ab;
         try {
           pc.field_g = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = aj.field_b.length;
+          var1_int = CenterCameraOnMinerAction.field_b.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
-            var4_ref_pb = aj.field_b[var3];
+            var4_ref_pb = CenterCameraOnMinerAction.field_b[var3];
             var4_ref_pb.a(true);
             fd.a(3300, var3);
             var5 = var4_ref_pb.field_H + var4_ref_pb.field_v >> 1;
@@ -60,9 +60,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
             var8 = pc.field_g[9] >> 2;
             var9 = pc.field_g[10] >> 2;
             var10_int = pc.field_g[11] >> 2;
-            var11 = var8 * tk.field_d[3] - (-(var9 * tk.field_d[4]) - var10_int * tk.field_d[5]) >> 14;
-            var12 = var10_int * tk.field_d[8] + var9 * tk.field_d[7] + tk.field_d[6] * var8 >> 14;
-            var13 = tk.field_d[9] * var8 - (-(tk.field_d[10] * var9) - var10_int * tk.field_d[11]) >> 14;
+            var11 = var8 * PlaceEffluviumOreEditorTool.field_d[3] - (-(var9 * PlaceEffluviumOreEditorTool.field_d[4]) - var10_int * PlaceEffluviumOreEditorTool.field_d[5]) >> 14;
+            var12 = var10_int * PlaceEffluviumOreEditorTool.field_d[8] + var9 * PlaceEffluviumOreEditorTool.field_d[7] + PlaceEffluviumOreEditorTool.field_d[6] * var8 >> 14;
+            var13 = PlaceEffluviumOreEditorTool.field_d[9] * var8 - (-(PlaceEffluviumOreEditorTool.field_d[10] * var9) - var10_int * PlaceEffluviumOreEditorTool.field_d[11]) >> 14;
             var2[var3] = var13 * var7 + var11 * var5 + var6 * var12 >> 16;
           }
           var3Lifetime1 = pc.field_g[9] >> 8;
@@ -93,20 +93,20 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != -1236579128) {
             field_J = 107;
           }
-          while (aj.field_b.length > var15) {
+          while (CenterCameraOnMinerAction.field_b.length > var15) {
             var16 = 0;
-            for (var17_int = 1; aj.field_b.length > var17_int; var17_int++) {
+            for (var17_int = 1; CenterCameraOnMinerAction.field_b.length > var17_int; var17_int++) {
               if (var21[var16] < var21[var17_int]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = aj.field_b[var16];
+            var17 = CenterCameraOnMinerAction.field_b[var16];
             fd.a(3300, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              tk.field_d[var18] = tk.field_d[var18] + pa.field_b[var15][var18];
+              PlaceEffluviumOreEditorTool.field_d[var18] = PlaceEffluviumOreEditorTool.field_d[var18] + pa.field_b[var15][var18];
             }
-            tm.a(var17, -363953584, pc.field_g, tk.field_d, true, false, false);
+            tm.a(var17, -363953584, pc.field_g, PlaceEffluviumOreEditorTool.field_d, true, false, false);
             sl.a(-1, var8Lifetime1, var12Lifetime1, var7Lifetime1, var17, var13Lifetime1, var9Lifetime1, var14);
             var15++;
           }
@@ -188,7 +188,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_I.field_v, this.field_I.field_q);
         ArchiveProvider.a(var6, 125);
         this.field_I.drawWidget(param0, 0, 0, param3);
-        tk.b(true);
+        PlaceEffluviumOreEditorTool.b(true);
         var6.drawWithOpacity(param1 + this.field_u, param2 + this.field_t, this.field_L);
     }
 

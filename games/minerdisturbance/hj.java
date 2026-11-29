@@ -30,9 +30,9 @@ final class hj {
         var5 = MinerDisturbance.field_ab;
         var6 = "(" + lc.field_s + " " + rd.field_a + " " + ud.field_a + ") " + AlphaWidgetContainer.field_K;
         var1 = var6;
-        if (rj.field_d > 0) {
+        if (PlaceRockEditorTool.field_d > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; rj.field_d > var2; var2++) {
+          for (var2 = 0; PlaceRockEditorTool.field_d > var2; var2++) {
             var7 = var1 + ' ';
             var1 = var7;
             var3 = kj.field_a.payload[var2] & 255;
@@ -82,17 +82,17 @@ final class hj {
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) -54);
           var10.beginBitAccess((byte) 16);
-          bl.field_v = tk.a(-123, var10);
-          aj.field_b = new pb[var3];
+          bl.field_v = PlaceEffluviumOreEditorTool.a(-123, var10);
+          CenterCameraOnMinerAction.field_b = new pb[var3];
           pa.field_b = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            aj.field_b[var4] = lj.a(var8, (byte) -62);
+            CenterCameraOnMinerAction.field_b[var4] = lj.a(var8, (byte) -62);
           }
           var10.endBitAccess(-98);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = aj.field_b[var9];
+            var5 = CenterCameraOnMinerAction.field_b[var9];
             var5.a(1, 6, 6, 6, (byte) -81);
             var5.a(true);
             var6 = new int[]{var5.field_v + var5.field_H >> 1, var5.field_h + var5.field_l >> 1, var5.field_J + var5.field_j >> 1};

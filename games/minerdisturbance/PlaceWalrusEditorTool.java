@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class te implements uj {
+final class PlaceWalrusEditorTool implements MineEditorAction {
     static Sprite[] field_d;
     static Sprite[][] field_e;
     static String field_a;
     static Sprite[] field_c;
     static String field_b;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 68 / ((-33 - param0) / 62);
         return "Add Walrus";
     }
@@ -24,12 +24,12 @@ final class te implements uj {
         field_b = null;
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           return;
         }
         om.field_g = 19;
-        tb.field_a = 4;
+        PlaceGoldOreEditorTool.field_a = 4;
     }
 
     static long bitwiseXor(long param0, long param1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh implements uj {
+final class PlaceSilverOreEditorTool implements MineEditorAction {
     static double field_a;
     static RawPcmStream[] field_b;
     static boolean field_f;
@@ -23,7 +23,7 @@ final class mh implements uj {
           var2_int = 0;
           if (param1 != -1) {
             var4 = (int[]) null;
-            mh.a((int[]) null, -37);
+            PlaceSilverOreEditorTool.a((int[]) null, -37);
           }
           while (true) {
             if (var2_int >= 8) {
@@ -50,8 +50,8 @@ final class mh implements uj {
         }
     }
 
-    public final void a(boolean param0) {
-        tb.field_a = 1;
+    public final void activateEditorAction(boolean param0) {
+        PlaceGoldOreEditorTool.field_a = 1;
         MusicPatchPcmStream.field_x = 1;
         if (param0) {
           field_c = -35;
@@ -98,7 +98,7 @@ final class mh implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -104 / ((param0 + 33) / 62);
         return "Make Ore Silver";
     }

@@ -29,13 +29,13 @@ final class si {
         if (param0 >= -28) {
           field_d = 17;
           ValidatedTextField.field_U.pollArchiveSources(0);
-          if (!aj.field_c.pollNetwork((byte) -53)) {
+          if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
             return fn.b(true);
           }
           return 0;
         }
         ValidatedTextField.field_U.pollArchiveSources(0);
-        if (!aj.field_c.pollNetwork((byte) -53)) {
+        if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
           return fn.b(true);
         }
         return 0;
@@ -65,7 +65,7 @@ final class si {
           for (var2_int = 0; fb.field_c > var2_int; var2_int++) {
             BoundedRandomAccessFile.field_a[param0 + var2_int] = var2_int;
           }
-          SingleChildWidgetContainer.a(param0, v.field_c, param0 + fb.field_c, -2, false, SecondaryNodeDequeIterator.field_d, param0 + param0);
+          SingleChildWidgetContainer.a(param0, PlaceBonesEditorTool.field_c, param0 + fb.field_c, -2, false, SecondaryNodeDequeIterator.field_d, param0 + param0);
           if (fb.field_c <= param0) {
             return;
           }

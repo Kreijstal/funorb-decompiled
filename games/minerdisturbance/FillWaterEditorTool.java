@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FillWaterEditorTool implements uj {
+final class FillWaterEditorTool implements MineEditorAction {
     static ae field_d;
     static String field_c;
     static String field_b;
     static int field_a;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 19 / ((param0 + 33) / 62);
         return "Fill Cell Water";
     }
@@ -21,11 +21,11 @@ final class FillWaterEditorTool implements uj {
         }
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         ha.field_e = 2;
-        tb.field_a = 3;
+        PlaceGoldOreEditorTool.field_a = 3;
         if (param0) {
-          this.a(false);
+          this.activateEditorAction(false);
         }
     }
 

@@ -83,7 +83,7 @@ final class NanoFrameTimer extends FrameTimer {
         if (param0 != -2302) {
           field_g = 123;
         }
-        stackIn_7_0 = (rj.field_f == 12) || (rj.field_f == 13);
+        stackIn_7_0 = (PlaceRockEditorTool.field_f == 12) || (PlaceRockEditorTool.field_f == 13);
         return stackIn_7_0;
     }
 

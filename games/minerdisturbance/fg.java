@@ -162,14 +162,14 @@ final class fg {
           ah.field_b = ah.field_b + (var2_int >> 3);
           ArchiveProvider.field_b = ArchiveProvider.field_b + (param1.readUnsignedShort(param0 ^ 41) << 2);
           var2_intLifetime1 = param1.readUnsignedByte((byte) -54);
-          tk.field_h = var2_intLifetime1 << 15 & 2064384;
+          PlaceEffluviumOreEditorTool.field_h = var2_intLifetime1 << 15 & 2064384;
           ArchiveProvider.field_b = ArchiveProvider.field_b + (var2_intLifetime1 >> 6);
-          tk.field_h = tk.field_h + (param1.readUnsignedByte((byte) -54) << 7);
+          PlaceEffluviumOreEditorTool.field_h = PlaceEffluviumOreEditorTool.field_h + (param1.readUnsignedByte((byte) -54) << 7);
           if (param0 != -86) {
             field_e = (String) null;
           }
           var2_intLifetime2 = param1.readUnsignedByte((byte) -54);
-          tk.field_h = tk.field_h + (var2_intLifetime2 >> 1);
+          PlaceEffluviumOreEditorTool.field_h = PlaceEffluviumOreEditorTool.field_h + (var2_intLifetime2 >> 1);
           fl.field_c = var2_intLifetime2 << 16 & 65536;
           fl.field_c = fl.field_c + param1.readUnsignedShort(param0 + 40);
         } catch (RuntimeException runtimeException) {

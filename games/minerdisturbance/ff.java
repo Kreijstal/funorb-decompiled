@@ -35,7 +35,7 @@ final class ff {
           stackIn_18_1 = tl.field_q;
           stackIn_18_2 = -22674;
           if (11 < mc.field_w &&
-            !tk.field_a) {
+            !PlaceEffluviumOreEditorTool.field_a) {
             stackIn_19_3 = 0;
           } else {
             stackIn_19_3 = EditableTextField.field_L;

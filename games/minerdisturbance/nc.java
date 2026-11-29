@@ -125,7 +125,7 @@ final class nc implements WidgetRenderer {
     public nc() {
         this.field_a = 1;
         this.field_d = 1;
-        this.field_c = bn.field_d;
+        this.field_c = FinishEditingAction.field_d;
     }
 
     nc(BitmapFont param0, int param1, int param2) {

@@ -51,9 +51,9 @@ final class im {
             if (var4_ref_jn != null &&
               var2_long > var4_ref_jn.field_o) {
               var4_ref_jn.unlink(34);
-              rj.field_d = var4_ref_jn.field_s.length;
+              PlaceRockEditorTool.field_d = var4_ref_jn.field_s.length;
               kj.field_a.position = 0;
-              for (var5_int = 0; rj.field_d > var5_int; var5_int++) {
+              for (var5_int = 0; PlaceRockEditorTool.field_d > var5_int; var5_int++) {
                 kj.field_a.payload[var5_int] = var4_ref_jn.field_s[var5_int];
               }
               lc.field_s = rd.field_a;
@@ -71,7 +71,7 @@ final class im {
               }
               qh.field_a = kj.field_a.readCipheredByte((byte) 0);
               kj.field_a.position = 0;
-              rj.field_d = param0[qh.field_a];
+              PlaceRockEditorTool.field_d = param0[qh.field_a];
             }
             if (!kj.b(-9319)) {
               return false;
@@ -91,8 +91,8 @@ final class im {
                 var4 = 0;
               }
             }
-            var5 = new jn((long)var4 + var2_long, qh.field_a, new byte[rj.field_d]);
-            for (var6 = 0; rj.field_d > var6; var6++) {
+            var5 = new jn((long)var4 + var2_long, qh.field_a, new byte[PlaceRockEditorTool.field_d]);
+            for (var6 = 0; PlaceRockEditorTool.field_d > var6; var6++) {
               var5.field_s[var6] = kj.field_a.payload[var6];
             }
             mc.field_m.addLast((byte) 50, var5);
@@ -132,7 +132,7 @@ final class im {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = re.a(param2, 0);
+          var3 = PlaceIronOreEditorTool.a(param2, 0);
           if (~param0.indexOf(param2) == param1 &&
             param0.indexOf(var3) == -1) {
             stackIn_12_0 = (param0.startsWith(param2)) || (param0.startsWith(var3)) || (param0.endsWith(param2)) || (param0.endsWith(var3));
@@ -163,7 +163,7 @@ final class im {
         if (param0 <= 103) {
           return (sj[]) null;
         }
-        return new sj[]{ak.field_b, hj.field_e, li.field_d};
+        return new sj[]{ak.field_b, hj.field_e, ToggleEndGameScreenAction.field_d};
     }
 
     final static void a(int param0, byte[] param1) {

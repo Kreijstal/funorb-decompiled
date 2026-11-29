@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class i implements uj {
+final class PlaceDiamondOreEditorTool implements MineEditorAction {
     static String[][] field_b;
     static String field_d;
     static int[] field_c;
     static int field_a;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -47 / ((-33 - param0) / 62);
         return "Make Ore Diamonds";
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         MusicPatchPcmStream.field_x = 4;
-        tb.field_a = 1;
+        PlaceGoldOreEditorTool.field_a = 1;
         if (!param0) {
           return;
         }
         int[] var3 = (int[]) null;
-        i.a(-114, (int[]) null, (int[]) null);
+        PlaceDiamondOreEditorTool.a(-114, (int[]) null, (int[]) null);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -29,7 +29,7 @@ final class i implements uj {
           field_d = null;
           return;
         }
-        i.clearStaticReferences((byte) -113);
+        PlaceDiamondOreEditorTool.clearStaticReferences((byte) -113);
         field_b = (String[][]) null;
         field_c = null;
         field_d = null;

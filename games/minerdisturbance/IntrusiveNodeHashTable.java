@@ -148,24 +148,24 @@ final class IntrusiveNodeHashTable {
           kb.field_a = sc.field_c;
           sc.field_c = var2;
           if (param0 == 51) {
-            aj.field_c.field_j = 2;
+            CenterCameraOnMinerAction.field_c.field_j = 2;
           } else {
             if (param0 == 50) {
-              aj.field_c.field_j = 5;
+              CenterCameraOnMinerAction.field_c.field_j = 5;
             } else {
-              aj.field_c.field_j = 1;
+              CenterCameraOnMinerAction.field_c.field_j = 1;
             }
           }
-          aj.field_c.field_o = aj.field_c.field_o + 1;
-          if (2 <= aj.field_c.field_o &&
+          CenterCameraOnMinerAction.field_c.field_o = CenterCameraOnMinerAction.field_c.field_o + 1;
+          if (2 <= CenterCameraOnMinerAction.field_c.field_o &&
             51 == param0) {
             return 2;
           }
-          if (aj.field_c.field_o >= 2 &&
+          if (CenterCameraOnMinerAction.field_c.field_o >= 2 &&
             50 == param0) {
             return 5;
           }
-          if (aj.field_c.field_o >= 4) {
+          if (CenterCameraOnMinerAction.field_c.field_o >= 4) {
             return 1;
           }
           return -1;
@@ -175,37 +175,37 @@ final class IntrusiveNodeHashTable {
         kb.field_a = sc.field_c;
         sc.field_c = var2Lifetime1;
         if (param0 == 51) {
-          aj.field_c.field_j = 2;
-          aj.field_c.field_o = aj.field_c.field_o + 1;
-          if (2 <= aj.field_c.field_o &&
+          CenterCameraOnMinerAction.field_c.field_j = 2;
+          CenterCameraOnMinerAction.field_c.field_o = CenterCameraOnMinerAction.field_c.field_o + 1;
+          if (2 <= CenterCameraOnMinerAction.field_c.field_o &&
             51 == param0) {
             return 2;
           }
-          if (aj.field_c.field_o >= 2 &&
+          if (CenterCameraOnMinerAction.field_c.field_o >= 2 &&
             50 == param0) {
             return 5;
           }
-          if (aj.field_c.field_o < 4) {
+          if (CenterCameraOnMinerAction.field_c.field_o < 4) {
             return -1;
           }
           return 1;
         }
         if (param0 != 50) {
-          aj.field_c.field_j = 1;
-          aj.field_c.field_o = aj.field_c.field_o + 1;
-          if (2 <= aj.field_c.field_o &&
+          CenterCameraOnMinerAction.field_c.field_j = 1;
+          CenterCameraOnMinerAction.field_c.field_o = CenterCameraOnMinerAction.field_c.field_o + 1;
+          if (2 <= CenterCameraOnMinerAction.field_c.field_o &&
             51 == param0) {
             return 2;
           }
         } else {
-          aj.field_c.field_j = 5;
-          aj.field_c.field_o = aj.field_c.field_o + 1;
-          if (2 > aj.field_c.field_o) {
-            if (aj.field_c.field_o >= 2 &&
+          CenterCameraOnMinerAction.field_c.field_j = 5;
+          CenterCameraOnMinerAction.field_c.field_o = CenterCameraOnMinerAction.field_c.field_o + 1;
+          if (2 > CenterCameraOnMinerAction.field_c.field_o) {
+            if (CenterCameraOnMinerAction.field_c.field_o >= 2 &&
               50 == param0) {
               return 5;
             }
-            if (aj.field_c.field_o < 4) {
+            if (CenterCameraOnMinerAction.field_c.field_o < 4) {
               return -1;
             }
             return 1;
@@ -214,11 +214,11 @@ final class IntrusiveNodeHashTable {
             return 2;
           }
         }
-        if (aj.field_c.field_o >= 2 &&
+        if (CenterCameraOnMinerAction.field_c.field_o >= 2 &&
           50 == param0) {
           return 5;
         }
-        if (aj.field_c.field_o >= 4) {
+        if (CenterCameraOnMinerAction.field_c.field_o >= 4) {
           return 1;
         }
         return -1;

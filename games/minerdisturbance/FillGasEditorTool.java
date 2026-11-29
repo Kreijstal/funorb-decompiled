@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FillGasEditorTool implements uj {
+final class FillGasEditorTool implements MineEditorAction {
     static IndexedSprite[] field_c;
     static Sprite field_a;
     static int[] field_b;
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 99 % ((param0 + 33) / 62);
         return "Fill Cell Gas";
     }
 
-    public final void a(boolean param0) {
-        tb.field_a = 3;
+    public final void activateEditorAction(boolean param0) {
+        PlaceGoldOreEditorTool.field_a = 3;
         ha.field_e = 1;
         if (param0) {
           FillGasEditorTool.clearStaticReferences(-48);

@@ -57,7 +57,7 @@ final class tm extends IntrusiveNode {
     final void a(boolean param0) {
         try {
           this.field_p = ClientException.field_d;
-          this.field_E = li.field_c;
+          this.field_E = ToggleEndGameScreenAction.field_c;
           if (param0) {
             this.field_A = -66;
           }
@@ -317,7 +317,7 @@ final class tm extends IntrusiveNode {
           if (param0 != 3) {
             return true;
           }
-          var2_int = -li.field_c + this.field_E;
+          var2_int = -ToggleEndGameScreenAction.field_c + this.field_E;
           var3 = -ClientException.field_d + this.field_p;
           var4 = var2_int + this.field_z;
           var5 = this.field_C + var3;
@@ -435,12 +435,12 @@ final class tm extends IntrusiveNode {
           }
           if (this.field_D > 0 &&
             this.field_J > 0) {
-            ef.field_b[3].drawGrayModulated(-li.field_c + (this.field_D - ef.field_b[3].field_x), (ef.field_b[3].field_A >> 2) + (this.field_J - ClientException.field_d), ~this.field_G | this.field_G << 12);
+            ef.field_b[3].drawGrayModulated(-ToggleEndGameScreenAction.field_c + (this.field_D - ef.field_b[3].field_x), (ef.field_b[3].field_A >> 2) + (this.field_J - ClientException.field_d), ~this.field_G | this.field_G << 12);
           }
           boolean decompiledFrameRemainder0 = true;
-          var3 = -li.field_c + this.field_E;
+          var3 = -ToggleEndGameScreenAction.field_c + this.field_E;
           var4 = -ClientException.field_d + this.field_p;
-          var5 = NanoFrameTimer.field_k * 32 - li.field_c + sk.field_d / 10;
+          var5 = NanoFrameTimer.field_k * 32 - ToggleEndGameScreenAction.field_c + PlaceSnowEditorTool.field_d / 10;
           var6 = -ClientException.field_d + 32 * hf.field_t + IsaacRandom.field_i / 10;
           var7 = 360;
           if (var5 > (-96 + (this.field_z + var3) - 32) &&
@@ -529,8 +529,8 @@ final class tm extends IntrusiveNode {
           var11Lifetime2 = var4 + (40 + this.field_C);
           var12Lifetime2 = 0;
           if (this.field_B) {
-            var12Lifetime2 = mm.field_a.field_I + mm.field_a.field_E;
-            mm.field_a.drawString(MouseWheelInput.field_f, var10Lifetime2, var11Lifetime2, 1, 8063303);
+            var12Lifetime2 = PrintMineValueAction.field_a.field_I + PrintMineValueAction.field_a.field_E;
+            PrintMineValueAction.field_a.drawString(MouseWheelInput.field_f, var10Lifetime2, var11Lifetime2, 1, 8063303);
           }
           var13Lifetime1 = 0;
           if (param0 != 94) {
@@ -602,12 +602,12 @@ final class tm extends IntrusiveNode {
           if (this.field_B) {
             ce.field_d.drawString(ByteStorage.field_b, var10Lifetime2, (1 + var9Lifetime2) * var2_int + var11Lifetime2 + var12Lifetime2, 1, -1);
             if (var28 != 0) {
-              ce.field_d.drawString(aj.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
+              ce.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
               ce.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
               ce.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
             }
           } else {
-            ce.field_d.drawString(aj.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
+            ce.field_d.drawString(CenterCameraOnMinerAction.field_a, var10Lifetime2, var12Lifetime2 + (var11Lifetime2 + var2_int * (var9Lifetime2 + 1)), 1, -1);
             ce.field_d.drawRightAligned(qe.field_d, -15 + (var10Lifetime2 + var7 + var13Lifetime1), var11Lifetime2 - (-(var2_int * (var9Lifetime2 + 1)) - var12Lifetime2), 1, -1);
             ce.field_d.drawRightAligned(Integer.toString(this.field_q / 100), var13Lifetime1 + (var7 + var10Lifetime2), var11Lifetime2 - (-(var2_int * (1 + var9Lifetime2)) - var12Lifetime2), 1, -1);
           }
@@ -726,7 +726,7 @@ final class tm extends IntrusiveNode {
             this.field_A = this.field_A * var5_int;
             this.field_A = this.field_A + 10;
             if (this.field_B) {
-              this.field_A = this.field_A + (mm.field_a.field_E + mm.field_a.field_I);
+              this.field_A = this.field_A + (PrintMineValueAction.field_a.field_E + PrintMineValueAction.field_a.field_I);
             }
             var7 = 380;
             stackIn_37_0 = 0;
@@ -737,11 +737,11 @@ final class tm extends IntrusiveNode {
           }
           if (stackIn_37_0 < stackIn_37_1 ||
             var10 != 0) {
-            param1 = param1 - li.field_c;
+            param1 = param1 - ToggleEndGameScreenAction.field_c;
           }
           var8 = 20 + this.field_A;
           var9 = -var8 + (-64 + 32 * hf.field_t) - ClientException.field_d;
-          this.field_o = 32 * NanoFrameTimer.field_k - li.field_c - 180;
+          this.field_o = 32 * NanoFrameTimer.field_k - ToggleEndGameScreenAction.field_c - 180;
           if (!(ClientException.field_d + var9 >= 32) ||
             this.field_B) {
             var9 = 64 + (32 * hf.field_t - ClientException.field_d);
@@ -754,14 +754,14 @@ final class tm extends IntrusiveNode {
             decompiledSharedTail0 = (var10 != 0);
           }
           if ((decompiledSharedTail0) &&
-            (this.field_o > (1024 - li.field_c - 405))) {
-            this.field_o = -li.field_c + 555;
+            (this.field_o > (1024 - ToggleEndGameScreenAction.field_c - 405))) {
+            this.field_o = -ToggleEndGameScreenAction.field_c + 555;
           }
           this.field_H = this.field_C;
           this.field_y = this.field_z;
           this.field_r = var9;
           this.field_w = 180 + (this.field_r + this.field_z);
-          this.field_E = li.field_c;
+          this.field_E = ToggleEndGameScreenAction.field_c;
           this.field_p = ClientException.field_d;
           this.field_n = this.field_C + this.field_o + this.field_A / 2;
           return;

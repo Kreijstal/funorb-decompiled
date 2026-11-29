@@ -184,7 +184,7 @@ final class on extends DefaultTextWidgetRenderer {
             }
           }
           this.field_y.a(param1, param2, this, param3, 100);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -27,9 +27,9 @@ final class ne extends InteractiveWidget {
     final static int a(boolean param0) {
         if (param0) {
           field_R = (String[]) null;
-          return -1422590333 ^ pj.field_b;
+          return -1422590333 ^ PlaceMythEditorTool.field_b;
         }
-        return -1422590333 ^ pj.field_b;
+        return -1422590333 ^ PlaceMythEditorTool.field_b;
     }
 
     final static void reloadAppletPage(java.applet.Applet param0, int param1) {

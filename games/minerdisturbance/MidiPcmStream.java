@@ -1006,15 +1006,15 @@ final class MidiPcmStream extends PcmStream {
             var3 = CipherPacketBuffer.replaceAllLiteral("%40", -1, var3, "@");
             var3 = CipherPacketBuffer.replaceAllLiteral("%26", -1, var3, "&");
             var7 = CipherPacketBuffer.replaceAllLiteral("%23", param1 ^ -2, var3, "#");
-            if (null == aj.field_d) {
+            if (null == CenterCameraOnMinerAction.field_d) {
               return;
             }
             stackIn_12_0 = IndexedSpriteState.field_g;
             stackIn_12_1 = -83;
             stackIn_12_2 = null;
             stackIn_12_3 = null;
-            stackIn_12_4 = aj.field_d.getCodeBase();
-            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(tb.field_h).append("&u=");
+            stackIn_12_4 = CenterCameraOnMinerAction.field_d.getCodeBase();
+            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(PlaceGoldOreEditorTool.field_h).append("&u=");
             if (kf.field_a == null) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;

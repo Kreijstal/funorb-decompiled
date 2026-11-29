@@ -55,7 +55,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         int var5 = param1 + this.field_u;
         int var6 = param2 + this.field_t;
-        bn.field_d.drawParagraph(kf.field_b, var5 + 20, var6 + 20, -40 + this.field_v, -50 + this.field_q, 16777215, -1, 1, 0, bn.field_d.field_I);
+        FinishEditingAction.field_d.drawParagraph(kf.field_b, var5 + 20, var6 + 20, -40 + this.field_v, -50 + this.field_q, 16777215, -1, 1, 0, FinishEditingAction.field_d.field_I);
         super.drawWidget(param0, param1, param2, param3);
     }
 
@@ -218,9 +218,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else if (ti.field_M != 2) {
             if (ti.field_M == 3) {
               if (qa.field_a.privilegedTasksEnabled) {
-                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, ub.field_b);
+                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, ShowMinerAndLightAction.field_b);
               } else {
-                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, pn.field_d);
+                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, fd.field_J, ValidationStatusWidget.field_S, PlaceIceEditorTool.field_d);
               }
               var4 = 2 + var3_int;
               IsaacRandom.field_m = new int[var4];
@@ -268,7 +268,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 ne.field_K[var5] = fd.field_J[var5];
               }
               ne.field_K[-3 + var4] = "";
-              ne.field_K[-2 + var4] = li.field_b;
+              ne.field_K[-2 + var4] = ToggleEndGameScreenAction.field_b;
               IsaacRandom.field_m[-2 + var4] = 0;
               ResizableModalDialog.field_P[0] = 3;
               ne.field_K[-1 + var4] = AccountServiceResult.field_f;
@@ -328,7 +328,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             IsaacRandom.field_m[1] = 0;
             ne.field_K[0] = NanoFrameTimer.field_f;
-            ne.field_K[1] = tb.field_b;
+            ne.field_K[1] = PlaceGoldOreEditorTool.field_b;
             ResizableModalDialog.field_P = new int[2];
             IsaacRandom.field_m[3] = 1;
             ResizableModalDialog.field_P[1] = 2;
@@ -336,7 +336,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             ne.field_K[4] = bb.field_b;
             ResizableModalDialog.field_P[0] = 5;
             ne.field_K[2] = ab.field_a;
-            ne.field_K[3] = tk.field_f;
+            ne.field_K[3] = PlaceEffluviumOreEditorTool.field_f;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_33_0 = ne.field_K;
               stackIn_33_1 = 6 + var8Lifetime2;
@@ -363,12 +363,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             tl.field_o = sf.correctedCurrentTimeMillis((byte) -24);
           }
-          pn.field_a.field_i = ResizableModalDialog.field_P.length;
+          PlaceIceEditorTool.field_a.field_i = ResizableModalDialog.field_P.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; ne.field_K.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_89_0 = ne.field_K[var4Lifetime1];
             stackIn_90_1 = !(IsaacRandom.field_m[var4Lifetime1] < 0);
-            var5Lifetime1 = hl.a(stackIn_89_0, stackIn_90_1, -15388);
+            var5Lifetime1 = PlaceBouldersEditorTool.a(stackIn_89_0, stackIn_90_1, -15388);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -378,7 +378,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             var4_ref_String__ = var11;
             for (var5Lifetime2 = 0; var5Lifetime2 < var11.length; var5Lifetime2++) {
               var12 = var11[var5Lifetime2];
-              var7Lifetime1 = hl.a(var12, false, -15388);
+              var7Lifetime1 = PlaceBouldersEditorTool.a(var12, false, -15388);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -386,15 +386,15 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             var4_ref_String__Lifetime1 = om.field_f;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var13 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = hl.a(var13, false, -15388);
+              var7Lifetime1Lifetime1 = PlaceBouldersEditorTool.a(var13, false, -15388);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
-          si.field_d = -(var3_intLifetime1 >> 1) + (rj.field_e + var3_intLifetime1);
-          hn.field_b = pn.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
-          MusicPatchNode.field_o = -(var3_intLifetime1 >> 1) + rj.field_e;
+          si.field_d = -(var3_intLifetime1 >> 1) + (PlaceRockEditorTool.field_e + var3_intLifetime1);
+          hn.field_b = PlaceIceEditorTool.field_a.field_i * (sn.field_d + SpriteState.field_z << 1);
+          MusicPatchNode.field_o = -(var3_intLifetime1 >> 1) + PlaceRockEditorTool.field_e;
           for (var4Lifetime2 = 0; var4Lifetime2 < ne.field_K.length; var4Lifetime2++) {
             stackIn_115_0 = hn.field_b;
             if (0 <= IsaacRandom.field_m[var4Lifetime2]) {
@@ -414,8 +414,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             if (0 > var7Lifetime2) {
               var6Lifetime1 = var6Lifetime1 + CrossfadingMidiPcmStream.field_z;
             } else {
-              var8Lifetime1 = hl.a(ne.field_K[var5Lifetime3], true, -15388);
-              var9 = -(var8Lifetime1 >> 1) + rj.field_e;
+              var8Lifetime1 = PlaceBouldersEditorTool.a(ne.field_K[var5Lifetime3], true, -15388);
+              var9 = -(var8Lifetime1 >> 1) + PlaceRockEditorTool.field_e;
               var6Lifetime1 = var6Lifetime1 + SpriteState.field_z;
               AccountServiceResult.field_a[var5Lifetime3] = new int[4];
               AccountServiceResult.field_a[var5Lifetime3][0] = -FillWaterEditorTool.field_a + var9;
@@ -427,9 +427,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             var5Lifetime3++;
           }
           if (ti.field_M == 2) {
-            pn.field_a.initializeSelection(0, -1, -1, param1);
+            PlaceIceEditorTool.field_a.initializeSelection(0, -1, -1, param1);
           } else {
-            pn.field_a.initializeSelection(0, 0, sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), param1);
+            PlaceIceEditorTool.field_a.initializeSelection(0, 0, sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -441,7 +441,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     final static void a(int param0, byte param1, sl param2) {
         try {
-          tc.field_v.addLast((byte) -87, param2);
+          MineEditorShortcut.field_v.addLast((byte) -87, param2);
           if (param1 >= -18) {
             field_J = -12;
           }
@@ -459,17 +459,17 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         RuntimeException var2_ref = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (sl) (tc.field_v.beginForward(112));
+          var4 = (sl) (MineEditorShortcut.field_v.beginForward(112));
           while (var4 != null) {
             fg.a((byte) 5, var4, param0);
-            var4 = (sl) (tc.field_v.nextForward((byte) 56));
+            var4 = (sl) (MineEditorShortcut.field_v.nextForward((byte) 56));
           }
           if (param1 >= -81) {
             GuestPlayConfirmationForm.clearStaticReferences(false);
           }
           var2 = on.field_v.beginForward(99);
           while (var2 != null) {
-            tc.a(1, param0);
+            MineEditorShortcut.a(1, param0);
             var2 = on.field_v.nextForward((byte) 56);
           }
           return;
@@ -503,7 +503,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         GameAppletShell.field_g[18] = NetworkArchiveRequest.field_H;
         GameAppletShell.field_g[20] = SoundCache.field_b;
         GameAppletShell.field_g[16] = dn.field_n;
-        GameAppletShell.field_g[13] = te.field_a;
+        GameAppletShell.field_g[13] = PlaceWalrusEditorTool.field_a;
         GameAppletShell.field_g[17] = de.field_c;
         GameAppletShell.field_g[10] = SocketConnector.field_b;
         GameAppletShell.field_g[8] = ck.field_c[1];
@@ -549,7 +549,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[24] = jn.field_t;
         PasswordValidator.field_i[34] = nj.field_b;
         PasswordValidator.field_i[28] = pf.field_g;
-        PasswordValidator.field_i[33] = i.field_b;
+        PasswordValidator.field_i[33] = PlaceDiamondOreEditorTool.field_b;
         PasswordValidator.field_i[32] = NetworkGameClient.field_n;
         PasswordValidator.field_i[30] = FillOilEditorTool.field_b;
         PasswordValidator.field_i[31] = PacketBuffer.field_s;

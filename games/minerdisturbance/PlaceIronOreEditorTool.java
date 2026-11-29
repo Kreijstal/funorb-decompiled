@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re implements uj {
+final class PlaceIronOreEditorTool implements MineEditorAction {
     static int[] field_c;
     static PcmSample[] field_a;
     static int field_b;
@@ -67,12 +67,12 @@ final class re implements uj {
         }
     }
 
-    public final void a(boolean param0) {
-        tb.field_a = 1;
+    public final void activateEditorAction(boolean param0) {
+        PlaceGoldOreEditorTool.field_a = 1;
         MusicPatchPcmStream.field_x = 0;
         if (param0) {
           String var3 = (String) null;
-          re.a(-10, false, true, (String) null, false, (String) null);
+          PlaceIronOreEditorTool.a(-10, false, true, (String) null, false, (String) null);
         }
     }
 
@@ -150,13 +150,13 @@ final class re implements uj {
             if (GuestPlayConfirmationForm.field_Q == cm.field_p) {
               if (param4) {
                 var10 = (String) null;
-                tb.field_d = qg.a(ne.field_Q, param5, 0, (String) null, false);
+                PlaceGoldOreEditorTool.field_d = qg.a(ne.field_Q, param5, 0, (String) null, false);
               } else {
-                tb.field_d = sl.a((byte) 86, param3, param5, false);
+                PlaceGoldOreEditorTool.field_d = sl.a((byte) 86, param3, param5, false);
               }
               sn.field_c.position = 0;
               sn.field_c.writeByte(14, 25564);
-              sn.field_c.writeByte(tb.field_d.b(0).field_a, 25564);
+              sn.field_c.writeByte(PlaceGoldOreEditorTool.field_d.b(0).field_a, 25564);
               ArchiveSourceManager.a((byte) -104, -1);
               GuestPlayConfirmationForm.field_Q = ra.field_c;
             }
@@ -169,14 +169,14 @@ final class re implements uj {
               } else {
                 AlphaWidgetContainer.field_K = var6_int;
                 GuestPlayConfirmationForm.field_Q = FullscreenStatusDialog.field_bb;
-                rj.field_d = -1;
+                PlaceRockEditorTool.field_d = -1;
               }
             }
             if (GuestPlayConfirmationForm.field_Q == FillWaterEditorTool.field_d &&
               IntrusiveDeque.a(0, 8)) {
               MusicPatchPcmStream.field_s = kj.field_a.readLong(81);
               kj.field_a.position = 0;
-              cm.a((byte) 6, param4, param0, tb.field_d, param2);
+              cm.a((byte) 6, param4, param0, PlaceGoldOreEditorTool.field_d, param2);
               GuestPlayConfirmationForm.field_Q = MenuSelectionInput.field_m;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -190,7 +190,7 @@ final class re implements uj {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   GuestPlayConfirmationForm.field_Q = FullscreenStatusDialog.field_bb;
-                  rj.field_d = -1;
+                  PlaceRockEditorTool.field_d = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -201,7 +201,7 @@ final class re implements uj {
                 }
               }
               if (decompiledFrameRemainder0) {
-                rj.field_d = -1;
+                PlaceRockEditorTool.field_d = -1;
                 GuestPlayConfirmationForm.field_Q = wi.field_s;
               }
             }
@@ -210,7 +210,7 @@ final class re implements uj {
               ne.field_Q = kj.field_a.readLong(71);
               AgeValidator.field_j = kj.field_a.readUnsignedByte((byte) -54);
               kj.field_a.readUnsignedByte((byte) -54);
-              pj.field_a = kj.field_a.readUnsignedShort(-96);
+              PlaceMythEditorTool.field_a = kj.field_a.readUnsignedShort(-96);
               var11 = kj.field_a.readNullableString(103);
               var7 = kj.field_a.readUnsignedByte((byte) -54);
               if ((1 & var7) != 0) {
@@ -239,10 +239,10 @@ final class re implements uj {
               in.field_b = LoginPanel.a(-95, var12);
               a.field_d = kj.field_a.readUnsignedByte((byte) -54);
               GuestPlayConfirmationForm.field_Q = pb.field_c;
-              if (tb.field_d.b(0) == hk.field_i) {
+              if (PlaceGoldOreEditorTool.field_d.b(0) == hk.field_i) {
                 ak.field_b.rememberLoginMethod(RichTextLayout.c(-122), 447616545);
               } else {
-                if (tb.field_d.b(0) == kl.field_a) {
+                if (PlaceGoldOreEditorTool.field_d.b(0) == kl.field_a) {
                   hj.field_e.rememberLoginMethod(RichTextLayout.c(-116), 447616545);
                 }
               }
@@ -250,7 +250,7 @@ final class re implements uj {
               if (var11 != null) {
                 nc.writeAppletSettingsCookie(RichTextLayout.c(-93), var11, (byte) 78);
               }
-              if (0 >= pj.field_a &&
+              if (0 >= PlaceMythEditorTool.field_a &&
                 !fa.field_b) {
                 try {
                   JavaScriptBridge.callWithoutArguments((byte) 18, "unzap", RichTextLayout.c(-96));
@@ -266,14 +266,14 @@ final class re implements uj {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (pj.field_a > 0) {
-                v.field_e = true;
+              if (PlaceMythEditorTool.field_a > 0) {
+                PlaceBonesEditorTool.field_e = true;
               }
-              sn.field_c.setCipherSeed(v.field_b, -97);
+              sn.field_c.setCipherSeed(PlaceBonesEditorTool.field_b, -97);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                v.field_b[var8Lifetime1] = v.field_b[var8Lifetime1] + 50;
+                PlaceBonesEditorTool.field_b[var8Lifetime1] = PlaceBonesEditorTool.field_b[var8Lifetime1] + 50;
               }
-              kj.field_a.setCipherSeed(v.field_b, 107);
+              kj.field_a.setCipherSeed(PlaceBonesEditorTool.field_b, 107);
               stackIn_72_0 = AlphaWidgetContainer.field_K;
               return stackIn_72_0;
             }
@@ -349,7 +349,7 @@ final class re implements uj {
         field_c = null;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -121 % ((-33 - param0) / 62);
         return "Make Ore Iron";
     }

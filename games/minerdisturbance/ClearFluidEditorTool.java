@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ClearFluidEditorTool implements uj {
+final class ClearFluidEditorTool implements MineEditorAction {
     static boolean field_b;
     static Sprite[][] field_c;
     static int[] field_a;
@@ -12,11 +12,11 @@ final class ClearFluidEditorTool implements uj {
         return !PcmResampler.field_f.a(0) ? true : false;
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
           field_b = true;
         }
-        tb.field_a = 3;
+        PlaceGoldOreEditorTool.field_a = 3;
         ha.field_e = 0;
     }
 
@@ -73,7 +73,7 @@ final class ClearFluidEditorTool implements uj {
               FullscreenStatusDialog.field_cb = false;
               var3_int = 1;
             }
-            MinerDisturbance.drawStartupProgressBar(WhirlpoolHasher.field_j, (byte) 36, EmailFormatValidator.g(-22962), var3_int != 0, te.a(-105));
+            MinerDisturbance.drawStartupProgressBar(WhirlpoolHasher.field_j, (byte) 36, EmailFormatValidator.g(-22962), var3_int != 0, PlaceWalrusEditorTool.a(-105));
           }
           if (param0 != 240) {
             field_d = (String) null;
@@ -93,7 +93,7 @@ final class ClearFluidEditorTool implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 98 % ((param0 + 33) / 62);
         return "Clear All Fluid";
     }

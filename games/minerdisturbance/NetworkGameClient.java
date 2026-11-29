@@ -131,9 +131,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           CachedArchiveSource.field_o.updateViewport(565);
         }
-        mh.b(114);
+        PlaceSilverOreEditorTool.b(114);
         EmailFormatValidator.f(10525);
-        if (!hl.b((byte) 120) &&
+        if (!PlaceBouldersEditorTool.b((byte) 120) &&
           fh.field_b != 11) {
           ModalDialogHost.d((byte) 22);
         }
@@ -148,7 +148,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_z = false;
             si.a(-75);
             eb.a((byte) -96);
-            IntHashTable.a(true, le.field_a, 2);
+            IntHashTable.a(true, ClearRockEditorTool.field_a, 2);
             AlphaWidgetContainer.c((byte) -62);
             nd.field_e = true;
             PcmOutputWorker.field_f = 15000L + sf.correctedCurrentTimeMillis((byte) -58);
@@ -157,37 +157,37 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param1 != 18808) {
           return;
         }
-        if (tb.field_f == -1 ||
-          tb.field_f == 0) {
-          stackIn_23_0 = (tb.field_f != -1) ? 0 : 1;
+        if (PlaceGoldOreEditorTool.field_f == -1 ||
+          PlaceGoldOreEditorTool.field_f == 0) {
+          stackIn_23_0 = (PlaceGoldOreEditorTool.field_f != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_23_0;
-          tb.field_f = si.a((byte) -115);
+          PlaceGoldOreEditorTool.field_f = si.a((byte) -115);
           if (var3Lifetime1 != 0 &&
-            0 == tb.field_f &&
+            0 == PlaceGoldOreEditorTool.field_f &&
             fh.field_b == 11 &&
             !AwtRasterBuffer.a(82)) {
             mc.c(-78);
           }
-          if (tb.field_f != -1 &&
-            0 != tb.field_f) {
+          if (PlaceGoldOreEditorTool.field_f != -1 &&
+            0 != PlaceGoldOreEditorTool.field_f) {
             PcmOutputWorker.field_f = sf.correctedCurrentTimeMillis((byte) -52) + 15000L;
           }
         }
-        if (tb.field_f != -1 &&
-          tb.field_f != 0) {
+        if (PlaceGoldOreEditorTool.field_f != -1 &&
+          PlaceGoldOreEditorTool.field_f != 0) {
           if (10 <= af.field_u) {
             if (fh.field_b >= 10) {
               eb.a((byte) -110);
-              if (tb.field_f == 3) {
+              if (PlaceGoldOreEditorTool.field_f == 3) {
                 IntHashTable.a(true, ResizableModalDialog.field_N, 256);
               } else {
-                if (tb.field_f == 4) {
+                if (PlaceGoldOreEditorTool.field_f == 4) {
                   IntHashTable.a(true, kc.field_e, 256);
                 } else {
-                  if (tb.field_f == 2) {
+                  if (PlaceGoldOreEditorTool.field_f == 2) {
                     IntHashTable.a(true, MusicPatchEnvelope.field_k, 256);
                   } else {
-                    if (tb.field_f != 5) {
+                    if (PlaceGoldOreEditorTool.field_f != 5) {
                       IntHashTable.a(true, kj.field_b, 256);
                     } else {
                       IntHashTable.a(true, rd.field_e, 5);
@@ -198,14 +198,14 @@ abstract class NetworkGameClient extends GameAppletShell {
               nd.field_e = true;
             }
           } else {
-            if (tb.field_f == 3) {
+            if (PlaceGoldOreEditorTool.field_f == 3) {
               this.showErrorPage((byte) -18, "js5crc");
             } else {
-              if (tb.field_f != 4) {
-                if (tb.field_f == 2) {
+              if (PlaceGoldOreEditorTool.field_f != 4) {
+                if (PlaceGoldOreEditorTool.field_f == 2) {
                   this.showErrorPage((byte) 120, "js5connect_full");
                 } else {
-                  if (tb.field_f == 5) {
+                  if (PlaceGoldOreEditorTool.field_f == 5) {
                     this.showErrorPage((byte) -125, "outofdate");
                   } else {
                     this.showErrorPage((byte) -128, "js5connect");
@@ -217,18 +217,18 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
         }
-        if ((-1 != tb.field_f &&
-          tb.field_f != 0 ||
+        if ((-1 != PlaceGoldOreEditorTool.field_f &&
+          PlaceGoldOreEditorTool.field_f != 0 ||
           AwtRasterBuffer.a(106)) &&
           sf.correctedCurrentTimeMillis((byte) -15) >= PcmOutputWorker.field_f) {
           nd.field_e = false;
-          if (tb.field_f != -1 &&
-            tb.field_f != 0) {
-            tb.field_f = -1;
+          if (PlaceGoldOreEditorTool.field_f != -1 &&
+            PlaceGoldOreEditorTool.field_f != 0) {
+            PlaceGoldOreEditorTool.field_f = -1;
             ql.a(-78);
           }
         }
-        if (tb.field_f == 0 &&
+        if (PlaceGoldOreEditorTool.field_f == 0 &&
           !AwtRasterBuffer.a(param1 - 18752)) {
           ul.field_a = false;
         }
@@ -252,7 +252,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             PacketBuffer.field_r.ensureIndexLoaded((byte) 83)) {
             if (PacketBuffer.field_r.hasGroupName(false, "")) {
               if (PacketBuffer.field_r.tryLoadGroupByName(false, "")) {
-                li.loadSharedInterfaceText(9259, PacketBuffer.field_r);
+                ToggleEndGameScreenAction.loadSharedInterfaceText(9259, PacketBuffer.field_r);
                 PacketBuffer.field_r = null;
                 ResizableModalDialog.p(4462);
               }
@@ -271,7 +271,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ArchiveRequest.g(-1719110238);
           ResourceArchive.field_c = BufferedSocket.field_e;
           jb.field_q = false;
-          mj.a(v.field_e, hj.field_i, 43, oh.field_C, pb.field_r);
+          mj.a(PlaceBonesEditorTool.field_e, hj.field_i, 43, oh.field_C, pb.field_r);
           if (nc.field_e ||
             null != RichTextLayout.field_q) {
             stackIn_96_0 = param1 + 1123;
@@ -360,7 +360,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (nd.field_e) {
           return -1;
         }
-        var2 = re.a(this.field_A, false, this.field_p, fc.b((byte) 119), true, ii.b((byte) -42));
+        var2 = PlaceIronOreEditorTool.a(this.field_A, false, this.field_p, fc.b((byte) 119), true, ii.b((byte) -42));
         if (var2 == -1) {
           return -1;
         }
@@ -376,7 +376,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return var2;
         }
         if (11 == fh.field_b &&
-          tb.field_f == 0) {
+          PlaceGoldOreEditorTool.field_f == 0) {
           mc.c(-73);
         }
         return var2;
@@ -475,7 +475,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     private final void h(int param0) {
         int var2 = kj.field_a.readUnsignedByte((byte) -54);
         int var3 = (1 & var2) != 0 ? 1 : 0;
-        int var4 = rj.field_d - 1;
+        int var4 = PlaceRockEditorTool.field_d - 1;
         byte[] var5 = new byte[var4];
         kj.field_a.readCipheredBytes(var5, 113, var4, param0);
         Bzip2State.a(RichTextLayout.c(-98), FullscreenStatusDialog.a(var5, 88), 11050, var3 != 0);
@@ -529,7 +529,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = NanoFrameTimer.b((byte) -124);
-        tk.writeAppletSessionCookie(var2, RichTextLayout.c(-116), (byte) -15);
+        PlaceEffluviumOreEditorTool.writeAppletSessionCookie(var2, RichTextLayout.c(-116), (byte) -15);
         if (param0 != -18) {
           this.reconnectAndResendRequests((byte) 99);
         }
@@ -588,7 +588,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               TextLayout.field_g = null;
               FillOilEditorTool.field_i = null;
             }
-            var10 = aj.a(103);
+            var10 = CenterCameraOnMinerAction.a(103);
             if (var10 != null) {
               SingleChildWidgetContainer.a((byte) 17, var10.booleanValue());
             }
@@ -602,15 +602,15 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 3) {
-            if (tb.field_f != -1 &&
-              tb.field_f != 0) {
-              tb.field_f = -1;
+            if (PlaceGoldOreEditorTool.field_f != -1 &&
+              PlaceGoldOreEditorTool.field_f != 0) {
+              PlaceGoldOreEditorTool.field_f = -1;
               ql.a(-93);
             }
             if (param1) {
               nd.field_e = false;
             } else {
-              var5_intLifetime2 = re.a(this.field_A, false, this.field_p, fc.b((byte) 127), false, ii.b((byte) 126));
+              var5_intLifetime2 = PlaceIronOreEditorTool.a(this.field_A, false, this.field_p, fc.b((byte) 127), false, ii.b((byte) 126));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   IntHashTable.a(true, TextLayout.field_g, var5_intLifetime2);
@@ -625,7 +625,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 4) {
-            if (!v.field_e) {
+            if (!PlaceBonesEditorTool.field_e) {
               SecondaryNodeDeque.field_b = true;
               fh.field_b = 10;
             } else {
@@ -758,11 +758,11 @@ abstract class NetworkGameClient extends GameAppletShell {
                               return;
                             }
                             stackIn_32_0 = (12 == var2);
-                            var3 = tb.a(stackIn_32_0, -2);
+                            var3 = PlaceGoldOreEditorTool.a(stackIn_32_0, -2);
                             DequeWidgetContainer.a(var3, (byte) -51);
                           }
                         } else {
-                          ff.a(qa.field_a, kj.field_a, rj.field_d, true);
+                          ff.a(qa.field_a, kj.field_a, PlaceRockEditorTool.field_d, true);
                         }
                       } else {
                         this.readSessionCookieUpdate(-18);

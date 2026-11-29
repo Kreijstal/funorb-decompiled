@@ -74,13 +74,13 @@ final class ck {
         if (param0 == -30833) {
           var2 = en.a((byte) -92);
           var1 = var2;
-          le.a(0, var2, 6);
+          ClearRockEditorTool.a(0, var2, 6);
           return;
         }
         field_e = (String) null;
         var2Lifetime1 = en.a((byte) -92);
         var1Lifetime1 = var2Lifetime1;
-        le.a(0, var2Lifetime1, 6);
+        ClearRockEditorTool.a(0, var2Lifetime1, 6);
     }
 
     static {

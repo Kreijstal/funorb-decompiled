@@ -95,7 +95,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 != -97) {
           return;
         }
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_vb, pn.field_f);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_vb, PlaceIceEditorTool.field_f);
         var2.addActionButton(15, NetworkArchiveRequest.field_K, param0 ^ 54);
         this.replaceContent((byte) -56, (UiWidget) (var2));
     }

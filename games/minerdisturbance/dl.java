@@ -132,9 +132,9 @@ final class dl {
           }
           var1_int = 0;
           var2 = 0;
-          while (mm.b((byte) 102)) {
-            pn.field_a.handleVerticalNavigation((byte) 117);
-            if (pn.field_a.isClickOrConfirmRequested(true)) {
+          while (PrintMineValueAction.b((byte) 102)) {
+            PlaceIceEditorTool.field_a.handleVerticalNavigation((byte) 117);
+            if (PlaceIceEditorTool.field_a.isClickOrConfirmRequested(true)) {
               var1_int = 1;
             }
             if (13 != lj.field_t) {
@@ -142,14 +142,14 @@ final class dl {
             }
             var2 = 1;
           }
-          pn.field_a.updatePointerSelection(sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), sj.a(wi.field_w, (byte) 124, GameAppletShell.field_e), -1);
-          if (pn.field_a.isClickOrConfirmRequested(true)) {
+          PlaceIceEditorTool.field_a.updatePointerSelection(sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), sj.a(wi.field_w, (byte) 124, GameAppletShell.field_e), -1);
+          if (PlaceIceEditorTool.field_a.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            pn.field_a.field_e >= 0) {
-            var3 = ResizableModalDialog.field_P[pn.field_a.field_e];
+            PlaceIceEditorTool.field_a.field_e >= 0) {
+            var3 = ResizableModalDialog.field_P[PlaceIceEditorTool.field_a.field_e];
             if (var3 == 2) {
               om.a(-22126);
             } else if (var3 == 5) {

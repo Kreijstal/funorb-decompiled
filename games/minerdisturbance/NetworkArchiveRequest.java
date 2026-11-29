@@ -111,13 +111,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean handleMineEditorShortcut(byte param0) {
         int var1_int = 0;
         int var3 = 0;
         boolean stackIn_5_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        tc var2 = null;
+        MineEditorShortcut var2 = null;
         var3 = MinerDisturbance.field_ab;
         try {
           if (53 == lj.field_t) {
@@ -145,15 +145,15 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var1_int = 2;
             }
           }
-          var2 = (tc) (ii.field_b.beginForward(103));
+          var2 = (MineEditorShortcut) (ii.field_b.beginForward(103));
           while (var2 != null) {
             if (var1_int == var2.field_q &&
               var2.field_w == lj.field_t) {
-              var2.field_u.a(false);
+              var2.field_u.activateEditorAction(false);
               fn.field_o = false;
               return true;
             }
-            var2 = (tc) (ii.field_b.nextForward((byte) 56));
+            var2 = (MineEditorShortcut) (ii.field_b.nextForward((byte) 56));
           }
           if (param0 == 75) {
             return false;

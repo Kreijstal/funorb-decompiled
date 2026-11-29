@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class pj implements uj {
+final class PlaceMythEditorTool implements MineEditorAction {
     static int field_a;
     static int field_b;
     static String field_d;
@@ -227,16 +227,16 @@ final class pj implements uj {
         }
     }
 
-    public final void a(boolean param0) {
-        tb.field_a = 4;
+    public final void activateEditorAction(boolean param0) {
+        PlaceGoldOreEditorTool.field_a = 4;
         om.field_g = 9;
         if (param0) {
           ResourceArchive var3 = (ResourceArchive) null;
-          pj.a(106, 69, (ResourceArchive) null, 17, (ResourceArchive) null);
+          PlaceMythEditorTool.a(106, 69, (ResourceArchive) null, 17, (ResourceArchive) null);
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = -73 % ((param0 + 33) / 62);
         return "Add Myth";
     }
@@ -250,7 +250,7 @@ final class pj implements uj {
             kf.field_d = pe.a((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
             kf.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
-            le.a((byte) -128, 2);
+            ClearRockEditorTool.a((byte) -128, 2);
           }
           if (null != kf.field_d) {
             var2 = 2;

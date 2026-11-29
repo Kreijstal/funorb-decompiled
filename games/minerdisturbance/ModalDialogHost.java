@@ -17,10 +17,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (param0 != 22) {
             field_J = (String[]) null;
           }
-          if (tk.b(127)) {
+          if (PlaceEffluviumOreEditorTool.b(127)) {
             BufferedSocket.field_a.processPointerInput(true, ql.field_c, LoginPanel.field_T, 0);
             BufferedSocket.field_a.advanceDialogs(-256);
-            while (mm.b((byte) 118)) {
+            while (PrintMineValueAction.b((byte) 118)) {
               BufferedSocket.field_a.processKeyInput((byte) -65, lj.field_t, ud.field_c);
             }
             return;
@@ -264,7 +264,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           var2 = DequeWidgetContainer.getCookieValue("jagex-last-login-method", (byte) 114, param1);
           if (var2 == null) {
-            stackIn_4_0 = li.field_d;
+            stackIn_4_0 = ToggleEndGameScreenAction.field_d;
             return stackIn_4_0;
           }
           var3 = 121 % ((-63 - param0) / 48);
@@ -272,7 +272,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_12_0 = li.field_d;
+              stackIn_12_0 = ToggleEndGameScreenAction.field_d;
               return stackIn_12_0;
             }
             var6 = var4[var5];

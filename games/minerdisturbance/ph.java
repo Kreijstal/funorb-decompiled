@@ -54,7 +54,7 @@ final class ph {
             if (0 != var7) {
               if (var7 >= 128 &&
                 var7 < 160) {
-                var8 = tk.field_e[var7 - 128];
+                var8 = PlaceEffluviumOreEditorTool.field_e[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }

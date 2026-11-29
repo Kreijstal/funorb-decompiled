@@ -23,7 +23,7 @@ final class dn extends IntrusiveNode {
         this.field_o = this.field_o + this.field_v;
         this.field_v = this.field_v + 4;
         if (param0 == -126) {
-          var2 = -li.field_c + (this.field_p >> 4);
+          var2 = -ToggleEndGameScreenAction.field_c + (this.field_p >> 4);
           var3 = (this.field_o >> 4) - ClientException.field_d;
           if (0 > var2) {
             return true;
@@ -46,7 +46,7 @@ final class dn extends IntrusiveNode {
           return true;
         }
         field_t = (RawPcmStream[]) null;
-        var2Lifetime1 = -li.field_c + (this.field_p >> 4);
+        var2Lifetime1 = -ToggleEndGameScreenAction.field_c + (this.field_p >> 4);
         var3Lifetime1 = (this.field_o >> 4) - ClientException.field_d;
         if (0 > var2Lifetime1) {
           return true;
@@ -135,7 +135,7 @@ final class dn extends IntrusiveNode {
           DefaultTextWidgetRenderer.field_b.bindAsRenderTarget();
           var2.drawOpaque(0, -bl.field_x.field_C);
           DefaultTextWidgetRenderer.field_b.field_u = bl.field_x.field_C;
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           if (param1 == 29) {
             return;
           }
@@ -156,7 +156,7 @@ final class dn extends IntrusiveNode {
     }
 
     final void a(int param0) {
-        int var2 = -li.field_c + (this.field_p >> 4);
+        int var2 = -ToggleEndGameScreenAction.field_c + (this.field_p >> 4);
         int var3 = 56 % ((param0 - 21) / 42);
         int var4 = -ClientException.field_d + (this.field_o >> 4);
         MineTile.field_B[this.field_q % MineTile.field_B.length].b(-120, var2, 2048, 65535 & this.field_u, var4);
@@ -217,7 +217,7 @@ final class dn extends IntrusiveNode {
         this.field_q = param0;
         this.field_r = -param1 + param3 << 4;
         this.field_p = param1 << 4;
-        int var6 = ub.a(-1237818874, this.field_v * this.field_v + this.field_r * this.field_r >> 4);
+        int var6 = ShowMinerAndLightAction.a(-1237818874, this.field_v * this.field_v + this.field_r * this.field_r >> 4);
         this.field_r = (this.field_r << 3) / var6;
         this.field_v = -32;
     }

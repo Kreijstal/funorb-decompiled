@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le implements uj {
+final class ClearRockEditorTool implements MineEditorAction {
     static String field_b;
     static String field_c;
     static String field_a;
@@ -9,7 +9,7 @@ final class le implements uj {
     public static void a(int param0) {
         field_c = null;
         if (param0 != -9392) {
-          le.a((byte) -55, 29);
+          ClearRockEditorTool.a((byte) -55, 29);
           field_a = null;
           field_b = null;
           return;
@@ -23,7 +23,7 @@ final class le implements uj {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           if (param0 >= -95) {
-            le.a((byte) 52, -104);
+            ClearRockEditorTool.a((byte) 52, -104);
           }
           try {
             JavaScriptBridge.callWithArguments("resizing", RichTextLayout.c(-117), 16715, new Object[]{new Integer(param1)});
@@ -53,9 +53,9 @@ final class le implements uj {
         }
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         SecondaryNodeDequeIterator.field_a = 0;
-        tb.field_a = 2;
+        PlaceGoldOreEditorTool.field_a = 2;
         if (param0) {
           field_b = (String) null;
         }
@@ -98,7 +98,7 @@ final class le implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 100 / ((param0 + 33) / 62);
         return "Make Rock Empty";
     }

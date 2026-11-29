@@ -76,7 +76,7 @@ final class sl extends IntrusiveNode {
           if (var44.field_x != null &&
             1 < var44.field_E) {
             var60 = var44.field_x;
-            re.a(0, var60, MidiPcmStream.field_V, 0, 0);
+            PlaceIronOreEditorTool.a(0, var60, MidiPcmStream.field_V, 0, 0);
           } else {
             ClearFluidEditorTool.compactFaceDepthBuckets((byte) -29);
           }
@@ -223,7 +223,7 @@ final class sl extends IntrusiveNode {
     final static vi e(int param0) {
         if (Bzip2State.field_v == null) {
           Bzip2State.field_v = new vi();
-          Bzip2State.field_v.a(65793, bn.field_d);
+          Bzip2State.field_v.a(65793, FinishEditingAction.field_d);
           Bzip2State.field_v.field_n = 14;
           Bzip2State.field_v.field_i = 0;
           Bzip2State.field_v.field_l = 4;

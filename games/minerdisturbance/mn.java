@@ -39,7 +39,7 @@ final class mn extends gk {
     }
 
     mn(int param0) {
-        this(bn.field_d, param0);
+        this(FinishEditingAction.field_d, param0);
     }
 
     final static void a(byte param0, float param1, boolean param2, String param3) {

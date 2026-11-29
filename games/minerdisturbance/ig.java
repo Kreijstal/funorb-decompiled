@@ -14,7 +14,7 @@ final class ig {
           if (MidiPcmStream.field_x == null) {
             return false;
           }
-          if (mh.a(MidiPcmStream.field_x, -1)) {
+          if (PlaceSilverOreEditorTool.a(MidiPcmStream.field_x, -1)) {
             return true;
           }
           return false;
@@ -22,7 +22,7 @@ final class ig {
         if (MidiPcmStream.field_x == null) {
           return false;
         }
-        if (mh.a(MidiPcmStream.field_x, -1)) {
+        if (PlaceSilverOreEditorTool.a(MidiPcmStream.field_x, -1)) {
           return true;
         }
         return false;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj implements uj {
+final class PlaceRockEditorTool implements MineEditorAction {
     static int field_d;
     static int field_e;
     static long field_c;
@@ -18,18 +18,18 @@ final class rj implements uj {
         field_a = null;
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         if (param0) {
-          rj.resetStaticState(50);
-          tb.field_a = 2;
+          PlaceRockEditorTool.resetStaticState(50);
+          PlaceGoldOreEditorTool.field_a = 2;
           SecondaryNodeDequeIterator.field_a = 1;
           return;
         }
-        tb.field_a = 2;
+        PlaceGoldOreEditorTool.field_a = 2;
         SecondaryNodeDequeIterator.field_a = 1;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 111 / ((param0 + 33) / 62);
         return "Make Rock Rock";
     }

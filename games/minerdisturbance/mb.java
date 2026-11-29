@@ -23,7 +23,7 @@ final class mb {
             return (char)var2;
           }
           if (160 > var2) {
-            var3 = tk.field_e[-128 + var2];
+            var3 = PlaceEffluviumOreEditorTool.field_e[-128 + var2];
             if (var3 == 0) {
               var3 = 63;
             }
@@ -41,7 +41,7 @@ final class mb {
         if (160 <= var2Lifetime1) {
           return (char)var2Lifetime1;
         }
-        var3Lifetime1 = tk.field_e[-128 + var2Lifetime1];
+        var3Lifetime1 = PlaceEffluviumOreEditorTool.field_e[-128 + var2Lifetime1];
         if (var3Lifetime1 == 0) {
           var3Lifetime1 = 63;
         }

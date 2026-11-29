@@ -39,7 +39,7 @@ final class IntHashTable {
             sj.field_h.field_K) {
             if (param2 == 8) {
               if (MusicPatchPcmStream.field_B) {
-                param1 = pj.field_d;
+                param1 = PlaceMythEditorTool.field_d;
               } else {
                 param1 = PcmOutputWorker.field_a;
               }

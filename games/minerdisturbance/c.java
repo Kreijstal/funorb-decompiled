@@ -26,11 +26,11 @@ final class c {
           if (!InteractiveWidget.field_D &&
             null != FullscreenNoticeType.field_d &&
             FullscreenNoticeType.field_d.field_o) {
-            i.field_c = FullscreenNoticeType.field_d.field_p;
-            sj.field_d = new int[i.field_c.length];
-            MidiPcmStream.field_x = new int[i.field_c.length];
-            sj.field_d = i.a(-111, i.field_c, sj.field_d);
-            MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, i.field_c);
+            PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
+            sj.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
+            MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
+            sj.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, sj.field_d);
+            MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
             InteractiveWidget.field_D = true;
             AccountServiceResult.b(4);
           }
@@ -231,11 +231,11 @@ final class c {
         }
         if (null != FullscreenNoticeType.field_d &&
           FullscreenNoticeType.field_d.field_o) {
-          i.field_c = FullscreenNoticeType.field_d.field_p;
-          sj.field_d = new int[i.field_c.length];
-          MidiPcmStream.field_x = new int[i.field_c.length];
-          sj.field_d = i.a(-111, i.field_c, sj.field_d);
-          MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, i.field_c);
+          PlaceDiamondOreEditorTool.field_c = FullscreenNoticeType.field_d.field_p;
+          sj.field_d = new int[PlaceDiamondOreEditorTool.field_c.length];
+          MidiPcmStream.field_x = new int[PlaceDiamondOreEditorTool.field_c.length];
+          sj.field_d = PlaceDiamondOreEditorTool.a(-111, PlaceDiamondOreEditorTool.field_c, sj.field_d);
+          MidiPcmStream.field_x = BufferedRandomAccessFile.a(8, MidiPcmStream.field_x, PlaceDiamondOreEditorTool.field_c);
           InteractiveWidget.field_D = true;
           AccountServiceResult.b(4);
         }

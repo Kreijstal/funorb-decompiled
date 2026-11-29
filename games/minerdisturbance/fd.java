@@ -272,7 +272,7 @@ class fd extends ja {
           var5 = 1;
           var4 = 1;
         }
-        tk.field_d = ql.a(var4 * var2, var5 * var2, 127);
+        PlaceEffluviumOreEditorTool.field_d = ql.a(var4 * var2, var5 * var2, 127);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {

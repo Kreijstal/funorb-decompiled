@@ -98,7 +98,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
         fl.field_d = false;
         el.field_c = false;
-        tk.field_a = false;
+        PlaceEffluviumOreEditorTool.field_a = false;
     }
 
     DialogMessagePane(ProgressMessageDialog param0, BitmapFont param1, String param2) {

@@ -409,8 +409,8 @@ final class SoundCache {
               return false;
             }
           }
-          var4_int = ContentTransitionDialog.field_db[param2] + qa.field_c[param2] + li.field_a[param2];
-          var5 = qa.field_c[param3] + ContentTransitionDialog.field_db[param3] + li.field_a[param3];
+          var4_int = ContentTransitionDialog.field_db[param2] + qa.field_c[param2] + ToggleEndGameScreenAction.field_a[param2];
+          var5 = qa.field_c[param3] + ContentTransitionDialog.field_db[param3] + ToggleEndGameScreenAction.field_a[param3];
           if (var4_int < var5) {
             return true;
           }

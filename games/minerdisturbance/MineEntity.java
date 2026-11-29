@@ -35,7 +35,7 @@ final class MineEntity {
           if (param0) {
             this.field_m = -58;
           }
-          var2_int = 16 + (this.field_k / 10 + this.field_n * 32) - li.field_c;
+          var2_int = 16 + (this.field_k / 10 + this.field_n * 32) - ToggleEndGameScreenAction.field_c;
           var3 = 16 + (this.field_f / 10 + this.field_p * 32) - ClientException.field_d;
           var4 = MineGridAndClientState.field_b[this.field_n][this.field_p].field_i;
           if (var4 < 1) {
@@ -50,7 +50,7 @@ final class MineEntity {
           if (var4 < this.field_d) {
             this.field_d = this.field_d - 1;
           }
-          var5 = this.field_k / 10 + (32 * this.field_n - 32 * NanoFrameTimer.field_k) - sk.field_d / 10;
+          var5 = this.field_k / 10 + (32 * this.field_n - 32 * NanoFrameTimer.field_k) - PlaceSnowEditorTool.field_d / 10;
           var6 = -(hf.field_t * 32) - (IsaacRandom.field_i / 10 - this.field_p * 32 - this.field_f / 10);
           var7 = (int)Math.sqrt((double)(var6 * var6 + var5 * var5)) / this.field_d;
           var2_int = (int)((double)var2_int + (double)var7 * Math.sin((double)pa.field_d * 3.14 / 16384.0) / 3.0);
@@ -103,14 +103,14 @@ final class MineEntity {
               return;
             }
             if (this.field_d > 0) {
-              var2_int = 32 * this.field_n + (this.field_k / 10 - sk.field_d / 10 - 32 * NanoFrameTimer.field_k);
+              var2_int = 32 * this.field_n + (this.field_k / 10 - PlaceSnowEditorTool.field_d / 10 - 32 * NanoFrameTimer.field_k);
               var3 = this.field_f / 10 + (32 * this.field_p + (-(IsaacRandom.field_i / 10) - 32 * hf.field_t));
               var4 = (int)Math.sqrt((double)(var2_int * var2_int + var3 * var3)) / this.field_d;
               if (var4 > 100) {
                 return;
               }
             }
-            var2_intLifetime1 = -li.field_c + 32 * this.field_n + this.field_k / 10;
+            var2_intLifetime1 = -ToggleEndGameScreenAction.field_c + 32 * this.field_n + this.field_k / 10;
             var3Lifetime1 = -ClientException.field_d + (this.field_p * 32 + this.field_f / 10);
             stackIn_18_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
             var4Lifetime1 = stackIn_18_0;
@@ -152,7 +152,7 @@ final class MineEntity {
             var7Lifetime1 = 4 * this.field_n - (-(this.field_k / 80) + 1);
             var8 = -1 + (this.field_f / 80 + this.field_p * 4);
             var11 = -68 % ((-35 - param0) / 44);
-            var9 = -li.field_c + var7Lifetime1 * 8;
+            var9 = -ToggleEndGameScreenAction.field_c + var7Lifetime1 * 8;
             var10 = var8 * 8 - ClientException.field_d;
             for (var12 = 0; var12 <= 6; var12++) {
               var10Lifetime1 = -ClientException.field_d + 8 * var8;
@@ -202,7 +202,7 @@ final class MineEntity {
         int var4Lifetime3;
         var7 = MinerDisturbance.field_ab;
         try {
-          var2_int = this.field_k / 10 + (this.field_n * 32 - li.field_c);
+          var2_int = this.field_k / 10 + (this.field_n * 32 - ToggleEndGameScreenAction.field_c);
           var3 = -ClientException.field_d + (32 * this.field_p + this.field_f / 10);
           if (this.isGemstone((byte) 103)) {
             mb.field_d[this.field_h].draw(var2_int, var3);
@@ -211,7 +211,7 @@ final class MineEntity {
             this.drawEntityGlow(false);
           }
           if (17 == this.field_h) {
-            te.field_d[0].drawTransparentWithIntensity(-16 + var2_int, var3, 128);
+            PlaceWalrusEditorTool.field_d[0].drawTransparentWithIntensity(-16 + var2_int, var3, 128);
           } else {
             if (6 != this.field_h) {
               if (this.field_h != 7 &&
@@ -319,7 +319,7 @@ final class MineEntity {
                 return;
               }
               if (0 != this.field_g) {
-                te.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
+                PlaceWalrusEditorTool.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
               } else {
                 if (this.field_b < 250) {
                   ne.field_O[this.field_b * 5 / 250].draw(var2_int, var3);
@@ -329,17 +329,17 @@ final class MineEntity {
               }
             } else {
               if (this.field_g != 0) {
-                te.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
+                PlaceWalrusEditorTool.field_d[4 + this.field_g].draw(-16 + var2_int, var3);
               } else {
                 if (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 3, 3)) {
                   if (this.field_b >= 240) {
-                    te.field_d[1].draw(-16 + var2_int, var3);
+                    PlaceWalrusEditorTool.field_d[1].draw(-16 + var2_int, var3);
                   } else {
-                    te.field_d[0].draw(-16 + var2_int, var3);
-                    te.field_d[this.field_b / 10 % 3 + 2].draw(-16 + var2_int - 3 * this.field_b / 250, this.field_b * 3 / 250 + var3);
+                    PlaceWalrusEditorTool.field_d[0].draw(-16 + var2_int, var3);
+                    PlaceWalrusEditorTool.field_d[this.field_b / 10 % 3 + 2].draw(-16 + var2_int - 3 * this.field_b / 250, this.field_b * 3 / 250 + var3);
                   }
                 } else {
-                  te.field_d[0].drawTransparentWithIntensity(var2_int - 16, var3, 128);
+                  PlaceWalrusEditorTool.field_d[0].drawTransparentWithIntensity(var2_int - 16, var3, 128);
                 }
               }
             }
@@ -534,7 +534,7 @@ final class MineEntity {
             if (NanoFrameTimer.field_k == this.field_n &&
               this.field_p == hf.field_t &&
               !il.e(param0 ^ -10296)) {
-              rj.a((byte) -38, 7);
+              PlaceRockEditorTool.a((byte) -38, 7);
             }
           } else {
             if (this.field_g != 0) {
@@ -863,7 +863,7 @@ final class MineEntity {
             if (this.field_n == NanoFrameTimer.field_k &&
               hf.field_t == this.field_p &&
               !il.e(-31391)) {
-              rj.a((byte) -38, 10);
+              PlaceRockEditorTool.a((byte) -38, 10);
             }
           }
           if (!MineGridAndClientState.field_b[this.field_n][this.field_p].field_a &&
@@ -1148,7 +1148,7 @@ final class MineEntity {
                 var4Lifetime1Lifetime1 = var3Lifetime1 * 1000;
               }
               if (ValidatedTextField.field_V) {
-                if (tc.field_s > 0) {
+                if (MineEditorShortcut.field_s > 0) {
                   eb.field_b = eb.field_b + var4Lifetime1Lifetime1;
                   if (eb.field_b > 100000 &&
                     cm.field_o == 1) {
@@ -1494,9 +1494,9 @@ final class MineEntity {
                     !il.e(-31391)) {
                     if (rf.a(13) &&
                       NanoFrameTimer.c(-2302)) {
-                      rj.a((byte) -38, 13);
+                      PlaceRockEditorTool.a((byte) -38, 13);
                     } else {
-                      rj.a((byte) -38, 5);
+                      PlaceRockEditorTool.a((byte) -38, 5);
                     }
                   }
                   var7Lifetime2 = -16 + var5Lifetime2;
@@ -1726,7 +1726,7 @@ final class MineEntity {
               if (var4Lifetime7 * var4Lifetime7 <= 1 &&
                 1 >= var5Lifetime6 * var5Lifetime6 &&
                 !il.e(-31391)) {
-                rj.a((byte) -38, 9);
+                PlaceRockEditorTool.a((byte) -38, 9);
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_a = true;
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_E = true;
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][hf.field_t].field_q = -400;
@@ -1742,14 +1742,14 @@ final class MineEntity {
                     if (var4Lifetime7Lifetime1 * var4Lifetime7Lifetime1 <= 1) {
                       var5Lifetime6Lifetime1 = var8_ref_gf.field_p - this.field_p;
                       if (var5Lifetime6Lifetime1 * var5Lifetime6Lifetime1 <= 1) {
-                        var9_ref_je = mh.field_e[var8_ref_gf.field_n][var8_ref_gf.field_p];
+                        var9_ref_je = PlaceSilverOreEditorTool.field_e[var8_ref_gf.field_n][var8_ref_gf.field_p];
                         if (19 == var8_ref_gf.field_h) {
                           hn.field_c = true;
                         }
                         var9_ref_je.field_a = true;
                         var9_ref_je.field_E = true;
                         SocketArchiveNetworkClient.field_p[var7Lifetime6] = null;
-                        re.field_d = re.field_d + 1;
+                        PlaceIronOreEditorTool.field_d = PlaceIronOreEditorTool.field_d + 1;
                         var6Lifetime6++;
                       }
                     }
@@ -1773,7 +1773,7 @@ final class MineEntity {
                     var10Lifetime2 = 0;
                     if (MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_a) {
                       if (!MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E) {
-                        re.field_d = re.field_d + 1;
+                        PlaceIronOreEditorTool.field_d = PlaceIronOreEditorTool.field_d + 1;
                       }
                       MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_E = true;
                       MineGridAndClientState.field_b[var7Lifetime6Lifetime1][var8Lifetime2].field_v = false;
@@ -1784,9 +1784,9 @@ final class MineEntity {
                         var10Lifetime2 = 1;
                       }
                       if (var10Lifetime2 != 0) {
-                        var11 = mh.field_e[var7Lifetime6Lifetime1][var8Lifetime2];
+                        var11 = PlaceSilverOreEditorTool.field_e[var7Lifetime6Lifetime1][var8Lifetime2];
                         var11.field_q = -400;
-                        re.field_d = re.field_d + 1;
+                        PlaceIronOreEditorTool.field_d = PlaceIronOreEditorTool.field_d + 1;
                         var11.field_E = true;
                         var11.field_a = true;
                       }
@@ -1794,7 +1794,7 @@ final class MineEntity {
                   }
                 }
               }
-              if (!(re.field_d < 500)) {
+              if (!(PlaceIronOreEditorTool.field_d < 500)) {
                 fn.a(28, 227, 3);
               }
             }

@@ -75,7 +75,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return ul.field_d;
         }
         if (!hj.field_i.tryLoadGroupByName(false, "commonui")) {
-          return ub.field_c + " - " + hj.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
+          return ShowMinerAndLightAction.field_c + " - " + hj.field_i.getGroupLoadPercentByName("commonui", param0 + 22834) + "%";
         }
         if (!pb.field_r.ensureIndexLoaded((byte) 99)) {
           return GameCanvas.field_a;

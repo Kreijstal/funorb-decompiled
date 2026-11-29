@@ -69,7 +69,7 @@ final class ii {
           }
           lc.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "ii.C(" + param0 + ')');
         }

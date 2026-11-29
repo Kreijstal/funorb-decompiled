@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm implements uj {
+final class PrintMineValueAction implements MineEditorAction {
     static BinaryBitmapFont field_a;
     static PlatformTaskDispatcher field_b;
 
@@ -35,7 +35,7 @@ final class mm implements uj {
         field_b = null;
     }
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         MineTile.printRemainingGemValue();
         if (param0) {
           field_a = (BinaryBitmapFont) null;
@@ -56,7 +56,7 @@ final class mm implements uj {
               return;
             }
             if (param3 != 1) {
-              mm.clearStaticReferences(-97);
+              PrintMineValueAction.clearStaticReferences(-97);
             }
             de.field_b = param1;
             if (null != de.field_b) {
@@ -78,7 +78,7 @@ final class mm implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 104 % ((param0 + 33) / 62);
         return "Print Total Volcano Points";
     }

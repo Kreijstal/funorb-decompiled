@@ -129,7 +129,7 @@ final class MusicPatch extends IntrusiveNode {
             ck.a(-30833);
           }
         } else {
-          pj.field_c.a(param2, param1, -123);
+          PlaceMythEditorTool.field_c.a(param2, param1, -123);
         }
     }
 

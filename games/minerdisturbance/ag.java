@@ -23,10 +23,10 @@ final class ag {
           boolean decompiledFrameRemainder0 = true;
           if (0 <= param3 &&
             param2 >= 0 &&
-            li.field_c > 0 &&
+            ToggleEndGameScreenAction.field_c > 0 &&
             ClientException.field_d > 0) {
-            if ((-li.field_c + param3 >= 0 &&
-              608 >= -li.field_c + param3) &&
+            if ((-ToggleEndGameScreenAction.field_c + param3 >= 0 &&
+              608 >= -ToggleEndGameScreenAction.field_c + param3) &&
               (decompiledFrameRemainder0 = (!(-ClientException.field_d + param2 >= 0) ||
               !(-ClientException.field_d + param2 <= 448)))) {
               return;

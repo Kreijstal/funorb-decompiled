@@ -262,7 +262,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             ResizableModalDialog.a(param3 + param4.field_t, param1 + param4.field_u, (byte) 8, param1 + param4.field_u + param4.field_v, param4.field_q + (param3 + param4.field_t));
             AccountRequestState.field_c.a(var10, var12, var11, (byte) 97, var10, this.field_a);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
           }
           if (param0 != 13034) {
             this.field_k = (BitmapFont) null;
@@ -332,7 +332,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_k.drawParagraph(this.resolveDisplayText(param7, (byte) 67), this.getUnalignedTextOriginX(param7, param6, -4, param5), this.getUnalignedTextOriginY(param7, param0, (byte) 26, param4), var9_int, var10, param3, param2, this.field_j, this.field_d, this.field_e);
           }
-          tk.b(param1);
+          PlaceEffluviumOreEditorTool.b(param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -353,7 +353,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param0 <= 19) {
           DefaultTextWidgetRenderer.b(122);
         }
-        stackIn_7_0 = (kj.a(false)) || !(pj.field_a > 0);
+        stackIn_7_0 = (kj.a(false)) || !(PlaceMythEditorTool.field_a > 0);
         return stackIn_7_0;
     }
 
@@ -567,7 +567,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_18_0;
               AccountRequestState.field_c.a(this.field_r >>> 24, 0, var13.field_i, this.field_r, var15 - var14, this.getUnalignedTextOriginX(param1, param3, -4, var14), param1.field_o + (this.field_c + (param1.field_t + (param2 + var13.field_h))));
             }
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
           }
           if (param5) {
             this.field_r = -102;

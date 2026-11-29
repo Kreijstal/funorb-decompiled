@@ -14,7 +14,7 @@ final class fa {
           if (null != AccountRequestState.field_e) {
             AccountRequestState.field_e.freezeNormalProgressAnimation(4595);
           }
-          tc.a(param0 ^ -9351);
+          MineEditorShortcut.a(param0 ^ -9351);
           if (param0 == -9) {
             return;
           }
@@ -24,7 +24,7 @@ final class fa {
         if (null != AccountRequestState.field_e) {
           AccountRequestState.field_e.freezeNormalProgressAnimation(4595);
         }
-        tc.a(param0 ^ -9351);
+        MineEditorShortcut.a(param0 ^ -9351);
         if (param0 != -9) {
           field_c = (String) null;
           return;

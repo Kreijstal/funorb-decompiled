@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v implements uj {
+final class PlaceBonesEditorTool implements MineEditorAction {
     static String field_a;
     static int[] field_b;
     static boolean field_e;
     static Sprite[] field_d;
     static int field_c;
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         om.field_g = 12;
         if (param0) {
-          this.a(true);
-          tb.field_a = 4;
+          this.activateEditorAction(true);
+          PlaceGoldOreEditorTool.field_a = 4;
           return;
         }
-        tb.field_a = 4;
+        PlaceGoldOreEditorTool.field_a = 4;
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         int var2 = 80 % ((-33 - param0) / 62);
         return "Add Bones";
     }

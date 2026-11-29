@@ -100,7 +100,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ha.field_d = new Sprite(var9, var10);
             ArchiveProvider.a(ha.field_d, 127);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
@@ -108,7 +108,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ha.field_d = new Sprite(var9, var10);
             ArchiveProvider.a(ha.field_d, 127);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
@@ -116,14 +116,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ArchiveProvider.a(ha.field_d, 125);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
             return;
           }
           ha.field_d = new Sprite(var9, var10);
           ArchiveProvider.a(ha.field_d, 127);
           var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_A << 4, -this.field_L << 10, 4096);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           ha.field_d.drawAdditive(var5 - var15.field_x, var6 - var15.field_A, 256);
           return;
         }
@@ -135,7 +135,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
             ArchiveProvider.a(ha.field_d, 127);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
@@ -143,7 +143,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
             ArchiveProvider.a(ha.field_d, 127);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
@@ -151,14 +151,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ArchiveProvider.a(ha.field_d, 125);
             SoftwareRasterizer.clearRaster();
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
-            tk.b(true);
+            PlaceEffluviumOreEditorTool.b(true);
             ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
             return;
           }
           ha.field_d = new Sprite(var9Lifetime1, var10Lifetime1);
           ArchiveProvider.a(ha.field_d, 127);
           var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_A << 4, -this.field_L << 10, 4096);
-          tk.b(true);
+          PlaceEffluviumOreEditorTool.b(true);
           ha.field_d.drawAdditive(var5 - var16.field_x, var6 - var16.field_A, 256);
           return;
         }

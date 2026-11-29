@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li implements uj {
+final class ToggleEndGameScreenAction implements MineEditorAction {
     static sj field_d;
     static int field_c;
     static String field_b;
     static int[] field_a;
 
-    public final void a(boolean param0) {
+    public final void activateEditorAction(boolean param0) {
         boolean stackIn_4_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -25,7 +25,7 @@ final class li implements uj {
         }
     }
 
-    public final String a(byte param0) {
+    public final String getEditorActionLabel(byte param0) {
         String stackIn_1_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -82,7 +82,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(param0 - 9149, "idlemessage20min");
                 if (null != var2) {
-                  le.field_a = FullscreenStatusDialog.a(var2, -125);
+                  ClearRockEditorTool.field_a = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = PasswordValidator.a(param0 - 9366, "error_js5crc");
                 if (var2 != null) {
@@ -1152,7 +1152,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-115, "invalidpass");
                 if (var2 != null) {
-                  pj.field_d = FullscreenStatusDialog.a(var2, -123);
+                  PlaceMythEditorTool.field_d = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(param0 - 9386, "retry");
                 if (var2 != null) {
@@ -1172,7 +1172,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-114, "connectionrestored");
                 if (null != var2) {
-                  pn.field_f = FullscreenStatusDialog.a(var2, 50);
+                  PlaceIceEditorTool.field_f = FullscreenStatusDialog.a(var2, 50);
                 }
                 var2 = PasswordValidator.a(78, "warning_ifyouquit");
                 if (null != var2) {
@@ -1432,7 +1432,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(106, "create_password");
                 if (null != var2) {
-                  tk.field_c = FullscreenStatusDialog.a(var2, param0 - 9377);
+                  PlaceEffluviumOreEditorTool.field_c = FullscreenStatusDialog.a(var2, param0 - 9377);
                 }
                 var2 = PasswordValidator.a(param0 - 9236, "create_password_confirm");
                 if (var2 != null) {
@@ -1496,7 +1496,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(param0 ^ -9302, "create_u13terms");
                 if (null != var2) {
-                  tk.field_b = FullscreenStatusDialog.a(var2, 86);
+                  PlaceEffluviumOreEditorTool.field_b = FullscreenStatusDialog.a(var2, 86);
                 }
                 var2 = PasswordValidator.a(param0 ^ 9221, "login_username_email");
                 if (null != var2) {
@@ -1644,7 +1644,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-117, "create_alert_passcontainsname");
                 if (null != var2) {
-                  tc.field_r = FullscreenStatusDialog.a(var2, param0 ^ 9275);
+                  MineEditorShortcut.field_r = FullscreenStatusDialog.a(var2, param0 ^ 9275);
                 }
                 var2 = PasswordValidator.a(-104, "create_alert_passcontainsemail");
                 if (var2 != null) {
@@ -1832,10 +1832,10 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(59, "loading_graphics");
                 if (var2 != null) {
-                  ub.field_c = FullscreenStatusDialog.a(var2, 110);
+                  ShowMinerAndLightAction.field_c = FullscreenStatusDialog.a(var2, 110);
                 }
                 if (param0 != 9259) {
-                  li.b((byte) -25);
+                  ToggleEndGameScreenAction.b((byte) -25);
                 }
                 var2 = PasswordValidator.a(param0 - 9233, "loading_models");
                 if (null != var2) {
@@ -1887,7 +1887,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-115, "unpacking_soundeffects");
                 if (null != var2) {
-                  le.field_b = FullscreenStatusDialog.a(var2, -122);
+                  ClearRockEditorTool.field_b = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9300, "unpacking_music");
                 if (null != var2) {
@@ -2019,7 +2019,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(83, "resumegame");
                 if (var2 != null) {
-                  te.field_a = FullscreenStatusDialog.a(var2, 92);
+                  PlaceWalrusEditorTool.field_a = FullscreenStatusDialog.a(var2, 92);
                 }
                 var2 = PasswordValidator.a(-104, "resumetutorial");
                 if (var2 != null) {
@@ -2289,7 +2289,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-125, "mouseoveranicon");
                 if (null != var2) {
-                  i.field_d = FullscreenStatusDialog.a(var2, -122);
+                  PlaceDiamondOreEditorTool.field_d = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = PasswordValidator.a(118, "notyetachieved");
                 if (null != var2) {
@@ -2681,7 +2681,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-107, "fs_button_accept");
                 if (null != var2) {
-                  tb.field_b = FullscreenStatusDialog.a(var2, 1);
+                  PlaceGoldOreEditorTool.field_b = FullscreenStatusDialog.a(var2, 1);
                 }
                 var2 = PasswordValidator.a(54, "fs_accept_afteraccept");
                 if (null != var2) {
@@ -2689,7 +2689,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(param0 - 9158, "fs_button_cancel");
                 if (null != var2) {
-                  tk.field_f = FullscreenStatusDialog.a(var2, -128);
+                  PlaceEffluviumOreEditorTool.field_f = FullscreenStatusDialog.a(var2, -128);
                 }
                 var2 = PasswordValidator.a(91, "fs_accept_aftercancel");
                 if (null != var2) {
@@ -2717,11 +2717,11 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(54, "fs_unavailable");
                 if (null != var2) {
-                  ub.field_b = FullscreenStatusDialog.a(var2, 22);
+                  ShowMinerAndLightAction.field_b = FullscreenStatusDialog.a(var2, 22);
                 }
                 var2 = PasswordValidator.a(param0 - 9364, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
-                  pn.field_d = FullscreenStatusDialog.a(var2, -121);
+                  PlaceIceEditorTool.field_d = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = PasswordValidator.a(91, "fs_focus");
                 if (null != var2) {
@@ -2997,57 +2997,57 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-115, "subscription_cost_monthly,0");
                 if (var2 != null) {
-                  ub.field_a[0] = FullscreenStatusDialog.a(var2, param0 - 9383);
+                  ShowMinerAndLightAction.field_a[0] = FullscreenStatusDialog.a(var2, param0 - 9383);
                 }
                 var2 = PasswordValidator.a(-107, "subscription_cost_monthly,1");
                 if (var2 != null) {
-                  ub.field_a[1] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9329));
+                  ShowMinerAndLightAction.field_a[1] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9329));
                 }
                 var2 = PasswordValidator.a(-112, "subscription_cost_monthly,2");
                 if (var2 != null) {
-                  ub.field_a[2] = FullscreenStatusDialog.a(var2, 61);
+                  ShowMinerAndLightAction.field_a[2] = FullscreenStatusDialog.a(var2, 61);
                 }
                 var2 = PasswordValidator.a(-126, "subscription_cost_monthly,3");
                 if (var2 != null) {
-                  ub.field_a[3] = FullscreenStatusDialog.a(var2, 84);
+                  ShowMinerAndLightAction.field_a[3] = FullscreenStatusDialog.a(var2, 84);
                 }
                 var2 = PasswordValidator.a(92, "subscription_cost_monthly,4");
                 if (var2 != null) {
-                  ub.field_a[4] = FullscreenStatusDialog.a(var2, -118);
+                  ShowMinerAndLightAction.field_a[4] = FullscreenStatusDialog.a(var2, -118);
                 }
                 var2 = PasswordValidator.a(114, "subscription_cost_monthly,5");
                 if (null != var2) {
-                  ub.field_a[5] = FullscreenStatusDialog.a(var2, 76);
+                  ShowMinerAndLightAction.field_a[5] = FullscreenStatusDialog.a(var2, 76);
                 }
                 var2 = PasswordValidator.a(24, "subscription_cost_monthly,6");
                 if (null != var2) {
-                  ub.field_a[6] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9247));
+                  ShowMinerAndLightAction.field_a[6] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9247));
                 }
                 var2 = PasswordValidator.a(-126, "subscription_cost_monthly,7");
             }
             void loadSubscriptionText() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  ub.field_a[7] = FullscreenStatusDialog.a(var2, param0 - 9232);
+                  ShowMinerAndLightAction.field_a[7] = FullscreenStatusDialog.a(var2, param0 - 9232);
                 }
                 var2 = PasswordValidator.a(28, "subscription_cost_monthly,8");
                 if (var2 != null) {
-                  ub.field_a[8] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9277));
+                  ShowMinerAndLightAction.field_a[8] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, 9277));
                 }
                 var2 = PasswordValidator.a(-109, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  ub.field_a[9] = FullscreenStatusDialog.a(var2, 0);
+                  ShowMinerAndLightAction.field_a[9] = FullscreenStatusDialog.a(var2, 0);
                 }
                 var2 = PasswordValidator.a(-104, "subscription_cost_monthly,10");
                 if (null != var2) {
-                  ub.field_a[10] = FullscreenStatusDialog.a(var2, 48);
+                  ShowMinerAndLightAction.field_a[10] = FullscreenStatusDialog.a(var2, 48);
                 }
                 var2 = PasswordValidator.a(108, "subscription_cost_monthly,11");
                 if (null != var2) {
-                  ub.field_a[11] = FullscreenStatusDialog.a(var2, 78);
+                  ShowMinerAndLightAction.field_a[11] = FullscreenStatusDialog.a(var2, 78);
                 }
                 var2 = PasswordValidator.a(-108, "subscription_cost_monthly,12");
                 if (null != var2) {
-                  ub.field_a[12] = FullscreenStatusDialog.a(var2, -126);
+                  ShowMinerAndLightAction.field_a[12] = FullscreenStatusDialog.a(var2, -126);
                 }
                 var2 = PasswordValidator.a(108, "sentence_separator");
                 if (null != var2) {

@@ -19,9 +19,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_J = param0;
           this.field_I = new InteractiveWidget(oh.field_A, (WidgetEventListener) null);
           this.field_I.field_A = (WidgetRenderer) ((Object) new wi());
-          var7 = oa.substituteIndexedPlaceholders((byte) -98, tk.field_b, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag((byte) -65)});
+          var7 = oa.substituteIndexedPlaceholders((byte) -98, PlaceEffluviumOreEditorTool.field_b, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag((byte) -65)});
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(bn.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, bn.field_d.field_I, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(FinishEditingAction.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, FinishEditingAction.field_d.field_I, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);
           this.field_L.field_n = "";
           this.field_L.setHotspotTooltip(-24, 0, wk.field_d);
@@ -189,7 +189,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           h.field_d = MusicTrack.load(param4, "", "md_game_music");
           df.field_b = MusicTrack.load(param4, "", "md_volcano_music");
           DefaultTextWidgetRenderer.field_p = MusicTrack.load(param4, "", "md_ice_music");
-          hl.field_a = MusicTrack.load(param4, "", "md_ice_panic_music");
+          PlaceBouldersEditorTool.field_a = MusicTrack.load(param4, "", "md_ice_panic_music");
           DualLinkNode.field_s = MusicTrack.load(param4, "", "md_win");
           GrowableIntArray.field_e = MusicTrack.load(param4, "", "md_lose");
           var6 = new SoundCache(param0, param1);
@@ -202,7 +202,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           stackIn_5_1 = !(param3);
           ((MidiPcmStream) (Object) stackIn_4_0).prepareTrackSamples(stackIn_5_1, df.field_b, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, DefaultTextWidgetRenderer.field_p, var6, 0, param2);
-          km.field_a.prepareTrackSamples(false, hl.field_a, var6, 0, param2);
+          km.field_a.prepareTrackSamples(false, PlaceBouldersEditorTool.field_a, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, DualLinkNode.field_s, var6, 0, param2);
           km.field_a.prepareTrackSamples(false, GrowableIntArray.field_e, var6, 0, param2);
           km.field_a.releasePatchSampleIds(100);
