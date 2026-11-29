@@ -184,7 +184,7 @@ final class GrowableIntArray {
         return this.field_a + 1;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void openServerListPage(boolean param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

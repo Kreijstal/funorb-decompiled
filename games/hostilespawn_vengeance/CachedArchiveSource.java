@@ -209,7 +209,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return (ArchiveRequest) (var4);
     }
 
-    final static void e(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         if (param0 != -2) {
           return;
         }

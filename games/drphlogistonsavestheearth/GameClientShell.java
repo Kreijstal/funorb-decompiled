@@ -256,7 +256,7 @@ abstract class GameClientShell extends GameAppletShell {
         NameSuggestionsPanel.a((byte) 119, ob.field_c);
         DelegatingCanvas.a(this.field_t, this.field_A, (byte) 34, this.field_v, 5000, sb.field_d, ob.field_c, 5000, this.field_z, this.field_m, this.field_p, param2, this.field_w, param1);
         wi.a(this.field_v, param1, ob.field_c, this.field_m, this.field_z, this.field_p, sb.field_d, this.field_A, 111);
-        rg.a(param3 ^ -11603);
+        rg.initializePunctuationKeyMappings(param3 ^ -11603);
         ByteArrayPoolSupport.field_e = vb.createMouseWheelInput((byte) 65);
         ej.a(DiskCacheWorker.field_g, (byte) 71);
         md.field_d = param7;
@@ -709,14 +709,14 @@ abstract class GameClientShell extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            DrPhlogistonSavesTheEarth.a(nb.a(120), param2 ^ -127);
+            DrPhlogistonSavesTheEarth.openQuitPage(nb.a(120), param2 ^ -127);
           }
           if (var4 == 6 &&
             ValidationStatusIcon.field_M) {
             af.field_b = 10;
           }
           if (var4 == 7) {
-            TextFieldValidator.a(false, nb.a(param2 ^ 101));
+            TextFieldValidator.openServerListPage(false, nb.a(param2 ^ 101));
           }
           if (var4 == 8) {
             sg.a(-6988, nb.a(param2 ^ 99));

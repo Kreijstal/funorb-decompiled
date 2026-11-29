@@ -523,7 +523,7 @@ abstract class NetworkGameClient extends GameApplet {
         jh.a(vg.field_b, param4);
         ProxyAuthenticationRequiredException.a(this.field_u, vg.field_b, 5000, nb.field_e, param6, 22692, this.field_l, this.field_s, this.field_w, this.field_v, this.field_p, 5000, param0, this.field_q);
         hj.a(vg.field_b, this.field_p, nb.field_e, this.field_q, 78, this.field_w, param0, this.field_u, this.field_v);
-        ge.b(4039);
+        ge.initializePunctuationKeyMappings(4039);
         ContentTransitionDialog.field_eb = wc.createMouseWheelInput(5220);
         mf.a(true, DialogMessagePane.field_E);
         IntrusiveNode.field_c = param7;
@@ -611,14 +611,14 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 5) {
-            TextLineMetrics.a(ll.b(91), 337033697);
+            TextLineMetrics.openQuitPage(ll.b(91), 337033697);
           }
           if (6 == var4 &&
             sh.field_t) {
             bl.field_a = 10;
           }
           if (7 == var4) {
-            DequeWidgetContainer.b(ll.b(param0 ^ 80), 32);
+            DequeWidgetContainer.openServerListPage(ll.b(param0 ^ 80), 32);
           }
           if (var4 == 8) {
             DirectByteStorage.a(18065, ll.b(104));

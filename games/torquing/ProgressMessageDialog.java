@@ -214,12 +214,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = hf.a(param0, 114);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!ra.a(var4.charAt(0), 252) &&
-              !ra.a(var4.charAt(var4.length() - 1), 252)) {
+            if (!ra.isAccountNameSeparator(var4.charAt(0), 252) &&
+              !ra.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
               var5 = 0;
               for (var6 = 0; param0.length() > var6; var6++) {
                 var7 = param0.charAt(var6);
-                if (!ra.a((char) var7, 252)) {
+                if (!ra.isAccountNameSeparator((char) var7, 252)) {
                   var5 = 0;
                 } else {
                   var5++;

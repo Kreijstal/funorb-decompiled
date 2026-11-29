@@ -6,7 +6,7 @@ class to extends DualLinkNode {
     static String field_r;
     static IntrusiveDeque field_q;
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openQuitPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -54,7 +54,7 @@ class to extends DualLinkNode {
         field_s = null;
         if (param0 != 29830) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          to.a((java.applet.Applet) null, -15);
+          to.openQuitPage((java.applet.Applet) null, -15);
         }
     }
 

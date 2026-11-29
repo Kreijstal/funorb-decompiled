@@ -1437,7 +1437,7 @@ final class ld {
                                     if (13 != var7) {
                                       if (9 == var7) {
                                         if (this.field_e.isActivationRequested(param1 - 828)) {
-                                          DrPhlogistonSavesTheEarth.a(nb.a(118), -119);
+                                          DrPhlogistonSavesTheEarth.openQuitPage(nb.a(118), -119);
                                         }
                                       } else {
                                         if (var7 != 15) {

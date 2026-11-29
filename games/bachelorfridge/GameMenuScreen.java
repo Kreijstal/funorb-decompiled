@@ -1310,7 +1310,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
-              ArmPetAttackEffect.a(nia.d(-31768), 124);
+              ArmPetAttackEffect.openQuitPage(nia.d(-31768), 124);
               if (var9 == 0) {
                 break regionExit2;
               }

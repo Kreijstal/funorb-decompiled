@@ -7308,6 +7308,14 @@
       "renamedSymbol": "M:ArmPetAttackEffect.apply(LBattleCreature;LBattleState;I)V"
     },
     {
+      "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V"
+    },
+    {
       "symbol": "M:dh.a(Llu;B)V",
       "originalName": "a",
       "to": "write",
@@ -10226,6 +10234,14 @@
       "evidence": "Static method whose body only assigns null to static fields of its own class.",
       "confidence": "reviewed",
       "renamedSymbol": "M:gma.releaseStatics(I)V"
+    },
+    {
+      "symbol": "M:gma.a(Ljava/applet/Applet;Z)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:gma.openServerListPage(Ljava/applet/Applet;Z)V"
     },
     {
       "symbol": "M:gn.d(B)V",
@@ -21916,6 +21932,14 @@
       "renamedSymbol": "M:CreatureOrder.createEvent(LBattleState;I)LCreatureEvent;"
     },
     {
+      "symbol": "M:sg.a(III)I",
+      "originalName": "a",
+      "to": "positiveModulo",
+      "evidence": "Source-purpose review: Computes a nonnegative remainder with the branch’s sign adjustment.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ZombiesSpecial.positiveModulo(III)I"
+    },
+    {
       "symbol": "M:sg.a(Lop;I)Lii;",
       "originalName": "a",
       "to": "createEvent",
@@ -25634,6 +25658,14 @@
       "evidence": "Static method whose body only assigns null to static fields of its own class.",
       "confidence": "reviewed",
       "renamedSymbol": "M:wm.releaseStatics(Z)V"
+    },
+    {
+      "symbol": "M:wma.c(B)V",
+      "originalName": "c",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DualLinkNodeHashTable.initializePunctuationKeyMappings(B)V"
     },
     {
       "symbol": "M:wn.c(B)Z",
@@ -128378,7 +128410,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -128389,7 +128421,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -128400,7 +128432,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -128411,7 +128443,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -128422,7 +128454,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -128433,7 +128465,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_7_1",
       "renamedName": "stackIn_7_1",
       "declaration": {
@@ -128444,7 +128476,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_8_2",
       "renamedName": "stackIn_8_2",
       "declaration": {
@@ -128455,7 +128487,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -128466,7 +128498,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -128477,7 +128509,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -128488,7 +128520,7 @@
     },
     {
       "symbol": "L:dh.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -170596,7 +170628,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#0",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#0",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -170607,7 +170639,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#1",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#1",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -170618,7 +170650,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#10",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#10",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -170629,7 +170661,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#2",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#2",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -170640,7 +170672,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#3",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#3",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -170651,7 +170683,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#4",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#4",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -170662,7 +170694,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#5",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#5",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -170673,7 +170705,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#6",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#6",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -170684,7 +170716,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#7",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#7",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -170695,7 +170727,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#8",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#8",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -170706,7 +170738,7 @@
     },
     {
       "symbol": "L:gma.a(Ljava/applet/Applet;Z)V#9",
-      "renamedSymbol": "L:gma.a(Ljava/applet/Applet;Z)V#9",
+      "renamedSymbol": "L:gma.openServerListPage(Ljava/applet/Applet;Z)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -328809,7 +328841,7 @@
     },
     {
       "symbol": "L:sg.a(III)I#0",
-      "renamedSymbol": "L:ZombiesSpecial.a(III)I#0",
+      "renamedSymbol": "L:ZombiesSpecial.positiveModulo(III)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -393346,9 +393378,9 @@
     },
     {
       "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "dh.java",
         "start": 305,
@@ -401387,9 +401419,9 @@
     },
     {
       "symbol": "M:gma.a(Ljava/applet/Applet;Z)V",
-      "renamedSymbol": "M:gma.a(Ljava/applet/Applet;Z)V",
+      "renamedSymbol": "M:gma.openServerListPage(Ljava/applet/Applet;Z)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "gma.java",
         "start": 1783,
@@ -433144,9 +433176,9 @@
     },
     {
       "symbol": "M:sg.a(III)I",
-      "renamedSymbol": "M:ZombiesSpecial.a(III)I",
+      "renamedSymbol": "M:ZombiesSpecial.positiveModulo(III)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "positiveModulo",
       "declaration": {
         "file": "sg.java",
         "start": 2404,
@@ -443946,9 +443978,9 @@
     },
     {
       "symbol": "M:wma.c(B)V",
-      "renamedSymbol": "M:DualLinkNodeHashTable.c(B)V",
+      "renamedSymbol": "M:DualLinkNodeHashTable.initializePunctuationKeyMappings(B)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "wma.java",
         "start": 1871,
@@ -463075,7 +463107,7 @@
     },
     {
       "symbol": "P:dh.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -463086,7 +463118,7 @@
     },
     {
       "symbol": "P:dh.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:ArmPetAttackEffect.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:ArmPetAttackEffect.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -482303,7 +482335,7 @@
     },
     {
       "symbol": "P:gma.a(Ljava/applet/Applet;Z)V#0",
-      "renamedSymbol": "P:gma.a(Ljava/applet/Applet;Z)V#0",
+      "renamedSymbol": "P:gma.openServerListPage(Ljava/applet/Applet;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -482314,7 +482346,7 @@
     },
     {
       "symbol": "P:gma.a(Ljava/applet/Applet;Z)V#1",
-      "renamedSymbol": "P:gma.a(Ljava/applet/Applet;Z)V#1",
+      "renamedSymbol": "P:gma.openServerListPage(Ljava/applet/Applet;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -556322,7 +556354,7 @@
     },
     {
       "symbol": "P:sg.a(III)I#0",
-      "renamedSymbol": "P:ZombiesSpecial.a(III)I#0",
+      "renamedSymbol": "P:ZombiesSpecial.positiveModulo(III)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -556333,7 +556365,7 @@
     },
     {
       "symbol": "P:sg.a(III)I#1",
-      "renamedSymbol": "P:ZombiesSpecial.a(III)I#1",
+      "renamedSymbol": "P:ZombiesSpecial.positiveModulo(III)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -556344,7 +556376,7 @@
     },
     {
       "symbol": "P:sg.a(III)I#2",
-      "renamedSymbol": "P:ZombiesSpecial.a(III)I#2",
+      "renamedSymbol": "P:ZombiesSpecial.positiveModulo(III)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -580291,7 +580323,7 @@
     },
     {
       "symbol": "P:wma.c(B)V#0",
-      "renamedSymbol": "P:DualLinkNodeHashTable.c(B)V#0",
+      "renamedSymbol": "P:DualLinkNodeHashTable.initializePunctuationKeyMappings(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -581494,7 +581526,7 @@
       "original": "BachelorFridge.java",
       "renamed": "BachelorFridge.java",
       "inputSha256": "391cd94920e6e97d6195a3bd3359d3980815a7177a0ef225101f995702613a8b",
-      "outputSha256": "18fd872455967697f456a750e44c04c563387e6cb028c3295b6dd7f0728f5f75",
+      "outputSha256": "e9ab5af088f4f6b640e19a95b6149bb0fafe66e26f24c65d11245d293f5af16d",
       "edits": [
         {
           "start": 80,
@@ -591267,6 +591299,13 @@
           "symbol": "C:dh",
           "original": "dh",
           "renamed": "ArmPetAttackEffect"
+        },
+        {
+          "start": 57078,
+          "end": 57079,
+          "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 57179,
@@ -642466,7 +642505,7 @@
       "original": "dh.java",
       "renamed": "ArmPetAttackEffect.java",
       "inputSha256": "c31ae0ecd1ac65ab3e2e3bcc4268c12021d0625290630a340a1a22d715402a9b",
-      "outputSha256": "228f2efe26e6a017f48aed9ff6d004bb90788ac6107ac1abf5faa1bee0369167",
+      "outputSha256": "820e3fd52fa4d1c33599369f2e7243a99d5e0e966b476676e9fcbf019fb7877e",
       "edits": [
         {
           "start": 50,
@@ -642488,6 +642527,13 @@
           "symbol": "M:dh.d(B)V",
           "original": "d",
           "renamed": "releaseStatics"
+        },
+        {
+          "start": 305,
+          "end": 306,
+          "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 1775,
@@ -685299,7 +685345,7 @@
       "original": "gma.java",
       "renamed": "gma.java",
       "inputSha256": "08cf49df009886c12d35e4ee1a4e0754389ac29c61e7d47c6c5a804cd765d385",
-      "outputSha256": "588e9f1a6007430c71e75d6546ffce7b1efb72baad5271114014d71c44269b02",
+      "outputSha256": "223b89437667d418ea890e39f83db67964c0e99766f4133691bf642f3d11eeb6",
       "edits": [
         {
           "start": 232,
@@ -685391,6 +685437,13 @@
           "symbol": "F:lu.field_g:I",
           "original": "field_g",
           "renamed": "position"
+        },
+        {
+          "start": 1783,
+          "end": 1784,
+          "symbol": "M:gma.a(Ljava/applet/Applet;Z)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 3234,
@@ -723899,7 +723952,7 @@
       "original": "jla.java",
       "renamed": "GameMenuScreen.java",
       "inputSha256": "edd2120d7208a8a6dfc061b69eff23f8f8fc32e2b4fa83b857c4d94b6f863a27",
-      "outputSha256": "ee971dd98b9ef3920bb5bfab8db040bdca2b872ef4d36fb1dc65f009a3f97b45",
+      "outputSha256": "61b7775ae11ee87dababa3977ae7f1eba719a7813defa9b29270e4f4db69a59a",
       "edits": [
         {
           "start": 44,
@@ -727357,6 +727410,13 @@
           "symbol": "C:dh",
           "original": "dh",
           "renamed": "ArmPetAttackEffect"
+        },
+        {
+          "start": 49461,
+          "end": 49462,
+          "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 49537,
@@ -731244,7 +731304,7 @@
       "original": "jo.java",
       "renamed": "BoardView.java",
       "inputSha256": "c294ba4e85375cb0dca51881ddea06add6a2e97be395a612edeab99e7b795f2f",
-      "outputSha256": "81906638af9e5130f699032c5697bb1df50d884ce4b28a55fccf3379f0a2d4dc",
+      "outputSha256": "09238f7ab49732cccd63ee82ce9ed20cd8c73e088464ff9a4410447c95c24ec5",
       "edits": [
         {
           "start": 71,
@@ -731870,11 +731930,25 @@
           "renamed": "ZombiesSpecial"
         },
         {
+          "start": 14368,
+          "end": 14369,
+          "symbol": "M:sg.a(III)I",
+          "original": "a",
+          "renamed": "positiveModulo"
+        },
+        {
           "start": 14458,
           "end": 14460,
           "symbol": "C:sg",
           "original": "sg",
           "renamed": "ZombiesSpecial"
+        },
+        {
+          "start": 14461,
+          "end": 14462,
+          "symbol": "M:sg.a(III)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 15037,
@@ -749563,7 +749637,7 @@
       "original": "kla.java",
       "renamed": "DiveBomberAnimation.java",
       "inputSha256": "c973575469bf0db497e296a151221eeb4876a6fc55376ff9eccac7c0d2de8d95",
-      "outputSha256": "debead4a93de374405ea83445ad0957c93b1dd99daea93b8ab21e34165793f7e",
+      "outputSha256": "fa1320950f9720eb0b71afdbe5e043f25940a8008fe63e0467001bb21a31db30",
       "edits": [
         {
           "start": 71,
@@ -749732,6 +749806,13 @@
           "symbol": "C:sg",
           "original": "sg",
           "renamed": "ZombiesSpecial"
+        },
+        {
+          "start": 2984,
+          "end": 2985,
+          "symbol": "M:sg.a(III)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 3502,
@@ -751234,7 +751315,7 @@
       "original": "ko.java",
       "renamed": "IsaacRandom.java",
       "inputSha256": "dcf6b751ce3c40ab5c6bec77d22e03fbc7de9e3d8e0dfc6198c451b5c4a46694",
-      "outputSha256": "fcf8fa4dae0a69c6abe4578a64f8b2631a76b1f3aaf0c5b9779f01487c795c33",
+      "outputSha256": "ca86eb2f4d3b04d6b3946e32f43907b9931597612f81c0e911d3b56ec648a8f5",
       "edits": [
         {
           "start": 50,
@@ -751347,6 +751428,13 @@
           "symbol": "C:sg",
           "original": "sg",
           "renamed": "ZombiesSpecial"
+        },
+        {
+          "start": 7111,
+          "end": 7112,
+          "symbol": "M:sg.a(III)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 7161,
@@ -782557,7 +782645,7 @@
       "original": "ms.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "30ccf003e523c39337f5fc44bfea6487d91a20f1fb71b2636d64bb435a289f24",
-      "outputSha256": "0510d1cd763447d749bb729e90027701367292cbbf9dd90f12aa769e33567660",
+      "outputSha256": "5ef43599060f26dbf88e39aaa7c06825b577de4126dd697f7a2f020adadbf4d4",
       "edits": [
         {
           "start": 53,
@@ -784084,11 +784172,25 @@
           "renamed": "ArmPetAttackEffect"
         },
         {
+          "start": 17723,
+          "end": 17724,
+          "symbol": "M:dh.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 17796,
           "end": 17799,
           "symbol": "C:lia",
           "original": "lia",
           "renamed": "ChangeHealthAndStatusEffect"
+        },
+        {
+          "start": 17895,
+          "end": 17896,
+          "symbol": "M:gma.a(Ljava/applet/Applet;Z)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 18052,
@@ -784621,6 +784723,13 @@
           "symbol": "C:wma",
           "original": "wma",
           "renamed": "DualLinkNodeHashTable"
+        },
+        {
+          "start": 22893,
+          "end": 22894,
+          "symbol": "M:wma.c(B)V",
+          "original": "c",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 22915,
@@ -853887,7 +853996,7 @@
       "original": "sg.java",
       "renamed": "ZombiesSpecial.java",
       "inputSha256": "77da71649b849201b1e170e0c8656e7d7b63d0f9a3efd0bcee0dee5e8e204fd0",
-      "outputSha256": "aaaa6792cbc1b5d5e71022934c24d3e15f9a2be95235440e16ac1b42aff7ff9f",
+      "outputSha256": "10f4a4c1a8dcffb0774f5b5108051ba731925f06ff40222c6b292afaf5763630",
       "edits": [
         {
           "start": 50,
@@ -854182,6 +854291,13 @@
           "symbol": "M:sg.c(B)V",
           "original": "c",
           "renamed": "releaseStatics"
+        },
+        {
+          "start": 2404,
+          "end": 2405,
+          "symbol": "M:sg.a(III)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 2661,
@@ -911915,7 +912031,7 @@
       "original": "wma.java",
       "renamed": "DualLinkNodeHashTable.java",
       "inputSha256": "99ed17dc7ea6c63907c8aefc6a5a24f0629b03020eca913451f88bdd78d46b84",
-      "outputSha256": "3fbf6a31092c19d75584f9d511cc68e10194665bb0a87457c70162bdfee236a1",
+      "outputSha256": "0578a58e27a515c997ce8cfdef81cdcd1254c585c7d88fb5bb21cb338f3d0c56",
       "edits": [
         {
           "start": 50,
@@ -912105,6 +912221,13 @@
           "symbol": "C:eo",
           "original": "eo",
           "renamed": "DualLinkNode"
+        },
+        {
+          "start": 1871,
+          "end": 1872,
+          "symbol": "M:wma.c(B)V",
+          "original": "c",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1896,
@@ -914955,10 +915078,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/bachelorfridge"
     },
-    "rulesSha256": "3322f91f14f976a806ca719c50a98d5ff94605e6d1489d0e494c685b6f8cb1d6",
+    "rulesSha256": "076c7640e1a4aaa7fb8854baad819206a28e6127045db455e8024a8e60b3c6d4",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "586536b61048e998648f845ea39178275d77af8a6d8e1437c000bdea32f7f42d",
-    "outputTreeSha256": "22892234f6fc57f2698e56508708c39a687ac73c7bee6920f60c4f77a08293dd",
+    "outputTreeSha256": "217dd5e7dc1b9409c1692b6f5de46dc249552418546c4626e2ac3f1d40322107",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

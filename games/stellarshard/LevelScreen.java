@@ -712,7 +712,7 @@ final class LevelScreen extends ib {
                               DualLinkDequeIterator.field_e = null;
                               qd.field_j.requestFocus();
                             }
-                            df.a(false, hf.a((byte) -93));
+                            df.openQuitPage(false, hf.a((byte) -93));
                           }
                         }
                       } else {
@@ -726,7 +726,7 @@ final class LevelScreen extends ib {
                             DualLinkDequeIterator.field_e = null;
                             qd.field_j.requestFocus();
                           }
-                          df.a(false, hf.a((byte) -93));
+                          df.openQuitPage(false, hf.a((byte) -93));
                         }
                       }
                     }
@@ -739,7 +739,7 @@ final class LevelScreen extends ib {
                   DualLinkDequeIterator.field_e = null;
                   qd.field_j.requestFocus();
                 }
-                df.a(false, hf.a((byte) -93));
+                df.openQuitPage(false, hf.a((byte) -93));
               }
               if (var4 == 0) {
                 return;

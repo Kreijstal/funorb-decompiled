@@ -45,7 +45,7 @@ final class NetworkSupport012 {
         }
     }
 
-    final static RgbSprite computeRgbSprite1532(byte byteArgument1, int integerArgument2, int integerArgument3) {
+    final static RgbSprite createSolidColorSquare(byte byteArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         RgbSprite rgbSpriteLocal2 = new RgbSprite(integerArgument2, integerArgument2);
         int integerLocal3 = 0;

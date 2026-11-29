@@ -27,7 +27,7 @@ abstract class TextLayout {
           var6 = 0;
           if (param3 != -79) {
             var11 = (java.applet.Applet) null;
-            TextLayout.a(71, (java.applet.Applet) null);
+            TextLayout.openServerListPage(71, (java.applet.Applet) null);
           }
           var7 = param1.length();
           for (var8 = 0; var7 > var8; var8++) {
@@ -198,7 +198,7 @@ abstract class TextLayout {
         return 0;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openServerListPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

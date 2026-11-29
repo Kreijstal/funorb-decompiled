@@ -221,7 +221,7 @@ final class mq extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void c(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         gk.field_a[44] = 71;
         gk.field_a[91] = 42;
         gk.field_a[59] = 57;
@@ -235,7 +235,7 @@ final class mq extends DefaultTextWidgetRenderer {
         gk.field_a[47] = 73;
         gk.field_a[61] = 27;
         if (param0 != 1) {
-          mq.c(-54);
+          mq.initializePunctuationKeyMappings(-54);
         }
     }
 

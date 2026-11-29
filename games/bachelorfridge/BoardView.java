@@ -371,7 +371,7 @@ final class BoardView {
           }
           while (1 > var3_int) {
             for (var4 = -1; var4 < 2; var4++) {
-              to.field_b.drawOpaque(ZombiesSpecial.a(to.field_b.field_q, param1 ^ 1816304478, this.field_b) + var3_int * to.field_b.field_q, ZombiesSpecial.a(to.field_b.field_p, 1816304479, this.field_B) + var4 * to.field_b.field_p);
+              to.field_b.drawOpaque(ZombiesSpecial.positiveModulo(to.field_b.field_q, param1 ^ 1816304478, this.field_b) + var3_int * to.field_b.field_q, ZombiesSpecial.positiveModulo(to.field_b.field_p, 1816304479, this.field_B) + var4 * to.field_b.field_p);
             }
             var3_int++;
           }

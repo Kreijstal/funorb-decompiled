@@ -36,7 +36,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           do {
             var4 = param2.nextInt();
           } while (var4 >= var3_int);
-          stackIn_11_0 = ImageProducerRasterBuffer.a((byte) -101, var4, param0);
+          stackIn_11_0 = ImageProducerRasterBuffer.positiveModulo((byte) -101, var4, param0);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

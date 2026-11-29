@@ -58,7 +58,7 @@ final class jc {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         int var2 = 82 % ((-4 - param1) / 40);
         if (param0 == 160) {
           return true;

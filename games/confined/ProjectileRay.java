@@ -191,7 +191,7 @@ final class ProjectileRay extends dc {
         }
     }
 
-    final static void h(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         int var1 = 57 % ((0 - param0) / 62);
         CachedArchiveSource.field_z[45] = 26;
         CachedArchiveSource.field_z[46] = 72;

@@ -1743,7 +1743,7 @@ public final class BachelorFridge extends NetworkGameClient {
                       lga.c((byte) 118);
                     }
                     if (var3 == 2) {
-                      ArmPetAttackEffect.a((java.applet.Applet) (this), 59);
+                      ArmPetAttackEffect.openQuitPage((java.applet.Applet) (this), 59);
                     }
                   }
                   this.updateGameAndMenuState(true, (byte) 115);

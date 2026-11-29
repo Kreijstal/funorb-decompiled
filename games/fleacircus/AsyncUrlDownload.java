@@ -117,7 +117,7 @@ final class AsyncUrlDownload implements Runnable {
         if (param0 != 0) {
           return;
         }
-        System.out.println("Error: " + tj.a("%0a", param1, "\n", (byte) -66));
+        System.out.println("Error: " + tj.replaceAllOccurrences("%0a", param1, "\n", (byte) -66));
     }
 
     final static void b(byte param0) {

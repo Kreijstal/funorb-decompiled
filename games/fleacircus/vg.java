@@ -24,7 +24,7 @@ final class vg extends wi {
 
     final static int c(int param0) {
         if (param0 >= -120) {
-          vg.b((byte) -29);
+          vg.initializePunctuationKeyMappings((byte) -29);
         }
         return m.field_a;
     }
@@ -44,7 +44,7 @@ final class vg extends wi {
         return var2 != 0;
     }
 
-    final static void b(byte param0) {
+    final static void initializePunctuationKeyMappings(byte param0) {
         SectorCacheStore.field_g[93] = 43;
         SectorCacheStore.field_g[59] = 57;
         SectorCacheStore.field_g[47] = 73;

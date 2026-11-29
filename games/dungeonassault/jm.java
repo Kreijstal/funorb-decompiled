@@ -186,14 +186,14 @@ final class jm {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (jc.a(param1.charAt(var2_int), 48)) {
+            if (jc.isAccountNameSeparator(param1.charAt(var2_int), 48)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (jc.a(param1.charAt(-1 + var3), -119)) {
+            if (jc.isAccountNameSeparator(param1.charAt(-1 + var3), -119)) {
               var3--;
               continue;
             }

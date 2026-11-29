@@ -155,7 +155,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_10_0 = ModalDialog.field_T;
             return stackIn_10_0;
           }
-          if (wc.a(var5, -81)) {
+          if (wc.isRepeatedCharacterString(var5, -81)) {
             stackIn_13_0 = mk.field_m;
             return stackIn_13_0;
           }

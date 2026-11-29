@@ -101,12 +101,12 @@ final class bk extends IntrusiveNode {
           var4 = EmailFormatValidator.a(param0, (byte) 21);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!SecondaryNodeDeque.a(95, var4.charAt(0)) &&
-              !SecondaryNodeDeque.a(95, var4.charAt(-1 + var4.length()))) {
+            if (!SecondaryNodeDeque.isAccountNameSeparator(95, var4.charAt(0)) &&
+              !SecondaryNodeDeque.isAccountNameSeparator(95, var4.charAt(-1 + var4.length()))) {
               var5 = 0;
               for (var6 = 0; param0.length() > var6; var6++) {
                 var7 = param0.charAt(var6);
-                if (!SecondaryNodeDeque.a(95, (char) var7)) {
+                if (!SecondaryNodeDeque.isAccountNameSeparator(95, (char) var7)) {
                   var5 = 0;
                 } else {
                   var5++;

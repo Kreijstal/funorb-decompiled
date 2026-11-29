@@ -547,7 +547,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ConfirmedEmailAvailabilityValidator.a(122, kb.field_c);
         qg.a(qa.field_a, this.field_t, this.field_B, param1, this.field_y, this.field_u, this.field_o, this.field_s, this.field_x, 5000, true, param0, 5000, kb.field_c);
         q.a(this.field_t, qa.field_a, kb.field_c, this.field_s, this.field_o, param1, 20, this.field_B, this.field_y);
-        km.b((byte) 109);
+        km.initializePunctuationKeyMappings((byte) 109);
         pf.field_e = oh.createMouseWheelInput((byte) 119);
         ab.a((byte) -13, ef.field_c);
         DropTargetWidgetContainer.field_N = param5;
@@ -633,14 +633,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (5 == var4) {
-            SocketArchiveNetworkClient.a(13, RichTextLayout.c(-84));
+            SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.c(-84));
           }
           if (var4 == 6 &&
             jb.field_q) {
             fh.field_b = 10;
           }
           if (var4 == 7) {
-            IntrusiveNodeHashTable.a((byte) -114, RichTextLayout.c(-112));
+            IntrusiveNodeHashTable.openServerListPage((byte) -114, RichTextLayout.c(-112));
           }
           if (var4 == 8) {
             DequeWidgetContainer.a(13569, RichTextLayout.c(-112));

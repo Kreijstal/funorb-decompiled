@@ -263,12 +263,12 @@ final class rc {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var2_int < var3) {
-              stackOut_6_0 = jq.a(param0.charAt(var2_int), -96);
+              stackOut_6_0 = jq.isAccountNameSeparator(param0.charAt(var2_int), -96);
               stackIn_12_0 = stackOut_6_0 ? 1 : 0;
               stackIn_7_0 = stackOut_6_0;
               if (var9 != 0) {
                 if (stackIn_12_0 < ~var2_int) {
-                  stackOut_13_0 = jq.a(param0.charAt(var3 - 1), -96);
+                  stackOut_13_0 = jq.isAccountNameSeparator(param0.charAt(var3 - 1), -96);
                   stackIn_18_0 = stackOut_13_0 ? 1 : 0;
                   stackIn_14_0 = stackOut_13_0;
                   break scanLoop1;
@@ -288,7 +288,7 @@ final class rc {
                 if (stackIn_12_0Lifetime1 >= ~var2_int) {
                   break;
                 }
-                stackOut_13_0Lifetime1 = jq.a(param0.charAt(var3 - 1), -96);
+                stackOut_13_0Lifetime1 = jq.isAccountNameSeparator(param0.charAt(var3 - 1), -96);
                 stackIn_18_0 = stackOut_13_0Lifetime1 ? 1 : 0;
                 stackIn_14_0Lifetime1 = stackOut_13_0Lifetime1;
                 if (var9 != 0) {

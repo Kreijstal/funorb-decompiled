@@ -576,14 +576,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            ArmPetAttackEffect.a(nia.d(-31768), 56);
+            ArmPetAttackEffect.openQuitPage(nia.d(-31768), 56);
           }
           if (var4 == 6 &&
             ChangeHealthAndStatusEffect.field_i) {
             jv.field_j = 10;
           }
           if (var4 == 7) {
-            gma.a(nia.d(-31768), false);
+            gma.openServerListPage(nia.d(-31768), false);
           }
           if (var4 == 8) {
             dp.a(nia.d(-31768), -80);
@@ -746,7 +746,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         sr.a(SetMoveSlotCooldownEffect.field_k, (byte) 78);
         vda.a(this.field_w, this.field_v, 5000, param0, param5, this.field_n, 5000, 64, DiveBomberEvent.field_r, this.field_k, SetMoveSlotCooldownEffect.field_k, this.field_r, this.field_t, this.field_l);
         cc.a(param0, this.field_r, -1456477592, this.field_k, this.field_l, DiveBomberEvent.field_r, SetMoveSlotCooldownEffect.field_k, this.field_v, this.field_t);
-        DualLinkNodeHashTable.c((byte) 69);
+        DualLinkNodeHashTable.initializePunctuationKeyMappings((byte) 69);
         ByteArrayPoolSupport.field_c = ChangeCreatureStatOrHealthEffect.createMouseWheelInput(-5368);
         nl.a(TBomberAnimation.field_y, (byte) 76);
         mj.field_j = param6;

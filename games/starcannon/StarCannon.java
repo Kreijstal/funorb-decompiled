@@ -1587,7 +1587,7 @@ public final class StarCannon extends NetworkGameClient {
                   if (null != MenuSelectionInput.field_a) {
                     re.a(0);
                   }
-                  TextLineMetrics.a(ll.b(72), 337033697);
+                  TextLineMetrics.openQuitPage(ll.b(72), 337033697);
                 }
                 if (2364824 == var2) {
                   AlphaWidgetContainer.clearStaticReferences(-1);

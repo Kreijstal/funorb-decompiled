@@ -1870,7 +1870,7 @@ public final class Torquing extends NetworkGameClient {
                           ug.a(-113);
                         }
                         if (var3 == 2) {
-                          to.a(ip.a(param0 + 39), -97);
+                          to.openQuitPage(ip.a(param0 + 39), -97);
                         }
                       }
                     }

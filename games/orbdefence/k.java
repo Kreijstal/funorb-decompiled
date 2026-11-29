@@ -26,7 +26,7 @@ final class k {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         nd.field_a[61] = 27;
         nd.field_a[92] = 74;
         nd.field_a[91] = 42;

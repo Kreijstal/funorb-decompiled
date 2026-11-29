@@ -10324,6 +10324,14 @@
       "renamedSymbol": "M:qg.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:qg.d(I)V",
+      "originalName": "d",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:qg.initializePunctuationKeyMappings(I)V"
+    },
+    {
       "symbol": "M:qh.a(B)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -10410,6 +10418,14 @@
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
       "renamedSymbol": "M:r.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:ra.a(CI)Z",
+      "originalName": "a",
+      "to": "isAccountNameSeparator",
+      "evidence": "Source-purpose review: Recognizes spaces, nonbreaking spaces, hyphens, and underscores as account name separators.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ra.isAccountNameSeparator(CI)Z"
     },
     {
       "symbol": "M:ra.a(I)V",
@@ -11098,6 +11114,14 @@
       "evidence": "Source-purpose review: Clears 3 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:so.clearDeclaredStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "replaceAllOccurrences",
+      "evidence": "Source-purpose review: Replaces literal substring matches and resumes each search after the inserted text.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;"
     },
     {
       "symbol": "M:sp.a(ZILjava/lang/String;F)V",
@@ -11906,6 +11930,22 @@
       "evidence": "Source-purpose review: Clears 2 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:EmailFormatValidator.clearDeclaredStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:to.openQuitPage(Ljava/applet/Applet;I)V"
+    },
+    {
+      "symbol": "M:tp.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:tp.openServerListPage(Ljava/applet/Applet;I)V"
     },
     {
       "symbol": "M:tp.b(I)V",
@@ -164792,7 +164832,7 @@
     },
     {
       "symbol": "L:qg.d(I)V#0",
-      "renamedSymbol": "L:qg.d(I)V#0",
+      "renamedSymbol": "L:qg.initializePunctuationKeyMappings(I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -184262,7 +184302,7 @@
     },
     {
       "symbol": "L:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
+      "renamedSymbol": "L:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -184273,7 +184313,7 @@
     },
     {
       "symbol": "L:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
-      "renamedSymbol": "L:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
+      "renamedSymbol": "L:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -196186,7 +196226,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -196197,7 +196237,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -196208,7 +196248,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -196219,7 +196259,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -196230,7 +196270,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -196241,7 +196281,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -196252,7 +196292,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -196263,7 +196303,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -196274,7 +196314,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -196285,7 +196325,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -196296,7 +196336,7 @@
     },
     {
       "symbol": "L:to.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:to.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:to.openQuitPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -196615,7 +196655,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -196626,7 +196666,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -196637,7 +196677,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -196648,7 +196688,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#11",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#11",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -196659,7 +196699,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#2",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -196670,7 +196710,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -196681,7 +196721,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -196692,7 +196732,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -196703,7 +196743,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#6",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -196714,7 +196754,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#7",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -196725,7 +196765,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -196736,7 +196776,7 @@
     },
     {
       "symbol": "L:tp.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:tp.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:tp.openServerListPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -240659,9 +240699,9 @@
     },
     {
       "symbol": "M:qg.d(I)V",
-      "renamedSymbol": "M:qg.d(I)V",
+      "renamedSymbol": "M:qg.initializePunctuationKeyMappings(I)V",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "qg.java",
         "start": 415,
@@ -241154,9 +241194,9 @@
     },
     {
       "symbol": "M:ra.a(CI)Z",
-      "renamedSymbol": "M:ra.a(CI)Z",
+      "renamedSymbol": "M:ra.isAccountNameSeparator(CI)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAccountNameSeparator",
       "declaration": {
         "file": "ra.java",
         "start": 1955,
@@ -243585,9 +243625,9 @@
     },
     {
       "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
-      "renamedSymbol": "M:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+      "renamedSymbol": "M:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "replaceAllOccurrences",
       "declaration": {
         "file": "sp.java",
         "start": 3909,
@@ -245477,9 +245517,9 @@
     },
     {
       "symbol": "M:to.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:to.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:to.openQuitPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "to.java",
         "start": 156,
@@ -245532,9 +245572,9 @@
     },
     {
       "symbol": "M:tp.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:tp.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:tp.openServerListPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "tp.java",
         "start": 4693,
@@ -301159,7 +301199,7 @@
     },
     {
       "symbol": "P:qg.d(I)V#0",
-      "renamedSymbol": "P:qg.d(I)V#0",
+      "renamedSymbol": "P:qg.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302468,7 +302508,7 @@
     },
     {
       "symbol": "P:ra.a(CI)Z#0",
-      "renamedSymbol": "P:ra.a(CI)Z#0",
+      "renamedSymbol": "P:ra.isAccountNameSeparator(CI)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302479,7 +302519,7 @@
     },
     {
       "symbol": "P:ra.a(CI)Z#1",
-      "renamedSymbol": "P:ra.a(CI)Z#1",
+      "renamedSymbol": "P:ra.isAccountNameSeparator(CI)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -308111,7 +308151,7 @@
     },
     {
       "symbol": "P:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
+      "renamedSymbol": "P:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -308122,7 +308162,7 @@
     },
     {
       "symbol": "P:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
+      "renamedSymbol": "P:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -308133,7 +308173,7 @@
     },
     {
       "symbol": "P:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
+      "renamedSymbol": "P:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -308144,7 +308184,7 @@
     },
     {
       "symbol": "P:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
-      "renamedSymbol": "P:ProgressDialog.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
+      "renamedSymbol": "P:ProgressDialog.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313391,7 +313431,7 @@
     },
     {
       "symbol": "P:to.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:to.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:to.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313402,7 +313442,7 @@
     },
     {
       "symbol": "P:to.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:to.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:to.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313534,7 +313574,7 @@
     },
     {
       "symbol": "P:tp.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:tp.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:tp.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313545,7 +313585,7 @@
     },
     {
       "symbol": "P:tp.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:tp.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:tp.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -323944,7 +323984,7 @@
       "original": "Torquing.java",
       "renamed": "Torquing.java",
       "inputSha256": "742b6d0e1c2e9f63f2a936a53bef0afab5a0766ce8f580bc98ea4a0992d727f5",
-      "outputSha256": "f01641e03327bd9968a80d66f0ee959f7bdcc65ab3c8875ff71d6233c6c9c516",
+      "outputSha256": "6fb2b6772dfc6e7ef1a3dd0b5322fc38f3d8723970b2da1e09698179860ef7da",
       "edits": [
         {
           "start": 74,
@@ -333402,6 +333442,13 @@
           "symbol": "C:dg",
           "original": "dg",
           "renamed": "TranslucentSpriteLayer"
+        },
+        {
+          "start": 85433,
+          "end": 85434,
+          "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 85832,
@@ -376921,8 +376968,22 @@
       "original": "hf.java",
       "renamed": "hf.java",
       "inputSha256": "05d3383f5ac56ebc26bf63b7211253cb6963bd8a49fef8cf4c7f4ece4b7beb1a",
-      "outputSha256": "57b07f1b346bf6e09f4e4b2b1c4ed670d05b3eae061c1d26ac545913c3f3155a",
+      "outputSha256": "169a76ce6e2f924594f887c856ef746849eca0a18eeb80783165997de1061617",
       "edits": [
+        {
+          "start": 944,
+          "end": 945,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1129,
+          "end": 1130,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
         {
           "start": 1704,
           "end": 1706,
@@ -391074,7 +391135,7 @@
       "original": "jm.java",
       "renamed": "DirectByteStorage.java",
       "inputSha256": "1613febfc72787004708ce8c530e3b738c5d94f3db57e9b37897b97bce81afd5",
-      "outputSha256": "0b4367a58fba770f7a269074e9f93f5169ab72525d5ad48db38f0e761d752707",
+      "outputSha256": "9d4f9881b26d2de21861ace85ac449001d9727698105533ecad69d86314aca2f",
       "edits": [
         {
           "start": 50,
@@ -391280,6 +391341,13 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 2174,
+          "end": 2175,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
           "start": 2247,
           "end": 2249,
           "symbol": "C:jm",
@@ -391299,6 +391367,13 @@
           "symbol": "C:sp",
           "original": "sp",
           "renamed": "ProgressDialog"
+        },
+        {
+          "start": 2299,
+          "end": 2300,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         },
         {
           "start": 2347,
@@ -403910,7 +403985,7 @@
       "original": "lk.java",
       "renamed": "lk.java",
       "inputSha256": "4254432edc08820ef71544d20a08995b19327eb2af9e5a9d7dcaa50b822bee8b",
-      "outputSha256": "307d75b3e51ded1cb26f232399336a832167b2e78d0cd29a37afb22e47570848",
+      "outputSha256": "5ddb84f01eb649b41778dd64d7692f8d6e5af1b151aeba84e577720aa912de45",
       "edits": [
         {
           "start": 1091,
@@ -403918,6 +403993,27 @@
           "symbol": "C:ml",
           "original": "ml",
           "renamed": "GameKeyHandler"
+        },
+        {
+          "start": 1374,
+          "end": 1375,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1420,
+          "end": 1421,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1624,
+          "end": 1625,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 2332,
@@ -406590,7 +406686,7 @@
       "original": "mh.java",
       "renamed": "MenuScreen.java",
       "inputSha256": "edef7f8c7b294558f5d2fb331a5972c511ad2d0d15d1f99b7600b24626ef4305",
-      "outputSha256": "ee18689d43faf5074f49dc3df1b0cb22033f8c9105e41a04dd5dcd1007935ed7",
+      "outputSha256": "3474aa1564f6f735fa96a7150a9025b89f48b8cab395db26b02476ce5079e41a",
       "edits": [
         {
           "start": 50,
@@ -409905,6 +410001,13 @@
           "symbol": "C:dg",
           "original": "dg",
           "renamed": "TranslucentSpriteLayer"
+        },
+        {
+          "start": 81035,
+          "end": 81036,
+          "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 81110,
@@ -413293,7 +413396,7 @@
       "original": "mn.java",
       "renamed": "ProgressMessageDialog.java",
       "inputSha256": "f17803ffcfb66148a2fd6644e0197d072be34fdb0fe96e190f7116ccf4385bfa",
-      "outputSha256": "88ec4f0769b0c206a691ec618dcad6d70221f981e3b1e809b10bef20f1ed1ce4",
+      "outputSha256": "9ff1d4fdba5bdc112082c61f83773d460438abeff46f82e998a34ead2ed7119a",
       "edits": [
         {
           "start": 44,
@@ -413574,6 +413677,27 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 7574,
+          "end": 7575,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 7618,
+          "end": 7619,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 7815,
+          "end": 7816,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 8671,
@@ -419016,7 +419140,7 @@
       "original": "nn.java",
       "renamed": "nn.java",
       "inputSha256": "81c54e53ab718efa832725225e6c9b9049b1554f8fc60ef4df370a2147a32635",
-      "outputSha256": "173f356a85600568d565cbefe38e54b57192ca4e864d15cc1d404a52625389a0",
+      "outputSha256": "feb771c1e6d0d8e4dbecb9a00e8b9538cf5d9de209b3d3f3cebb16765ca18bbd",
       "edits": [
         {
           "start": 105,
@@ -419376,11 +419500,25 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 6795,
+          "end": 6796,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
           "start": 6847,
           "end": 6849,
           "symbol": "C:sp",
           "original": "sp",
           "renamed": "ProgressDialog"
+        },
+        {
+          "start": 6850,
+          "end": 6851,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         },
         {
           "start": 6902,
@@ -419390,11 +419528,25 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 6905,
+          "end": 6906,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
           "start": 6957,
           "end": 6959,
           "symbol": "C:sp",
           "original": "sp",
           "renamed": "ProgressDialog"
+        },
+        {
+          "start": 6960,
+          "end": 6961,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         },
         {
           "start": 7017,
@@ -432112,8 +432264,15 @@
       "original": "qg.java",
       "renamed": "qg.java",
       "inputSha256": "b124e6e545b670d5b6295f8c53e652a2beec62abf78fe607e8de654295815bd3",
-      "outputSha256": "3f79ca8e49cc2adcfe703418fde6720dede0b230383c82a004f7f8f81840b546",
+      "outputSha256": "94842c2c2a070ed996fd0afc33e6a711dd00f5a44e764fd68949697bd84014f3",
       "edits": [
+        {
+          "start": 415,
+          "end": 416,
+          "symbol": "M:qg.d(I)V",
+          "original": "d",
+          "renamed": "initializePunctuationKeyMappings"
+        },
         {
           "start": 865,
           "end": 867,
@@ -432274,6 +432433,13 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 6896,
+          "end": 6897,
+          "symbol": "M:qg.d(I)V",
+          "original": "d",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 7019,
@@ -434916,7 +435082,7 @@
       "original": "ra.java",
       "renamed": "ra.java",
       "inputSha256": "99a48a2501b617d8ef31f0edf434b9a4a73c9eba318441e9008719cfe1f1a71b",
-      "outputSha256": "bd694eaac7f51fe5c1879cdc4241b7d1908c77adff0a9b4a7212ff2951ecf1e7",
+      "outputSha256": "f6ab083d3e87a0d0cc8bfd1427557d9afe8410bc71453681f9dc0cb6b6173e3a",
       "edits": [
         {
           "start": 742,
@@ -435022,6 +435188,20 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 1955,
+          "end": 1956,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 2026,
+          "end": 2027,
+          "symbol": "M:ra.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 3248,
@@ -445706,7 +445886,7 @@
       "original": "sp.java",
       "renamed": "ProgressDialog.java",
       "inputSha256": "ad1ac906dc79a1b1c3704129c326bebf780800fb04c4904bd47c1c9ab4e0bf28",
-      "outputSha256": "12086efd8dec4683319d045993a2ffb807fa84bcef473be2b8b6d8fba0aa80ec",
+      "outputSha256": "493d3df6a6c249f65aa9877cc1af3ba64ea5f649217c8b70c4e2c5cb71dee351",
       "edits": [
         {
           "start": 50,
@@ -445945,6 +446125,13 @@
           "symbol": "C:pe",
           "original": "pe",
           "renamed": "LoginPanel"
+        },
+        {
+          "start": 3909,
+          "end": 3910,
+          "symbol": "M:sp.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         }
       ]
     },
@@ -449166,7 +449353,7 @@
       "original": "tg.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "3129f33fbd1e5071240de0c5e9a03ae69775ef67d34a1628df47e001e17a4bef",
-      "outputSha256": "08005624b015a429d3f617d9c2aba8bcd03d6139be7fd25c1ea84a398c6fb698",
+      "outputSha256": "7febd2b68ba32018a56db083889a2ab8159c88080ff03a91f227de4a7a3ba5da",
       "edits": [
         {
           "start": 53,
@@ -449244,6 +449431,13 @@
           "symbol": "C:nk",
           "original": "nk",
           "renamed": "ArchiveRequest"
+        },
+        {
+          "start": 1056,
+          "end": 1057,
+          "symbol": "M:qg.d(I)V",
+          "original": "d",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1086,
@@ -450693,6 +450887,20 @@
           "symbol": "C:ao",
           "original": "ao",
           "renamed": "SocketConnector"
+        },
+        {
+          "start": 22979,
+          "end": 22980,
+          "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
+          "start": 23143,
+          "end": 23144,
+          "symbol": "M:tp.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 23357,
@@ -454930,7 +455138,7 @@
       "original": "to.java",
       "renamed": "to.java",
       "inputSha256": "7708a4dccfa8a74610b9ac8f28ce8ba6b84271d2f467ffb046f46f43de71ea19",
-      "outputSha256": "5fc60b7cea493028ec81de9fb39422e712c4d05294560e0bf7d63a564904c318",
+      "outputSha256": "e238186d9a4ccef36839924ee15c0ac6135ee9e317ebd4bdf57636c04faff7ae",
       "edits": [
         {
           "start": 55,
@@ -454954,6 +455162,13 @@
           "renamed": "IntrusiveDeque"
         },
         {
+          "start": 156,
+          "end": 157,
+          "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 1586,
           "end": 1588,
           "symbol": "C:rb",
@@ -454966,6 +455181,13 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 2228,
+          "end": 2229,
+          "symbol": "M:to.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 2333,
@@ -454987,7 +455209,7 @@
       "original": "tp.java",
       "renamed": "tp.java",
       "inputSha256": "a753cc51fd37ee32a43ebd3b41edb380ecf8af1d6ff9923a88bdab9bdaea77aa",
-      "outputSha256": "360a987601ee75c13076690347aad2c85fc1aa35a90b6c6dc99b4818b07e0ee8",
+      "outputSha256": "66abaa32fe85da8da7ff68ccebaa27f167c78c0ca846da1e5f947129c39364b8",
       "edits": [
         {
           "start": 90,
@@ -455065,6 +455287,13 @@
           "symbol": "M:rb.a(Ljava/lang/Throwable;Ljava/lang/String;)Lga;",
           "original": "a",
           "renamed": "wrapThrowable"
+        },
+        {
+          "start": 4693,
+          "end": 4694,
+          "symbol": "M:tp.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 6105,
@@ -472538,10 +472767,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "4d77a6cd7b3773cbface4494db9a8695eabfb0c7b952c233ab9869857f21fc34",
+    "rulesSha256": "de7c11794e7c0137434381ceffa22230d0973c1b1409b62d086e958e32f788a2",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "cbd041741dda9ae6a65d43f86a44fcaae7c0b9d9d67f0ef6b427418ed9ae3ecc",
+    "outputTreeSha256": "48ca23cd9c9209f876e279b3141906dc64cfce92eaaeb6ada3a9ef235f581f09",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -347,7 +347,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (5 == var4) {
-            sf.a(LoginPanel.e((byte) -75), -63);
+            sf.openQuitPage(LoginPanel.e((byte) -75), -63);
           }
           if (6 == var4 &&
             LabeledWidgetContainer.field_O) {
@@ -355,7 +355,7 @@ abstract class GameShell extends GameApplet {
           }
           var5Lifetime3 = -70 % ((param1 + 33) / 63);
           if (var4 == 7) {
-            IndexedSpriteState.a(LoginPanel.e((byte) -97), (byte) -16);
+            IndexedSpriteState.openServerListPage(LoginPanel.e((byte) -97), (byte) -16);
           }
           if (var4 == 8) {
             lb.a(LoginPanel.e((byte) -93), (byte) 80);
@@ -491,7 +491,7 @@ abstract class GameShell extends GameApplet {
         IntrusiveNode.a(true, np.field_Lb);
         f.a(this.field_y, this.field_w, 5000, gi.field_s, np.field_Lb, this.field_s, this.field_p, param7, this.field_n, this.field_o, param4, this.field_u, 5000, 6);
         vi.a(np.field_Lb, this.field_s, this.field_p, this.field_u, this.field_o, param7, gi.field_s, this.field_w, (byte) 112);
-        mq.c(1);
+        mq.initializePunctuationKeyMappings(1);
         th.field_g = nb.createMouseWheelInput(0);
         ap.a(DisplayNameSelectionPanel.field_F, -8228);
         DialogMessagePane.field_F = param6;

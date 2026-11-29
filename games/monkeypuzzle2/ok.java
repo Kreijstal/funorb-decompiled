@@ -24,7 +24,7 @@ final class ok {
         int var1 = -60 / ((76 - param0) / 41);
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAccountNameSeparator(int param0, char param1) {
         if (param0 >= -38) {
           ok.b(90);
           if (param1 == 160) {
@@ -95,7 +95,7 @@ final class ok {
 
     final static void a(int param0) {
         if (param0 != 15376) {
-          ok.a(-54, '>');
+          ok.isAccountNameSeparator(-54, '>');
           MouseInputHandler.a(4, true);
           return;
         }

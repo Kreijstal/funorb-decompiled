@@ -118,7 +118,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           var7 = (String) null;
-          DraggableWidgetContainer.a((String) null, 11, (String) null, (String) null);
+          DraggableWidgetContainer.replaceAllOccurrences((String) null, 11, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -191,7 +191,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         return var2Lifetime1;
     }
 
-    final static String a(String param0, int param1, String param2, String param3) {
+    final static String replaceAllOccurrences(String param0, int param1, String param2, String param3) {
         int var5 = Chess.field_G;
         int var4 = param0.indexOf(param3);
         while (var4 != -1) {

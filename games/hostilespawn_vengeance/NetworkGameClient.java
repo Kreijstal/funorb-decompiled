@@ -82,7 +82,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           la.a(-29828, nl.field_c);
           m.a(param3, param1, gf.field_b, this.field_v, 5000, this.field_q, nl.field_c, 5000, this.field_m, this.field_x, this.field_o, -40, this.field_p, this.field_z);
           hh.a(nl.field_c, this.field_v, gf.field_b, this.field_p, this.field_o, this.field_q, this.field_m, param3, -1);
-          CachedArchiveSource.e(-2);
+          CachedArchiveSource.initializePunctuationKeyMappings(-2);
           h.field_b = ti.createMouseWheelInput((byte) -55);
           ea.a(GameAppletShell.field_h, 0);
           PcmResampler.field_i = param6;
@@ -338,14 +338,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            dc.a(param1 ^ -64, BufferedRandomAccessFile.c(-1));
+            dc.openQuitPage(param1 ^ -64, BufferedRandomAccessFile.c(-1));
           }
           if (6 == var4 &&
             EmailFormatValidator.field_r) {
             fa.field_c = 10;
           }
           if (var4 == 7) {
-            uj.a(BufferedRandomAccessFile.c(param1 + 0), (byte) 41);
+            uj.openServerListPage(BufferedRandomAccessFile.c(param1 + 0), (byte) 41);
           }
           if (var4 == 8) {
             aa.a(BufferedRandomAccessFile.c(-1), 2429);

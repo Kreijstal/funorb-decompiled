@@ -20,7 +20,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var2 = 90 % ((param0 + 57) / 40);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openQuitPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

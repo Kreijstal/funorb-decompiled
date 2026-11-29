@@ -65,7 +65,7 @@ final class DualLinkNodeHashTable {
         return this.a(-25177);
     }
 
-    final static void c(byte param0) {
+    final static void initializePunctuationKeyMappings(byte param0) {
         NanoGameClock.field_d[44] = 71;
         NanoGameClock.field_d[93] = 43;
         NanoGameClock.field_d[92] = 74;

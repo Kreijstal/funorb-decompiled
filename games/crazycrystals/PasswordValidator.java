@@ -94,7 +94,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (lo.a(param2, 59)) {
             return false;
           }
-          if (qc.a(param2, -122)) {
+          if (qc.isRepeatedCharacterString(param2, -122)) {
             return false;
           }
           if (FullscreenNoticeType.a(param2, false)) {
@@ -180,7 +180,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           var6 = -39 % ((41 - param1) / 49);
-          if (qc.a(var5, -121)) {
+          if (qc.isRepeatedCharacterString(var5, -121)) {
             stackIn_11_0 = fk.field_q;
             return stackIn_11_0;
           }

@@ -558,7 +558,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         WhirlpoolHasher.a(30177, hc.field_m);
         DisplayMode.a(this.field_C, this.field_y, 5000, hc.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
         ng.a(this.field_A, this.field_n, 24774, this.field_B, hc.field_m, this.field_C, ki.field_d, this.field_y, param1);
-        ProjectileRay.h(-66);
+        ProjectileRay.initializePunctuationKeyMappings(-66);
         jc.field_c = ValidationStatusIcon.createMouseWheelInput((byte) 110);
         ac.a(fb.field_b, (byte) -118);
         TunnelMesh.field_z = param7;
@@ -805,14 +805,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             NetworkGameClient.normalizeAccountNameCharacter('ﾵ', (byte) -116);
           }
           if (var4 == 5) {
-            DialogMessagePane.a(false, ii.b(false));
+            DialogMessagePane.openQuitPage(false, ii.b(false));
           }
           if (var4 == 6 &&
             ByteStorage.field_g) {
             IntrusiveNode.field_e = 10;
           }
           if (var4 == 7) {
-            FullscreenNoticeType.a(ii.b(false), true);
+            FullscreenNoticeType.openServerListPage(ii.b(false), true);
           }
           if (var4 == 8) {
             pe.a(ii.b(false), (byte) 11);

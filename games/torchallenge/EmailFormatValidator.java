@@ -132,14 +132,14 @@ final class EmailFormatValidator extends TextFieldValidator {
           var2_int = 0;
           var3 = param0.length();
           while (var3 > var2_int) {
-            if (SecondaryNodeDeque.a(95, param0.charAt(var2_int))) {
+            if (SecondaryNodeDeque.isAccountNameSeparator(95, param0.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (SecondaryNodeDeque.a(95, param0.charAt(-1 + var3))) {
+            if (SecondaryNodeDeque.isAccountNameSeparator(95, param0.charAt(-1 + var3))) {
               var3--;
               continue;
             }

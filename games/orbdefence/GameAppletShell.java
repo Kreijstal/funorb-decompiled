@@ -296,7 +296,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openServerListPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_9_0 = null;

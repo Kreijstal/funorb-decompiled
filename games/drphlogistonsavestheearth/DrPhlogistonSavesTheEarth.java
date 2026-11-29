@@ -311,7 +311,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                       ArchiveSourceManager.field_l = null;
                     }
                     if (var2_int == 2) {
-                      DrPhlogistonSavesTheEarth.a(nb.a(-106), -117);
+                      DrPhlogistonSavesTheEarth.openQuitPage(nb.a(-106), -117);
                     }
                   }
                   decompiledSharedTail0 = (var5 != 0);
@@ -1574,7 +1574,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openQuitPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_10_0 = null;

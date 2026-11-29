@@ -2084,6 +2084,14 @@
       "renamedSymbol": "M:FrameTimer.advanceTicks(IJ)I"
     },
     {
+      "symbol": "M:aa.a(Lse;[BII)[B",
+      "originalName": "a",
+      "to": "readPackedByteArray",
+      "evidence": "Source-purpose review: Reads the packed value width and base and reconstructs each byte from the encoded delta.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B"
+    },
+    {
       "symbol": "M:aa.b(I)V",
       "originalName": "b",
       "to": "resetTiming",
@@ -5468,6 +5476,14 @@
       "renamedSymbol": "M:j.bitwiseXor(JJ)J"
     },
     {
+      "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ja.openQuitPage(ILjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:ja.c(I)V",
       "originalName": "c",
       "to": "clearStaticReferences",
@@ -5938,6 +5954,14 @@
       "evidence": "Source-purpose review: Clears 2 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:k.clearStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:k.a(I)V",
+      "originalName": "a",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:k.initializePunctuationKeyMappings(I)V"
     },
     {
       "symbol": "M:ka.a(Ljava/applet/Applet;I)V",
@@ -10554,6 +10578,14 @@
       "evidence": "Source-purpose review: Shuts down the applet and platform services, detaches the canvas, and clears client resources.",
       "confidence": "reviewed",
       "renamedSymbol": "M:GameAppletShell.shutdownApplet(IZ)V"
+    },
+    {
+      "symbol": "M:tf.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V"
     },
     {
       "symbol": "M:tf.a(Z)V",
@@ -42555,7 +42587,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#0",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#0",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -42566,7 +42598,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#1",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#1",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -42577,7 +42609,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#10",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#10",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#10",
       "originalName": "stackIn_25_2",
       "renamedName": "stackIn_25_2",
       "declaration": {
@@ -42588,7 +42620,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#11",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#11",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -42599,7 +42631,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#12",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#12",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#12",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -42610,7 +42642,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#13",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#13",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -42621,7 +42653,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#2",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#2",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -42632,7 +42664,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#3",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#3",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#3",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -42643,7 +42675,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#4",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#4",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#4",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -42654,7 +42686,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#5",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#5",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#5",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -42665,7 +42697,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#6",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#6",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#6",
       "originalName": "stackIn_21_0",
       "renamedName": "stackIn_21_0",
       "declaration": {
@@ -42676,7 +42708,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#7",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#7",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#7",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -42687,7 +42719,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#8",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#8",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#8",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -42698,7 +42730,7 @@
     },
     {
       "symbol": "L:aa.a(Lse;[BII)[B#9",
-      "renamedSymbol": "L:FrameTimer.a(LBitPacketBuffer;[BII)[B#9",
+      "renamedSymbol": "L:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#9",
       "originalName": "stackIn_24_1",
       "renamedName": "stackIn_24_1",
       "declaration": {
@@ -87941,7 +87973,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -87952,7 +87984,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -87963,7 +87995,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -87974,7 +88006,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#11",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#11",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -87985,7 +88017,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#2",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -87996,7 +88028,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#3",
       "originalName": "stackIn_7_1",
       "renamedName": "stackIn_7_1",
       "declaration": {
@@ -88007,7 +88039,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#4",
       "originalName": "stackIn_8_2",
       "renamedName": "stackIn_8_2",
       "declaration": {
@@ -88018,7 +88050,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -88029,7 +88061,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#6",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -88040,7 +88072,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#7",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -88051,7 +88083,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -88062,7 +88094,7 @@
     },
     {
       "symbol": "L:ja.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:ja.a(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:ja.openQuitPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -149057,7 +149089,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -149068,7 +149100,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -149079,7 +149111,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -149090,7 +149122,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#2",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -149101,7 +149133,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -149112,7 +149144,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -149123,7 +149155,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -149134,7 +149166,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -149145,7 +149177,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -149156,7 +149188,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -149167,7 +149199,7 @@
     },
     {
       "symbol": "L:tf.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:GameAppletShell.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -170991,9 +171023,9 @@
     },
     {
       "symbol": "M:aa.a(Lse;[BII)[B",
-      "renamedSymbol": "M:FrameTimer.a(LBitPacketBuffer;[BII)[B",
+      "renamedSymbol": "M:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "readPackedByteArray",
       "declaration": {
         "file": "aa.java",
         "start": 184,
@@ -179670,9 +179702,9 @@
     },
     {
       "symbol": "M:ja.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:ja.a(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:ja.openQuitPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "ja.java",
         "start": 12549,
@@ -180748,9 +180780,9 @@
     },
     {
       "symbol": "M:k.a(I)V",
-      "renamedSymbol": "M:k.a(I)V",
+      "renamedSymbol": "M:k.initializePunctuationKeyMappings(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "k.java",
         "start": 888,
@@ -191396,9 +191428,9 @@
     },
     {
       "symbol": "M:tf.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:GameAppletShell.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "tf.java",
         "start": 12044,
@@ -195411,7 +195443,7 @@
     },
     {
       "symbol": "P:aa.a(Lse;[BII)[B#0",
-      "renamedSymbol": "P:FrameTimer.a(LBitPacketBuffer;[BII)[B#0",
+      "renamedSymbol": "P:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -195422,7 +195454,7 @@
     },
     {
       "symbol": "P:aa.a(Lse;[BII)[B#1",
-      "renamedSymbol": "P:FrameTimer.a(LBitPacketBuffer;[BII)[B#1",
+      "renamedSymbol": "P:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -195433,7 +195465,7 @@
     },
     {
       "symbol": "P:aa.a(Lse;[BII)[B#2",
-      "renamedSymbol": "P:FrameTimer.a(LBitPacketBuffer;[BII)[B#2",
+      "renamedSymbol": "P:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -195444,7 +195476,7 @@
     },
     {
       "symbol": "P:aa.a(Lse;[BII)[B#3",
-      "renamedSymbol": "P:FrameTimer.a(LBitPacketBuffer;[BII)[B#3",
+      "renamedSymbol": "P:FrameTimer.readPackedByteArray(LBitPacketBuffer;[BII)[B#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -217884,7 +217916,7 @@
     },
     {
       "symbol": "P:ja.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:ja.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:ja.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -217895,7 +217927,7 @@
     },
     {
       "symbol": "P:ja.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:ja.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:ja.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -220447,7 +220479,7 @@
     },
     {
       "symbol": "P:k.a(I)V#0",
-      "renamedSymbol": "P:k.a(I)V#0",
+      "renamedSymbol": "P:k.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -244724,7 +244756,7 @@
     },
     {
       "symbol": "P:tf.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:GameAppletShell.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -244735,7 +244767,7 @@
     },
     {
       "symbol": "P:tf.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:GameAppletShell.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:GameAppletShell.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -253770,7 +253802,7 @@
       "original": "OrbDefence.java",
       "renamed": "OrbDefence.java",
       "inputSha256": "8f2067a013d3a2eb54cef83f70f7f94951e5c8f44037c45ddc76837d367cfb5b",
-      "outputSha256": "1848f9dfc9badf5c6728e406e703f3338f8b7304ddeb48cb4ff160c5c8a597ce",
+      "outputSha256": "cb23364198e535bc3683a058a36f44c6a632883b9a8e121b432908d51d466a8a",
       "edits": [
         {
           "start": 76,
@@ -253911,6 +253943,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 2204,
+          "end": 2205,
+          "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 2212,
@@ -261584,7 +261623,7 @@
       "original": "aa.java",
       "renamed": "FrameTimer.java",
       "inputSha256": "2ce0a59fda3e0b94a00b7d6a05e8d0f99e7ed5d6f3fa3c082816517f5f63a577",
-      "outputSha256": "9362cafef475fd9a3b14f07531653ec2f3945a3e6d4889d070c89f373ebba2be",
+      "outputSha256": "a629e1b54b73fd56e783159c06d47078fc6997323c4917cae2a05ce6f965a42a",
       "edits": [
         {
           "start": 53,
@@ -261592,6 +261631,13 @@
           "symbol": "C:aa",
           "original": "aa",
           "renamed": "FrameTimer"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "symbol": "M:aa.a(Lse;[BII)[B",
+          "original": "a",
+          "renamed": "readPackedByteArray"
         },
         {
           "start": 186,
@@ -282980,7 +283026,7 @@
       "original": "f.java",
       "renamed": "f.java",
       "inputSha256": "6261dc5e995ce1633e060c9ad2e32491941df9d743cd48e539d514470186354d",
-      "outputSha256": "d5a8a44ef42d4994aa97dff3a2693a50f17b429d88ee46a2ecc8e3cf87451a35",
+      "outputSha256": "fb93a967ed5d0a32456e971c021f2b581f16882627df147d96114147c16ffa22",
       "edits": [
         {
           "start": 83,
@@ -283907,6 +283953,13 @@
           "symbol": "C:aa",
           "original": "aa",
           "renamed": "FrameTimer"
+        },
+        {
+          "start": 39432,
+          "end": 39433,
+          "symbol": "M:aa.a(Lse;[BII)[B",
+          "original": "a",
+          "renamed": "readPackedByteArray"
         },
         {
           "start": 40787,
@@ -302480,7 +302533,7 @@
       "original": "ja.java",
       "renamed": "ja.java",
       "inputSha256": "be28231a21e1fdff1e9c6611dfa60c940838014d798923e2422f05a3b8e78eba",
-      "outputSha256": "62eb82d8eff8904def507be80e1e32b94bd9dc6817768d82f10176d05fcd28c5",
+      "outputSha256": "627c9e1fe47c4ba607888475bb99ffe0ccbc47a6222b917568aa12e7e20737c9",
       "edits": [
         {
           "start": 67,
@@ -303118,6 +303171,20 @@
           "symbol": "C:im",
           "original": "im",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 12549,
+          "end": 12550,
+          "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
+          "start": 13244,
+          "end": 13245,
+          "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 14095,
@@ -304293,6 +304360,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 40632,
+          "end": 40633,
+          "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 40639,
@@ -312845,7 +312919,7 @@
       "original": "k.java",
       "renamed": "k.java",
       "inputSha256": "1f07f1db96877f0f49b678b5b9e3fc1be225e563766b0d98fc9945ac329ae79c",
-      "outputSha256": "0e25ba4e90f34e00e66a80dc64c10b9f665ddfa800d820d834c2b0e7ad135f74",
+      "outputSha256": "f44076a24acb2a2c96443a95244ff9c1e1fd38d961f8f89276e7fc54a8ccd81e",
       "edits": [
         {
           "start": 66,
@@ -312895,6 +312969,13 @@
           "symbol": "M:dd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lui;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 888,
+          "end": 889,
+          "symbol": "M:k.a(I)V",
+          "original": "a",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1734,
@@ -353829,7 +353910,7 @@
       "original": "ph.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "b397faf301285bb63c63592883e0ae419c072ef82907c03812cde3bde738183f",
-      "outputSha256": "00514cc12589872ca45cb75e160c00cd5d150a35d512a715a04a037614f8ee13",
+      "outputSha256": "b92142dc638ca78c71fc807090a8ebd2ac5049a32f4007a81331362cece29c47",
       "edits": [
         {
           "start": 53,
@@ -353921,6 +354002,13 @@
           "symbol": "C:wj",
           "original": "wj",
           "renamed": "ArchiveRequest"
+        },
+        {
+          "start": 1822,
+          "end": 1823,
+          "symbol": "M:k.a(I)V",
+          "original": "a",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1852,
@@ -354252,6 +354340,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 5404,
+          "end": 5405,
+          "symbol": "M:ja.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 5420,
           "end": 5422,
           "symbol": "C:uj",
@@ -354271,6 +354366,13 @@
           "symbol": "C:tf",
           "original": "tf",
           "renamed": "GameAppletShell"
+        },
+        {
+          "start": 5588,
+          "end": 5589,
+          "symbol": "M:tf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 5590,
@@ -371456,7 +371558,7 @@
       "original": "tf.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "93cd908c74fd770844af9a39cc437b1fae0467ea83b7ec8d52107e5869a414cb",
-      "outputSha256": "85ad287f07aa54a44c11cc8655a864c572bacce20bc6e08f56a2f4d24f4faf3a",
+      "outputSha256": "7bdd3744e6be8827b726e09800a361376392ea974bbe51d17961554b14499a89",
       "edits": [
         {
           "start": 60,
@@ -371807,6 +371909,13 @@
           "symbol": "M:dd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lui;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 12044,
+          "end": 12045,
+          "symbol": "M:tf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 13471,
@@ -389911,10 +390020,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/orbdefence"
     },
-    "rulesSha256": "aa38768f6e8cf2d15a9443bfd9e0de7a12992532b25fecc865e275979d243ba5",
+    "rulesSha256": "3f7cf35d53de502173a8700736561b2e27effb0039915de9615234240549b1cd",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "e3bfc367b5ea5a23b2e1c054741add7fe4ad7d766d2894095f8b176fff61de16",
-    "outputTreeSha256": "079d29387666625c7b7d31cd490b339f81d8f67415843644ad06ffd5a2029621",
+    "outputTreeSha256": "b58c188539db9a71f0abb3cbaa9f5a8f37a0cd8d6ff2dbc63cf4dc2377d87d9e",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -637,7 +637,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         sc.a(RichTextWidget.field_V, false);
         ValidationStatusIcon.initializeNetworkState(this.field_u, MatchingFieldValidator.field_l, this.field_w, RichTextWidget.field_V, this.field_r, 5000, this.field_x, this.field_p, (byte) -121, 5000, param5, this.field_m, param4, this.field_q);
         DebouncedFieldValidator.a(350, this.field_w, RichTextWidget.field_V, param4, this.field_r, MatchingFieldValidator.field_l, this.field_q, this.field_x, this.field_m);
-        DateInputWidget.g((byte) 69);
+        DateInputWidget.initializePunctuationKeyMappings((byte) 69);
         GuestPlayConfirmationForm.field_L = sa.createMouseWheelInput(param6 + 28);
         ca.a(13369344, DirectByteStorage.field_h);
         BitPacketBuffer.field_q = param2;
@@ -730,14 +730,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            dh.a(ArrayWidgetContainer.i(81), true);
+            dh.openQuitPage(ArrayWidgetContainer.i(81), true);
           }
           if (6 == var4 &&
             vh.field_e) {
             StripedProgressWidget.field_Q = 10;
           }
           if (var4 == 7) {
-            ak.a(false, ArrayWidgetContainer.i(81));
+            ak.openServerListPage(false, ArrayWidgetContainer.i(81));
           }
           if (var4 == 8) {
             gh.a(ArrayWidgetContainer.i(81), -161);

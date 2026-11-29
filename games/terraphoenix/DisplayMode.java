@@ -13,7 +13,7 @@ final class DisplayMode {
     static String field_a;
     static int field_i;
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean isRepeatedCharacterString(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

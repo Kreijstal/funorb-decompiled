@@ -385,7 +385,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_9_0 = a.field_a;
             return stackIn_9_0;
           }
-          if (DisplayMode.a((byte) -102, var5)) {
+          if (DisplayMode.isRepeatedCharacterString((byte) -102, var5)) {
             stackIn_13_0 = BufferedRandomAccessFile.field_j;
             return stackIn_13_0;
           }

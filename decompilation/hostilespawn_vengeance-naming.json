@@ -4356,6 +4356,14 @@
       "renamedSymbol": "M:dc.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:dc.a(ILjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:dc.openQuitPage(ILjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:dc.a(I[B)[B",
       "originalName": "a",
       "to": "copyBytes",
@@ -9668,6 +9676,14 @@
       "renamedSymbol": "M:CachedArchiveSource.pollGroupPrefetches(I)V"
     },
     {
+      "symbol": "M:rb.e(I)V",
+      "originalName": "e",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.initializePunctuationKeyMappings(I)V"
+    },
+    {
       "symbol": "M:rb.f(I)V",
       "originalName": "f",
       "to": "pollBackgroundRequests",
@@ -11074,6 +11090,14 @@
       "evidence": "Source-purpose review: Gets the canvas graphics, draws the current raster and requests a repaint if drawing fails.",
       "confidence": "reviewed",
       "renamedSymbol": "M:DualLinkDeque.drawRasterToCanvas(ILjava/awt/Canvas;BI)V"
+    },
+    {
+      "symbol": "M:uj.a(Ljava/applet/Applet;B)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:uj.openServerListPage(Ljava/applet/Applet;B)V"
     },
     {
       "symbol": "M:uj.c(I)V",
@@ -73749,7 +73773,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73760,7 +73784,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -73771,7 +73795,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -73782,7 +73806,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -73793,7 +73817,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -73804,7 +73828,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -73815,7 +73839,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -73826,7 +73850,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -73837,7 +73861,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -73848,7 +73872,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -73859,7 +73883,7 @@
     },
     {
       "symbol": "L:dc.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:dc.a(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:dc.openQuitPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -193748,7 +193772,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -193759,7 +193783,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -193770,7 +193794,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#10",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#10",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -193781,7 +193805,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#2",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#2",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#2",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -193792,7 +193816,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#3",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#3",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#3",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -193803,7 +193827,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#4",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#4",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#4",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -193814,7 +193838,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#5",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#5",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -193825,7 +193849,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#6",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#6",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -193836,7 +193860,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#7",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#7",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -193847,7 +193871,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#8",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#8",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -193858,7 +193882,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/applet/Applet;B)V#9",
-      "renamedSymbol": "L:uj.a(Ljava/applet/Applet;B)V#9",
+      "renamedSymbol": "L:uj.openServerListPage(Ljava/applet/Applet;B)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -215814,9 +215838,9 @@
     },
     {
       "symbol": "M:dc.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:dc.a(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:dc.openQuitPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "dc.java",
         "start": 7250,
@@ -231665,9 +231689,9 @@
     },
     {
       "symbol": "M:rb.e(I)V",
-      "renamedSymbol": "M:CachedArchiveSource.e(I)V",
+      "renamedSymbol": "M:CachedArchiveSource.initializePunctuationKeyMappings(I)V",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "rb.java",
         "start": 7224,
@@ -236219,9 +236243,9 @@
     },
     {
       "symbol": "M:uj.a(Ljava/applet/Applet;B)V",
-      "renamedSymbol": "M:uj.a(Ljava/applet/Applet;B)V",
+      "renamedSymbol": "M:uj.openServerListPage(Ljava/applet/Applet;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "uj.java",
         "start": 1153,
@@ -253335,7 +253359,7 @@
     },
     {
       "symbol": "P:dc.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:dc.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:dc.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -253346,7 +253370,7 @@
     },
     {
       "symbol": "P:dc.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:dc.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:dc.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -290394,7 +290418,7 @@
     },
     {
       "symbol": "P:rb.e(I)V#0",
-      "renamedSymbol": "P:CachedArchiveSource.e(I)V#0",
+      "renamedSymbol": "P:CachedArchiveSource.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -300591,7 +300615,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "P:uj.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "P:uj.openServerListPage(Ljava/applet/Applet;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -300602,7 +300626,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "P:uj.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "P:uj.openServerListPage(Ljava/applet/Applet;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -308570,7 +308594,7 @@
       "original": "HostileSpawn.java",
       "renamed": "HostileSpawn.java",
       "inputSha256": "e34f4e6f51eddc91b33ad239bb24116efc0c7f813d7f3d9ecfde44d7543a6e3d",
-      "outputSha256": "eed039a09cdc0736d68d49659bce33e1c8c0119248795e24b017e1aa4c907526",
+      "outputSha256": "271c514fce34c9e19a5582f44e11e661b077a0cee13be8134036d43d787ff691",
       "edits": [
         {
           "start": 78,
@@ -323370,6 +323394,13 @@
           "symbol": "C:se",
           "original": "se",
           "renamed": "GameAppletShell"
+        },
+        {
+          "start": 92673,
+          "end": 92674,
+          "symbol": "M:dc.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 92687,
@@ -344240,7 +344271,7 @@
       "original": "d.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "16a04084497e43ae05fa4aeb18e40377b8b78e63a11875840fb2ffb318b43c56",
-      "outputSha256": "3ebe70387f04d829de00270bfb6d2c8e5c725d3540560fe9909322e18b5d7693",
+      "outputSha256": "b44599093efc1326668f2f3778b01379ea4e22f6da6e5f0ecdc38acec96c263f",
       "edits": [
         {
           "start": 72,
@@ -344304,6 +344335,13 @@
           "symbol": "C:rb",
           "original": "rb",
           "renamed": "CachedArchiveSource"
+        },
+        {
+          "start": 3250,
+          "end": 3251,
+          "symbol": "M:rb.e(I)V",
+          "original": "e",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 3282,
@@ -344817,6 +344855,13 @@
           "renamed": "DirectByteStorage"
         },
         {
+          "start": 11682,
+          "end": 11683,
+          "symbol": "M:dc.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 11698,
           "end": 11700,
           "symbol": "C:bn",
@@ -344829,6 +344874,13 @@
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "EmailFormatValidator"
+        },
+        {
+          "start": 11857,
+          "end": 11858,
+          "symbol": "M:uj.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 11859,
@@ -346154,7 +346206,7 @@
       "original": "dc.java",
       "renamed": "dc.java",
       "inputSha256": "cc860ed4b2c48a17e7e61e8e2c4b15c6d53266c8d4b92321410b4c0ab893a23a",
-      "outputSha256": "60449eb516a58bc6d0c80c2b198faa04125cae9a63bb0a77d3134b0c49df9c23",
+      "outputSha256": "9b342f7c982e43107d3e59faac7b31bdfe19aeb649704d416346fd39ae351a4a",
       "edits": [
         {
           "start": 93,
@@ -346456,6 +346508,13 @@
           "symbol": "C:bd",
           "original": "bd",
           "renamed": "RgbSprite"
+        },
+        {
+          "start": 7250,
+          "end": 7251,
+          "symbol": "M:dc.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 7839,
@@ -433130,7 +433189,7 @@
       "original": "rb.java",
       "renamed": "CachedArchiveSource.java",
       "inputSha256": "67c1d8899c773fad595563ee93270bfb55382a7fe7b256fc3aabc7bcb4eff8d8",
-      "outputSha256": "25de5121ef5a6eacaa8145cfc04ba8000e6e8aa381a4bb35ade7fdb18bf4d16f",
+      "outputSha256": "6cdc3db7c1572ee9e9c85921ada2664b39415790cc195d87244571f308161ebc",
       "edits": [
         {
           "start": 50,
@@ -433621,6 +433680,13 @@
           "symbol": "C:ae",
           "original": "ae",
           "renamed": "ArchiveRequest"
+        },
+        {
+          "start": 7224,
+          "end": 7225,
+          "symbol": "M:rb.e(I)V",
+          "original": "e",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 7304,
@@ -435838,7 +435904,7 @@
       "original": "re.java",
       "renamed": "re.java",
       "inputSha256": "56c5d35b47521bb20f32cb9ef7116c2ae21625190fde51f47f8d4788280499c8",
-      "outputSha256": "a175ad3b1e6b0d34e3527db596f908b5881213fdd2c3b7d39e5c2fade4c80898",
+      "outputSha256": "c642ef6f60bcf9dacfc94b6e34083c0ca3f769073462d7a660357830654e8400",
       "edits": [
         {
           "start": 237,
@@ -437838,6 +437904,13 @@
           "symbol": "C:wa",
           "original": "wa",
           "renamed": "ImageProducerRasterBuffer"
+        },
+        {
+          "start": 64243,
+          "end": 64244,
+          "symbol": "M:dc.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 64249,
@@ -456488,7 +456561,7 @@
       "original": "uj.java",
       "renamed": "uj.java",
       "inputSha256": "fcd0fb32d823ee005cc275c840031430285f5d4f3371401e4c2d027fde39d3af",
-      "outputSha256": "ff3440b52e369d1a77fc49dc993e2ee717b4d37ad0ba8c58bc1c20e19e28022b",
+      "outputSha256": "9f5443ff64727397da3d513c8730bead26bd30b18d8fa80f710329fcc3d85d3b",
       "edits": [
         {
           "start": 61,
@@ -456594,6 +456667,13 @@
           "symbol": "C:tm",
           "original": "tm",
           "renamed": "MusicPatchNode"
+        },
+        {
+          "start": 1153,
+          "end": 1154,
+          "symbol": "M:uj.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 1678,
@@ -472161,10 +472241,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/hostilespawn_vengeance"
     },
-    "rulesSha256": "6ef5d94291f0aef3a27f3fdf365f332bb89335f0149a5c6fc5772e2953b2e175",
+    "rulesSha256": "2b5e5f40f97fb6d382b84377b9fc1ca88a77116c0099db79636754712fedf390",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "7c43a30e1a665109a7dd73ec74076bee6cd233bdeeb3ec9d66c47c942b6842c0",
-    "outputTreeSha256": "61f642e96d79ac81b6488444098f73e194a13469c72136e5cf98b7de11b66b89",
+    "outputTreeSha256": "d8bb14dd6a0378ff4e8964790788fc6b4a0e8d48ae579bf77cd31121de000873",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

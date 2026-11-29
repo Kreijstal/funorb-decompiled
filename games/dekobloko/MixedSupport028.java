@@ -48,7 +48,7 @@ final class MixedSupport028 {
         resourceArchiveState0004 = null;
     }
 
-    final static void performAction0402(int integerArgument1) {
+    final static void initializePunctuationKeyMappings(int integerArgument1) {
         DualNode.integerArrayState0018[93] = 43;
         DualNode.integerArrayState0018[59] = 57;
         DualNode.integerArrayState0018[45] = 26;

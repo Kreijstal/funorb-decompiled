@@ -415,14 +415,14 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (5 == var4) {
-            AccountNameAvailabilityValidator.a(CachedArchiveSource.b((byte) 77), (byte) -9);
+            AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
           }
           if (var4 == 6 &&
             BufferedSocket.field_d) {
             LoginPanel.field_N = 10;
           }
           if (var4 == 7) {
-            GrowableIntArray.a(!param0, CachedArchiveSource.b((byte) 77));
+            GrowableIntArray.openServerListPage(!param0, CachedArchiveSource.b((byte) 77));
           }
           if (var4 == 8) {
             we.a(0, CachedArchiveSource.b((byte) 77));

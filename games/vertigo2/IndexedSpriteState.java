@@ -28,7 +28,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void openServerListPage(java.applet.Applet param0, byte param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

@@ -139,7 +139,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         int var2 = 45 / ((7 - param1) / 50);
         if (param0 == 160) {
           return true;

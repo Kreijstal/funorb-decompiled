@@ -330,7 +330,7 @@ public final class DungeonAssault extends NetworkGameClient {
                       ib.a(930);
                     }
                     if (var2_int == 2) {
-                      eg.a((byte) 120, DebouncedFieldValidator.c(true));
+                      eg.openQuitPage((byte) 120, DebouncedFieldValidator.c(true));
                     }
                   }
                   this.updateScreensAndTransitions(true, (byte) -69);

@@ -18,7 +18,7 @@ abstract class jq {
         field_c = (Sprite[][]) null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         if (param1 != -96) {
           field_e = -12;
           if (param0 == 160) {

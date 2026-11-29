@@ -45,12 +45,12 @@ final class lk extends am {
             var4 = hf.a(param2, 116);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ra.a(var4.charAt(0), 252) &&
-                !ra.a(var4.charAt(var4.length() - 1), 252)) {
+              if (!ra.isAccountNameSeparator(var4.charAt(0), 252) &&
+                !ra.isAccountNameSeparator(var4.charAt(var4.length() - 1), 252)) {
                 var5 = 0;
                 for (var6 = 0; var6 < param2.length(); var6++) {
                   var7 = param2.charAt(var6);
-                  if (ra.a((char) var7, 252)) {
+                  if (ra.isAccountNameSeparator((char) var7, 252)) {
                     var5++;
                   } else {
                     var5 = 0;

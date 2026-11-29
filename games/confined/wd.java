@@ -166,7 +166,7 @@ final class wd {
           if (TunnelMesh.containsNonAsciiAlphanumeric(true, param2)) {
             return false;
           }
-          if (wc.a(param2, param0 ^ -14)) {
+          if (wc.isRepeatedCharacterString(param2, param0 ^ -14)) {
             return false;
           }
           if (StandardContentDialog.a(96, param2)) {

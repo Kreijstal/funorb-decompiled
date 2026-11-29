@@ -32,7 +32,7 @@ abstract class qc extends oh {
     qc() {
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isRepeatedCharacterString(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

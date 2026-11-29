@@ -3412,6 +3412,14 @@
       "renamedSymbol": "M:bd.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:be.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:be.openServerListPage(Ljava/applet/Applet;I)V"
+    },
+    {
       "symbol": "M:be.e(B)V",
       "originalName": "e",
       "to": "clearStaticReferences",
@@ -4964,6 +4972,14 @@
       "renamedSymbol": "M:ed.drawClippedDottedRectangle(IIIII)V"
     },
     {
+      "symbol": "M:ef.a(BLjava/lang/String;)Z",
+      "originalName": "a",
+      "to": "isRepeatedCharacterString",
+      "evidence": "Source-purpose review: Compares each character with the first and returns whether the string consists of one repeated character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z"
+    },
+    {
       "symbol": "M:ef.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -5650,6 +5666,14 @@
       "evidence": "Source-purpose review: Stores an integer at the index, increasing the logical size and growing the backing array when needed.",
       "confidence": "reviewed",
       "renamedSymbol": "M:GrowableIntArray.set(III)V"
+    },
+    {
+      "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V"
     },
     {
       "symbol": "M:fc.b(II)V",
@@ -64683,7 +64707,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -64694,7 +64718,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -64705,7 +64729,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -64716,7 +64740,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#11",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#11",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -64727,7 +64751,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -64738,7 +64762,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -64749,7 +64773,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -64760,7 +64784,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -64771,7 +64795,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -64782,7 +64806,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#7",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -64793,7 +64817,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -64804,7 +64828,7 @@
     },
     {
       "symbol": "L:be.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:be.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:be.openServerListPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -101874,7 +101898,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#0",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#0",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -101885,7 +101909,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#1",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#1",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#1",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -101896,7 +101920,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#2",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#2",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -101907,7 +101931,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#3",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#3",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -101918,7 +101942,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#4",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#4",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#4",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -101929,7 +101953,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#5",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#5",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#5",
       "originalName": "stackIn_14_1",
       "renamedName": "stackIn_14_1",
       "declaration": {
@@ -101940,7 +101964,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#6",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#6",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#6",
       "originalName": "stackIn_15_2",
       "renamedName": "stackIn_15_2",
       "declaration": {
@@ -101951,7 +101975,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#7",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#7",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -101962,7 +101986,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/lang/String;)Z#8",
-      "renamedSymbol": "L:DisplayMode.a(BLjava/lang/String;)Z#8",
+      "renamedSymbol": "L:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -108815,7 +108839,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -108826,7 +108850,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -108837,7 +108861,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -108848,7 +108872,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#11",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#11",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -108859,7 +108883,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#2",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -108870,7 +108894,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -108881,7 +108905,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -108892,7 +108916,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -108903,7 +108927,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#6",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -108914,7 +108938,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#7",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -108925,7 +108949,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -108936,7 +108960,7 @@
     },
     {
       "symbol": "L:fc.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:GrowableIntArray.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -201523,9 +201547,9 @@
     },
     {
       "symbol": "M:be.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:be.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:be.openServerListPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "be.java",
         "start": 1601,
@@ -205978,9 +206002,9 @@
     },
     {
       "symbol": "M:ef.a(BLjava/lang/String;)Z",
-      "renamedSymbol": "M:DisplayMode.a(BLjava/lang/String;)Z",
+      "renamedSymbol": "M:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isRepeatedCharacterString",
       "declaration": {
         "file": "ef.java",
         "start": 302,
@@ -207463,9 +207487,9 @@
     },
     {
       "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:GrowableIntArray.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "fc.java",
         "start": 2327,
@@ -229870,7 +229894,7 @@
     },
     {
       "symbol": "P:be.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:be.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:be.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -229881,7 +229905,7 @@
     },
     {
       "symbol": "P:be.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:be.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:be.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -242080,7 +242104,7 @@
     },
     {
       "symbol": "P:ef.a(BLjava/lang/String;)Z#0",
-      "renamedSymbol": "P:DisplayMode.a(BLjava/lang/String;)Z#0",
+      "renamedSymbol": "P:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -242091,7 +242115,7 @@
     },
     {
       "symbol": "P:ef.a(BLjava/lang/String;)Z#1",
-      "renamedSymbol": "P:DisplayMode.a(BLjava/lang/String;)Z#1",
+      "renamedSymbol": "P:DisplayMode.isRepeatedCharacterString(BLjava/lang/String;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -244852,7 +244876,7 @@
     },
     {
       "symbol": "P:fc.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:GrowableIntArray.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -244863,7 +244887,7 @@
     },
     {
       "symbol": "P:fc.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:GrowableIntArray.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:GrowableIntArray.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -287063,7 +287087,7 @@
       "original": "Terraphoenix.java",
       "renamed": "Terraphoenix.java",
       "inputSha256": "349e199da98705d0f4a247977c761e72f7c25d599cfe9cae413e517590c0e5bb",
-      "outputSha256": "d33129e6114f947ce40d5ad48606fb0b9f64cfd0c94a1cc534070df94fdfba74",
+      "outputSha256": "18098e0e0a85fdd4d1cce03dad6aae07beb5068dceea02b850c19504784a8e21",
       "edits": [
         {
           "start": 78,
@@ -290328,6 +290352,13 @@
           "symbol": "C:fc",
           "original": "fc",
           "renamed": "GrowableIntArray"
+        },
+        {
+          "start": 53054,
+          "end": 53055,
+          "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 53619,
@@ -306958,6 +306989,13 @@
           "renamed": "GrowableIntArray"
         },
         {
+          "start": 342053,
+          "end": 342054,
+          "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 342467,
           "end": 342469,
           "symbol": "C:pd",
@@ -317345,7 +317383,7 @@
       "original": "be.java",
       "renamed": "be.java",
       "inputSha256": "d2e08630d89aa2b4e420847d9a96de84469296d18048c601a1a4b3115c1aef8f",
-      "outputSha256": "23d08df097daf451171922619cd5c540435d82e75325651cabefd2acafcde8cb",
+      "outputSha256": "06fad1a78f8aa14bf551b5b607498709b21d1d9f625f0f851cde8b796aaf2528",
       "edits": [
         {
           "start": 128,
@@ -317367,6 +317405,20 @@
           "symbol": "M:qk.a(Ljava/lang/Throwable;Ljava/lang/String;)Lel;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 1601,
+          "end": 1602,
+          "symbol": "M:be.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
+        },
+        {
+          "start": 2610,
+          "end": 2611,
+          "symbol": "M:be.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 3148,
@@ -379258,7 +379310,7 @@
       "original": "ef.java",
       "renamed": "DisplayMode.java",
       "inputSha256": "e80d27af1960278a23bbca115577acdc02f0e9ffc5a880a9998466bd81957aca",
-      "outputSha256": "6de42a7a1e2ee08c48f9e4f21b9146a6958aab3eae7fda3569a8710898a32af1",
+      "outputSha256": "f7c3cc324fcac93dcf667bc172c8553ba63543291af98555a0888f7d4fc3c121",
       "edits": [
         {
           "start": 50,
@@ -379266,6 +379318,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "DisplayMode"
+        },
+        {
+          "start": 302,
+          "end": 303,
+          "symbol": "M:ef.a(BLjava/lang/String;)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
         },
         {
           "start": 758,
@@ -385394,7 +385453,7 @@
       "original": "fc.java",
       "renamed": "GrowableIntArray.java",
       "inputSha256": "e133597471f73858a3fb87bf9447ce68d2ee93ecc3a7a8665947bc2e36ea1a5f",
-      "outputSha256": "188a7e6590bc55a721e6de670b3f1ceca80cd448a4f1c6c86f47022670c06c6e",
+      "outputSha256": "80008552e59d3e176d5363a6431f36fd260e269ad0e2f0b14630f1b716e7e42c",
       "edits": [
         {
           "start": 50,
@@ -385542,6 +385601,13 @@
           "symbol": "M:fc.a(B)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 2327,
+          "end": 2328,
+          "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 2430,
@@ -391813,7 +391879,7 @@
       "original": "gf.java",
       "renamed": "GameShell.java",
       "inputSha256": "ca6cb6732c5dc683ccb17dfa55299f9f304631db3a264a0fd2ddc1e9c63c3ee2",
-      "outputSha256": "6414d1f51ebf1704b1d87b501cd83415bdd5a33af63f8d9f4b891feac9b1b22a",
+      "outputSha256": "dfef15634564b4c6d2c3d7a9c619201f17963d88a3fc8c972868cf7d44989d22",
       "edits": [
         {
           "start": 53,
@@ -392353,6 +392419,20 @@
           "symbol": "C:fc",
           "original": "fc",
           "renamed": "GrowableIntArray"
+        },
+        {
+          "start": 7401,
+          "end": 7402,
+          "symbol": "M:fc.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
+          "start": 7623,
+          "end": 7624,
+          "symbol": "M:be.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 7771,
@@ -438236,7 +438316,7 @@
       "original": "ph.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "cba10cea2df950a43267c6a2828b54a3d4ff80596964760af75354bd1eaaa406",
-      "outputSha256": "5b6f83a4a53ef6b0ce5bc8599bfe519f348a22ea5e0addefeea584a28df1bbfc",
+      "outputSha256": "8ab43aa21d5f1db2f61b36c3db1afbd1c09af7ebddebd3fbc158f7d168a0be52",
       "edits": [
         {
           "start": 50,
@@ -438538,6 +438618,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "DisplayMode"
+        },
+        {
+          "start": 14401,
+          "end": 14402,
+          "symbol": "M:ef.a(BLjava/lang/String;)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
         },
         {
           "start": 14452,
@@ -442164,7 +442251,7 @@
       "original": "qc.java",
       "renamed": "qc.java",
       "inputSha256": "ee5a49c08889fefa67daa9684b58e7e6f0dfc9dd80775981ee14efa98d46e9f5",
-      "outputSha256": "09cc501eb1d237bb69f029c70aeee8b4b4029ae313e9a57f71e44082465276e9",
+      "outputSha256": "e1952334708d4d06ca4b9fd943cf198203e411b51d023ddcdb6f6d157b6db48b",
       "edits": [
         {
           "start": 140,
@@ -442228,6 +442315,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "DisplayMode"
+        },
+        {
+          "start": 3366,
+          "end": 3367,
+          "symbol": "M:ef.a(BLjava/lang/String;)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
         },
         {
           "start": 3674,
@@ -480436,10 +480530,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/terraphoenix"
     },
-    "rulesSha256": "90d8a6700969a87051fa76146eb80e0e9ef77a276ed4404fec33b23cc1790bd7",
+    "rulesSha256": "bb26fb97dfd1263745114c210529a3f10ae8c8bf2810d9f0b5921b9c9d4aeda8",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "c87cb76980b5660673683e3e6e734c7a7bd5e4225fdcd94f7681879dc46c9d00",
-    "outputTreeSha256": "e1ce62475d7b665fa3c815ce36094c912a591322c7dca527a0ca9a7f119b7153",
+    "outputTreeSha256": "1f1179731b76f74ee652a00d2215c449012317059abe41691c980206a68dec4d",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

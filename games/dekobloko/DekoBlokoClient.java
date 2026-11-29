@@ -262,7 +262,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                       MixedSupport118.performAction1548(false);
                     }
                     if (integerLocal25 == 2) {
-                      TextHotspotBounds.performAction1252((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
+                      TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
                     }
                   }
                   this.updateScreensAndTransitions(30661, true);

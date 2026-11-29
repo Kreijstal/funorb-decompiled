@@ -18,7 +18,7 @@ final class uf {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         fl.field_m[param0] = 73;
         fl.field_m[92] = 74;
         fl.field_m[46] = 72;

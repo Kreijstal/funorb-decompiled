@@ -14,7 +14,7 @@ abstract class ta extends ResultScenePhase {
         field_h = null;
         if (!param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ta.a((java.applet.Applet) null, -18);
+          ta.openQuitPage((java.applet.Applet) null, -18);
         }
     }
 
@@ -116,7 +116,7 @@ abstract class ta extends ResultScenePhase {
         return ((ResultScenePhase) (var3)).updatePhase(-2);
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openQuitPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

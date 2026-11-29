@@ -594,7 +594,7 @@ public final class TrackController extends GameShell {
                       if (null != AccountCreationResultPanel.field_rb) {
                         oj.a(-84);
                       }
-                      AccountNameAvailabilityValidator.a(CachedArchiveSource.b((byte) 77), (byte) -9);
+                      AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
                     }
                   }
                 }

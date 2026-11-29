@@ -2218,7 +2218,7 @@ public final class HostileSpawn extends NetworkGameClient {
                 ImageProducerRasterBuffer.field_q = null;
                 GameAppletShell.field_h.requestFocus();
               }
-              dc.a(param0 - 1, BufferedRandomAccessFile.c(-1));
+              dc.openQuitPage(param0 - 1, BufferedRandomAccessFile.c(-1));
               if (!field_I) {
                 return;
               }

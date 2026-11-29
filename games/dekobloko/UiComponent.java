@@ -776,34 +776,34 @@ class UiComponent extends HashNode {
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];
         RgbSprite[] rgbSpriteArrayLocal4 = rgbSpriteArrayLocal3;
         if (integerArgument2 < -10) {
-          cachedRgbSpriteLocal1 = NetworkSupport012.computeRgbSprite1532((byte) -125, integerArgument1, integerArgument4);
+          cachedRgbSpriteLocal1 = NetworkSupport012.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
           rgbSpriteArrayLocal3[6] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[3] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[2] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[1] = cachedRgbSpriteLocal1;
           rgbSpriteArrayLocal4[0] = cachedRgbSpriteLocal1;
-          cachedRgbSpriteLocal2 = NetworkSupport012.computeRgbSprite1532((byte) -109, integerArgument1, integerArgument3);
+          cachedRgbSpriteLocal2 = NetworkSupport012.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
           rgbSpriteArrayLocal3[8] = cachedRgbSpriteLocal2;
           rgbSpriteArrayLocal4[7] = cachedRgbSpriteLocal2;
           rgbSpriteArrayLocal4[5] = cachedRgbSpriteLocal2;
           if (0 != integerArgument5) {
-            rgbSpriteArrayLocal3[4] = NetworkSupport012.computeRgbSprite1532((byte) -121, 64, integerArgument5);
+            rgbSpriteArrayLocal3[4] = NetworkSupport012.createSolidColorSquare((byte) -121, 64, integerArgument5);
           }
           return rgbSpriteArrayLocal4;
         }
         stringState0079 = (String) null;
-        RgbSprite cachedRgbSpriteLocal5 = NetworkSupport012.computeRgbSprite1532((byte) -125, integerArgument1, integerArgument4);
+        RgbSprite cachedRgbSpriteLocal5 = NetworkSupport012.createSolidColorSquare((byte) -125, integerArgument1, integerArgument4);
         rgbSpriteArrayLocal3[6] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[3] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[2] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[1] = cachedRgbSpriteLocal5;
         rgbSpriteArrayLocal4[0] = cachedRgbSpriteLocal5;
-        RgbSprite cachedRgbSpriteLocal6 = NetworkSupport012.computeRgbSprite1532((byte) -109, integerArgument1, integerArgument3);
+        RgbSprite cachedRgbSpriteLocal6 = NetworkSupport012.createSolidColorSquare((byte) -109, integerArgument1, integerArgument3);
         rgbSpriteArrayLocal3[8] = cachedRgbSpriteLocal6;
         rgbSpriteArrayLocal4[7] = cachedRgbSpriteLocal6;
         rgbSpriteArrayLocal4[5] = cachedRgbSpriteLocal6;
         if (0 != integerArgument5) {
-          rgbSpriteArrayLocal3[4] = NetworkSupport012.computeRgbSprite1532((byte) -121, 64, integerArgument5);
+          rgbSpriteArrayLocal3[4] = NetworkSupport012.createSolidColorSquare((byte) -121, 64, integerArgument5);
         }
         return rgbSpriteArrayLocal4;
     }

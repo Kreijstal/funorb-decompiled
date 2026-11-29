@@ -20,7 +20,7 @@ final class ge {
         field_b = null;
     }
 
-    final static void b(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         cg.field_j[47] = 73;
         cg.field_j[46] = 72;
         cg.field_j[222] = 58;

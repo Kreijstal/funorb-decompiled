@@ -7,7 +7,7 @@ final class bl {
     static String[] field_a;
     static String field_c;
 
-    final static void a(byte param0) {
+    final static void initializePunctuationKeyMappings(byte param0) {
         if (param0 <= -54) {
           hd.field_a[46] = 72;
           hd.field_a[93] = 43;
@@ -42,7 +42,7 @@ final class bl {
         field_c = null;
         field_a = null;
         if (param0) {
-          bl.a((byte) -70);
+          bl.initializePunctuationKeyMappings((byte) -70);
         }
     }
 

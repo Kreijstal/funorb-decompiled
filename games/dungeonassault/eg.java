@@ -188,7 +188,7 @@ final class eg {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openQuitPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           int var2_int = 0;

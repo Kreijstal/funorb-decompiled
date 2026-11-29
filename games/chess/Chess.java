@@ -303,7 +303,7 @@ public final class Chess extends NetworkGameClient {
                     b.a(true);
                   }
                   if (var2 == 2) {
-                    dh.a(ArrayWidgetContainer.i(81), true);
+                    dh.openQuitPage(ArrayWidgetContainer.i(81), true);
                   }
                 }
                 this.updateScreensAndMatchInput(true, -114);

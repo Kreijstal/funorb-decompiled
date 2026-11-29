@@ -6,7 +6,7 @@ final class km {
     static String field_b;
     static MidiPcmStream field_a;
 
-    final static void b(byte param0) {
+    final static void initializePunctuationKeyMappings(byte param0) {
         d.field_d[93] = 43;
         if (param0 > 103) {
           d.field_d[91] = 42;

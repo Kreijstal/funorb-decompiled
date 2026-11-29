@@ -19,7 +19,7 @@ final class he {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        he.a(24, (java.applet.Applet) null);
+        he.openQuitPage(24, (java.applet.Applet) null);
         field_d = null;
         field_a = null;
         field_c = null;
@@ -30,7 +30,7 @@ final class he {
         return !td.field_h.a(false) ? true : false;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openQuitPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -44,7 +44,7 @@ final class he {
             try {
               if (param0 != -1) {
                 var3 = (java.applet.Applet) null;
-                he.a(103, (java.applet.Applet) null);
+                he.openQuitPage(103, (java.applet.Applet) null);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
               param1.getAppletContext().showDocument(kk.a(122, var2, param1), "_top");

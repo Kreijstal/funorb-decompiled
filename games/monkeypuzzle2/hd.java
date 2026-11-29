@@ -8,7 +8,7 @@ final class hd extends DefaultTextWidgetRenderer {
     private int field_s;
     private Sprite[] field_r;
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void openQuitPage(boolean param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -128,7 +128,7 @@ final class hd extends DefaultTextWidgetRenderer {
           return (java.awt.Container) ((Object) ii.a(false));
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        hd.a(false, (java.applet.Applet) null);
+        hd.openQuitPage(false, (java.applet.Applet) null);
         return (java.awt.Container) ((Object) ii.a(false));
     }
 

@@ -6916,6 +6916,14 @@
       "renamedSymbol": "M:km.clearStaticReferences(Z)V"
     },
     {
+      "symbol": "M:km.b(B)V",
+      "originalName": "b",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:km.initializePunctuationKeyMappings(B)V"
+    },
+    {
       "symbol": "M:kn.a(BIII)V",
       "originalName": "a",
       "to": "drawWidget",
@@ -8178,6 +8186,14 @@
       "evidence": "Source-purpose review: Clears 5 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:nj.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:nj.a(Ljava/lang/String;B)Z",
+      "originalName": "a",
+      "to": "isRepeatedCharacterString",
+      "evidence": "Source-purpose review: Compares each character with the first and returns whether the string consists of one repeated character.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z"
     },
     {
       "symbol": "M:nk.a(I)V",
@@ -11004,6 +11020,14 @@
       "renamedSymbol": "M:tf.resetStaticState(I)V"
     },
     {
+      "symbol": "M:tg.a(BLjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:tg.a(I)Lpi;",
       "originalName": "a",
       "to": "first",
@@ -11226,6 +11250,14 @@
       "evidence": "Source-purpose review: Sends queued archive requests, consumes incoming response data and advances connection state.",
       "confidence": "reviewed",
       "renamedSymbol": "M:SocketArchiveNetworkClient.pollNetwork(B)Z"
+    },
+    {
+      "symbol": "M:uf.a(ILjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V"
     },
     {
       "symbol": "M:uf.a(Ljava/lang/Object;ZI)V",
@@ -11978,6 +12010,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 2 null writes to 1 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 4e773362c4c7899ef744d60f23406d3c68bd399f265444e0f95613be218b510b.",
       "confidence": "reviewed",
       "renamedSymbol": "M:vi.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:vj.a(BII)I",
+      "originalName": "a",
+      "to": "positiveModulo",
+      "evidence": "Source-purpose review: Computes a nonnegative remainder with the branch’s sign adjustment.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ImageProducerRasterBuffer.positiveModulo(BII)I"
     },
     {
       "symbol": "M:vj.a(IILjava/awt/Graphics;I)V",
@@ -130786,7 +130826,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#0",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#0",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -130797,7 +130837,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#1",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#1",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#1",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -130808,7 +130848,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#2",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#2",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -130819,7 +130859,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#3",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#3",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -130830,7 +130870,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#4",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#4",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#4",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -130841,7 +130881,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#5",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#5",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#5",
       "originalName": "stackIn_14_1",
       "renamedName": "stackIn_14_1",
       "declaration": {
@@ -130852,7 +130892,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#6",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#6",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#6",
       "originalName": "stackIn_15_2",
       "renamedName": "stackIn_15_2",
       "declaration": {
@@ -130863,7 +130903,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#7",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#7",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -130874,7 +130914,7 @@
     },
     {
       "symbol": "L:nj.a(Ljava/lang/String;B)Z#8",
-      "renamedSymbol": "L:nj.a(Ljava/lang/String;B)Z#8",
+      "renamedSymbol": "L:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -163500,7 +163540,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -163511,7 +163551,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -163522,7 +163562,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -163533,7 +163573,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -163544,7 +163584,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -163555,7 +163595,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -163566,7 +163606,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -163577,7 +163617,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -163588,7 +163628,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -163599,7 +163639,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -163610,7 +163650,7 @@
     },
     {
       "symbol": "L:tg.a(BLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -168230,7 +168270,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -168241,7 +168281,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -168252,7 +168292,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -168263,7 +168303,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -168274,7 +168314,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -168285,7 +168325,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -168296,7 +168336,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -168307,7 +168347,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -168318,7 +168358,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -168329,7 +168369,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -168340,7 +168380,7 @@
     },
     {
       "symbol": "L:uf.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -176568,7 +176608,7 @@
     },
     {
       "symbol": "L:vj.a(BII)I#0",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.a(BII)I#0",
+      "renamedSymbol": "L:ImageProducerRasterBuffer.positiveModulo(BII)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -176579,7 +176619,7 @@
     },
     {
       "symbol": "L:vj.a(BII)I#1",
-      "renamedSymbol": "L:ImageProducerRasterBuffer.a(BII)I#1",
+      "renamedSymbol": "L:ImageProducerRasterBuffer.positiveModulo(BII)I#1",
       "originalName": "var3Lifetime1",
       "renamedName": "var3Lifetime1",
       "declaration": {
@@ -196335,9 +196375,9 @@
     },
     {
       "symbol": "M:km.b(B)V",
-      "renamedSymbol": "M:km.b(B)V",
+      "renamedSymbol": "M:km.initializePunctuationKeyMappings(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "km.java",
         "start": 155,
@@ -200130,9 +200170,9 @@
     },
     {
       "symbol": "M:nj.a(Ljava/lang/String;B)Z",
-      "renamedSymbol": "M:nj.a(Ljava/lang/String;B)Z",
+      "renamedSymbol": "M:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isRepeatedCharacterString",
       "declaration": {
         "file": "nj.java",
         "start": 8258,
@@ -206851,9 +206891,9 @@
     },
     {
       "symbol": "M:tg.a(BLjava/applet/Applet;)V",
-      "renamedSymbol": "M:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V",
+      "renamedSymbol": "M:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "tg.java",
         "start": 10020,
@@ -207764,9 +207804,9 @@
     },
     {
       "symbol": "M:uf.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "uf.java",
         "start": 479,
@@ -209216,9 +209256,9 @@
     },
     {
       "symbol": "M:vj.a(BII)I",
-      "renamedSymbol": "M:ImageProducerRasterBuffer.a(BII)I",
+      "renamedSymbol": "M:ImageProducerRasterBuffer.positiveModulo(BII)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "positiveModulo",
       "declaration": {
         "file": "vj.java",
         "start": 7525,
@@ -239279,7 +239319,7 @@
     },
     {
       "symbol": "P:km.b(B)V#0",
-      "renamedSymbol": "P:km.b(B)V#0",
+      "renamedSymbol": "P:km.initializePunctuationKeyMappings(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247518,7 +247558,7 @@
     },
     {
       "symbol": "P:nj.a(Ljava/lang/String;B)Z#0",
-      "renamedSymbol": "P:nj.a(Ljava/lang/String;B)Z#0",
+      "renamedSymbol": "P:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247529,7 +247569,7 @@
     },
     {
       "symbol": "P:nj.a(Ljava/lang/String;B)Z#1",
-      "renamedSymbol": "P:nj.a(Ljava/lang/String;B)Z#1",
+      "renamedSymbol": "P:nj.isRepeatedCharacterString(Ljava/lang/String;B)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -265019,7 +265059,7 @@
     },
     {
       "symbol": "P:tg.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -265030,7 +265070,7 @@
     },
     {
       "symbol": "P:tg.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:IntrusiveNodeHashTable.a(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:IntrusiveNodeHashTable.openServerListPage(BLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -266944,7 +266984,7 @@
     },
     {
       "symbol": "P:uf.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -266955,7 +266995,7 @@
     },
     {
       "symbol": "P:uf.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:SocketArchiveNetworkClient.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:SocketArchiveNetworkClient.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -269705,7 +269745,7 @@
     },
     {
       "symbol": "P:vj.a(BII)I#0",
-      "renamedSymbol": "P:ImageProducerRasterBuffer.a(BII)I#0",
+      "renamedSymbol": "P:ImageProducerRasterBuffer.positiveModulo(BII)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -269716,7 +269756,7 @@
     },
     {
       "symbol": "P:vj.a(BII)I#1",
-      "renamedSymbol": "P:ImageProducerRasterBuffer.a(BII)I#1",
+      "renamedSymbol": "P:ImageProducerRasterBuffer.positiveModulo(BII)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -269727,7 +269767,7 @@
     },
     {
       "symbol": "P:vj.a(BII)I#2",
-      "renamedSymbol": "P:ImageProducerRasterBuffer.a(BII)I#2",
+      "renamedSymbol": "P:ImageProducerRasterBuffer.positiveModulo(BII)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -273064,7 +273104,7 @@
       "original": "MinerDisturbance.java",
       "renamed": "MinerDisturbance.java",
       "inputSha256": "4658ac9113fe2f4fb9901c9545f1c453e90e3e918a8266a9803dfa7b5853d04f",
-      "outputSha256": "6b1ec122fe97a7bc9775c7ca9559c29d8ec41b864e42f2693a017a91839ee95b",
+      "outputSha256": "246a8586c723f49763307cec6d60420379a96ce79a87edf5aa9b07a1dd38382c",
       "edits": [
         {
           "start": 82,
@@ -289177,6 +289217,13 @@
           "symbol": "C:uf",
           "original": "uf",
           "renamed": "SocketArchiveNetworkClient"
+        },
+        {
+          "start": 257765,
+          "end": 257766,
+          "symbol": "M:uf.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 257771,
@@ -307976,7 +308023,7 @@
       "original": "e.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "4d1289cea1e1d3248f5df827d90b0f40f572aa4124b825442b2502afd2533aa4",
-      "outputSha256": "3afc42e9a5ab68514677e29b8a83e9dc4314464a0cc5d91358612fcade1bd4f5",
+      "outputSha256": "5be5efd81229f757f2ca29bac9c6f997124cfeb214c2793afb3197908916debd",
       "edits": [
         {
           "start": 71,
@@ -308040,6 +308087,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 2433,
+          "end": 2434,
+          "symbol": "M:nj.a(Ljava/lang/String;B)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
         },
         {
           "start": 2605,
@@ -342469,7 +342523,7 @@
       "original": "ke.java",
       "renamed": "ValidatedTextField.java",
       "inputSha256": "bb7e21017e3178d7a57a14e296d9ed2bd0378ebabcce6e1ca8d49a8d6bb3588f",
-      "outputSha256": "c5538fc1e179c5102072fe5b8e1158e5e04694dc198a0f7433a692f87ad53bed",
+      "outputSha256": "9069f568dee7e9a9ccfbe31e329bea17399a52a465a379b72c70a954270d7738",
       "edits": [
         {
           "start": 71,
@@ -342519,6 +342573,13 @@
           "symbol": "C:vj",
           "original": "vj",
           "renamed": "ImageProducerRasterBuffer"
+        },
+        {
+          "start": 1202,
+          "end": 1203,
+          "symbol": "M:vj.a(BII)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 1747,
@@ -343821,7 +343882,7 @@
       "original": "km.java",
       "renamed": "km.java",
       "inputSha256": "9fa1ce3445a4f8d409983631a1500b501dacd449e752c7f6850a6007de143175",
-      "outputSha256": "b9e8d871035affeef5d3a571ad0b6e873f9eca4077eb4f23e097857180b64610",
+      "outputSha256": "82812388fcf99811d9671949a0b1d1c61d5043a48323181354f1dc453105f917",
       "edits": [
         {
           "start": 120,
@@ -343829,6 +343890,13 @@
           "symbol": "C:di",
           "original": "di",
           "renamed": "MidiPcmStream"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "symbol": "M:km.b(B)V",
+          "original": "b",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 619,
@@ -372218,7 +372286,7 @@
       "original": "ml.java",
       "renamed": "ml.java",
       "inputSha256": "b9386468a4ccc243362fb60765715a6ba85c263bdb9982e541a50d4db07e35ed",
-      "outputSha256": "2d5d49373f305ac5e17d8b6e2358ed33684f07a0e0cd83a23c40543d2e6f0092",
+      "outputSha256": "6d49d507cf39a1aa9ef591a71cdca0fb6f3ddda1031d49260f1c6c5ed9e92acf",
       "edits": [
         {
           "start": 218,
@@ -372548,6 +372616,13 @@
           "symbol": "C:uf",
           "original": "uf",
           "renamed": "SocketArchiveNetworkClient"
+        },
+        {
+          "start": 9151,
+          "end": 9152,
+          "symbol": "M:uf.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 9157,
@@ -375817,7 +375892,7 @@
       "original": "nj.java",
       "renamed": "nj.java",
       "inputSha256": "0621789fbaeaf878adea31e9a171d7d263cc188b2f756b4784b8489c22ec592e",
-      "outputSha256": "d7a5fcb75bec9787ef1f9a225b75639511ee8f393a5ea220759f894acdff0a22",
+      "outputSha256": "8efc07d648947f785d641b4903aebbb97d229e3c371d75b54db2bf3f3479e3b2",
       "edits": [
         {
           "start": 93,
@@ -376539,6 +376614,13 @@
           "symbol": "M:nj.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 8258,
+          "end": 8259,
+          "symbol": "M:nj.a(Ljava/lang/String;B)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
         },
         {
           "start": 9366,
@@ -378036,7 +378118,7 @@
       "original": "ob.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "566b695c9f332eb03ffc659f0633ac9fea2452115d0d70359625c0bf23f04015",
-      "outputSha256": "253d640581c39aaa7259124e3342ea46faebd4ad9e9d857e95825848afc00dc3",
+      "outputSha256": "390c9a56e5e22736d1972773171c7ffd88d18e472d20612483588ecc59fff881",
       "edits": [
         {
           "start": 53,
@@ -379040,6 +379122,13 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 16988,
+          "end": 16989,
+          "symbol": "M:km.b(B)V",
+          "original": "b",
+          "renamed": "initializePunctuationKeyMappings"
+        },
+        {
           "start": 17027,
           "end": 17028,
           "symbol": "M:oh.c(B)Loe;",
@@ -379250,6 +379339,13 @@
           "renamed": "SocketArchiveNetworkClient"
         },
         {
+          "start": 19868,
+          "end": 19869,
+          "symbol": "M:uf.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 19874,
           "end": 19876,
           "symbol": "C:bm",
@@ -379262,6 +379358,13 @@
           "symbol": "C:tg",
           "original": "tg",
           "renamed": "IntrusiveNodeHashTable"
+        },
+        {
+          "start": 20034,
+          "end": 20035,
+          "symbol": "M:tg.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 20049,
@@ -403923,8 +404026,15 @@
       "original": "td.java",
       "renamed": "td.java",
       "inputSha256": "7daa740ada68a4aa668447ae05efc2d0fa3bcb1a602ff27c85211fe5a59cab7a",
-      "outputSha256": "8c06b7220e2e105fd54632c99405efe582e4be8537618f741e3f7a73eac0a098",
+      "outputSha256": "d3a728c64918ae1316c1d775ee95a74e6b1b0f7b78e955d9ea4ae5f8d960632c",
       "edits": [
+        {
+          "start": 558,
+          "end": 559,
+          "symbol": "M:nj.a(Ljava/lang/String;B)Z",
+          "original": "a",
+          "renamed": "isRepeatedCharacterString"
+        },
         {
           "start": 635,
           "end": 637,
@@ -404283,7 +404393,7 @@
       "original": "tg.java",
       "renamed": "IntrusiveNodeHashTable.java",
       "inputSha256": "2956017e3936eaa61b4124c459228979c27b7c6a6855d26d515baff4ef7dde5a",
-      "outputSha256": "85c1cb930f3fa706eba940840d565ef1e315ea3d5bc374f2626f1329ca0103ef",
+      "outputSha256": "0bc16fe641eff71dbe4fe8c67b86c9f3802f7fb7d4530536f0d0976d717993c2",
       "edits": [
         {
           "start": 50,
@@ -404690,6 +404800,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 10020,
+          "end": 10021,
+          "symbol": "M:tg.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 10614,
@@ -407079,7 +407196,7 @@
       "original": "uf.java",
       "renamed": "SocketArchiveNetworkClient.java",
       "inputSha256": "d0922b61c5c2861f27594296d59c8cce928c99e8415f0968b5743d5fbeadde20",
-      "outputSha256": "066eb6001197529358411dcb8cb70c0ff9f21aa2a067f2ccae1b42261a25a61a",
+      "outputSha256": "1ae81a1da79000ab542cb7d4b3ba1ff96f018f593132b72dccaafd87ee52b5af",
       "edits": [
         {
           "start": 69,
@@ -407122,6 +407239,13 @@
           "symbol": "M:ll.b(I)V",
           "original": "b",
           "renamed": "close"
+        },
+        {
+          "start": 479,
+          "end": 480,
+          "symbol": "M:uf.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 1086,
@@ -416002,7 +416126,7 @@
       "original": "vj.java",
       "renamed": "ImageProducerRasterBuffer.java",
       "inputSha256": "8cd83c72391025be10ff97cf6711b715d948c104c6570e47415dd4b9941eb637",
-      "outputSha256": "0253015763dcb0f55b7efac2e14c4eec6aaf62cee1383038680b1801fd5f8915",
+      "outputSha256": "f5eb444a0a8d9f48f19482950cd8ea19b3ccf93c81435dc65f626c7b9c4940db",
       "edits": [
         {
           "start": 71,
@@ -416215,11 +416339,25 @@
           "renamed": "ImageProducerRasterBuffer"
         },
         {
+          "start": 6443,
+          "end": 6444,
+          "symbol": "M:vj.a(BII)I",
+          "original": "a",
+          "renamed": "positiveModulo"
+        },
+        {
           "start": 7365,
           "end": 7366,
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 7525,
+          "end": 7526,
+          "symbol": "M:vj.a(BII)I",
+          "original": "a",
+          "renamed": "positiveModulo"
         },
         {
           "start": 7925,
@@ -421128,10 +421266,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/minerdisturbance"
     },
-    "rulesSha256": "04fa699c6d7a692412861dc9aaa3b3e3d8fe4be5da799d2b0bc0da13ac1b3872",
+    "rulesSha256": "9446f43a7a342afff77c710be32beca6cb0e51c27ae8bf45b95f4f11db357bef",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
-    "outputTreeSha256": "f9cb1b3a2dc821bd19a234fb2f5826b64c4b2580f36a760c17d39775d902dfc3",
+    "outputTreeSha256": "72b86475880f749a2d138607409c86b5bbf070ff38c95a467f89175cd635386a",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

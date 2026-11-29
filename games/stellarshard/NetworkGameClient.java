@@ -160,14 +160,14 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (5 == var4) {
-            df.a(false, hf.a((byte) -96));
+            df.openQuitPage(false, hf.a((byte) -96));
           }
           if (var4 == 6 &&
             PcmResampler.field_d) {
             eg.field_d = 10;
           }
           if (var4 == 7) {
-            qj.a((byte) 109, hf.a((byte) -17));
+            qj.openServerListPage((byte) 109, hf.a((byte) -17));
           }
           if (var4 == 8) {
             ResourceArchive.clearSessionAndReloadPage(hf.a((byte) -85), (byte) 123);
@@ -248,7 +248,7 @@ abstract class NetworkGameClient extends GameApplet {
         ke.a(41, bb.field_d);
         sg.a(5000, this.field_D, this.field_C, bb.field_d, DebouncedFieldValidator.field_d, param5, 96, param4, this.field_y, 5000, this.field_A, this.field_z, this.field_r, this.field_o);
         DualLinkDeque.a(69, this.field_r, bb.field_d, this.field_A, DebouncedFieldValidator.field_d, param5, this.field_C, this.field_z, this.field_D);
-        bl.a((byte) -62);
+        bl.initializePunctuationKeyMappings((byte) -62);
         og.field_c = ProgressMessageDialog.createMouseWheelInput(2113632);
         StripedProgressWidget.a(qd.field_j, (byte) 123);
         nk.field_b = param1;

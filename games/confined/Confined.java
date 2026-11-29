@@ -1442,7 +1442,7 @@ public final class Confined extends NetworkGameClient {
             }
             if (2 == var2_intLifetime1) {
               qh.c(4);
-              DialogMessagePane.a(param0, ii.b(param0));
+              DialogMessagePane.openQuitPage(param0, ii.b(param0));
             }
             return;
           }

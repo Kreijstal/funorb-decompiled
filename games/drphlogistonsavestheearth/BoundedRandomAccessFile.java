@@ -64,12 +64,12 @@ final class BoundedRandomAccessFile {
           var4 = rh.a(-72, param2);
           if (var4 != null &&
             1 <= var4.length()) {
-            if (!je.a(var4.charAt(0), 89) &&
-              !je.a(var4.charAt(var4.length() - 1), 117)) {
+            if (!je.isAccountNameSeparator(var4.charAt(0), 89) &&
+              !je.isAccountNameSeparator(var4.charAt(var4.length() - 1), 117)) {
               var5 = 0;
               for (var6 = 0; var6 < param2.length(); var6++) {
                 var7 = param2.charAt(var6);
-                if (je.a((char) var7, 107)) {
+                if (je.isAccountNameSeparator((char) var7, 107)) {
                   var5++;
                 } else {
                   var5 = 0;

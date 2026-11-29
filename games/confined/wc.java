@@ -41,7 +41,7 @@ final class wc extends id {
     public static void n(int param0) {
         if (param0 != 0) {
           String var2 = (String) null;
-          wc.a((String) null, 83);
+          wc.isRepeatedCharacterString((String) null, 83);
         }
         field_Wb = null;
         field_jc = null;
@@ -648,7 +648,7 @@ final class wc extends id {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isRepeatedCharacterString(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -662,7 +662,7 @@ final class wc extends id {
         try {
           if (param1 >= -11) {
             var5 = (String) null;
-            wc.a((String) null, 26);
+            wc.isRepeatedCharacterString((String) null, 26);
           }
           var2_int = param0.charAt(0);
           for (var3 = 1; var3 < param0.length(); var3++) {

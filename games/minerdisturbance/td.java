@@ -16,7 +16,7 @@ final class td {
           if (bi.a(0, param2)) {
             return false;
           }
-          if (nj.a(param2, (byte) 120)) {
+          if (nj.isRepeatedCharacterString(param2, (byte) 120)) {
             return false;
           }
           if (FrameTimer.a(-123, param2)) {

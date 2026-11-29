@@ -111,7 +111,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static String a(String param0, String param1, String param2, byte param3) {
+    final static String replaceAllOccurrences(String param0, String param1, String param2, byte param3) {
         int var5 = Torquing.field_u;
         int var4 = param0.indexOf(param1);
         if (param3 >= -64) {

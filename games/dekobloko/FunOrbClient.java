@@ -114,14 +114,14 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 5) {
-              TextHotspotBounds.performAction1252((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
+              TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
             }
             if (integerLocal7 == 6 &&
               RichTextWidget.booleanState0152) {
               MixedSupport052.integerState0269 = 10;
             }
             if (integerLocal7 == 7) {
-              NetworkSupport005.performAction0906((byte) 96, DraggableWidgetContainer.computeApplet1485(25144));
+              NetworkSupport005.openServerListPage((byte) 96, DraggableWidgetContainer.computeApplet1485(25144));
             }
             if (8 == integerLocal7) {
               DualNode.performAction0131(DraggableWidgetContainer.computeApplet1485(25144), (byte) -57);
@@ -738,7 +738,7 @@ abstract class FunOrbClient extends GameApplet {
           Sprite.selectLocalizedStartupMessages(AgeValidator.integerState0360, true);
           MixedSupport063.performAction0754(integerArgument3, this.integerState0055, GzipDecompressor.platformServiceState0003, 5000, 5000, this.longState0002, AgeValidator.integerState0360, booleanArgument8, this.integerState0059, this.integerState0058, this.booleanState0007, true, this.integerState0057, this.stringState0042);
           UiComponent.performAction0212(this.integerState0058, this.integerState0055, AgeValidator.integerState0360, integerArgument3, this.integerState0057, this.stringState0042, GzipDecompressor.platformServiceState0003, 0, this.integerState0059);
-          MixedSupport028.performAction0402(120);
+          MixedSupport028.initializePunctuationKeyMappings(120);
           MixedSupport127.mouseWheelInputState0001 = ResizableModalDialog.computeMouseWheelInput1558(-22);
           MixedSupport056.performAction0668(GameDomainSupport004.canvasState0001, (byte) -71);
           MixedSupport049.integerState0262 = integerArgument1;

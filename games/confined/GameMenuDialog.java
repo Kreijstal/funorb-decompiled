@@ -1389,7 +1389,7 @@ final class GameMenuDialog {
           this.field_p.isActivationRequested((byte) 55)) {
           this.playActivationSound((byte) -125);
           qh.c(4);
-          DialogMessagePane.a(false, ii.b(false));
+          DialogMessagePane.openQuitPage(false, ii.b(false));
         }
         if (var3 == 14 &&
           this.field_p.isActivationRequested((byte) 55)) {

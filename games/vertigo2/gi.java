@@ -46,7 +46,7 @@ final class gi extends ah {
           if (var3_int >= 12) {
             return false;
           }
-          if (!jq.a(param1, param2 - 127)) {
+          if (!jq.isAccountNameSeparator(param1, param2 - 127)) {
             return true;
           }
           if (var3_int != 0) {

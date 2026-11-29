@@ -73,9 +73,9 @@ final class ra {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         if (param1 != 252) {
-          ra.a('ﾷ', -121);
+          ra.isAccountNameSeparator('ﾷ', -121);
           if (param0 == 160) {
             return true;
           }

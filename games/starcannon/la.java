@@ -44,7 +44,7 @@ final class la {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         if (param0 != 64) {
           return 110;
         }

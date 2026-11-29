@@ -4085,7 +4085,7 @@ final class GameScreen {
                                               if (gi.field_d != null) {
                                                 ij.c((byte) -98);
                                               }
-                                              AccountServiceResult.a((byte) -93, gi.b(param2 + 12473));
+                                              AccountServiceResult.openQuitPage((byte) -93, gi.b(param2 + 12473));
                                               if (var12 == 0) {
                                                 return;
                                               }

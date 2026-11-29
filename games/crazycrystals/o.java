@@ -7,7 +7,7 @@ final class o extends ResultScenePhase {
     static int field_f;
     private ResultScenePhase field_g;
 
-    final static void b(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         rg.field_a[93] = 43;
         rg.field_a[192] = 28;
         if (param0 == -25281) {

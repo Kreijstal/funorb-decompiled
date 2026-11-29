@@ -26,7 +26,7 @@ final class dh {
         return false;
     }
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void openQuitPage(java.applet.Applet param0, boolean param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

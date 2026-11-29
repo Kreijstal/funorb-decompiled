@@ -861,7 +861,7 @@ final class jl {
                                 if (MenuSelectionInput.field_a != null) {
                                   re.a(0);
                                 }
-                                TextLineMetrics.a(ll.b(113), 337033697);
+                                TextLineMetrics.openQuitPage(ll.b(113), 337033697);
                                 mj.a(255, 12, 0, 12, 50);
                                 break;
                               default:

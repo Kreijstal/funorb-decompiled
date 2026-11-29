@@ -155,7 +155,7 @@ final class rh {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (je.a(param1.charAt(var2_int), 90)) {
+            if (je.isAccountNameSeparator(param1.charAt(var2_int), 90)) {
               var2_int++;
               continue;
             }
@@ -163,7 +163,7 @@ final class rh {
           }
           var4 = 113 / ((60 - param0) / 54);
           while (var3 > var2_int) {
-            if (je.a(param1.charAt(var3 - 1), 89)) {
+            if (je.isAccountNameSeparator(param1.charAt(var3 - 1), 89)) {
               var3--;
               continue;
             }

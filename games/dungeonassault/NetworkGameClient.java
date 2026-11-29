@@ -158,7 +158,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         MenuSelectionInput.selectLocalizedLoadingText(hc.field_d, -5);
         dj.a(param1, 5000, this.field_A, this.field_z, this.field_p, this.field_w, hc.field_d, this.field_F, this.field_r, this.field_s, param6, param0, (byte) -27, i.field_A);
         an.a(this.field_r, this.field_F, -69, this.field_z, this.field_p, hc.field_d, this.field_w, param1, i.field_A);
-        uf.a(param6 ^ 5031);
+        uf.initializePunctuationKeyMappings(param6 ^ 5031);
         ViewportSizingController.field_j = pm.createMouseWheelInput((byte) 109);
         GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -126);
         MouseInput.field_a = param5;
@@ -511,14 +511,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            eg.a((byte) -37, DebouncedFieldValidator.c(true));
+            eg.openQuitPage((byte) -37, DebouncedFieldValidator.c(true));
           }
           if (6 == var4 &&
             oj.field_b) {
             AccountNameAvailabilityValidator.field_n = 10;
           }
           if (var4 == 7) {
-            pa.a(123, DebouncedFieldValidator.c(true));
+            pa.openServerListPage(123, DebouncedFieldValidator.c(true));
           }
           if (8 == var4) {
             stackIn_47_0 = 5189;

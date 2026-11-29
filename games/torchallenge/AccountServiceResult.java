@@ -314,7 +314,7 @@ final class AccountServiceResult {
         this.success = param0 ? true : false;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openQuitPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_7_0 = null;

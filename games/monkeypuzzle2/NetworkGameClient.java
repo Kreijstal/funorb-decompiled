@@ -173,12 +173,12 @@ abstract class NetworkGameClient extends GameApplet {
             if (var4.length() < 1) {
               return false;
             }
-            if (!ok.a(-121, var4.charAt(0)) &&
-              !ok.a(-77, var4.charAt(var4.length() - 1))) {
+            if (!ok.isAccountNameSeparator(-121, var4.charAt(0)) &&
+              !ok.isAccountNameSeparator(-77, var4.charAt(var4.length() - 1))) {
               var5 = 0;
               for (var6 = 0; var6 < param0.length(); var6++) {
                 var7 = param0.charAt(var6);
-                if (ok.a(-113, (char) var7)) {
+                if (ok.isAccountNameSeparator(-113, (char) var7)) {
                   var5++;
                 } else {
                   var5 = 0;
@@ -632,7 +632,7 @@ abstract class NetworkGameClient extends GameApplet {
         AccountCreationResultPanel.a(3860, fe.field_h);
         ModalDialogHost.a(fe.field_h, this.field_x, this.field_t, 5000, param0, this.field_p, this.field_u, this.field_w, param5, 5000, this.field_v, (byte) -111, this.field_r, rc.field_k);
         ii.a(rc.field_k, this.field_u, this.field_x, fe.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
-        sj.a(92);
+        sj.initializePunctuationKeyMappings(92);
         DisplayNameSelectionPanel.field_A = cf.createMouseWheelInput(param4 + 25427);
         af.a(20, IntHashTable.field_e);
         BoundedRandomAccessFile.field_g = param3;
@@ -847,14 +847,14 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 5) {
             stackIn_38_0 = true;
             stackIn_39_1 = (param1) ? false : true;
-            hd.a(stackIn_38_0, ii.a(stackIn_39_1));
+            hd.openQuitPage(stackIn_38_0, ii.a(stackIn_39_1));
           }
           if (var4 == 6 &&
             cf.field_c) {
             k.field_g = 10;
           }
           if (7 == var4) {
-            TextLayout.a(-126, ii.a(false));
+            TextLayout.openServerListPage(-126, ii.a(false));
           }
           if (var4 == 8) {
             ResourceArchive.clearSessionAndReloadPage(ii.a(false), true);

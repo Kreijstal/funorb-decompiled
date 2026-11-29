@@ -1640,7 +1640,7 @@ final class fo {
                                 }
                                 if (var8 == 19) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
-                                    sf.a(LoginPanel.e((byte) -95), -115);
+                                    sf.openQuitPage(LoginPanel.e((byte) -95), -115);
                                   }
                                   break regionExit1;
                                 }

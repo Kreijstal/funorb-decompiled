@@ -538,12 +538,12 @@ final class jm extends TextureOperator {
           var4 = rc.a(param0, 320);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!jq.a(var4.charAt(param1), -96) &&
-              !jq.a(var4.charAt(-1 + var4.length()), -96)) {
+            if (!jq.isAccountNameSeparator(var4.charAt(param1), -96) &&
+              !jq.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -96)) {
               var5 = 0;
               for (var6 = 0; param0.length() > var6; var6++) {
                 var7 = param0.charAt(var6);
-                if (!jq.a((char) var7, -96)) {
+                if (!jq.isAccountNameSeparator((char) var7, -96)) {
                   var5 = 0;
                 } else {
                   var5++;

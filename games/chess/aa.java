@@ -1575,7 +1575,7 @@ final class aa {
                   if (StripedProgressWidget.field_R != null) {
                     b.a(true);
                   }
-                  dh.a(ArrayWidgetContainer.i(81), true);
+                  dh.openQuitPage(ArrayWidgetContainer.i(81), true);
                   if (var11 == 0) {
                     break regionExit2;
                   }

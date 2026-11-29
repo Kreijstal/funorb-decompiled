@@ -212,14 +212,14 @@ final class BoundedRandomAccessFile {
             return stackIn_6_0;
           }
           while (var3 > var2_int) {
-            if (ok.a(-112, param1.charAt(var2_int))) {
+            if (ok.isAccountNameSeparator(-112, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (ok.a(-62, param1.charAt(var3 - 1))) {
+            if (ok.isAccountNameSeparator(-62, param1.charAt(var3 - 1))) {
               var3--;
               continue;
             }

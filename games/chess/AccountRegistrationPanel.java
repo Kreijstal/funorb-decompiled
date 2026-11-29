@@ -607,7 +607,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     }
 
     final static void a(String param0, int param1) {
-        System.out.println("Error: " + DraggableWidgetContainer.a(param0, 0, "\n", "%0a"));
+        System.out.println("Error: " + DraggableWidgetContainer.replaceAllOccurrences(param0, 0, "\n", "%0a"));
         if (param1 != 26613) {
           field_R = (MenuSelectionInput) null;
         }

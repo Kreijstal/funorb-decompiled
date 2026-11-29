@@ -238,7 +238,7 @@ final class re extends ue {
               return false;
             }
             q.a(false);
-            ta.a(le.b((byte) -20), 19);
+            ta.openQuitPage(le.b((byte) -20), 19);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

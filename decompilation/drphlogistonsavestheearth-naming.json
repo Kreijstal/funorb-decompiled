@@ -2148,6 +2148,14 @@
       "renamedSymbol": "M:DrPhlogistonSavesTheEarth.drawRasterToCanvas(IILjava/awt/Canvas;I)V"
     },
     {
+      "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V"
+    },
+    {
       "symbol": "M:DrPhlogistonSavesTheEarth.a(Z)V",
       "originalName": "a",
       "to": "clearClientResources",
@@ -4220,6 +4228,14 @@
       "renamedSymbol": "M:TextFieldValidator.hasMissingInput(Z)Z"
     },
     {
+      "symbol": "M:ei.a(ZLjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:ei.a(ZLkl;)V",
       "originalName": "a",
       "to": "onTextChanged",
@@ -5866,6 +5882,14 @@
       "evidence": "Source-purpose review: Rebuilds the suggestion buttons from the supplied names, normalizes display spacing, and adds the extra button for requesting more suggestions.",
       "confidence": "reviewed",
       "renamedSymbol": "M:NameSuggestionsPanel.setNameSuggestions(I[Ljava/lang/String;)V"
+    },
+    {
+      "symbol": "M:je.a(CI)Z",
+      "originalName": "a",
+      "to": "isAccountNameSeparator",
+      "evidence": "Source-purpose review: Recognizes spaces, nonbreaking spaces, hyphens, and underscores as account name separators.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:je.isAccountNameSeparator(CI)Z"
     },
     {
       "symbol": "M:jf.a(BLvg;)V",
@@ -9538,6 +9562,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 4 null writes to 4 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 d5dcc83ffbd177f34c9764330d0b994bada61b9a8ceda362f45b3ac853458c76.",
       "confidence": "reviewed",
       "renamedSymbol": "M:rg.clearStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:rg.a(I)V",
+      "originalName": "a",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:rg.initializePunctuationKeyMappings(I)V"
     },
     {
       "symbol": "M:rh.b(I)V",
@@ -44738,7 +44770,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -44749,7 +44781,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -44760,7 +44792,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -44771,7 +44803,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#2",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -44782,7 +44814,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -44793,7 +44825,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -44804,7 +44836,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -44815,7 +44847,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -44826,7 +44858,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -44837,7 +44869,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -44848,7 +44880,7 @@
     },
     {
       "symbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -72249,7 +72281,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -72260,7 +72292,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -72271,7 +72303,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -72282,7 +72314,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -72293,7 +72325,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -72304,7 +72336,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -72315,7 +72347,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -72326,7 +72358,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -72337,7 +72369,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -72348,7 +72380,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -72359,7 +72391,7 @@
     },
     {
       "symbol": "L:ei.a(ZLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:TextFieldValidator.a(ZLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -173614,9 +173646,9 @@
     },
     {
       "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "DrPhlogistonSavesTheEarth.java",
         "start": 58045,
@@ -179136,9 +179168,9 @@
     },
     {
       "symbol": "M:ei.a(ZLjava/applet/Applet;)V",
-      "renamedSymbol": "M:TextFieldValidator.a(ZLjava/applet/Applet;)V",
+      "renamedSymbol": "M:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "ei.java",
         "start": 2536,
@@ -184405,9 +184437,9 @@
     },
     {
       "symbol": "M:je.a(CI)Z",
-      "renamedSymbol": "M:je.a(CI)Z",
+      "renamedSymbol": "M:je.isAccountNameSeparator(CI)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAccountNameSeparator",
       "declaration": {
         "file": "je.java",
         "start": 468,
@@ -193117,9 +193149,9 @@
     },
     {
       "symbol": "M:rg.a(I)V",
-      "renamedSymbol": "M:rg.a(I)V",
+      "renamedSymbol": "M:rg.initializePunctuationKeyMappings(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "rg.java",
         "start": 182,
@@ -199013,7 +199045,7 @@
     },
     {
       "symbol": "P:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -199024,7 +199056,7 @@
     },
     {
       "symbol": "P:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:DrPhlogistonSavesTheEarth.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -211718,7 +211750,7 @@
     },
     {
       "symbol": "P:ei.a(ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:TextFieldValidator.a(ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -211729,7 +211761,7 @@
     },
     {
       "symbol": "P:ei.a(ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:TextFieldValidator.a(ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:TextFieldValidator.openServerListPage(ZLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -224104,7 +224136,7 @@
     },
     {
       "symbol": "P:je.a(CI)Z#0",
-      "renamedSymbol": "P:je.a(CI)Z#0",
+      "renamedSymbol": "P:je.isAccountNameSeparator(CI)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -224115,7 +224147,7 @@
     },
     {
       "symbol": "P:je.a(CI)Z#1",
-      "renamedSymbol": "P:je.a(CI)Z#1",
+      "renamedSymbol": "P:je.isAccountNameSeparator(CI)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -244707,7 +244739,7 @@
     },
     {
       "symbol": "P:rg.a(I)V#0",
-      "renamedSymbol": "P:rg.a(I)V#0",
+      "renamedSymbol": "P:rg.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -257768,7 +257800,7 @@
       "original": "DrPhlogistonSavesTheEarth.java",
       "renamed": "DrPhlogistonSavesTheEarth.java",
       "inputSha256": "d08742c4f6dcb2da2de3f10028a67ba8940b89ec189849e723acae4bf28b03cc",
-      "outputSha256": "def5e773101cdfb1e9de92d24d3d3ccb7110969075ddf5631e542b2de2f70776",
+      "outputSha256": "32af64aa52b087f8d3b80ee80c85610b9e666422f933effad0d36c6296ce966b",
       "edits": [
         {
           "start": 112,
@@ -259085,6 +259117,13 @@
           "symbol": "C:df",
           "original": "df",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 11452,
+          "end": 11453,
+          "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 11787,
@@ -265763,6 +265802,13 @@
           "symbol": "M:ie.a(Ljava/lang/Throwable;Ljava/lang/String;)Lgl;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 58045,
+          "end": 58046,
+          "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 59506,
@@ -293766,7 +293812,7 @@
       "original": "ei.java",
       "renamed": "TextFieldValidator.java",
       "inputSha256": "21d14c253b46fbd7586895e1bbdfdeb98dd461835edde492af8e35ca5858c96a",
-      "outputSha256": "1a4c8808b1c0fe8a5af8d2b0d66a0aeaea98b6fe04cec3e9382715efcf6cb689",
+      "outputSha256": "e4c4ed76a6c67f0efb01db47829091f7aa54d51cb90c9603a7b918d265e900a9",
       "edits": [
         {
           "start": 53,
@@ -293963,6 +294009,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "GzipDecompressor"
+        },
+        {
+          "start": 2536,
+          "end": 2537,
+          "symbol": "M:ei.a(ZLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 3997,
@@ -327370,7 +327423,7 @@
       "original": "je.java",
       "renamed": "je.java",
       "inputSha256": "3d41bf2d19ef8630e4dcb4d95e0d9ea386c84ced92110fb11943b2883e58c4ca",
-      "outputSha256": "bda90cdc35cc40660e492907d95d5cbba95b5b73f93cc9dd7e5b4d04fe787137",
+      "outputSha256": "e2108185a7d0daf423a1a42b7fbb184cf02248a0951d8700d13e6aca5b23b3ba",
       "edits": [
         {
           "start": 61,
@@ -327385,6 +327438,20 @@
           "symbol": "C:vd",
           "original": "vd",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 346,
+          "end": 347,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 468,
+          "end": 469,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 1175,
@@ -335251,7 +335318,7 @@
       "original": "ld.java",
       "renamed": "ld.java",
       "inputSha256": "7abc890c9189721fe4f4e2a5bfa5bc317edc0da3075cb69d9e61d63e594af390",
-      "outputSha256": "7eb75f3e46f03f06ddb2f08ec3ed49155364837956dd78b37e63f2a142c41aa1",
+      "outputSha256": "6a0d62f9e16f8a6b5e46aaca6a96e0a2906217a76d53d9ffa9a3f83ad57d9c90",
       "edits": [
         {
           "start": 84,
@@ -337247,6 +337314,13 @@
           "symbol": "M:ql.e(I)Z",
           "original": "e",
           "renamed": "isActivationRequested"
+        },
+        {
+          "start": 46980,
+          "end": 46981,
+          "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 47268,
@@ -357415,7 +357489,7 @@
       "original": "pf.java",
       "renamed": "BoundedRandomAccessFile.java",
       "inputSha256": "91cbce4e9eaab5139bea1925093a0270b6bacfdd031efd4fbf0ac1ec05a1d5de",
-      "outputSha256": "bccf348c5970ab82818fcbe17273f0c2c71972c9842465359478a9e7b2dd47a7",
+      "outputSha256": "1776487447c703a31aa676dfbf68335d8cb6bf57ee23c33aa822b639675685be",
       "edits": [
         {
           "start": 69,
@@ -357465,6 +357539,27 @@
           "symbol": "M:pf.b(I)V",
           "original": "b",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 1758,
+          "end": 1759,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1801,
+          "end": 1802,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1997,
+          "end": 1998,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 2909,
@@ -368425,7 +368520,7 @@
       "original": "rg.java",
       "renamed": "rg.java",
       "inputSha256": "3259470ff8642ed891f510c4d751e5e6e3394a38f14c0c41e2a4173809b12e92",
-      "outputSha256": "4bde6fe408692373689b494a89c46dfb34685c16dce5d11c422c07b6683d5ca0",
+      "outputSha256": "611fd878e597b78ac32583210da9c906544d7fd03df09d10570865748b3fed89",
       "edits": [
         {
           "start": 120,
@@ -368440,6 +368535,13 @@
           "symbol": "C:he",
           "original": "he",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "symbol": "M:rg.a(I)V",
+          "original": "a",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 641,
@@ -368461,7 +368563,7 @@
       "original": "rh.java",
       "renamed": "rh.java",
       "inputSha256": "a4a20245e93ac8d45cb2cd1aa4c79cc2c81a66cf4fa036a6dda5bfb1e10c8964",
-      "outputSha256": "ecff56cb26596ed7dc866445e5ba0f314fa47bdf1ed20a12489264f1d829d73b",
+      "outputSha256": "617895f856e66dced0b3e760e8eb04fa7111f43b13708832b18be2bfb7c621de",
       "edits": [
         {
           "start": 93,
@@ -368735,6 +368837,20 @@
           "symbol": "M:ie.a(Ljava/lang/Throwable;Ljava/lang/String;)Lgl;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 5203,
+          "end": 5204,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 5432,
+          "end": 5433,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 5980,
@@ -373031,7 +373147,7 @@
       "original": "sl.java",
       "renamed": "GameClientShell.java",
       "inputSha256": "35d4462e034390fb638b4c168171d078b8ea46cd1c3641817796e9bc802faa5e",
-      "outputSha256": "ce6625959fd6271c8d7858b4f3bb32ad23329f3575c8e1a5bdfdf0fa512a5e57",
+      "outputSha256": "c3225c524bbe03f34fbf6b8a16d1e955f718555a59e8de80cf6b116f11ad1985",
       "edits": [
         {
           "start": 53,
@@ -373874,6 +373990,13 @@
           "renamed": "DelegatingCanvas"
         },
         {
+          "start": 8036,
+          "end": 8037,
+          "symbol": "M:rg.a(I)V",
+          "original": "a",
+          "renamed": "initializePunctuationKeyMappings"
+        },
+        {
           "start": 8064,
           "end": 8066,
           "symbol": "C:sc",
@@ -374644,6 +374767,13 @@
           "renamed": "ModalDialog"
         },
         {
+          "start": 22653,
+          "end": 22654,
+          "symbol": "M:DrPhlogistonSavesTheEarth.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 22733,
           "end": 22735,
           "symbol": "C:gm",
@@ -374656,6 +374786,13 @@
           "symbol": "C:ei",
           "original": "ei",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 22830,
+          "end": 22831,
+          "symbol": "M:ei.a(ZLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 22997,
@@ -382121,7 +382258,7 @@
       "original": "ui.java",
       "renamed": "ui.java",
       "inputSha256": "93bb80c8e1218a0295e92698485af92d56dbf8d832141c46b0cc6b4826ec8d1b",
-      "outputSha256": "3cdb31078253b7617e4b2c6462142aa41c5156270435e05b056788cfc3842116",
+      "outputSha256": "7d8909b4876aa1d9f668ad0f6073d0c802654c07cb0f98c71ca3b86b2bb21e86",
       "edits": [
         {
           "start": 66,
@@ -382164,6 +382301,27 @@
           "symbol": "M:ui.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 1550,
+          "end": 1551,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1605,
+          "end": 1606,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
+          "start": 1820,
+          "end": 1821,
+          "symbol": "M:je.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 2059,
@@ -393012,10 +393170,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/drphlogistonsavestheearth"
     },
-    "rulesSha256": "710211cda3c5890a9db03bbc02fff2efd177930caa87ba792fd2514ebb33fb06",
+    "rulesSha256": "51de549a648617794c340da24072cf358d1c4380375dc155c6ced1c4ad748b5c",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "589b39701d1699b248c655935c4ffefa2dfb12984c3d5e9d58b09a0213f88c4b",
-    "outputTreeSha256": "9e6665c0120f1dee26d7d95a627e15de2c0b91f62e3dfffd75769e9b308de7fa",
+    "outputTreeSha256": "39d5eb75f8c3b2ec8482dff0a60162b249ea8c4c5f5c7e99cbe747c3e3cd732c",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

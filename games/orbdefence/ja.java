@@ -429,7 +429,7 @@ final class ja {
         return IntrusiveDeque.field_a[this.field_a];
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openQuitPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           java.applet.Applet var3 = null;
@@ -445,7 +445,7 @@ final class ja {
               param1.getAppletContext().showDocument(f.a(param1, var2, -114), "_top");
               if (param0 > -96) {
                 var3 = (java.applet.Applet) null;
-                ja.a(106, (java.applet.Applet) null);
+                ja.openQuitPage(106, (java.applet.Applet) null);
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -1194,7 +1194,7 @@ final class ja {
             if (PacketBuffer.field_k != null) {
               lb.a(!param1);
             }
-            ja.a(-99, AsyncUrlDownload.b((byte) -120));
+            ja.openQuitPage(-99, AsyncUrlDownload.b((byte) -120));
           }
         }
         if (param1) {

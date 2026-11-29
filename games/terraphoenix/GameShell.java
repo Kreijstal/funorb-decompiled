@@ -241,7 +241,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 5) {
-            GrowableIntArray.a(dg.a(false), 100);
+            GrowableIntArray.openQuitPage(dg.a(false), 100);
           }
           var5Lifetime3 = -92 / ((1 - param2) / 40);
           if (var4 == 6 &&
@@ -249,7 +249,7 @@ abstract class GameShell extends GameApplet {
             q.field_Jb = 10;
           }
           if (7 == var4) {
-            be.a(dg.a(false), -65);
+            be.openServerListPage(dg.a(false), -65);
           }
           if (8 == var4) {
             rk.a(dg.a(false), true);

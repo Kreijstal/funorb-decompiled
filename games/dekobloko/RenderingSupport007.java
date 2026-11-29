@@ -2254,7 +2254,7 @@ final class RenderingSupport007 {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(-38);
           MixedSupport118.performAction1548(false);
-          TextHotspotBounds.performAction1252((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
+          TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
         }
         if (integerLocal1 == 13 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {

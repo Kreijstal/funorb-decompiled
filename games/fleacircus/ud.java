@@ -120,10 +120,10 @@ final class ud {
               var3 = var3 + param0;
             }
             AsyncUrlDownload.a(param2 ^ param2, var3);
-            var7 = tj.a(":", var3, "%3a", (byte) -66);
-            var8 = tj.a("@", var7, "%40", (byte) -66);
-            var9 = tj.a("&", var8, "%26", (byte) -66);
-            var10 = tj.a("#", var9, "%23", (byte) -66);
+            var7 = tj.replaceAllOccurrences(":", var3, "%3a", (byte) -66);
+            var8 = tj.replaceAllOccurrences("@", var7, "%40", (byte) -66);
+            var9 = tj.replaceAllOccurrences("&", var8, "%26", (byte) -66);
+            var10 = tj.replaceAllOccurrences("#", var9, "%23", (byte) -66);
             if (tb.field_d == null) {
               return;
             }

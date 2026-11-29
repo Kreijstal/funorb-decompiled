@@ -144,7 +144,7 @@ public final class Vertigo2 extends GameShell {
                       cp.a((byte) 127);
                     }
                     if (var3 == 2) {
-                      sf.a((java.applet.Applet) (this), -85);
+                      sf.openQuitPage((java.applet.Applet) (this), -85);
                     }
                   }
                   this.d(true, -107);

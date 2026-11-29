@@ -1462,7 +1462,7 @@ final class GameScreen {
                                                         if (var6 == 16) {
                                                           if (!(!this.field_e.b(false))) {
                                                             si.playIndexedSoundEffectWithIntGuard(-68, 5);
-                                                            AccountNameAvailabilityValidator.a(CachedArchiveSource.b((byte) 77), (byte) -9);
+                                                            AccountNameAvailabilityValidator.openQuitPage(CachedArchiveSource.b((byte) 77), (byte) -9);
                                                           }
                                                           decompiledFrameRemainder0 = false;
                                                         }

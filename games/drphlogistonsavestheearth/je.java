@@ -15,14 +15,14 @@ final class je extends IntrusiveNode {
     public static void a(byte param0) {
         field_k = null;
         if (param0 <= 9) {
-          je.a('3', 12);
+          je.isAccountNameSeparator('3', 12);
           field_i = null;
           return;
         }
         field_i = null;
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         if (param1 <= 79) {
           return false;
         }

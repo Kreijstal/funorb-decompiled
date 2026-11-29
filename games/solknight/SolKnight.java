@@ -117,7 +117,7 @@ public final class SolKnight extends NetworkGameClient {
                         ProxySocketConnector.d(14995);
                       }
                       if (2 == var2_int) {
-                        he.a(-1, ia.g(-35));
+                        he.openQuitPage(-1, ia.g(-35));
                       }
                     }
                   } else {

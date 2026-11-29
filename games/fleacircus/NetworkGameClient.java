@@ -580,7 +580,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ek.a(10, CachedArchiveSource.field_y);
         MusicPatch.a(22986, param2, CachedArchiveSource.field_y, param3, fg.field_q, this.field_p, this.field_n, this.field_o, this.field_u, 5000, this.field_r, this.field_x, 5000, this.field_l);
         ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, fg.field_q);
-        vg.b((byte) 32);
+        vg.initializePunctuationKeyMappings((byte) 32);
         StandardContentDialog.field_pb = of.createMouseWheelInput(-21814);
         aj.a(0, ol.field_e);
         DialogMessagePane.field_M = param5;
@@ -724,7 +724,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            DisplayMode.a(BoundedRandomAccessFile.getApplet((byte) -99), -60);
+            DisplayMode.openQuitPage(BoundedRandomAccessFile.getApplet((byte) -99), -60);
           }
           if (param1 != 0) {
             NetworkGameClient.i(-102);
@@ -734,7 +734,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             bh.field_t = 10;
           }
           if (var4 == 7) {
-            ha.a(BoundedRandomAccessFile.getApplet((byte) -105), 7152);
+            ha.openServerListPage(BoundedRandomAccessFile.getApplet((byte) -105), 7152);
           }
           if (8 == var4) {
             hi.a((byte) -38, BoundedRandomAccessFile.getApplet((byte) -94));

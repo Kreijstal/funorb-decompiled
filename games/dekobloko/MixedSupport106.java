@@ -190,7 +190,7 @@ final class MixedSupport106 {
     final static RgbSprite[] computeRgbSpriteArray1384(int integerArgument1, int integerArgument2) {
         RgbSprite[] rgbSpriteArrayLocal1 = new RgbSprite[integerArgument1];
         RgbSprite[] rgbSpriteArrayLocal2 = rgbSpriteArrayLocal1;
-        rgbSpriteArrayLocal1[4] = NetworkSupport012.computeRgbSprite1532((byte) -126, 64, integerArgument2);
+        rgbSpriteArrayLocal1[4] = NetworkSupport012.createSolidColorSquare((byte) -126, 64, integerArgument2);
         return rgbSpriteArrayLocal2;
     }
 

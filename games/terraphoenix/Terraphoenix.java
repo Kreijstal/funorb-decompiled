@@ -1507,7 +1507,7 @@ public final class Terraphoenix extends GameShell {
               if (null != a.field_b) {
                 ga.b((byte) 60);
               }
-              GrowableIntArray.a(dg.a(false), 100);
+              GrowableIntArray.openQuitPage(dg.a(false), 100);
             }
             var5++;
           }
@@ -8925,7 +8925,7 @@ public final class Terraphoenix extends GameShell {
                           if (a.field_b != null) {
                             ga.b((byte) 61);
                           }
-                          GrowableIntArray.a(dg.a(false), 100);
+                          GrowableIntArray.openQuitPage(dg.a(false), 100);
                           if (var3 == 0) {
                             break;
                           }

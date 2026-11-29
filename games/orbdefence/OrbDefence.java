@@ -71,7 +71,7 @@ public final class OrbDefence extends NetworkGameClient {
                     lb.a(true);
                   }
                   if (2 == var2) {
-                    ja.a(-106, AsyncUrlDownload.b((byte) -120));
+                    ja.openQuitPage(-106, AsyncUrlDownload.b((byte) -120));
                   }
                 }
               } else {

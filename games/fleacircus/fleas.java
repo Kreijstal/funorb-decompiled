@@ -1658,7 +1658,7 @@ public final class fleas extends NetworkGameClient {
                       IntrusiveNode.a(false);
                     }
                     if (var2_int == 2) {
-                      DisplayMode.a(BoundedRandomAccessFile.getApplet((byte) -110), -52);
+                      DisplayMode.openQuitPage(BoundedRandomAccessFile.getApplet((byte) -110), -52);
                     }
                   }
                   if (var3 != 0) {

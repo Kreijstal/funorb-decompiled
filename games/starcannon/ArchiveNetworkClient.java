@@ -3242,7 +3242,7 @@ abstract class ArchiveNetworkClient {
             } while (var5 != 0);
             break;
           }
-          stackIn_17_0 = la.a(param0 + 62, param2, var4);
+          stackIn_17_0 = la.positiveModulo(param0 + 62, param2, var4);
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

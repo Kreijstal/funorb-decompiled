@@ -1624,7 +1624,7 @@ public final class Lexicominos extends NetworkGameClient {
                       af.a(-108);
                     }
                     if (var3 == 2) {
-                      BufferedSocket.a(0, RichTextLayout.c(-14047));
+                      BufferedSocket.openQuitPage(0, RichTextLayout.c(-14047));
                     }
                   }
                   if (var4 != 0) {
@@ -1848,7 +1848,7 @@ public final class Lexicominos extends NetworkGameClient {
                   if (SpriteGeometry.field_v != 40) {
                     break regionExit1;
                   }
-                  BufferedSocket.a(0, RichTextLayout.c(-14047));
+                  BufferedSocket.openQuitPage(0, RichTextLayout.c(-14047));
                   if (var4 == 0) {
                     break regionExit1;
                   }

@@ -26,7 +26,7 @@ abstract class NetworkGameClient extends GameApplet {
         AccountNameAvailabilityValidator.a((byte) 52, ImageProducerRasterBuffer.field_i);
         in.a(this.field_l, this.field_o, this.field_i, param0, ImageProducerRasterBuffer.field_i, 5000, this.field_r, ArchiveRequest.field_u, param2, this.field_p, 0, this.field_s, 5000, this.field_m);
         ByteArrayPoolSupport.a(-1, ImageProducerRasterBuffer.field_i, this.field_r, this.field_m, ArchiveRequest.field_u, this.field_l, this.field_i, this.field_p, param0);
-        qg.d(-125);
+        qg.initializePunctuationKeyMappings(-125);
         wb.field_u = ResourceArchive.createMouseWheelInput(26);
         Bzip2State.a(k.field_d, (byte) -125);
         b.field_w = param6;
@@ -729,14 +729,14 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 5) {
-            to.a(ip.a(9), -20);
+            to.openQuitPage(ip.a(9), -20);
           }
           if (var4 == 6 &&
             r.field_c) {
             op.field_i = 10;
           }
           if (var4 == 7) {
-            tp.a(ip.a(9), -65);
+            tp.openServerListPage(ip.a(9), -65);
           }
           if (!param2) {
             this.field_r = 12;

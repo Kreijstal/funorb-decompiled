@@ -595,14 +595,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            BufferedSocket.a(0, RichTextLayout.c(param1 ^ -14047));
+            BufferedSocket.openQuitPage(0, RichTextLayout.c(param1 ^ -14047));
           }
           if (var4 == 6 &&
             AccountCreationResultPanel.field_tb) {
             ta.field_g = 10;
           }
           if (7 == var4) {
-            sk.a(RichTextLayout.c(-14047), 12);
+            sk.openServerListPage(RichTextLayout.c(-14047), 12);
           }
           if (var4 == 8) {
             lj.a(RichTextLayout.c(-14047), (byte) 123);

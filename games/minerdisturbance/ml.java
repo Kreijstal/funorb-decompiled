@@ -211,7 +211,7 @@ final class ml {
                                                       if (!(!this.field_o.isActivationRequested((byte) -45))) {
                                                         MusicPatchEnvelope.a((byte) 73);
                                                         try {
-                                                          SocketArchiveNetworkClient.a(13, RichTextLayout.c(param0 - 555));
+                                                          SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.c(param0 - 555));
                                                         } catch (java.lang.Exception decompiledCaughtParameter0) {
                                                           decompiledCaughtException = decompiledCaughtParameter0;
                                                           var5_ref_Exception = (Exception) (Object) decompiledCaughtException;

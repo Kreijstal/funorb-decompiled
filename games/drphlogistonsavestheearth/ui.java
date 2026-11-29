@@ -52,12 +52,12 @@ final class ui {
             var4 = rh.a(param2 - 111, param1);
             if (var4 != null &&
               1 <= var4.length()) {
-              if (!je.a(var4.charAt(0), param2 + 116) &&
-                !je.a(var4.charAt(-1 + var4.length()), param2 + 103)) {
+              if (!je.isAccountNameSeparator(var4.charAt(0), param2 + 116) &&
+                !je.isAccountNameSeparator(var4.charAt(-1 + var4.length()), param2 + 103)) {
                 var5 = 0;
                 for (var6 = 0; param1.length() > var6; var6++) {
                   var7 = param1.charAt(var6);
-                  if (!je.a((char) var7, param2 ^ -126)) {
+                  if (!je.isAccountNameSeparator((char) var7, param2 ^ -126)) {
                     var5 = 0;
                   } else {
                     var5++;

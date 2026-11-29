@@ -2168,7 +2168,7 @@ final class MenuScreen {
                 if (TranslucentSpriteLayer.field_i != null) {
                   ug.a(-124);
                 }
-                to.a(ip.a(9), -46);
+                to.openQuitPage(ip.a(9), -46);
                 if (var11 == 0) {
                   break regionExit2;
                 }

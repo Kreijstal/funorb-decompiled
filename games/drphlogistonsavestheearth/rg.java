@@ -7,7 +7,7 @@ final class rg {
     static IndexedSprite[] field_a;
     static IndexedSprite[] field_c;
 
-    final static void a(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         d.field_d[93] = 43;
         d.field_d[91] = 42;
         d.field_d[59] = 57;

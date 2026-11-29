@@ -2348,6 +2348,14 @@
       "renamedSymbol": "M:AccountNameAvailabilityValidator.getValidationStatus(ILjava/lang/String;)Lud;"
     },
     {
+      "symbol": "M:af.a(Ljava/applet/Applet;B)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V"
+    },
+    {
       "symbol": "M:af.a(Ljava/lang/String;I)Ljava/lang/String;",
       "originalName": "a",
       "to": "getValidationMessage",
@@ -9242,6 +9250,14 @@
       "evidence": "Source-purpose review: Stores an integer at the index, increasing the logical size and growing the backing array when needed.",
       "confidence": "reviewed",
       "renamedSymbol": "M:GrowableIntArray.set(IZI)V"
+    },
+    {
+      "symbol": "M:qh.a(ZLjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V"
     },
     {
       "symbol": "M:qh.b(BI)V",
@@ -39124,7 +39140,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -39135,7 +39151,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -39146,7 +39162,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#10",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#10",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -39157,7 +39173,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#2",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#2",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -39168,7 +39184,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#3",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#3",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -39179,7 +39195,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#4",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#4",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -39190,7 +39206,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#5",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#5",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -39201,7 +39217,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#6",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#6",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -39212,7 +39228,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#7",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#7",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -39223,7 +39239,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#8",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#8",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -39234,7 +39250,7 @@
     },
     {
       "symbol": "L:af.a(Ljava/applet/Applet;B)V#9",
-      "renamedSymbol": "L:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#9",
+      "renamedSymbol": "L:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -115013,7 +115029,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -115024,7 +115040,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -115035,7 +115051,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -115046,7 +115062,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -115057,7 +115073,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -115068,7 +115084,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -115079,7 +115095,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -115090,7 +115106,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -115101,7 +115117,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -115112,7 +115128,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -115123,7 +115139,7 @@
     },
     {
       "symbol": "L:qh.a(ZLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:GrowableIntArray.a(ZLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -150565,9 +150581,9 @@
     },
     {
       "symbol": "M:af.a(Ljava/applet/Applet;B)V",
-      "renamedSymbol": "M:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V",
+      "renamedSymbol": "M:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "af.java",
         "start": 2309,
@@ -166570,9 +166586,9 @@
     },
     {
       "symbol": "M:qh.a(ZLjava/applet/Applet;)V",
-      "renamedSymbol": "M:GrowableIntArray.a(ZLjava/applet/Applet;)V",
+      "renamedSymbol": "M:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "qh.java",
         "start": 5624,
@@ -174028,7 +174044,7 @@
     },
     {
       "symbol": "P:af.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "P:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "P:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -174039,7 +174055,7 @@
     },
     {
       "symbol": "P:af.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "P:AccountNameAvailabilityValidator.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "P:AccountNameAvailabilityValidator.openQuitPage(Ljava/applet/Applet;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -212770,7 +212786,7 @@
     },
     {
       "symbol": "P:qh.a(ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:GrowableIntArray.a(ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -212781,7 +212797,7 @@
     },
     {
       "symbol": "P:qh.a(ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:GrowableIntArray.a(ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:GrowableIntArray.openServerListPage(ZLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -228350,7 +228366,7 @@
       "original": "TrackController.java",
       "renamed": "TrackController.java",
       "inputSha256": "49d744ca886e6641bafaca916524c2cb5d5fa26126d63ff119698b88cb016b28",
-      "outputSha256": "e4cad7ba401be747ac270143f900c8072ad6f7d061d6c95aed25402f5a4cc830",
+      "outputSha256": "63729b811361e0409590c1506ee9f601bc71fba1c9e8e8dfe1ef9744d1e67648",
       "edits": [
         {
           "start": 100,
@@ -231557,6 +231573,13 @@
           "symbol": "C:af",
           "original": "af",
           "renamed": "AccountNameAvailabilityValidator"
+        },
+        {
+          "start": 16665,
+          "end": 16666,
+          "symbol": "M:af.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 16667,
@@ -234769,7 +234792,7 @@
       "original": "af.java",
       "renamed": "AccountNameAvailabilityValidator.java",
       "inputSha256": "1f171f87ec64b91a42b535d288569d13137bf2013f3e9522431169d0095fc643",
-      "outputSha256": "8c5e05faa12114cbec65609af1efe5c6d877000a5a711b48ee8a9e4dc43c1e7f",
+      "outputSha256": "aa2ab3c7f04695255d24282dd2d5b3bd1fb8e4bff73e28bf8853d0c384df2a2d",
       "edits": [
         {
           "start": 50,
@@ -234910,6 +234933,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 2309,
+          "end": 2310,
+          "symbol": "M:af.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 3703,
@@ -246854,7 +246884,7 @@
       "original": "ch.java",
       "renamed": "GameShell.java",
       "inputSha256": "cb861a0f7a64cd9ac5744ebfd1a3a0e60284fe192a73d2d049a008640a0463d8",
-      "outputSha256": "92c7072fd8c89f0cfbef6db2d20caae2a66dbe0665d682b0e5685b0a3cb42f58",
+      "outputSha256": "8124736841d656d8b830672493e825145b35d155ec082e0b5086007a9fed1a9a",
       "edits": [
         {
           "start": 53,
@@ -247459,6 +247489,13 @@
           "renamed": "AccountNameAvailabilityValidator"
         },
         {
+          "start": 13412,
+          "end": 13413,
+          "symbol": "M:af.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 13414,
           "end": 13416,
           "symbol": "C:gd",
@@ -247485,6 +247522,13 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "GrowableIntArray"
+        },
+        {
+          "start": 13591,
+          "end": 13592,
+          "symbol": "M:qh.a(ZLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 13602,
@@ -293613,7 +293657,7 @@
       "original": "mg.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1d966ea7c21f0b236b9e7fb8a64f352ad290f268c5dd3bfb6366fc020599c70c",
-      "outputSha256": "62db8b69493d4e865c3cb5cf97dafd5e4a6658966c33090ade37b1aa1a03d99b",
+      "outputSha256": "6c25070862f95935e226e356f71e516642d74995920b6196c45fc26ff7e78d31",
       "edits": [
         {
           "start": 50,
@@ -297425,6 +297469,13 @@
           "symbol": "C:af",
           "original": "af",
           "renamed": "AccountNameAvailabilityValidator"
+        },
+        {
+          "start": 52877,
+          "end": 52878,
+          "symbol": "M:af.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 52879,
@@ -314169,7 +314220,7 @@
       "original": "qh.java",
       "renamed": "GrowableIntArray.java",
       "inputSha256": "e8934a2b362974af7475c8f1e1afc5f5a2faf7b48b6117832dafe850c65340fd",
-      "outputSha256": "34c3fe11697e97fb11f27e2599e16adbb54584a20312c2b350c0172db05b7498",
+      "outputSha256": "1c0ba6c94f55981a2aca291cf2fd0695ecc0f1eccd0362f4c73d122f3840dc49",
       "edits": [
         {
           "start": 50,
@@ -314450,6 +314501,13 @@
           "symbol": "C:ja",
           "original": "ja",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 5624,
+          "end": 5625,
+          "symbol": "M:qh.a(ZLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 7013,
@@ -354654,10 +354712,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/trackcontroller"
     },
-    "rulesSha256": "d9433f48cef8c3259212251dd635c411f554ed2c981e1779e31881793750e791",
+    "rulesSha256": "b0f701f84534fbb8e356dbe005dbf01089b00051710e5420ed002f15f0413db5",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
-    "outputTreeSha256": "d865b54a17438ad82676f9098428d6150405b08543c2fa52392995c033d2db0e",
+    "outputTreeSha256": "585af0acaeac556d17414a6652e14883fe47816678969cbf598583e0a082b171",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

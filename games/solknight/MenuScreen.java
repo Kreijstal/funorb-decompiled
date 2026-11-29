@@ -268,7 +268,7 @@ final class MenuScreen {
                             if (dj.field_k != null) {
                               ProxySocketConnector.d(14995);
                             }
-                            he.a(-1, ia.g(-81));
+                            he.openQuitPage(-1, ia.g(-81));
                             mb.a(true, 14, 256);
                             break;
                           case 19:

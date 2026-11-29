@@ -11,7 +11,7 @@ abstract class DateInputWidget extends DequeWidgetContainer implements FieldVali
 
     abstract int getDay(boolean param0);
 
-    final static void g(byte param0) {
+    final static void initializePunctuationKeyMappings(byte param0) {
         if (param0 >= 38) {
           IntrusiveNode.field_a[520] = 59;
           IntrusiveNode.field_a[222] = 58;

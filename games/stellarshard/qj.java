@@ -68,7 +68,7 @@ final class qj {
         field_a = null;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openServerListPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           java.applet.Applet var3 = null;
@@ -89,7 +89,7 @@ final class qj {
             }
             if (param0 <= 96) {
               var3 = (java.applet.Applet) null;
-              qj.a((byte) 36, (java.applet.Applet) null);
+              qj.openServerListPage((byte) 36, (java.applet.Applet) null);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

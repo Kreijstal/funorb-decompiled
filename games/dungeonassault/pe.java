@@ -84,7 +84,7 @@ final class pe extends IntrusiveNode {
             return false;
           }
           var4 = -116 % ((param2 - 21) / 53);
-          if (!jc.a(param1, -101)) {
+          if (!jc.isAccountNameSeparator(param1, -101)) {
             return true;
           }
           if (0 != var3_int) {

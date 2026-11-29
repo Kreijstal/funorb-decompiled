@@ -193,14 +193,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            ta.a(le.b((byte) -20), 19);
+            ta.openQuitPage(le.b((byte) -20), 19);
           }
           if (var4 == 6 &&
             DialogMessagePane.field_z) {
             hp.field_s = 10;
           }
           if (var4 == 7) {
-            gm.a(le.b((byte) -20), 2);
+            gm.openServerListPage(le.b((byte) -20), 2);
           }
           if (var4 == 8) {
             ProgressDialog.a((byte) -1, le.b((byte) -20));
@@ -278,7 +278,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         AlphaWidgetContainer.a(ul.field_g, -127);
         qe.a((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, ul.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
         pb.a(this.field_A, ResultScene.field_a, param7, this.field_s, 1843275042, this.field_v, this.field_u, this.field_z, ul.field_g);
-        o.b(-25281);
+        o.initializePunctuationKeyMappings(-25281);
         ok.field_g = UiWidget.createMouseWheelInput(1);
         mm.a(DialogMessagePane.field_D, true);
         sl.field_q = param1;

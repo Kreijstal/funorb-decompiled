@@ -20,7 +20,7 @@ final class e extends IntrusiveNode {
         return ArchiveSourceManager.a((byte) -126, param1, pl.field_d);
     }
 
-    final static Sprite a(int param0, int param1, byte param2) {
+    final static Sprite createSolidColorSquare(int param0, int param1, byte param2) {
         int var5 = TorChallenge.field_F ? 1 : 0;
         Sprite var3 = new Sprite(param1, param1);
         int var4 = 0;

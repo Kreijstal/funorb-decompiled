@@ -167,10 +167,10 @@ final class nn {
               var3 = var3 + param0;
             }
             DirectByteStorage.a(3, var3);
-            var3 = ProgressDialog.a(var3, ":", "%3a", (byte) -77);
-            var3 = ProgressDialog.a(var3, "@", "%40", (byte) -71);
-            var3 = ProgressDialog.a(var3, "&", "%26", (byte) -85);
-            var7 = ProgressDialog.a(var3, "#", "%23", (byte) -92);
+            var3 = ProgressDialog.replaceAllOccurrences(var3, ":", "%3a", (byte) -77);
+            var3 = ProgressDialog.replaceAllOccurrences(var3, "@", "%40", (byte) -71);
+            var3 = ProgressDialog.replaceAllOccurrences(var3, "&", "%26", (byte) -85);
+            var7 = ProgressDialog.replaceAllOccurrences(var3, "#", "%23", (byte) -92);
             if (null == InteractiveWidget.field_B) {
               return;
             }

@@ -4508,6 +4508,14 @@
       "renamedSymbol": "M:BufferedSocket.sleepMillis(IJ)V"
     },
     {
+      "symbol": "M:ge.a(ILjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:ge.a([BBII)V",
       "originalName": "a",
       "to": "readFully",
@@ -9868,6 +9876,14 @@
       "renamedSymbol": "M:sk.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:sk.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:sk.openServerListPage(Ljava/applet/Applet;I)V"
+    },
+    {
       "symbol": "M:sl.a(I)V",
       "originalName": "a",
       "to": "openDevice",
@@ -10882,6 +10898,14 @@
       "evidence": "Source-purpose review: Converts the glyph palette to coverage values and substitutes them into each glyph mask.",
       "confidence": "reviewed",
       "renamedSymbol": "M:CoverageBitmapFont.convertPaletteToCoverage([I[[B)[[B"
+    },
+    {
+      "symbol": "M:vk.a(ILth;I[B)[B",
+      "originalName": "a",
+      "to": "readPackedByteArray",
+      "evidence": "Source-purpose review: Reads the packed value width and base and reconstructs each byte from the encoded delta.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B"
     },
     {
       "symbol": "M:vk.b(B)V",
@@ -75103,7 +75127,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -75114,7 +75138,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -75125,7 +75149,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -75136,7 +75160,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -75147,7 +75171,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -75158,7 +75182,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -75169,7 +75193,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -75180,7 +75204,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -75191,7 +75215,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -75202,7 +75226,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -75213,7 +75237,7 @@
     },
     {
       "symbol": "L:ge.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:BufferedSocket.a(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -140795,7 +140819,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -140806,7 +140830,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -140817,7 +140841,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -140828,7 +140852,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -140839,7 +140863,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -140850,7 +140874,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_7_1",
       "renamedName": "stackIn_7_1",
       "declaration": {
@@ -140861,7 +140885,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_8_2",
       "renamedName": "stackIn_8_2",
       "declaration": {
@@ -140872,7 +140896,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -140883,7 +140907,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -140894,7 +140918,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -140905,7 +140929,7 @@
     },
     {
       "symbol": "L:sk.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:sk.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:sk.openServerListPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -153115,7 +153139,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#0",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#0",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -153126,7 +153150,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#1",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#1",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -153137,7 +153161,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#10",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#10",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#10",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -153148,7 +153172,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#11",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#11",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -153159,7 +153183,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#12",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#12",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#12",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -153170,7 +153194,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#13",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#13",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -153181,7 +153205,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#2",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#2",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -153192,7 +153216,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#3",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#3",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#3",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -153203,7 +153227,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#4",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#4",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#4",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -153214,7 +153238,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#5",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#5",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#5",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -153225,7 +153249,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#6",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#6",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#6",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -153236,7 +153260,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#7",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#7",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#7",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -153247,7 +153271,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#8",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#8",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#8",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -153258,7 +153282,7 @@
     },
     {
       "symbol": "L:vk.a(ILth;I[B)[B#9",
-      "renamedSymbol": "L:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#9",
+      "renamedSymbol": "L:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#9",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -165842,9 +165866,9 @@
     },
     {
       "symbol": "M:ge.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:BufferedSocket.a(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "ge.java",
         "start": 12992,
@@ -178195,9 +178219,9 @@
     },
     {
       "symbol": "M:sk.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:sk.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:sk.openServerListPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "sk.java",
         "start": 112,
@@ -180956,9 +180980,9 @@
     },
     {
       "symbol": "M:vk.a(ILth;I[B)[B",
-      "renamedSymbol": "M:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B",
+      "renamedSymbol": "M:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "readPackedByteArray",
       "declaration": {
         "file": "vk.java",
         "start": 3935,
@@ -198886,7 +198910,7 @@
     },
     {
       "symbol": "P:ge.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:BufferedSocket.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198897,7 +198921,7 @@
     },
     {
       "symbol": "P:ge.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:BufferedSocket.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:BufferedSocket.openQuitPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -228399,7 +228423,7 @@
     },
     {
       "symbol": "P:sk.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:sk.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:sk.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -228410,7 +228434,7 @@
     },
     {
       "symbol": "P:sk.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:sk.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:sk.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -235241,7 +235265,7 @@
     },
     {
       "symbol": "P:vk.a(ILth;I[B)[B#0",
-      "renamedSymbol": "P:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#0",
+      "renamedSymbol": "P:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -235252,7 +235276,7 @@
     },
     {
       "symbol": "P:vk.a(ILth;I[B)[B#1",
-      "renamedSymbol": "P:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#1",
+      "renamedSymbol": "P:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -235263,7 +235287,7 @@
     },
     {
       "symbol": "P:vk.a(ILth;I[B)[B#2",
-      "renamedSymbol": "P:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#2",
+      "renamedSymbol": "P:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -235274,7 +235298,7 @@
     },
     {
       "symbol": "P:vk.a(ILth;I[B)[B#3",
-      "renamedSymbol": "P:NodeHashTableIterator.a(ILBitPacketBuffer;I[B)[B#3",
+      "renamedSymbol": "P:NodeHashTableIterator.readPackedByteArray(ILBitPacketBuffer;I[B)[B#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -238259,7 +238283,7 @@
       "original": "Lexicominos.java",
       "renamed": "Lexicominos.java",
       "inputSha256": "7d448cf7c5bc7e7de4fe96e210bd251f08f1e28a4d4692a6ccdf160b4f64b4ff",
-      "outputSha256": "8fb786ecbb4ad8343d5d57da4bace63d979daf7d917c94bc21eae7e810431e30",
+      "outputSha256": "fcb627fea22d40f4ca98bf90e5071400af7121a2cbdf196d3a22a10ed638b01e",
       "edits": [
         {
           "start": 126,
@@ -244502,6 +244526,13 @@
           "renamed": "BufferedSocket"
         },
         {
+          "start": 62547,
+          "end": 62548,
+          "symbol": "M:ge.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 62552,
           "end": 62554,
           "symbol": "C:kk",
@@ -245413,6 +245444,13 @@
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 71502,
+          "end": 71503,
+          "symbol": "M:ge.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 71507,
@@ -273431,7 +273469,7 @@
       "original": "ge.java",
       "renamed": "BufferedSocket.java",
       "inputSha256": "7b11a14ce316edf79c0c7e13f15ac84de7cfa7b837063bb788e70ceb0bb68ba7",
-      "outputSha256": "b9fdcea583b17e1223d20c5d784253576bf9a9eda57f65bd2252d17172d7f05b",
+      "outputSha256": "04508d16b20ee8434fe9a5b1796cb276e9112906471b4ee6ddd126b20f10aef3",
       "edits": [
         {
           "start": 69,
@@ -274034,6 +274072,13 @@
           "symbol": "M:ge.d(I)I",
           "original": "d",
           "renamed": "availableBytes"
+        },
+        {
+          "start": 12992,
+          "end": 12993,
+          "symbol": "M:ge.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 13581,
@@ -312747,7 +312792,7 @@
       "original": "nk.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "629e490620b5614a4af1a7ee9d40b6f0e2d13632f6bc6eb9692cd6458c091158",
-      "outputSha256": "234907f7d62e13a3f18dbccf81dcf2a25e8bed415962e5313e4aa4660c098a2a",
+      "outputSha256": "eee0dfb46a61c5e2c9505e15b1e453b992118306ef7ed4708e89b87ceb3ecee4",
       "edits": [
         {
           "start": 53,
@@ -314066,6 +314111,13 @@
           "renamed": "BufferedSocket"
         },
         {
+          "start": 18757,
+          "end": 18758,
+          "symbol": "M:ge.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 18762,
           "end": 18764,
           "symbol": "C:kk",
@@ -314078,6 +314130,13 @@
           "symbol": "C:u",
           "original": "u",
           "renamed": "AccountCreationResultPanel"
+        },
+        {
+          "start": 18934,
+          "end": 18935,
+          "symbol": "M:sk.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 18936,
@@ -336287,8 +336346,15 @@
       "original": "sk.java",
       "renamed": "sk.java",
       "inputSha256": "05e41a0ff5355e3fa92638d29a6b9681b4927941fd439fadc50ab4cec3f99fad",
-      "outputSha256": "77e817f7051d638b6ec04be7aafa3b16da02e1134892c13cd4d9157ec08b2477",
+      "outputSha256": "9163abebe7373b967b0442a65ad8581c7e3e3aedec6de13c1e71392b9bc55668",
       "edits": [
+        {
+          "start": 112,
+          "end": 113,
+          "symbol": "M:sk.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
+        },
         {
           "start": 636,
           "end": 638,
@@ -337012,7 +337078,7 @@
       "original": "tb.java",
       "renamed": "FrameTimer.java",
       "inputSha256": "eea44465a5df9db7dce14f3384ddda0490a387ea53ce38188d621e21201a3242",
-      "outputSha256": "5f10dbcbedd2cec28459bc2fa33fb3d0827c222cc4adde903ae9edbe59e09d11",
+      "outputSha256": "807b4861c08302bd8ce436409843cc27f44585f16cdfe402f3e7756890a4f88d",
       "edits": [
         {
           "start": 53,
@@ -337181,6 +337247,13 @@
           "symbol": "C:vk",
           "original": "vk",
           "renamed": "NodeHashTableIterator"
+        },
+        {
+          "start": 4700,
+          "end": 4701,
+          "symbol": "M:vk.a(ILth;I[B)[B",
+          "original": "a",
+          "renamed": "readPackedByteArray"
         },
         {
           "start": 6463,
@@ -348981,7 +349054,7 @@
       "original": "vk.java",
       "renamed": "NodeHashTableIterator.java",
       "inputSha256": "bb59678b18ec03da351ea8c656302edf3e143eaafcec5e895444aefd3d6a3819",
-      "outputSha256": "dfc3be8e4ae34d96eb15fe1895c1c984dc4eefa26f7b7a49a1c0141e29b2e283",
+      "outputSha256": "95e36a3d796552ea6daf7c9e8dfb32a128e44a6c8f06d8970e92ff5ba14472b0",
       "edits": [
         {
           "start": 71,
@@ -349535,6 +349608,13 @@
           "symbol": "F:kd.field_f:Lkd;",
           "original": "field_f",
           "renamed": "next"
+        },
+        {
+          "start": 3935,
+          "end": 3936,
+          "symbol": "M:vk.a(ILth;I[B)[B",
+          "original": "a",
+          "renamed": "readPackedByteArray"
         },
         {
           "start": 3949,
@@ -356127,10 +356207,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/lexicominos"
     },
-    "rulesSha256": "e265277450c1a751cf60f8abf0c78096d2b36aa9b274ff2ff0747ded0797d68e",
+    "rulesSha256": "70e583e2fa128d2659bbe42c70e61ebd29c6809ee8e28b70c6971d28775b725a",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
-    "outputTreeSha256": "3301951827c084d1d3e379ec8dc29ed88800d4396365132a36fcf1bd7ccdbca4",
+    "outputTreeSha256": "27d34be219c4c07da977f21e0c94893b42c4998a5a02594f632afb0ee30a8e26",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -61,7 +61,7 @@ final class sj {
 
     private final void a(byte param0) {
         if (param0 > -97) {
-          sj.a(3);
+          sj.initializePunctuationKeyMappings(3);
         }
         this.field_i = false;
     }
@@ -301,7 +301,7 @@ final class sj {
         return var3;
     }
 
-    final static void a(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         cb.field_c[91] = 42;
         cb.field_c[47] = 73;
         cb.field_c[93] = 43;
@@ -319,7 +319,7 @@ final class sj {
     public static void b(int param0) {
         field_g = null;
         if (param0 != -21) {
-          sj.a(40);
+          sj.initializePunctuationKeyMappings(40);
         }
         field_f = null;
     }

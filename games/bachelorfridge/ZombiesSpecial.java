@@ -69,7 +69,7 @@ final class ZombiesSpecial extends SpecialOrder {
         field_p = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         if (param1 != 1816304479) {
           field_r = false;
         }

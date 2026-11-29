@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void openServerListPage(java.applet.Applet param0, boolean param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -126,7 +126,7 @@ final class FullscreenNoticeType {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        FullscreenNoticeType.a((java.applet.Applet) null, true);
+        FullscreenNoticeType.openServerListPage((java.applet.Applet) null, true);
         field_b = null;
         field_a = null;
         field_d = null;

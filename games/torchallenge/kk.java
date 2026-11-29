@@ -18,7 +18,7 @@ final class kk extends t {
         return AccountCreationResultPanel.field_Db;
     }
 
-    final static void e(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         if (param0 <= -4) {
           ArchiveIndex.field_l[222] = 58;
           ArchiveIndex.field_l[192] = 28;
@@ -34,7 +34,7 @@ final class kk extends t {
           ArchiveIndex.field_l[44] = 71;
           return;
         }
-        kk.e(16);
+        kk.initializePunctuationKeyMappings(16);
         ArchiveIndex.field_l[222] = 58;
         ArchiveIndex.field_l[192] = 28;
         ArchiveIndex.field_l[520] = 59;

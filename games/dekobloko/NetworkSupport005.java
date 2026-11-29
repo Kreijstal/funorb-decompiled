@@ -89,7 +89,7 @@ final class NetworkSupport005 extends HashNode {
         return new MixedSupport056(booleanArgument2);
     }
 
-    final static void performAction0906(byte byteArgument1, java.applet.Applet appletArgument2) {
+    final static void openServerListPage(byte byteArgument1, java.applet.Applet appletArgument2) {
         try {
           java.net.URL uRLLocal1 = null;
           Exception exceptionLocal2 = null;
@@ -140,7 +140,7 @@ final class NetworkSupport005 extends HashNode {
           return;
         }
         java.applet.Applet appletLocal1 = (java.applet.Applet) null;
-        NetworkSupport005.performAction0906((byte) 121, (java.applet.Applet) null);
+        NetworkSupport005.openServerListPage((byte) 121, (java.applet.Applet) null);
         stringArrayState0019 = null;
     }
 

@@ -413,14 +413,14 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 5) {
-            he.a(-1, ia.g(-16));
+            he.openQuitPage(-1, ia.g(-16));
           }
           if (6 == var4 &&
             kk.field_c) {
             fj.field_i = 10;
           }
           if (var4 == 7) {
-            pl.a(ia.g(-41), -15071);
+            pl.openServerListPage(ia.g(-41), -15071);
           }
           if (var4 == 8) {
             gd.a(-1, ia.g(-48));

@@ -204,7 +204,7 @@ final class IsaacRandom {
         do {
           var4 = this.nextInt(28602);
         } while (var3 < var4);
-        return ZombiesSpecial.a(param1, 1816304479, var4);
+        return ZombiesSpecial.positiveModulo(param1, 1816304479, var4);
     }
 
     final int nextInt(int param0) {

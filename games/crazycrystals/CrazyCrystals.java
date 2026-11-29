@@ -1798,7 +1798,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                       }
                       if (var2_int == 2) {
                         q.a(false);
-                        ta.a(le.b((byte) -20), 19);
+                        ta.openQuitPage(le.b((byte) -20), 19);
                       }
                       decompiledFrameRemainder1 = (var5 != 0);
                     }

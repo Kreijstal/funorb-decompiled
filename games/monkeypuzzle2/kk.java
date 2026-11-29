@@ -1390,7 +1390,7 @@ final class kk {
               if (AwtRasterBuffer.field_f != null) {
                 rb.h(3591);
               }
-              hd.a(true, ii.a(false));
+              hd.openQuitPage(true, ii.a(false));
               if (var8 == 0) {
                 break;
               }

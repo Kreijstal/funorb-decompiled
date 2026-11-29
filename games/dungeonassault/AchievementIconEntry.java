@@ -96,7 +96,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                     } else {
                                       if (var4 != 19) {
                                         if (var4 == 12) {
-                                          eg.a((byte) -105, DebouncedFieldValidator.c(true));
+                                          eg.openQuitPage((byte) -105, DebouncedFieldValidator.c(true));
                                         } else {
                                           if (var4 != 20) {
                                             if (var4 == 21) {

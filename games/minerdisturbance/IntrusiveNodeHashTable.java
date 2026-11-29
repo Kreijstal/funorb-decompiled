@@ -335,7 +335,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openServerListPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

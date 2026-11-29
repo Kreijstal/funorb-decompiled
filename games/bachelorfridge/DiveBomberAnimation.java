@@ -83,7 +83,7 @@ final class DiveBomberAnimation extends EventAnimation {
           do {
             var4 = param1.nextInt();
           } while (var3_int <= var4);
-          stackIn_10_0 = ZombiesSpecial.a(param0, 1816304479, var4);
+          stackIn_10_0 = ZombiesSpecial.positiveModulo(param0, 1816304479, var4);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

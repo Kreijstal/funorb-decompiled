@@ -17,7 +17,7 @@ final class qg extends am {
     private byte[] field_u;
     private int field_w;
 
-    final static void d(int param0) {
+    final static void initializePunctuationKeyMappings(int param0) {
         vo.field_a[61] = 27;
         vo.field_a[59] = 57;
         vo.field_a[93] = 43;
@@ -203,7 +203,7 @@ final class qg extends am {
         int var18Lifetime1;
         var19 = Torquing.field_u;
         if (param0 < 86) {
-          qg.d(72);
+          qg.initializePunctuationKeyMappings(72);
         }
         var3 = this.field_l.a(param1, 25657);
         if (this.field_l.field_b) {

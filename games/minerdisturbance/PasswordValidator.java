@@ -69,7 +69,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_9_0 = ArchiveSourceManager.field_b;
             return stackIn_9_0;
           }
-          if (nj.a(var5, (byte) 126)) {
+          if (nj.isRepeatedCharacterString(var5, (byte) 126)) {
             stackIn_12_0 = ra.field_d;
             return stackIn_12_0;
           }

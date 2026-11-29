@@ -40,14 +40,14 @@ final class MixedSupport090 extends MixedSupport043 {
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];
         RgbSprite[] rgbSpriteArrayLocal4 = rgbSpriteArrayLocal3;
-        rgbSpriteArrayLocal3[0] = NetworkSupport012.computeRgbSprite1532((byte) -99, integerArgument4, integerArgument1);
+        rgbSpriteArrayLocal3[0] = NetworkSupport012.createSolidColorSquare((byte) -99, integerArgument4, integerArgument1);
         for (integerLocal1 = 1; integerLocal1 < 9; integerLocal1++) {
           rgbSpriteArrayLocal3[integerLocal1] = rgbSpriteArrayLocal3[0];
         }
         if (integerArgument3 != -3932) {
           MixedSupport090.performAction1141((byte) 72);
         }
-        rgbSpriteArrayLocal4[4] = NetworkSupport012.computeRgbSprite1532((byte) -122, 64, integerArgument2);
+        rgbSpriteArrayLocal4[4] = NetworkSupport012.createSolidColorSquare((byte) -122, 64, integerArgument2);
         return rgbSpriteArrayLocal4;
     }
 

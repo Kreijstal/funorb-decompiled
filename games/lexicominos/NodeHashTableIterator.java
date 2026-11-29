@@ -119,7 +119,7 @@ final class NodeHashTableIterator implements Iterator {
         return var1;
     }
 
-    final static byte[] a(int param0, BitPacketBuffer param1, int param2, byte[] param3) {
+    final static byte[] readPackedByteArray(int param0, BitPacketBuffer param1, int param2, byte[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

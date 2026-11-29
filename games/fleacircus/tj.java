@@ -8,7 +8,7 @@ final class tj {
     static String field_b;
     private static String field_z;
 
-    final static String a(String param0, String param1, String param2, byte param3) {
+    final static String replaceAllOccurrences(String param0, String param1, String param2, byte param3) {
         int var4 = 0;
         int var5 = fleas.field_A ? 1 : 0;
         if (param3 == -66) {

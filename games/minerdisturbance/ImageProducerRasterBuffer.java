@@ -150,7 +150,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     public static void d(int param0) {
         field_l = null;
         if (param0 != 16711680) {
-          ImageProducerRasterBuffer.a((byte) 62, -63, 61);
+          ImageProducerRasterBuffer.positiveModulo((byte) 62, -63, 61);
         }
     }
 
@@ -180,7 +180,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static int a(byte param0, int param1, int param2) {
+    final static int positiveModulo(byte param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param0 == -101) {

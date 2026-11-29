@@ -53,7 +53,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         EmailFormatValidator.a(ArchiveRequest.field_m, (byte) -108);
         DialogMessagePane.a(this.field_n, 5000, this.field_t, this.field_s, param0, param7, this.field_q, 5000, this.field_p, this.field_w, ArchiveRequest.field_m, wc.field_c, this.field_y, 49);
         nc.a(ArchiveRequest.field_m, this.field_y, param7, this.field_n, (byte) 93, this.field_q, this.field_s, wc.field_c, this.field_p);
-        k.a(0);
+        k.initializePunctuationKeyMappings(0);
         mj.field_i = de.createMouseWheelInput((byte) -112);
         l.a(GameAppletShell.field_f, 59);
         UiWidget.field_p = param3;
@@ -159,14 +159,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            ja.a(param1 ^ 104, AsyncUrlDownload.b((byte) -120));
+            ja.openQuitPage(param1 ^ 104, AsyncUrlDownload.b((byte) -120));
           }
           if (6 == var4 &&
             pa.field_b) {
             TextFieldValidator.field_k = 10;
           }
           if (var4 == 7) {
-            GameAppletShell.a(AsyncUrlDownload.b((byte) -120), -6407);
+            GameAppletShell.openServerListPage(AsyncUrlDownload.b((byte) -120), -6407);
           }
           if (var4 == 8) {
             ad.a(~param1, AsyncUrlDownload.b((byte) -120));

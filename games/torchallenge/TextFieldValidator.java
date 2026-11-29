@@ -126,18 +126,18 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = e.a(param1, param2, (byte) -113);
+        Sprite dupTemp$0 = e.createSolidColorSquare(param1, param2, (byte) -113);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = e.a(param0, param2, (byte) -100);
+        Sprite dupTemp$1 = e.createSolidColorSquare(param0, param2, (byte) -100);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (0 != param3) {
-          var6[4] = e.a(param3, 64, (byte) -100);
+          var6[4] = e.createSolidColorSquare(param3, 64, (byte) -100);
         }
         return var5;
     }

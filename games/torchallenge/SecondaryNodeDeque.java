@@ -162,7 +162,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (java.awt.Container) ((Object) gi.b(param0 + 12472));
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAccountNameSeparator(int param0, char param1) {
         if (param0 != 95) {
           SecondaryNodeDeque.resetStaticState((byte) -6);
           if (param1 == 160) {

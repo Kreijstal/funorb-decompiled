@@ -997,14 +997,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var5 = EmailFormatValidator.a(param0, (byte) 21);
             if (var5 != null &&
               var5.length() >= 1) {
-              if (!SecondaryNodeDeque.a(95, var5.charAt(0)) &&
-                !SecondaryNodeDeque.a(95, var5.charAt(var5.length() - 1))) {
+              if (!SecondaryNodeDeque.isAccountNameSeparator(95, var5.charAt(0)) &&
+                !SecondaryNodeDeque.isAccountNameSeparator(95, var5.charAt(var5.length() - 1))) {
                 var6 = 0;
                 var7 = 0;
                 boolean decompiledNaturalLoopExit0 = false;
                 while (!(decompiledNaturalLoopExit0 = (!(param0.length() > var7)))) {
                   var8 = param0.charAt(var7);
-                  stackOut_32_0 = SecondaryNodeDeque.a(95, (char) var8);
+                  stackOut_32_0 = SecondaryNodeDeque.isAccountNameSeparator(95, (char) var8);
                   stackIn_49_0 = stackOut_32_0 ? 1 : 0;
                   stackIn_33_0 = stackOut_32_0;
                   if (var9 == 0) {

@@ -5916,6 +5916,14 @@
       "renamedSymbol": "M:ContextualRuntimeException.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:ha.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ha.openServerListPage(Ljava/applet/Applet;I)V"
+    },
+    {
       "symbol": "M:ha.a([Ljava/lang/String;I)Lmk;",
       "originalName": "a",
       "to": "createAccountSuggestionsResult",
@@ -6026,6 +6034,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 5 null writes to 5 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 bae18ee284ee7da9ee561b0f408055e54361c240f6e038e0ec06fd1df2e7449c.",
       "confidence": "reviewed",
       "renamedSymbol": "M:DisplayMode.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V"
     },
     {
       "symbol": "M:hg.a(B)V",
@@ -9620,6 +9636,14 @@
       "renamedSymbol": "M:TextFieldValidator.getValidationMessage(BLjava/lang/String;)Ljava/lang/String;"
     },
     {
+      "symbol": "M:r.a(CI)Z",
+      "originalName": "a",
+      "to": "isAccountNameSeparator",
+      "evidence": "Source-purpose review: Recognizes spaces, nonbreaking spaces, hyphens, and underscores as account name separators.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TextFieldValidator.isAccountNameSeparator(CI)Z"
+    },
+    {
       "symbol": "M:r.a(ILc;)V",
       "originalName": "a",
       "to": "onTextSubmitted",
@@ -10668,6 +10692,14 @@
       "renamedSymbol": "M:ti.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "replaceAllOccurrences",
+      "evidence": "Source-purpose review: Replaces literal substring matches and resumes each search after the inserted text.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:tj.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -11266,6 +11298,14 @@
       "evidence": "Source-purpose review: Clears the cached checked name so the validator rechecks the current input even when its text has stayed the same.",
       "confidence": "reviewed",
       "renamedSymbol": "M:AccountNameAvailabilityValidator.invalidateCheckedName(Z)V"
+    },
+    {
+      "symbol": "M:vg.b(B)V",
+      "originalName": "b",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:vg.initializePunctuationKeyMappings(B)V"
     },
     {
       "symbol": "M:vg.c(B)V",
@@ -92621,7 +92661,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -92632,7 +92672,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -92643,7 +92683,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -92654,7 +92694,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -92665,7 +92705,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -92676,7 +92716,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -92687,7 +92727,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -92698,7 +92738,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -92709,7 +92749,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -92720,7 +92760,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -92731,7 +92771,7 @@
     },
     {
       "symbol": "L:ha.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:ha.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:ha.openServerListPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -94238,7 +94278,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -94249,7 +94289,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -94260,7 +94300,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -94271,7 +94311,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#11",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#11",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -94282,7 +94322,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -94293,7 +94333,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -94304,7 +94344,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#4",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -94315,7 +94355,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#5",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -94326,7 +94366,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#6",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -94337,7 +94377,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -94348,7 +94388,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -94359,7 +94399,7 @@
     },
     {
       "symbol": "L:hf.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:DisplayMode.a(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -131264,7 +131304,7 @@
     },
     {
       "symbol": "L:r.a(CI)Z#0",
-      "renamedSymbol": "L:TextFieldValidator.a(CI)Z#0",
+      "renamedSymbol": "L:TextFieldValidator.isAccountNameSeparator(CI)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -147390,7 +147430,7 @@
     },
     {
       "symbol": "L:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
-      "renamedSymbol": "L:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
+      "renamedSymbol": "L:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -147401,7 +147441,7 @@
     },
     {
       "symbol": "L:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
-      "renamedSymbol": "L:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
+      "renamedSymbol": "L:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -171953,9 +171993,9 @@
     },
     {
       "symbol": "M:ha.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:ha.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:ha.openServerListPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "ha.java",
         "start": 3660,
@@ -172283,9 +172323,9 @@
     },
     {
       "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:DisplayMode.a(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "hf.java",
         "start": 2069,
@@ -181061,9 +181101,9 @@
     },
     {
       "symbol": "M:r.a(CI)Z",
-      "renamedSymbol": "M:TextFieldValidator.a(CI)Z",
+      "renamedSymbol": "M:TextFieldValidator.isAccountNameSeparator(CI)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAccountNameSeparator",
       "declaration": {
         "file": "r.java",
         "start": 4557,
@@ -184152,9 +184192,9 @@
     },
     {
       "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
-      "renamedSymbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+      "renamedSymbol": "M:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "replaceAllOccurrences",
       "declaration": {
         "file": "tj.java",
         "start": 218,
@@ -185582,9 +185622,9 @@
     },
     {
       "symbol": "M:vg.b(B)V",
-      "renamedSymbol": "M:vg.b(B)V",
+      "renamedSymbol": "M:vg.initializePunctuationKeyMappings(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "vg.java",
         "start": 1052,
@@ -211014,7 +211054,7 @@
     },
     {
       "symbol": "P:ha.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:ha.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:ha.openServerListPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -211025,7 +211065,7 @@
     },
     {
       "symbol": "P:ha.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:ha.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:ha.openServerListPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -211685,7 +211725,7 @@
     },
     {
       "symbol": "P:hf.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:DisplayMode.a(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -211696,7 +211736,7 @@
     },
     {
       "symbol": "P:hf.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:DisplayMode.a(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:DisplayMode.openQuitPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -232783,7 +232823,7 @@
     },
     {
       "symbol": "P:r.a(CI)Z#0",
-      "renamedSymbol": "P:TextFieldValidator.a(CI)Z#0",
+      "renamedSymbol": "P:TextFieldValidator.isAccountNameSeparator(CI)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -232794,7 +232834,7 @@
     },
     {
       "symbol": "P:r.a(CI)Z#1",
-      "renamedSymbol": "P:TextFieldValidator.a(CI)Z#1",
+      "renamedSymbol": "P:TextFieldValidator.isAccountNameSeparator(CI)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -240186,7 +240226,7 @@
     },
     {
       "symbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
-      "renamedSymbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
+      "renamedSymbol": "P:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -240197,7 +240237,7 @@
     },
     {
       "symbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
-      "renamedSymbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
+      "renamedSymbol": "P:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -240208,7 +240248,7 @@
     },
     {
       "symbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
-      "renamedSymbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
+      "renamedSymbol": "P:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -240219,7 +240259,7 @@
     },
     {
       "symbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
-      "renamedSymbol": "P:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
+      "renamedSymbol": "P:tj.replaceAllOccurrences(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -243244,7 +243284,7 @@
     },
     {
       "symbol": "P:vg.b(B)V#0",
-      "renamedSymbol": "P:vg.b(B)V#0",
+      "renamedSymbol": "P:vg.initializePunctuationKeyMappings(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -252258,7 +252298,7 @@
       "original": "bh.java",
       "renamed": "bh.java",
       "inputSha256": "5bef39412e6723642a41024355880c029a5d9e1c5713a3ce3ef853a983b4329b",
-      "outputSha256": "c578937c629a6cb7ae6025e0a37cb832e3ef8bbeebcd879b227c5acd20feeb8a",
+      "outputSha256": "0eb36ee072176fd3ab843cb77c068ebd4ca3d23dc98f569379b4169124ac913e",
       "edits": [
         {
           "start": 61,
@@ -252289,6 +252329,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 2496,
+          "end": 2497,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 2587,
           "end": 2588,
           "symbol": "C:r",
@@ -252296,11 +252343,25 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 2589,
+          "end": 2590,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 2829,
           "end": 2830,
           "symbol": "C:r",
           "original": "r",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 2831,
+          "end": 2832,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 3743,
@@ -280092,7 +280153,7 @@
       "original": "fi.java",
       "renamed": "fi.java",
       "inputSha256": "047ca8581e2b3dc8f83790bdb0a5416c0e62a4d883ce863222512adff1e1c61f",
-      "outputSha256": "07d3765390e2b7ac9d72aa2e0c9f0d4631e7fd45df6ba0ac2c8b124fb3334e46",
+      "outputSha256": "ddb4a0677b48d79918424c1d238cf58b258dee80c760ab97dd01bf211075d3cd",
       "edits": [
         {
           "start": 61,
@@ -280116,6 +280177,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 1337,
+          "end": 1338,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 1387,
           "end": 1388,
           "symbol": "C:r",
@@ -280123,11 +280191,25 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 1389,
+          "end": 1390,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 1734,
           "end": 1735,
           "symbol": "C:r",
           "original": "r",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 1736,
+          "end": 1737,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 1966,
@@ -280621,7 +280703,7 @@
       "original": "fleas.java",
       "renamed": "fleas.java",
       "inputSha256": "861e567883195e0b453cf8d7792be9e802a0aaf8cb07f8e2525e0530e3256516",
-      "outputSha256": "0c3635be5abcd22f379cf68065ab28eb74f3b397a4e2c36c6d2a09ff903a3ef9",
+      "outputSha256": "0bacec2d250fb54a0a63a8c7c47b1a9670b4ca9df092dd98aa4eda5a97aa4d0d",
       "edits": [
         {
           "start": 92,
@@ -286889,6 +286971,13 @@
           "symbol": "C:hf",
           "original": "hf",
           "renamed": "DisplayMode"
+        },
+        {
+          "start": 60766,
+          "end": 60767,
+          "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 60768,
@@ -294789,7 +294878,7 @@
       "original": "ha.java",
       "renamed": "ha.java",
       "inputSha256": "ebfcfc4b623f81bcd985740cf08f0626471c8fbce27c0ab26202a72fa8d88115",
-      "outputSha256": "8d90ba1b42672132f07953ac25c4dd4c20fc2082aab4334936c53dc2e822999d",
+      "outputSha256": "bc066613c879480c4d2316de7f10120c66005d553e35c8e5725de59445be77ad",
       "edits": [
         {
           "start": 61,
@@ -294951,6 +295040,13 @@
           "symbol": "M:pf.a(Ljava/lang/Throwable;Ljava/lang/String;)Lh;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3660,
+          "end": 3661,
+          "symbol": "M:ha.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 5113,
@@ -295837,7 +295933,7 @@
       "original": "hf.java",
       "renamed": "DisplayMode.java",
       "inputSha256": "af9c7b877b1a9990327bbf748b562484fff6c07e0012450c2168147bcc066ba2",
-      "outputSha256": "f7d35b67f41df435ea1d2d511868872c1144cb2cc01c955bb4e530b0760715df",
+      "outputSha256": "4baf6d15224f973cd2585b05049db84f031d2be24f1b096341ddb6bc5800830c",
       "edits": [
         {
           "start": 50,
@@ -295880,6 +295976,13 @@
           "symbol": "M:pf.a(Ljava/lang/Throwable;Ljava/lang/String;)Lh;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2069,
+          "end": 2070,
+          "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 2578,
@@ -329378,7 +329481,7 @@
       "original": "r.java",
       "renamed": "TextFieldValidator.java",
       "inputSha256": "317d4fbe9a66a52dfe4086a684066cd6892774d2c01eb65742ed41033e354725",
-      "outputSha256": "eb03ab3d8ba01fbb80109a1e5cba74162bc5c1542b44cb4bb5fc9653875ffde5",
+      "outputSha256": "6b1efc91926f6491ebdf8af9056f80fe2d68faabc365517b932371b5baca6fec",
       "edits": [
         {
           "start": 53,
@@ -329666,6 +329769,13 @@
           "symbol": "M:pf.a(Ljava/lang/Throwable;Ljava/lang/String;)Lh;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4557,
+          "end": 4558,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         }
       ]
     },
@@ -337368,7 +337478,7 @@
       "original": "sk.java",
       "renamed": "AsyncUrlDownload.java",
       "inputSha256": "eabc97783c13fafbcc5f051b4cdeeb524398ec93703ad3b8e964742e4666ef79",
-      "outputSha256": "b7c74f5384a228e53ebb3f84e97a4a56dd99dc3102bd2b86e9c163d3ced8db6b",
+      "outputSha256": "2ea617539fdf7dcf49b19c045a473f0191442ae3dfed6f0fd9c6ea4f7c6e2eeb",
       "edits": [
         {
           "start": 69,
@@ -337551,6 +337661,13 @@
           "symbol": "F:od.field_b:I",
           "original": "field_b",
           "renamed": "status"
+        },
+        {
+          "start": 3743,
+          "end": 3744,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         },
         {
           "start": 4305,
@@ -338119,7 +338236,7 @@
       "original": "t.java",
       "renamed": "t.java",
       "inputSha256": "890fa0ce9aae2d2f0aee3112164faa20c2f7b6e5b03ca032e5ab317458762434",
-      "outputSha256": "2d7e0effdc6134e6f80513961bc6bee294e410119a17d6ec9df1e910ce3a75b5",
+      "outputSha256": "5a05ae2811c46168f26f5da7faad956b65831f5ca77e7c2948180280b92a7dfe",
       "edits": [
         {
           "start": 114,
@@ -340577,6 +340694,13 @@
           "symbol": "C:hf",
           "original": "hf",
           "renamed": "DisplayMode"
+        },
+        {
+          "start": 33389,
+          "end": 33390,
+          "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 33391,
@@ -344837,8 +344961,15 @@
       "original": "tj.java",
       "renamed": "tj.java",
       "inputSha256": "5a037610f8626e8201c8bcbe89dd38f08ec484728ba42831c6713f54c8046345",
-      "outputSha256": "f9f67af0da8c66f4c66ae2c9b1369ba1b18c4dd46ccb2b15dba62a586864eb2b",
+      "outputSha256": "b38ba6cbb3e2ff3c54bc0bf0de07e60b25bc888f946fbb934b59fb7098640c9b",
       "edits": [
+        {
+          "start": 218,
+          "end": 219,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
         {
           "start": 719,
           "end": 720,
@@ -345915,7 +346046,7 @@
       "original": "ud.java",
       "renamed": "ud.java",
       "inputSha256": "6427944f60ed864759538e5557df81da7d49f921cbee4670514113a71daaaa0c",
-      "outputSha256": "6f8406b9ee3e968718eaff3a026fe061ba91c3c23a7d447356f6e0ab625fe0e6",
+      "outputSha256": "2e4144efba3ea6d19c471ad9fe4329770d7141164043214202d3eac7162e8d98",
       "edits": [
         {
           "start": 190,
@@ -346063,6 +346194,34 @@
           "symbol": "C:sk",
           "original": "sk",
           "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 4942,
+          "end": 4943,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
+          "start": 4997,
+          "end": 4998,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
+          "start": 5052,
+          "end": 5053,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
+        },
+        {
+          "start": 5108,
+          "end": 5109,
+          "symbol": "M:tj.a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;B)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceAllOccurrences"
         },
         {
           "start": 5455,
@@ -349863,7 +350022,7 @@
       "original": "uk.java",
       "renamed": "uk.java",
       "inputSha256": "7f81b5e9007b7296595725b7ba17746929b47754f2286fd1c09ac426b73d472b",
-      "outputSha256": "63207686d0ff09db2f857c4d099f86f063a70d0e062c510d432c007495712e1b",
+      "outputSha256": "79eb9d0ee88a462971beae0fdfa53cbee8bdebdc92fd6b5a6ed60d0d4c73aea9",
       "edits": [
         {
           "start": 1006,
@@ -349873,11 +350032,25 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 1008,
+          "end": 1009,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 1177,
           "end": 1178,
           "symbol": "C:r",
           "original": "r",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 1179,
+          "end": 1180,
+          "symbol": "M:r.a(CI)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 1669,
@@ -353743,7 +353916,7 @@
       "original": "vg.java",
       "renamed": "vg.java",
       "inputSha256": "f3bbe5688ca275cffd56340ac1295c669f0069a1a226bec15ddf136a367ee1ca",
-      "outputSha256": "2fa49da0cab945ca39ae15c9016ad69f32a05523a66e7cdbc0145ea0d6b12b72",
+      "outputSha256": "f5f64e284c12165442d34285cfd03cdcb1a5c73717e4ed92237abfae67835cbe",
       "edits": [
         {
           "start": 158,
@@ -353758,6 +353931,20 @@
           "symbol": "C:af",
           "original": "af",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 572,
+          "end": 573,
+          "symbol": "M:vg.b(B)V",
+          "original": "b",
+          "renamed": "initializePunctuationKeyMappings"
+        },
+        {
+          "start": 1052,
+          "end": 1053,
+          "symbol": "M:vg.b(B)V",
+          "original": "b",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1077,
@@ -355270,7 +355457,7 @@
       "original": "wb.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "d56149a584c0866886d0d25efccb0c0b445d138c82cd99707bc5874a0fe67a0d",
-      "outputSha256": "d521dbb98007bcecd365a12f2214a2043a9d906c9b16e2c5c6acfb4d5e125e8a",
+      "outputSha256": "6aeb145f134bbe6a041e1923df3398d0a373ff44932a45718ff87dfe44fe5b01",
       "edits": [
         {
           "start": 53,
@@ -356484,6 +356671,13 @@
           "renamed": "CachedArchiveSource"
         },
         {
+          "start": 18334,
+          "end": 18335,
+          "symbol": "M:vg.b(B)V",
+          "original": "b",
+          "renamed": "initializePunctuationKeyMappings"
+        },
+        {
           "start": 18356,
           "end": 18358,
           "symbol": "C:ui",
@@ -356799,6 +356993,13 @@
           "renamed": "DisplayMode"
         },
         {
+          "start": 22489,
+          "end": 22490,
+          "symbol": "M:hf.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openQuitPage"
+        },
+        {
           "start": 22491,
           "end": 22493,
           "symbol": "C:rl",
@@ -356818,6 +357019,13 @@
           "symbol": "C:wb",
           "original": "wb",
           "renamed": "NetworkGameClient"
+        },
+        {
+          "start": 22728,
+          "end": 22729,
+          "symbol": "M:ha.a(Ljava/applet/Applet;I)V",
+          "original": "a",
+          "renamed": "openServerListPage"
         },
         {
           "start": 22730,
@@ -361005,10 +361213,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/fleacircus"
     },
-    "rulesSha256": "1d365a3afd22fe2f8dc3586c8389e4a152bd9a633ddf68a4d875e83d07ff5c62",
+    "rulesSha256": "45109bbe5726fc80b0d8ee3ea67c60f3a877f9d3ed17bf0b299f92889b489c34",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "029c16636c824d03651e357ffda43e5067bb8e254335ed518d08b6ab20edaae8",
-    "outputTreeSha256": "1ee28a0bcf571763f40a06f54d5c714e6e45a0bcdb64340d37a265684eab9771",
+    "outputTreeSha256": "a7e02e87a34e1f3f84b33c83c9442f2d18c70fcd5d9a038c1f2df66d1c6ac568",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

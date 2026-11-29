@@ -996,7 +996,7 @@ public final class TorChallenge extends GameClientBase {
                       ij.c((byte) -120);
                     }
                     if (2 == var3) {
-                      AccountServiceResult.a((byte) -93, gi.b(12476));
+                      AccountServiceResult.openQuitPage((byte) -93, gi.b(12476));
                     }
                   }
                   decompiledFrameRemainder0 = (var4 != 0);

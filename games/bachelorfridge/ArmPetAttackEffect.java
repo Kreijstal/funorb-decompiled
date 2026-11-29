@@ -13,7 +13,7 @@ final class ArmPetAttackEffect extends EventEffect {
         field_i = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openQuitPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

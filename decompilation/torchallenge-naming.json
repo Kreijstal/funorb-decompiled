@@ -2468,6 +2468,14 @@
       "renamedSymbol": "M:SecondaryNodeDeque.removeFirst(I)LDualLinkNode;"
     },
     {
+      "symbol": "M:ak.a(IC)Z",
+      "originalName": "a",
+      "to": "isAccountNameSeparator",
+      "evidence": "Source-purpose review: Recognizes spaces, nonbreaking spaces, hyphens, and underscores as account name separators.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SecondaryNodeDeque.isAccountNameSeparator(IC)Z"
+    },
+    {
       "symbol": "M:ak.a(Lw;I)V",
       "originalName": "a",
       "to": "addLast",
@@ -3956,6 +3964,14 @@
       "renamedSymbol": "M:MusicPatchNode.clearStaticReferences(Z)V"
     },
     {
+      "symbol": "M:e.a(IIB)Lka;",
+      "originalName": "a",
+      "to": "createSolidColorSquare",
+      "evidence": "Source-purpose review: Allocates a square sprite and fills every pixel with the supplied color.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:e.createSolidColorSquare(IIB)LSprite;"
+    },
+    {
       "symbol": "M:ea.a(B)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -4194,6 +4210,14 @@
       "evidence": "Source-purpose review: Reads the JVM maximum heap size and stores it in megabytes for client configuration.",
       "confidence": "reviewed",
       "renamedSymbol": "M:AccountServiceResult.recordMaximumHeapMegabytes(B)V"
+    },
+    {
+      "symbol": "M:ef.a(BLjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V"
     },
     {
       "symbol": "M:ef.a(I[BII)I",
@@ -7498,6 +7522,14 @@
       "evidence": "Source-purpose review: Reads the clipped length, decodes Huffman bytes and advances by the compressed bytes consumed before converting the decoded bytes to text.",
       "confidence": "reviewed",
       "renamedSymbol": "M:kk.readHuffmanCompressedText(LPacketBuffer;II)Ljava/lang/String;"
+    },
+    {
+      "symbol": "M:kk.e(I)V",
+      "originalName": "e",
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:kk.initializePunctuationKeyMappings(I)V"
     },
     {
       "symbol": "M:kk.f(I)V",
@@ -67401,7 +67433,7 @@
     },
     {
       "symbol": "L:e.a(IIB)Lka;#0",
-      "renamedSymbol": "L:e.a(IIB)LSprite;#0",
+      "renamedSymbol": "L:e.createSolidColorSquare(IIB)LSprite;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -67412,7 +67444,7 @@
     },
     {
       "symbol": "L:e.a(IIB)Lka;#1",
-      "renamedSymbol": "L:e.a(IIB)LSprite;#1",
+      "renamedSymbol": "L:e.createSolidColorSquare(IIB)LSprite;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -67423,7 +67455,7 @@
     },
     {
       "symbol": "L:e.a(IIB)Lka;#2",
-      "renamedSymbol": "L:e.a(IIB)LSprite;#2",
+      "renamedSymbol": "L:e.createSolidColorSquare(IIB)LSprite;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -69546,7 +69578,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -69557,7 +69589,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -69568,7 +69600,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -69579,7 +69611,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#2",
       "originalName": "stackIn_7_1",
       "renamedName": "stackIn_7_1",
       "declaration": {
@@ -69590,7 +69622,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#3",
       "originalName": "stackIn_8_2",
       "renamedName": "stackIn_8_2",
       "declaration": {
@@ -69601,7 +69633,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -69612,7 +69644,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#5",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -69623,7 +69655,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#6",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -69634,7 +69666,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -69645,7 +69677,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -69656,7 +69688,7 @@
     },
     {
       "symbol": "L:ef.a(BLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:AccountServiceResult.a(BLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -208740,9 +208772,9 @@
     },
     {
       "symbol": "M:ak.a(IC)Z",
-      "renamedSymbol": "M:SecondaryNodeDeque.a(IC)Z",
+      "renamedSymbol": "M:SecondaryNodeDeque.isAccountNameSeparator(IC)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isAccountNameSeparator",
       "declaration": {
         "file": "ak.java",
         "start": 5356,
@@ -212502,9 +212534,9 @@
     },
     {
       "symbol": "M:e.a(IIB)Lka;",
-      "renamedSymbol": "M:e.a(IIB)LSprite;",
+      "renamedSymbol": "M:e.createSolidColorSquare(IIB)LSprite;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "createSolidColorSquare",
       "declaration": {
         "file": "e.java",
         "start": 471,
@@ -213019,9 +213051,9 @@
     },
     {
       "symbol": "M:ef.a(BLjava/applet/Applet;)V",
-      "renamedSymbol": "M:AccountServiceResult.a(BLjava/applet/Applet;)V",
+      "renamedSymbol": "M:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "ef.java",
         "start": 11892,
@@ -220301,9 +220333,9 @@
     },
     {
       "symbol": "M:kk.e(I)V",
-      "renamedSymbol": "M:kk.e(I)V",
+      "renamedSymbol": "M:kk.initializePunctuationKeyMappings(I)V",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "kk.java",
         "start": 422,
@@ -236152,7 +236184,7 @@
     },
     {
       "symbol": "P:ak.a(IC)Z#0",
-      "renamedSymbol": "P:SecondaryNodeDeque.a(IC)Z#0",
+      "renamedSymbol": "P:SecondaryNodeDeque.isAccountNameSeparator(IC)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -236163,7 +236195,7 @@
     },
     {
       "symbol": "P:ak.a(IC)Z#1",
-      "renamedSymbol": "P:SecondaryNodeDeque.a(IC)Z#1",
+      "renamedSymbol": "P:SecondaryNodeDeque.isAccountNameSeparator(IC)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -245128,7 +245160,7 @@
     },
     {
       "symbol": "P:e.a(IIB)Lka;#0",
-      "renamedSymbol": "P:e.a(IIB)LSprite;#0",
+      "renamedSymbol": "P:e.createSolidColorSquare(IIB)LSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -245139,7 +245171,7 @@
     },
     {
       "symbol": "P:e.a(IIB)Lka;#1",
-      "renamedSymbol": "P:e.a(IIB)LSprite;#1",
+      "renamedSymbol": "P:e.createSolidColorSquare(IIB)LSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -245150,7 +245182,7 @@
     },
     {
       "symbol": "P:e.a(IIB)Lka;#2",
-      "renamedSymbol": "P:e.a(IIB)LSprite;#2",
+      "renamedSymbol": "P:e.createSolidColorSquare(IIB)LSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -246734,7 +246766,7 @@
     },
     {
       "symbol": "P:ef.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:AccountServiceResult.a(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -246745,7 +246777,7 @@
     },
     {
       "symbol": "P:ef.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:AccountServiceResult.a(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:AccountServiceResult.openQuitPage(BLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267414,7 +267446,7 @@
     },
     {
       "symbol": "P:kk.e(I)V#0",
-      "renamedSymbol": "P:kk.e(I)V#0",
+      "renamedSymbol": "P:kk.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302343,7 +302375,7 @@
       "original": "TorChallenge.java",
       "renamed": "TorChallenge.java",
       "inputSha256": "75ee103948c5b44b7d6c6b36d6bd8d90cc0cbf95e347b07e992ad199fc73c86c",
-      "outputSha256": "6a72fff9010602cf08cf86940d269759b00b134512b568bf354bcf9b0c0d9fee",
+      "outputSha256": "37377de25de13febdea9d028139908b2bbb766d20d4cddb45ccbbc409853c9fd",
       "edits": [
         {
           "start": 78,
@@ -306100,6 +306132,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 40804,
+          "end": 40805,
+          "symbol": "M:ef.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 41034,
@@ -317569,7 +317608,7 @@
       "original": "ak.java",
       "renamed": "SecondaryNodeDeque.java",
       "inputSha256": "05a41adb8e9335092ca494b52551371c9e967815fd16c99014691bd5ee1079ac",
-      "outputSha256": "be27bb62b07ddbfc636761751aee4a6e20115f0f1b8fda2824cdb8372852cf00",
+      "outputSha256": "cef09026e8395a5c2695cc2b4af8ebddea9cbfba6ab4ce332feaf97ee0e2756c",
       "edits": [
         {
           "start": 71,
@@ -318025,6 +318064,13 @@
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 5356,
+          "end": 5357,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 5423,
@@ -322595,7 +322641,7 @@
       "original": "bk.java",
       "renamed": "bk.java",
       "inputSha256": "8f8de26b71fb969579b0524c5ac45ac195ef574e30afd3daee9d10280e670368",
-      "outputSha256": "4c1acbb242b6a4a200e1179ae4b8140fbf430fb9403c8fa2814dcc2f01ce03e9",
+      "outputSha256": "1e6d94252effea0ee6938f933e176aee65d30acc8d40f0ac38e0081ef5b17181",
       "edits": [
         {
           "start": 61,
@@ -322626,6 +322672,13 @@
           "renamed": "SecondaryNodeDeque"
         },
         {
+          "start": 2613,
+          "end": 2614,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 2653,
           "end": 2655,
           "symbol": "C:ak",
@@ -322633,11 +322686,25 @@
           "renamed": "SecondaryNodeDeque"
         },
         {
+          "start": 2656,
+          "end": 2657,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 2850,
           "end": 2852,
           "symbol": "C:ak",
           "original": "ak",
           "renamed": "SecondaryNodeDeque"
+        },
+        {
+          "start": 2853,
+          "end": 2854,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 3710,
@@ -326014,7 +326081,7 @@
       "original": "d.java",
       "renamed": "GameClientBase.java",
       "inputSha256": "8443c19d2c67381a8acc39347a187416244edea6f4af87a7cd41d41afb5a08f3",
-      "outputSha256": "dc4dacd43bf972df52107f2c3dad26af3b838d9ab840d1e44c440a0da0ea244c",
+      "outputSha256": "a03180c2d971f774d14d2e1ca0dba92de44e45969c71949ba60f68ce4a1f6bdb",
       "edits": [
         {
           "start": 53,
@@ -326941,6 +327008,13 @@
           "renamed": "ArchiveRequest"
         },
         {
+          "start": 12667,
+          "end": 12668,
+          "symbol": "M:kk.e(I)V",
+          "original": "e",
+          "renamed": "initializePunctuationKeyMappings"
+        },
+        {
           "start": 12683,
           "end": 12685,
           "symbol": "C:ef",
@@ -327275,6 +327349,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 17050,
+          "end": 17051,
+          "symbol": "M:ef.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 17242,
@@ -336818,7 +336899,7 @@
       "original": "e.java",
       "renamed": "e.java",
       "inputSha256": "9a7ffd6de76c30c1824b1889e61459f807b8532601a2b67b9067a4520f374a60",
-      "outputSha256": "04bbe3d266decf0ef69814f8ca2330e9a4ee92516f5ea52ed1abf97bcc8f6526",
+      "outputSha256": "ea6e2c0f1ddb80c45095f7c83b849d3443a4d5615af57f375d68a2e57fd23323",
       "edits": [
         {
           "start": 81,
@@ -336854,6 +336935,13 @@
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 471,
+          "end": 472,
+          "symbol": "M:e.a(IIB)Lka;",
+          "original": "a",
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 569,
@@ -339477,7 +339565,7 @@
       "original": "ef.java",
       "renamed": "AccountServiceResult.java",
       "inputSha256": "59681c14c2b896ccff88c27d403a350f3db10997ecade2c47d02995f7fd09ea4",
-      "outputSha256": "f84897a65912938ee69aebc1e2a786a81cc510712bb06bda5bd16cc635c8a135",
+      "outputSha256": "6d7bbcae9c60ce86e19e5b2306bf0e9c8cd700a8ff8898969cbf56c49f6b2ed0",
       "edits": [
         {
           "start": 50,
@@ -339807,6 +339895,13 @@
           "symbol": "F:ef.field_m:Z",
           "original": "field_m",
           "renamed": "success"
+        },
+        {
+          "start": 11892,
+          "end": 11893,
+          "symbol": "M:ef.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 12504,
@@ -364383,7 +364478,7 @@
       "original": "il.java",
       "renamed": "EmailFormatValidator.java",
       "inputSha256": "a3237282a7dd8169c3d3afe74831b76b8c18bc72d9cdbcad99ae5d2f478791ff",
-      "outputSha256": "e9ef72750720d05ebff9c672cc23b2ea4463716f2fc6c44cd15cab685449a8dc",
+      "outputSha256": "8098e92cf1e489c96b05ce4d0dea4e4b9fd37f23daacff01ddee2751070de9e6",
       "edits": [
         {
           "start": 50,
@@ -364540,11 +364635,25 @@
           "renamed": "SecondaryNodeDeque"
         },
         {
+          "start": 4433,
+          "end": 4434,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 4614,
           "end": 4616,
           "symbol": "C:ak",
           "original": "ak",
           "renamed": "SecondaryNodeDeque"
+        },
+        {
+          "start": 4617,
+          "end": 4618,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 5110,
@@ -381836,7 +381945,7 @@
       "original": "kk.java",
       "renamed": "kk.java",
       "inputSha256": "05c4b72a2caf76ea2ff98859b432d87d482ff65d9939682142e100c74f342e9e",
-      "outputSha256": "10648b3c7951946430aa9eb454234667a4a7f96b1ea1fc4794f1313697d6e27f",
+      "outputSha256": "c89ad251f0c0e3a01d8d29d8e6c238ff41181cd69be831645952b155e4cacecb",
       "edits": [
         {
           "start": 380,
@@ -381844,6 +381953,13 @@
           "symbol": "C:ta",
           "original": "ta",
           "renamed": "AccountCreationResultPanel"
+        },
+        {
+          "start": 422,
+          "end": 423,
+          "symbol": "M:kk.e(I)V",
+          "original": "e",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 476,
@@ -381928,6 +382044,13 @@
           "symbol": "C:tf",
           "original": "tf",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 880,
+          "end": 881,
+          "symbol": "M:kk.e(I)V",
+          "original": "e",
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 895,
@@ -388351,7 +388474,7 @@
       "original": "ma.java",
       "renamed": "TextFieldValidator.java",
       "inputSha256": "b9f636561f4a5eca6ae626e80912c8f628b8f39f0c5e83994e941f3c464134fe",
-      "outputSha256": "838fd34b9495830b2b84820a8729a70f4fc7950df62daad4c2a62678df101e88",
+      "outputSha256": "615c1cdf5d96ec15b1df9c765cf9765542461377d390b71cfb0d6f664a2f66c4",
       "edits": [
         {
           "start": 53,
@@ -388536,11 +388659,32 @@
           "renamed": "Sprite"
         },
         {
+          "start": 4377,
+          "end": 4378,
+          "symbol": "M:e.a(IIB)Lka;",
+          "original": "a",
+          "renamed": "createSolidColorSquare"
+        },
+        {
           "start": 4562,
           "end": 4564,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 4579,
+          "end": 4580,
+          "symbol": "M:e.a(IIB)Lka;",
+          "original": "a",
+          "renamed": "createSolidColorSquare"
+        },
+        {
+          "start": 4747,
+          "end": 4748,
+          "symbol": "M:e.a(IIB)Lka;",
+          "original": "a",
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 4817,
@@ -409972,7 +410116,7 @@
       "original": "pd.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1fc4b6a63dfb1422e8f73d2aef6f3a3d86b163dd84b569f0812d5d481661368f",
-      "outputSha256": "19566e7cd4a37deb46ed0235a9c96df6ca7b3644f981c9532b1ee37c780cbfb3",
+      "outputSha256": "1f88aae6f68a2a3223dc8e0fbf933b8d4230a79fd74f81cb37d833c5fc0f2bc8",
       "edits": [
         {
           "start": 50,
@@ -417185,6 +417329,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 170161,
+          "end": 170162,
+          "symbol": "M:ef.a(BLjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "openQuitPage"
         },
         {
           "start": 170473,
@@ -449586,7 +449737,7 @@
       "original": "rj.java",
       "renamed": "rj.java",
       "inputSha256": "cb35dda6467b642a67e6d9e46eff25b463e68dc4618e50cf0a989acd7519c5cf",
-      "outputSha256": "aeb065966e0e57f57e28dee8743b2b781f3c4bf2fe5c69542e88e74ebba86e19",
+      "outputSha256": "4616101b0a3e1601e2de0d0baf2746822ad2d088a68b0b02194010c67d7c2c83",
       "edits": [
         {
           "start": 85,
@@ -449636,6 +449787,13 @@
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 678,
+          "end": 679,
+          "symbol": "M:e.a(IIB)Lka;",
+          "original": "a",
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 972,
@@ -465851,7 +466009,7 @@
       "original": "ug.java",
       "renamed": "GameApplet.java",
       "inputSha256": "5f5c429dde965ab96783b40625cc09cf14a04614b8eaec61214a9f3be0603f29",
-      "outputSha256": "f503b39674ed9fa46a77a8f50bde6955eabc0d97442458d484cad0f6a62d1ed8",
+      "outputSha256": "ae826de6ea5a06ff97b16fb9b17dab37938b5dcc6d96f542aff6620398564723",
       "edits": [
         {
           "start": 60,
@@ -467114,6 +467272,13 @@
           "renamed": "SecondaryNodeDeque"
         },
         {
+          "start": 38504,
+          "end": 38505,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 38546,
           "end": 38548,
           "symbol": "C:ak",
@@ -467121,11 +467286,25 @@
           "renamed": "SecondaryNodeDeque"
         },
         {
+          "start": 38549,
+          "end": 38550,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
+        },
+        {
           "start": 38868,
           "end": 38870,
           "symbol": "C:ak",
           "original": "ak",
           "renamed": "SecondaryNodeDeque"
+        },
+        {
+          "start": 38871,
+          "end": 38872,
+          "symbol": "M:ak.a(IC)Z",
+          "original": "a",
+          "renamed": "isAccountNameSeparator"
         },
         {
           "start": 39668,
@@ -478560,10 +478739,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "705740ca7cb10164143ad8e425ba0ff7ae7a82370094635c814798b2a4dd6f94",
+    "rulesSha256": "8e37c9f8a5d994cdf070bcd386042fd5482127008b08e0a7da7ae3b728be2cd0",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "4037609066d33b19491809fcd932c8fe72d1d3dbac4cc70a8e68f8e3a84add94",
+    "outputTreeSha256": "b5c33c5e990a4fa7442a56d286b06267eb83f0d2da6e97d2911ffa4f46ce8496",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

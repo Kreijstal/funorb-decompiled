@@ -7,7 +7,7 @@ abstract class FrameTimer {
     static nh field_d;
     static String field_a;
 
-    final static byte[] a(BitPacketBuffer param0, byte[] param1, int param2, int param3) {
+    final static byte[] readPackedByteArray(BitPacketBuffer param0, byte[] param1, int param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

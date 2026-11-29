@@ -417,7 +417,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                           DualLinkDequeIterator.field_e = null;
                           qd.field_j.requestFocus();
                         }
-                        df.a(false, hf.a((byte) -84));
+                        df.openQuitPage(false, hf.a((byte) -84));
                         break;
                     }
                     decompiledFrameRemainder0 = (var3 != 0);

@@ -36,7 +36,7 @@ final class TextHotspotBounds extends HashNode {
         ThemeTips.mixedSupport119State0001.performAction1562(-21, booleanArgument1);
     }
 
-    final static void performAction1252(byte byteArgument1, java.applet.Applet appletArgument2) {
+    final static void openQuitPage(byte byteArgument1, java.applet.Applet appletArgument2) {
         try {
           java.net.URL uRLLocal1 = null;
           Exception exceptionLocal2 = null;

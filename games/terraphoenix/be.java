@@ -51,7 +51,7 @@ final class be extends wc {
         return this.field_t;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openServerListPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException var2_ref = null;
@@ -74,7 +74,7 @@ final class be extends wc {
               return;
             }
             var3 = (java.applet.Applet) null;
-            be.a((java.applet.Applet) null, 36);
+            be.openServerListPage((java.applet.Applet) null, 36);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

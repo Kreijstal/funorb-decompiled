@@ -53169,7 +53169,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport028.performAction0402(I)V#0"
+      "renamedSymbol": "L:MixedSupport028.initializePunctuationKeyMappings(I)V#0"
     },
     {
       "symbol": "L:eb.d(I)I#0",
@@ -82993,7 +82993,7 @@
       "to": "uRLLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#0"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#1",
@@ -83001,7 +83001,7 @@
       "to": "exceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#1"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#10",
@@ -83009,7 +83009,7 @@
       "to": "checkedExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#10"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#10"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#2",
@@ -83017,7 +83017,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#2"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#2"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#3",
@@ -83025,7 +83025,7 @@
       "to": "stackRuntimeExceptionLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#3"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#3"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#4",
@@ -83033,7 +83033,7 @@
       "to": "stackStringBuilderLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#4"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#4"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#5",
@@ -83041,7 +83041,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#5"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#5"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#6",
@@ -83049,7 +83049,7 @@
       "to": "caughtExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#6"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#6"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#7",
@@ -83057,7 +83057,7 @@
       "to": "caughtParameterLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#7"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#7"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#8",
@@ -83065,7 +83065,7 @@
       "to": "caughtParameterLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#8"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#8"
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#9",
@@ -83073,7 +83073,7 @@
       "to": "uncheckedExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#9"
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#9"
     },
     {
       "symbol": "L:ki.a(IZ)Lhl;#0",
@@ -107273,7 +107273,7 @@
       "to": "uRLLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#0"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#1",
@@ -107281,7 +107281,7 @@
       "to": "exceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#1"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#10",
@@ -107289,7 +107289,7 @@
       "to": "checkedExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#10"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#10"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#2",
@@ -107297,7 +107297,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#2"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#2"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#3",
@@ -107305,7 +107305,7 @@
       "to": "stackRuntimeExceptionLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#3"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#3"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#4",
@@ -107313,7 +107313,7 @@
       "to": "stackStringBuilderLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#4"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#4"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#5",
@@ -107321,7 +107321,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#5"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#5"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#6",
@@ -107329,7 +107329,7 @@
       "to": "caughtExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#6"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#6"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#7",
@@ -107337,7 +107337,7 @@
       "to": "caughtParameterLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#7"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#7"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#8",
@@ -107345,7 +107345,7 @@
       "to": "caughtParameterLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#8"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#8"
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#9",
@@ -107353,7 +107353,7 @@
       "to": "uncheckedExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#9"
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#9"
     },
     {
       "symbol": "L:pk.c(I)V#0",
@@ -130233,7 +130233,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#0"
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#0"
     },
     {
       "symbol": "L:sm.a(BII)Lck;#1",
@@ -130241,7 +130241,7 @@
       "to": "rgbSpriteLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#1"
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#1"
     },
     {
       "symbol": "L:sm.a(BII)Lck;#2",
@@ -130249,7 +130249,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#2"
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#2"
     },
     {
       "symbol": "L:sm.a(BLjava/applet/Applet;)V#0",
@@ -150926,10 +150926,10 @@
     {
       "symbol": "M:eb.c(I)V",
       "originalName": "c",
-      "to": "performAction0402",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport028.performAction0402(I)V"
+      "to": "initializePunctuationKeyMappings",
+      "evidence": "Source-purpose review: Maps AWT punctuation key codes to the game’s internal key codes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport028.initializePunctuationKeyMappings(I)V"
     },
     {
       "symbol": "M:eb.d(I)I",
@@ -156078,10 +156078,10 @@
     {
       "symbol": "M:ki.a(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "to": "performAction0906",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V"
+      "to": "openServerListPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the server list relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V"
     },
     {
       "symbol": "M:ki.a(IZ)Lhl;",
@@ -160294,10 +160294,10 @@
     {
       "symbol": "M:pk.a(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "to": "performAction1252",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V"
+      "to": "openQuitPage",
+      "evidence": "Source-purpose review: Navigates the applet’s top frame to the quit page relative to its codebase.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V"
     },
     {
       "symbol": "M:pk.a(I)Lmi;",
@@ -163118,10 +163118,10 @@
     {
       "symbol": "M:sm.a(BII)Lck;",
       "originalName": "a",
-      "to": "computeRgbSprite1532",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;"
+      "to": "createSolidColorSquare",
+      "evidence": "Source-purpose review: Allocates a square sprite and fills every pixel with the supplied color.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;"
     },
     {
       "symbol": "M:sm.a(BLjava/applet/Applet;)V",
@@ -177697,7 +177697,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport028.performAction0402(I)V#0"
+      "renamedSymbol": "P:MixedSupport028.initializePunctuationKeyMappings(I)V#0"
     },
     {
       "symbol": "P:eb.d(I)I#0",
@@ -192753,7 +192753,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#0"
+      "renamedSymbol": "P:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "P:ki.a(BLjava/applet/Applet;)V#1",
@@ -192761,7 +192761,7 @@
       "to": "appletArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#1"
+      "renamedSymbol": "P:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "P:ki.a(IZ)Lhl;#0",
@@ -205985,7 +205985,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#0"
+      "renamedSymbol": "P:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "P:pk.a(BLjava/applet/Applet;)V#1",
@@ -205993,7 +205993,7 @@
       "to": "appletArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#1"
+      "renamedSymbol": "P:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "P:pk.a(I)Lmi;#0",
@@ -214713,7 +214713,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#0"
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#0"
     },
     {
       "symbol": "P:sm.a(BII)Lck;#1",
@@ -214721,7 +214721,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#1"
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#1"
     },
     {
       "symbol": "P:sm.a(BII)Lck;#2",
@@ -214729,7 +214729,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#2"
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#2"
     },
     {
       "symbol": "P:sm.a(BLjava/applet/Applet;)V#0",
@@ -296775,7 +296775,7 @@
     },
     {
       "symbol": "L:eb.c(I)V#0",
-      "renamedSymbol": "L:MixedSupport028.performAction0402(I)V#0",
+      "renamedSymbol": "L:MixedSupport028.initializePunctuationKeyMappings(I)V#0",
       "originalName": "var1",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -339114,7 +339114,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "uRLLocal1",
       "declaration": {
@@ -339125,7 +339125,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "exceptionLocal2",
       "declaration": {
@@ -339136,7 +339136,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal11",
       "declaration": {
@@ -339147,7 +339147,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -339158,7 +339158,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackRuntimeExceptionLocal4",
       "declaration": {
@@ -339169,7 +339169,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackStringBuilderLocal5",
       "declaration": {
@@ -339180,7 +339180,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -339191,7 +339191,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal7",
       "declaration": {
@@ -339202,7 +339202,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal8",
       "declaration": {
@@ -339213,7 +339213,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal9",
       "declaration": {
@@ -339224,7 +339224,7 @@
     },
     {
       "symbol": "L:ki.a(BLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal10",
       "declaration": {
@@ -373599,7 +373599,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "uRLLocal1",
       "declaration": {
@@ -373610,7 +373610,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "exceptionLocal2",
       "declaration": {
@@ -373621,7 +373621,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal11",
       "declaration": {
@@ -373632,7 +373632,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -373643,7 +373643,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#3",
       "originalName": "stackIn_8_0",
       "renamedName": "stackRuntimeExceptionLocal4",
       "declaration": {
@@ -373654,7 +373654,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#4",
       "originalName": "stackIn_8_1",
       "renamedName": "stackStringBuilderLocal5",
       "declaration": {
@@ -373665,7 +373665,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#5",
       "originalName": "stackIn_9_2",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -373676,7 +373676,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal7",
       "declaration": {
@@ -373687,7 +373687,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal8",
       "declaration": {
@@ -373698,7 +373698,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal9",
       "declaration": {
@@ -373709,7 +373709,7 @@
     },
     {
       "symbol": "L:pk.a(BLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal10",
       "declaration": {
@@ -405862,7 +405862,7 @@
     },
     {
       "symbol": "L:sm.a(BII)Lck;#0",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#0",
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#0",
       "originalName": "var5",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -405873,7 +405873,7 @@
     },
     {
       "symbol": "L:sm.a(BII)Lck;#1",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#1",
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#1",
       "originalName": "var3",
       "renamedName": "rgbSpriteLocal2",
       "declaration": {
@@ -405884,7 +405884,7 @@
     },
     {
       "symbol": "L:sm.a(BII)Lck;#2",
-      "renamedSymbol": "L:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#2",
+      "renamedSymbol": "L:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#2",
       "originalName": "var4",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -435661,9 +435661,9 @@
     },
     {
       "symbol": "M:eb.c(I)V",
-      "renamedSymbol": "M:MixedSupport028.performAction0402(I)V",
+      "renamedSymbol": "M:MixedSupport028.initializePunctuationKeyMappings(I)V",
       "originalName": "c",
-      "renamedName": "performAction0402",
+      "renamedName": "initializePunctuationKeyMappings",
       "declaration": {
         "file": "eb.java",
         "start": 1018,
@@ -443856,9 +443856,9 @@
     },
     {
       "symbol": "M:ki.a(BLjava/applet/Applet;)V",
-      "renamedSymbol": "M:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V",
+      "renamedSymbol": "M:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "performAction0906",
+      "renamedName": "openServerListPage",
       "declaration": {
         "file": "ki.java",
         "start": 2673,
@@ -450313,9 +450313,9 @@
     },
     {
       "symbol": "M:pk.a(BLjava/applet/Applet;)V",
-      "renamedSymbol": "M:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V",
+      "renamedSymbol": "M:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "performAction1252",
+      "renamedName": "openQuitPage",
       "declaration": {
         "file": "pk.java",
         "start": 868,
@@ -454724,9 +454724,9 @@
     },
     {
       "symbol": "M:sm.a(BII)Lck;",
-      "renamedSymbol": "M:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;",
+      "renamedSymbol": "M:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;",
       "originalName": "a",
-      "renamedName": "computeRgbSprite1532",
+      "renamedName": "createSolidColorSquare",
       "declaration": {
         "file": "sm.java",
         "start": 1682,
@@ -475437,7 +475437,7 @@
     },
     {
       "symbol": "P:eb.c(I)V#0",
-      "renamedSymbol": "P:MixedSupport028.performAction0402(I)V#0",
+      "renamedSymbol": "P:MixedSupport028.initializePunctuationKeyMappings(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -496194,7 +496194,7 @@
     },
     {
       "symbol": "P:ki.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -496205,7 +496205,7 @@
     },
     {
       "symbol": "P:ki.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:NetworkSupport005.performAction0906(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:NetworkSupport005.openServerListPage(BLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "appletArgument2",
       "declaration": {
@@ -514421,7 +514421,7 @@
     },
     {
       "symbol": "P:pk.a(BLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -514432,7 +514432,7 @@
     },
     {
       "symbol": "P:pk.a(BLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:TextHotspotBounds.performAction1252(BLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:TextHotspotBounds.openQuitPage(BLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "appletArgument2",
       "declaration": {
@@ -526444,7 +526444,7 @@
     },
     {
       "symbol": "P:sm.a(BII)Lck;#0",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#0",
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -526455,7 +526455,7 @@
     },
     {
       "symbol": "P:sm.a(BII)Lck;#1",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#1",
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -526466,7 +526466,7 @@
     },
     {
       "symbol": "P:sm.a(BII)Lck;#2",
-      "renamedSymbol": "P:NetworkSupport012.computeRgbSprite1532(BII)LRgbSprite;#2",
+      "renamedSymbol": "P:NetworkSupport012.createSolidColorSquare(BII)LRgbSprite;#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -592274,7 +592274,7 @@
       "original": "bd.java",
       "renamed": "FunOrbClient.java",
       "inputSha256": "358bafbd0819303ebe572e323a1f53f866e3668a85faa63c2e4a806f5f391336",
-      "outputSha256": "a1ea53bf425ef4f819c33c12d077cbbe2cb0d39b9430179726c97f7dfbd01a5a",
+      "outputSha256": "496c11900d1081c16e7d88244708cc34ef45ae453147c96dffa1fae58b70e017",
       "edits": [
         {
           "start": 53,
@@ -593499,7 +593499,7 @@
           "end": 3767,
           "symbol": "M:pk.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction1252"
+          "renamed": "openQuitPage"
         },
         {
           "start": 3780,
@@ -593569,7 +593569,7 @@
           "end": 3957,
           "symbol": "M:ki.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0906"
+          "renamed": "openServerListPage"
         },
         {
           "start": 3969,
@@ -600247,7 +600247,7 @@
           "end": 25577,
           "symbol": "M:eb.c(I)V",
           "original": "c",
-          "renamed": "performAction0402"
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 25594,
@@ -643485,7 +643485,7 @@
       "original": "ce.java",
       "renamed": "UiComponent.java",
       "inputSha256": "10669f9a7547461f4f2d6ef3afffea9698c6bc7b7c16499323f7a800db2d9744",
-      "outputSha256": "c0f54fe2239779e76c9044bc4130e394a71c17157aee3e02ee08cb5378caa0f0",
+      "outputSha256": "bb63d606d2b0743f613edbb8f1b2dbb4c615db21ae853558b302a1bf2e0f079d",
       "edits": [
         {
           "start": 65,
@@ -651339,7 +651339,7 @@
           "end": 27058,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27072,
@@ -651444,7 +651444,7 @@
           "end": 27270,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27284,
@@ -651528,7 +651528,7 @@
           "end": 27449,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27467,
@@ -651577,7 +651577,7 @@
           "end": 27581,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27595,
@@ -651689,7 +651689,7 @@
           "end": 27784,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27798,
@@ -651773,7 +651773,7 @@
           "end": 27953,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 27971,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "d1534f2596a3b2da2f9c132a09478612730acb41bc3faaf519b6f2af96ff2025",
+      "outputSha256": "6b673ad2721b19f9ca7a811d57e76697063647ef991be4e2a195d0f16897dd70",
       "edits": [
         {
           "start": 57,
@@ -711940,7 +711940,7 @@
           "end": 9415,
           "symbol": "M:pk.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction1252"
+          "renamed": "openQuitPage"
         },
         {
           "start": 9428,
@@ -800984,7 +800984,7 @@
       "original": "eb.java",
       "renamed": "MixedSupport028.java",
       "inputSha256": "3bba559fcb2e7a21d2cadde48d7e59f7076cf3cbc7aa585a32b1b5fd561f01ac",
-      "outputSha256": "a0fb33a76d951111831f3b0796371706be72a0eaa84c1ac8e0648556ab82a535",
+      "outputSha256": "e80412e8950ea7488c72805854ec748c6d1c423162fe79b8eac5f125e62f4080",
       "edits": [
         {
           "start": 71,
@@ -801306,7 +801306,7 @@
           "end": 1019,
           "symbol": "M:eb.c(I)V",
           "original": "c",
-          "renamed": "performAction0402"
+          "renamed": "initializePunctuationKeyMappings"
         },
         {
           "start": 1024,
@@ -1052560,7 +1052560,7 @@
       "original": "ke.java",
       "renamed": "RenderingSupport007.java",
       "inputSha256": "dde8853d6c4caa6caff6315ff0096737e2873d4912ff8b5ec37c4b2f16944397",
-      "outputSha256": "019fdec7c160a64da42a9455d32eaf81dab5392213eb9afde0401e3d0c14af28",
+      "outputSha256": "780429d549bb1cc64dee9347cb78a803afe282c4d408c7a05fea3700b8b71189",
       "edits": [
         {
           "start": 50,
@@ -1083129,7 +1083129,7 @@
           "end": 78093,
           "symbol": "M:pk.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction1252"
+          "renamed": "openQuitPage"
         },
         {
           "start": 78106,
@@ -1097066,7 +1097066,7 @@
       "original": "ki.java",
       "renamed": "NetworkSupport005.java",
       "inputSha256": "e614bcc505fb33d0ea31060657437bbc66edf942f2640be52c364cdf76cfdab8",
-      "outputSha256": "a9e436efbb423642d0dc6a8a0422c04df001b6790375f7437c4176499f076745",
+      "outputSha256": "09263e5f8b81351355056fff695aa142e6b8a47bcaf2cfa3df3489b049e2f836",
       "edits": [
         {
           "start": 50,
@@ -1098228,7 +1098228,7 @@
           "end": 2674,
           "symbol": "M:ki.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0906"
+          "renamed": "openServerListPage"
         },
         {
           "start": 2680,
@@ -1098627,7 +1098627,7 @@
           "end": 4812,
           "symbol": "M:ki.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0906"
+          "renamed": "openServerListPage"
         },
         {
           "start": 4861,
@@ -1319748,7 +1319748,7 @@
       "original": "ob.java",
       "renamed": "MixedSupport090.java",
       "inputSha256": "22d40a337ab20f486f49c2404f99fe2bccf625b0aa52028ff0d1d14acb7647ee",
-      "outputSha256": "596276c303d80767f40202afce3beb714c994904a1d9076b1a6f7f20fea0a788",
+      "outputSha256": "9385a11cb60b5925343ffbc18cd3d88688ceda0f2acc421b84199fa24100df9f",
       "edits": [
         {
           "start": 50,
@@ -1320259,7 +1320259,7 @@
           "end": 1262,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 1275,
@@ -1320357,7 +1320357,7 @@
           "end": 1467,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 1485,
@@ -1394698,7 +1394698,7 @@
       "original": "pk.java",
       "renamed": "TextHotspotBounds.java",
       "inputSha256": "8dfb671be677ba0ea0b9b39d75f80ab2e4cc8df8188aab0739a59608c7e374d7",
-      "outputSha256": "dfc92fbe5e00f8544188adadb610f7d1a435dafa39bba09d75ad216f19ced56b",
+      "outputSha256": "6ac2a5931de9cbf0804f2765132c867003ea035d4f4d5e1306b18885dc95ee0e",
       "edits": [
         {
           "start": 50,
@@ -1395034,7 +1395034,7 @@
           "end": 869,
           "symbol": "M:pk.a(BLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction1252"
+          "renamed": "openQuitPage"
         },
         {
           "start": 875,
@@ -1513553,7 +1513553,7 @@
       "original": "qm.java",
       "renamed": "MixedSupport106.java",
       "inputSha256": "cd5f6793436ae381023a522940dfcd51e0b7168b50f6f9aeb903dfe67242009d",
-      "outputSha256": "89c9cb50034c9e4bd5ba9d25233952ef6e9c2db13ab2649bc5fc0ac3d3b8e1ec",
+      "outputSha256": "e448dd48669bc8556e5e99ad639ab5b23e10ab6375103cf28fbc91283dab0878",
       "edits": [
         {
           "start": 50,
@@ -1516031,7 +1516031,7 @@
           "end": 6400,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 6418,
@@ -1602241,7 +1602241,7 @@
       "original": "sm.java",
       "renamed": "NetworkSupport012.java",
       "inputSha256": "a738038e8c05014088bcf87fd0d8f3ccb74d532e3de1e5dde5eb6a07a271bb4c",
-      "outputSha256": "337b63dd9d099ba189b894d335a54c4376d38093a439802444aba4465e30e663",
+      "outputSha256": "d833e6c3cbb9d898780a84d2183b300501591c938e91e45d84428004ce91ae87",
       "edits": [
         {
           "start": 50,
@@ -1602668,7 +1602668,7 @@
           "end": 1683,
           "symbol": "M:sm.a(BII)Lck;",
           "original": "a",
-          "renamed": "computeRgbSprite1532"
+          "renamed": "createSolidColorSquare"
         },
         {
           "start": 1689,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "657c26f7bcd7f797ec3f0f3f39ec6341da7c8a7ad6629f6419634e5d57898128",
+    "rulesSha256": "378a028e171eed1a4fc6073f33d5b04fe045d56bffbeef7ad52c701d61c3d9e4",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "e93e8826ad86f9fac226a2b8821114e46d1ae01fe3b8187c1bdb89c8c2fa4220",
+    "outputTreeSha256": "c6578bddafff05104e14114075dc283c15ef656d06f8b3f5b14a87671ae255a6",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -469,7 +469,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                       AwtRasterBuffer.field_f = null;
                     }
                     if ((var2_int == 2)) {
-                      hd.a(true, ii.a(false));
+                      hd.openQuitPage(true, ii.a(false));
                     }
                   }
                 }

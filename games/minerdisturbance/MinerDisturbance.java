@@ -6580,7 +6580,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                       kf.field_d = null;
                     }
                     if (2 == var3) {
-                      SocketArchiveNetworkClient.a(13, RichTextLayout.c(-101));
+                      SocketArchiveNetworkClient.openQuitPage(13, RichTextLayout.c(-101));
                     }
                   }
                 }

@@ -422,7 +422,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void b(java.applet.Applet param0, int param1) {
+    final static void openServerListPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_10_0 = null;
@@ -582,7 +582,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           fd.a(4, 0);
           if (param0 >= -18) {
-            DequeWidgetContainer.b((java.applet.Applet) null, 53);
+            DequeWidgetContainer.openServerListPage((java.applet.Applet) null, 53);
           }
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "vk.CB(" + param0 + ')');

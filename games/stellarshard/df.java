@@ -18,7 +18,7 @@ final class df implements WidgetRenderer {
         ValidatedTextField.field_U = 0;
         if (param0 != -3) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          df.a(true, (java.applet.Applet) null);
+          df.openQuitPage(true, (java.applet.Applet) null);
         }
     }
 
@@ -83,7 +83,7 @@ final class df implements WidgetRenderer {
         field_j = null;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void openQuitPage(boolean param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           if (param0) {
