@@ -49,7 +49,7 @@ final class mf {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -85,7 +85,7 @@ final class mf {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class mf {
     }
 
     final static void a(byte param0) {
-        if (!ai.field_c) {
+        if (!NodeHashTableWithCursor.field_c) {
           throw new IllegalStateException();
         }
         FullscreenNoticeResources.field_t = true;

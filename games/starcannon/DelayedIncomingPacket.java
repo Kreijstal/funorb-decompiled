@@ -15,7 +15,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
           this.field_k = param2;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "q.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "q.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

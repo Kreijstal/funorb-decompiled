@@ -12,7 +12,7 @@ final class sa {
           NameSuggestionsPanel.field_C = 0;
           return;
         }
-        if (a.field_a) {
+        if (PowerupDescriptionsAndTypes.field_a) {
           NameSuggestionsPanel.field_C = 0;
           return;
         }

@@ -31,7 +31,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (this.field_z != param0) {
             return;
           }
-          pk.a((byte) -64);
+          PasswordErrorAndFrameResources.a((byte) -64);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -43,7 +43,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -52,7 +52,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_y = new InteractiveWidget(ContentTransitionDialog.field_V, (WidgetEventListener) null);
         this.field_A = new InteractiveWidget(Bzip2State.field_v, (WidgetEventListener) null);
         this.field_z = new InteractiveWidget(LoginPanel.field_E, (WidgetEventListener) null);
-        gb var1 = new gb();
+        SpriteButtonRenderer var1 = new SpriteButtonRenderer();
         this.field_y.field_o = (WidgetRenderer) ((Object) var1);
         this.field_A.field_o = (WidgetRenderer) ((Object) var1);
         this.field_z.field_o = (WidgetRenderer) ((Object) var1);
@@ -103,7 +103,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

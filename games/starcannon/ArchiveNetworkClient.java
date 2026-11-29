@@ -34,7 +34,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "eh.M(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "eh.M(" + param0 + ')');
         }
     }
 
@@ -56,7 +56,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "eh.K(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "eh.K(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -73,7 +73,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "eh.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "eh.A(" + param0 + ')');
         }
     }
 
@@ -108,7 +108,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var6), "eh.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var6), "eh.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -140,7 +140,7 @@ abstract class ArchiveNetworkClient {
                 this.var3 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                tf.field_a = param1;
+                CheckMarkBoxRenderer.field_a = param1;
                 var2 = rd.loadNamedTextResourceBytes("loginm3", param0 - 167);
                 if (var2 != null) {
                   ArchiveProvider.field_g = DualLinkNode.a(127, var2);
@@ -1110,7 +1110,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("cancel", 106);
                 if (var2 != null) {
-                  ta.field_d = DualLinkNode.a(118, var2);
+                  QuickChatDefinitionCache.field_d = DualLinkNode.a(118, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("pleaselogintoplay", 59);
                 if (var2 != null) {
@@ -1228,7 +1228,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("invalidpass", -101);
                 if (null != var2) {
-                  pk.field_b = DualLinkNode.a(param0 ^ 79, var2);
+                  PasswordErrorAndFrameResources.field_b = DualLinkNode.a(param0 ^ 79, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("retry", param0 ^ -124);
                 if (var2 != null) {
@@ -2000,7 +2000,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("music_colon", param0 ^ 119);
                 if (null != var2) {
-                  ta.field_g = DualLinkNode.a(param0 ^ 70, var2);
+                  QuickChatDefinitionCache.field_g = DualLinkNode.a(param0 ^ 70, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("fullscreen", param0 - 183);
                 if (var2 != null) {
@@ -2942,7 +2942,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.loadNamedTextResourceBytes("DEFAULT_PLAYER_NAME", 96);
                 if (null != var2) {
-                  ta.field_c = DualLinkNode.a(116, var2);
+                  QuickChatDefinitionCache.field_c = DualLinkNode.a(116, var2);
                 }
                 var2 = rd.loadNamedTextResourceBytes("mustlogin1", param0 - 134);
                 if (var2 != null) {
@@ -3126,7 +3126,7 @@ abstract class ArchiveNetworkClient {
                 if (var2 != null) {
                   DualLinkNode.a(116, var2);
                 }
-                tf.field_a = null;
+                CheckMarkBoxRenderer.field_a = null;
             }
             void run() {
                 var3 = StarCannon.field_A;
@@ -3149,7 +3149,7 @@ abstract class ArchiveNetworkClient {
                   } else {
                     stackIn_2626_2 = "{...}";
                   }
-                  throw sd.wrapClientException((Throwable) ((Object) stackIn_2625_0), ((StringBuilder) (Object) stackIn_2625_1).append(stackIn_2626_2).append(')').toString());
+                  throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_2625_0), ((StringBuilder) (Object) stackIn_2625_1).append(stackIn_2626_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   stackIn_2634_0 = (!GameApplet.field_i);
@@ -3167,7 +3167,7 @@ abstract class ArchiveNetworkClient {
           field_j = null;
           field_c = null;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "eh.G(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "eh.G(" + param0 + ')');
         }
     }
 
@@ -3184,7 +3184,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "eh.I(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "eh.I(" + param0 + ')');
         }
     }
 
@@ -3205,7 +3205,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "eh.E(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "eh.E(" + param0 + ')');
         }
     }
 
@@ -3254,7 +3254,7 @@ abstract class ArchiveNetworkClient {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param2).append(')').toString());
         }
     }
 

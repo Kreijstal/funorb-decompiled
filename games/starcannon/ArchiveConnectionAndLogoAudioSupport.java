@@ -22,7 +22,7 @@ final class ArchiveConnectionAndLogoAudioSupport {
         try {
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "dh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "dh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

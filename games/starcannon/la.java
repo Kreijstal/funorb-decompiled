@@ -40,7 +40,7 @@ final class la {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -59,7 +59,7 @@ final class la {
         }
         NameValidationAndMenuSelection.a((byte) 98);
         li.a(1392);
-        vf.a(79);
+        LevelFourAndEmailValidation.a(79);
         if (IsaacRandom.b(param0 - 127)) {
           d.field_b.writeCipheredByte((byte) 76, 1);
           WhirlpoolHasher.a(0, (byte) 95);
@@ -82,7 +82,7 @@ final class la {
           var3.writeByte(param0, -73);
           var3.writeByte(param1.field_g, -86);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "la.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "la.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

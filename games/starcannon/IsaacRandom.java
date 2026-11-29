@@ -26,7 +26,7 @@ final class IsaacRandom {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -9 / ((param0 + 66) / 52);
-        stackIn_4_0 = (m.field_b != null) && (r.field_c.a((byte) 11));
+        stackIn_4_0 = (m.field_b != null) && (BossMusicAndConnectionState.field_c.a((byte) 11));
         return stackIn_4_0;
     }
 
@@ -76,7 +76,7 @@ final class IsaacRandom {
           }
           this.initializeState(119);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -38,7 +38,7 @@ final class FullscreenNoticeType {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1_ref), "ae.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "ae.B(" + param0 + ')');
         }
     }
 
@@ -82,7 +82,7 @@ final class FullscreenNoticeType {
           CachedArchiveSource.field_h = new StandardContentDialog(ArchiveProvider.field_b, EmailValidationAndDialogState.field_c);
           ArchiveProvider.field_b.showDialog((byte) 102, (UiWidget) (CachedArchiveSource.field_h));
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ae.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ae.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

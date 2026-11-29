@@ -18,9 +18,9 @@ final class qi {
           if (param0 >= -103) {
             field_c = 3;
           }
-          if (a.field_e == -1 &&
+          if (PowerupDescriptionsAndTypes.field_e == -1 &&
             dg.field_n == -1) {
-            a.field_e = AgeAndAchievementMenuResources.field_d;
+            PowerupDescriptionsAndTypes.field_e = AgeAndAchievementMenuResources.field_d;
             dg.field_n = la.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -31,7 +31,7 @@ final class qi {
             decompiledFrameRemainder0 = !(param1.equals(AccountSessionAndAchievementIconState.field_c));
           }
           if (decompiledFrameRemainder0) {
-            if (!eg.field_h) {
+            if (!RotarySelectorRenderer.field_h) {
               if (AgeValidator.field_m >= ProxyAuthenticationRequiredException.field_a) {
                 stackIn_19_0 = (ProxyAuthenticationRequiredException.field_a + NanoFrameTimer.field_l > AgeValidator.field_m) ? 1 : 0;
               } else {
@@ -43,7 +43,7 @@ final class qi {
             boolean decompiledFrameRemainder1 = true;
             var2_int = stackIn_19_0;
             if (param1 != null) {
-              if (eg.field_h) {
+              if (RotarySelectorRenderer.field_h) {
                 AgeValidator.field_m = ProxyAuthenticationRequiredException.field_a;
                 decompiledFrameRemainder1 = false;
               }
@@ -57,28 +57,28 @@ final class qi {
             if (decompiledFrameRemainder1) {
               AgeValidator.field_m = 0;
             }
-            ArchiveProvider.field_c = a.field_e;
+            ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
             ua.field_a = dg.field_n;
             if (param1 == null) {
               if (var2_int != 0) {
-                eg.field_h = true;
+                RotarySelectorRenderer.field_h = true;
               }
             } else {
-              eg.field_h = false;
+              RotarySelectorRenderer.field_h = false;
             }
           }
           AccountSessionAndAchievementIconState.field_c = param1;
-          if (!eg.field_h &&
+          if (!RotarySelectorRenderer.field_h &&
             ProxyAuthenticationRequiredException.field_a > AgeValidator.field_m &&
             SectorCacheStore.field_d) {
             ua.field_a = dg.field_n;
-            ArchiveProvider.field_c = a.field_e;
+            ArchiveProvider.field_c = PowerupDescriptionsAndTypes.field_e;
             AgeValidator.field_m = 0;
           }
-          a.field_e = -1;
-          if (eg.field_h &&
+          PowerupDescriptionsAndTypes.field_e = -1;
+          if (RotarySelectorRenderer.field_h &&
             BufferedSocket.field_c == AgeValidator.field_m) {
-            eg.field_h = false;
+            RotarySelectorRenderer.field_h = false;
             AgeValidator.field_m = 0;
           }
           dg.field_n = -1;
@@ -93,12 +93,12 @@ final class qi {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
         }
     }
 
     final static IndexedSprite a(int param0) {
-        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
+        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
         UsernameAndConfirmationResources.b((byte) 64);
         if (param0 == 14609) {
           return var1;

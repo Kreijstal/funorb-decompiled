@@ -43,7 +43,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         int var2;
         int var3;
         var3 = StarCannon.field_A;
-        bj.field_d = null;
+        AccountTextComparisonAndLayout.field_d = null;
         KeyboardInput.field_a = 0;
         AccountCreationResultPanel.field_sb = null;
         var2 = va.field_s;
@@ -130,7 +130,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         try {
           this.field_r = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ej.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ej.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             field_q = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ej.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ej.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

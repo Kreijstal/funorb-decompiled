@@ -21,10 +21,10 @@ abstract class IndexedSpriteState {
             IndexedSpriteState.a(-9, -29);
           }
           StandardContentDialog.field_hb = param2;
-          sd.field_b = param1;
+          ClientExceptionSupport.field_b = param1;
           AccountSessionAndAchievementIconState.a(param0, (byte) 93, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ne.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ne.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -104,7 +104,7 @@ abstract class IndexedSpriteState {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

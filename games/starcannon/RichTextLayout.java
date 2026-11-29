@@ -54,7 +54,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -150,7 +150,7 @@ final class RichTextLayout extends TextLayout {
           if (LoginScreenState.field_a < 10) {
             return false;
           }
-          if (ai.field_c) {
+          if (NodeHashTableWithCursor.field_c) {
             return false;
           }
           return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
@@ -158,7 +158,7 @@ final class RichTextLayout extends TextLayout {
         if (LoginScreenState.field_a < 10) {
           return false;
         }
-        if (ai.field_c) {
+        if (NodeHashTableWithCursor.field_c) {
           return false;
         }
         return !DialogFrameAndLogoTiming.a((byte) 57) ? true : false;
@@ -302,7 +302,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_48_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(')').toString());
         }
     }
 
@@ -339,7 +339,7 @@ final class RichTextLayout extends TextLayout {
           var9.field_d[param0.length()] = param1;
           lb.a(var9, param4, 3853, param0, 0);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "se.R(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.R(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -370,7 +370,7 @@ final class RichTextLayout extends TextLayout {
           }
           lb.a(var8, param0, 3853, param1, 0);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "se.P(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.P(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -402,7 +402,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_d[param3.length()] = param4.stringWidth(param3) + param1;
           lb.a(var8, param4, 3853, param3, 0);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "se.S(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.S(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -417,7 +417,7 @@ final class RichTextLayout extends TextLayout {
               field_t = (String) null;
             }
             if (NameSuggestionsPanel.field_B == null &&
-              vf.field_b) {
+              LevelFourAndEmailValidation.field_b) {
               AccountServiceResult.a((byte) 61, var2, param0);
               return;
             }
@@ -428,7 +428,7 @@ final class RichTextLayout extends TextLayout {
             field_t = (String) null;
           }
           if (NameSuggestionsPanel.field_B == null &&
-            vf.field_b) {
+            LevelFourAndEmailValidation.field_b) {
             AccountServiceResult.a((byte) 61, var2Lifetime2, param0);
             return;
           }
@@ -444,7 +444,7 @@ final class RichTextLayout extends TextLayout {
           var2Lifetime1 = 3;
           if (param1 == 480) {
             if (NameSuggestionsPanel.field_B == null &&
-              vf.field_b) {
+              LevelFourAndEmailValidation.field_b) {
               AccountServiceResult.a((byte) 61, var2Lifetime1, param0);
               return;
             }
@@ -461,7 +461,7 @@ final class RichTextLayout extends TextLayout {
         if (NameSuggestionsPanel.field_B != null) {
           return;
         }
-        if (!vf.field_b) {
+        if (!LevelFourAndEmailValidation.field_b) {
           return;
         }
         AccountServiceResult.a((byte) 61, var2Lifetime1, param0);

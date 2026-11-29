@@ -36,7 +36,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = 27 % ((-39 - param5) / 50);
         int var7 = param3 + (param4 + param0);
         int var8 = var7 != 0 ? param4 * 1000 / var7 : 0;
-        fg.field_b[DelayedPcmStream.field_p] = var8;
+        IndexedSpriteLoadingAndMenuGraphics.field_b[DelayedPcmStream.field_p] = var8;
         if (!(var8 >= CachedArchiveSource.field_u)) {
           CachedArchiveSource.field_u = var8;
         }
@@ -201,7 +201,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -256,7 +256,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

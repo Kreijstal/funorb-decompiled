@@ -30,14 +30,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_G = this.field_G + 1;
           super.updatePointer(40, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jg.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jg.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         int var5;
         int var6;
-        p var8;
+        WeaponInstructionsAndLoginMethod var8;
         int var9;
         int var10;
         int var11;
@@ -55,7 +55,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var5 = (this.field_i >> 1) + this.field_s + param1;
         var6 = this.field_j + (param3 + (this.field_f >> 1));
         var8 = this.field_D.getValidationStatus((byte) -126);
-        if (cg.field_g == var8) {
+        if (StartupAssetLoadingSequence.field_g == var8) {
           var16 = FrameTimer.field_g[0];
           var9 = var16.field_x << 1;
           var10 = var16.field_q << 1;
@@ -141,7 +141,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_D = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

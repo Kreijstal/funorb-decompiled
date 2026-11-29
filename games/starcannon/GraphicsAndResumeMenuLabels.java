@@ -31,10 +31,10 @@ final class GraphicsAndResumeMenuLabels {
           }
           var5_int = 0;
           while (true) {
-            if (var5_int >= jf.field_a.length) {
+            if (var5_int >= MediumDifficultyPromptAndScratchBuffer.field_a.length) {
               return;
             }
-            param1 = jf.field_a[var5_int];
+            param1 = MediumDifficultyPromptAndScratchBuffer.field_a[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param1;
@@ -68,7 +68,7 @@ final class GraphicsAndResumeMenuLabels {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ final class GraphicsAndResumeMenuLabels {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -205,7 +205,7 @@ final class GraphicsAndResumeMenuLabels {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 

@@ -3,7 +3,7 @@
  */
 final class cd {
     static int[] field_b;
-    static p field_a;
+    static WeaponInstructionsAndLoginMethod field_a;
     static int field_c;
     private static String field_z;
 
@@ -21,6 +21,6 @@ final class cd {
     static {
         field_z = "cd.A(";
         field_b = new int[8192];
-        field_a = new p();
+        field_a = new WeaponInstructionsAndLoginMethod();
     }
 }

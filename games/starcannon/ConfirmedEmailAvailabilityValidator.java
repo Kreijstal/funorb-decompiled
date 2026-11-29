@@ -46,17 +46,17 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         try {
           this.field_o = new MatchingFieldValidator(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "cf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final p getValidationStatus(String param0, int param1) {
+    final WeaponInstructionsAndLoginMethod getValidationStatus(String param0, int param1) {
         qb var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        p stackIn_5_0 = null;
-        p stackIn_9_0 = null;
-        p stackIn_14_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_5_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_9_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -95,7 +95,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -103,9 +103,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         LoginAndLeaderboardMenuState.field_c[4] = new int[]{5};
         if (param0 >= -64) {
           field_s = (String) null;
-          fg.field_a[4] = new jl(4);
+          IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new jl(4);
           LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
-          fg.field_a[2] = new jl(2);
+          IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new jl(2);
           if (0 >= u.field_d) {
             if (u.field_d <= 0) {
               return;
@@ -127,7 +127,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return;
           }
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
-          fg.field_a[1] = new jl(1);
+          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new jl(1);
           if (u.field_d <= 0) {
             return;
           }
@@ -137,13 +137,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           return;
         }
-        fg.field_a[4] = new jl(4);
+        IndexedSpriteLoadingAndMenuGraphics.field_a[4] = new jl(4);
         LabeledWidgetContainer.a(2, new int[]{8, 9, 10, 6}, true);
-        fg.field_a[2] = new jl(2);
+        IndexedSpriteLoadingAndMenuGraphics.field_a[2] = new jl(2);
         if (0 < u.field_d &&
           ha.a(100, nb.field_e)) {
           LabeledWidgetContainer.a(1, new int[]{1, 12, 13, 20, 4, 3, 7}, true);
-          fg.field_a[1] = new jl(1);
+          IndexedSpriteLoadingAndMenuGraphics.field_a[1] = new jl(1);
           if (u.field_d <= 0) {
             return;
           }
@@ -197,7 +197,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

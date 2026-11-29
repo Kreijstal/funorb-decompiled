@@ -113,7 +113,7 @@ final class ji {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var5), "ji.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var5), "ji.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class ji {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -181,7 +181,7 @@ final class ji {
             for (var12 = param1; var12 < param2; var12++) {
               var13 = DisplayMode.field_c[var12];
               if (!param4) {
-                stackIn_23_0 = fg.field_b[var13];
+                stackIn_23_0 = IndexedSpriteLoadingAndMenuGraphics.field_b[var13];
               } else {
                 stackIn_23_0 = AwtRasterBuffer.field_f[var13];
               }
@@ -208,7 +208,7 @@ final class ji {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = DisplayMode.field_c[var8Lifetime1];
               var10Lifetime1 = DisplayMode.field_c[1 + var8Lifetime1];
-              if (mj.a(var9Lifetime1, param4, -24153, var10Lifetime1)) {
+              if (LoginMethodCookie.a(var9Lifetime1, param4, -24153, var10Lifetime1)) {
                 DisplayMode.field_c[var8Lifetime1] = var10Lifetime1;
                 DisplayMode.field_c[var8Lifetime1 + 1] = var9Lifetime1;
               }
@@ -218,7 +218,7 @@ final class ji {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var7), "ji.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var7), "ji.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

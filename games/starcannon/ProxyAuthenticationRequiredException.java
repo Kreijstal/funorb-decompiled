@@ -38,7 +38,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             d.field_b = new BitPacketBuffer(param2);
             CollisionAndStartupResources.field_I = param9;
             LoadingTextAndDialogState.field_e = param4;
-            r.field_d = param10;
+            BossMusicAndConnectionState.field_d = param10;
             ce.field_b = param8;
             FullscreenAndMenuSpriteState.field_a = param3;
             gh.field_B = param6;
@@ -74,7 +74,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -97,7 +97,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           if (IntrusiveDeque.field_d < 20) {
             return true;
           }
-          if (!ai.a((byte) -76)) {
+          if (!NodeHashTableWithCursor.isLoadingViewReady((byte) -76)) {
             return true;
           }
           if (RegistrationAgreementPane.field_F <= 0) {
@@ -111,7 +111,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (IntrusiveDeque.field_d < 20) {
           return true;
         }
-        if (!ai.a((byte) -76)) {
+        if (!NodeHashTableWithCursor.isLoadingViewReady((byte) -76)) {
           return true;
         }
         if (RegistrationAgreementPane.field_F <= 0) {
@@ -131,7 +131,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (param0 != -4797) {
           return;
         }
-        pk.field_c = param4;
+        PasswordErrorAndFrameResources.field_c = param4;
         LoginPanel.field_D = param3;
         WidgetThemeAndAccountAlphabet.field_e = param1;
         SingleChildWidgetContainer.field_v = param2;
@@ -162,7 +162,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

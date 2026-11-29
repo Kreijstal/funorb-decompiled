@@ -11,7 +11,7 @@ final class BufferedSocket implements Runnable {
     private int field_r;
     private PlatformTask field_b;
     private boolean field_l;
-    static p field_n;
+    static WeaponInstructionsAndLoginMethod field_n;
     static String field_o;
     static String field_f;
     static String field_p;
@@ -121,7 +121,7 @@ final class BufferedSocket implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var8), "sb.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var8), "sb.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -203,7 +203,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -335,7 +335,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -347,7 +347,7 @@ final class BufferedSocket implements Runnable {
             field_o = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "sb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -405,7 +405,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -427,7 +427,7 @@ final class BufferedSocket implements Runnable {
         if (param4 < 100) {
           field_g = (AccountRegistrationPanel) null;
         }
-        return ri.a(true, param2, param0, param3, false, param1);
+        return ArchiveFactoryAndPlayerNameState.a(true, param2, param0, param3, false, param1);
     }
 
     private BufferedSocket(java.net.Socket param0, PlatformTaskDispatcher param1, int param2) throws IOException {
@@ -444,7 +444,7 @@ final class BufferedSocket implements Runnable {
           this.field_q = this.field_j.getOutputStream();
           this.field_a = param2;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "sb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -452,7 +452,7 @@ final class BufferedSocket implements Runnable {
         field_o = "<br><br><br>Become a member of Funorb to continue humanity's<br>fight against the Paragulans";
         field_f = "Visit the Account Management section on the main site to view.";
         field_p = "STORY:";
-        field_n = new p();
+        field_n = new WeaponInstructionsAndLoginMethod();
         field_c = 10;
     }
 }

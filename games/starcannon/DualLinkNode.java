@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class DualLinkNode extends IntrusiveNode {
-    static p field_g;
+    static WeaponInstructionsAndLoginMethod field_g;
     DualLinkNode secondaryNext;
     long field_j;
     DualLinkNode secondaryPrevious;
@@ -45,7 +45,7 @@ class DualLinkNode extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ class DualLinkNode extends IntrusiveNode {
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], var3);
+        Sprite var4 = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], var3);
         if (param0 >= 2) {
           UsernameAndConfirmationResources.b((byte) -121);
           return var4;
@@ -93,7 +93,7 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     static {
-        field_g = new p();
+        field_g = new WeaponInstructionsAndLoginMethod();
         field_i = 0;
     }
 }

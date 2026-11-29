@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd {
+final class ClientClockAndFramePresentation {
     static AccountCreationPhaseAndText field_b;
     static PacketBuffer field_a;
 
@@ -14,7 +14,7 @@ final class dd {
           GuestPlayConfirmationForm.field_C = var1;
           return var1 + IterableNodeHashTable.field_d;
         }
-        dd.correctedCurrentTimeMillis(1);
+        ClientClockAndFramePresentation.correctedCurrentTimeMillis(1);
         GuestPlayConfirmationForm.field_C = var1;
         return var1 + IterableNodeHashTable.field_d;
     }
@@ -62,13 +62,13 @@ final class dd {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static boolean a(byte param0) {
         if (param0 <= 25) {
-          dd.a((byte) 121);
+          ClientClockAndFramePresentation.a((byte) 121);
           return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(DelayedPacketAndLoginHelpers.getActiveApplet(116), true);
         }
         return AccountSessionAndAchievementIconState.isAppletStartupMarkerSet(DelayedPacketAndLoginHelpers.getActiveApplet(116), true);

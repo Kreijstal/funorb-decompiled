@@ -17,7 +17,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_O = param0;
           this.setBounds(param2, param4, (byte) 125, param5, param3);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "pa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -44,7 +44,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -68,7 +68,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           super.updatePointer(84, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "pa.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pa.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -238,7 +238,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {
-        p var6;
+        WeaponInstructionsAndLoginMethod var6;
         int var9;
         int var10;
         int var13;
@@ -282,15 +282,15 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var10Lifetime3;
         int var11Lifetime4;
         int var12Lifetime4;
-        p var6Lifetime1;
-        p var6Lifetime2;
+        WeaponInstructionsAndLoginMethod var6Lifetime1;
+        WeaponInstructionsAndLoginMethod var6Lifetime2;
         var18 = null;
         var22 = null;
         var26 = null;
         var31 = null;
         var13 = StarCannon.field_A;
         var6 = this.field_O.getValidationStatus((byte) -121);
-        if (var6 == cg.field_g) {
+        if (var6 == StartupAssetLoadingSequence.field_g) {
           var17 = ArchiveConnectionAndLogoAudioSupport.field_b;
           if (!var17.equals(this.field_k)) {
             this.field_k = var17;
@@ -300,7 +300,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var35 = (TextWidgetRenderer) ((Object) this.field_o);
             var9 = this.field_s + param1;
             var10 = var35.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var35.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
-            if (var6 != cg.field_g &&
+            if (var6 != StartupAssetLoadingSequence.field_g &&
               cd.field_a != var6) {
               if (var6 == BufferedSocket.field_n) {
                 var20 = FrameTimer.field_g[2];
@@ -336,7 +336,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var36 = (TextWidgetRenderer) ((Object) this.field_o);
           var9Lifetime3 = this.field_s + param1;
           var10Lifetime3 = var36.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var36.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
-          if (var6 != cg.field_g &&
+          if (var6 != StartupAssetLoadingSequence.field_g &&
             cd.field_a != var6) {
             if (var6 == BufferedSocket.field_n) {
               var24 = FrameTimer.field_g[2];
@@ -389,7 +389,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var38 = (TextWidgetRenderer) ((Object) this.field_o);
           var9Lifetime1 = this.field_s + param1;
           var10Lifetime1 = var38.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var38.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
-          if (var6Lifetime1 != cg.field_g &&
+          if (var6Lifetime1 != StartupAssetLoadingSequence.field_g &&
             cd.field_a != var6Lifetime1) {
             if (var6Lifetime1 == BufferedSocket.field_n) {
               var33 = FrameTimer.field_g[2];
@@ -435,7 +435,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var37 = (TextWidgetRenderer) ((Object) this.field_o);
         var9Lifetime2 = this.field_s + param1;
         var10Lifetime2 = var37.getTextOriginY((byte) -95, (UiWidget) (this), param3) + (var37.getTextLayout((UiWidget) (this), (byte) -38).getLayoutHeight(param2 - 169) >> 1);
-        if (var6Lifetime2 == cg.field_g) {
+        if (var6Lifetime2 == StartupAssetLoadingSequence.field_g) {
           var27 = FrameTimer.field_g[0];
           var11Lifetime2 = var27.field_x << 1;
           var12Lifetime2 = var27.field_q << 1;
@@ -525,7 +525,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -556,7 +556,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

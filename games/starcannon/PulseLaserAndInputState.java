@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf {
+final class PulseLaserAndInputState {
     static String field_e;
     static int field_b;
     static boolean field_d;
@@ -21,7 +21,7 @@ final class gf {
         field_a = null;
     }
 
-    final static void a(boolean param0) {
+    final static void snapshotPointerInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = UsernameAndConfirmationResources.field_d;
@@ -32,7 +32,7 @@ final class gf {
           la.field_c = LoginAccountCreationResources.field_a;
           SectorCacheStore.field_d = FullscreenStatusDialog.field_Y;
           FullscreenStatusDialog.field_Y = false;
-          kg.field_a = na.field_c;
+          LoginDialogAndElapsedTime.field_a = na.field_c;
           if (!param0) {
             field_e = (String) null;
           }

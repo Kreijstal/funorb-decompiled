@@ -21,7 +21,7 @@ final class DialogFrameAndLogoTiming {
           var2 = (ResourceArchive) null;
           DialogFrameAndLogoTiming.a((ResourceArchive) null, (ResourceArchive) null, (byte) 66, (ResourceArchive) null);
         }
-        stackIn_6_0 = (null != m.field_b) && (r.field_c == pb.field_a);
+        stackIn_6_0 = (null != m.field_b) && (BossMusicAndConnectionState.field_c == pb.field_a);
         return stackIn_6_0;
     }
 
@@ -57,12 +57,12 @@ final class DialogFrameAndLogoTiming {
           DisplayMode.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
           CachedArchiveSource.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
           FrameTimer.field_g = hb.a(-990, "commonui", param3, "validation");
-          nb.field_b = (BitmapFont) ((Object) ai.a(param3, "commonui", true, "arezzo12", param1));
-          nb.field_c = (BitmapFont) ((Object) ai.a(param3, "commonui", true, "arezzo14", param1));
-          AwtRasterBuffer.field_a = (BitmapFont) ((Object) ai.a(param3, "commonui", true, "arezzo14bold", param1));
+          nb.field_b = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo12", param1));
+          nb.field_c = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14", param1));
+          AwtRasterBuffer.field_a = (BitmapFont) ((Object) NodeHashTableWithCursor.a(param3, "commonui", true, "arezzo14bold", param1));
           var18 = new Sprite(param0.getFileByName("button.gif", (byte) -95, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
           o.a(param3, "commonui", "dropdown", false);
-          var5 = fg.a(param3, "screen_options", "commonui", false);
+          var5 = IndexedSpriteLoadingAndMenuGraphics.loadIndexedSpriteFramesByName(param3, "screen_options", "commonui", false);
           SpriteBackedWidgetStyle.field_e = new IndexedSprite[4];
           StatefulWidgetTheme.field_u = new IndexedSprite[4];
           rj.field_i = new IndexedSprite[4];
@@ -103,7 +103,7 @@ final class DialogFrameAndLogoTiming {
           wf.a(-80);
           CachedArchiveSource.field_r = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fc.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fc.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -111,7 +111,7 @@ final class DialogFrameAndLogoTiming {
         try {
           FullscreenStatusDialog.a(param0.payload, param4, param2, param1, param0.position, (byte) 99, param3);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fc.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fc.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 

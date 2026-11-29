@@ -54,7 +54,7 @@ final class kb {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -154,7 +154,7 @@ final class kb {
           var65 = new int[param3.field_s];
           var64 = UsernameAndConfirmationResources.field_a;
           var63 = fb.field_m;
-          var62 = p.field_f;
+          var62 = WeaponInstructionsAndLoginMethod.field_f;
           for (var13 = 0; var13 < param3.field_s; var13++) {
             var14 = var62[var13] * param0 + (var63[var13] * param5 + param6 * var64[var13]) >> 8;
             if (var14 < 0) {
@@ -171,7 +171,7 @@ final class kb {
             }
             var14Lifetime2 = stackIn_15_0;
             var15 = var62[var13] * param4 + param7 * var63[var13] + param2 * var64[var13] >> 8;
-            stackIn_17_0 = sd.field_e;
+            stackIn_17_0 = ClientExceptionSupport.field_e;
             if (0 <= var15) {
               stackIn_18_1 = var15;
             } else {
@@ -221,11 +221,11 @@ final class kb {
             }
             var21 = stackIn_40_0;
             var22 = SecondaryNodeDeque.field_c[var15Lifetime1];
-            var23 = ri.field_a[var15Lifetime1];
+            var23 = ArchiveFactoryAndPlayerNameState.field_a[var15Lifetime1];
             var24 = SecondaryNodeDeque.field_c[var16];
-            var25 = ri.field_a[var16];
+            var25 = ArchiveFactoryAndPlayerNameState.field_a[var16];
             var26 = SecondaryNodeDeque.field_c[var17];
-            var27 = ri.field_a[var17];
+            var27 = ArchiveFactoryAndPlayerNameState.field_a[var17];
             if (var18 == var19 &&
               var19 == var20) {
               var28 = var55[var18];
@@ -277,7 +277,7 @@ final class kb {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -311,7 +311,7 @@ final class kb {
           if (BitPacketBuffer.containsNameOrReverse(param1, (byte) -113, param0)) {
             return false;
           }
-          if (!bj.a(param1, param0, true)) {
+          if (!AccountTextComparisonAndLayout.a(param1, param0, true)) {
             return true;
           }
           return false;
@@ -331,7 +331,7 @@ final class kb {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param2).append(')').toString());
         }
     }
 

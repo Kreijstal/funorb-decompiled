@@ -21,8 +21,8 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param1) {
           ProgressMessageDialog.a(-49, false, 94);
           ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
-          pk.field_a.addLast(90, new wf(param2));
-          if (a.field_a) {
+          PasswordErrorAndFrameResources.field_a.addLast(90, new wf(param2));
+          if (PowerupDescriptionsAndTypes.field_a) {
             return;
           }
           if (!MouseInput.a(112)) {
@@ -33,8 +33,8 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         ValidationStatusIcon.field_H = ValidationStatusIcon.field_H | var3;
-        pk.field_a.addLast(90, new wf(param2));
-        if (a.field_a) {
+        PasswordErrorAndFrameResources.field_a.addLast(90, new wf(param2));
+        if (PowerupDescriptionsAndTypes.field_a) {
           return;
         }
         if (!MouseInput.a(112)) {
@@ -107,7 +107,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -138,7 +138,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -222,7 +222,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_kb.field_D = true;
           this.addChild(true, this.field_kb);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

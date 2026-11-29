@@ -310,7 +310,7 @@ final class BenefitsScreenResources {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "eb.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "eb.B(" + param0 + ')');
         }
     }
 

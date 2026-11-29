@@ -49,7 +49,7 @@ final class RegistrationAndArchiveErrorText {
               if (0 == param0.length()) {
                 var6Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var6Lifetime6 = var8 + "; Expires=" + AccountCreationPhaseAndText.formatCookieExpiryDate((byte) -36, dd.correctedCurrentTimeMillis(88) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var6Lifetime6 = var8 + "; Expires=" + AccountCreationPhaseAndText.formatCookieExpiryDate((byte) -36, ClientClockAndFramePresentation.correctedCurrentTimeMillis(88) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var6Lifetime6 + "\"", param2, 790);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -74,7 +74,7 @@ final class RegistrationAndArchiveErrorText {
             } else {
               stackIn_15_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -116,7 +116,7 @@ final class RegistrationAndArchiveErrorText {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -5) {
-            stackIn_4_0 = mj.a(param0 + 106, false, param1);
+            stackIn_4_0 = LoginMethodCookie.a(param0 + 106, false, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -131,7 +131,7 @@ final class RegistrationAndArchiveErrorText {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class RegistrationAndArchiveErrorText {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -292,7 +292,7 @@ final class RegistrationAndArchiveErrorText {
         field_b[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = 8 * var0 - 8;
-            field_b[var0] = IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(255L, field_e[7][var1 + 7]), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(65280L, field_e[6][var1 + 6]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(4278190080L, field_e[4][var1 + 4]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(71776119061217280L, field_e[1][var1 + 1]), r.bitwiseAnd(-72057594037927936L, field_e[0][var1])), r.bitwiseAnd(field_e[2][2 + var1], 280375465082880L)), r.bitwiseAnd(field_e[3][var1 + 3], 1095216660480L))), r.bitwiseAnd(field_e[5][5 + var1], 16711680L))));
+            field_b[var0] = IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(255L, field_e[7][var1 + 7]), IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(65280L, field_e[6][var1 + 6]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(4278190080L, field_e[4][var1 + 4]), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(71776119061217280L, field_e[1][var1 + 1]), BossMusicAndConnectionState.bitwiseAnd(-72057594037927936L, field_e[0][var1])), BossMusicAndConnectionState.bitwiseAnd(field_e[2][2 + var1], 280375465082880L)), BossMusicAndConnectionState.bitwiseAnd(field_e[3][var1 + 3], 1095216660480L))), BossMusicAndConnectionState.bitwiseAnd(field_e[5][5 + var1], 16711680L))));
         }
         field_f = "Age:";
     }

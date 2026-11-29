@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj {
+final class LoginMethodCookie {
     static GzipDecompressor field_b;
     private String field_a;
     static String[] field_c;
@@ -46,7 +46,7 @@ final class mj {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -57,7 +57,7 @@ final class mj {
           }
           BrowserCookieAndGameResources.writeBrowserCookie((byte) 100, this.field_a, param0, "jagex-last-login-method", 31536000L);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "mj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -79,17 +79,17 @@ final class mj {
           if (AwtRasterBuffer.field_f[param3] < AwtRasterBuffer.field_f[param0]) {
             return false;
           }
-          if (fg.field_b[param0] < fg.field_b[param3]) {
+          if (IndexedSpriteLoadingAndMenuGraphics.field_b[param0] < IndexedSpriteLoadingAndMenuGraphics.field_b[param3]) {
             return true;
           }
-          if (fg.field_b[param3] < fg.field_b[param0]) {
+          if (IndexedSpriteLoadingAndMenuGraphics.field_b[param3] < IndexedSpriteLoadingAndMenuGraphics.field_b[param0]) {
             return false;
           }
         } else {
-          if (fg.field_b[param3] > fg.field_b[param0]) {
+          if (IndexedSpriteLoadingAndMenuGraphics.field_b[param3] > IndexedSpriteLoadingAndMenuGraphics.field_b[param0]) {
             return true;
           }
-          if (fg.field_b[param0] > fg.field_b[param3]) {
+          if (IndexedSpriteLoadingAndMenuGraphics.field_b[param0] > IndexedSpriteLoadingAndMenuGraphics.field_b[param3]) {
             return false;
           }
           if (AwtRasterBuffer.field_f[param3] > AwtRasterBuffer.field_f[param0]) {
@@ -102,7 +102,7 @@ final class mj {
         var4 = RichTextWidget.field_G[param0] + MouseWheelSource.field_f[param0] + WhirlpoolHasher.field_b[param0];
         var5 = RichTextWidget.field_G[param3] + (MouseWheelSource.field_f[param3] + WhirlpoolHasher.field_b[param3]);
         if (param2 != -24153) {
-          mj.a(93, false, 103, -10);
+          LoginMethodCookie.a(93, false, 103, -10);
         }
         if (var5 > var4) {
           return true;
@@ -136,7 +136,7 @@ final class mj {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -144,11 +144,11 @@ final class mj {
         throw new IllegalStateException();
     }
 
-    mj(String param0) {
+    LoginMethodCookie(String param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "mj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -169,9 +169,9 @@ final class mj {
         int var5 = nb.field_g * param0 / 100;
         if (var5 > 0) {
           if (param2 == 0) {
-            DisplayMode.field_k.playSample(gf.field_c[param3], param4, var5);
+            DisplayMode.field_k.playSample(PulseLaserAndInputState.field_c[param3], param4, var5);
           } else {
-            DisplayMode.field_k.playSampleWithDelay(gf.field_c[param3], param4, var5, param2);
+            DisplayMode.field_k.playSampleWithDelay(PulseLaserAndInputState.field_c[param3], param4, var5, param2);
           }
         }
     }

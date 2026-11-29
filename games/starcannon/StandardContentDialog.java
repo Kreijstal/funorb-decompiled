@@ -11,7 +11,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           super.replaceContent(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "lc.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "lc.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -47,13 +47,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
           m.field_a = new Sprite(var3, var4 * 3 / 4);
           m.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ai.field_g = new Sprite(var3, -m.field_a.field_v + var4);
-          ai.field_g.bindAsRenderTarget();
+          NodeHashTableWithCursor.field_g = new Sprite(var3, -m.field_a.field_v + var4);
+          NodeHashTableWithCursor.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, -m.field_a.field_v);
-          ai.field_g.field_y = m.field_a.field_v;
+          NodeHashTableWithCursor.field_g.field_y = m.field_a.field_v;
           wf.a(-61);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "lc.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "lc.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

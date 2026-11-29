@@ -24,7 +24,7 @@ final class LeaderboardFilterAndInputState {
           ScoreSubmissionAndVictoryText.field_j = new DiskCacheWorker(param2);
           LoginScreenState.field_b = new ArchiveSourceManager(LoginAndLeaderboardMenuState.field_b, ScoreSubmissionAndVictoryText.field_j);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }
     }
 

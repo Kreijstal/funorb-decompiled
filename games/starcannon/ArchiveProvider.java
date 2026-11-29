@@ -43,10 +43,10 @@ abstract class ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         var3 = StarCannon.field_A;
         try {
-          var4 = (rh) (a.field_f.beginForward(-3905));
+          var4 = (rh) (PowerupDescriptionsAndTypes.field_f.beginForward(-3905));
           while (var4 != null) {
             ha.a(param1, 121, var4);
-            var4 = (rh) (a.field_f.nextForward(-16913));
+            var4 = (rh) (PowerupDescriptionsAndTypes.field_f.nextForward(-16913));
           }
           if (param0 > 32) {
             return;
@@ -56,7 +56,7 @@ abstract class ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "ti.B(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "ti.B(" + param0 + ',' + param1 + ')');
         }
     }
 

@@ -53,7 +53,7 @@ final class AccountRequestState {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -75,8 +75,8 @@ final class AccountRequestState {
         if (param0 != 255) {
           field_b = (String) null;
         }
-        var1 = new Sprite[bj.field_b];
-        for (var2 = 0; bj.field_b > var2; var2++) {
+        var1 = new Sprite[AccountTextComparisonAndLayout.field_b];
+        for (var2 = 0; AccountTextComparisonAndLayout.field_b > var2; var2++) {
           var3 = AsyncUrlDownload.field_d[var2] * gh.field_C[var2];
           var20 = FullscreenAndMenuSpriteState.field_c[var2];
           if (!ClientErrorReportingAndSignupText.field_a[var2]) {
@@ -85,7 +85,7 @@ final class AccountRequestState {
             for (var6_int = 0; var6_int < var3; var6_int++) {
               var9[var6_int] = ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd((int) var20[var6_int], 255)];
             }
-            var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var21);
+            var1[var2] = new Sprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var21);
           } else {
             var22 = PowerOrbAndMembershipResources.field_d[var2];
             var16 = new int[var3];
@@ -94,7 +94,7 @@ final class AccountRequestState {
             for (var7 = 0; var7 < var3; var7++) {
               var6[var7] = AlternateUsernameLoginCredentials.bitwiseOr(StatefulWidgetTheme.bitwiseAnd(255, (int) var22[var7]) << 24, ArchiveDataAndUnreadMessageState.field_g[StatefulWidgetTheme.bitwiseAnd(255, (int) var20[var7])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(BufferedRandomAccessFile.field_m, gb.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var16));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], var16));
           }
         }
         UsernameAndConfirmationResources.b((byte) -104);

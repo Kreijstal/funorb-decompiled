@@ -63,7 +63,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -99,7 +99,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "fh.K(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "fh.K(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -117,7 +117,7 @@ class LoginFieldRenderer extends DefaultTextWidgetRenderer {
           int var6_int = -54 / ((param2 - 2) / 54);
           super.paintWidget(param0, param1, 66, param3, param4);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fh.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fh.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

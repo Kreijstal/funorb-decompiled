@@ -115,7 +115,7 @@ final class GzipDecompressor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "nc.F(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "nc.F(" + param0 + ')');
         }
     }
 
@@ -164,7 +164,7 @@ final class GzipDecompressor {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -216,7 +216,7 @@ final class GzipDecompressor {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -291,7 +291,7 @@ final class GzipDecompressor {
           if (AccountCreationPhaseAndText.field_b != null) {
             var3 = -(AccountCreationPhaseAndText.field_b.field_q / 2) + 357;
             var4 = 0;
-            if (kg.field_a != 0 &&
+            if (LoginDialogAndElapsedTime.field_a != 0 &&
               var3 < ResizableModalDialog.field_Q &&
               AccountCreationPhaseAndText.field_b.field_v + var3 > ResizableModalDialog.field_Q) {
               if (269 - AccountCreationPhaseAndText.field_b.field_u < LoginPanel.field_B &&
@@ -357,7 +357,7 @@ final class GzipDecompressor {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "nc.G(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "nc.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -391,7 +391,7 @@ final class GzipDecompressor {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -409,7 +409,7 @@ final class GzipDecompressor {
         }
         int var1 = ClientException.a(6940);
         int var2 = GameTitleAndFullscreenText.d(20);
-        u.field_c.a(-TextFieldValidator.field_g + p.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
+        u.field_c.a(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
         KeyboardInput.b(1000);
     }
 

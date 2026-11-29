@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf {
+final class MediumDifficultyPromptAndScratchBuffer {
     static int[] field_a;
     static String field_b;
 
     final static void a(boolean param0, int param1) {
         int var2 = -122 % ((param1 - 1) / 51);
-        ai.a(param0, true, (byte) 124);
+        NodeHashTableWithCursor.a(param0, true, (byte) 124);
     }
 
-    public static void a(boolean param0) {
+    public static void clearDifficultyPromptSupport(boolean param0) {
         if (!param0) {
-          jf.a(true, -98);
+          MediumDifficultyPromptAndScratchBuffer.a(true, -98);
           field_b = null;
           field_a = null;
           return;

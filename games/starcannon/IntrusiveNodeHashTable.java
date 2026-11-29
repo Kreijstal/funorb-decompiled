@@ -10,7 +10,7 @@ final class IntrusiveNodeHashTable {
     private IntrusiveNode field_i;
     private IntrusiveNode[] field_b;
     private IntrusiveNode field_a;
-    static mj field_c;
+    static LoginMethodCookie field_c;
 
     final void put(long param0, byte param1, IntrusiveNode param2) {
         IntrusiveNode var5 = null;
@@ -28,7 +28,7 @@ final class IntrusiveNodeHashTable {
           param2.key = param0;
           param2.next.previous = param2;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ih.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ih.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -132,6 +132,6 @@ final class IntrusiveNodeHashTable {
         field_g = new int[8192];
         field_f = "You need to choose a name before you can log in. This is the name that will be displayed to other players.";
         field_d = new int[16384];
-        field_c = new mj("");
+        field_c = new LoginMethodCookie("");
     }
 }

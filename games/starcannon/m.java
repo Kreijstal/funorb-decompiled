@@ -5,7 +5,7 @@ final class m {
     static BufferedSocket field_b;
     static boolean field_c;
     static int field_e;
-    static ai field_d;
+    static NodeHashTableWithCursor field_d;
     static Sprite field_a;
     static re field_f;
 

@@ -29,7 +29,7 @@ final class PcmStreamMixer extends PcmStream {
 
     private final void addChildStreamWithDelay(PcmStream param0, int param1) {
         if (param1 > 0) {
-          param0 = (PcmStream) ((Object) eg.a(29723, param1, param0));
+          param0 = (PcmStream) ((Object) RotarySelectorRenderer.a(29723, param1, param0));
         }
         this.addChildStream(param0);
     }

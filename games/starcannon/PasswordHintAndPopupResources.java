@@ -9,8 +9,8 @@ final class PasswordHintAndPopupResources {
     final static void a(int param0) {
         int var2 = 0;
         int var2Lifetime1;
-        ArchiveIndex.field_e = a.field_b.stringWidth(mj.field_c[12]);
-        int var1 = a.field_b.stringWidth(mj.field_c[13]);
+        ArchiveIndex.field_e = PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[12]);
+        int var1 = PowerupDescriptionsAndTypes.field_b.stringWidth(LoginMethodCookie.field_c[13]);
         if (var1 > ArchiveIndex.field_e) {
           ArchiveIndex.field_e = var1;
           LabeledWidgetContainer.a(0, new int[]{0, 3, 19, 12, 13, 4, 20, 2, 14, 11}, true);
@@ -21,9 +21,9 @@ final class PasswordHintAndPopupResources {
           LabeledWidgetContainer.a(5, new int[]{2, 6}, true);
           LabeledWidgetContainer.a(6, new int[]{15, 16}, true);
           LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
-          var2 = a.field_b.field_q + a.field_b.field_r + 4;
+          var2 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
           if (param0 == -5695) {
-            qi.field_a[6] = a.field_b.field_q + (a.field_b.field_p + 200) + var2;
+            qi.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2;
             HuffmanDecoder.field_c[6] = var2 * 2 + 24;
             return;
           }
@@ -37,9 +37,9 @@ final class PasswordHintAndPopupResources {
         LabeledWidgetContainer.a(5, new int[]{2, 6}, true);
         LabeledWidgetContainer.a(6, new int[]{15, 16}, true);
         LabeledWidgetContainer.a(7, new int[]{21, 5}, true);
-        var2Lifetime1 = a.field_b.field_q + a.field_b.field_r + 4;
+        var2Lifetime1 = PowerupDescriptionsAndTypes.field_b.field_q + PowerupDescriptionsAndTypes.field_b.field_r + 4;
         if (param0 == -5695) {
-          qi.field_a[6] = a.field_b.field_q + (a.field_b.field_p + 200) + var2Lifetime1;
+          qi.field_a[6] = PowerupDescriptionsAndTypes.field_b.field_q + (PowerupDescriptionsAndTypes.field_b.field_p + 200) + var2Lifetime1;
           HuffmanDecoder.field_c[6] = var2Lifetime1 * 2 + 24;
           return;
         }

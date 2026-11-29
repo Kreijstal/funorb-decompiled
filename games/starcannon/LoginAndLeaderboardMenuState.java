@@ -52,7 +52,7 @@ final class LoginAndLeaderboardMenuState {
           param1.secondaryPrevious.secondaryNext = param1;
           param1.secondaryNext.secondaryPrevious = param1;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -73,11 +73,11 @@ final class LoginAndLeaderboardMenuState {
           if (param0 != -68) {
             field_e = (String) null;
           }
-          dupTemp$1 = dd.correctedCurrentTimeMillis(71);
+          dupTemp$1 = ClientClockAndFramePresentation.correctedCurrentTimeMillis(71);
           InheritableWidgetStyle.field_Y = dupTemp$1;
           ArchiveRequest.field_p = dupTemp$1;
           if (QuickChatHelpAndProjection.field_e.status != 1) {
-            r.field_c = PacketBuffer.field_h;
+            BossMusicAndConnectionState.field_c = PacketBuffer.field_h;
           } else {
             try {
               m.field_b = new BufferedSocket((java.net.Socket) (QuickChatHelpAndProjection.field_e.result), FullscreenAndMenuSpriteState.field_a);
@@ -89,13 +89,13 @@ final class LoginAndLeaderboardMenuState {
               LoginCredentials.field_a = stackIn_11_0;
               SecondaryNodeDeque.field_d = stackIn_11_0;
               var5.position = 0;
-              r.field_c = ua.field_b;
-              SocketConnector.a(r.field_d, 32, d.field_b, bf.field_s, ValidationStatusIcon.field_A);
+              BossMusicAndConnectionState.field_c = ua.field_b;
+              SocketConnector.a(BossMusicAndConnectionState.field_d, 32, d.field_b, bf.field_s, ValidationStatusIcon.field_A);
               WhirlpoolHasher.a(-1, (byte) 95);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              r.field_c = PacketBuffer.field_h;
+              BossMusicAndConnectionState.field_c = PacketBuffer.field_h;
               QuickChatHelpAndProjection.field_e = null;
               return true;
             }

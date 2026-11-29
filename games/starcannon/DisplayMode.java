@@ -24,7 +24,7 @@ final class DisplayMode {
           param1.removeFocusListener(LeaderboardFilterAndInputState.field_c);
           QuickChatHelpAndProjection.field_c = -1;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "jk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

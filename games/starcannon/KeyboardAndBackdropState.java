@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi {
+final class KeyboardAndBackdropState {
     static Sprite field_a;
     static boolean field_b;
     static int[] field_c;
 
-    final static void a(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -42,13 +42,13 @@ final class bi {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1_ref), "bi.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "bi.A(" + param0 + ')');
         }
     }
 
-    public static void b(int param0) {
+    public static void clearBackdropSupportReferences(int param0) {
         if (param0 != 0) {
-          bi.a(-10);
+          KeyboardAndBackdropState.applyQueuedKeyboardChanges(-10);
         }
         field_c = null;
         field_a = null;

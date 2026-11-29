@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class IndexedSpriteLoadingAndMenuGraphics {
     static Sprite[] field_c;
     static jl[] field_a;
     static int[] field_b;
 
-    final static IndexedSprite[] a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(ResourceArchive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -52,7 +52,7 @@ final class fg {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -75,7 +75,7 @@ final class fg {
           FullscreenFocusCanvas.field_g = param3;
           GzipDecompressor.a((byte) 83);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 

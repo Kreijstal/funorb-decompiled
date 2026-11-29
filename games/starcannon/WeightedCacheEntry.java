@@ -24,7 +24,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           var4 = -1L;
           BrowserCookieAndGameResources.writeBrowserCookie((byte) 111, var3, param1, var2, var4);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "mi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

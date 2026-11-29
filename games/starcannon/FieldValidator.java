@@ -8,5 +8,5 @@ interface FieldValidator {
 
     public abstract void recordInputChange(byte param0);
 
-    public abstract p getValidationStatus(byte param0);
+    public abstract WeaponInstructionsAndLoginMethod getValidationStatus(byte param0);
 }

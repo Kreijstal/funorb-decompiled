@@ -59,34 +59,34 @@ final class PcmOutputWorker implements Runnable {
           }
           try {
             if (0 == KeyboardInput.field_a) {
-              bj.field_d = DirectByteStorage.field_f.requestDirectSocket(va.field_s, 90, md.field_b);
+              AccountTextComparisonAndLayout.field_d = DirectByteStorage.field_f.requestDirectSocket(va.field_s, 90, md.field_b);
               KeyboardInput.field_a = KeyboardInput.field_a + 1;
             }
             if (param0 < 124) {
               field_h = (int[][]) null;
             }
             if (KeyboardInput.field_a == 1) {
-              if (2 == bj.field_d.status) {
+              if (2 == AccountTextComparisonAndLayout.field_d.status) {
                 stackIn_16_0 = StrongCacheEntry.a(2, -1);
                 return stackIn_16_0;
               }
-              if (bj.field_d.status == 1) {
+              if (AccountTextComparisonAndLayout.field_d.status == 1) {
                 KeyboardInput.field_a = KeyboardInput.field_a + 1;
               }
             }
             if (KeyboardInput.field_a == 2) {
-              AccountCreationResultPanel.field_sb = new BufferedSocket((java.net.Socket) (bj.field_d.result), DirectByteStorage.field_f);
+              AccountCreationResultPanel.field_sb = new BufferedSocket((java.net.Socket) (AccountTextComparisonAndLayout.field_d.result), DirectByteStorage.field_f);
               var2 = new PacketBuffer(13);
               SocketConnector.a(LoginAccountCreationResources.field_b, 32, var2, ResizableModalDialog.field_M, ContactListEntry.field_fb);
               var2.writeByte(15, -122);
               var2.writeInt((byte) -113, PowerOrbAndMembershipResources.field_e);
               AccountCreationResultPanel.field_sb.enqueueWrite(0, var2.payload, (byte) 87, 13);
               KeyboardInput.field_a = KeyboardInput.field_a + 1;
-              wf.field_f = dd.correctedCurrentTimeMillis(69) + 30000L;
+              wf.field_f = ClientClockAndFramePresentation.correctedCurrentTimeMillis(69) + 30000L;
             }
             if (KeyboardInput.field_a == 3) {
               if (0 >= AccountCreationResultPanel.field_sb.availableBytes(122)) {
-                if (wf.field_f < dd.correctedCurrentTimeMillis(63)) {
+                if (wf.field_f < ClientClockAndFramePresentation.correctedCurrentTimeMillis(63)) {
                   stackIn_33_0 = StrongCacheEntry.a(2, -2);
                   return stackIn_33_0;
                 }
@@ -105,7 +105,7 @@ final class PcmOutputWorker implements Runnable {
             }
             LoginAndLeaderboardMenuState.field_b.attachSocket(AccountCreationResultPanel.field_sb, 65, SecondaryNodeDeque.field_g);
             KeyboardInput.field_a = 0;
-            bj.field_d = null;
+            AccountTextComparisonAndLayout.field_d = null;
             AccountCreationResultPanel.field_sb = null;
             stackIn_36_0 = 0;
             return stackIn_36_0;

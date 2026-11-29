@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf implements WidgetRenderer {
+final class CheckMarkBoxRenderer implements WidgetRenderer {
     static ResourceArchive field_a;
 
     public final void paintWidget(int param0, boolean param1, int param2, int param3, UiWidget param4) {
@@ -39,14 +39,14 @@ final class tf implements WidgetRenderer {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 18172) {
-          tf.clearStaticReferences(-88);
+          CheckMarkBoxRenderer.clearStaticReferences(-88);
         }
     }
 

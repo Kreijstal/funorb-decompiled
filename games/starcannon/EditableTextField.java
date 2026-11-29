@@ -136,7 +136,7 @@ class EditableTextField extends InteractiveWidget {
           }
           var12 = (TextWidgetRenderer) ((Object) this.field_o);
           if (this.field_B == this.field_D) {
-            var6 = dd.correctedCurrentTimeMillis(74);
+            var6 = ClientClockAndFramePresentation.correctedCurrentTimeMillis(74);
             if (500L <= (-this.field_F + var6) % 1000L) {
               return;
             }
@@ -144,7 +144,7 @@ class EditableTextField extends InteractiveWidget {
             return;
           }
           var12.paintSelection(param3, param1, this.field_B, (UiWidget) (this), (byte) 104, this.field_D);
-          var6Lifetime3 = dd.correctedCurrentTimeMillis(74);
+          var6Lifetime3 = ClientClockAndFramePresentation.correctedCurrentTimeMillis(74);
           if (500L > (-this.field_F + var6Lifetime3) % 1000L) {
             var12.paintCaret(-3, (UiWidget) (this), param1, param3, this.field_B);
           }
@@ -165,7 +165,7 @@ class EditableTextField extends InteractiveWidget {
         var11 = (TextWidgetRenderer) ((Object) this.field_o);
         var9 = var11;
         if (this.field_B == this.field_D) {
-          var6Lifetime1 = dd.correctedCurrentTimeMillis(74);
+          var6Lifetime1 = ClientClockAndFramePresentation.correctedCurrentTimeMillis(74);
           if (500L <= (-this.field_F + var6Lifetime1) % 1000L) {
             return;
           }
@@ -173,7 +173,7 @@ class EditableTextField extends InteractiveWidget {
           return;
         }
         var11.paintSelection(param3, param1, this.field_B, (UiWidget) (this), (byte) 104, this.field_D);
-        var6Lifetime2 = dd.correctedCurrentTimeMillis(74);
+        var6Lifetime2 = ClientClockAndFramePresentation.correctedCurrentTimeMillis(74);
         if (500L > (-this.field_F + var6Lifetime2) % 1000L) {
           var11.paintCaret(-3, (UiWidget) (this), param1, param3, this.field_B);
         }
@@ -190,7 +190,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_F = dd.correctedCurrentTimeMillis(param2 ^ -2);
+          this.field_F = ClientClockAndFramePresentation.correctedCurrentTimeMillis(param2 ^ -2);
           if (param2 != -90) {
             this.notifyTextChanged(true);
           }
@@ -311,7 +311,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_79_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -365,7 +365,7 @@ class EditableTextField extends InteractiveWidget {
           param1.previous.next = param1;
           param1.next.previous = param1;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fe.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fe.J(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -419,9 +419,9 @@ class EditableTextField extends InteractiveWidget {
           this.field_o = ArchiveNetworkClient.field_j.field_c;
           this.setText((byte) -91, true, param0);
           this.field_I = true;
-          this.field_F = dd.correctedCurrentTimeMillis(84);
+          this.field_F = ClientClockAndFramePresentation.correctedCurrentTimeMillis(84);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fe.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fe.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -516,7 +516,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -541,10 +541,10 @@ class EditableTextField extends InteractiveWidget {
                 this.field_B = var6;
               }
             }
-            this.field_F = dd.correctedCurrentTimeMillis(122);
+            this.field_F = ClientClockAndFramePresentation.correctedCurrentTimeMillis(122);
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fe.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fe.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -572,7 +572,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_7_1 = var8_int;
           }
           this.moveCaret(stackIn_7_1, 101);
-          var8_long = dd.correctedCurrentTimeMillis(param4 + 137);
+          var8_long = ClientClockAndFramePresentation.correctedCurrentTimeMillis(param4 + 137);
           stackIn_10_1 = !(var8_long - this.field_E >= 250L);
           this.field_G = stackIn_10_1;
           if (this.field_G) {
@@ -596,7 +596,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -641,7 +641,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

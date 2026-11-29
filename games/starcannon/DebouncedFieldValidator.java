@@ -14,24 +14,24 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return null;
         }
-        if ((this.field_c + 350L) <= dd.correctedCurrentTimeMillis(101)) {
+        if ((this.field_c + 350L) <= ClientClockAndFramePresentation.correctedCurrentTimeMillis(101)) {
           return this.evaluateValidationMessage(-128);
         }
         return null;
     }
 
     public final void recordInputChange(byte param0) {
-        this.field_c = dd.correctedCurrentTimeMillis(118);
+        this.field_c = ClientClockAndFramePresentation.correctedCurrentTimeMillis(118);
         int var2 = -69 % ((param0 + 29) / 45);
     }
 
-    public final p getValidationStatus(byte param0) {
+    public final WeaponInstructionsAndLoginMethod getValidationStatus(byte param0) {
         if (this.hasMissingInput(true)) {
           return DualLinkNode.field_g;
         }
         int var2 = -87 / ((param0 + 85) / 36);
-        if (!((this.field_c + 350L) <= dd.correctedCurrentTimeMillis(61))) {
-          return cg.field_g;
+        if (!((this.field_c + 350L) <= ClientClockAndFramePresentation.correctedCurrentTimeMillis(61))) {
+          return StartupAssetLoadingSequence.field_g;
         }
         return this.evaluateValidationStatus(4096);
     }
@@ -51,10 +51,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (param0 < -90) {
           if (0L == param1 % 10L) {
-            r.sleepIgnoringInterrupts(18780, param1 - 1L);
-            r.sleepIgnoringInterrupts(18780, 1L);
+            BossMusicAndConnectionState.sleepIgnoringInterrupts(18780, param1 - 1L);
+            BossMusicAndConnectionState.sleepIgnoringInterrupts(18780, 1L);
           } else {
-            r.sleepIgnoringInterrupts(18780, param1);
+            BossMusicAndConnectionState.sleepIgnoringInterrupts(18780, param1);
           }
           return;
         }
@@ -69,7 +69,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_b = null;
     }
 
-    abstract p evaluateValidationStatus(int param0);
+    abstract WeaponInstructionsAndLoginMethod evaluateValidationStatus(int param0);
 
     final static void d(int param0) {
         if (qb.field_h == -EmailFormatValidator.field_k + 0) {

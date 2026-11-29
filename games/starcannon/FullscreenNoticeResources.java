@@ -27,7 +27,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "sh.CA(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "sh.CA(" + param0 + ')');
         }
     }
 
@@ -141,7 +141,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
               else {
                 if (stackIn_60_0 >= stackIn_60_1) {
                   SecondaryNodeDeque.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  ri.field_a[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  ArchiveFactoryAndPlayerNameState.field_a[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   AccountSessionAndAchievementIconState.field_d[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
@@ -153,7 +153,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   AccountSessionAndAchievementIconState.field_d[var23Lifetime2] = -2147483648;
                 }
                 if (param0) {
-                  bj.field_a[var23Lifetime2] = var27Lifetime1 >> fb.field_r;
+                  AccountTextComparisonAndLayout.field_a[var23Lifetime2] = var27Lifetime1 >> fb.field_r;
                   RegistrationAndArchiveErrorText.field_g[var23Lifetime2] = var28Lifetime1 >> fb.field_r;
                   StrongCacheEntry.field_s[var23Lifetime2] = var29Lifetime1;
                 }
@@ -232,7 +232,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   var21Lifetime2 = param4.field_o[var18];
                   UsernameAndConfirmationResources.field_a[var18] = var21Lifetime2 * var15 + var20 * var12 + var9 * var19 >> 16;
                   fb.field_m[var18] = var20 * var13 + (var10 * var19 + var21Lifetime2 * var16) >> 16;
-                  p.field_f[var18] = var17 * var21Lifetime2 + var19 * var11 + var20 * var14 >> 16;
+                  WeaponInstructionsAndLoginMethod.field_f[var18] = var17 * var21Lifetime2 + var19 * var11 + var20 * var14 >> 16;
                   var18++;
                 }
               }
@@ -265,7 +265,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
           } else {
             stackIn_83_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_82_1).append(stackIn_83_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_82_1).append(stackIn_83_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -292,7 +292,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -308,7 +308,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2), "sh.AA(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "sh.AA(" + param0 + ',' + param1 + ')');
         }
     }
 

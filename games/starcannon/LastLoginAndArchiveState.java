@@ -24,20 +24,20 @@ final class LastLoginAndArchiveState {
             field_d = -99;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "kl.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "kl.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static mj readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
+    final static LoginMethodCookie readRememberedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        mj[] var3 = null;
+        LoginMethodCookie[] var3 = null;
         int var4 = 0;
-        mj var5 = null;
+        LoginMethodCookie var5 = null;
         java.applet.Applet var6 = null;
-        mj stackIn_2_0 = null;
-        mj stackIn_9_0 = null;
-        mj stackIn_12_0 = null;
+        LoginMethodCookie stackIn_2_0 = null;
+        LoginMethodCookie stackIn_9_0 = null;
+        LoginMethodCookie stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -78,7 +78,7 @@ final class LastLoginAndArchiveState {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 

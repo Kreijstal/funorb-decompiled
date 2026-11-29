@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class ClientExceptionSupport {
     static IntrusiveDeque field_d;
     static String field_b;
     static int[] field_e;
@@ -35,7 +35,7 @@ final class sd {
         ee.field_a = new IntrusiveDeque();
         if (param0 != 38) {
           String var2 = (String) null;
-          sd.wrapClientException((Throwable) null, (String) null);
+          ClientExceptionSupport.wrapClientException((Throwable) null, (String) null);
         }
     }
 

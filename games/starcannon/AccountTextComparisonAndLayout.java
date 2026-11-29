@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bj {
+final class AccountTextComparisonAndLayout {
     static PlatformTask field_d;
     static int field_b;
     static int[] field_a;
@@ -19,7 +19,7 @@ final class bj {
         RuntimeException var3_ref = null;
         try {
           if (!param2) {
-            bj.resetStaticState(-127);
+            AccountTextComparisonAndLayout.resetStaticState(-127);
           }
           param1 = LoginCredentialType.replaceCharacter(param1, '_', "", (byte) -10);
           var3 = SocketArchiveNetworkClient.a(param1, 0);
@@ -41,7 +41,7 @@ final class bj {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 

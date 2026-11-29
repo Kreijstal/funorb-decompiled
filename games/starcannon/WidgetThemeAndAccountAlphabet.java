@@ -99,7 +99,7 @@ final class WidgetThemeAndAccountAlphabet {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class WidgetThemeAndAccountAlphabet {
           SoftwareRasterizer.fillRectangle(var7 + 1, var8 + 1, var5_int + 4, var6 + 4, this.field_s);
           this.field_l.drawString(param2, 3 + var7, 3 + (var8 + this.field_l.field_r), this.field_a, -1);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "sg.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sg.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -179,7 +179,7 @@ final class WidgetThemeAndAccountAlphabet {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -192,7 +192,7 @@ final class WidgetThemeAndAccountAlphabet {
         int var7_int = 0;
         StatefulWidgetTheme var6 = null;
         StatefulWidgetTheme var7 = null;
-        eg discarded$0 = null;
+        RotarySelectorRenderer discarded$0 = null;
         SliderTrackRenderer discarded$1 = null;
         StatefulWidgetTheme var8 = null;
         Sprite[] var9 = null;
@@ -247,7 +247,7 @@ final class WidgetThemeAndAccountAlphabet {
           var7.a((byte) 68, HighscoreAndBackdropResources.a(4477, 8947848));
           var7.a(1, (byte) -76).a(HighscoreAndBackdropResources.a(4477, 11184810), (byte) -74).c(2236962, 2);
           this.field_p = (WidgetRenderer) ((Object) new CheckBoxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new eg(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new RotarySelectorRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderTrackRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetTheme();
           var18.copyStyleTo(-121, var8);
@@ -279,7 +279,7 @@ final class WidgetThemeAndAccountAlphabet {
           var20 = new StatefulWidgetTheme(var4, true);
           var20.setSharedContentSprite(-85, var13);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "sg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

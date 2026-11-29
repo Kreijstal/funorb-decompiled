@@ -16,7 +16,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var4;
         o[] var5;
         var4 = StarCannon.field_A;
-        var5 = a.b(-23508);
+        var5 = PowerupDescriptionsAndTypes.listPowerupTypes(-23508);
         var2 = var5;
         for (var3 = param1; var3 < var5.length; var3++) {
           if (var5[var3].field_d == param0) {
@@ -33,7 +33,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             field_i = (lh) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "qf.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qf.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -50,11 +50,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             field_e = 58;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "qf.AA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qf.AA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    abstract p getValidationStatus(String param0, int param1);
+    abstract WeaponInstructionsAndLoginMethod getValidationStatus(String param0, int param1);
 
     public final boolean hasMissingInput(boolean param0) {
         boolean stackIn_7_0 = false;
@@ -72,9 +72,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_i = null;
     }
 
-    final p evaluateValidationStatus(int param0) {
+    final WeaponInstructionsAndLoginMethod evaluateValidationStatus(int param0) {
         if (param0 != 4096) {
-          return (p) null;
+          return (WeaponInstructionsAndLoginMethod) null;
         }
         return this.getValidationStatus(this.field_f.field_k, -26188);
     }
@@ -94,7 +94,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "qf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qf.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -25,13 +25,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final p getValidationStatus(String param0, int param1) {
+    final WeaponInstructionsAndLoginMethod getValidationStatus(String param0, int param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        p stackIn_2_0 = null;
-        p stackIn_11_0 = null;
-        p stackIn_16_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_2_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_11_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -72,12 +72,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param1).append(')').toString());
         }
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        PcmSample var10 = gf.field_c[param3];
+        PcmSample var10 = PulseLaserAndInputState.field_c[param3];
         PcmSample var11 = var10;
         int var5 = var11.field_j * param0 / 1000;
         int var6 = var11.field_j * param2 / 1000;
@@ -101,11 +101,11 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var9 = var6;
         }
         if (param1 == -3763) {
-          gf.field_c[param3] = new PcmSample(var11.field_j, var15, var8, var9, var10.field_k);
+          PulseLaserAndInputState.field_c[param3] = new PcmSample(var11.field_j, var15, var8, var9, var10.field_k);
           return;
         }
         AccountNameAvailabilityValidator.reverseLowBits(false, -9, -79);
-        gf.field_c[param3] = new PcmSample(var11.field_j, var15, var8, var9, var10.field_k);
+        PulseLaserAndInputState.field_c[param3] = new PcmSample(var11.field_j, var15, var8, var9, var10.field_k);
     }
 
     final void invalidateCheckedName(int param0) {
@@ -168,13 +168,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 
     final static boolean b(boolean param0) {
         DefaultTextWidgetRenderer.field_p = param0 ? true : false;
-        HyperlinkRendererAndOfferParameters.field_a = 15000L + dd.correctedCurrentTimeMillis(109);
+        HyperlinkRendererAndOfferParameters.field_a = 15000L + ClientClockAndFramePresentation.correctedCurrentTimeMillis(109);
         return LoginScreenState.field_a == 11 ? true : false;
     }
 
@@ -200,7 +200,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var3), "nd.Q(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "nd.Q(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -229,7 +229,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2_ref), "nd.N(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref), "nd.N(" + param0 + ',' + param1 + ')');
         }
     }
 

@@ -50,7 +50,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_v = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (StrongCacheEntry.countSetBits(true, param0) != 1) {
-            this.openDevice(gb.roundUpPowerOfTwo(param0, (byte) -126));
+            this.openDevice(SpriteButtonRenderer.roundUpPowerOfTwo(param0, (byte) -126));
             return;
           }
           this.field_w = null;

@@ -21,24 +21,24 @@ final class AccountCreationPhaseAndText {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        cg.field_j[47] = 73;
-        cg.field_j[46] = 72;
-        cg.field_j[222] = 58;
-        cg.field_j[192] = 28;
-        cg.field_j[520] = 59;
-        cg.field_j[44] = 71;
-        cg.field_j[45] = 26;
-        cg.field_j[92] = 74;
-        cg.field_j[91] = 42;
-        cg.field_j[61] = 27;
+        StartupAssetLoadingSequence.field_j[47] = 73;
+        StartupAssetLoadingSequence.field_j[46] = 72;
+        StartupAssetLoadingSequence.field_j[222] = 58;
+        StartupAssetLoadingSequence.field_j[192] = 28;
+        StartupAssetLoadingSequence.field_j[520] = 59;
+        StartupAssetLoadingSequence.field_j[44] = 71;
+        StartupAssetLoadingSequence.field_j[45] = 26;
+        StartupAssetLoadingSequence.field_j[92] = 74;
+        StartupAssetLoadingSequence.field_j[91] = 42;
+        StartupAssetLoadingSequence.field_j[61] = 27;
         if (param0 == 4039) {
-          cg.field_j[93] = 43;
-          cg.field_j[59] = 57;
+          StartupAssetLoadingSequence.field_j[93] = 43;
+          StartupAssetLoadingSequence.field_j[59] = 57;
           return;
         }
         field_c = (int[]) null;
-        cg.field_j[93] = 43;
-        cg.field_j[59] = 57;
+        StartupAssetLoadingSequence.field_j[93] = 43;
+        StartupAssetLoadingSequence.field_j[59] = 57;
     }
 
     final static Sprite[] loadRgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
@@ -71,7 +71,7 @@ final class AccountCreationPhaseAndText {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -81,7 +81,7 @@ final class AccountCreationPhaseAndText {
           if (DebouncedFieldValidator.field_a == this) {
             return true;
           }
-          if (dd.field_b != this) {
+          if (ClientClockAndFramePresentation.field_b != this) {
             return this == pb.field_a ? true : false;
           }
           return true;
@@ -89,7 +89,7 @@ final class AccountCreationPhaseAndText {
         if (DebouncedFieldValidator.field_a == this) {
           return true;
         }
-        if (dd.field_b == this) {
+        if (ClientClockAndFramePresentation.field_b == this) {
           return true;
         }
         if (this != pb.field_a) {
@@ -98,11 +98,11 @@ final class AccountCreationPhaseAndText {
         return true;
     }
 
-    final static mj[] listLoginMethodPreferences(byte param0) {
+    final static LoginMethodCookie[] listLoginMethodPreferences(byte param0) {
         if (param0 == 35) {
-          return new mj[]{p.field_a, SecondaryNodeDeque.field_b, IntrusiveNodeHashTable.field_c};
+          return new LoginMethodCookie[]{WeaponInstructionsAndLoginMethod.field_a, SecondaryNodeDeque.field_b, IntrusiveNodeHashTable.field_c};
         }
-        return (mj[]) null;
+        return (LoginMethodCookie[]) null;
     }
 
     public final String toString() {
@@ -127,14 +127,14 @@ final class AccountCreationPhaseAndText {
           var7 = ha.field_b.get(11);
           var8 = ha.field_b.get(12);
           var9 = ha.field_b.get(13);
-          return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + kg.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+          return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + LoginDialogAndElapsedTime.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         field_a = (String) null;
         var6Lifetime1 = ha.field_b.get(1);
         var7Lifetime1 = ha.field_b.get(11);
         var8Lifetime1 = ha.field_b.get(12);
         var9Lifetime1 = ha.field_b.get(13);
-        return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + kg.field_c[var5] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
+        return BenefitsScreenResources.field_d[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + LoginDialogAndElapsedTime.field_c[var5] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
     }
 
     static {

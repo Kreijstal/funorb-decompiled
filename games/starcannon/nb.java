@@ -63,7 +63,7 @@ final class nb {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -329,7 +329,7 @@ final class nb {
           } else {
             stackIn_90_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_89_0), ((StringBuilder) (Object) stackIn_89_1).append(stackIn_90_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_89_0), ((StringBuilder) (Object) stackIn_89_1).append(stackIn_90_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -459,26 +459,26 @@ final class nb {
               var20 = param0 + var9 * param6 / (var10 + var9);
               var19 = param0 + var9 * param6 / (var10 + var9);
             }
-            SoftwareRasterizer.saveClip(pk.field_d);
+            SoftwareRasterizer.saveClip(PasswordErrorAndFrameResources.field_d);
             if (null != param3[0]) {
               SoftwareRasterizer.intersectClip(param4, param0, var17, var19);
               param3[0].drawWithOpacity(param4, param0, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param3[2]) {
               SoftwareRasterizer.intersectClip(var18, param0, var11, var19);
               param3[2].drawWithOpacity(var14, param0, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param3[6]) {
               SoftwareRasterizer.intersectClip(param4, var20, var17, var12);
               param3[6].drawWithOpacity(param4, var16, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param3[8] != null) {
               SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
               param3[8].drawWithOpacity(var14, var16, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param3[1] &&
               param3[1].field_x != 0) {
@@ -486,7 +486,7 @@ final class nb {
               for (var21 = var13; var14 > var21; var21 = var21 + param3[1].field_x) {
                 param3[1].drawWithOpacity(var21, param0, param5);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param3[7] != null &&
               param3[7].field_x != 0) {
@@ -494,7 +494,7 @@ final class nb {
               for (var21Lifetime1 = var13; var14 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param3[7].field_x) {
                 param3[7].drawWithOpacity(var21Lifetime1, var16, param5);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param3[3] &&
               param3[3].field_q != 0) {
@@ -502,7 +502,7 @@ final class nb {
               for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + param3[3].field_q) {
                 param3[3].drawWithOpacity(param4, var21Lifetime2, param5);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param3[5] != null &&
               param3[5].field_q != 0) {
@@ -510,7 +510,7 @@ final class nb {
               for (var21Lifetime3 = var15; var21Lifetime3 < var16; var21Lifetime3 = var21Lifetime3 + param3[5].field_q) {
                 param3[5].drawWithOpacity(var14, var21Lifetime3, param5);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param3[4] &&
               param3[4].field_x != 0 &&
@@ -521,7 +521,7 @@ final class nb {
                   param3[4].drawWithOpacity(var22, var21Lifetime4, param5);
                 }
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
               return;
             }
             return;
@@ -537,7 +537,7 @@ final class nb {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_74_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

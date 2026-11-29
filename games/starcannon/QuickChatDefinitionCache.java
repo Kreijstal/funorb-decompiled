@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta {
+final class QuickChatDefinitionCache {
     private ResourceArchive field_b;
     private WeightedObjectCache field_f;
     static String field_a;
@@ -21,11 +21,11 @@ final class ta {
         }
     }
 
-    private ta() throws Throwable {
+    private QuickChatDefinitionCache() throws Throwable {
         throw new Error();
     }
 
-    final QuickChatPhraseDefinition a(int param0, int param1) {
+    final QuickChatPhraseDefinition loadQuickChatPhrase(int param0, int param1) {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var3Lifetime1;
@@ -54,7 +54,7 @@ final class ta {
           SoundCache.field_e = param0;
           int var2_int = -12 / ((-36 - param1) / 50);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ta.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ta.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

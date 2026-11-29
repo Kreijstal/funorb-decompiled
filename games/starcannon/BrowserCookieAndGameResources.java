@@ -103,7 +103,7 @@ final class BrowserCookieAndGameResources {
               if (0L > param4) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + AccountCreationPhaseAndText.formatCookieExpiryDate((byte) -36, dd.correctedCurrentTimeMillis(84) + 1000L * param4) + "; Max-Age=" + param4;
+                var7Lifetime4 = var9 + "; Expires=" + AccountCreationPhaseAndText.formatCookieExpiryDate((byte) -36, ClientClockAndFramePresentation.correctedCurrentTimeMillis(84) + 1000L * param4) + "; Max-Age=" + param4;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var7Lifetime4 + "\"", param2, 790);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -137,7 +137,7 @@ final class BrowserCookieAndGameResources {
             } else {
               stackIn_18_2 = "{...}";
             }
-            throw sd.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

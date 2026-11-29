@@ -28,7 +28,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "bg.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bg.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -52,8 +52,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             AlphaWidgetContainer.field_D = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
-              cg.field_j.length > var2_int) {
-              var2_int = cg.field_j[var2_int] & -129;
+              StartupAssetLoadingSequence.field_j.length > var2_int) {
+              var2_int = StartupAssetLoadingSequence.field_j[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -78,7 +78,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -96,8 +96,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             AlphaWidgetContainer.field_D = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < cg.field_j.length) {
-              var2_int = cg.field_j[var2_int];
+              var2_int < StartupAssetLoadingSequence.field_j.length) {
+              var2_int = StartupAssetLoadingSequence.field_j[var2_int];
               if (0 != (var2_int & 128)) {
                 var2_int = -1;
               }
@@ -145,7 +145,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             QuickChatHelpAndProjection.field_c = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "bg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -191,19 +191,19 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           var1_int = AccountNameAvailabilityValidator.field_m;
           var2 = 0;
           if (SecondaryNodeDeque.field_a == 2) {
-            var3_long = dd.correctedCurrentTimeMillis(57) - DropTargetWidgetContainer.field_x;
+            var3_long = ClientClockAndFramePresentation.correctedCurrentTimeMillis(57) - DropTargetWidgetContainer.field_x;
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
             }
           }
           for (var3 = 0; DualLinkNode.field_h.length > var3; var3++) {
-            var4 = eg.field_a[var3];
+            var4 = RotarySelectorRenderer.field_a[var3];
             if (var4 >= 0) {
               if (SoundCache.field_c.field_k == var4) {
                 var5 = AccountServiceResult.field_b;
               } else {
-                var5 = sd.field_a;
+                var5 = ClientExceptionSupport.field_a;
               }
             } else {
               var5 = BufferedSocket.field_m;
@@ -211,10 +211,10 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             var6 = DualLinkNode.field_h[var3];
             if (SecondaryNodeDeque.field_a == 2 &&
               1 == var2) {
-              if (RichTextLayout.field_n.length >= ri.field_b.length) {
+              if (RichTextLayout.field_n.length >= ArchiveFactoryAndPlayerNameState.field_b.length) {
                 stackIn_20_0 = RichTextLayout.field_n.length;
               } else {
-                stackIn_20_0 = ri.field_b.length;
+                stackIn_20_0 = ArchiveFactoryAndPlayerNameState.field_b.length;
               }
               var7 = stackIn_20_0;
               if (var3 >= 6 &&
@@ -259,13 +259,13 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var9 = stackIn_45_0;
               var1_int = var1_int + ByteArrayPoolSupport.field_h;
               if (var9 != null) {
-                var9.a(-rh.field_i + var8Lifetime1, (rh.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, pk.field_c + (ResizableModalDialog.field_S << 1));
+                var9.a(-rh.field_i + var8Lifetime1, (rh.field_i << 1) + var7Lifetime1, param0 ^ -947, var1_int, PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1));
               }
               var1_int = var1_int + ResizableModalDialog.field_S;
             }
             if (var4 >= 0) {
-              ai.field_h.drawString(var6, var8Lifetime1, var1_int + LoginPanel.field_D, var5, -1);
-              var1_int = var1_int + (pk.field_c + (ResizableModalDialog.field_S + ByteArrayPoolSupport.field_h));
+              NodeHashTableWithCursor.field_h.drawString(var6, var8Lifetime1, var1_int + LoginPanel.field_D, var5, -1);
+              var1_int = var1_int + (PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S + ByteArrayPoolSupport.field_h));
             } else {
               rh.field_h.drawString(var6, var8Lifetime1, SingleChildWidgetContainer.field_v + var1_int, var5, -1);
               var1_int = var1_int + WidgetThemeAndAccountAlphabet.field_e;
@@ -275,7 +275,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "bg.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "bg.A(" + param0 + ')');
         }
     }
 

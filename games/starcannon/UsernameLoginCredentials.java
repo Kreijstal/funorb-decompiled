@@ -31,7 +31,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -86,7 +86,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -98,7 +98,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           param1.writeLong(true, this.field_g);
           param1.writeBase38String((byte) -86, this.field_e);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "od.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "od.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -123,7 +123,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              fg.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -136,7 +136,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              fg.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -153,7 +153,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              fg.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -166,7 +166,7 @@ class UsernameLoginCredentials extends LoginCredentials {
               DirectByteStorage.a(0, param2);
             }
             if (param1 >= 0) {
-              fg.field_a[ValidationStatusWidget.field_L].b(param2, 0);
+              IndexedSpriteLoadingAndMenuGraphics.field_a[ValidationStatusWidget.field_L].b(param2, 0);
             }
             if (param1 != 1) {
               return;
@@ -186,7 +186,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         RichTextLayout.field_n = null;
         rd.field_q = null;
         m.field_c = false;
-        ri.field_b = null;
+        ArchiveFactoryAndPlayerNameState.field_b = null;
         if (param0 != 104) {
           UsernameLoginCredentials.a(-82, 126, false);
         }
@@ -197,7 +197,7 @@ class UsernameLoginCredentials extends LoginCredentials {
           this.field_e = param1;
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "od.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "od.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

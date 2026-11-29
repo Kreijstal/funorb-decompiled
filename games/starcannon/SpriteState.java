@@ -76,7 +76,7 @@ abstract class SpriteState extends DualLinkNode {
     final static void a(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
           rh.field_h = param2;
-          ai.field_h = param3;
+          NodeHashTableWithCursor.field_h = param3;
           LoadingTextAndDialogState.field_c = param1;
           if (param0 != 640) {
             field_o = -116;
@@ -84,7 +84,7 @@ abstract class SpriteState extends DualLinkNode {
           DialogFrameAndLogoTiming.a(SoftwareRasterizer.field_j / 2, (byte) 102, SoftwareRasterizer.field_f / 2);
           ProxyAuthenticationRequiredException.a(param0 - 5437, param2.field_r + param2.field_q, param2.field_r, param3.field_r, param3.field_r + param3.field_q);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ui.MB(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ui.MB(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

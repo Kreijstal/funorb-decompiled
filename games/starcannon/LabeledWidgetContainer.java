@@ -9,7 +9,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private boolean field_E;
     private int field_B;
     static Sprite[] field_z;
-    static ta field_C;
+    static QuickChatDefinitionCache field_C;
     private int field_w;
     private int field_x;
 
@@ -75,14 +75,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
     public static void clearStaticReferences(byte param0) {
         field_D = null;
         if (param0 > -88) {
-          field_C = (ta) null;
+          field_C = (QuickChatDefinitionCache) null;
         }
         field_C = null;
         field_z = null;
@@ -154,12 +154,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           LoginAndLeaderboardMenuState.field_c[param0] = param1;
           var3_int = 0;
-          var4 = a.field_b;
+          var4 = PowerupDescriptionsAndTypes.field_b;
           var5_ref_int__ = param1;
           for (var6 = 0; var6 < var5_ref_int__.length; var6++) {
             boolean decompiledFrameRemainder0 = true;
             var7 = var5_ref_int__[var6];
-            var8 = mj.field_c[var7];
+            var8 = LoginMethodCookie.field_c[var7];
             if (19 != var7) {
               if (var7 != 20) {
                 if (var8 == null) {
@@ -209,14 +209,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
           }
           var5 = var3_int + 20 >> 1;
-          bj.field_c[param0] = -var5 + 320;
-          bi.field_c[param0] = 320 + var5;
+          AccountTextComparisonAndLayout.field_c[param0] = -var5 + 320;
+          KeyboardAndBackdropState.field_c[param0] = 320 + var5;
           qi.field_a[param0] = -(param1.length * 15) + 272;
           HuffmanDecoder.field_c[param0] = 30;
           if (4 == param0 ||
             param0 == 5) {
             qi.field_a[param0] = 400;
-            bj.field_c[param0] = 100;
+            AccountTextComparisonAndLayout.field_c[param0] = 100;
           }
           if (!param2) {
             field_y = 17;
@@ -227,12 +227,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (param0 == 2) {
             if (MouseInput.a(54)) {
               qi.field_a[param0] = 360 + HuffmanDecoder.field_c[param0];
-              bj.field_c[param0] = 120;
+              AccountTextComparisonAndLayout.field_c[param0] = 120;
               return;
             }
-            var6Lifetime1 = bj.field_c[param0];
-            bj.field_c[param0] = 120;
-            bi.field_c[param0] = bi.field_c[param0] + (bj.field_c[param0] - var6Lifetime1);
+            var6Lifetime1 = AccountTextComparisonAndLayout.field_c[param0];
+            AccountTextComparisonAndLayout.field_c[param0] = 120;
+            KeyboardAndBackdropState.field_c[param0] = KeyboardAndBackdropState.field_c[param0] + (AccountTextComparisonAndLayout.field_c[param0] - var6Lifetime1);
             qi.field_a[param0] = 350;
             HuffmanDecoder.field_c[param0] = HuffmanDecoder.field_c[param0] + 10;
           }
@@ -247,7 +247,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -273,7 +273,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_4_0;
           }
           if (var2_int > 63) {
-            stackIn_8_0 = ai.field_a;
+            stackIn_8_0 = NodeHashTableWithCursor.field_a;
             return stackIn_8_0;
           }
           if (param0 >= -67) {
@@ -305,7 +305,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

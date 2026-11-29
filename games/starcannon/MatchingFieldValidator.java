@@ -53,7 +53,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -85,7 +85,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -201,7 +201,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         byte[] var2Lifetime102;
         var3 = StarCannon.field_A;
         try {
-          ri.field_c = param0;
+          ArchiveFactoryAndPlayerNameState.field_c = param0;
           var2 = BoundedRandomAccessFile.a("gamename", (byte) -124);
           if (null != var2) {
             GameTitleAndFullscreenText.field_g = DualLinkNode.a(121, var2);
@@ -344,7 +344,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime35 = BoundedRandomAccessFile.a("lev6b", (byte) -124);
           if (var2Lifetime35 != null) {
-            jf.field_b = DualLinkNode.a(122, var2Lifetime35);
+            MediumDifficultyPromptAndScratchBuffer.field_b = DualLinkNode.a(122, var2Lifetime35);
           }
           var2Lifetime36 = BoundedRandomAccessFile.a("lev6a", (byte) -124);
           if (var2Lifetime36 != null) {
@@ -360,7 +360,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime39 = BoundedRandomAccessFile.a("lev4a", (byte) -124);
           if (null != var2Lifetime39) {
-            vf.field_a = DualLinkNode.a(param1 ^ 30860, var2Lifetime39);
+            LevelFourAndEmailValidation.field_a = DualLinkNode.a(param1 ^ 30860, var2Lifetime39);
           }
           var2Lifetime40 = BoundedRandomAccessFile.a("lev3a", (byte) -124);
           if (null != var2Lifetime40) {
@@ -372,7 +372,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime42 = BoundedRandomAccessFile.a("lev1", (byte) -124);
           if (null != var2Lifetime42) {
-            eg.field_i = DualLinkNode.a(114, var2Lifetime42);
+            RotarySelectorRenderer.field_i = DualLinkNode.a(114, var2Lifetime42);
           }
           var2Lifetime43 = BoundedRandomAccessFile.a("spacetofire", (byte) -124);
           if (null != var2Lifetime43) {
@@ -388,7 +388,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime46 = BoundedRandomAccessFile.a("collecttopowerup", (byte) -124);
           if (null != var2Lifetime46) {
-            p.field_e = DualLinkNode.a(param1 - 30845, var2Lifetime46);
+            WeaponInstructionsAndLoginMethod.field_e = DualLinkNode.a(param1 - 30845, var2Lifetime46);
           }
           var2Lifetime47 = BoundedRandomAccessFile.a("lancepower", (byte) -124);
           if (var2Lifetime47 != null) {
@@ -472,7 +472,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime67 = BoundedRandomAccessFile.a("lifetext", (byte) -124);
           if (null != var2Lifetime67) {
-            a.field_c = DualLinkNode.a(126, var2Lifetime67);
+            PowerupDescriptionsAndTypes.field_c = DualLinkNode.a(126, var2Lifetime67);
           }
           var2Lifetime68 = BoundedRandomAccessFile.a("lancetext", (byte) -124);
           if (var2Lifetime68 != null) {
@@ -484,7 +484,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime70 = BoundedRandomAccessFile.a("pulsetext", (byte) -124);
           if (var2Lifetime70 != null) {
-            gf.field_e = DualLinkNode.a(123, var2Lifetime70);
+            PulseLaserAndInputState.field_e = DualLinkNode.a(123, var2Lifetime70);
           }
           var2Lifetime71 = BoundedRandomAccessFile.a("powerup1of2", (byte) -124);
           if (null != var2Lifetime71) {
@@ -496,7 +496,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime73 = BoundedRandomAccessFile.a("con6", (byte) -124);
           if (var2Lifetime73 != null) {
-            p.field_b = DualLinkNode.a(114, var2Lifetime73);
+            WeaponInstructionsAndLoginMethod.field_b = DualLinkNode.a(114, var2Lifetime73);
           }
           var2Lifetime74 = BoundedRandomAccessFile.a("con5", (byte) -124);
           if (var2Lifetime74 != null) {
@@ -564,7 +564,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime90 = BoundedRandomAccessFile.a("easycaps", (byte) -124);
           if (null != var2Lifetime90) {
-            ta.field_a = DualLinkNode.a(param1 ^ 30862, var2Lifetime90);
+            QuickChatDefinitionCache.field_a = DualLinkNode.a(param1 ^ 30862, var2Lifetime90);
           }
           var2Lifetime91 = BoundedRandomAccessFile.a("lastscorestring", (byte) -124);
           if (null != var2Lifetime91) {
@@ -617,7 +617,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (null != var2Lifetime102) {
             rj.field_l[2] = DualLinkNode.a(125, var2Lifetime102);
           }
-          ri.field_c = null;
+          ArchiveFactoryAndPlayerNameState.field_c = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
@@ -628,7 +628,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_374_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_373_0), ((StringBuilder) (Object) stackIn_373_1).append(stackIn_374_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_373_0), ((StringBuilder) (Object) stackIn_373_1).append(stackIn_374_2).append(',').append(param1).append(')').toString());
         }
         if (GameApplet.field_i) {
           var3++;
@@ -650,14 +650,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "vb.M(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "vb.M(" + param0 + ')');
         }
     }
 
-    final p getValidationStatus(String param0, int param1) {
+    final WeaponInstructionsAndLoginMethod getValidationStatus(String param0, int param1) {
         RuntimeException var3 = null;
-        p stackIn_8_0 = null;
-        p stackIn_16_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_8_0 = null;
+        WeaponInstructionsAndLoginMethod stackIn_16_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -691,7 +691,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 

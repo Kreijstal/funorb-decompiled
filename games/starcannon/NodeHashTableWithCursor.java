@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai {
+final class NodeHashTableWithCursor {
     static PasswordRuleResultAndLinePainter field_a;
     static Sprite field_g;
     private long field_d;
@@ -19,7 +19,7 @@ final class ai {
           HyperlinkRendererAndOfferParameters.a(true, param1);
           if (param2 <= 83) {
             var4 = (BitmapFont) null;
-            ai.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
+            NodeHashTableWithCursor.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
             return;
           }
           return;
@@ -28,12 +28,12 @@ final class ai {
         HyperlinkRendererAndOfferParameters.a(true, param1);
         if (param2 <= 83) {
           var4Lifetime1 = (BitmapFont) null;
-          ai.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
+          NodeHashTableWithCursor.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
           return;
         }
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode nextNodeWithMatchingKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -58,7 +58,7 @@ final class ai {
         return var3;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isLoadingViewReady(byte param0) {
         int var1 = 99 % ((41 - param0) / 50);
         if (10 > LoginScreenState.field_a) {
           return false;
@@ -123,7 +123,7 @@ final class ai {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -131,10 +131,10 @@ final class ai {
         try {
           SecondaryNodeDequeIterator.a(123);
           if (param12 != 25574) {
-            ai.clearStaticReferences(-124);
+            NodeHashTableWithCursor.clearStaticReferences(-124);
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ai.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ai.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + param12 + ',' + param13 + ')');
         }
     }
 
@@ -200,9 +200,9 @@ final class ai {
           }
           if (RichTextWidget.field_G == null) {
             RichTextWidget.field_G = new int[2 * param2];
-            if (null == fg.field_b ||
-              !(fg.field_b.length >= param2)) {
-              fg.field_b = new int[2 * param2];
+            if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+              !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+              IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
             }
             if (param1) {
               field_g = (Sprite) null;
@@ -218,9 +218,9 @@ final class ai {
           } else {
             if (param2 > RichTextWidget.field_G.length) {
               RichTextWidget.field_G = new int[2 * param2];
-              if (null == fg.field_b ||
-                !(fg.field_b.length >= param2)) {
-                fg.field_b = new int[2 * param2];
+              if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
               }
               if (param1) {
                 field_g = (Sprite) null;
@@ -234,9 +234,9 @@ final class ai {
                 ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
               }
             } else {
-              if (null == fg.field_b ||
-                !(fg.field_b.length >= param2)) {
-                fg.field_b = new int[2 * param2];
+              if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
               }
               if (param1) {
                 field_g = (Sprite) null;
@@ -291,9 +291,9 @@ final class ai {
             }
             if (RichTextWidget.field_G == null) {
               RichTextWidget.field_G = new int[2 * param2];
-              if (null == fg.field_b ||
-                !(fg.field_b.length >= param2)) {
-                fg.field_b = new int[2 * param2];
+              if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
               }
               if (param1) {
                 field_g = (Sprite) null;
@@ -309,9 +309,9 @@ final class ai {
             } else {
               if (param2 > RichTextWidget.field_G.length) {
                 RichTextWidget.field_G = new int[2 * param2];
-                if (null == fg.field_b ||
-                  !(fg.field_b.length >= param2)) {
-                  fg.field_b = new int[2 * param2];
+                if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                  !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                  IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
                 }
                 if (param1) {
                   field_g = (Sprite) null;
@@ -325,9 +325,9 @@ final class ai {
                   ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                 }
               } else {
-                if (null == fg.field_b ||
-                  !(fg.field_b.length >= param2)) {
-                  fg.field_b = new int[2 * param2];
+                if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                  !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                  IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
                 }
                 if (param1) {
                   field_g = (Sprite) null;
@@ -382,9 +382,9 @@ final class ai {
             }
             if (RichTextWidget.field_G == null) {
               RichTextWidget.field_G = new int[2 * param2];
-              if (null == fg.field_b ||
-                !(fg.field_b.length >= param2)) {
-                fg.field_b = new int[2 * param2];
+              if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
               }
               if (param1) {
                 field_g = (Sprite) null;
@@ -403,9 +403,9 @@ final class ai {
             } else {
               if (param2 > RichTextWidget.field_G.length) {
                 RichTextWidget.field_G = new int[2 * param2];
-                if (null == fg.field_b ||
-                  !(fg.field_b.length >= param2)) {
-                  fg.field_b = new int[2 * param2];
+                if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                  !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                  IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
                 }
                 if (param1) {
                   field_g = (Sprite) null;
@@ -419,9 +419,9 @@ final class ai {
                   ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                 }
               } else {
-                if (null == fg.field_b ||
-                  !(fg.field_b.length >= param2)) {
-                  fg.field_b = new int[2 * param2];
+                if (null == IndexedSpriteLoadingAndMenuGraphics.field_b ||
+                  !(IndexedSpriteLoadingAndMenuGraphics.field_b.length >= param2)) {
+                  IndexedSpriteLoadingAndMenuGraphics.field_b = new int[2 * param2];
                 }
                 if (param1) {
                   field_g = (Sprite) null;
@@ -496,17 +496,17 @@ final class ai {
           param2.secondaryNext = var5;
           param2.secondaryPrevious = var5.secondaryPrevious;
           if (param0 != 2) {
-            ai.a((byte) -112);
+            NodeHashTableWithCursor.isLoadingViewReady((byte) -112);
           }
           param2.secondaryPrevious.secondaryNext = param2;
           param2.field_j = param1;
           param2.secondaryNext.secondaryPrevious = param2;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ai.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ai.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    ai(int param0) {
+    NodeHashTableWithCursor(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

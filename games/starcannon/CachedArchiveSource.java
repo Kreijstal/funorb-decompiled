@@ -435,7 +435,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_z &&
-          this.field_o <= dd.correctedCurrentTimeMillis(119)) {
+          this.field_o <= ClientClockAndFramePresentation.correctedCurrentTimeMillis(119)) {
           var2 = (ArchiveRequest) (this.field_w.first(-1));
           while (var2 != null) {
             if (!var2.field_r) {
@@ -450,7 +450,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_w.next((byte) -64));
           }
-          this.field_o = dd.correctedCurrentTimeMillis(114) + 1000L;
+          this.field_o = ClientClockAndFramePresentation.correctedCurrentTimeMillis(114) + 1000L;
         }
     }
 
@@ -581,7 +581,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

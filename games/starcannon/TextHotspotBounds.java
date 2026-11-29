@@ -20,9 +20,9 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           int var2_int = -70 / ((-59 - param1) / 54);
           StatefulWidgetTheme.a(o.field_b, (byte) 86, kb.field_a, nb.field_a);
-          dd.drawRasterToCanvas(param0, 0, 0, -23466);
+          ClientClockAndFramePresentation.drawRasterToCanvas(param0, 0, 0, -23466);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -36,7 +36,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           param0.addFocusListener(UsernameAndConfirmationResources.field_d);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "oi.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "oi.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

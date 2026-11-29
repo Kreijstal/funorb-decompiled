@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb extends DefaultTextWidgetRenderer {
+final class SpriteButtonRenderer extends DefaultTextWidgetRenderer {
     static int field_w;
     private Sprite[] field_u;
     private int field_q;
@@ -20,7 +20,7 @@ final class gb extends DefaultTextWidgetRenderer {
         field_v = null;
     }
 
-    public gb() {
+    public SpriteButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
@@ -73,11 +73,11 @@ final class gb extends DefaultTextWidgetRenderer {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
-    private gb(int param0, int param1, int param2) {
+    private SpriteButtonRenderer(int param0, int param1, int param2) {
         this.field_t = param0;
         this.field_f = AwtRasterBuffer.field_a;
         this.field_s = param1;

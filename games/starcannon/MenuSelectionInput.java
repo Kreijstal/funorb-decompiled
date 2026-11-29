@@ -124,7 +124,7 @@ final class MenuSelectionInput {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class MenuSelectionInput {
         var4 = 53 % ((-29 - param2) / 39);
         this.field_c = 0;
         this.field_j = 0;
-        if (kg.field_a == 0) {
+        if (LoginDialogAndElapsedTime.field_a == 0) {
           if (this.field_e != 0 &&
             NameValidationAndMenuSelection.field_b != 0) {
             if (this.field_d <= 0) {
@@ -173,7 +173,7 @@ final class MenuSelectionInput {
               this.field_c = this.field_e;
             }
             this.field_d = this.field_d - 1;
-            if (kg.field_a == 0 &&
+            if (LoginDialogAndElapsedTime.field_a == 0 &&
               NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
             }
@@ -185,7 +185,7 @@ final class MenuSelectionInput {
               return;
             }
           } else {
-            if (kg.field_a == 0 &&
+            if (LoginDialogAndElapsedTime.field_a == 0 &&
               NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
               if (this.field_e != 0) {
@@ -231,13 +231,13 @@ final class MenuSelectionInput {
           return;
         }
         this.field_i = true;
-        this.field_e = kg.field_a;
+        this.field_e = LoginDialogAndElapsedTime.field_a;
         this.field_d = m.field_e;
         this.field_k = param0;
-        this.field_c = kg.field_a;
-        this.field_h = kg.field_a;
+        this.field_c = LoginDialogAndElapsedTime.field_a;
+        this.field_h = LoginDialogAndElapsedTime.field_a;
         if (this.field_e == 0) {
-          if (kg.field_a == 0 &&
+          if (LoginDialogAndElapsedTime.field_a == 0 &&
             NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
             if (this.field_e != 0) {
@@ -284,7 +284,7 @@ final class MenuSelectionInput {
         if (NameValidationAndMenuSelection.field_b != 0) {
           if (this.field_d > 0) {
             this.field_d = this.field_d - 1;
-            if (kg.field_a == 0 &&
+            if (LoginDialogAndElapsedTime.field_a == 0 &&
               NameValidationAndMenuSelection.field_b == 0) {
               this.field_e = 0;
             }
@@ -310,7 +310,7 @@ final class MenuSelectionInput {
           this.field_d = md.field_c;
           this.field_c = this.field_e;
           this.field_d = this.field_d - 1;
-          if (kg.field_a == 0 &&
+          if (LoginDialogAndElapsedTime.field_a == 0 &&
             NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
           }
@@ -322,7 +322,7 @@ final class MenuSelectionInput {
             return;
           }
         } else {
-          if (kg.field_a == 0 &&
+          if (LoginDialogAndElapsedTime.field_a == 0 &&
             NameValidationAndMenuSelection.field_b == 0) {
             this.field_e = 0;
           }

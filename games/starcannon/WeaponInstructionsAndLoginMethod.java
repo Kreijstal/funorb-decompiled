@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class WeaponInstructionsAndLoginMethod {
     static int field_c;
-    static mj field_a;
+    static LoginMethodCookie field_a;
     static String field_b;
     static int field_g;
     static String field_e;
@@ -21,16 +21,16 @@ final class p {
         var4 = StarCannon.field_A;
         try {
           RasterProjectionTables.syncRasterClip();
-          sd.field_e = new int[260];
+          ClientExceptionSupport.field_e = new int[260];
           fb.field_r = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            sd.field_e[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            ClientExceptionSupport.field_e[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (sd.field_e.length > var5) {
-            sd.field_e[var5] = 255;
+          while (ClientExceptionSupport.field_e.length > var5) {
+            ClientExceptionSupport.field_e[var5] = 255;
             var5++;
           }
           if (param0 != -68) {
@@ -40,7 +40,7 @@ final class p {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "p.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "p.B(" + param0 + ')');
         }
     }
 
@@ -51,7 +51,7 @@ final class p {
         field_d = null;
         field_b = null;
         if (param0 != 11) {
-          p.a((byte) -118);
+          WeaponInstructionsAndLoginMethod.a((byte) -118);
         }
     }
 
@@ -61,7 +61,7 @@ final class p {
 
     static {
         field_b = "SPACE or CTRL   Fire Guns";
-        field_a = new mj("email");
+        field_a = new LoginMethodCookie("email");
         field_e = "Collect <img=0> to power up your lasers";
         field_f = new int[8192];
     }

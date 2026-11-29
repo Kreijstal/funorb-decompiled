@@ -212,7 +212,7 @@ final class HuffmanDecoder {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class HuffmanDecoder {
         if (param0) {
           HuffmanDecoder.clearStaticReferences(true);
         }
-        return ri.a(true, false, 1, param1, false, true);
+        return ArchiveFactoryAndPlayerNameState.a(true, false, 1, param1, false, true);
     }
 
     private HuffmanDecoder() throws Throwable {
@@ -263,7 +263,7 @@ final class HuffmanDecoder {
             return stackIn_3_0;
           }
           if (var2_int > 255) {
-            stackIn_7_0 = ai.field_a;
+            stackIn_7_0 = NodeHashTableWithCursor.field_a;
             return stackIn_7_0;
           }
           var3 = UiWidget.a(-29, '.', param0);
@@ -278,7 +278,7 @@ final class HuffmanDecoder {
               if (param1 < 108) {
                 field_d = (String) null;
               }
-              stackIn_20_0 = vf.a(var3[-1 + var3.length], (byte) -18);
+              stackIn_20_0 = LevelFourAndEmailValidation.a(var3[-1 + var3.length], (byte) -18);
               return stackIn_20_0;
             }
             var6 = var4[var5];
@@ -301,7 +301,7 @@ final class HuffmanDecoder {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 

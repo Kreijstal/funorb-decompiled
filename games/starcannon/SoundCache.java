@@ -30,18 +30,18 @@ final class SoundCache {
             return stackIn_2_0;
           }
           while (var3_int < DualLinkNode.field_h.length) {
-            var5 = eg.field_a[var3_int];
+            var5 = RotarySelectorRenderer.field_a[var3_int];
             if (0 > var5) {
               var4 = var4 + WidgetThemeAndAccountAlphabet.field_e;
             } else {
               var6 = fb.measureSelectedFontTextWidthWithIntGuard(DualLinkNode.field_h[var3_int], 26, true);
               var4 = var4 + ByteArrayPoolSupport.field_h;
               var7 = ee.field_b - (var6 >> 1);
-              if (rh.a(pk.field_c + (ResizableModalDialog.field_S << 1), param1, (rh.field_i << 1) + var6, -rh.field_i + var7, var4, param0, -89)) {
+              if (rh.a(PasswordErrorAndFrameResources.field_c + (ResizableModalDialog.field_S << 1), param1, (rh.field_i << 1) + var6, -rh.field_i + var7, var4, param0, -89)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (pk.field_c + ByteArrayPoolSupport.field_h + (ResizableModalDialog.field_S << 1));
+              var4 = var4 + (PasswordErrorAndFrameResources.field_c + ByteArrayPoolSupport.field_h + (ResizableModalDialog.field_S << 1));
             }
             var3_int++;
           }
@@ -50,7 +50,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var3), "ja.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "ja.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -108,7 +108,7 @@ final class SoundCache {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -185,7 +185,7 @@ final class SoundCache {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -203,7 +203,7 @@ final class SoundCache {
           this.field_b = param1;
           this.field_h = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ja.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ja.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

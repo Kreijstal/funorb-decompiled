@@ -76,7 +76,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -114,7 +114,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var1 = BoundedRandomAccessFile.b(true);
         }
         if (0 == var1.length()) {
-          var1 = ta.field_c;
+          var1 = QuickChatDefinitionCache.field_c;
         }
         return var1;
     }
@@ -138,7 +138,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.field_f = null;
           this.field_i = this.field_e.sentinel.secondaryNext;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ob.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ob.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

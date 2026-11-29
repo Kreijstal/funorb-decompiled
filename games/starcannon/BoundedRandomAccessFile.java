@@ -23,7 +23,7 @@ final class BoundedRandomAccessFile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -124) {
-            stackIn_4_0 = ri.field_c.getFileByName("", (byte) -128, param0);
+            stackIn_4_0 = ArchiveFactoryAndPlayerNameState.field_c.getFileByName("", (byte) -128, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = (byte[]) null;
@@ -38,7 +38,7 @@ final class BoundedRandomAccessFile {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -78,7 +78,7 @@ final class BoundedRandomAccessFile {
           this.field_h.write(param1, param0, param3);
           this.field_e = this.field_e + (long)param3;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "cb.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cb.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class BoundedRandomAccessFile {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -162,13 +162,13 @@ final class BoundedRandomAccessFile {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               DiskCacheWorker.field_f[var6_int] = var12.readString(-103);
             }
-            ai.a(var5, false, var4);
+            NodeHashTableWithCursor.a(var5, false, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               o.a(-20954, var15);
               if (var6_intLifetime1 != 0) {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, ta.field_e, -106);
+                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, -106);
               } else {
-                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, ta.field_e, 12);
+                StripedProgressWidget.a(ByteArrayPoolSupport.field_f, var6_intLifetime1, FullscreenAndMenuSpriteState.field_f, PacketBuffer.field_i, QuickChatDefinitionCache.field_e, 12);
               }
             }
             ByteStorage.a(var5, 42);
@@ -219,7 +219,7 @@ final class BoundedRandomAccessFile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "cb.H(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "cb.H(" + param0 + ')');
         }
     }
 
@@ -276,7 +276,7 @@ final class BoundedRandomAccessFile {
           }
           this.field_h.seek(0L);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "cb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

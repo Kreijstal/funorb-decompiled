@@ -69,9 +69,9 @@ final class ClientErrorReportingAndSignupText {
               var10 = var12;
               var6 = var10;
               if (var3 != 1) {
-                var7 = mj.field_b;
+                var7 = LoginMethodCookie.field_b;
                 synchronized (var7) {
-                  mj.field_b.decompress(var9, true, var12);
+                  LoginMethodCookie.field_b.decompress(var9, true, var12);
                 }
               } else {
                 Bzip2Decompressor.decompress(var12, var5_int, param1, var4, 9);
@@ -92,7 +92,7 @@ final class ClientErrorReportingAndSignupText {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -138,7 +138,7 @@ final class ClientErrorReportingAndSignupText {
             if (null == IterableNodeHashTable.field_b) {
               return;
             }
-            stackIn_14_0 = kg.field_d;
+            stackIn_14_0 = LoginDialogAndElapsedTime.field_d;
             stackIn_14_1 = -10;
             stackIn_14_2 = null;
             stackIn_14_3 = null;
@@ -199,7 +199,7 @@ final class ClientErrorReportingAndSignupText {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -226,7 +226,7 @@ final class ClientErrorReportingAndSignupText {
           DialogFrameAndLogoTiming.a(param0, (byte) -102, param20);
           jl.a(param12, param5, param2, -20, param18, param9);
           RadialSelectorWidget.a(param10, param11, param4, true);
-          eg.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
+          RotarySelectorRenderer.setMenuTextLayoutMetrics(param14, param6, (byte) -68, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -262,7 +262,7 @@ final class ClientErrorReportingAndSignupText {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -273,7 +273,7 @@ final class ClientErrorReportingAndSignupText {
         if (param0 < 93) {
           return (String) null;
         }
-        return sd.field_b;
+        return ClientExceptionSupport.field_b;
     }
 
     static {

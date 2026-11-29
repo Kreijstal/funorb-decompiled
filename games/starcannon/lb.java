@@ -10,7 +10,7 @@ final class lb {
     short field_R;
     int[] field_r;
     short[] field_x;
-    static cg field_t;
+    static StartupAssetLoadingSequence field_t;
     int[] field_j;
     int[] field_f;
     int[] field_i;
@@ -91,7 +91,7 @@ final class lb {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -185,7 +185,7 @@ final class lb {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -251,7 +251,7 @@ final class lb {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -369,7 +369,7 @@ final class lb {
     }
 
     final static String a(int param0) {
-        if (!eg.field_h && AgeValidator.field_m >= ProxyAuthenticationRequiredException.field_a &&
+        if (!RotarySelectorRenderer.field_h && AgeValidator.field_m >= ProxyAuthenticationRequiredException.field_a &&
           !(NanoFrameTimer.field_l + ProxyAuthenticationRequiredException.field_a <= AgeValidator.field_m)) {
           return AccountSessionAndAchievementIconState.field_c;
         }

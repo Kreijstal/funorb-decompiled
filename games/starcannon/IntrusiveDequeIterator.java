@@ -46,7 +46,7 @@ final class IntrusiveDequeIterator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class IntrusiveDequeIterator {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class IntrusiveDequeIterator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -181,7 +181,7 @@ final class IntrusiveDequeIterator {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -263,7 +263,7 @@ final class IntrusiveDequeIterator {
             }
             var19 = var15;
             var20 = var16;
-            SoftwareRasterizer.saveClip(pk.field_d);
+            SoftwareRasterizer.saveClip(PasswordErrorAndFrameResources.field_d);
             if (var19 > var20) {
               var20 = param0 * var8 / (var8 + var9) + param5;
               var19 = param0 * var8 / (var8 + var9) + param5;
@@ -271,22 +271,22 @@ final class IntrusiveDequeIterator {
             if (null != param1[0]) {
               SoftwareRasterizer.intersectClip(param3, param5, var17, var19);
               param1[0].draw(param3, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param1[2]) {
               SoftwareRasterizer.intersectClip(var18, param5, var10, var19);
               param1[2].draw(var13, param5);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param1[6] != null) {
               SoftwareRasterizer.intersectClip(param3, var20, var17, var11);
               param1[6].draw(param3, var16);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param1[8]) {
               SoftwareRasterizer.intersectClip(var18, var20, var10, var11);
               param1[8].draw(var13, var16);
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param1[1] != null &&
               param1[1].field_x != 0) {
@@ -294,7 +294,7 @@ final class IntrusiveDequeIterator {
               for (var21 = var12; var13 > var21; var21 = var21 + param1[1].field_x) {
                 param1[1].draw(var21, param5);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param1[7] &&
               param1[7].field_x != 0) {
@@ -302,7 +302,7 @@ final class IntrusiveDequeIterator {
               for (var21Lifetime1 = var12; var13 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param1[7].field_x) {
                 param1[7].draw(var21Lifetime1, var16);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (null != param1[3] &&
               param1[3].field_q != 0) {
@@ -310,7 +310,7 @@ final class IntrusiveDequeIterator {
               for (var21Lifetime2 = var15; var16 > var21Lifetime2; var21Lifetime2 = var21Lifetime2 + param1[3].field_q) {
                 param1[3].draw(param3, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param1[5] != null &&
               0 != param1[5].field_q) {
@@ -318,7 +318,7 @@ final class IntrusiveDequeIterator {
               for (var21Lifetime3 = var15; var16 > var21Lifetime3; var21Lifetime3 = var21Lifetime3 + param1[5].field_q) {
                 param1[5].draw(var13, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             if (param1[4] != null &&
               param1[4].field_x != 0) {
@@ -331,7 +331,7 @@ final class IntrusiveDequeIterator {
                   param1[4].draw(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(pk.field_d);
+              SoftwareRasterizer.restoreClip(PasswordErrorAndFrameResources.field_d);
             }
             return;
           }
@@ -346,7 +346,7 @@ final class IntrusiveDequeIterator {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

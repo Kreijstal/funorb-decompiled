@@ -25,7 +25,7 @@ final class pd {
               if (!ModalDialogHost.field_x) {
                 param0 = NetworkGameClient.field_k;
               } else {
-                param0 = pk.field_b;
+                param0 = PasswordErrorAndFrameResources.field_b;
               }
               EmailValidationAndDialogState.field_c.setAccountAndClearPassword((byte) -79, StandardContentDialog.field_hb);
             }
@@ -53,7 +53,7 @@ final class pd {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "pd.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pd.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ final class pd {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

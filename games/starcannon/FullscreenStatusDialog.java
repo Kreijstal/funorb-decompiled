@@ -33,7 +33,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -70,14 +70,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param5 != 99) {
             FullscreenStatusDialog.resetStaticState(false);
           }
-          if (null == dd.field_a ||
-            !(dd.field_a.payload.length >= var7_int)) {
-            dd.field_a = new PacketBuffer(var7_int);
+          if (null == ClientClockAndFramePresentation.field_a ||
+            !(ClientClockAndFramePresentation.field_a.payload.length >= var7_int)) {
+            ClientClockAndFramePresentation.field_a = new PacketBuffer(var7_int);
           }
-          dd.field_a.position = 0;
-          dd.field_a.writeBytes(param0, param4, param5 - 20243, param1);
-          dd.field_a.padZerosTo(var7_int, true);
-          dd.field_a.encryptXtea((byte) -81, var12);
+          ClientClockAndFramePresentation.field_a.position = 0;
+          ClientClockAndFramePresentation.field_a.writeBytes(param0, param4, param5 - 20243, param1);
+          ClientClockAndFramePresentation.field_a.padZerosTo(var7_int, true);
+          ClientClockAndFramePresentation.field_a.encryptXtea((byte) -81, var12);
           if (GameApplet.field_d == null ||
             !(GameApplet.field_d.payload.length >= 100)) {
             GameApplet.field_d = new PacketBuffer(100);
@@ -93,7 +93,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           GameApplet.field_d.writeShort(param4, -306);
           GameApplet.field_d.applyRsa(param2, param6, param5 - 8498);
           param3.writeBytes(GameApplet.field_d.payload, GameApplet.field_d.position, -20144, 0);
-          param3.writeBytes(dd.field_a.payload, dd.field_a.position, -20144, 0);
+          param3.writeBytes(ClientClockAndFramePresentation.field_a.payload, ClientClockAndFramePresentation.field_a.position, -20144, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,7 +123,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -198,7 +198,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -215,7 +215,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param0, param1);
-          var4.field_o = (WidgetRenderer) ((Object) new gb());
+          var4.field_o = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
           var5 = -6 + this.field_f;
           this.field_f = this.field_f + 38;
           var4.setBounds(15, -16 + (this.field_i - 14), (byte) 124, 30, var5);
@@ -239,7 +239,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 

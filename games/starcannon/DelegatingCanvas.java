@@ -13,7 +13,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -58,31 +58,31 @@ final class DelegatingCanvas extends java.awt.Canvas {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = -2 + param0.length;
-          bj.field_b = var17.readUnsignedShort(-1174051992);
-          ClientErrorReportingAndSignupText.field_a = new boolean[bj.field_b];
-          gh.field_C = new int[bj.field_b];
-          AsyncUrlDownload.field_d = new int[bj.field_b];
-          PowerOrbAndMembershipResources.field_d = new byte[bj.field_b][];
-          FullscreenAndMenuSpriteState.field_c = new byte[bj.field_b][];
-          ModalDialog.field_H = new int[bj.field_b];
-          DialogFrameAndLogoTiming.field_d = new int[bj.field_b];
-          var17.position = -(bj.field_b * 8) + (-7 + param0.length);
+          AccountTextComparisonAndLayout.field_b = var17.readUnsignedShort(-1174051992);
+          ClientErrorReportingAndSignupText.field_a = new boolean[AccountTextComparisonAndLayout.field_b];
+          gh.field_C = new int[AccountTextComparisonAndLayout.field_b];
+          AsyncUrlDownload.field_d = new int[AccountTextComparisonAndLayout.field_b];
+          PowerOrbAndMembershipResources.field_d = new byte[AccountTextComparisonAndLayout.field_b][];
+          FullscreenAndMenuSpriteState.field_c = new byte[AccountTextComparisonAndLayout.field_b][];
+          ModalDialog.field_H = new int[AccountTextComparisonAndLayout.field_b];
+          DialogFrameAndLogoTiming.field_d = new int[AccountTextComparisonAndLayout.field_b];
+          var17.position = -(AccountTextComparisonAndLayout.field_b * 8) + (-7 + param0.length);
           BufferedRandomAccessFile.field_m = var17.readUnsignedShort(-1174051992);
-          gb.field_w = var17.readUnsignedShort(-1174051992);
+          SpriteButtonRenderer.field_w = var17.readUnsignedShort(-1174051992);
           var3 = 1 + (255 & var17.readUnsignedByte(7909));
-          for (var4 = 0; bj.field_b > var4; var4++) {
+          for (var4 = 0; AccountTextComparisonAndLayout.field_b > var4; var4++) {
             DialogFrameAndLogoTiming.field_d[var4] = var16.readUnsignedShort(param1 - 1174051992);
           }
-          for (var4Lifetime1 = 0; bj.field_b > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; AccountTextComparisonAndLayout.field_b > var4Lifetime1; var4Lifetime1++) {
             ModalDialog.field_H[var4Lifetime1] = var17.readUnsignedShort(-1174051992);
           }
-          for (var4Lifetime2 = 0; bj.field_b > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; AccountTextComparisonAndLayout.field_b > var4Lifetime2; var4Lifetime2++) {
             AsyncUrlDownload.field_d[var4Lifetime2] = var17.readUnsignedShort(-1174051992);
           }
-          for (var4Lifetime3 = 0; bj.field_b > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; AccountTextComparisonAndLayout.field_b > var4Lifetime3; var4Lifetime3++) {
             gh.field_C[var4Lifetime3] = var17.readUnsignedShort(-1174051992);
           }
-          var17.position = -((-1 + var3) * 3) + (-7 + param0.length) - 8 * bj.field_b;
+          var17.position = -((-1 + var3) * 3) + (-7 + param0.length) - 8 * AccountTextComparisonAndLayout.field_b;
           ArchiveDataAndUnreadMessageState.field_g = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             ArchiveDataAndUnreadMessageState.field_g[var4Lifetime4] = var17.readUnsignedMedium(-115);
@@ -91,7 +91,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = param1; var4Lifetime5 < bj.field_b; var4Lifetime5++) {
+          for (var4Lifetime5 = param1; var4Lifetime5 < AccountTextComparisonAndLayout.field_b; var4Lifetime5++) {
             var5 = AsyncUrlDownload.field_d[var4Lifetime5];
             var6 = gh.field_C[var4Lifetime5];
             var7 = var5 * var6;
@@ -159,7 +159,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -177,7 +177,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent.paint(param0);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hi.paint(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.paint(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -185,7 +185,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           this.delegateComponent.update(param0);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hi.update(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.update(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -208,7 +208,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             }
             RegistrationAndArchiveErrorText.a(816415832, param2);
           } catch (RuntimeException runtimeException) {
-            throw sd.wrapClientException((Throwable) ((Object) runtimeException), "hi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hi.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

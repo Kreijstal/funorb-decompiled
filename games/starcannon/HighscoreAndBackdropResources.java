@@ -47,10 +47,10 @@ final class HighscoreAndBackdropResources {
           if ((128 & var4) == 128) {
             var5 = var5 | var4 & 127;
           }
-          bi.field_a.field_B[var3] = var5 << 1;
+          KeyboardAndBackdropState.field_a.field_B[var3] = var5 << 1;
         }
         RegistrationAgreementPane.field_A.bindAsRenderTarget();
-        AccountSessionAndAchievementIconState.a(3, bi.field_a.field_B, 3, 30603);
+        AccountSessionAndAchievementIconState.a(3, KeyboardAndBackdropState.field_a.field_B, 3, 30603);
         DisplayNameSelectionPanel.field_y.setAsRasterTarget(33);
         if (param0 != 4) {
           return;
@@ -58,7 +58,7 @@ final class HighscoreAndBackdropResources {
         try {
           RegistrationAgreementPane.field_A.drawScaledAdditive(0, 0, 640, 480, RichTextLayout.field_u);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "gi.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gi.A(" + param0 + ')');
         }
     }
 
@@ -76,7 +76,7 @@ final class HighscoreAndBackdropResources {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

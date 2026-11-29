@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class PowerupDescriptionsAndTypes {
     static IntrusiveDeque field_f;
     static BinaryBitmapFont field_b;
     static int field_e;
@@ -9,19 +9,19 @@ final class a {
     static int field_d;
     static String field_c;
 
-    final static o[] b(int param0) {
+    final static o[] listPowerupTypes(int param0) {
         if (param0 == -23508) {
           return new o[]{va.field_m, NetworkGameClient.field_m, ModalDialog.field_D, IntrusiveNode.field_e, PowerOrbAndMembershipResources.field_a, IntHashTable.field_b, ce.field_a, ua.field_d, KeyboardInput.field_f, BrowserCookieAndGameResources.field_d, ViewportSizingController.field_j, DialogFrameAndLogoTiming.field_a, AsyncUrlDownload.field_i, AgeAndAchievementMenuResources.field_a};
         }
         return (o[]) null;
     }
 
-    public static void a(int param0) {
+    public static void clearPowerupSupportReferences(int param0) {
         field_f = null;
         field_c = null;
         field_b = null;
         if (param0 != -1) {
-          a.b(33);
+          PowerupDescriptionsAndTypes.listPowerupTypes(33);
         }
     }
 

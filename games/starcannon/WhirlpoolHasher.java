@@ -37,15 +37,15 @@ final class WhirlpoolHasher {
             WhirlpoolHasher.a(true, (String) null, (String) null, 96, (String) null, 67, (AccountRegistrationPanel) null);
           }
           if (null != m.field_b && (0 > param0 ||
-            pb.field_a == r.field_c)) {
+            pb.field_a == BossMusicAndConnectionState.field_c)) {
             if (d.field_b.position == 0 &&
-              InheritableWidgetStyle.field_Y + 10000L < dd.correctedCurrentTimeMillis(57)) {
+              InheritableWidgetStyle.field_Y + 10000L < ClientClockAndFramePresentation.correctedCurrentTimeMillis(57)) {
               d.field_b.writeCipheredByte((byte) 88, param0);
             }
             if (d.field_b.position > 0) {
               try {
                 m.field_b.enqueueWrite(0, d.field_b.payload, (byte) 87, d.field_b.position);
-                InheritableWidgetStyle.field_Y = dd.correctedCurrentTimeMillis(84);
+                InheritableWidgetStyle.field_Y = ClientClockAndFramePresentation.correctedCurrentTimeMillis(84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -122,7 +122,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -164,7 +164,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (8 > var2) {
-          this.field_c[var2] = IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[7 + var3], 255L), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(65280L, (long)this.field_f[6 + var3] << 8), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16), IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd(255L, (long)this.field_f[var3 + 4]) << 24, IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[3 + var3] << 32, 1095216660480L), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(r.bitwiseAnd((long)this.field_f[var3 + 1], 255L) << 48, (long)this.field_f[var3] << 56), r.bitwiseAnd((long)this.field_f[var3 + 2], 255L) << 40))))));
+          this.field_c[var2] = IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd((long)this.field_f[7 + var3], 255L), IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(65280L, (long)this.field_f[6 + var3] << 8), IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(16711680L, (long)this.field_f[var3 + 5] << 16), IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd(255L, (long)this.field_f[var3 + 4]) << 24, IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd((long)this.field_f[3 + var3] << 32, 1095216660480L), IntrusiveDequeIterator.bitwiseXor(IntrusiveDequeIterator.bitwiseXor(BossMusicAndConnectionState.bitwiseAnd((long)this.field_f[var3 + 1], 255L) << 48, (long)this.field_f[var3] << 56), BossMusicAndConnectionState.bitwiseAnd((long)this.field_f[var3 + 2], 255L) << 40))))));
           var3 += 8;
           var2++;
         }
@@ -234,7 +234,7 @@ final class WhirlpoolHasher {
           }
           var8 = new AccountCreationResultPanel(ArchiveProvider.field_b, param6);
           ArchiveProvider.field_b.showDialog((byte) 72, (UiWidget) (var8));
-          if (dd.a((byte) 77)) {
+          if (ClientClockAndFramePresentation.a((byte) 77)) {
             var8.showAccountCreationConnectionFailure(10341);
             return true;
           }
@@ -274,7 +274,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -362,7 +362,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 

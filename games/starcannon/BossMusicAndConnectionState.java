@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r {
+final class BossMusicAndConnectionState {
     static AccountCreationPhaseAndText field_c;
     static int field_d;
     static lh field_b;
@@ -28,7 +28,7 @@ final class r {
           } catch (InterruptedException interruptedException) {
           }
           if (param0 != 18780) {
-            r.resetStaticState(82);
+            BossMusicAndConnectionState.resetStaticState(82);
             return;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {

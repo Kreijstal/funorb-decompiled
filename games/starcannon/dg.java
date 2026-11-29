@@ -26,7 +26,7 @@ final class dg extends IntrusiveNode {
           return;
         }
         AgeValidator.field_m = 0;
-        eg.field_h = false;
+        RotarySelectorRenderer.field_h = false;
         ua.field_a = -1;
         AccountSessionAndAchievementIconState.field_c = null;
     }

@@ -14,7 +14,7 @@ final class bf extends IntrusiveNode {
     int field_r;
     int field_n;
     int field_z;
-    static p field_x;
+    static WeaponInstructionsAndLoginMethod field_x;
     private int field_t;
     int field_i;
     private int field_v;
@@ -41,7 +41,7 @@ final class bf extends IntrusiveNode {
         try {
           var8_int = 0;
           if (param1 < 102) {
-            field_x = (p) null;
+            field_x = (WeaponInstructionsAndLoginMethod) null;
           }
           if (this.field_k > 0) {
             for (var9 = 0; var9 < 4000; var9++) {
@@ -116,7 +116,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_59_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_58_0), ((StringBuilder) (Object) stackIn_58_1).append(stackIn_59_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_58_0), ((StringBuilder) (Object) stackIn_58_1).append(stackIn_59_2).append(')').toString());
         }
     }
 
@@ -217,7 +217,7 @@ final class bf extends IntrusiveNode {
           if (0 == SpriteState.field_p) {
             SpriteState.field_p = 16;
           }
-          mj.a(96, 12, 0, 27, 100);
+          LoginMethodCookie.a(96, 12, 0, 27, 100);
         }
     }
 
@@ -284,7 +284,7 @@ final class bf extends IntrusiveNode {
                   param1[var6].field_p = 16;
                   SpriteState.field_p = 16;
                   ha.field_d = 512;
-                  mj.a(96, 12, 0, 27, 100);
+                  LoginMethodCookie.a(96, 12, 0, 27, 100);
                 }
               }
             }
@@ -308,7 +308,7 @@ final class bf extends IntrusiveNode {
           } else {
             this.field_j = 0;
             if (this.field_r == 1) {
-              mj.a(128, 12, 0, 19, 100);
+              LoginMethodCookie.a(128, 12, 0, 19, 100);
             }
             this.field_r = this.field_r + 1;
             if (this.field_r < 128) {
@@ -329,7 +329,7 @@ final class bf extends IntrusiveNode {
                   dg.field_l = 0;
                   field_w = 0;
                   ha.field_c = 0;
-                  mj.a(255, 12, 0, 32, 100);
+                  LoginMethodCookie.a(255, 12, 0, 32, 100);
                   jl.field_j = 5;
                   MatchingFieldValidator.field_m = 2;
                   this.field_r = 256;
@@ -350,8 +350,8 @@ final class bf extends IntrusiveNode {
                   }
                 } else {
                   dg.field_l = 0;
-                  mj.a(96, 12, 0, 22, 100);
-                  mj.a(255, 12, 0, 44, 100);
+                  LoginMethodCookie.a(96, 12, 0, 22, 100);
+                  LoginMethodCookie.a(255, 12, 0, 44, 100);
                   this.field_f = 320;
                   DraggableWidgetContainer.field_G = 150;
                   this.field_r = 0;
@@ -396,7 +396,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_70_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(')').toString());
         }
     }
 
@@ -629,7 +629,7 @@ final class bf extends IntrusiveNode {
                     }
                 }
                 case 20: {
-                    throw sd.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
+                    throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
                 }
                 default: throw new IllegalStateException("invalid CFG state " + statePc);
             }
@@ -651,7 +651,7 @@ final class bf extends IntrusiveNode {
         PcmStreamMixer var8 = null;
         var7 = StarCannon.field_A;
         try {
-          var6_int = sd.field_c;
+          var6_int = ClientExceptionSupport.field_c;
           if (0 != var6_int) {
             if (var6_int != 1) {
               if (var6_int != 2) {
@@ -662,7 +662,7 @@ final class bf extends IntrusiveNode {
                       this.a(65535, -13, -256, 8 - param1, 48, 1, param2, -120);
                       this.a(65535, -18, -256, param1 - 11, 8, 1, param2, -59);
                       this.a(65535, -18, -256, -param1 + 3, -8, 1, param2, param3 - 15);
-                      mj.a(dg.field_l * 3 / 5, 12, 0, 12, 67);
+                      LoginMethodCookie.a(dg.field_l * 3 / 5, 12, 0, 12, 67);
                       this.field_j = 0;
                     }
                   } else {
@@ -672,7 +672,7 @@ final class bf extends IntrusiveNode {
                         this.a(-26, 65535, param2, -107, 8, -384, 2, 1, -12 + param1);
                         this.a(-26, 65535, param2, -119, -8, -384, 2, 1, 3 - param1);
                         this.a(65535, -7, -256, -param1 + 8, 48, 1, param2, param3 - 38);
-                        mj.a(7 * dg.field_l / 10, param3 ^ -64, 0, 11, 67);
+                        LoginMethodCookie.a(7 * dg.field_l / 10, param3 ^ -64, 0, 11, 67);
                         this.field_j = 0;
                       }
                     } else {
@@ -684,7 +684,7 @@ final class bf extends IntrusiveNode {
                           this.a(65535, -22, -256, -2, 24, 1, param2, -118);
                           this.a(-26, 65535, param2, param3 ^ 74, -8, -384, 2, 1, -param1 + 3);
                           this.a(65535, -7, -256, -param1 + 12, 48, 1, param2, param3 - 30);
-                          mj.a(7 * dg.field_l / 10, 12, 0, 12, 67);
+                          LoginMethodCookie.a(7 * dg.field_l / 10, 12, 0, 12, 67);
                           this.field_j = 0;
                         }
                       } else {
@@ -709,7 +709,7 @@ final class bf extends IntrusiveNode {
                                         this.a(-18, 65535, param2, -112, -8, -384, 2, 1, 3 - param1);
                                         this.a(-7, 65535, param2, -124, 64, -384, 2, 1, 12 - param1);
                                         this.a(-6, 65535, param2, -113, 80, -384, 2, 1, -param1 + 14);
-                                        mj.a(dg.field_l, 12, 0, 11, 50);
+                                        LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
                                       }
                                     } else {
                                       if (var6_int != 14) {
@@ -720,7 +720,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-22, 16776960, param2, -126, -16, -384, 4, 1, -7);
                                               this.a(-22, 16776960, param2, -122, 16, -384, 4, 1, -2);
                                               this.a(-18, 16776960, param2, -122, -4, -384, 1, 1, -param1 + 3);
-                                              mj.a(dg.field_l >> 1, param3 + 64, 0, 12, 50);
+                                              LoginMethodCookie.a(dg.field_l >> 1, param3 + 64, 0, 12, 50);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -732,14 +732,14 @@ final class bf extends IntrusiveNode {
                                               this.a(-18, 16776960, param2, param3 ^ 64, -8, -384, 4, 1, 3 - param1);
                                               this.a(-7, 16776960, param2, -116, 64, -384, 4, 1, 12 - param1);
                                               this.a(-6, 65535, param2, -126, 80, -384, 2, 1, 14 - param1);
-                                              mj.a(dg.field_l, 12, 0, 11, 50);
+                                              LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
                                             }
                                           } else {
                                             if (var6_int == 17) {
                                               if (this.field_j == 3) {
                                                 this.a(-22, 16777215, param2, -121, -16, -384, 8, 1, -7);
                                                 this.a(-22, 16777215, param2, -110, 16, -384, 8, 1, -2);
-                                                mj.a(dg.field_l >> 1, param3 ^ -64, 0, 12, 50);
+                                                LoginMethodCookie.a(dg.field_l >> 1, param3 ^ -64, 0, 12, 50);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -751,7 +751,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-18, 16777215, param2, -113, -8, -384, 8, 1, 3 - param1);
                                                 this.a(-7, 16776960, param2, -120, 64, -384, 4, 1, 12 - param1);
                                                 this.a(-6, 65535, param2, -104, 80, -384, 2, 1, 14 - param1);
-                                                mj.a(dg.field_l, 12, 0, 11, 50);
+                                                LoginMethodCookie.a(dg.field_l, 12, 0, 11, 50);
                                               }
                                             }
                                           }
@@ -759,7 +759,7 @@ final class bf extends IntrusiveNode {
                                           if (3 == this.field_j) {
                                             this.a(-22, 65535, param2, -114, -16, -384, 2, 1, -7);
                                             this.a(-22, 65535, param2, -122, 16, -384, 2, 1, -2);
-                                            mj.a(2 * dg.field_l / 5, 12, 0, 11, 50);
+                                            LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 11, 50);
                                           }
                                           if (this.field_j >= 5) {
                                             this.field_j = 0;
@@ -771,14 +771,14 @@ final class bf extends IntrusiveNode {
                                             this.a(-18, 16776960, param2, -121, -8, -384, 4, 1, 3 - param1);
                                             this.a(-7, 16776960, param2, param3 ^ 88, 64, -384, 4, 1, -param1 + 12);
                                             this.a(-6, 65535, param2, -105, 80, -384, 1, 1, -param1 + 14);
-                                            mj.a(dg.field_l * 4 / 5, 12, 0, 12, 50);
+                                            LoginMethodCookie.a(dg.field_l * 4 / 5, 12, 0, 12, 50);
                                           }
                                         }
                                       } else {
                                         if (this.field_j == 3) {
                                           this.a(-22, 65535, param2, -122, -16, -384, 2, 1, -7);
                                           this.a(-22, 65535, param2, -107, 16, -384, 2, 1, -2);
-                                          mj.a(2 * dg.field_l / 5, 12, 0, 12, 50);
+                                          LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 12, 50);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -790,7 +790,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-18, 16776960, param2, param3 - 55, -8, -384, 4, 1, 3 - param1);
                                           this.a(-7, 65535, param2, -109, 64, -384, 2, 1, -param1 + 12);
                                           this.a(-6, 65535, param2, -119, 80, -384, 1, 1, 14 - param1);
-                                          mj.a(4 * dg.field_l / 5, param3 + 64, 0, 11, 50);
+                                          LoginMethodCookie.a(4 * dg.field_l / 5, param3 + 64, 0, 11, 50);
                                         }
                                       }
                                     }
@@ -808,7 +808,7 @@ final class bf extends IntrusiveNode {
                                       this.a(-18, 65535, param2, -121, -8, -384, 2, 1, 3 - param1);
                                       this.a(-7, 65535, param2, -126, 64, -384, 2, 1, -param1 + 12);
                                       this.a(-6, 65535, param2, param3 ^ 67, 80, -384, 2, 1, -param1 + 14);
-                                      mj.a(9 * dg.field_l / 10, param3 ^ -64, 0, 12, 50);
+                                      LoginMethodCookie.a(9 * dg.field_l / 10, param3 ^ -64, 0, 12, 50);
                                       this.field_j = 0;
                                     }
                                   }
@@ -822,7 +822,7 @@ final class bf extends IntrusiveNode {
                                     this.a(-18, 65535, param2, -123, -8, -384, 2, 1, -param1 + 3);
                                     this.a(-7, 65535, param2, -124, 64, -384, 2, 1, -param1 + 12);
                                     this.a(-6, 65535, param2, param3 - 56, 80, -384, 2, 1, -param1 + 14);
-                                    mj.a(9 * dg.field_l / 10, 12, 0, 11, 50);
+                                    LoginMethodCookie.a(9 * dg.field_l / 10, 12, 0, 11, 50);
                                     this.field_j = 0;
                                   }
                                 }
@@ -836,7 +836,7 @@ final class bf extends IntrusiveNode {
                                   this.a(-18, 65535, param2, -104, -8, -384, 2, 1, 3 - param1);
                                   this.a(-7, 65535, param2, -119, 64, -384, 2, 1, -param1 + 12);
                                   this.a(-6, 65535, param2, -106, 80, -384, 1, 1, 14 - param1);
-                                  mj.a(4 * dg.field_l / 5, 12, 0, 12, 50);
+                                  LoginMethodCookie.a(4 * dg.field_l / 5, 12, 0, 12, 50);
                                   this.field_j = 0;
                                 }
                               }
@@ -850,7 +850,7 @@ final class bf extends IntrusiveNode {
                                 this.a(-18, 65535, param2, -124, -8, -384, 2, 1, 3 - param1);
                                 this.a(-7, 65535, param2, -128, 64, -384, 1, 1, -param1 + 12);
                                 this.a(-6, 65535, param2, param3 - 54, 80, -384, 1, 1, -param1 + 14);
-                                mj.a(4 * dg.field_l / 5, 12, 0, 11, 50);
+                                LoginMethodCookie.a(4 * dg.field_l / 5, 12, 0, 11, 50);
                                 this.field_j = 0;
                               }
                             }
@@ -862,7 +862,7 @@ final class bf extends IntrusiveNode {
                               this.a(-22, 65535, param2, -121, 32, -384, 2, 1, -2);
                               this.a(-18, 65535, param2, -127, -8, -384, 2, 1, -param1 + 3);
                               this.a(-7, 65535, param2, -110, 64, -384, 2, 1, 12 - param1);
-                              mj.a(7 * dg.field_l / 10, 12, 0, 12, 50);
+                              LoginMethodCookie.a(7 * dg.field_l / 10, 12, 0, 12, 50);
                               this.field_j = 0;
                             }
                           }
@@ -874,7 +874,7 @@ final class bf extends IntrusiveNode {
                             this.a(-22, 65535, param2, -114, 32, -384, 2, 1, -2);
                             this.a(-18, 65535, param2, -125, -8, -384, 2, 1, -param1 + 3);
                             this.a(65535, -7, -256, 12 - param1, 64, 1, param2, -66);
-                            mj.a(dg.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
+                            LoginMethodCookie.a(dg.field_l * 7 / 10, param3 ^ -64, 0, 11, 50);
                             this.field_j = 0;
                           }
                         }
@@ -886,7 +886,7 @@ final class bf extends IntrusiveNode {
                     this.a(65535, -13, -256, -16 + param1, -32, 1, param2, -66);
                     this.a(65535, -13, -256, -param1 + 8, 32, 1, param2, -113);
                     this.a(65535, -22, -256, -4, 0, 1, param2, param3 - 22);
-                    mj.a(dg.field_l * 3 / 5, 12, 0, 11, 67);
+                    LoginMethodCookie.a(dg.field_l * 3 / 5, 12, 0, 11, 67);
                     this.field_j = 0;
                   }
                 }
@@ -894,7 +894,7 @@ final class bf extends IntrusiveNode {
                 if (5 <= this.field_j) {
                   this.a(65535, -13, -256, param1 - 16, -16, 1, param2, -84);
                   this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -109);
-                  mj.a(3 * dg.field_l / 5, 12, 0, 12, 75);
+                  LoginMethodCookie.a(3 * dg.field_l / 5, 12, 0, 12, 75);
                   this.field_j = 0;
                 }
               }
@@ -907,7 +907,7 @@ final class bf extends IntrusiveNode {
                 this.a(65535, -22, -256, -4, 0, 1, param2, -106);
               }
               if (this.field_j % 5 == 0) {
-                mj.a(3 * dg.field_l / 5, param3 + 64, 0, 11, 75);
+                LoginMethodCookie.a(3 * dg.field_l / 5, param3 + 64, 0, 11, 75);
               }
               if (this.field_j >= 10) {
                 this.field_j = 0;
@@ -921,7 +921,7 @@ final class bf extends IntrusiveNode {
               this.a(65535, -13, -256, -param1 + 8, 16, 1, param2, -118);
             }
             if ((3 & this.field_j) == 0) {
-              mj.a(dg.field_l >> 1, 12, 0, 12, 75);
+              LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 12, 75);
             }
             if (8 <= this.field_j) {
               this.field_j = 0;
@@ -954,7 +954,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_115_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_108_0), ((StringBuilder) (Object) stackIn_114_1).append(stackIn_115_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_108_0), ((StringBuilder) (Object) stackIn_114_1).append(stackIn_115_2).append(')').toString());
         }
     }
 
@@ -984,7 +984,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -994,7 +994,7 @@ final class bf extends IntrusiveNode {
           int var2_int = -81 / ((-14 - param0) / 60);
           AccountSessionAndAchievementIconState.a(false, (byte) 106, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "bf.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bf.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -1026,7 +1026,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -1049,7 +1049,7 @@ final class bf extends IntrusiveNode {
           if (param0 >= -1) {
             return;
           }
-          var6 = sd.field_c;
+          var6 = ClientExceptionSupport.field_c;
           if (0 != var6) {
             if (var6 != 1) {
               if (var6 == 2) {
@@ -1058,7 +1058,7 @@ final class bf extends IntrusiveNode {
                   this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
                 }
                 if (this.field_j == 4) {
-                  mj.a(dg.field_l * 4 / 7, 12, 0, 18, 80);
+                  LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 80);
                 }
                 if (this.field_j >= 8) {
                   this.field_j = 0;
@@ -1073,7 +1073,7 @@ final class bf extends IntrusiveNode {
                         this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
                       }
                       if (3 == this.field_j) {
-                        mj.a(4 * dg.field_l / 7, 12, 0, 18, 80);
+                        LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 18, 80);
                       }
                       if (this.field_j >= 6) {
                         this.field_j = 0;
@@ -1086,7 +1086,7 @@ final class bf extends IntrusiveNode {
                               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -4);
                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 4);
-                              mj.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
+                              LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
                             }
                             if (5 == this.field_j) {
                               this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1099,7 +1099,7 @@ final class bf extends IntrusiveNode {
                             if (var6 == 9) {
                               if (2 == this.field_j) {
                                 this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 0);
-                                mj.a(4 * dg.field_l / 7, 12, 0, 16, 50);
+                                LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 50);
                               }
                               if (this.field_j == 4) {
                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1115,7 +1115,7 @@ final class bf extends IntrusiveNode {
                                     this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -8);
                                     this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                     this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 8);
-                                    mj.a(dg.field_l, 12, 0, 18, 100);
+                                    LoginMethodCookie.a(dg.field_l, 12, 0, 18, 100);
                                   }
                                   if (this.field_j == 4) {
                                     this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1130,7 +1130,7 @@ final class bf extends IntrusiveNode {
                                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -8);
                                       this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 8);
-                                      mj.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
+                                      LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
                                     }
                                     if (4 == this.field_j) {
                                       this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1145,7 +1145,7 @@ final class bf extends IntrusiveNode {
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -8);
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
-                                        mj.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
+                                        LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
                                       }
                                       if (4 == this.field_j) {
                                         this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1164,7 +1164,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                               this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                              mj.a(4 * dg.field_l / 7, 12, 0, 17, 50);
+                                              LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 17, 50);
                                             }
                                             if (this.field_j == 4) {
                                               this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1183,7 +1183,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                                 this.a(-512, -22, 12, 0, 0, param1, 65535, -11, 2, 12);
-                                                mj.a(dg.field_l * 3 / 7, 12, 0, 16, 100);
+                                                LoginMethodCookie.a(dg.field_l * 3 / 7, 12, 0, 16, 100);
                                               }
                                               if (this.field_j == 4) {
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -12);
@@ -1196,7 +1196,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 6);
                                                 this.a(-512, -22, 12, 0, 0, param1, 8454143, -11, 4, 10);
                                                 this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 12);
-                                                mj.a(3 * dg.field_l / 7, 12, 0, 16, 50);
+                                                LoginMethodCookie.a(3 * dg.field_l / 7, 12, 0, 16, 50);
                                               }
                                               if (this.field_j >= 4) {
                                                 this.field_j = 0;
@@ -1210,7 +1210,7 @@ final class bf extends IntrusiveNode {
                                             this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                             this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 12);
-                                            mj.a(4 * dg.field_l / 7, 12, 0, 16, 50);
+                                            LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 50);
                                           }
                                           if (this.field_j == 4) {
                                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -12);
@@ -1229,7 +1229,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
                                           this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 8);
                                           this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 12);
-                                          mj.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
+                                          LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 18, 50);
                                         }
                                         if (4 == this.field_j) {
                                           this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, -12);
@@ -1247,7 +1247,7 @@ final class bf extends IntrusiveNode {
                               } else {
                                 if (this.field_j == 2) {
                                   this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, 0);
-                                  mj.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
+                                  LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 50);
                                 }
                                 if (4 == this.field_j) {
                                   this.a(-512, -22, 12, 0, 0, param1, 16777215, -11, 4, -4);
@@ -1263,7 +1263,7 @@ final class bf extends IntrusiveNode {
                           if (2 == this.field_j) {
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                            mj.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
+                            LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
                           }
                           if (this.field_j == 4) {
                             this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1277,7 +1277,7 @@ final class bf extends IntrusiveNode {
                         if (this.field_j == 2) {
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                          mj.a(dg.field_l * 4 / 7, 12, 0, 16, 75);
+                          LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 75);
                         }
                         if (this.field_j == 5) {
                           this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1291,7 +1291,7 @@ final class bf extends IntrusiveNode {
                   } else {
                     if (this.field_j == 2) {
                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, 4);
-                      mj.a(dg.field_l * 3 / 7, 12, 0, 17, 80);
+                      LoginMethodCookie.a(dg.field_l * 3 / 7, 12, 0, 17, 80);
                     }
                     if (4 == this.field_j) {
                       this.a(-512, -22, 12, 0, 0, param1, 16776960, -11, 2, -4);
@@ -1302,7 +1302,7 @@ final class bf extends IntrusiveNode {
                   }
                 } else {
                   if (2 == this.field_j) {
-                    mj.a(4 * dg.field_l / 7, 12, 0, 16, 80);
+                    LoginMethodCookie.a(4 * dg.field_l / 7, 12, 0, 16, 80);
                   }
                   if (3 == this.field_j ||
                     this.field_j == 6) {
@@ -1320,7 +1320,7 @@ final class bf extends IntrusiveNode {
                 this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
               }
               if (this.field_j == 3) {
-                mj.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
+                LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 17, 80);
               }
               if (this.field_j >= 6) {
                 this.field_j = 0;
@@ -1332,7 +1332,7 @@ final class bf extends IntrusiveNode {
               this.a(-512, -22, 12, 0, 0, param1, 16711680, -11, 1, 0);
             }
             if (this.field_j == 4) {
-              mj.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
+              LoginMethodCookie.a(dg.field_l * 4 / 7, 12, 0, 16, 50);
             }
             if (this.field_j >= 8) {
               this.field_j = 0;
@@ -1362,7 +1362,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_183_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_176_0), ((StringBuilder) (Object) stackIn_182_1).append(stackIn_183_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_176_0), ((StringBuilder) (Object) stackIn_182_1).append(stackIn_183_2).append(')').toString());
         }
     }
 
@@ -1373,7 +1373,7 @@ final class bf extends IntrusiveNode {
             this.field_t = -2;
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "bf.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bf.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }
     }
 
@@ -1420,7 +1420,7 @@ final class bf extends IntrusiveNode {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
-          if (r.field_c == ua.field_b) {
+          if (BossMusicAndConnectionState.field_c == ua.field_b) {
             d.field_b.position = 0;
             SolidSpriteFactoryAndAppletState.field_g = null;
             if (param2 != null) {
@@ -1475,15 +1475,15 @@ final class bf extends IntrusiveNode {
               d.field_b.backpatchByteLength(d.field_b.position - var9, 31700);
             }
             WhirlpoolHasher.a(-1, (byte) 95);
-            r.field_c = BenefitsScreenResources.field_a;
+            BossMusicAndConnectionState.field_c = BenefitsScreenResources.field_a;
           }
-          if (BenefitsScreenResources.field_a == r.field_c &&
+          if (BenefitsScreenResources.field_a == BossMusicAndConnectionState.field_c &&
             NetworkGameClient.a(param3 ^ 122, 1)) {
             var9Lifetime1 = RichTextLayout.field_p.readUnsignedByte(param3 ^ 7907);
             RichTextLayout.field_p.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              r.field_c = ArchiveConnectionAndLogoAudioSupport.field_a;
+              BossMusicAndConnectionState.field_c = ArchiveConnectionAndLogoAudioSupport.field_a;
               ProgressMessageDialog.field_nb = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
@@ -1495,17 +1495,17 @@ final class bf extends IntrusiveNode {
                 return stackIn_31_0;
               }
               if (var9Lifetime1 != 99) {
-                r.field_c = RichTextWidget.field_F;
+                BossMusicAndConnectionState.field_c = RichTextWidget.field_F;
                 SpriteBackedWidgetStyle.field_g = -1;
                 SocketArchiveNetworkClient.field_t = var9Lifetime1;
               } else {
                 NetworkGameClient.a(124, WeightedObjectCache.a(true));
-                SolidSpriteFactoryAndAppletState.field_g = new Boolean(vf.a(RichTextLayout.field_p, param3 - 6));
+                SolidSpriteFactoryAndAppletState.field_g = new Boolean(LevelFourAndEmailValidation.a(RichTextLayout.field_p, param3 - 6));
                 RichTextLayout.field_p.position = 0;
               }
             }
           }
-          if (ArchiveConnectionAndLogoAudioSupport.field_a == r.field_c) {
+          if (ArchiveConnectionAndLogoAudioSupport.field_a == BossMusicAndConnectionState.field_c) {
             var9Lifetime2 = 2;
             if (NetworkGameClient.a(125, var9Lifetime2)) {
               var10Lifetime1 = RichTextLayout.field_p.readUnsignedShort(param3 ^ -1174051986);
@@ -1525,7 +1525,7 @@ final class bf extends IntrusiveNode {
           if (param3 != 6) {
             bf.resetStaticState(-76);
           }
-          if (r.field_c == RichTextWidget.field_F &&
+          if (BossMusicAndConnectionState.field_c == RichTextWidget.field_F &&
             Bzip2State.a(false)) {
             if (255 == SocketArchiveNetworkClient.field_t) {
               var9_ref_String = RichTextLayout.field_p.readNullableString((byte) -86);
@@ -1542,7 +1542,7 @@ final class bf extends IntrusiveNode {
           }
           if (null == m.field_b) {
             if (BenefitsScreenResources.field_f) {
-              if (30000L >= kg.b((byte) -71)) {
+              if (30000L >= LoginDialogAndElapsedTime.getElapsedStartupMillis((byte) -71)) {
                 UiWidget.field_r = va.field_o;
               } else {
                 UiWidget.field_r = ArchiveProvider.field_g;
@@ -1580,7 +1580,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_66_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -1664,7 +1664,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -1682,7 +1682,7 @@ final class bf extends IntrusiveNode {
         int var7 = 0;
         var7 = StarCannon.field_A;
         try {
-          var6_int = sd.field_c;
+          var6_int = ClientExceptionSupport.field_c;
           if (var6_int != 0) {
             if (var6_int != 1) {
               if (var6_int == 2) {
@@ -1694,7 +1694,7 @@ final class bf extends IntrusiveNode {
                 }
                 if (this.field_j == 4 ||
                   6 == this.field_j) {
-                  mj.a(dg.field_l * 3 / 10, 12, 0, 13, 40);
+                  LoginMethodCookie.a(dg.field_l * 3 / 10, 12, 0, 13, 40);
                 }
                 if (this.field_j >= 10) {
                   this.field_j = 0;
@@ -1721,7 +1721,7 @@ final class bf extends IntrusiveNode {
                   }
                   if (0 == (3 & this.field_j) &&
                     this.field_j > 4) {
-                    mj.a(2 * dg.field_l / 5, 12, 0, 14, 50);
+                    LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 14, 50);
                   }
                   if (this.field_j >= 20) {
                     this.field_j = 0;
@@ -1749,7 +1749,7 @@ final class bf extends IntrusiveNode {
                       }
                       if (this.field_j == 5 ||
                         10 == this.field_j) {
-                        mj.a(2 * dg.field_l / 5, 12, 0, 13, 40);
+                        LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 13, 40);
                       }
                       if (this.field_j >= 10) {
                         this.field_j = 0;
@@ -1777,7 +1777,7 @@ final class bf extends IntrusiveNode {
                           }
                           if (this.field_j == 5 ||
                             this.field_j == 10) {
-                            mj.a(2 * dg.field_l / 5, 12, 0, 15, 60);
+                            LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 15, 60);
                           }
                           if (this.field_j >= 10) {
                             this.field_j = 0;
@@ -1807,7 +1807,7 @@ final class bf extends IntrusiveNode {
                                   }
                                   if (this.field_j == 5 ||
                                     this.field_j == 10) {
-                                    mj.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                    LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
                                   }
                                   if (this.field_j >= 10) {
                                     this.field_j = 0;
@@ -1840,7 +1840,7 @@ final class bf extends IntrusiveNode {
                                             this.a(-11, 65280, param0, -112, 64, -48, 1, 11, 5 - param3);
                                           }
                                           if (this.field_j == 5) {
-                                            mj.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                            LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
                                           }
                                           if (5 <= this.field_j) {
                                             this.field_j = 0;
@@ -1870,7 +1870,7 @@ final class bf extends IntrusiveNode {
                                               this.a(-11, 65280, param0, -105, 64, -48, 1, 11, 5 - param3);
                                             }
                                             if (5 == this.field_j) {
-                                              mj.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                              LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
                                             }
                                             if (this.field_j >= 5) {
                                               this.field_j = 0;
@@ -1914,7 +1914,7 @@ final class bf extends IntrusiveNode {
                                                 this.a(-9, 65280, param0, -121, 256, 0, 2, 11, 8 - param3);
                                               }
                                               if (5 == this.field_j) {
-                                                mj.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                                LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
                                               }
                                               if (this.field_j >= 5) {
                                                 this.field_j = 0;
@@ -1946,7 +1946,7 @@ final class bf extends IntrusiveNode {
                                           this.a(-11, 65280, param0, -106, 64, -48, 1, 11, 5 - param3);
                                         }
                                         if (this.field_j == 5) {
-                                          mj.a(dg.field_l >> 1, 12, 0, 13, 30);
+                                          LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 13, 30);
                                         }
                                         if (this.field_j >= 5) {
                                           this.field_j = 0;
@@ -1983,7 +1983,7 @@ final class bf extends IntrusiveNode {
                                       }
                                       if (this.field_j == 5 ||
                                         this.field_j == 10) {
-                                        mj.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                        LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
                                       }
                                       if (this.field_j >= 10) {
                                         this.field_j = 0;
@@ -2020,7 +2020,7 @@ final class bf extends IntrusiveNode {
                                     }
                                     if (this.field_j == 5 ||
                                       this.field_j == 10) {
-                                      mj.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                      LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
                                     }
                                     if (this.field_j >= 10) {
                                       this.field_j = 0;
@@ -2046,7 +2046,7 @@ final class bf extends IntrusiveNode {
                                 }
                                 if (this.field_j == 5 ||
                                   this.field_j == 10) {
-                                  mj.a(dg.field_l >> 1, 12, 0, 15, 60);
+                                  LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 15, 60);
                                 }
                                 if (10 <= this.field_j) {
                                   this.field_j = 0;
@@ -2071,7 +2071,7 @@ final class bf extends IntrusiveNode {
                               }
                               if (this.field_j == 5 ||
                                 this.field_j == 10) {
-                                mj.a(dg.field_l >> 1, 12, 0, 14, 40);
+                                LoginMethodCookie.a(dg.field_l >> 1, 12, 0, 14, 40);
                               }
                               if (this.field_j >= 10) {
                                 this.field_j = 0;
@@ -2093,7 +2093,7 @@ final class bf extends IntrusiveNode {
                               this.a(-10, 65280, param0, -111, 96, -32, 2, 11, -param3 + 6);
                             }
                             if (5 == this.field_j) {
-                              mj.a(2 * dg.field_l / 5, 12, 0, 13, 30);
+                              LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 13, 30);
                             }
                             if (this.field_j >= 5) {
                               this.field_j = 0;
@@ -2121,7 +2121,7 @@ final class bf extends IntrusiveNode {
                         }
                         if (5 == this.field_j ||
                           this.field_j == 10) {
-                          mj.a(dg.field_l * 2 / 5, 12, 0, 14, 40);
+                          LoginMethodCookie.a(dg.field_l * 2 / 5, 12, 0, 14, 40);
                         }
                         if (this.field_j >= 10) {
                           this.field_j = 0;
@@ -2143,7 +2143,7 @@ final class bf extends IntrusiveNode {
                     }
                     if (this.field_j == 5 ||
                       this.field_j == 10) {
-                      mj.a(2 * dg.field_l / 5, 12, 0, 15, 75);
+                      LoginMethodCookie.a(2 * dg.field_l / 5, 12, 0, 15, 75);
                     }
                     if (10 <= this.field_j) {
                       this.field_j = 0;
@@ -2165,7 +2165,7 @@ final class bf extends IntrusiveNode {
                 this.a(-13, 16776960, param0, -109, 64, -64, 4, 11, -param3 + 8);
               }
               if (this.field_j % 6 == 0) {
-                mj.a(3 * dg.field_l / 10, 12, 0, 15, 75);
+                LoginMethodCookie.a(3 * dg.field_l / 10, 12, 0, 15, 75);
               }
               if (this.field_j >= 40) {
                 this.field_j = 0;
@@ -2180,7 +2180,7 @@ final class bf extends IntrusiveNode {
             }
             if (this.field_j == 4 ||
               this.field_j == 12) {
-              mj.a(dg.field_l * 3 / 10, 12, 0, 14, 50);
+              LoginMethodCookie.a(dg.field_l * 3 / 10, 12, 0, 14, 50);
             }
             if (this.field_j >= 16) {
               this.field_j = 0;
@@ -2212,7 +2212,7 @@ final class bf extends IntrusiveNode {
           } else {
             stackIn_381_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_374_0), ((StringBuilder) (Object) stackIn_380_1).append(stackIn_381_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_374_0), ((StringBuilder) (Object) stackIn_380_1).append(stackIn_381_2).append(')').toString());
         }
     }
 
@@ -2315,7 +2315,7 @@ final class bf extends IntrusiveNode {
                                   if (this.field_v > 4) {
                                     this.field_v = 4;
                                   }
-                                  fg.field_c[this.field_v].drawWithIntensity(var4 - 128, -128 + this.field_u, 256);
+                                  IndexedSpriteLoadingAndMenuGraphics.field_c[this.field_v].drawWithIntensity(var4 - 128, -128 + this.field_u, 256);
                                   break regionExit1;
                                 case 16:
                                   if (this.field_v > 4) {
@@ -2356,7 +2356,7 @@ final class bf extends IntrusiveNode {
                       }
                     }
                   } else {
-                    gf.field_a[this.field_v].drawWithIntensity(var4 - 32, this.field_u - 16, var3);
+                    PulseLaserAndInputState.field_a[this.field_v].drawWithIntensity(var4 - 32, this.field_u - 16, var3);
                   }
                 } else {
                   if (1 != rj.field_h) {
@@ -2377,7 +2377,7 @@ final class bf extends IntrusiveNode {
               }
               if (0 < SpriteState.field_p &&
                 !ArchiveProvider.field_d) {
-                SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, SpriteState.field_p, 65535, -(SpriteState.field_p * 255 / eg.field_l) + 256);
+                SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, SpriteState.field_p, 65535, -(SpriteState.field_p * 255 / RotarySelectorRenderer.field_l) + 256);
               } else if (0 < ha.field_d &&
                 !ArchiveProvider.field_d) {
                 for (var9 = 0; 314 > var9; var9 += 16) {
@@ -2485,19 +2485,19 @@ final class bf extends IntrusiveNode {
           if (FullscreenNoticeResources.b(-2, 2) == 0) {
             this.field_l = FullscreenNoticeResources.b(-128, 3);
             if (0 == rj.field_h &&
-              sd.field_c >= 6) {
+              ClientExceptionSupport.field_c >= 6) {
               this.field_l = FullscreenNoticeResources.b(-127, 7);
             }
             if (rj.field_h == 1 &&
-              10 <= sd.field_c) {
+              10 <= ClientExceptionSupport.field_c) {
               this.field_l = FullscreenNoticeResources.b(53, 7);
             }
             if (rj.field_h == 2 &&
-              sd.field_c >= 16) {
+              ClientExceptionSupport.field_c >= 16) {
               this.field_l = FullscreenNoticeResources.b(7, 7);
             }
             if (rj.field_h == 3 &&
-              sd.field_c >= 17) {
+              ClientExceptionSupport.field_c >= 17) {
               this.field_l = FullscreenNoticeResources.b(99, 7);
             }
           } else {
@@ -2549,7 +2549,7 @@ final class bf extends IntrusiveNode {
     }
 
     static {
-        field_x = new p();
+        field_x = new WeaponInstructionsAndLoginMethod();
     }
 
     @SuppressWarnings("unchecked")

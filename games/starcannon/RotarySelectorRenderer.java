@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg implements WidgetRenderer {
+final class RotarySelectorRenderer implements WidgetRenderer {
     private int field_e;
     static int field_l;
     private int field_d;
@@ -42,7 +42,7 @@ final class eg implements WidgetRenderer {
           if (param1 == -47) {
             return;
           }
-          eg.clearStaticReferences((byte) -82);
+          RotarySelectorRenderer.clearStaticReferences((byte) -82);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -60,7 +60,7 @@ final class eg implements WidgetRenderer {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -89,7 +89,7 @@ final class eg implements WidgetRenderer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -129,7 +129,7 @@ final class eg implements WidgetRenderer {
             this.field_k.drawParagraph(param4.field_k, var14 + param4.field_s + param0, this.field_e + param4.field_j + param3, -this.field_d + (-var14 + param4.field_i), param4.field_f - (this.field_d << 1), this.field_c, this.field_m, 1, 1, 0);
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "eg.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "eg.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -137,13 +137,13 @@ final class eg implements WidgetRenderer {
         if (param2 < -47) {
           AccountServiceResult.field_b = param1;
           BufferedSocket.field_m = param3;
-          sd.field_a = param0;
+          ClientExceptionSupport.field_a = param0;
           return;
         }
-        eg.b((byte) 99);
+        RotarySelectorRenderer.b((byte) 99);
         AccountServiceResult.field_b = param1;
         BufferedSocket.field_m = param3;
-        sd.field_a = param0;
+        ClientExceptionSupport.field_a = param0;
     }
 
     final static void b(byte param0) {
@@ -163,7 +163,7 @@ final class eg implements WidgetRenderer {
         field_a = null;
     }
 
-    eg(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    RotarySelectorRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_k = param0;
           this.field_m = param4;
@@ -174,7 +174,7 @@ final class eg implements WidgetRenderer {
           this.field_c = param3;
           this.field_b = param7;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "eg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "eg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

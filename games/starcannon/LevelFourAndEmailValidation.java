@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class vf {
+final class LevelFourAndEmailValidation {
     static boolean field_b;
     static String field_a;
 
@@ -33,7 +33,7 @@ final class vf {
           }
           if (param1 >= -13) {
             var6 = (PacketBuffer) null;
-            vf.a((PacketBuffer) null, -44);
+            LevelFourAndEmailValidation.a((PacketBuffer) null, -44);
           }
           stackIn_13_0 = NetworkArchiveRequest.field_t;
           return stackIn_13_0;
@@ -47,7 +47,7 @@ final class vf {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ final class vf {
             }
             if (param0 < 52) {
               var4 = (String) null;
-              vf.a((String) null, (byte) -52);
+              LevelFourAndEmailValidation.a((String) null, (byte) -52);
             }
             if (null != IndexedSpriteState.field_l) {
               try {
@@ -97,7 +97,7 @@ final class vf {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1 = (RuntimeException) (Object) decompiledCaughtException;
-            throw sd.wrapClientException((Throwable) ((Object) var1), "vf.D(" + param0 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "vf.D(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -109,7 +109,7 @@ final class vf {
     public static void clearStaticReferences(boolean param0) {
         field_a = null;
         if (param0) {
-          vf.clearStaticReferences(false);
+          LevelFourAndEmailValidation.clearStaticReferences(false);
         }
     }
 
@@ -142,7 +142,7 @@ final class vf {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

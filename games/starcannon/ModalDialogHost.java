@@ -20,7 +20,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_G = true;
           var3.takeFocus(0, (UiWidget) (this));
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "tc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -32,7 +32,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     final static void j(int param0) {
         int var1_int = 0;
         int var2 = StarCannon.field_A;
-        p.field_d.resetTiming((byte) -78);
+        WeaponInstructionsAndLoginMethod.field_d.resetTiming((byte) -78);
         for (var1_int = 0; 32 > var1_int; var1_int++) {
           IsaacRandom.field_j[var1_int] = 0L;
         }
@@ -45,7 +45,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           }
           WidgetThemeAndAccountAlphabet.field_k = 0;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "tc.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tc.B(" + param0 + ')');
         }
     }
 

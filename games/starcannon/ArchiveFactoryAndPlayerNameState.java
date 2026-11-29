@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ri {
+final class ArchiveFactoryAndPlayerNameState {
     static String[] field_b;
     static ResourceArchive field_c;
     static int[] field_a;
@@ -65,7 +65,7 @@ final class ri {
         }
     }
 
-    final static void b(int param0) {
+    final static void readServerDisplayName(int param0) {
         CharSequence var3 = null;
         we.field_i = RichTextLayout.field_p.readString(-104);
         if (param0 == 12000) {

@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class BufferedRandomAccessFile {
-    static ai field_o;
+    static NodeHashTableWithCursor field_o;
     private long field_h;
     static String field_j;
     private long field_d;
@@ -219,7 +219,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(')').toString());
         }
     }
 
@@ -302,7 +302,7 @@ final class BufferedRandomAccessFile {
             var7 = param2;
             var8 = param3;
             if (param0 != 0) {
-              field_o = (ai) null;
+              field_o = (NodeHashTableWithCursor) null;
             }
             if (this.field_l >= this.field_e &&
               this.field_l < ((long)this.field_a + this.field_e)) {
@@ -411,7 +411,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_65_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_64_0), ((StringBuilder) (Object) stackIn_64_1).append(stackIn_65_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -437,7 +437,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -499,7 +499,7 @@ final class BufferedRandomAccessFile {
           this.field_g = new byte[param1];
           this.field_l = 0L;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "td.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

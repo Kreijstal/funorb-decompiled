@@ -38,7 +38,7 @@ class rd extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 45 / ((12 - param1) / 44);
-          stackIn_1_0 = tf.field_a.getFileByName("", (byte) -105, param0);
+          stackIn_1_0 = CheckMarkBoxRenderer.field_a.getFileByName("", (byte) -105, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -50,7 +50,7 @@ class rd extends DualLinkNode {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 

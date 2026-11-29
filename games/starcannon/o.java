@@ -47,19 +47,19 @@ final class o {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static void a(int param0, PacketBuffer param1) {
-        ta.field_e = param1.readUnsignedShort(-1174051992) << 5;
+        QuickChatDefinitionCache.field_e = param1.readUnsignedShort(-1174051992) << 5;
         int var2_int = param1.readUnsignedByte(7909);
         ByteArrayPoolSupport.field_f = (var2_int & 7) << 18;
         if (param0 != -20954) {
           return;
         }
         try {
-          ta.field_e = ta.field_e + (var2_int >> 3);
+          QuickChatDefinitionCache.field_e = QuickChatDefinitionCache.field_e + (var2_int >> 3);
           ByteArrayPoolSupport.field_f = ByteArrayPoolSupport.field_f + (param1.readUnsignedShort(param0 ^ 1174064462) << 2);
           var2_int = param1.readUnsignedByte(param0 + 28863);
           PacketBuffer.field_i = var2_int << 15 & 2064384;
@@ -70,7 +70,7 @@ final class o {
           PacketBuffer.field_i = PacketBuffer.field_i + (var2_int >> 1);
           FullscreenAndMenuSpriteState.field_f = FullscreenAndMenuSpriteState.field_f + param1.readUnsignedShort(param0 - 1174031038);
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "o.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "o.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -80,36 +80,36 @@ final class o {
     }
 
     final static void a(boolean param0) {
-        mj.field_c = new String[22];
-        mj.field_c[12] = vc.field_f;
-        mj.field_c[6] = StarCannon.field_C;
-        mj.field_c[2] = HighscoreAndBackdropResources.field_c;
-        mj.field_c[14] = AgeAndAchievementMenuResources.field_b;
-        mj.field_c[5] = StarCannon.field_C;
-        mj.field_c[1] = rd.field_n;
-        mj.field_c[4] = GzipDecompressor.field_e;
-        mj.field_c[15] = TextHotspotBounds.field_n;
-        mj.field_c[11] = ConfirmedEmailAvailabilityValidator.field_j;
-        mj.field_c[13] = ta.field_g;
-        mj.field_c[7] = mf.field_b;
-        mj.field_c[0] = ProxySocketConnector.field_i;
-        mj.field_c[3] = InstructionsAndAchievementResources.field_c;
+        LoginMethodCookie.field_c = new String[22];
+        LoginMethodCookie.field_c[12] = vc.field_f;
+        LoginMethodCookie.field_c[6] = StarCannon.field_C;
+        LoginMethodCookie.field_c[2] = HighscoreAndBackdropResources.field_c;
+        LoginMethodCookie.field_c[14] = AgeAndAchievementMenuResources.field_b;
+        LoginMethodCookie.field_c[5] = StarCannon.field_C;
+        LoginMethodCookie.field_c[1] = rd.field_n;
+        LoginMethodCookie.field_c[4] = GzipDecompressor.field_e;
+        LoginMethodCookie.field_c[15] = TextHotspotBounds.field_n;
+        LoginMethodCookie.field_c[11] = ConfirmedEmailAvailabilityValidator.field_j;
+        LoginMethodCookie.field_c[13] = QuickChatDefinitionCache.field_g;
+        LoginMethodCookie.field_c[7] = mf.field_b;
+        LoginMethodCookie.field_c[0] = ProxySocketConnector.field_i;
+        LoginMethodCookie.field_c[3] = InstructionsAndAchievementResources.field_c;
         if (!param0) {
-          mj.field_c[16] = qb.field_l;
-          mj.field_c[17] = MatchingFieldValidator.field_j;
-          mj.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
-          mj.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
-          mj.field_c[18] = PcmOutputWorker.field_b;
-          mj.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
+          LoginMethodCookie.field_c[16] = qb.field_l;
+          LoginMethodCookie.field_c[17] = MatchingFieldValidator.field_j;
+          LoginMethodCookie.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
+          LoginMethodCookie.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
+          LoginMethodCookie.field_c[18] = PcmOutputWorker.field_b;
+          LoginMethodCookie.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
           return;
         }
         field_b = (String) null;
-        mj.field_c[16] = qb.field_l;
-        mj.field_c[17] = MatchingFieldValidator.field_j;
-        mj.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
-        mj.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
-        mj.field_c[18] = PcmOutputWorker.field_b;
-        mj.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
+        LoginMethodCookie.field_c[16] = qb.field_l;
+        LoginMethodCookie.field_c[17] = MatchingFieldValidator.field_j;
+        LoginMethodCookie.field_c[8] = LeaderboardFilterAndInputState.field_b[0];
+        LoginMethodCookie.field_c[10] = LeaderboardFilterAndInputState.field_b[2];
+        LoginMethodCookie.field_c[18] = PcmOutputWorker.field_b;
+        LoginMethodCookie.field_c[9] = LeaderboardFilterAndInputState.field_b[1];
     }
 
     public static void clearStaticReferences(int param0) {
@@ -261,7 +261,7 @@ final class o {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(')').toString());
         }
     }
 

@@ -19,10 +19,10 @@ final class DelayedPacketAndLoginHelpers {
         int var7 = 0;
         var7 = StarCannon.field_A;
         try {
-          if (pb.field_a != r.field_c) {
+          if (pb.field_a != BossMusicAndConnectionState.field_c) {
             return false;
           }
-          var2_long = dd.correctedCurrentTimeMillis(param1 + 198);
+          var2_long = ClientClockAndFramePresentation.correctedCurrentTimeMillis(param1 + 198);
           if (jl.field_h != 0 &&
             0 > CachedArchiveSource.field_C) {
             var4_ref_q = (DelayedIncomingPacket) (ProxyAuthenticationRequiredException.field_e.beginForward(-3905));
@@ -89,7 +89,7 @@ final class DelayedPacketAndLoginHelpers {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -145,7 +145,7 @@ final class DelayedPacketAndLoginHelpers {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

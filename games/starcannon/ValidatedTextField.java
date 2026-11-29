@@ -19,7 +19,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static void h(byte param0) {
         int var1 = -66 / ((param0 - 23) / 56);
         String var2 = (String) null;
-        kg.a((String) null, LoginAccountCreationResources.field_c, (byte) 92);
+        LoginDialogAndElapsedTime.replaceLoginDialog((String) null, LoginAccountCreationResources.field_c, (byte) 92);
     }
 
     final String getTooltipText(int param0) {
@@ -57,7 +57,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           super.updatePointer(90, param1, param2, param3);
           this.field_K = -param1 + AgeAndAchievementMenuResources.field_d - this.field_s;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ng.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ng.U(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -70,9 +70,9 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         RuntimeException var1 = null;
         var4 = StarCannon.field_A;
         try {
-          var1_int = jf.field_a[0];
-          for (var2 = param0; var2 < jf.field_a.length; var2++) {
-            var3 = jf.field_a[var2];
+          var1_int = MediumDifficultyPromptAndScratchBuffer.field_a[0];
+          for (var2 = param0; var2 < MediumDifficultyPromptAndScratchBuffer.field_a.length; var2++) {
+            var3 = MediumDifficultyPromptAndScratchBuffer.field_a[var2];
             ArrayBlockSupport.copyIntRange(IntrusiveNodeHashTable.field_d, var2 << 4, IntrusiveNodeHashTable.field_d, var1_int, var3);
             var1_int = var1_int + var3;
           }
@@ -80,7 +80,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var1), "ng.P(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "ng.P(" + param0 + ')');
         }
     }
 
@@ -92,7 +92,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.setFieldValidator((FieldValidator) null, 118);
           }
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ng.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ng.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw sd.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 

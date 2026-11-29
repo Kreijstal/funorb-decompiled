@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk {
+final class PasswordErrorAndFrameResources {
     static IntrusiveDeque field_a;
     static Sprite field_e;
     static int field_c;
@@ -21,7 +21,7 @@ final class pk {
     final static void a(byte param0) {
         ea.a(-123);
         if (param0 != -64) {
-          pk.a((byte) 86);
+          PasswordErrorAndFrameResources.a((byte) 86);
           GraphicsAndResumeMenuLabels.a(4, 0);
           return;
         }
@@ -29,7 +29,7 @@ final class pk {
     }
 
     final static void b(int param0) {
-        if (!ai.field_c) {
+        if (!NodeHashTableWithCursor.field_c) {
           throw new IllegalStateException();
         }
         FullscreenNoticeResources.field_t = true;

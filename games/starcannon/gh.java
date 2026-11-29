@@ -11,7 +11,7 @@ final class gh extends InteractiveWidget {
         try {
           this.field_o = ArchiveNetworkClient.field_j.field_p;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -28,19 +28,19 @@ final class gh extends InteractiveWidget {
             hb.a(107, param1, var4);
             var4 = (hb) (DelegatingCanvas.field_f.nextForward(-16913));
           }
-          var2 = sd.field_d.beginForward(-3905);
+          var2 = ClientExceptionSupport.field_d.beginForward(-3905);
           if (param0 >= -27) {
             field_A = (String) null;
           }
           while (var2 != null) {
             u.a(param1, 1);
-            var2 = sd.field_d.nextForward(-16913);
+            var2 = ClientExceptionSupport.field_d.nextForward(-16913);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw sd.wrapClientException((Throwable) ((Object) var2_ref), "gh.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref), "gh.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class gh extends InteractiveWidget {
         try {
           this.field_z = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -58,7 +58,7 @@ final class gh extends InteractiveWidget {
         try {
           this.field_o = ArchiveNetworkClient.field_j.field_p;
         } catch (RuntimeException runtimeException) {
-          throw sd.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
