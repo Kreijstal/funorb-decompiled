@@ -78,8 +78,8 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            hb.sleepMillis(10L, 116);
-            vf.postAwtWakeupEvent((Object) null, 50, this.field_g);
+            LookupResponseEntry.sleepMillis(10L, 116);
+            LoginFormAndWidgetSupport.postAwtWakeupEvent((Object) null, 50, this.field_g);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

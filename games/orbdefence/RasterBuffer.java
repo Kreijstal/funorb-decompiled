@@ -145,15 +145,15 @@ abstract class RasterBuffer {
           }
           if (10 > var4) {
             var4 = 10;
-            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
           if (-40 + WidgetTheme.field_n.field_o < var4) {
             var4 = -40 + WidgetTheme.field_n.field_o;
-            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+          LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }
@@ -212,15 +212,15 @@ abstract class RasterBuffer {
           }
           if (10 > var4) {
             var4 = 10;
-            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
           if (-40 + WidgetTheme.field_n.field_o < var4) {
             var4 = -40 + WidgetTheme.field_n.field_o;
-            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+          LookupResponseEntry.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }

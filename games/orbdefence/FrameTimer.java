@@ -85,7 +85,7 @@ abstract class FrameTimer {
     final int waitAndCountTicks(int param0, long param1) {
         long var4 = this.getDelayMillis(17990);
         if (var4 > 0L) {
-          hb.sleepMillis(var4, param0 + 108);
+          LookupResponseEntry.sleepMillis(var4, param0 + 108);
         }
         if (param0 != 0) {
           field_b = (String) null;

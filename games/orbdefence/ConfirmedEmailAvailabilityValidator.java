@@ -134,12 +134,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         return param1 >= 0 ? true : false;
     }
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        qd stackIn_2_0 = null;
-        qd stackIn_7_0 = null;
-        qd stackIn_12_0 = null;
+        LoginDialogSupport stackIn_2_0 = null;
+        LoginDialogSupport stackIn_7_0 = null;
+        LoginDialogSupport stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

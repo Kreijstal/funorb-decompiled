@@ -104,14 +104,14 @@ class IntrusiveNode {
             return 80;
           }
         } else {
-          if (lf.field_a != null) {
-            if (!lf.field_a.ensureIndexLoaded(-1)) {
+          if (AccountNameAndContactState.field_a != null) {
+            if (!AccountNameAndContactState.field_a.ensureIndexLoaded(-1)) {
               return 14;
             }
-            if (!lf.field_a.hasGroupName((byte) -62, "")) {
+            if (!AccountNameAndContactState.field_a.hasGroupName((byte) -62, "")) {
               return 29;
             }
-            if (!lf.field_a.tryLoadGroupByName((byte) -113, "")) {
+            if (!AccountNameAndContactState.field_a.tryLoadGroupByName((byte) -113, "")) {
               return 29;
             }
           }

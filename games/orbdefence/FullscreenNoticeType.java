@@ -4,7 +4,7 @@
 final class FullscreenNoticeType {
     static RgbSprite field_a;
 
-    final static void a(int param0, String param1, String[] param2, int param3) {
+    final static void applyAccountDetailsValidationReply(int param0, String param1, String[] param2, int param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         byte[] var6 = null;
@@ -23,12 +23,12 @@ final class FullscreenNoticeType {
             var6 = (byte[]) null;
             FullscreenNoticeType.buildDecodedAlphaBitmapFont(true, (byte[]) null);
           }
-          tg.field_c = MenuPageState.field_d;
+          FriendLookupAndAwardSupport.field_c = MenuPageState.field_d;
           if (param3 == 255) {
             stackIn_7_0 = !(13 <= AccountCreationAgeState.field_a);
             DiskArchiveRequest.field_q = LoginCredentialKind.createAccountSuccessResult(stackIn_7_0, (byte) -68);
             var7 = (String[]) null;
-            gi.publishAccountNameSuggestions((String[]) null, (byte) -73);
+            ChatAndAccountNameSupport.publishAccountNameSuggestions((String[]) null, (byte) -73);
             return;
           }
           if (100 > param3) {
@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
             return;
           }
           var8 = param2;
-          gi.publishAccountNameSuggestions(var8, (byte) -66);
+          ChatAndAccountNameSupport.publishAccountNameSuggestions(var8, (byte) -66);
           DiskArchiveRequest.field_q = TextFieldValidator.createAccountSuggestionsResult(2, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

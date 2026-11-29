@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf {
+final class LoginFormAndWidgetSupport {
     static int[] field_a;
     static String[] field_b;
     static byte[][] field_c;
@@ -17,7 +17,7 @@ final class vf {
 
     final static RgbSprite[] buildSolidWidgetFrame(int param0, int param1, int param2, byte param3) {
         if (param3 >= -44) {
-          vf.clearStaticReferences(45);
+          LoginFormAndWidgetSupport.clearStaticReferences(45);
         }
         return DefenceTileMap.buildSolidNineSliceFrame(1, param2, 119, param0, param1);
     }
@@ -40,7 +40,7 @@ final class vf {
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (null != param2.field_t.peekEvent()) {
-              hb.sleepMillis(1L, 97);
+              LookupResponseEntry.sleepMillis(1L, 97);
               continue;
             }
             break;
@@ -54,7 +54,7 @@ final class vf {
             var3 = (Exception) (Object) decompiledCaughtException;
           }
           if (param1 != 50) {
-            vf.buildSolidWidgetFrame(9, -82, 8, (byte) 43);
+            LoginFormAndWidgetSupport.buildSolidWidgetFrame(9, -82, 8, (byte) 43);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -80,7 +80,7 @@ final class vf {
     final static void submitLoginFormCredentials(byte param0, String param1, String param2) {
         try {
           if (param0 <= 84) {
-            vf.buildSolidWidgetFrame(-58, 69, -47, (byte) 17);
+            LoginFormAndWidgetSupport.buildSolidWidgetFrame(-58, 69, -47, (byte) 17);
           }
           StandardContentDialog.showLoginProgressForCredentials(-1, param2, param1, false);
         } catch (RuntimeException runtimeException) {

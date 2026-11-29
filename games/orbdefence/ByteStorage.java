@@ -85,7 +85,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(byte param0);
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isIgnoredPlayerName(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -96,7 +96,7 @@ abstract class ByteStorage {
           if (param1 != -153798488) {
             field_b = (char[]) null;
           }
-          stackIn_5_0 = (gi.findIgnoredPlayer(param0, param1 ^ 153798427) != null);
+          stackIn_5_0 = (ChatAndAccountNameSupport.findIgnoredPlayer(param0, param1 ^ 153798427) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

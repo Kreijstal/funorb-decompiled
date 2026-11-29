@@ -82,12 +82,12 @@ final class MenuOrbAnimation {
             MenuOrbAnimation.clearMenuAnimationReferences((byte) 41);
           }
           var1 = GameOutputPacketState.field_b;
-          while (wl.isPendingReflectionCheckReady(-1)) {
+          while (LockedLevelAndStartupSupport.isPendingReflectionCheckReady(-1)) {
             var1.writeCipheredByte(8, -44);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            LogoRotationSupport.a((byte) 15, var1);
+            LogoRotationSupport.writeReflectionCheckReply((byte) 15, var1);
             GameOutputPacketState.field_b.backpatchByteLength((byte) 115, var1.position - var2);
           }
           return;
@@ -160,7 +160,7 @@ final class MenuOrbAnimation {
         int var5;
         int var2Lifetime1;
         var5 = OrbDefence.field_D ? 1 : 0;
-        if (vj.a(52)) {
+        if (MenuRasterAndAnimationSupport.isMenuOrbAnimationAbsent(52)) {
           return;
         }
         this.field_e = this.field_e + 1;

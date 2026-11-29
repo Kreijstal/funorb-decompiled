@@ -7,7 +7,7 @@ final class AsyncUrlDownload implements Runnable {
     private PlatformTaskDispatcher field_i;
     private PlatformTask field_h;
     private PlatformTask field_a;
-    static qd field_b;
+    static LoginDialogSupport field_b;
     private int field_d;
     private PacketBuffer field_e;
     private PlatformTask field_f;
@@ -24,21 +24,21 @@ final class AsyncUrlDownload implements Runnable {
         int var2_intLifetime1;
         int var2_intLifetime2;
         try {
-          fd.field_f = param1.readUnsignedShort(98203176) << 5;
+          ClientInputAndNoticeResources.field_f = param1.readUnsignedShort(98203176) << 5;
           var2_int = param1.readUnsignedByte((byte) 90);
-          fd.field_f = fd.field_f + (var2_int >> 3);
+          ClientInputAndNoticeResources.field_f = ClientInputAndNoticeResources.field_f + (var2_int >> 3);
           TextHotspotBounds.field_l = (var2_int & 7) << 18;
           TextHotspotBounds.field_l = TextHotspotBounds.field_l + (param1.readUnsignedShort(98203176) << 2);
           var2_intLifetime1 = param1.readUnsignedByte((byte) 90);
-          oh.field_b = (var2_intLifetime1 & 63) << 15;
+          SavedAchievementState.field_b = (var2_intLifetime1 & 63) << 15;
           TextHotspotBounds.field_l = TextHotspotBounds.field_l + (var2_intLifetime1 >> 6);
-          oh.field_b = oh.field_b + (param1.readUnsignedByte((byte) 90) << 7);
+          SavedAchievementState.field_b = SavedAchievementState.field_b + (param1.readUnsignedByte((byte) 90) << 7);
           var2_intLifetime2 = param1.readUnsignedByte((byte) 90);
-          oh.field_b = oh.field_b + (var2_intLifetime2 >> 1);
+          SavedAchievementState.field_b = SavedAchievementState.field_b + (var2_intLifetime2 >> 1);
           LabeledWidgetContainer.field_E = (var2_intLifetime2 & 1) << 16;
           LabeledWidgetContainer.field_E = LabeledWidgetContainer.field_E + param1.readUnsignedShort(param0 + 98203261);
           if (param0 != -85) {
-            field_b = (qd) null;
+            field_b = (LoginDialogSupport) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -60,14 +60,14 @@ final class AsyncUrlDownload implements Runnable {
         if (null != GameAppletShell.field_f) {
           ContentTransitionDialog.detachCanvasInputListeners(GameAppletShell.field_f, 106);
         }
-        fd.clearSharedInputHandler(-82);
+        ClientInputAndNoticeResources.clearSharedInputHandler(-82);
         IntrusiveDequeCursor.clearKeyboardInputReference(-100);
         IntHashTable.closeArchiveServices(109);
         if (AsyncUrlDownload.hasUsableGameConnection((byte) -36)) {
           GameOutputPacketState.field_b.writeCipheredByte(1, -53);
           ClientNetworkPump.flushOutgoingGamePackets(0, -1);
         }
-        th.closeGameSocket(106);
+        GameSocketAndNoticeTextSupport.closeGameSocket(106);
         if (param0 != 63) {
           AsyncUrlDownload.clearStaticReferences(33);
         }
@@ -145,7 +145,7 @@ final class AsyncUrlDownload implements Runnable {
             return false;
           }
           var2_int = 28 / ((param1 - 65) / 36);
-          var3 = ji.correctedCurrentTimeMillis(125);
+          var3 = ClientClockAndIntroState.correctedCurrentTimeMillis(125);
           if (0 != TrackedSoundEffect.field_i &&
             PendingBinarySubmission.field_i < 0) {
             var5_ref_hc = (TimedIncomingPacket) (CrossfadingMidiPcmStream.field_q.beginForward((byte) 121));
@@ -157,7 +157,7 @@ final class AsyncUrlDownload implements Runnable {
               for (var6_int = 0; var6_int < GameAppletShell.field_c; var6_int++) {
                 NetworkArchiveRequest.field_t.payload[var6_int] = var5_ref_hc.field_m[var6_int];
               }
-              lh.field_c = GameReadinessSupport.field_b;
+              AppletSessionCookieSupport.field_c = GameReadinessSupport.field_b;
               GameReadinessSupport.field_b = GamePacketAndEffectsSupport.field_d;
               GamePacketAndEffectsSupport.field_d = CircularSliderPainter.field_l;
               CircularSliderPainter.field_l = var5_ref_hc.field_g;
@@ -178,7 +178,7 @@ final class AsyncUrlDownload implements Runnable {
               return false;
             }
             if (TrackedSoundEffect.field_i == 0) {
-              lh.field_c = GameReadinessSupport.field_b;
+              AppletSessionCookieSupport.field_c = GameReadinessSupport.field_b;
               GameReadinessSupport.field_b = GamePacketAndEffectsSupport.field_d;
               GamePacketAndEffectsSupport.field_d = CircularSliderPainter.field_l;
               CircularSliderPainter.field_l = PendingBinarySubmission.field_i;
@@ -233,7 +233,7 @@ final class AsyncUrlDownload implements Runnable {
     private final static boolean hasUsableGameConnection(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -36) {
-          field_b = (qd) null;
+          field_b = (LoginDialogSupport) null;
         }
         stackIn_6_0 = (GameSocketState.field_d != null) && (ProgressMessageDialog.field_bb.acceptsGameConnectionTraffic((byte) 74));
         return stackIn_6_0;
@@ -357,7 +357,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     static {
-        field_b = new qd();
+        field_b = new LoginDialogSupport();
     }
 
     @SuppressWarnings("unchecked")

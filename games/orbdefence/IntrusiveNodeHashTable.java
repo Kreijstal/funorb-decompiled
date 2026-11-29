@@ -101,13 +101,13 @@ final class IntrusiveNodeHashTable {
         return var22;
     }
 
-    final static void b(byte param0) {
+    final static void showCredentialLoginProgress(byte param0) {
         StandardContentDialog.showLoginProgressForCredentials(-1, ModalDialogHost.field_G, CheckboxWidget.field_H, true);
         DefaultTextWidgetRenderer.field_j = true;
         if (param0 == -57) {
           return;
         }
-        IntrusiveNodeHashTable.b((byte) -116);
+        IntrusiveNodeHashTable.showCredentialLoginProgress((byte) -116);
     }
 
     public static void clearStaticReferences(int param0) {

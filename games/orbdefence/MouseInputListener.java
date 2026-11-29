@@ -60,7 +60,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
             return stackIn_3_0;
           }
           if (var2_int > 64) {
-            stackIn_7_0 = vj.field_c;
+            stackIn_7_0 = MenuRasterAndAnimationSupport.field_c;
             return stackIn_7_0;
           }
           if (param0.charAt(0) == 34) {
@@ -133,7 +133,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (null != DefenceGameView.field_q) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             WidgetTheme.field_g = -1;
             AlternateUsernameLoginCredentials.field_g = -1;
             GameAppletShell.field_m = true;
@@ -222,7 +222,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (DefenceGameView.field_q != null) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
@@ -251,10 +251,10 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (null != DefenceGameView.field_q) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             HighscoreSubmission.field_p = param0.getX();
             ConnectionDialogSupport.field_b = param0.getY();
-            ji.correctedCurrentTimeMillis(108);
+            ClientClockAndIntroState.correctedCurrentTimeMillis(108);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               SectorCacheStore.field_c = 1;
               DisplayMode.field_f = 1;
@@ -301,7 +301,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (DefenceGameView.field_q != null) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             DisplayMode.field_f = 0;
             GameAppletShell.field_m = true;
             var2_int = param0.getModifiers();
@@ -341,7 +341,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (DefenceGameView.field_q != null) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
@@ -364,7 +364,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (DefenceGameView.field_q != null) {
-            nl.field_d = 0;
+            HandshakeAndMouseInputState.field_d = 0;
             WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;

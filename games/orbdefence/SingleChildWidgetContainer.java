@@ -140,7 +140,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     final static void resetDialogsAndQueueAccountAction(int param0) {
-        DualLinkNode.d(-1);
+        DualLinkNode.resetAccountDialogs(-1);
         SecondaryNodeDeque.queueAccountDialogAction(param0, 0);
     }
 
@@ -406,10 +406,10 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
 
     final static void configureMembershipPricingPanel(RgbSprite param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
-          pa.field_d = param8;
+          GuestLoginAndTutorialState.field_d = param8;
           PendingTurretShot.field_f = param4;
-          qb.field_c = param3;
-          ld.field_a = param5;
+          FriendListAndLoginState.field_c = param3;
+          RasterColorAndConnectionSupport.field_a = param5;
           QuickChatParameterType.field_c = param7;
           if (param2 != 45) {
             SingleChildWidgetContainer.clearStaticReferences((byte) -79);

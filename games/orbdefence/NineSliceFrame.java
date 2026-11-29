@@ -77,7 +77,7 @@ final class NineSliceFrame {
         int var6Lifetime3;
         var7 = OrbDefence.field_D ? 1 : 0;
         var2 = 0;
-        var3 = ji.field_b;
+        var3 = ClientClockAndIntroState.field_b;
         if (var3 < 5) {
           var2 = var3 * (var3 * 8192) / 1100;
           var4 = 1;

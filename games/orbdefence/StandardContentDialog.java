@@ -36,7 +36,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           RasterStateSnapshot.field_k = param1;
           StartupMesh.field_p = param2;
-          SoundCache.a(param3, -536866817, ResourceArchive.field_d);
+          SoundCache.showLoginProgressDialog(param3, -536866817, ResourceArchive.field_d);
           if (param0 != -1) {
             String var5 = (String) null;
             StandardContentDialog.setRequestedDisplayName((String) null, false);
@@ -284,7 +284,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (var2 == 0) {
             var9 = (PendingBinarySubmission) (EmailValidationError.field_b.beginForward((byte) -28));
             if (var9 == null) {
-              th.closeGameSocket(119);
+              GameSocketAndNoticeTextSupport.closeGameSocket(119);
               return;
             }
             var4 = var10.readUnsignedByte((byte) 90);
@@ -296,7 +296,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var10.position = var10.position + 4;
             if (!var10.verifyCrc32(9982)) {
-              th.closeGameSocket(108);
+              GameSocketAndNoticeTextSupport.closeGameSocket(108);
               return;
             }
             var9.unlink(57);
@@ -312,13 +312,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 break;
               }
               if (var4_ref_ef == null) {
-                th.closeGameSocket(126);
+                GameSocketAndNoticeTextSupport.closeGameSocket(126);
                 return;
               }
               var4_ref_ef.unlink(57);
             } else {
               MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-              th.closeGameSocket(119);
+              GameSocketAndNoticeTextSupport.closeGameSocket(119);
             }
           }
           if (param0) {

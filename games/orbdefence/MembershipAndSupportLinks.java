@@ -39,8 +39,8 @@ final class MembershipAndSupportLinks {
           }
           return 1;
         }
-        if (param2 >= ua.field_c &&
-          WidgetTheme.field_n.field_k + ua.field_c > param2) {
+        if (param2 >= AccountNameAndSpriteSupport.field_c &&
+          WidgetTheme.field_n.field_k + AccountNameAndSpriteSupport.field_c > param2) {
           return 0;
         }
         if (GamePacketAndEffectsSupport.field_a > param1) {

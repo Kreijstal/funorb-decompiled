@@ -45,42 +45,42 @@ final class ConnectionDialogSupport {
           var1 = BufferedSocket.field_j;
           if (var1 > 0) {
             if (1 == var1) {
-              AccountModalState.field_a = gi.field_d;
+              AccountModalState.field_a = ChatAndAccountNameSupport.field_d;
             } else {
               AccountModalState.field_a = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(var1)}, NetworkArchiveRequest.field_x);
             }
             AccountModalState.field_a = DebouncedFieldValidator.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) AccountModalState.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
           }
           ResourceOrb.field_q.closeDialog(4210752);
-          DualLinkNode.d(-1);
+          DualLinkNode.resetAccountDialogs(-1);
         }
     }
 
     final static void advanceStartupLogoTick(boolean param0) {
-        if (ji.field_b == -DualLinkDequeIterator.field_h + 0) {
+        if (ClientClockAndIntroState.field_b == -DualLinkDequeIterator.field_h + 0) {
           if (!param0) {
-            ji.field_b = ji.field_b + 1;
+            ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
             return;
           }
           field_b = 78;
-          ji.field_b = ji.field_b + 1;
+          ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
           return;
         }
-        if (ji.field_b == -DualLinkDequeIterator.field_h + 250) {
+        if (ClientClockAndIntroState.field_b == -DualLinkDequeIterator.field_h + 250) {
           if (!param0) {
-            ji.field_b = ji.field_b + 1;
+            ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
             return;
           }
           field_b = 78;
-          ji.field_b = ji.field_b + 1;
+          ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
           return;
         }
         if (!param0) {
-          ji.field_b = ji.field_b + 1;
+          ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
           return;
         }
         field_b = 78;
-        ji.field_b = ji.field_b + 1;
+        ClientClockAndIntroState.field_b = ClientClockAndIntroState.field_b + 1;
     }
 
     final static void pushRasterClipAndIntersect(int param0, int param1, int param2, int param3, int param4) {

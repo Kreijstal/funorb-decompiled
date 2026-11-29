@@ -55,12 +55,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        qd stackIn_5_0 = null;
-        qd stackIn_9_0 = null;
+        LoginDialogSupport stackIn_5_0 = null;
+        LoginDialogSupport stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

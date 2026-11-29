@@ -139,7 +139,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         var7 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param3 == this.field_B) {
-            ModalDialog.k(-16);
+            ModalDialog.showEmptyLoginForm(-16);
           } else {
             if (this.field_D != param3) {
               if (this.field_E == param3) {

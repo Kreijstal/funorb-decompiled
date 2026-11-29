@@ -265,7 +265,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           CanvasRenderingSupport.bindSpriteRasterBuffer(-128, var1);
           TriangleRasterizerState.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          ji.field_b = 0;
+          ClientClockAndIntroState.field_b = 0;
           RadialSelectorWidget.drawStartupLogoMeshes(92);
           var2 = var1.copy();
           for (var3 = param0; var3 < 15; var3++) {
@@ -470,7 +470,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var44.field_t != null &&
             var44.field_m > 1) {
             var60 = var44.field_t;
-            ClientNoticeText.groupMeshFacesByPriority(0, 0, ji.field_a, -86, var60);
+            ClientNoticeText.groupMeshFacesByPriority(0, 0, ClientClockAndIntroState.field_a, -86, var60);
           } else {
             FramedTextPainter.compactFaceDepthBuckets((byte) 88);
           }
@@ -565,7 +565,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               var32 = var30 & 65280;
               var33 = (var28 * var32 & 16711902) >>> 8 | var31 * var28 >>> 8 & 1878982911;
               var33 = var33 + 65793 * var29;
-              gi.drawHalfBlendedFlatTriangle((var33 & 16711422) >> 1, var27, var26, var23, param7 ^ -35, var24, var25, var22);
+              ChatAndAccountNameSupport.drawHalfBlendedFlatTriangle((var33 & 16711422) >> 1, var27, var26, var23, param7 ^ -35, var24, var25, var22);
             } else {
               var28 = var54[var18];
               var29 = var54[var19];

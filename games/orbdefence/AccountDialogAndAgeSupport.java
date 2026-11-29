@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class na {
+final class AccountDialogAndAgeSupport {
     static int field_b;
     static int field_a;
     static ProgressDialog field_c;

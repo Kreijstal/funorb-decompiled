@@ -18,7 +18,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        qd var8;
+        LoginDialogSupport var8;
         int var9;
         int var10;
         int var11;
@@ -94,7 +94,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean getAccountRegistrationOptionFlag(int param0) {
         if (param0 != 989270945) {
           RgbSprite var2 = (RgbSprite) null;
           ValidationStatusIcon.drawSpriteWithHorizontalAlphaGradient((byte) 68, 27, (RgbSprite) null, 15, -89, 88);

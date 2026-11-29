@@ -24,7 +24,7 @@ final class IterableNodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static void c(int param0) {
+    final static void clearConnectionFlagAndReadByte(int param0) {
         StandardContentDialog.field_Z = false;
         if (param0 > 110) {
           NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
@@ -92,9 +92,9 @@ final class IterableNodeHashTable implements Iterable {
         throw new Error();
     }
 
-    final static void a(int param0) {
+    final static void runStartupConnectionGuard(int param0) {
         if (param0 > -58) {
-          IterableNodeHashTable.c(126);
+          IterableNodeHashTable.clearConnectionFlagAndReadByte(126);
         }
     }
 

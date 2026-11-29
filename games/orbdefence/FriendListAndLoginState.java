@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb {
+final class FriendListAndLoginState {
     static String field_b;
     static SecondaryNodeHashTable field_a;
     static int field_c;
 
-    final static boolean b(byte param0) {
+    final static boolean isGuestOrMembershipUnavailable(byte param0) {
         if (param0 != 123) {
           return true;
         }
@@ -21,7 +21,7 @@ final class qb {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 > -27) {
-          qb.clearStaticReferences((byte) -109);
+          FriendListAndLoginState.clearStaticReferences((byte) -109);
           field_b = null;
           field_a = null;
           return;

@@ -17,7 +17,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     public final void onWidgetActivated(byte param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (param3 == this.field_G) {
-            IntrusiveNodeHashTable.b((byte) -57);
+            IntrusiveNodeHashTable.showCredentialLoginProgress((byte) -57);
             this.field_B.closeDialog(4210752);
           }
           int var6_int = -98 / ((param0 + 3) / 62);

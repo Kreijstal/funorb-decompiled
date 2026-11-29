@@ -26,7 +26,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         return this.field_N.field_l;
     }
 
-    public static void l(int param0) {
+    public static void clearLoginFormReferences(int param0) {
         field_B = null;
         field_G = null;
         field_F = null;
@@ -174,12 +174,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 return;
               }
               if (this.field_M) {
-                pa.a(true);
+                GuestLoginAndTutorialState.queueAccountDialogAction17(true);
               } else {
                 if (!this.field_D) {
                   LogoRotationSupport.queueGuestPlayAction((byte) 19);
                 } else {
-                  qd.a((byte) 127);
+                  LoginDialogSupport.showLoginOptionsPanel((byte) 127);
                 }
               }
             }
@@ -267,7 +267,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_C = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_M) {
             this.field_I = new InteractiveWidget(SpriteGeometry.field_l, (WidgetEventListener) null);
-            this.field_A = new InteractiveWidget(ld.field_d, (WidgetEventListener) null);
+            this.field_A = new InteractiveWidget(RasterColorAndConnectionSupport.field_d, (WidgetEventListener) null);
             this.field_N.field_F = false;
           } else {
             this.field_I = new InteractiveWidget(ByteArrayPoolSupport.field_a, (WidgetEventListener) null);
@@ -309,7 +309,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_A.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
             }
           } else {
-            this.field_A.field_i = ql.field_d;
+            this.field_A.field_i = FrameClockAndArchiveSupport.field_d;
           }
           this.field_n = 15;
           var7 = SharedInterfaceResources.field_f;
@@ -392,10 +392,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(int param0) {
         UiWidget var3;
-        if (DualLinkDeque.b(14388) ||
+        if (DualLinkDeque.isConnectionLostLoginMode(14388) ||
           !(this.field_N.field_l.length() <= 0) &&
           !(this.field_C.field_l.length() <= 0)) {
-          vf.submitLoginFormCredentials((byte) 108, this.field_C.field_l, this.field_N.field_l);
+          LoginFormAndWidgetSupport.submitLoginFormCredentials((byte) 108, this.field_C.field_l, this.field_N.field_l);
         }
         if (param0 < 27) {
           var3 = (UiWidget) null;

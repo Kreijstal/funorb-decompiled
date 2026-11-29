@@ -1,29 +1,29 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class LoginDialogSupport {
     static ClientNoticeText field_b;
     static String field_a;
     static String[] field_c;
     static int[][] field_d;
 
-    final static void a(int param0, boolean param1) {
+    final static void showLoginDialog(int param0, boolean param1) {
         if (param0 <= 1) {
-          qd.a(-55, true);
-          ArchiveRequest.a(-100, param1, false);
+          LoginDialogSupport.showLoginDialog(-55, true);
+          ArchiveRequest.showLoginDialogWithOptions(-100, param1, false);
           return;
         }
-        ArchiveRequest.a(-100, param1, false);
+        ArchiveRequest.showLoginDialogWithOptions(-100, param1, false);
     }
 
     public final String toString() {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0) {
+    final static void showLoginOptionsPanel(byte param0) {
         AchievementNotification.field_j.replaceContent(false, new GuestPlayConfirmationForm());
         if (param0 < 116) {
-          qd.a((byte) -27);
+          LoginDialogSupport.showLoginOptionsPanel((byte) -27);
         }
     }
 

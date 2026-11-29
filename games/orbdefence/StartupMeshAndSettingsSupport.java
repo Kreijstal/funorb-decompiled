@@ -67,7 +67,7 @@ final class StartupMeshAndSettingsSupport {
     final static void handleValueAcknowledgement(int param0) {
         PendingValueRequest var1 = (PendingValueRequest) (WhirlpoolLookupTables.field_b.beginForward((byte) -58));
         if (var1 == null) {
-          th.closeGameSocket(109);
+          GameSocketAndNoticeTextSupport.closeGameSocket(109);
           return;
         }
         BitPacketBuffer var2 = NetworkArchiveRequest.field_t;
@@ -123,11 +123,11 @@ final class StartupMeshAndSettingsSupport {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (ld.field_e == null) {
+            if (RasterColorAndConnectionSupport.field_e == null) {
               stackIn_17_0 = param1.getParameter("settings");
               return stackIn_17_0;
             }
-            stackIn_15_0 = ld.field_e;
+            stackIn_15_0 = RasterColorAndConnectionSupport.field_e;
             return stackIn_15_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql {
+final class FrameClockAndArchiveSupport {
     static int[] field_b;
     static String field_a;
     static String field_f;
@@ -19,7 +19,7 @@ final class ql {
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 256) {
-            ql.resendPendingLookupRequests(58, (byte) -83);
+            FrameClockAndArchiveSupport.resendPendingLookupRequests(58, (byte) -83);
           }
           var3_int = 1;
           while (param2 > 1) {

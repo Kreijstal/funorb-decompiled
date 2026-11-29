@@ -93,7 +93,7 @@ final class DefenceRun {
           if (param0 != 8) {
             DefenceRun.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (java.net.URL) null, 96);
           }
-          stackIn_4_0 = ji.field_c;
+          stackIn_4_0 = ClientClockAndIntroState.field_c;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -309,7 +309,7 @@ final class DefenceRun {
                   DefenceRun.unlockAchievement(14, 241, (byte) -25);
                 }
               }
-              if (PendingTurretShot.a(0, false) &&
+              if (PendingTurretShot.isFeatureFlagSet(0, false) &&
                 this.field_e[0].field_f > 0 &&
                 DefaultTextWidgetRenderer.field_f[this.field_m][-1 + this.field_x] == 7) {
                 DefenceRun.unlockAchievement(23, 232, (byte) -25);
@@ -607,8 +607,8 @@ final class DefenceRun {
                     var4_ref_pdLifetime1.field_o = 0;
                   }
                   MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[55], (byte) -11);
-                  ArchiveIndex.field_j = fd.field_d;
-                  wl.field_a = 320;
+                  ArchiveIndex.field_j = ClientInputAndNoticeResources.field_d;
+                  LockedLevelAndStartupSupport.field_a = 320;
                   ProxySocketConnector.field_f = 240;
                   var3Lifetime1 = 1;
                 }
@@ -740,7 +740,7 @@ final class DefenceRun {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void runGameSessionSetupStub(byte param0, int param1, int param2) {
         try {
           if (param0 != -4) {
             this.field_x = 36;
@@ -957,10 +957,10 @@ final class DefenceRun {
           CrossfadingMidiPcmStream.field_j = new RgbSprite(var3, var4 * 3 / 4);
           CrossfadingMidiPcmStream.field_j.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          fd.field_a = new RgbSprite(var3, -CrossfadingMidiPcmStream.field_j.field_k + var4);
-          fd.field_a.bindAsRenderTarget();
+          ClientInputAndNoticeResources.field_a = new RgbSprite(var3, -CrossfadingMidiPcmStream.field_j.field_k + var4);
+          ClientInputAndNoticeResources.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -CrossfadingMidiPcmStream.field_j.field_k);
-          fd.field_a.field_u = CrossfadingMidiPcmStream.field_j.field_k;
+          ClientInputAndNoticeResources.field_a.field_u = CrossfadingMidiPcmStream.field_j.field_k;
           ValidatedTextField.popRasterState((byte) -105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1089,7 +1089,7 @@ final class DefenceRun {
           var2_int = 0;
           while (true) {
             if (this.field_q > var2_int) {
-              this.field_e[var2_int].b((byte) 85);
+              this.field_e[var2_int].checkPlayerTickGuard((byte) 85);
               var2_int++;
               if (var4 == 0) {
                 continue;
@@ -1270,9 +1270,9 @@ final class DefenceRun {
         try {
           var3 = null;
           var5 = -69 % ((param2 - 42) / 59);
-          if (ld.field_e != null &&
-            !ld.field_e.equals(param0.getParameter("settings"))) {
-            var3 = ld.field_e;
+          if (RasterColorAndConnectionSupport.field_e != null &&
+            !RasterColorAndConnectionSupport.field_e.equals(param0.getParameter("settings"))) {
+            var3 = RasterColorAndConnectionSupport.field_e;
           }
           var4 = null;
           if (StandardContentDialog.field_ab != null &&

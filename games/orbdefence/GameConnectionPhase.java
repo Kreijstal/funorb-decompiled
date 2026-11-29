@@ -185,13 +185,13 @@ final class GameConnectionPhase {
           !(param0 <= DiskCacheWorker.field_g.length)) {
           DiskCacheWorker.field_g = new int[param0 * 2];
         }
-        if (null == th.field_f ||
-          !(th.field_f.length >= param0)) {
-          th.field_f = new int[param0 * 2];
+        if (null == GameSocketAndNoticeTextSupport.field_f ||
+          !(GameSocketAndNoticeTextSupport.field_f.length >= param0)) {
+          GameSocketAndNoticeTextSupport.field_f = new int[param0 * 2];
         }
-        if (null == ld.field_b ||
-          !(param0 <= ld.field_b.length)) {
-          ld.field_b = new int[param0 * 2];
+        if (null == RasterColorAndConnectionSupport.field_b ||
+          !(param0 <= RasterColorAndConnectionSupport.field_b.length)) {
+          RasterColorAndConnectionSupport.field_b = new int[param0 * 2];
         }
         if (MenuPageTransitionSupport.field_c == null ||
           !(param0 <= MenuPageTransitionSupport.field_c.length)) {
@@ -201,9 +201,9 @@ final class GameConnectionPhase {
           !(AccountNameAvailabilityValidator.field_o.length >= param2 + param0)) {
           AccountNameAvailabilityValidator.field_o = new int[(param2 + param0) * 2];
         }
-        if (null == ql.field_c ||
-          !(ql.field_c.length >= param0)) {
-          ql.field_c = new boolean[param0 * 2];
+        if (null == FrameClockAndArchiveSupport.field_c ||
+          !(FrameClockAndArchiveSupport.field_c.length >= param0)) {
+          FrameClockAndArchiveSupport.field_c = new boolean[param0 * 2];
         }
         KeyboardListener.field_a = 2147483647;
         ArchiveProvider.field_d = -2147483648;
@@ -212,8 +212,8 @@ final class GameConnectionPhase {
         MusicPatchEnvelope.field_d = 0;
     }
 
-    final static void b(int param0) {
-        ql.field_e = 0;
+    final static void resetFeatureFlags(int param0) {
+        FrameClockAndArchiveSupport.field_e = 0;
         if (param0 < 93) {
           field_g = (AccountServiceResult) null;
         }

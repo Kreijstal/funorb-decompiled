@@ -147,7 +147,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static int j(int param0) {
+    final static int getAudioBufferDurationMillis(int param0) {
         if (param0 != 2) {
           RichTextWidget.releaseDeclaredStaticReferences(-128);
         }
@@ -185,7 +185,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_H = null;
           if (this.field_t) {
-            var5_int = ua.field_a - param2 - this.field_s;
+            var5_int = AccountNameAndSpriteSupport.field_a - param2 - this.field_s;
             var6 = DiskCacheWorker.field_d - param3 - this.field_n;
             this.field_H = this.findHotspotAt(-2, var6, var5_int);
           }

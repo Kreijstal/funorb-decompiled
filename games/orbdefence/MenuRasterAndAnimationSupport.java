@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj {
+final class MenuRasterAndAnimationSupport {
     static RgbSprite field_b;
     static EmailValidationError field_c;
     static String field_a;
 
-    final static boolean a(int param0) {
+    final static boolean isMenuOrbAnimationAbsent(int param0) {
         if (param0 < 38) {
-          vj.a(-16);
+          MenuRasterAndAnimationSupport.isMenuOrbAnimationAbsent(-16);
           return TextHotspotBounds.field_f == null ? true : false;
         }
         return TextHotspotBounds.field_f == null ? true : false;

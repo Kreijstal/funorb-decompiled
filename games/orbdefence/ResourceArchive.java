@@ -423,7 +423,7 @@ final class ResourceArchive {
         if (param0 >= -92) {
           field_d = (String) null;
         }
-        return DialogMessagePane.k(783);
+        return DialogMessagePane.requestReconnectAndCheckConnectionLostState(783);
     }
 
     final static String getAccountNameValidationError(int param0, CharSequence param1) {
@@ -690,7 +690,7 @@ final class ResourceArchive {
             if (this.field_b != 0) {
               var7[var11] = var43;
             } else {
-              var7[var11] = MembershipBenefitsScreen.storeBytes(var23, gi.bitwiseXor(param1, -894), false);
+              var7[var11] = MembershipBenefitsScreen.storeBytes(var23, ChatAndAccountNameSupport.bitwiseXor(param1, -894), false);
             }
           }
           return true;

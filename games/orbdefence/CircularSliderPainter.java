@@ -84,7 +84,7 @@ final class CircularSliderPainter implements WidgetRenderer {
           var2 = ArchiveLoadStage.field_b;
           synchronized (var2) {
             ProxySocketConnector.field_g = LoginPanel.field_H;
-            ji.field_c = ji.field_c + 1;
+            ClientClockAndIntroState.field_c = ClientClockAndIntroState.field_c + 1;
             if (EmailFormatValidator.field_p < 0) {
               for (var3 = 0; 112 > var3; var3++) {
                 IterableNodeHashTable.field_a[var3] = false;

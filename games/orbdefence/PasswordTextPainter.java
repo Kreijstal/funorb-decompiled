@@ -45,7 +45,7 @@ final class PasswordTextPainter extends FramedTextPainter {
           if (0 >= BufferedSocket.field_j) {
             return false;
           }
-          if (!ld.a((byte) 85)) {
+          if (!RasterColorAndConnectionSupport.isGameConnectionSupported((byte) 85)) {
             return true;
           }
           return false;
@@ -59,7 +59,7 @@ final class PasswordTextPainter extends FramedTextPainter {
         if (0 >= BufferedSocket.field_j) {
           return false;
         }
-        if (!ld.a((byte) 85)) {
+        if (!RasterColorAndConnectionSupport.isGameConnectionSupported((byte) 85)) {
           return true;
         }
         return false;
@@ -97,7 +97,7 @@ final class PasswordTextPainter extends FramedTextPainter {
             return stackIn_4_0;
           }
           if (var2_int > 63) {
-            stackIn_8_0 = vj.field_c;
+            stackIn_8_0 = MenuRasterAndAnimationSupport.field_c;
             return stackIn_8_0;
           }
           for (var3 = param0; var2_int > var3; var3++) {

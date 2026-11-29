@@ -34,7 +34,7 @@ final class LogoRotationSupport {
         RasterStateSnapshot.field_j = true;
         IntrusiveNode.field_b = true;
         AccountModalState.field_d.closeAllDialogs(7920);
-        SoundCache.a(false, -536866817, TextFieldValidator.field_f);
+        SoundCache.showLoginProgressDialog(false, -536866817, TextFieldValidator.field_f);
     }
 
     public static void resetStaticState(int param0) {
@@ -45,7 +45,7 @@ final class LogoRotationSupport {
         }
     }
 
-    final static void a(byte param0, BitPacketBuffer param1) {
+    final static void writeReflectionCheckReply(byte param0, BitPacketBuffer param1) {
         try {
           int var6 = 0;
           int var11_int = 0;
@@ -75,11 +75,11 @@ final class LogoRotationSupport {
           Object var11 = null;
           ObjectInputStream var12 = null;
           int var13 = 0;
-          ud var14 = null;
+          ReflectionCheckRequest var14 = null;
           Object var16 = null;
           Object var17 = null;
           java.lang.reflect.Field var17_ref = null;
-          ud var18 = null;
+          ReflectionCheckRequest var18 = null;
           Object var19 = null;
           java.lang.reflect.Field var20 = null;
           Object var21 = null;
@@ -97,7 +97,7 @@ final class LogoRotationSupport {
           var23 = null;
           var13 = OrbDefence.field_D ? 1 : 0;
           try {
-            var14 = (ud) (CircularSliderPainter.field_h.beginForward((byte) 114));
+            var14 = (ReflectionCheckRequest) (CircularSliderPainter.field_h.beginForward((byte) 114));
             var18 = var14;
             if (var18 == null) {
               return;
@@ -254,7 +254,7 @@ final class LogoRotationSupport {
         }
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isValidDisplayNameWithAllowedCharacters(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -265,7 +265,7 @@ final class LogoRotationSupport {
           if (param1 != 5408) {
             LogoRotationSupport.showConnectionLostDialog(-113);
           }
-          stackIn_3_0 = GrowableIntArray.a(false, param1 - 5408, param0);
+          stackIn_3_0 = GrowableIntArray.hasValidDisplayNameCharacters(false, param1 - 5408, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

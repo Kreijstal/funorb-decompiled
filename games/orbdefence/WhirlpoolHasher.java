@@ -153,8 +153,8 @@ final class WhirlpoolHasher {
           var1 = NetworkArchiveRequest.field_t;
           var2 = var1.readUnsignedByte((byte) 90);
           if (var2 == 0) {
-            if (qb.field_a == null) {
-              qb.field_a = new SecondaryNodeHashTable(128);
+            if (FriendListAndLoginState.field_a == null) {
+              FriendListAndLoginState.field_a = new SecondaryNodeHashTable(128);
               MembershipArtworkSupport.field_e = 0;
             }
             stackIn_12_0 = (1 != var1.readUnsignedByte((byte) 90)) ? 0 : 1;
@@ -163,21 +163,21 @@ final class WhirlpoolHasher {
             if (var4_int != 0) {
               var1.readString(2);
             }
-            var6 = tg.findFriendByName(var5_ref_String, 256);
+            var6 = FriendLookupAndAwardSupport.findFriendByName(var5_ref_String, 256);
             var7 = var1.readString(2);
-            var8 = ua.normalizeAccountName(-74, (CharSequence) ((Object) var5_ref_String));
+            var8 = AccountNameAndSpriteSupport.normalizeAccountName(-74, (CharSequence) ((Object) var5_ref_String));
             if (var8 == null) {
               var8 = var5_ref_String;
             }
             if (var6 == null) {
-              var6 = tg.findFriendByName(var7, 256);
+              var6 = FriendLookupAndAwardSupport.findFriendByName(var7, 256);
               if (null != var6) {
-                qb.field_a.put(-1, var6, (long)var8.hashCode());
+                FriendListAndLoginState.field_a.put(-1, var6, (long)var8.hashCode());
               }
             }
             if (var6 == null) {
               var6 = new SocialContactEntry();
-              qb.field_a.put(-1, var6, (long)var8.hashCode());
+              FriendListAndLoginState.field_a.put(-1, var6, (long)var8.hashCode());
               fieldTemp$0 = MembershipArtworkSupport.field_e;
               MembershipArtworkSupport.field_e = MembershipArtworkSupport.field_e + 1;
               var6.field_ab = fieldTemp$0;
@@ -201,7 +201,7 @@ final class WhirlpoolHasher {
             }
             if (4 != var2) {
               MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "F1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-              th.closeGameSocket(113);
+              GameSocketAndNoticeTextSupport.closeGameSocket(113);
               return;
             }
             RegistrationAgreementPane.field_H = 1;
@@ -221,20 +221,20 @@ final class WhirlpoolHasher {
           }
           var5_ref_StringLifetime1 = var1.readString(2);
           var6_ref = var1.readString(2);
-          var7_ref = gi.findIgnoredPlayer(var5_ref_StringLifetime1, -52);
+          var7_ref = ChatAndAccountNameSupport.findIgnoredPlayer(var5_ref_StringLifetime1, -52);
           if (null == var7_ref) {
-            var7_ref = gi.findIgnoredPlayer(var6_ref, -71);
+            var7_ref = ChatAndAccountNameSupport.findIgnoredPlayer(var6_ref, -71);
             if (null != var7_ref) {
-              ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)ua.normalizeAccountName(-92, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
+              ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)AccountNameAndSpriteSupport.normalizeAccountName(-92, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
             }
           }
           if (null == var7_ref) {
             var7_ref = new SocialContactEntry();
-            ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)ua.normalizeAccountName(-94, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
+            ArchiveNetworkClient.field_c.put(-1, var7_ref, (long)AccountNameAndSpriteSupport.normalizeAccountName(-94, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode());
             fieldTemp$1 = GameConnectionPhase.field_a;
             GameConnectionPhase.field_a = GameConnectionPhase.field_a + 1;
             var7_ref.field_ab = fieldTemp$1;
-            lf.field_b.addLast(-107, var7_ref);
+            AccountNameAndContactState.field_b.addLast(-107, var7_ref);
           }
           if (var4Lifetime1 != null) {
             var4Lifetime1 = ((String) (var4Lifetime1)).intern();
@@ -242,7 +242,7 @@ final class WhirlpoolHasher {
           var7_ref.field_Z = (String) (var4Lifetime1);
           var7_ref.field_db = var5_ref_StringLifetime1;
           var7_ref.unlink(57);
-          var8_ref = (SocialContactEntry) (lf.field_b.beginForward((byte) 126));
+          var8_ref = (SocialContactEntry) (AccountNameAndContactState.field_b.beginForward((byte) 126));
           scanLoop1: while (true) {
             if (var8_ref != null) {
               stackIn_59_0 = var7_ref;
@@ -252,12 +252,12 @@ final class WhirlpoolHasher {
                 break scanLoop1;
               }
               if (ResourceOrb.sortsAfterContact(stackIn_59_0, stackIn_59_1, stackIn_59_2)) {
-                var8_ref = (SocialContactEntry) (lf.field_b.nextForward(853));
+                var8_ref = (SocialContactEntry) (AccountNameAndContactState.field_b.nextForward(853));
                 continue;
               }
             }
             if (null == var8_ref) {
-              lf.field_b.addLast(-96, var7_ref);
+              AccountNameAndContactState.field_b.addLast(-96, var7_ref);
               if (var9 == 0) {
                 return;
               }
@@ -512,7 +512,7 @@ final class WhirlpoolHasher {
             }
             if (SpriteFrameWidths.field_c == ProgressMessageDialog.field_bb &&
               AccountRequestState.tryReadIncomingBytes(true, 8)) {
-              tg.field_a = NetworkArchiveRequest.field_t.readLong((byte) -89);
+              FriendLookupAndAwardSupport.field_a = NetworkArchiveRequest.field_t.readLong((byte) -89);
               NetworkArchiveRequest.field_t.position = 0;
               LoginPacketSupport.writeGameLoginPacket(3, param1, InteractiveWidget.field_A, param4, param0);
               ProgressMessageDialog.field_bb = Bzip2State.field_m;
@@ -536,7 +536,7 @@ final class WhirlpoolHasher {
                 }
                 if (var6_intLifetime2 == 8 ||
                   var9 != 0) {
-                  th.closeGameSocket(127);
+                  GameSocketAndNoticeTextSupport.closeGameSocket(127);
                   FullscreenFocusCanvas.field_a = false;
                   stackIn_55_0 = var6_intLifetime2;
                   return stackIn_55_0;
@@ -583,7 +583,7 @@ final class WhirlpoolHasher {
               }
               if (decompiledFrameCompleted0) {
                 WeightedLruCache.field_h = NetworkArchiveRequest.field_t.readString(2);
-                ModalDialog.field_E = ua.normalizeAccountName(90, (CharSequence) ((Object) WeightedLruCache.field_h));
+                ModalDialog.field_E = AccountNameAndSpriteSupport.normalizeAccountName(90, (CharSequence) ((Object) WeightedLruCache.field_h));
                 BufferedSocket.field_j = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 ProgressMessageDialog.field_bb = Bzip2State.field_r;
               }
@@ -645,7 +645,7 @@ final class WhirlpoolHasher {
             }
             if (TrackedSoundEffect.field_l == ProgressMessageDialog.field_bb &&
               GamePacketAndEffectsSupport.hasCompleteIncomingPacket(-114)) {
-              th.closeGameSocket(114);
+              GameSocketAndNoticeTextSupport.closeGameSocket(114);
               if (7 == CircularSliderPainter.field_l &&
                 !FullscreenFocusCanvas.field_a) {
                 FullscreenFocusCanvas.field_a = true;

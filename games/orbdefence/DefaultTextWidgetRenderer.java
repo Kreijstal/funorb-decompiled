@@ -148,7 +148,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, byte[] param3, int param4, java.math.BigInteger param5, java.math.BigInteger param6) {
+    final static void writeHybridEncryptedPayload(PacketBuffer param0, int param1, int param2, byte[] param3, int param4, java.math.BigInteger param5, java.math.BigInteger param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -627,9 +627,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             if (var5 < 0) {
               var4 = var4 + PendingRankingRequest.field_j;
             } else {
-              var6 = hg.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var3_int], 0);
+              var6 = AccountNameAndMenuTextSupport.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var3_int], 0);
               var4 = var4 + FullscreenStatusDialog.field_N;
-              var7 = fd.field_c - (var6 >> 1);
+              var7 = ClientInputAndNoticeResources.field_c - (var6 >> 1);
               if (MembershipBenefitsScreen.containsPointInRectangle(var4, param2, -PendingValueRequest.field_f + var7, (PendingValueRequest.field_f << 1) + var6, 102, param0, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1))) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;

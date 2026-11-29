@@ -8,7 +8,7 @@ final class MembershipArtworkSupport {
     static int field_e;
     static String field_c;
 
-    final static boolean a(byte param0) {
+    final static boolean isClientNoticeOpen(byte param0) {
         if (param0 <= 98) {
           return true;
         }

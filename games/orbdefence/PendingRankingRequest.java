@@ -16,8 +16,8 @@ final class PendingRankingRequest extends IntrusiveNode {
           if (AccountModalState.field_d != null) {
             AccountModalState.field_d.snapAndPruneDialogs(-113);
           }
-          if (na.field_c != null) {
-            na.field_c.freezeNormalProgressAnimation(1);
+          if (AccountDialogAndAgeSupport.field_c != null) {
+            AccountDialogAndAgeSupport.field_c.freezeNormalProgressAnimation(1);
           }
           NineSliceFrame.resetTooltipTracking(104);
           return;
@@ -49,7 +49,7 @@ final class PendingRankingRequest extends IntrusiveNode {
           }
           try {
             if (MidiNoteMask.field_j == 0) {
-              HuffmanDecoder.field_a = lh.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, MembershipBenefitsScreen.field_c);
+              HuffmanDecoder.field_a = AppletSessionCookieSupport.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, MembershipBenefitsScreen.field_c);
               MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
             }
             if (MidiNoteMask.field_j == 1) {
@@ -62,14 +62,14 @@ final class PendingRankingRequest extends IntrusiveNode {
               }
             }
             if (2 == MidiNoteMask.field_j) {
-              DraggableWidgetContainer.field_A = new BufferedSocket((java.net.Socket) (HuffmanDecoder.field_a.result), lh.field_b);
+              DraggableWidgetContainer.field_A = new BufferedSocket((java.net.Socket) (HuffmanDecoder.field_a.result), AppletSessionCookieSupport.field_b);
               var2 = new PacketBuffer(13);
-              nl.writeConnectionHandshakeHeader(20994, TimedIncomingPacket.field_f, SpriteGeometry.field_m, var2, InteractiveWidget.field_x);
+              HandshakeAndMouseInputState.writeConnectionHandshakeHeader(20994, TimedIncomingPacket.field_f, SpriteGeometry.field_m, var2, InteractiveWidget.field_x);
               var2.writeByte(15, -49);
               var2.writeInt(FullscreenAndDialogSupport.field_b, -1);
               DraggableWidgetContainer.field_A.queueWrite((byte) 30, var2.payload, 0, 13);
               MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
-              GuestPlayState.field_b = 30000L + ji.correctedCurrentTimeMillis(-75);
+              GuestPlayState.field_b = 30000L + ClientClockAndIntroState.correctedCurrentTimeMillis(-75);
             }
             if (MidiNoteMask.field_j == 3) {
               if (DraggableWidgetContainer.field_A.availableBytes((byte) 101) > 0) {
@@ -80,7 +80,7 @@ final class PendingRankingRequest extends IntrusiveNode {
                 }
                 MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
               } else {
-                if (ji.correctedCurrentTimeMillis(103) > GuestPlayState.field_b) {
+                if (ClientClockAndIntroState.correctedCurrentTimeMillis(103) > GuestPlayState.field_b) {
                   stackIn_26_0 = ValidationStatusWidget.recordArchiveConnectionFailure(-30179, -2);
                   return stackIn_26_0;
                 }

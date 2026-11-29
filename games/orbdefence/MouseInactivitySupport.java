@@ -8,7 +8,7 @@ final class MouseInactivitySupport {
         if (param0 != -16733) {
           return 8;
         }
-        return nl.field_d;
+        return HandshakeAndMouseInputState.field_d;
     }
 
     static {

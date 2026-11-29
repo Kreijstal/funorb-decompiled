@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class HandshakeAndMouseInputState {
     static RgbSprite field_e;
     static int field_b;
     static volatile int field_d;
@@ -26,7 +26,7 @@ final class nl {
           param3.writeByte(param4, param0 ^ -21022);
           if (param0 != 20994) {
             PacketBuffer var6 = (PacketBuffer) null;
-            nl.writeConnectionHandshakeHeader(20, -5, -65, (PacketBuffer) null, -69);
+            HandshakeAndMouseInputState.writeConnectionHandshakeHeader(20, -5, -65, (PacketBuffer) null, -69);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "nl.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

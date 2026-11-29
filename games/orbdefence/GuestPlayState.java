@@ -42,8 +42,8 @@ final class GuestPlayState {
         if (!PendingRankingRequest.field_k) {
           throw new IllegalStateException();
         }
-        pa.field_b = true;
-        qd.a(88, false);
+        GuestLoginAndTutorialState.field_b = true;
+        LoginDialogSupport.showLoginDialog(88, false);
         TextFieldValidator.field_k = 0;
         if (param0 == -110) {
           return;

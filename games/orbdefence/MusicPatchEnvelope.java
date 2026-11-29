@@ -27,7 +27,7 @@ final class MusicPatchEnvelope {
         return false;
     }
 
-    public static void clearSharedTileResources(int param0) {
+    public static void clearSharedMusicPatchReferences(int param0) {
         field_a = null;
         if (param0 >= -116) {
           MusicPatchEnvelope.canUseAdaptiveCanvasSize(7);

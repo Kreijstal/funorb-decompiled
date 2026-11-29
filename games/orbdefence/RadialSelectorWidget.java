@@ -73,13 +73,13 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var3Lifetime1 = ProgressDialog.field_V[9] >> 8;
           var4 = ProgressDialog.field_V[10] >> 8;
           var5Lifetime1 = ProgressDialog.field_V[11] >> 8;
-          var6Lifetime1 = ji.field_b << 4;
+          var6Lifetime1 = ClientClockAndIntroState.field_b << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = SharedInterfaceResources.sampleFixedPointSine(var6Lifetime1, (byte) -118) >> 8;
           var9Lifetime1 = FixedPointCosineSupport.lookupFixedPointCosine8192(var6Lifetime1, -126) >> 8;
-          if (-1 != ua.field_a &&
+          if (-1 != AccountNameAndSpriteSupport.field_a &&
             -1 != DiskCacheWorker.field_d) {
-            var7Lifetime1 = -320 + ua.field_a;
+            var7Lifetime1 = -320 + AccountNameAndSpriteSupport.field_a;
             var9Lifetime1 = -128;
             var8Lifetime1 = -DiskCacheWorker.field_d + 240;
           }

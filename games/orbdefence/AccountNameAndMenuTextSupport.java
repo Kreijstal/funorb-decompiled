@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg extends WidgetStyleProperties {
+final class AccountNameAndMenuTextSupport extends WidgetStyleProperties {
     static int field_Z;
     static RgbSprite field_ab;
 
@@ -9,7 +9,7 @@ final class hg extends WidgetStyleProperties {
         field_ab = null;
         if (param0) {
           String var2 = (String) null;
-          hg.replaceTextOccurrences((String) null, (String) null, (String) null, (byte) 69);
+          AccountNameAndMenuTextSupport.replaceTextOccurrences((String) null, (String) null, (String) null, (byte) 69);
         }
     }
 
@@ -25,7 +25,7 @@ final class hg extends WidgetStyleProperties {
         try {
           if (param2 != 0) {
             var4 = (String) null;
-            hg.createAccountNameValidationResult((String) null, (byte) 106);
+            AccountNameAndMenuTextSupport.createAccountNameValidationResult((String) null, (byte) 106);
           }
           if (!param0) {
             stackIn_6_0 = ClientFontResources.field_a.stringWidth(param1);
@@ -118,7 +118,7 @@ final class hg extends WidgetStyleProperties {
         return stackIn_13_0;
     }
 
-    private hg() throws Throwable {
+    private AccountNameAndMenuTextSupport() throws Throwable {
         super(0L, (WidgetStyleProperties) null);
         throw new Error();
     }

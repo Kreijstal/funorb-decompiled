@@ -4,7 +4,7 @@
 final class MembershipBenefitsScreen {
     static RgbSprite field_b;
     static String field_c;
-    static qd field_a;
+    static LoginDialogSupport field_a;
     static int[] field_d;
 
     final static void drawMembershipBenefitsScreen(int param0) {
@@ -66,7 +66,7 @@ final class MembershipBenefitsScreen {
             WidgetStyleProperties.field_q.ensureIndexLoaded(param0 - 242) &&
             WidgetStyleProperties.field_q.tryLoadGroupByName((byte) -100, "benefits")) {
             HighscoreSubmission.field_i = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "headline", -114, "benefits");
-            nl.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "blurbpane", -63, "benefits");
+            HandshakeAndMouseInputState.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "blurbpane", -63, "benefits");
             MembershipArtworkSupport.field_a = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button", -53, "benefits");
             MenuPageTransitionSupport.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
             ArchiveIndex.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "menu_text", -109, "benefits");
@@ -83,19 +83,19 @@ final class MembershipBenefitsScreen {
             field_b.drawGrayModulated(2, 2, NodeHashTableIterator.field_d);
             ProgressDialog.expandSpriteOutline(2, var11.field_k, var11, var11.field_o, 1, 0, (byte) 91, 0);
             field_b = var11;
-            oh.field_a = field_b.copyMirroredHorizontally();
+            SavedAchievementState.field_a = field_b.copyMirroredHorizontally();
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_o / 2;
             var12.bindAsRenderTarget();
-            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{lf.field_c}, AccountServiceResult.field_a), var6, 40, 16777215, -1);
-            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 ^ -415993744, new String[]{lf.field_c}, ud.field_p), var6, 60, 16777215, -1);
+            MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{AccountNameAndContactState.field_c}, AccountServiceResult.field_a), var6, 40, 16777215, -1);
+            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 ^ -415993744, new String[]{AccountNameAndContactState.field_c}, ReflectionCheckRequest.field_p), var6, 60, 16777215, -1);
             MidiPcmStream.field_m.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{NodeHashTableIterator.field_a}, FullscreenFocusCanvas.field_g), var6, 110, 16777215, -1);
-            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{NodeHashTableIterator.field_a}, qb.field_b), var6, 130, 16777215, -1);
-            MidiPcmStream.field_m.drawCentred(tg.field_d, var6, 180, 16777215, -1);
+            MusicPatchEnvelope.field_a.drawCentred(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{NodeHashTableIterator.field_a}, FriendListAndLoginState.field_b), var6, 130, 16777215, -1);
+            MidiPcmStream.field_m.drawCentred(FriendLookupAndAwardSupport.field_d, var6, 180, 16777215, -1);
             MusicPatchEnvelope.field_a.drawCentred(DropTargetWidgetContainer.field_E, var6, 200, 16777215, -1);
             ProgressDialog.expandSpriteOutline(3, var12.field_k, var12, var12.field_o, 1, 0, (byte) 98, 0);
-            nl.field_e.bindAsRenderTarget();
-            var12.draw(18 - nl.field_e.field_p, -nl.field_e.field_u + 241);
+            HandshakeAndMouseInputState.field_e.bindAsRenderTarget();
+            var12.draw(18 - HandshakeAndMouseInputState.field_e.field_p, -HandshakeAndMouseInputState.field_e.field_u + 241);
             for (var7 = 0; ActiveCanvasSupport.field_c.length > var7; var7++) {
               SecondaryNodeDeque.field_e[var7].bindAsRenderTarget();
               MusicPatchEnvelope.field_a.drawParagraph(ActiveCanvasSupport.field_c[var7], 3, 3, SecondaryNodeDeque.field_e[var7].field_o - 6, SecondaryNodeDeque.field_e[var7].field_k - 6, NodeHashTableIterator.field_d, -1, 1, 1, MusicPatchEnvelope.field_a.field_B + MusicPatchEnvelope.field_a.field_H);
@@ -104,11 +104,11 @@ final class MembershipBenefitsScreen {
             ActiveCanvasSupport.field_c = null;
             AppletBrowserSupport.field_c = MenuPageTransitionSupport.field_b.copy();
             AppletBrowserSupport.field_c.bindAsRenderTarget();
-            ld.recolorGreenDominantPixels(SoftwareRasterizer.field_f, 103, 64, 0, 0, 2 * SoftwareRasterizer.field_l / 3);
+            RasterColorAndConnectionSupport.recolorGreenDominantPixels(SoftwareRasterizer.field_f, 103, 64, 0, 0, 2 * SoftwareRasterizer.field_l / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(MenuPageTransitionSupport.field_e);
             WeightedLruCache.field_d = (-WidgetTheme.field_n.field_o + MembershipArtworkSupport.field_a.field_o) / 2 + 231;
-            ua.field_c = (MembershipArtworkSupport.field_a.field_k - WidgetTheme.field_n.field_k) / 2 + 390;
+            AccountNameAndSpriteSupport.field_c = (MembershipArtworkSupport.field_a.field_k - WidgetTheme.field_n.field_k) / 2 + 390;
             GamePacketAndEffectsSupport.field_a = (MembershipArtworkSupport.field_a.field_o - WidgetTheme.field_n.field_o) / 2 + 434;
             WorldParticle.field_g = null;
             MatchingFieldValidator.field_q = 390 + (-WidgetTheme.field_n.field_k + MembershipArtworkSupport.field_a.field_k) / 2;
@@ -128,13 +128,13 @@ final class MembershipBenefitsScreen {
             var7Lifetime1 = (HighscoreSubmission.field_l - var5) / 2 + PendingTurretShot.field_f;
             var5 += 6;
             var7Lifetime1 -= 3;
-            var8 = (PendingLookupUpdate.field_m - var6Lifetime1) / 2 + pa.field_d;
+            var8 = (PendingLookupUpdate.field_m - var6Lifetime1) / 2 + GuestLoginAndTutorialState.field_d;
             var6Lifetime1 += 6;
             if (0 > var7Lifetime1) {
               var9_int = -var7Lifetime1;
               NineSliceFrame.field_b.field_p = NineSliceFrame.field_b.field_p + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
-              qb.field_c = qb.field_c - var9_int;
+              FriendListAndLoginState.field_c = FriendListAndLoginState.field_c - var9_int;
               var5 = var5 + var9_int * 2;
               PendingTurretShot.field_f = PendingTurretShot.field_f + var9_int;
               NineSliceFrame.field_b.field_s = NineSliceFrame.field_b.field_s + var9_int * 2;
@@ -144,7 +144,7 @@ final class MembershipBenefitsScreen {
               var9_intLifetime1 = var5 + (var7Lifetime1 - NineSliceFrame.field_b.field_s);
               var5 = var5 + var9_intLifetime1 * 2;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
-              qb.field_c = qb.field_c - var9_intLifetime1;
+              FriendListAndLoginState.field_c = FriendListAndLoginState.field_c - var9_intLifetime1;
               NineSliceFrame.field_b.field_p = NineSliceFrame.field_b.field_p + var9_intLifetime1;
               NineSliceFrame.field_b.field_s = NineSliceFrame.field_b.field_s + 2 * var9_intLifetime1;
               PendingTurretShot.field_f = PendingTurretShot.field_f + var9_intLifetime1;
@@ -153,30 +153,30 @@ final class MembershipBenefitsScreen {
               var9_intLifetime2 = -var8;
               var8 = var8 + var9_intLifetime2;
               NineSliceFrame.field_b.field_u = NineSliceFrame.field_b.field_u + var9_intLifetime2;
-              ld.field_a = ld.field_a - var9_intLifetime2;
+              RasterColorAndConnectionSupport.field_a = RasterColorAndConnectionSupport.field_a - var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
-              pa.field_d = pa.field_d + var9_intLifetime2;
+              GuestLoginAndTutorialState.field_d = GuestLoginAndTutorialState.field_d + var9_intLifetime2;
               NineSliceFrame.field_b.field_t = NineSliceFrame.field_b.field_t + var9_intLifetime2 * 2;
             }
             if (NineSliceFrame.field_b.field_t < var6Lifetime1 + var8) {
               var9_intLifetime3 = var6Lifetime1 + var8 - NineSliceFrame.field_b.field_t;
-              ld.field_a = ld.field_a - var9_intLifetime3;
+              RasterColorAndConnectionSupport.field_a = RasterColorAndConnectionSupport.field_a - var9_intLifetime3;
               NineSliceFrame.field_b.field_u = NineSliceFrame.field_b.field_u + var9_intLifetime3;
               NineSliceFrame.field_b.field_t = NineSliceFrame.field_b.field_t + var9_intLifetime3 * 2;
-              pa.field_d = pa.field_d + var9_intLifetime3;
+              GuestLoginAndTutorialState.field_d = GuestLoginAndTutorialState.field_d + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
             }
             NineSliceFrame.field_b.normalizeCanvas();
             var9 = new RgbSprite(NineSliceFrame.field_b.field_s, NineSliceFrame.field_b.field_t);
             var9.bindAsRenderTarget();
-            MidiPcmStream.field_m.drawParagraph(var14, PendingTurretShot.field_f, pa.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
+            MidiPcmStream.field_m.drawParagraph(var14, PendingTurretShot.field_f, GuestLoginAndTutorialState.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             ProgressDialog.expandSpriteOutline(3, var9.field_t, var9, var9.field_s, 1, 0, (byte) 88, 0);
             NineSliceFrame.field_b.bindAsRenderTarget();
             var9.draw(0, 0);
             DualLinkDeque.field_b = new RgbSprite(640, 480);
             DualLinkDeque.field_b.bindAsRenderTarget();
-            NineSliceFrame.field_b.drawRotated(qb.field_c + (NineSliceFrame.field_b.field_s >> 1), (NineSliceFrame.field_b.field_t >> 1) + ld.field_a, QuickChatParameterType.field_c, 4096);
+            NineSliceFrame.field_b.drawRotated(FriendListAndLoginState.field_c + (NineSliceFrame.field_b.field_s >> 1), (NineSliceFrame.field_b.field_t >> 1) + RasterColorAndConnectionSupport.field_a, QuickChatParameterType.field_c, 4096);
             NineSliceFrame.field_b = null;
             DualLinkDeque.field_b.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
@@ -219,13 +219,13 @@ final class MembershipBenefitsScreen {
             StrongCacheEntry.field_w = null;
           }
           SoftwareRasterizer.saveClip(MenuPageTransitionSupport.field_e);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, uh.field_a, ArchiveIndex.field_t);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, uh.field_a, ArchiveIndex.field_t);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, LoginPasswordSupport.field_a, ArchiveIndex.field_t);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, LoginPasswordSupport.field_a, ArchiveIndex.field_t);
           if (HighscoreSubmission.field_i != null) {
             HighscoreSubmission.field_i.draw(0, 0);
           }
-          if (nl.field_e != null) {
-            nl.field_e.draw(0, 0);
+          if (HandshakeAndMouseInputState.field_e != null) {
+            HandshakeAndMouseInputState.field_e.draw(0, 0);
           }
           TimedIncomingPacket.field_l.draw(0, 0);
           if (null != DualLinkDeque.field_b) {
@@ -261,7 +261,7 @@ final class MembershipBenefitsScreen {
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
             stackIn_55_0 = 8;
-            stackIn_55_1 = ua.field_c;
+            stackIn_55_1 = AccountNameAndSpriteSupport.field_c;
             stackIn_56_2 = (ArchiveRequest.field_k.field_h == 0);
             RasterBuffer.drawBenefitsButtonFrameWithIntGuard(stackIn_55_0, stackIn_55_1, stackIn_56_2, WeightedLruCache.field_d);
           }
@@ -270,7 +270,7 @@ final class MembershipBenefitsScreen {
             MembershipArtworkSupport.field_a.draw(434, 390);
             ArchiveIndex.field_e.draw(0, 0);
             if (ArchiveRequest.field_k.field_h == 1) {
-              ld.recolorGreenDominantPixels(-4 + MembershipArtworkSupport.field_a.field_o, param0 - 155, 64, 392, 436, 7 * MembershipArtworkSupport.field_a.field_k / 12);
+              RasterColorAndConnectionSupport.recolorGreenDominantPixels(-4 + MembershipArtworkSupport.field_a.field_o, param0 - 155, 64, 392, 436, 7 * MembershipArtworkSupport.field_a.field_k / 12);
             }
             stackIn_64_0 = 8;
             stackIn_64_1 = MatchingFieldValidator.field_q;
@@ -280,28 +280,28 @@ final class MembershipBenefitsScreen {
           if (null != field_b) {
             var1_int = 357 - field_b.field_t / 2;
             field_b.draw(269 - field_b.field_s, var1_int);
-            oh.field_a.draw(586, var1_int);
+            SavedAchievementState.field_a.draw(586, var1_int);
             if (DiskCacheWorker.field_d > var1_int &&
               DiskCacheWorker.field_d < field_b.field_k + var1_int) {
               var2Lifetime5 = (40 * MembershipBenefitsScreen.lookupFixedPointSine(GzipDecompressor.field_c << 4, 2047) >> 16) + 40;
               if (var2Lifetime5 > 0) {
-                if (269 - field_b.field_o < ua.field_a &&
-                  269 > ua.field_a) {
+                if (269 - field_b.field_o < AccountNameAndSpriteSupport.field_a &&
+                  269 > AccountNameAndSpriteSupport.field_a) {
                   field_b.drawAdditive(269 - (field_b.field_s + 1), var1_int - 1, var2Lifetime5);
                   field_b.drawAdditive(-field_b.field_s + 270, var1_int - 1, var2Lifetime5);
                   field_b.drawAdditive(-field_b.field_s + 269 - 1, 1 + var1_int, var2Lifetime5);
                   field_b.drawAdditive(269 - (field_b.field_s - 1), var1_int + 1, var2Lifetime5);
                 } else {
-                  if (ua.field_a > 586) {
-                    if (ua.field_a >= field_b.field_o + 586) {
+                  if (AccountNameAndSpriteSupport.field_a > 586) {
+                    if (AccountNameAndSpriteSupport.field_a >= field_b.field_o + 586) {
                       MembershipScreenshotPreview.drawMembershipScreenshotPreview(-463);
                       SecondaryNodeDeque.field_e[Turret.field_m].draw(269, 340);
                       return;
                     }
-                    oh.field_a.drawAdditive(585, var1_int - 1, var2Lifetime5);
-                    oh.field_a.drawAdditive(587, var1_int - 1, var2Lifetime5);
-                    oh.field_a.drawAdditive(585, 1 + var1_int, var2Lifetime5);
-                    oh.field_a.drawAdditive(587, 1 + var1_int, var2Lifetime5);
+                    SavedAchievementState.field_a.drawAdditive(585, var1_int - 1, var2Lifetime5);
+                    SavedAchievementState.field_a.drawAdditive(587, var1_int - 1, var2Lifetime5);
+                    SavedAchievementState.field_a.drawAdditive(585, 1 + var1_int, var2Lifetime5);
+                    SavedAchievementState.field_a.drawAdditive(587, 1 + var1_int, var2Lifetime5);
                   }
                 }
               }
@@ -434,7 +434,7 @@ final class MembershipBenefitsScreen {
     }
 
     static {
-        field_a = new qd();
+        field_a = new LoginDialogSupport();
         field_d = new int[8192];
     }
 }

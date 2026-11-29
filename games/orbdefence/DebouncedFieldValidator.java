@@ -63,7 +63,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract qd evaluateValidationStatus(byte param0);
+    abstract LoginDialogSupport evaluateValidationStatus(byte param0);
 
     final static String joinCharSequences(CharSequence[] param0, byte param1) {
         RuntimeException var2 = null;
@@ -106,7 +106,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(25296)) {
           return null;
         }
-        if ((350L + this.field_a) > ji.correctedCurrentTimeMillis(123)) {
+        if ((350L + this.field_a) > ClientClockAndIntroState.correctedCurrentTimeMillis(123)) {
           return null;
         }
         if (param0 > 121) {
@@ -118,21 +118,21 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    public final qd getValidationStatus(int param0) {
+    public final LoginDialogSupport getValidationStatus(int param0) {
         if (this.hasMissingInput(25296)) {
           return MembershipBenefitsScreen.field_a;
         }
-        if ((350L + this.field_a) > ji.correctedCurrentTimeMillis(-84)) {
+        if ((350L + this.field_a) > ClientClockAndIntroState.correctedCurrentTimeMillis(-84)) {
           return MenuSelectionInput.field_a;
         }
         if (param0 == -7847) {
           return this.evaluateValidationStatus((byte) 75);
         }
-        return (qd) null;
+        return (LoginDialogSupport) null;
     }
 
     public final void recordInputChange(int param0) {
-        this.field_a = ji.correctedCurrentTimeMillis(param0 + 21066);
+        this.field_a = ClientClockAndIntroState.correctedCurrentTimeMillis(param0 + 21066);
         if (param0 != -20959) {
           field_c = (String) null;
         }

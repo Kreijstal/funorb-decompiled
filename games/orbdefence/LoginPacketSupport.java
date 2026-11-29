@@ -18,8 +18,8 @@ final class LoginPacketSupport {
         try {
           ChatMessage.field_n[0] = GameConnectionPhase.field_f.nextInt();
           ChatMessage.field_n[1] = GameConnectionPhase.field_f.nextInt();
-          ChatMessage.field_n[param0] = (int)tg.field_a;
-          ChatMessage.field_n[2] = (int)(tg.field_a >> 32);
+          ChatMessage.field_n[param0] = (int)FriendLookupAndAwardSupport.field_a;
+          ChatMessage.field_n[2] = (int)(FriendLookupAndAwardSupport.field_a >> 32);
           CredentialPacketBuffer.field_c.position = 0;
           CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[0], -1);
           CredentialPacketBuffer.field_c.writeInt(ChatMessage.field_n[1], -1);
@@ -84,7 +84,7 @@ final class LoginPacketSupport {
         if (param1) {
           return (SavedAchievementRequest) null;
         }
-        tg.writeAwardListRequest(-87, param0);
+        FriendLookupAndAwardSupport.writeAwardListRequest(-87, param0);
         return var2;
     }
 

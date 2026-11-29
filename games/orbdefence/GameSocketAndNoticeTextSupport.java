@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th {
+final class GameSocketAndNoticeTextSupport {
     static String field_d;
     static int[] field_c;
     static int[] field_f;
@@ -227,7 +227,7 @@ final class th {
           GameSocketState.field_d = null;
         }
         if (param0 <= 101) {
-          th.closeGameSocket(69);
+          GameSocketAndNoticeTextSupport.closeGameSocket(69);
         }
     }
 

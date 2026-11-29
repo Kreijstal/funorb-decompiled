@@ -43,7 +43,7 @@ final class MeshProjectionSupport {
           RasterStateSnapshot.field_j = false;
           SecondaryNodeDeque.queueAccountDialogAction(-1, 0);
           ParagraphTextPainter.field_g = GameConnectionPhase.field_h;
-          tg.field_c = GameConnectionPhase.field_h;
+          FriendLookupAndAwardSupport.field_c = GameConnectionPhase.field_h;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "bg.A(" + param0 + ')');
         }
@@ -174,7 +174,7 @@ final class MeshProjectionSupport {
                   StripedProgressWidget.field_B[var23Lifetime2] = var29Lifetime1;
                 }
                 if (param5) {
-                  gi.field_c[var23Lifetime2] = var27Lifetime1 >> WidgetStyleProperties.field_O;
+                  ChatAndAccountNameSupport.field_c[var23Lifetime2] = var27Lifetime1 >> WidgetStyleProperties.field_O;
                   DisplayNameSelectionPanel.field_A[var23Lifetime2] = var28Lifetime1 >> WidgetStyleProperties.field_O;
                   TextFieldValidator.field_i[var23Lifetime2] = var29Lifetime1;
                 }

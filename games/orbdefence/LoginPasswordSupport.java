@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh {
+final class LoginPasswordSupport {
     static int field_a;
     static int field_b;
     static String field_c;
@@ -50,7 +50,7 @@ final class uh {
         return StartupMesh.field_p;
     }
 
-    private uh() throws Throwable {
+    private LoginPasswordSupport() throws Throwable {
         throw new Error();
     }
 

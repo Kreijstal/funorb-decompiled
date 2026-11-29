@@ -60,14 +60,14 @@ final class PendingIntegerLookup extends IntrusiveNode {
           String var16 = null;
           String var17 = null;
           int var18 = 0;
-          ud var19 = null;
+          ReflectionCheckRequest var19 = null;
           byte[][] var20 = null;
           String var21 = null;
           byte[][] var22 = null;
           int var14Lifetime1;
           var15 = OrbDefence.field_D ? 1 : 0;
           try {
-            var19 = new ud();
+            var19 = new ReflectionCheckRequest();
             var19.field_o = param0.readUnsignedByte((byte) 90);
             var19.field_k = param0.readInt(0);
             var19.field_m = new int[var19.field_o];
@@ -199,7 +199,7 @@ final class PendingIntegerLookup extends IntrusiveNode {
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountLookupText(ClientResourceSupport.getAccountServiceIdentifier(-31), ContextualClientException.a(true));
+        return new AccountLookupText(ClientResourceSupport.getAccountServiceIdentifier(-31), ContextualClientException.isAccountDetailsValidationPhase(true));
     }
 
     private PendingIntegerLookup() throws Throwable {

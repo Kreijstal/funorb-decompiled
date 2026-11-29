@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class AccountNameAndSpriteSupport {
     static String field_b;
     static String field_d;
     static int field_c;
@@ -31,14 +31,14 @@ final class ua {
           var2_int = 0;
           var3 = param1.length();
           while (var2_int < var3) {
-            if (ModalDialogHost.a(param1.charAt(var2_int), -46)) {
+            if (ModalDialogHost.isAccountNameSeparator(param1.charAt(var2_int), -46)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (ModalDialogHost.a(param1.charAt(var3 - 1), -46)) {
+            if (ModalDialogHost.isAccountNameSeparator(param1.charAt(var3 - 1), -46)) {
               var3--;
               continue;
             }
@@ -84,7 +84,7 @@ final class ua {
         param0--;
         if (param1 != 0) {
           CharSequence var3 = (CharSequence) null;
-          ua.normalizeAccountName(23, (CharSequence) null);
+          AccountNameAndSpriteSupport.normalizeAccountName(23, (CharSequence) null);
         }
         param0 = param0 | param0 >>> 1;
         param0 = param0 | param0 >>> 2;

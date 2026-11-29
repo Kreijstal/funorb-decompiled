@@ -50,7 +50,7 @@ class UiWidget extends IntrusiveNode {
           if (param0 != -77) {
             return;
           }
-          var5_int = this.containsPointer((byte) 3, ua.field_a, DiskCacheWorker.field_d, param3, param2) ? 1 : 0;
+          var5_int = this.containsPointer((byte) 3, AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d, param3, param2) ? 1 : 0;
           stackIn_5_0 = (var5_int != 0) ? 0 : 1;
           if (stackIn_5_0 == (this.field_t ? 1 : 0)) {
             stackIn_9_1 = (var5_int != 0);
@@ -399,7 +399,7 @@ class UiWidget extends IntrusiveNode {
         return stackIn_18_0;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(int param0, java.applet.Applet param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -465,26 +465,26 @@ class UiWidget extends IntrusiveNode {
         var5 = this.isFocused(-81) ? 1 : 0;
         if (!param2) {
           if (var5 != 0 &&
-            gi.field_e != 0) {
+            ChatAndAccountNameSupport.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = CheckboxWidget.field_G;
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (CheckboxWidget.field_K == 0) {
-          if (gi.field_e == 0) {
+          if (ChatAndAccountNameSupport.field_e == 0) {
             if (CheckboxWidget.field_G != 0) {
-              ud.field_j = CheckboxWidget.field_G;
+              ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
               FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
-            if (ud.field_j == 0) {
-              ud.field_j = CheckboxWidget.field_G;
+            if (ReflectionCheckRequest.field_j == 0) {
+              ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
               FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
-            this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+            this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
             var8 = DelegatingCanvas.field_c;
             if (var8 != null) {
               if (var8.field_h instanceof WidgetDropListener) {
@@ -494,14 +494,14 @@ class UiWidget extends IntrusiveNode {
             }
             if (var7 != 0 &&
               var5 != 0 &&
-              gi.field_e != 0) {
+              ChatAndAccountNameSupport.field_e != 0) {
               this.blur(0);
             }
-            ud.field_j = CheckboxWidget.field_G;
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
+          if (this.pointerPressed((byte) -120, this, ChatAndAccountNameSupport.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
             param2 = false;
           } else {
             if (var5 != 0) {
@@ -509,16 +509,16 @@ class UiWidget extends IntrusiveNode {
               if (var7 != 0) {
                 param2 = false;
                 if (CheckboxWidget.field_G != 0) {
-                  ud.field_j = CheckboxWidget.field_G;
+                  ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
                   FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                   return param2;
                 }
-                if (ud.field_j == 0) {
-                  ud.field_j = CheckboxWidget.field_G;
+                if (ReflectionCheckRequest.field_j == 0) {
+                  ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
                   FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                   return param2;
                 }
-                this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+                this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
                 var9 = DelegatingCanvas.field_c;
                 if (var9 != null) {
                   if (var9.field_h instanceof WidgetDropListener) {
@@ -526,26 +526,26 @@ class UiWidget extends IntrusiveNode {
                   }
                   DelegatingCanvas.field_c = null;
                 }
-                if (gi.field_e != 0) {
+                if (ChatAndAccountNameSupport.field_e != 0) {
                   this.blur(0);
                 }
-                ud.field_j = CheckboxWidget.field_G;
+                ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
                 FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                 return param2;
               }
             }
           }
           if (CheckboxWidget.field_G != 0) {
-            ud.field_j = CheckboxWidget.field_G;
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (ud.field_j == 0) {
-            ud.field_j = CheckboxWidget.field_G;
+          if (ReflectionCheckRequest.field_j == 0) {
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+          this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
           var10 = DelegatingCanvas.field_c;
           if (var10 != null) {
             if (var10.field_h instanceof WidgetDropListener) {
@@ -555,19 +555,19 @@ class UiWidget extends IntrusiveNode {
           }
           if (var7 != 0 &&
             var5 != 0 &&
-            gi.field_e != 0) {
+            ChatAndAccountNameSupport.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = CheckboxWidget.field_G;
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (var5 != 0) {
-          this.handleWheel(param1, param3, param0, CheckboxWidget.field_K, ua.field_a, DiskCacheWorker.field_d, this);
-          if (gi.field_e == 0) {
+          this.handleWheel(param1, param3, param0, CheckboxWidget.field_K, AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d, this);
+          if (ChatAndAccountNameSupport.field_e == 0) {
             if (CheckboxWidget.field_G == 0 &&
-              ud.field_j != 0) {
-              this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+              ReflectionCheckRequest.field_j != 0) {
+              this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
               var15 = DelegatingCanvas.field_c;
               var6 = var15;
               if (var15 != null) {
@@ -577,23 +577,23 @@ class UiWidget extends IntrusiveNode {
                 DelegatingCanvas.field_c = null;
               }
               if (var7 != 0 &&
-                gi.field_e != 0) {
+                ChatAndAccountNameSupport.field_e != 0) {
                 this.blur(0);
               }
             }
-            ud.field_j = CheckboxWidget.field_G;
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
+          if (this.pointerPressed((byte) -120, this, ChatAndAccountNameSupport.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
             param2 = false;
           } else {
             this.blur(0);
             if (var7 != 0) {
               param2 = false;
               if (CheckboxWidget.field_G == 0 &&
-                ud.field_j != 0) {
-                this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+                ReflectionCheckRequest.field_j != 0) {
+                this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
                 var16 = DelegatingCanvas.field_c;
                 var6Lifetime1 = var16;
                 if (var16 != null) {
@@ -602,26 +602,26 @@ class UiWidget extends IntrusiveNode {
                   }
                   DelegatingCanvas.field_c = null;
                 }
-                if (gi.field_e != 0) {
+                if (ChatAndAccountNameSupport.field_e != 0) {
                   this.blur(0);
                 }
               }
-              ud.field_j = CheckboxWidget.field_G;
+              ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
               FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
           }
           if (CheckboxWidget.field_G != 0) {
-            ud.field_j = CheckboxWidget.field_G;
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (ud.field_j == 0) {
-            ud.field_j = CheckboxWidget.field_G;
+          if (ReflectionCheckRequest.field_j == 0) {
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+          this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
           var17 = DelegatingCanvas.field_c;
           var6Lifetime2 = var17;
           if (var17 != null) {
@@ -631,25 +631,25 @@ class UiWidget extends IntrusiveNode {
             DelegatingCanvas.field_c = null;
           }
           if (var7 != 0 &&
-            gi.field_e != 0) {
+            ChatAndAccountNameSupport.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = CheckboxWidget.field_G;
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
-        if (gi.field_e == 0) {
+        if (ChatAndAccountNameSupport.field_e == 0) {
           if (CheckboxWidget.field_G != 0) {
-            ud.field_j = CheckboxWidget.field_G;
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          if (ud.field_j == 0) {
-            ud.field_j = CheckboxWidget.field_G;
+          if (ReflectionCheckRequest.field_j == 0) {
+            ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
             FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
-          this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+          this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
           var11 = DelegatingCanvas.field_c;
           if (var11 != null) {
             if (var11.field_h instanceof WidgetDropListener) {
@@ -659,28 +659,28 @@ class UiWidget extends IntrusiveNode {
           }
           if (var7 != 0 &&
             var5 != 0 &&
-            gi.field_e != 0) {
+            ChatAndAccountNameSupport.field_e != 0) {
             this.blur(0);
           }
-          ud.field_j = CheckboxWidget.field_G;
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
-        if (this.pointerPressed((byte) -120, this, gi.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
+        if (this.pointerPressed((byte) -120, this, ChatAndAccountNameSupport.field_e, param3, MeshProjectionSupport.field_c, AccountCreationResultPanel.field_fb, param0)) {
           param2 = false;
         } else {
         }
         if (CheckboxWidget.field_G != 0) {
-          ud.field_j = CheckboxWidget.field_G;
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
-        if (ud.field_j == 0) {
-          ud.field_j = CheckboxWidget.field_G;
+        if (ReflectionCheckRequest.field_j == 0) {
+          ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
           FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
-        this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
+        this.pointerReleased(param0, AccountNameAndSpriteSupport.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
         var14 = DelegatingCanvas.field_c;
         if (var14 != null) {
           if (var14.field_h instanceof WidgetDropListener) {
@@ -690,10 +690,10 @@ class UiWidget extends IntrusiveNode {
         }
         if (var7 != 0 &&
           var5 != 0 &&
-          gi.field_e != 0) {
+          ChatAndAccountNameSupport.field_e != 0) {
           this.blur(0);
         }
-        ud.field_j = CheckboxWidget.field_G;
+        ReflectionCheckRequest.field_j = CheckboxWidget.field_G;
         FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
         return param2;
     }

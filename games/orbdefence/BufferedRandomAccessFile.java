@@ -107,13 +107,13 @@ final class BufferedRandomAccessFile {
           DualLinkDeque.field_c = LoginCredentialKind.loadFirstBitmapSpriteByName(param2, "jagex_logo_grey", 91, "commonui");
           FullscreenFocusCanvas.field_b = GameSocketState.loadBitmapSpriteFramesByName(13863, "commonui", param2, "button");
           StartupMesh.field_C = CrossfadingMidiPcmStream.loadAlphaBitmapSpriteFramesByName("commonui", param2, "validation", -69);
-          StandardContentDialog.field_bb = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo12", (byte) -124, "commonui", param2, param3));
-          SharedInterfaceResources.field_f = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
+          StandardContentDialog.field_bb = (BitmapFont) ((Object) LockedLevelAndStartupSupport.loadBitmapFontByName("arezzo12", (byte) -124, "commonui", param2, param3));
+          SharedInterfaceResources.field_f = (BitmapFont) ((Object) LockedLevelAndStartupSupport.loadBitmapFontByName("arezzo14", (byte) -111, "commonui", param2, param3));
           if (param1 <= 91) {
             ResourceArchive var14 = (ResourceArchive) null;
             BufferedRandomAccessFile.loadCommonInterfaceAssets((ResourceArchive) null, (byte) 9, (ResourceArchive) null, (ResourceArchive) null);
           }
-          ParagraphTextPainter.field_b = (BitmapFont) ((Object) wl.loadBitmapFontByName("arezzo14bold", (byte) -120, "commonui", param2, param3));
+          ParagraphTextPainter.field_b = (BitmapFont) ((Object) LockedLevelAndStartupSupport.loadBitmapFontByName("arezzo14bold", (byte) -120, "commonui", param2, param3));
           var18 = new RgbSprite(param0.getFileByName("", 1, "button.gif"), (java.awt.Component) ((Object) GameAppletShell.field_f));
           DiskArchiveRequest.loadFirstIndexedSpriteByName(false, "commonui", param2, "dropdown");
           var5 = IndexedSpritePixelPlanes.loadIndexedSpriteFramesByName(-9945, param2, "commonui", "screen_options");

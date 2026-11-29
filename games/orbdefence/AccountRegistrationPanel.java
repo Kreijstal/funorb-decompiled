@@ -190,7 +190,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     final static boolean hasStartupIntroFinished(int param0) {
         int var1 = 68 % ((param0 - 46) / 52);
-        return 250 < ji.field_b ? true : false;
+        return 250 < ClientClockAndIntroState.field_b ? true : false;
     }
 
     public final void onNameSuggestionSelected(int param0, String param1) {
@@ -275,7 +275,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_F == param3) {
-            qd.a((byte) 122);
+            LoginDialogSupport.showLoginOptionsPanel((byte) 122);
           } else {
             if (this.field_K == param3) {
               discarded$1 = this.submitRegistration(false);
@@ -432,7 +432,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qd var4 = null;
+        LoginDialogSupport var4 = null;
         int var5 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

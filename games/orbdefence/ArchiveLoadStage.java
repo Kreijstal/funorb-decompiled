@@ -49,23 +49,23 @@ final class ArchiveLoadStage {
             break;
           }
           if (var3 == null) {
-            th.closeGameSocket(122);
+            GameSocketAndNoticeTextSupport.closeGameSocket(122);
             return;
           }
           var4 = var15.readUnsignedByte((byte) 90);
           if (var4 != 0) {
             var5 = var3.field_i;
-            qd.field_c[0] = WeightedLruCache.field_h;
+            LoginDialogSupport.field_c[0] = WeightedLruCache.field_h;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
-              qd.field_c[var6_int] = var13.readString(2);
+              LoginDialogSupport.field_c[var6_int] = var13.readString(2);
             }
             GameConnectionPhase.ensureRankingRowCapacity(var4, 12105912, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               AsyncUrlDownload.readPackedScoreRow((byte) -85, var15);
               if (var6_intLifetime1 != 0) {
-                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
+                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, SavedAchievementState.field_b, ClientInputAndNoticeResources.field_f);
               } else {
-                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
+                SocketArchiveNetworkClient.appendRankingRow(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, SavedAchievementState.field_b, ClientInputAndNoticeResources.field_f);
               }
             }
             GameReadinessSupport.sortAndLimitRankingRows(var5, true);
@@ -76,13 +76,13 @@ final class ArchiveLoadStage {
             var10 = 0;
             while (var9 < var8) {
               var11 = AccountNameAvailabilityValidator.field_o[var9];
-              var6[0][var10] = qd.field_c[var11];
+              var6[0][var10] = LoginDialogSupport.field_c[var11];
               var19[0][4 * var10] = GameConnectionPhase.field_d[var11];
               var19[0][1 + 4 * var10] = DiskCacheWorker.field_g[var11];
-              var19[0][var10 * 4 + 2] = th.field_f[var11];
-              var19[0][var10 * 4 + 3] = ld.field_b[var11];
-              if (DirectByteStorage.a((byte) -125, qd.field_c[var11]) &&
-                ld.field_b[var11] + (th.field_f[var11] + DiskCacheWorker.field_g[var11]) == 0) {
+              var19[0][var10 * 4 + 2] = GameSocketAndNoticeTextSupport.field_f[var11];
+              var19[0][var10 * 4 + 3] = RasterColorAndConnectionSupport.field_b[var11];
+              if (DirectByteStorage.matchesLocalDisplayName((byte) -125, LoginDialogSupport.field_c[var11]) &&
+                RasterColorAndConnectionSupport.field_b[var11] + (GameSocketAndNoticeTextSupport.field_f[var11] + DiskCacheWorker.field_g[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -94,13 +94,13 @@ final class ArchiveLoadStage {
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = AccountNameAvailabilityValidator.field_o[var9Lifetime1 + var5];
-              var6[1][var14] = qd.field_c[var11Lifetime1];
+              var6[1][var14] = LoginDialogSupport.field_c[var11Lifetime1];
               var19[1][var14 * 4] = GameConnectionPhase.field_d[var11Lifetime1];
               var19[1][1 + 4 * var14] = DiskCacheWorker.field_g[var11Lifetime1];
-              var19[1][var14 * 4 + 2] = th.field_f[var11Lifetime1];
-              var19[1][var14 * 4 + 3] = ld.field_b[var11Lifetime1];
-              if (DirectByteStorage.a((byte) 124, qd.field_c[var11Lifetime1]) &&
-                ld.field_b[var11Lifetime1] + (DiskCacheWorker.field_g[var11Lifetime1] + th.field_f[var11Lifetime1]) == 0) {
+              var19[1][var14 * 4 + 2] = GameSocketAndNoticeTextSupport.field_f[var11Lifetime1];
+              var19[1][var14 * 4 + 3] = RasterColorAndConnectionSupport.field_b[var11Lifetime1];
+              if (DirectByteStorage.matchesLocalDisplayName((byte) 124, LoginDialogSupport.field_c[var11Lifetime1]) &&
+                RasterColorAndConnectionSupport.field_b[var11Lifetime1] + (DiskCacheWorker.field_g[var11Lifetime1] + GameSocketAndNoticeTextSupport.field_f[var11Lifetime1]) == 0) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -133,7 +133,7 @@ final class ArchiveLoadStage {
           return;
         }
         try {
-          lh.writeAppletSessionCookie(param1, "", false);
+          AppletSessionCookieSupport.writeAppletSessionCookie(param1, "", false);
           AccountModalState.reloadAppletPage(12979, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ad.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

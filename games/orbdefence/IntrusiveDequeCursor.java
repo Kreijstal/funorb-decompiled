@@ -15,7 +15,7 @@ final class IntrusiveDequeCursor {
     }
 
     final static void markAppletStarted(int param0) {
-        wl.setAppletStartupMarker(AsyncUrlDownload.getActiveApplet((byte) -120), (byte) 67);
+        LockedLevelAndStartupSupport.setAppletStartupMarker(AsyncUrlDownload.getActiveApplet((byte) -120), (byte) 67);
         if (param0 != 16711935) {
           IntrusiveDequeCursor.markAppletStarted(83);
         }

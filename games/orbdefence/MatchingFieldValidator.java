@@ -8,7 +8,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static int field_q;
     static String field_r;
 
-    final static boolean a(byte param0, PlatformTaskDispatcher param1) {
+    final static boolean isPlatformFullscreenAvailable(byte param0, PlatformTaskDispatcher param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -116,12 +116,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qd stackIn_6_0 = null;
-        qd stackIn_9_0 = null;
-        qd stackIn_13_0 = null;
+        LoginDialogSupport stackIn_6_0 = null;
+        LoginDialogSupport stackIn_9_0 = null;
+        LoginDialogSupport stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -136,7 +136,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param1 != -99) {
-            stackIn_9_0 = (qd) null;
+            stackIn_9_0 = (LoginDialogSupport) null;
             return stackIn_9_0;
           }
           if (!param0.equals(this.field_n.field_l)) {

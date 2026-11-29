@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wl {
+final class LockedLevelAndStartupSupport {
     static int field_a;
     static String field_b;
 
     public static void clearLockedLevelMessage(int param0) {
         field_b = null;
         if (param0 != -25829) {
-          wl.isPendingReflectionCheckReady(8);
+          LockedLevelAndStartupSupport.isPendingReflectionCheckReady(8);
         }
     }
 
@@ -74,7 +74,7 @@ final class wl {
         try {
           MeshMaterial.field_b = true;
           if (param1 < 42) {
-            wl.isPendingReflectionCheckReady(11);
+            LockedLevelAndStartupSupport.isPendingReflectionCheckReady(11);
           }
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
@@ -87,14 +87,14 @@ final class wl {
 
     final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
-        ud var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        ud var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          var4 = (ud) (CircularSliderPainter.field_h.beginForward((byte) -35));
+          var4 = (ReflectionCheckRequest) (CircularSliderPainter.field_h.beginForward((byte) -35));
           var1 = var4;
           if (var1 == null) {
             return false;

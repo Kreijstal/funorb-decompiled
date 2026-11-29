@@ -98,7 +98,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        qd var6;
+        LoginDialogSupport var6;
         TextWidgetRenderer var8;
         int var9;
         int var10;
@@ -108,7 +108,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RgbSprite var14;
         RgbSprite var15;
         RgbSprite var16;
-        qd var6Lifetime1;
+        LoginDialogSupport var6Lifetime1;
         regionExit1: {
           regionExit2: {
             var13 = OrbDefence.field_D ? 1 : 0;
@@ -261,7 +261,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (RememberedLoginMethod.excludesTextAndItsReverse(param1, (byte) 117, param0)) {
             return false;
           }
-          if (RasterStateSnapshot.a(false, param0, param1)) {
+          if (RasterStateSnapshot.containsTextOrReverseIgnoringUnderscores(false, param0, param1)) {
             return false;
           }
           if (!StagedArchiveLoader.containsNameOrReverseWithoutUnderscores(117, param1, param0)) {

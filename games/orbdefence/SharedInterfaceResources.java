@@ -21,16 +21,16 @@ final class SharedInterfaceResources {
           }
           if (4096 <= param0) {
             if (6144 <= param0) {
-              stackIn_15_0 = -th.field_c[8192 - param0];
+              stackIn_15_0 = -GameSocketAndNoticeTextSupport.field_c[8192 - param0];
             } else {
-              stackIn_15_0 = -th.field_c[param0 - 4096];
+              stackIn_15_0 = -GameSocketAndNoticeTextSupport.field_c[param0 - 4096];
             }
             return stackIn_15_0;
           }
           if (param0 >= 2048) {
-            stackIn_10_0 = th.field_c[-param0 + 4096];
+            stackIn_10_0 = GameSocketAndNoticeTextSupport.field_c[-param0 + 4096];
           } else {
-            stackIn_10_0 = th.field_c[param0];
+            stackIn_10_0 = GameSocketAndNoticeTextSupport.field_c[param0];
           }
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -93,7 +93,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "error_js5connect_full");
                 if (null != var2) {
-                  ql.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 ^ -12485);
+                  FrameClockAndArchiveSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "error_js5connect");
                 if (null != var2) {
@@ -133,7 +133,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "ticketing_oneunread");
                 if (var2 != null) {
-                  gi.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  ChatAndAccountNameSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "ticketing_xunread");
                 if (null != var2) {
@@ -1167,7 +1167,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 ^ 15188, "quittowebsite");
                 if (var2 != null) {
-                  ld.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  RasterColorAndConnectionSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "connectionrestored");
                 if (null != var2) {
@@ -1175,7 +1175,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "warning_ifyouquit");
                 if (var2 != null) {
-                  ql.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  FrameClockAndArchiveSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "warning_ifyouquitorleavepage");
                 if (null != var2) {
@@ -1390,7 +1390,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "monthnames,6");
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_f[6] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  ProxyAuthenticationRequiredException.field_f[6] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "monthnames,7");
                 if (var2 != null) {
@@ -1402,7 +1402,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "monthnames,9");
                 if (var2 != null) {
-                  ProxyAuthenticationRequiredException.field_f[9] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  ProxyAuthenticationRequiredException.field_f[9] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "monthnames,10");
                 if (var2 != null) {
@@ -1806,11 +1806,11 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "waitingfor_music");
                 if (null != var2) {
-                  qd.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LoginDialogSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "waitingfor_instruments");
                 if (var2 != null) {
-                  ld.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  RasterColorAndConnectionSupport.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "waitingfor_levels");
                 if (null != var2) {
@@ -1846,7 +1846,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "loading_soundeffects");
                 if (null != var2) {
-                  hb.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LookupResponseEntry.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "loading_music");
                 if (null != var2) {
@@ -2056,7 +2056,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "ok");
                 if (null != var2) {
-                  qk.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  GameArchiveAndDisplayNameSupport.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "on");
                 if (var2 != null) {
@@ -2524,7 +2524,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "quickchat_shortcut_help,5");
                 if (null != var2) {
-                  LoginPanel.field_B[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  LoginPanel.field_B[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
@@ -2612,19 +2612,19 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "reconnect_lost_seq,0");
                 if (null != var2) {
-                  vf.field_b[0] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
+                  LoginFormAndWidgetSupport.field_b[0] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, param0 - 12581);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "reconnect_lost_seq,1");
                 if (var2 != null) {
-                  vf.field_b[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LoginFormAndWidgetSupport.field_b[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 ^ 15188, "reconnect_lost_seq,2");
                 if (var2 != null) {
-                  vf.field_b[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LoginFormAndWidgetSupport.field_b[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "reconnect_lost_seq,3");
                 if (var2 != null) {
-                  vf.field_b[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  LoginFormAndWidgetSupport.field_b[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "reconnect_lost");
                 if (null != var2) {
@@ -2700,7 +2700,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "fs_accept_countdown_pl");
                 if (var2 != null) {
-                  qk.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  GameArchiveAndDisplayNameSupport.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "fs_nonmember");
                 if (var2 != null) {
@@ -2708,7 +2708,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "fs_button_close");
                 if (null != var2) {
-                  th.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  GameSocketAndNoticeTextSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "fs_button_members");
                 if (null != var2) {
@@ -2732,7 +2732,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "fs_timeout");
                 if (null != var2) {
-                  lh.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  AppletSessionCookieSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "fs_button_tryagain");
                 if (null != var2) {
@@ -2756,7 +2756,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mb_full_access_2");
                 if (var2 != null) {
-                  ud.field_p = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  ReflectionCheckRequest.field_p = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 ^ 15188, "mb_achievement_count_1");
                 if (null != var2) {
@@ -2764,11 +2764,11 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "mb_achievement_count_2");
                 if (null != var2) {
-                  qb.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  FriendListAndLoginState.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mb_exclusive_1");
                 if (null != var2) {
-                  tg.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  FriendLookupAndAwardSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mb_exclusive_2");
                 if (var2 != null) {
@@ -2848,7 +2848,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "pleasewait_dotdotdot");
                 if (null != var2) {
-                  ql.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  FrameClockAndArchiveSupport.field_f = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "serviceunavailable");
                 if (null != var2) {
@@ -2856,7 +2856,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "createtouse");
                 if (var2 != null) {
-                  qk.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+                  GameArchiveAndDisplayNameSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "achievementsoffline");
                 if (null != var2) {
@@ -2876,7 +2876,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin2,1");
                 if (var2 != null) {
-                  NineSliceFrame.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  NineSliceFrame.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin2,2");
                 if (null != var2) {
@@ -2908,7 +2908,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 + 15020, "mustlogin3,2");
                 if (null != var2) {
-                  InteractiveWidget.field_E[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  InteractiveWidget.field_E[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin3,3");
                 if (null != var2) {
@@ -2916,11 +2916,11 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin3,4");
                 if (var2 != null) {
-                  InteractiveWidget.field_E[4] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  InteractiveWidget.field_E[4] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin3,5");
                 if (var2 != null) {
-                  InteractiveWidget.field_E[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  InteractiveWidget.field_E[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 ^ 15188, "mustlogin3,6");
                 if (null != var2) {
@@ -2954,7 +2954,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin4,5");
                 if (null != var2) {
-                  AccountLookupText.field_d[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  AccountLookupText.field_d[5] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "mustlogin4,6");
                 if (var2 != null) {
@@ -3042,7 +3042,7 @@ final class SharedInterfaceResources {
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(15136, "subscription_cost_monthly,11");
                 if (null != var2) {
-                  ClientNoticeText.field_b[11] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, gi.bitwiseXor((int) param0, -12485));
+                  ClientNoticeText.field_b[11] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, ChatAndAccountNameSupport.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.readNamedLoginTextResource(param0 ^ 15188, "subscription_cost_monthly,12");
                 if (null != var2) {

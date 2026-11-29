@@ -82,12 +82,12 @@ final class PendingTurretShot {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean isFeatureFlagSet(int param0, boolean param1) {
         if (-1 == param0) {
           return true;
         }
         if (!param1) {
-          return 0 != (ql.field_e & 1 << param0) ? true : false;
+          return 0 != (FrameClockAndArchiveSupport.field_e & 1 << param0) ? true : false;
         }
         return true;
     }

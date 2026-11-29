@@ -61,9 +61,9 @@ final class WidgetTheme {
           this.field_d = 3;
           var4.field_d = 11711154;
           this.field_j = param0;
-          var4.createStateStyle(0, true).setTextColor((byte) 123, 15658734).setFrameSprites(vf.buildSolidWidgetFrame(7829367, 10066329, 8947848, (byte) -106), 0);
-          var4.createStateStyle(1, true).setFrameSprites(vf.buildSolidWidgetFrame(13421772, 10066329, 11184810, (byte) -118), 0);
-          var4.createStateStyle(3, true).setFrameSprites(vf.buildSolidWidgetFrame(10066329, 7829367, 8947848, (byte) -90), 0).setContentHorizontalOffset(1, 0).setContentVerticalOffset(1, 2);
+          var4.createStateStyle(0, true).setTextColor((byte) 123, 15658734).setFrameSprites(LoginFormAndWidgetSupport.buildSolidWidgetFrame(7829367, 10066329, 8947848, (byte) -106), 0);
+          var4.createStateStyle(1, true).setFrameSprites(LoginFormAndWidgetSupport.buildSolidWidgetFrame(13421772, 10066329, 11184810, (byte) -118), 0);
+          var4.createStateStyle(3, true).setFrameSprites(LoginFormAndWidgetSupport.buildSolidWidgetFrame(10066329, 7829367, 8947848, (byte) -90), 0).setContentHorizontalOffset(1, 0).setContentVerticalOffset(1, 2);
           var5 = new RgbSprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -89,7 +89,7 @@ final class WidgetTheme {
           discarded$1 = new TickSliderPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetPainter();
           var18.copyStyleTo((byte) 81, var8);
-          var8.createStateStyle(0, true).setFrameSprites(vf.buildSolidWidgetFrame(10066329, 7829367, 15658734, (byte) -94), 0).setTextColor((byte) 116, 1118481).setTextShadowColor(-1, param1 + 2701);
+          var8.createStateStyle(0, true).setFrameSprites(LoginFormAndWidgetSupport.buildSolidWidgetFrame(10066329, 7829367, 15658734, (byte) -94), 0).setTextColor((byte) 116, 1118481).setTextShadowColor(-1, param1 + 2701);
           var8.createStateStyle(4, true).setPaintBeforeApplying(true, (byte) -57).setFrameSprites(var5, 0);
           this.field_q = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];

@@ -116,10 +116,10 @@ final class ClientNoticeText {
           }
           var5_int = 0;
           while (true) {
-            if (vf.field_a.length <= var5_int) {
+            if (LoginFormAndWidgetSupport.field_a.length <= var5_int) {
               return;
             }
-            param0 = vf.field_a[var5_int];
+            param0 = LoginFormAndWidgetSupport.field_a[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param0;

@@ -37,7 +37,7 @@ final class TilePathCandidate {
           }
           var2 = 0;
           if (AchievementNotification.field_m == 2) {
-            var3_long = ji.correctedCurrentTimeMillis(-90) - ClientResourceSupport.field_a;
+            var3_long = ClientClockAndIntroState.correctedCurrentTimeMillis(-90) - ClientResourceSupport.field_a;
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -49,7 +49,7 @@ final class TilePathCandidate {
               var5 = MusicPatchNode.field_C;
             } else {
               if (CircularSliderPainter.field_j.field_h == var4) {
-                var5 = lf.field_e;
+                var5 = AccountNameAndContactState.field_e;
               } else {
                 var5 = FixedPointCosineSupport.field_c;
               }
@@ -57,8 +57,8 @@ final class TilePathCandidate {
             var6 = FullscreenFocusCanvas.field_d[var3];
             if (AchievementNotification.field_m == 2 &&
               1 == var2) {
-              if (UiWidget.field_o.length < fd.field_e.length) {
-                stackIn_21_0 = fd.field_e.length;
+              if (UiWidget.field_o.length < ClientInputAndNoticeResources.field_e.length) {
+                stackIn_21_0 = ClientInputAndNoticeResources.field_e.length;
               } else {
                 stackIn_21_0 = UiWidget.field_o.length;
               }
@@ -91,8 +91,8 @@ final class TilePathCandidate {
             if (-2 == var4) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = hg.measureMenuTextWidth(!(var4 < 0), var6, 0);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + fd.field_c;
+            var7Lifetime1 = AccountNameAndMenuTextSupport.measureMenuTextWidth(!(var4 < 0), var6, 0);
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + ClientInputAndNoticeResources.field_c;
             if (0 <= var4) {
               if (var4 == CircularSliderPainter.field_j.field_h) {
                 stackIn_46_0 = StrongCacheEntry.field_v;

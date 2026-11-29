@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qk {
+final class GameArchiveAndDisplayNameSupport {
     static String field_a;
     static String field_b;
     static String field_c;
@@ -10,7 +10,7 @@ final class qk {
         try {
           StandardContentDialog.setRequestedDisplayName(param0, true);
           int var2_int = 12 % ((26 - param1) / 62);
-          SoundCache.a(false, -536866817, ResourceArchive.field_d);
+          SoundCache.showLoginProgressDialog(false, -536866817, ResourceArchive.field_d);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "qk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -43,15 +43,15 @@ abstract class SocketConnector {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ua.normalizeAccountName(param2 ^ -47, param1);
+            var4 = AccountNameAndSpriteSupport.normalizeAccountName(param2 ^ -47, param1);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ModalDialogHost.a(var4.charAt(0), -46) &&
-                !ModalDialogHost.a(var4.charAt(-1 + var4.length()), -46)) {
+              if (!ModalDialogHost.isAccountNameSeparator(var4.charAt(0), -46) &&
+                !ModalDialogHost.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -46)) {
                 var5 = param2;
                 for (var6 = 0; var6 < param1.length(); var6++) {
                   var7 = param1.charAt(var6);
-                  if (ModalDialogHost.a((char) var7, -46)) {
+                  if (ModalDialogHost.isAccountNameSeparator((char) var7, -46)) {
                     var5++;
                   } else {
                     var5 = 0;

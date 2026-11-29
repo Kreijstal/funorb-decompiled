@@ -46,7 +46,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_x = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (CrossCheckboxPainter.countSetBits(param0, true) != 1) {
-            this.openDevice(ua.roundUpPowerOfTwo(param0, 0));
+            this.openDevice(AccountNameAndSpriteSupport.roundUpPowerOfTwo(param0, 0));
             return;
           }
           this.field_v = null;

@@ -37,16 +37,16 @@ abstract class ArchiveRequest extends DualLinkNode {
         return null;
     }
 
-    final static void b(byte param0) {
+    final static void drawMenuOrbAnimationIfPresent(byte param0) {
         if (param0 < 112) {
           field_k = (MenuSelectionInput) null;
-          if (!vj.a(97)) {
+          if (!MenuRasterAndAnimationSupport.isMenuOrbAnimationAbsent(97)) {
             TextHotspotBounds.field_f.drawOrbAnimation(true);
             return;
           }
           return;
         }
-        if (vj.a(97)) {
+        if (MenuRasterAndAnimationSupport.isMenuOrbAnimationAbsent(97)) {
           return;
         }
         TextHotspotBounds.field_f.drawOrbAnimation(true);
@@ -60,7 +60,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(int param0);
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void showLoginDialogWithOptions(int param0, boolean param1, boolean param2) {
         String var4 = (String) null;
         GuestPlayConfirmationForm.showLoginDialogWithIntGuard((String) null, 33, param2, param1);
         if (param0 > -65) {

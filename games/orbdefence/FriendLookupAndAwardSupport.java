@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg {
+final class FriendLookupAndAwardSupport {
     static String field_d;
     static long field_a;
     static int[] field_b;
@@ -23,7 +23,7 @@ final class tg {
         RuntimeException var2_ref = null;
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (qb.field_a == null) {
+          if (FriendListAndLoginState.field_a == null) {
             stackIn_3_0 = null;
             return (SocialContactEntry) (stackIn_3_0);
           }
@@ -31,14 +31,14 @@ final class tg {
             field_c = (AccountRequestState) null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = ua.normalizeAccountName(-21, var6);
+          var2 = AccountNameAndSpriteSupport.normalizeAccountName(-21, var6);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (SocialContactEntry) (qb.field_a.findByKey((byte) 109, (long)var2.hashCode()));
+          var3 = (SocialContactEntry) (FriendListAndLoginState.field_a.findByKey((byte) 109, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_db);
-            var4 = ua.normalizeAccountName(param1 ^ 346, var7);
+            var4 = AccountNameAndSpriteSupport.normalizeAccountName(param1 ^ 346, var7);
             if (var4 == null) {
               var4 = var3.field_db;
             }
@@ -46,7 +46,7 @@ final class tg {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (SocialContactEntry) (qb.field_a.findNextByKey((byte) -97));
+            var3 = (SocialContactEntry) (FriendListAndLoginState.field_a.findNextByKey((byte) -97));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -80,7 +80,7 @@ final class DefencePlayerState {
             }
             var14 = (SavedAchievementRequest) (PendingValueRequest.field_m.beginForward((byte) 117));
             if (var14 == null) {
-              th.closeGameSocket(124);
+              GameSocketAndNoticeTextSupport.closeGameSocket(124);
               return;
             }
             var14.field_i = var16[0];
@@ -91,18 +91,18 @@ final class DefencePlayerState {
             if (var2 == 1) {
               var11 = (AchievementSubmission) (PcmOutputWorker.field_d.beginForward((byte) 122));
               if (var11 == null) {
-                th.closeGameSocket(103);
+                GameSocketAndNoticeTextSupport.closeGameSocket(103);
                 return;
               }
               var11.unlink(57);
             } else {
               if (var2 != 2) {
                 MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-                th.closeGameSocket(107);
+                GameSocketAndNoticeTextSupport.closeGameSocket(107);
               } else {
                 var15 = (SavedAchievementRequest) (PendingValueRequest.field_m.beginForward((byte) 118));
                 if (var15 == null) {
-                  th.closeGameSocket(121);
+                  GameSocketAndNoticeTextSupport.closeGameSocket(121);
                   return;
                 }
                 var15.field_f = KeyboardListener.createAwardResultArray(8);
@@ -155,10 +155,10 @@ final class DefencePlayerState {
         if (!param0) {
           field_a = (String) null;
         }
-        hg.field_Z = param1 >> 4 & 3;
+        AccountNameAndMenuTextSupport.field_Z = param1 >> 4 & 3;
         RichTextLayout.field_p = (14 & param1) >> 2;
-        if (hg.field_Z > 2) {
-          hg.field_Z = 2;
+        if (AccountNameAndMenuTextSupport.field_Z > 2) {
+          AccountNameAndMenuTextSupport.field_Z = 2;
         }
         ActiveDefenceRunState.field_a = 3 & param1;
         if (RichTextLayout.field_p > 2) {
@@ -169,7 +169,7 @@ final class DefencePlayerState {
         }
     }
 
-    final void b(byte param0) {
+    final void checkPlayerTickGuard(byte param0) {
         int var2 = -58 / ((20 - param0) / 55);
     }
 

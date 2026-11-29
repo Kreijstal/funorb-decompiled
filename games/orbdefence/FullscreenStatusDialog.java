@@ -106,8 +106,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 this.field_r = this.field_r + 20;
               }
             } else {
-              if (param1 == pa.field_c) {
-                var3 = lh.field_a;
+              if (param1 == GuestLoginAndTutorialState.field_c) {
+                var3 = AppletSessionCookieSupport.field_a;
                 this.field_r = this.field_r + 30;
               }
             }
@@ -119,7 +119,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_s = 0;
           var4.field_j = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(StandardContentDialog.field_bb, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, (byte) 74);
-          this.field_P = this.createCloseButton(th.field_d, 6, (WidgetEventListener) (this));
+          this.field_P = this.createCloseButton(GameSocketAndNoticeTextSupport.field_d, 6, (WidgetEventListener) (this));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

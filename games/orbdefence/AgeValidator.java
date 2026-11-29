@@ -47,15 +47,15 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        qd stackIn_2_0 = null;
-        qd stackIn_5_0 = null;
-        qd stackIn_10_0 = null;
-        qd stackIn_12_0 = null;
+        LoginDialogSupport stackIn_2_0 = null;
+        LoginDialogSupport stackIn_5_0 = null;
+        LoginDialogSupport stackIn_10_0 = null;
+        LoginDialogSupport stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -67,11 +67,11 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param1 != -99) {
-            stackIn_5_0 = (qd) null;
+            stackIn_5_0 = (LoginDialogSupport) null;
             return stackIn_5_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = th.parseDecimalInt(103, var5);
+          var3_int = GameSocketAndNoticeTextSupport.parseDecimalInt(103, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
             stackIn_12_0 = GameMenuState.field_bb;

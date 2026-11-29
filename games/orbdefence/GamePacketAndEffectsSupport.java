@@ -3,7 +3,7 @@
  */
 final class GamePacketAndEffectsSupport {
     static String field_b;
-    static hb[] field_e;
+    static LookupResponseEntry[] field_e;
     static String field_c;
     static int field_d;
     static int field_a;
@@ -82,11 +82,11 @@ final class GamePacketAndEffectsSupport {
 
     static {
         int var0 = 0;
-        field_e = new hb[255];
+        field_e = new LookupResponseEntry[255];
         field_b = "Your email address is used to identify this account";
         field_c = null;
         for (var0 = 0; field_e.length > var0; var0++) {
-          field_e[var0] = new hb();
+          field_e[var0] = new LookupResponseEntry();
         }
         field_d = -1;
     }

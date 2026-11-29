@@ -63,7 +63,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             for (var6 = 0; var6 < var5; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (~param3.field_p[param0][var6] == ~param2.field_h &&
-                DirectByteStorage.a((byte) -16, param3.field_i[param0][var6])) {
+                DirectByteStorage.matchesLocalDisplayName((byte) -16, param3.field_i[param0][var6])) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param3.field_l[param0][var6 * var4_int + var7] != param2.field_o[var7]) {
                     decompiledFrameCompleted0 = false;
@@ -241,14 +241,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null == this.field_i) {
           return null;
         }
-        TextLayout.setTooltipAnchor(1, this.field_m - this.field_T + ua.field_a, DiskCacheWorker.field_d);
+        TextLayout.setTooltipAnchor(1, this.field_m - this.field_T + AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d);
         return this.field_i;
     }
 
     final void updatePointer(byte param0, UiWidget param1, int param2, int param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_T = ua.field_a - (this.field_s + param2);
+          this.field_T = AccountNameAndSpriteSupport.field_a - (this.field_s + param2);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "oc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

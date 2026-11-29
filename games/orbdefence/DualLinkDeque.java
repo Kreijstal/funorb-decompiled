@@ -16,9 +16,9 @@ final class DualLinkDeque implements Iterable {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isConnectionLostLoginMode(int param0) {
         if (param0 != 14388) {
-          DualLinkDeque.b(106);
+          DualLinkDeque.isConnectionLostLoginMode(106);
           return RasterStateSnapshot.field_j;
         }
         return RasterStateSnapshot.field_j;
@@ -27,7 +27,7 @@ final class DualLinkDeque implements Iterable {
     final void addLast(DualLinkNode param0, int param1) {
         try {
           if (param1 != 21693) {
-            DualLinkDeque.b(92);
+            DualLinkDeque.isConnectionLostLoginMode(92);
           }
           if (param0.field_g != null) {
             param0.unlinkSecondary(-1);

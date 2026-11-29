@@ -94,7 +94,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static EmailValidationError a(String param0, byte param1) {
+    final static EmailValidationError rejectNumericEmailLabel(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -173,7 +173,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var5 = -74 % ((param0 - 43) / 46);
           if (param1 == 5) {
             var7.addActionButton(WhirlpoolHasher.field_n, 11, -15858);
-            var7.addActionButton(ld.field_d, 17, -15858);
+            var7.addActionButton(RasterColorAndConnectionSupport.field_d, 17, -15858);
           } else {
             if (param1 != 256) {
               stackIn_12_0 = var7;

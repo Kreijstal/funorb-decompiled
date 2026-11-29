@@ -29,7 +29,7 @@ final class ChatMessage {
         field_g = null;
     }
 
-    final int b(byte param0) {
+    final int getChatMessageRetentionPriority(byte param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (this.field_l) {
@@ -46,7 +46,7 @@ final class ChatMessage {
           if (RegistrationAgreementPane.field_H != 2) {
             return 0;
           }
-          if (!ByteStorage.a(this.field_h, -153798488)) {
+          if (!ByteStorage.isIgnoredPlayerName(this.field_h, -153798488)) {
             return 0;
           }
           return 1;
@@ -58,7 +58,7 @@ final class ChatMessage {
         if (RegistrationAgreementPane.field_H != 2) {
           return 0;
         }
-        if (!ByteStorage.a(this.field_h, -153798488)) {
+        if (!ByteStorage.isIgnoredPlayerName(this.field_h, -153798488)) {
           return 0;
         }
         return 1;
@@ -66,7 +66,7 @@ final class ChatMessage {
 
     ChatMessage(boolean param0) {
         this.field_l = GameMenuPage.field_e;
-        this.field_k = vj.field_a;
+        this.field_k = MenuRasterAndAnimationSupport.field_a;
         this.field_e = ClientNetworkPump.field_c;
         this.field_d = DebouncedFieldValidator.field_d;
         this.field_c = StandardContentDialog.field_X;

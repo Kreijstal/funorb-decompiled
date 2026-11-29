@@ -216,7 +216,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void c(int param0) {
+    final static void runSpriteDecodeGuard(int param0) {
         if (param0 != 32) {
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-11);
         }
@@ -261,7 +261,7 @@ final class ProxySocketConnector extends SocketConnector {
     final static void enterConnectionLostState(byte param0) {
         int var1;
         if (TextFieldValidator.field_k == 10 ||
-          !ld.a((byte) 85)) {
+          !RasterColorAndConnectionSupport.isGameConnectionSupported((byte) 85)) {
           LogoRotationSupport.showConnectionLostDialog(-108);
           TextFieldValidator.field_k = 11;
         }

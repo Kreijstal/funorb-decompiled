@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArchiveSourceManager {
-    static uh field_j;
+    static LoginPasswordSupport field_j;
     private NetworkArchiveRequest field_i;
     private PacketBuffer field_f;
     private ArchiveNetworkClient field_h;
@@ -164,7 +164,7 @@ final class ArchiveSourceManager {
         return;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void queueMenuPageExit(int param0, int param1, int param2) {
         StrongCacheEntry.field_r = 1;
         TextLayout.field_a = param2;
         Bzip2State.field_B = param0;

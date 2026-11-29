@@ -17,7 +17,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, byte param1, int param2) {
-        this.setBounds(TextLineMetrics.field_a - param2 >> 1, lh.field_d - param0 >> 1, param0, (byte) -90, param2);
+        this.setBounds(TextLineMetrics.field_a - param2 >> 1, AppletSessionCookieSupport.field_d - param0 >> 1, param0, (byte) -90, param2);
         if (param1 != -81) {
           field_E = (String) null;
         }
@@ -50,7 +50,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return stackIn_9_0;
     }
 
-    final static void k(int param0) {
+    final static void showEmptyLoginForm(int param0) {
         if (param0 != -16) {
           field_E = (String) null;
         }
@@ -83,7 +83,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(TextLineMetrics.field_a - param1 >> 1, -param2 + lh.field_d >> 1, param1, param2, (WidgetRenderer) null);
+        super(TextLineMetrics.field_a - param1 >> 1, -param2 + AppletSessionCookieSupport.field_d >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_C = param0;
           this.field_A = false;
@@ -95,7 +95,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     abstract void drawDialogBackground(int param0, int param1, int param2);
 
-    final static boolean c(boolean param0) {
+    final static boolean needsGameLogin(boolean param0) {
         boolean stackIn_7_0 = false;
         if (!param0) {
           return true;
@@ -130,7 +130,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return stackIn_4_0;
           }
           if (var2_int > 255) {
-            stackIn_8_0 = vj.field_c;
+            stackIn_8_0 = MenuRasterAndAnimationSupport.field_c;
             return stackIn_8_0;
           }
           if (param0 != -1326) {
@@ -145,7 +145,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_21_0 = ProgressMessageDialog.a(var3[-1 + var3.length], (byte) 118);
+              stackIn_21_0 = ProgressMessageDialog.rejectNumericEmailLabel(var3[-1 + var3.length], (byte) 118);
               return stackIn_21_0;
             }
             var6 = var4[var5];

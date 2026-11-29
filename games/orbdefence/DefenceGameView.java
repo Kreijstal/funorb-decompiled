@@ -128,14 +128,14 @@ final class DefenceGameView {
           break;
         }
         var3_int = -this.field_t + DualLinkDequeIterator.field_e * SectorCacheStore.field_a + (320 - DualLinkDequeIterator.field_e / 2);
-        var4 = uh.field_b * DualLinkDequeIterator.field_e + 240 - DualLinkDequeIterator.field_e / 2 - this.field_h;
-        var5 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
+        var4 = LoginPasswordSupport.field_b * DualLinkDequeIterator.field_e + 240 - DualLinkDequeIterator.field_e / 2 - this.field_h;
+        var5 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * LoginPasswordSupport.field_b;
         var6 = 16724787;
         var7 = ResourceOrb.getTurretFootprintSize((byte) 47, this.field_f);
         if (var5 >= 0 &&
           ActiveDefenceRunState.field_c.field_f.field_i > var5) {
           if (this.canPlaceTurretAtTile(var7, param0 + 22725, var5) && (6 != this.field_f ||
-            this.a(var5, var7, (byte) -40) != 0)) {
+            this.packDirectionalTurretPlacementLengths(var5, var7, (byte) -40) != 0)) {
             var6 = 65399;
             if ((var20 != 0) &&
               (ActiveDefenceRunState.field_c.field_f.field_o[var5] == 7)) {
@@ -224,29 +224,29 @@ final class DefenceGameView {
           var26.draw(var3_int - 32, -32 + var4);
           if (this.field_f == 6 &&
             this.canPlaceTurretAtTile(var7, 22727, var5)) {
-            var10 = this.a(var5, var7, (byte) -64);
+            var10 = this.packDirectionalTurretPlacementLengths(var5, var7, (byte) -64);
             var11 = 255 & var10;
             if (0 < var11) {
               var12 = 320 + (DualLinkDequeIterator.field_e * (var11 + SectorCacheStore.field_a) + (-(DualLinkDequeIterator.field_e / 2) - this.field_t));
-              var13 = -this.field_h + (DualLinkDequeIterator.field_e * uh.field_b + (240 - DualLinkDequeIterator.field_e / 2));
+              var13 = -this.field_h + (DualLinkDequeIterator.field_e * LoginPasswordSupport.field_b + (240 - DualLinkDequeIterator.field_e / 2));
               var26.draw(-32 + var12, var13 - 32);
             }
             var12 = (65280 & var10) >> 8;
             if (var12 > 0) {
               var13 = (-var12 + SectorCacheStore.field_a) * DualLinkDequeIterator.field_e + (320 - (DualLinkDequeIterator.field_e / 2 + this.field_t));
-              var14_int = -this.field_h + (-(DualLinkDequeIterator.field_e / 2) + 240 + uh.field_b * DualLinkDequeIterator.field_e);
+              var14_int = -this.field_h + (-(DualLinkDequeIterator.field_e / 2) + 240 + LoginPasswordSupport.field_b * DualLinkDequeIterator.field_e);
               var26.draw(-32 + var13, var14_int - 32);
             }
             var13 = var10 >> 16 & 255;
             if (var13 > 0) {
               var14_int = -this.field_t + (-(DualLinkDequeIterator.field_e / 2) + DualLinkDequeIterator.field_e * SectorCacheStore.field_a) + 320;
-              var15 = -this.field_h + ((var13 + uh.field_b) * DualLinkDequeIterator.field_e + 240) - DualLinkDequeIterator.field_e / 2;
+              var15 = -this.field_h + ((var13 + LoginPasswordSupport.field_b) * DualLinkDequeIterator.field_e + 240) - DualLinkDequeIterator.field_e / 2;
               var26.draw(-32 + var14_int, -32 + var15);
             }
             var14_int = (var10 & -16777216) >> 24;
             if (var14_int > 0) {
               var15 = DualLinkDequeIterator.field_e * SectorCacheStore.field_a + 320 - DualLinkDequeIterator.field_e / 2 - this.field_t;
-              var16 = -this.field_h + 240 + ((-var14_int + uh.field_b) * DualLinkDequeIterator.field_e - DualLinkDequeIterator.field_e / 2);
+              var16 = -this.field_h + 240 + ((-var14_int + LoginPasswordSupport.field_b) * DualLinkDequeIterator.field_e - DualLinkDequeIterator.field_e / 2);
               var26.draw(-32 + var15, -32 + var16);
             }
           }
@@ -377,17 +377,17 @@ final class DefenceGameView {
                 var3_int = 16729156;
               }
               var4 = 8 + ClientFontResources.field_c.stringWidth(ArchiveIndex.field_j);
-              if ((var4 / 2) > wl.field_a) {
-                wl.field_a = var4 / 2;
+              if ((var4 / 2) > LockedLevelAndStartupSupport.field_a) {
+                LockedLevelAndStartupSupport.field_a = var4 / 2;
               }
-              if ((-(var4 / 2) + 640) < wl.field_a) {
-                wl.field_a = -(var4 / 2) + 640;
+              if ((-(var4 / 2) + 640) < LockedLevelAndStartupSupport.field_a) {
+                LockedLevelAndStartupSupport.field_a = -(var4 / 2) + 640;
               }
-              SoftwareRasterizer.drawRectangleOutlineAlpha(-8 + wl.field_a - var4 / 2, ProxySocketConnector.field_f - 16, 16 + var4, 24, 16777215, 192);
-              SoftwareRasterizer.fillRectangleAlpha(wl.field_a - (var4 / 2 + 8), ProxySocketConnector.field_f - 16, var4 + 16, 24, 0, 192);
-              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, -1 + wl.field_a, ProxySocketConnector.field_f, 0, 0);
-              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f - 1, 0, 0);
-              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f, var3_int, -1);
+              SoftwareRasterizer.drawRectangleOutlineAlpha(-8 + LockedLevelAndStartupSupport.field_a - var4 / 2, ProxySocketConnector.field_f - 16, 16 + var4, 24, 16777215, 192);
+              SoftwareRasterizer.fillRectangleAlpha(LockedLevelAndStartupSupport.field_a - (var4 / 2 + 8), ProxySocketConnector.field_f - 16, var4 + 16, 24, 0, 192);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, -1 + LockedLevelAndStartupSupport.field_a, ProxySocketConnector.field_f, 0, 0);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, LockedLevelAndStartupSupport.field_a, ProxySocketConnector.field_f - 1, 0, 0);
+              ClientFontResources.field_c.drawCentred(ArchiveIndex.field_j, LockedLevelAndStartupSupport.field_a, ProxySocketConnector.field_f, var3_int, -1);
               break;
             }
           }
@@ -426,8 +426,8 @@ final class DefenceGameView {
         stackIn_140_0 = array$0;
         stackIn_140_1 = array$0;
         stackIn_140_2 = 7;
-        if (!PendingTurretShot.a(0, false)) {
-          stackIn_141_3 = uh.field_c;
+        if (!PendingTurretShot.isFeatureFlagSet(0, false)) {
+          stackIn_141_3 = LoginPasswordSupport.field_c;
         } else {
           stackIn_141_3 = ArchiveProvider.field_f;
         }
@@ -534,10 +534,10 @@ final class DefenceGameView {
         if (decompiledSharedTail3) {
           RegistrationAgreementPane.field_I.drawString(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(ActiveDefenceRunState.field_c.field_e[0].field_d)}, AppletBrowserSupport.field_a), 400, 32, 16777215, -1);
         }
-        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", WhirlpoolLookupTables.field_f, RegistrationAgreementPane.field_L}, new String[]{ClientResourceSupport.field_g, ClientResourceSupport.field_g + " I", ClientResourceSupport.field_g + " II", ClientResourceSupport.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{ResourceOrb.field_o, ResourceOrb.field_o + " I", ResourceOrb.field_o + " II", ResourceOrb.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{fd.field_g, fd.field_g + " I", fd.field_g + " II", fd.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, ua.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{AchievementNotification.field_l, AchievementNotification.field_l + " I", AchievementNotification.field_l + " II", AchievementNotification.field_l + " III", CanvasRenderingSupport.field_c, ua.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
+        var31 = new String[][]{new String[]{MusicPatchPcmStream.field_l, MusicPatchPcmStream.field_l + " I", MusicPatchPcmStream.field_l + " II", MusicPatchPcmStream.field_l + " III", WhirlpoolLookupTables.field_f, RegistrationAgreementPane.field_L}, new String[]{ClientResourceSupport.field_g, ClientResourceSupport.field_g + " I", ClientResourceSupport.field_g + " II", ClientResourceSupport.field_g + " III", GameSocketState.field_e, DefenceTileMap.field_b}, new String[]{ResourceOrb.field_o, ResourceOrb.field_o + " I", ResourceOrb.field_o + " II", ResourceOrb.field_o + " III", MatchingFieldValidator.field_o, NetworkArchiveRequest.field_r}, new String[]{ClientInputAndNoticeResources.field_g, ClientInputAndNoticeResources.field_g + " I", ClientInputAndNoticeResources.field_g + " II", ClientInputAndNoticeResources.field_g + " III", ConfirmedEmailAvailabilityValidator.field_q, AccountNameAndSpriteSupport.field_b}, new String[]{ByteArrayPoolSupport.field_c, ByteArrayPoolSupport.field_c + " I", ByteArrayPoolSupport.field_c + " II", ByteArrayPoolSupport.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}, new String[]{AchievementNotification.field_l, AchievementNotification.field_l + " I", AchievementNotification.field_l + " II", AchievementNotification.field_l + " III", CanvasRenderingSupport.field_c, AccountNameAndSpriteSupport.field_d}, new String[]{BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c, BoundedRandomAccessFile.field_c + " II", BoundedRandomAccessFile.field_c + " III", MidiPcmStream.field_B, RegistrationAgreementPane.field_E}};
         var5 = this.field_f;
         var6 = 0;
-        var7 = uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c + SectorCacheStore.field_a;
+        var7 = LoginPasswordSupport.field_b * ActiveDefenceRunState.field_c.field_f.field_c + SectorCacheStore.field_a;
         if (var7 >= 0 &&
           var7 < ActiveDefenceRunState.field_c.field_f.field_i &&
           ActiveDefenceRunState.field_c.field_f.field_o[var7] == 7) {
@@ -575,9 +575,9 @@ final class DefenceGameView {
               if (~this.field_f == ~var8) {
                 SoftwareRasterizer.drawRectangleBorderAlpha(var11, var12, var10, var10, 3, 16777215, 128);
               }
-              if (!(ua.field_a < var11) &&
+              if (!(AccountNameAndSpriteSupport.field_a < var11) &&
                 !(var12 > DiskCacheWorker.field_d) &&
-                !(ua.field_a >= var10 + var11) &&
+                !(AccountNameAndSpriteSupport.field_a >= var10 + var11) &&
                 !(DiskCacheWorker.field_d >= (var12 + var10))) {
                 SoftwareRasterizer.fillRectangleAlpha(var11 + 6, var12 + 6, var10 - 12, var10 - 12, 16777215, 128);
                 var6 = 0;
@@ -950,7 +950,7 @@ final class DefenceGameView {
           SoftwareRasterizer.setClip(8, 363, 172, 473);
           if (0 <= this.field_a &&
             this.field_a <= 11) {
-            var15 = PacketBuffer.a(this.field_a, (byte) -114);
+            var15 = PacketBuffer.getLevelBannerSpriteIndex(this.field_a, (byte) -114);
             CircularSliderPainter.field_g[var15 * 12 + Bzip2State.field_b / 10 % SpriteFrameWidths.field_a[var15]].draw(TextFieldValidator.field_m + 43, 363);
           }
           var15_ref = null;
@@ -991,7 +991,7 @@ final class DefenceGameView {
               }
             }
           } else {
-            var15_ref_String = nl.field_c;
+            var15_ref_String = HandshakeAndMouseInputState.field_c;
             if (TextFieldValidator.field_m == 0) {
               MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[47], (byte) -11);
             }
@@ -1079,9 +1079,9 @@ final class DefenceGameView {
           if (!RememberedLoginMethod.field_f) {
             SoftwareRasterizer.fillCircleAlpha(614, 26, 16, 0, 128);
           }
-          if (ua.field_a >= 598 &&
+          if (AccountNameAndSpriteSupport.field_a >= 598 &&
             DiskCacheWorker.field_d >= 10 &&
-            ua.field_a <= 630 &&
+            AccountNameAndSpriteSupport.field_a <= 630 &&
             DiskCacheWorker.field_d <= 42) {
             RegistrationAgreementPane.field_I.drawRightAligned(MusicPatchPcmStream.field_n[25], 635, 49, 0, 0);
             RegistrationAgreementPane.field_I.drawRightAligned(MusicPatchPcmStream.field_n[25], 634, 50, 0, 0);
@@ -1102,18 +1102,18 @@ final class DefenceGameView {
             var19 = 8;
             MatchingFieldValidator.drawGameplayPanelFrame(101, -(2 * var19) + var18, -(2 * var19) + var17, var16 + 2 * var19, var15 + var19 * 2);
             ClientFontResources.field_c.drawParagraph(WidgetStyleLayer.field_d[this.field_m], var17 - var19, -var19 + var18, var15, var16, 16777215, 0, 0, 1, 16);
-            if (ua.field_a >= var17 - 2 * var19 &&
+            if (AccountNameAndSpriteSupport.field_a >= var17 - 2 * var19 &&
               DiskCacheWorker.field_d >= (-(var19 * 2) + var18) &&
-              ua.field_a < (var15 + var17) &&
+              AccountNameAndSpriteSupport.field_a < (var15 + var17) &&
               var16 + var18 > DiskCacheWorker.field_d) {
               this.field_j = true;
             }
             decompiledSharedTail1 = (var20 != 0);
           }
           if (decompiledSharedTail1) {
-            RegistrationAgreementPane.field_I.drawCentred(pa.field_a[this.field_m], 320, 339, 0, 0);
-            RegistrationAgreementPane.field_I.drawCentred(pa.field_a[this.field_m], 319, 340, 0, 0);
-            RegistrationAgreementPane.field_I.drawCentred(pa.field_a[this.field_m], 320, 340, 16777215, -1);
+            RegistrationAgreementPane.field_I.drawCentred(GuestLoginAndTutorialState.field_a[this.field_m], 320, 339, 0, 0);
+            RegistrationAgreementPane.field_I.drawCentred(GuestLoginAndTutorialState.field_a[this.field_m], 319, 340, 0, 0);
+            RegistrationAgreementPane.field_I.drawCentred(GuestLoginAndTutorialState.field_a[this.field_m], 320, 340, 16777215, -1);
           }
         }
         if (this.field_o > 0) {
@@ -1165,9 +1165,9 @@ final class DefenceGameView {
                 RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 149, 200, 340, 200, 0, 0, 1, 1, 14);
                 RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, 199, 340, 200, 0, 0, 1, 1, 14);
                 RegistrationAgreementPane.field_I.drawParagraph(WidgetTooltipState.field_Z, 150, 200, 340, 200, 16777215, -1, 1, 1, 14);
-                RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 319, 450, 0, 0);
-                RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 320, 449, 0, 0);
-                RegistrationAgreementPane.field_I.drawCentred(oh.field_d, 320, 450, 16777215, -1);
+                RegistrationAgreementPane.field_I.drawCentred(SavedAchievementState.field_d, 319, 450, 0, 0);
+                RegistrationAgreementPane.field_I.drawCentred(SavedAchievementState.field_d, 320, 449, 0, 0);
+                RegistrationAgreementPane.field_I.drawCentred(SavedAchievementState.field_d, 320, 450, 16777215, -1);
               }
               decompiledSharedTail0 = (var20 != 0);
             }
@@ -1279,7 +1279,7 @@ final class DefenceGameView {
         }
     }
 
-    private final int a(int param0, int param1, byte param2) {
+    private final int packDirectionalTurretPlacementLengths(int param0, int param1, byte param2) {
         int stackIn_2_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_9_1 = 0;
@@ -1931,11 +1931,11 @@ final class DefenceGameView {
         }
         if ((stackIn_37_0 == stackIn_37_1 ||
           3 < this.field_b) &&
-          (ua.field_a >= 598 &&
+          (AccountNameAndSpriteSupport.field_a >= 598 &&
           DiskCacheWorker.field_d >= 10 &&
-          ua.field_a <= 630 &&
+          AccountNameAndSpriteSupport.field_a <= 630 &&
           DiskCacheWorker.field_d <= 42 &&
-          1 == gi.field_e)) {
+          1 == ChatAndAccountNameSupport.field_e)) {
           stackIn_48_0 = !(RememberedLoginMethod.field_f);
           RememberedLoginMethod.field_f = stackIn_48_0;
           MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[2], (byte) -11);
@@ -2087,7 +2087,7 @@ final class DefenceGameView {
                   this.field_c = 0;
                 }
                 if (this.field_j &&
-                  gi.field_e == 1) {
+                  ChatAndAccountNameSupport.field_e == 1) {
                   GuestPlayConfirmationForm.field_C = 1;
                   this.field_m = -1;
                 }
@@ -2099,7 +2099,7 @@ final class DefenceGameView {
                 this.field_c = 0;
               }
               if (this.field_j &&
-                gi.field_e == 1) {
+                ChatAndAccountNameSupport.field_e == 1) {
                 GuestPlayConfirmationForm.field_C = 1;
                 this.field_m = -1;
               }
@@ -2115,7 +2115,7 @@ final class DefenceGameView {
           }
           if (2 == GuestPlayConfirmationForm.field_C) {
             if (this.field_j &&
-              gi.field_e == 1) {
+              ChatAndAccountNameSupport.field_e == 1) {
               this.field_m = -1;
             }
             if (ActiveDefenceRunState.field_c.field_x == 2) {
@@ -2126,7 +2126,7 @@ final class DefenceGameView {
           }
           if (GuestPlayConfirmationForm.field_C == 3) {
             if (this.field_j &&
-              gi.field_e == 1) {
+              ChatAndAccountNameSupport.field_e == 1) {
               this.field_m = -1;
             }
             if (ActiveDefenceRunState.field_c.field_x == 5) {
@@ -2137,11 +2137,11 @@ final class DefenceGameView {
           }
           if (GuestPlayConfirmationForm.field_C == 4) {
             if (this.field_j &&
-              1 == gi.field_e) {
+              1 == ChatAndAccountNameSupport.field_e) {
               this.field_m = -1;
             }
             if (ActiveDefenceRunState.field_c.field_x == 10 &&
-              fd.field_b < 500 + ActiveDefenceRunState.field_c.field_i ||
+              ClientInputAndNoticeResources.field_b < 500 + ActiveDefenceRunState.field_c.field_i ||
               !(ActiveDefenceRunState.field_c.field_x < 11)) {
               this.field_m = 4;
               this.field_c = 0;
@@ -2280,7 +2280,7 @@ final class DefenceGameView {
         DropTargetWidgetContainer.field_C = DropTargetWidgetContainer.field_C + 1;
         if ((4 <= this.field_m ||
           0 == this.field_m) && (this.field_j &&
-          gi.field_e == 1)) {
+          ChatAndAccountNameSupport.field_e == 1)) {
           this.field_k = true;
           this.field_m = -1;
         }
@@ -2391,8 +2391,8 @@ final class DefenceGameView {
             WidgetTheme.field_p = var4Lifetime2;
           }
         }
-        DropTargetWidgetContainer.field_C = DropTargetWidgetContainer.field_C - (DiskCacheWorker.field_d - ua.field_a);
-        AccountNameAvailabilityValidator.field_r = AccountNameAvailabilityValidator.field_r - ua.field_a;
+        DropTargetWidgetContainer.field_C = DropTargetWidgetContainer.field_C - (DiskCacheWorker.field_d - AccountNameAndSpriteSupport.field_a);
+        AccountNameAvailabilityValidator.field_r = AccountNameAvailabilityValidator.field_r - AccountNameAndSpriteSupport.field_a;
         SocketArchiveNetworkClient.field_r = SocketArchiveNetworkClient.field_r - DiskCacheWorker.field_d;
         if (param1) {
           while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
@@ -2401,7 +2401,7 @@ final class DefenceGameView {
               return;
             }
           }
-          if (!IndexedSpriteState.a(param0 ^ 28803)) {
+          if (!IndexedSpriteState.hasGameplayInputOverlay(param0 ^ 28803)) {
             if (this.field_s == null) {
               return;
             }
@@ -2422,7 +2422,7 @@ final class DefenceGameView {
               this.cancelCameraPanAndSnap(83);
             }
             if ((LoginPacketSupport.field_a & 4) != 0) {
-              var4Lifetime3 = (-ua.field_a + this.field_e) / 4;
+              var4Lifetime3 = (-AccountNameAndSpriteSupport.field_a + this.field_e) / 4;
               var5Lifetime1 = (-DiskCacheWorker.field_d + this.field_p) / 4;
               var6 = var4Lifetime3 * 4;
               var7_intLifetime1 = var5Lifetime1 * 4;
@@ -2436,11 +2436,11 @@ final class DefenceGameView {
               this.cancelCameraPanAndSnap(param0 - 28713);
               if (var19 != 0) {
                 this.field_p = DiskCacheWorker.field_d;
-                this.field_e = ua.field_a;
+                this.field_e = AccountNameAndSpriteSupport.field_a;
               }
             } else {
               this.field_p = DiskCacheWorker.field_d;
-              this.field_e = ua.field_a;
+              this.field_e = AccountNameAndSpriteSupport.field_a;
             }
             BufferedSocket.field_a.setAsRasterTarget(param0 - 28843);
             if (this.field_h < 192) {
@@ -2457,19 +2457,19 @@ final class DefenceGameView {
             }
             boolean decompiledFrameCompleted0 = true;
             if (null != this.field_s) {
-              SectorCacheStore.field_a = (-320 + (ua.field_a + DualLinkDequeIterator.field_e / 2 + this.field_t)) / DualLinkDequeIterator.field_e;
-              uh.field_b = (this.field_h + (DualLinkDequeIterator.field_e / 2 + (DiskCacheWorker.field_d - 240))) / DualLinkDequeIterator.field_e;
-              if (gi.field_e == 2 &&
+              SectorCacheStore.field_a = (-320 + (AccountNameAndSpriteSupport.field_a + DualLinkDequeIterator.field_e / 2 + this.field_t)) / DualLinkDequeIterator.field_e;
+              LoginPasswordSupport.field_b = (this.field_h + (DualLinkDequeIterator.field_e / 2 + (DiskCacheWorker.field_d - 240))) / DualLinkDequeIterator.field_e;
+              if (ChatAndAccountNameSupport.field_e == 2 &&
                 !this.field_j &&
                 null != this.field_s) {
-                var4Lifetime3Lifetime1 = SectorCacheStore.field_a + uh.field_b * ActiveDefenceRunState.field_c.field_f.field_c;
+                var4Lifetime3Lifetime1 = SectorCacheStore.field_a + LoginPasswordSupport.field_b * ActiveDefenceRunState.field_c.field_f.field_c;
                 if (var4Lifetime3Lifetime1 >= 0 &&
                   var4Lifetime3Lifetime1 < ActiveDefenceRunState.field_c.field_f.field_i &&
                   ActiveDefenceRunState.field_c.field_f.field_o[var4Lifetime3Lifetime1] == 7) {
                   StagedArchiveLoader.field_c = -1;
                   var23 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, param0 - 28908);
                   SectorCacheStore.field_a = var23.field_g;
-                  uh.field_b = var23.field_h;
+                  LoginPasswordSupport.field_b = var23.field_h;
                   if (var23 != null) {
                   }
                   if (var23.field_p == this.field_s) {
@@ -2489,7 +2489,7 @@ final class DefenceGameView {
                   regionExit2: {
                     regionExit3: {
                       boolean decompiledFrameRemainder0 = true;
-                      var4Lifetime3Lifetime1 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * uh.field_b;
+                      var4Lifetime3Lifetime1 = SectorCacheStore.field_a + ActiveDefenceRunState.field_c.field_f.field_c * LoginPasswordSupport.field_b;
                       var5Lifetime1Lifetime1 = this.field_s.getAvailableResources(true);
                       var6Lifetime1 = ContextualClientException.field_a[this.field_f][0];
                       var7_intLifetime1Lifetime1 = ResourceOrb.getTurretFootprintSize((byte) 47, this.field_f);
@@ -2499,10 +2499,10 @@ final class DefenceGameView {
                         ViewportSizingController.field_j[this.field_f] >= 0) {
                         if ((!this.canPlaceTurretAtTile(var7_intLifetime1Lifetime1, param0 - 6076, var4Lifetime3Lifetime1) ||
                           this.field_f == 6 &&
-                          this.a(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -126) == 0) &&
-                          (decompiledFrameRemainder0 = (gi.field_e == 1)) &&
+                          this.packDirectionalTurretPlacementLengths(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -126) == 0) &&
+                          (decompiledFrameRemainder0 = (ChatAndAccountNameSupport.field_e == 1)) &&
                           (decompiledFrameRemainder0 = !(!this.canFitTurretBorder(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, 1)))) {
-                          wl.field_a = ua.field_a;
+                          LockedLevelAndStartupSupport.field_a = AccountNameAndSpriteSupport.field_a;
                           if (this.field_f != 6) {
                             ArchiveIndex.field_j = FrameTimer.field_a;
                             if (var19 != 0) {
@@ -2512,28 +2512,28 @@ final class DefenceGameView {
                             ArchiveIndex.field_j = TickSliderWidget.field_J;
                           }
                           ProxySocketConnector.field_f = DiskCacheWorker.field_d;
-                          if (wl.field_a < 128) {
-                            wl.field_a = 128;
+                          if (LockedLevelAndStartupSupport.field_a < 128) {
+                            LockedLevelAndStartupSupport.field_a = 128;
                           }
-                          if (wl.field_a > 512) {
-                            wl.field_a = 512;
+                          if (LockedLevelAndStartupSupport.field_a > 512) {
+                            LockedLevelAndStartupSupport.field_a = 512;
                           }
                           StagedArchiveLoader.field_c = 100;
                           decompiledFrameRemainder0 = (var19 != 0);
                         }
                         if (decompiledFrameRemainder0) {
                           if ((var5Lifetime1Lifetime1 < var6Lifetime1) &&
-                            (decompiledFrameRemainder0 = (gi.field_e == 1))) {
+                            (decompiledFrameRemainder0 = (ChatAndAccountNameSupport.field_e == 1))) {
                             ProxySocketConnector.field_f = DiskCacheWorker.field_d;
-                            wl.field_a = ua.field_a;
+                            LockedLevelAndStartupSupport.field_a = AccountNameAndSpriteSupport.field_a;
                             ArchiveIndex.field_j = LoadingDialogSupport.field_b;
-                            if (wl.field_a < 128) {
-                              wl.field_a = 128;
+                            if (LockedLevelAndStartupSupport.field_a < 128) {
+                              LockedLevelAndStartupSupport.field_a = 128;
                             }
                             StagedArchiveLoader.field_c = 100;
-                            decompiledFrameRemainder0 = !(wl.field_a <= 512);
+                            decompiledFrameRemainder0 = !(LockedLevelAndStartupSupport.field_a <= 512);
                             if (decompiledFrameRemainder0) {
-                              wl.field_a = 512;
+                              LockedLevelAndStartupSupport.field_a = 512;
                             }
                           }
                           if ((decompiledFrameRemainder0) &&
@@ -2546,10 +2546,10 @@ final class DefenceGameView {
                               System.out.println("Oops");
                             }
                             boolean decompiledFrameCompleted2 = true;
-                            var11_ref_kb = new Turret(SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                            var11_ref_kb = new Turret(SectorCacheStore.field_a, LoginPasswordSupport.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                             if (this.field_f == 6) {
                               boolean decompiledFrameCompleted5 = true;
-                              var12 = this.a(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -74);
+                              var12 = this.packDirectionalTurretPlacementLengths(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -74);
                               var13_int = var12 & 255;
                               if (var13_int > 0) {
                                 var14_int = 0;
@@ -2569,7 +2569,7 @@ final class DefenceGameView {
                                   var14_int++;
                                 }
                                 if (decompiledFrameCompleted5) {
-                                  var14 = new Turret(var13_int + SectorCacheStore.field_a, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                                  var14 = new Turret(var13_int + SectorCacheStore.field_a, LoginPasswordSupport.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   ((Turret) (var14)).field_s = var11_ref_kb;
                                   ActiveDefenceRunState.field_c.field_o.addLast(-96, (IntrusiveNode) (var14));
                                 }
@@ -2597,7 +2597,7 @@ final class DefenceGameView {
                                   var15_int++;
                                 }
                                 if (decompiledFrameCompleted4) {
-                                  var15 = new Turret(SectorCacheStore.field_a - var14_int, uh.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                                  var15 = new Turret(SectorCacheStore.field_a - var14_int, LoginPasswordSupport.field_b, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var15.field_s = var11_ref_kb;
                                   ActiveDefenceRunState.field_c.field_o.addLast(param0 - 28887, var15);
                                 }
@@ -2625,7 +2625,7 @@ final class DefenceGameView {
                                   var16++;
                                 }
                                 if (decompiledFrameCompleted3) {
-                                  var16_ref_kb = new Turret(SectorCacheStore.field_a, uh.field_b + var15_int, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                                  var16_ref_kb = new Turret(SectorCacheStore.field_a, LoginPasswordSupport.field_b + var15_int, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var16_ref_kb.field_s = var11_ref_kb;
                                   ActiveDefenceRunState.field_c.field_o.addLast(-128, var16_ref_kb);
                                 }
@@ -2652,7 +2652,7 @@ final class DefenceGameView {
                                   var17_intLifetime1++;
                                 }
                                 if (decompiledFrameCompleted2) {
-                                  var17 = new Turret(SectorCacheStore.field_a, uh.field_b - var16, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
+                                  var17 = new Turret(SectorCacheStore.field_a, LoginPasswordSupport.field_b - var16, this.field_f, 0, this.field_s, ActiveDefenceRunState.field_c);
                                   var17.field_s = var11_ref_kb;
                                   ActiveDefenceRunState.field_c.field_o.addLast(param0 ^ -28908, var17);
                                 }
@@ -2744,7 +2744,7 @@ final class DefenceGameView {
                       if (ActiveDefenceRunState.field_c.field_f.field_i <= var4Lifetime3Lifetime1) {
                         break regionExit2;
                       }
-                      if (gi.field_e != 1) {
+                      if (ChatAndAccountNameSupport.field_e != 1) {
                         if (CheckboxWidget.field_G != 1) {
                           break regionExit2;
                         }
@@ -2761,7 +2761,7 @@ final class DefenceGameView {
                       StagedArchiveLoader.field_c = -1;
                       var26 = ActiveDefenceRunState.field_c.findTurretAtTile(var4Lifetime3Lifetime1, -120);
                       var9_ref_kb = var26;
-                      uh.field_b = var26.field_h;
+                      LoginPasswordSupport.field_b = var26.field_h;
                       stackIn_498_0 = var26;
                     }
                     SectorCacheStore.field_a = stackIn_498_0.field_g;
@@ -2774,7 +2774,7 @@ final class DefenceGameView {
                         var5Lifetime1Lifetime1 >= var10[var12Lifetime1]) {
                         var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var10[var12Lifetime1];
                         MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[3], (byte) -11);
-                        ActiveDefenceRunState.field_c.field_o.addLast(-125, new Turret(SectorCacheStore.field_a, uh.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, ActiveDefenceRunState.field_c));
+                        ActiveDefenceRunState.field_c.field_o.addLast(-125, new Turret(SectorCacheStore.field_a, LoginPasswordSupport.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, ActiveDefenceRunState.field_c));
                         var9_ref_kb.field_C = -1;
                         var28 = new IntrusiveDeque();
                         while (!ActiveDefenceRunState.field_c.field_o.isEmpty(-3088)) {
@@ -2901,8 +2901,8 @@ final class DefenceGameView {
           var2 = 1;
           MouseInputListener.playSoundEffect(IntrusiveNodeHashTable.field_a[45], (byte) -11);
           var3 = var2;
-          stackIn_5_0 = (!qb.b((byte) 123)) ? 0 : 7;
-          DualLinkNode.a(stackIn_5_0, 2, false, var3);
+          stackIn_5_0 = (!FriendListAndLoginState.isGuestOrMembershipUnavailable((byte) 123)) ? 0 : 7;
+          DualLinkNode.selectMenuPageWithReturnTarget(stackIn_5_0, 2, false, var3);
           return;
         }
         if (!param0) {
@@ -2981,7 +2981,7 @@ final class DefenceGameView {
         int stackIn_19_0 = 0;
         var7 = OrbDefence.field_D ? 1 : 0;
         if (param2 != 1) {
-          discarded$1 = this.a(79, -127, (byte) -25);
+          discarded$1 = this.packDirectionalTurretPlacementLengths(79, -127, (byte) -25);
         }
         var5 = -1;
         scanLoop1: while (true) {
@@ -3121,7 +3121,7 @@ final class DefenceGameView {
             stackIn_14_0 = 3;
             return stackIn_14_0;
           }
-          if (PacketBuffer.field_m == tg.field_c) {
+          if (PacketBuffer.field_m == FriendLookupAndAwardSupport.field_c) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
@@ -3206,7 +3206,7 @@ final class DefenceGameView {
         RememberedLoginMethod.field_g = 1000;
         ActiveDefenceRunState.field_c = new DefenceRun(param0);
         this.field_s = this.field_l < 0 ? null : ActiveDefenceRunState.field_c.field_e[this.field_l];
-        ActiveDefenceRunState.field_c.a((byte) -4, 0, 0);
+        ActiveDefenceRunState.field_c.runGameSessionSetupStub((byte) -4, 0, 0);
         GuestPlayConfirmationForm.field_C = 0;
         this.playWaveMusic(-97);
     }

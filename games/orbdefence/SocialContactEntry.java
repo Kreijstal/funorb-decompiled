@@ -174,7 +174,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
         }
     }
 
-    public static void clearSharedLoginDialogReference(int param0) {
+    public static void clearDisplayNameSelectionPanelReference(int param0) {
         if (param0 < 49) {
           RgbSprite[] var2 = (RgbSprite[]) null;
           SocialContactEntry.drawNineSliceFrame(-39, -56, -76, (RgbSprite[]) null, -29, -35);

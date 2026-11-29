@@ -39,7 +39,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = OrbDefence.field_D ? 1 : 0;
           if (null != this.field_q) {
-            var2_long = ji.correctedCurrentTimeMillis(param0 - 278);
+            var2_long = ClientClockAndIntroState.correctedCurrentTimeMillis(param0 - 278);
             var4 = (int)(var2_long - this.field_j);
             this.field_j = var2_long;
             if (var4 > 200) {
@@ -112,7 +112,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_q.readFully(this.field_m.position, var5, -117, this.field_m.payload);
                 if (this.field_h != 0) {
                   for (var6 = 0; var6 < var5; var6++) {
-                    this.field_m.payload[this.field_m.position + var6] = (byte)gi.bitwiseXor((int) this.field_m.payload[this.field_m.position + var6], (int) this.field_h);
+                    this.field_m.payload[this.field_m.position + var6] = (byte)ChatAndAccountNameSupport.bitwiseXor((int) this.field_m.payload[this.field_m.position + var6], (int) this.field_h);
                   }
                 }
                 this.field_m.position = this.field_m.position + var5;
@@ -186,7 +186,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_q.readFully(this.field_a.field_u.position, var6, 87, this.field_a.field_u.payload);
                 if (this.field_h != 0) {
                   for (var7 = 0; var6 > var7; var7++) {
-                    this.field_a.field_u.payload[this.field_a.field_u.position + var7] = (byte)gi.bitwiseXor((int) this.field_a.field_u.payload[this.field_a.field_u.position + var7], (int) this.field_h);
+                    this.field_a.field_u.payload[this.field_a.field_u.position + var7] = (byte)ChatAndAccountNameSupport.bitwiseXor((int) this.field_a.field_u.payload[this.field_a.field_u.position + var7], (int) this.field_h);
                   }
                 }
                 this.field_a.field_v = this.field_a.field_v + var6;
@@ -392,7 +392,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var9 = param0.requestDisplayModes((byte) 31);
           while (0 == var9.status) {
-            hb.sleepMillis(10L, 103);
+            LookupResponseEntry.sleepMillis(10L, 103);
           }
           if (var9.status == 2) {
             stackIn_9_0 = new DisplayMode[]{};
@@ -503,7 +503,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_e = 0;
-            this.field_j = ji.correctedCurrentTimeMillis(107);
+            this.field_j = ClientClockAndIntroState.correctedCurrentTimeMillis(107);
             if (param1 != 20) {
               field_s = (int[]) null;
             }
@@ -541,8 +541,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           KeyboardListener.field_a = param3;
         }
         DiskCacheWorker.field_g[MusicPatchEnvelope.field_d] = param5;
-        th.field_f[MusicPatchEnvelope.field_d] = param1;
-        ld.field_b[MusicPatchEnvelope.field_d] = param4;
+        GameSocketAndNoticeTextSupport.field_f[MusicPatchEnvelope.field_d] = param1;
+        RasterColorAndConnectionSupport.field_b[MusicPatchEnvelope.field_d] = param4;
         int var6 = param4 + (param5 + param1);
         int var7 = var6 == 0 ? 0 : 1000 * param5 / var6;
         MenuPageTransitionSupport.field_c[MusicPatchEnvelope.field_d] = var7;

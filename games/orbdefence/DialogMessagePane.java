@@ -134,12 +134,12 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         try {
           var4_int = this.field_D;
           this.growActions(1 + var4_int, 11339);
-          this.field_B[var4_int] = this.addListenerButton(param0, gi.bitwiseXor(param2, 15824), (WidgetEventListener) (this));
+          this.field_B[var4_int] = this.addListenerButton(param0, ChatAndAccountNameSupport.bitwiseXor(param2, 15824), (WidgetEventListener) (this));
           this.field_C[var4_int] = param1;
           if (param2 == -15858) {
             return;
           }
-          DialogMessagePane.k(23);
+          DialogMessagePane.requestReconnectAndCheckConnectionLostState(23);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -155,7 +155,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void a(String param0, int param1, boolean param2, int param3, boolean param4, int param5, int param6, int param7, int param8, long param9, int param10, PlatformTaskDispatcher param11, int param12, int param13) {
+    final static void initializeGameConnectionState(String param0, int param1, boolean param2, int param3, boolean param4, int param5, int param6, int param7, int param8, long param9, int param10, PlatformTaskDispatcher param11, int param12, int param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -168,7 +168,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           try {
             NetworkArchiveRequest.field_t = new BitPacketBuffer(param1);
             GameOutputPacketState.field_b = new BitPacketBuffer(param7);
-            gi.field_a = param12;
+            ChatAndAccountNameSupport.field_a = param12;
             TilePathCandidate.field_e = param3;
             PasswordTextPainter.field_v = param6;
             ArchiveProvider.field_e = param0;
@@ -229,7 +229,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException var1_ref = null;
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
-          var6 = ji.field_a;
+          var6 = ClientClockAndIntroState.field_a;
           var1 = var6;
           var2 = 0;
           var3 = -114 / ((4 - param0) / 42);
@@ -267,10 +267,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         this.field_I.drawParagraph(this.field_A, param3 + this.field_s + 14, param0 + this.field_n + 10, -28 + this.field_m, this.field_r, 16777215, -1, 0, 0, this.field_I.field_H);
     }
 
-    final static boolean k(int param0) {
+    final static boolean requestReconnectAndCheckConnectionLostState(int param0) {
         if (param0 == 783) {
           StandardContentDialog.field_Y = true;
-          SharedInterfaceResources.field_c = ji.correctedCurrentTimeMillis(114) + 15000L;
+          SharedInterfaceResources.field_c = ClientClockAndIntroState.correctedCurrentTimeMillis(114) + 15000L;
           return TextFieldValidator.field_k == 11 ? true : false;
         }
         return false;

@@ -26,7 +26,7 @@ final class PendingValueRequest extends IntrusiveNode {
     }
 
     final static void advanceMenuOrbIfPresent(int param0) {
-        if (!vj.a(39)) {
+        if (!MenuRasterAndAnimationSupport.isMenuOrbAnimationAbsent(39)) {
           TextHotspotBounds.field_f.advanceOrbAnimation(56);
         }
         if (param0 != -21108) {

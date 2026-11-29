@@ -50,10 +50,10 @@ abstract class MouseWheelInput {
               var3 = var3 + param2;
             }
             AccountCreationAgeState.printClientError(var3, param0 ^ -111);
-            var7 = hg.replaceTextOccurrences(var3, "%3a", ":", (byte) -36);
-            var8 = hg.replaceTextOccurrences(var7, "%40", "@", (byte) -67);
-            var9 = hg.replaceTextOccurrences(var8, "%26", "&", (byte) -61);
-            var10 = hg.replaceTextOccurrences(var9, "%23", "#", (byte) -34);
+            var7 = AccountNameAndMenuTextSupport.replaceTextOccurrences(var3, "%3a", ":", (byte) -36);
+            var8 = AccountNameAndMenuTextSupport.replaceTextOccurrences(var7, "%40", "@", (byte) -67);
+            var9 = AccountNameAndMenuTextSupport.replaceTextOccurrences(var8, "%26", "&", (byte) -61);
+            var10 = AccountNameAndMenuTextSupport.replaceTextOccurrences(var9, "%23", "#", (byte) -34);
             if (null == TilePathMinHeap.field_f) {
               return;
             }
@@ -62,10 +62,10 @@ abstract class MouseWheelInput {
             stackIn_17_2 = null;
             stackIn_17_3 = TilePathMinHeap.field_f.getCodeBase();
             stackIn_17_4 = new StringBuilder().append("clienterror.ws?c=").append(SharedInterfaceResources.field_d).append("&u=");
-            if (null != th.field_b) {
+            if (null != GameSocketAndNoticeTextSupport.field_b) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_5 = th.field_b;
+              stackIn_18_5 = GameSocketAndNoticeTextSupport.field_b;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
@@ -73,7 +73,7 @@ abstract class MouseWheelInput {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_17_0).requestUrlStream(new java.net.URL(stackIn_17_3, ((StringBuilder) (Object) stackIn_17_4).append(stackIn_18_5).append("&v1=").append(PlatformTaskDispatcher.field_s).append("&v2=").append(PlatformTaskDispatcher.field_j).append("&e=").append(var10).toString()), (byte) -49);
             while (var4.status == 0) {
-              hb.sleepMillis(1L, 110);
+              LookupResponseEntry.sleepMillis(1L, 110);
             }
             if (var4.status != 1) {
               return;

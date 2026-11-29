@@ -239,21 +239,21 @@ class PacketBuffer extends IntrusiveNode {
         return this.readUnsignedByte((byte) 90);
     }
 
-    final static void d(byte param0) {
+    final static void snapshotInputForFrame(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = DefenceGameView.field_q;
         synchronized (var1) {
           CheckboxWidget.field_G = DisplayMode.field_f;
-          nl.field_d = nl.field_d + 1;
-          ua.field_a = WidgetTheme.field_g;
+          HandshakeAndMouseInputState.field_d = HandshakeAndMouseInputState.field_d + 1;
+          AccountNameAndSpriteSupport.field_a = WidgetTheme.field_g;
           if (param0 >= -13) {
-            PacketBuffer.a(-118, (byte) -31);
+            PacketBuffer.getLevelBannerSpriteIndex(-118, (byte) -31);
           }
           DiskCacheWorker.field_d = AlternateUsernameLoginCredentials.field_g;
           DefenceTileMap.field_d = GameAppletShell.field_m;
           GameAppletShell.field_m = false;
-          gi.field_e = SectorCacheStore.field_c;
+          ChatAndAccountNameSupport.field_e = SectorCacheStore.field_c;
           AccountCreationResultPanel.field_fb = HighscoreSubmission.field_p;
           MeshProjectionSupport.field_c = ConnectionDialogSupport.field_b;
           SectorCacheStore.field_c = 0;
@@ -280,7 +280,7 @@ class PacketBuffer extends IntrusiveNode {
         return var3 | var2;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int getLevelBannerSpriteIndex(int param0, byte param1) {
         int var2;
         if (param1 > -19) {
           return -63;
@@ -290,7 +290,7 @@ class PacketBuffer extends IntrusiveNode {
           var2 = 10;
         } else {
           if (param0 == 7 &&
-            PendingTurretShot.a(0, false)) {
+            PendingTurretShot.isFeatureFlagSet(0, false)) {
             var2 = 11;
           }
         }

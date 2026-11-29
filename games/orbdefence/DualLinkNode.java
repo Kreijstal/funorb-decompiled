@@ -8,13 +8,13 @@ class DualLinkNode extends IntrusiveNode {
     long field_h;
     static String field_i;
 
-    final static void d(int param0) {
+    final static void resetAccountDialogs(int param0) {
         AccountModalState.field_d.closeAllDialogs(7920);
-        if (na.field_c == null) {
-          na.field_c = new ProgressDialog(AccountModalState.field_d, AccountModalState.field_a);
+        if (AccountDialogAndAgeSupport.field_c == null) {
+          AccountDialogAndAgeSupport.field_c = new ProgressDialog(AccountModalState.field_d, AccountModalState.field_a);
         }
         if (param0 == -1) {
-          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (na.field_c));
+          AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (AccountDialogAndAgeSupport.field_c));
           return;
         }
     }
@@ -40,7 +40,7 @@ class DualLinkNode extends IntrusiveNode {
         this.field_g = null;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void selectMenuPageWithReturnTarget(int param0, int param1, boolean param2, int param3) {
         RichTextWidget.field_O = 0;
         ValidationStatusWidget.field_S = param3;
         ProxyAuthenticationRequiredException.field_e = param0;
@@ -63,7 +63,7 @@ class DualLinkNode extends IntrusiveNode {
           }
           return;
         }
-        ThreeSliceButtonPainter.a(0, param2);
+        ThreeSliceButtonPainter.initializeMembershipButtonSelection(0, param2);
         if (param1 == 2) {
           return;
         }
@@ -84,9 +84,9 @@ class DualLinkNode extends IntrusiveNode {
         int var7 = 0;
         var9 = OrbDefence.field_D ? 1 : 0;
         try {
-          lf.field_c = param2.getParameter("overxgames");
-          if (lf.field_c == null) {
-            lf.field_c = "0";
+          AccountNameAndContactState.field_c = param2.getParameter("overxgames");
+          if (AccountNameAndContactState.field_c == null) {
+            AccountNameAndContactState.field_c = "0";
           }
           NodeHashTableIterator.field_a = param2.getParameter("overxachievements");
           if (NodeHashTableIterator.field_a == null) {
@@ -99,13 +99,13 @@ class DualLinkNode extends IntrusiveNode {
             if (!SpriteGeometry.isDecimalInteger(10, (CharSequence) ((Object) var6))) {
               MenuSelectionInput.field_j = 2;
             } else {
-              MenuSelectionInput.field_j = th.parseDecimalInt(103, (CharSequence) ((Object) var6));
+              MenuSelectionInput.field_j = GameSocketAndNoticeTextSupport.parseDecimalInt(103, (CharSequence) ((Object) var6));
             }
           }
           ArchiveIndex.field_t = param0;
           var7 = -51 / ((param1 - 18) / 56);
           NodeHashTableIterator.field_d = param5;
-          uh.field_a = param4;
+          LoginPasswordSupport.field_a = param4;
           SecondaryNodeDeque.field_e = new RgbSprite[param3.length];
           for (var8 = 0; param3.length > var8; var8++) {
             SecondaryNodeDeque.field_e[var8] = new RgbSprite(317, 34);

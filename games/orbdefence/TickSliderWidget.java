@@ -93,7 +93,7 @@ final class TickSliderWidget extends InteractiveWidget {
         return this.field_K;
     }
 
-    final static int b(byte param0) {
+    final static int getAccountNameCheckReplyLength(byte param0) {
         if (param0 < 104) {
           field_G = (QuickChatParameterType) null;
           return 1;

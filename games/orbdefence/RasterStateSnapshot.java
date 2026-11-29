@@ -10,7 +10,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
     static RememberedLoginMethod field_s;
     int field_g;
     int field_l;
-    static qd field_h;
+    static LoginDialogSupport field_h;
     static String field_k;
     static int[][] field_q;
     static String field_i;
@@ -18,7 +18,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
     static int field_n;
     static boolean field_j;
 
-    final static boolean a(boolean param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(boolean param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -32,7 +32,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           if (param0) {
             return false;
           }
-          param1 = th.replaceCharacter(param1, 110, '_', "");
+          param1 = GameSocketAndNoticeTextSupport.replaceCharacter(param1, 110, '_', "");
           var3 = ParagraphTextPainter.reverseString(param2, 1);
           stackIn_8_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_8_0;
@@ -96,7 +96,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
 
     static {
         field_s = new RememberedLoginMethod("usename");
-        field_h = new qd();
+        field_h = new LoginDialogSupport();
         field_q = new int[9][];
         field_r = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
         field_i = "Instructions";

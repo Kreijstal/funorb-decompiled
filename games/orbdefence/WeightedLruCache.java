@@ -159,7 +159,7 @@ final class WeightedLruCache {
           stackIn_4_0 = param0;
           StandardContentDialog.field_db = stackIn_4_0;
           if (AchievementNotification.field_m == 0) {
-            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -60);
+            var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -60);
             var4 = var3_int + 3;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -174,11 +174,11 @@ final class WeightedLruCache {
             FullscreenFocusCanvas.field_d[-2 + var4] = GameSocketState.field_f;
             DraggableWidgetContainer.field_B[-2 + var4] = 0;
             FullscreenStatusDialog.field_O[0] = 4;
-            FullscreenFocusCanvas.field_d[-1 + var4] = th.field_d;
+            FullscreenFocusCanvas.field_d[-1 + var4] = GameSocketAndNoticeTextSupport.field_d;
             DraggableWidgetContainer.field_B[var4 - 1] = 1;
             FullscreenStatusDialog.field_O[1] = 5;
           } else if (AchievementNotification.field_m == 1) {
-            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -77);
+            var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, DequeWidgetContainer.field_y, ClientNoticeText.field_c, EditableTextField.field_I, -77);
             var4 = var3_int + 2;
             FullscreenFocusCanvas.field_d = new String[var4];
             DraggableWidgetContainer.field_B = new int[var4];
@@ -190,15 +190,15 @@ final class WeightedLruCache {
               FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
             }
             FullscreenFocusCanvas.field_d[-2 + var4] = "";
-            FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
+            FullscreenFocusCanvas.field_d[var4 - 1] = GameSocketAndNoticeTextSupport.field_d;
             DraggableWidgetContainer.field_B[-1 + var4] = 0;
             FullscreenStatusDialog.field_O[0] = 5;
           } else if (AchievementNotification.field_m != 2) {
             if (3 == AchievementNotification.field_m) {
               if (SpriteDecodeOffsetsAndPlatformState.field_c.privilegedTasksEnabled) {
-                var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, ClientResourceSupport.field_c, ClientNoticeText.field_c, EditableTextField.field_I, -62);
+                var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, ClientResourceSupport.field_c, ClientNoticeText.field_c, EditableTextField.field_I, -62);
               } else {
-                var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, StripedProgressWidget.field_C, ClientNoticeText.field_c, EditableTextField.field_I, -98);
+                var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, StripedProgressWidget.field_C, ClientNoticeText.field_c, EditableTextField.field_I, -98);
               }
               var4 = 2 + var3_int;
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -211,11 +211,11 @@ final class WeightedLruCache {
                 FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
               }
               FullscreenFocusCanvas.field_d[var4 - 2] = "";
-              FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
+              FullscreenFocusCanvas.field_d[var4 - 1] = GameSocketAndNoticeTextSupport.field_d;
               DraggableWidgetContainer.field_B[-1 + var4] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
             } else if (4 == AchievementNotification.field_m) {
-              var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, FocusedCheckboxPainter.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -89);
+              var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, FocusedCheckboxPainter.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -89);
               var4 = var3_int + 2;
               FullscreenFocusCanvas.field_d = new String[var4];
               DraggableWidgetContainer.field_B = new int[var4];
@@ -227,14 +227,14 @@ final class WeightedLruCache {
                 FullscreenFocusCanvas.field_d[var5] = ClientNoticeText.field_c[var5];
               }
               FullscreenFocusCanvas.field_d[-2 + var4] = "";
-              FullscreenFocusCanvas.field_d[-1 + var4] = th.field_d;
+              FullscreenFocusCanvas.field_d[-1 + var4] = GameSocketAndNoticeTextSupport.field_d;
               DraggableWidgetContainer.field_B[var4 - 1] = 0;
               FullscreenStatusDialog.field_O[0] = 5;
             } else {
               if (AchievementNotification.field_m != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, lh.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -52);
+              var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, AppletSessionCookieSupport.field_a, ClientNoticeText.field_c, EditableTextField.field_I, -52);
               var4 = var3_int + 3;
               DraggableWidgetContainer.field_B = new int[var4];
               FullscreenFocusCanvas.field_d = new String[var4];
@@ -249,12 +249,12 @@ final class WeightedLruCache {
               FullscreenFocusCanvas.field_d[var4 - 2] = ArchiveNetworkClient.field_o;
               DraggableWidgetContainer.field_B[-2 + var4] = 0;
               FullscreenStatusDialog.field_O[0] = 3;
-              FullscreenFocusCanvas.field_d[var4 - 1] = th.field_d;
+              FullscreenFocusCanvas.field_d[var4 - 1] = GameSocketAndNoticeTextSupport.field_d;
               DraggableWidgetContainer.field_B[-1 + var4] = 1;
               FullscreenStatusDialog.field_O[1] = 5;
             }
           } else {
-            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), ClientNoticeText.field_c, EditableTextField.field_I, -105);
+            var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, MidiNoteMask.field_f), ClientNoticeText.field_c, EditableTextField.field_I, -105);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
@@ -271,7 +271,7 @@ final class WeightedLruCache {
             AccountNameAvailabilityValidator.field_t = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 1 + var4, AccountNameAvailabilityValidator.field_t, 0, var3_int + (-var4 - 1));
             var4 = -1;
-            var3_int = th.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, qk.field_c), ClientNoticeText.field_c, EditableTextField.field_I, -108);
+            var3_int = GameSocketAndNoticeTextSupport.wrapBalancedNoticeText(ClientFontResources.field_a, CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{"<br><%0><br>"}, GameArchiveAndDisplayNameSupport.field_c), ClientNoticeText.field_c, EditableTextField.field_I, -108);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ClientNoticeText.field_c[var5])) {
                 continue;
@@ -282,14 +282,14 @@ final class WeightedLruCache {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            fd.field_e = new String[var4];
-            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 0, fd.field_e, 0, var4);
+            ClientInputAndNoticeResources.field_e = new String[var4];
+            ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, 0, ClientInputAndNoticeResources.field_e, 0, var4);
             StatefulWidgetPainter.field_u = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(ClientNoticeText.field_c, var4 + 1, StatefulWidgetPainter.field_u, 0, -1 + (-var4 + var3_int));
-            if (fd.field_e.length <= UiWidget.field_o.length) {
+            if (ClientInputAndNoticeResources.field_e.length <= UiWidget.field_o.length) {
               stackIn_33_0 = UiWidget.field_o.length;
             } else {
-              stackIn_33_0 = fd.field_e.length;
+              stackIn_33_0 = ClientInputAndNoticeResources.field_e.length;
             }
             var5 = stackIn_33_0;
             if (StatefulWidgetPainter.field_u.length > AccountNameAvailabilityValidator.field_t.length) {
@@ -318,8 +318,8 @@ final class WeightedLruCache {
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_43_0 = FullscreenFocusCanvas.field_d;
               stackIn_43_1 = var8Lifetime2 + 6;
-              if (0 <= fd.field_e.length + (var8Lifetime2 - var5)) {
-                stackIn_44_2 = fd.field_e[var8Lifetime2 + fd.field_e.length - var5];
+              if (0 <= ClientInputAndNoticeResources.field_e.length + (var8Lifetime2 - var5)) {
+                stackIn_44_2 = ClientInputAndNoticeResources.field_e[var8Lifetime2 + ClientInputAndNoticeResources.field_e.length - var5];
               } else {
                 stackIn_44_2 = "";
               }
@@ -339,13 +339,13 @@ final class WeightedLruCache {
               }
               stackIn_48_0[stackIn_48_1] = stackIn_51_2;
             }
-            ClientResourceSupport.field_a = ji.correctedCurrentTimeMillis(111);
+            ClientResourceSupport.field_a = ClientClockAndIntroState.correctedCurrentTimeMillis(111);
           }
           CircularSliderPainter.field_j.field_i = FullscreenStatusDialog.field_O.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < FullscreenFocusCanvas.field_d.length; var4Lifetime1++) {
             stackIn_93_0 = !(DraggableWidgetContainer.field_B[var4Lifetime1] < 0);
-            var5Lifetime1 = hg.measureMenuTextWidth(stackIn_93_0, FullscreenFocusCanvas.field_d[var4Lifetime1], 0);
+            var5Lifetime1 = AccountNameAndMenuTextSupport.measureMenuTextWidth(stackIn_93_0, FullscreenFocusCanvas.field_d[var4Lifetime1], 0);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -355,7 +355,7 @@ final class WeightedLruCache {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = hg.measureMenuTextWidth(false, var11, 0);
+              var7Lifetime1 = AccountNameAndMenuTextSupport.measureMenuTextWidth(false, var11, 0);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -363,14 +363,14 @@ final class WeightedLruCache {
             var4_ref_String__Lifetime1 = AccountNameAvailabilityValidator.field_t;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = hg.measureMenuTextWidth(false, var12, 0);
+              var7Lifetime1Lifetime1 = AccountNameAndMenuTextSupport.measureMenuTextWidth(false, var12, 0);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
-          AchievementSubmission.field_o = -(var3_intLifetime1 >> 1) + fd.field_c;
-          StrongCacheEntry.field_q = -(var3_intLifetime1 >> 1) + (fd.field_c + var3_intLifetime1);
+          AchievementSubmission.field_o = -(var3_intLifetime1 >> 1) + ClientInputAndNoticeResources.field_c;
+          StrongCacheEntry.field_q = -(var3_intLifetime1 >> 1) + (ClientInputAndNoticeResources.field_c + var3_intLifetime1);
           AccountRegistrationPanel.field_C = (FullscreenStatusDialog.field_N + DualLinkDequeIterator.field_b << 1) * CircularSliderPainter.field_j.field_i;
           for (var4Lifetime2 = 0; var4Lifetime2 < FullscreenFocusCanvas.field_d.length; var4Lifetime2++) {
             stackIn_116_0 = AccountRegistrationPanel.field_C;
@@ -382,7 +382,7 @@ final class WeightedLruCache {
             AccountRegistrationPanel.field_C = stackIn_116_0 + stackIn_117_1;
           }
           AccountInterfaceSupport.field_h = WidgetStyleProperties.field_T - (AccountRegistrationPanel.field_C >> 1);
-          qd.field_d = new int[FullscreenFocusCanvas.field_d.length][];
+          LoginDialogSupport.field_d = new int[FullscreenFocusCanvas.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = AccountInterfaceSupport.field_h;
           while (FullscreenFocusCanvas.field_d.length > var4Lifetime3) {
@@ -390,22 +390,22 @@ final class WeightedLruCache {
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + PendingRankingRequest.field_j;
             } else {
-              var7Lifetime2 = hg.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var4Lifetime3], 0);
-              var8Lifetime1 = fd.field_c - (var7Lifetime2 >> 1);
+              var7Lifetime2 = AccountNameAndMenuTextSupport.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var4Lifetime3], 0);
+              var8Lifetime1 = ClientInputAndNoticeResources.field_c - (var7Lifetime2 >> 1);
               var5Lifetime3 = var5Lifetime3 + FullscreenStatusDialog.field_N;
-              qd.field_d[var4Lifetime3] = new int[4];
-              qd.field_d[var4Lifetime3][0] = var8Lifetime1 - PendingValueRequest.field_f;
-              qd.field_d[var4Lifetime3][1] = var5Lifetime3;
-              qd.field_d[var4Lifetime3][2] = var7Lifetime2 + (PendingValueRequest.field_f << 1);
+              LoginDialogSupport.field_d[var4Lifetime3] = new int[4];
+              LoginDialogSupport.field_d[var4Lifetime3][0] = var8Lifetime1 - PendingValueRequest.field_f;
+              LoginDialogSupport.field_d[var4Lifetime3][1] = var5Lifetime3;
+              LoginDialogSupport.field_d[var4Lifetime3][2] = var7Lifetime2 + (PendingValueRequest.field_f << 1);
               var5Lifetime3 = var5Lifetime3 + ((DualLinkDequeIterator.field_b << 1) + FullscreenStatusDialog.field_N + DisplayNameSelectionPanel.field_D);
-              qd.field_d[var4Lifetime3][3] = DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1);
+              LoginDialogSupport.field_d[var4Lifetime3][3] = DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1);
             }
             var4Lifetime3++;
           }
           if (AchievementNotification.field_m == 2) {
             CircularSliderPainter.field_j.initializeSelection(-1, -1, 0, param2);
           } else {
-            CircularSliderPainter.field_j.initializeSelection(0, DefaultTextWidgetRenderer.findNoticeActionAt(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
+            CircularSliderPainter.field_j.initializeSelection(0, DefaultTextWidgetRenderer.findNoticeActionAt(AccountNameAndSpriteSupport.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -427,7 +427,7 @@ final class WeightedLruCache {
     final static void readUpdatedDisplayName(int param0) {
         field_h = NetworkArchiveRequest.field_t.readString(2);
         CharSequence var2 = (CharSequence) ((Object) field_h);
-        ModalDialog.field_E = ua.normalizeAccountName(-88, var2);
+        ModalDialog.field_E = AccountNameAndSpriteSupport.normalizeAccountName(-88, var2);
         if (param0 > -27) {
           WeightedLruCache.readUpdatedDisplayName(-121);
         }

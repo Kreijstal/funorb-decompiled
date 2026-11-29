@@ -240,18 +240,18 @@ final class DelegatingCanvas extends java.awt.Canvas {
             }
             var6 = null;
             var7 = null;
-            if (lh.field_b.field_u != null) {
-              HighscoreSubmission.field_q = new BufferedRandomAccessFile(lh.field_b.field_u, 5200, 0);
-              lh.field_b.field_u = null;
-              var6 = new SectorCacheStore(255, HighscoreSubmission.field_q, new BufferedRandomAccessFile(lh.field_b.field_g, 12000, 0), 2097152);
+            if (AppletSessionCookieSupport.field_b.field_u != null) {
+              HighscoreSubmission.field_q = new BufferedRandomAccessFile(AppletSessionCookieSupport.field_b.field_u, 5200, 0);
+              AppletSessionCookieSupport.field_b.field_u = null;
+              var6 = new SectorCacheStore(255, HighscoreSubmission.field_q, new BufferedRandomAccessFile(AppletSessionCookieSupport.field_b.field_g, 12000, 0), 2097152);
             }
             if (null != HighscoreSubmission.field_q) {
               if (null == PendingTurretShot.field_a) {
-                PendingTurretShot.field_a = new BufferedRandomAccessFile[lh.field_b.field_p.length];
+                PendingTurretShot.field_a = new BufferedRandomAccessFile[AppletSessionCookieSupport.field_b.field_p.length];
               }
               if (null == PendingTurretShot.field_a[param2]) {
-                PendingTurretShot.field_a[param2] = new BufferedRandomAccessFile(lh.field_b.field_p[param2], 12000, 0);
-                lh.field_b.field_p[param2] = null;
+                PendingTurretShot.field_a[param2] = new BufferedRandomAccessFile(AppletSessionCookieSupport.field_b.field_p[param2], 12000, 0);
+                AppletSessionCookieSupport.field_b.field_p[param2] = null;
               }
               var7 = new SectorCacheStore(param2, HighscoreSubmission.field_q, PendingTurretShot.field_a[param2], 2097152);
             }

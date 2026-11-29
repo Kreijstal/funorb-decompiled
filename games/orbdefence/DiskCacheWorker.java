@@ -27,7 +27,7 @@ final class DiskCacheWorker implements Runnable {
           var4 = new DiskArchiveRequest();
           var4.field_t = 1;
           if (param2 >= -125) {
-            DiskCacheWorker.b(82);
+            DiskCacheWorker.clearSocketConnectorReferences(82);
           }
           var5 = this.field_e;
           synchronized (var5) {
@@ -97,7 +97,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSocketConnectorReferences(int param0) {
         field_g = null;
         if (param0 >= -88) {
           CharSequence var2 = (CharSequence) null;
@@ -146,7 +146,7 @@ final class DiskCacheWorker implements Runnable {
           var3_int = param1.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = ua.normalizeAccountName(123, param1);
+            var4 = AccountNameAndSpriteSupport.normalizeAccountName(123, param1);
             if (var4 == null) {
               return false;
             }
@@ -156,12 +156,12 @@ final class DiskCacheWorker implements Runnable {
             if (param2 > -119) {
               return true;
             }
-            if (!ModalDialogHost.a(var4.charAt(0), -46) &&
-              !ModalDialogHost.a(var4.charAt(var4.length() - 1), -46)) {
+            if (!ModalDialogHost.isAccountNameSeparator(var4.charAt(0), -46) &&
+              !ModalDialogHost.isAccountNameSeparator(var4.charAt(var4.length() - 1), -46)) {
               var5 = 0;
               for (var6 = 0; var6 < param1.length(); var6++) {
                 var7 = param1.charAt(var6);
-                if (ModalDialogHost.a((char) var7, -46)) {
+                if (ModalDialogHost.isAccountNameSeparator((char) var7, -46)) {
                   var5++;
                 } else {
                   var5 = 0;
@@ -206,7 +206,7 @@ final class DiskCacheWorker implements Runnable {
             this.field_e.addLast(-74, param1);
             this.field_b = this.field_b + 1;
             if (param0 != 68) {
-              DiskCacheWorker.b(58);
+              DiskCacheWorker.clearSocketConnectorReferences(58);
             }
             this.field_e.notifyAll();
           }
@@ -355,7 +355,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var2 = param0.requestThreadStart(314572800, 5, (Runnable) (this));
           while (var2.status == 0) {
-            hb.sleepMillis(10L, 127);
+            LookupResponseEntry.sleepMillis(10L, 127);
           }
           if (2 == var2.status) {
             throw new RuntimeException();

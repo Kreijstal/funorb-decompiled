@@ -21,7 +21,7 @@ final class AccountNameAndLevelPreviewSupport {
           }
           if (RichTextLayout.field_u.hasValidationResponse(false) &&
             !param1.equals(RichTextLayout.field_u.getCheckedName(-80))) {
-            RichTextLayout.field_u = hg.createAccountNameValidationResult(param1, (byte) 113);
+            RichTextLayout.field_u = AccountNameAndMenuTextSupport.createAccountNameValidationResult(param1, (byte) 113);
           }
           stackIn_7_0 = RichTextLayout.field_u;
           return stackIn_7_0;
@@ -43,7 +43,7 @@ final class AccountNameAndLevelPreviewSupport {
         TextFieldValidator.field_g[0].bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         SoftwareRasterizer.addRadialGlow(1280, 960, 960, 255, ResourceArchive.field_f);
-        hg.field_ab.draw(40, 20);
+        AccountNameAndMenuTextSupport.field_ab.draw(40, 20);
         CircularSliderPainter.field_g[0].drawHalfSize(10, 50);
         CircularSliderPainter.field_g[1].drawHalfSize(100, 50);
         CircularSliderPainter.field_g[2].drawHalfSize(55, 70);
@@ -53,9 +53,9 @@ final class AccountNameAndLevelPreviewSupport {
         CircularSliderPainter.field_g[24].drawHalfSize(80, 0);
         CircularSliderPainter.field_g[24].drawHalfSize(110, 10);
         SoftwareRasterizer.addRadialGlow(960, 800, 640, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(40, 30);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(40, 30);
         SoftwareRasterizer.addRadialGlow(1600, 1120, 640, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(80, 50);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(80, 50);
         CircularSliderPainter.field_g[12].drawHalfSize(10, 50);
         CircularSliderPainter.field_g[12].drawHalfSize(40, 60);
         CircularSliderPainter.field_g[12].drawHalfSize(20, 70);
@@ -64,32 +64,32 @@ final class AccountNameAndLevelPreviewSupport {
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         CircularSliderPainter.field_g[60].draw(30, 10);
         SoftwareRasterizer.addRadialGlow(480, 1040, 480, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(10, 45);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(10, 45);
         SoftwareRasterizer.addRadialGlow(2080, 1040, 480, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(110, 45);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(110, 45);
         BufferedSocket.field_a.setAsRasterTarget(-40);
         TextFieldValidator.field_g[3].bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         CircularSliderPainter.field_g[86].draw(30, 0);
         SoftwareRasterizer.addRadialGlow(480, 1040, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(20, 55);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(20, 55);
         SoftwareRasterizer.addRadialGlow(2080, 1040, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(120, 55);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(120, 55);
         SoftwareRasterizer.addRadialGlow(880, 1360, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(45, 75);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(45, 75);
         SoftwareRasterizer.addRadialGlow(1680, 1360, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(95, 75);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(95, 75);
         SoftwareRasterizer.addRadialGlow(1280, 1440, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(70, 80);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(70, 80);
         BufferedSocket.field_a.setAsRasterTarget(-40);
         TextFieldValidator.field_g[4].bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         SoftwareRasterizer.addRadialGlow(640, 1520, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(30, 85);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(30, 85);
         SoftwareRasterizer.addRadialGlow(1920, 1520, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(110, 85);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(110, 85);
         SoftwareRasterizer.addRadialGlow(1920, 560, 240, 255, ResourceArchive.field_f);
-        hg.field_ab.drawQuarterSizeAveraged(110, 25);
+        AccountNameAndMenuTextSupport.field_ab.drawQuarterSizeAveraged(110, 25);
         CircularSliderPainter.field_g[99].drawHalfSize(20, 20);
         TrackedSoundEffect.field_g[0].drawHalfSize(75, 55);
         TrackedSoundEffect.field_g[2].drawRotatedFromCompactUnits(2093920872, 3000, 50, 85, 62);
@@ -98,11 +98,11 @@ final class AccountNameAndLevelPreviewSupport {
         TextFieldValidator.field_g[5].bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 160, 120, 0);
         SoftwareRasterizer.addRadialGlow(640, 640, 640, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(20, 20);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(20, 20);
         SoftwareRasterizer.addRadialGlow(1280, 960, 960, 255, ResourceArchive.field_f);
-        hg.field_ab.draw(40, 20);
+        AccountNameAndMenuTextSupport.field_ab.draw(40, 20);
         SoftwareRasterizer.addRadialGlow(1920, 1280, 640, 255, ResourceArchive.field_f);
-        hg.field_ab.drawHalfSize(100, 60);
+        AccountNameAndMenuTextSupport.field_ab.drawHalfSize(100, 60);
         BufferedSocket.field_a.setAsRasterTarget(-40);
         if (param0 <= 51) {
           field_b = (SoundCache) null;

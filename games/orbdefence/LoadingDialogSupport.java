@@ -7,11 +7,11 @@ final class LoadingDialogSupport {
 
     final static void showLoadingProgressDialog(String param0, int param1, float param2, boolean param3) {
         try {
-          if (na.field_c == null) {
-            na.field_c = new ProgressDialog(AccountModalState.field_d, AccountModalState.field_a);
-            AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (na.field_c));
+          if (AccountDialogAndAgeSupport.field_c == null) {
+            AccountDialogAndAgeSupport.field_c = new ProgressDialog(AccountModalState.field_d, AccountModalState.field_a);
+            AccountModalState.field_d.showDialog((byte) 74, (UiWidget) (AccountDialogAndAgeSupport.field_c));
           }
-          na.field_c.setProgress(param3, param0, param2, 2113632);
+          AccountDialogAndAgeSupport.field_c.setProgress(param3, param0, param2, 2113632);
           SoftwareRasterizer.clearRaster();
           FullscreenAndDialogSupport.drawAccountDialogLayers(true, param1);
         } catch (RuntimeException runtimeException) {

@@ -229,7 +229,7 @@ final class VorbisFloor {
         var2 = this.field_g.length;
         System.arraycopy(this.field_g, 0, field_e, 0, var2);
         var3 = field_l[this.field_a - 1];
-        var4 = uh.bitLength((byte) -122, var3 - 1);
+        var4 = LoginPasswordSupport.bitLength((byte) -122, var3 - 1);
         field_b[0] = VorbisSample.readBits(var4);
         field_b[1] = VorbisSample.readBits(var4);
         var5 = 2;

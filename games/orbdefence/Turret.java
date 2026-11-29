@@ -358,7 +358,7 @@ final class Turret extends IntrusiveNode {
           Throwable var3_ref = null;
           RuntimeException var3_ref2 = null;
           try {
-            ld.field_e = param2;
+            RasterColorAndConnectionSupport.field_e = param2;
             try {
               var3 = param0.getParameter("cookieprefix");
               var4 = param0.getParameter("cookiehost");
@@ -367,7 +367,7 @@ final class Turret extends IntrusiveNode {
               }
               var5 = var3 + "settings=" + param2 + "; version=1; path=/; domain=" + var4;
               if (param2.length() != 0) {
-                var5 = var5 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate(-15591, ji.correctedCurrentTimeMillis(-78) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var5 = var5 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate(-15591, ClientClockAndIntroState.correctedCurrentTimeMillis(-78) + 94608000000L) + "; Max-Age=" + 94608000L;
                 if (OrbDefence.field_D) {
                   var5 = var5 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
                 }
@@ -1150,7 +1150,7 @@ final class Turret extends IntrusiveNode {
             if (this.field_F < 4 &&
               ContextualClientException.field_a[this.field_C][this.field_F + 1] <= this.field_f.field_e[0].getAvailableResources(true) &&
               this.field_F < ViewportSizingController.field_j[this.field_C]) {
-              var7Lifetime2Lifetime1 = 64 + (int)(Math.sin((double)ji.correctedCurrentTimeMillis(param2 ^ 91) * 0.01 + (double)this.field_g + (double)this.field_h) * 48.0);
+              var7Lifetime2Lifetime1 = 64 + (int)(Math.sin((double)ClientClockAndIntroState.correctedCurrentTimeMillis(param2 ^ 91) * 0.01 + (double)this.field_g + (double)this.field_h) * 48.0);
               var6Lifetime2Lifetime6 = 16777215;
               SoftwareRasterizer.addRadialGlow(var4_int << 4, var5 << 4, var7Lifetime2Lifetime1, 255, ResourceArchive.field_f);
             }

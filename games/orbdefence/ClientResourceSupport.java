@@ -62,7 +62,7 @@ final class ClientResourceSupport {
         if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
           return ClientNetworkPump.field_e;
         }
-        if (tg.field_c == PacketBuffer.field_m) {
+        if (FriendLookupAndAwardSupport.field_c == PacketBuffer.field_m) {
           return CredentialPacketBuffer.field_a;
         }
         if (RichTextLayout.field_u.hasValidationResponse(false)) {
@@ -89,7 +89,7 @@ final class ClientResourceSupport {
           }
           var2 = PendingValueRequest.field_m.beginForward((byte) -123);
           while (var2 != null) {
-            tg.writeAwardListRequest(-126, param0);
+            FriendLookupAndAwardSupport.writeAwardListRequest(-126, param0);
             var2 = PendingValueRequest.field_m.nextForward(853);
           }
           return;

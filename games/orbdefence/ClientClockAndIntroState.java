@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class ClientClockAndIntroState {
     static int[] field_a;
     static ClientNoticeText field_d;
     static int field_b;
@@ -29,13 +29,13 @@ final class ji {
         field_d = null;
     }
 
-    final static void a(byte param0) {
+    final static void returnToLoginAfterGuestPlay(byte param0) {
         if (!PendingRankingRequest.field_k) {
           throw new IllegalStateException();
         }
         if (param0 > 7) {
-          pa.field_b = true;
-          qd.a(67, true);
+          GuestLoginAndTutorialState.field_b = true;
+          LoginDialogSupport.showLoginDialog(67, true);
           TextFieldValidator.field_k = 0;
           return;
         }

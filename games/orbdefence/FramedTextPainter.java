@@ -31,7 +31,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
           if (IndexedSpriteState.field_f.status == 0) {
             return false;
           }
-          dupTemp$0 = ji.correctedCurrentTimeMillis(-85);
+          dupTemp$0 = ClientClockAndIntroState.correctedCurrentTimeMillis(-85);
           GameSocketState.field_a = dupTemp$0;
           CheckboxWidget.field_L = dupTemp$0;
           if (IndexedSpriteState.field_f.status != 1) {
@@ -43,12 +43,12 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
               var5 = var4;
               GameOutputPacketState.field_b.position = 0;
               stackIn_13_0 = (param0) ? -2 : -1;
-              lh.field_c = stackIn_13_0;
+              AppletSessionCookieSupport.field_c = stackIn_13_0;
               GameReadinessSupport.field_b = stackIn_13_0;
               GamePacketAndEffectsSupport.field_d = stackIn_13_0;
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
-              nl.writeConnectionHandshakeHeader(20994, gi.field_a, SocialContactEntry.field_eb, GameOutputPacketState.field_b, LogoRotationSupport.field_a);
+              HandshakeAndMouseInputState.writeConnectionHandshakeHeader(20994, ChatAndAccountNameSupport.field_a, SocialContactEntry.field_eb, GameOutputPacketState.field_b, LogoRotationSupport.field_a);
               ClientNetworkPump.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -120,7 +120,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
           AccountInterfaceSupport.field_g = AccountInterfaceSupport.field_g + 1;
           if (MenuPageState.field_e == -1 &&
             SharedInterfaceResources.field_a == -1) {
-            MenuPageState.field_e = ua.field_a;
+            MenuPageState.field_e = AccountNameAndSpriteSupport.field_a;
             SharedInterfaceResources.field_a = DiskCacheWorker.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -198,7 +198,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
     }
 
     final static void drawModalOverlay(byte param0, boolean param1) {
-        CrossfadingMidiPcmStream.a(param1, true, true);
+        CrossfadingMidiPcmStream.drawAccountDialogBackdrop(param1, true, true);
         if (param0 < 58) {
           field_u = -67;
         }
@@ -213,12 +213,12 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
         RuntimeException var1 = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
-          var1_int = vf.field_a[0];
+          var1_int = LoginFormAndWidgetSupport.field_a[0];
           if (param0 != 88) {
             return;
           }
-          for (var2 = 1; vf.field_a.length > var2; var2++) {
-            var3 = vf.field_a[var2];
+          for (var2 = 1; LoginFormAndWidgetSupport.field_a.length > var2; var2++) {
+            var3 = LoginFormAndWidgetSupport.field_a[var2];
             ArrayBlockSupport.copyIntRange(TextLayout.field_g, var2 << 4, TextLayout.field_g, var1_int, var3);
             var1_int = var1_int + var3;
           }
@@ -244,7 +244,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void drawModalOverlayWithIntGuard(int param0, boolean param1) {
-        CrossfadingMidiPcmStream.a(param1, true, true);
+        CrossfadingMidiPcmStream.drawAccountDialogBackdrop(param1, true, true);
         if (param0 < 58) {
           field_u = -67;
         }

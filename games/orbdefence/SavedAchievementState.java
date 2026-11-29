@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class SavedAchievementState {
     static EmailValidationError field_e;
     static int field_b;
     static RgbSprite field_a;
@@ -15,7 +15,7 @@ final class oh {
         field_a = null;
         field_e = null;
         if (param0 != -17303) {
-          oh.clearStaticReferences(-7);
+          SavedAchievementState.clearStaticReferences(-7);
         }
     }
 

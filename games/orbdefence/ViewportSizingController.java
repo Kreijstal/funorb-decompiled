@@ -26,7 +26,7 @@ final class ViewportSizingController {
     private int field_o;
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
-        this.field_a = th.field_e;
+        this.field_a = GameSocketAndNoticeTextSupport.field_e;
         this.field_h = RichTextLayout.field_k;
         this.field_q.resizeViewport((byte) 14, this.field_c, this.field_f);
         int var2 = -96 / ((-34 - param0) / 57);
@@ -128,7 +128,7 @@ final class ViewportSizingController {
             }
           }
           if (RichTextLayout.field_k != this.field_e ||
-            this.field_b != th.field_e) {
+            this.field_b != GameSocketAndNoticeTextSupport.field_e) {
             this.field_q.resizeViewport((byte) 46, this.field_b, this.field_e);
           }
           return;
@@ -148,7 +148,7 @@ final class ViewportSizingController {
     }
 
     final static void setDrawingCenter(int param0, int param1, int param2) {
-        fd.field_c = param1;
+        ClientInputAndNoticeResources.field_c = param1;
         if (param2 != 249) {
           PendingServiceRequest var4 = (PendingServiceRequest) null;
           ViewportSizingController.writeServiceRequestPacket(-96, (PendingServiceRequest) null, false);
@@ -286,12 +286,12 @@ final class ViewportSizingController {
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               SoundCache.field_e = new String[var9Lifetime1 - 100];
-              ProgressMessageDialog.field_bb = fd.field_h;
+              ProgressMessageDialog.field_bb = ClientInputAndNoticeResources.field_h;
             } else {
               if (var9Lifetime1 == 248) {
-                wl.setAppletStartupMarker(AsyncUrlDownload.getActiveApplet((byte) -120), (byte) 54);
+                LockedLevelAndStartupSupport.setAppletStartupMarker(AsyncUrlDownload.getActiveApplet((byte) -120), (byte) 54);
                 ValidationStatusWidget.field_Y = RegistrationAgreementPane.field_C;
-                th.closeGameSocket(param6 + 23856);
+                GameSocketAndNoticeTextSupport.closeGameSocket(param6 + 23856);
                 FullscreenFocusCanvas.field_a = false;
                 stackIn_36_0 = var9Lifetime1;
                 return stackIn_36_0;
@@ -301,13 +301,13 @@ final class ViewportSizingController {
                 ProgressMessageDialog.field_bb = DefenceGameView.field_w;
                 CircularSliderPainter.field_l = var9Lifetime1;
               } else {
-                AccountRequestState.tryReadIncomingBytes(true, TickSliderWidget.b((byte) 123));
+                AccountRequestState.tryReadIncomingBytes(true, TickSliderWidget.getAccountNameCheckReplyLength((byte) 123));
                 CrossCheckboxPainter.field_h = new Boolean(IntHashTable.readBooleanByte(NetworkArchiveRequest.field_t, true));
                 NetworkArchiveRequest.field_t.position = 0;
               }
             }
           }
-          if (ProgressMessageDialog.field_bb == fd.field_h) {
+          if (ProgressMessageDialog.field_bb == ClientInputAndNoticeResources.field_h) {
             var9Lifetime2 = 2;
             if (AccountRequestState.tryReadIncomingBytes(true, var9Lifetime2)) {
               var10Lifetime1 = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
@@ -315,9 +315,9 @@ final class ViewportSizingController {
               if (AccountRequestState.tryReadIncomingBytes(true, var10Lifetime1)) {
                 var11 = SoundCache.field_e.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  SoundCache.field_e[var12] = NetworkArchiveRequest.field_t.readPrefixedString(gi.bitwiseXor(param6, -23760));
+                  SoundCache.field_e[var12] = NetworkArchiveRequest.field_t.readPrefixedString(ChatAndAccountNameSupport.bitwiseXor(param6, -23760));
                 }
-                th.closeGameSocket(108);
+                GameSocketAndNoticeTextSupport.closeGameSocket(108);
                 FullscreenFocusCanvas.field_a = false;
                 stackIn_44_0 = 100 + var11;
                 return stackIn_44_0;
@@ -334,7 +334,7 @@ final class ViewportSizingController {
             } else {
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);
             }
-            th.closeGameSocket(126);
+            GameSocketAndNoticeTextSupport.closeGameSocket(126);
             FullscreenFocusCanvas.field_a = false;
             stackIn_54_0 = CircularSliderPainter.field_l;
             return stackIn_54_0;
@@ -440,7 +440,7 @@ final class ViewportSizingController {
           }
         }
         if (RichTextLayout.field_k != var2 ||
-          var3 != th.field_e) {
+          var3 != GameSocketAndNoticeTextSupport.field_e) {
           this.field_q.resizeViewport((byte) 53, var3, var2);
         }
         if (this.field_n > 0) {

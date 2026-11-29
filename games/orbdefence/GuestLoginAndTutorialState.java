@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pa {
+final class GuestLoginAndTutorialState {
     static boolean field_b;
     static FullscreenNoticeType field_c;
     static int field_d;
@@ -15,7 +15,7 @@ final class pa {
         field_a = null;
     }
 
-    final static void a(boolean param0) {
+    final static void queueAccountDialogAction17(boolean param0) {
         if (!param0) {
           field_a = (String[]) null;
           SecondaryNodeDeque.queueAccountDialogAction(17, 0);

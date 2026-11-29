@@ -192,7 +192,7 @@ final class QuickChatPhrase extends DualLinkNode {
           var5 = var8.readUnsignedShort(98203176);
           try {
             var9 = FrameTimer.field_d.getQuickChatPhrase(-11244, var5);
-            vj.field_a = var9.getPhrasePreviewText(-50);
+            MenuRasterAndAnimationSupport.field_a = var9.getPhrasePreviewText(-50);
             if (ThreeSliceButtonPainter.field_v.equals(WeightedLruCache.field_h)) {
               stackIn_24_0 = null;
             } else {
@@ -204,10 +204,10 @@ final class QuickChatPhrase extends DualLinkNode {
             var6 = (Exception) (Object) decompiledCaughtException;
             MouseWheelInput.reportClientError((byte) -13, (Throwable) ((Object) var6), "CC1");
             GuestPlayState.field_c = null;
-            vj.field_a = null;
+            MenuRasterAndAnimationSupport.field_a = null;
           }
         } else {
-          vj.field_a = TextFieldValidator.readHuffmanCompressedText(80, -111, var8);
+          MenuRasterAndAnimationSupport.field_a = TextFieldValidator.readHuffmanCompressedText(80, -111, var8);
           GuestPlayState.field_c = null;
         }
         return new ChatMessage(param0);

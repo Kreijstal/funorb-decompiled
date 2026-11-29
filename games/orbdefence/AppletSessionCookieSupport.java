@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class AppletSessionCookieSupport {
     static String field_a;
     static PlatformTaskDispatcher field_b;
     static int field_c;

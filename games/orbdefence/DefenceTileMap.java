@@ -213,7 +213,7 @@ final class DefenceTileMap {
                 var12Lifetime2Lifetime1Lifetime1 = -param0 + (-(DualLinkDequeIterator.field_e >> 1) + 240 + var14Lifetime1Lifetime1 * DualLinkDequeIterator.field_e);
                 var11Lifetime1Lifetime1Lifetime1 = 320 + (DualLinkDequeIterator.field_e * var13Lifetime1Lifetime1 - (DualLinkDequeIterator.field_e >> 1)) - param2;
                 var17 = (long)(100 * Bzip2State.field_b);
-                hg.field_ab.draw(var11Lifetime1Lifetime1Lifetime1 - (hg.field_ab.field_s / 2 - 4), var12Lifetime2Lifetime1Lifetime1 - 64 - (int)(8.0 + 8.0 * Math.sin((double)var14Lifetime1Lifetime1 + ((double)var13Lifetime1Lifetime1 + (double)var17 * 0.001))));
+                AccountNameAndMenuTextSupport.field_ab.draw(var11Lifetime1Lifetime1Lifetime1 - (AccountNameAndMenuTextSupport.field_ab.field_s / 2 - 4), var12Lifetime2Lifetime1Lifetime1 - 64 - (int)(8.0 + 8.0 * Math.sin((double)var14Lifetime1Lifetime1 + ((double)var13Lifetime1Lifetime1 + (double)var17 * 0.001))));
               }
               var9Lifetime1Lifetime1++;
             }

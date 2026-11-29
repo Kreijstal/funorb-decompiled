@@ -98,7 +98,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
                 continue;
               }
               var5++;
-              var8 = th.parseDecimalInt(116, (CharSequence) ((Object) var7_ref_String));
+              var8 = GameSocketAndNoticeTextSupport.parseDecimalInt(116, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param1[var8].length() + var6_int - var5);
               continue;
             }
@@ -135,7 +135,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               continue;
             }
             var5Lifetime1++;
-            var10 = th.parseDecimalInt(113, (CharSequence) ((Object) var9));
+            var10 = GameSocketAndNoticeTextSupport.parseDecimalInt(113, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(param1[var10]);
             var7 = var5Lifetime1;
@@ -192,7 +192,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             field_q = (IntrusiveDeque) null;
           }
           var5 = param1.getFileIdByName(param2, 5187, var4_int);
-          stackIn_3_0 = ua.loadAlphaBitmapSpriteFramesById(param1, var4_int, 91, var5);
+          stackIn_3_0 = AccountNameAndSpriteSupport.loadAlphaBitmapSpriteFramesById(param1, var4_int, 91, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -450,7 +450,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         throw new Error();
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void drawAccountDialogBackdrop(boolean param0, boolean param1, boolean param2) {
         if (!param2) {
           SoftwareRasterizer.clearRaster();
         } else {

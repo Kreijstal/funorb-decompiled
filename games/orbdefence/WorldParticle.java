@@ -238,11 +238,11 @@ final class WorldParticle extends IntrusiveNode {
         return StrongCacheEntry.field_q - AchievementSubmission.field_o;
     }
 
-    final static void c(boolean param0) {
+    final static void clearClientNoticeState(boolean param0) {
         AccountNameAvailabilityValidator.field_t = null;
         UiWidget.field_o = null;
         StandardContentDialog.field_db = false;
-        fd.field_e = null;
+        ClientInputAndNoticeResources.field_e = null;
         StatefulWidgetPainter.field_u = null;
         if (!param0) {
           field_i = (String) null;

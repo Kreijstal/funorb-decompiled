@@ -27,12 +27,12 @@ final class ContextualClientException extends RuntimeException {
         this.field_c = param0;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isAccountDetailsValidationPhase(boolean param0) {
         if (param0) {
-          return PacketBuffer.field_m == tg.field_c ? true : false;
+          return PacketBuffer.field_m == FriendLookupAndAwardSupport.field_c ? true : false;
         }
         field_b = (NineSliceFrame) null;
-        return PacketBuffer.field_m == tg.field_c ? true : false;
+        return PacketBuffer.field_m == FriendLookupAndAwardSupport.field_c ? true : false;
     }
 
     static {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb {
+final class LookupResponseEntry {
     String field_d;
     boolean field_c;
     String field_a;
@@ -32,7 +32,7 @@ final class hb {
           WeightedLruCache.showClientNotice(true, var2, param0);
         }
         if (param1 > -119) {
-          hb.clearStaticReferences(108);
+          LookupResponseEntry.clearStaticReferences(108);
         }
     }
 
@@ -62,7 +62,7 @@ final class hb {
           if (var2 == 0) {
             var4 = (PendingIntegerLookup) (PacketBuffer.field_l.beginForward((byte) -41));
             if (var4 == null) {
-              th.closeGameSocket(113);
+              GameSocketAndNoticeTextSupport.closeGameSocket(113);
               return;
             }
             var5 = GameAppletShell.field_c - var9.position;
@@ -90,14 +90,14 @@ final class hb {
               break;
             }
             if (var5_ref_qf == null) {
-              th.closeGameSocket(param0 ^ 554553381);
+              GameSocketAndNoticeTextSupport.closeGameSocket(param0 ^ 554553381);
               return;
             }
             var5_ref_qf.unlink(param0 ^ 554553457);
             return;
           }
           MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "LR1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-          th.closeGameSocket(106);
+          GameSocketAndNoticeTextSupport.closeGameSocket(106);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

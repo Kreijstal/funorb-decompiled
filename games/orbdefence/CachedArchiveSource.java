@@ -246,7 +246,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             return null;
           }
           if (param0 != -23879) {
-            CachedArchiveSource.b(26);
+            CachedArchiveSource.clearStartupResourceReferences(26);
           }
           var7 = this.field_q.getData(0);
           var6 = var7;
@@ -352,7 +352,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             var2 = this.field_x.nextForward(853);
           }
           if (param0 != 57) {
-            CachedArchiveSource.b(-86);
+            CachedArchiveSource.clearStartupResourceReferences(-86);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -377,7 +377,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void b(int param0) {
+    final static void clearStartupResourceReferences(int param0) {
         EmailValidationError.field_a = null;
         if (param0 != 22176) {
           return;
@@ -561,7 +561,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                   if (!this.field_u) {
                     return;
                   }
-                  if (ji.correctedCurrentTimeMillis(-40) < this.field_v) {
+                  if (ClientClockAndIntroState.correctedCurrentTimeMillis(-40) < this.field_v) {
                     return;
                   }
                   var2_ref = (ArchiveRequest) (this.field_p.first((byte) 121));
@@ -594,7 +594,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (!this.field_u) {
               return;
             }
-            if (ji.correctedCurrentTimeMillis(-40) < this.field_v) {
+            if (ClientClockAndIntroState.correctedCurrentTimeMillis(-40) < this.field_v) {
               return;
             }
             var2_refLifetime1 = (ArchiveRequest) (this.field_p.first((byte) 121));
@@ -612,7 +612,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               var2_refLifetime1 = (ArchiveRequest) (this.field_p.next((byte) -112));
             }
           }
-          this.field_v = 1000L + ji.correctedCurrentTimeMillis(-80);
+          this.field_v = 1000L + ClientClockAndIntroState.correctedCurrentTimeMillis(-80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -621,7 +621,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearDeclaredStaticReferences(byte param0) {
         try {
           field_y = null;
           int var1_int = -101 % ((-38 - param0) / 58);

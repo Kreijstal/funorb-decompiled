@@ -49,11 +49,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_U = 0;
             return;
           }
-          if (ji.field_d == this.field_R) {
+          if (ClientClockAndIntroState.field_d == this.field_R) {
             return;
           }
           this.field_U = 0;
-          this.field_R = ji.field_d;
+          this.field_R = ClientClockAndIntroState.field_d;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -113,21 +113,21 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     final void resizeCompleted(int param0) {
         if (param0 != 6630) {
           this.field_U = -124;
-          if (ji.field_d == this.field_R) {
+          if (ClientClockAndIntroState.field_d == this.field_R) {
             return;
           }
           this.field_U = 0;
-          this.field_R = qd.field_b;
+          this.field_R = LoginDialogSupport.field_b;
           this.installContent(-6142, this.field_V);
           this.field_V = null;
           this.field_Q.field_A = 0;
           return;
         }
-        if (ji.field_d == this.field_R) {
+        if (ClientClockAndIntroState.field_d == this.field_R) {
           return;
         }
         this.field_U = 0;
-        this.field_R = qd.field_b;
+        this.field_R = LoginDialogSupport.field_b;
         this.installContent(-6142, this.field_V);
         this.field_V = null;
         this.field_Q.field_A = 0;
@@ -148,8 +148,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           ContentTransitionDialog.discardDeclaredStaticReferences(-91);
           return super.advanceDialogAnimation(false);
         }
-        if (this.field_R != ji.field_d) {
-          if (this.field_R != qd.field_b) {
+        if (this.field_R != ClientClockAndIntroState.field_d) {
+          if (this.field_R != LoginDialogSupport.field_b) {
             if (!param0) {
               return super.advanceDialogAnimation(false);
             }
@@ -216,8 +216,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param1 >= -91) {
             return true;
           }
-          var4 = DiskCacheWorker.field_g[param3] + th.field_f[param3] + ld.field_b[param3];
-          var5 = th.field_f[param2] + (DiskCacheWorker.field_g[param2] + ld.field_b[param2]);
+          var4 = DiskCacheWorker.field_g[param3] + GameSocketAndNoticeTextSupport.field_f[param3] + RasterColorAndConnectionSupport.field_b[param3];
+          var5 = GameSocketAndNoticeTextSupport.field_f[param2] + (DiskCacheWorker.field_g[param2] + RasterColorAndConnectionSupport.field_b[param2]);
           if (var5 > var4) {
             return true;
           }
@@ -241,8 +241,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (param1 >= -91) {
           return true;
         }
-        var4Lifetime1 = DiskCacheWorker.field_g[param3] + th.field_f[param3] + ld.field_b[param3];
-        var5Lifetime1 = th.field_f[param2] + (DiskCacheWorker.field_g[param2] + ld.field_b[param2]);
+        var4Lifetime1 = DiskCacheWorker.field_g[param3] + GameSocketAndNoticeTextSupport.field_f[param3] + RasterColorAndConnectionSupport.field_b[param3];
+        var5Lifetime1 = GameSocketAndNoticeTextSupport.field_f[param2] + (DiskCacheWorker.field_g[param2] + RasterColorAndConnectionSupport.field_b[param2]);
         if (var5Lifetime1 > var4Lifetime1) {
           return true;
         }
@@ -291,7 +291,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0);
           return;
         }
-        if (qd.field_b != this.field_R) {
+        if (LoginDialogSupport.field_b != this.field_R) {
           this.setCenteredSize(12 - (-this.field_S - this.field_V.field_r), (byte) -81, 12 + this.field_V.field_m);
           this.installContent(-6142, this.field_V);
         } else {

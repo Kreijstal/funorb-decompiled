@@ -189,7 +189,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param1 != -2147483648) {
             field_i = 85;
           }
-          var5_int = uh.bitLength((byte) -70, 3 * (param4 - param0));
+          var5_int = LoginPasswordSupport.bitLength((byte) -70, 3 * (param4 - param0));
           var6 = param0 * 3;
           var7 = var5_int - 10;
           TextFieldValidator.clearMeshFaceBucketCounts(false);
@@ -225,7 +225,7 @@ final class MidiNoteMask extends IntrusiveNode {
                     var14 = StripedProgressWidget.field_B[var11];
                     if (-2147483648 != var14) {
                       var15 = var14 + (var12Lifetime1 + (var13Lifetime1 - var6));
-                      stackIn_27_0 = vf.field_a.length;
+                      stackIn_27_0 = LoginFormAndWidgetSupport.field_a.length;
                       stackIn_27_1 = 1;
                       if (var7 >= 0) {
                         stackIn_28_2 = var15 >> var7;
@@ -233,7 +233,7 @@ final class MidiNoteMask extends IntrusiveNode {
                         stackIn_28_2 = var15 << -var7;
                       }
                       var16 = stackIn_27_0 - (stackIn_27_1 + stackIn_28_2);
-                      var17 = vf.field_a[var16];
+                      var17 = LoginFormAndWidgetSupport.field_a[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -243,18 +243,18 @@ final class MidiNoteMask extends IntrusiveNode {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = vf.field_a[var16];
+                          var17 = LoginFormAndWidgetSupport.field_a[var16];
                           continue;
                         }
                         stackIn_38_0Lifetime1 = var17;
                         stackIn_38_1Lifetime1 = var16 << 4;
                         var18 = stackIn_38_0Lifetime1 + stackIn_38_1Lifetime1;
                         TextLayout.field_g[var18] = var8;
-                        vf.field_a[var16] = 1 + var17;
+                        LoginFormAndWidgetSupport.field_a[var16] = 1 + var17;
                         if (param2.field_m > 0 &&
                           param2.field_t != null) {
                           dupTemp$0 = param2.field_t[var8];
-                          ji.field_a[dupTemp$0] = ji.field_a[dupTemp$0] + 1;
+                          ClientClockAndIntroState.field_a[dupTemp$0] = ClientClockAndIntroState.field_a[dupTemp$0] + 1;
                         }
                         FramedTextPainter.field_u = FramedTextPainter.field_u + 1;
                         break;
@@ -275,9 +275,9 @@ final class MidiNoteMask extends IntrusiveNode {
             null != param2.field_t) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(ji.field_a.length <= var9Lifetime1)) {
-              var10Lifetime1 = ji.field_a[var9Lifetime1];
-              ji.field_a[var9Lifetime1] = var8Lifetime1;
+            while (!(ClientClockAndIntroState.field_a.length <= var9Lifetime1)) {
+              var10Lifetime1 = ClientClockAndIntroState.field_a[var9Lifetime1];
+              ClientClockAndIntroState.field_a[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

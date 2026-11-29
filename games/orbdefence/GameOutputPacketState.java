@@ -48,7 +48,7 @@ final class GameOutputPacketState {
             stackIn_12_0 = var5;
             return stackIn_12_0;
           }
-          stackIn_4_0 = oh.field_e;
+          stackIn_4_0 = SavedAchievementState.field_e;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -124,7 +124,7 @@ final class GameOutputPacketState {
               break;
             }
             if (var4 == null) {
-              th.closeGameSocket(120);
+              GameSocketAndNoticeTextSupport.closeGameSocket(120);
               return;
             }
             var5 = var27.readUnsignedByte((byte) 90);
@@ -178,7 +178,7 @@ final class GameOutputPacketState {
                     }
                   }
                   if (var21 != null &&
-                    DirectByteStorage.a((byte) -127, var21)) {
+                    DirectByteStorage.matchesLocalDisplayName((byte) -127, var21)) {
                     var8[1][var13] = WeightedLruCache.field_h;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -229,11 +229,11 @@ final class GameOutputPacketState {
             }
             stackIn_12_0 = param0;
             stackIn_12_1 = 58;
-            th.closeGameSocket(stackIn_12_0 + stackIn_12_1);
+            GameSocketAndNoticeTextSupport.closeGameSocket(stackIn_12_0 + stackIn_12_1);
             return;
           }
           MouseWheelInput.reportClientError((byte) -13, (Throwable) null, "HS1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
-          th.closeGameSocket(param0 + 48);
+          GameSocketAndNoticeTextSupport.closeGameSocket(param0 + 48);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

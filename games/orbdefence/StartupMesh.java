@@ -118,7 +118,7 @@ final class StartupMesh {
           if (null != MembershipBenefitsScreen.field_b) {
             var3 = 357 - MembershipBenefitsScreen.field_b.field_t / 2;
             var4 = 0;
-            if (gi.field_e != 0 &&
+            if (ChatAndAccountNameSupport.field_e != 0 &&
               MeshProjectionSupport.field_c > var3 &&
               MeshProjectionSupport.field_c < MembershipBenefitsScreen.field_b.field_k + var3) {
               if (269 - MembershipBenefitsScreen.field_b.field_o < AccountCreationResultPanel.field_fb &&
@@ -138,18 +138,18 @@ final class StartupMesh {
               LabeledWidgetContainer.field_A > ChatMessage.field_b &&
               DiskCacheWorker.field_d > var3 &&
               MembershipBenefitsScreen.field_b.field_k + var3 > DiskCacheWorker.field_d) {
-              if (ua.field_a > 269 - MembershipBenefitsScreen.field_b.field_o &&
-                ua.field_a < 269) {
+              if (AccountNameAndSpriteSupport.field_a > 269 - MembershipBenefitsScreen.field_b.field_o &&
+                AccountNameAndSpriteSupport.field_a < 269) {
                 LabeledWidgetContainer.field_A = ChatMessage.field_b;
               }
-              if (ua.field_a > 586 &&
-                MembershipBenefitsScreen.field_b.field_o + 586 > ua.field_a) {
+              if (AccountNameAndSpriteSupport.field_a > 586 &&
+                MembershipBenefitsScreen.field_b.field_o + 586 > AccountNameAndSpriteSupport.field_a) {
                 LabeledWidgetContainer.field_A = ChatMessage.field_b;
               }
             }
           }
           if (param0) {
-            ArchiveRequest.field_k.updatePointerSelection(MembershipAndSupportLinks.findMembershipButtonAt(24316, AccountCreationResultPanel.field_fb, MeshProjectionSupport.field_c), -1, MembershipAndSupportLinks.findMembershipButtonAt(24316, ua.field_a, DiskCacheWorker.field_d));
+            ArchiveRequest.field_k.updatePointerSelection(MembershipAndSupportLinks.findMembershipButtonAt(24316, AccountCreationResultPanel.field_fb, MeshProjectionSupport.field_c), -1, MembershipAndSupportLinks.findMembershipButtonAt(24316, AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d));
             if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
               if (ArchiveRequest.field_k.field_h == 0) {
                 stackIn_60_0 = 3;

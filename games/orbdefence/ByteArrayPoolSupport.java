@@ -70,11 +70,11 @@ final class ByteArrayPoolSupport {
           var2 = 25 % ((param1 + 16) / 48);
           if (param0 != 5000) {
             if (param0 == 30000 &&
-              lf.field_d > 0) {
-              fieldTemp$19 = lf.field_d - 1;
-              lf.field_d = lf.field_d - 1;
-              var3_ref_byte__ = vf.field_c[fieldTemp$19];
-              vf.field_c[lf.field_d] = null;
+              AccountNameAndContactState.field_d > 0) {
+              fieldTemp$19 = AccountNameAndContactState.field_d - 1;
+              AccountNameAndContactState.field_d = AccountNameAndContactState.field_d - 1;
+              var3_ref_byte__ = LoginFormAndWidgetSupport.field_c[fieldTemp$19];
+              LoginFormAndWidgetSupport.field_c[AccountNameAndContactState.field_d] = null;
               return var3_ref_byte__;
             }
             if (null == PendingServiceRequest.field_g) {
@@ -117,11 +117,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param0];
           }
-          if (lf.field_d > 0) {
-            fieldTemp$14 = lf.field_d - 1;
-            lf.field_d = lf.field_d - 1;
-            var3_ref_byte__Lifetime5 = vf.field_c[fieldTemp$14];
-            vf.field_c[lf.field_d] = null;
+          if (AccountNameAndContactState.field_d > 0) {
+            fieldTemp$14 = AccountNameAndContactState.field_d - 1;
+            AccountNameAndContactState.field_d = AccountNameAndContactState.field_d - 1;
+            var3_ref_byte__Lifetime5 = LoginFormAndWidgetSupport.field_c[fieldTemp$14];
+            LoginFormAndWidgetSupport.field_c[AccountNameAndContactState.field_d] = null;
             return var3_ref_byte__Lifetime5;
           }
           if (null == PendingServiceRequest.field_g) {
@@ -158,11 +158,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param0];
           }
-          if (lf.field_d > 0) {
-            fieldTemp$4 = lf.field_d - 1;
-            lf.field_d = lf.field_d - 1;
-            var3_ref_byte__Lifetime1 = vf.field_c[fieldTemp$4];
-            vf.field_c[lf.field_d] = null;
+          if (AccountNameAndContactState.field_d > 0) {
+            fieldTemp$4 = AccountNameAndContactState.field_d - 1;
+            AccountNameAndContactState.field_d = AccountNameAndContactState.field_d - 1;
+            var3_ref_byte__Lifetime1 = LoginFormAndWidgetSupport.field_c[fieldTemp$4];
+            LoginFormAndWidgetSupport.field_c[AccountNameAndContactState.field_d] = null;
             return var3_ref_byte__Lifetime1;
           }
           if (null != PendingServiceRequest.field_g) {
@@ -203,11 +203,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param0];
         }
-        if (lf.field_d > 0) {
-          fieldTemp$10 = lf.field_d - 1;
-          lf.field_d = lf.field_d - 1;
-          var3_ref_byte__Lifetime3 = vf.field_c[fieldTemp$10];
-          vf.field_c[lf.field_d] = null;
+        if (AccountNameAndContactState.field_d > 0) {
+          fieldTemp$10 = AccountNameAndContactState.field_d - 1;
+          AccountNameAndContactState.field_d = AccountNameAndContactState.field_d - 1;
+          var3_ref_byte__Lifetime3 = LoginFormAndWidgetSupport.field_c[fieldTemp$10];
+          LoginFormAndWidgetSupport.field_c[AccountNameAndContactState.field_d] = null;
           return var3_ref_byte__Lifetime3;
         }
         if (null != PendingServiceRequest.field_g) {

@@ -10,25 +10,25 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_s;
     static int field_r;
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        qd stackIn_3_0 = null;
-        qd stackIn_9_0 = null;
-        qd stackIn_16_0 = null;
+        LoginDialogSupport stackIn_3_0 = null;
+        LoginDialogSupport stackIn_9_0 = null;
+        LoginDialogSupport stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!LogoRotationSupport.a(var4, 5408)) {
+          if (!LogoRotationSupport.isValidDisplayNameWithAllowedCharacters(var4, 5408)) {
             stackIn_3_0 = RasterStateSnapshot.field_h;
             return stackIn_3_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = lf.pollAccountNameCheck(param0, true);
+            var3 = AccountNameAndContactState.pollAccountNameCheck(param0, true);
             if (var3 != null &&
               var3.message == null) {
               this.nameAvailable = var3.success;
@@ -83,7 +83,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var4 = lf.pollAccountNameCheck(param1, true);
+            var4 = AccountNameAndContactState.pollAccountNameCheck(param1, true);
             if (var4 == null) {
               return null;
             }

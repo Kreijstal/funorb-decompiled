@@ -58,7 +58,7 @@ final class TextLineMetrics {
         if (param0 != -1) {
           return -60L;
         }
-        return -CheckboxWidget.field_L + ji.correctedCurrentTimeMillis(-96);
+        return -CheckboxWidget.field_L + ClientClockAndIntroState.correctedCurrentTimeMillis(-96);
     }
 
     final int findNearestCharacterIndex(int param0, int param1) {

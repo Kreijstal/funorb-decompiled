@@ -11,7 +11,7 @@ final class AccountInterfaceSupport {
     static StagedArchiveLoader field_b;
     static int[] field_e;
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getDiscardResultsPromptPrefix(boolean param0, boolean param1, boolean param2, int param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -20,7 +20,7 @@ final class AccountInterfaceSupport {
           var4 += 2;
         }
         if (param3 != 30775) {
-          AccountInterfaceSupport.a(false, false, false, -6);
+          AccountInterfaceSupport.getDiscardResultsPromptPrefix(false, false, false, -6);
         }
         if (param0) {
           var4++;
@@ -43,7 +43,7 @@ final class AccountInterfaceSupport {
         WidgetThemeState.field_a = DefaultWidgetThemeSupport.getDefaultWidgetTheme(0);
         AccountModalState.field_d = new ModalDialogHost();
         int var1 = 113 / ((param0 - 25) / 55);
-        ArchiveRequest.a(-118, true, true);
+        ArchiveRequest.showLoginDialogWithOptions(-118, true, true);
     }
 
     final static int computeCrc32(int param0, byte[] param1, int param2, int param3) {

@@ -20,7 +20,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
         if (!param0) {
           return (String) null;
         }
-        var6 = "(" + lh.field_c + " " + GameReadinessSupport.field_b + " " + GamePacketAndEffectsSupport.field_d + ") " + CircularSliderPainter.field_l;
+        var6 = "(" + AppletSessionCookieSupport.field_c + " " + GameReadinessSupport.field_b + " " + GamePacketAndEffectsSupport.field_d + ") " + CircularSliderPainter.field_l;
         var1 = var6;
         if (0 < GameAppletShell.field_c) {
           var1 = var6 + ":";

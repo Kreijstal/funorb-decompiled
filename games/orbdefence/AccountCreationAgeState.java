@@ -6,7 +6,7 @@ final class AccountCreationAgeState {
 
     final static void printClientError(String param0, int param1) {
         if (param1 >= 68) {
-          System.out.println("Error: " + hg.replaceTextOccurrences(param0, "\n", "%0a", (byte) -77));
+          System.out.println("Error: " + AccountNameAndMenuTextSupport.replaceTextOccurrences(param0, "\n", "%0a", (byte) -77));
           return;
         }
     }

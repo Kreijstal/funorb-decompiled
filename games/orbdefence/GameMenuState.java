@@ -4,7 +4,7 @@
 final class GameMenuState extends WidgetStyleProperties {
     static String field_Z;
     static java.math.BigInteger field_ab;
-    static qd field_bb;
+    static LoginDialogSupport field_bb;
     static GameMenuPage[] field_cb;
 
     final static void setNoticeTextMetrics(int param0, int param1, int param2, int param3, int param4) {
@@ -21,7 +21,7 @@ final class GameMenuState extends WidgetStyleProperties {
           DequeWidgetContainer.field_z = param5;
           FullscreenAndDialogSupport.field_b = param6;
           TimedIncomingPacket.field_f = param1;
-          lh.field_b = param7;
+          AppletSessionCookieSupport.field_b = param7;
           InteractiveWidget.field_x = param0;
           MembershipBenefitsScreen.field_c = param3;
           if (param4 <= 87) {
@@ -56,7 +56,7 @@ final class GameMenuState extends WidgetStyleProperties {
 
     static {
         field_ab = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
-        field_bb = new qd();
+        field_bb = new LoginDialogSupport();
         field_cb = new GameMenuPage[9];
     }
 }

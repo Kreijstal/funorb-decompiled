@@ -18,17 +18,17 @@ final class ClientNetworkPump {
           if (GameSocketState.field_d != null && (0 > param0 ||
             Bzip2State.field_r == ProgressMessageDialog.field_bb)) {
             if (GameOutputPacketState.field_b.position == 0 &&
-              (10000L + GameSocketState.field_a) < ji.correctedCurrentTimeMillis(param1 ^ -123)) {
+              (10000L + GameSocketState.field_a) < ClientClockAndIntroState.correctedCurrentTimeMillis(param1 ^ -123)) {
               GameOutputPacketState.field_b.writeCipheredByte(param0, 120);
             }
             if (param1 > ~GameOutputPacketState.field_b.position) {
               try {
                 GameSocketState.field_d.queueWrite((byte) 30, GameOutputPacketState.field_b.payload, 0, GameOutputPacketState.field_b.position);
-                GameSocketState.field_a = ji.correctedCurrentTimeMillis(-61);
+                GameSocketState.field_a = ClientClockAndIntroState.correctedCurrentTimeMillis(-61);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                th.closeGameSocket(114);
+                GameSocketAndNoticeTextSupport.closeGameSocket(114);
               }
               GameOutputPacketState.field_b.position = 0;
             }

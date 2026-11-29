@@ -48,7 +48,7 @@ final class WhirlpoolLookupTables {
           } else {
             if (AccountRegistrationPanel.hasStartupIntroFinished(-28)) {
               if (TextFieldValidator.field_k == 0) {
-                CrossfadingMidiPcmStream.a(param2, true, false);
+                CrossfadingMidiPcmStream.drawAccountDialogBackdrop(param2, true, false);
                 AchievementNotification.drawRasterToCanvas(0, (byte) -83, 0, param1);
               } else {
                 PasswordValidator.drawReconnectProgressFrame(0, param1);

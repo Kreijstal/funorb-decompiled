@@ -88,13 +88,13 @@ final class StagedArchiveLoader {
 
     final static void setNoticeTextColors(int param0, int param1, int param2, int param3) {
         if (param0 == 0) {
-          lf.field_e = param3;
+          AccountNameAndContactState.field_e = param3;
           MusicPatchNode.field_C = param1;
           FixedPointCosineSupport.field_c = param2;
           return;
         }
         StagedArchiveLoader.pollAccountCreationResult((byte) 0);
-        lf.field_e = param3;
+        AccountNameAndContactState.field_e = param3;
         MusicPatchNode.field_C = param1;
         FixedPointCosineSupport.field_c = param2;
     }
@@ -183,7 +183,7 @@ final class StagedArchiveLoader {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasSecondaryGameplayOverlay(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -1) {
           return false;
@@ -210,7 +210,7 @@ final class StagedArchiveLoader {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = th.replaceCharacter(param2, 119, '_', "");
+          param2 = GameSocketAndNoticeTextSupport.replaceCharacter(param2, 119, '_', "");
           if (param0 <= 113) {
             StagedArchiveLoader.setNoticeTextColors(-42, 28, 113, 9);
           }

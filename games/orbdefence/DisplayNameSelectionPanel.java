@@ -27,7 +27,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param0 > -39) {
           return;
         }
-        qk.submitRequestedDisplayName(this.field_C.field_l, (byte) 111);
+        GameArchiveAndDisplayNameSupport.submitRequestedDisplayName(this.field_C.field_l, (byte) 111);
     }
 
     private final int addLabeledFieldWithValidationMessage(int param0, UiWidget param1, String param2, int param3, int param4, String param5, int param6) {
@@ -145,7 +145,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 == this.field_H) {
-            ModalDialog.k(-16);
+            ModalDialog.showEmptyLoginForm(-16);
           } else {
             if (param3 == this.field_J) {
               this.submitDisplayName(-126);
@@ -172,7 +172,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_C = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(StandardContentDialog.field_bb, 0, 0, 0, 0, 16777215, -1, 3, 0, SharedInterfaceResources.field_f.field_H, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(AccountRegistrationPanel.field_A, var1, (WidgetEventListener) null);
-        this.field_J = new InteractiveWidget(qk.field_b, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(GameArchiveAndDisplayNameSupport.field_b, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(RegistrationAgreementPane.field_D, (WidgetEventListener) null);
         this.field_C.field_i = MeshProjectionSupport.field_b;
         this.field_C.setFieldValidator(new AccountNameAvailabilityValidator(this.field_C), 22);
@@ -275,7 +275,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        qd var4 = null;
+        LoginDialogSupport var4 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;

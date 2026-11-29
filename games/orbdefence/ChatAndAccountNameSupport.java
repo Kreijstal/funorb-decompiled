@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class ChatAndAccountNameSupport {
     static boolean field_b;
     static int field_a;
     static CrossfadingMidiPcmStream field_f;
@@ -37,7 +37,7 @@ final class gi {
           }
           var2_int = 90 / ((34 - param1) / 63);
           var7 = (CharSequence) ((Object) param0);
-          var3 = ua.normalizeAccountName(-28, var7);
+          var3 = AccountNameAndSpriteSupport.normalizeAccountName(-28, var7);
           if (var3 == null) {
             stackIn_10_0 = null;
             return (SocialContactEntry) (stackIn_10_0);
@@ -48,7 +48,7 @@ final class gi {
               return null;
             }
             var8 = (CharSequence) ((Object) var4.field_db);
-            var5 = ua.normalizeAccountName(-102, var8);
+            var5 = AccountNameAndSpriteSupport.normalizeAccountName(-102, var8);
             if (!var5.equals(var3)) {
               var4 = (SocialContactEntry) (ArchiveNetworkClient.field_c.findNextByKey((byte) -33));
               continue;
@@ -79,7 +79,7 @@ final class gi {
           return;
         }
         String var2 = (String) null;
-        gi.findIgnoredPlayer((String) null, -123);
+        ChatAndAccountNameSupport.findIgnoredPlayer((String) null, -123);
         field_f = null;
         field_d = null;
         field_c = null;

@@ -59,7 +59,7 @@ final class ParagraphTextPainter implements WidgetRenderer {
           if (param3 == -4394) {
             return;
           }
-          ParagraphTextPainter.a(-104);
+          ParagraphTextPainter.clearClientDialogReferences(-104);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -122,7 +122,7 @@ final class ParagraphTextPainter implements WidgetRenderer {
         this.field_a = 1;
     }
 
-    public static void a(int param0) {
+    public static void clearClientDialogReferences(int param0) {
         field_b = null;
         field_c = null;
         field_g = null;

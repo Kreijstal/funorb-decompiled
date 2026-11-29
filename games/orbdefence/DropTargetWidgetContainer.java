@@ -37,7 +37,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           if (param0 != null &&
             param0.length() >= EmailFormatValidator.field_q &&
-            param0.length() <= na.field_b) {
+            param0.length() <= AccountDialogAndAgeSupport.field_b) {
             return false;
           }
           return true;

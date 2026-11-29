@@ -200,11 +200,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_v == CheckboxWidget.field_G) {
               return;
             }
-            if (this.containsPointer((byte) 3, ua.field_a, DiskCacheWorker.field_d, param3, param2) &&
+            if (this.containsPointer((byte) 3, AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d, param3, param2) &&
               0 == CheckboxWidget.field_G) {
-              this.activateFromInput(84, DiskCacheWorker.field_d - param3, this.field_v, -param2 + ua.field_a);
+              this.activateFromInput(84, DiskCacheWorker.field_d - param3, this.field_v, -param2 + AccountNameAndSpriteSupport.field_a);
             }
-            this.pointerReleased(param3, ua.field_a, (byte) -103, param1, param2, DiskCacheWorker.field_d);
+            this.pointerReleased(param3, AccountNameAndSpriteSupport.field_a, (byte) -103, param1, param2, DiskCacheWorker.field_d);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "s.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

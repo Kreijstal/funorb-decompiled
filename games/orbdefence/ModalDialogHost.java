@@ -84,7 +84,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, TextLineMetrics.field_a, lh.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, TextLineMetrics.field_a, AppletSessionCookieSupport.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_B = new IntrusiveDeque();
     }
 
@@ -103,7 +103,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAccountNameSeparator(char param0, int param1) {
         boolean stackIn_9_0 = false;
         if (param1 != -46) {
           field_H = (java.awt.Color) null;

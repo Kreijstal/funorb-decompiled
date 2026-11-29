@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld {
+final class RasterColorAndConnectionSupport {
     static int field_a;
     static String field_c;
     static String field_d;
@@ -69,9 +69,9 @@ final class ld {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isGameConnectionSupported(byte param0) {
         if (param0 != 85) {
-          ld.recolorGreenDominantPixels(8, -18, 124, -3, 46, 45);
+          RasterColorAndConnectionSupport.recolorGreenDominantPixels(8, -18, 124, -3, 46, 45);
         }
         return true;
     }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class WidgetThemeState {
-    static hg field_b;
+    static AccountNameAndMenuTextSupport field_b;
     static boolean field_c;
     static WidgetTheme field_a;
 
@@ -26,7 +26,7 @@ final class WidgetThemeState {
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
           if (!param4) {
-            field_b = (hg) null;
+            field_b = (AccountNameAndMenuTextSupport) null;
           }
           while (true) {
             param0--;

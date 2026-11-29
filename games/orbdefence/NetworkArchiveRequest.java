@@ -129,17 +129,17 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = OrbDefence.field_D ? 1 : 0;
-        if (ji.field_b < 0) {
+        if (ClientClockAndIntroState.field_b < 0) {
           return;
         }
         var3 = -135 + param0;
         var4 = param2 - 35;
         var5 = 256;
-        if (ji.field_b < 75) {
-          var5 = (ji.field_b << 8) / 75;
+        if (ClientClockAndIntroState.field_b < 75) {
+          var5 = (ClientClockAndIntroState.field_b << 8) / 75;
         }
-        if (200 < ji.field_b) {
-          var5 = (250 - ji.field_b << 8) / 50;
+        if (200 < ClientClockAndIntroState.field_b) {
+          var5 = (250 - ClientClockAndIntroState.field_b << 8) / 50;
         }
         CanvasRenderingSupport.bindSpriteRasterBuffer(-121, MenuPageState.field_a);
         TriangleRasterizerState.syncViewportToRasterClip();
@@ -148,12 +148,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 256 - var5);
           ValidatedTextField.popRasterState((byte) -105);
-          if (150 <= ji.field_b) {
+          if (150 <= ClientClockAndIntroState.field_b) {
             CrossfadingMidiPcmStream.field_j.drawWithOpacity(15 + var3, var4 + 10, var5);
           } else {
             MenuPageState.field_a.drawHalfSize(var3, var4);
           }
-          var6 = ji.field_b - 125;
+          var6 = ClientClockAndIntroState.field_b - 125;
           if (param1) {
             field_w = (AudioOutput) null;
           }
@@ -173,9 +173,9 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
         } else {
           ValidatedTextField.popRasterState((byte) -105);
-          if (150 <= ji.field_b) {
+          if (150 <= ClientClockAndIntroState.field_b) {
             CrossfadingMidiPcmStream.field_j.drawWithOpacity(15 + var3, var4 + 10, var5);
-            var6 = ji.field_b - 125;
+            var6 = ClientClockAndIntroState.field_b - 125;
             if (param1) {
               field_w = (AudioOutput) null;
               if (0 < var6 &&
@@ -192,67 +192,67 @@ final class NetworkArchiveRequest extends ArchiveRequest {
                   DefaultTextWidgetRenderer.field_k.drawAdditive(var3, var4, var7);
                 }
               }
-              var6 = ji.field_b - 140;
+              var6 = ClientClockAndIntroState.field_b - 140;
               if (var6 > 0) {
                 var7 = 256;
                 if (20 > var6) {
                   var7 = 256 * var6 / 20;
                 }
-                fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
               }
             } else {
               if (0 >= var6) {
-                var6 = ji.field_b - 140;
+                var6 = ClientClockAndIntroState.field_b - 140;
                 if (var6 > 0) {
                   var7 = 256;
                   if (20 > var6) {
                     var7 = 256 * var6 / 20;
                   }
-                  fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                  ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
                 }
               } else {
                 if (var6 >= 50) {
-                  var6 = ji.field_b - 140;
+                  var6 = ClientClockAndIntroState.field_b - 140;
                   if (var6 > 0) {
                     var7 = 256;
                     if (20 > var6) {
                       var7 = 256 * var6 / 20;
                     }
-                    fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                    ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
                   }
                 } else {
                   if (20 > var6) {
                     var7 = 256 * var6 / 20;
                     DefaultTextWidgetRenderer.field_k.drawAdditive(var3, var4, var7);
-                    var6 = ji.field_b - 140;
+                    var6 = ClientClockAndIntroState.field_b - 140;
                     if (var6 > 0) {
                       var7 = 256;
                       if (20 > var6) {
                         var7 = 256 * var6 / 20;
                       }
-                      fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                      ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
                     }
                   } else {
                     if (var6 < 30) {
                       DefaultTextWidgetRenderer.field_k.drawAdditive(var3, var4, 256);
-                      var6 = ji.field_b - 140;
+                      var6 = ClientClockAndIntroState.field_b - 140;
                       if (var6 > 0) {
                         var7 = 256;
                         if (20 > var6) {
                           var7 = 256 * var6 / 20;
                         }
-                        fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                        ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
                       }
                     } else {
                       var7 = (12800 - 256 * var6) / 20;
                       DefaultTextWidgetRenderer.field_k.drawAdditive(var3, var4, var7);
-                      var6 = ji.field_b - 140;
+                      var6 = ClientClockAndIntroState.field_b - 140;
                       if (var6 > 0) {
                         var7 = 256;
                         if (20 > var6) {
                           var7 = 256 * var6 / 20;
                         }
-                        fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
+                        ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7 * var5 >> 8);
                       }
                     }
                   }
@@ -262,7 +262,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           MenuPageState.field_a.drawHalfSize(var3, var4);
-          var6 = ji.field_b - 125;
+          var6 = ClientClockAndIntroState.field_b - 125;
           if (param1) {
             field_w = (AudioOutput) null;
             if (0 < var6 &&
@@ -296,13 +296,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
           }
         }
-        var6Lifetime1 = ji.field_b - 140;
+        var6Lifetime1 = ClientClockAndIntroState.field_b - 140;
         if (var6Lifetime1 > 0) {
           var7Lifetime1 = 256;
           if (20 > var6Lifetime1) {
             var7Lifetime1 = 256 * var6Lifetime1 / 20;
           }
-          fd.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7Lifetime1 * var5 >> 8);
+          ClientInputAndNoticeResources.field_a.drawWithOpacity(var3 + 15, 10 + var4, var7Lifetime1 * var5 >> 8);
         }
         return;
     }

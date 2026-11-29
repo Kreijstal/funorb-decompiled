@@ -13,12 +13,12 @@ abstract class IndexedSpriteState {
     static int[] field_j;
     static String field_e;
 
-    final static boolean a(int param0) {
+    final static boolean hasGameplayInputOverlay(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 0) {
           field_j = (int[]) null;
         }
-        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (HighscoreTable.c(1024)) || (ClientResourceSupport.field_h != null) || (StagedArchiveLoader.a(-1));
+        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (HighscoreTable.hasMenuOverlay(1024)) || (ClientResourceSupport.field_h != null) || (StagedArchiveLoader.hasSecondaryGameplayOverlay(-1));
         return stackIn_9_0;
     }
 
@@ -35,8 +35,8 @@ abstract class IndexedSpriteState {
         if (MenuSelectionInput.field_c != null) {
           MenuSelectionInput.field_c.setMasterVolume(param0, 111);
         }
-        if (gi.field_f != null) {
-          gi.field_f.setVolume(0, param0);
+        if (ChatAndAccountNameSupport.field_f != null) {
+          ChatAndAccountNameSupport.field_f.setVolume(0, param0);
         }
         if (param1 != -23235) {
           field_f = (PlatformTask) null;
@@ -101,18 +101,18 @@ abstract class IndexedSpriteState {
           }
           while (BoundedRandomAccessFile.field_b > var2_intLifetime1) {
             if (param0.field_d == ViewportSizingController.field_d[var2_intLifetime1].field_d) {
-              dupTemp$3 = ViewportSizingController.field_d[var2_intLifetime1].b((byte) -63);
+              dupTemp$3 = ViewportSizingController.field_d[var2_intLifetime1].getChatMessageRetentionPriority((byte) -63);
               MenuOrbAnimation.field_j[dupTemp$3] = MenuOrbAnimation.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
           }
-          dupTemp$0 = param0.b((byte) -12);
+          dupTemp$0 = param0.getChatMessageRetentionPriority((byte) -12);
           MenuOrbAnimation.field_j[dupTemp$0] = MenuOrbAnimation.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; BoundedRandomAccessFile.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_d == ViewportSizingController.field_d[var3].field_d) {
-              var4 = ViewportSizingController.field_d[var3].b((byte) -25);
+              var4 = ViewportSizingController.field_d[var3].getChatMessageRetentionPriority((byte) -25);
               if (RememberedLoginMethod.field_b < MenuOrbAnimation.field_j[var4]) {
                 MenuOrbAnimation.field_j[var4] = MenuOrbAnimation.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;

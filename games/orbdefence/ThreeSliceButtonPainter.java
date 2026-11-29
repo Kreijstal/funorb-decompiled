@@ -10,13 +10,13 @@ final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
     static String field_v;
     private int field_z;
 
-    final static void a(int param0, boolean param1) {
+    final static void initializeMembershipButtonSelection(int param0, boolean param1) {
         Turret.field_m = 0;
         SpriteGeometry.field_n = 0;
         LabeledWidgetContainer.field_A = ChatMessage.field_b;
         GzipDecompressor.field_c = param0;
         ArchiveRequest.field_k = new MenuSelectionInput(2);
-        ArchiveRequest.field_k.initializeSelection(-1, MembershipAndSupportLinks.findMembershipButtonAt(24316, ua.field_a, DiskCacheWorker.field_d), 0, param1);
+        ArchiveRequest.field_k.initializeSelection(-1, MembershipAndSupportLinks.findMembershipButtonAt(24316, AccountNameAndSpriteSupport.field_a, DiskCacheWorker.field_d), 0, param1);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -28,7 +28,7 @@ final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
         field_y = null;
     }
 
-    final static void a(int param0) {
+    final static void initializeReflectionCheckQueue(int param0) {
         if (param0 != 0) {
           return;
         }

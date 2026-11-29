@@ -38,7 +38,7 @@ final class TimedIncomingPacket extends IntrusiveNode {
             }
             if (param1) {
               var10.setColor(java.awt.Color.black);
-              var10.fillRect(0, 0, RichTextLayout.field_k, th.field_e);
+              var10.fillRect(0, 0, RichTextLayout.field_k, GameSocketAndNoticeTextSupport.field_e);
             }
             if (param4 == null) {
               param4 = new java.awt.Color(140, 17, 17);
@@ -57,12 +57,12 @@ final class TimedIncomingPacket extends IntrusiveNode {
               var11.setFont(EmailValidationError.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param2, (-(6 * param2.length()) + 304) / 2, 22);
-              var10.drawImage(HighscoreTable.field_f, RichTextLayout.field_k / 2 - 152, -18 + th.field_e / 2, (java.awt.image.ImageObserver) null);
+              var10.drawImage(HighscoreTable.field_f, RichTextLayout.field_k / 2 - 152, -18 + GameSocketAndNoticeTextSupport.field_e / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
               var7 = RichTextLayout.field_k / 2 - 152;
-              var8 = -18 + th.field_e / 2;
+              var8 = -18 + GameSocketAndNoticeTextSupport.field_e / 2;
               var10.setColor(param4);
               var10.drawRect(var7, var8, 303, 33);
               var10.fillRect(2 + var7, 2 + var8, 3 * param3, 30);
@@ -73,12 +73,12 @@ final class TimedIncomingPacket extends IntrusiveNode {
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, var7 + (304 - 6 * param2.length()) / 2, var8 + 22);
             }
-            if (null == nl.field_a) {
+            if (null == HandshakeAndMouseInputState.field_a) {
               return;
             }
             var10.setFont(EmailValidationError.field_a);
             var10.setColor(java.awt.Color.white);
-            var10.drawString(nl.field_a, RichTextLayout.field_k / 2 - nl.field_a.length() * 6 / 2, th.field_e / 2 - 26);
+            var10.drawString(HandshakeAndMouseInputState.field_a, RichTextLayout.field_k / 2 - HandshakeAndMouseInputState.field_a.length() * 6 / 2, GameSocketAndNoticeTextSupport.field_e / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

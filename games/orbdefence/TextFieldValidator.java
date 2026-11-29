@@ -62,7 +62,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (param0) {
             return;
           }
-          var5 = vf.field_a;
+          var5 = LoginFormAndWidgetSupport.field_a;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -223,7 +223,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             var2 = 1;
           }
-          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.findNoticeActionAt(AccountCreationResultPanel.field_fb, (byte) 81, MeshProjectionSupport.field_c), ~param0, DefaultTextWidgetRenderer.findNoticeActionAt(ua.field_a, (byte) 37, DiskCacheWorker.field_d));
+          CircularSliderPainter.field_j.updatePointerSelection(DefaultTextWidgetRenderer.findNoticeActionAt(AccountCreationResultPanel.field_fb, (byte) 81, MeshProjectionSupport.field_c), ~param0, DefaultTextWidgetRenderer.findNoticeActionAt(AccountNameAndSpriteSupport.field_a, (byte) 37, DiskCacheWorker.field_d));
           if (CircularSliderPainter.field_j.isActivationRequested((byte) -1)) {
             var1_int = 1;
           }
@@ -232,19 +232,19 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             0 <= CircularSliderPainter.field_j.field_h) {
             var3 = FullscreenStatusDialog.field_O[CircularSliderPainter.field_j.field_h];
             if (2 == var3) {
-              WorldParticle.c(true);
+              WorldParticle.clearClientNoticeState(true);
             } else if (var3 == 5) {
-              WorldParticle.c(true);
+              WorldParticle.clearClientNoticeState(true);
             }
           } else {
             if (var2 != 0 &&
               AchievementNotification.field_m != 2) {
-              WorldParticle.c(true);
+              WorldParticle.clearClientNoticeState(true);
             }
           }
           if (var3 == 0 &&
             AchievementNotification.field_m == 2) {
-            var4 = ji.correctedCurrentTimeMillis(107) - ClientResourceSupport.field_a;
+            var4 = ClientClockAndIntroState.correctedCurrentTimeMillis(107) - ClientResourceSupport.field_a;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;
@@ -295,9 +295,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract qd getValidationStatus(String param0, byte param1);
+    abstract LoginDialogSupport getValidationStatus(String param0, byte param1);
 
-    final qd evaluateValidationStatus(byte param0) {
+    final LoginDialogSupport evaluateValidationStatus(byte param0) {
         if (param0 >= 68) {
           return this.getValidationStatus(this.field_j.field_l, (byte) -99);
         }

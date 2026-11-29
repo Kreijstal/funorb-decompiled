@@ -90,7 +90,7 @@ final class AccountRequestState {
                   var2_int = param1 - NetworkArchiveRequest.field_t.position;
                 }
                 GameSocketState.field_d.readFully(NetworkArchiveRequest.field_t.position, var2_int, -24, NetworkArchiveRequest.field_t.payload);
-                CheckboxWidget.field_L = ji.correctedCurrentTimeMillis(-19);
+                CheckboxWidget.field_L = ClientClockAndIntroState.correctedCurrentTimeMillis(-19);
                 NetworkArchiveRequest.field_t.position = NetworkArchiveRequest.field_t.position + var2_int;
                 if (NetworkArchiveRequest.field_t.position < param1) {
                   return false;
@@ -100,12 +100,12 @@ final class AccountRequestState {
               }
               if (var2_int < 0 ||
                 !(TextLineMetrics.getGameConnectionElapsedMillis(-1) <= 30000L)) {
-                th.closeGameSocket(102);
+                GameSocketAndNoticeTextSupport.closeGameSocket(102);
               }
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;
-              th.closeGameSocket(110);
+              GameSocketAndNoticeTextSupport.closeGameSocket(110);
             }
             return false;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -318,7 +318,7 @@ final class AccountRequestState {
           ProxySocketConnector.field_d = param0;
           var2 = ViewportSizingController.loadGameTextBytes(1, "orbisdeaded");
           if (null != var2) {
-            fd.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
+            ClientInputAndNoticeResources.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2, -12465);
           }
           var2Lifetime1 = ViewportSizingController.loadGameTextBytes(1, "toocostly");
           if (var2Lifetime1 != null) {
@@ -341,7 +341,7 @@ final class AccountRequestState {
           }
           var2Lifetime5 = ViewportSizingController.loadGameTextBytes(1, "dosomethingtoquit");
           if (var2Lifetime5 != null) {
-            oh.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime5, -12465);
+            SavedAchievementState.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime5, -12465);
           }
           var2Lifetime6 = ViewportSizingController.loadGameTextBytes(1, "wonthegame");
           if (var2Lifetime6 != null) {
@@ -385,67 +385,67 @@ final class AccountRequestState {
           }
           var2Lifetime16 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,0");
           if (null != var2Lifetime16) {
-            pa.field_a[0] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime16, -12465);
+            GuestLoginAndTutorialState.field_a[0] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime16, -12465);
           }
           var2Lifetime17 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,1");
           if (null != var2Lifetime17) {
-            pa.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime17, -12465);
+            GuestLoginAndTutorialState.field_a[1] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime17, -12465);
           }
           var2Lifetime18 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,2");
           if (var2Lifetime18 != null) {
-            pa.field_a[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime18, -12465);
+            GuestLoginAndTutorialState.field_a[2] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime18, -12465);
           }
           var2Lifetime19 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,3");
           if (null != var2Lifetime19) {
-            pa.field_a[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime19, -12465);
+            GuestLoginAndTutorialState.field_a[3] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime19, -12465);
           }
           var2Lifetime20 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,7");
           if (null != var2Lifetime20) {
-            pa.field_a[7] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime20, -12465);
+            GuestLoginAndTutorialState.field_a[7] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime20, -12465);
           }
           var2Lifetime21 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,8");
           if (var2Lifetime21 != null) {
-            pa.field_a[8] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime21, -12465);
+            GuestLoginAndTutorialState.field_a[8] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime21, -12465);
           }
           var2Lifetime22 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,9");
           if (var2Lifetime22 != null) {
-            pa.field_a[9] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime22, -12465);
+            GuestLoginAndTutorialState.field_a[9] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime22, -12465);
           }
           var2Lifetime23 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,10");
           if (var2Lifetime23 != null) {
-            pa.field_a[10] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime23, -12465);
+            GuestLoginAndTutorialState.field_a[10] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime23, -12465);
           }
           var2Lifetime24 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,11");
           if (var2Lifetime24 != null) {
-            pa.field_a[11] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime24, -12465);
+            GuestLoginAndTutorialState.field_a[11] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime24, -12465);
           }
           var2Lifetime25 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,12");
           if (null != var2Lifetime25) {
-            pa.field_a[12] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime25, -12465);
+            GuestLoginAndTutorialState.field_a[12] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime25, -12465);
           }
           var2Lifetime26 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,13");
           if (var2Lifetime26 != null) {
-            pa.field_a[13] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime26, -12465);
+            GuestLoginAndTutorialState.field_a[13] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime26, -12465);
           }
           var2Lifetime27 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,14");
           if (var2Lifetime27 != null) {
-            pa.field_a[14] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime27, -12465);
+            GuestLoginAndTutorialState.field_a[14] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime27, -12465);
           }
           var2Lifetime28 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,15");
           if (null != var2Lifetime28) {
-            pa.field_a[15] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime28, -12465);
+            GuestLoginAndTutorialState.field_a[15] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime28, -12465);
           }
           var2Lifetime29 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,16");
           if (null != var2Lifetime29) {
-            pa.field_a[16] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime29, -12465);
+            GuestLoginAndTutorialState.field_a[16] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime29, -12465);
           }
           var2Lifetime30 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,17");
           if (var2Lifetime30 != null) {
-            pa.field_a[17] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime30, -12465);
+            GuestLoginAndTutorialState.field_a[17] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime30, -12465);
           }
           var2Lifetime31 = ViewportSizingController.loadGameTextBytes(1, "tutorial_basic,18");
           if (var2Lifetime31 != null) {
-            pa.field_a[18] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime31, -12465);
+            GuestLoginAndTutorialState.field_a[18] = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime31, -12465);
           }
           var2Lifetime32 = ViewportSizingController.loadGameTextBytes(1, "tutorial_advanced,0");
           if (var2Lifetime32 != null) {
@@ -545,7 +545,7 @@ final class AccountRequestState {
           }
           var2Lifetime56 = ViewportSizingController.loadGameTextBytes(1, "wavecomp");
           if (null != var2Lifetime56) {
-            nl.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime56, -12465);
+            HandshakeAndMouseInputState.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime56, -12465);
           }
           var2Lifetime57 = ViewportSizingController.loadGameTextBytes(1, "norbstr");
           if (null != var2Lifetime57) {
@@ -557,7 +557,7 @@ final class AccountRequestState {
           }
           var2Lifetime59 = ViewportSizingController.loadGameTextBytes(1, "iceshotname");
           if (var2Lifetime59 != null) {
-            fd.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime59, -12465);
+            ClientInputAndNoticeResources.field_g = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime59, -12465);
           }
           var2Lifetime60 = ViewportSizingController.loadGameTextBytes(1, "bigshotname");
           if (var2Lifetime60 != null) {
@@ -617,7 +617,7 @@ final class AccountRequestState {
           }
           var2Lifetime74 = ViewportSizingController.loadGameTextBytes(1, "irononame");
           if (var2Lifetime74 != null) {
-            uh.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime74, -12465);
+            LoginPasswordSupport.field_c = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime74, -12465);
           }
           var2Lifetime75 = ViewportSizingController.loadGameTextBytes(1, "ghostoname");
           if (var2Lifetime75 != null) {
@@ -645,7 +645,7 @@ final class AccountRequestState {
           }
           var2Lifetime81 = ViewportSizingController.loadGameTextBytes(1, "swarmoname");
           if (var2Lifetime81 != null) {
-            th.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime81, -12465);
+            GameSocketAndNoticeTextSupport.field_a = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime81, -12465);
           }
           var2Lifetime82 = ViewportSizingController.loadGameTextBytes(1, "normoname");
           if (null != var2Lifetime82) {
@@ -745,7 +745,7 @@ final class AccountRequestState {
           }
           var2Lifetime106 = ViewportSizingController.loadGameTextBytes(1, "ic5");
           if (var2Lifetime106 != null) {
-            ua.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime106, -12465);
+            AccountNameAndSpriteSupport.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime106, -12465);
           }
           var2Lifetime107 = ViewportSizingController.loadGameTextBytes(1, "ic4");
           if (var2Lifetime107 != null) {
@@ -761,7 +761,7 @@ final class AccountRequestState {
           }
           var2Lifetime110 = ViewportSizingController.loadGameTextBytes(1, "es5");
           if (null != var2Lifetime110) {
-            ua.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime110, -12465);
+            AccountNameAndSpriteSupport.field_d = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime110, -12465);
           }
           var2Lifetime111 = ViewportSizingController.loadGameTextBytes(1, "es4");
           if (var2Lifetime111 != null) {
@@ -777,7 +777,7 @@ final class AccountRequestState {
           }
           var2Lifetime114 = ViewportSizingController.loadGameTextBytes(1, "levellocked");
           if (var2Lifetime114 != null) {
-            wl.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime114, -12465);
+            LockedLevelAndStartupSupport.field_b = ProxyAuthenticationRequiredException.decodeCp1252Bytes(var2Lifetime114, -12465);
           }
           var2Lifetime115 = ViewportSizingController.loadGameTextBytes(1, "memberonlylevel");
           if (null != var2Lifetime115) {

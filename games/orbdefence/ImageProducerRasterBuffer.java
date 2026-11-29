@@ -81,7 +81,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           return;
         }
-        if (!MatchingFieldValidator.a((byte) 94, SpriteDecodeOffsetsAndPlatformState.field_c)) {
+        if (!MatchingFieldValidator.isPlatformFullscreenAvailable((byte) 94, SpriteDecodeOffsetsAndPlatformState.field_c)) {
           RasterStateSnapshot.field_q[8] = new int[]{19, 20, 21, 22, 23, 24, 5};
           GameMenuState.field_cb[8] = new GameMenuPage(8);
           if (StartupMeshAndSettingsSupport.field_b <= 0) {

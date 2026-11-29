@@ -50,33 +50,33 @@ final class PasswordValidator extends TextFieldValidator {
         if (StandardContentDialog.field_cb) {
           return;
         }
-        if (null == oh.field_c) {
-          oh.field_c = LoginPacketSupport.requestSavedAchievements(4, false);
+        if (null == SavedAchievementState.field_c) {
+          SavedAchievementState.field_c = LoginPacketSupport.requestSavedAchievements(4, false);
         }
-        if (oh.field_c.field_g) {
-          DefencePlayerState.field_g = DefencePlayerState.field_g | oh.field_c.field_i;
-          TextLayout.field_f = TextLayout.field_f & ~oh.field_c.field_i;
+        if (SavedAchievementState.field_c.field_g) {
+          DefencePlayerState.field_g = DefencePlayerState.field_g | SavedAchievementState.field_c.field_i;
+          TextLayout.field_f = TextLayout.field_f & ~SavedAchievementState.field_c.field_i;
           StandardContentDialog.field_cb = true;
-          oh.field_c = null;
+          SavedAchievementState.field_c = null;
           return;
         }
     }
 
-    final qd getValidationStatus(String param0, byte param1) {
+    final LoginDialogSupport getValidationStatus(String param0, byte param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        qd stackIn_2_0 = null;
-        qd stackIn_6_0 = null;
-        qd stackIn_10_0 = null;
-        qd stackIn_14_0 = null;
+        LoginDialogSupport stackIn_2_0 = null;
+        LoginDialogSupport stackIn_6_0 = null;
+        LoginDialogSupport stackIn_10_0 = null;
+        LoginDialogSupport stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -99) {
-            stackIn_2_0 = (qd) null;
+            stackIn_2_0 = (LoginDialogSupport) null;
             return stackIn_2_0;
           }
           var3 = this.field_n.field_l.toLowerCase();
@@ -118,7 +118,7 @@ final class PasswordValidator extends TextFieldValidator {
     final static void drawReconnectProgressFrame(int param0, java.awt.Canvas param1) {
         try {
           if (TextFieldValidator.field_k == 11) {
-            ProxySocketConnector.c(32);
+            ProxySocketConnector.runSpriteDecodeGuard(32);
           }
           LoadingDialogSupport.showLoadingProgressDialog(GameConnectionPhase.field_e, 0, ByteArrayPoolSupport.field_b, FixedPointCosineSupport.field_d);
           AchievementNotification.drawRasterToCanvas(0, (byte) -83, param0, param1);
@@ -239,7 +239,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = FixedPointCosineSupport.field_a;
             return stackIn_23_0;
           }
-          if (RasterStateSnapshot.a(false, var6, var5)) {
+          if (RasterStateSnapshot.containsTextOrReverseIgnoringUnderscores(false, var6, var5)) {
             stackIn_27_0 = ClientResourceSupport.field_f;
             return stackIn_27_0;
           }

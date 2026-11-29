@@ -74,7 +74,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
     }
 
-    final static int a(String param0, String param1, int param2, int param3, String param4, int param5, boolean param6) {
+    final static int pollAccountCreation(String param0, String param1, int param2, int param3, String param4, int param5, boolean param6) {
         AccountLookupText var7 = null;
         RuntimeException var7_ref = null;
         AccountLookupText var8 = null;

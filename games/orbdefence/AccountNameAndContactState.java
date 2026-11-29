@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lf {
+final class AccountNameAndContactState {
     static int field_e;
     static String field_c;
     static int field_d;
@@ -30,19 +30,19 @@ final class lf {
             stackIn_2_0 = (AccountServiceResult) null;
             return stackIn_2_0;
           }
-          if (tg.field_c == PacketBuffer.field_m) {
+          if (FriendLookupAndAwardSupport.field_c == PacketBuffer.field_m) {
             stackIn_5_0 = null;
             return (AccountServiceResult) (stackIn_5_0);
           }
-          if (MenuPageState.field_d == tg.field_c &&
+          if (MenuPageState.field_d == FriendLookupAndAwardSupport.field_c &&
             param0.equals(CredentialPacketBuffer.field_a)) {
-            tg.field_c = GameConnectionPhase.field_h;
+            FriendLookupAndAwardSupport.field_c = GameConnectionPhase.field_h;
             stackIn_9_0 = DiskArchiveRequest.field_q;
             return stackIn_9_0;
           }
           DiskArchiveRequest.field_q = null;
           CredentialPacketBuffer.field_a = param0;
-          tg.field_c = PacketBuffer.field_m;
+          FriendLookupAndAwardSupport.field_c = PacketBuffer.field_m;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

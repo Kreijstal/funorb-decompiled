@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     static int field_j;
     int[] field_n;
     int field_k;
@@ -27,14 +27,14 @@ final class ud extends IntrusiveNode {
         try {
           TrackedSoundEffect.configureNoticeThemeAndDisplay(param6, param7, param5, param3, param10, param2, param4, param11, param6, param0, 127, param9, param7, param1, param3);
           if (param8 != 5) {
-            ud.clearStaticReferences(true);
+            ReflectionCheckRequest.clearStaticReferences(true);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ud.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ')');
         }
     }
 
-    ud() {
+    ReflectionCheckRequest() {
     }
 
     static {

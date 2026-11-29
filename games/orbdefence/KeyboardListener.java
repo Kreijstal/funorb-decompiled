@@ -51,7 +51,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         RuntimeException decompiledCaughtException = null;
         try {
           if (ArchiveLoadStage.field_b != null) {
-            ji.field_c = 0;
+            ClientClockAndIntroState.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               WhirlpoolLookupTables.field_a.length > var2_int) {
@@ -95,7 +95,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
         int var3Lifetime1;
         try {
           if (null != ArchiveLoadStage.field_b) {
-            ji.field_c = 0;
+            ClientClockAndIntroState.field_c = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
               WhirlpoolLookupTables.field_a.length > var2_int) {
@@ -153,7 +153,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
           return RichTextLayout.field_u.getCheckedName(-63);
         }
         int var1 = -5 % ((29 - param0) / 53);
-        if (tg.field_c != PacketBuffer.field_m) {
+        if (FriendLookupAndAwardSupport.field_c != PacketBuffer.field_m) {
           return RasterStateSnapshot.field_k;
         }
         return RichTextLayout.field_u.getCheckedName(-118);

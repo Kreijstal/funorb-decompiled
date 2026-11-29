@@ -6,7 +6,7 @@ final class MenuSelectionInput {
     private boolean field_g;
     static MidiPcmStream field_c;
     private int field_d;
-    static qd field_a;
+    static LoginDialogSupport field_a;
     int field_i;
     int field_h;
     private int field_k;
@@ -236,15 +236,15 @@ final class MenuSelectionInput {
         }
         this.field_k = 0;
         this.field_d = 0;
-        if (gi.field_e != 0) {
-          this.field_d = gi.field_e;
-          this.field_b = gi.field_e;
+        if (ChatAndAccountNameSupport.field_e != 0) {
+          this.field_d = ChatAndAccountNameSupport.field_e;
+          this.field_b = ChatAndAccountNameSupport.field_e;
           this.field_h = param0;
           this.field_l = AppletRuntimeState.field_c;
           this.field_g = true;
         }
         if (this.field_b == 0) {
-          if (~gi.field_e == param1) {
+          if (~ChatAndAccountNameSupport.field_e == param1) {
             if (CheckboxWidget.field_G != 0) {
               if (this.field_b == 0) {
                 if (!this.field_g &&
@@ -276,7 +276,7 @@ final class MenuSelectionInput {
             }
             this.field_l = this.field_l - 1;
           }
-          if (~gi.field_e == param1 &&
+          if (~ChatAndAccountNameSupport.field_e == param1 &&
             CheckboxWidget.field_G == 0) {
             this.field_b = 0;
           }
@@ -527,7 +527,7 @@ final class MenuSelectionInput {
     }
 
     static {
-        field_a = new qd();
+        field_a = new LoginDialogSupport();
         field_f = new IntrusiveDeque();
     }
 }

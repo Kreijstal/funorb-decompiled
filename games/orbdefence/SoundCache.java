@@ -18,7 +18,7 @@ final class SoundCache {
           ArchiveNetworkClient.field_g.resetTiming(0);
           if (param0 <= 23) {
             String var3 = (String) null;
-            SoundCache.a(true, -101, (String) null);
+            SoundCache.showLoginProgressDialog(true, -101, (String) null);
           }
           for (var1_int = 0; var1_int < 32; var1_int++) {
             ArchiveProvider.field_b[var1_int] = 0L;
@@ -225,11 +225,11 @@ final class SoundCache {
         field_e = null;
         if (param0 != 13461) {
           String var2 = (String) null;
-          SoundCache.a(true, -19, (String) null);
+          SoundCache.showLoginProgressDialog(true, -19, (String) null);
         }
     }
 
-    final static void a(boolean param0, int param1, String param2) {
+    final static void showLoginProgressDialog(boolean param0, int param1, String param2) {
         try {
           DefaultTextWidgetRenderer.field_j = param0;
           if (param1 != -536866817) {

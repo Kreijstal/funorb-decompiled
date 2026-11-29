@@ -282,7 +282,7 @@ final class AppletBrowserSupport {
               }
             }
             if (param16 != 1551567504) {
-              AppletBrowserSupport.a(-111);
+              AppletBrowserSupport.checkClientGuardDivisor(-111);
             }
             if (0 > param14) {
               param14 = -param14;
@@ -373,7 +373,7 @@ final class AppletBrowserSupport {
           try {
             try {
               if (param0 != 849743536) {
-                AppletBrowserSupport.a(67);
+                AppletBrowserSupport.checkClientGuardDivisor(67);
               }
               var8 = param2.getParameter("cookiehost");
               var7 = var8;
@@ -382,7 +382,7 @@ final class AppletBrowserSupport {
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param4 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate(-15591, ji.correctedCurrentTimeMillis(105) + 1000L * param4) + "; Max-Age=" + param4;
+                var7Lifetime4 = var9 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate(-15591, ClientClockAndIntroState.correctedCurrentTimeMillis(105) + 1000L * param4) + "; Max-Age=" + param4;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }
@@ -474,7 +474,7 @@ final class AppletBrowserSupport {
         }
     }
 
-    final static void a(int param0) {
+    final static void checkClientGuardDivisor(int param0) {
         int var1 = 45 % ((param0 - 31) / 54);
     }
 

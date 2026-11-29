@@ -13,8 +13,8 @@ final class GrowableIntArray {
         if (!(RasterStateSnapshot.field_n >= 2)) {
           return GameMenuState.field_Z;
         }
-        if (null != lf.field_a) {
-          if (!lf.field_a.ensureIndexLoaded(-1)) {
+        if (null != AccountNameAndContactState.field_a) {
+          if (!AccountNameAndContactState.field_a.ensureIndexLoaded(-1)) {
             return CanvasRenderingSupport.field_b;
           }
           return AccountNameValidationResult.field_e;
@@ -38,7 +38,7 @@ final class GrowableIntArray {
         if (!DebouncedFieldValidator.field_b.tryLoadAllGroups(7715)) {
           return MeshMaterial.field_c + " - " + DebouncedFieldValidator.field_b.getArchiveLoadPercent(20147) + "%";
         }
-        return ql.field_f;
+        return FrameClockAndArchiveSupport.field_f;
     }
 
     final int size(int param0) {
@@ -93,7 +93,7 @@ final class GrowableIntArray {
         return this.field_c[param1];
     }
 
-    final static String a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPromptSuffix(int param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param2) {
           var4 += 4;
@@ -126,10 +126,10 @@ final class GrowableIntArray {
           while (true) {
             var3 = param0.requestFullscreenExit((byte) -120, param1);
             while (var3.status == 0) {
-              hb.sleepMillis(10L, 109);
+              LookupResponseEntry.sleepMillis(10L, 109);
             }
             if (var3.status != 1) {
-              hb.sleepMillis(100L, 101);
+              LookupResponseEntry.sleepMillis(100L, 101);
               continue;
             }
             break;
@@ -138,7 +138,7 @@ final class GrowableIntArray {
           param1.dispose();
           if (param2 != -23144) {
             var5 = (CharSequence) null;
-            GrowableIntArray.a(false, -4, (CharSequence) null);
+            GrowableIntArray.hasValidDisplayNameCharacters(false, -4, (CharSequence) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -229,7 +229,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean hasValidDisplayNameCharacters(boolean param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

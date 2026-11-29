@@ -16,10 +16,10 @@ class EditableTextField extends InteractiveWidget {
     static int field_I;
     private int field_L;
 
-    final static void a(boolean param0, int param1) {
+    final static void pollAccountDialogInput(boolean param0, int param1) {
         DefenceGameView.pollAccountDialogInput((byte) -126);
         if (param0) {
-          EditableTextField.a(false, -63);
+          EditableTextField.pollAccountDialogInput(false, -63);
         }
     }
 
@@ -482,7 +482,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_Q = ji.correctedCurrentTimeMillis(109);
+          this.field_Q = ClientClockAndIntroState.correctedCurrentTimeMillis(109);
           if (60 == param0) {
             return false;
           }
@@ -590,7 +590,7 @@ class EditableTextField extends InteractiveWidget {
             }
           }
           if (param3 != 0) {
-            EditableTextField.a(true, 15);
+            EditableTextField.pollAccountDialogInput(true, 15);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -616,7 +616,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_v == 1) {
             if (this.field_j instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_j);
-              var6 = var5.findTextOffsetAtScreenPosition(DiskCacheWorker.field_d, param3, 2147483647, ua.field_a, (UiWidget) (this), param2);
+              var6 = var5.findTextOffsetAtScreenPosition(DiskCacheWorker.field_d, param3, 2147483647, AccountNameAndSpriteSupport.field_a, (UiWidget) (this), param2);
               if (var6 != -1) {
                 if (this.field_J &&
                   this.field_K > var6 &&
@@ -626,7 +626,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_N = var6;
               }
             }
-            this.field_Q = ji.correctedCurrentTimeMillis(-98);
+            this.field_Q = ClientClockAndIntroState.correctedCurrentTimeMillis(-98);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -646,14 +646,14 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed((byte) -116, param1, param2, param3, param4, param5, param6) &&
             this.field_j instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_j)).findTextOffsetAtScreenPosition(DiskCacheWorker.field_d, param6, 2147483647, ua.field_a, (UiWidget) (this), param3);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_j)).findTextOffsetAtScreenPosition(DiskCacheWorker.field_d, param6, 2147483647, AccountNameAndSpriteSupport.field_a, (UiWidget) (this), param3);
             if (var8_int != -1) {
               stackIn_6_1 = var8_int;
             } else {
               stackIn_6_1 = 0;
             }
             this.moveCaret(stackIn_6_1, 1242);
-            var8_long = ji.correctedCurrentTimeMillis(119);
+            var8_long = ClientClockAndIntroState.correctedCurrentTimeMillis(119);
             stackIn_9_1 = !(-this.field_R + var8_long >= 250L);
             this.field_J = stackIn_9_1;
             if (this.field_J) {
@@ -697,7 +697,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_j = WidgetThemeState.field_a.field_q;
           this.setText(0, true, param0);
           this.field_G = true;
-          this.field_Q = ji.correctedCurrentTimeMillis(-53);
+          this.field_Q = ClientClockAndIntroState.correctedCurrentTimeMillis(-53);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -905,7 +905,7 @@ class EditableTextField extends InteractiveWidget {
         if (this.field_N != this.field_L) {
           var8.paintSelection(this.field_L, this.field_N, (UiWidget) (this), param3, param2 ^ -1048511, param0);
         }
-        var6 = ji.correctedCurrentTimeMillis(126);
+        var6 = ClientClockAndIntroState.correctedCurrentTimeMillis(126);
         if ((-this.field_Q + var6) % 1000L < 500L) {
           var8.paintCaret(param0, (UiWidget) (this), param3, (byte) 94, this.field_N);
         }
@@ -916,7 +916,7 @@ class EditableTextField extends InteractiveWidget {
         return;
     }
 
-    public static void clearRasterSupportReferences(int param0) {
+    public static void clearSharedTextSupportReferences(int param0) {
         field_O = null;
         if (param0 == 1) {
           field_H = null;

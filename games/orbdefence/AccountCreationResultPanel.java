@@ -44,12 +44,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(byte param0, int param1, int param2, InteractiveWidget param3, int param4) {
         if (this.field_kb) {
-          ArchiveRequest.a(-108, false, true);
+          ArchiveRequest.showLoginDialogWithOptions(-108, false, true);
           return;
         }
         try {
           int var6_int = -48 % ((-3 - param0) / 62);
-          IntrusiveNodeHashTable.b((byte) -57);
+          IntrusiveNodeHashTable.showCredentialLoginProgress((byte) -57);
           this.closeDialog(4210752);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ig.M(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -115,7 +115,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             } else {
               if (param2.statusCode == 5) {
                 var5.addActionButton(WhirlpoolHasher.field_n, 11, -15858);
-                var5.addActionButton(ld.field_d, 17, -15858);
+                var5.addActionButton(RasterColorAndConnectionSupport.field_d, 17, -15858);
               } else {
                 var5.addActionButton(WhirlpoolHasher.field_i, -1, -15858);
               }
