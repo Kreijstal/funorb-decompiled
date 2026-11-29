@@ -154,20 +154,20 @@ final class LevelRun {
         try {
           var10 = new LevelCompletionUpdate(0, this.field_L, this.field_N, this.field_S, this.field_F, this.field_G);
           if (!UnderlinedTextRenderer.isGuestSession((byte) 77)) {
-            le.a((byte) 83, 5, var10);
+            le.queueLevelCompletionUpdate((byte) 83, 5, var10);
           } else {
             ArchiveSourceManager.field_l.addFirst((byte) 54, var10);
           }
-          if (1 + this.field_L > nh.field_k) {
-            nh.field_k = this.field_L + 1;
+          if (1 + this.field_L > AchievementStateRequest.field_k) {
+            AchievementStateRequest.field_k = this.field_L + 1;
           }
-          if (wi.field_a.length - 1 != this.field_L) {
-            stackIn_15_0 = (wi.field_a[this.field_L + 1] != wi.field_a[this.field_L]) ? 1 : 0;
+          if (LevelWorldIndex.field_a.length - 1 != this.field_L) {
+            stackIn_15_0 = (LevelWorldIndex.field_a[this.field_L + 1] != LevelWorldIndex.field_a[this.field_L]) ? 1 : 0;
           } else {
             stackIn_15_0 = 1;
           }
           var3 = stackIn_15_0;
-          var4 = wi.field_a[this.field_L];
+          var4 = LevelWorldIndex.field_a[this.field_L];
           if (var3 != 0) {
             if (var4 == 1) {
               this.awardAchievement(0, (byte) 83, 255);
@@ -185,7 +185,7 @@ final class LevelRun {
               }
             }
             var5_int = this.field_G & 63;
-            if (var4 > 0 && (!(var4 <= wi.field_a[var5_int]) ||
+            if (var4 > 0 && (!(var4 <= LevelWorldIndex.field_a[var5_int]) ||
               hg.field_d[var5_int] == 0)) {
               this.awardAchievement(4, (byte) 118, 251);
             }
@@ -219,7 +219,7 @@ final class LevelRun {
             if (null == this.field_D[var6] &&
               var5[var6].field_r != 0 &&
               var5[var6].field_r != 7) {
-              dupTemp$0 = wi.field_a[this.field_L];
+              dupTemp$0 = LevelWorldIndex.field_a[this.field_L];
               this.field_b[dupTemp$0] = this.field_b[dupTemp$0] + 1;
               this.field_G = this.field_G + 4096;
               this.field_S = this.field_S + (this.field_N << 12);
@@ -261,8 +261,8 @@ final class LevelRun {
           }
           if (wp.field_w <= 0 &&
             StandardContentDialog.field_ab.length > 1 &&
-            StandardContentDialog.field_ab[1] + StandardContentDialog.field_ab[0] <= nh.field_k) {
-            nh.field_k = -1 + (StandardContentDialog.field_ab[0] + StandardContentDialog.field_ab[1]);
+            StandardContentDialog.field_ab[1] + StandardContentDialog.field_ab[0] <= AchievementStateRequest.field_k) {
+            AchievementStateRequest.field_k = -1 + (StandardContentDialog.field_ab[0] + StandardContentDialog.field_ab[1]);
           }
           this.field_J = true;
           return;
@@ -341,7 +341,7 @@ final class LevelRun {
             this.field_G = this.field_G + 64;
             this.field_L = this.field_L + 1;
             this.field_F = this.field_F + (this.field_N << 6);
-            var2_int = wi.field_a[this.field_L];
+            var2_int = LevelWorldIndex.field_a[this.field_L];
             if (1 + var2_int != this.field_q) {
               this.field_i = tp.field_a;
               this.field_q = var2_int + 1;
@@ -760,8 +760,8 @@ final class LevelRun {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
-        bm var4 = null;
-        bm var5 = null;
+        HighscoreTableRequest var4 = null;
+        HighscoreTableRequest var5 = null;
         var3 = Torquing.field_u;
         try {
           boolean decompiledFrameRemainder0 = true;
@@ -783,7 +783,7 @@ final class LevelRun {
                   null != var5.field_p &&
                   SpriteBase.matchesCurrentDisplayName(var4.field_p[1][9], -17310) &&
                   var4.field_n[1][9] > this.field_U) {
-                  IsaacCipher.field_l = new wc(11, 65524, this.field_M, this.field_o, this.field_l, this.field_j, new int[]{this.field_U});
+                  IsaacCipher.field_l = new HighscoreSubmission(11, 65524, this.field_M, this.field_o, this.field_l, this.field_j, new int[]{this.field_U});
                 } else {
                   IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
                   IterableNodeHashTable.field_c = null;
@@ -829,7 +829,7 @@ final class LevelRun {
             if (UnderlinedTextRenderer.isGuestSession((byte) 61)) {
               SingleChildWidgetContainer.field_y.addFirst((byte) 54, var5);
             } else {
-              wc.a(var5, (byte) 99, 4);
+              HighscoreSubmission.queueAchievementProgressUpdate(var5, (byte) 99, 4);
             }
           }
           return;
@@ -935,8 +935,8 @@ final class LevelRun {
           if (var2_int >= 0 &&
             var2_int < 8) {
             if (1 == this.field_d.getViewPresetIndex(false) &&
-              null != hi.field_h[var2_int]) {
-              hi.field_h[var2_int].drawTransparent(0, 0);
+              null != ChatMessage.field_h[var2_int]) {
+              ChatMessage.field_h[var2_int].drawTransparent(0, 0);
             } else {
               UiWidget.field_r[var2_int].drawTransparent(0, 0);
             }
@@ -945,9 +945,9 @@ final class LevelRun {
           }
           if (this.field_K < 0.0) {
             this.field_P.copyPositionTo(true, ProxySocketConnector.field_i);
-            var3 = vf.field_j[this.field_v][0];
-            var4 = vf.field_j[this.field_v][1];
-            var5_int = vf.field_j[this.field_v][2];
+            var3 = ArchiveLoadProgress.field_j[this.field_v][0];
+            var4 = ArchiveLoadProgress.field_j[this.field_v][1];
+            var5_int = ArchiveLoadProgress.field_j[this.field_v][2];
             ProxySocketConnector.field_i[1] = ProxySocketConnector.field_i[1] + (var4 * ProxySocketConnector.field_i[7] + var3 * ProxySocketConnector.field_i[4] + var5_int * ProxySocketConnector.field_i[10] >> 16);
             ProxySocketConnector.field_i[0] = ProxySocketConnector.field_i[0] + (ProxySocketConnector.field_i[9] * var5_int + (ProxySocketConnector.field_i[6] * var4 + var3 * ProxySocketConnector.field_i[3]) >> 16);
             ProxySocketConnector.field_i[2] = ProxySocketConnector.field_i[2] + (ProxySocketConnector.field_i[11] * var5_int + (var3 * ProxySocketConnector.field_i[5] + var4 * ProxySocketConnector.field_i[8]) >> 16);
@@ -1327,7 +1327,7 @@ final class LevelRun {
                   DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[2]);
                 } else {
                   if (this.field_r <= 20) {
-                    qj.playDelayedGameSound(this.field_r, -5205, 96, DisplayNameSelectionPanel.field_F[5]);
+                    HighscorePlayerNameEntry.playDelayedGameSound(this.field_r, -5205, 96, DisplayNameSelectionPanel.field_F[5]);
                   }
                 }
               }
@@ -1546,10 +1546,10 @@ final class LevelRun {
           } else {
             if (this.field_k <= 0) {
               if (this.field_d.field_m != null &&
-                wi.field_a[this.field_L + 1] == wi.field_a[this.field_L]) {
+                LevelWorldIndex.field_a[this.field_L + 1] == LevelWorldIndex.field_a[this.field_L]) {
                 this.field_A.transitionGameScreen(true, this.field_L + 1, 6, false);
               } else {
-                this.field_A.transitionGameScreen(true, wi.field_a[this.field_L], 8, false);
+                this.field_A.transitionGameScreen(true, LevelWorldIndex.field_a[this.field_L], 8, false);
               }
             } else {
               var9_int = 300;
@@ -1672,7 +1672,7 @@ final class LevelRun {
             this.field_T = var6.toString();
           }
           this.field_d = ol.field_f[param1];
-          this.field_q = 1 + wi.field_a[param1];
+          this.field_q = 1 + LevelWorldIndex.field_a[param1];
           this.field_P = new PlayerBall();
           this.initializeLevelRun(104);
           IterableNodeHashTable.field_c = null;

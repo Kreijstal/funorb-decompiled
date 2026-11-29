@@ -17,23 +17,23 @@ abstract class SpriteBase {
 
     abstract void drawWithAlpha(int param0, int param1, int param2);
 
-    final static bm getOrRequestHighscoreTable(int param0, int param1, int param2, byte param3, int param4) {
+    final static HighscoreTableRequest getOrRequestHighscoreTable(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = Torquing.field_u;
-        bm var5 = (bm) (CachedArchiveSource.field_d.beginBackward(0));
+        HighscoreTableRequest var5 = (HighscoreTableRequest) (CachedArchiveSource.field_d.beginBackward(0));
         while (var5 != null) {
           if (~param0 == ~var5.field_s) {
             return var5;
           }
-          var5 = (bm) (CachedArchiveSource.field_d.nextBackward(-24059));
+          var5 = (HighscoreTableRequest) (CachedArchiveSource.field_d.nextBackward(-24059));
         }
-        bm var8 = new bm();
-        bm var9 = var8;
+        HighscoreTableRequest var8 = new HighscoreTableRequest();
+        HighscoreTableRequest var9 = var8;
         var8.field_q = param4;
         if (param3 == 44) {
           var9.field_o = param2;
           var9.field_s = param0;
           CachedArchiveSource.field_d.addFirst((byte) 54, var9);
-          ActiveSampleStreamNode.a((byte) 85, param1, var9);
+          ActiveSampleStreamNode.sendHighscoreTableRequest((byte) 85, param1, var9);
           return var9;
         }
         String var7 = (String) null;
@@ -41,7 +41,7 @@ abstract class SpriteBase {
         var9.field_o = param2;
         var9.field_s = param0;
         CachedArchiveSource.field_d.addFirst((byte) 54, var9);
-        ActiveSampleStreamNode.a((byte) 85, param1, var9);
+        ActiveSampleStreamNode.sendHighscoreTableRequest((byte) 85, param1, var9);
         return var9;
     }
 

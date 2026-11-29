@@ -88,7 +88,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         if (param0 != 17543) {
           field_E = (String) null;
         }
-        return vo.field_g;
+        return MenuScreenState.field_g;
     }
 
     final static int a(int param0, byte param1, int param2) {

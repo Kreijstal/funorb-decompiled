@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bm extends IntrusiveNode {
+final class HighscoreTableRequest extends IntrusiveNode {
     String[][] field_p;
     int[][] field_n;
     long[][] field_m;
@@ -13,7 +13,7 @@ final class bm extends IntrusiveNode {
     int field_s;
     static String field_l;
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void setPointerCoordinates(int param0, byte param1, int param2) {
         nd.field_a = param2;
         ConfirmedEmailAvailabilityValidator.field_n = param0;
         if (param1 <= 53) {
@@ -28,7 +28,7 @@ final class bm extends IntrusiveNode {
         field_r = null;
     }
 
-    bm() {
+    HighscoreTableRequest() {
     }
 
     static {

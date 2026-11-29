@@ -97,7 +97,7 @@ abstract class am extends IntrusiveNode {
         jb.field_b = null;
         hj.field_c = null;
         VertexMesh.field_l = null;
-        nh.field_l = null;
+        AchievementStateRequest.field_l = null;
         ResourceArchive.field_j = null;
         if (param0 >= 53) {
           return;

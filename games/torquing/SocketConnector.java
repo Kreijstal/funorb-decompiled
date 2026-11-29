@@ -17,9 +17,9 @@ abstract class SocketConnector {
         }
         param1 = param1 & 8191;
         if (param1 < 4096) {
-          return param1 >= 2048 ? -bm.field_j[param1 - 2048] : bm.field_j[-param1 + 2048];
+          return param1 >= 2048 ? -HighscoreTableRequest.field_j[param1 - 2048] : HighscoreTableRequest.field_j[-param1 + 2048];
         }
-        return param1 >= 6144 ? bm.field_j[param1 - 6144] : -bm.field_j[6144 - param1];
+        return param1 >= 6144 ? HighscoreTableRequest.field_j[param1 - 6144] : -HighscoreTableRequest.field_j[6144 - param1];
     }
 
     final java.net.Socket openDirectSocket(boolean param0) throws IOException {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class ChatMessage {
     String field_a;
     int field_b;
     static IndexedSprite[] field_h;
@@ -11,10 +11,10 @@ final class hi {
     int field_k;
     private String field_e;
     int field_f;
-    static hi[] field_j;
+    static ChatMessage[] field_j;
     private boolean field_i;
 
-    final int a(byte param0) {
+    final int getFilterCategory(byte param0) {
         if (param0 != -72) {
           this.field_g = 0L;
           if (this.field_i) {
@@ -69,11 +69,11 @@ final class hi {
         field_j = null;
         field_h = null;
         if (param0 != 2) {
-          field_j = (hi[]) null;
+          field_j = (ChatMessage[]) null;
         }
     }
 
-    hi(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_b = bg.field_n;
         this.field_k = oh.field_b;
         this.field_e = TranslucentSpriteLayer.field_m;

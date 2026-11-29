@@ -7,7 +7,7 @@ final class ip {
     static String field_c;
     static String field_d;
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isDecimalInteger(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         PcmSampleStream var3 = null;
         boolean stackIn_3_0 = false;
@@ -36,9 +36,9 @@ final class ip {
         }
     }
 
-    final static nh a(int param0, int param1) {
+    final static AchievementStateRequest queueAchievementStateRequest(int param0, int param1) {
         int var2 = -59 / ((-69 - param1) / 43);
-        nh var3 = new nh();
+        AchievementStateRequest var3 = new AchievementStateRequest();
         to.field_q.addFirst((byte) 54, var3);
         hj.a(false, param0);
         return var3;
@@ -52,7 +52,7 @@ final class ip {
         field_d = null;
     }
 
-    final static java.applet.Applet a(int param0) {
+    final static java.applet.Applet getCurrentApplet(int param0) {
         if (AlternateUsernameLoginCredentials.field_g != null) {
           return AlternateUsernameLoginCredentials.field_g;
         }
@@ -106,7 +106,7 @@ final class ip {
         }
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, int param1, String param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpritesByName(ResourceArchive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

@@ -109,7 +109,7 @@ final class ld implements WidgetRenderer {
           if (var2 == 0) {
             if (RotationQuaternion.field_c == null) {
               RotationQuaternion.field_c = new uk(128);
-              vf.field_d = 0;
+              ArchiveLoadProgress.field_d = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte((byte) -101) != 1) ? 0 : 1;
             var3_int = stackIn_14_0;
@@ -132,8 +132,8 @@ final class ld implements WidgetRenderer {
             if (null == var5) {
               var5 = new ae();
               RotationQuaternion.field_c.a(var5, (long)var7.hashCode(), 0);
-              fieldTemp$0 = vf.field_d;
-              vf.field_d = vf.field_d + 1;
+              fieldTemp$0 = ArchiveLoadProgress.field_d;
+              ArchiveLoadProgress.field_d = ArchiveLoadProgress.field_d + 1;
               var5.field_kb = fieldTemp$0;
               LevelEntity.field_b.addFirst((byte) 54, var5);
             }
@@ -237,7 +237,7 @@ final class ld implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          EmailValidationError.a((byte) -49);
+          EmailValidationError.pushRasterState((byte) -49);
           if (param4 > -90) {
             ld.b((byte) -123);
           }

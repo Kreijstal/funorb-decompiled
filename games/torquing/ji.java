@@ -303,7 +303,7 @@ final class ji {
         if (param0) {
           return (AccountServiceResult) null;
         }
-        if (ag.field_c != bh.field_a) {
+        if (HighscoreRetrySupport.field_c != bh.field_a) {
           return null;
         }
         bh.field_a = tp.field_h;

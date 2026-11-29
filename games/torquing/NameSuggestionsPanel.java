@@ -141,7 +141,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           try {
-            JavaScriptBridge.callWithArguments(ip.a(9), new Object[]{new Integer(param0)}, 28989, "resizing");
+            JavaScriptBridge.callWithArguments(ip.getCurrentApplet(9), new Object[]{new Integer(param0)}, 28989, "resizing");
             if (param1 >= -57) {
               field_G = (String) null;
             }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb implements WidgetRenderer {
+final class DottedFocusRenderer implements WidgetRenderer {
     static IntArrayReadRequest field_f;
     static boolean field_h;
     static int field_b;
@@ -39,7 +39,7 @@ final class kb implements WidgetRenderer {
           var6_int = param4.x + param2;
           var7 = param4.y + param1;
           if (param0 < 89) {
-            kb.a((byte) -45);
+            DottedFocusRenderer.allocateAchievementStatistics((byte) -45);
           }
           EditableTextField.a(var7, var6_int, param4.height, param4.width, false);
           var8 = AlternateUsernameLoginCredentials.field_h[1];
@@ -66,7 +66,7 @@ final class kb implements WidgetRenderer {
         }
     }
 
-    final static int[] a(byte param0) {
+    final static int[] allocateAchievementStatistics(byte param0) {
         if (param0 > -65) {
           field_a = (ResourceArchive) null;
           return new int[8];

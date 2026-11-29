@@ -12,7 +12,7 @@ final class mk {
           if (10 > op.field_i) {
             return false;
           }
-          if (!kb.field_h) {
+          if (!DottedFocusRenderer.field_h) {
             return !oo.a(16158) ? true : false;
           }
           return false;
@@ -20,7 +20,7 @@ final class mk {
         if (10 > op.field_i) {
           return false;
         }
-        if (!kb.field_h) {
+        if (!DottedFocusRenderer.field_h) {
           return !oo.a(16158) ? true : false;
         }
         return false;

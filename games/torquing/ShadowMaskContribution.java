@@ -102,7 +102,7 @@ final class ShadowMaskContribution extends IntrusiveNode {
             var5 = this.field_m.rasterizeShadowRow(var4 - 6, 63 - var4);
             if (0L != var5) {
               this.field_p = false;
-              this.field_o[var4] = ag.a(var5, -109);
+              this.field_o[var4] = HighscoreRetrySupport.reverseLongBits(var5, -109);
             }
           }
         } else {

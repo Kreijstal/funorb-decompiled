@@ -138,7 +138,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(PolygonShadowCaster.field_u, 5177, 9);
               }
             } else {
-              var5.addActionButton(dc.field_b, 5177, 7);
+              var5.addActionButton(DialogHostState.field_b, 5177, 7);
             }
           }
           this.replaceContent(var5, 33);

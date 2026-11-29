@@ -786,7 +786,7 @@ final class ee extends am {
           if (param0 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param0, PacketBuffer.field_o, LabeledWidgetContainer.field_G, vo.field_b, PasswordValidator.field_o, cq.field_y, pn.field_b);
+          var2 = new CoverageBitmapFont(param0, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, cq.field_y, pn.field_b);
           if (param1 != 7028) {
             ee.a(false);
           }
@@ -896,10 +896,10 @@ final class ee extends am {
               dupTemp$8[2] = dupTemp$8[2] / var9_double;
             }
             go.field_w[var8_int] = -var9_double;
-            vf.field_e[var8_int] = (-param3 + SpriteBase.field_f[var8_int][3]) / param4;
+            ArchiveLoadProgress.field_e[var8_int] = (-param3 + SpriteBase.field_f[var8_int][3]) / param4;
           }
           bd.field_y = Math.sqrt(VectorMath3D.dotProduct3(param2, 3, param2, 3));
-          vf.field_e[8] = -bd.field_y;
+          ArchiveLoadProgress.field_e[8] = -bd.field_y;
           if (param5 < 44) {
             field_s = true;
           }

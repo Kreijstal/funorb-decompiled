@@ -15,7 +15,7 @@ final class IntrusiveNodeHashTable {
         if (param0 > -57) {
           return;
         }
-        if (!kb.field_h) {
+        if (!DottedFocusRenderer.field_h) {
           throw new IllegalStateException();
         }
         r.field_c = true;

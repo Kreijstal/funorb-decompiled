@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf {
+final class ArchiveLoadProgress {
     private int field_c;
     static double[] field_e;
     private int field_b;
     float field_l;
-    private rp[] field_f;
+    private ArchiveLoadStage[] field_f;
     static String field_m;
     String field_h;
     private int field_k;
@@ -29,7 +29,7 @@ final class vf {
             LevelCompletionUpdate.field_q = AccountValidationSupport.createEmailAvailabilityRequest(param1 ^ -120, param0);
           }
           if (param1 != 0) {
-            vf.a(-21);
+            ArchiveLoadProgress.clearStaticReferences(-21);
           }
           stackIn_10_0 = LevelCompletionUpdate.field_q;
           return stackIn_10_0;
@@ -47,7 +47,7 @@ final class vf {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_m = null;
         field_g = null;
@@ -63,12 +63,12 @@ final class vf {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean pollArchiveLoadStages(int param0) {
         boolean stackIn_3_0 = false;
         int stackIn_38_0 = 0;
         RuntimeException decompiledCaughtException = null;
         boolean stackOut_2_0;
-        rp var2 = null;
+        ArchiveLoadStage var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         var3 = Torquing.field_u;
@@ -81,24 +81,24 @@ final class vf {
             stackIn_3_0 = stackOut_2_0;
             if (var3 == 0) {
               if (!stackIn_3_0) {
-                this.a(var2, 0, param0 - 28);
+                this.updateStageProgress(var2, 0, param0 - 28);
                 return false;
               }
               if (var2.field_g >= 0 &&
                 !var2.field_a.tryLoadGroup((byte) 101, var2.field_g)) {
-                this.a(var2, var2.field_a.getGroupLoadPercent(true, var2.field_g), -20);
+                this.updateStageProgress(var2, var2.field_a.getGroupLoadPercent(true, var2.field_g), -20);
                 return false;
               }
               if (var2.field_c != null &&
                 !var2.field_a.tryLoadGroupByName(true, var2.field_c)) {
-                this.a(var2, var2.field_a.getGroupLoadPercentByName((byte) 97, var2.field_c), -93);
+                this.updateStageProgress(var2, var2.field_a.getGroupLoadPercentByName((byte) 97, var2.field_c), -93);
                 return false;
               }
               if (0 > var2.field_g &&
                 null == var2.field_c &&
                 var2.field_f != null &&
                 !var2.field_a.tryLoadAllGroups(param0 - 19375)) {
-                this.a(var2, var2.field_a.getArchiveLoadPercent((byte) -32), -100);
+                this.updateStageProgress(var2, var2.field_a.getArchiveLoadPercent((byte) -32), -100);
                 return false;
               }
               this.field_k = this.field_k + 1;
@@ -110,7 +110,7 @@ final class vf {
             stackIn_38_0 = param0;
           }
           if (stackIn_38_0 != 0) {
-            this.b(-7);
+            this.pollArchiveLoadStages(-7);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -160,7 +160,7 @@ final class vf {
           var5_int = ke.bitLength(3 * (param2 - param1), (byte) -121);
           var6 = param1 * 3;
           var7 = -10 + var5_int;
-          wi.a(0);
+          LevelWorldIndex.clearMeshFaceBucketCounts(0);
           if (param0.field_M > 0 &&
             null != param0.field_i) {
             io.b((byte) 78);
@@ -269,7 +269,7 @@ final class vf {
         }
     }
 
-    private final void a(rp param0, int param1, int param2) {
+    private final void updateStageProgress(ArchiveLoadStage param0, int param1, int param2) {
         RuntimeException runtimeException = null;
         float var4_float = 0.0f;
         RuntimeException stackIn_13_0 = null;
@@ -280,7 +280,7 @@ final class vf {
           var4_float = (float)param1 / 100.0f + (float)(this.field_k + 1);
           this.field_l = var4_float * (float)this.field_b / (float)(this.field_c + 1);
           if (param2 >= -18) {
-            vf.a((VertexMesh) null, 80, -3, false, (byte) 99);
+            ArchiveLoadProgress.a((VertexMesh) null, 80, -3, false, (byte) 99);
           }
           if (param1 == 0) {
             this.field_h = param0.field_e;
@@ -304,7 +304,7 @@ final class vf {
         }
     }
 
-    private vf() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -336,9 +336,9 @@ final class vf {
           if (param4 != 7013) {
             return false;
           }
-          var7 = new AccountCreationResultPanel(dc.field_a, param0);
-          dc.field_a.showDialog(var7, (byte) 91);
-          boolean decompiledSharedTail0 = !(ActiveSampleStreamNode.b(120));
+          var7 = new AccountCreationResultPanel(DialogHostState.field_a, param0);
+          DialogHostState.field_a.showDialog(var7, (byte) 91);
+          boolean decompiledSharedTail0 = !(ActiveSampleStreamNode.hasAppletStartupMarker(120));
           if (!decompiledSharedTail0) {
             var7.showAccountCreationConnectionFailure(11);
             decompiledSharedTail0 = (Torquing.field_u != 0);

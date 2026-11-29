@@ -30,7 +30,7 @@ abstract class SpriteState extends DualLinkNode {
             }
             var3 = go.field_w;
             var4 = var1_int;
-            vf.field_e[var1_int] = 0.0;
+            ArchiveLoadProgress.field_e[var1_int] = 0.0;
             var3[var4] = 0.0;
           }
           FramedPanelLayer.field_i = 0;

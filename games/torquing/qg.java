@@ -18,18 +18,18 @@ final class qg extends am {
     private int field_w;
 
     final static void initializePunctuationKeyMappings(int param0) {
-        vo.field_a[61] = 27;
-        vo.field_a[59] = 57;
-        vo.field_a[93] = 43;
-        vo.field_a[520] = 59;
-        vo.field_a[222] = 58;
-        vo.field_a[192] = 28;
-        vo.field_a[92] = 74;
-        vo.field_a[46] = 72;
-        vo.field_a[44] = 71;
-        vo.field_a[45] = 26;
-        vo.field_a[47] = 73;
-        vo.field_a[91] = 42;
+        MenuScreenState.field_a[61] = 27;
+        MenuScreenState.field_a[59] = 57;
+        MenuScreenState.field_a[93] = 43;
+        MenuScreenState.field_a[520] = 59;
+        MenuScreenState.field_a[222] = 58;
+        MenuScreenState.field_a[192] = 28;
+        MenuScreenState.field_a[92] = 74;
+        MenuScreenState.field_a[46] = 72;
+        MenuScreenState.field_a[44] = 71;
+        MenuScreenState.field_a[45] = 26;
+        MenuScreenState.field_a[47] = 73;
+        MenuScreenState.field_a[91] = 42;
         if (param0 > -45) {
           String var2 = (String) null;
           qg.a((ResourceArchive) null, (ResourceArchive) null, (String) null, (String) null, 100);

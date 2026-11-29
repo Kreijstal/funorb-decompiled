@@ -96,7 +96,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!ip.a((byte) -31, var5)) {
+          if (!ip.isDecimalInteger((byte) -31, var5)) {
             stackIn_3_0 = so.field_u;
             return stackIn_3_0;
           }

@@ -217,9 +217,9 @@ final class UnderlinedTextRenderer implements WidgetRenderer {
     final static boolean isGuestSession(byte param0) {
         if (param0 < 40) {
           field_a = -119;
-          return kb.field_h;
+          return DottedFocusRenderer.field_h;
         }
-        return kb.field_h;
+        return DottedFocusRenderer.field_h;
     }
 
     public UnderlinedTextRenderer() {

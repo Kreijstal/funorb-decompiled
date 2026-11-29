@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class a {
-    static vf field_c;
+    static ArchiveLoadProgress field_c;
     static int field_d;
     static int field_e;
     static int[] field_f;

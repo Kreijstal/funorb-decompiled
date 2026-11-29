@@ -33,7 +33,7 @@ final class le {
           var11.j(-128);
           if (param0 != 6) {
             var8 = (LevelCompletionUpdate) null;
-            le.a((byte) -43, -40, (LevelCompletionUpdate) null);
+            le.queueLevelCompletionUpdate((byte) -43, -40, (LevelCompletionUpdate) null);
           }
           var10 = 0;
           var4Lifetime1 = var10;
@@ -61,13 +61,13 @@ final class le {
         }
     }
 
-    final static void a(byte param0, int param1, LevelCompletionUpdate param2) {
+    final static void queueLevelCompletionUpdate(byte param0, int param1, LevelCompletionUpdate param2) {
         if (param0 < 82) {
           return;
         }
         try {
           kc.field_z.addFirst((byte) 54, param2);
-          ii.a(32, param1, param2);
+          ii.sendLevelCompletionUpdate(32, param1, param2);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "le.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

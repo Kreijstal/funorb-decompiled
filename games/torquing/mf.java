@@ -60,7 +60,7 @@ final class mf extends am {
     }
 
     final static void a(boolean param0) {
-        if (!kb.field_h) {
+        if (!DottedFocusRenderer.field_h) {
           throw new IllegalStateException();
         }
         r.field_c = param0;

@@ -50,7 +50,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (GameApplet.a(true, var5)) {
-            stackIn_12_0 = nh.field_q;
+            stackIn_12_0 = AchievementStateRequest.field_q;
             return stackIn_12_0;
           }
           if (GuestPlayConfirmationForm.a((byte) -98, var5)) {
@@ -70,7 +70,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_23_0;
           }
           if (rh.a(true, var6, var5)) {
-            stackIn_26_0 = nh.field_o;
+            stackIn_26_0 = AchievementStateRequest.field_o;
             return stackIn_26_0;
           }
           if (!vk.a(var6, 4096, var5)) {

@@ -17,7 +17,7 @@ final class lp {
         if (param0 != 20) {
           field_d = (DraggableWidgetContainer) null;
         }
-        return (java.awt.Container) ((Object) ip.a(9));
+        return (java.awt.Container) ((Object) ip.getCurrentApplet(9));
     }
 
     final static String a(CharSequence param0, int param1) {

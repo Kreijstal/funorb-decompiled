@@ -31,7 +31,7 @@ final class km {
         try {
           var5 = (LevelCompletionUpdate) (kc.field_z.beginBackward(0));
           while (var5 != null) {
-            ii.a(32, param1, var5);
+            ii.sendLevelCompletionUpdate(32, param1, var5);
             var5 = (LevelCompletionUpdate) (kc.field_z.nextBackward(-24059));
           }
           var3 = -31 % ((-90 - param0) / 35);

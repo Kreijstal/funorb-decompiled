@@ -612,7 +612,7 @@ final class rg extends am {
             var61 = var45.field_i;
             EmailLoginCredentials.a(var61, a.field_f, 0, (byte) -122, 0);
           } else {
-            ActiveSampleStreamNode.c(1559487076);
+            ActiveSampleStreamNode.compactMeshFaceBuckets(1559487076);
           }
           var55 = new int[param2.field_C];
           var50 = var55;

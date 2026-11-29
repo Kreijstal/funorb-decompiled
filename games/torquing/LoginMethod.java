@@ -38,7 +38,7 @@ final class LoginMethod {
           if (param3 != 16777215) {
             field_b = (ResourceArchive) null;
           }
-          var15 = ScaledRectangle.solveLinearComplementarity(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 121);
+          var15 = ScaledRectangle.solveLinearComplementarity(ByteArrayPoolSupport.field_a, ArchiveLoadProgress.field_e, (byte) 121);
           var14 = var15;
           var13 = var14;
           var7 = var13;
@@ -246,7 +246,7 @@ final class LoginMethod {
           if (Model.field_o == ByteArrayPoolSupport.field_b) {
             return null;
           }
-          if (ag.field_c == Model.field_o &&
+          if (HighscoreRetrySupport.field_c == Model.field_o &&
             param1.equals(on.field_b)) {
             Model.field_o = tp.field_h;
             stackIn_8_0 = qi.field_d;

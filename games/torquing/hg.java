@@ -166,7 +166,7 @@ final class hg {
           }
           var2Lifetime11 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 124, "freegame_completed");
           if (null != var2Lifetime11) {
-            vf.field_m = SecondaryNodeDeque.a(var2Lifetime11, false);
+            ArchiveLoadProgress.field_m = SecondaryNodeDeque.a(var2Lifetime11, false);
           }
           var2Lifetime12 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -56, "worldcolon");
           if (var2Lifetime12 != null) {
@@ -407,7 +407,7 @@ final class hg {
           }
           var2Lifetime71 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 111, "world_level");
           if (var2Lifetime71 != null) {
-            qj.field_b = SecondaryNodeDeque.a(var2Lifetime71, false);
+            HighscorePlayerNameEntry.field_b = SecondaryNodeDeque.a(var2Lifetime71, false);
           }
           var2Lifetime72 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -87, "click_to_skip");
           if (null != var2Lifetime72) {

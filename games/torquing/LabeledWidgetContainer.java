@@ -145,7 +145,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               wa.field_d.writeByte(90, 18);
               wa.field_d.position = wa.field_d.position + 2;
               var10 = wa.field_d.position;
-              var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, ip.a(9));
+              var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, ip.getCurrentApplet(9));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -193,7 +193,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               ef.field_a = pl.field_s;
             } else {
               if (248 == var9Lifetime1) {
-                ae.setAppletStartupMarker(ip.a(9), (byte) 25);
+                ae.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) 25);
                 pl.field_u = od.field_u;
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 TrackerModule.field_J = false;
@@ -235,7 +235,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             } else {
               var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
               if (var9_ref_String != null) {
-                om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.a(9));
+                om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.getCurrentApplet(9));
               }
             }
             TrackerModuleArchiveAccess.closeAccountSocket(true);

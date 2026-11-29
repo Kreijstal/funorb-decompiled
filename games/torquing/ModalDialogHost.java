@@ -98,7 +98,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, qj.field_f, RasterBuffer.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, HighscorePlayerNameEntry.field_f, RasterBuffer.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_E = new IntrusiveDeque();
     }
 

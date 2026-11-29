@@ -9,7 +9,7 @@ abstract class ModalDialog extends WidgetContainer {
     abstract void drawDialogBackground(int param0, int param1, byte param2);
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(qj.field_f - param1 >> 1, -param2 + RasterBuffer.field_h >> 1, param1, param2, (WidgetRenderer) null);
+        super(HighscorePlayerNameEntry.field_f - param1 >> 1, -param2 + RasterBuffer.field_h >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_C = param0;
           this.field_D = false;
@@ -21,7 +21,7 @@ abstract class ModalDialog extends WidgetContainer {
 
     final void setCenteredSize(int param0, byte param1, int param2) {
         if (param1 == -25) {
-          this.setBounds((byte) 127, qj.field_f - param0 >> 1, -param2 + RasterBuffer.field_h >> 1, param2, param0);
+          this.setBounds((byte) 127, HighscorePlayerNameEntry.field_f - param0 >> 1, -param2 + RasterBuffer.field_h >> 1, param2, param0);
           return;
         }
     }

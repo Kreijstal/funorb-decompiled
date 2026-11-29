@@ -65,13 +65,13 @@ final class jb {
           var9[1] = 0.0;
           var10 = null;
           scanLoop1: while (null == var10) {
-            var10 = ScaledRectangle.solveLinearComplementarity(ByteArrayPoolSupport.field_a, vf.field_e, (byte) 123);
+            var10 = ScaledRectangle.solveLinearComplementarity(ByteArrayPoolSupport.field_a, ArchiveLoadProgress.field_e, (byte) 123);
             if (null != var10) {
               var11_int = 0;
               var12_int = 0;
               while (true) {
                 if (var12_int < FramedPanelLayer.field_i) {
-                  stackIn_16_0 = compareDoublesNaNResultNegative(((double[]) (var10))[var12_int], -(1.5 * vf.field_e[var12_int]) + 5.0 / param4);
+                  stackIn_16_0 = compareDoublesNaNResultNegative(((double[]) (var10))[var12_int], -(1.5 * ArchiveLoadProgress.field_e[var12_int]) + 5.0 / param4);
                   if (var17 == 0) {
                     if (stackIn_16_0 > 0) {
                       var11_int = 1;
@@ -93,8 +93,8 @@ final class jb {
             if (null != var10) {
               continue;
             }
-            if (vf.field_e[8] != 0.0) {
-              vf.field_e[8] = 0.0;
+            if (ArchiveLoadProgress.field_e[8] != 0.0) {
+              ArchiveLoadProgress.field_e[8] = 0.0;
               var11_intLifetime2 = 0;
               while (var11_intLifetime2 < 8) {
                 var12_ref_double__ = ByteArrayPoolSupport.field_a[var11_intLifetime2];
@@ -114,18 +114,18 @@ final class jb {
             var14 = 0;
             while (true) {
               if (var14 < FramedPanelLayer.field_i) {
-                stackIn_48_0 = compareDoublesNaNResultNegative(0.0, vf.field_e[var14]);
+                stackIn_48_0 = compareDoublesNaNResultNegative(0.0, ArchiveLoadProgress.field_e[var14]);
                 if (var17 == 0) {
                   if (stackIn_48_0 != 0 &&
-                    vf.field_e[var14] > var12) {
+                    ArchiveLoadProgress.field_e[var14] > var12) {
                     var11_intLifetime3 = var14;
-                    var12 = vf.field_e[var14];
+                    var12 = ArchiveLoadProgress.field_e[var14];
                   }
                   var14++;
                   continue;
                 }
               } else {
-                vf.field_e[var11_intLifetime3] = 0.0;
+                ArchiveLoadProgress.field_e[var11_intLifetime3] = 0.0;
                 stackIn_48_0 = 0;
               }
               break;

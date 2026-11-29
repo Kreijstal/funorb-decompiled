@@ -486,7 +486,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_e = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(ip.a(9), (byte) -85, "loggedout");
+              JavaScriptBridge.callWithoutArguments(ip.getCurrentApplet(9), (byte) -85, "loggedout");
               if (param0 != 10) {
                 this.stop();
               }
@@ -578,7 +578,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ip.a((byte) -104, (CharSequence) ((Object) var4)) &&
+                      if (ip.isDecimalInteger((byte) -104, (CharSequence) ((Object) var4)) &&
                         !(kc.a((byte) -85, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(10, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -990,7 +990,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               MouseInputHandler.field_a = param3;
               mi.field_s = param3;
               aq.field_d = 0;
-              InteractiveWidget.field_B = ip.a(9);
+              InteractiveWidget.field_B = ip.getCurrentApplet(9);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param2, param6, true);
               ArchiveRequest.field_u = dupTemp$0;
               FullscreenFocusCanvas.field_f = dupTemp$0;

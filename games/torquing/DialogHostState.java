@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc {
+final class DialogHostState {
     static String field_b;
     static long field_c;
     static ModalDialogHost field_a;
 
-    final static CoverageBitmapFont a(String param0, ResourceArchive param1, ResourceArchive param2, boolean param3, String param4) {
+    final static CoverageBitmapFont loadFontByName(String param0, ResourceArchive param1, ResourceArchive param2, boolean param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -61,7 +61,7 @@ final class dc {
         }
     }
 
-    final static void a(int param0, String param1, int param2) {
+    final static void showAccountDialogResult(int param0, String param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_26_0 = null;

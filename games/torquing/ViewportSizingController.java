@@ -151,7 +151,7 @@ final class ViewportSizingController {
           if (var6 == null) {
             ProxySocketConnector.field_j = 2;
           } else {
-            if (!ip.a((byte) -42, (CharSequence) ((Object) var6))) {
+            if (!ip.isDecimalInteger((byte) -42, (CharSequence) ((Object) var6))) {
               ProxySocketConnector.field_j = 2;
             } else {
               ProxySocketConnector.field_j = kc.a((byte) -84, (CharSequence) ((Object) var6));

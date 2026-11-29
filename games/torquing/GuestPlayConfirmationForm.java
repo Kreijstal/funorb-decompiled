@@ -130,7 +130,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
 
     final static void a(boolean param0, int param1, String param2, String param3) {
         eo.field_a = param3;
-        vo.field_g = param2;
+        MenuScreenState.field_g = param2;
         if (param1 != -78) {
           return;
         }

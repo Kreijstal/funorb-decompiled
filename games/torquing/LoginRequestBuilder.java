@@ -55,7 +55,7 @@ final class LoginRequestBuilder {
             var6 = var6 | 16;
           }
           wa.field_d.writeByte(90, var6);
-          var7 = RichTextWidget.readSavedAppletSettings(-124, ip.a(9));
+          var7 = RichTextWidget.readSavedAppletSettings(-124, ip.getCurrentApplet(9));
           if (var7 == null) {
             var7 = "";
           }
@@ -82,7 +82,7 @@ final class LoginRequestBuilder {
     }
 
     final static void a(byte param0) {
-        ae.setAppletStartupMarker(ip.a(9), (byte) -50);
+        ae.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) -50);
         if (param0 != 57) {
           LoginRequestBuilder.a((byte) -1);
         }

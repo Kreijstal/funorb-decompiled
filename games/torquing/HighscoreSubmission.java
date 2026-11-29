@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     int field_r;
     int field_m;
     static String field_s;
@@ -14,7 +14,7 @@ final class wc extends IntrusiveNode {
     int field_n;
     int field_q;
 
-    final static void a(int param0, hi param1) {
+    final static void appendChatMessage(int param0, ChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -35,19 +35,19 @@ final class wc extends IntrusiveNode {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             oc.field_b[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; var2_intLifetime1 < kb.field_b; var2_intLifetime1++) {
-            if (hi.field_j[var2_intLifetime1].field_f == param1.field_f) {
-              dupTemp$3 = hi.field_j[var2_intLifetime1].a((byte) -72);
+          for (var2_intLifetime1 = 0; var2_intLifetime1 < DottedFocusRenderer.field_b; var2_intLifetime1++) {
+            if (ChatMessage.field_j[var2_intLifetime1].field_f == param1.field_f) {
+              dupTemp$3 = ChatMessage.field_j[var2_intLifetime1].getFilterCategory((byte) -72);
               oc.field_b[dupTemp$3] = oc.field_b[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param1.a((byte) -72);
+          dupTemp$0 = param1.getFilterCategory((byte) -72);
           oc.field_b[dupTemp$0] = oc.field_b[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; kb.field_b > var3; var3++) {
+          for (var3 = 0; DottedFocusRenderer.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (~param1.field_f == ~hi.field_j[var3].field_f) {
-              var4 = hi.field_j[var3].a((byte) -72);
+            if (~param1.field_f == ~ChatMessage.field_j[var3].field_f) {
+              var4 = ChatMessage.field_j[var3].getFilterCategory((byte) -72);
               if (DelayedPcmStream.field_r < oc.field_b[var4]) {
                 oc.field_b[var4] = oc.field_b[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -56,16 +56,16 @@ final class wc extends IntrusiveNode {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              hi.field_j[incrementValue$2] = hi.field_j[var3];
+              ChatMessage.field_j[incrementValue$2] = ChatMessage.field_j[var3];
             }
           }
           if (param0 != 10842) {
             field_s = (String) null;
           }
-          kb.field_b = var2_intLifetime2;
-          fieldTemp$1 = kb.field_b;
-          kb.field_b = kb.field_b + 1;
-          hi.field_j[fieldTemp$1] = param1;
+          DottedFocusRenderer.field_b = var2_intLifetime2;
+          fieldTemp$1 = DottedFocusRenderer.field_b;
+          DottedFocusRenderer.field_b = DottedFocusRenderer.field_b + 1;
+          ChatMessage.field_j[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,7 +81,7 @@ final class wc extends IntrusiveNode {
         }
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -120,12 +120,12 @@ final class wc extends IntrusiveNode {
     public static void clearStaticReferences(int param0) {
         field_s = null;
         if (param0 != 0) {
-          wc.clearStaticReferences(47);
+          HighscoreSubmission.clearStaticReferences(47);
         }
         field_t = null;
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean isAchievementUnlocked(boolean param0, int param1) {
         if ((fa.field_b & 1 << param1) != 0) {
           return true;
         }
@@ -133,7 +133,7 @@ final class wc extends IntrusiveNode {
           return true;
         }
         if (param0) {
-          wc.a(false, -49);
+          HighscoreSubmission.isAchievementUnlocked(false, -49);
         }
         if (!FramedPanelLayer.a(-22426, ViewportSizingController.field_w[param1])) {
           return false;
@@ -141,7 +141,7 @@ final class wc extends IntrusiveNode {
         return true;
     }
 
-    final static void a(AchievementProgressUpdate param0, byte param1, int param2) {
+    final static void queueAchievementProgressUpdate(AchievementProgressUpdate param0, byte param1, int param2) {
         try {
           LevelObject.field_p.addFirst((byte) 54, param0);
           if (param1 != 99) {
@@ -153,7 +153,7 @@ final class wc extends IntrusiveNode {
         }
     }
 
-    wc(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_m = param1;

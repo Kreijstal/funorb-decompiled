@@ -82,9 +82,9 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(boolean param0, hi param1) {
+    final static void a(boolean param0, ChatMessage param1) {
         int var2_int = 0;
-        hi var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -98,8 +98,8 @@ final class ClientException extends RuntimeException {
           }
           if (param1.field_b != 0 ||
             param1.field_k != 0) {
-            for (var2_int = 0; var2_int < kb.field_b; var2_int++) {
-              var3 = hi.field_j[var2_int];
+            for (var2_int = 0; var2_int < DottedFocusRenderer.field_b; var2_int++) {
+              var3 = ChatMessage.field_j[var2_int];
               if (var3.field_f == 2 &&
                 var3.field_b == param1.field_b &&
                 var3.field_k == param1.field_k) {
@@ -112,7 +112,7 @@ final class ClientException extends RuntimeException {
           }
           if (null == param1.field_c) {
           }
-          wc.a(10842, param1);
+          HighscoreSubmission.appendChatMessage(10842, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

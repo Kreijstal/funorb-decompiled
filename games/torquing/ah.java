@@ -14,16 +14,16 @@ class ah extends qf {
           param1 = param1 & 8191;
           if (param1 < 4096) {
             if (param1 < 2048) {
-              stackIn_19_0 = bm.field_j[param1];
+              stackIn_19_0 = HighscoreTableRequest.field_j[param1];
             } else {
-              stackIn_19_0 = bm.field_j[4096 - param1];
+              stackIn_19_0 = HighscoreTableRequest.field_j[4096 - param1];
             }
             return stackIn_19_0;
           }
           if (param1 >= 6144) {
-            stackIn_15_0 = -bm.field_j[8192 - param1];
+            stackIn_15_0 = -HighscoreTableRequest.field_j[8192 - param1];
           } else {
-            stackIn_15_0 = -bm.field_j[-4096 + param1];
+            stackIn_15_0 = -HighscoreTableRequest.field_j[-4096 + param1];
           }
           return stackIn_15_0;
         }
@@ -31,16 +31,16 @@ class ah extends qf {
         param1 = param1 & 8191;
         if (param1 < 4096) {
           if (param1 < 2048) {
-            stackIn_9_0 = bm.field_j[param1];
+            stackIn_9_0 = HighscoreTableRequest.field_j[param1];
           } else {
-            stackIn_9_0 = bm.field_j[4096 - param1];
+            stackIn_9_0 = HighscoreTableRequest.field_j[4096 - param1];
           }
           return stackIn_9_0;
         }
         if (param1 >= 6144) {
-          stackIn_5_0 = -bm.field_j[8192 - param1];
+          stackIn_5_0 = -HighscoreTableRequest.field_j[8192 - param1];
         } else {
-          stackIn_5_0 = -bm.field_j[-4096 + param1];
+          stackIn_5_0 = -HighscoreTableRequest.field_j[-4096 + param1];
         }
         return stackIn_5_0;
     }

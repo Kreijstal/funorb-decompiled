@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi {
+final class LevelWorldIndex {
     static int[] field_a;
 
-    final static Sprite a(int param0, byte param1, ResourceArchive param2, int param3) {
+    final static Sprite loadSpriteById(int param0, byte param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Sprite stackIn_4_0 = null;
@@ -104,7 +104,7 @@ final class wi {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFaceBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

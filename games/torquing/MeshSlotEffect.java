@@ -4,7 +4,7 @@
 final class MeshSlotEffect {
     private SceneMeshBatch field_d;
     private int field_b;
-    static nh field_c;
+    static AchievementStateRequest field_c;
     LitModelMesh field_a;
 
     final static boolean pollSimulatedPacketDelay(int[] param0, byte param1) {
@@ -115,7 +115,7 @@ final class MeshSlotEffect {
     final static void resetMouseInputQueue(int param0) {
         MouseInputHandler.field_e = new IntrusiveDeque();
         if (param0 < 81) {
-          field_c = (nh) null;
+          field_c = (AchievementStateRequest) null;
         }
     }
 
@@ -130,7 +130,7 @@ final class MeshSlotEffect {
           }
         }
         if (!param0) {
-          field_c = (nh) null;
+          field_c = (AchievementStateRequest) null;
         }
     }
 
@@ -170,10 +170,10 @@ final class MeshSlotEffect {
           if (!eg.field_v.tryLoadGroupByName(true, "commonui")) {
             return 60;
           }
-          if (!kb.field_a.ensureIndexLoaded(-12749)) {
+          if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {
             return 70;
           }
-          if (!kb.field_a.tryLoadAllGroups(-19375)) {
+          if (!DottedFocusRenderer.field_a.tryLoadAllGroups(-19375)) {
             return 80;
           }
         } else {
@@ -200,10 +200,10 @@ final class MeshSlotEffect {
           if (!eg.field_v.tryLoadGroupByName(true, "commonui")) {
             return 80;
           }
-          if (!kb.field_a.ensureIndexLoaded(-12749)) {
+          if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {
             return 82;
           }
-          if (!kb.field_a.tryLoadAllGroups(param0 - 19424)) {
+          if (!DottedFocusRenderer.field_a.tryLoadAllGroups(param0 - 19424)) {
             return 86;
           }
         }

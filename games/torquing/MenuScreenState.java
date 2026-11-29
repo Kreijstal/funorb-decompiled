@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vo {
+final class MenuScreenState {
     static String field_e;
     static String field_g;
     static int[] field_a;
@@ -10,7 +10,7 @@ final class vo {
     static int[] field_d;
     static String field_c;
 
-    final static IndexedSprite a(int param0, int param1, IndexedSprite param2, int param3) {
+    final static IndexedSprite copyIndexedSpriteWithOffset(int param0, int param1, IndexedSprite param2, int param3) {
         IndexedSprite var4 = null;
         RuntimeException var4_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -23,7 +23,7 @@ final class vo {
           var4.field_c = param2.field_c;
           var4.field_j = param2.field_j + param0;
           if (param1 != -1) {
-            vo.a(-125);
+            MenuScreenState.getMenuContentWidth(-125);
           }
           var4.field_a = param2.field_a + param0;
           var4.field_k = param2.field_k;
@@ -47,7 +47,7 @@ final class vo {
         }
     }
 
-    final static int a(int param0) {
+    final static int getMenuContentWidth(int param0) {
         if (param0 != -14225) {
           return 0;
         }
@@ -65,7 +65,7 @@ final class vo {
           field_b = null;
           return;
         }
-        vo.clearStaticReferences((byte) 91);
+        MenuScreenState.clearStaticReferences((byte) 91);
         field_a = null;
         field_c = null;
         field_d = null;

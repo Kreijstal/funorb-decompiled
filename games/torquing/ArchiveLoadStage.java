@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rp {
+final class ArchiveLoadStage {
     static Sprite field_h;
     String field_f;
     ResourceArchive field_a;
@@ -18,13 +18,13 @@ final class rp {
           field_b = null;
           return;
         }
-        rp.clearStaticReferences(-86);
+        ArchiveLoadStage.clearStaticReferences(-86);
         field_h = null;
         field_d = null;
         field_b = null;
     }
 
-    private rp() throws Throwable {
+    private ArchiveLoadStage() throws Throwable {
         throw new Error();
     }
 

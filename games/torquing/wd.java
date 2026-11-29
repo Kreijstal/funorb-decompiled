@@ -56,7 +56,7 @@ final class wd extends DualLinkNode {
         var24 = Torquing.field_u;
         try {
           RandomAccessCacheFile.field_g = param6;
-          vf.field_a = param1;
+          ArchiveLoadProgress.field_a = param1;
           for (var10_int = 0; this.field_t.length > var10_int; var10_int++) {
             this.field_t[var10_int].a(param7, param5 + 17749, param2);
           }

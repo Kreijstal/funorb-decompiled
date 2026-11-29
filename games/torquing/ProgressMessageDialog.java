@@ -30,7 +30,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ProgressMessageDialog.clearStaticReferences((byte) 123);
           }
           var5 = param0.getFileIdByName(param2, -121, var4_int);
-          stackIn_3_0 = wi.a(var5, (byte) -106, param0, var4_int);
+          stackIn_3_0 = LevelWorldIndex.loadSpriteById(var5, (byte) -106, param0, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -152,7 +152,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6.addActionButton(PolygonShadowCaster.field_q, 5177, 17);
           }
           if (param0 == 3) {
-            var6.addActionButton(dc.field_b, 5177, 7);
+            var6.addActionButton(DialogHostState.field_b, 5177, 7);
           } else {
             if (4 != param0) {
               if (param0 == 6) {
@@ -328,7 +328,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_Y) {
-            MouseInputHandler.a(0, "tochangedisplayname.ws", ip.a(9));
+            MouseInputHandler.a(0, "tochangedisplayname.ws", ip.getCurrentApplet(9));
           } else {
             od.b(128, 3);
             this.closeDialog(true);

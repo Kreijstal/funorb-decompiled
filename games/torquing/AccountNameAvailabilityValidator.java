@@ -157,9 +157,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         int var2 = 0;
         int var3 = 0;
         long var4 = 0L;
-        bm var4_ref_bm = null;
+        HighscoreTableRequest var4_ref_bm = null;
         int var5 = 0;
-        wc var6 = null;
+        HighscoreSubmission var6 = null;
         int var6_int = 0;
         int var7 = 0;
         String[][] var8 = null;
@@ -192,10 +192,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var2 = var27.readUnsignedByte((byte) -101);
           if (0 == var2) {
             var3 = var27.readUnsignedShort(7088);
-            var4_ref_bm = (bm) (CachedArchiveSource.field_d.beginBackward(0));
+            var4_ref_bm = (HighscoreTableRequest) (CachedArchiveSource.field_d.beginBackward(0));
             while (var4_ref_bm != null) {
               if (var4_ref_bm.field_s != var3) {
-                var4_ref_bm = (bm) (CachedArchiveSource.field_d.nextBackward(-24059));
+                var4_ref_bm = (HighscoreTableRequest) (CachedArchiveSource.field_d.nextBackward(-24059));
                 continue;
               }
               break;
@@ -291,10 +291,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (1 == var2) {
             var3Lifetime1 = var27.readUnsignedShort(param0 + 37681);
             var4 = var27.readLong(68);
-            var6 = (wc) (so.field_t.beginBackward(0));
+            var6 = (HighscoreSubmission) (so.field_t.beginBackward(0));
             while (var6 != null) {
               if (var3Lifetime1 != var6.field_q) {
-                var6 = (wc) (so.field_t.nextBackward(param0 + 6534));
+                var6 = (HighscoreSubmission) (so.field_t.nextBackward(param0 + 6534));
                 continue;
               }
               break;

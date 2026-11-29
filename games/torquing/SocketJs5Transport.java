@@ -557,7 +557,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5crc");
                 if (var2 != null) {
-                  bm.field_r = SecondaryNodeDeque.a(var2, false);
+                  HighscoreTableRequest.field_r = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5io");
                 if (null != var2) {
@@ -1169,7 +1169,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading");
                 if (null != var2) {
-                  vo.field_e = SecondaryNodeDeque.a(var2, false);
+                  MenuScreenState.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "offline");
                 if (var2 != null) {
@@ -1543,7 +1543,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "toserverlist");
                 if (null != var2) {
-                  dc.field_b = SecondaryNodeDeque.a(var2, false);
+                  DialogHostState.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tocustomersupport");
                 if (null != var2) {
@@ -2022,7 +2022,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname_tooltip");
                 if (null != var2) {
-                  ag.field_d = SecondaryNodeDeque.a(var2, false);
+                  HighscoreRetrySupport.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname_hint");
                 if (var2 != null) {
@@ -2094,7 +2094,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_namechars");
                 if (var2 != null) {
-                  wc.field_s = SecondaryNodeDeque.a(var2, false);
+                  HighscoreSubmission.field_s = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_nameleadingspace");
                 if (var2 != null) {
@@ -2106,7 +2106,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passchars");
                 if (var2 != null) {
-                  nh.field_q = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_q = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passrepeated");
                 if (var2 != null) {
@@ -2126,7 +2126,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
-                  nh.field_o = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_o = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_alert_checkname");
                 if (var2 != null) {
@@ -2266,7 +2266,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_models");
                 if (var2 != null) {
-                  vf.field_g = SecondaryNodeDeque.a(var2, false);
+                  ArchiveLoadProgress.field_g = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_fonts");
                 if (null != var2) {
@@ -2310,7 +2310,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_models");
                 if (null != var2) {
-                  kb.field_c = SecondaryNodeDeque.a(var2, false);
+                  DottedFocusRenderer.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_fonts");
                 if (null != var2) {
@@ -2484,7 +2484,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "startgame");
                 if (var2 != null) {
-                  bm.field_l = SecondaryNodeDeque.a(var2, false);
+                  HighscoreTableRequest.field_l = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "newgame");
                 if (var2 != null) {
@@ -2760,7 +2760,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mouseoveranicon");
                 if (var2 != null) {
-                  nh.field_p = SecondaryNodeDeque.a(var2, false);
+                  AchievementStateRequest.field_p = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "notyetachieved");
                 if (var2 != null) {
@@ -3056,11 +3056,11 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "benefits_noadverts");
                 if (var2 != null) {
-                  qj.field_a = SecondaryNodeDeque.a(var2, false);
+                  HighscorePlayerNameEntry.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "benefits_price");
                 if (var2 != null) {
-                  wc.field_t = SecondaryNodeDeque.a(var2, false);
+                  HighscoreSubmission.field_t = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "members_expansion_benefits,0");
                 if (var2 != null) {
@@ -3783,8 +3783,8 @@ final class SocketJs5Transport extends Js5Transport {
         RuntimeException var4 = null;
         try {
           if (d.field_r == null) {
-            d.field_r = new ProgressDialog(dc.field_a, LevelRun.field_u);
-            dc.field_a.showDialog(d.field_r, (byte) 97);
+            d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
+            DialogHostState.field_a.showDialog(d.field_r, (byte) 97);
           }
           d.field_r.setProgress(param2, 116, param3, param0);
           SoftwareRasterizer.clearRaster();

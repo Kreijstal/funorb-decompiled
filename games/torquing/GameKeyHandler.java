@@ -81,8 +81,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           po.field_w = 0;
           var2_int = param0.getKeyCode();
           if (0 <= var2_int &&
-            var2_int < vo.field_a.length) {
-            var2_int = vo.field_a[var2_int];
+            var2_int < MenuScreenState.field_a.length) {
+            var2_int = MenuScreenState.field_a[var2_int];
             if ((var2_int & 128) != 0) {
               var2_int = -1;
             }
@@ -142,8 +142,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             po.field_w = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < vo.field_a.length) {
-              var2_int = -129 & vo.field_a[var2_int];
+              var2_int < MenuScreenState.field_a.length) {
+              var2_int = -129 & MenuScreenState.field_a[var2_int];
             } else {
               var2_int = -1;
             }

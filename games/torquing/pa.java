@@ -8,7 +8,7 @@ abstract class pa {
     static int field_c;
     static IndexedSprite[] field_e;
 
-    final static hi readChatMessage(int param0, boolean param1) {
+    final static ChatMessage readChatMessage(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_25_0 = null;
@@ -58,7 +58,7 @@ abstract class pa {
         if (!param1) {
           NanoFrameTimer.field_m = Torquing.readCompressedChatText(26657, 80, var8);
           DelegatingCanvas.field_a = null;
-          return new hi(param1);
+          return new ChatMessage(param1);
         }
         var5 = var8.readUnsignedShort(param0 ^ -13616);
         try {
@@ -76,9 +76,9 @@ abstract class pa {
           nn.a("CC1", (Throwable) ((Object) var6), -9958);
           NanoFrameTimer.field_m = null;
           DelegatingCanvas.field_a = null;
-          return new hi(param1);
+          return new ChatMessage(param1);
         }
-        return new hi(param1);
+        return new ChatMessage(param1);
     }
 
     public static void clearStaticReferences(byte param0) {

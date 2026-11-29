@@ -54,7 +54,7 @@ final class tf {
           pn.field_b = new byte[TriangleShadowMask.field_g][];
           LabeledWidgetContainer.field_G = new int[TriangleShadowMask.field_g];
           lp.field_e = new boolean[TriangleShadowMask.field_g];
-          vo.field_b = new int[TriangleShadowMask.field_g];
+          MenuScreenState.field_b = new int[TriangleShadowMask.field_g];
           var17.position = -(8 * TriangleShadowMask.field_g) - 7 + param1.length;
           GuestPlayConfirmationForm.field_E = var17.readUnsignedShort(7088);
           rh.field_d = var17.readUnsignedShort(7088);
@@ -69,7 +69,7 @@ final class tf {
             LabeledWidgetContainer.field_G[var4Lifetime1] = var17.readUnsignedShort(7088);
           }
           for (var4Lifetime2 = 0; TriangleShadowMask.field_g > var4Lifetime2; var4Lifetime2++) {
-            vo.field_b[var4Lifetime2] = var17.readUnsignedShort(7088);
+            MenuScreenState.field_b[var4Lifetime2] = var17.readUnsignedShort(7088);
           }
           for (var4Lifetime3 = 0; TriangleShadowMask.field_g > var4Lifetime3; var4Lifetime3++) {
             PasswordValidator.field_o[var4Lifetime3] = var17.readUnsignedShort(7088);
@@ -84,7 +84,7 @@ final class tf {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; TriangleShadowMask.field_g > var4Lifetime5; var4Lifetime5++) {
-            var5 = vo.field_b[var4Lifetime5];
+            var5 = MenuScreenState.field_b[var4Lifetime5];
             var6 = PasswordValidator.field_o[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];

@@ -153,23 +153,23 @@ final class IntHashTable {
               }
               if (LevelEntity.field_i.getCredentialKind(false) != ResizableModalDialog.field_J) {
                 if (LevelEntity.field_i.getCredentialKind(false) == hg.field_f) {
-                  IntArrayReadRequest.field_l.rememberLoginMethod(ip.a(param2 ^ 18), false);
+                  IntArrayReadRequest.field_l.rememberLoginMethod(ip.getCurrentApplet(param2 ^ 18), false);
                   if (var9 != 0) {
-                    mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
+                    mf.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
                   }
                 }
               } else {
-                mf.field_u.rememberLoginMethod(ip.a(param2 - 18), false);
+                mf.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
               }
               TrackerModule.field_J = false;
               if (null != var6) {
-                om.writeAppletSettingsCookie((byte) -75, var6, ip.a(9));
+                om.writeAppletSettingsCookie((byte) -75, var6, ip.getCurrentApplet(9));
               }
               regionExit1: {
                 if (!(wp.field_w <= 0) ||
                   PacketBuffer.field_l) {
                   try {
-                    JavaScriptBridge.callWithArguments(ip.a(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, qd.field_e)}, 28989, "zap");
+                    JavaScriptBridge.callWithArguments(ip.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, qd.field_e)}, 28989, "zap");
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;
@@ -185,7 +185,7 @@ final class IntHashTable {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithoutArguments(ip.a(9), (byte) -85, "unzap");
+                  JavaScriptBridge.callWithoutArguments(ip.getCurrentApplet(9), (byte) -85, "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -534,7 +534,7 @@ final class IntHashTable {
             } while (var30 == 0);
             break;
           }
-          vf.a(param0, var7_int, var8, param2, (byte) 120);
+          ArchiveLoadProgress.a(param0, var7_int, var8, param2, (byte) 120);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -709,13 +709,13 @@ final class IntHashTable {
         RuntimeException var4 = null;
         try {
           km.a(30);
-          dc.field_a.closeAllDialogs(63);
+          DialogHostState.field_a.closeAllDialogs(63);
           un.field_k = new LoginPanel(eo.field_a, (String) null, ff.field_a, param0, param2);
           if (param3 != 4805) {
             IntHashTable.a((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }
-          hb.field_x = new StandardContentDialog(dc.field_a, un.field_k);
-          dc.field_a.showDialog(hb.field_x, (byte) 113);
+          hb.field_x = new StandardContentDialog(DialogHostState.field_a, un.field_k);
+          DialogHostState.field_a.showDialog(hb.field_x, (byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

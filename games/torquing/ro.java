@@ -98,11 +98,11 @@ class ro extends am {
         if (!eg.field_v.tryLoadGroupByName(true, "commonui")) {
           return l.field_c + " - " + eg.field_v.getGroupLoadPercentByName((byte) 50, "commonui") + "%";
         }
-        if (!kb.field_a.ensureIndexLoaded(-12749)) {
+        if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {
           return AccountValidationSupport.field_d;
         }
-        if (!kb.field_a.tryLoadAllGroups(-19375)) {
-          return ResourceArchive.field_b + " - " + kb.field_a.getArchiveLoadPercent((byte) -32) + "%";
+        if (!DottedFocusRenderer.field_a.tryLoadAllGroups(-19375)) {
+          return ResourceArchive.field_b + " - " + DottedFocusRenderer.field_a.getArchiveLoadPercent((byte) -32) + "%";
         }
         return pm.field_p;
     }
@@ -124,7 +124,7 @@ class ro extends am {
         if (this.field_y < 0) {
           return false;
         }
-        tc var2 = 0 <= po.field_u ? tc.a(vf.field_a, po.field_u, this.field_y) : tc.a(vf.field_a, this.field_y);
+        tc var2 = 0 <= po.field_u ? tc.a(ArchiveLoadProgress.field_a, po.field_u, this.field_y) : tc.a(ArchiveLoadProgress.field_a, this.field_y);
         var2.b();
         this.field_s = var2.c();
         this.field_u = var2.field_e;

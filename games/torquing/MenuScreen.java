@@ -116,15 +116,15 @@ final class MenuScreen {
           var22 != 0))) {
           if (var13 == 19 &&
             var22 == 0) {
-            var13 = wi.field_a[rn.field_j];
+            var13 = LevelWorldIndex.field_a[rn.field_j];
             stackIn_54_0 = (param0) ? 9 : 1;
             var14 = stackIn_54_0;
             stackIn_57_0 = (param0) ? 10 : 8;
             var15 = stackIn_57_0;
-            if (~wi.field_a.length == ~nh.field_k) {
-              stackIn_60_0 = wi.field_a[-1 + nh.field_k] + 1;
+            if (~LevelWorldIndex.field_a.length == ~AchievementStateRequest.field_k) {
+              stackIn_60_0 = LevelWorldIndex.field_a[-1 + AchievementStateRequest.field_k] + 1;
             } else {
-              stackIn_60_0 = wi.field_a[nh.field_k];
+              stackIn_60_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
             }
             var16 = stackIn_60_0;
             var17 = StandardContentDialog.field_ab[var13];
@@ -132,7 +132,7 @@ final class MenuScreen {
             if (var16 > var13) {
               stackIn_63_0 = var17;
             } else {
-              stackIn_63_0 = hg.field_d[nh.field_k];
+              stackIn_63_0 = hg.field_d[AchievementStateRequest.field_k];
             }
             var19 = stackIn_63_0;
             param1 = 157;
@@ -265,11 +265,11 @@ final class MenuScreen {
           decompiledFrameRemainder2 = (var22 != 0);
         }
         if (decompiledFrameRemainder2) {
-          var13 = wi.field_a[rn.field_j];
-          if (~nh.field_k != ~wi.field_a.length) {
-            stackIn_27_0 = wi.field_a[nh.field_k];
+          var13 = LevelWorldIndex.field_a[rn.field_j];
+          if (~AchievementStateRequest.field_k != ~LevelWorldIndex.field_a.length) {
+            stackIn_27_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
           } else {
-            stackIn_27_0 = 1 + wi.field_a[-1 + nh.field_k];
+            stackIn_27_0 = 1 + LevelWorldIndex.field_a[-1 + AchievementStateRequest.field_k];
           }
           var14 = stackIn_27_0;
           stackIn_29_0 = FullscreenStatusDialog.field_Q;
@@ -286,7 +286,7 @@ final class MenuScreen {
           param1 = 72;
           var16 = 0;
           while (var16 < 8) {
-            var17_ref_t = rp.field_b[var16];
+            var17_ref_t = ArchiveLoadStage.field_b[var16];
             if (var22 != 0) {
               return;
             }
@@ -299,17 +299,17 @@ final class MenuScreen {
                 !(3 + (var17_ref_t.field_u + param1) > k.field_e)) {
                 if (var14 >= var16) {
                   this.drawHighlightedRoundedPanel(14211288, var15 - 3, 8947848, 111, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 8947848, -3 + param1);
-                  rp.field_b[var16 + 8].draw(var15, param1);
+                  ArchiveLoadStage.field_b[var16 + 8].draw(var15, param1);
                 } else {
                   var17_ref_t.drawWithOpacity(var15, param1, 96);
                 }
               } else {
                 this.drawHighlightedRoundedPanel(15000804, -3 + var15, 11184810, param3 + 72, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 1052688, -3 + param1);
-                rp.field_b[var16 + 16].draw(var15, param1);
+                ArchiveLoadStage.field_b[var16 + 16].draw(var15, param1);
               }
             } else {
               this.drawHighlightedRoundedPanel(10526880, var15 - 3, 1052688, -123, 6 + var17_ref_t.field_u, var17_ref_t.field_s + 6, 11184810, -3 + param1);
-              rp.field_b[24 + var16].draw(var15, param1);
+              ArchiveLoadStage.field_b[24 + var16].draw(var15, param1);
             }
             var15 = var15 + (var17_ref_t.field_s + 10);
             var16++;
@@ -451,12 +451,12 @@ final class MenuScreen {
             if (decompiledFrameRemainder0) {
               boolean decompiledFrameCompleted2 = true;
               if (69 <= param2 &&
-                param2 < 3 + (72 + rp.field_b[0].field_u)) {
+                param2 < 3 + (72 + ArchiveLoadStage.field_b[0].field_u)) {
                 var8Lifetime2 = 165;
                 var9Lifetime2 = 6 + var8Lifetime2;
                 var10Lifetime2 = 0;
                 while (8 > var10Lifetime2) {
-                  var9Lifetime2 = var9Lifetime2 + (10 + rp.field_b[var10Lifetime2].field_s);
+                  var9Lifetime2 = var9Lifetime2 + (10 + ArchiveLoadStage.field_b[var10Lifetime2].field_s);
                   var10Lifetime2++;
                   if (var15 != 0) {
                     decompiledFrameCompleted2 = false;
@@ -471,7 +471,7 @@ final class MenuScreen {
               }
               if (155 <= param2 &&
                 6 + (FullscreenStatusDialog.field_N.field_t + 181) > param2) {
-                var8Lifetime3 = wi.field_a[rn.field_j];
+                var8Lifetime3 = LevelWorldIndex.field_a[rn.field_j];
                 var9Lifetime3 = StandardContentDialog.field_ab[var8Lifetime3];
                 var10Lifetime3 = 165;
                 var11Lifetime1 = 6 + FullscreenStatusDialog.field_N.charWidth((char)(var9Lifetime3 + 48)) + ((-1 + var9Lifetime3) * 40 + var10Lifetime3);
@@ -793,14 +793,14 @@ final class MenuScreen {
             IntArrayReadRequest.field_j = var7.getViewPresetIndex(false);
             VectorMath3D.buildFixedPointRotation(ne.field_a, AccountNameAvailabilityValidator.field_m[IntArrayReadRequest.field_j]);
             ResizableModalDialog.field_L.copyPositionTo(true, ne.field_a);
-            var9 = vf.field_j[IntArrayReadRequest.field_j][0];
-            var10 = vf.field_j[IntArrayReadRequest.field_j][1];
+            var9 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][0];
+            var10 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][1];
             break;
           }
           var8.lightMeshSlotIfNeeded(var9, 80, 1365, -1, -12, 12);
           var9++;
         } while (var16 == 0);
-        var11 = vf.field_j[IntArrayReadRequest.field_j][2];
+        var11 = ArchiveLoadProgress.field_j[IntArrayReadRequest.field_j][2];
         ne.field_a[1] = ne.field_a[1] + (ne.field_a[10] * var11 + (ne.field_a[7] * var10 + var9 * ne.field_a[4]) >> 16);
         ne.field_a[0] = ne.field_a[0] + (ne.field_a[9] * var11 + ne.field_a[3] * var9 + ne.field_a[6] * var10 >> 16);
         ne.field_a[2] = ne.field_a[2] + (ne.field_a[11] * var11 + (var10 * ne.field_a[8] + var9 * ne.field_a[5]) >> 16);
@@ -809,15 +809,15 @@ final class MenuScreen {
         ne.field_a[9] = ne.field_a[9] << 2;
         ResizableModalDialog.field_L.refreshShadowCasterShape(1);
         SoftwareRasterizer.setClip(0, 0, 160, 120);
-        var12 = wi.field_a[param1];
+        var12 = LevelWorldIndex.field_a[param1];
         if (var7.getViewPresetIndex(false) != 1 ||
-          hi.field_h[var12] == null) {
+          ChatMessage.field_h[var12] == null) {
           UiWidget.field_r[var12].drawScaled(0, 0, 160, 120);
           if (var16 != 0) {
-            hi.field_h[var12].drawScaled(0, 0, 160, 120);
+            ChatMessage.field_h[var12].drawScaled(0, 0, 160, 120);
           }
         } else {
-          hi.field_h[var12].drawScaled(0, 0, 160, 120);
+          ChatMessage.field_h[var12].drawScaled(0, 0, 160, 120);
         }
         TriangleRasterizer.setClip(0, 0, 160, 120);
         var8.renderScene(ne.field_a);
@@ -909,16 +909,16 @@ final class MenuScreen {
         }
         if ((decompiledFrameRemainder0) && (this.field_h == 9 &&
           0 != DualLinkNode.field_o)) {
-          if (nh.field_k != wi.field_a.length) {
-            stackIn_27_0 = wi.field_a[nh.field_k];
+          if (AchievementStateRequest.field_k != LevelWorldIndex.field_a.length) {
+            stackIn_27_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
           } else {
-            stackIn_27_0 = wi.field_a[-1 + nh.field_k];
+            stackIn_27_0 = LevelWorldIndex.field_a[-1 + AchievementStateRequest.field_k];
           }
           boolean decompiledFrameCompleted1 = true;
           var2 = stackIn_27_0;
           var3 = 72;
           if (re.field_c >= var3 &&
-            re.field_c < (var3 + rp.field_b[0].field_u)) {
+            re.field_c < (var3 + ArchiveLoadStage.field_b[0].field_u)) {
             var4 = 168;
             var5 = 0;
             while (var2 >= var5) {
@@ -929,24 +929,24 @@ final class MenuScreen {
                 break;
               }
               if (stackIn_39_0 <= stackIn_39_1 &&
-                wh.field_s < (rp.field_b[var5].field_s + var4) &&
-                var5 != wi.field_a[rn.field_j]) {
+                wh.field_s < (ArchiveLoadStage.field_b[var5].field_s + var4) &&
+                var5 != LevelWorldIndex.field_a[rn.field_j]) {
                 rn.field_j = mk.field_c[var5];
                 break;
               }
-              var4 = var4 + (rp.field_b[var5].field_s + 10);
+              var4 = var4 + (ArchiveLoadStage.field_b[var5].field_s + 10);
               var5++;
             }
           }
           if (decompiledFrameCompleted1) {
-            var4Lifetime1 = wi.field_a[rn.field_j];
+            var4Lifetime1 = LevelWorldIndex.field_a[rn.field_j];
             var5 = StandardContentDialog.field_ab[var4Lifetime1];
             stackIn_39_0 = var2;
             stackIn_39_1 = var4Lifetime1;
           }
           if (stackIn_39_0 <= stackIn_39_1 &&
-            nh.field_k != wi.field_a.length) {
-            stackIn_43_0 = hg.field_d[nh.field_k];
+            AchievementStateRequest.field_k != LevelWorldIndex.field_a.length) {
+            stackIn_43_0 = hg.field_d[AchievementStateRequest.field_k];
           } else {
             stackIn_43_0 = var5;
           }
@@ -1119,11 +1119,11 @@ final class MenuScreen {
               boolean decompiledFrameCompleted1 = true;
               var3 = -1;
               if (69 <= k.field_e &&
-                (rp.field_b[0].field_u + 75) > k.field_e) {
+                (ArchiveLoadStage.field_b[0].field_u + 75) > k.field_e) {
                 var4 = 168;
                 var5 = 0;
                 while (var5 < 8) {
-                  var6_ref_t = rp.field_b[var5];
+                  var6_ref_t = ArchiveLoadStage.field_b[var5];
                   stackIn_71_0 = var4 - 3;
                   stackIn_71_1 = n.field_t;
                   if (var8 != 0) {
@@ -1145,7 +1145,7 @@ final class MenuScreen {
               boolean decompiledFrameCompleted0 = true;
               if (stackIn_71_0 >= stackIn_71_1 &&
                 6 + (FullscreenStatusDialog.field_N.field_t + 157 + FullscreenStatusDialog.field_N.field_x) > k.field_e) {
-                var4 = wi.field_a[rn.field_j];
+                var4 = LevelWorldIndex.field_a[rn.field_j];
                 var5 = StandardContentDialog.field_ab[var4];
                 var6 = 168;
                 var7 = 0;
@@ -1168,7 +1168,7 @@ final class MenuScreen {
                 stackIn_81_0 = -1;
                 stackIn_81_1 = var3;
               }
-              qj.a(stackIn_81_0, stackIn_81_1);
+              HighscorePlayerNameEntry.a(stackIn_81_0, stackIn_81_1);
             }
             return;
           }
@@ -1244,7 +1244,7 @@ final class MenuScreen {
           if (var19 == 0) {
             if ((!stackIn_8_0 ||
               (var5 & 1 << var10) != 0) &&
-              wc.a(false, var10)) {
+              HighscoreSubmission.isAchievementUnlocked(false, var10)) {
               var9++;
             }
             var10++;
@@ -1269,7 +1269,7 @@ final class MenuScreen {
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(var12 < k.field_b.length)))) {
           var13 = ViewportSizingController.field_q[var12];
-          stackOut_23_0 = wc.a(false, var13);
+          stackOut_23_0 = HighscoreSubmission.isAchievementUnlocked(false, var13);
           stackIn_56_0 = stackOut_23_0 ? 1 : 0;
           stackIn_24_0 = stackOut_23_0;
           if (var19 == 0) {
@@ -1335,13 +1335,13 @@ final class MenuScreen {
         }
         if (var7 == -1) {
           if (UnderlinedTextRenderer.isGuestSession((byte) 59)) {
-            FullscreenStatusDialog.field_Q.drawCentred(nh.field_p, 320, 230, 0, -1);
+            FullscreenStatusDialog.field_Q.drawCentred(AchievementStateRequest.field_p, 320, 230, 0, -1);
             FullscreenStatusDialog.field_Q.drawParagraph(TriangleShadowMask.field_m, 47, 270, 534, 1000, 0, -1, 1, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
             if (var19 == 0) {
               return;
             }
           }
-          FullscreenStatusDialog.field_Q.drawCentred(nh.field_p, 320, 275, 0, -1);
+          FullscreenStatusDialog.field_Q.drawCentred(AchievementStateRequest.field_p, 320, 275, 0, -1);
           if (var19 == 0) {
             return;
           }
@@ -1763,7 +1763,7 @@ final class MenuScreen {
                               }
                               var7_int = stackIn_60_0;
                               ie.field_b = new LevelRun(this.field_c, var7_int);
-                              this.field_c.transitionGameScreen(true, wi.field_a[var7_int], 3, param1);
+                              this.field_c.transitionGameScreen(true, LevelWorldIndex.field_a[var7_int], 3, param1);
                               stackIn_63_0 = (wp.field_w <= 0) ? 11 : 0;
                               DualLinkNode.field_n = stackIn_63_0;
                               if (var11 == 0) {
@@ -1948,11 +1948,11 @@ final class MenuScreen {
                     (decompiledFrameRemainder2) &&
                     (decompiledFrameRemainder1)) {
                     if (this.field_a.isRightPressed(7632)) {
-                      var7_int = wi.field_a[rn.field_j];
-                      if (wi.field_a.length == nh.field_k) {
-                        stackIn_114_0 = wi.field_a[nh.field_k - 1];
+                      var7_int = LevelWorldIndex.field_a[rn.field_j];
+                      if (LevelWorldIndex.field_a.length == AchievementStateRequest.field_k) {
+                        stackIn_114_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k - 1];
                       } else {
-                        stackIn_114_0 = wi.field_a[nh.field_k];
+                        stackIn_114_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
                       }
                       var8 = stackIn_114_0;
                       if (var8 > var7_int) {
@@ -1962,7 +1962,7 @@ final class MenuScreen {
                     if (!this.field_a.isLeftPressed((byte) 76)) {
                       break regionExit2;
                     }
-                    var7_int = wi.field_a[rn.field_j];
+                    var7_int = LevelWorldIndex.field_a[rn.field_j];
                     if (var7_int > 0) {
                       rn.field_j = mk.field_c[-1 + var7_int];
                     }
@@ -1984,17 +1984,17 @@ final class MenuScreen {
                   (decompiledFrameRemainder2) &&
                   (decompiledFrameRemainder1)) {
                   if (this.field_a.isRightPressed(7632)) {
-                    var7_int = wi.field_a[rn.field_j];
-                    if (wi.field_a.length == nh.field_k) {
-                      stackIn_125_0 = wi.field_a[-1 + nh.field_k];
+                    var7_int = LevelWorldIndex.field_a[rn.field_j];
+                    if (LevelWorldIndex.field_a.length == AchievementStateRequest.field_k) {
+                      stackIn_125_0 = LevelWorldIndex.field_a[-1 + AchievementStateRequest.field_k];
                     } else {
-                      stackIn_125_0 = wi.field_a[nh.field_k];
+                      stackIn_125_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
                     }
                     var8Lifetime2 = stackIn_125_0;
                     var9 = hg.field_d[rn.field_j];
                     if (var8Lifetime2 <= var7_int &&
-                      wi.field_a.length != nh.field_k) {
-                      stackIn_129_0 = hg.field_d[nh.field_k];
+                      LevelWorldIndex.field_a.length != AchievementStateRequest.field_k) {
+                      stackIn_129_0 = hg.field_d[AchievementStateRequest.field_k];
                     } else {
                       stackIn_129_0 = -1 + StandardContentDialog.field_ab[var7_int];
                     }
@@ -2168,7 +2168,7 @@ final class MenuScreen {
                 if (TranslucentSpriteLayer.field_i != null) {
                   ug.a(-124);
                 }
-                to.openQuitPage(ip.a(9), -46);
+                to.openQuitPage(ip.getCurrentApplet(9), -46);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2249,7 +2249,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                cq.openSubscriptionPage(true, ip.a(9));
+                cq.openSubscriptionPage(true, ip.getCurrentApplet(9));
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2640,7 +2640,7 @@ final class MenuScreen {
                     }
                   }
                   if (10 == this.field_h) {
-                    FullscreenStatusDialog.field_Q.drawParagraph(vf.field_m, 62, 250 + MatchingFieldValidator.field_m.field_x, 315, 1000, 0, -1, 0, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
+                    FullscreenStatusDialog.field_Q.drawParagraph(ArchiveLoadProgress.field_m, 62, 250 + MatchingFieldValidator.field_m.field_x, 315, 1000, 0, -1, 0, 0, 3 * MatchingFieldValidator.field_m.field_x / 2);
                     if (var8 == 0) {
                       break regionExit1;
                     }
@@ -2692,17 +2692,17 @@ final class MenuScreen {
         }
         if (stackIn_111_0 == -10) {
           var2Lifetime2 = DropTargetWidgetContainer.a(param0 ^ 93);
-          if (~wi.field_a.length == ~nh.field_k) {
-            stackIn_115_0 = 1 + wi.field_a[nh.field_k - 1];
+          if (~LevelWorldIndex.field_a.length == ~AchievementStateRequest.field_k) {
+            stackIn_115_0 = 1 + LevelWorldIndex.field_a[AchievementStateRequest.field_k - 1];
           } else {
-            stackIn_115_0 = wi.field_a[nh.field_k];
+            stackIn_115_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
           }
           var3 = stackIn_115_0;
-          var4Lifetime1 = wi.field_a[rn.field_j];
+          var4Lifetime1 = LevelWorldIndex.field_a[rn.field_j];
           if (var4Lifetime1 < var3) {
             stackIn_118_0 = StandardContentDialog.field_ab[var4Lifetime1];
           } else {
-            stackIn_118_0 = hg.field_d[nh.field_k];
+            stackIn_118_0 = hg.field_d[AchievementStateRequest.field_k];
           }
           var5Lifetime1 = stackIn_118_0;
           var6 = null;
@@ -2753,7 +2753,7 @@ final class MenuScreen {
           if (MarkerSliderWidget.field_E >= 2 && (9 == this.field_h ||
             0 == this.field_h) && (48 == UsernameLoginCredentials.field_f &&
             FullscreenStatusDialog.field_P[82])) {
-            nh.field_k = wi.field_a.length;
+            AchievementStateRequest.field_k = LevelWorldIndex.field_a.length;
             decompiledFrameRemainder1 = !(!UnderlinedTextRenderer.field_c);
             if (decompiledFrameRemainder1) {
               wp.field_w = 1;
@@ -2959,8 +2959,8 @@ final class MenuScreen {
         String var16 = null;
         String var17 = null;
         int var18 = 0;
-        bm var19 = null;
-        bm var20 = null;
+        HighscoreTableRequest var19 = null;
+        HighscoreTableRequest var20 = null;
         long[] var27 = null;
         int[] var28 = null;
         int var5Lifetime1;

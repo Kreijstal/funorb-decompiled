@@ -235,7 +235,7 @@ class w extends to {
     }
 
     final static void c(byte param0) {
-        int var1 = vo.a(-14225);
+        int var1 = MenuScreenState.getMenuContentWidth(-14225);
         int var2 = b.g((byte) 124);
         if (param0 < 14) {
           w.clearStaticReferences(-77);

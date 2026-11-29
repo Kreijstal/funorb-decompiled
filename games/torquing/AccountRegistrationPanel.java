@@ -213,7 +213,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_F = new ok("", (WidgetEventListener) null, var1 != 0);
         this.field_J = new InteractiveWidget(bq.field_a, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
-        this.field_E.field_n = ag.field_d;
+        this.field_E.field_n = HighscoreRetrySupport.field_d;
         this.field_K.field_n = BufferedRandomAccessFile.field_c;
         this.field_G.field_n = PolygonShadowCaster.field_j;
         this.field_B.field_n = oi.field_a;
@@ -234,7 +234,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_K.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_I.renderer = (WidgetRenderer) ((Object) new ig(10000536));
-        this.field_F.renderer = (WidgetRenderer) ((Object) new kb());
+        this.field_F.renderer = (WidgetRenderer) ((Object) new DottedFocusRenderer());
         io dupTemp$1 = new io(10000536);
         this.field_L.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_B.renderer = (WidgetRenderer) ((Object) dupTemp$1);
@@ -281,7 +281,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2 = Integer.parseInt(this.field_I.text);
         } catch (NumberFormatException numberFormatException) {
         }
-        return vf.a(this, this.field_B.text, var2, this.field_F.field_A, param0 ^ -7014, this.field_K.text, this.field_E.text);
+        return ArchiveLoadProgress.a(this, this.field_B.text, var2, this.field_F.field_A, param0 ^ -7014, this.field_K.text, this.field_E.text);
     }
 
     private final int addLabeledFieldWithValidationIcon(int param0, String param1, int param2, UiWidget param3, int param4) {

@@ -5,7 +5,7 @@ final class IsaacCipher {
     private int[] field_k;
     private int field_c;
     static cd field_h;
-    static wc field_l;
+    static HighscoreSubmission field_l;
     private int field_e;
     private int[] field_a;
     private int field_g;

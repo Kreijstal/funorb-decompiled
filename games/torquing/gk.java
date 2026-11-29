@@ -21,7 +21,7 @@ final class gk {
           if (param0 != -5006) {
             field_a = true;
           }
-          bh.field_a = ag.field_c;
+          bh.field_a = HighscoreRetrySupport.field_c;
           if (255 != param3) {
             if (param3 < 100) {
               ua.field_b = pg.createAccountErrorResult(param3, param1, -1);

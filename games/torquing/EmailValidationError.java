@@ -13,7 +13,7 @@ final class EmailValidationError {
         throw new IllegalStateException();
     }
 
-    final static void a(wc param0, int param1, int param2) {
+    final static void sendHighscoreSubmission(HighscoreSubmission param0, int param1, int param2) {
         IsaacPacketBuffer var7 = null;
         IsaacPacketBuffer var8 = null;
         int var4 = 0;
@@ -53,7 +53,7 @@ final class EmailValidationError {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void pushRasterState(byte param0) {
         bg var1 = (bg) (rf.field_t.removeFirst((byte) -77));
         if (param0 >= -42) {
           EmailValidationError.clearStaticReferences(false);

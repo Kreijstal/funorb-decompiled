@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class HighscoreRetrySupport {
     private static int[] field_b;
     static AccountRequestState field_c;
     static k field_a;
     static String field_d;
 
-    final static long a(long param0, int param1) {
+    final static long reverseLongBits(long param0, int param1) {
         param0 = param0 << 32 | param0 >>> 32;
         long var3 = -281470681808896L;
         param0 = (param0 & var3) >>> 16 | (param0 & ~var3) << 16;
@@ -31,23 +31,23 @@ final class ag {
         return param0;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendHighscoreRequests(byte param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        wc var4 = null;
-        bm var5 = null;
+        HighscoreSubmission var4 = null;
+        HighscoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (wc) (so.field_t.beginBackward(0));
+          var4 = (HighscoreSubmission) (so.field_t.beginBackward(0));
           while (var4 != null) {
-            EmailValidationError.a(var4, 1, param1);
-            var4 = (wc) (so.field_t.nextBackward(-24059));
+            EmailValidationError.sendHighscoreSubmission(var4, 1, param1);
+            var4 = (HighscoreSubmission) (so.field_t.nextBackward(-24059));
           }
-          var5 = (bm) (CachedArchiveSource.field_d.beginBackward(0));
+          var5 = (HighscoreTableRequest) (CachedArchiveSource.field_d.beginBackward(0));
           while (var5 != null) {
-            ActiveSampleStreamNode.a((byte) 85, param1, var5);
-            var5 = (bm) (CachedArchiveSource.field_d.nextBackward(-24059));
+            ActiveSampleStreamNode.sendHighscoreTableRequest((byte) 85, param1, var5);
+            var5 = (HighscoreTableRequest) (CachedArchiveSource.field_d.nextBackward(-24059));
           }
           if (param0 == -45) {
             return;

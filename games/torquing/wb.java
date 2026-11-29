@@ -22,7 +22,7 @@ final class wb extends am {
         RuntimeException decompiledCaughtException = null;
         var5 = Torquing.field_u;
         try {
-          Model.field_o = ag.field_c;
+          Model.field_o = HighscoreRetrySupport.field_c;
           if (param0 != 255) {
             if (param0 >= 100 &&
               param0 <= 105) {
@@ -217,7 +217,7 @@ final class wb extends am {
             var2Lifetime1 = SoftwareRasterizer.field_j;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(mo.field_w);
-            var14 = ff.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, wc.field_t);
+            var14 = ff.substituteIndexedPlaceholders(new String[]{rl.field_b[ProxySocketConnector.field_j]}, 0, HighscoreSubmission.field_t);
             var5 = TrackerModule.field_O.maxLineWidth(var14, WidgetContainer.field_x);
             var6Lifetime1 = TrackerModule.field_O.textHeight(var14, WidgetContainer.field_x, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
             var7Lifetime1 = (-var5 + WidgetContainer.field_x) / 2 + EmailAvailabilityRequest.field_d;

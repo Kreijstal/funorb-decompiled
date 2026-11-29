@@ -7,7 +7,7 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
     PcmSampleStream field_j;
     static double field_m;
 
-    final static void c(int param0) {
+    final static void compactMeshFaceBuckets(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -43,7 +43,7 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
         ActiveSampleStreamNode.clearStaticReferences(-58);
     }
 
-    final static void a(byte param0, int param1, bm param2) {
+    final static void sendHighscoreTableRequest(byte param0, int param1, HighscoreTableRequest param2) {
         IsaacPacketBuffer var3 = null;
         try {
           if (param0 != 85) {
@@ -61,12 +61,12 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasAppletStartupMarker(int param0) {
         if (param0 <= 115) {
           field_k = (k) null;
-          return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.a(9));
+          return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.getCurrentApplet(9));
         }
-        return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.a(9));
+        return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.getCurrentApplet(9));
     }
 
     private final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {

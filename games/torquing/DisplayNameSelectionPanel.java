@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         UiWidget var2 = new UiWidget(AudioService.field_a, var1, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(NodeHashTableIterator.field_d, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(TranslucentSpriteLayer.field_j, (WidgetEventListener) null);
-        this.field_H.field_n = ag.field_d;
+        this.field_H.field_n = HighscoreRetrySupport.field_d;
         this.field_H.setFieldValidator(new AccountNameAvailabilityValidator(this.field_H), 83);
         this.field_B.field_x = false;
         this.field_B.renderer = (WidgetRenderer) ((Object) new rf());

@@ -7,7 +7,7 @@ final class IterableNodeHashTable implements Iterable {
     static String[] field_d;
     int field_e;
     private IntrusiveNode field_b;
-    static bm field_c;
+    static HighscoreTableRequest field_c;
     IntrusiveNode[] field_a;
 
     final void put(long key, byte obfuscationGuard, IntrusiveNode node) {

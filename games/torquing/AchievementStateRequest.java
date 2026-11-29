@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh extends IntrusiveNode {
+final class AchievementStateRequest extends IntrusiveNode {
     static IndexedSprite field_l;
     static String field_q;
     static String field_p;
@@ -12,7 +12,7 @@ final class nh extends IntrusiveNode {
     static String field_o;
     int[] field_r;
 
-    final static void a(PlatformTaskDispatcher param0, int param1, PacketBuffer param2, byte param3) {
+    final static void decodeReflectionCheckRequest(PlatformTaskDispatcher param0, int param1, PacketBuffer param2, byte param3) {
         try {
           int var5 = 0;
           int var12_int = 0;
@@ -159,7 +159,7 @@ final class nh extends IntrusiveNode {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_o = null;
         field_l = null;
         field_q = null;
@@ -167,7 +167,7 @@ final class nh extends IntrusiveNode {
         field_j = null;
         if (param0) {
           PacketBuffer var2 = (PacketBuffer) null;
-          nh.a((PlatformTaskDispatcher) null, -6, (PacketBuffer) null, (byte) -36);
+          AchievementStateRequest.decodeReflectionCheckRequest((PlatformTaskDispatcher) null, -6, (PacketBuffer) null, (byte) -36);
         }
     }
 
@@ -180,7 +180,7 @@ final class nh extends IntrusiveNode {
         return stackIn_6_0;
     }
 
-    nh() {
+    AchievementStateRequest() {
         this.field_n = false;
     }
 

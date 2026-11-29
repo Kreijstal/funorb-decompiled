@@ -121,8 +121,8 @@ final class ClientMusicState {
         AchievementProgressUpdate var11 = null;
         IsaacPacketBuffer var12 = null;
         int[] var13 = null;
-        nh var14 = null;
-        nh var15 = null;
+        AchievementStateRequest var14 = null;
+        AchievementStateRequest var15 = null;
         int[] var16 = null;
         var8 = Torquing.field_u;
         try {
@@ -132,7 +132,7 @@ final class ClientMusicState {
           }
           var2 = var12.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            var10 = kb.a((byte) -84);
+            var10 = DottedFocusRenderer.allocateAchievementStatistics((byte) -84);
             var16 = var10;
             var13 = var16;
             var3 = var13;
@@ -143,7 +143,7 @@ final class ClientMusicState {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -65);
             }
-            var14 = (nh) (to.field_q.beginBackward(0));
+            var14 = (AchievementStateRequest) (to.field_q.beginBackward(0));
             if (var14 == null) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
@@ -159,12 +159,12 @@ final class ClientMusicState {
               nn.a("A1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 37870);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
-              var15 = (nh) (to.field_q.beginBackward(param0 - 27912));
+              var15 = (AchievementStateRequest) (to.field_q.beginBackward(param0 - 27912));
               if (var15 == null) {
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 return;
               }
-              var15.field_r = kb.a((byte) -91);
+              var15.field_r = DottedFocusRenderer.allocateAchievementStatistics((byte) -91);
               var15.field_m = var15.field_r[0];
               var15.field_n = true;
               var15.unlink(0);
@@ -217,7 +217,7 @@ final class ClientMusicState {
             }
             break;
           }
-          stackIn_12_0 = wc.field_s;
+          stackIn_12_0 = HighscoreSubmission.field_s;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -48,7 +48,7 @@ final class ff {
                 break;
               }
               var7_ref_String = param2.substring(2 + var6_int, var5);
-              if (!ip.a((byte) -109, (CharSequence) ((Object) var7_ref_String))) {
+              if (!ip.isDecimalInteger((byte) -109, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -81,7 +81,7 @@ final class ff {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!ip.a((byte) -101, (CharSequence) ((Object) var9))) {
+            if (!ip.isDecimalInteger((byte) -101, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {

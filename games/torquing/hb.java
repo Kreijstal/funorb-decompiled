@@ -20,7 +20,7 @@ final class hb extends am {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new AccountIdentifierState(AccountRegistrationPanel.i(20), dc.b(true));
+        return new AccountIdentifierState(AccountRegistrationPanel.i(20), DialogHostState.b(true));
     }
 
     final static void a(int param0, boolean param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
@@ -133,7 +133,7 @@ final class hb extends am {
           SecondaryNodeDeque.field_d = param0;
         }
         wh.field_y[PlayerBall.field_o] = param1;
-        vo.field_d[PlayerBall.field_o] = param4;
+        MenuScreenState.field_d[PlayerBall.field_o] = param4;
         NameSuggestionsPanel.field_F[PlayerBall.field_o] = param3;
         int var6 = param1 + param4 + param3;
         int var7 = var6 != 0 ? 1000 * param1 / var6 : 0;

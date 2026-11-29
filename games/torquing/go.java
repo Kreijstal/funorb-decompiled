@@ -80,7 +80,7 @@ final class go extends am {
         if (param0 != 0) {
           return;
         }
-        vo.field_b = null;
+        MenuScreenState.field_b = null;
         cq.field_y = null;
         pn.field_b = (byte[][]) null;
         PacketBuffer.field_o = null;

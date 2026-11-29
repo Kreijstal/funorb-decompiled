@@ -62,7 +62,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           if (!param1.equals(this.field_m)) {
-            var3 = vf.getOrRequestEmailAvailability(param1, 0);
+            var3 = ArchiveLoadProgress.getOrRequestEmailAvailability(param1, 0);
             if (!var3.isComplete(484)) {
               stackIn_9_0 = IsaacCipher.field_h;
               return stackIn_9_0;

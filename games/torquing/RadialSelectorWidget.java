@@ -151,24 +151,24 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static wc a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
-        wc var9 = null;
+    final static HighscoreSubmission a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
+        HighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        wc stackIn_2_0 = null;
-        wc stackIn_4_0 = null;
+        HighscoreSubmission stackIn_2_0 = null;
+        HighscoreSubmission stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new wc(param3, param8, param2, param4, param6, param1, param7);
+          var9 = new HighscoreSubmission(param3, param8, param2, param4, param6, param1, param7);
           so.field_t.addFirst((byte) 54, var9);
-          EmailValidationError.a(var9, 1, param5);
+          EmailValidationError.sendHighscoreSubmission(var9, 1, param5);
           if (param0) {
             stackIn_4_0 = var9;
             return stackIn_4_0;
           }
-          stackIn_2_0 = (wc) null;
+          stackIn_2_0 = (HighscoreSubmission) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

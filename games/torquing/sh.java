@@ -16,10 +16,10 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         var2 = Torquing.field_u;
         try {
-          dc.field_a.processPointerInput(true, ld.field_l, bf.field_d, false);
-          dc.field_a.advanceDialogs((byte) -125);
+          DialogHostState.field_a.processPointerInput(true, ld.field_l, bf.field_d, false);
+          DialogHostState.field_a.advanceDialogs((byte) -125);
           while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
-            dc.field_a.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
+            DialogHostState.field_a.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
           }
           if (param0 != ~om.field_h) {
             var1_int = om.field_h;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class HighscorePlayerNameEntry {
     static String field_b;
     static int field_f;
     String field_c;
@@ -424,7 +424,7 @@ final class qj {
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
         if (param0) {
-          qj.clearStaticReferences(false);
+          HighscorePlayerNameEntry.clearStaticReferences(false);
           field_a = null;
           return;
         }

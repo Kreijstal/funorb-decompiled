@@ -39,7 +39,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_n == null) {
           return null;
         }
-        bm.a(k.field_e, (byte) 113, -this.field_O + (this.width + n.field_t));
+        HighscoreTableRequest.setPointerCoordinates(k.field_e, (byte) 113, -this.field_O + (this.width + n.field_t));
         if (param0 == 0) {
           return this.field_n;
         }
@@ -79,19 +79,19 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     final static void j(byte param0) {
-        dc.field_a.closeAllDialogs(6);
+        DialogHostState.field_a.closeAllDialogs(6);
         if (param0 == -34) {
           if (d.field_r == null) {
-            d.field_r = new ProgressDialog(dc.field_a, LevelRun.field_u);
+            d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
           }
-          dc.field_a.showDialog(d.field_r, (byte) 112);
+          DialogHostState.field_a.showDialog(d.field_r, (byte) 112);
           return;
         }
         field_P = (String) null;
         if (d.field_r == null) {
-          d.field_r = new ProgressDialog(dc.field_a, LevelRun.field_u);
+          d.field_r = new ProgressDialog(DialogHostState.field_a, LevelRun.field_u);
         }
-        dc.field_a.showDialog(d.field_r, (byte) 112);
+        DialogHostState.field_a.showDialog(d.field_r, (byte) 112);
     }
 
     static {

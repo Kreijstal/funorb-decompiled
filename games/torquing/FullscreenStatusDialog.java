@@ -37,7 +37,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (bl.field_b == param1) {
               this.height = this.height + 10;
               var3 = AlternateUsernameLoginCredentials.field_j;
-              if (nh.a(-116)) {
+              if (AchievementStateRequest.a(-116)) {
                 this.height = this.height + 20;
                 var3 = jg.field_v;
               }

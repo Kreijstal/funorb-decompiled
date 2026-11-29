@@ -3,7 +3,7 @@
  */
 final class cb extends IntrusiveNode {
     int field_l;
-    static qj[] field_m;
+    static HighscorePlayerNameEntry[] field_m;
     int[] field_j;
     int field_k;
 
@@ -22,9 +22,9 @@ final class cb extends IntrusiveNode {
 
     static {
         int var0 = 0;
-        field_m = new qj[255];
+        field_m = new HighscorePlayerNameEntry[255];
         for (var0 = 0; var0 < field_m.length; var0++) {
-          field_m[var0] = new qj();
+          field_m[var0] = new HighscorePlayerNameEntry();
         }
     }
 }

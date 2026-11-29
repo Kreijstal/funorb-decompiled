@@ -234,9 +234,9 @@ final class ka extends IntrusiveNode {
               }
               stackIn_46_0[stackIn_46_1] = stackIn_47_2;
             }
-            dc.field_c = km.correctedCurrentTimeMillis(-1);
+            DialogHostState.field_c = km.correctedCurrentTimeMillis(-1);
           }
-          kb.field_g.field_i = IndexedSpriteLayer.field_e.length;
+          DottedFocusRenderer.field_g.field_i = IndexedSpriteLayer.field_e.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; wh.field_z.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_89_0 = !(0 > ProgressMessageDialog.field_Z[var4Lifetime1]);
@@ -269,7 +269,7 @@ final class ka extends IntrusiveNode {
           }
           bh.field_b = vk.field_A + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           WidgetVisualStyle.field_a = -(var3_intLifetime1 >> 1) + vk.field_A;
-          ii.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * kb.field_g.field_i;
+          ii.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * DottedFocusRenderer.field_g.field_i;
           for (var4Lifetime2 = 0; wh.field_z.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = ii.field_k;
             if (0 <= ProgressMessageDialog.field_Z[var4Lifetime2]) {
@@ -280,7 +280,7 @@ final class ka extends IntrusiveNode {
             ii.field_k = stackIn_116_0 + stackIn_117_1;
           }
           a.field_d = jo.field_b - (ii.field_k >> 1);
-          kb.field_e = new int[wh.field_z.length][];
+          DottedFocusRenderer.field_e = new int[wh.field_z.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = a.field_d;
           while (wh.field_z.length > var4Lifetime3) {
@@ -291,19 +291,19 @@ final class ka extends IntrusiveNode {
               var7Lifetime2 = MenuScreen.measureMenuText(true, -119, wh.field_z[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + WidgetContainer.field_z;
               var8Lifetime1 = vk.field_A - (var7Lifetime2 >> 1);
-              kb.field_e[var4Lifetime3] = new int[4];
-              kb.field_e[var4Lifetime3][0] = -aq.field_b + var8Lifetime1;
-              kb.field_e[var4Lifetime3][1] = var5Lifetime3;
-              kb.field_e[var4Lifetime3][2] = var7Lifetime2 + (aq.field_b << 1);
-              kb.field_e[var4Lifetime3][3] = (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d;
+              DottedFocusRenderer.field_e[var4Lifetime3] = new int[4];
+              DottedFocusRenderer.field_e[var4Lifetime3][0] = -aq.field_b + var8Lifetime1;
+              DottedFocusRenderer.field_e[var4Lifetime3][1] = var5Lifetime3;
+              DottedFocusRenderer.field_e[var4Lifetime3][2] = var7Lifetime2 + (aq.field_b << 1);
+              DottedFocusRenderer.field_e[var4Lifetime3][3] = (ModalDialogHost.field_D << 1) + TextLineMetrics.field_d;
               var5Lifetime3 = var5Lifetime3 + (WidgetContainer.field_z + ((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d));
             }
             var4Lifetime3++;
           }
           if (go.field_x != 2) {
-            kb.field_g.initializeSelection(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
+            DottedFocusRenderer.field_g.initializeSelection(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
           } else {
-            kb.field_g.initializeSelection(-1, (byte) 123, param1, -1);
+            DottedFocusRenderer.field_g.initializeSelection(-1, (byte) 123, param1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -553,7 +553,7 @@ final class ka extends IntrusiveNode {
         int var7 = ne.field_b.get(11);
         int var8 = ne.field_b.get(12);
         int var9 = ne.field_b.get(13);
-        return FloatingLevelText.field_n[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + nh.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return FloatingLevelText.field_n[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + AchievementStateRequest.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     ka(int param0, int param1) {

@@ -11236,17 +11236,17 @@
       "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
       "sources": {
         "files": 396,
-        "sha256": "561f2626fe76996d426211f4bffe5ee2987b6c66cb98735085dbfcd919d180e4"
+        "sha256": "a2c40a3652b3135a699564fbd83a1cd4c512b8b238426595a669cb54f11c670e"
       },
       "dictionary": {
         "path": "decompilation/torquing-naming.json",
-        "sha256": "b2f948ef541566f362ddcbd9b161e774abde48cb99700792eb3956f7d3085d7b"
+        "sha256": "4edc3f7bd641207d76407d2b431e465273206066bb92d2f3fe2ecb3eb275e598"
       },
       "readingGuide": {
         "path": "games/torquing/README.md",
-        "sha256": "a38a542c39114d4c70e12dcbcf797ab6ec701856e9222869d22336e4363ed1f9"
+        "sha256": "12e616f314979f5e9b21b73364b104950519272fb581657110b4ed6c66b8a11c"
       },
-      "rulesSha256": "0feda93f9c7aaabf89484744b69a11e21211e433dfda698a2bfa1f0cd7e7ebf5",
+      "rulesSha256": "c8326121bda0046c57cf399fc4cf48e643f1a353d63bea30aa1096172f190150",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13447,7 +13447,7 @@
         },
         "publishedSources": {
           "files": 396,
-          "sha256": "561f2626fe76996d426211f4bffe5ee2987b6c66cb98735085dbfcd919d180e4"
+          "sha256": "a2c40a3652b3135a699564fbd83a1cd4c512b8b238426595a669cb54f11c670e"
         }
       },
       "trackcontroller": {

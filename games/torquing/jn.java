@@ -23,9 +23,9 @@ final class jn {
         if (param1 != 3328) {
           field_b = (String) null;
         }
-        if (vo.field_d == null ||
-          !(vo.field_d.length >= param2)) {
-          vo.field_d = new int[param2 * 2];
+        if (MenuScreenState.field_d == null ||
+          !(MenuScreenState.field_d.length >= param2)) {
+          MenuScreenState.field_d = new int[param2 * 2];
         }
         if (null == NameSuggestionsPanel.field_F ||
           !(NameSuggestionsPanel.field_F.length >= param2)) {
@@ -131,7 +131,7 @@ final class jn {
             return;
           }
           if (go.field_x == 2) {
-            var3_long = km.correctedCurrentTimeMillis(-1) - dc.field_c;
+            var3_long = km.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -142,7 +142,7 @@ final class jn {
             if (var4 < 0) {
               var5 = TooltipPanel.field_c;
             } else {
-              if (var4 != kb.field_g.field_g) {
+              if (var4 != DottedFocusRenderer.field_g.field_g) {
                 var5 = cc.field_c;
               } else {
                 var5 = TriangleContactSupport.field_l;
@@ -188,7 +188,7 @@ final class jn {
             var7Lifetime1 = MenuScreen.measureMenuText(!(0 > var4), -112, var6);
             var8Lifetime1 = vk.field_A - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
-              if (kb.field_g.field_g != var4) {
+              if (DottedFocusRenderer.field_g.field_g != var4) {
                 stackIn_43_0 = LoginRequestBuilder.field_b;
               } else {
                 stackIn_43_0 = kc.field_x;

@@ -21,8 +21,8 @@ final class MenuTransitionSupport {
               SingleChildWidgetContainer.field_B.drawTranslucentSprite(false, 0, 0);
               ResourceArchive.field_j.draw(UnderlinedTextRenderer.field_a - ResourceArchive.field_j.field_s / 2, -(ResourceArchive.field_j.field_t / 2) + kc.field_v);
               jb.field_b.drawFramedPanel((byte) 81, 0, nn.field_e);
-              nh.field_l.drawOpaque(0, nn.field_e);
-              var5 = vo.field_f[0];
+              AchievementStateRequest.field_l.drawOpaque(0, nn.field_e);
+              var5 = MenuScreenState.field_f[0];
               for (var2 = 0; var2 < var5.field_a.field_i; var2++) {
                 if (var5.isMenuOptionEnabled(4, var2)) {
                   var5.drawMenuOption(false, var5.getOptionTop(23, var2) + nn.field_e, var2, 0);
@@ -62,8 +62,8 @@ final class MenuTransitionSupport {
           }
           ArchiveRequest.field_t = param2;
           aq.field_c = true;
-          IsaacCipher.field_m = new ProgressMessageDialog(dc.field_a, LoginPanel.field_E, param0, ff.field_a, ArchiveRequest.field_t);
-          dc.field_a.showDialog(IsaacCipher.field_m, (byte) 112);
+          IsaacCipher.field_m = new ProgressMessageDialog(DialogHostState.field_a, LoginPanel.field_E, param0, ff.field_a, ArchiveRequest.field_t);
+          DialogHostState.field_a.showDialog(IsaacCipher.field_m, (byte) 112);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "jk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

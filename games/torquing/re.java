@@ -146,27 +146,27 @@ final class re {
         var13 = Torquing.field_u;
         try {
           FullscreenNoticeType.field_b = SectorCacheStore.a("frame_top", -1, "commonui", param3);
-          vf.field_i = SectorCacheStore.a("frame_bottom", -1, "commonui", param3);
-          rp.field_h = ProgressMessageDialog.a(param3, "commonui", "jagex_logo_grey", 114);
+          ArchiveLoadProgress.field_i = SectorCacheStore.a("frame_bottom", -1, "commonui", param3);
+          ArchiveLoadStage.field_h = ProgressMessageDialog.a(param3, "commonui", "jagex_logo_grey", 114);
           TranslucentSpriteLayer.field_g = SectorCacheStore.a("button", -1, "commonui", param3);
           AlternateUsernameLoginCredentials.field_h = jb.a(0, param3, "validation", "commonui");
           stackIn_3_0 = "commonui";
           stackIn_3_1 = (ResourceArchive) (param3);
           stackIn_3_2 = (ResourceArchive) (param0);
           stackIn_4_3 = !(param1);
-          ProgressDialog.field_R = (BitmapFont) ((Object) dc.a(stackIn_3_0, stackIn_3_1, stackIn_3_2, stackIn_4_3, "arezzo12"));
-          TranslucentSpriteLayer.field_e = (BitmapFont) ((Object) dc.a("commonui", param3, param0, false, "arezzo14"));
+          ProgressDialog.field_R = (BitmapFont) ((Object) DialogHostState.loadFontByName(stackIn_3_0, stackIn_3_1, stackIn_3_2, stackIn_4_3, "arezzo12"));
+          TranslucentSpriteLayer.field_e = (BitmapFont) ((Object) DialogHostState.loadFontByName("commonui", param3, param0, false, "arezzo14"));
           stackIn_6_0 = "commonui";
           stackIn_6_1 = (ResourceArchive) (param3);
           stackIn_6_2 = (ResourceArchive) (param0);
           stackIn_7_3 = !(param1);
-          LoginPanel.field_E = (BitmapFont) ((Object) dc.a(stackIn_6_0, stackIn_6_1, stackIn_6_2, stackIn_7_3, "arezzo14bold"));
+          LoginPanel.field_E = (BitmapFont) ((Object) DialogHostState.loadFontByName(stackIn_6_0, stackIn_6_1, stackIn_6_2, stackIn_7_3, "arezzo14bold"));
           if (!param1) {
             field_c = 47;
           }
           var17 = new Sprite(param2.getFileByName(-126, "", "button.gif"), (java.awt.Component) ((Object) k.field_d));
           DelegatingCanvas.a("dropdown", 31094, param3, "commonui");
-          var5 = ip.a(param3, -126, "commonui", "screen_options");
+          var5 = ip.loadIndexedSpritesByName(param3, -126, "commonui", "screen_options");
           jn.field_c = new IndexedSprite[4];
           s.field_s = new IndexedSprite[4];
           ChecksummedPayloadRequest.field_l = new IndexedSprite[4];
@@ -190,7 +190,7 @@ final class re {
             }
           }
           var9Lifetime1 = var17.field_t;
-          EmailValidationError.a((byte) -95);
+          EmailValidationError.pushRasterState((byte) -95);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d);
           var15 = new Sprite(var9Lifetime1, var9Lifetime1);

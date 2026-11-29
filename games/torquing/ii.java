@@ -11,7 +11,7 @@ final class ii extends IntrusiveNode {
     long[] field_l;
     static int field_k;
 
-    final static void a(int param0, int param1, LevelCompletionUpdate param2) {
+    final static void sendLevelCompletionUpdate(int param0, int param1, LevelCompletionUpdate param2) {
         int var4 = 0;
         IsaacPacketBuffer var5 = wa.field_d;
         var5.f(95, param1);
@@ -46,7 +46,7 @@ final class ii extends IntrusiveNode {
         var4 = Torquing.field_u;
         try {
           if (param2 != -19) {
-            ii.a(125);
+            ii.clearStaticReferences(125);
           }
           if (10 > b.field_x) {
             var3_int = 0;
@@ -84,13 +84,13 @@ final class ii extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_o = null;
         field_m = null;
         field_j = null;
         if (param0 != -28455) {
           LevelCompletionUpdate var2 = (LevelCompletionUpdate) null;
-          ii.a(-84, 11, (LevelCompletionUpdate) null);
+          ii.sendLevelCompletionUpdate(-84, 11, (LevelCompletionUpdate) null);
         }
     }
 
