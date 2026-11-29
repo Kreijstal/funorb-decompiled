@@ -66,7 +66,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           IntHashTable.field_b = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weapongattlinggun3", param0);
           BitPacketBuffer.field_p = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weaponhomingmissile", true);
           nc.field_K = ProxyAuthenticationRequiredException.loadRgbSpriteByName("", kf.field_d, "weaponbomb", true);
-          f.field_i = SocketArchiveNetworkClient.a("", kf.field_d, -116, "weaponmegacannonshot");
+          GameProgressQuery.field_i = SocketArchiveNetworkClient.a("", kf.field_d, -116, "weaponmegacannonshot");
           oj.field_c = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("bulletspark", (byte) 96, kf.field_d, "");
           hb.field_a = new RgbSprite(15, 15);
           hb.field_a.bindAsRenderTarget();
@@ -295,7 +295,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
                 decompiledFrameRemainder0 = (var5 != 0);
               }
               if (decompiledFrameRemainder0) {
-                if (!bb.a((byte) -103)) {
+                if (!ClientConnectionPhase.isLoginScreenActive((byte) -103)) {
                   this.advanceGameScreenTransition(param0 - 8790);
                   decompiledFrameRemainder0 = (var5 != 0);
                 }
@@ -320,7 +320,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
             if ((decompiledFrameRemainder0) &&
               (decompiledSharedTail0)) {
-              hc.b((byte) -51);
+              hc.pollAchievementAndProgressLoads((byte) -51);
               if (AccountCredentialValue.a(-27365)) {
                 ByteStorage.finishAccountDialogTransitions(-95);
                 LevelProjectile.initializeMenuPageLayouts((byte) 86);
@@ -369,7 +369,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               DialogMessagePane.resendPendingProgressRequests(false, 5);
             }
             if (var2_int == 2) {
-              MusicPatchPcmStream.e(11);
+              MusicPatchPcmStream.showLoginAfterConnectionReset(11);
             }
           }
           if (EmailValidationError.field_c != null &&
@@ -701,11 +701,11 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           hg.releaseDeclaredStaticReferences(-15);
           b.clearSharedSpriteAndTimer(-382);
           uf.clearStaticReferences((byte) -60);
-          f.d(-1);
+          GameProgressQuery.clearLoginSpriteReferences(-1);
           je.a((byte) 19);
-          nl.resetStaticState((byte) -106);
+          GameProgressUpdate.resetStaticState((byte) -106);
           EmailAvailabilityQuery.clearStaticReferences(0);
-          bb.clearStaticReferences(param0);
+          ClientConnectionPhase.clearStaticReferences(param0);
           wk.clearDeclaredStaticReferences(80);
           AccountRequestState.clearStaticReferences(false);
           AccountServiceResult.clearStaticReferences(120);
@@ -745,7 +745,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           if (param0 != 18137) {
             return true;
           }
-          stackIn_10_0 = (uj.field_j != null) && (MarkerSliderWidget.field_O.a(false));
+          stackIn_10_0 = (uj.field_j != null) && (MarkerSliderWidget.field_O.isAuthenticatedOrAwaitingLoginDetails(false));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -986,7 +986,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, var3);
             }
           }
-          if (!bb.a((byte) -103) ||
+          if (!ClientConnectionPhase.isLoginScreenActive((byte) -103) ||
             BoundedRandomAccessFile.a((byte) 97)) {
             if ((DisplayMode.b(73)) &&
               (!BoundedRandomAccessFile.a((byte) 97))) {
@@ -1333,238 +1333,238 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         try {
           we.a(GameClientShell.field_s, -79, 50.0f);
           this.renderClientFrame(0);
-          nl.field_r[0] = SynthesizedSoundEffect.loadByName(aa.field_b, "", "menu_select").toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[0] = SynthesizedSoundEffect.loadByName(aa.field_b, "", "menu_select").toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           var2 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_1_gatling_gun_fire");
           if (null != var2) {
-            nl.field_r[1] = var2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[1] = var2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime1 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_2_drop_bomb");
           if (var2Lifetime1 != null) {
-            nl.field_r[2] = var2Lifetime1.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[2] = var2Lifetime1.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime2 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_3_sonic_canon_fire");
           if (null != var2Lifetime2) {
-            nl.field_r[3] = var2Lifetime2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[3] = var2Lifetime2.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime3 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_4_homing_missile_fire");
           if (var2Lifetime3 != null) {
-            nl.field_r[4] = var2Lifetime3.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[4] = var2Lifetime3.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[5] = AccountAndArchiveServices.generateSineWaveSample(2205, 100, 100);
+          GameProgressUpdate.field_r[5] = AccountAndArchiveServices.generateSineWaveSample(2205, 100, 100);
           var2Lifetime4 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_6_mega_canon_fire");
           if (var2Lifetime4 != null) {
-            nl.field_r[6] = var2Lifetime4.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[6] = var2Lifetime4.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime5 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_7_loose_life");
           if (var2Lifetime5 != null) {
-            nl.field_r[7] = var2Lifetime5.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[7] = var2Lifetime5.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[8] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_8_respawn").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[8] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_8_respawn").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime6 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_9_final_death");
           if (null != var2Lifetime6) {
-            nl.field_r[9] = var2Lifetime6.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[9] = var2Lifetime6.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime7 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_10_tripod_hit");
           if (null != var2Lifetime7) {
-            nl.field_r[10] = var2Lifetime7.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[10] = var2Lifetime7.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime8 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_11_tripod_fire");
           if (var2Lifetime8 != null) {
-            nl.field_r[11] = var2Lifetime8.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[11] = var2Lifetime8.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime9 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_12_probes_hit");
           if (var2Lifetime9 != null) {
-            nl.field_r[12] = var2Lifetime9.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[12] = var2Lifetime9.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[13] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_13_probes_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[13] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_13_probes_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime10 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_14_glider_fire");
           if (null != var2Lifetime10) {
-            nl.field_r[14] = var2Lifetime10.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[14] = var2Lifetime10.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime11 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_15_glider_die");
           if (var2Lifetime11 != null) {
-            nl.field_r[15] = var2Lifetime11.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[15] = var2Lifetime11.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime12 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_16_shredder_hit");
           if (null != var2Lifetime12) {
-            nl.field_r[16] = var2Lifetime12.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[16] = var2Lifetime12.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime13 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_17_shredder_die");
           if (var2Lifetime13 != null) {
-            nl.field_r[17] = var2Lifetime13.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[17] = var2Lifetime13.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime14 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_18_as_bot_hit");
           if (var2Lifetime14 != null) {
-            nl.field_r[18] = var2Lifetime14.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[18] = var2Lifetime14.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime15 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_19_as_bot_fire");
           if (null != var2Lifetime15) {
-            nl.field_r[19] = var2Lifetime15.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[19] = var2Lifetime15.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[20] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_20_as_bot_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          nl.field_r[21] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_21_dropship_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          nl.field_r[22] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_22_dropship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[20] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_20_as_bot_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[21] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_21_dropship_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[22] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_22_dropship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime16 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_23_dropship_spawn");
           if (var2Lifetime16 != null) {
-            nl.field_r[23] = var2Lifetime16.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[23] = var2Lifetime16.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime17 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_24_dropship_fire");
           if (var2Lifetime17 != null) {
-            nl.field_r[24] = var2Lifetime17.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[24] = var2Lifetime17.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime18 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_25_dropship_hit");
           if (null != var2Lifetime18) {
-            nl.field_r[25] = var2Lifetime18.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[25] = var2Lifetime18.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[26] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_26_dropship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[26] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_26_dropship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime19 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_27_spacemine_exp");
           if (null != var2Lifetime19) {
-            nl.field_r[27] = var2Lifetime19.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[27] = var2Lifetime19.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime20 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_28_miner_hit");
           if (var2Lifetime20 != null) {
-            nl.field_r[28] = var2Lifetime20.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[28] = var2Lifetime20.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[29] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_29_miner_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[29] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_29_miner_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime21 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_30_miner_die");
           if (null != var2Lifetime21) {
-            nl.field_r[30] = var2Lifetime21.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[30] = var2Lifetime21.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime22 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_31_asteroid_hit");
           if (var2Lifetime22 != null) {
-            nl.field_r[31] = var2Lifetime22.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[31] = var2Lifetime22.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime23 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32b_asteroid_dest");
           if (null != var2Lifetime23) {
-            nl.field_r[32] = var2Lifetime23.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[32] = var2Lifetime23.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[33] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_33_battlecarr_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          nl.field_r[34] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_34_battlecarr_charge").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[33] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_33_battlecarr_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[34] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_34_battlecarr_charge").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime24 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_35_battlecarr_fire");
           if (var2Lifetime24 != null) {
-            nl.field_r[35] = var2Lifetime24.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[35] = var2Lifetime24.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime25 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_36_battlecarr_spawn");
           if (null != var2Lifetime25) {
-            nl.field_r[36] = var2Lifetime25.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[36] = var2Lifetime25.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime26 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_37_battlecarr_hit");
           if (var2Lifetime26 != null) {
-            nl.field_r[37] = var2Lifetime26.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[37] = var2Lifetime26.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[38] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_38_battlecarr_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          nl.field_r[39] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_39_bunkers_hit").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[38] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_38_battlecarr_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[39] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_39_bunkers_hit").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime27 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_40_bunkers_die");
           if (null != var2Lifetime27) {
-            nl.field_r[40] = var2Lifetime27.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[40] = var2Lifetime27.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime28 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_41_combtank_fire");
           if (var2Lifetime28 != null) {
-            nl.field_r[41] = var2Lifetime28.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[41] = var2Lifetime28.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime29 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_42_combtank_hit");
           if (var2Lifetime29 != null) {
-            nl.field_r[42] = var2Lifetime29.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[42] = var2Lifetime29.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime30 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_43_combtank_die");
           if (var2Lifetime30 != null) {
-            nl.field_r[43] = var2Lifetime30.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[43] = var2Lifetime30.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime31 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_44_battank_fire");
           if (var2Lifetime31 != null) {
-            nl.field_r[44] = var2Lifetime31.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[44] = var2Lifetime31.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime32 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_45_battank_hit");
           if (var2Lifetime32 != null) {
-            nl.field_r[45] = var2Lifetime32.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[45] = var2Lifetime32.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime33 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_46_battank_die");
           if (var2Lifetime33 != null) {
-            nl.field_r[46] = var2Lifetime33.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[46] = var2Lifetime33.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[47] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_47_attackcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[47] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_47_attackcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime34 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_48_attackcop_fire");
           if (null != var2Lifetime34) {
-            nl.field_r[48] = var2Lifetime34.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[48] = var2Lifetime34.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime35 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_49_attackcop_hit");
           if (var2Lifetime35 != null) {
-            nl.field_r[49] = var2Lifetime35.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[49] = var2Lifetime35.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[50] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_50_attackcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
-          nl.field_r[51] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_51_doomcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[50] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_50_attackcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[51] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_51_doomcop_move").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime36 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_52_doomcop_fire");
           if (var2Lifetime36 != null) {
-            nl.field_r[52] = var2Lifetime36.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[52] = var2Lifetime36.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime37 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_53_doomcop_hit");
           if (null != var2Lifetime37) {
-            nl.field_r[53] = var2Lifetime37.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[53] = var2Lifetime37.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[54] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_54_doomcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[54] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_54_doomcop_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime38 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_55_floatbat_move");
           if (null != var2Lifetime38) {
-            nl.field_r[55] = var2Lifetime38.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[55] = var2Lifetime38.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[56] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_56_floatbat_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[56] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_56_floatbat_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime39 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_57_floatbat_fire");
           if (null != var2Lifetime39) {
-            nl.field_r[57] = var2Lifetime39.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[57] = var2Lifetime39.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime40 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_58_floatbat_spawn");
           if (null != var2Lifetime40) {
-            nl.field_r[58] = var2Lifetime40.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[58] = var2Lifetime40.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime41 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_59_floatbat_hit");
           if (null != var2Lifetime41) {
-            nl.field_r[59] = var2Lifetime41.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[59] = var2Lifetime41.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[60] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_60_floatbat_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[60] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_60_floatbat_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime42 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_61_alcomship_move");
           if (var2Lifetime42 != null) {
-            nl.field_r[61] = var2Lifetime42.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[61] = var2Lifetime42.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[62] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_62_alcomship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[62] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_62_alcomship_chrg").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime43 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_63_alcomship_fire");
           if (null != var2Lifetime43) {
-            nl.field_r[63] = var2Lifetime43.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[63] = var2Lifetime43.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime44 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_64_alcomship_spawn");
           if (null != var2Lifetime44) {
-            nl.field_r[64] = var2Lifetime44.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[64] = var2Lifetime44.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime45 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_65_alcomship_fire2");
           if (var2Lifetime45 != null) {
-            nl.field_r[65] = var2Lifetime45.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[65] = var2Lifetime45.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime46 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_66_alcomship_hit");
           if (null != var2Lifetime46) {
-            nl.field_r[66] = var2Lifetime46.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[66] = var2Lifetime46.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
-          nl.field_r[67] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_67_alcomship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
+          GameProgressUpdate.field_r[67] = VorbisSample.loadByName(DelegatingCanvas.field_b, "", "DrP_67_alcomship_die").decodeAllToPcm().resample(ProxyAuthenticationRequiredException.field_g);
           var2Lifetime47 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_68_humbuild_hit");
           if (var2Lifetime47 != null) {
-            nl.field_r[68] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[68] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           if (var2Lifetime47 != null) {
-            nl.field_r[69] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[69] = var2Lifetime47.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime48 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_70_allpowerups");
           if (var2Lifetime48 != null) {
-            nl.field_r[70] = var2Lifetime48.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[70] = var2Lifetime48.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime49 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32c_asteroid_dest");
           var3 = 47 / ((param0 - 19) / 45);
           if (var2Lifetime49 != null) {
-            nl.field_r[71] = var2Lifetime49.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[71] = var2Lifetime49.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime50 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "DrP_32a_asteroid_dest");
           if (var2Lifetime50 != null) {
-            nl.field_r[72] = var2Lifetime50.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[72] = var2Lifetime50.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           var2Lifetime51 = SynthesizedSoundEffect.loadByName(aa.field_b, "", "drp_71_tesla_coil");
           if (var2Lifetime51 != null) {
-            nl.field_r[73] = var2Lifetime51.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
+            GameProgressUpdate.field_r[73] = var2Lifetime51.toPcmSample().resample(ProxyAuthenticationRequiredException.field_g);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1617,14 +1617,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
 
     private final void loadGameFonts(byte param0) {
         we.a(RichTextWidget.field_O, -77, 60.0f);
-        EmailFormatValidator.field_q = kc.a(GuestPlayConfirmationForm.field_P, kf.field_d, "", param0 ^ -116, "font");
+        EmailFormatValidator.field_q = kc.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", param0 ^ -116, "font");
         if (param0 != -83) {
           return;
         }
         try {
-          AccountCredentialValue.field_g = kc.a(GuestPlayConfirmationForm.field_P, kf.field_d, "", 85, "small_font");
-          ji.field_d = kc.a(GuestPlayConfirmationForm.field_P, kf.field_d, "", -101, "bottomheavy32");
-          cb.field_b = kc.a(GuestPlayConfirmationForm.field_P, kf.field_d, "", -95, "scriptfont");
+          AccountCredentialValue.field_g = kc.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", 85, "small_font");
+          ji.field_d = kc.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", -101, "bottomheavy32");
+          cb.field_b = kc.loadBinaryBitmapFontByName(GuestPlayConfirmationForm.field_P, kf.field_d, "", -95, "scriptfont");
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "DrPhlogistonSavesTheEarth.NB(" + param0 + ')');
         }
@@ -1793,11 +1793,11 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           oj.field_d = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -54, kf.field_d, "title_text_log_in");
           DraggableWidgetContainer.field_S = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("numbers", (byte) 111, kf.field_d, "");
           t.field_a = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -65, kf.field_d, "claw");
-          bb.field_b = t.field_a.copy();
-          bb.field_b.flipHorizontally();
+          ClientConnectionPhase.field_b = t.field_a.copy();
+          ClientConnectionPhase.field_b.flipHorizontally();
           InterfaceThemeAndRosterSupport.field_a = t.field_a.copy();
           InterfaceThemeAndRosterSupport.field_a.flipVertically();
-          MusicPatchEnvelope.field_o = bb.field_b.copy();
+          MusicPatchEnvelope.field_o = ClientConnectionPhase.field_b.copy();
           MusicPatchEnvelope.field_o.flipVertically();
           RasterStateSnapshot.field_m = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -115, kf.field_d, "claw_h_bar");
           SocketArchiveNetworkClient.field_t = IndexedSpriteLoader.loadIndexedSpriteByName("", (byte) -57, kf.field_d, "claw_v_bar");
@@ -1949,9 +1949,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           DequeWidgetContainer.field_B[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_1", (byte) 89, kf.field_d, "");
           DequeWidgetContainer.field_B[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_2", (byte) 110, kf.field_d, "");
           DequeWidgetContainer.field_B[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_girder_3", (byte) 116, kf.field_d, "");
-          nl.field_n[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_1", (byte) 72, kf.field_d, "");
-          nl.field_n[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_window", (byte) 78, kf.field_d, "");
-          nl.field_n[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_3", (byte) 107, kf.field_d, "");
+          GameProgressUpdate.field_n[0] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_1", (byte) 72, kf.field_d, "");
+          GameProgressUpdate.field_n[1] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_window", (byte) 78, kf.field_d, "");
+          GameProgressUpdate.field_n[2] = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_background_3", (byte) 107, kf.field_d, "");
           kc.field_l = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi", (byte) 54, kf.field_d, "");
           IsaacRandom.field_d = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_parabolic", (byte) 109, kf.field_d, "");
           FrameTimer.field_a = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("scenery_tile_mothership_antennae_yagi_broken", (byte) 90, kf.field_d, "");
@@ -1992,9 +1992,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.normalizeSpriteFrameCanvases(124, DequeWidgetContainer.field_B[0]);
           this.normalizeSpriteFrameCanvases(97, DequeWidgetContainer.field_B[1]);
           this.normalizeSpriteFrameCanvases(97, DequeWidgetContainer.field_B[2]);
-          this.normalizeSpriteFrameCanvases(98, nl.field_n[0]);
-          this.normalizeSpriteFrameCanvases(91, nl.field_n[1]);
-          this.normalizeSpriteFrameCanvases(118, nl.field_n[2]);
+          this.normalizeSpriteFrameCanvases(98, GameProgressUpdate.field_n[0]);
+          this.normalizeSpriteFrameCanvases(91, GameProgressUpdate.field_n[1]);
+          this.normalizeSpriteFrameCanvases(118, GameProgressUpdate.field_n[2]);
           this.normalizeSpriteFrameCanvases(118, kc.field_l);
           this.normalizeSpriteFrameCanvases(99, IsaacRandom.field_d);
           this.normalizeSpriteFrameCanvases(107, FrameTimer.field_a);

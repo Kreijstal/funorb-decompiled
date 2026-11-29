@@ -350,7 +350,7 @@ final class TooltipAndWidgetTheme {
                     }
                   }
                   if (var21 != null &&
-                    IsaacRandom.a(6, var21)) {
+                    IsaacRandom.matchesLocalDisplayName(6, var21)) {
                     var8[1][var13] = SecondaryNodeDequeIterator.field_d;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -402,7 +402,7 @@ final class TooltipAndWidgetTheme {
             var6.unlink(-16175);
             return;
           }
-          ArchiveNetworkClient.a((Throwable) null, "HS1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-71), param0 + 14);
+          ArchiveNetworkClient.reportClientError((Throwable) null, "HS1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-71), param0 + 14);
           eg.closeClientSocket((byte) 126);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

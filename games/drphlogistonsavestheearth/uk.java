@@ -20,7 +20,7 @@ final class uk implements WidgetRenderer {
         ProgressLoadRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        nl var5_ref_nl = null;
+        GameProgressUpdate var5_ref_nl = null;
         int[] var6 = null;
         int var8 = 0;
         BitPacketBuffer var9 = null;
@@ -53,11 +53,11 @@ final class uk implements WidgetRenderer {
           } else {
             if (var2 == 1) {
               var4_int = var9.readSignedSmart(param0 + 33464);
-              var5_ref_nl = (nl) (LevelProjectile.field_A.beginForward(-11151));
+              var5_ref_nl = (GameProgressUpdate) (LevelProjectile.field_A.beginForward(-11151));
               while (var5_ref_nl != null) {
                 if (var3 != var5_ref_nl.field_j ||
                   var5_ref_nl.field_l != var4_int) {
-                  var5_ref_nl = (nl) (LevelProjectile.field_A.nextForward(0));
+                  var5_ref_nl = (GameProgressUpdate) (LevelProjectile.field_A.nextForward(0));
                   continue;
                 }
                 break;
@@ -70,7 +70,7 @@ final class uk implements WidgetRenderer {
               decompiledFrameRemainder0 = false;
             }
             else {
-              ArchiveNetworkClient.a((Throwable) null, "LR1: " + ClientResourceFactories.formatInboundPacketDiagnostic(param0 ^ 31183), 10);
+              ArchiveNetworkClient.reportClientError((Throwable) null, "LR1: " + ClientResourceFactories.formatInboundPacketDiagnostic(param0 ^ 31183), 10);
               eg.closeClientSocket((byte) 126);
             }
           }

@@ -6,7 +6,7 @@ final class uf {
     static String field_d;
     static int field_k;
     ResourceArchive field_b;
-    static bb field_c;
+    static ClientConnectionPhase field_c;
     String field_e;
     String field_h;
     int field_l;
@@ -36,7 +36,7 @@ final class uf {
         field_d = "Level ";
         field_k = 0;
         field_f = new boolean[]{true, false, false, false, false, true, true, false, false, false, true, false, false, false, false, false, true, false, false, false, false, false, false, true, false, false, true, true, true, true};
-        field_c = new bb();
+        field_c = new ClientConnectionPhase();
         field_a = new FullscreenNoticeType();
     }
 }

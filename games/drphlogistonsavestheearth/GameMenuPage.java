@@ -335,38 +335,38 @@ final class GameMenuPage {
         ul.field_d = ul.field_d + 1;
         var2 = LoginMethod.field_a.levelNumber;
         if (var2 == 0) {
-          this.b((byte) -114);
+          this.finishFirstLevelIntroIfReady((byte) -114);
         } else {
           if (1 != var2) {
             if (var2 == 2) {
-              this.b(-9180);
+              this.finishStandardLevelIntroIfReady(-9180);
             } else {
               if (var2 == 3) {
-                this.a(true);
+                this.finishFourthLevelIntroIfReady(true);
               } else {
                 if (var2 == 4) {
-                  this.b(-9180);
+                  this.finishStandardLevelIntroIfReady(-9180);
                 } else {
                   if (var2 == 5) {
-                    this.b(-9180);
+                    this.finishStandardLevelIntroIfReady(-9180);
                   } else {
                     if (var2 != 6) {
                       if (var2 == 7) {
-                        this.b(-9180);
+                        this.finishStandardLevelIntroIfReady(-9180);
                       } else {
                         if (var2 == 8) {
-                          this.b(-9180);
+                          this.finishStandardLevelIntroIfReady(-9180);
                         }
                       }
                     } else {
-                      this.h(119);
+                      this.finishSeventhLevelIntroIfReady(119);
                     }
                   }
                 }
               }
             }
           } else {
-            this.b(-9180);
+            this.finishStandardLevelIntroIfReady(-9180);
           }
         }
         var2Lifetime1 = 50 % ((24 - param0) / 57);
@@ -468,7 +468,7 @@ final class GameMenuPage {
         }
     }
 
-    private final void h(int param0) {
+    private final void finishSeventhLevelIntroIfReady(int param0) {
         if (param0 < 61) {
           IndexedSprite var3 = (IndexedSprite) null;
           this.drawMenuHeaderAndPanel((IndexedSprite) null, 32, 19, -17);
@@ -620,9 +620,9 @@ final class GameMenuPage {
 
     private final void playMenuSelectionSound(int param0) {
         if (param0 != 13) {
-          this.b(-103);
+          this.finishStandardLevelIntroIfReady(-103);
         }
-        we.playPcmSample(false, nl.field_r[0]);
+        we.playPcmSample(false, GameProgressUpdate.field_r[0]);
     }
 
     private final void handleMenuNavigationKeys(int param0) {
@@ -948,7 +948,7 @@ final class GameMenuPage {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void finishFourthLevelIntroIfReady(boolean param0) {
         if (!param0) {
           field_f = (IndexedSprite[]) null;
         }
@@ -1324,7 +1324,7 @@ final class GameMenuPage {
         }
     }
 
-    private final void b(byte param0) {
+    private final void finishFirstLevelIntroIfReady(byte param0) {
         boolean stackIn_5_0 = false;
         if (param0 > -93) {
           return;
@@ -1337,7 +1337,7 @@ final class GameMenuPage {
         }
     }
 
-    private final void b(int param0) {
+    private final void finishStandardLevelIntroIfReady(int param0) {
         if (param0 != -9180) {
           this.field_g = -103;
         }
@@ -1511,13 +1511,13 @@ final class GameMenuPage {
                                                         }
                                                         if (this.field_e.isLeftPressed(-62)) {
                                                           var7 = SecondaryNodeDeque.field_e;
-                                                          StrongCacheEntry.decreaseMenuSettingByTen(param1 + 220);
+                                                          StrongCacheEntry.decreaseSoundEffectsVolume(param1 + 220);
                                                           stackIn_212_0 = (!this.previewSoundVolumeChange(var7, -90)) ? 0 : 1;
                                                           var6 = stackIn_212_0;
                                                         }
                                                         if (this.field_e.isRightPressed(param1 ^ 43)) {
                                                           var7 = SecondaryNodeDeque.field_e;
-                                                          SecondaryNodeDeque.a((byte) 34);
+                                                          SecondaryNodeDeque.increaseSoundEffectsVolume((byte) 34);
                                                           stackIn_217_0 = (!this.previewSoundVolumeChange(var7, -59)) ? 0 : 1;
                                                           var6 = stackIn_217_0;
                                                         }
@@ -2009,7 +2009,7 @@ final class GameMenuPage {
         this.field_c = param0;
         this.field_e = new MenuSelectionInput(ul.field_j[param0].length);
         if (eg.field_a == null) {
-          eg.field_a = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[0], 256, 256);
+          eg.field_a = PcmSampleStream.createForSampleStepWithScaledVolume(GameProgressUpdate.field_r[0], 256, 256);
           eg.field_a.setSamplePosition(-1);
         }
     }
@@ -2091,7 +2091,7 @@ final class GameMenuPage {
                   var19 = 4210752;
                   var20 = var29[var18];
                   var21 = var14[var18];
-                  if (IsaacRandom.a(6, var21) &&
+                  if (IsaacRandom.matchesLocalDisplayName(6, var21) &&
                     var13 == 0 &&
                     null != LevelActor.field_h &&
                     LevelActor.field_h.field_n == var30[var18] &&

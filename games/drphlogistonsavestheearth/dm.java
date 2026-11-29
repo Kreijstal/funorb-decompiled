@@ -44,7 +44,7 @@ final class dm extends mj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            dm.c((byte) 87);
+            dm.releaseStartupRasterResources((byte) 87);
           }
           stackIn_3_0 = AsyncUrlDownload.joinTextRange(param1.length, (byte) -33, 0, param1);
           return stackIn_3_0;
@@ -62,7 +62,7 @@ final class dm extends mj {
         }
     }
 
-    final static void c(byte param0) {
+    final static void releaseStartupRasterResources(byte param0) {
         if (param0 < 58) {
           return;
         }

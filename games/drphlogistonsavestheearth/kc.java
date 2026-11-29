@@ -4,7 +4,7 @@
 final class kc extends IntrusiveNode {
     static RgbSprite field_q;
     static boolean field_k;
-    static bb field_n;
+    static ClientConnectionPhase field_n;
     int field_m;
     static IndexedSprite[] field_l;
     static int[][] field_o;
@@ -79,7 +79,7 @@ final class kc extends IntrusiveNode {
         field_p = null;
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, String param2, int param3, String param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontByName(ResourceArchive param0, ResourceArchive param1, String param2, int param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -139,7 +139,7 @@ final class kc extends IntrusiveNode {
 
     static {
         field_k = false;
-        field_n = new bb();
+        field_n = new ClientConnectionPhase();
         field_o = new int[][]{new int[]{950, 950, 950, 1900, 1900, 1900, 1900, 2300}, new int[]{950}, new int[]{1250}, new int[]{1800, 1800, 1800}, new int[]{1400}, new int[]{800}, new int[]{1300, 1300, 1300}, new int[]{850}, new int[]{550}};
         field_j = "Fullscreen play is an option available to subscribing members only. For more details see the website.";
     }

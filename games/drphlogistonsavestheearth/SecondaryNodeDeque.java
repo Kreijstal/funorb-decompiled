@@ -10,7 +10,7 @@ final class SecondaryNodeDeque implements Iterable {
     static String field_a;
     static int field_d;
 
-    final static void a(byte param0) {
+    final static void increaseSoundEffectsVolume(byte param0) {
         if (70 > field_e) {
           lc.setSoundEffectsVolume(field_e + 10, (byte) 24);
           if (param0 != 34) {

@@ -3,8 +3,8 @@
  */
 final class sg {
     static IndexedSprite field_e;
-    static bb field_d;
-    static bb field_b;
+    static ClientConnectionPhase field_d;
+    static ClientConnectionPhase field_b;
     static String[] field_f;
     static boolean field_a;
     static String[] field_c;
@@ -42,8 +42,8 @@ final class sg {
     }
 
     static {
-        field_d = new bb();
-        field_b = new bb();
+        field_d = new ClientConnectionPhase();
+        field_b = new ClientConnectionPhase();
         field_c = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};
     }
 }

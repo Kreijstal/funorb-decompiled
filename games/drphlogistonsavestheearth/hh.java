@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class hh {
-    static bb field_b;
+    static ClientConnectionPhase field_b;
     static IndexedSprite[] field_d;
     static IndexedSprite[] field_c;
     static GameAppletShell field_e;
@@ -50,7 +50,7 @@ final class hh {
 
     static {
         field_d = new IndexedSprite[9];
-        field_b = new bb();
+        field_b = new ClientConnectionPhase();
         field_e = null;
         field_a = new int[75];
     }

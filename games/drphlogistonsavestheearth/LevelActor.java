@@ -153,7 +153,7 @@ final class LevelActor {
                     break;
                   }
                 }
-                th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), nl.field_r[var2_int]);
+                th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param0 + 115, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
                 break;
               }
             }
@@ -193,7 +193,7 @@ final class LevelActor {
             }
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), nl.field_r[var2_int]);
+            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(116, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1650,7 +1650,7 @@ final class LevelActor {
             var6 = (double)this.field_t + this.field_N;
             var8 = -10.0;
             var10 = this.field_j / 4.0;
-            var12 = bb.field_h[this.field_Q];
+            var12 = ClientConnectionPhase.field_h[this.field_Q];
             var13 = (int)LoginMethod.field_a.field_N + MusicPatchPcmStream.field_p;
             var14 = (int)LoginMethod.field_a.field_D + MusicPatchEnvelope.field_q;
             var15 = Math.atan2((double)var14 - var6, (double)var13 - var4);
@@ -1912,7 +1912,7 @@ final class LevelActor {
             if (MidiNoteMask.field_j[this.field_Q] != -1) {
               var3_int = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(param1 + 104, this.field_I + (int)this.field_o);
               if (MidiNoteMask.field_j[this.field_Q] != 69) {
-                th.a(-27610, 48, var3_int, nl.field_r[MidiNoteMask.field_j[this.field_Q]]);
+                th.a(-27610, 48, var3_int, GameProgressUpdate.field_r[MidiNoteMask.field_j[this.field_Q]]);
               }
             }
             boolean decompiledFrameRemainder1 = true;
@@ -2152,7 +2152,7 @@ final class LevelActor {
             LoginMethod.field_a.spawnLevelActor((int)((double)this.field_t + this.field_N), true, 4, (int)((double)this.field_I + this.field_o), 0, true);
           }
           if (var2_int != -1) {
-            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), nl.field_r[var2_int]);
+            th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(112, (int)this.field_o), GameProgressUpdate.field_r[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2418,10 +2418,10 @@ final class LevelActor {
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
           }
           if (QuickChatPhraseRepository.field_j[this.field_Q] != -1 &&
-            nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]] != null) {
-            this.field_q = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]], 256, 64);
+            GameProgressUpdate.field_r[QuickChatPhraseRepository.field_j[this.field_Q]] != null) {
+            this.field_q = PcmSampleStream.createForSampleStepWithScaledVolume(GameProgressUpdate.field_r[QuickChatPhraseRepository.field_j[this.field_Q]], 256, 64);
             this.field_q.setLoopCount(-1);
-            this.field_q.setLoopBounds(0, nl.field_r[QuickChatPhraseRepository.field_j[this.field_Q]].field_i.length);
+            this.field_q.setLoopBounds(0, GameProgressUpdate.field_r[QuickChatPhraseRepository.field_j[this.field_Q]].field_i.length);
           }
           this.field_i[0] = new ActorParticleTrail(IsaacRandom.field_j[this.field_Q]);
           this.field_o = 640.0;

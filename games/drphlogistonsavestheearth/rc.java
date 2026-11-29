@@ -12,11 +12,11 @@ final class rc {
     static String field_e;
     static String field_f;
 
-    final static void a(int param0, nl param1, int param2) {
+    final static void queueAndSendProgressUpdate(int param0, GameProgressUpdate param1, int param2) {
         try {
           if (param2 != -11659) {
-            nl var4 = (nl) null;
-            rc.a(-11, (nl) null, 100);
+            GameProgressUpdate var4 = (GameProgressUpdate) null;
+            rc.queueAndSendProgressUpdate(-11, (GameProgressUpdate) null, 100);
           }
           LevelProjectile.field_A.addLast(param1, 255);
           fc.a(-121, param1, param0);
@@ -37,8 +37,8 @@ final class rc {
           field_h = null;
           return;
         }
-        nl var2 = (nl) null;
-        rc.a(-111, (nl) null, 118);
+        GameProgressUpdate var2 = (GameProgressUpdate) null;
+        rc.queueAndSendProgressUpdate(-111, (GameProgressUpdate) null, 118);
         field_b = null;
         field_e = null;
         field_f = null;

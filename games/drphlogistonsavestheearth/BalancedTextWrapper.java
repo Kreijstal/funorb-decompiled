@@ -109,7 +109,7 @@ final class BalancedTextWrapper {
         }
     }
 
-    final static int a(int param0) {
+    final static int getEmailAvailabilityResultLength(int param0) {
         int var1 = -73 % ((param0 + 67) / 51);
         return 1;
     }

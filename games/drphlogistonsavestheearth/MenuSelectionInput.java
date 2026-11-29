@@ -340,7 +340,7 @@ final class MenuSelectionInput {
         this.field_j = 0;
         this.field_c = 0;
         if (mh.field_f != 0) {
-          this.field_d = bb.field_c;
+          this.field_d = ClientConnectionPhase.field_c;
           this.field_j = mh.field_f;
           this.field_c = mh.field_f;
           this.field_g = true;

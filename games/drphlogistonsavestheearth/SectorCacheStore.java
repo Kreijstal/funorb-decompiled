@@ -5,7 +5,7 @@ import java.io.*;
 
 final class SectorCacheStore {
     private int field_e;
-    static bb field_d;
+    static ClientConnectionPhase field_d;
     private BufferedRandomAccessFile field_g;
     private BufferedRandomAccessFile field_c;
     private int field_a;
@@ -76,7 +76,7 @@ final class SectorCacheStore {
         int var7Lifetime1;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 11755) {
-          field_d = (bb) null;
+          field_d = (ClientConnectionPhase) null;
         }
         if (0 > vb.field_n) {
           return;
@@ -90,7 +90,7 @@ final class SectorCacheStore {
         if (200 < vb.field_n) {
           var5 = (250 - vb.field_n << 8) / 50;
         }
-        MouseInput.pushSpriteRasterTarget(bb.field_f, (byte) 91);
+        MouseInput.pushSpriteRasterTarget(ClientConnectionPhase.field_f, (byte) 91);
         RasterProjectionViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         DisplayNameSelectionPanel.drawStartupLogoMeshes((byte) -104);
@@ -101,7 +101,7 @@ final class SectorCacheStore {
         if (150 <= vb.field_n) {
           ji.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
-          bb.field_f.drawHalfSize(var3, var4);
+          ClientConnectionPhase.field_f.drawHalfSize(var3, var4);
         }
         var6 = -125 + vb.field_n;
         if (var6 > 0 &&
@@ -483,7 +483,7 @@ final class SectorCacheStore {
     }
 
     static {
-        field_d = new bb();
+        field_d = new ClientConnectionPhase();
         field_h = "Medium";
     }
 }

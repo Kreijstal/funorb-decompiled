@@ -158,7 +158,7 @@ final class LevelProjectile {
                                     stackIn_87_0 = !(this.field_a > 0);
                                     return stackIn_87_0;
                                   }
-                                  this.field_B = this.field_l / 3 % f.field_i.length;
+                                  this.field_B = this.field_l / 3 % GameProgressQuery.field_i.length;
                                   if (this.field_t < 100) {
                                     var19 = 4210752;
                                     var18 = 983040;
@@ -171,7 +171,7 @@ final class LevelProjectile {
                                       var18 = 983040;
                                     }
                                   }
-                                  this.field_g = f.field_i[this.field_B];
+                                  this.field_g = GameProgressQuery.field_i[this.field_B];
                                   for (var20 = -2; 2 >= var20; var20++) {
                                     this.field_j[var20 + 2].advanceAndEmitTrailParticle((int)this.field_m + (this.field_u - 5 * var20), 20, var18, -9, 1, this.field_q + (int)this.field_i);
                                   }
@@ -430,7 +430,7 @@ final class LevelProjectile {
         this.field_F = param6;
         if (ej.field_g[this.field_I] != -1) {
           var15 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(127, (int)param1);
-          th.a(-27610, DualLinkNode.field_s[this.field_I], var15, nl.field_r[ej.field_g[this.field_I]]);
+          th.a(-27610, DualLinkNode.field_s[this.field_I], var15, GameProgressUpdate.field_r[ej.field_g[this.field_I]]);
         }
         var15Lifetime1 = this.field_I;
         if (var15Lifetime1 != 5 &&

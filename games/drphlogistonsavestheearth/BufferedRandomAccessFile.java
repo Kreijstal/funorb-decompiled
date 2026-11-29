@@ -473,8 +473,8 @@ final class BufferedRandomAccessFile {
 
     }
 
-    final static f a(int param0, byte param1) {
-        f var2 = new f();
+    final static GameProgressQuery a(int param0, byte param1) {
+        GameProgressQuery var2 = new GameProgressQuery();
         MenuSelectionInput.field_i.addLast(var2, 255);
         if (param1 >= -74) {
           BufferedRandomAccessFile.a(103, (byte) 124);

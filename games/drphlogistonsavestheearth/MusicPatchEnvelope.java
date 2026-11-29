@@ -13,7 +13,7 @@ final class MusicPatchEnvelope {
     static int field_e;
     int field_p;
     static IndexedSprite field_b;
-    static f field_f;
+    static GameProgressQuery field_f;
     int field_l;
     static IndexedSprite[] field_h;
     static IndexedSprite[] field_r;

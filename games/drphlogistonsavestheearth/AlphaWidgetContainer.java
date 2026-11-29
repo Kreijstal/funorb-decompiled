@@ -3,7 +3,7 @@
  */
 final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_K;
-    static bb field_L;
+    static ClientConnectionPhase field_L;
     static IntrusiveDeque field_M;
     static String field_I;
     static LoginCredentials field_H;
@@ -25,7 +25,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         return DiskCacheWorker.buildBeveledNineSliceFrame(123, 3, param4, param3, param1, 1, param2, 1, 1);
     }
 
-    final static void a(String param0, int param1, int param2) {
+    final static void showLoginResult(String param0, int param1, int param2) {
         int var3_int = 0;
         try {
           MouseWheelInput.field_c = false;
@@ -142,7 +142,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = (Exception) (Object) decompiledCaughtException;
-          ArchiveNetworkClient.a((Throwable) ((Object) var7), "CC1", 10);
+          ArchiveNetworkClient.reportClientError((Throwable) ((Object) var7), "CC1", 10);
           SpriteGeometry.field_x = null;
           MusicPatchPcmStream.field_m = null;
           return new ChatMessage(param0);
@@ -212,7 +212,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_L = new bb();
+        field_L = new ClientConnectionPhase();
         field_M = new IntrusiveDeque();
         field_H = null;
         field_I = "If you do nothing the game will revert to normal view in <%0> seconds.";

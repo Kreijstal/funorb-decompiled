@@ -75,7 +75,7 @@ final class IsaacRandom {
               }
             }
             if (decompiledFrameRemainder0) {
-              ArchiveNetworkClient.a((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-46), 10);
+              ArchiveNetworkClient.reportClientError((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-46), 10);
               eg.closeClientSocket((byte) 126);
             }
           }
@@ -299,7 +299,7 @@ final class IsaacRandom {
         field_g = null;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean matchesLocalDisplayName(int param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_4_0 = false;

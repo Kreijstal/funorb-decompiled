@@ -117,7 +117,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              ArchiveNetworkClient.a((Throwable) null, "MGR1: " + param0, 10);
+              ArchiveNetworkClient.reportClientError((Throwable) null, "MGR1: " + param0, 10);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -201,7 +201,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_U) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = f.field_m;
+              stackIn_19_3 = GameProgressQuery.field_m;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;

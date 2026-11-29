@@ -3,7 +3,7 @@
  */
 final class eg {
     static int field_i;
-    static bb field_h;
+    static ClientConnectionPhase field_h;
     static PcmSampleStream field_a;
     static int field_e;
     static IntrusiveDeque field_c;
@@ -96,7 +96,7 @@ final class eg {
 
     static {
         field_i = 0;
-        field_h = new bb();
+        field_h = new ClientConnectionPhase();
         field_e = 4;
         field_c = new IntrusiveDeque();
         field_b = "Please try again in a few minutes.";

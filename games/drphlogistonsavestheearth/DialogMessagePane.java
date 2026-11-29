@@ -71,7 +71,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RasterStateSnapshot.field_m.drawScaled(0, -70 + (param1 + param4), 253 - var5, RasterStateSnapshot.field_m.field_c);
         RasterStateSnapshot.field_m.drawScaled(388 + var5, -70 + (param4 + param1), 261, RasterStateSnapshot.field_m.field_c);
         t.field_a.draw(253 - var5, -10 + param4);
-        bb.field_b.draw(var5 + 388 - InterfaceThemeAndRosterSupport.field_a.field_h, -10 + param4);
+        ClientConnectionPhase.field_b.draw(var5 + 388 - InterfaceThemeAndRosterSupport.field_a.field_h, -10 + param4);
         InterfaceThemeAndRosterSupport.field_a.draw(-var5 + 253, -51 + param4 + param1);
         MusicPatchEnvelope.field_o.draw(-MusicPatchEnvelope.field_o.field_h + var5 + 388, -51 + param4 + param1);
         SocketArchiveNetworkClient.field_t.drawScaled(-var5 + 253, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
@@ -81,18 +81,18 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     final static void resendPendingProgressRequests(boolean param0, int param1) {
         int var3 = 0;
         ProgressLoadRequest var4 = null;
-        nl var5 = null;
+        GameProgressUpdate var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var5 = (nl) (LevelProjectile.field_A.beginForward(-11151));
+          var5 = (GameProgressUpdate) (LevelProjectile.field_A.beginForward(-11151));
           if (param0) {
             field_N = -49;
           }
           while (var5 != null) {
             fc.a(-105, var5, param1);
-            var5 = (nl) (LevelProjectile.field_A.nextForward(0));
+            var5 = (GameProgressUpdate) (LevelProjectile.field_A.nextForward(0));
           }
           var4 = (ProgressLoadRequest) (eg.field_c.beginForward(-11151));
           while (var4 != null) {

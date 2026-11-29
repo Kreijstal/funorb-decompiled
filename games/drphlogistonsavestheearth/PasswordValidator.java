@@ -108,7 +108,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_7_0 = WhirlpoolHasher.field_e;
             return stackIn_7_0;
           }
-          if (MouseWheelInput.a(8975, var5)) {
+          if (MouseWheelInput.containsNonAsciiAlphanumeric(8975, var5)) {
             stackIn_11_0 = (String) (field_p);
             return stackIn_11_0;
           }
@@ -124,7 +124,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_33_0 = FullscreenStatusDialog.field_jb;
             return stackIn_33_0;
           }
-          if (GrowableIntArray.excludesTextAndItsReverse(var6, var5, -1)) {
+          if (GrowableIntArray.containsTextOrReverse(var6, var5, -1)) {
             stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }

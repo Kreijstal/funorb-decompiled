@@ -56,10 +56,10 @@ final class FullscreenNoticeType {
           var2 = -96 / ((27 - param0) / 56);
           ArchiveSourceManager.field_o = UsernameLoginCredentials.field_j;
           UsernameLoginCredentials.field_j = false;
-          mh.field_f = f.field_h;
+          mh.field_f = GameProgressQuery.field_h;
           FullscreenStatusDialog.field_gb = ee.field_d;
           RegistrationAgreementPane.field_R = fj.field_j;
-          f.field_h = 0;
+          GameProgressQuery.field_h = 0;
         }
     }
 

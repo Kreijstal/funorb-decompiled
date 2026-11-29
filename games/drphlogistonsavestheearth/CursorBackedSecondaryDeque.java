@@ -53,7 +53,7 @@ final class CursorBackedSecondaryDeque {
               if (ProgressMessageDialog.field_tb.field_f != var4) {
                 var5 = LabeledWidgetContainer.field_M;
               } else {
-                var5 = bb.field_g;
+                var5 = ClientConnectionPhase.field_g;
               }
             }
             var6 = bc.field_e[var3];

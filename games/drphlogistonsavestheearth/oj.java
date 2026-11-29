@@ -626,7 +626,7 @@ final class oj {
             return null;
           }
           if (param4 == 15619) {
-            stackIn_7_0 = GameClientShell.a((byte) -83, param3.getFile(param0, param1, (byte) 35));
+            stackIn_7_0 = GameClientShell.createBinaryBitmapFontFromDecodedGlyphs((byte) -83, param3.getFile(param0, param1, (byte) 35));
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;

@@ -40,16 +40,16 @@ final class eb {
     }
 
     final static void sendDeferredProgressAndQueueLoad(byte param0) {
-        nl var3 = null;
+        GameProgressUpdate var3 = null;
         int var2 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 20) {
           return;
         }
         try {
-          var3 = (nl) (AlphaWidgetContainer.field_M.beginForward(param0 ^ -11163));
+          var3 = (GameProgressUpdate) (AlphaWidgetContainer.field_M.beginForward(param0 ^ -11163));
           while (var3 != null) {
-            rc.a(5, var3, -11659);
-            var3 = (nl) (AlphaWidgetContainer.field_M.nextForward(0));
+            rc.queueAndSendProgressUpdate(5, var3, -11659);
+            var3 = (GameProgressUpdate) (AlphaWidgetContainer.field_M.nextForward(0));
           }
           EmailValidationError.field_c = ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
         } catch (RuntimeException runtimeException) {

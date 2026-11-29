@@ -339,7 +339,7 @@ final class LevelSession {
         if (this.field_z.isSamplePositionOutOfRange() &&
           this.field_z.getSamplePosition() == ((PcmSample) (this.field_z.field_i)).field_i.length) {
           this.field_z.setSamplePosition(-1);
-          th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), nl.field_r[8]);
+          th.a(-27610, 32, ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(105, (int)this.field_N), GameProgressUpdate.field_r[8]);
         }
     }
 
@@ -738,7 +738,7 @@ final class LevelSession {
             }
             ByteArrayPoolSupport.switchMusicTrack(param0 + 6110, false, dm.field_x);
             this.field_eb = true;
-            th.a(-27610, 64, var2, nl.field_r[9]);
+            th.a(-27610, 64, var2, GameProgressUpdate.field_r[9]);
             this.checkLevelPerformanceAchievements(param0 ^ -6049);
             break;
           }
@@ -1137,7 +1137,7 @@ final class LevelSession {
               this.setPlayerShieldStrength(this.field_gb, 0);
               this.field_d[var2] = null;
               HighscoreSubmissionRequest.field_k = HighscoreSubmissionRequest.field_k | 1 << this.levelNumber;
-              DisplayNameSelectionPanel.playPannedSoundEffect(nl.field_r[70], ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(118, (int)this.field_N), -1321705304);
+              DisplayNameSelectionPanel.playPannedSoundEffect(GameProgressUpdate.field_r[70], ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(118, (int)this.field_N), -1321705304);
             }
             var2++;
           }
@@ -2499,7 +2499,7 @@ final class LevelSession {
     private final void advanceLevelCompletion(int param0) {
         int var2 = 0;
         int var3 = 0;
-        nl var4 = null;
+        GameProgressUpdate var4 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 1) {
           return;
@@ -2534,14 +2534,14 @@ final class LevelSession {
         if (decompiledFrameRemainder0) {
           if (ValidationStatusIcon.field_J == 0) {
             LevelProjectile.field_D = Math.max(1 + LoginMethod.field_a.levelNumber, LevelProjectile.field_D);
-            var4 = new nl(0, -1 + LevelProjectile.field_D, 0, 0, 0, 0);
+            var4 = new GameProgressUpdate(0, -1 + LevelProjectile.field_D, 0, 0, 0, 0);
             if (GuestSessionSupport.isGuestSession(param0 - 1)) {
               AlphaWidgetContainer.field_M.addLast(var4, param0 + 254);
               if (var3 != 0) {
-                rc.a(5, var4, -11659);
+                rc.queueAndSendProgressUpdate(5, var4, -11659);
               }
             } else {
-              rc.a(5, var4, -11659);
+              rc.queueAndSendProgressUpdate(5, var4, -11659);
             }
           }
           if (!(ValidationStatusIcon.field_J > 128) ||
@@ -4295,10 +4295,10 @@ final class LevelSession {
             BufferedSocket.field_a = -150;
             this.field_f = 0;
             this.levelNumber = -1 + param0;
-            this.field_M = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[5], 256, SecondaryNodeDeque.field_e * 24 / 80);
-            this.field_M.setLoopBounds(0, nl.field_r[5].field_i.length);
+            this.field_M = PcmSampleStream.createForSampleStepWithScaledVolume(GameProgressUpdate.field_r[5], 256, SecondaryNodeDeque.field_e * 24 / 80);
+            this.field_M.setLoopBounds(0, GameProgressUpdate.field_r[5].field_i.length);
             this.field_M.setLoopCount(-1);
-            this.field_z = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[7], 256, 48);
+            this.field_z = PcmSampleStream.createForSampleStepWithScaledVolume(GameProgressUpdate.field_r[7], 256, 48);
             break;
           }
           LoginPanel.field_Q[var2] = ActorParticleTrail.nextBoundedRandomInt(1280, 4, this.field_l);

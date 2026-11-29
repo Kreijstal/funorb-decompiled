@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class i {
-    static bb field_b;
+    static ClientConnectionPhase field_b;
     static int field_a;
     static int[] field_c;
 
@@ -12,7 +12,7 @@ final class i {
         if (param0 < -54) {
           return;
         }
-        field_b = (bb) null;
+        field_b = (ClientConnectionPhase) null;
     }
 
     final static void a(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, java.math.BigInteger param3, int param4) {
@@ -123,7 +123,7 @@ final class i {
 
     static {
         field_a = 0;
-        field_b = new bb();
+        field_b = new ClientConnectionPhase();
         field_c = new int[64];
     }
 }

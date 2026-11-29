@@ -67,11 +67,11 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         field_E = null;
         field_A = null;
         if (param0 > -102) {
-          StrongCacheEntry.decreaseMenuSettingByTen(-77);
+          StrongCacheEntry.decreaseSoundEffectsVolume(-77);
         }
     }
 
-    final static void decreaseMenuSettingByTen(int param0) {
+    final static void decreaseSoundEffectsVolume(int param0) {
         if (param0 != 300) {
           StrongCacheEntry.clearRasterAndCacheEntryStatics(37);
           if (SecondaryNodeDeque.field_e <= 10) {

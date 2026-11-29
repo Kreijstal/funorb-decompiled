@@ -438,7 +438,7 @@ final class MidiPcmStream extends PcmStream {
           cb.field_a = new NineSliceFrame(param2);
           ArchiveSourceManager.field_h = param0;
           di.field_d = param1;
-          nl.d(-1321745375);
+          GameProgressUpdate.d(-1321745375);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ug.KA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

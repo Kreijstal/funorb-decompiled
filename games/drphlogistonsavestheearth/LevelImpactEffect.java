@@ -131,7 +131,7 @@ final class LevelImpactEffect {
           this.field_b = null;
         } else {
           var8Lifetime1 = ConfirmedEmailAvailabilityValidator.computeHorizontalAudioPan(104, param1);
-          this.field_b = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(nl.field_r[param3], 100, dk.field_a[this.field_n], var8Lifetime1);
+          this.field_b = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(GameProgressUpdate.field_r[param3], 100, dk.field_a[this.field_n], var8Lifetime1);
           PacketBuffer.a(-1630758008, this.field_b);
         }
     }

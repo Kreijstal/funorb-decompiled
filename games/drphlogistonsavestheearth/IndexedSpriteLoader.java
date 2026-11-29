@@ -13,9 +13,9 @@ final class IndexedSpriteLoader {
     final static boolean a(int param0) {
         if (param0 != -875) {
           field_a = true;
-          return bb.a((byte) -103);
+          return ClientConnectionPhase.isLoginScreenActive((byte) -103);
         }
-        return bb.a((byte) -103);
+        return ClientConnectionPhase.isLoginScreenActive((byte) -103);
     }
 
     final static IndexedSprite loadIndexedSpriteByName(String param0, byte param1, ResourceArchive param2, String param3) {

@@ -43,7 +43,7 @@ abstract class MouseWheelInput {
         return param0 + var2;
     }
 
-    final static int a(AccountCredentialValue param0, AccountCredentialValue param1, byte param2) {
+    final static int pollAccountDetailsValidation(AccountCredentialValue param0, AccountCredentialValue param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -149,7 +149,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(byte param0, java.awt.Component param1);
 
-    final static boolean a(int param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

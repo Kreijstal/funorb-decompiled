@@ -194,7 +194,7 @@ final class hb implements WidgetRenderer {
         }
     }
 
-    final static int a(int param0, String param1, int param2, String param3, int param4, String param5, boolean param6) {
+    final static int pollAccountCreationRequest(int param0, String param1, int param2, String param3, int param4, String param5, boolean param6) {
         AccountCredentialValue var7 = null;
         RuntimeException var7_ref = null;
         int var8 = 0;

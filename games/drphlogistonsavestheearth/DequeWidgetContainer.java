@@ -381,7 +381,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 return stackIn_31_0;
               }
               if (var9Lifetime1 == 99) {
-                NameSuggestionsPanel.pollIncomingBytes(BalancedTextWrapper.a(39), 5929);
+                NameSuggestionsPanel.pollIncomingBytes(BalancedTextWrapper.getEmailAvailabilityResultLength(39), 5929);
                 oe.field_a = new Boolean(eb.readBooleanByte(LabeledWidgetContainer.field_N, param4 + 126));
                 LabeledWidgetContainer.field_N.position = 0;
               } else {

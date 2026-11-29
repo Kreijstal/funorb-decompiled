@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class ClientConnectionPhase {
     static RgbSprite field_f;
     static int field_g;
     static String[] field_e;
@@ -11,9 +11,9 @@ final class bb {
     static int field_c;
     static java.awt.Frame field_a;
 
-    final boolean a(boolean param0) {
+    final boolean isAuthenticatedOrAwaitingLoginDetails(boolean param0) {
         if (param0) {
-          bb.a((byte) 20);
+          ClientConnectionPhase.isLoginScreenActive((byte) 20);
           if (this == uf.field_c) {
             return true;
           }
@@ -34,7 +34,7 @@ final class bb {
         return true;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isLoginScreenActive(byte param0) {
         GuestSessionSupport.field_a = true;
         BalancedTextWrapper.field_a = 15000L + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
         if (param0 == -103) {

@@ -83,7 +83,7 @@ abstract class ArchiveNetworkClient {
         return var8;
     }
 
-    final static void a(Throwable param0, String param1, int param2) {
+    final static void reportClientError(Throwable param0, String param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_13_0;
           int stackIn_13_1;

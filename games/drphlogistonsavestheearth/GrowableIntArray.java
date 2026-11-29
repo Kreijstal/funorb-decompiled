@@ -9,7 +9,7 @@ final class GrowableIntArray {
     private int field_f;
     private int[] field_d;
 
-    final static boolean excludesTextAndItsReverse(String param0, String param1, int param2) {
+    final static boolean containsTextOrReverse(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;
@@ -222,7 +222,7 @@ final class GrowableIntArray {
           this.field_d[param1] = param2;
           if (param0 != 21125) {
             var5 = (String) null;
-            GrowableIntArray.excludesTextAndItsReverse((String) null, (String) null, -54);
+            GrowableIntArray.containsTextOrReverse((String) null, (String) null, -54);
             return;
           }
           return;
@@ -235,7 +235,7 @@ final class GrowableIntArray {
           return;
         }
         var5Lifetime1 = (String) null;
-        GrowableIntArray.excludesTextAndItsReverse((String) null, (String) null, -54);
+        GrowableIntArray.containsTextOrReverse((String) null, (String) null, -54);
     }
 
     static {

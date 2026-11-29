@@ -120,7 +120,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_12_0 = var6;
               stackIn_12_1 = false;
               if (!this.field_rb) {
-                stackIn_13_2 = f.field_m;
+                stackIn_13_2 = GameProgressQuery.field_m;
               } else {
                 stackIn_13_2 = DrPhlogistonSavesTheEarth.field_E;
               }
@@ -130,11 +130,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           }
           if (3 == param0) {
-            var6.addActionButton(false, nl.field_o, 7);
+            var6.addActionButton(false, GameProgressUpdate.field_o, 7);
           } else {
             if (param0 != 4) {
               if (param0 == 6) {
-                var6.addActionButton(false, bb.field_d, 9);
+                var6.addActionButton(false, ClientConnectionPhase.field_d, 9);
               } else {
                 if (9 == param0) {
                   var6.addListenerButton(eg.field_g, false, (WidgetEventListener) (this));

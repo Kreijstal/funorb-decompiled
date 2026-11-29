@@ -155,15 +155,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
     final static java.awt.Container b(boolean param0) {
         if (param0) {
           field_v = (IndexedSprite) null;
-          if (null == bb.field_a) {
+          if (null == ClientConnectionPhase.field_a) {
             return (java.awt.Container) ((Object) nb.a(119));
           }
-          return (java.awt.Container) ((Object) bb.field_a);
+          return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
         }
-        if (null == bb.field_a) {
+        if (null == ClientConnectionPhase.field_a) {
           return (java.awt.Container) ((Object) nb.a(119));
         }
-        return (java.awt.Container) ((Object) bb.field_a);
+        return (java.awt.Container) ((Object) ClientConnectionPhase.field_a);
     }
 
     static {

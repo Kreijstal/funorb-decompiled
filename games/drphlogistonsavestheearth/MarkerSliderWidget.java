@@ -5,7 +5,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     private GrowableIntArray field_M;
     static IndexedSprite field_P;
     static IndexedSprite[] field_I;
-    static bb field_O;
+    static ClientConnectionPhase field_O;
     int field_K;
     private int field_N;
     static String field_J;
@@ -169,7 +169,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             var5.field_M = uj.readPackedShortArray(param0, (byte) 13, 16, var5.field_M);
           }
           if (ti.readBooleanBit(param0, false)) {
-            var5.field_O = nl.a((byte) 65, 16, param0, var5.field_O);
+            var5.field_O = GameProgressUpdate.readPackedByteArray((byte) 65, 16, param0, var5.field_O);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_O.length; var7++) {
               if ((var5.field_O[var7] & 255) > var6) {

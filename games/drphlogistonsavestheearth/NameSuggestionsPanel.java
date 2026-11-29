@@ -1045,11 +1045,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("toserverlist", 0);
                 if (null != var2) {
-                  nl.field_o = mj.decodeCp1252Bytes((byte) -106, var2);
+                  GameProgressUpdate.field_o = mj.decodeCp1252Bytes((byte) -106, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("tocustomersupport", param0 - 7);
                 if (null != var2) {
-                  bb.field_d = mj.decodeCp1252Bytes((byte) 11, var2);
+                  ClientConnectionPhase.field_d = mj.decodeCp1252Bytes((byte) 11, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("changedisplayname", 0);
                 if (var2 != null) {
@@ -1133,7 +1133,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("back", param0 - 7);
                 if (var2 != null) {
-                  f.field_m = mj.decodeCp1252Bytes((byte) 112, var2);
+                  GameProgressQuery.field_m = mj.decodeCp1252Bytes((byte) 112, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("exitfullscreenmode", 0);
                 if (null != var2) {
@@ -2771,19 +2771,19 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("rating_mode_name,0", 0);
                 if (var2 != null) {
-                  nl.field_i[0] = mj.decodeCp1252Bytes((byte) -115, var2);
+                  GameProgressUpdate.field_i[0] = mj.decodeCp1252Bytes((byte) -115, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("rating_mode_name,1", 0);
                 if (var2 != null) {
-                  nl.field_i[1] = mj.decodeCp1252Bytes((byte) 9, var2);
+                  GameProgressUpdate.field_i[1] = mj.decodeCp1252Bytes((byte) 9, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("rating_mode_long_name,0", 0);
                 if (var2 != null) {
-                  bb.field_e[0] = mj.decodeCp1252Bytes((byte) -21, var2);
+                  ClientConnectionPhase.field_e[0] = mj.decodeCp1252Bytes((byte) -21, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("rating_mode_long_name,1", 0);
                 if (var2 != null) {
-                  bb.field_e[1] = mj.decodeCp1252Bytes((byte) 28, var2);
+                  ClientConnectionPhase.field_e[1] = mj.decodeCp1252Bytes((byte) 28, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("graphics_config_fixed_size", param0 ^ 7);
                 if (var2 != null) {

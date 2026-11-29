@@ -282,10 +282,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             fj.field_j = param0.getY();
             InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              f.field_h = 2;
+              GameProgressQuery.field_h = 2;
               ProgressDialog.field_mb = 2;
             } else {
-              f.field_h = 1;
+              GameProgressQuery.field_h = 1;
               ProgressDialog.field_mb = 1;
             }
             var2_int = param0.getModifiers();

@@ -24,7 +24,7 @@ final class qj {
         }
     }
 
-    final static Boolean a(int param0) {
+    final static Boolean takeEmailAvailabilityResult(int param0) {
         Boolean var1 = oe.field_a;
         oe.field_a = null;
         if (param0 != -11) {

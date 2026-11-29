@@ -253,7 +253,7 @@ final class InterfaceThemeAndRosterSupport {
               return;
             }
             if (var2 != 4) {
-              ArchiveNetworkClient.a((Throwable) null, "F1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-56), 10);
+              ArchiveNetworkClient.reportClientError((Throwable) null, "F1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-56), 10);
               eg.closeClientSocket((byte) 126);
               return;
             }

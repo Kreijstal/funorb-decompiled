@@ -110,7 +110,7 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static void a(byte param0) {
+    final static void resetArchiveNetworkState(byte param0) {
         p.field_a.field_c = 0;
         p.field_a.field_h = 0;
         int var1 = 19 % ((54 - param0) / 39);

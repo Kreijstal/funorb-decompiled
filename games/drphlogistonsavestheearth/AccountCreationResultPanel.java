@@ -115,17 +115,17 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(false, ContentTransitionDialog.field_fb, 11);
                 var5.addActionButton(false, ProxyAuthenticationRequiredException.field_d, 17);
               } else {
-                var5.addActionButton(false, f.field_m, -1);
+                var5.addActionButton(false, GameProgressQuery.field_m, -1);
               }
             }
             if (param1.statusCode == 3) {
-              var5.addActionButton(false, nl.field_o, 7);
+              var5.addActionButton(false, GameProgressUpdate.field_o, 7);
             } else {
               if (param1.statusCode != 6) {
                 this.replaceContent(33, var5);
                 return;
               }
-              var5.addActionButton(false, bb.field_d, 9);
+              var5.addActionButton(false, ClientConnectionPhase.field_d, 9);
             }
           } else {
             if (param1.field_d) {

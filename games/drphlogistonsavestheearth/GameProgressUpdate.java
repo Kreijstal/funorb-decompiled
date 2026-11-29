@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl extends IntrusiveNode {
+final class GameProgressUpdate extends IntrusiveNode {
     int field_p;
     static PcmSample[] field_r;
     int field_h;
@@ -26,7 +26,7 @@ final class nl extends IntrusiveNode {
           ProgressDialog.n(17077);
           return;
         }
-        nl.resetStaticState((byte) -105);
+        GameProgressUpdate.resetStaticState((byte) -105);
         var1Lifetime1 = ie.a(false);
         var2Lifetime1 = MusicPatch.a((byte) 115);
         cb.field_a.drawFrame(var2Lifetime1 + (di.field_d << 1), -ArchiveSourceManager.field_h + SingleChildWidgetContainer.field_B, var1Lifetime1 + (ArchiveSourceManager.field_h << 1), NameSuggestionsPanel.field_N - di.field_d, 7453);
@@ -47,7 +47,7 @@ final class nl extends IntrusiveNode {
         field_r = null;
     }
 
-    final static byte[] a(byte param0, int param1, BitPacketBuffer param2, byte[] param3) {
+    final static byte[] readPackedByteArray(byte param0, int param1, BitPacketBuffer param2, byte[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -66,7 +66,7 @@ final class nl extends IntrusiveNode {
         try {
           var4_int = param2.readBits(param1, (byte) -124);
           if (param0 != 65) {
-            nl.resetStaticState((byte) -84);
+            GameProgressUpdate.resetStaticState((byte) -84);
           }
           if (var4_int == 0) {
             stackIn_5_0 = null;
@@ -109,7 +109,7 @@ final class nl extends IntrusiveNode {
         }
     }
 
-    nl(int param0, int param1, int param2, int param3, int param4, int param5) {
+    GameProgressUpdate(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_p = param3;
         this.field_q = param4;
         this.field_k = param5;

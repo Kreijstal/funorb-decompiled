@@ -43,7 +43,7 @@ class hc extends of {
     private RgbSprite[] field_ib;
     private int field_P;
 
-    private final void a(hc param0, int param1) {
+    private final void inheritDefinedStyleProperties(hc param0, int param1) {
         RuntimeException stackIn_98_0 = null;
         StringBuilder stackIn_98_1 = null;
         String stackIn_99_2 = null;
@@ -198,7 +198,7 @@ class hc extends of {
         return true;
     }
 
-    final static void b(byte param0) {
+    final static void pollAchievementAndProgressLoads(byte param0) {
         int var1 = 0;
         if (!GuestSessionSupport.isGuestSession(param0 ^ -51)) {
           if (!MouseInput.field_e) {
@@ -261,7 +261,7 @@ class hc extends of {
         this.field_C = true;
         try {
           this.key = param0;
-          this.a(param1, -103);
+          this.inheritDefinedStyleProperties(param1, -103);
           if (param6 != null) {
             this.field_fb = param6;
           }

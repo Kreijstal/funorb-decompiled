@@ -25,7 +25,7 @@ final class fc {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        nl var12 = null;
+        GameProgressUpdate var12 = null;
         var11 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param3 >= 2 &&
@@ -33,8 +33,8 @@ final class fc {
             var4_int = 0;
             var5 = 0;
             if (param1 != -44) {
-              var12 = (nl) null;
-              fc.a(92, (nl) null, 82);
+              var12 = (GameProgressUpdate) null;
+              fc.a(92, (GameProgressUpdate) null, 82);
             }
             var6 = 0;
             var7 = param2.length();
@@ -92,7 +92,7 @@ final class fc {
         }
     }
 
-    final static void a(int param0, nl param1, int param2) {
+    final static void a(int param0, GameProgressUpdate param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

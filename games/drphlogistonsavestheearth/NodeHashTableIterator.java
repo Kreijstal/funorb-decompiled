@@ -94,7 +94,7 @@ final class NodeHashTableIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] readNamedGameTextBytes(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

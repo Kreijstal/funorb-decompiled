@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f extends IntrusiveNode {
+final class GameProgressQuery extends IntrusiveNode {
     boolean field_l;
     int field_j;
     static String field_m;
@@ -9,16 +9,16 @@ final class f extends IntrusiveNode {
     int[] field_k;
     static RgbSprite[] field_i;
 
-    public static void d(int param0) {
+    public static void clearLoginSpriteReferences(int param0) {
         if (param0 != -1) {
           String var2 = (String) null;
-          f.a(11, -55, true, (String) null, (String) null, false);
+          GameProgressQuery.pollGameLogin(11, -55, true, (String) null, (String) null, false);
         }
         field_m = null;
         field_i = null;
     }
 
-    final static int a(int param0, int param1, boolean param2, String param3, String param4, boolean param5) {
+    final static int pollGameLogin(int param0, int param1, boolean param2, String param3, String param4, boolean param5) {
         try {
           int stackIn_4_0 = 0;
           int stackIn_31_0 = 0;
@@ -246,7 +246,7 @@ final class f extends IntrusiveNode {
         }
     }
 
-    f() {
+    GameProgressQuery() {
         this.field_l = false;
     }
 

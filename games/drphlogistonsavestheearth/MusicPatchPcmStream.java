@@ -446,7 +446,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void e(int param0) {
+    final static void showLoginAfterConnectionReset(int param0) {
         if (param0 != 11) {
           MusicPatchPcmStream.readCurrentDisplayName(115);
         }

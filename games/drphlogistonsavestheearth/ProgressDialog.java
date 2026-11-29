@@ -4,7 +4,7 @@
 final class ProgressDialog extends ResizableModalDialog {
     private boolean field_hb;
     private String field_lb;
-    static bb field_qb;
+    static ClientConnectionPhase field_qb;
     static String[] field_nb;
     private StripedProgressWidget field_fb;
     static String field_kb;
@@ -290,7 +290,7 @@ final class ProgressDialog extends ResizableModalDialog {
 
     static {
         field_nb = new String[]{null, "To store your progress, you<nbsp>must", "To store your score, you<nbsp>must", "To store your score and progress, you<nbsp>must", "To store your achievements, you<nbsp>must", "To store your achievements and progress, you<nbsp>must", "To store your achievements and score, you<nbsp>must", "To store your achievements, score and progress, you<nbsp>must"};
-        field_qb = new bb();
+        field_qb = new ClientConnectionPhase();
         field_mb = 0;
         field_ib = "Invalid password.";
     }

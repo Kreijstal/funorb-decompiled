@@ -86,8 +86,8 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             WhirlpoolHasher.field_f = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "menu_text", true);
             DualLinkNode.field_r = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "button_frame", true);
             ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ce.field_a, "arrow", true);
-            md.field_a = (BitmapFont) ((Object) kc.a(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 125, "large_font"));
-            ByteArrayPoolSupport.field_f = (BitmapFont) ((Object) kc.a(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 64, "small_font"));
+            md.field_a = (BitmapFont) ((Object) kc.loadBinaryBitmapFontByName(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 125, "large_font"));
+            ByteArrayPoolSupport.field_f = (BitmapFont) ((Object) kc.loadBinaryBitmapFontByName(ResourceLoadingProgress.field_g, ce.field_a, "benefits", 64, "small_font"));
             var28 = SoftwareRasterizer.field_l;
             var2 = SoftwareRasterizer.field_k;
             var3 = SoftwareRasterizer.field_c;

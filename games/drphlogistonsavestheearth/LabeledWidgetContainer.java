@@ -92,7 +92,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_J = null;
     }
 
-    final static void k(int param0) {
+    final static void handleGameProgressReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -106,9 +106,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int[] var10 = null;
         je var11 = null;
         BitPacketBuffer var12 = null;
-        f var13 = null;
+        GameProgressQuery var13 = null;
         int[] var14 = null;
-        f var15 = null;
+        GameProgressQuery var15 = null;
         int[] var16 = null;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -129,7 +129,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(ProxyAuthenticationRequiredException.bitwiseXor(param0, -2));
             }
-            var15 = (f) (MenuSelectionInput.field_i.beginForward(param0 - 11148));
+            var15 = (GameProgressQuery) (MenuSelectionInput.field_i.beginForward(param0 - 11148));
             if (var15 == null) {
               eg.closeClientSocket((byte) 126);
               return;
@@ -149,7 +149,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             var11.unlink(-16175);
           } else {
             if (var2 == 2) {
-              var13 = (f) (MenuSelectionInput.field_i.beginForward(-11151));
+              var13 = (GameProgressQuery) (MenuSelectionInput.field_i.beginForward(-11151));
               if (var13 == null) {
                 eg.closeClientSocket((byte) 126);
                 return;
@@ -159,7 +159,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               var13.field_j = var13.field_k[0];
               var13.unlink(-16175);
             } else {
-              ArchiveNetworkClient.a((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-99), 10);
+              ArchiveNetworkClient.reportClientError((Throwable) null, "A1: " + ClientResourceFactories.formatInboundPacketDiagnostic(-99), 10);
               eg.closeClientSocket((byte) 126);
             }
           }

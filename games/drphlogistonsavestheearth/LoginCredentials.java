@@ -32,7 +32,7 @@ abstract class LoginCredentials {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (MouseWheelInput.a(8975, param0)) {
+          if (MouseWheelInput.containsNonAsciiAlphanumeric(8975, param0)) {
             return false;
           }
           if (AgeValidator.hasUniformCharacters((byte) 99, param0)) {
@@ -48,7 +48,7 @@ abstract class LoginCredentials {
           if (param2.length() == 0) {
             return true;
           }
-          if (GrowableIntArray.excludesTextAndItsReverse(param2, param0, -1)) {
+          if (GrowableIntArray.containsTextOrReverse(param2, param0, -1)) {
             return false;
           }
           if (NineSliceFrame.containsTextOrReverseIgnoringUnderscores(-1, param2, param0)) {

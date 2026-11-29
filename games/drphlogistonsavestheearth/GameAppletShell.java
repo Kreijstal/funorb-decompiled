@@ -69,9 +69,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             qh.field_b = qh.field_b - 50;
             DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
             DiskCacheWorker.field_g.setVisible(true);
-            if (bb.field_a != null &&
+            if (ClientConnectionPhase.field_a != null &&
               null == AccountCreationResultPanel.field_Gb) {
-              var6 = bb.field_a.getInsets();
+              var6 = ClientConnectionPhase.field_a.getInsets();
               DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b + var6.left, hg.field_pb + var6.top);
               if (DrPhlogistonSavesTheEarth.field_D) {
                 DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b, hg.field_pb);
@@ -238,7 +238,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ArchiveNetworkClient.a((Throwable) (var1), (String) null, 10);
+              ArchiveNetworkClient.reportClientError((Throwable) (var1), (String) null, 10);
               this.showErrorPage(-51, "crash");
             }
             this.shutdownApplet(0, true);
@@ -300,7 +300,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.net.URL stackIn_10_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bb.field_a != null) {
+          if (ClientConnectionPhase.field_a != null) {
             stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -642,7 +642,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           this.clearClientResources(false);
-          if (null != bb.field_a) {
+          if (null != ClientConnectionPhase.field_a) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -673,8 +673,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           boolean decompiledFrameRemainder0 = true;
           if (AccountCreationResultPanel.field_Gb == null) {
-            if (bb.field_a != null) {
-              var2 = bb.field_a;
+            if (ClientConnectionPhase.field_a != null) {
+              var2 = ClientConnectionPhase.field_a;
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -699,13 +699,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DiskCacheWorker.field_g));
           DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
           DiskCacheWorker.field_g.setVisible(true);
-          boolean decompiledSharedTail0 = (bb.field_a == var2);
+          boolean decompiledSharedTail0 = (ClientConnectionPhase.field_a == var2);
           if (!decompiledSharedTail0) {
             DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b, hg.field_pb);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
-            var3 = bb.field_a.getInsets();
+            var3 = ClientConnectionPhase.field_a.getInsets();
             DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b + var3.left, hg.field_pb + var3.top);
           }
           DiskCacheWorker.field_g.addFocusListener((java.awt.event.FocusListener) (this));
@@ -926,7 +926,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              ArchiveNetworkClient.a(var8_ref, (String) null, 10);
+              ArchiveNetworkClient.reportClientError(var8_ref, (String) null, 10);
               this.showErrorPage(param0 - 47, "crash");
             }
             return;
@@ -956,7 +956,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.applet.AppletContext stackIn_14_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != bb.field_a) {
+          if (null != ClientConnectionPhase.field_a) {
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
@@ -976,7 +976,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (null != bb.field_a) {
+        if (null != ClientConnectionPhase.field_a) {
           return null;
         }
         if (AccountAndArchiveServices.field_d != null &&
@@ -1026,7 +1026,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != bb.field_a) {
+          if (null != ClientConnectionPhase.field_a) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
