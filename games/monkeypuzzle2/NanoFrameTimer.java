@@ -156,9 +156,9 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime2 = var3;
           }
           var4Lifetime1 = null;
-          if (null != kd.field_e &&
-            !kd.field_e.equals(param0.getParameter("session"))) {
-            var4Lifetime1 = kd.field_e;
+          if (null != ArchiveSocketRequestState.field_e &&
+            !ArchiveSocketRequestState.field_e.equals(param0.getParameter("session"))) {
+            var4Lifetime1 = ArchiveSocketRequestState.field_e;
           }
           stackIn_12_0 = GameApplet.rewriteAppletUrlContext((String) (var3), param2, (String) (var4Lifetime1), -1, 35);
           return stackIn_12_0;

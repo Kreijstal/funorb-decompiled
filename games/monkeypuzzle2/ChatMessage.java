@@ -29,7 +29,7 @@ final class ChatMessage {
           if (2 != VineAndMenuLayoutSupport.field_b) {
             return 0;
           }
-          if (!em.a((byte) 119, this.field_h)) {
+          if (!CheckboxWidget.a((byte) 119, this.field_h)) {
             return 0;
           }
           return 1;
@@ -43,7 +43,7 @@ final class ChatMessage {
         if (2 != VineAndMenuLayoutSupport.field_b) {
           return 0;
         }
-        if (em.a((byte) 119, this.field_h)) {
+        if (CheckboxWidget.a((byte) 119, this.field_h)) {
           return 1;
         }
         return 0;
@@ -120,7 +120,7 @@ final class ChatMessage {
           this.field_l = QuickChatPhraseArchive.field_e;
         }
         this.field_h = ReflectionCheckRequest.field_h;
-        this.field_i = lf.field_c;
+        this.field_i = ArchiveConnectionSupport.field_c;
         this.field_j = NetworkGameClient.field_z;
         this.field_b = DisplayMode.field_j;
         this.field_c = AwtRasterBuffer.field_h;

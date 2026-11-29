@@ -19,14 +19,14 @@ final class ef {
           if (PacketBuffer.field_e == -1 &&
             GrowableIntArray.field_f == -1) {
             PacketBuffer.field_e = ei.field_a;
-            GrowableIntArray.field_f = p.field_a;
+            GrowableIntArray.field_f = HighscoreAndAccountResponseSupport.field_a;
           }
           boolean decompiledFrameRemainder0 = true;
           ByteStorage.field_a = ByteStorage.field_a + 1;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(pf.field_b));
+            decompiledFrameRemainder0 = !(param1.equals(ClientClockAndRandomSupport.field_b));
           } else {
-            decompiledFrameRemainder0 = (null == pf.field_b);
+            decompiledFrameRemainder0 = (null == ClientClockAndRandomSupport.field_b);
           }
           if (decompiledFrameRemainder0) {
             if (!ClientRasterAndVectorSupport.field_b) {
@@ -69,7 +69,7 @@ final class ef {
             ByteArrayPoolSupport.field_a = GrowableIntArray.field_f;
             DropTargetWidgetContainer.field_G = PacketBuffer.field_e;
           }
-          pf.field_b = param1;
+          ClientClockAndRandomSupport.field_b = param1;
           if (param0 <= 8) {
             ef.resetStaticState(false);
           }

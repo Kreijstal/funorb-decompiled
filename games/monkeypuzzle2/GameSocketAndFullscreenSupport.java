@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg {
+final class GameSocketAndFullscreenSupport {
     static String field_b;
     static int field_c;
     static long field_d;
     static PlatformTask field_a;
 
-    final static int a(byte param0, int param1) {
+    final static int integerBitWidth(byte param0, int param1) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -62,7 +62,7 @@ final class qg {
           }
           return var2Lifetime2;
         }
-        qg.clearStaticReferences(-76);
+        GameSocketAndFullscreenSupport.clearStaticReferences(-76);
         if (param1 == 0) {
           return 0;
         }

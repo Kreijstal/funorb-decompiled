@@ -471,7 +471,7 @@ final class IntrusiveDeque {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = mk.decodeBase37DisplayName(sd.encodeBase37AccountName(37, param1), 480);
+          var2 = BytePayloadRequest.decodeBase37DisplayName(sd.encodeBase37AccountName(37, param1), 480);
           if (param0 < 78) {
             var3 = (byte[]) null;
             IntrusiveDeque.buildDecodedBinaryBitmapFont((byte) -73, (byte[]) null);
@@ -517,7 +517,7 @@ final class IntrusiveDeque {
           }
           SingleChildWidgetContainer.field_B = SingleChildWidgetContainer.field_B + 1;
           if (LoginCredentials.field_d != 0) {
-            var2_int = -116 + qg.field_c;
+            var2_int = -116 + GameSocketAndFullscreenSupport.field_c;
             var3 = DirectByteStorage.field_e - 90;
             var4 = DraggableWidgetContainer.field_F;
             var5 = 0;
@@ -541,7 +541,7 @@ final class IntrusiveDeque {
               if (var9 < 10) {
                 if ((!param0 ||
                   (1 << var9 & var6) != 0) &&
-                  lf.a(-19864, var2_int, var3, 40, 40, var8Lifetime1, 10)) {
+                  ArchiveConnectionSupport.containsPointInRectangle(-19864, var2_int, var3, 40, 40, var8Lifetime1, 10)) {
                   DraggableWidgetContainer.field_F = var9;
                   var5 = 1;
                 } else {
@@ -577,7 +577,7 @@ final class IntrusiveDeque {
             return;
           }
           while (true) {
-            var11 = (PendingGameProgressWrite) (em.field_C.removeLast(4011));
+            var11 = (PendingGameProgressWrite) (CheckboxWidget.field_C.removeLast(4011));
             if (var11 == null) {
               return;
             }

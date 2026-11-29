@@ -86,7 +86,7 @@ final class BoundedRandomAccessFile {
 
     final static String a(byte param0) {
         if (BufferedRandomAccessFile.field_d == cf.field_b) {
-          return v.field_b;
+          return LevelArchiveAndAudioSupport.field_b;
         }
         if (!EmailQueryState.field_a.isComplete(0)) {
           return EmailQueryState.field_a.getEmailAddress(true);

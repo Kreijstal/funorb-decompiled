@@ -116,7 +116,7 @@ final class ModelMesh {
         try {
           RichTextLayout.field_r = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "", param0, param3, "big_font");
           BoundedRandomAccessFile.field_e = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "kartika13", param2, param1, "");
-          ke.field_i = ma.a(param3, "background", param4 + 16711680, "");
+          AchievementNoticeAndErrorSupport.field_i = ma.a(param3, "background", param4 + 16711680, "");
           fi.field_a = GuestPlayConfirmationForm.a(false, "", param3, "river_background");
           var13 = DiskCacheWorker.loadIndexedSpriteFramesByName("", "jungle_background", param3, false);
           PlayerStatsRequest.field_k = var13[0];
@@ -263,7 +263,7 @@ final class ModelMesh {
           }
           QuickChatPhraseArchive.padSpriteToMultipleOfFour((byte) -68, ByteStorage.field_b);
           for (var9_intLifetime3 = 0; var9_intLifetime3 < 300; var9_intLifetime3++) {
-            sc.field_h[var9_intLifetime3] = pf.a((byte) 125, 16);
+            sc.field_h[var9_intLifetime3] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 125, 16);
           }
           var18 = new IndexedSprite[6];
           var9 = var18;

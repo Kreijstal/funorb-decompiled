@@ -25,7 +25,7 @@ final class HighscoreSubmission extends IntrusiveNode {
         try {
           var4 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.beginBackward((byte) -117));
           while (var4 != null) {
-            pf.a((byte) -104, var4, param0);
+            ClientClockAndRandomSupport.writeIntegerRecordUpdate((byte) -104, var4, param0);
             var4 = (PendingGameProgressWrite) (NetworkArchiveRequest.field_s.nextBackward((byte) 63));
           }
           if (param1 != 5) {

@@ -195,7 +195,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
               array$1 = new int[var14];
               SliderPainter.field_e[var12] = array$1;
               for (var15 = 0; var14 > var15; var15++) {
-                SliderPainter.field_e[var12][var15] = pf.a((byte) -128, 16);
+                SliderPainter.field_e[var12][var15] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -128, 16);
               }
               var11Lifetime1 = var24[var13];
               var12++;
@@ -211,7 +211,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
           array$0 = new int[var13Lifetime1];
           SliderPainter.field_e[var12] = array$0;
           for (var14Lifetime1 = 0; var14Lifetime1 < var13Lifetime1; var14Lifetime1++) {
-            SliderPainter.field_e[var12][var14Lifetime1] = pf.a((byte) 92, 16);
+            SliderPainter.field_e[var12][var14Lifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 92, 16);
           }
           var12++;
           GameConnectionPhase.field_c = var12;

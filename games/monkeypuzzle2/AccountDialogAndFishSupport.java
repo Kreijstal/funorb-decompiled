@@ -1,37 +1,37 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class AccountDialogAndFishSupport {
     static String[] field_b;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 0) {
           field_a = null;
           field_b = null;
           return;
         }
         String var2 = (String) null;
-        vi.a((String) null, 23, false);
+        AccountDialogAndFishSupport.showAccountDialog((String) null, 23, false);
         field_a = null;
         field_b = null;
     }
 
-    final static void a(String param0, int param1, boolean param2) {
+    final static void showAccountDialog(String param0, int param1, boolean param2) {
         RegistrationAgreementPane.field_F = param2;
         ah.field_h = true;
         if (param1 != 12345) {
           return;
         }
         try {
-          me.field_f = new ProgressMessageDialog(VineParticle.field_j, IntrusiveDeque.field_c, param0, LoginCredentialKind.field_a, RegistrationAgreementPane.field_F);
-          VineParticle.field_j.showDialog((byte) -63, me.field_f);
+          ShortValueWriteRequest.field_f = new ProgressMessageDialog(VineParticle.field_j, IntrusiveDeque.field_c, param0, LoginCredentialKind.field_a, RegistrationAgreementPane.field_F);
+          VineParticle.field_j.showDialog((byte) -63, ShortValueWriteRequest.field_f);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInt(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String var3 = null;
         int stackIn_3_0 = 0;
@@ -42,7 +42,7 @@ final class vi {
         try {
           if (param0 <= 39) {
             var3 = (String) null;
-            vi.a((String) null, 30, false);
+            AccountDialogAndFishSupport.showAccountDialog((String) null, 30, false);
           }
           stackIn_3_0 = wk.parseIntInRadix(90, 10, param1, true);
           return stackIn_3_0;
@@ -60,10 +60,10 @@ final class vi {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void resetBackgroundFish(boolean param0) {
         if (!param0) {
           CharSequence var2 = (CharSequence) null;
-          vi.a(97, (CharSequence) null);
+          AccountDialogAndFishSupport.parseDecimalInt(97, (CharSequence) null);
           FrameTimer.field_a = 0;
           return;
         }

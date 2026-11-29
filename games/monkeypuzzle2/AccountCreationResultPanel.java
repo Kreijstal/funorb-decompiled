@@ -44,7 +44,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 this.field_nb = true;
               }
             } else {
-              var4 = me.field_l;
+              var4 = ShortValueWriteRequest.field_l;
               if (null != this.field_jb) {
                 this.field_jb.onNameSuggestionsRefreshRequested(param1 ^ 193);
               }

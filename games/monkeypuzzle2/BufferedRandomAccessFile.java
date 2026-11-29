@@ -51,7 +51,7 @@ final class BufferedRandomAccessFile {
         RuntimeException var1 = null;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          em.field_B = 480;
+          CheckboxWidget.field_B = 480;
           FrameTimer.field_b = 0;
           while (mb.field_e.size(127) > 0) {
             mb.field_e.removeLast(4011);

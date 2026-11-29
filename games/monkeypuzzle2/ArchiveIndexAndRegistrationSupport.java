@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh {
+final class ArchiveIndexAndRegistrationSupport {
     static int[] field_a;
 
     public static void clearStaticReferences(byte param0) {
@@ -21,7 +21,7 @@ final class gh {
         return ArchiveSourceManager.field_h.loadMasterIndex((byte) -111);
     }
 
-    final static int a(int param0) {
+    final static int getRegistrationAge(int param0) {
         if (param0 != 12035) {
           field_a = (int[]) null;
           return ClientException.field_d;

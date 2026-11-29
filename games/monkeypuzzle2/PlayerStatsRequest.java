@@ -270,9 +270,9 @@ final class PlayerStatsRequest extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               WidgetAppearanceState.readPackedScoreRow((byte) 82, var15);
               if (var6_intLifetime1 != 0) {
-                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, mk.field_i, 1000, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, BytePayloadRequest.field_i, 1000, AccountRequestState.field_a);
               } else {
-                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, mk.field_i, param0 ^ -898, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, BytePayloadRequest.field_i, param0 ^ -898, AccountRequestState.field_a);
               }
             }
             GamePacketBuffer.sortAndLimitRankingRows((byte) 115, var5);

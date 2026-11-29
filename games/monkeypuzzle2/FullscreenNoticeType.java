@@ -9,7 +9,7 @@ final class FullscreenNoticeType {
 
     final static boolean a(byte param0) {
         SecondaryNodeDequeIterator.field_a = true;
-        ProgressMessageDialog.field_ab = 15000L + pf.correctedCurrentTimeMillis(0);
+        ProgressMessageDialog.field_ab = 15000L + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
         if (param0 > 75) {
           return ProgressMarkerRequest.field_g == 11 ? true : false;
         }

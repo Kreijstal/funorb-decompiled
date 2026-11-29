@@ -89,7 +89,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     final static void a(PendingGameProgressWrite param0, int param1, int param2) {
         try {
           NetworkArchiveRequest.field_s.addFirst(-8212, param0);
-          pf.a((byte) -111, param0, param2);
+          ClientClockAndRandomSupport.writeIntegerRecordUpdate((byte) -111, param0, param2);
           if (param1 != 0) {
             field_H = (String) null;
           }

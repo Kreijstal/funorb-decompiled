@@ -120,7 +120,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((ButtonWidget) (this.field_v)).field_w) &&
             this.field_t == 1) {
             var5_int = -param2 + (-this.field_E + ei.field_a);
-            var6 = -this.field_I + p.field_a - param1;
+            var6 = -this.field_I + HighscoreAndAccountResponseSupport.field_a - param1;
             if (this.field_r != var5_int ||
               this.field_e != var6) {
               this.field_e = var6;

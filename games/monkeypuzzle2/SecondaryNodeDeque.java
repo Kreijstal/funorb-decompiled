@@ -14,7 +14,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static ed[] a(int param0, GamePacketBuffer param1) {
+    final static ed[] decodeStartupLogoMaterials(int param0, GamePacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -39,7 +39,7 @@ final class SecondaryNodeDeque implements Iterable {
           var3 = param1.readBits(param0 - 4, param0);
           var4 = new ed[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (ValidationStatusWidget.a(100, param1)) {
+            if (ValidationStatusWidget.readBooleanBit(100, param1)) {
               var6 = new ed();
               param1.readBits(8, 24);
               param1.readBits(8, 24);
@@ -50,7 +50,7 @@ final class SecondaryNodeDeque implements Iterable {
               param1.readBits(param0 - 4, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param1.readBits(param0 ^ 4, qg.a((byte) 105, var5 - 1));
+              var6_int = param1.readBits(param0 ^ 4, GameSocketAndFullscreenSupport.integerBitWidth((byte) 105, var5 - 1));
               var4[var5] = var4[var6_int];
             }
           }
@@ -95,7 +95,7 @@ final class SecondaryNodeDeque implements Iterable {
             SecondaryNodeDeque.detachKeyboardListeners((java.awt.Component) null, (byte) -124);
           }
           param0.removeFocusListener(TextFieldValidator.field_k);
-          vf.field_a = -1;
+          RasterStateSupport.field_a = -1;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ni.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -104,7 +104,7 @@ final class SecondaryNodeDeque implements Iterable {
     final DualLinkNode removeFirst(byte param0) {
         if (param0 > -73) {
           GamePacketBuffer var3 = (GamePacketBuffer) null;
-          SecondaryNodeDeque.a(109, (GamePacketBuffer) null);
+          SecondaryNodeDeque.decodeStartupLogoMaterials(109, (GamePacketBuffer) null);
         }
         DualLinkNode var2 = this.sentinel.field_g;
         if (var2 == this.sentinel) {

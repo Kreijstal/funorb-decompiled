@@ -166,7 +166,7 @@ final class PuzzlePiece extends DualLinkNode {
             Math.abs(-this.field_q + (float)GameMenuAndGuestPlaySupport.field_b) < 10.0f) {
             this.field_q = (float)GameMenuAndGuestPlaySupport.field_b;
           }
-          GameConnectionPhase.c(100);
+          GameConnectionPhase.playCollisionSound(100);
           this.field_v = this.field_v * -1.0f;
         }
     }
@@ -204,8 +204,8 @@ final class PuzzlePiece extends DualLinkNode {
         try {
           e.field_b[0] = QuickChatPhraseDefinition.field_l.nextInt();
           e.field_b[1] = QuickChatPhraseDefinition.field_l.nextInt();
-          e.field_b[3] = (int)ld.field_a;
-          e.field_b[2] = (int)(ld.field_a >> 32);
+          e.field_b[3] = (int)SessionAndAudioSupport.field_a;
+          e.field_b[2] = (int)(SessionAndAudioSupport.field_a >> 32);
           uc.field_a.position = 0;
           uc.field_a.writeInt(-803539344, e.field_b[0]);
           uc.field_a.writeInt(-803539344, e.field_b[1]);
@@ -225,13 +225,13 @@ final class PuzzlePiece extends DualLinkNode {
           }
           SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 2;
           var5_int = SectorCacheStore.field_c.position;
-          SectorCacheStore.field_c.writeInt(-803539344, mk.field_h);
+          SectorCacheStore.field_c.writeInt(-803539344, BytePayloadRequest.field_h);
           SectorCacheStore.field_c.writeLong(AlternateAccountIdCredentials.field_l, (byte) -102);
           var6 = 0;
           if (mb.field_c) {
             var6 = var6 | 1;
           }
-          if (me.field_e) {
+          if (ShortValueWriteRequest.field_e) {
             var6 = var6 | 4;
           }
           if (param4) {
@@ -489,7 +489,7 @@ final class PuzzlePiece extends DualLinkNode {
                 if (this.field_w != 4) {
                   if (5 == this.field_w) {
                     this.field_I = GamePacketBuffer.field_m[this.field_l][0];
-                    this.field_z = pf.a((byte) -92, 2000);
+                    this.field_z = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -92, 2000);
                   } else {
                     if (this.field_w == 6) {
                       this.field_I = TutorialAndRasterBlendSupport.field_b;
@@ -505,7 +505,7 @@ final class PuzzlePiece extends DualLinkNode {
           }
         } else {
           this.field_I = DelayedIncomingPacket.field_f[this.field_n][this.field_i][0];
-          this.field_z = pf.a((byte) 51, 65) + 35;
+          this.field_z = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 51, 65) + 35;
         }
         var2 = -92 % ((76 - param0) / 41);
         if (this.field_I != null) {

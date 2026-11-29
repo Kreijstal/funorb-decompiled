@@ -8,7 +8,7 @@ abstract class FrameTimer {
     final int waitAndCountTicks(long param0, int param1) {
         long var4 = this.getDelayMillis(-43);
         if (var4 > 0L) {
-          em.sleepMillis(var4, false);
+          CheckboxWidget.sleepMillis(var4, false);
           if (param1 != -128) {
             this.waitAndCountTicks(31L, -83);
             return this.advanceTicks(param0, (byte) 37);

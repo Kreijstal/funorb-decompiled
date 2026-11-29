@@ -45,19 +45,19 @@ final class pb implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        em var11 = null;
+        CheckboxWidget var11 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!(param1 instanceof em)) {
+          if (!(param1 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param1);
           }
-          var11 = (em) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param0 = param0 & var11.field_w;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dh {
+final class ArchiveRetryAndInputState {
     static RememberedLoginMethod field_d;
     static volatile int field_b;
     static int field_c;
@@ -65,11 +65,11 @@ final class dh {
         }
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int recordArchiveHandshakeFailure(boolean param0, int param1) {
         int var2 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var2Lifetime1;
-        kd.field_a = null;
+        ArchiveSocketRequestState.field_a = null;
         WidgetStyleProperties.field_T = 0;
         ProxyAuthenticationRequiredException.field_a = null;
         if (!param0) {
@@ -252,7 +252,7 @@ final class dh {
         field_a = null;
         field_d = null;
         if (param0 != -14955) {
-          dh.clearStaticReferences(-41);
+          ArchiveRetryAndInputState.clearStaticReferences(-41);
         }
     }
 

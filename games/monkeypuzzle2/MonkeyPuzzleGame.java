@@ -106,7 +106,7 @@ final class MonkeyPuzzleGame {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          this.field_g = this.field_g + (-4000 + pf.a((byte) 111, 8000));
+          this.field_g = this.field_g + (-4000 + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 111, 8000));
           if (0 <= this.field_g) {
             if (this.field_g > 65535) {
               this.field_g = this.field_g - 65536;
@@ -405,15 +405,15 @@ final class MonkeyPuzzleGame {
           }
           if (var2_float >= 1.0f) {
             this.field_eb = 0;
-            this.field_Q = 80 + pf.a((byte) 25, 480);
-            this.field_kb = pf.a((byte) 45, 200) + 100;
+            this.field_Q = 80 + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 25, 480);
+            this.field_kb = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 45, 200) + 100;
             if (!(Math.random() > 0.5)) {
-              stackIn_10_1 = 660 + pf.a((byte) 41, 50);
+              stackIn_10_1 = 660 + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 41, 50);
             } else {
-              stackIn_10_1 = -20 - pf.a((byte) -109, 50);
+              stackIn_10_1 = -20 - ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -109, 50);
             }
             this.field_e = stackIn_10_1;
-            this.field_b = -20 - pf.a((byte) -91, 50);
+            this.field_b = -20 - ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -91, 50);
           }
           this.field_bb = (int)(var2_float * (float)j.field_f[0].field_n);
           this.field_ob = (int)((float)(this.field_b - this.field_kb) * var2_float) + this.field_kb;
@@ -483,7 +483,7 @@ final class MonkeyPuzzleGame {
                   var2_int = param0 - MonkeyPuzzle2.field_D.position;
                 }
                 IsaacRandom.field_g.readFully(var2_int, param1, MonkeyPuzzle2.field_D.payload, MonkeyPuzzle2.field_D.position);
-                HighscoreSubmission.field_k = pf.correctedCurrentTimeMillis(0);
+                HighscoreSubmission.field_k = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
                 MonkeyPuzzle2.field_D.position = MonkeyPuzzle2.field_D.position + var2_int;
                 if (param0 > MonkeyPuzzle2.field_D.position) {
                   return false;
@@ -523,7 +523,7 @@ final class MonkeyPuzzleGame {
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (Math.random() > 0.9) {
-            this.field_hb = pf.a((byte) 54, 2);
+            this.field_hb = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 54, 2);
             this.perturbGeckoHeading(120);
           }
           this.field_V = false;
@@ -744,7 +744,7 @@ final class MonkeyPuzzleGame {
               this.field_u = 1;
               this.field_Y = 0;
               this.field_T = 1;
-              AccountServiceResult.a((byte) -18, ke.field_h[1]);
+              AccountServiceResult.a((byte) -18, AchievementNoticeAndErrorSupport.field_h[1]);
             }
             if (ClientStartupAndDialogSupport.field_d >= 2) {
               if (DropTargetWidgetContainer.field_H == 26 &&
@@ -761,7 +761,7 @@ final class MonkeyPuzzleGame {
                 this.field_jb = 1;
                 this.field_o = true;
                 this.field_d = 0;
-                AccountServiceResult.a((byte) 124, ke.field_h[31]);
+                AccountServiceResult.a((byte) 124, AchievementNoticeAndErrorSupport.field_h[31]);
               }
               if (DropTargetWidgetContainer.field_H == 39) {
                 stackIn_124_0 = !(GameMenuAndGuestPlaySupport.field_e);
@@ -813,16 +813,16 @@ final class MonkeyPuzzleGame {
             e.unlockAchievement(254, (byte) 40, 1);
           }
           boolean decompiledFrameRemainder0 = true;
-          mk.f(126);
+          BytePayloadRequest.advanceAchievementNotification(126);
           this.field_H = this.field_H + 1;
           var7 = this.field_jb;
           if (var7 == 0) {
             this.updateUpcomingPiecePreviews(0);
             AccountNameAvailabilityValidator.f(8500);
             DisplayNameSelectionPanel.d((byte) -93);
-            PcmOutputWorker.a(this.field_O, -6961);
+            PcmOutputWorker.updateBackgroundFish(this.field_O, -6961);
             if (RasterBufferAndIntroSupport.field_a) {
-              this.field_J = jf.a(-2147483648);
+              this.field_J = RasterStateSnapshot.findLowestPieceTop(-2147483648);
             }
             if (VineDistanceConstraint.field_o == this.field_r &&
               this.field_t > 500 &&
@@ -860,8 +860,8 @@ final class MonkeyPuzzleGame {
               stackIn_200_1 = !(!(Math.random() > 0.9));
               this.field_C = stackIn_200_1;
               this.field_G = 25;
-              this.field_X = 172 + pf.a((byte) -115, 232);
-              this.field_h = pf.a((byte) 76, 64);
+              this.field_X = 172 + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -115, 232);
+              this.field_h = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 76, 64);
             }
             ModalDialogHost.a(var3 != 0, -1);
             if (qb.field_b &&
@@ -902,7 +902,7 @@ final class MonkeyPuzzleGame {
                     var9_double = (double)this.field_z * 6.283185307179586 / 65535.0;
                     var11 = (int)(10000.0 * Math.cos(var9_double));
                     var12 = (int)(Math.sin(var9_double) * 10000.0);
-                    n.a(var12, var11, this.field_M, this.field_k, -301);
+                    BitmapFontAndProjectileSupport.launchProjectile(var12, var11, this.field_M, this.field_k, -301);
                     this.field_T = -1;
                     this.field_u = 0;
                     this.beginUpcomingPieceTransition(13816);
@@ -913,11 +913,11 @@ final class MonkeyPuzzleGame {
               if (VineDistanceConstraint.field_o == 0) {
                 this.field_jb = 1;
                 this.field_d = 0;
-                AccountServiceResult.a((byte) 112, ke.field_h[31]);
+                AccountServiceResult.a((byte) 112, AchievementNoticeAndErrorSupport.field_h[31]);
               } else {
                 this.field_d = this.field_d + 2;
               }
-              var5 = pf.a((byte) -119, 480);
+              var5 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -119, 480);
               var6 = 2147483647;
               for (var7 = var5 - 3; var5 + 3 > var7; var7++) {
                 if (0 < var7 &&
@@ -1047,12 +1047,12 @@ final class MonkeyPuzzleGame {
                           this.field_I = -1;
                           this.field_O = -14 + this.field_k;
                           DiskCacheWorker.resetLevelObjects(0);
-                          vi.a(true);
+                          AccountDialogAndFishSupport.resetBackgroundFish(true);
                           IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
                           SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
                           this.field_r = 1;
                           this.field_t = 0;
-                          dupTemp$2 = jf.a(-2147483648);
+                          dupTemp$2 = RasterStateSnapshot.findLowestPieceTop(-2147483648);
                           this.field_W = dupTemp$2;
                           this.field_J = dupTemp$2;
                           this.updateWaterDistortionPalette(102);
@@ -1130,7 +1130,7 @@ final class MonkeyPuzzleGame {
                       }
                       this.field_mb = 0.0f;
                       this.field_s = 1 + (-13 + this.field_k - AwtRasterBuffer.field_a[0][0].field_n) / 30;
-                      AccountServiceResult.a((byte) -33, ke.field_h[18]);
+                      AccountServiceResult.a((byte) -33, AchievementNoticeAndErrorSupport.field_h[18]);
                     }
                     if (0 == (this.field_d & 15)) {
                       var7 = AwtRasterBuffer.field_a[this.field_u].length;
@@ -1146,13 +1146,13 @@ final class MonkeyPuzzleGame {
                       }
                     }
                     DelayedIncomingPacket.tickVinePhysics((byte) 107);
-                    PcmOutputWorker.a(this.field_O, -6961);
+                    PcmOutputWorker.updateBackgroundFish(this.field_O, -6961);
                     AccountNameAvailabilityValidator.f(8500);
                     this.updateGeckoMovement((byte) 56);
                     if (this.field_u != 2 &&
                       ChatMessage.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
                       this.field_u = 2;
-                      AccountServiceResult.a((byte) -116, ke.field_h[19]);
+                      AccountServiceResult.a((byte) -116, AchievementNoticeAndErrorSupport.field_h[19]);
                     }
                     TextAccountCredentials.a(this.field_mb, this.field_s, (byte) -111);
                     if (0 > LabeledWidgetContainer.field_D &&
@@ -1301,7 +1301,7 @@ final class MonkeyPuzzleGame {
             this.field_W = -2;
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < 10; var4Lifetime3++) {
-            GuestPlayConfirmationForm.field_D[var4Lifetime3] = GuestPlayConfirmationForm.field_D[var4Lifetime3] + pf.a((byte) 23, 3);
+            GuestPlayConfirmationForm.field_D[var4Lifetime3] = GuestPlayConfirmationForm.field_D[var4Lifetime3] + ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 23, 3);
             if (GuestPlayConfirmationForm.field_D[var4Lifetime3] > 100) {
               GuestPlayConfirmationForm.field_D[var4Lifetime3] = 0;
             }
@@ -1551,7 +1551,7 @@ final class MonkeyPuzzleGame {
               var4Lifetime2 = var4Lifetime2 + (StartupStatusAndSpriteResources.field_a[var5Lifetime2].field_n - 1);
             }
           }
-          ll.a(24733);
+          ll.drawActivePuzzlePieces(24733);
           VineAndMenuLayoutSupport.drawVine(-2865);
           DequeCursor.field_a[1].draw(20 + this.field_M, -ArchiveNetworkClient.field_f[0].field_n + (this.field_k - 13));
           if (!ArchiveIndex.field_h.isEmpty(11253)) {
@@ -1660,7 +1660,7 @@ final class MonkeyPuzzleGame {
                 var8Lifetime3 = 255;
               }
               for (var9Lifetime2 = 0; var9Lifetime2 < 10; var9Lifetime2++) {
-                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.a(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, ll.field_c[var9Lifetime2] << 4, jf.field_f[var9Lifetime2], cf.field_a);
+                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.a(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, ll.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], cf.field_a);
               }
               uc.a(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
             }
@@ -1876,7 +1876,7 @@ final class MonkeyPuzzleGame {
                       }
                     } else {
                       if (this.field_d > 450) {
-                        ke.field_i.drawOpaque(0, 0);
+                        AchievementNoticeAndErrorSupport.field_i.drawOpaque(0, 0);
                       }
                     }
                     if (this.field_d > 400 &&
@@ -1972,11 +1972,11 @@ final class MonkeyPuzzleGame {
             this.field_ib = 95;
           }
           this.field_r = 1;
-          vi.a(true);
+          AccountDialogAndFishSupport.resetBackgroundFish(true);
           VineAndMusicSupport.resetVineParticles(-114);
           this.field_m.bindAsRenderTarget();
           for (var1_int = 0; var1_int < 134; var1_int++) {
-            SoftwareRasterizer.addPixel(pf.a((byte) 109, 480), pf.a((byte) -100, 100), 16777215);
+            SoftwareRasterizer.addPixel(ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 109, 480), ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -100, 100), 16777215);
           }
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 111);
           this.field_N = new Sprite(480, 200);
@@ -1991,15 +1991,15 @@ final class MonkeyPuzzleGame {
           this.field_R = new Sprite(340, 40);
           this.field_f = new Sprite(340, 40);
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 10; var1_intLifetime1++) {
-            jf.field_f[var1_intLifetime1] = 55 + (pf.a((byte) 119, 12) - 6);
-            ll.field_c[var1_intLifetime1] = pf.a((byte) -91, 4) + 2;
-            GuestPlayConfirmationForm.field_D[var1_intLifetime1] = pf.a((byte) -101, 20);
+            RasterStateSnapshot.field_f[var1_intLifetime1] = 55 + (ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 119, 12) - 6);
+            ll.field_c[var1_intLifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -91, 4) + 2;
+            GuestPlayConfirmationForm.field_D[var1_intLifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -101, 20);
           }
           this.field_fb = new int[WidgetContainer.field_w.length];
           ArrayBlockSupport.copyIntRange(WidgetContainer.field_w, 0, this.field_fb, 0, this.field_fb.length);
           BufferedRandomAccessFile.b(-112);
           ProxyAuthenticationRequiredException.field_b = null;
-          dupTemp$0 = jf.a(-2147483648);
+          dupTemp$0 = RasterStateSnapshot.findLowestPieceTop(-2147483648);
           this.field_W = dupTemp$0;
           this.field_J = dupTemp$0;
           this.field_cb = new int[5];

@@ -53,12 +53,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             var2_int = -1;
           }
-          if (vf.field_a >= 0 &&
+          if (RasterStateSupport.field_a >= 0 &&
             var2_int >= 0) {
-            ProxySocketConnector.field_g[vf.field_a] = var2_int;
-            vf.field_a = 1 + vf.field_a & 127;
-            if (vf.field_a == ImageProducerRasterBuffer.field_j) {
-              vf.field_a = -1;
+            ProxySocketConnector.field_g[RasterStateSupport.field_a] = var2_int;
+            RasterStateSupport.field_a = 1 + RasterStateSupport.field_a & 127;
+            if (RasterStateSupport.field_a == ImageProducerRasterBuffer.field_j) {
+              RasterStateSupport.field_a = -1;
             }
           }
           if (0 <= var2_int) {
@@ -108,12 +108,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               var2_int = -1;
             }
-            if (vf.field_a >= 0 &&
+            if (RasterStateSupport.field_a >= 0 &&
               var2_int >= 0) {
-              ProxySocketConnector.field_g[vf.field_a] = ~var2_int;
-              vf.field_a = 127 & vf.field_a + 1;
-              if (vf.field_a == ImageProducerRasterBuffer.field_j) {
-                vf.field_a = -1;
+              ProxySocketConnector.field_g[RasterStateSupport.field_a] = ~var2_int;
+              RasterStateSupport.field_a = 127 & RasterStateSupport.field_a + 1;
+              if (RasterStateSupport.field_a == ImageProducerRasterBuffer.field_j) {
+                RasterStateSupport.field_a = -1;
               }
             }
           }
@@ -203,7 +203,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (TextFieldValidator.field_k != null) {
-            vf.field_a = -1;
+            RasterStateSupport.field_a = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "tk.focusLost(" + (param0 != null ? "{...}" : "null") + ')');

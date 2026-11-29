@@ -67,7 +67,7 @@ final class GameMenuAndGuestPlaySupport {
         ma.field_a[11] = rk.field_a;
         ma.field_a[5] = ClientNoticeAndLevelHeaderSupport.field_c;
         ma.field_a[14] = NineSliceFrame.field_b;
-        ma.field_a[6] = me.field_n;
+        ma.field_a[6] = ShortValueWriteRequest.field_n;
         ma.field_a[15] = lh.field_a;
         if (param0 == -29387) {
           ma.field_a[3] = DiscreteSliderWidget.field_E;

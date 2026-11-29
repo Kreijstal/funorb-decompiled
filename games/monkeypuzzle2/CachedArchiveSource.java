@@ -140,7 +140,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           this.field_q = (IntrusiveNodeHashTable) null;
         }
         if (this.field_k &&
-          pf.correctedCurrentTimeMillis(0) >= this.field_e) {
+          ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) >= this.field_e) {
           var2 = (ArchiveRequest) (this.field_q.first(0));
           while (var2 != null) {
             if (!var2.field_j) {
@@ -155,7 +155,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_q.next((byte) -55));
           }
-          this.field_e = pf.correctedCurrentTimeMillis(param0 - 16311) + 1000L;
+          this.field_e = ClientClockAndRandomSupport.correctedCurrentTimeMillis(param0 - 16311) + 1000L;
         }
     }
 

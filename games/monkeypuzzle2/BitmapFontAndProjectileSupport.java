@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class BitmapFontAndProjectileSupport {
     static String field_c;
     static float[][] field_d;
     static int field_a;
@@ -16,7 +16,7 @@ final class n {
         field_b = null;
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, byte param2, int param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(ResourceArchive param0, ResourceArchive param1, byte param2, int param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         BinaryBitmapFont stackIn_6_0 = null;
@@ -56,21 +56,21 @@ final class n {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void launchProjectile(int param0, int param1, int param2, int param3, int param4) {
         PuzzlePiece var5;
         float var6;
         if (ArchiveIndex.field_h.size(-89) <= 0) {
           if (param4 == -301) {
             return;
           }
-          n.clearStaticReferences(54);
+          BitmapFontAndProjectileSupport.clearStaticReferences(54);
           return;
         }
         if (!RichTextWidget.b(true)) {
           if (param4 == -301) {
             return;
           }
-          n.clearStaticReferences(54);
+          BitmapFontAndProjectileSupport.clearStaticReferences(54);
           return;
         }
         var5 = (PuzzlePiece) (ArchiveIndex.field_h.removeLast(4011));
@@ -89,7 +89,7 @@ final class n {
         if (param4 == -301) {
           return;
         }
-        n.clearStaticReferences(54);
+        BitmapFontAndProjectileSupport.clearStaticReferences(54);
         return;
     }
 

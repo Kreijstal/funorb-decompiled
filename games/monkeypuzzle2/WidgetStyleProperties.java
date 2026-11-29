@@ -56,7 +56,7 @@ class WidgetStyleProperties extends vb {
           QuickChatPhraseDefinition.field_o = param2;
           oh.field_c = param4;
           SocialContactEntry.field_eb = param3;
-          mk.field_f = param6;
+          BytePayloadRequest.field_f = param6;
           TrackerMusicModule.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           EmailQueryAndPieceConnectionSupport.field_c = new DiskCacheWorker(param0);
           if (param8 != -2045) {

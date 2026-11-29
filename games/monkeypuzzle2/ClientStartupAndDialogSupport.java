@@ -24,7 +24,7 @@ final class ClientStartupAndDialogSupport {
         RuntimeException decompiledCaughtException = null;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          VineParticle.field_j.processPointerInput(v.field_a, TextAccountCredentials.field_g, true, true);
+          VineParticle.field_j.processPointerInput(LevelArchiveAndAudioSupport.field_a, TextAccountCredentials.field_g, true, true);
           VineParticle.field_j.advanceDialogs(126);
           while (AwtRasterBuffer.a(param0 - 2)) {
             VineParticle.field_j.processKeyInput(DropTargetWidgetContainer.field_H, 109, MatchingFieldValidator.field_p);
@@ -140,8 +140,8 @@ final class ClientStartupAndDialogSupport {
           var8Lifetime1 = RichTextLayout.sampleFixedPointSine((byte) 79, var6Lifetime1) >> 8;
           var9Lifetime1 = FullscreenFocusCanvas.a((byte) 71, var6Lifetime1) >> 8;
           if (ei.field_a != -1 &&
-            p.field_a != -1) {
-            var8Lifetime1 = 240 - p.field_a;
+            HighscoreAndAccountResponseSupport.field_a != -1) {
+            var8Lifetime1 = 240 - HighscoreAndAccountResponseSupport.field_a;
             var7Lifetime1 = -320 + ei.field_a;
             var9Lifetime1 = -128;
           }

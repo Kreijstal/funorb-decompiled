@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld {
+final class SessionAndAudioSupport {
     static long field_a;
     static String field_b;
 
-    final static void a(String param0, byte param1) {
+    final static void setSelectedAccountName(String param0, byte param1) {
         try {
           PasswordValidator.field_o = param0;
           if (param1 != -13) {
             String var3 = (String) null;
-            ld.a((String) null, (byte) -41);
+            SessionAndAudioSupport.setSelectedAccountName((String) null, (byte) -41);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ld.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void a(boolean param0) {
+    final static void serviceAudioAndPruneStreams(boolean param0) {
         hk var1 = null;
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -25,7 +25,7 @@ final class ld {
           GameApplet.field_k.serviceOutput();
           ValidationStatusWidget.field_J = ValidationStatusWidget.field_J - 1;
           if (param0) {
-            ld.clearStaticReferences(126);
+            SessionAndAudioSupport.clearStaticReferences(126);
           }
           if (ValidationStatusWidget.field_J == 0) {
             ValidationStatusWidget.field_J = 200;
@@ -45,11 +45,11 @@ final class ld {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 > -66) {
-          ld.clearStaticReferences(73);
+          SessionAndAudioSupport.clearStaticReferences(73);
         }
     }
 
-    final static boolean a(SocialContactEntry param0, int param1, SocialContactEntry param2) {
+    final static boolean contactSortsAfter(SocialContactEntry param0, int param1, SocialContactEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -100,7 +100,7 @@ final class ld {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isOnlineGameSessionActive(boolean param0) {
         if (!param0) {
           field_a = 113L;
           if (10 > ProgressMarkerRequest.field_g) {

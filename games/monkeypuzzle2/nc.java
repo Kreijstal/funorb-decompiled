@@ -21,7 +21,7 @@ final class nc {
 
     final static void a(int param0) {
         String var2 = (String) null;
-        ValidationStatusIcon.a(v.field_b, (String) null, (byte) -53);
+        ValidationStatusIcon.a(LevelArchiveAndAudioSupport.field_b, (String) null, (byte) -53);
         if (param0 != 1) {
           field_c = (String) null;
         }
@@ -49,7 +49,7 @@ final class nc {
           var11 = var9;
           var3 = var11.readUnsignedByte((byte) 114);
           var11.beginBitAccess(8);
-          GameAssetsAndSpriteSupport.field_c = SecondaryNodeDeque.a(12, var11);
+          GameAssetsAndSpriteSupport.field_c = SecondaryNodeDeque.decodeStartupLogoMaterials(12, var11);
           nl.field_a = new int[var3][];
           WidgetContainer.field_x = new ModelMesh[var3];
           if (param1 != 2) {

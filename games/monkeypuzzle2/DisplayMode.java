@@ -40,7 +40,7 @@ final class DisplayMode {
           var8 = param0.requestDisplayModes((byte) -66);
           while (true) {
             if (var8.status == 0) {
-              em.sleepMillis(10L, false);
+              CheckboxWidget.sleepMillis(10L, false);
               if (var7 == 0) {
                 continue;
               }

@@ -71,7 +71,7 @@ final class sc {
         uh var3_ref_uh = null;
         int var3 = 0;
         int var4_int = 0;
-        mk var4 = null;
+        BytePayloadRequest var4 = null;
         Object var5 = null;
         int var6 = 0;
         GamePacketBuffer var9 = null;
@@ -88,10 +88,10 @@ final class sc {
           if (var2 != 0) {
             if (1 == var2) {
               var3 = var9.readInt(126);
-              var4 = (mk) (DisplayNameSelectionPanel.field_C.beginBackward((byte) -117));
+              var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.beginBackward((byte) -117));
               while (var4 != null) {
                 if (var3 != var4.field_e) {
-                  var4 = (mk) (DisplayNameSelectionPanel.field_C.nextBackward((byte) 63));
+                  var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.nextBackward((byte) 63));
                   continue;
                 }
                 break;

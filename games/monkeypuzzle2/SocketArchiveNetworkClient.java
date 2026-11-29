@@ -101,7 +101,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = MonkeyPuzzle2.field_F ? 1 : 0;
           if (this.field_o != null) {
-            var2_long = pf.correctedCurrentTimeMillis(0);
+            var2_long = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             var4 = (int)(-this.field_e + var2_long);
             if (var4 > 200) {
               var4 = 200;
@@ -359,7 +359,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               field_r = 64;
             }
             this.field_h = 0;
-            this.field_e = pf.correctedCurrentTimeMillis(0);
+            this.field_e = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -434,7 +434,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         AchievementNotificationEntry var3 = (AchievementNotificationEntry) (mb.field_e.beginBackward((byte) -117));
         AchievementNotificationEntry var1 = var3;
         if (var1 != null) {
-          var2 = em.field_B;
+          var2 = CheckboxWidget.field_B;
           GuestPlayConfirmationForm.a(10, BoundedRandomAccessFile.field_j, (byte) -128, NodeHashTableIterator.field_e, var2, WidgetStyleProperties.field_B);
           IntHashTable.field_b[var3.field_h].drawQuarterSizeAveraged(25, var2 + 15);
           BoundedRandomAccessFile.field_e.drawParagraph(SocialContactEntry.field_hb[var3.field_h], 67, var2 + 15, BoundedRandomAccessFile.field_j - 72, WidgetStyleProperties.field_B - 30, 1, -1, 1, 1, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);

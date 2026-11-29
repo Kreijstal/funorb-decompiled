@@ -132,8 +132,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (PlayerStatsRequest.field_f == this &&
             !DualLinkNodeDeque.field_b) {
-            MonkeyPuzzleGame.field_db = pf.correctedCurrentTimeMillis(0);
-            em.sleepMillis(5000L, false);
+            MonkeyPuzzleGame.field_db = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
+            CheckboxWidget.sleepMillis(5000L, false);
             LoginCredentialKind.field_c = null;
             this.shutdownApplet(false, false);
             return;
@@ -205,7 +205,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (StandardContentDialog.a((CharSequence) ((Object) var4), (byte) -116) &&
-                        !(vi.a(63, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(AccountDialogAndFishSupport.parseDecimalInt(63, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) 123, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -261,7 +261,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                pf.recordMaximumHeapMegabytes(true);
+                ClientClockAndRandomSupport.recordMaximumHeapMegabytes(true);
                 this.a(false);
                 ClientRasterAndVectorSupport.field_a = RasterBufferAndIntroSupport.createComponentRasterBuffer((byte) -85, RasterBufferAndIntroSupport.field_b, (java.awt.Component) ((Object) IntHashTable.field_e), GuestPlayConfirmationForm.field_z);
                 this.initializeClient(-17);
@@ -269,7 +269,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (MonkeyPuzzleGame.field_db != 0L) {
-                    stackIn_102_0 = compareLongs(~pf.correctedCurrentTimeMillis(0), ~MonkeyPuzzleGame.field_db);
+                    stackIn_102_0 = compareLongs(~ClientClockAndRandomSupport.correctedCurrentTimeMillis(0), ~MonkeyPuzzleGame.field_db);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_102_0 <= 0)) {
@@ -284,7 +284,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(var3 < AccountRegistrationPanel.field_E)) {
                       this.renderAppletFrame(57);
-                      em.postAwtWakeupEvent(IntHashTable.field_e, (byte) -101, TextAccountCredentials.field_k);
+                      CheckboxWidget.postAwtWakeupEvent(IntHashTable.field_e, (byte) -101, TextAccountCredentials.field_k);
                       break;
                     }
                     this.processClientTick((byte) -85);
@@ -324,7 +324,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !DualLinkNodeDeque.field_b) {
             VineDistanceConstraint.field_j = true;
             if (sd.field_c &&
-              pf.correctedCurrentTimeMillis(0) - ah.field_e > 1000L) {
+              ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) - ah.field_e > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < GameMenuPage.field_b) {
@@ -677,7 +677,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var6_int = 0;
         java.awt.Insets var6 = null;
         try {
-          var2_long = pf.correctedCurrentTimeMillis(0);
+          var2_long = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           var4 = DualLinkNodeDeque.field_a[IndexedSpriteState.field_f];
           DualLinkNodeDeque.field_a[IndexedSpriteState.field_f] = var2_long;
           if (var4 != 0L &&
@@ -699,12 +699,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             if (hk.field_e != null &&
               CacheValueEntry.field_i == null) {
               var6 = hk.field_e.getInsets();
-              IntHashTable.field_e.setLocation(var6.left + AlphaWidgetContainer.field_D, var6.top + wi.field_c);
+              IntHashTable.field_e.setLocation(var6.left + AlphaWidgetContainer.field_D, var6.top + CheckboxPainter.field_c);
               if (MonkeyPuzzle2.field_F) {
-                IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+                IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, CheckboxPainter.field_c);
               }
             } else {
-              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, CheckboxPainter.field_c);
             }
           }
           this.renderClientFrame(-25976);
@@ -716,7 +716,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static void a(mk param0, byte param1, int param2) {
+    final static void a(BytePayloadRequest param0, byte param1, int param2) {
         RuntimeException runtimeException = null;
         GamePacketBuffer var3 = null;
         int var4 = 0;
@@ -824,18 +824,18 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = pf.correctedCurrentTimeMillis(0);
+          var2_long = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           var4 = ve.field_w[ClientNoticeTextResources.field_d];
           ve.field_w[ClientNoticeTextResources.field_d] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
-            jf.field_g = (32000 + (var6_int >> 1)) / var6_int;
+            RasterStateSnapshot.field_g = (32000 + (var6_int >> 1)) / var6_int;
           }
           ClientNoticeTextResources.field_d = 1 + ClientNoticeTextResources.field_d & 31;
           var6 = this;
           synchronized (var6) {
-            ke.field_a = AccountNameAvailabilityValidator.field_o;
+            AchievementNoticeAndErrorSupport.field_a = AccountNameAvailabilityValidator.field_o;
           }
           if (param0 >= -52) {
             this.a(false);
@@ -902,9 +902,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ih.field_b = param3;
               RasterBufferAndIntroSupport.field_b = param1;
               GameMenuPage.field_b = param1;
-              wi.field_c = 0;
+              CheckboxPainter.field_c = 0;
               AlphaWidgetContainer.field_D = 0;
-              kd.field_c = param2;
+              ArchiveSocketRequestState.field_c = param2;
               PlayerStatsRequest.field_f = this;
               SecondaryNodeDeque.field_e = WidgetStyleProperties.getActiveApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param4, param5, param0, true);
@@ -913,7 +913,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var8 = TextAccountCredentials.field_k.requestThreadStart((Runnable) (this), 1, 0);
               while (true) {
                 if (var8.status == 0) {
-                  em.sleepMillis(10L, false);
+                  CheckboxWidget.sleepMillis(10L, false);
                   if (var9 == 0) {
                     continue;
                   }
@@ -952,7 +952,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == PlayerStatsRequest.field_f &&
             !DualLinkNodeDeque.field_b) {
-            MonkeyPuzzleGame.field_db = 4000L + pf.correctedCurrentTimeMillis(0);
+            MonkeyPuzzleGame.field_db = 4000L + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             return;
           }
           return;
@@ -1042,20 +1042,20 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           IntHashTable.field_e.setVisible(true);
           if (var2 == hk.field_e) {
             var3 = hk.field_e.getInsets();
-            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D + var3.left, wi.field_c + var3.top);
+            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D + var3.left, CheckboxPainter.field_c + var3.top);
             if (var4 != 0) {
-              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, CheckboxPainter.field_c);
             }
           } else {
-            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, CheckboxPainter.field_c);
           }
           IntHashTable.field_e.addFocusListener((java.awt.event.FocusListener) (this));
           IntHashTable.field_e.requestFocus();
-          ke.field_a = true;
+          AchievementNoticeAndErrorSupport.field_a = true;
           AccountNameAvailabilityValidator.field_o = true;
           VineDistanceConstraint.field_j = true;
           AccountFormTextValue.field_c = param0;
-          ah.field_e = pf.correctedCurrentTimeMillis(0);
+          ah.field_e = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

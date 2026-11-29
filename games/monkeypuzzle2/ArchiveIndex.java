@@ -251,22 +251,22 @@ final class ArchiveIndex {
     final static void a(int param0, boolean param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        mk var4 = null;
+        BytePayloadRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var4 = (mk) (DisplayNameSelectionPanel.field_C.beginBackward((byte) -117));
+          var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.beginBackward((byte) -117));
           while (var4 != null) {
             GameApplet.a(var4, (byte) 108, param0);
-            var4 = (mk) (DisplayNameSelectionPanel.field_C.nextBackward((byte) 63));
+            var4 = (BytePayloadRequest) (DisplayNameSelectionPanel.field_C.nextBackward((byte) 63));
           }
           if (!param1) {
             field_i = (SoundCache) null;
           }
           var2 = ButtonWidget.field_v.beginBackward((byte) -117);
           while (var2 != null) {
-            lf.a(25197, param0);
+            ArchiveConnectionSupport.writeEmptyBytePayloadRequest(25197, param0);
             var2 = ButtonWidget.field_v.nextBackward((byte) 63);
           }
           return;

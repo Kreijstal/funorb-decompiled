@@ -210,10 +210,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             IntrusiveDeque.field_g = param13;
             j.field_a = param10;
             mb.field_c = param2;
-            me.field_e = param8;
+            ShortValueWriteRequest.field_e = param8;
             AlternateAccountIdCredentials.field_l = param7;
             LoginCredentials.field_c = param4;
-            mk.field_h = param5;
+            BytePayloadRequest.field_h = param5;
             rl.field_a = param0;
             HighscoreSubmissionAndStartupSupport.field_d = param6;
             if (param11 > -105) {

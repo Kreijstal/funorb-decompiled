@@ -18,8 +18,8 @@ final class MenuSelectionController {
             String var3 = (String) null;
             MenuSelectionController.hasUniformCharacters((String) null, false);
           }
-          ld.a(param0, (byte) -13);
-          vi.a(ProgressMarkerRequest.field_k, 12345, false);
+          SessionAndAudioSupport.setSelectedAccountName(param0, (byte) -13);
+          AccountDialogAndFishSupport.showAccountDialog(ProgressMarkerRequest.field_k, 12345, false);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "sg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

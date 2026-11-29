@@ -46,7 +46,7 @@ final class DomainValidationAndNoticeSupport {
           var4 = var3;
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = dh.validateEmailDomainLabel(var6, (byte) 55);
+            var7 = ArchiveRetryAndInputState.validateEmailDomainLabel(var6, (byte) 55);
             if (var7 != null) {
               stackIn_19_0 = var7;
               return stackIn_19_0;
@@ -97,7 +97,7 @@ final class DomainValidationAndNoticeSupport {
           var1_int = ArchiveRequest.field_k;
           var2 = 0;
           if (SoundCache.field_b == 2) {
-            var3_long = -ArchiveRequest.field_n + pf.correctedCurrentTimeMillis(0);
+            var3_long = -ArchiveRequest.field_n + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -107,7 +107,7 @@ final class DomainValidationAndNoticeSupport {
             DomainValidationAndNoticeSupport.a(-67);
           }
           for (var3 = 0; BoundedRandomAccessFile.field_k.length > var3; var3++) {
-            var4 = gh.field_a[var3];
+            var4 = ArchiveIndexAndRegistrationSupport.field_a[var3];
             if (0 > var4) {
               var5 = UnderlinedLinkPainter.field_e;
             } else {
@@ -120,8 +120,8 @@ final class DomainValidationAndNoticeSupport {
             var6 = BoundedRandomAccessFile.field_k[var3];
             if (SoundCache.field_b == 2 &&
               var2 == 1) {
-              if (DiskCacheWorker.field_c.length <= wi.field_b.length) {
-                stackIn_19_0 = wi.field_b.length;
+              if (DiskCacheWorker.field_c.length <= CheckboxPainter.field_b.length) {
+                stackIn_19_0 = CheckboxPainter.field_b.length;
               } else {
                 stackIn_19_0 = DiskCacheWorker.field_c.length;
               }
@@ -134,10 +134,10 @@ final class DomainValidationAndNoticeSupport {
               var8 = stackIn_22_0;
               if (var3 >= 6 &&
                 6 + var7 > var3) {
-                if (wi.field_b.length - 6 + (var3 - var7) < 0) {
+                if (CheckboxPainter.field_b.length - 6 + (var3 - var7) < 0) {
                   stackIn_27_0 = "";
                 } else {
-                  stackIn_27_0 = wi.field_b[-var7 + (-6 + var3 + wi.field_b.length)];
+                  stackIn_27_0 = CheckboxPainter.field_b[-var7 + (-6 + var3 + CheckboxPainter.field_b.length)];
                 }
                 var6 = stackIn_27_0;
               }
@@ -168,13 +168,13 @@ final class DomainValidationAndNoticeSupport {
               var9 = stackIn_44_0;
               var1_int = var1_int + SoundCache.field_a;
               if (var9 != null) {
-                var9.drawFrame(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, GamePacketBuffer.field_n + (vf.field_b << 1));
+                var9.drawFrame(var7Lifetime1 + (BoundedRandomAccessFile.field_h << 1), var8Lifetime1 - BoundedRandomAccessFile.field_h, false, var1_int, GamePacketBuffer.field_n + (RasterStateSupport.field_b << 1));
               }
-              var1_int = var1_int + vf.field_b;
+              var1_int = var1_int + RasterStateSupport.field_b;
             }
             if (var4 >= 0) {
               ImageProducerRasterBuffer.field_o.drawString(var6, var8Lifetime1, da.field_a + var1_int, var5, -1);
-              var1_int = var1_int + (GamePacketBuffer.field_n + vf.field_b + SoundCache.field_a);
+              var1_int = var1_int + (GamePacketBuffer.field_n + RasterStateSupport.field_b + SoundCache.field_a);
             } else {
               ClientNoticeTextResources.field_a.drawString(var6, var8Lifetime1, ResizableModalDialog.field_M + var1_int, var5, -1);
               var1_int = var1_int + WhirlpoolHasher.field_a;

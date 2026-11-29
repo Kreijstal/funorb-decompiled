@@ -40,7 +40,7 @@ class EditableTextField extends ButtonWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_K = pf.correctedCurrentTimeMillis(0);
+          this.field_K = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           var5_int = 84 / ((param3 - 37) / 50);
           if (param1 != 60 &&
             param1 != 62) {
@@ -183,7 +183,7 @@ class EditableTextField extends ButtonWidget {
           this.field_h = GzipDecompressor.field_b.field_o;
           this.setText(true, -5905, param0);
           this.field_G = true;
-          this.field_K = pf.correctedCurrentTimeMillis(0);
+          this.field_K = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -253,7 +253,7 @@ class EditableTextField extends ButtonWidget {
         TextWidgetRenderer var9 = (TextWidgetRenderer) ((Object) this.field_h);
         if (this.field_D != this.field_E) {
           var9.paintSelection(119, (UiWidget) (this), this.field_D, param3, this.field_E, param2);
-          var6 = pf.correctedCurrentTimeMillis(param0 - 30);
+          var6 = ClientClockAndRandomSupport.correctedCurrentTimeMillis(param0 - 30);
           if ((-this.field_K + var6) % 1000L < 500L) {
             var9.paintCaret((UiWidget) (this), param3, param2, this.field_E, 0);
             if (param0 == 30) {
@@ -270,7 +270,7 @@ class EditableTextField extends ButtonWidget {
           this.setText(false, 120, (String) null);
           return;
         }
-        var6Lifetime1 = pf.correctedCurrentTimeMillis(param0 - 30);
+        var6Lifetime1 = ClientClockAndRandomSupport.correctedCurrentTimeMillis(param0 - 30);
         if ((-this.field_K + var6Lifetime1) % 1000L < 500L) {
           var9.paintCaret((UiWidget) (this), param3, param2, this.field_E, 0);
           if (param0 == 30) {
@@ -299,7 +299,7 @@ class EditableTextField extends ButtonWidget {
           if (this.field_t == 1) {
             if (this.field_h instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_h);
-              var6 = var7.findTextOffsetAtScreenPosition(param2, p.field_a, (UiWidget) (this), ei.field_a, true, param1);
+              var6 = var7.findTextOffsetAtScreenPosition(param2, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), ei.field_a, true, param1);
               if (-1 != var6) {
                 if (this.field_C &&
                   var6 < this.field_J &&
@@ -309,7 +309,7 @@ class EditableTextField extends ButtonWidget {
                 this.field_E = var6;
               }
             }
-            this.field_K = pf.correctedCurrentTimeMillis(0);
+            this.field_K = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -577,14 +577,14 @@ class EditableTextField extends ButtonWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3 ^ 0, param4, param5, param6) &&
             this.field_h instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_h)).findTextOffsetAtScreenPosition(param6, p.field_a, (UiWidget) (this), ei.field_a, true, param0);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_h)).findTextOffsetAtScreenPosition(param6, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), ei.field_a, true, param0);
             if (var8_int == -1) {
               stackIn_7_1 = 0;
             } else {
               stackIn_7_1 = var8_int;
             }
             this.moveCaret(stackIn_7_1, -120);
-            var8_long = pf.correctedCurrentTimeMillis(0);
+            var8_long = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             stackIn_10_1 = !(250L <= var8_long - this.field_F);
             this.field_C = stackIn_10_1;
             if (this.field_C) {

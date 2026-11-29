@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class HighscoreAndAccountResponseSupport {
     static String field_b;
     static int field_a;
     static int[] field_d;
     static String field_c;
 
-    final static void b(int param0) {
+    final static void handleHighscoreResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -178,7 +178,7 @@ final class p {
         }
     }
 
-    final static void a(String param0, byte param1, int param2, String[] param3) {
+    final static void applyAccountNameLookupResult(String param0, byte param1, int param2, String[] param3) {
         int var5 = 0;
         int stackIn_11_0 = 0;
         boolean stackIn_12_1 = false;
@@ -257,7 +257,7 @@ final class p {
             return stackIn_6_0;
           }
           if (param1 < 109) {
-            p.clearStaticReferences(39);
+            HighscoreAndAccountResponseSupport.clearStaticReferences(39);
           }
           if (param2) {
             stackIn_13_0 = PendingIntegerArrayRead.copyBytes(0, param0);

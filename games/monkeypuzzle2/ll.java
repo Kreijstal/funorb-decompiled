@@ -69,11 +69,11 @@ final class ll {
                 }
                 var2 = te.a("error_js5connect_full", -13);
                 if (null != var2) {
-                  vi.field_a = TextLineMetrics.a(var2, (byte) -32);
+                  AccountDialogAndFishSupport.field_a = TextLineMetrics.a(var2, (byte) -32);
                 }
                 var2 = te.a("error_js5connect", -32);
                 if (null != var2) {
-                  me.field_h = TextLineMetrics.a(var2, (byte) -94);
+                  ShortValueWriteRequest.field_h = TextLineMetrics.a(var2, (byte) -94);
                 }
                 var2 = te.a("login_gameupdated", -26);
                 if (null != var2) {
@@ -1390,7 +1390,7 @@ final class ll {
                 }
                 var2 = te.a("create_welcome", param0 ^ -113);
                 if (null != var2) {
-                  p.field_b = TextLineMetrics.a(var2, (byte) -44);
+                  HighscoreAndAccountResponseSupport.field_b = TextLineMetrics.a(var2, (byte) -44);
                 }
                 var2 = te.a("create_u13_welcome", -50);
                 if (null != var2) {
@@ -1406,7 +1406,7 @@ final class ll {
                 }
                 var2 = te.a("create_displayname", param0 - 99);
                 if (null != var2) {
-                  ke.field_e = TextLineMetrics.a(var2, (byte) -128);
+                  AchievementNoticeAndErrorSupport.field_e = TextLineMetrics.a(var2, (byte) -128);
                 }
                 var2 = te.a("create_password", param0 ^ -50);
                 if (null != var2) {
@@ -1454,11 +1454,11 @@ final class ll {
                 }
                 var2 = te.a("create_suggestions", -125);
                 if (var2 != null) {
-                  dh.field_a = TextLineMetrics.a(var2, (byte) 118);
+                  ArchiveRetryAndInputState.field_a = TextLineMetrics.a(var2, (byte) 118);
                 }
                 var2 = te.a("create_more_suggestions", -54);
                 if (var2 != null) {
-                  lf.field_b = TextLineMetrics.a(var2, (byte) 111);
+                  ArchiveConnectionSupport.field_b = TextLineMetrics.a(var2, (byte) 111);
                 }
                 var2 = te.a("create_select_alternative", -85);
                 if (var2 != null) {
@@ -1486,7 +1486,7 @@ final class ll {
                 }
                 var2 = te.a("login_email", param0 - 108);
                 if (null != var2) {
-                  p.field_c = TextLineMetrics.a(var2, (byte) -33);
+                  HighscoreAndAccountResponseSupport.field_c = TextLineMetrics.a(var2, (byte) -33);
                 }
                 var2 = te.a("login_username_tooltip", -55);
                 if (null != var2) {
@@ -1534,7 +1534,7 @@ final class ll {
                 }
                 var2 = te.a("create_password_tooltip", -123);
                 if (null != var2) {
-                  kd.field_d = TextLineMetrics.a(var2, (byte) 113);
+                  ArchiveSocketRequestState.field_d = TextLineMetrics.a(var2, (byte) 113);
                 }
                 var2 = te.a("create_password_hint", -94);
                 if (var2 != null) {
@@ -1586,7 +1586,7 @@ final class ll {
                 }
                 var2 = te.a("create_username_unavailable", -15);
                 if (var2 != null) {
-                  me.field_l = TextLineMetrics.a(var2, (byte) -111);
+                  ShortValueWriteRequest.field_l = TextLineMetrics.a(var2, (byte) -111);
                 }
                 var2 = te.a("create_username_available", -75);
                 if (var2 != null) {
@@ -1598,11 +1598,11 @@ final class ll {
                 }
                 var2 = te.a("create_alert_namechars", -17);
                 if (null != var2) {
-                  kd.field_b = TextLineMetrics.a(var2, (byte) 98);
+                  ArchiveSocketRequestState.field_b = TextLineMetrics.a(var2, (byte) 98);
                 }
                 var2 = te.a("create_alert_nameleadingspace", -64);
                 if (null != var2) {
-                  n.field_c = TextLineMetrics.a(var2, (byte) -77);
+                  BitmapFontAndProjectileSupport.field_c = TextLineMetrics.a(var2, (byte) -77);
                 }
                 var2 = te.a("create_alert_doublespace", -69);
                 if (var2 != null) {
@@ -2024,7 +2024,7 @@ final class ll {
                 }
                 var2 = te.a("endgame", -18);
                 if (null != var2) {
-                  me.field_n = TextLineMetrics.a(var2, (byte) 123);
+                  ShortValueWriteRequest.field_n = TextLineMetrics.a(var2, (byte) 123);
                 }
                 var2 = te.a("endtutorial", param0 - 35);
                 if (var2 != null) {
@@ -2032,7 +2032,7 @@ final class ll {
                 }
                 var2 = te.a("ok", param0 - 125);
                 if (var2 != null) {
-                  wi.field_a = TextLineMetrics.a(var2, (byte) -57);
+                  CheckboxPainter.field_a = TextLineMetrics.a(var2, (byte) -57);
                 }
                 var2 = te.a("on", -51);
                 if (null != var2) {
@@ -2040,7 +2040,7 @@ final class ll {
                 }
                 var2 = te.a("off", -83);
                 if (var2 != null) {
-                  qg.field_b = TextLineMetrics.a(var2, (byte) 116);
+                  GameSocketAndFullscreenSupport.field_b = TextLineMetrics.a(var2, (byte) 116);
                 }
                 var2 = te.a("previous", -31);
                 if (var2 != null) {
@@ -2656,7 +2656,7 @@ final class ll {
                 }
                 var2 = te.a("fs_button_accept", -59);
                 if (null != var2) {
-                  jf.field_p = TextLineMetrics.a(var2, (byte) 89);
+                  RasterStateSnapshot.field_p = TextLineMetrics.a(var2, (byte) 89);
                 }
                 var2 = te.a("fs_accept_afteraccept", -22);
                 if (var2 != null) {
@@ -2696,7 +2696,7 @@ final class ll {
                 }
                 var2 = te.a("fs_unavailable_try_signed_applet", -128);
                 if (null != var2) {
-                  ld.field_b = TextLineMetrics.a(var2, (byte) -78);
+                  SessionAndAudioSupport.field_b = TextLineMetrics.a(var2, (byte) -78);
                 }
                 var2 = te.a("fs_focus", -51);
                 if (var2 != null) {
@@ -3074,7 +3074,7 @@ final class ll {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawActivePuzzlePieces(int param0) {
         RuntimeException runtimeException = null;
         PuzzlePiece var1 = null;
         int var2 = 0;

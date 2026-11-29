@@ -70,20 +70,20 @@ class vb extends DualLinkNode {
           var1_double = Math.random();
           if (var1_double > 0.95) {
             if (var1_double > 0.975) {
-              AccountServiceResult.a((byte) 127, ke.field_h[16]);
+              AccountServiceResult.a((byte) 127, AchievementNoticeAndErrorSupport.field_h[16]);
             } else {
-              AccountServiceResult.a((byte) -23, ke.field_h[17]);
+              AccountServiceResult.a((byte) -23, AchievementNoticeAndErrorSupport.field_h[17]);
             }
           }
           if (0 == (ah.field_d & 3)) {
             if (ah.field_d > 1300 &&
               ah.field_d < 1800) {
               if (ah.field_d < 1305) {
-                AccountServiceResult.a((byte) 124, ke.field_h[15]);
+                AccountServiceResult.a((byte) 124, AchievementNoticeAndErrorSupport.field_h[15]);
               }
               if (!(TooltipAndWidgetTheme.field_j >= 200)) {
-                ve.field_x[TooltipAndWidgetTheme.field_j][0] = pf.a((byte) 104, 640);
-                ve.field_x[TooltipAndWidgetTheme.field_j][1] = pf.a((byte) -100, 480);
+                ve.field_x[TooltipAndWidgetTheme.field_j][0] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 104, 640);
+                ve.field_x[TooltipAndWidgetTheme.field_j][1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -100, 480);
                 TooltipAndWidgetTheme.field_j = TooltipAndWidgetTheme.field_j + 1;
               }
             } else {
@@ -93,7 +93,7 @@ class vb extends DualLinkNode {
             }
             for (var3 = 0; var3 < TooltipAndWidgetTheme.field_j; var3++) {
               dupTemp$1 = ve.field_x[var3];
-              dupTemp$1[0] = dupTemp$1[0] + (pf.a((byte) -122, 3) - 1);
+              dupTemp$1[0] = dupTemp$1[0] + (ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -122, 3) - 1);
               dupTemp$2 = ve.field_x[var3];
               dupTemp$2[1] = dupTemp$2[1] + 2;
             }
@@ -111,13 +111,13 @@ class vb extends DualLinkNode {
         DropTargetWidgetContainer.field_G = -1;
         if (param0 < 65) {
           vb.f(-26);
-          pf.field_b = null;
+          ClientClockAndRandomSupport.field_b = null;
           ByteStorage.field_a = 0;
           ByteArrayPoolSupport.field_a = -1;
           ClientRasterAndVectorSupport.field_b = false;
           return;
         }
-        pf.field_b = null;
+        ClientClockAndRandomSupport.field_b = null;
         ByteStorage.field_a = 0;
         ByteArrayPoolSupport.field_a = -1;
         ClientRasterAndVectorSupport.field_b = false;
@@ -162,8 +162,8 @@ class vb extends DualLinkNode {
         if (!LoginCredentialKind.field_a) {
           throw new IllegalStateException();
         }
-        if (null != me.field_f) {
-          me.field_f.closeDialog((byte) -75);
+        if (null != ShortValueWriteRequest.field_f) {
+          ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           var1 = DebouncedFieldValidator.b(0);
           j.field_e = new LoginPanel(var1, (String) null, true, false, false);
           if (param0 == 28) {

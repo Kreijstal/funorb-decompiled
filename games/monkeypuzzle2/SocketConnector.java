@@ -92,13 +92,13 @@ abstract class SocketConnector {
           if (null != IsaacRandom.field_g && (0 > param1 ||
             TooltipAndWidgetTheme.field_h == QuickChatPhraseArchive.field_b)) {
             if (SectorCacheStore.field_c.position == 0 &&
-              10000L + qg.field_d < pf.correctedCurrentTimeMillis(0)) {
+              10000L + GameSocketAndFullscreenSupport.field_d < ClientClockAndRandomSupport.correctedCurrentTimeMillis(0)) {
               SectorCacheStore.field_c.writeCipheredByte(true, param1);
             }
             if (0 < SectorCacheStore.field_c.position) {
               try {
                 IsaacRandom.field_g.enqueueWrite(SectorCacheStore.field_c.payload, 0, (byte) 122, SectorCacheStore.field_c.position);
-                qg.field_d = pf.correctedCurrentTimeMillis(param0 + 71);
+                GameSocketAndFullscreenSupport.field_d = ClientClockAndRandomSupport.correctedCurrentTimeMillis(param0 + 71);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -125,8 +125,8 @@ abstract class SocketConnector {
     }
 
     final static void playRandomLevelAmbientSound(byte param0) {
-        int var1 = pf.a((byte) -92, 3);
-        AccountServiceResult.a((byte) 108, ke.field_h[25 + var1]);
+        int var1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -92, 3);
+        AccountServiceResult.a((byte) 108, AchievementNoticeAndErrorSupport.field_h[25 + var1]);
         if (param0 > -80) {
           return;
         }

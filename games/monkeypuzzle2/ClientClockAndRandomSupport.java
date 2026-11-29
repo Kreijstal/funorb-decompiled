@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pf {
+final class ClientClockAndRandomSupport {
     private static long field_a;
     static BitmapFont field_c;
     static String field_b;
@@ -29,12 +29,12 @@ final class pf {
         return -sc.field_g + EmailAvailabilityQuery.field_b;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int nextBoundedRandomInt(byte param0, int param1) {
         int var2 = -52 % ((-34 - param0) / 53);
         return AccountCreationResultPanel.a((byte) 80, param1, pb.field_n);
     }
 
-    final static void a(byte param0, PendingGameProgressWrite param1, int param2) {
+    final static void writeIntegerRecordUpdate(byte param0, PendingGameProgressWrite param1, int param2) {
         GamePacketBuffer var6 = null;
         int var5 = 0;
         try {

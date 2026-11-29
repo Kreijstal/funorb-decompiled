@@ -155,7 +155,7 @@ final class SecondaryNodeHashTable {
             return stackIn_2_0;
           }
           var6 = param3.getFileIdByName(param4, var5_int, -28459);
-          stackIn_4_0 = n.a(param3, param2, (byte) 125, var5_int, var6);
+          stackIn_4_0 = BitmapFontAndProjectileSupport.loadBinaryBitmapFontById(param3, param2, (byte) 125, var5_int, var6);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

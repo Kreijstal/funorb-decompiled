@@ -129,7 +129,7 @@ final class GameMenuPage {
         int var4Lifetime2;
         int var5Lifetime1;
         var6 = MonkeyPuzzle2.field_F ? 1 : 0;
-        ke.field_i.drawOpaque(0, 0);
+        AchievementNoticeAndErrorSupport.field_i.drawOpaque(0, 0);
         var2_int = 0;
         do {
           if (480 <= var2_int) {
@@ -157,7 +157,7 @@ final class GameMenuPage {
             }
             var3 = stackIn_23_0;
             while (var3 < 5) {
-              SoftwareRasterizer.drawVerticalLineAlpha(pf.a((byte) 25, 640), pf.a((byte) -100, 100), pf.a((byte) 19, 500), 9283525, 60);
+              SoftwareRasterizer.drawVerticalLineAlpha(ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 25, 640), ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -100, 100), ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 19, 500), 9283525, 60);
               var3++;
             }
             ma.a(ve.field_x[var2_int][0] << 4, ve.field_x[var2_int][1] << 4, 128, 40000);
@@ -340,7 +340,7 @@ final class GameMenuPage {
         while (true) {
           if (var6 >= 8) {
             if (param1) {
-              var5.drawParagraph(mk.field_j, 15, 53, -30 + var3, var4, 1, -1, 0, 0, 14);
+              var5.drawParagraph(BytePayloadRequest.field_j, 15, 53, -30 + var3, var4, 1, -1, 0, 0, 14);
             } else {
               var6 = GamePacketBuffer.countMarkedTutorialHints(false);
               if (qb.field_b) {
@@ -411,7 +411,7 @@ final class GameMenuPage {
         if (param1) {
           this.drawMenuPage((byte) -56);
         }
-        this.field_c.resetPointerSelection((byte) 60, this.findOptionAt(-6, p.field_a, ei.field_a), param0);
+        this.field_c.resetPointerSelection((byte) 60, this.findOptionAt(-6, HighscoreAndAccountResponseSupport.field_a, ei.field_a), param0);
     }
 
     private final void drawHighscorePanel(int param0) {
@@ -638,7 +638,7 @@ final class GameMenuPage {
         }
         if ((decompiledNaturalLoopExit0) &&
           (~this.field_e == ~this.field_g)) {
-          this.field_c.updatePointerSelection(this.findOptionAt(-6, p.field_a, ei.field_a), this.findOptionAt(-6, DirectByteStorage.field_e, qg.field_c), true);
+          this.field_c.updatePointerSelection(this.findOptionAt(-6, HighscoreAndAccountResponseSupport.field_a, ei.field_a), this.findOptionAt(-6, DirectByteStorage.field_e, GameSocketAndFullscreenSupport.field_c), true);
           if (this.field_c.field_a != -1) {
             this.activateMenuOption(this.field_c.field_a, true, 59);
           }
@@ -692,7 +692,7 @@ final class GameMenuPage {
               }
               var3 = var3 + param0;
             }
-            ke.a(var3, (byte) 80);
+            AchievementNoticeAndErrorSupport.printClientError(var3, (byte) 80);
             var7 = DisplayMode.a("%3a", 4, ":", var3);
             var8 = DisplayMode.a("%40", 4, "@", var7);
             var9 = DisplayMode.a("%26", 4, "&", var8);
@@ -705,7 +705,7 @@ final class GameMenuPage {
             stackIn_14_2 = null;
             stackIn_14_3 = null;
             stackIn_14_4 = SecondaryNodeDeque.field_e.getCodeBase();
-            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(kd.field_c).append("&u=");
+            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(ArchiveSocketRequestState.field_c).append("&u=");
             if (null == DequeCursor.field_f) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
@@ -718,7 +718,7 @@ final class GameMenuPage {
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_14_0).requestUrlStream((byte) stackIn_14_1, new java.net.URL(stackIn_14_4, ((StringBuilder) (Object) stackIn_14_5).append(stackIn_15_6).append("&v1=").append(PlatformTaskDispatcher.field_l).append("&v2=").append(PlatformTaskDispatcher.field_m).append("&e=").append(var10).toString()));
             scanLoop1: while (true) {
               if (0 == var4.status) {
-                em.sleepMillis(1L, false);
+                CheckboxWidget.sleepMillis(1L, false);
                 if (var6 == 0) {
                   continue;
                 }
@@ -782,7 +782,7 @@ final class GameMenuPage {
           if (qb.field_b) {
             stackIn_7_3 = IntHashTable.field_d;
           } else {
-            stackIn_7_3 = qg.field_b;
+            stackIn_7_3 = GameSocketAndFullscreenSupport.field_b;
           }
           stackIn_6_1[stackIn_6_2] = stackIn_7_3;
           var7 = NineSliceFrame.substituteIndexedPlaceholders(stackIn_6_0, var7, true);
@@ -998,7 +998,7 @@ final class GameMenuPage {
         int var8;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (this.field_c.isPrimaryActivation((byte) -104)) {
-          AccountServiceResult.a((byte) -47, ke.field_h[0]);
+          AccountServiceResult.a((byte) -47, AchievementNoticeAndErrorSupport.field_h[0]);
         }
         if (param2 < 15) {
           field_b = 52;
@@ -1109,11 +1109,11 @@ final class GameMenuPage {
               }
             case 11:
               if (this.field_c.isHomePressed(102)) {
-                AccountServiceResult.a((byte) -37, ke.field_h[0]);
+                AccountServiceResult.a((byte) -37, AchievementNoticeAndErrorSupport.field_h[0]);
                 qb.a(256, 0);
               }
               if (this.field_c.isEndPressed(-29996)) {
-                AccountServiceResult.a((byte) 102, ke.field_h[0]);
+                AccountServiceResult.a((byte) 102, AchievementNoticeAndErrorSupport.field_h[0]);
                 qb.a(256, 256);
               }
               if (this.field_c.isPointerButtonHeld((byte) 10)) {
@@ -1144,17 +1144,17 @@ final class GameMenuPage {
                 UiWidget.field_j = UiWidget.field_j + 1;
                 if (fieldTemp$0 > 25) {
                   UiWidget.field_j = 0;
-                  AccountServiceResult.a((byte) 109, ke.field_h[0]);
+                  AccountServiceResult.a((byte) 109, AchievementNoticeAndErrorSupport.field_h[0]);
                 }
               }
               if (this.field_c.isLeftPressed(0)) {
-                AccountServiceResult.a((byte) -126, ke.field_h[0]);
+                AccountServiceResult.a((byte) -126, AchievementNoticeAndErrorSupport.field_h[0]);
                 EmailQueryAndPieceConnectionSupport.b(-42);
               }
               if (!this.field_c.isRightPressed(25149)) {
                 break;
               }
-              AccountServiceResult.a((byte) -18, ke.field_h[0]);
+              AccountServiceResult.a((byte) -18, AchievementNoticeAndErrorSupport.field_h[0]);
               NodeHashTableIterator.a(-17076);
               if (var8 == 0) {
                 break;
@@ -1194,13 +1194,13 @@ final class GameMenuPage {
                 }
               }
               if (this.field_c.isLeftPressed(0)) {
-                AccountServiceResult.a((byte) 103, ke.field_h[0]);
-                ValidationStatusWidget.a(124);
+                AccountServiceResult.a((byte) 103, AchievementNoticeAndErrorSupport.field_h[0]);
+                ValidationStatusWidget.decreaseMusicVolume(124);
               }
               if (!this.field_c.isRightPressed(25149)) {
                 break;
               }
-              AccountServiceResult.a((byte) -51, ke.field_h[0]);
+              AccountServiceResult.a((byte) -51, AchievementNoticeAndErrorSupport.field_h[0]);
               VineAndMusicSupport.increaseMusicVolume(-225);
               if (var8 == 0) {
                 break;

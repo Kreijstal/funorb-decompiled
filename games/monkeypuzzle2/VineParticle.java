@@ -172,7 +172,7 @@ final class VineParticle extends IntrusiveNode {
               var7Lifetime2 = var10;
               var7Lifetime3 = var10;
               if (param4 >= 0L) {
-                var7Lifetime4 = var10 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate((byte) 126, 1000L * param4 + pf.correctedCurrentTimeMillis(0)) + "; Max-Age=" + param4;
+                var7Lifetime4 = var10 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate((byte) 126, 1000L * param4 + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0)) + "; Max-Age=" + param4;
               } else {
                 var7Lifetime4 = var10 + "; Discard;";
               }
@@ -257,7 +257,7 @@ final class VineParticle extends IntrusiveNode {
           }
           for (var4 = 0; param1.length() > var4; var4++) {
             if (!vb.a((byte) 110, param1.charAt(var4))) {
-              stackIn_9_0 = kd.field_b;
+              stackIn_9_0 = ArchiveSocketRequestState.field_b;
               return stackIn_9_0;
             }
           }

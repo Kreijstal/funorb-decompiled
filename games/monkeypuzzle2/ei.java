@@ -25,7 +25,7 @@ final class ei {
           var3 = 13 / ((param1 - 49) / 51);
           var2 = DualLinkNodeDeque.getCookieValue(param0, 14278, "jagex-last-login-method");
           if (var2 == null) {
-            stackIn_4_0 = jf.field_k;
+            stackIn_4_0 = RasterStateSnapshot.field_k;
             return stackIn_4_0;
           }
           var4 = DiskArchiveRequest.getRememberedLoginMethods(0);
@@ -36,7 +36,7 @@ final class ei {
               return stackIn_10_0;
             }
           }
-          stackIn_13_0 = jf.field_k;
+          stackIn_13_0 = RasterStateSnapshot.field_k;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -52,7 +52,7 @@ final class ei {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != -22787) {
           SoundCache var2 = (SoundCache) null;
           ei.loadTrackerMusicById((ResourceArchive) null, (byte) 11, (SoundCache) null, 44, -94);

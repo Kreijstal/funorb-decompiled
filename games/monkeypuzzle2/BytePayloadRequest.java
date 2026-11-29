@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk extends IntrusiveNode {
+final class BytePayloadRequest extends IntrusiveNode {
     int field_e;
     static String field_j;
     static int field_f;
@@ -9,7 +9,7 @@ final class mk extends IntrusiveNode {
     byte[] field_g;
     static int field_h;
 
-    final static void f(int param0) {
+    final static void advanceAchievementNotification(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int var1;
@@ -19,20 +19,20 @@ final class mk extends IntrusiveNode {
           if (param0 > 125) {
             return;
           }
-          mk.clearDeclaredStaticReferences(99);
+          BytePayloadRequest.clearDeclaredStaticReferences(99);
           return;
         }
         var1 = ValidatedTextField.field_N;
         if (var1 == 0) {
-          em.field_B = em.field_B - 1;
-          if (-WidgetStyleProperties.field_B - 10 + 480 >= em.field_B) {
+          CheckboxWidget.field_B = CheckboxWidget.field_B - 1;
+          if (-WidgetStyleProperties.field_B - 10 + 480 >= CheckboxWidget.field_B) {
             ValidatedTextField.field_N = 1;
             FullscreenStatusDialog.field_O = 0;
           }
           if (param0 > 125) {
             return;
           }
-          mk.clearDeclaredStaticReferences(99);
+          BytePayloadRequest.clearDeclaredStaticReferences(99);
           return;
         }
         if (var1 == 1) {
@@ -44,26 +44,26 @@ final class mk extends IntrusiveNode {
           if (param0 > 125) {
             return;
           }
-          mk.clearDeclaredStaticReferences(99);
+          BytePayloadRequest.clearDeclaredStaticReferences(99);
           return;
         }
         if (var1 != 2) {
           if (param0 > 125) {
             return;
           }
-          mk.clearDeclaredStaticReferences(99);
+          BytePayloadRequest.clearDeclaredStaticReferences(99);
           return;
         }
-        fieldTemp$1 = em.field_B;
-        em.field_B = em.field_B + 1;
+        fieldTemp$1 = CheckboxWidget.field_B;
+        CheckboxWidget.field_B = CheckboxWidget.field_B + 1;
         if (480 < fieldTemp$1) {
           mb.field_e.removeLast(4011);
-          ke.b(8192);
+          AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
         }
         if (param0 > 125) {
           return;
         }
-        mk.clearDeclaredStaticReferences(99);
+        BytePayloadRequest.clearDeclaredStaticReferences(99);
         return;
     }
 
@@ -74,7 +74,7 @@ final class mk extends IntrusiveNode {
         field_j = null;
     }
 
-    final static String e(int param0) {
+    final static String getActiveAccountPassword(int param0) {
         if (param0 != 0) {
           return (String) null;
         }
@@ -84,7 +84,7 @@ final class mk extends IntrusiveNode {
         return wk.field_d;
     }
 
-    private mk() throws Throwable {
+    private BytePayloadRequest() throws Throwable {
         throw new Error();
     }
 
@@ -135,7 +135,7 @@ final class mk extends IntrusiveNode {
           var13.setCharAt(0, Character.toUpperCase(var13.charAt(0)));
           return var13.toString();
         }
-        mk.e(-14);
+        BytePayloadRequest.getActiveAccountPassword(-14);
         var3Lifetime1 = 0;
         var4Lifetime1 = param0;
         while (0L != var4Lifetime1) {
@@ -168,7 +168,7 @@ final class mk extends IntrusiveNode {
           String var5Lifetime2;
           String var5Lifetime3;
           String var5Lifetime4;
-          kd.field_e = param0;
+          ArchiveSocketRequestState.field_e = param0;
           try {
             var3 = param2.getParameter("cookieprefix");
             var5 = var3;

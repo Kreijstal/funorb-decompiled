@@ -111,7 +111,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         int var5 = param3 + this.field_r;
         if (param0 == 30) {
           var6 = this.field_e + param2;
-          ButtonWidget.field_z.drawParagraph(p.field_b, var5 + 20, 20 + var6, -40 + this.field_l, this.field_p - 50, 16777215, -1, 1, 0, ButtonWidget.field_z.field_C);
+          ButtonWidget.field_z.drawParagraph(HighscoreAndAccountResponseSupport.field_b, var5 + 20, 20 + var6, -40 + this.field_l, this.field_p - 50, 16777215, -1, 1, 0, ButtonWidget.field_z.field_C);
           super.drawWidget(param0 + 0, param1, param2, param3);
           return;
         }
@@ -162,9 +162,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var1_int = param0 ? 1 : 0;
-          for (var2 = 0; n.field_a > var2; var2++) {
-            if (n.field_b[var2] != null &&
-              !n.field_b[var2].isSamplePositionOutOfRange()) {
+          for (var2 = 0; BitmapFontAndProjectileSupport.field_a > var2; var2++) {
+            if (BitmapFontAndProjectileSupport.field_b[var2] != null &&
+              !BitmapFontAndProjectileSupport.field_b[var2].isSamplePositionOutOfRange()) {
               continue;
             }
             var1_int = 1;
@@ -173,9 +173,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (var1_int == 0) {
             return;
           }
-          var3 = pf.a((byte) -103, 4);
-          n.field_b[var2] = PcmSampleStream.createForPlaybackRate(ke.field_h[var3 + 8], 100, 96);
-          na.a((byte) 42, n.field_b[var2]);
+          var3 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -103, 4);
+          BitmapFontAndProjectileSupport.field_b[var2] = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[var3 + 8], 100, 96);
+          na.queueSoundSamplePlayback((byte) 42, BitmapFontAndProjectileSupport.field_b[var2]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

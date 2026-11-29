@@ -32,7 +32,7 @@ final class lh {
           CanvasInputAndNoticeSupport.field_e = ma.a(param1, "jagex_logo_grey", 16711680, "commonui");
           DiscreteSliderWidget.field_C = GuestPlayConfirmationForm.a(false, "commonui", param1, "button");
           hk.field_i = MatchingFieldValidator.a("validation", param1, 0, "commonui");
-          pf.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
+          ClientClockAndRandomSupport.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
           ButtonWidget.field_z = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -99, param1, "arezzo14"));
           IntrusiveDeque.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -75, param1, "arezzo14bold"));
           var18 = new Sprite(param2.getFileByName("", "button.gif", -128), (java.awt.Component) ((Object) IntHashTable.field_e));
@@ -61,7 +61,7 @@ final class lh {
             }
           }
           var9Lifetime1 = var18.field_j;
-          vf.a((byte) 34);
+          RasterStateSupport.pushRasterState((byte) 34);
           var18.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g);
           var16 = new Sprite(var9Lifetime1, var9Lifetime1);

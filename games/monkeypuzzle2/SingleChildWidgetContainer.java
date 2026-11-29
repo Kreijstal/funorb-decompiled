@@ -449,105 +449,105 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           ArchiveIndex.field_g = true;
           SoundCache.field_b = param2;
           if (0 == SoundCache.field_b) {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
             var4 = 3 + var3_int;
-            gh.field_a = new int[var4];
+            ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
             BoundedRandomAccessFile.field_k = new String[var4];
             for (var5 = 0; var4 > var5; var5++) {
-              gh.field_a[var5] = -1;
+              ArchiveIndexAndRegistrationSupport.field_a[var5] = -1;
             }
             NetworkGameClient.field_B = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
+              BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
             }
             BoundedRandomAccessFile.field_k[-3 + var4] = "";
             BoundedRandomAccessFile.field_k[var4 - 2] = qd.field_d;
-            gh.field_a[-2 + var4] = 0;
+            ArchiveIndexAndRegistrationSupport.field_a[-2 + var4] = 0;
             NetworkGameClient.field_B[0] = 4;
             BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
-            gh.field_a[-1 + var4] = 1;
+            ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 1;
             NetworkGameClient.field_B[1] = 5;
           } else if (SoundCache.field_b == 1) {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
             var4 = var3_int + 2;
             BoundedRandomAccessFile.field_k = new String[var4];
-            gh.field_a = new int[var4];
+            ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
             for (var5 = 0; var4 > var5; var5++) {
-              gh.field_a[var5] = -1;
+              ArchiveIndexAndRegistrationSupport.field_a[var5] = -1;
             }
             NetworkGameClient.field_B = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
+              BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
             }
             BoundedRandomAccessFile.field_k[-2 + var4] = "";
             BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
-            gh.field_a[var4 - 1] = 0;
+            ArchiveIndexAndRegistrationSupport.field_a[var4 - 1] = 0;
             NetworkGameClient.field_B[0] = 5;
           } else if (SoundCache.field_b != 2) {
             if (SoundCache.field_b == 3) {
               if (TextAccountCredentials.field_k.privilegedTasksEnabled) {
-                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, uc.field_d, true, vi.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, uc.field_d, true, AccountDialogAndFishSupport.field_b);
               } else {
-                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ld.field_b, true, vi.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, SessionAndAudioSupport.field_b, true, AccountDialogAndFishSupport.field_b);
               }
               var4 = 2 + var3_int;
-              gh.field_a = new int[var4];
+              ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
               BoundedRandomAccessFile.field_k = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                gh.field_a[var5] = -1;
+                ArchiveIndexAndRegistrationSupport.field_a[var5] = -1;
               }
               NetworkGameClient.field_B = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
+                BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[var4 - 2] = "";
               BoundedRandomAccessFile.field_k[var4 - 1] = CircularSelectorPainter.field_e;
-              gh.field_a[-1 + var4] = 0;
+              ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else if (SoundCache.field_b == 4) {
-              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, pd.field_e, true, vi.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, pd.field_e, true, AccountDialogAndFishSupport.field_b);
               var4 = var3_int + 2;
               BoundedRandomAccessFile.field_k = new String[var4];
-              gh.field_a = new int[var4];
+              ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                gh.field_a[var5] = -1;
+                ArchiveIndexAndRegistrationSupport.field_a[var5] = -1;
               }
               NetworkGameClient.field_B = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
+                BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[-2 + var4] = "";
               BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
-              gh.field_a[-1 + var4] = 0;
+              ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else {
               if (SoundCache.field_b != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, BeveledTextWidget.field_r, true, vi.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, BeveledTextWidget.field_r, true, AccountDialogAndFishSupport.field_b);
               var4 = 3 + var3_int;
-              gh.field_a = new int[var4];
+              ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
               BoundedRandomAccessFile.field_k = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                gh.field_a[var5] = -1;
+                ArchiveIndexAndRegistrationSupport.field_a[var5] = -1;
               }
               NetworkGameClient.field_B = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                BoundedRandomAccessFile.field_k[var5] = vi.field_b[var5];
+                BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[var4 - 3] = "";
               BoundedRandomAccessFile.field_k[var4 - 2] = j.field_b;
-              gh.field_a[var4 - 2] = 0;
+              ArchiveIndexAndRegistrationSupport.field_a[var4 - 2] = 0;
               NetworkGameClient.field_B[0] = 3;
               BoundedRandomAccessFile.field_k[var4 - 1] = CircularSelectorPainter.field_e;
-              gh.field_a[-1 + var4] = 1;
+              ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 1;
               NetworkGameClient.field_B[1] = 5;
             }
           } else {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, vi.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, AccountDialogAndFishSupport.field_b);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(vi.field_b[var5])) {
+              if (!"<%0>".equals(AccountDialogAndFishSupport.field_b[var5])) {
                 continue;
               }
               var4 = var5;
@@ -556,14 +556,14 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            wi.field_b = new String[var4];
-            ArrayBlockSupport.copyObjectRange(vi.field_b, 0, wi.field_b, 0, var4);
+            CheckboxPainter.field_b = new String[var4];
+            ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 0, CheckboxPainter.field_b, 0, var4);
             SoundCache.field_e = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, SoundCache.field_e, 0, var3_int - var4 - 1);
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, vi.field_b);
+            ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 1 + var4, SoundCache.field_e, 0, var3_int - var4 - 1);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, AccountDialogAndFishSupport.field_b);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(vi.field_b[var5])) {
+              if (!"<%0>".equals(AccountDialogAndFishSupport.field_b[var5])) {
                 continue;
               }
               var4 = var5;
@@ -573,13 +573,13 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               throw new IllegalStateException();
             }
             DiskCacheWorker.field_c = new String[var4];
-            ArrayBlockSupport.copyObjectRange(vi.field_b, 0, DiskCacheWorker.field_c, 0, var4);
+            ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 0, DiskCacheWorker.field_c, 0, var4);
             DistortionFalloffTables.field_a = new String[var3_int - (var4 + 1)];
-            ArrayBlockSupport.copyObjectRange(vi.field_b, 1 + var4, DistortionFalloffTables.field_a, 0, -1 + var3_int - var4);
-            if (DiskCacheWorker.field_c.length > wi.field_b.length) {
+            ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 1 + var4, DistortionFalloffTables.field_a, 0, -1 + var3_int - var4);
+            if (DiskCacheWorker.field_c.length > CheckboxPainter.field_b.length) {
               stackIn_67_0 = DiskCacheWorker.field_c.length;
             } else {
-              stackIn_67_0 = wi.field_b.length;
+              stackIn_67_0 = CheckboxPainter.field_b.length;
             }
             var5 = stackIn_67_0;
             if (SoundCache.field_e.length >= DistortionFalloffTables.field_a.length) {
@@ -589,16 +589,16 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             }
             var6 = stackIn_70_0;
             var7 = var6 + (var5 + 7);
-            gh.field_a = new int[var7];
+            ArchiveIndexAndRegistrationSupport.field_a = new int[var7];
             BoundedRandomAccessFile.field_k = new String[var7];
             for (var8 = 0; var8 < var7; var8++) {
-              gh.field_a[var8] = -1;
+              ArchiveIndexAndRegistrationSupport.field_a[var8] = -1;
             }
             NetworkGameClient.field_B = new int[2];
             BoundedRandomAccessFile.field_k[0] = qb.field_d;
-            gh.field_a[1] = 0;
-            BoundedRandomAccessFile.field_k[1] = jf.field_p;
-            gh.field_a[3] = 1;
+            ArchiveIndexAndRegistrationSupport.field_a[1] = 0;
+            BoundedRandomAccessFile.field_k[1] = RasterStateSnapshot.field_p;
+            ArchiveIndexAndRegistrationSupport.field_a[3] = 1;
             BoundedRandomAccessFile.field_k[4] = DialogMessagePane.field_F;
             NetworkGameClient.field_B[1] = 2;
             BoundedRandomAccessFile.field_k[2] = WidgetContainer.field_y;
@@ -616,7 +616,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               stackIn_77_0[stackIn_77_1] = stackIn_78_2;
             }
             BoundedRandomAccessFile.field_k[6 + var5] = null;
-            gh.field_a[var5 + 6] = -2;
+            ArchiveIndexAndRegistrationSupport.field_a[var5 + 6] = -2;
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_82_0 = BoundedRandomAccessFile.field_k;
               stackIn_82_1 = var8Lifetime3 + 7 + var5;
@@ -629,21 +629,21 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               }
               stackIn_82_0[stackIn_82_1] = stackIn_85_2;
             }
-            ArchiveRequest.field_n = pf.correctedCurrentTimeMillis(0);
+            ArchiveRequest.field_n = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           }
           ModelMesh.field_f.field_i = NetworkGameClient.field_B.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < BoundedRandomAccessFile.field_k.length; var4Lifetime1++) {
             stackIn_91_0 = -108;
             stackIn_91_1 = BoundedRandomAccessFile.field_k[var4Lifetime1];
-            stackIn_92_2 = !(gh.field_a[var4Lifetime1] < 0);
+            stackIn_92_2 = !(ArchiveIndexAndRegistrationSupport.field_a[var4Lifetime1] < 0);
             var5Lifetime1 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(stackIn_91_0, stackIn_91_1, stackIn_92_2);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
           if (SoundCache.field_b == 2) {
-            var10 = wi.field_b;
+            var10 = CheckboxPainter.field_b;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
@@ -663,13 +663,13 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           EmailAvailabilityQuery.field_b = -(var3_intLifetime1 >> 1) + (EmailQueryAndPieceConnectionSupport.field_b + var3_intLifetime1);
           sc.field_g = EmailQueryAndPieceConnectionSupport.field_b - (var3_intLifetime1 >> 1);
-          ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + vf.field_b << 1) * ModelMesh.field_f.field_i;
+          ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + RasterStateSupport.field_b << 1) * ModelMesh.field_f.field_i;
           if (param0 >= -92) {
             return;
           }
           for (var4Lifetime2 = 0; BoundedRandomAccessFile.field_k.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_118_0 = ConfirmedEmailAvailabilityValidator.field_s;
-            if (gh.field_a[var4Lifetime2] >= 0) {
+            if (ArchiveIndexAndRegistrationSupport.field_a[var4Lifetime2] >= 0) {
               stackIn_119_1 = GamePacketBuffer.field_n;
             } else {
               stackIn_119_1 = WhirlpoolHasher.field_a;
@@ -681,7 +681,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           var4Lifetime3 = 0;
           var5Lifetime3 = ArchiveRequest.field_k;
           while (BoundedRandomAccessFile.field_k.length > var4Lifetime3) {
-            var6Lifetime1 = gh.field_a[var4Lifetime3];
+            var6Lifetime1 = ArchiveIndexAndRegistrationSupport.field_a[var4Lifetime3];
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + WhirlpoolHasher.field_a;
             } else {
@@ -692,15 +692,15 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               RegistrationAgreementPane.field_A[var4Lifetime3][0] = -BoundedRandomAccessFile.field_h + var8Lifetime1;
               RegistrationAgreementPane.field_A[var4Lifetime3][1] = var5Lifetime3;
               RegistrationAgreementPane.field_A[var4Lifetime3][2] = (BoundedRandomAccessFile.field_h << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + ((vf.field_b << 1) + (SoundCache.field_a + GamePacketBuffer.field_n));
-              RegistrationAgreementPane.field_A[var4Lifetime3][3] = GamePacketBuffer.field_n + (vf.field_b << 1);
+              var5Lifetime3 = var5Lifetime3 + ((RasterStateSupport.field_b << 1) + (SoundCache.field_a + GamePacketBuffer.field_n));
+              RegistrationAgreementPane.field_A[var4Lifetime3][3] = GamePacketBuffer.field_n + (RasterStateSupport.field_b << 1);
             }
             var4Lifetime3++;
           }
           if (SoundCache.field_b == 2) {
             ModelMesh.field_f.setSelectionState(-1, -1, 0, param1);
           } else {
-            ModelMesh.field_f.setSelectionState(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), 0, param1);
+            ModelMesh.field_f.setSelectionState(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(HighscoreAndAccountResponseSupport.field_a, (byte) -36, ei.field_a), 0, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

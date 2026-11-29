@@ -62,7 +62,7 @@ abstract class ModalDialog extends WidgetContainer {
           MonkeyPuzzleGame.field_L = true;
           LoginCredentialKind.field_a = true;
           VineParticle.field_j.closeAllDialogs(param0 ^ -29);
-          vi.a(DisplayMode.field_f, 12345, false);
+          AccountDialogAndFishSupport.showAccountDialog(DisplayMode.field_f, 12345, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -223,7 +223,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime1 = PcmResampler.a((byte) 76, "instructions_1");
           if (var2Lifetime1 != null) {
-            mk.field_j = TextLineMetrics.a(var2Lifetime1, (byte) 111);
+            BytePayloadRequest.field_j = TextLineMetrics.a(var2Lifetime1, (byte) 111);
           }
           var2Lifetime2 = PcmResampler.a((byte) 76, "instructions_2");
           if (null != var2Lifetime2) {
@@ -553,7 +553,7 @@ abstract class ModalDialog extends WidgetContainer {
               if (var9 != 0) {
                 break scanLoop1;
               }
-              if (ld.a(stackIn_57_0, -24612, var7)) {
+              if (SessionAndAudioSupport.contactSortsAfter(stackIn_57_0, -24612, var7)) {
                 var8 = (SocialContactEntry) (LoginCredentials.field_a.nextBackward((byte) 63));
                 continue;
               }

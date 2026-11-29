@@ -16,20 +16,20 @@ final class GameSocketAndFontSupport {
           IOException var2_ref_IOException = null;
           int stackIn_10_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == qg.field_a) {
-            qg.field_a = IntrusiveDeque.field_g.requestDirectSocket(HighscoreSubmissionAndStartupSupport.field_d, 0, IntrusiveNodeHashTable.field_g);
+          if (null == GameSocketAndFullscreenSupport.field_a) {
+            GameSocketAndFullscreenSupport.field_a = IntrusiveDeque.field_g.requestDirectSocket(HighscoreSubmissionAndStartupSupport.field_d, 0, IntrusiveNodeHashTable.field_g);
           }
-          if (qg.field_a.status == 0) {
+          if (GameSocketAndFullscreenSupport.field_a.status == 0) {
             return false;
           }
-          dupTemp$1 = pf.correctedCurrentTimeMillis(0);
-          qg.field_d = dupTemp$1;
+          dupTemp$1 = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
+          GameSocketAndFullscreenSupport.field_d = dupTemp$1;
           HighscoreSubmission.field_k = dupTemp$1;
-          if (qg.field_a.status != 1) {
+          if (GameSocketAndFullscreenSupport.field_a.status != 1) {
             TooltipAndWidgetTheme.field_h = ed.field_b;
           } else {
             try {
-              IsaacRandom.field_g = new BufferedSocket((java.net.Socket) (qg.field_a.result), IntrusiveDeque.field_g);
+              IsaacRandom.field_g = new BufferedSocket((java.net.Socket) (GameSocketAndFullscreenSupport.field_a.result), IntrusiveDeque.field_g);
               SectorCacheStore.field_c.position = 0;
               var2_ref_hb = MonkeyPuzzle2.field_D;
               stackIn_10_0 = (!param1) ? -1 : -2;
@@ -45,12 +45,12 @@ final class GameSocketAndFontSupport {
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
               TooltipAndWidgetTheme.field_h = ed.field_b;
               var2 = 82 / ((param0 + 53) / 63);
-              qg.field_a = null;
+              GameSocketAndFullscreenSupport.field_a = null;
               return true;
             }
           }
           var2 = 82 / ((param0 + 53) / 63);
-          qg.field_a = null;
+          GameSocketAndFullscreenSupport.field_a = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

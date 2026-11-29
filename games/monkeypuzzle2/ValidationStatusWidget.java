@@ -10,7 +10,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static int[] field_K;
     static Sprite field_M;
 
-    final static boolean c(boolean param0) {
+    final static boolean isGameViewReady(boolean param0) {
         if (param0) {
           return false;
         }
@@ -121,7 +121,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var28 = null;
         var13 = MonkeyPuzzle2.field_F ? 1 : 0;
         var6 = this.field_H.getValidationStatus(false);
-        if (ke.field_d != var6 &&
+        if (AchievementNoticeAndErrorSupport.field_d != var6 &&
           var6 != AccountIdCredentials.field_g) {
           var5 = this.field_H.getValidationMessage((byte) -123);
           if (var5 == null) {
@@ -133,7 +133,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var34 = (TextWidgetRenderer) ((Object) this.field_h);
             var9 = this.field_r + param3;
             var10 = var34.getTextOriginY((UiWidget) (this), -73, param2) + (var34.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
-            if (var6 != ke.field_d &&
+            if (var6 != AchievementNoticeAndErrorSupport.field_d &&
               var6 != AccountIdCredentials.field_g) {
               if (IsaacRandom.field_h == var6) {
                 var30 = hk.field_i[2];
@@ -179,7 +179,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var33 = (TextWidgetRenderer) ((Object) this.field_h);
           var9Lifetime2 = this.field_r + param3;
           var10Lifetime2 = var33.getTextOriginY((UiWidget) (this), -73, param2) + (var33.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
-          if (var6 == ke.field_d) {
+          if (var6 == AchievementNoticeAndErrorSupport.field_d) {
             var23 = hk.field_i[0];
             var11Lifetime2 = var23.field_m << 1;
             var12Lifetime2 = var23.field_n << 1;
@@ -246,7 +246,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var32 = (TextWidgetRenderer) ((Object) this.field_h);
         var9Lifetime1 = this.field_r + param3;
         var10Lifetime1 = var32.getTextOriginY((UiWidget) (this), -73, param2) + (var32.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
-        if (var6Lifetime1 == ke.field_d) {
+        if (var6Lifetime1 == AchievementNoticeAndErrorSupport.field_d) {
           var21 = hk.field_i[0];
           var11Lifetime1 = var21.field_m << 1;
           var12Lifetime1 = var21.field_n << 1;
@@ -291,7 +291,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         this.field_I.drawAdditive(-(var21.field_m >> 1) + var9Lifetime1, var10Lifetime1 - var21.field_n, 256);
     }
 
-    final static boolean a(int param0, GamePacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, GamePacketBuffer param1) {
         RuntimeException var2 = null;
         GamePacketBuffer var3 = null;
         boolean stackIn_5_0 = false;
@@ -302,7 +302,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           if (param0 <= 59) {
             var3 = (GamePacketBuffer) null;
-            ValidationStatusWidget.a(122, (GamePacketBuffer) null);
+            ValidationStatusWidget.readBooleanBit(122, (GamePacketBuffer) null);
           }
           stackIn_5_0 = (param1.readBits(8, 1) == 1);
           return stackIn_5_0;
@@ -328,7 +328,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void decreaseMusicVolume(int param0) {
         if (param0 < 108) {
           return;
         }

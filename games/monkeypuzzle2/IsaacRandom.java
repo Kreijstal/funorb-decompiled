@@ -367,7 +367,7 @@ final class IsaacRandom {
         if (param0 >= -87) {
           field_g = (BufferedSocket) null;
         }
-        return em.a(false, param1, false, true, 1, 50);
+        return CheckboxWidget.openCachedResourceArchive(false, param1, false, true, 1, 50);
     }
 
     static {

@@ -1,35 +1,35 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kh {
+final class ArchivePollingAndRegistrationSupport {
     static GameConnectionPhase field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 < 85) {
           String var2 = (String) null;
-          kh.a((String) null, 30, true, (String) null, 125, (AccountRegistrationPanel) null, (String) null);
+          ArchivePollingAndRegistrationSupport.beginAccountCreation((String) null, 30, true, (String) null, 125, (AccountRegistrationPanel) null, (String) null);
         }
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveNetwork(byte param0) {
         if (param0 > -39) {
           String var2 = (String) null;
-          kh.a((String) null, -3, false, (String) null, 109, (AccountRegistrationPanel) null, (String) null);
+          ArchivePollingAndRegistrationSupport.beginAccountCreation((String) null, -3, false, (String) null, 109, (AccountRegistrationPanel) null, (String) null);
           ArchiveSourceManager.field_h.pollArchiveSources(true);
           if (TrackerMusicModule.field_n.pollNetwork((byte) -122)) {
             return 0;
           }
-          return lf.a(3);
+          return ArchiveConnectionSupport.pollArchiveServerConnection(3);
         }
         ArchiveSourceManager.field_h.pollArchiveSources(true);
         if (TrackerMusicModule.field_n.pollNetwork((byte) -122)) {
           return 0;
         }
-        return lf.a(3);
+        return ArchiveConnectionSupport.pollArchiveServerConnection(3);
     }
 
-    final static boolean a(String param0, int param1, boolean param2, String param3, int param4, AccountRegistrationPanel param5, String param6) {
+    final static boolean beginAccountCreation(String param0, int param1, boolean param2, String param3, int param4, AccountRegistrationPanel param5, String param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_15_0 = null;
@@ -51,8 +51,8 @@ final class kh {
           if (!ResourceArchive.hasStatsButtonSetting(false)) {
             IntrusiveNodeHashTable.field_a = null;
             ClientRasterAndVectorSupport.field_c = param0;
-            v.field_b = param6;
-            v.field_c = param2;
+            LevelArchiveAndAudioSupport.field_b = param6;
+            LevelArchiveAndAudioSupport.field_c = param2;
             ClientException.field_d = param4;
             BufferedRandomAccessFile.field_d = cf.field_b;
             LabeledWidgetContainer.field_F = param3;
@@ -60,7 +60,7 @@ final class kh {
             var8.showAccountCreationConnectionFailure((byte) 114);
           }
           if (param1 <= 69) {
-            kh.a(53);
+            ArchivePollingAndRegistrationSupport.clearStaticReferences(53);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

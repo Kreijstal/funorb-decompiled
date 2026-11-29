@@ -224,9 +224,9 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(pf.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ButtonWidget.field_z.field_C, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ClientClockAndRandomSupport.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, ButtonWidget.field_z.field_C, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(ValidationStatusIcon.field_K, var1, (WidgetEventListener) null);
-        this.field_D = new ButtonWidget(wi.field_a, (WidgetEventListener) null);
+        this.field_D = new ButtonWidget(CheckboxPainter.field_a, (WidgetEventListener) null);
         this.field_z = new ButtonWidget(CanvasInputAndNoticeSupport.field_b, (WidgetEventListener) null);
         this.field_G.field_m = DropTargetWidgetContainer.field_E;
         this.field_G.setFieldValidator(new AccountNameAvailabilityValidator(this.field_G), true);
@@ -240,7 +240,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var2.setBounds(50, 13361, 20, 270, var3);
         var3 += 50;
         this.addChild((byte) -26, var2);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(TextFieldValidator.field_l, this.field_G, var3, ke.field_e, 35, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(TextFieldValidator.field_l, this.field_G, var3, AchievementNoticeAndErrorSupport.field_e, 35, 170) + 5);
         this.field_D.setBounds(40, 13361, 496 - var5 >> 1, var5, var3);
         this.field_z.setBounds(40, 13361, var4 + 3, 60, 15 + var3);
         this.field_z.field_o = (WidgetEventListener) (this);
@@ -673,7 +673,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               IterableNodeHashTable.field_e = 0;
             }
           } else {
-            ke.field_c = var3;
+            AchievementNoticeAndErrorSupport.field_c = var3;
             if (var2 == 0) {
               IterableNodeHashTable.field_e = 0;
               ek.field_b = ek.field_b + 1;

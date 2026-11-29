@@ -7,16 +7,16 @@ final class ClientNoticeAndMenuTransitions {
     static int[] field_c;
 
     final static void allocateAchievementPanelBuffers(byte param0) {
-        ke.field_f = new Sprite[3];
-        ke.field_f[0] = new Sprite(410, 67);
+        AchievementNoticeAndErrorSupport.field_f = new Sprite[3];
+        AchievementNoticeAndErrorSupport.field_f[0] = new Sprite(410, 67);
         if (param0 == -31) {
-          ke.field_f[1] = new Sprite(221, 190);
-          ke.field_f[2] = new Sprite(178, 190);
+          AchievementNoticeAndErrorSupport.field_f[1] = new Sprite(221, 190);
+          AchievementNoticeAndErrorSupport.field_f[2] = new Sprite(178, 190);
           return;
         }
         field_c = (int[]) null;
-        ke.field_f[1] = new Sprite(221, 190);
-        ke.field_f[2] = new Sprite(178, 190);
+        AchievementNoticeAndErrorSupport.field_f[1] = new Sprite(221, 190);
+        AchievementNoticeAndErrorSupport.field_f[2] = new Sprite(178, 190);
     }
 
     public static void clearNoticeSupportReferences(int param0) {
@@ -46,7 +46,7 @@ final class ClientNoticeAndMenuTransitions {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          PcmOutputWorker.a(false, param9, param12, param3);
+          PcmOutputWorker.configureNoticeTextMetrics(false, param9, param12, param3);
           PendingIntegerRecordWrite.a(param10, param17, param0, 8192, param16);
           if (param15 >= -88) {
             field_c = (int[]) null;
@@ -98,7 +98,7 @@ final class ClientNoticeAndMenuTransitions {
         HighscoreSubmissionAndStartupSupport.field_c = param1;
         sc.field_e = 1;
         ej.field_b = param0;
-        dh.field_c = param2;
+        ArchiveRetryAndInputState.field_c = param2;
     }
 
     static {

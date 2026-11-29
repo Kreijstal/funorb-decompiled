@@ -28,9 +28,9 @@ final class TextLineMetrics {
           !ClientNoticeAndMenuTransitions.field_a.isSamplePositionOutOfRange()) {
           return;
         }
-        ClientNoticeAndMenuTransitions.field_a = PcmSampleStream.createForPlaybackRate(ke.field_h[5], 100, 96);
+        ClientNoticeAndMenuTransitions.field_a = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[5], 100, 96);
         int var1 = 39 / ((param0 + 87) / 39);
-        na.a((byte) 125, ClientNoticeAndMenuTransitions.field_a);
+        na.queueSoundSamplePlayback((byte) 125, ClientNoticeAndMenuTransitions.field_a);
     }
 
     final int findNearestCharacterIndex(int param0, int param1) {
@@ -187,7 +187,7 @@ final class TextLineMetrics {
           byte[] var6 = (byte[]) null;
           TextLineMetrics.a((PacketBuffer) null, (java.math.BigInteger) null, -19, 70, -21, (java.math.BigInteger) null, (byte[]) null);
         }
-        return em.a(false, param3, param4, param1, !param0 ? 0 : 1, 50);
+        return CheckboxWidget.openCachedResourceArchive(false, param3, param4, param1, !param0 ? 0 : 1, 50);
     }
 
     TextLineMetrics(int param0, int param1, int param2) {

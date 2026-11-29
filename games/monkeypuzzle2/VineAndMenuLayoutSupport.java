@@ -56,7 +56,7 @@ final class VineAndMenuLayoutSupport {
         if (param0 != 78) {
           VineAndMenuLayoutSupport.clearStaticReferences((byte) -103);
         }
-        return v.field_c;
+        return LevelArchiveAndAudioSupport.field_c;
     }
 
     static {

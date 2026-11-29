@@ -39,7 +39,7 @@ final class PendingIntegerArrayRead extends IntrusiveNode {
         byte[] var2 = null;
         byte[] var2Lifetime1;
         if (SingleChildWidgetContainer.field_x == null) {
-          SingleChildWidgetContainer.field_x = new DefaultTextWidgetRenderer(pf.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, pf.field_c.field_C, -1, 2147483647, true);
+          SingleChildWidgetContainer.field_x = new DefaultTextWidgetRenderer(ClientClockAndRandomSupport.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, ClientClockAndRandomSupport.field_c.field_C, -1, 2147483647, true);
           if (!param0) {
             var2 = (byte[]) null;
             PendingIntegerArrayRead.copyBytes(121, (byte[]) null);

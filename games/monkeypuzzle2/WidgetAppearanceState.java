@@ -106,9 +106,9 @@ final class WidgetAppearanceState {
           HighscoreTableRequest.field_m = HighscoreTableRequest.field_m + (var2_intLifetime1 >> 6);
           AccountRequestState.field_a = AccountRequestState.field_a + (param1.readUnsignedByte((byte) 114) << 7);
           var2_intLifetime2 = param1.readUnsignedByte((byte) 114);
-          mk.field_i = 65536 & var2_intLifetime2 << 16;
+          BytePayloadRequest.field_i = 65536 & var2_intLifetime2 << 16;
           AccountRequestState.field_a = AccountRequestState.field_a + (var2_intLifetime2 >> 1);
-          mk.field_i = mk.field_i + param1.readUnsignedShort(17277);
+          BytePayloadRequest.field_i = BytePayloadRequest.field_i + param1.readUnsignedShort(17277);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hc.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

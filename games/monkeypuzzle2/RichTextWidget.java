@@ -25,7 +25,7 @@ class RichTextWidget extends ButtonWidget {
           }
           if (this.field_g) {
             var5_int = ei.field_a + (-param2 - this.field_r);
-            var6 = -this.field_e - param1 + p.field_a;
+            var6 = -this.field_e - param1 + HighscoreAndAccountResponseSupport.field_a;
             this.field_C = this.findHotspotAt(var6, var5_int, 2);
           }
           return;

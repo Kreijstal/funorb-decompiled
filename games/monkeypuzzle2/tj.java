@@ -9,7 +9,7 @@ final class tj {
     static int[] field_b;
 
     final static void b(int param0) {
-        jf var1 = (jf) (DropTargetWidgetContainer.field_J.removeFirst((byte) -66));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (DropTargetWidgetContainer.field_J.removeFirst((byte) -66));
         if (var1 == null) {
           throw new IllegalStateException();
         }
@@ -82,7 +82,7 @@ final class tj {
         SoundCache.field_e = null;
         DiskCacheWorker.field_c = null;
         DistortionFalloffTables.field_a = null;
-        wi.field_b = null;
+        CheckboxPainter.field_b = null;
         ArchiveIndex.field_g = false;
         if (param0 >= -2) {
           ResourceArchive var2 = (ResourceArchive) null;

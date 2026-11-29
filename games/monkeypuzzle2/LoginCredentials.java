@@ -11,8 +11,8 @@ abstract class LoginCredentials {
 
     final static void b(boolean param0) {
         if (null == ProgressMessageDialog.field_Z) {
-          ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(ke.field_h[4], 100, 96);
-          na.a((byte) 60, ProgressMessageDialog.field_Z);
+          ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[4], 100, 96);
+          na.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
           if (!param0) {
             field_b = (Boolean) null;
           }
@@ -21,8 +21,8 @@ abstract class LoginCredentials {
         if (!ProgressMessageDialog.field_Z.isSamplePositionOutOfRange()) {
           return;
         }
-        ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(ke.field_h[4], 100, 96);
-        na.a((byte) 60, ProgressMessageDialog.field_Z);
+        ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[4], 100, 96);
+        na.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
         if (!param0) {
           field_b = (Boolean) null;
         }
@@ -52,16 +52,16 @@ abstract class LoginCredentials {
             if (param0 < 86) {
               field_b = (Boolean) null;
             }
-            if (0 > vf.field_a) {
+            if (0 > RasterStateSupport.field_a) {
               var5 = 0;
               var2 = var5;
               while (112 > var5) {
                 DualLinkNodeDeque.field_c[var5] = false;
                 var5++;
               }
-              vf.field_a = ImageProducerRasterBuffer.field_j;
+              RasterStateSupport.field_a = ImageProducerRasterBuffer.field_j;
             } else {
-              while (ImageProducerRasterBuffer.field_j != vf.field_a) {
+              while (ImageProducerRasterBuffer.field_j != RasterStateSupport.field_a) {
                 var2 = ProxySocketConnector.field_g[ImageProducerRasterBuffer.field_j];
                 ImageProducerRasterBuffer.field_j = 127 & ImageProducerRasterBuffer.field_j + 1;
                 if (var2 < 0) {

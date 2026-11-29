@@ -22,13 +22,13 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(me param0, byte param1, int param2) {
+    final static void writeShortValueRequest(ShortValueWriteRequest param0, byte param1, int param2) {
         GamePacketBuffer var3 = null;
         try {
           var3 = SectorCacheStore.field_c;
           if (param1 <= 100) {
-            me var4 = (me) null;
-            ValidatedTextField.a((me) null, (byte) 35, -2);
+            ShortValueWriteRequest var4 = (ShortValueWriteRequest) null;
+            ValidatedTextField.writeShortValueRequest((ShortValueWriteRequest) null, (byte) 35, -2);
           }
           var3.writeCipheredByte(true, param2);
           var3.writeByte(param0.field_k, -49152);
@@ -46,11 +46,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 54) {
-          oh.a(p.field_a, ei.field_a + this.field_l - this.field_Q, 94);
+          oh.a(HighscoreAndAccountResponseSupport.field_a, ei.field_a + this.field_l - this.field_Q, 94);
           return this.field_m;
         }
         this.notifyTextChanged(90);
-        oh.a(p.field_a, ei.field_a + this.field_l - this.field_Q, 94);
+        oh.a(HighscoreAndAccountResponseSupport.field_a, ei.field_a + this.field_l - this.field_Q, 94);
         return this.field_m;
     }
 

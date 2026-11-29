@@ -133,7 +133,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = vi.a(90, var5);
+          var3_int = AccountDialogAndFishSupport.parseDecimalInt(90, var5);
           if (var3_int > 0 &&
             130 >= var3_int) {
             if (param1 != 3917) {

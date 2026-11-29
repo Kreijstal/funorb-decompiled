@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRegistrationPanel extends WidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
-    private em field_O;
+    private CheckboxWidget field_O;
     private ButtonWidget field_z;
     private ButtonWidget field_K;
     private RichTextWidget field_C;
@@ -119,7 +119,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var5 == IsaacRandom.field_h) {
             return false;
           }
-          if (var5 == ke.field_d) {
+          if (var5 == AchievementNoticeAndErrorSupport.field_d) {
             return false;
           }
           if (var5 != uc.field_e) {
@@ -530,13 +530,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_J = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_F = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_O = new em("", (WidgetEventListener) null, var1 != 0);
+        this.field_O = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_z = new ButtonWidget(BoundedRandomAccessFile.field_b, (WidgetEventListener) null);
         this.field_K = new ButtonWidget(AccountFormTextValue.field_d, (WidgetEventListener) null);
         this.field_N.field_m = DropTargetWidgetContainer.field_E;
         this.field_D.field_m = ResourceArchive.field_f;
         this.field_I.field_m = ArchiveProvider.field_b;
-        this.field_H.field_m = kd.field_d;
+        this.field_H.field_m = ArchiveSocketRequestState.field_d;
         this.field_J.field_m = BufferedSocket.field_h;
         this.field_F.field_m = GameAssetsAndSpriteSupport.field_d;
         this.field_O.field_m = DefaultTextWidgetRenderer.field_j;
@@ -554,7 +554,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_D.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_F.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
-        this.field_O.field_h = (WidgetRenderer) ((Object) new wi());
+        this.field_O.field_h = (WidgetRenderer) ((Object) new CheckboxPainter());
         ve dupTemp$1 = new ve(10000536);
         this.field_J.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_h = (WidgetRenderer) ((Object) dupTemp$1);
@@ -564,9 +564,9 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, var3, ef.field_a, 170, this.field_I, 3, ""));
         var3 = var3 + this.addLabeledField(-112, ClientStartupAndDialogSupport.field_c, this.field_H, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 98, 170, this.field_J, ce.field_a, var3, RichTextWidget.field_B));
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 122, 170, this.field_N, ke.field_e, var3, TextFieldValidator.field_l));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 122, 170, this.field_N, AchievementNoticeAndErrorSupport.field_e, var3, TextFieldValidator.field_l));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 93, 170, BeveledTextWidget.field_v, this.field_F);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_l, 25, this.field_O, true, -120 + this.field_l, 5, pf.field_c, 11579568, WeightedObjectCache.field_f);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_l, 25, this.field_O, true, -120 + this.field_l, 5, ClientClockAndRandomSupport.field_c, 11579568, WeightedObjectCache.field_f);
         this.addChild((byte) -52, var4);
         var3 = var3 + var4.field_p;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(ButtonWidget.field_z, 0, 0, 0, 0, 16777215, -1, 0, 0, ButtonWidget.field_z.field_C, -1, 2147483647, true);
@@ -740,7 +740,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         } catch (NumberFormatException numberFormatException) {
         }
         if (param0 == 104) {
-          return kh.a(this.field_H.field_s, 71, this.field_O.field_u, this.field_N.field_s, var2, this, this.field_D.field_s);
+          return ArchivePollingAndRegistrationSupport.beginAccountCreation(this.field_H.field_s, 71, this.field_O.field_u, this.field_N.field_s, var2, this, this.field_D.field_s);
         }
         return false;
     }

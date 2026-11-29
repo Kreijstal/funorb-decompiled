@@ -56,7 +56,7 @@ final class NineSliceFrame {
                 continue;
               }
               var5++;
-              var8 = vi.a(61, (CharSequence) ((Object) var7_ref_String));
+              var8 = AccountDialogAndFishSupport.parseDecimalInt(61, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (args[var8].length() + var6_int - var5);
               continue;
             }
@@ -93,7 +93,7 @@ final class NineSliceFrame {
               continue;
             }
             var5Lifetime1++;
-            var10 = vi.a(43, (CharSequence) ((Object) var9));
+            var10 = AccountDialogAndFishSupport.parseDecimalInt(43, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param1.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(args[var10]);
             var7 = var5Lifetime1;
@@ -211,7 +211,7 @@ final class NineSliceFrame {
         if (null == GameMenuAndGuestPlaySupport.field_f) {
           GameMenuAndGuestPlaySupport.field_f = new TooltipAndWidgetTheme();
           GameMenuAndGuestPlaySupport.field_f.initializeDefaultWidgetStyles(ButtonWidget.field_z, false);
-          GameMenuAndGuestPlaySupport.field_f.field_m = pf.field_c;
+          GameMenuAndGuestPlaySupport.field_f.field_m = ClientClockAndRandomSupport.field_c;
           GameMenuAndGuestPlaySupport.field_f.field_p = 6;
           GameMenuAndGuestPlaySupport.field_f.field_f = 4;
           GameMenuAndGuestPlaySupport.field_f.field_b = 14;

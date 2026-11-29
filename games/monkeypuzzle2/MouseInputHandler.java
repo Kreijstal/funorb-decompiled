@@ -19,7 +19,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (UiWidget.field_n != null) {
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = -1;
-            dh.field_b = -1;
+            ArchiveRetryAndInputState.field_b = -1;
             oh.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -37,7 +37,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != UiWidget.field_n) {
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
-            dh.field_b = param0.getY();
+            ArchiveRetryAndInputState.field_b = param0.getY();
             oh.field_b = true;
           }
           return;
@@ -68,7 +68,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != UiWidget.field_n) {
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
-            dh.field_b = param0.getY();
+            ArchiveRetryAndInputState.field_b = param0.getY();
             oh.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -86,7 +86,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (UiWidget.field_n != null) {
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
-            dh.field_b = param0.getY();
+            ArchiveRetryAndInputState.field_b = param0.getY();
             oh.field_b = true;
           }
           return;
@@ -406,13 +406,13 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BeveledTextWidget.field_s = 0;
             AccountServiceResult.field_d = param0.getX();
             ek.field_a = param0.getY();
-            pf.correctedCurrentTimeMillis(0);
+            ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              ke.field_g = 1;
-              lf.field_a = 1;
+              AchievementNoticeAndErrorSupport.field_g = 1;
+              ArchiveConnectionSupport.field_a = 1;
             } else {
-              ke.field_g = 2;
-              lf.field_a = 2;
+              AchievementNoticeAndErrorSupport.field_g = 2;
+              ArchiveConnectionSupport.field_a = 2;
             }
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
@@ -452,7 +452,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != UiWidget.field_n) {
-            lf.field_a = 0;
+            ArchiveConnectionSupport.field_a = 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -479,7 +479,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (UiWidget.field_n != null) {
             BeveledTextWidget.field_s = 0;
-            lf.field_a = 0;
+            ArchiveConnectionSupport.field_a = 0;
             oh.field_b = true;
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {

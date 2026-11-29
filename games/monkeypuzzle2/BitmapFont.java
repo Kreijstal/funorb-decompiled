@@ -85,7 +85,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = vi.a(109, var13);
+                                  var10 = AccountDialogAndFishSupport.parseDecimalInt(109, var13);
                                   var11_ref_bh = this.field_B[var10];
                                   if (this.field_l == null) {
                                     stackIn_27_0 = var11_ref_bh.field_l;
@@ -335,7 +335,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = vi.a(98, var18);
+                                    var16_int = AccountDialogAndFishSupport.parseDecimalInt(98, var18);
                                     var4 = var4 + this.field_B[var16_int].field_c;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -595,7 +595,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = vi.a(94, var10);
+                                  var9_int = AccountDialogAndFishSupport.parseDecimalInt(94, var10);
                                   var4 = var4 + this.field_B[var9_int].field_c;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -868,7 +868,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_w = vi.a(81, var4);
+                field_w = AccountDialogAndFishSupport.parseDecimalInt(81, var4);
               }
             } else {
               field_y = field_v;

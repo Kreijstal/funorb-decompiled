@@ -303,7 +303,7 @@ final class GrowableIntArray {
             while (ArchiveIndex.field_h.size(-65) < 6) {
               boolean decompiledFrameRemainder0 = true;
               var16 = -1;
-              var17Lifetime1 = pf.a((byte) 22, var9);
+              var17Lifetime1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 22, var9);
               var18 = -1;
               if (var7 != 0) {
                 var18++;

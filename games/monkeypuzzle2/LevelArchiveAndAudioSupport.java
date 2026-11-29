@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class v {
+final class LevelArchiveAndAudioSupport {
     static int[] field_d;
     static String field_b;
     static int field_a;
     static boolean field_c;
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void initializeLevelArchive(byte param0, ResourceArchive param1) {
         try {
           NodeHashTableIterator.field_d = param1;
           SocialContactEntry.loadPuzzleLevel(IterableNodeHashTable.field_c, (byte) -58);
@@ -19,7 +19,7 @@ final class v {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, PlatformTaskDispatcher param3, java.awt.Component param4) {
+    final static void initializeGameAudioOutputs(int param0, boolean param1, int param2, PlatformTaskDispatcher param3, java.awt.Component param4) {
         try {
           AudioOutput.configureAudio(param0, param1, 10);
           ValidationStatusIcon.field_B = AudioOutput.createOutput(param3, param4, 1, param2);

@@ -86,7 +86,7 @@ final class SliderPainter implements WidgetRenderer {
           if (param0 != -8497) {
             SliderPainter.a(100);
           }
-          vf.a((byte) 109);
+          RasterStateSupport.pushRasterState((byte) 109);
           SoftwareRasterizer.setRasterBuffer(param1.field_s, param1.field_m, param1.field_n);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "mc.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

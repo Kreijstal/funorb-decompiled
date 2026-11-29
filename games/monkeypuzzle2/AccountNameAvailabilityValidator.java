@@ -171,7 +171,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             stackIn_17_0 = RasterBufferAndIntroSupport.field_c;
             return stackIn_17_0;
           }
-          stackIn_15_0 = me.field_l;
+          stackIn_15_0 = ShortValueWriteRequest.field_l;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

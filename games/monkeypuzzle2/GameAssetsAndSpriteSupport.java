@@ -102,7 +102,7 @@ final class GameAssetsAndSpriteSupport {
           var5 = -1;
           var6 = 410;
           var7 = var20.field_D + var20.field_C + 52;
-          ke.field_f[0].bindAsRenderTarget();
+          AchievementNoticeAndErrorSupport.field_f[0].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, var6 - 6, -6 + var7, 16249775);
           GuestPlayConfirmationForm.a(0, var6, (byte) -9, NodeHashTableIterator.field_e, 0, var7);
           var8 = 0;
@@ -114,7 +114,7 @@ final class GameAssetsAndSpriteSupport {
             }
           }
           var9Lifetime1 = -116 + ei.field_a;
-          var10 = p.field_a - 90;
+          var10 = HighscoreAndAccountResponseSupport.field_a - 90;
           var11 = 10 + var8;
           var20.drawCentred(QuickChatPhraseDefinition.field_m, var6 >> 1, 56, 1, -1);
           var12 = 10;
@@ -169,10 +169,10 @@ final class GameAssetsAndSpriteSupport {
               var11 += 40;
             }
           }
-          ke.field_f[2].bindAsRenderTarget();
+          AchievementNoticeAndErrorSupport.field_f[2].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, 172, 184, 16249775);
           GuestPlayConfirmationForm.a(0, 178, (byte) 112, NodeHashTableIterator.field_e, 0, 190);
-          ke.field_f[1].bindAsRenderTarget();
+          AchievementNoticeAndErrorSupport.field_f[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, 215, 184, 16249775);
           GuestPlayConfirmationForm.a(0, 221, (byte) -119, NodeHashTableIterator.field_e, 0, 190);
           if (DraggableWidgetContainer.field_F >= 0) {
@@ -204,7 +204,7 @@ final class GameAssetsAndSpriteSupport {
             for (var18Lifetime1 = 0; AccountIdCredentials.field_j[var5] > var18Lifetime1; var18Lifetime1++) {
               AccountFormTextValue.field_e.drawQuarterSizeAveraged(15 * var18Lifetime1 + 15, 143);
             }
-            ke.field_f[2].bindAsRenderTarget();
+            AchievementNoticeAndErrorSupport.field_f[2].bindAsRenderTarget();
             if (var15 == 0) {
               ByteStorage.field_b.draw(25, 25);
             } else {
@@ -212,7 +212,7 @@ final class GameAssetsAndSpriteSupport {
             }
           } else {
             if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
-              RichTextLayout.field_r.drawParagraph(el.field_c, 20, 15, -40 + ke.field_f[1].field_k, ke.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
+              RichTextLayout.field_r.drawParagraph(el.field_c, 20, 15, -40 + AchievementNoticeAndErrorSupport.field_f[1].field_k, AchievementNoticeAndErrorSupport.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
             }
           }
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 109);
@@ -224,19 +224,19 @@ final class GameAssetsAndSpriteSupport {
             field_d = (String) null;
           }
           var14Lifetime1 = var7 - var13Lifetime2 >> 1;
-          ke.field_f[0].drawScaled(116, 90 + var14Lifetime1, var6, var13Lifetime2);
+          AchievementNoticeAndErrorSupport.field_f[0].drawScaled(116, 90 + var14Lifetime1, var6, var13Lifetime2);
           var13Lifetime3 = param1 * 190 / 20;
           if (var13Lifetime3 > 190) {
             var13Lifetime3 = 190;
           }
           var14Lifetime2 = 190 - var13Lifetime3 >> 1;
-          ke.field_f[1].drawScaled(116, 170 + var14Lifetime2, 221, var13Lifetime3);
+          AchievementNoticeAndErrorSupport.field_f[1].drawScaled(116, 170 + var14Lifetime2, 221, var13Lifetime3);
           var13Lifetime4 = 190 * param1 / 20;
           if (var13Lifetime4 > 190) {
             var13Lifetime4 = 190;
           }
           var14Lifetime3 = 190 - var13Lifetime4 >> 1;
-          ke.field_f[2].drawScaled(348, 170 + var14Lifetime3, 178, var13Lifetime4);
+          AchievementNoticeAndErrorSupport.field_f[2].drawScaled(348, 170 + var14Lifetime3, 178, var13Lifetime4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -270,7 +270,7 @@ final class GameAssetsAndSpriteSupport {
             if (var6 == null) {
               System.out.println(var8[var5]);
             }
-            ke.field_h[var5] = var6.resample(WidgetStyleProperties.field_D);
+            AchievementNoticeAndErrorSupport.field_h[var5] = var6.resample(WidgetStyleProperties.field_D);
           }
           ArchiveIndex.field_i = null;
           WidgetStyleProperties.field_D = null;

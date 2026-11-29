@@ -166,7 +166,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     final static void a(int param0, boolean param1, int param2, int param3, int param4) {
-        vf.a((byte) 66);
+        RasterStateSupport.pushRasterState((byte) 66);
         SoftwareRasterizer.intersectClip(param3, param4, param0, param2);
         if (!param1) {
           field_A = (String) null;
@@ -276,11 +276,11 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = PendingIntegerRecordWrite.field_i;
           var9 = ei.readRememberedLoginMethod(WidgetStyleProperties.getActiveApplet(false), (byte) 125);
           if (var9 != ViewportSizingController.field_l) {
-            if (dh.field_d == var9) {
+            if (ArchiveRetryAndInputState.field_d == var9) {
               var8 = tj.field_e;
             }
           } else {
-            var8 = p.field_c;
+            var8 = HighscoreAndAccountResponseSupport.field_c;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_e, this.field_l - 20, 25, this.field_L, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;
@@ -371,7 +371,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                     VineParticle.f(-1);
                   }
                 } else {
-                  vf.a(false);
+                  RasterStateSupport.queueQuitAppletAction(false);
                 }
               }
             }
@@ -397,7 +397,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (!param0) {
           field_E = (String) null;
         }
-        if (ke.a(91) ||
+        if (AchievementNoticeAndErrorSupport.a(91) ||
           !(this.field_L.field_s.length() <= 0) &&
           !(0 >= this.field_H.field_s.length())) {
           WhirlpoolHasher.a((byte) 87, this.field_L.field_s, this.field_H.field_s);

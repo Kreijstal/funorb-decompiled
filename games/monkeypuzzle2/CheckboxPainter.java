@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi implements WidgetRenderer {
+final class CheckboxPainter implements WidgetRenderer {
     static ResourceArchive field_d;
     static long field_f;
     static Sprite field_e;
@@ -9,17 +9,17 @@ final class wi implements WidgetRenderer {
     static int field_c;
     static String[] field_b;
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingShortValueWrites(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        me var4 = null;
+        ShortValueWriteRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var4 = (me) (CanvasInputAndNoticeSupport.field_a.beginBackward((byte) -117));
+          var4 = (ShortValueWriteRequest) (CanvasInputAndNoticeSupport.field_a.beginBackward((byte) -117));
           while (var4 != null) {
-            ValidatedTextField.a(var4, (byte) 117, param0);
-            var4 = (me) (CanvasInputAndNoticeSupport.field_a.nextBackward((byte) 63));
+            ValidatedTextField.writeShortValueRequest(var4, (byte) 117, param0);
+            var4 = (ShortValueWriteRequest) (CanvasInputAndNoticeSupport.field_a.nextBackward((byte) 63));
           }
           if (param1 == 1197) {
             return;
@@ -33,7 +33,7 @@ final class wi implements WidgetRenderer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 == 256) {
           field_a = null;
@@ -41,7 +41,7 @@ final class wi implements WidgetRenderer {
           field_d = null;
           return;
         }
-        wi.a(127, 91);
+        CheckboxPainter.resendPendingShortValueWrites(127, 91);
         field_a = null;
         field_b = null;
         field_d = null;
@@ -58,7 +58,7 @@ final class wi implements WidgetRenderer {
         Sprite var8 = null;
         try {
           if (param4 <= 19) {
-            wi.a(-113);
+            CheckboxPainter.clearStaticReferences(-113);
           }
           var6_int = param3 + param1.field_r;
           var7 = param1.field_e + param2;

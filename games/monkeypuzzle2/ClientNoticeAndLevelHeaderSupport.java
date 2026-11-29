@@ -9,7 +9,7 @@ final class ClientNoticeAndLevelHeaderSupport {
     static String[] field_b;
 
     final static void drawClientNoticeFrame(byte param0) {
-        int var1 = pf.getNoticeContentWidth(1);
+        int var1 = ClientClockAndRandomSupport.getNoticeContentWidth(1);
         int var2 = SocketConnector.getNoticeContentHeight((byte) 113);
         AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (SocialContactEntry.field_cb << 1), -SocialContactEntry.field_cb + sc.field_g, false, -VineParticle.field_h + ArchiveRequest.field_k, (VineParticle.field_h << 1) + var2);
         DomainValidationAndNoticeSupport.drawClientNoticeRows((byte) -107);

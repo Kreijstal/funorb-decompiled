@@ -62,7 +62,7 @@ final class ClientRasterAndVectorSupport {
           param1.removeMouseListener(UiWidget.field_n);
           param1.removeMouseMotionListener(UiWidget.field_n);
           param1.removeFocusListener(UiWidget.field_n);
-          lf.field_a = 0;
+          ArchiveConnectionSupport.field_a = 0;
           int var2_int = -63 / ((-17 - param0) / 37);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ac.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

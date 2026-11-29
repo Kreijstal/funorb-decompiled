@@ -15,9 +15,9 @@ final class PendingIntegerRecordWrite extends IntrusiveNode {
     final static long getGameSocketIdleMillis(int param0) {
         if (param0 < 44) {
           PendingIntegerRecordWrite.getGameSocketIdleMillis(-105);
-          return pf.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
+          return ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
         }
-        return pf.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
+        return ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
     }
 
     public static void a(byte param0) {

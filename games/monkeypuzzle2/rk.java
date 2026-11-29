@@ -27,10 +27,10 @@ final class rk {
           while (true) {
             var3 = param0.requestFullscreenExit(param1, -120);
             while (var3.status == 0) {
-              em.sleepMillis(10L, param2);
+              CheckboxWidget.sleepMillis(10L, param2);
             }
             if (var3.status != 1) {
-              em.sleepMillis(100L, false);
+              CheckboxWidget.sleepMillis(100L, false);
               continue;
             }
             break;

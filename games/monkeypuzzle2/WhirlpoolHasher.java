@@ -71,8 +71,8 @@ final class WhirlpoolHasher {
             stackIn_5_0 = (ModelMesh) null;
             return stackIn_5_0;
           }
-          var3 = ValidationStatusWidget.a(89, param1) ? 1 : 0;
-          var4 = ValidationStatusWidget.a(91, param1) ? 1 : 0;
+          var3 = ValidationStatusWidget.readBooleanBit(89, param1) ? 1 : 0;
+          var4 = ValidationStatusWidget.readBooleanBit(91, param1) ? 1 : 0;
           var5 = new ModelMesh();
           var5.field_e = (short)param1.readBits(8, 16);
           var5.field_O = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_O);
@@ -99,10 +99,10 @@ final class WhirlpoolHasher {
             var5.field_I = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_I);
             var5.field_l = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_l);
           }
-          if (ValidationStatusWidget.a(74, param1)) {
+          if (ValidationStatusWidget.readBooleanBit(74, param1)) {
             var5.field_c = ResizableModalDialog.readPackedShortArray(false, param1, 16, var5.field_c);
           }
-          if (ValidationStatusWidget.a(75, param1)) {
+          if (ValidationStatusWidget.readBooleanBit(75, param1)) {
             var5.field_N = GameMenuPage.readPackedByteArray(16, param1, var5.field_N, (byte) 99);
             var6 = 0;
             for (var7 = 0; var5.field_N.length > var7; var7++) {
@@ -199,7 +199,7 @@ final class WhirlpoolHasher {
 
     final static void a(byte param0, String param1, String param2) {
         try {
-          PcmOutputWorker.a(false, -109, param2, param1);
+          PcmOutputWorker.showLoginDialogWithCredentials(false, -109, param2, param1);
           if (param0 < 35) {
             GamePacketBuffer var4 = (GamePacketBuffer) null;
             WhirlpoolHasher.a(-117, (GamePacketBuffer) null);

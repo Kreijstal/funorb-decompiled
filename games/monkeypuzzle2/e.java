@@ -90,22 +90,22 @@ final class e {
             var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
             mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
             if (var4 == 0) {
-              em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+              CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
               return;
             }
-            ke.b(8192);
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           field_a = (PuzzlePiece[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
-          ke.b(8192);
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
@@ -116,21 +116,21 @@ final class e {
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
-          ke.b(8192);
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
         mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
         if (var4 == 0) {
-          em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
-        ke.b(8192);
-        em.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+        AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
+        CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
     }
 
     final static void b(byte param0) {
@@ -202,7 +202,7 @@ final class e {
     final static void a(NineSliceFrame param0, int param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
           BeveledTextWidget.field_u = param5;
-          vf.field_b = param3;
+          RasterStateSupport.field_b = param3;
           BoundedRandomAccessFile.field_h = param2;
           SoundCache.field_a = param1;
           HighscoreTableRequest.field_j = param0;

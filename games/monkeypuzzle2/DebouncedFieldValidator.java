@@ -14,8 +14,8 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return uc.field_e;
         }
-        if (pf.correctedCurrentTimeMillis(0) < 350L + this.field_e) {
-          return ke.field_d;
+        if (ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) < 350L + this.field_e) {
+          return AchievementNoticeAndErrorSupport.field_d;
         }
         if (!param0) {
           return this.evaluateValidationStatus(1);
@@ -56,14 +56,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return null;
         }
-        if (pf.correctedCurrentTimeMillis(0) >= (350L + this.field_e)) {
+        if (ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) >= (350L + this.field_e)) {
           return this.evaluateValidationMessage((byte) -58);
         }
         return null;
     }
 
     public final void recordInputChange(byte param0) {
-        this.field_e = pf.correctedCurrentTimeMillis(0);
+        this.field_e = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
         if (param0 > -87) {
           DebouncedFieldValidator.clearStaticReferences(-14);
         }

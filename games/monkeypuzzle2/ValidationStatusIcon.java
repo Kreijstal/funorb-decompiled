@@ -32,7 +32,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           var5 = param3 + this.field_r + (this.field_l >> 1);
           var6 = (this.field_p >> 1) + this.field_e + param2;
           var8 = this.field_J.getValidationStatus(false);
-          if (var8 != ke.field_d &&
+          if (var8 != AchievementNoticeAndErrorSupport.field_d &&
             AccountIdCredentials.field_g != var8) {
             if (IsaacRandom.field_h == var8) {
               var14 = hk.field_i[2];
@@ -49,18 +49,18 @@ final class ValidationStatusIcon extends ButtonWidget {
           var12 = hk.field_i[0];
           var9 = var12.field_m << 1;
           var10 = var12.field_n << 1;
-          if (null != wi.field_e &&
-            wi.field_e.field_k >= var9 &&
-            wi.field_e.field_j >= var10) {
-            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, wi.field_e);
+          if (null != CheckboxPainter.field_e &&
+            CheckboxPainter.field_e.field_k >= var9 &&
+            CheckboxPainter.field_e.field_j >= var10) {
+            SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, CheckboxPainter.field_e);
             SoftwareRasterizer.clearRaster();
           } else {
-            wi.field_e = new Sprite(var9, var10);
-            SliderPainter.pushSpriteRasterTarget(-8497, wi.field_e);
+            CheckboxPainter.field_e = new Sprite(var9, var10);
+            SliderPainter.pushSpriteRasterTarget(-8497, CheckboxPainter.field_e);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_m << 4, var12.field_n << 4, -this.field_D << 10, 4096);
           tj.b(653);
-          wi.field_e.drawAdditive(-var12.field_m + var5, -var12.field_n + var6, 256);
+          CheckboxPainter.field_e.drawAdditive(-var12.field_m + var5, -var12.field_n + var6, 256);
         }
     }
 
@@ -93,7 +93,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           if (QuickChatPhraseArchive.field_b != TooltipAndWidgetTheme.field_h) {
             return false;
           }
-          var2_long = pf.correctedCurrentTimeMillis(0);
+          var2_long = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           if (PcmOutputWorker.field_g != 0 &&
             RichTextLayout.field_f < 0) {
             var4_ref_nh = (DelayedIncomingPacket) (GameSocketAndFontSupport.field_a.beginBackward((byte) -117));
@@ -196,8 +196,8 @@ final class ValidationStatusIcon extends ButtonWidget {
     final static void a(String param0, String param1, byte param2) {
         try {
           int var3_int = -14 % ((16 - param2) / 63);
-          if (me.field_f != null) {
-            me.field_f.closeDialog((byte) -75);
+          if (ShortValueWriteRequest.field_f != null) {
+            ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           }
           j.field_e = new LoginPanel(param0, param1, false, true, true);
           StripedProgressWidget.field_C.replaceContent((byte) 67, j.field_e);

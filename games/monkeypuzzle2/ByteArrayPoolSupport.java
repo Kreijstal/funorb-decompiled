@@ -45,15 +45,15 @@ final class ByteArrayPoolSupport {
           TextHotspotBounds.field_k[AccountCreationResultPanel.field_lb] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (me.field_g != null) {
+        if (ShortValueWriteRequest.field_g != null) {
           for (var2 = 0; var2 < tf.field_c.length; var2++) {
             if (tf.field_c[var2] == param1 &&
-              me.field_i[var2] > 0) {
-              dupTemp$6 = me.field_i[var2] - 1;
-              arrayValue$7 = me.field_g[var2];
-              me.field_i[var2] = dupTemp$6;
+              ShortValueWriteRequest.field_i[var2] > 0) {
+              dupTemp$6 = ShortValueWriteRequest.field_i[var2] - 1;
+              arrayValue$7 = ShortValueWriteRequest.field_g[var2];
+              ShortValueWriteRequest.field_i[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              me.field_g[var2][me.field_i[var2]] = null;
+              ShortValueWriteRequest.field_g[var2][ShortValueWriteRequest.field_i[var2]] = null;
               return var3;
             }
           }

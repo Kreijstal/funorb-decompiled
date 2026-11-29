@@ -94,16 +94,16 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static void d(byte param0) {
         if (param0 == 35) {
-          if (me.field_f != null) {
-            me.field_f.closeDialog((byte) -75);
+          if (ShortValueWriteRequest.field_f != null) {
+            ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           }
           sc.field_f = new DisplayNameSelectionPanel();
           StripedProgressWidget.field_C.replaceContent((byte) 36, sc.field_f);
           return;
         }
         field_j = (ResourceArchive) null;
-        if (me.field_f != null) {
-          me.field_f.closeDialog((byte) -75);
+        if (ShortValueWriteRequest.field_f != null) {
+          ShortValueWriteRequest.field_f.closeDialog((byte) -75);
         }
         sc.field_f = new DisplayNameSelectionPanel();
         StripedProgressWidget.field_C.replaceContent((byte) 36, sc.field_f);
@@ -144,7 +144,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (SliderPainter.field_a < 20) {
           return true;
         }
-        if (!ValidationStatusWidget.c(false)) {
+        if (!ValidationStatusWidget.isGameViewReady(false)) {
           return true;
         }
         if (AlphaWidgetContainer.field_G <= 0) {

@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class na {
-    final static Boolean a(int param0) {
+    final static Boolean takeEmailAvailabilityResponse(int param0) {
         int var1 = 120 % ((param0 + 46) / 45);
         Boolean var2 = LoginCredentials.field_b;
         LoginCredentials.field_b = null;
         return var2;
     }
 
-    final static void a(byte param0, PcmSampleStream param1) {
+    final static void queueSoundSamplePlayback(byte param0, PcmSampleStream param1) {
         if (param0 <= 17) {
           return;
         }

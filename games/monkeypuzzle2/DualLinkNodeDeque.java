@@ -241,7 +241,7 @@ final class DualLinkNodeDeque {
           var2 = new Sprite(param1.getFileByName("", "final_frame.jpg", 25), (java.awt.Component) ((Object) IntHashTable.field_e));
           var3 = var2.field_k;
           var4 = var2.field_j;
-          vf.a((byte) 127);
+          RasterStateSupport.pushRasterState((byte) 127);
           PuzzlePiece.field_H = new Sprite(var3, var4 * 3 / 4);
           PuzzlePiece.field_H.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

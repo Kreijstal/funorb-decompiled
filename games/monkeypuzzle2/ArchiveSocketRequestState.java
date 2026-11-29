@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd {
+final class ArchiveSocketRequestState {
     static String field_b;
     static String field_d;
     static PlatformTask field_a;

@@ -20,7 +20,7 @@ final class GameConnectionPhase {
         return stackIn_8_0;
     }
 
-    final static void c(int param0) {
+    final static void playCollisionSound(int param0) {
         int var2 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_int = 0;
@@ -35,8 +35,8 @@ final class GameConnectionPhase {
           return;
         }
         try {
-          SingleChildWidgetContainer.field_C[var2] = PcmSampleStream.createForPlaybackRate(ke.field_h[2], param0, 96);
-          na.a((byte) 38, SingleChildWidgetContainer.field_C[var2]);
+          SingleChildWidgetContainer.field_C[var2] = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[2], param0, 96);
+          na.queueSoundSamplePlayback((byte) 38, SingleChildWidgetContainer.field_C[var2]);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
         }

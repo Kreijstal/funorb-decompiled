@@ -272,10 +272,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 if (stackIn_34_0 <= ~var5) {
                   return null;
                 }
-                stackIn_37_0 = n.field_c;
+                stackIn_37_0 = BitmapFontAndProjectileSupport.field_c;
                 return stackIn_37_0;
               }
-              stackIn_18_0 = n.field_c;
+              stackIn_18_0 = BitmapFontAndProjectileSupport.field_c;
               return stackIn_18_0;
             }
             stackIn_13_0 = NameSuggestionsPanel.field_B;
@@ -408,8 +408,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             field_R = 44;
           }
           MonkeyPuzzleGame.field_L = false;
-          if (null != me.field_f) {
-            if (!me.field_f.field_z) {
+          if (null != ShortValueWriteRequest.field_f) {
+            if (!ShortValueWriteRequest.field_f.field_z) {
               return;
             }
             if (param1 == 8) {
@@ -436,7 +436,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               if (RegistrationAgreementPane.field_F) {
                 param2 = DropTargetWidgetContainer.field_F;
               }
-              me.field_f.showResult(-10, param2, param1);
+              ShortValueWriteRequest.field_f.showResult(-10, param2, param1);
             }
             if (256 != param1) {
               if (param1 == 10) {

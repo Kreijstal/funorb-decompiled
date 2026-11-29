@@ -116,16 +116,16 @@ final class AccountNameAndNoticeHitTesting {
           }
           var4 = ArchiveRequest.field_k;
           while (BoundedRandomAccessFile.field_k.length > var3_int) {
-            var5 = gh.field_a[var3_int];
+            var5 = ArchiveIndexAndRegistrationSupport.field_a[var3_int];
             if (var5 >= 0) {
               var6 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(74, BoundedRandomAccessFile.field_k[var3_int], true);
               var7 = EmailQueryAndPieceConnectionSupport.field_b - (var6 >> 1);
               var4 = var4 + SoundCache.field_a;
-              if (lf.a(param1 - 19828, param2, param0, GamePacketBuffer.field_n + (vf.field_b << 1), (BoundedRandomAccessFile.field_h << 1) + var6, -BoundedRandomAccessFile.field_h + var7, var4)) {
+              if (ArchiveConnectionSupport.containsPointInRectangle(param1 - 19828, param2, param0, GamePacketBuffer.field_n + (RasterStateSupport.field_b << 1), (BoundedRandomAccessFile.field_h << 1) + var6, -BoundedRandomAccessFile.field_h + var7, var4)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (GamePacketBuffer.field_n + SoundCache.field_a + (vf.field_b << 1));
+              var4 = var4 + (GamePacketBuffer.field_n + SoundCache.field_a + (RasterStateSupport.field_b << 1));
             } else {
               var4 = var4 + WhirlpoolHasher.field_a;
             }

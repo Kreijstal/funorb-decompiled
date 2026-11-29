@@ -38,13 +38,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
         var3 = var8.readUnsignedByte((byte) 114);
         stackIn_3_0 = ((128 & var3) != 0);
         DisplayMode.field_j = stackIn_3_0;
-        lf.field_c = var3 & 127;
+        ArchiveConnectionSupport.field_c = var3 & 127;
         if (param1 != 0) {
           DiskArchiveRequest.getRememberedLoginMethods(78);
         }
         PcmResampler.field_c = var8.readUnsignedByte((byte) 114);
         NetworkGameClient.field_z = var8.readLong(66);
-        if (2 == lf.field_c) {
+        if (2 == ArchiveConnectionSupport.field_c) {
           sd.field_b = var8.readUnsignedShort(param1 + 17277);
           ArchiveSourceManager.field_b = var8.readUnsignedMedium((byte) 115);
         } else {
@@ -59,11 +59,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
         } else {
           ReflectionCheckRequest.field_h = UnderlinedLinkPainter.field_h;
         }
-        if (lf.field_c == 1) {
+        if (ArchiveConnectionSupport.field_c == 1) {
           var8.readUnsignedShort(17277);
           var8.readString(-1);
         } else {
-          if (lf.field_c == 4) {
+          if (ArchiveConnectionSupport.field_c == 4) {
             var8.readUnsignedShort(17277);
             var8.readString(-1);
           }
@@ -96,10 +96,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static RememberedLoginMethod[] getRememberedLoginMethods(int param0) {
         if (param0 == 0) {
-          return new RememberedLoginMethod[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
+          return new RememberedLoginMethod[]{ViewportSizingController.field_l, ArchiveRetryAndInputState.field_d, RasterStateSnapshot.field_k};
         }
         field_v = (int[]) null;
-        return new RememberedLoginMethod[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
+        return new RememberedLoginMethod[]{ViewportSizingController.field_l, ArchiveRetryAndInputState.field_d, RasterStateSnapshot.field_k};
     }
 
     public static void b(byte param0) {

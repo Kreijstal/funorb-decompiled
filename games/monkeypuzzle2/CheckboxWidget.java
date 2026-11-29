@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class em extends ButtonWidget {
+final class CheckboxWidget extends ButtonWidget {
     static IntrusiveDeque field_C;
     static int field_B;
 
@@ -34,7 +34,7 @@ final class em extends ButtonWidget {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, boolean param3, int param4, int param5) {
+    final static ResourceArchive openCachedResourceArchive(boolean param0, int param1, boolean param2, boolean param3, int param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -113,7 +113,7 @@ final class em extends ButtonWidget {
         field_C = null;
     }
 
-    private em(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, GzipDecompressor.field_b.field_i, param1);
         try {
           this.field_h = GzipDecompressor.field_b.field_l;
@@ -141,14 +141,14 @@ final class em extends ButtonWidget {
           }
           for (var3_int = 0; 50 > var3_int; var3_int++) {
             if (param2.field_b.peekEvent() != null) {
-              em.sleepMillis(1L, false);
+              CheckboxWidget.sleepMillis(1L, false);
               continue;
             }
             break;
           }
           if (param1 != -101) {
             var5 = (String) null;
-            em.a((byte) -42, (String) null);
+            CheckboxWidget.a((byte) -42, (String) null);
           }
           try {
             if (param0 == null) {
@@ -181,7 +181,7 @@ final class em extends ButtonWidget {
         }
     }
 
-    private em(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_h = GzipDecompressor.field_b.field_l;
@@ -196,11 +196,11 @@ final class em extends ButtonWidget {
           super.activateFromInput(-48, param1, param2, param3);
           return;
         }
-        em.resetDeclaredStaticState(-109);
+        CheckboxWidget.resetDeclaredStaticState(-109);
         super.activateFromInput(-48, param1, param2, param3);
     }
 
-    em(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_u = param2 ? true : false;

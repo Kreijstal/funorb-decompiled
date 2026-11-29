@@ -18,16 +18,16 @@ final class CircularSelectorPainter implements WidgetRenderer {
         Object var1 = null;
         var1 = UiWidget.field_n;
         synchronized (var1) {
-          SecondaryNodeDeque.field_a = lf.field_a;
+          SecondaryNodeDeque.field_a = ArchiveConnectionSupport.field_a;
           BeveledTextWidget.field_s = BeveledTextWidget.field_s + 1;
           ei.field_a = CacheValueEntry.field_k;
-          p.field_a = dh.field_b;
+          HighscoreAndAccountResponseSupport.field_a = ArchiveRetryAndInputState.field_b;
           ViewportSizingController.field_d = oh.field_b;
           oh.field_b = false;
-          LoginCredentials.field_d = ke.field_g;
-          qg.field_c = AccountServiceResult.field_d;
+          LoginCredentials.field_d = AchievementNoticeAndErrorSupport.field_g;
+          GameSocketAndFullscreenSupport.field_c = AccountServiceResult.field_d;
           DirectByteStorage.field_e = ek.field_a;
-          ke.field_g = param0;
+          AchievementNoticeAndErrorSupport.field_g = param0;
         }
     }
 
@@ -38,7 +38,7 @@ final class CircularSelectorPainter implements WidgetRenderer {
         ah.field_h = param0;
         TextAccountCredentials.field_i = null;
         if (LoginCredentialKind.field_a) {
-          me.field_f.showConnectionFailure(105);
+          ShortValueWriteRequest.field_f.showConnectionFailure(105);
         } else {
           var1 = AlphaWidgetContainer.field_G;
           if (var1 > 0) {
@@ -49,7 +49,7 @@ final class CircularSelectorPainter implements WidgetRenderer {
             }
             TextAccountCredentials.field_i = SecondaryNodeHashTable.joinText(new CharSequence[]{(CharSequence) ((Object) TextAccountCredentials.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) VineDistanceConstraint.field_n)}, (byte) -125);
           }
-          me.field_f.closeDialog((byte) -75);
+          ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           ChatMessage.b(34);
         }
     }

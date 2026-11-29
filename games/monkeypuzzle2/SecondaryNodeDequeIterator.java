@@ -62,7 +62,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return null;
         }
         if (BufferedSocket.field_a + AccountServiceResult.field_e > ByteStorage.field_a) {
-          return pf.field_b;
+          return ClientClockAndRandomSupport.field_b;
         }
         if (param0 > -125) {
           return (String) null;

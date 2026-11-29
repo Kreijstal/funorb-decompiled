@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me extends IntrusiveNode {
+final class ShortValueWriteRequest extends IntrusiveNode {
     int field_m;
     static String field_h;
     static boolean field_e;
@@ -24,7 +24,7 @@ final class me extends IntrusiveNode {
           field_g = (byte[][][]) null;
           return;
         }
-        me.clearStaticReferences(true);
+        ShortValueWriteRequest.clearStaticReferences(true);
         field_i = null;
         field_l = null;
         field_j = null;
@@ -34,7 +34,7 @@ final class me extends IntrusiveNode {
         field_g = (byte[][][]) null;
     }
 
-    private me() throws Throwable {
+    private ShortValueWriteRequest() throws Throwable {
         throw new Error();
     }
 

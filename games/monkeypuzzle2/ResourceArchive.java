@@ -323,7 +323,7 @@ final class ResourceArchive {
         if (this.field_b) {
           this.field_h[param1] = this.field_c.takeGroupData(-113, param1);
         } else {
-          this.field_h[param1] = p.storeBytes(this.field_c.takeGroupData(-116, param1), (byte) 111, false);
+          this.field_h[param1] = HighscoreAndAccountResponseSupport.storeBytes(this.field_c.takeGroupData(-116, param1), (byte) 111, false);
         }
     }
 
@@ -537,7 +537,7 @@ final class ResourceArchive {
                 if (this.field_e != 0) {
                   var7[var18] = var39[var17];
                 } else {
-                  var7[var18] = p.storeBytes(var39[var17], (byte) 117, false);
+                  var7[var18] = HighscoreAndAccountResponseSupport.storeBytes(var39[var17], (byte) 117, false);
                 }
               }
             }
@@ -551,7 +551,7 @@ final class ResourceArchive {
               var7[var11] = var36;
               return true;
             }
-            var7[var11] = p.storeBytes(var43, (byte) 110, false);
+            var7[var11] = HighscoreAndAccountResponseSupport.storeBytes(var43, (byte) 110, false);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -689,7 +689,7 @@ final class ResourceArchive {
           return;
         }
         try {
-          mk.writeAppletSessionCookie("", (byte) -5, param0);
+          BytePayloadRequest.writeAppletSessionCookie("", (byte) -5, param0);
           Bzip2State.reloadAppletPage(param0, -106);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -847,9 +847,9 @@ final class ResourceArchive {
               SectorCacheStore.field_c.writeByte(14, -49152);
               SectorCacheStore.field_c.writeByte(IntrusiveDeque.field_b.getCredentialKind(false).field_b, -49152);
               SocketConnector.flushGamePackets((byte) -71, -1);
-              TooltipAndWidgetTheme.field_h = kh.field_a;
+              TooltipAndWidgetTheme.field_h = ArchivePollingAndRegistrationSupport.field_a;
             }
-            if (TooltipAndWidgetTheme.field_h == kh.field_a &&
+            if (TooltipAndWidgetTheme.field_h == ArchivePollingAndRegistrationSupport.field_a &&
               MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
               var6_int = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               if (var6_int != 0) {
@@ -863,7 +863,7 @@ final class ResourceArchive {
             }
             if (TextLayout.field_b == TooltipAndWidgetTheme.field_h &&
               MonkeyPuzzleGame.pollIncomingBytes(8, true)) {
-              ld.field_a = MonkeyPuzzle2.field_D.readLong(127);
+              SessionAndAudioSupport.field_a = MonkeyPuzzle2.field_D.readLong(127);
               MonkeyPuzzle2.field_D.position = 0;
               PuzzlePiece.a(param0, IntrusiveDeque.field_b, true, param3, param2);
               TooltipAndWidgetTheme.field_h = qk.field_c;
@@ -913,7 +913,7 @@ final class ResourceArchive {
                 if (ModalDialog.field_B) {
                 }
               }
-              if (me.field_e) {
+              if (ShortValueWriteRequest.field_e) {
                 MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
                 MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
                 MonkeyPuzzle2.field_D.readInt(param1 ^ 756);
@@ -930,7 +930,7 @@ final class ResourceArchive {
               TooltipAndWidgetTheme.field_h = QuickChatPhraseArchive.field_b;
               if (IntrusiveDeque.field_b.getCredentialKind(false) != te.field_a) {
                 if (IntrusiveDeque.field_b.getCredentialKind(false) == ModelMesh.field_g) {
-                  dh.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
+                  ArchiveRetryAndInputState.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
                 }
               } else {
                 ViewportSizingController.field_l.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
@@ -949,7 +949,7 @@ final class ResourceArchive {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(126, "zap", WidgetStyleProperties.getActiveApplet(false), new Object[]{mk.decodeBase37DisplayName(ProxySocketConnector.field_f, 480)});
+                  JavaScriptBridge.callWithArguments(126, "zap", WidgetStyleProperties.getActiveApplet(false), new Object[]{BytePayloadRequest.decodeBase37DisplayName(ProxySocketConnector.field_f, 480)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

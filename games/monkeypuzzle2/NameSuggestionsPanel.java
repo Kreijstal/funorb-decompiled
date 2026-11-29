@@ -68,7 +68,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
               this.field_A[var5].setBounds(15, 13361, 0, 80, 20 + var5 * 16);
               this.addChild((byte) -104, this.field_A[var5]);
             }
-            this.field_A[var3_int] = new ButtonWidget(lf.field_b, (WidgetEventListener) (this));
+            this.field_A[var3_int] = new ButtonWidget(ArchiveConnectionSupport.field_b, (WidgetEventListener) (this));
             this.field_A[var3_int].field_h = (WidgetRenderer) ((Object) var4);
             this.field_A[var3_int].setBounds(15, 13361, 0, 100, var3_int * 16 + 36);
             this.addChild((byte) -89, this.field_A[var3_int]);
@@ -155,7 +155,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
         BitmapFont var5 = ButtonWidget.field_z;
         if (this.field_C != null) {
-          var5.drawParagraph(dh.field_a, this.field_r + param3, param2 + this.field_e, this.field_l, 20, 16777215, -1, 0, 0, var5.field_C + var5.field_D);
+          var5.drawParagraph(ArchiveRetryAndInputState.field_a, this.field_r + param3, param2 + this.field_e, this.field_l, 20, 16777215, -1, 0, 0, var5.field_C + var5.field_D);
         }
     }
 

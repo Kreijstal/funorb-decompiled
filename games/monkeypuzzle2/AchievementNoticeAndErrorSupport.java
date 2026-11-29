@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke {
+final class AchievementNoticeAndErrorSupport {
     static volatile int field_g;
     static Sprite field_i;
     static int field_c;
@@ -24,7 +24,7 @@ final class ke {
         field_h = null;
     }
 
-    final static void b(int param0) {
+    final static void initializeAchievementNotification(int param0) {
         if (param0 != 8192) {
           return;
         }
@@ -34,7 +34,7 @@ final class ke {
           return;
         }
         ValidatedTextField.field_N = 0;
-        em.field_B = 480;
+        CheckboxWidget.field_B = 480;
         BoundedRandomAccessFile.field_j = BoundedRandomAccessFile.field_e.maxLineWidth(SocialContactEntry.field_hb[var3.field_h], 100) + 72;
         WidgetStyleProperties.field_B = 30 + BoundedRandomAccessFile.field_e.lineCount(SocialContactEntry.field_hb[var3.field_h], 100) * (BoundedRandomAccessFile.field_e.field_D + BoundedRandomAccessFile.field_e.field_C);
         if (WidgetStyleProperties.field_B < 62) {
@@ -48,7 +48,7 @@ final class ke {
         return LoginCredentialKind.field_a;
     }
 
-    final static void a(String param0, byte param1) {
+    final static void printClientError(String param0, byte param1) {
         System.out.println("Error: " + DisplayMode.a("\n", 4, "%0a", param0));
         if (param1 < 7) {
           field_a = false;

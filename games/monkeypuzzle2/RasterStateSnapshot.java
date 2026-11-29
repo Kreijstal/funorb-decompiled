@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     static int field_g;
     int field_o;
     int field_h;
@@ -15,7 +15,7 @@ final class jf extends IntrusiveNode {
     int[] field_l;
     int field_n;
 
-    final static int a(int param0) {
+    final static int findLowestPieceTop(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         PuzzlePiece var2 = null;
@@ -41,7 +41,7 @@ final class jf extends IntrusiveNode {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
+    final void captureRasterState(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
         try {
           this.field_l = param7;
           this.field_e = param5;
@@ -52,22 +52,22 @@ final class jf extends IntrusiveNode {
           this.field_h = param0;
           if (param2 <= 103) {
             int[] var10 = (int[]) null;
-            this.a(67, 55, 21, -107, -21, 22, 114, (int[]) null);
+            this.captureRasterState(67, 55, 21, -107, -21, 22, 114, (int[]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
     }
 
-    jf() {
+    RasterStateSnapshot() {
     }
 
-    public static void e(int param0) {
+    public static void clearRasterSnapshotStatics(int param0) {
         field_p = null;
         field_f = null;
         field_k = null;
         if (param0 > -15) {
-          jf.a(-105);
+          RasterStateSnapshot.findLowestPieceTop(-105);
         }
     }
 

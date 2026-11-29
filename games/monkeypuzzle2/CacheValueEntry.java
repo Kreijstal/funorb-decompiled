@@ -162,18 +162,18 @@ abstract class CacheValueEntry extends DualLinkNode {
                   var25Lifetime1 = param4.field_E[var23Lifetime2];
                   var26Lifetime1 = param4.field_s[var23Lifetime2];
                   VineAndMenuLayoutSupport.field_c[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> 16);
-                  p.field_d[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
+                  HighscoreAndAccountResponseSupport.field_d[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
                   ea.field_d[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var20 * var26Lifetime1) >> 16) + var11;
                   var24Lifetime1 = param4.field_F[var23Lifetime2];
                   var25Lifetime1 = param4.field_v[var23Lifetime2];
                   var26Lifetime1 = param4.field_o[var23Lifetime2];
-                  ke.field_b[var23Lifetime2] = var9 + (var18 * var26Lifetime1 + (var15 * var25Lifetime1 + var24Lifetime1 * var12) >> 16);
-                  v.field_d[var23Lifetime2] = var10 + (var26Lifetime1 * var19 + var13 * var24Lifetime1 + var16 * var25Lifetime1 >> 16);
+                  AchievementNoticeAndErrorSupport.field_b[var23Lifetime2] = var9 + (var18 * var26Lifetime1 + (var15 * var25Lifetime1 + var24Lifetime1 * var12) >> 16);
+                  LevelArchiveAndAudioSupport.field_d[var23Lifetime2] = var10 + (var26Lifetime1 * var19 + var13 * var24Lifetime1 + var16 * var25Lifetime1 >> 16);
                   AchievementNotificationEntry.field_g[var23Lifetime2] = var11 + (var17 * var25Lifetime1 + var24Lifetime1 * var14 + var26Lifetime1 * var20 >> 16);
                   var24Lifetime1 = param4.field_w[var23Lifetime2];
                   var25Lifetime1 = param4.field_H[var23Lifetime2];
                   var26Lifetime1 = param4.field_J[var23Lifetime2];
-                  me.field_j[var23Lifetime2] = (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16) + var9;
+                  ShortValueWriteRequest.field_j[var23Lifetime2] = (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16) + var9;
                   WhirlpoolHasher.field_j[var23Lifetime2] = (var13 * var24Lifetime1 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16) + var10;
                   wk.field_e[var23Lifetime2] = (var26Lifetime1 * var20 + (var24Lifetime1 * var14 + var25Lifetime1 * var17) >> 16) + var11;
                   var23Lifetime2++;
@@ -280,7 +280,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         RuntimeException var5 = null;
         try {
           var5_int = 99 % ((param4 - 67) / 48);
-          stackIn_1_0 = em.a(false, param3, param0, param2, param1, 50);
+          stackIn_1_0 = CheckboxWidget.openCachedResourceArchive(false, param3, param0, param2, param1, 50);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

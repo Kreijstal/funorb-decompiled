@@ -55,7 +55,7 @@ final class j {
             stackIn_10_0 = 127;
             return stackIn_10_0;
           }
-          ModelMesh.field_f.updatePointerSelection(AccountNameAndNoticeHitTesting.findNoticeActionAt(p.field_a, (byte) -36, ei.field_a), AccountNameAndNoticeHitTesting.findNoticeActionAt(DirectByteStorage.field_e, (byte) -36, qg.field_c), true);
+          ModelMesh.field_f.updatePointerSelection(AccountNameAndNoticeHitTesting.findNoticeActionAt(HighscoreAndAccountResponseSupport.field_a, (byte) -36, ei.field_a), AccountNameAndNoticeHitTesting.findNoticeActionAt(DirectByteStorage.field_e, (byte) -36, GameSocketAndFullscreenSupport.field_c), true);
           if (ModelMesh.field_f.isPrimaryActivation((byte) -99)) {
             var1_int = 1;
           }
@@ -76,7 +76,7 @@ final class j {
           }
           if (var3 == 0 &&
             SoundCache.field_b == 2) {
-            var4 = pf.correctedCurrentTimeMillis(0) - ArchiveRequest.field_n;
+            var4 = ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) - ArchiveRequest.field_n;
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (0 >= var6) {
               var3 = 2;

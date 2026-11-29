@@ -24,7 +24,7 @@ final class hd extends DefaultTextWidgetRenderer {
               if (param0) {
                 return;
               }
-              hd.b(false);
+              hd.getActiveHostContainer(false);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -120,7 +120,7 @@ final class hd extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static java.awt.Container b(boolean param0) {
+    final static java.awt.Container getActiveHostContainer(boolean param0) {
         if (hk.field_e != null) {
           return (java.awt.Container) ((Object) hk.field_e);
         }
