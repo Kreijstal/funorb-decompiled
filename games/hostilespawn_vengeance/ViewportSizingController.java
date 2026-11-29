@@ -249,9 +249,9 @@ final class ViewportSizingController {
                 var12 = (int)(100.0 * (1.0 + Math.sin(3.141592653589793 * (double)var12 / 40.0)));
                 var14.drawWithOpacity(param1 - 32, -32 + param4, var12 / 2);
                 if (((param5[var11])) &&
-                  (!(param1 - 24 > j.field_c)) &&
+                  (!(param1 - 24 > MousePositionAndCp1252Input.field_c)) &&
                   (!(-24 + param4 > CachedArchiveSource.field_m)) &&
-                  (!(param1 + 24 < j.field_c)) &&
+                  (!(param1 + 24 < MousePositionAndCp1252Input.field_c)) &&
                   (!(CachedArchiveSource.field_m > 24 + param4))) {
                   if (var10.field_h >= 0 &&
                     var10.field_h < LabeledCheckboxRenderer.field_s.length) {
@@ -267,9 +267,9 @@ final class ViewportSizingController {
               else {
                 if (var12 == 1) {
                   LogoMesh.clearIntArray(var14.field_D, false);
-                  hh.field_a[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
+                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
                   var14.bindAsRenderTarget();
-                  hh.field_a[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
+                  OverlayMenuAndArchiveSetup.field_a[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
                   TormentMissionScript.field_n.setAsRasterTarget((byte) 110);
                   for (var12 = 0; var14.field_D.length > var12; var12++) {
                     if (var14.field_D[var12] != 0) {
@@ -280,9 +280,9 @@ final class ViewportSizingController {
                   var12 = (int)(100.0 * (1.0 + Math.sin((double)var12 * 3.141592653589793 / 40.0)));
                   var14.drawWithOpacity(-32 + param1, -32 + param4, var12 / 2);
                   if (((param5[var11])) &&
-                    (!(j.field_c < param1 - 24)) &&
+                    (!(MousePositionAndCp1252Input.field_c < param1 - 24)) &&
                     (!(CachedArchiveSource.field_m < -24 + param4)) &&
-                    (!(j.field_c > param1 + 24)) &&
+                    (!(MousePositionAndCp1252Input.field_c > param1 + 24)) &&
                     (!(CachedArchiveSource.field_m > 24 + param4))) {
                     LogoMesh.field_I = NanoFrameTimer.field_n[var10.field_h];
                     lh.field_a = param1;
@@ -306,9 +306,9 @@ final class ViewportSizingController {
                     var12 = (int)(100.0 * (1.0 + Math.sin((double)var12 * 3.141592653589793 / 40.0)));
                     var14.drawWithOpacity(-32 + param1, param4 - 32, var12 / 2);
                     if (param5[var11] &&
-                      !(param1 - 24 > j.field_c) &&
+                      !(param1 - 24 > MousePositionAndCp1252Input.field_c) &&
                       !(-24 + param4 > CachedArchiveSource.field_m) &&
-                      !(param1 + 24 < j.field_c) &&
+                      !(param1 + 24 < MousePositionAndCp1252Input.field_c) &&
                       !(CachedArchiveSource.field_m > 24 + param4)) {
                       LogoMesh.field_I = FieldValidationStatus.field_e[var10.field_h];
                       lh.field_a = param1;

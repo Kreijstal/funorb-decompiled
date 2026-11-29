@@ -41,7 +41,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
     final void updatePointer(UiWidget param0, int param1, int param2, int param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_Z = -param3 + (j.field_c - this.field_v);
+          this.field_Z = -param3 + (MousePositionAndCp1252Input.field_c - this.field_v);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "sf.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -109,7 +109,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
             return null;
           }
           if (this.field_i != null) {
-            KeyboardInput.setTooltipAnchor(-128, CachedArchiveSource.field_m, j.field_c - (this.field_Z - this.field_s));
+            KeyboardInput.setTooltipAnchor(-128, CachedArchiveSource.field_m, MousePositionAndCp1252Input.field_c - (this.field_Z - this.field_s));
             return this.field_i;
           }
           return null;
@@ -118,7 +118,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
           return null;
         }
         if (this.field_i != null) {
-          KeyboardInput.setTooltipAnchor(-128, CachedArchiveSource.field_m, j.field_c - (this.field_Z - this.field_s));
+          KeyboardInput.setTooltipAnchor(-128, CachedArchiveSource.field_m, MousePositionAndCp1252Input.field_c - (this.field_Z - this.field_s));
           return this.field_i;
         }
         return null;

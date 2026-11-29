@@ -57,7 +57,7 @@ class IntrusiveNode {
           HostileRevenantMissionScript.field_l = HostileRevenantMissionScript.field_l + 1;
           if (MissionMapEditor.field_s == -1 &&
             hn.field_b == -1) {
-            MissionMapEditor.field_s = j.field_c;
+            MissionMapEditor.field_s = MousePositionAndCp1252Input.field_c;
             hn.field_b = CachedArchiveSource.field_m;
           }
           boolean decompiledFrameRemainder0 = true;

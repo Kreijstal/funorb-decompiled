@@ -108,7 +108,7 @@ class PacketBuffer extends IntrusiveNode {
           this.field_i = this.field_i + 1;
           this.field_n[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.field_i = this.field_i + j.encodeCp1252Subsequence(param1.length(), this.field_i, 0, (byte) -125, this.field_n, var4);
+          this.field_i = this.field_i + MousePositionAndCp1252Input.encodeCp1252Subsequence(param1.length(), this.field_i, 0, (byte) -125, this.field_n, var4);
           fieldTemp$1 = this.field_i;
           this.field_i = this.field_i + 1;
           this.field_n[fieldTemp$1] = (byte) 0;
@@ -400,7 +400,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.field_i = this.field_i + j.encodeCp1252Subsequence(param0.length(), this.field_i, param1, (byte) -125, this.field_n, var4);
+          this.field_i = this.field_i + MousePositionAndCp1252Input.encodeCp1252Subsequence(param0.length(), this.field_i, param1, (byte) -125, this.field_n, var4);
           fieldTemp$0 = this.field_i;
           this.field_i = this.field_i + 1;
           this.field_n[fieldTemp$0] = (byte) 0;

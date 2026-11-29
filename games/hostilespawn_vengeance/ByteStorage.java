@@ -200,7 +200,7 @@ abstract class ByteStorage {
                                           var12 != 27) {
                                           break regionExit1;
                                         }
-                                        bi.a(var8_ref_p, var3, var2, -49);
+                                        InvalidFieldStatusAndEffectRendering.a(var8_ref_p, var3, var2, -49);
                                         break regionExit1;
                                     }
                                   }
@@ -254,9 +254,9 @@ abstract class ByteStorage {
         try {
           var3 = null;
           var4 = null;
-          if (null != bi.field_g &&
-            !bi.field_g.equals(param0.getParameter("settings"))) {
-            var3 = bi.field_g;
+          if (null != InvalidFieldStatusAndEffectRendering.field_g &&
+            !InvalidFieldStatusAndEffectRendering.field_g.equals(param0.getParameter("settings"))) {
+            var3 = InvalidFieldStatusAndEffectRendering.field_g;
             var4 = var3;
             var4 = var3;
           }

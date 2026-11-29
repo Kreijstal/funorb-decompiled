@@ -81,7 +81,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           nl.field_c = this.field_t;
           TextIdentifierCredentials.a(-29828, nl.field_c);
           m.a(param3, param1, GamePacketDiagnostics.field_b, this.field_v, 5000, this.field_q, nl.field_c, 5000, this.field_m, this.field_x, this.field_o, -40, this.field_p, this.field_z);
-          hh.a(nl.field_c, this.field_v, GamePacketDiagnostics.field_b, this.field_p, this.field_o, this.field_q, this.field_m, param3, -1);
+          OverlayMenuAndArchiveSetup.initializeArchiveServices(nl.field_c, this.field_v, GamePacketDiagnostics.field_b, this.field_p, this.field_o, this.field_q, this.field_m, param3, -1);
           CachedArchiveSource.initializePunctuationKeyMappings(-2);
           TickedSliderRenderer.field_b = LinkTextWidgetRenderer.createMouseWheelInput((byte) -55);
           CanvasInputAndScoreSubmissionSupport.attachCanvasInputListeners(GameAppletShell.field_h, 0);
@@ -412,7 +412,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         } else {
           if (AxisScrollbar.field_Kb < 10) {
           } else {
-            if (!ArchiveProvider.a(27301)) {
+            if (!ArchiveProvider.hasStartupIntroFinished(27301)) {
               TileLightingAndSpriteDecoding.advanceStartupLogoTimer(true);
             } else {
               if (0 != RememberedLoginMethod.field_c) {
@@ -547,7 +547,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ViewportSizingState.field_c.updateViewport(true);
         }
         RasterAndKeyboardOperations.publishKeyboardState(-113);
-        GameAppletShell.b(false);
+        GameAppletShell.snapshotMouseInput(false);
         if (!ScoreLookupAndRoutefindingState.shouldShowStartupProgress((byte) -97) &&
           11 != RememberedLoginMethod.field_c) {
           vf.j(param1 - 9769);
@@ -681,7 +681,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (AxisScrollbar.field_Kb == 3 &&
           LoginCredentials.areStartupUiAssetsReady(AccountValidationError.field_b, RichTextLayout.field_m, ModalDialogUiState.field_c, param1 - 9768) &&
-          FullscreenStatusDialog.a(-95, AccountValidationError.field_b)) {
+          FullscreenStatusDialog.tryLoadAllArchiveGroups(-95, AccountValidationError.field_b)) {
           GzipDecompressor.releaseStartupProgressGraphics(1);
           ni.clearDeclaredStaticReferences(-30074);
           HighscorePlayerNameEntry.field_c = l.field_e;
@@ -744,7 +744,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!param0 &&
           SocketArchiveNetworkClient.field_s) {
           MissionTextPrompt.attachCanvasInputListeners(82, GameAppletShell.field_h);
-          this.b(-67);
+          this.recreateGameCanvas(-67);
           CanvasInputAndScoreSubmissionSupport.attachCanvasInputListeners(GameAppletShell.field_h, 0);
         }
         if (AccountRegistrationPanel.field_O[8]) {

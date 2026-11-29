@@ -7,7 +7,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static int field_d;
 
-    final static void a(int param0, int param1, int param2, NineSliceFrame param3) {
+    final static void configureFullscreenDialogFrame(int param0, int param1, int param2, NineSliceFrame param3) {
         try {
           QuickChatPhraseArchive.field_a = param2;
           if (param1 <= 123) {
@@ -31,7 +31,7 @@ abstract class MouseWheelInput {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4, BitmapFont param5, int param6) {
+    final static void drawFixedAdvanceText(int param0, int param1, int param2, int param3, String param4, BitmapFont param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -68,7 +68,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void b(byte param0) {
+    final static void finishDialogAnimations(byte param0) {
         if (ModalDialogUiState.field_e != null) {
           ModalDialogUiState.field_e.snapAndPruneDialogs(-115);
           if (null != QuickChatPhraseDefinition.field_t) {
@@ -89,7 +89,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, byte param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, byte param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;

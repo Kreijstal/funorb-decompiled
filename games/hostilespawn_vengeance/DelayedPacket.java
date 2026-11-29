@@ -505,7 +505,7 @@ final class DelayedPacket extends IntrusiveNode {
                             param15 >= 4) {
                             var38 = var38 / 2;
                           }
-                          FullscreenStatusDialog.a(var38, (byte) 49, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
+                          FullscreenStatusDialog.playSoundSampleVariant(var38, (byte) 49, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
                           ClientLookupTables.field_a = 20 + (int)(50.0 * Math.random());
                         }
                       } else {
@@ -520,7 +520,7 @@ final class DelayedPacket extends IntrusiveNode {
                             4 <= param15) {
                             var38 = var38 / 2;
                           }
-                          FullscreenStatusDialog.a(var38, (byte) 40, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
+                          FullscreenStatusDialog.playSoundSampleVariant(var38, (byte) 40, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
                           ClientLookupTables.field_a = (int)(50.0 * Math.random()) + 20;
                         }
                       }

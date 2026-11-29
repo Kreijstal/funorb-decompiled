@@ -182,7 +182,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return true;
           }
           var4 = var3.getValidationStatus(-67);
-          if (var4 == bi.field_d) {
+          if (var4 == InvalidFieldStatusAndEffectRendering.field_d) {
             return false;
           }
           if (var4 == MissionStatisticsAndMenuDefaults.field_c) {

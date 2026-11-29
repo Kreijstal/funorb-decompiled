@@ -2900,7 +2900,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_button_tryagain", 24);
                 if (null != var2) {
-                  hh.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
+                  OverlayMenuAndArchiveSetup.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("graphics_ui_fs_countdown", 24);
                 if (var2 != null) {

@@ -275,11 +275,11 @@ abstract class FrameTimer {
               if (var7 != -1) {
                 if (var1_int == 0) {
                   var2 = var2 + (8 + TileLightingAndSpriteDecoding.field_g[0].field_u);
-                  hh.field_a[var7].draw(46, 5 + var3);
+                  OverlayMenuAndArchiveSetup.field_a[var7].draw(46, 5 + var3);
                 } else {
                   if (var1_int == 1) {
                     var2 -= 24;
-                    hh.field_a[var7].draw(562, 5 + var3);
+                    OverlayMenuAndArchiveSetup.field_a[var7].draw(562, 5 + var3);
                   }
                 }
               }
@@ -295,7 +295,7 @@ abstract class FrameTimer {
                     if (var5 == 0) {
                       ClientLookupTables.field_e.drawString(var8_ref_String, 572, 32 + var3, 16772608, 0);
                     } else {
-                      MouseWheelInput.a(7, 42 + var3, var6, 0, var8_ref_String, ValidationStatusWidget.field_Z, 572);
+                      MouseWheelInput.drawFixedAdvanceText(7, 42 + var3, var6, 0, var8_ref_String, ValidationStatusWidget.field_Z, 572);
                     }
                   }
                 } else {
@@ -322,8 +322,8 @@ abstract class FrameTimer {
           for (var1_intLifetime2 = 0; var1_intLifetime2 < 8; var1_intLifetime2++) {
             if (VolumeRampingMidiPcmStream.field_Q[var1_intLifetime2]) {
               if ((5 & ProxySocketFactory.field_m) == 0 &&
-                j.field_c >= -7 + var5Lifetime1 &&
-                j.field_c < LinkTextWidgetRenderer.field_j.field_z + var5Lifetime1 + 9 &&
+                MousePositionAndCp1252Input.field_c >= -7 + var5Lifetime1 &&
+                MousePositionAndCp1252Input.field_c < LinkTextWidgetRenderer.field_j.field_z + var5Lifetime1 + 9 &&
                 CachedArchiveSource.field_m < LinkTextWidgetRenderer.field_j.field_A + var6Lifetime1) {
                 PendingIntegerArrayRequest.field_h = var1_intLifetime2;
               }

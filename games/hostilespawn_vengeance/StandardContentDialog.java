@@ -88,7 +88,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ResizableModalDialog.field_Z = stackIn_12_0;
           if (FieldValidationStatus.field_c != 0) {
-            if (hh.field_d == MissionSelectionAndResourceAccess.field_c) {
+            if (OverlayMenuAndArchiveSetup.field_d == MissionSelectionAndResourceAccess.field_c) {
               VolumeRampingMidiPcmStream.field_Q[0] = true;
               VolumeRampingMidiPcmStream.field_cb[0] = false;
               for (var2_int = 1; var2_int < VolumeRampingMidiPcmStream.field_Q.length; var2_int++) {
@@ -109,7 +109,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
             TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
           } else {
-            if (MissionSelectionAndResourceAccess.field_c == hh.field_d ||
+            if (MissionSelectionAndResourceAccess.field_c == OverlayMenuAndArchiveSetup.field_d ||
               3 == MissionSelectionAndResourceAccess.field_c) {
               for (var2_int = 0; var2_int < VolumeRampingMidiPcmStream.field_Q.length; var2_int++) {
                 stackIn_20_0 = VolumeRampingMidiPcmStream.field_Q;
@@ -140,7 +140,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           TriangleRasterizer.field_a = false;
           DebouncedFieldValidator.field_a = false;
-          if (hh.field_d == MissionSelectionAndResourceAccess.field_c) {
+          if (OverlayMenuAndArchiveSetup.field_d == MissionSelectionAndResourceAccess.field_c) {
             ImageProducerRasterBuffer.field_p = 0;
             ArrayBlockSupport.clearInts(ValidationStatusWidget.field_U, 0, 6);
             ArchiveSourceManager.field_i = 0;
@@ -177,9 +177,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
           LinkTextWidgetRenderer.field_f.field_g = LinkTextWidgetRenderer.field_f.field_g + 1;
           LinkTextWidgetRenderer.field_f.field_e = LinkTextWidgetRenderer.field_f.field_e + 1;
           TextHotspotBounds.field_m[0] = new WorldEntity(LinkTextWidgetRenderer.field_f, 0, MissionSelectionAndResourceAccess.field_c);
-          ki.field_c = null;
-          ki.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
-          ki.field_c.bindAsRenderTarget();
+          StartupProgressAndStatusResources.field_c = null;
+          StartupProgressAndStatusResources.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
+          StartupProgressAndStatusResources.field_c.bindAsRenderTarget();
           var2_intLifetime3 = AccountSessionSnapshot.field_a.field_a;
           var3Lifetime2 = AccountSessionSnapshot.field_a.field_d;
           var4 = 0;

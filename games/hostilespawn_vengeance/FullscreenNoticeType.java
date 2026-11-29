@@ -11,7 +11,7 @@ final class FullscreenNoticeType {
     static String field_h;
     static String field_a;
 
-    final static void a(int param0, int param1) {
+    final static void unpackClampedTwoBitSettings(int param0, int param1) {
         GuestPlayConfirmationForm.field_I = (param1 & 63) >> 4;
         if (2 < GuestPlayConfirmationForm.field_I) {
           GuestPlayConfirmationForm.field_I = 2;
@@ -27,7 +27,7 @@ final class FullscreenNoticeType {
             MissionBriefingScreen.field_h = 2;
             return;
           }
-          FullscreenNoticeType.a(-111, -22);
+          FullscreenNoticeType.unpackClampedTwoBitSettings(-111, -22);
           if (!(DualLinkNode.field_p <= 2)) {
             DualLinkNode.field_p = 2;
           }
@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
         DualLinkNode.field_p = (12 & param1) >> 2;
         MissionBriefingScreen.field_h = param1 & 3;
         if (param0 != -1631279870) {
-          FullscreenNoticeType.a(-111, -22);
+          FullscreenNoticeType.unpackClampedTwoBitSettings(-111, -22);
           if (!(DualLinkNode.field_p <= 2)) {
             DualLinkNode.field_p = 2;
           }
@@ -74,7 +74,7 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static void a(String param0, byte param1) {
+    final static void printClientError(String param0, byte param1) {
         if (param1 == 19) {
           System.out.println("Error: " + GameMenuController.replaceLiteralText(param0, "%0a", "\n", param1 - 139));
           return;

@@ -14,9 +14,9 @@ final class PendingScoreLookup extends IntrusiveNode {
     final static void resetAccountFlowState(int param0) {
         RasterAndMixerState.field_e = false;
         MatchingFieldValidator.field_o = false;
-        RadialSelectorWidget.a((byte) 104, param0);
+        RadialSelectorWidget.setAccountUiAction((byte) 104, param0);
         DropTargetWidgetContainer.field_I = MembershipExpansionPanel.field_q;
-        ki.field_f = MembershipExpansionPanel.field_q;
+        StartupProgressAndStatusResources.field_f = MembershipExpansionPanel.field_q;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -68,11 +68,11 @@ final class PendingScoreLookup extends IntrusiveNode {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = decompiledCaughtException;
             }
-            if (bi.field_g == null) {
+            if (InvalidFieldStatusAndEffectRendering.field_g == null) {
               stackIn_15_0 = param1.getParameter("settings");
               return stackIn_15_0;
             }
-            stackIn_13_0 = bi.field_g;
+            stackIn_13_0 = InvalidFieldStatusAndEffectRendering.field_g;
             return stackIn_13_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

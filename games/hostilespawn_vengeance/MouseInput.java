@@ -20,7 +20,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           return;
         }
         StartupLogoAndProgressDisplay.showProgressOverlay((byte) -100);
-        RadialSelectorWidget.a((byte) -128, 4);
+        RadialSelectorWidget.setAccountUiAction((byte) -128, 4);
     }
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {

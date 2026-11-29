@@ -449,7 +449,7 @@ final class SoundCache {
               var6_ref_oc.field_g = var6_ref_oc.field_g + 1;
             }
             NanoFrameTimer.drawSceneryLayer(var4, 0, 0, var3);
-            bi.a(var4, -457, var41, var3);
+            InvalidFieldStatusAndEffectRendering.a(var4, -457, var41, var3);
             ViewportSizingController.drawHighlightedMapMarkers(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
               TriangleRasterizer.field_a &&

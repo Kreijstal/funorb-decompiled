@@ -83,7 +83,7 @@ final class BufferedSocket implements Runnable {
         if (!AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
           return;
         }
-        hh.a(5, 4, false);
+        OverlayMenuAndArchiveSetup.showOverlayMenu(5, 4, false);
         if (param0 <= 104) {
           field_d = (int[]) null;
         }

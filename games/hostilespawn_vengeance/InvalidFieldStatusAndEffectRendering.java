@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi {
+final class InvalidFieldStatusAndEffectRendering {
     static String field_e;
     static FieldValidationStatus field_d;
     static RgbSprite field_b;
@@ -29,7 +29,7 @@ final class bi {
         try {
           var4_int = 0;
           if (param1 != -457) {
-            bi.clearStaticReferences(false);
+            InvalidFieldStatusAndEffectRendering.clearStaticReferences(false);
           }
           while (HuffmanDecoder.field_e > var4_int) {
             var8 = GameMenuController.field_n[var4_int];
@@ -149,7 +149,7 @@ final class bi {
             return;
           }
           var5 = (WorldObject) null;
-          bi.a((WorldObject) null, 117, 10, -118);
+          InvalidFieldStatusAndEffectRendering.a((WorldObject) null, 117, 10, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

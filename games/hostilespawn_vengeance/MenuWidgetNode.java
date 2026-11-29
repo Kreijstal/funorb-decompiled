@@ -50,7 +50,7 @@ class MenuWidgetNode extends DualLinkNode {
           StartupAudioAndSamplePlayback.field_a = SceneryObject.openGameplayResourceArchive(1, 3);
           DequeWidgetContainer.field_C = SceneryObject.openGameplayResourceArchive(1, 4);
           IsaacGenerator.field_h = SceneryObject.openGameplayResourceArchive(1, 5);
-          bi.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
+          InvalidFieldStatusAndEffectRendering.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
           MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
           RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
           if (nl.field_c == 0) {
@@ -71,7 +71,7 @@ class MenuWidgetNode extends DualLinkNode {
         StartupAudioAndSamplePlayback.field_a = SceneryObject.openGameplayResourceArchive(1, 3);
         DequeWidgetContainer.field_C = SceneryObject.openGameplayResourceArchive(1, 4);
         IsaacGenerator.field_h = SceneryObject.openGameplayResourceArchive(1, 5);
-        bi.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
+        InvalidFieldStatusAndEffectRendering.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
         MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
         RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
         if (nl.field_c == 0) {

@@ -233,7 +233,7 @@ final class GameCanvas extends java.awt.Canvas {
     }
 
     final static void a(byte param0) {
-        RadialSelectorWidget.a((byte) -119, 4);
+        RadialSelectorWidget.setAccountUiAction((byte) -119, 4);
         if (param0 != -1) {
           field_i = (int[]) null;
         }

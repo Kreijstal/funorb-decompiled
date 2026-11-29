@@ -91,7 +91,7 @@ final class StartupLogoAndProgressDisplay {
             if (var6Lifetime4 < 20) {
               var7Lifetime5 = 256 * var6Lifetime4 / 20;
             }
-            ki.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime5 * var5 >> 8);
+            StartupProgressAndStatusResources.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime5 * var5 >> 8);
           }
           return;
         }
@@ -123,7 +123,7 @@ final class StartupLogoAndProgressDisplay {
             if (var6Lifetime1Lifetime1 < 20) {
               var7Lifetime1Lifetime1 = 256 * var6Lifetime1Lifetime1 / 20;
             }
-            ki.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime1 * var5 >> 8);
+            StartupProgressAndStatusResources.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime1Lifetime1 * var5 >> 8);
           }
           return;
         }
@@ -139,7 +139,7 @@ final class StartupLogoAndProgressDisplay {
             if (var6Lifetime2 < 20) {
               var7Lifetime2 = 256 * var6Lifetime2 / 20;
             }
-            ki.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime2 * var5 >> 8);
+            StartupProgressAndStatusResources.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime2 * var5 >> 8);
           }
           return;
         }
@@ -165,7 +165,7 @@ final class StartupLogoAndProgressDisplay {
           if (var6Lifetime3 < 20) {
             var7Lifetime4 = 256 * var6Lifetime3 / 20;
           }
-          ki.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime4 * var5 >> 8);
+          StartupProgressAndStatusResources.field_e.drawWithOpacity(var3 + 15, var4 + 10, var7Lifetime4 * var5 >> 8);
         }
         return;
     }

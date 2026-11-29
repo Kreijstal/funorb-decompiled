@@ -231,11 +231,11 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_q.field_n.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_2_0 = bi.field_d;
+            stackIn_2_0 = InvalidFieldStatusAndEffectRendering.field_d;
             return stackIn_2_0;
           }
           if (!StartupResourceLoadTracker.meetsPasswordContentRules(var4, var3, 0)) {
-            stackIn_5_0 = bi.field_d;
+            stackIn_5_0 = InvalidFieldStatusAndEffectRendering.field_d;
             return stackIn_5_0;
           }
           var5 = -63 % ((3 - param1) / 42);
@@ -243,7 +243,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_10_0 = QuickChatParameterType.field_d;
             return stackIn_10_0;
           }
-          stackIn_8_0 = bi.field_d;
+          stackIn_8_0 = InvalidFieldStatusAndEffectRendering.field_d;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

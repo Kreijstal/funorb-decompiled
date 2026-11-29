@@ -64,7 +64,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (param3 != this.field_P) {
               if (param3 == this.field_R) {
                 if (this.field_G) {
-                  ki.a(-1);
+                  StartupProgressAndStatusResources.a(-1);
                 } else {
                   if (!this.field_J) {
                     GameCanvas.a((byte) -1);

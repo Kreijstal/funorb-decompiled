@@ -78,7 +78,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         field_ib = null;
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean pollGameSocketConnection(boolean param0, int param1) {
         try {
           long dupTemp$1 = 0L;
           CipherPacketBuffer var2 = null;
@@ -390,7 +390,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void setGameCursor(int param0, int param1) {
         try {
           Object stackIn_6_0 = null;
           Throwable decompiledCaughtException = null;

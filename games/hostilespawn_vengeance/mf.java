@@ -30,7 +30,7 @@ final class mf {
             }
             regionExit1: {
               if (FieldValidationStatus.field_c == 0 &&
-                hh.field_d == MissionSelectionAndResourceAccess.field_c) {
+                OverlayMenuAndArchiveSetup.field_d == MissionSelectionAndResourceAccess.field_c) {
                 var2_int = MissionSelectionAndResourceAccess.field_c;
                 switch ((var3 == 0
                   || var2_int == 4
@@ -73,7 +73,7 @@ final class mf {
               }
             }
             if (FieldValidationStatus.field_c == 1 &&
-              hh.field_d == MissionSelectionAndResourceAccess.field_c) {
+              OverlayMenuAndArchiveSetup.field_d == MissionSelectionAndResourceAccess.field_c) {
               boolean decompiledFrameRemainder6 = true;
               boolean decompiledFrameRemainder5 = true;
               boolean decompiledFrameRemainder4 = true;

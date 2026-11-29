@@ -20,7 +20,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return cg.field_e;
         }
-        if (LinkTextWidgetRenderer.field_b == ki.field_f) {
+        if (LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f) {
           return EncodedNameCredentials.field_g;
         }
         if (param0 != 750938499) {

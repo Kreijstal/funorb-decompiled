@@ -82,11 +82,11 @@ final class StartupLogoMeshRenderer {
           var8Lifetime1 = 0;
           var9Lifetime1 = ni.sampleFixedPointSine(var7Lifetime1, 8191) >> 8;
           var10Lifetime1 = ClientLookupTables.cosineFixedPoint((byte) -121, var7Lifetime1) >> 8;
-          if (-1 != j.field_c &&
+          if (-1 != MousePositionAndCp1252Input.field_c &&
             CachedArchiveSource.field_m != -1) {
             var9Lifetime1 = -CachedArchiveSource.field_m + 240;
             var10Lifetime1 = -128;
-            var8Lifetime1 = j.field_c - 320;
+            var8Lifetime1 = MousePositionAndCp1252Input.field_c - 320;
           }
           var11 = 256.0 / Math.sqrt((double)(var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1 + var10Lifetime1 * var10Lifetime1));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var11);

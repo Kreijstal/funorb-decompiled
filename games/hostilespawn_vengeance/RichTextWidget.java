@@ -246,7 +246,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_J = null;
           if (this.field_u) {
-            var5_int = -this.field_v - param3 + j.field_c;
+            var5_int = -this.field_v - param3 + MousePositionAndCp1252Input.field_c;
             var6 = -param1 + CachedArchiveSource.field_m - this.field_m;
             this.field_J = this.findHotspotAt(-2, var6, var5_int);
           }

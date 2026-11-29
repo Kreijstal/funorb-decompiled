@@ -134,7 +134,7 @@ final class s {
           if (param1 != 65792) {
             return;
           }
-          var12 = hh.field_a[param0];
+          var12 = OverlayMenuAndArchiveSetup.field_a[param0];
           var13 = var12;
           var5 = 0;
           var6 = param3 + param2 * 640;

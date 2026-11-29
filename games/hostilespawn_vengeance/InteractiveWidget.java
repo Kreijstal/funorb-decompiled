@@ -26,18 +26,18 @@ class InteractiveWidget extends UiWidget {
           if (param1 > -76) {
             field_z = (String) null;
           }
-          if (LinkTextWidgetRenderer.field_b == ki.field_f) {
+          if (LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (BoundedRandomAccessFile.field_b == ki.field_f &&
+          if (BoundedRandomAccessFile.field_b == StartupProgressAndStatusResources.field_f &&
             param0.equals(EncodedNameCredentials.field_g)) {
-            ki.field_f = MembershipExpansionPanel.field_q;
+            StartupProgressAndStatusResources.field_f = MembershipExpansionPanel.field_q;
             stackIn_11_0 = nl.field_a;
             return stackIn_11_0;
           }
           nl.field_a = null;
-          ki.field_f = LinkTextWidgetRenderer.field_b;
+          StartupProgressAndStatusResources.field_f = LinkTextWidgetRenderer.field_b;
           EncodedNameCredentials.field_g = param0;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
@@ -131,11 +131,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_r == EditableTextField.field_L) {
               return;
             }
-            if (this.containsPointer(CachedArchiveSource.field_m, j.field_c, 255, param1, param3) &&
+            if (this.containsPointer(CachedArchiveSource.field_m, MousePositionAndCp1252Input.field_c, 255, param1, param3) &&
               EditableTextField.field_L == 0) {
-              this.activateFromInput(CachedArchiveSource.field_m - param1, true, j.field_c - param3, this.field_r);
+              this.activateFromInput(CachedArchiveSource.field_m - param1, true, MousePositionAndCp1252Input.field_c - param3, this.field_r);
             }
-            this.pointerReleased(j.field_c, param1, param3, CachedArchiveSource.field_m, param0, 0);
+            this.pointerReleased(MousePositionAndCp1252Input.field_c, param1, param3, CachedArchiveSource.field_m, param0, 0);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ph.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

@@ -97,7 +97,7 @@ final class DualLinkNodeHashTable {
           SoftwareRasterizer.fillRectangle(var2_int + 2, var3 + 3, var4, 2, 16772608);
           StartupProgressAndMeshMaterials.field_d.draw(var2_int, var3);
           ValidationStatusWidget.field_Z.drawString(SavedRasterState.field_k.toUpperCase(), 8, 472, 16776960, -1);
-          ValidationStatusWidget.field_Z.drawCentred(bi.field_c[AccountNameAvailabilityValidator.field_s].toUpperCase(), 320, 471, 16776960, -1);
+          ValidationStatusWidget.field_Z.drawCentred(InvalidFieldStatusAndEffectRendering.field_c[AccountNameAvailabilityValidator.field_s].toUpperCase(), 320, 471, 16776960, -1);
           var5 = ProxySocketFactory.field_i.toUpperCase();
           var6 = ValidationStatusWidget.field_Z.stringWidth(var5);
           ValidationStatusWidget.field_Z.drawRightAligned(var5, param0, 472, 16776960, -1);
@@ -111,7 +111,7 @@ final class DualLinkNodeHashTable {
           }
           AwtRasterBuffer.a(stackIn_2_0, stackIn_2_1, stackIn_3_2);
           if (MenuWidget.field_D > 0) {
-            AccountRegistrationPanel.field_L.drawCentred(FullscreenStatusDialog.a((byte) -93, MenuWidget.field_D / 50), 320, 52, 16711680, 0);
+            AccountRegistrationPanel.field_L.drawCentred(FullscreenStatusDialog.formatMinutesAndSeconds((byte) -93, MenuWidget.field_D / 50), 320, 52, 16711680, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -145,7 +145,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               65535 != var2_int &&
-              j.isSupportedCp1252KeyCharacter(false, (char) var2_int)) {
+              MousePositionAndCp1252Input.isSupportedCp1252KeyCharacter(false, (char) var2_int)) {
               var3 = 1 + oa.field_a & 127;
               if (BoundedRandomAccessFile.field_e != var3) {
                 ScoreLookupAndRoutefindingState.field_a[oa.field_a] = -1;
@@ -176,12 +176,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         try {
           ModalDialogUiState.field_e.processPointerInput(PendingIntegerArrayRequest.field_n, 8799, true, mf.field_b);
           ModalDialogUiState.field_e.advanceDialogs((byte) 114);
-          while (AlphaWidgetContainer.e((byte) -79)) {
+          while (AlphaWidgetContainer.pollKeyboardEvent((byte) -79)) {
             ModalDialogUiState.field_e.processKeyInput(InfestStationMissionScript.field_e, SpriteBase.field_e, 80);
           }
           if (WeightedObjectCache.field_a != -1) {
             var1_int = WeightedObjectCache.field_a;
-            RadialSelectorWidget.a((byte) 122, -1);
+            RadialSelectorWidget.setAccountUiAction((byte) 122, -1);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }
@@ -190,7 +190,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_9_0 = 3;
             return stackIn_9_0;
           }
-          if (LinkTextWidgetRenderer.field_b == ki.field_f) {
+          if (LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f) {
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
@@ -222,7 +222,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = RadialSelectorWidget.a(param4, param3, (byte) 30, param2, param5, param0);
+          var8 = RadialSelectorWidget.tryEnterFullscreenFrame(param4, param3, (byte) 30, param2, param5, param0);
           var6 = var8;
           if (var8 == null) {
             return null;

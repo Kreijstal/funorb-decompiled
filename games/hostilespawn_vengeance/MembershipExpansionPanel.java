@@ -103,12 +103,12 @@ final class MembershipExpansionPanel {
             ActiveMissionAndAudioState.field_k < this.field_f &&
             HuffmanDecoder.field_b > 257 &&
             HuffmanDecoder.field_b < 290) {
-            if (j.field_c > 9 &&
-              j.field_c < 82) {
+            if (MousePositionAndCp1252Input.field_c > 9 &&
+              MousePositionAndCp1252Input.field_c < 82) {
               this.field_f = ActiveMissionAndAudioState.field_k;
             }
-            if (j.field_c > 558 &&
-              631 > j.field_c) {
+            if (MousePositionAndCp1252Input.field_c > 558 &&
+              631 > MousePositionAndCp1252Input.field_c) {
               this.field_f = ActiveMissionAndAudioState.field_k;
             }
           }
@@ -116,7 +116,7 @@ final class MembershipExpansionPanel {
         if (!param1) {
           return 0;
         }
-        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b, -1300));
+        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(MousePositionAndCp1252Input.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b, -1300));
         var4Lifetime1 = 0;
         if (this.field_u.isActivationRequested(0)) {
           if (0 == this.field_u.field_f) {
@@ -127,7 +127,7 @@ final class MembershipExpansionPanel {
           }
         }
         if (TormentMissionScript.field_e) {
-          while (AlphaWidgetContainer.e((byte) -100)) {
+          while (AlphaWidgetContainer.pollKeyboardEvent((byte) -100)) {
             var5 = this.handleKeyboardSelection(true);
             if (var5 != 0) {
               return var5;
@@ -455,7 +455,7 @@ final class MembershipExpansionPanel {
           java.applet.Applet var4 = (java.applet.Applet) null;
           MembershipExpansionPanel.updateBrowserNavigationLinks(103, (java.applet.Applet) null);
         }
-        this.field_u.initializeSelection(param1, 0, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), -1);
+        this.field_u.initializeSelection(param1, 0, this.findButtonAtPoint(MousePositionAndCp1252Input.field_c, CachedArchiveSource.field_m, -1300), -1);
     }
 
     private final void buildPanelTextSprites(int param0) {
@@ -564,15 +564,15 @@ final class MembershipExpansionPanel {
             CachedArchiveSource.field_m < 290) {
             var2Lifetime2 = 40 + (40 * TextIdentifierCredentials.a(this.field_v << 4, false) >> 16);
             if (var2Lifetime2 > 0) {
-              if (j.field_c > 9 &&
-                82 > j.field_c) {
+              if (MousePositionAndCp1252Input.field_c > 9 &&
+                82 > MousePositionAndCp1252Input.field_c) {
                 CursorNodeHashTable.field_b.drawAdditive(8, 256, var2Lifetime2);
                 CursorNodeHashTable.field_b.drawAdditive(10, 256, var2Lifetime2);
                 CursorNodeHashTable.field_b.drawAdditive(8, 258, var2Lifetime2);
                 CursorNodeHashTable.field_b.drawAdditive(10, 258, var2Lifetime2);
               } else {
-                if (j.field_c > 558 &&
-                  j.field_c < 631) {
+                if (MousePositionAndCp1252Input.field_c > 558 &&
+                  MousePositionAndCp1252Input.field_c < 631) {
                   CursorNodeHashTable.field_b.flipHorizontal();
                   CursorNodeHashTable.field_b.drawAdditive(557, 256, var2Lifetime2);
                   CursorNodeHashTable.field_b.drawAdditive(559, 256, var2Lifetime2);

@@ -318,7 +318,7 @@ final class ArchiveSourceManager {
                                                   ia.a(var19, var29, -14808);
                                                 }
                                               } else {
-                                                hh.a(false, var19, var29);
+                                                OverlayMenuAndArchiveSetup.a(false, var19, var29);
                                               }
                                               break regionExit1;
                                             }
@@ -490,7 +490,7 @@ final class ArchiveSourceManager {
         if (param0 != 24) {
           ArchiveSourceManager.isAllowedAccountNameCharacter('ﾊ', false);
         }
-        return bi.field_c[IntrusiveDequeCursor.getPlayerRankIndex(-97)];
+        return InvalidFieldStatusAndEffectRendering.field_c[IntrusiveDequeCursor.getPlayerRankIndex(-97)];
     }
 
     final static boolean isAllowedAccountNameCharacter(char param0, boolean param1) {

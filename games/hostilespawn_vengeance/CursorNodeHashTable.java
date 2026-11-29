@@ -310,7 +310,7 @@ final class CursorNodeHashTable {
           WorldObject var2 = (WorldObject) null;
           CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (WorldObject) null);
         }
-        if (ki.field_f == LinkTextWidgetRenderer.field_b) {
+        if (StartupProgressAndStatusResources.field_f == LinkTextWidgetRenderer.field_b) {
           return KerrusDebriefAndSceneryResources.field_a.getEmailAddress((byte) -34);
         }
         return LabeledCheckboxRenderer.field_e;

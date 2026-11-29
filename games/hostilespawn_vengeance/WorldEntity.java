@@ -1400,7 +1400,7 @@ class WorldEntity extends WorldObject {
             param0.switchToDeathSprite((byte) -94);
             if (160 > ValidationStatusWidget.field_Q) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, MeshFaceBucketsAndSoundEffects.field_c, 3);
+              FullscreenStatusDialog.playSoundSampleVariant(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, MeshFaceBucketsAndSoundEffects.field_c, 3);
             }
             for (var9_int = 0; 3 > var9_int; var9_int++) {
               TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1, 3, MissionSelectionAndResourceAccess.field_c);

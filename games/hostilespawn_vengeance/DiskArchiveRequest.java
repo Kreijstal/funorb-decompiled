@@ -94,7 +94,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               if (NameSuggestionsPanel.field_F.field_f != var5) {
                 var6 = MusicPatch.field_m;
               } else {
-                var6 = hh.field_e;
+                var6 = OverlayMenuAndArchiveSetup.field_e;
               }
             }
             var7 = ByteArrayPoolSupport.field_d[var4];
@@ -136,7 +136,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             }
             stackIn_37_0 = 91;
             stackIn_38_1 = !(var5 < 0);
-            var8Lifetime1 = ResizableModalDialog.a(stackIn_37_0, stackIn_38_1, var7);
+            var8Lifetime1 = ResizableModalDialog.measureMenuTextWidth(stackIn_37_0, stackIn_38_1, var7);
             var9Lifetime1 = wk.field_c - (var8Lifetime1 >> 1);
             if (var5 >= 0) {
               var1_int = var1_int + PendingServerRequest.field_l;

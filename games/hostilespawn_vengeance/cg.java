@@ -21,7 +21,7 @@ final class cg {
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (ClientLookupTables.field_h.field_d != 3) {
-            while (AlphaWidgetContainer.e((byte) 121)) {
+            while (AlphaWidgetContainer.pollKeyboardEvent((byte) 121)) {
               if (InfestStationMissionScript.field_e == 80 &&
                 ClientLookupTables.field_h.field_p == 0) {
                 ClientLookupTables.field_h.field_p = 256;
@@ -151,7 +151,7 @@ final class cg {
             }
           }
           if (ClientLookupTables.field_h != null) {
-            ClientLookupTables.field_h.updateMenuTick(LogoMesh.field_o, CachedArchiveSource.field_m, j.field_c, -99);
+            ClientLookupTables.field_h.updateMenuTick(LogoMesh.field_o, CachedArchiveSource.field_m, MousePositionAndCp1252Input.field_c, -99);
           }
           if (PendingIntegerArrayRequest.field_o) {
             LabeledWidgetContainer.a(false, (byte) -64);

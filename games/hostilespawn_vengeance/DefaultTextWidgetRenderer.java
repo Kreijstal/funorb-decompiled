@@ -203,7 +203,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, BitmapFont param1, int param2, BitmapFont param3) {
+    final static void configureOverlayFontsAndLayout(int param0, BitmapFont param1, int param2, BitmapFont param3) {
         try {
           cg.field_a = param2;
           WeightedCacheEntry.field_u = param1;
@@ -211,7 +211,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (param0 <= 125) {
             DefaultTextWidgetRenderer.clearStaticReferences(122);
           }
-          ArchiveIndex.a(SoftwareRasterizer.field_e / 2, SoftwareRasterizer.field_k / 2, -1);
+          ArchiveIndex.setOverlayAnchor(SoftwareRasterizer.field_e / 2, SoftwareRasterizer.field_k / 2, -1);
           AccountConnectionPhase.setOverlayRowGeometry(param1.field_F + param1.field_N, param3.field_F + param3.field_N, param3.field_N, param1.field_N, (byte) -127);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "cn.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -318,7 +318,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param0) {
             var4 = (BitmapFont) null;
-            DefaultTextWidgetRenderer.a(114, (BitmapFont) null, 6, (BitmapFont) null);
+            DefaultTextWidgetRenderer.configureOverlayFontsAndLayout(114, (BitmapFont) null, 6, (BitmapFont) null);
           }
           this.getTextLayout(param1, 1);
           stackIn_3_0 = param1.field_l.getMaxLineRightX(3915) + this.field_q + this.field_p;
@@ -347,7 +347,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           this.getTextLayout(param0, 1);
           if (param1 >= -58) {
-            DefaultTextWidgetRenderer.a(false, (byte) -4);
+            DefaultTextWidgetRenderer.enterFullscreenForNotice(false, (byte) -4);
           }
           stackIn_3_0 = param0.field_l.getLayoutHeight(true) + (this.field_n + this.field_i);
           return stackIn_3_0;
@@ -396,7 +396,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         return this.field_g.field_F + this.field_g.field_y;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void enterFullscreenForNotice(boolean param0, byte param1) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -421,7 +421,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
         if (null == ViewportSizingState.field_c &&
           TextLineMetrics.field_e) {
-          hh.a(5, var2, param0);
+          OverlayMenuAndArchiveSetup.showOverlayMenu(5, var2, param0);
         }
     }
 

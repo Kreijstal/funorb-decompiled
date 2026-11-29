@@ -114,7 +114,7 @@ final class lc {
           KerrusDebriefAndSceneryResources.field_a.complete(param3 ^ 21648, false);
           ProxyAuthenticationRequiredException.a(0, param4, param1, param2);
           SceneryObject.initializeSharedWidgetResources(false);
-          ki.field_f = MembershipExpansionPanel.field_q;
+          StartupProgressAndStatusResources.field_f = MembershipExpansionPanel.field_q;
           if (param3 != 12789) {
             return;
           }

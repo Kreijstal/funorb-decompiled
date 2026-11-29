@@ -80,7 +80,7 @@ final class MusicPatchEnvelope {
               0 < nl.field_d) {
               if (ValidationStatusWidget.field_Q < 160) {
                 ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-                FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
+                FullscreenStatusDialog.playSoundSampleVariant(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
               }
               param1.initializeEntity(false, 0, 21963, 1, MissionSelectionAndResourceAccess.field_c, param1.field_j);
               param1.field_l.setCoordinates(0.9, 0.9, 1);
@@ -97,7 +97,7 @@ final class MusicPatchEnvelope {
             param1.field_w != 5) {
             if (ValidationStatusWidget.field_Q < 160) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 41, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
+              FullscreenStatusDialog.playSoundSampleVariant(EncodedNameCredentials.field_i * 3 / 2, (byte) 41, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
             }
             param1.field_z = 0;
             param1.field_w = 5;

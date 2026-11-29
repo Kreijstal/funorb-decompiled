@@ -7,7 +7,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static String field_m;
     static int[] field_n;
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawAccountOverlay(boolean param0, byte param1) {
         if (param1 <= 55) {
           field_k = (java.security.SecureRandom) null;
         }

@@ -13,11 +13,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static BitmapFont field_G;
     static IntrusiveDeque field_H;
 
-    final static void l(int param0) {
+    final static void stopMusicTrack(int param0) {
         MusicTrack var2 = null;
         MusicTrack var2Lifetime1;
         if (param0 != 0) {
-          AlphaWidgetContainer.k(83);
+          AlphaWidgetContainer.clearAlphaWidgetStatics(83);
           var2 = (MusicTrack) null;
           DisplayNameSelectionPanel.playTrackAtFullVolume((byte) -17, (MusicTrack) null);
           return;
@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (param2 < 42) {
           int[] var6 = (int[]) null;
-          AlphaWidgetContainer.a((int[]) null, -119, -105, 49, -23);
+          AlphaWidgetContainer.blendHalfRgbSpan((int[]) null, -119, -105, 49, -23);
           if (this.field_D == 0) {
             return;
           }
@@ -71,7 +71,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_A.drawWidget(param0 + this.field_m, param1 + this.field_v, (byte) 110, param3);
     }
 
-    public static void k(int param0) {
+    public static void clearAlphaWidgetStatics(int param0) {
         field_E = null;
         field_K = null;
         field_H = null;
@@ -83,13 +83,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         int[] var2 = (int[]) null;
-        AlphaWidgetContainer.a((int[]) null, 33, 96, 74, -62);
+        AlphaWidgetContainer.blendHalfRgbSpan((int[]) null, 33, 96, 74, -62);
         field_B = null;
         field_I = null;
         field_G = null;
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4) {
+    final static void blendHalfRgbSpan(int[] param0, int param1, int param2, int param3, int param4) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -143,7 +143,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Object var1_ref = null;
         int var2 = 0;

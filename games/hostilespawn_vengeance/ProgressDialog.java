@@ -86,7 +86,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static RememberedLoginMethod[] p(int param0) {
+    final static RememberedLoginMethod[] listRememberedLoginMethods(int param0) {
         if (param0 == 274) {
           return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, wh.field_c, MidiPcmStream.field_S};
         }
@@ -102,7 +102,7 @@ final class ProgressDialog extends ResizableModalDialog {
           var2.writeByte(125, 0);
           return;
         }
-        ProgressDialog.p(-61);
+        ProgressDialog.listRememberedLoginMethods(-61);
         var2.writeCipheredByte(19319, param1);
         var2.writeByte(96, 1);
         var2.writeByte(125, 0);

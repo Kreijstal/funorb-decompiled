@@ -56,7 +56,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var8 = this.field_I.getValidationStatus(-95);
         if (var8 != MissionStatisticsAndMenuDefaults.field_c &&
           m.field_n != var8) {
-          if (var8 == bi.field_d) {
+          if (var8 == InvalidFieldStatusAndEffectRendering.field_d) {
             var12 = MenuWidgetNode.field_u[2];
             var12.drawAdditive(var5 - (var12.field_z >> 1), -(var12.field_A >> 1) + var6, 256);
             return;
@@ -485,7 +485,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               return;
             }
             if (MenuWidget.field_D > 0 &&
-              j.field_c != -1) {
+              MousePositionAndCp1252Input.field_c != -1) {
               MenuWidget.field_D = MenuWidget.field_D - 1;
               if (512.0 * Math.random() > (double)MenuWidget.field_D) {
                 var13_ref_oc = new GridPoint(var6);
@@ -551,7 +551,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           var13 = var10.field_f;
           var15 = var10.field_a;
-          while (AlphaWidgetContainer.e((byte) -105)) {
+          while (AlphaWidgetContainer.pollKeyboardEvent((byte) -105)) {
             var17Lifetime1 = InfestStationMissionScript.field_e - 16;
             stackIn_205_0 = -1;
             stackIn_205_1 = ~var17Lifetime1;
@@ -604,7 +604,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             if (hg.field_e == 1) {
               var17Lifetime2 = 0;
-              if ((j.field_c != -1 ||
+              if ((MousePositionAndCp1252Input.field_c != -1 ||
                 CachedArchiveSource.field_m != -1 ||
                 HuffmanDecoder.field_e == 0) && var17Lifetime2 == 0) {
                 MidiNoteMask.updateWorldAndCamera(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);

@@ -43,7 +43,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_w)).getInputHandler((byte) 111);
             if (var3 != null &&
               var3.getValidationStatus(-71) != QuickChatParameterType.field_d) {
-              stackIn_6_0 = bi.field_d;
+              stackIn_6_0 = InvalidFieldStatusAndEffectRendering.field_d;
               return stackIn_6_0;
             }
           }
@@ -51,7 +51,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_w.field_n)) {
             stackIn_10_0 = QuickChatParameterType.field_d;
           } else {
-            stackIn_10_0 = bi.field_d;
+            stackIn_10_0 = InvalidFieldStatusAndEffectRendering.field_d;
           }
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

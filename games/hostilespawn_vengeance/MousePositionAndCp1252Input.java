@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class j {
+final class MousePositionAndCp1252Input {
     static int[] field_b;
     static int[] field_d;
     static int field_c;
@@ -169,7 +169,7 @@ final class j {
           }
           if (param3 != -125) {
             var10 = (CharSequence) null;
-            j.encodeCp1252Subsequence(-82, -13, -122, (byte) 122, (byte[]) null, (CharSequence) null);
+            MousePositionAndCp1252Input.encodeCp1252Subsequence(-82, -13, -122, (byte) 122, (byte[]) null, (CharSequence) null);
           }
           stackIn_69_0 = var6_int;
           return stackIn_69_0;

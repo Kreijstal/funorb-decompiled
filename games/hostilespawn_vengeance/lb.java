@@ -139,7 +139,7 @@ final class lb {
           var11_ref_StringLifetime1 = var8;
           var11_ref_StringLifetime2 = var8;
           if (null == UiWidget.field_t &&
-            !ContentTransitionDialog.a(false, 96)) {
+            !ContentTransitionDialog.pollGameSocketConnection(false, 96)) {
             stackIn_9_0 = -1;
             return stackIn_9_0;
           }

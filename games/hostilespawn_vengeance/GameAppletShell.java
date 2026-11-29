@@ -35,7 +35,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void b(int param0) {
+    final synchronized void recreateGameCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -196,7 +196,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void b(boolean param0) {
+    final static void snapshotMouseInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         RuntimeException var1_ref = null;
@@ -205,7 +205,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           synchronized (var1) {
             ArchiveSourceManager.field_o = ArchiveSourceManager.field_o + 1;
             EditableTextField.field_L = AccountRegistrationPanel.field_I;
-            j.field_c = lc.field_d;
+            MousePositionAndCp1252Input.field_c = lc.field_d;
             CachedArchiveSource.field_m = ScoreLookupAndRoutefindingState.field_b;
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
@@ -529,11 +529,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          DefaultTextWidgetRenderer.a(126, param0, param12, param2);
+          DefaultTextWidgetRenderer.configureOverlayFontsAndLayout(126, param0, param12, param2);
           AccountConnectionPhase.setOverlayRowGeometry(param9, param17, param10, param13, (byte) -127);
-          ArchiveIndex.a(param14, param19, -1);
+          ArchiveIndex.setOverlayAnchor(param14, param19, -1);
           GameMenuController.configureSessionOptionFrames(param15 - 3996, param6, param7, param1, param11, param3);
-          MouseWheelInput.a(param20, 126, param5, param16);
+          MouseWheelInput.configureFullscreenDialogFrame(param20, 126, param5, param16);
           MusicPatchNode.a(param8, param18, param4, true);
           if (param15 != 4000) {
             field_c = (String) null;
@@ -779,7 +779,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 InteractiveWidget.recordMaximumHeapMegabytes(1048576);
-                this.b(-54);
+                this.recreateGameCanvas(-54);
                 TormentMissionScript.field_n = LabeledCheckboxRenderer.createAwtRasterBuffer(ByteArrayPoolSupport.field_h, (java.awt.Component) ((Object) field_h), SpriteGeometry.field_s, false);
                 this.initializeGame(-4323);
                 InvasionMissionScript.field_v = BridgeMissionScript.createNanoFrameTimer(false);
@@ -848,7 +848,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         this.field_i = false;
     }
 
-    public static void c(byte param0) {
+    public static void clearAppletStatics(byte param0) {
         try {
           field_c = null;
           field_g = null;

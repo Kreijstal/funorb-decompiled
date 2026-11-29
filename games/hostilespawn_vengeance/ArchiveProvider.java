@@ -61,7 +61,7 @@ abstract class ArchiveProvider {
         field_d = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasStartupIntroFinished(int param0) {
         if (param0 == 27301) {
           return StartupAudioAndSamplePlayback.field_e > 250 ? true : false;
         }
@@ -73,7 +73,7 @@ abstract class ArchiveProvider {
         if (param2 >= 126) {
           return DropTargetWidgetContainer.a(3, 105, 1, param0, 1, param4, param3, 1, param1);
         }
-        ArchiveProvider.a(-106);
+        ArchiveProvider.hasStartupIntroFinished(-106);
         return DropTargetWidgetContainer.a(3, 105, 1, param0, 1, param4, param3, 1, param1);
     }
 

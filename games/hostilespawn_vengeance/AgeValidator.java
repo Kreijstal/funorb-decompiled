@@ -86,7 +86,7 @@ final class AgeValidator extends TextFieldValidator {
           param3 = (param3 << 4) + (15 & var6_int);
           var7 = param4.field_r << 3;
           param5 = (param5 << 4) + (var7 & 15);
-          ki.a(var7, var6_int, param5, false, param3, param0, param2, param4);
+          StartupProgressAndStatusResources.a(var7, var6_int, param5, false, param3, param0, param2, param4);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ld.H(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
@@ -111,7 +111,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param0);
           if (!TextInputField.isDecimalInteger((byte) 122, var5)) {
-            stackIn_3_0 = bi.field_d;
+            stackIn_3_0 = InvalidFieldStatusAndEffectRendering.field_d;
             return stackIn_3_0;
           }
           var4 = -7 % ((param1 - 3) / 42);
@@ -121,7 +121,7 @@ final class AgeValidator extends TextFieldValidator {
             130 >= var3_int) {
             return QuickChatParameterType.field_d;
           }
-          stackIn_8_0 = bi.field_d;
+          stackIn_8_0 = InvalidFieldStatusAndEffectRendering.field_d;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -422,7 +422,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 96 % ((param0 + 24) / 35);
-          if (this.getValidationStatus(param1, (byte) -70) != bi.field_d) {
+          if (this.getValidationStatus(param1, (byte) -70) != InvalidFieldStatusAndEffectRendering.field_d) {
             return null;
           }
           stackIn_3_0 = SpriteLoadingAndHighscoreSupport.field_a;

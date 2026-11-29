@@ -208,7 +208,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     var28_double = -0.5 + ((double)var11 + var23);
                     var30_double = StartupProgressAndMeshMaterials.tileXToScreenX(var26_double, -4);
                     var32 = TextInputField.tileYToScreenY(param0 ^ 37, var28_double);
-                    var34 = 1.0 + Math.atan2((double)(-j.field_c) + var30_double, (double)(-CachedArchiveSource.field_m) + var32) * 128.0 / 3.141592653589793;
+                    var34 = 1.0 + Math.atan2((double)(-MousePositionAndCp1252Input.field_c) + var30_double, (double)(-CachedArchiveSource.field_m) + var32) * 128.0 / 3.141592653589793;
                     if (MusicPatchPcmStream.field_l) {
                       var34 = 0.0;
                     }
@@ -225,21 +225,21 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     boolean decompiledFrameRemainder1 = true;
                     var36 = Math.abs(var36);
                     if (WeightedObjectCache.field_i != ClientLookupTables.field_d && (!(ByteArrayPoolSupport.field_i < 0) ||
-                      j.field_c != GameCanvas.field_g ||
+                      MousePositionAndCp1252Input.field_c != GameCanvas.field_g ||
                       DiskArchiveRequest.field_A != CachedArchiveSource.field_m ||
                       32.0 < Math.abs(var36))) {
                       var39Lifetime2.turnTowardHeading(param0 + 164, var34, 8);
                       if (var36 > 1.0) {
                         GameCanvas.field_g = -2;
                       } else {
-                        GameCanvas.field_g = j.field_c;
+                        GameCanvas.field_g = MousePositionAndCp1252Input.field_c;
                         DiskArchiveRequest.field_A = CachedArchiveSource.field_m;
                       }
                       decompiledFrameRemainder1 = false;
                     }
                     else {
                       DiskArchiveRequest.field_A = CachedArchiveSource.field_m;
-                      GameCanvas.field_g = j.field_c;
+                      GameCanvas.field_g = MousePositionAndCp1252Input.field_c;
                     }
                     if (LabeledWidgetContainer.field_H != 2 &&
                       LabeledWidgetContainer.field_H != 3) {
@@ -288,7 +288,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                               var18 >= 4) {
                               var26 = var26 / 2;
                             }
-                            FullscreenStatusDialog.a(var26, (byte) 29, 18, MeshFaceBucketsAndSoundEffects.field_c, 3);
+                            FullscreenStatusDialog.playSoundSampleVariant(var26, (byte) 29, 18, MeshFaceBucketsAndSoundEffects.field_c, 3);
                           }
                         }
                         if (!var39Lifetime2.field_n) {
@@ -447,7 +447,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                                               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                                                                             }
                                                                             StartupAudioAndSamplePlayback.playSoundEffect(3, MeshFaceBucketsAndSoundEffects.field_c, 32, true);
-                                                                            FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 47, MeshFaceBucketsAndSoundEffects.field_c, 3);
+                                                                            FullscreenStatusDialog.playSoundSampleVariant(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 47, MeshFaceBucketsAndSoundEffects.field_c, 3);
                                                                           }
                                                                         }
                                                                         break regionExit1;
@@ -764,8 +764,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = -120 / ((param1 - 3) / 42);
-          if (this.field_o.getValidationStatus(param0, (byte) -117) == bi.field_d) {
-            stackIn_3_0 = bi.field_d;
+          if (this.field_o.getValidationStatus(param0, (byte) -117) == InvalidFieldStatusAndEffectRendering.field_d) {
+            stackIn_3_0 = InvalidFieldStatusAndEffectRendering.field_d;
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_p)) {
@@ -780,7 +780,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_s) {
             stackIn_13_0 = QuickChatParameterType.field_d;
           } else {
-            stackIn_13_0 = bi.field_d;
+            stackIn_13_0 = InvalidFieldStatusAndEffectRendering.field_d;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -818,12 +818,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param1, (byte) -107) == bi.field_d) {
+          if (this.field_o.getValidationStatus(param1, (byte) -107) == InvalidFieldStatusAndEffectRendering.field_d) {
             stackIn_3_0 = this.field_o.getValidationMessage((byte) 19, param1);
             return stackIn_3_0;
           }
           var3_int = -8 / ((-24 - param0) / 35);
-          if (this.getValidationStatus(param1, (byte) -54) != bi.field_d) {
+          if (this.getValidationStatus(param1, (byte) -54) != InvalidFieldStatusAndEffectRendering.field_d) {
             return DisplayMode.field_g;
           }
           stackIn_7_0 = AgeValidator.field_r;

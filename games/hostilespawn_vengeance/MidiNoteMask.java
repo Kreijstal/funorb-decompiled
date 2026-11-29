@@ -76,7 +76,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param4 != 15) {
             MidiNoteMask.clearSharedMissionReferences((byte) 30);
           }
-          var14_intLifetime1 = var14_intLifetime1 + (int)((double)(-320 + j.field_c) * 0.5);
+          var14_intLifetime1 = var14_intLifetime1 + (int)((double)(-320 + MousePositionAndCp1252Input.field_c) * 0.5);
           var15 = (int)(((double)param6 + param8) * 24.0 - 240.0);
           PendingByteArrayRead.field_p.field_e = (9 * PendingByteArrayRead.field_p.field_e + var14_intLifetime1) / 10;
           var15 = var15 + (int)(0.5 * (double)(CachedArchiveSource.field_m - 240));
@@ -87,7 +87,7 @@ final class MidiNoteMask extends IntrusiveNode {
             PendingByteArrayRead.field_p.field_g = PendingByteArrayRead.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
           }
           if (FullscreenNoticeType.field_c == 0) {
-            EmailAvailabilityRequest.field_d.setCoordinates((j.field_c + PendingByteArrayRead.field_p.field_e) / 24, 8360, (PendingByteArrayRead.field_p.field_g + CachedArchiveSource.field_m) / 24);
+            EmailAvailabilityRequest.field_d.setCoordinates((MousePositionAndCp1252Input.field_c + PendingByteArrayRead.field_p.field_e) / 24, 8360, (PendingByteArrayRead.field_p.field_g + CachedArchiveSource.field_m) / 24);
           }
           var16 = param6 - 25;
           var17Lifetime1 = 25 + param6;
@@ -193,10 +193,10 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e[incrementValue$2] = new MissionTextPrompt(VolumeRampingMidiPcmStream.field_V, 1375, 1225, 192, 2);
           incrementValue$3 = var1;
           var1++;
-          vg.field_e[incrementValue$3] = new MissionTextPrompt(ki.field_a, 822, 1229, 225, 3, true);
+          vg.field_e[incrementValue$3] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 3, true);
           incrementValue$4 = var1;
           var1++;
-          vg.field_e[incrementValue$4] = new MissionTextPrompt(ki.field_a, 822, 1229, 225, 4, true);
+          vg.field_e[incrementValue$4] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 4, true);
           incrementValue$5 = var1;
           var1++;
           vg.field_e[incrementValue$5] = new MissionTextPrompt(AccountHandshakeAndMissionMusic.field_d, 1264, 1109, 220, 5, true);

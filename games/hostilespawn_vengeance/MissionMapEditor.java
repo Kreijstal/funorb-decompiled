@@ -545,10 +545,10 @@ final class MissionMapEditor {
           int var6_intLifetime1;
           var9 = HostileSpawn.field_I ? 1 : 0;
           this.field_p = (CachedArchiveSource.field_m + this.field_f) / 16;
-          this.field_j = (this.field_t + j.field_c) / 16;
+          this.field_j = (this.field_t + MousePositionAndCp1252Input.field_c) / 16;
           if (this.field_r) {
             this.field_p = CachedArchiveSource.field_m / 16;
-            this.field_j = j.field_c / 16;
+            this.field_j = MousePositionAndCp1252Input.field_c / 16;
           }
           var2 = 1;
           if (param0 != 32) {
@@ -617,10 +617,10 @@ final class MissionMapEditor {
             stackIn_35_1 = !(this.field_r);
             this.field_r = stackIn_35_1;
             if (!this.field_r) {
-              if (8 > j.field_c / 16) {
-                this.field_b = j.field_c / 16 + 8 * (CachedArchiveSource.field_m / 16);
+              if (8 > MousePositionAndCp1252Input.field_c / 16) {
+                this.field_b = MousePositionAndCp1252Input.field_c / 16 + 8 * (CachedArchiveSource.field_m / 16);
               } else {
-                this.field_b = 8 * (20 + CachedArchiveSource.field_m / 16) - 9 + j.field_c / 16;
+                this.field_b = 8 * (20 + CachedArchiveSource.field_m / 16) - 9 + MousePositionAndCp1252Input.field_c / 16;
               }
             }
           }
@@ -722,7 +722,7 @@ final class MissionMapEditor {
             this.field_a = 3;
           }
           while (true) {
-            if (!AlphaWidgetContainer.e((byte) 75)) {
+            if (!AlphaWidgetContainer.pollKeyboardEvent((byte) 75)) {
               return;
             }
             if (32 == InfestStationMissionScript.field_e) {

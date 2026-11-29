@@ -195,7 +195,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var4_ref = null;
         var5 = HostileSpawn.field_I ? 1 : 0;
         try {
-          ki.field_f = BoundedRandomAccessFile.field_b;
+          StartupProgressAndStatusResources.field_f = BoundedRandomAccessFile.field_b;
           if (param2 != 0) {
             return;
           }

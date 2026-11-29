@@ -26,7 +26,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!GridPoint.validateAccountName(var4, 1)) {
-            stackIn_3_0 = bi.field_d;
+            stackIn_3_0 = InvalidFieldStatusAndEffectRendering.field_d;
             return stackIn_3_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -44,7 +44,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_14_0 = QuickChatParameterType.field_d;
           } else {
-            stackIn_14_0 = bi.field_d;
+            stackIn_14_0 = InvalidFieldStatusAndEffectRendering.field_d;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -140,7 +140,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (FullscreenStatusDialog.field_ab != 1) {
           return;
         }
-        AlphaWidgetContainer.l(0);
+        AlphaWidgetContainer.stopMusicTrack(0);
         if (param0) {
           PasswordValidator.playTrackAtVolume(true, 256, vg.field_h);
         } else {

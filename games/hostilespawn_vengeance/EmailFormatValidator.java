@@ -30,7 +30,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_7_0 = QuickChatParameterType.field_d;
             return stackIn_7_0;
           }
-          stackIn_5_0 = bi.field_d;
+          stackIn_5_0 = InvalidFieldStatusAndEffectRendering.field_d;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -70,7 +70,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 21 % ((param0 + 24) / 35);
-          if (this.getValidationStatus(param1, (byte) 91) != bi.field_d) {
+          if (this.getValidationStatus(param1, (byte) 91) != InvalidFieldStatusAndEffectRendering.field_d) {
             return DisplayMode.field_g;
           }
           stackIn_3_0 = CipherPacketBuffer.field_z;
@@ -93,10 +93,10 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param1 != 0) {
           return true;
         }
-        if (j.field_c < param4) {
+        if (MousePositionAndCp1252Input.field_c < param4) {
           return false;
         }
-        if (j.field_c >= param4 + param3) {
+        if (MousePositionAndCp1252Input.field_c >= param4 + param3) {
           return false;
         }
         if (param0 > CachedArchiveSource.field_m) {

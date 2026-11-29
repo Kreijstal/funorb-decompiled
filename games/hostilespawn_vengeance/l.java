@@ -60,7 +60,7 @@ final class l {
         try {
           int var2_int = 108 / ((param1 - 44) / 48);
           StartupCanvasAndEntityShadows.field_c = param0;
-          RadialSelectorWidget.a((byte) -116, 12);
+          RadialSelectorWidget.setAccountUiAction((byte) -116, 12);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "l.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

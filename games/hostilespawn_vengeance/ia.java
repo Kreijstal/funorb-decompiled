@@ -19,7 +19,7 @@ final class ia {
         if (param0 != 32674) {
           field_k = (String) null;
         }
-        return LinkTextWidgetRenderer.field_b == ki.field_f ? true : false;
+        return LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f ? true : false;
     }
 
     final boolean a(int param0, int param1, int param2) {

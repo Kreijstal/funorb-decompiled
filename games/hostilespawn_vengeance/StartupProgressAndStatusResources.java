@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class StartupProgressAndStatusResources {
     static RgbSprite field_b;
     static String field_a;
     static RgbSprite field_c;
@@ -10,7 +10,7 @@ final class ki {
     static String field_d;
 
     final static void a(int param0) {
-        RadialSelectorWidget.a((byte) 2, 17);
+        RadialSelectorWidget.setAccountUiAction((byte) 2, 17);
         if (param0 != -1) {
           field_c = (RgbSprite) null;
         }
@@ -263,7 +263,7 @@ final class ki {
           var24 = var18 * ((var11 << 4) - param0) + var17 * -(-param1);
           var25 = var17 * (-param0 + (var11 << 4)) + var18 * ((var10 << 4) - param1);
           if (param3) {
-            ki.a(-102);
+            StartupProgressAndStatusResources.a(-102);
           }
           var26 = (-param0 + (var11 << 4)) * var18 + -((var10 << 4) - param1) * var17;
           if (var19 < var21) {

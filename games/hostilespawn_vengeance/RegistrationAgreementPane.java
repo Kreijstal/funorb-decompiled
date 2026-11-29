@@ -24,7 +24,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawAgreementBackground(boolean param0) {
         if (!param0) {
           RegistrationAgreementPane.clearAgreementPaneStatics(-69);
           PendingIntegerArrayRequest.field_p.drawOpaque(0, 0);

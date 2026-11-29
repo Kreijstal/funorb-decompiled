@@ -39,7 +39,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setAccountUiAction(byte param0, int param1) {
         WeightedObjectCache.field_a = param1;
         int var2 = -94 / ((-70 - param0) / 46);
     }
@@ -94,7 +94,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static java.awt.Frame a(int param0, int param1, byte param2, PlatformTaskDispatcher param3, int param4, int param5) {
+    final static java.awt.Frame tryEnterFullscreenFrame(int param0, int param1, byte param2, PlatformTaskDispatcher param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_8_0 = null;
         Object stackIn_24_0 = null;

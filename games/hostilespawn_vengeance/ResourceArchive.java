@@ -181,10 +181,10 @@ final class ResourceArchive {
           return;
         }
         try {
-          ki.field_e = new RgbSprite(var3, -NightmareMissionScript.field_C.field_A + var4);
-          ki.field_e.bindAsRenderTarget();
+          StartupProgressAndStatusResources.field_e = new RgbSprite(var3, -NightmareMissionScript.field_C.field_A + var4);
+          StartupProgressAndStatusResources.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -NightmareMissionScript.field_C.field_A);
-          ki.field_e.field_y = NightmareMissionScript.field_C.field_A;
+          StartupProgressAndStatusResources.field_e.field_y = NightmareMissionScript.field_C.field_A;
           RasterAndMixerState.popRasterState(false);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "gb.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -207,7 +207,7 @@ final class ResourceArchive {
             if (param0 < 57) {
               field_h = -122;
             }
-            bi.field_g = param2;
+            InvalidFieldStatusAndEffectRendering.field_g = param2;
             try {
               var6 = param1.getParameter("cookieprefix");
               var5 = var6;
@@ -312,9 +312,9 @@ final class ResourceArchive {
               var3_int = 1;
               RoutefindingAndMeshBuckets.field_a = false;
             }
-            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.getAccountUiResourceLoadPercent(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
+            StartupProgressAndStatusResources.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.getAccountUiResourceLoadPercent(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
           } else {
-            if (ArchiveProvider.a(27301)) {
+            if (ArchiveProvider.hasStartupIntroFinished(27301)) {
               if (RememberedLoginMethod.field_c == 0) {
                 MenuWidgetNode.drawOverlayScene(false, param2, (byte) 28);
                 DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -78, 0);

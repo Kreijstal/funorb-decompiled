@@ -26,7 +26,7 @@ final class ArchiveIndex {
     private int[] field_r;
     static boolean field_u;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setOverlayAnchor(int param0, int param1, int param2) {
         wk.field_c = param0;
         if (param2 != -1) {
           ArchiveIndex.clearStaticReferences(41);

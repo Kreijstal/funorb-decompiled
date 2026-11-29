@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh {
+final class OverlayMenuAndArchiveSetup {
     static int field_e;
     static RgbSprite[] field_a;
     static RgbSprite field_b;
     static String field_c;
     static int field_d;
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void showOverlayMenu(int param0, int param1, boolean param2) {
         int stackIn_65_0 = 0;
         int stackIn_68_0 = 0;
         String[] stackIn_75_0 = null;
@@ -240,7 +240,7 @@ final class hh {
           for (var4Lifetime1 = 0; var4Lifetime1 < ByteArrayPoolSupport.field_d.length; var4Lifetime1++) {
             stackIn_88_0 = 110;
             stackIn_89_1 = !(FullscreenNoticeType.field_b[var4Lifetime1] < 0);
-            var5Lifetime1 = ResizableModalDialog.a(stackIn_88_0, stackIn_89_1, ByteArrayPoolSupport.field_d[var4Lifetime1]);
+            var5Lifetime1 = ResizableModalDialog.measureMenuTextWidth(stackIn_88_0, stackIn_89_1, ByteArrayPoolSupport.field_d[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -250,7 +250,7 @@ final class hh {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = ResizableModalDialog.a(86, false, var11);
+              var7Lifetime1 = ResizableModalDialog.measureMenuTextWidth(86, false, var11);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -258,7 +258,7 @@ final class hh {
             var4_ref_String__Lifetime1 = WorldObject.field_k;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = ResizableModalDialog.a(115, false, var12);
+              var7Lifetime1Lifetime1 = ResizableModalDialog.measureMenuTextWidth(115, false, var12);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -277,7 +277,7 @@ final class hh {
             ArchiveIndex.field_m = stackIn_112_0 + stackIn_113_1;
           }
           if (param0 != 5) {
-            hh.clearStaticReferences(36);
+            OverlayMenuAndArchiveSetup.clearStaticReferences(36);
           }
           s.field_g = -(ArchiveIndex.field_m >> 1) + PositionalAmbientSoundLoop.field_l;
           ActiveMissionAndAudioState.field_e = new int[ByteArrayPoolSupport.field_d.length][];
@@ -288,7 +288,7 @@ final class hh {
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + MouseWheelInput.field_d;
             } else {
-              var7Lifetime2 = ResizableModalDialog.a(103, true, ByteArrayPoolSupport.field_d[var4Lifetime3]);
+              var7Lifetime2 = ResizableModalDialog.measureMenuTextWidth(103, true, ByteArrayPoolSupport.field_d[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + PendingServerRequest.field_l;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + wk.field_c;
               ActiveMissionAndAudioState.field_e[var4Lifetime3] = new int[4];
@@ -303,7 +303,7 @@ final class hh {
           if (2 == MenuSelectionInput.field_e) {
             NameSuggestionsPanel.field_F.initializeSelection(param2, 0, -1, -1);
           } else {
-            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, j.field_c, CachedArchiveSource.field_m), 0);
+            NameSuggestionsPanel.field_F.initializeSelection(param2, 0, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, MousePositionAndCp1252Input.field_c, CachedArchiveSource.field_m), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -313,13 +313,13 @@ final class hh {
         }
     }
 
-    final static void a(int param0, int param1, PlatformTaskDispatcher param2, int param3, String param4, int param5, int param6, int param7, int param8) {
+    final static void initializeArchiveServices(int param0, int param1, PlatformTaskDispatcher param2, int param3, String param4, int param5, int param6, int param7, int param8) {
         try {
           hn.field_a = param6;
           AccountServiceResult.field_k = param2;
           AccountRequestState.field_a = param4;
           if (param8 != -1) {
-            hh.clearStaticReferences(114);
+            OverlayMenuAndArchiveSetup.clearStaticReferences(114);
           }
           RichTextLayout.field_p = param1;
           ProxyAuthenticationRequiredException.field_c = param7;

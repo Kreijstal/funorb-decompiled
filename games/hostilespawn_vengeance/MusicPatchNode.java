@@ -30,7 +30,7 @@ final class MusicPatchNode extends IntrusiveNode {
 
     final static void a(int param0, int param1, int param2, boolean param3) {
         TextLayout.field_c = param0;
-        hh.field_e = param1;
+        OverlayMenuAndArchiveSetup.field_e = param1;
         MusicPatch.field_m = param2;
         if (!param3) {
           MusicPatchNode.clearStaticReferences(false);

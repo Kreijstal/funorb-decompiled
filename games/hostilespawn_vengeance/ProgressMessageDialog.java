@@ -54,7 +54,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             StandardContentDialog.a(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.getActiveApplet(-1));
             return;
           }
-          RadialSelectorWidget.a((byte) 62, 3);
+          RadialSelectorWidget.setAccountUiAction((byte) 62, 3);
           this.closeDialog((byte) -122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

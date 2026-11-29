@@ -170,7 +170,7 @@ class MenuWidget extends MenuWidgetNode {
         if (0 == EditableTextField.field_L) {
           this.field_W = 0;
         }
-        stackIn_36_1 = (!ArchiveIndex.field_u) && (j.field_c >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_l > j.field_c) && (SoftwareRasterizer.field_j <= CachedArchiveSource.field_m) && (CachedArchiveSource.field_m < SoftwareRasterizer.field_a);
+        stackIn_36_1 = (!ArchiveIndex.field_u) && (MousePositionAndCp1252Input.field_c >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_l > MousePositionAndCp1252Input.field_c) && (SoftwareRasterizer.field_j <= CachedArchiveSource.field_m) && (CachedArchiveSource.field_m < SoftwareRasterizer.field_a);
         this.field_Eb = stackIn_36_1;
         stackIn_41_1 = (this.field_Eb) && (EditableTextField.field_L == this.field_W) && (param3);
         this.field_S = stackIn_41_1;
@@ -191,7 +191,7 @@ class MenuWidget extends MenuWidgetNode {
         if (this.field_W != 0 &&
           this.field_Db) {
           this.field_zb = -param2 - this.field_E + CachedArchiveSource.field_m;
-          this.field_tb = j.field_c + (-this.field_wb - param0);
+          this.field_tb = MousePositionAndCp1252Input.field_c + (-this.field_wb - param0);
           if (this.field_tb < 0) {
             this.field_tb = 0;
           }

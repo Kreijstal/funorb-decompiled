@@ -237,7 +237,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return LinkTextWidgetRenderer.field_a[var4];
     }
 
-    final static int a(int param0, boolean param1, String param2) {
+    final static int measureMenuTextWidth(int param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;

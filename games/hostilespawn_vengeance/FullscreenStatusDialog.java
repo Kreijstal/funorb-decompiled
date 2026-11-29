@@ -10,7 +10,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     static RgbSprite[][] field_eb;
     static int field_fb;
 
-    final static void b(int param0, int param1) {
+    final static void resendPendingServerRequests(int param0, int param1) {
         int var3 = 0;
         byte[] var4 = null;
         PendingServerRequest var5 = null;
@@ -25,7 +25,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           if (param1 >= -82) {
             var4 = (byte[]) null;
-            FullscreenStatusDialog.a(116, (byte[]) null);
+            FullscreenStatusDialog.decodeIndexedSpriteSheet(116, (byte[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -35,7 +35,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(int param0, int param1, PendingAchievementScoreLookup param2) {
+    final static void enqueueAchievementScoreLookup(int param0, int param1, PendingAchievementScoreLookup param2) {
         try {
           SocketArchiveNetworkClient.field_x.addLast(param2, 98);
           int var3_int = -116 / ((param0 - 59) / 53);
@@ -45,7 +45,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static boolean a(int param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(int param0, ResourceArchive param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -71,10 +71,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearFullscreenStatusStatics(byte param0) {
         field_cb = null;
         if (param0 > -100) {
-          FullscreenStatusDialog.b(-41, -92);
+          FullscreenStatusDialog.resendPendingServerRequests(-41, -92);
         }
         field_eb = (RgbSprite[][]) null;
         field_bb = null;
@@ -91,7 +91,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_36_0 = 0;
@@ -141,7 +141,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           TextInputField.field_X = new int[AsyncUrlDownload.field_c];
           if (param0 != -26869) {
             var16 = (ResourceArchive) null;
-            FullscreenStatusDialog.a(-126, (ResourceArchive) null);
+            FullscreenStatusDialog.tryLoadAllArchiveGroups(-126, (ResourceArchive) null);
           }
           LabeledWidgetContainer.field_O = new int[AsyncUrlDownload.field_c];
           EntityMovementAndScoreRequests.field_k = new boolean[AsyncUrlDownload.field_c];
@@ -252,7 +252,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_F = false;
     }
 
-    final static void a(int param0, byte param1, int param2, PcmSample[] param3, int param4) {
+    final static void playSoundSampleVariant(int param0, byte param1, int param2, PcmSample[] param3, int param4) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -308,7 +308,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.setBounds(-30 + this.field_s, var5, 0, 15, 30);
           if (param2 != 50) {
             var6 = (PcmSample[]) null;
-            FullscreenStatusDialog.a(113, (byte) 58, 125, (PcmSample[]) null, 37);
+            FullscreenStatusDialog.playSoundSampleVariant(113, (byte) 58, 125, (PcmSample[]) null, 37);
           }
           this.addChild(param2 + 51398, var4);
           this.refreshLayout(0);
@@ -392,7 +392,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static RgbSprite[] a(RgbSprite[] param0, int param1, int param2) {
+    final static RgbSprite[] trimSpriteArray(RgbSprite[] param0, int param1, int param2) {
         RgbSprite[] var3 = null;
         RuntimeException var3_ref = null;
         RgbSprite[] stackIn_2_0 = null;
@@ -429,7 +429,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static String a(byte param0, int param1) {
+    final static String formatMinutesAndSeconds(byte param0, int param1) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$11 = null;
         StringBuilder var2 = new StringBuilder(5);

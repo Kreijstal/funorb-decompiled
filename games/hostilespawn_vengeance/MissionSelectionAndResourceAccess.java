@@ -116,7 +116,7 @@ final class MissionSelectionAndResourceAccess {
           if (var6 == null) {
             return false;
           }
-          FullscreenStatusDialog.a(-26869, var6);
+          FullscreenStatusDialog.decodeIndexedSpriteSheet(-26869, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

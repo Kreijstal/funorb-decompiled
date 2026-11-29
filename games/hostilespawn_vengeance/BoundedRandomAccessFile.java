@@ -143,7 +143,7 @@ final class BoundedRandomAccessFile {
           var9 = HostileSpawn.field_I ? 1 : 0;
           try {
             if (null == UiWidget.field_t &&
-              !ContentTransitionDialog.a(param0, 107)) {
+              !ContentTransitionDialog.pollGameSocketConnection(param0, 107)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -170,7 +170,7 @@ final class BoundedRandomAccessFile {
               if (var6_int != 0) {
                 PendingScoreSubmission.field_q = -1;
                 ImageProducerRasterBuffer.field_k = var6_int;
-                HuffmanDecoder.field_a = bi.field_a;
+                HuffmanDecoder.field_a = InvalidFieldStatusAndEffectRendering.field_a;
               } else {
                 HuffmanDecoder.field_a = StartupLogoAndProgressDisplay.field_e;
               }
@@ -194,7 +194,7 @@ final class BoundedRandomAccessFile {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   PendingScoreSubmission.field_q = -1;
-                  HuffmanDecoder.field_a = bi.field_a;
+                  HuffmanDecoder.field_a = InvalidFieldStatusAndEffectRendering.field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -281,7 +281,7 @@ final class BoundedRandomAccessFile {
               stackIn_79_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_79_0;
             }
-            if (bi.field_a == HuffmanDecoder.field_a &&
+            if (InvalidFieldStatusAndEffectRendering.field_a == HuffmanDecoder.field_a &&
               ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               MenuWidget.closeGameConnection((byte) 83);
               if (ImageProducerRasterBuffer.field_k == 7 &&

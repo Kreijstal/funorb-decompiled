@@ -30,7 +30,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         try {
           var1_int = 0;
           var2 = 0;
-          while (AlphaWidgetContainer.e((byte) 73)) {
+          while (AlphaWidgetContainer.pollKeyboardEvent((byte) 73)) {
             NameSuggestionsPanel.field_F.handlePreviousNextKey(0);
             if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
               var1_int = 1;
@@ -40,7 +40,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             }
             var2 = 1;
           }
-          NameSuggestionsPanel.field_F.updatePointerSelection((byte) -102, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, j.field_c, CachedArchiveSource.field_m), PanelTextWidgetRenderer.findSessionOptionAtPoint(2, HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b));
+          NameSuggestionsPanel.field_F.updatePointerSelection((byte) -102, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, MousePositionAndCp1252Input.field_c, CachedArchiveSource.field_m), PanelTextWidgetRenderer.findSessionOptionAtPoint(2, HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b));
           if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
             var1_int = 1;
           }
@@ -57,7 +57,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                 var7 = (int)((-var5 + 10999L) / 1000L);
                 if (var7 <= 0) {
                   var3 = 2;
-                  hh.a(5, 5, true);
+                  OverlayMenuAndArchiveSetup.showOverlayMenu(5, 5, true);
                 }
               }
               return var3;
@@ -76,7 +76,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             var7Lifetime1 = (int)((-var5Lifetime1 + 10999L) / 1000L);
             if (var7Lifetime1 <= 0) {
               var3 = 2;
-              hh.a(5, 5, true);
+              OverlayMenuAndArchiveSetup.showOverlayMenu(5, 5, true);
             }
           }
           stackIn_29_0 = var3;

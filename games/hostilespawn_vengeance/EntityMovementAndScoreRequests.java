@@ -96,7 +96,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             stackIn_3_0 = MidiPcmStream.field_S;
             return stackIn_3_0;
           }
-          var3 = ProgressDialog.p(274);
+          var3 = ProgressDialog.listRememberedLoginMethods(274);
           if (param1 > -29) {
             field_l = (RgbSprite) null;
           }
