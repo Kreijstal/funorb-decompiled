@@ -99,7 +99,7 @@ final class AppletStartupSupport {
           if (param1 >= -64) {
             AppletStartupSupport.clearStaticReferences((byte) -105);
           }
-          stackIn_3_0 = dl.loadBinaryBitmapFontById(param2, var6, var5_int, (byte) 122, param3);
+          stackIn_3_0 = ClientNoticeAndMouseSupport.loadBinaryBitmapFontById(param2, var6, var5_int, (byte) 122, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -32,7 +32,7 @@ final class MusicPatchEnvelope {
           return;
         }
         AwtRasterBuffer.detachCanvasInputListeners(MineMenuInitialization.field_d, 0);
-        MineMenuInitialization.field_d.disposeFullscreenFrame(false, qa.field_a);
+        MineMenuInitialization.field_d.disposeFullscreenFrame(false, ClientPlatformState.field_a);
         MineMenuInitialization.field_d = null;
         if (CachedArchiveSource.field_o != null) {
           CachedArchiveSource.field_o.restoreWindowedSize(-86);

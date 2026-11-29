@@ -64,12 +64,12 @@ final class IntrusiveNodeHashTable {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(fa.field_c));
+            decompiledFrameRemainder0 = !(param1.equals(SessionTransitionSupport.field_c));
           } else {
-            decompiledFrameRemainder0 = (null == fa.field_c);
+            decompiledFrameRemainder0 = (null == SessionTransitionSupport.field_c);
           }
           if (decompiledFrameRemainder0) {
-            if (!il.field_n) {
+            if (!ProgressRecordSubmission.field_n) {
               if (ContactListEntry.field_pb >= ArchiveNetworkClient.field_f) {
                 stackIn_20_0 = (ConfirmedEmailAvailabilityValidator.field_o + ArchiveNetworkClient.field_f > ContactListEntry.field_pb) ? 1 : 0;
               } else {
@@ -82,7 +82,7 @@ final class IntrusiveNodeHashTable {
             if (param1 == null) {
               ContactListEntry.field_pb = 0;
             } else {
-              if (il.field_n) {
+              if (ProgressRecordSubmission.field_n) {
                 ContactListEntry.field_pb = ArchiveNetworkClient.field_f;
               } else {
                 if (var2_int == 0) {
@@ -95,28 +95,28 @@ final class IntrusiveNodeHashTable {
             DelimitedTextField.field_q = CrossfadingMidiPcmStream.field_y;
             MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
             if (param1 != null) {
-              il.field_n = false;
+              ProgressRecordSubmission.field_n = false;
             } else {
               if (var2_int != 0) {
-                il.field_n = true;
+                ProgressRecordSubmission.field_n = true;
               }
             }
           }
-          if (!il.field_n &&
+          if (!ProgressRecordSubmission.field_n &&
             ArchiveNetworkClient.field_f > ContactListEntry.field_pb &&
             EmailFormatValidator.field_i) {
             DelimitedTextField.field_q = CrossfadingMidiPcmStream.field_y;
             ContactListEntry.field_pb = 0;
             MusicPatchEnvelope.field_l = ClientTextAndRasterSupport.field_b;
           }
-          fa.field_c = param1;
+          SessionTransitionSupport.field_c = param1;
           CrossfadingMidiPcmStream.field_y = -1;
           ClientTextAndRasterSupport.field_b = -1;
-          if (il.field_n) {
+          if (ProgressRecordSubmission.field_n) {
             if (StrongCacheValueEntry.field_E != ContactListEntry.field_pb) {
               return;
             }
-            il.field_n = false;
+            ProgressRecordSubmission.field_n = false;
             ContactListEntry.field_pb = 0;
           }
           return;

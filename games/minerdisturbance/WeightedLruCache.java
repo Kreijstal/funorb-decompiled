@@ -68,7 +68,7 @@ final class WeightedLruCache {
           if (!DialogMessagePane.a((byte) 95)) {
             return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
           }
-          fn.unlockMineAchievement(27, 228, 3);
+          DelimitedTextRecord.unlockMineAchievement(27, 228, 3);
           return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
         }
         if (!DebouncedFieldValidator.field_b.isEmpty((byte) 123)) {
@@ -87,7 +87,7 @@ final class WeightedLruCache {
         if (!DialogMessagePane.a((byte) 95)) {
           return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
         }
-        fn.unlockMineAchievement(27, 228, 3);
+        DelimitedTextRecord.unlockMineAchievement(27, 228, 3);
         return RequiredMineHintGate.hasPendingRequiredMineHint(-92);
     }
 

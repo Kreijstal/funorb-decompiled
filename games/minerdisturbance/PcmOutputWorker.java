@@ -69,8 +69,8 @@ final class PcmOutputWorker implements Runnable {
               if (param2) {
                 var9 = var9 | 1;
               }
-              rf.field_c.writeInt((byte) 106, dk.field_a.nextInt());
-              rf.field_c.writeInt((byte) 96, dk.field_a.nextInt());
+              rf.field_c.writeInt((byte) 106, ClientSocketRequestState.field_a.nextInt());
+              rf.field_c.writeInt((byte) 96, ClientSocketRequestState.field_a.nextInt());
               rf.field_c.writePrefixedString(8, var14);
               rf.field_c.writePrefixedString(8, var8);
               var15 = (CharSequence) ((Object) param5);
@@ -90,8 +90,8 @@ final class PcmOutputWorker implements Runnable {
               OutgoingGamePacketState.field_c.backpatchShortLength(-var10 + OutgoingGamePacketState.field_c.position, -506270856);
             } else {
               rf.field_c.position = 0;
-              rf.field_c.writeInt((byte) 124, dk.field_a.nextInt());
-              rf.field_c.writeInt((byte) 127, dk.field_a.nextInt());
+              rf.field_c.writeInt((byte) 124, ClientSocketRequestState.field_a.nextInt());
+              rf.field_c.writeInt((byte) 127, ClientSocketRequestState.field_a.nextInt());
               stackIn_12_0 = rf.field_c;
               stackIn_12_1 = 8;
               if (!param6.shouldSubmitText((byte) 112)) {
@@ -169,7 +169,7 @@ final class PcmOutputWorker implements Runnable {
             } else {
               var9_ref_String = IncomingGamePacketState.field_a.readNullableString(81);
               if (var9_ref_String != null) {
-                nc.writeAppletSettingsCookie(RichTextLayout.getActiveApplet(-76), var9_ref_String, (byte) 115);
+                UnderlinedLinkRenderer.writeAppletSettingsCookie(RichTextLayout.getActiveApplet(-76), var9_ref_String, (byte) 115);
               }
             }
             ClientConnectionSupport.closeGameConnection(-82);
@@ -179,7 +179,7 @@ final class PcmOutputWorker implements Runnable {
           }
           if (AwtRasterBuffer.field_i == null) {
             if (FrameTimer.field_c) {
-              if (qa.getConnectionElapsedMillis(-112) > 30000L) {
+              if (ClientPlatformState.getConnectionElapsedMillis(-112) > 30000L) {
                 TextLayout.field_g = StripedProgressWidget.field_K;
               } else {
                 TextLayout.field_g = FullscreenFocusCanvas.field_a;

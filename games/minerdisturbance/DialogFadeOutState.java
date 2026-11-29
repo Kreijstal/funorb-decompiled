@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah {
-    static gh field_a;
+final class DialogFadeOutState {
+    static DialogTransitionStage field_a;
     static int field_h;
     static int field_e;
     static IntrusiveDeque field_g;
@@ -90,7 +90,7 @@ final class ah {
 
     static {
         field_h = 20;
-        field_a = new gh();
+        field_a = new DialogTransitionStage();
         field_e = -1;
         field_g = new IntrusiveDeque();
     }

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class SessionTransitionSupport {
     static boolean field_e;
     static boolean field_b;
     static ResourceArchive field_d;
     static volatile boolean field_a;
     static String field_c;
 
-    final static void c(int param0) {
+    final static void prepareDialogsForSessionTransition(int param0) {
         if (null != mb.field_b) {
           mb.field_b.snapAndPruneDialogs(true);
           if (null != AccountRequestState.field_e) {
@@ -75,7 +75,7 @@ final class fa {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasSecondaryContactNamed(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

@@ -11,7 +11,7 @@ abstract class CacheValueEntry extends DualLinkNode {
     static int[] field_z;
     static MeshMaterial[] field_v;
 
-    final static void a(boolean param0) {
+    final static void closeArchiveAndCacheServices(boolean param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;

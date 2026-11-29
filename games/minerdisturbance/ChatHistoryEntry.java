@@ -26,7 +26,7 @@ final class ChatHistoryEntry {
         }
     }
 
-    final static SocketConnector a(byte param0, String param1, int param2) {
+    final static SocketConnector createProxySocketConnector(byte param0, String param1, int param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -74,7 +74,7 @@ final class ChatHistoryEntry {
           if (AccountTextSupport.field_g != 2) {
             return 0;
           }
-          if (fa.a(this.field_m, (byte) 66)) {
+          if (SessionTransitionSupport.hasSecondaryContactNamed(this.field_m, (byte) 66)) {
             return 1;
           }
           return 0;
@@ -88,18 +88,18 @@ final class ChatHistoryEntry {
         if (AccountTextSupport.field_g != 2) {
           return 0;
         }
-        if (fa.a(this.field_m, (byte) 66)) {
+        if (SessionTransitionSupport.hasSecondaryContactNamed(this.field_m, (byte) 66)) {
           return 1;
         }
         return 0;
     }
 
     ChatHistoryEntry(boolean param0) {
-        this.field_h = mk.field_a;
+        this.field_h = LabeledCheckboxRenderer.field_a;
         this.field_m = CrossfadingMidiPcmStream.field_x;
         this.field_e = MineEditorTools.field_c;
-        this.field_k = il.field_v;
-        this.field_d = ig.field_e;
+        this.field_k = ProgressRecordSubmission.field_v;
+        this.field_d = MineProgressSupport.field_e;
         this.field_g = AccountTextInput.field_i;
         if (param0) {
           this.field_a = IntrusiveNode.field_l;

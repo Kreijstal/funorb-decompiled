@@ -53,7 +53,7 @@ final class IntHashTable {
             }
             if (var3_int != 0) {
               if (TintedButtonRenderer.field_C) {
-                param1 = oa.substituteIndexedPlaceholders((byte) -93, UiWidget.field_r, new String[]{param1});
+                param1 = DefaultTextStyle.substituteIndexedPlaceholders((byte) -93, UiWidget.field_r, new String[]{param1});
               }
               if (StrongCacheValueEntry.field_F) {
                 param1 = MatchingFieldValidator.field_j;

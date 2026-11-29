@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc implements WidgetRenderer {
+final class UnderlinedLinkRenderer implements WidgetRenderer {
     private int field_d;
     static boolean field_e;
     private int field_a;
@@ -122,13 +122,13 @@ final class nc implements WidgetRenderer {
         }
     }
 
-    public nc() {
+    public UnderlinedLinkRenderer() {
         this.field_a = 1;
         this.field_d = 1;
         this.field_c = FinishEditingAction.field_d;
     }
 
-    nc(BitmapFont param0, int param1, int param2) {
+    UnderlinedLinkRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param0;
           this.field_a = param1;

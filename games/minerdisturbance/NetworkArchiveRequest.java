@@ -121,15 +121,15 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         var3 = MinerDisturbance.field_ab;
         try {
           if (53 == DelimitedTextField.field_t) {
-            stackIn_5_0 = !(fn.field_o);
-            fn.field_o = stackIn_5_0;
+            stackIn_5_0 = !(DelimitedTextRecord.field_o);
+            DelimitedTextRecord.field_o = stackIn_5_0;
             return true;
           }
-          if (!fn.field_o) {
+          if (!DelimitedTextRecord.field_o) {
             return false;
           }
           if (DelimitedTextField.field_t == 13) {
-            fn.field_o = false;
+            DelimitedTextRecord.field_o = false;
             return true;
           }
           var1_int = 0;
@@ -150,7 +150,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             if (var1_int == var2.field_q &&
               var2.field_w == DelimitedTextField.field_t) {
               var2.field_u.activateEditorAction(false);
-              fn.field_o = false;
+              DelimitedTextRecord.field_o = false;
               return true;
             }
             var2 = (MineEditorShortcut) (ii.field_b.nextForward((byte) 56));

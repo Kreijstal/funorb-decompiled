@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk implements WidgetRenderer {
+final class LabeledCheckboxRenderer implements WidgetRenderer {
     private int field_e;
     private int field_i;
     static int field_a;
@@ -43,17 +43,17 @@ final class mk implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ti var11 = null;
+        CheckboxWidget var11 = null;
         try {
           if (param0 != 12088) {
             return;
           }
-          if (!(param2 instanceof ti)) {
+          if (!(param2 instanceof CheckboxWidget)) {
             stackIn_5_0 = null;
           } else {
             stackIn_5_0 = (UiWidget) (param2);
           }
-          var11 = (ti) (stackIn_5_0);
+          var11 = (CheckboxWidget) (stackIn_5_0);
           if (var11 != null) {
             param4 = param4 & var11.field_E;
           }
@@ -89,7 +89,7 @@ final class mk implements WidgetRenderer {
         }
     }
 
-    final static int b(int param0) {
+    final static int getKeyboardTickCount(int param0) {
         if (param0 <= 2) {
           return 108;
         }
@@ -107,7 +107,7 @@ final class mk implements WidgetRenderer {
         }
     }
 
-    mk(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    LabeledCheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_m = 1;
         this.field_g = 1;
         try {

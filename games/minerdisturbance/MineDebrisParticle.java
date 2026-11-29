@@ -81,7 +81,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           if (param1) {
             field_n = (String) null;
           }
-          var2 = StrongCacheValueEntry.decodeBase37DisplayName(ah.encodeBase37AccountName(-97, param0), 95);
+          var2 = StrongCacheValueEntry.decodeBase37DisplayName(DialogFadeOutState.encodeBase37AccountName(-97, param0), 95);
           if (var2 == null) {
             var2 = "";
           }
@@ -127,7 +127,7 @@ final class MineDebrisParticle extends IntrusiveNode {
           var2 = new Sprite(param0.getFileByName("", 0, "final_frame.jpg"), (java.awt.Component) ((Object) GameCanvasState.field_c));
           var3 = var2.field_y;
           var4 = var2.field_C;
-          ti.pushRasterTarget((byte) -4);
+          CheckboxWidget.pushRasterTarget((byte) -4);
           CacheValueEntry.field_x = new Sprite(var3, var4 * 3 / 4);
           CacheValueEntry.field_x.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

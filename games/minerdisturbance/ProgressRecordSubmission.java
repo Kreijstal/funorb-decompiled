@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il extends IntrusiveNode {
+final class ProgressRecordSubmission extends IntrusiveNode {
     int field_w;
     int field_o;
     static String[][] field_t;
@@ -13,7 +13,7 @@ final class il extends IntrusiveNode {
     int field_q;
     int field_r;
 
-    final static boolean e(int param0) {
+    final static boolean isOutsideMineRun(int param0) {
         if (param0 == -31391) {
           return ViewportSizingController.field_h != 15 ? true : false;
         }
@@ -34,7 +34,7 @@ final class il extends IntrusiveNode {
         }
     }
 
-    private il() throws Throwable {
+    private ProgressRecordSubmission() throws Throwable {
         throw new Error();
     }
 

@@ -199,7 +199,7 @@ final class CanvasSupport {
           if (param0 != -13) {
             return;
           }
-          dl.attachMouseListeners((java.awt.Component) ((Object) param1), (byte) 73);
+          ClientNoticeAndMouseSupport.attachMouseListeners((java.awt.Component) ((Object) param1), (byte) 73);
           if (null != AccountTextInput.field_e) {
             AccountTextInput.field_e.attach((java.awt.Component) ((Object) param1), 0);
           }

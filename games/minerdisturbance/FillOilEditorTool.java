@@ -39,10 +39,10 @@ final class FillOilEditorTool implements MineEditorAction {
     final static void a(int param0) {
         if (param0 > -113) {
           FillOilEditorTool.a(-8);
-          fa.c(-9);
+          SessionTransitionSupport.prepareDialogsForSessionTransition(-9);
           return;
         }
-        fa.c(-9);
+        SessionTransitionSupport.prepareDialogsForSessionTransition(-9);
     }
 
     public final void activateEditorAction(boolean param0) {

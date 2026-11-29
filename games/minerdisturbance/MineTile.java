@@ -432,7 +432,7 @@ final class MineTile {
 
     private final static Sprite getHiddenRelicSprite() {
         if (field_T == 0) {
-          return il.field_s;
+          return ProgressRecordSubmission.field_s;
         }
         if (field_T == 1) {
           return ViewportSizingController.field_k;
@@ -446,7 +446,7 @@ final class MineTile {
         if (field_T != 4) {
           return null;
         }
-        return gh.field_a;
+        return DialogTransitionStage.field_a;
     }
 
     final static void drawMineTilesAndEffects(int param0, int param1) {
@@ -1149,7 +1149,7 @@ final class MineTile {
         }
         var6 = stackIn_6_0;
         var7 = null;
-        stackIn_9_0 = (il.e(-31391)) ? 0 : 1;
+        stackIn_9_0 = (ProgressRecordSubmission.isOutsideMineRun(-31391)) ? 0 : 1;
         var8 = stackIn_9_0;
         if (var8 != 0) {
           if (param2) {
@@ -1691,7 +1691,7 @@ final class MineTile {
         int var14Lifetime1;
         int var15Lifetime1;
         int var11Lifetime3;
-        stackIn_3_0 = (il.e(-31391)) ? 0 : 1;
+        stackIn_3_0 = (ProgressRecordSubmission.isOutsideMineRun(-31391)) ? 0 : 1;
         var3 = stackIn_3_0;
         var4 = NanoFrameTimer.c(-2302) ? 1 : 0;
         if (var4 == 0) {
@@ -1704,7 +1704,7 @@ final class MineTile {
         var7 = SavedDataWriteRequest.field_t * 32 - ClientException.field_d + IsaacRandom.field_i / 10;
         if (var3 != 0 &&
           var4 == 0) {
-          if (fn.isMinerInOilTile(true)) {
+          if (DelimitedTextRecord.isMinerInOilTile(true)) {
             var8 = NanoFrameTimer.field_k * 4 + PlaceSnowEditorTool.field_d / 80 - 1;
             var9 = SavedDataWriteRequest.field_t * 4 + IsaacRandom.field_i / 80 - 1;
             var10 = var8 * 8 - ToggleEndGameScreenAction.field_c;
@@ -2054,7 +2054,7 @@ final class MineTile {
             } else {
               field_u = field_N[AchievementPopupEntry.field_o];
               if (BufferedRandomAccessFile.field_h < 2000) {
-                fn.unlockMineAchievement(31, 224, 3);
+                DelimitedTextRecord.unlockMineAchievement(31, 224, 3);
               }
             }
           }
@@ -2066,9 +2066,9 @@ final class MineTile {
         if (ProgressMessageDialog.field_sb > 0 &&
           field_u == field_N[AchievementPopupEntry.field_o] &&
           ValidatedTextField.field_V) {
-          fn.unlockMineAchievement(10, 245, 3);
+          DelimitedTextRecord.unlockMineAchievement(10, 245, 3);
           if (MineScoreAndPlayerAssets.field_c == 0) {
-            fn.unlockMineAchievement(30, 225, 3);
+            DelimitedTextRecord.unlockMineAchievement(30, 225, 3);
           }
         }
         var1 = field_t;
@@ -2802,7 +2802,7 @@ final class MineTile {
           (field_m & 1) == 0) {
           var0 = (field_D + 20) / 32;
           if (var0 > 9 &&
-            !il.e(-31391)) {
+            !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
             field_D = field_D - 1;
           }
           if (SavedDataWriteRequest.field_t > var0) {
@@ -2875,7 +2875,7 @@ final class MineTile {
             for (var6Lifetime1 = field_f; var6Lifetime1 < field_f + var4Lifetime1; var6Lifetime1++) {
               if (var5Lifetime1 == NanoFrameTimer.field_k &&
                 var6Lifetime1 == SavedDataWriteRequest.field_t) {
-                fn.unlockMineAchievement(22, 233, 3);
+                DelimitedTextRecord.unlockMineAchievement(22, 233, 3);
               }
             }
           }

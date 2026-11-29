@@ -147,20 +147,20 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendClientMetricsRequests(int param0, int param1) {
         int var3 = 0;
-        bi var4 = null;
+        ClientMetricsRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = MinerDisturbance.field_ab;
         try {
           if (param0 != -1) {
-            MouseInputHandler.a(-47, -60);
+            MouseInputHandler.resendClientMetricsRequests(-47, -60);
           }
-          var4 = (bi) (LoginDialogSupport.field_a.beginForward(92));
+          var4 = (ClientMetricsRequest) (LoginDialogSupport.field_a.beginForward(92));
           while (var4 != null) {
-            PlaceEffluviumOreEditorTool.a(var4, param1, (byte) -102);
-            var4 = (bi) (LoginDialogSupport.field_a.nextForward((byte) 56));
+            PlaceEffluviumOreEditorTool.writeClientMetricsRequest(var4, param1, (byte) -102);
+            var4 = (ClientMetricsRequest) (LoginDialogSupport.field_a.nextForward((byte) 56));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -218,23 +218,23 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         var5 = MinerDisturbance.field_ab;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            c.field_c[var2_int] = 0;
+            MineResultsProcessor.field_c[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < PacketBuffer.field_p; var2_intLifetime1++) {
             if (param0.field_g == GamePacketInput.field_a[var2_intLifetime1].field_g) {
               dupTemp$3 = GamePacketInput.field_a[var2_intLifetime1].a(126);
-              c.field_c[dupTemp$3] = c.field_c[dupTemp$3] + 1;
+              MineResultsProcessor.field_c[dupTemp$3] = MineResultsProcessor.field_c[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.a(119);
-          c.field_c[dupTemp$0] = c.field_c[dupTemp$0] + 1;
+          MineResultsProcessor.field_c[dupTemp$0] = MineResultsProcessor.field_c[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; PacketBuffer.field_p > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_g == GamePacketInput.field_a[var3].field_g) {
               var4 = GamePacketInput.field_a[var3].a(60);
-              if (FinishEditingAction.field_c < c.field_c[var4]) {
-                c.field_c[var4] = c.field_c[var4] - 1;
+              if (FinishEditingAction.field_c < MineResultsProcessor.field_c[var4]) {
+                MineResultsProcessor.field_c[var4] = MineResultsProcessor.field_c[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }

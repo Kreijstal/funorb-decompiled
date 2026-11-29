@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FillWaterEditorTool implements MineEditorAction {
-    static ae field_d;
+    static ClientConnectionState field_d;
     static String field_c;
     static String field_b;
     static int field_a;
@@ -30,7 +30,7 @@ final class FillWaterEditorTool implements MineEditorAction {
     }
 
     static {
-        field_d = new ae();
+        field_d = new ClientConnectionState();
         field_c = "Highscores";
         field_b = "Username: ";
     }

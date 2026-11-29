@@ -15,9 +15,9 @@ final class PlaceIceEditorTool implements MineEditorAction {
     }
 
     final static void a(int param0, int param1, int param2) {
-        if (null == ti.field_I ||
-          !(ti.field_I.length >= param0)) {
-          ti.field_I = new int[param0 * 2];
+        if (null == CheckboxWidget.field_I ||
+          !(CheckboxWidget.field_I.length >= param0)) {
+          CheckboxWidget.field_I = new int[param0 * 2];
         }
         if (null == IntrusiveNode.field_h) {
           IntrusiveNode.field_h = new int[2 * param0];
@@ -25,9 +25,9 @@ final class PlaceIceEditorTool implements MineEditorAction {
             !(ContentTransitionDialog.field_db.length >= param0)) {
             ContentTransitionDialog.field_db = new int[2 * param0];
           }
-          if (null == qa.field_c ||
-            !(qa.field_c.length >= param0)) {
-            qa.field_c = new int[2 * param0];
+          if (null == ClientPlatformState.field_c ||
+            !(ClientPlatformState.field_c.length >= param0)) {
+            ClientPlatformState.field_c = new int[2 * param0];
           }
           if (null == ToggleEndGameScreenAction.field_a) {
             ToggleEndGameScreenAction.field_a = new int[2 * param0];
@@ -103,9 +103,9 @@ final class PlaceIceEditorTool implements MineEditorAction {
               !(ContentTransitionDialog.field_db.length >= param0)) {
               ContentTransitionDialog.field_db = new int[2 * param0];
             }
-            if (null == qa.field_c ||
-              !(qa.field_c.length >= param0)) {
-              qa.field_c = new int[2 * param0];
+            if (null == ClientPlatformState.field_c ||
+              !(ClientPlatformState.field_c.length >= param0)) {
+              ClientPlatformState.field_c = new int[2 * param0];
             }
             if (null == ToggleEndGameScreenAction.field_a) {
               ToggleEndGameScreenAction.field_a = new int[2 * param0];
@@ -179,9 +179,9 @@ final class PlaceIceEditorTool implements MineEditorAction {
               !(ContentTransitionDialog.field_db.length >= param0)) {
               ContentTransitionDialog.field_db = new int[2 * param0];
             }
-            if (null == qa.field_c ||
-              !(qa.field_c.length >= param0)) {
-              qa.field_c = new int[2 * param0];
+            if (null == ClientPlatformState.field_c ||
+              !(ClientPlatformState.field_c.length >= param0)) {
+              ClientPlatformState.field_c = new int[2 * param0];
             }
             if (null == ToggleEndGameScreenAction.field_a) {
               ToggleEndGameScreenAction.field_a = new int[2 * param0];
@@ -288,7 +288,7 @@ final class PlaceIceEditorTool implements MineEditorAction {
         int var8 = 0;
         var8 = MinerDisturbance.field_ab;
         try {
-          if (!fn.field_o) {
+          if (!DelimitedTextRecord.field_o) {
             return;
           }
           if (param0 != -17) {

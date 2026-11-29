@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dl {
+final class ClientNoticeAndMouseSupport {
     static QuickChatParameterType field_e;
     static String field_b;
     static int field_c;
@@ -23,9 +23,9 @@ final class dl {
     final static String formatUnlockedAchievementBits(byte param0) {
         if (param0 > -8) {
           field_a = (String) null;
-          return bi.formatHexWordArray(LoginMethodPreference.field_d, true);
+          return ClientMetricsRequest.formatHexWordArray(LoginMethodPreference.field_d, true);
         }
-        return bi.formatHexWordArray(LoginMethodPreference.field_d, true);
+        return ClientMetricsRequest.formatHexWordArray(LoginMethodPreference.field_d, true);
     }
 
     final static String readHuffmanCompressedText(PacketBuffer param0, int param1, int param2) {
@@ -50,7 +50,7 @@ final class dl {
             param0.position = param0.position + SavedDataWriteRequest.field_q.decodeHuffmanBytes(param0.position, 0, var3_int, param0.payload, var4, 256);
             var5 = ph.decodeCp1252String((byte) 54, var3_int, var4, 0);
             if (param2 != -27898) {
-              dl.handleClientNoticeInput(48);
+              ClientNoticeAndMouseSupport.handleClientNoticeInput(48);
             }
             stackIn_5_0 = var5;
             return stackIn_5_0;
@@ -128,7 +128,7 @@ final class dl {
         try {
           if (param0 > -69) {
             var8 = (MusicTrack) null;
-            dl.switchSecondaryMidiTrack(false, (MusicTrack) null, -17, -116, -117);
+            ClientNoticeAndMouseSupport.switchSecondaryMidiTrack(false, (MusicTrack) null, -17, -116, -117);
           }
           var1_int = 0;
           var2 = 0;
@@ -157,12 +157,12 @@ final class dl {
             }
           } else {
             if (var2 != 0 &&
-              2 != ti.field_M) {
+              2 != CheckboxWidget.field_M) {
               SecondaryNodeHashTable.a(-22126);
             }
           }
           if (var3 == 0 &&
-            ti.field_M == 2) {
+            CheckboxWidget.field_M == 2) {
             var4 = -AlternateEncodedNameLoginCredentials.field_o + MonotonicClientClock.correctedCurrentTimeMillis((byte) -57);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {

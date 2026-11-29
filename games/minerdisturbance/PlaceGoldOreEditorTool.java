@@ -40,14 +40,14 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         AccountTextInput.field_i = var3 & 127;
         stackIn_3_0 = ((128 & var3) != 0);
         SoundEffectPlayback.field_u = stackIn_3_0;
-        mk.field_a = var8.readUnsignedByte((byte) -54);
-        il.field_v = var8.readLong(param1 + 120);
+        LabeledCheckboxRenderer.field_a = var8.readUnsignedByte((byte) -54);
+        ProgressRecordSubmission.field_v = var8.readLong(param1 + 120);
         if (AccountTextInput.field_i == 2) {
           ViewportSizingController.field_c = var8.readUnsignedShort(param1 ^ 32);
-          ig.field_e = var8.readUnsignedMedium(3);
+          MineProgressSupport.field_e = var8.readUnsignedMedium(3);
         } else {
           ViewportSizingController.field_c = 0;
-          ig.field_e = 0;
+          MineProgressSupport.field_e = 0;
         }
         stackIn_9_0 = (var8.readUnsignedByte((byte) -54) != 1) ? 0 : 1;
         var4 = stackIn_9_0;
@@ -67,7 +67,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
           }
         }
         if (!param0) {
-          MineEditorTools.field_c = dl.readHuffmanCompressedText(var8, 80, -27898);
+          MineEditorTools.field_c = ClientNoticeAndMouseSupport.readHuffmanCompressedText(var8, 80, -27898);
           IntrusiveNode.field_l = null;
           return new ChatHistoryEntry(param0);
         }
@@ -75,7 +75,7 @@ final class PlaceGoldOreEditorTool implements MineEditorAction {
         try {
           var9 = AsyncUrlDownload.field_b.getQuickChatPhrase(param1 ^ -25461, var5);
           MineEditorTools.field_c = var9.getPhrasePreviewText(1);
-          if (CrossfadingMidiPcmStream.field_x.equals(ti.field_J)) {
+          if (CrossfadingMidiPcmStream.field_x.equals(CheckboxWidget.field_J)) {
             stackIn_22_0 = null;
           } else {
             stackIn_22_0 = var9.field_y;

@@ -51,24 +51,24 @@ final class ByteArrayPoolSupport {
             var2 = -83 % ((-16 - param0) / 34);
             if (param1 == 30000 &&
               MineMenuRenderSupport.field_b > 0) {
-              fieldTemp$4 = qa.field_b;
+              fieldTemp$4 = ClientPlatformState.field_b;
               fieldTemp$5 = MineMenuRenderSupport.field_b - 1;
               MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
               var3_ref_byte__ = fieldTemp$4[fieldTemp$5];
-              qa.field_b[MineMenuRenderSupport.field_b] = null;
+              ClientPlatformState.field_b[MineMenuRenderSupport.field_b] = null;
               return var3_ref_byte__;
             }
-            if (dk.field_d == null) {
+            if (ClientSocketRequestState.field_d == null) {
               return new byte[param1];
             }
             for (var3 = 0; MineEquipmentState.field_a.length > var3; var3++) {
               if (param1 == MineEquipmentState.field_a[var3] &&
                 SpriteDecodeWidths.field_a[var3] > 0) {
                 dupTemp$6 = SpriteDecodeWidths.field_a[var3] - 1;
-                arrayValue$7 = dk.field_d[var3];
+                arrayValue$7 = ClientSocketRequestState.field_d[var3];
                 SpriteDecodeWidths.field_a[var3] = dupTemp$6;
                 var4 = arrayValue$7[dupTemp$6];
-                dk.field_d[var3][SpriteDecodeWidths.field_a[var3]] = null;
+                ClientSocketRequestState.field_d[var3][SpriteDecodeWidths.field_a[var3]] = null;
                 return var4;
               }
             }
@@ -84,24 +84,24 @@ final class ByteArrayPoolSupport {
           var2Lifetime3 = -83 % ((-16 - param0) / 34);
           if (param1 == 30000 &&
             MineMenuRenderSupport.field_b > 0) {
-            fieldTemp$9 = qa.field_b;
+            fieldTemp$9 = ClientPlatformState.field_b;
             fieldTemp$10 = MineMenuRenderSupport.field_b - 1;
             MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
             var3_ref_byte__Lifetime3 = fieldTemp$9[fieldTemp$10];
-            qa.field_b[MineMenuRenderSupport.field_b] = null;
+            ClientPlatformState.field_b[MineMenuRenderSupport.field_b] = null;
             return var3_ref_byte__Lifetime3;
           }
-          if (dk.field_d == null) {
+          if (ClientSocketRequestState.field_d == null) {
             return new byte[param1];
           }
           for (var3Lifetime4 = 0; MineEquipmentState.field_a.length > var3Lifetime4; var3Lifetime4++) {
             if (param1 == MineEquipmentState.field_a[var3Lifetime4] &&
               SpriteDecodeWidths.field_a[var3Lifetime4] > 0) {
               dupTemp$11 = SpriteDecodeWidths.field_a[var3Lifetime4] - 1;
-              arrayValue$12 = dk.field_d[var3Lifetime4];
+              arrayValue$12 = ClientSocketRequestState.field_d[var3Lifetime4];
               SpriteDecodeWidths.field_a[var3Lifetime4] = dupTemp$11;
               var4Lifetime4 = arrayValue$12[dupTemp$11];
-              dk.field_d[var3Lifetime4][SpriteDecodeWidths.field_a[var3Lifetime4]] = null;
+              ClientSocketRequestState.field_d[var3Lifetime4][SpriteDecodeWidths.field_a[var3Lifetime4]] = null;
               return var4Lifetime4;
             }
           }
@@ -119,24 +119,24 @@ final class ByteArrayPoolSupport {
           var2Lifetime1 = -83 % ((-16 - param0) / 34);
           if (param1 == 30000 &&
             MineMenuRenderSupport.field_b > 0) {
-            fieldTemp$20 = qa.field_b;
+            fieldTemp$20 = ClientPlatformState.field_b;
             fieldTemp$21 = MineMenuRenderSupport.field_b - 1;
             MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
             var3_ref_byte__Lifetime1 = fieldTemp$20[fieldTemp$21];
-            qa.field_b[MineMenuRenderSupport.field_b] = null;
+            ClientPlatformState.field_b[MineMenuRenderSupport.field_b] = null;
             return var3_ref_byte__Lifetime1;
           }
-          if (dk.field_d == null) {
+          if (ClientSocketRequestState.field_d == null) {
             return new byte[param1];
           }
           for (var3Lifetime1 = 0; MineEquipmentState.field_a.length > var3Lifetime1; var3Lifetime1++) {
             if (param1 == MineEquipmentState.field_a[var3Lifetime1] &&
               SpriteDecodeWidths.field_a[var3Lifetime1] > 0) {
               dupTemp$22 = SpriteDecodeWidths.field_a[var3Lifetime1] - 1;
-              arrayValue$23 = dk.field_d[var3Lifetime1];
+              arrayValue$23 = ClientSocketRequestState.field_d[var3Lifetime1];
               SpriteDecodeWidths.field_a[var3Lifetime1] = dupTemp$22;
               var4Lifetime1 = arrayValue$23[dupTemp$22];
-              dk.field_d[var3Lifetime1][SpriteDecodeWidths.field_a[var3Lifetime1]] = null;
+              ClientSocketRequestState.field_d[var3Lifetime1][SpriteDecodeWidths.field_a[var3Lifetime1]] = null;
               return var4Lifetime1;
             }
           }
@@ -151,41 +151,41 @@ final class ByteArrayPoolSupport {
         }
         var2Lifetime2 = -83 % ((-16 - param0) / 34);
         if (param1 != 30000) {
-          if (dk.field_d == null) {
+          if (ClientSocketRequestState.field_d == null) {
             return new byte[param1];
           }
           for (var3Lifetime2 = 0; MineEquipmentState.field_a.length > var3Lifetime2; var3Lifetime2++) {
             if (param1 == MineEquipmentState.field_a[var3Lifetime2] &&
               SpriteDecodeWidths.field_a[var3Lifetime2] > 0) {
               dupTemp$18 = SpriteDecodeWidths.field_a[var3Lifetime2] - 1;
-              arrayValue$19 = dk.field_d[var3Lifetime2];
+              arrayValue$19 = ClientSocketRequestState.field_d[var3Lifetime2];
               SpriteDecodeWidths.field_a[var3Lifetime2] = dupTemp$18;
               var4Lifetime2 = arrayValue$19[dupTemp$18];
-              dk.field_d[var3Lifetime2][SpriteDecodeWidths.field_a[var3Lifetime2]] = null;
+              ClientSocketRequestState.field_d[var3Lifetime2][SpriteDecodeWidths.field_a[var3Lifetime2]] = null;
               return var4Lifetime2;
             }
           }
           return new byte[param1];
         }
         if (MineMenuRenderSupport.field_b > 0) {
-          fieldTemp$16 = qa.field_b;
+          fieldTemp$16 = ClientPlatformState.field_b;
           fieldTemp$17 = MineMenuRenderSupport.field_b - 1;
           MineMenuRenderSupport.field_b = MineMenuRenderSupport.field_b - 1;
           var3_ref_byte__Lifetime2 = fieldTemp$16[fieldTemp$17];
-          qa.field_b[MineMenuRenderSupport.field_b] = null;
+          ClientPlatformState.field_b[MineMenuRenderSupport.field_b] = null;
           return var3_ref_byte__Lifetime2;
         }
-        if (dk.field_d == null) {
+        if (ClientSocketRequestState.field_d == null) {
           return new byte[param1];
         }
         for (var3Lifetime3 = 0; MineEquipmentState.field_a.length > var3Lifetime3; var3Lifetime3++) {
           if (param1 == MineEquipmentState.field_a[var3Lifetime3] &&
             SpriteDecodeWidths.field_a[var3Lifetime3] > 0) {
             dupTemp$14 = SpriteDecodeWidths.field_a[var3Lifetime3] - 1;
-            arrayValue$15 = dk.field_d[var3Lifetime3];
+            arrayValue$15 = ClientSocketRequestState.field_d[var3Lifetime3];
             SpriteDecodeWidths.field_a[var3Lifetime3] = dupTemp$14;
             var4Lifetime3 = arrayValue$15[dupTemp$14];
-            dk.field_d[var3Lifetime3][SpriteDecodeWidths.field_a[var3Lifetime3]] = null;
+            ClientSocketRequestState.field_d[var3Lifetime3][SpriteDecodeWidths.field_a[var3Lifetime3]] = null;
             return var4Lifetime3;
           }
         }
@@ -205,7 +205,7 @@ final class ByteArrayPoolSupport {
             var3 = (String) null;
             ByteArrayPoolSupport.a(94, (String) null);
           }
-          stackIn_3_0 = fa.field_d.getFileByName(param1, ~param0, "");
+          stackIn_3_0 = SessionTransitionSupport.field_d.getFileByName(param1, ~param0, "");
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

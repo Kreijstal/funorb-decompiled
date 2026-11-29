@@ -10,7 +10,7 @@ final class TintedButtonRenderer extends DefaultTextWidgetRenderer {
     static String[][] field_x;
     private Sprite[] field_E;
     private int field_D;
-    static ae field_s;
+    static ClientConnectionState field_s;
     static int field_t;
     static BitmapFont field_A;
     static RawPcmStream field_v;
@@ -98,6 +98,6 @@ final class TintedButtonRenderer extends DefaultTextWidgetRenderer {
         field_x = new String[][]{new String[]{"The bubble next to Moin indicates how much longer he can go without fresh air. It will appear whenever he is in gas (without a gas mask) or stays underwater for too long. You can refill it by moving him back into fresh air."}};
         field_w = 0;
         field_z = "Ranking: Frozen Fodder";
-        field_s = new ae();
+        field_s = new ClientConnectionState();
     }
 }

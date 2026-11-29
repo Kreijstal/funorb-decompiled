@@ -94,7 +94,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ValidatedTextField.resetStaticState(-5);
           }
           if (MineMenuBackdrop.field_e != null) {
-            dl.switchSecondaryMidiTrack(param1, param0, -32532, 1048576, param2);
+            ClientNoticeAndMouseSupport.switchSecondaryMidiTrack(param1, param0, -32532, 1048576, param2);
           }
           if (km.field_a == null) {
             return;
@@ -221,7 +221,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null == this.field_n) {
           return null;
         }
-        CheckboxWidgetRenderer.a(NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w + (-this.field_T + this.field_v), 1);
+        CheckboxWidgetRenderer.setSavedPointerCoordinates(NodeHashTableIterator.field_e, RasterTargetSnapshot.field_w + (-this.field_T + this.field_v), 1);
         if (param0 == -27867) {
           return this.field_n;
         }

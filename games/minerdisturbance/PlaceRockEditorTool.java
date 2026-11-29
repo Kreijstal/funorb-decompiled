@@ -41,7 +41,7 @@ final class PlaceRockEditorTool implements MineEditorAction {
         if (param0 != -38) {
           return;
         }
-        if (il.e(-31391)) {
+        if (ProgressRecordSubmission.isOutsideMineRun(-31391)) {
           return;
         }
         if (!ValidatedTextField.field_V) {

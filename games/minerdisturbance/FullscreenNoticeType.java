@@ -178,7 +178,7 @@ final class FullscreenNoticeType {
         if (param0 != -14475) {
           return;
         }
-        jb.field_q = true;
+        IntegerArrayQuery.field_q = true;
         AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -101, false);
         ClientStartupState.field_b = 0;
     }

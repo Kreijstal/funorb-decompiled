@@ -163,11 +163,11 @@ final class SoundCache {
             if (var19 == 0) {
               if (stackIn_10_0) {
                 var12 = SecondaryNodeQueue.field_d[var9];
-                var13 = ti.field_O[var9];
+                var13 = CheckboxWidget.field_O[var9];
                 var14 = SecondaryNodeQueue.field_d[var10] - var12;
                 var15 = SecondaryNodeQueue.field_d[var11] - var12;
-                var16 = ti.field_O[var10] - var13;
-                var17 = ti.field_O[var11] - var13;
+                var16 = CheckboxWidget.field_O[var10] - var13;
+                var17 = CheckboxWidget.field_O[var11] - var13;
               }
               if (!stackIn_10_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
@@ -376,7 +376,7 @@ final class SoundCache {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2, int param3) {
+    final static boolean isRankingRowBefore(int param0, boolean param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -409,8 +409,8 @@ final class SoundCache {
               return false;
             }
           }
-          var4_int = ContentTransitionDialog.field_db[param2] + qa.field_c[param2] + ToggleEndGameScreenAction.field_a[param2];
-          var5 = qa.field_c[param3] + ContentTransitionDialog.field_db[param3] + ToggleEndGameScreenAction.field_a[param3];
+          var4_int = ContentTransitionDialog.field_db[param2] + ClientPlatformState.field_c[param2] + ToggleEndGameScreenAction.field_a[param2];
+          var5 = ClientPlatformState.field_c[param3] + ContentTransitionDialog.field_db[param3] + ToggleEndGameScreenAction.field_a[param3];
           if (var4_int < var5) {
             return true;
           }

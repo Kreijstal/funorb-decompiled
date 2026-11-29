@@ -13,7 +13,7 @@ final class NamedRgbSpriteLoader {
         String stackIn_36_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bi.containsNonAsciiAlphanumeric(0, param2)) {
+          if (ClientMetricsRequest.containsNonAsciiAlphanumeric(0, param2)) {
             return false;
           }
           if (MineMenuBackdrop.isRepeatedCharacterString(param2, (byte) 120)) {

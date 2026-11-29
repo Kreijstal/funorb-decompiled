@@ -36,19 +36,19 @@ final class MineHintAndSpriteState {
             }
           }
           ValidatedTextField.field_X[param1] = true;
-          if (!fi.field_a[param1]) {
+          if (!MineIntroAndHintSupport.field_a[param1]) {
             if (DebouncedFieldValidator.field_b.isEmpty((byte) 119) &&
               CacheValueEntry.g(0) &&
               ja.field_u > 150) {
               DebouncedFieldValidator.field_b.addLast((byte) -93, new MineHintPopup(param1, param3, param2, false));
-              ra.a(param1, (byte) -59);
+              AccountNameRules.suppressRelatedMineHints(param1, (byte) -59);
               ja.field_u = 0;
             } else {
               ValidatedTextField.field_X[param1] = false;
             }
           } else {
             LoginCredentialKind.field_c.addLast((byte) -93, new MineHintPopup(param1, param3, param2, true));
-            ra.a(param1, (byte) -59);
+            AccountNameRules.suppressRelatedMineHints(param1, (byte) -59);
           }
         }
     }

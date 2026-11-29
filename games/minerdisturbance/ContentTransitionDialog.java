@@ -6,7 +6,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static int[] field_ib;
     private int field_kb;
     static boolean[] field_gb;
-    private gh field_cb;
+    private DialogTransitionStage field_cb;
     private int field_eb;
     static int[] field_db;
     private int field_fb;
@@ -79,16 +79,16 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0 > -30) {
             return;
           }
-          if (o.field_a == this.field_cb) {
+          if (DialogResizeStage.field_a == this.field_cb) {
             this.resizeDialog(this.field_mb, true, this.field_hb.field_v + 12, this.field_hb.field_q + this.field_fb + 12);
             this.field_kb = 0;
             return;
           }
-          if (ah.field_a == this.field_cb) {
+          if (DialogFadeOutState.field_a == this.field_cb) {
             return;
           }
           this.field_kb = 0;
-          this.field_cb = ah.field_a;
+          this.field_cb = DialogFadeOutState.field_a;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -211,7 +211,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(boolean param0) {
-        if (this.field_cb == ah.field_a) {
+        if (this.field_cb == DialogFadeOutState.field_a) {
           return;
         }
         this.field_kb = 0;
@@ -276,7 +276,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (null == this.field_cb) {
             return super.advanceDialogAnimation(param0 + 0);
           }
-          if (ah.field_a != this.field_cb) {
+          if (DialogFadeOutState.field_a != this.field_cb) {
             if (this.field_cb != DisplayNameSelectionPanel.field_O) {
               return super.advanceDialogAnimation(param0 + 0);
             }
@@ -293,7 +293,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           fieldTemp$1 = this.field_kb + 1;
           this.field_kb = this.field_kb + 1;
           if (fieldTemp$1 == this.field_eb) {
-            this.field_cb = o.field_a;
+            this.field_cb = DialogResizeStage.field_a;
             this.resizeDialog(this.field_mb, true, 12 + this.field_hb.field_v, 12 - (-this.field_fb - this.field_hb.field_q));
             this.field_bb.field_L = 0;
             this.field_kb = 0;
@@ -305,7 +305,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (null == this.field_cb) {
           return super.advanceDialogAnimation(param0 + 0);
         }
-        if (ah.field_a != this.field_cb) {
+        if (DialogFadeOutState.field_a != this.field_cb) {
           if (this.field_cb != DisplayNameSelectionPanel.field_O) {
             return super.advanceDialogAnimation(param0 + 0);
           }
@@ -322,7 +322,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         int fieldTemp$3 = this.field_kb + 1;
         this.field_kb = this.field_kb + 1;
         if (fieldTemp$3 == this.field_eb) {
-          this.field_cb = o.field_a;
+          this.field_cb = DialogResizeStage.field_a;
           this.resizeDialog(this.field_mb, true, 12 + this.field_hb.field_v, 12 - (-this.field_fb - this.field_hb.field_q));
           this.field_bb.field_L = 0;
           this.field_kb = 0;

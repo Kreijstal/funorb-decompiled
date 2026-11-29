@@ -189,8 +189,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             ArchiveIndex.a(var4, 2);
             return;
           }
-          if (ae.field_a == null) {
-            ae.field_a = new SecondaryNodeHashTable(128);
+          if (ClientConnectionState.field_a == null) {
+            ClientConnectionState.field_a = new SecondaryNodeHashTable(128);
             FullscreenNoticeType.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -203,12 +203,12 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (var6 == null) {
             var6 = nd.findSecondaryContactByName(1, var5);
             if (null != var6) {
-              ae.field_a.put((long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
+              ClientConnectionState.field_a.put((long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), true, var6);
             }
           }
           if (var6 == null) {
             var6 = new ContactListEntry();
-            stackIn_47_0 = ae.field_a;
+            stackIn_47_0 = ClientConnectionState.field_a;
             stackIn_47_1 = (long)LoginPanel.normalizeAccountName(-95, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode();
             stackIn_48_2 = !(param0);
             ((SecondaryNodeHashTable) (Object) stackIn_47_0).put(stackIn_47_1, stackIn_48_2, var6);
@@ -321,8 +321,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (param0 > -18) {
             field_h = (long[][]) null;
           }
-          if (ti.field_J != null) {
-            stackIn_7_0 = ti.field_J;
+          if (CheckboxWidget.field_J != null) {
+            stackIn_7_0 = CheckboxWidget.field_J;
             return stackIn_7_0;
           }
           stackIn_5_0 = "";

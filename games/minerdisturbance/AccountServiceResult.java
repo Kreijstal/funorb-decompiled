@@ -124,21 +124,21 @@ final class AccountServiceResult {
           CipherPacketBuffer var4 = null;
           int stackIn_9_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (dk.field_b == null) {
-            dk.field_b = PrintMineValueAction.field_b.requestDirectSocket(ResizableModalDialog.field_U, SingleChildWidgetContainer.field_E, (byte) 73);
+          if (ClientSocketRequestState.field_b == null) {
+            ClientSocketRequestState.field_b = PrintMineValueAction.field_b.requestDirectSocket(ResizableModalDialog.field_U, SingleChildWidgetContainer.field_E, (byte) 73);
           }
           var2 = -97 % ((-24 - param1) / 56);
-          if (dk.field_b.status == 0) {
+          if (ClientSocketRequestState.field_b.status == 0) {
             return false;
           }
           dupTemp$1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) -121);
           SpriteFrameLoader.field_d = dupTemp$1;
           PlaceSnowEditorTool.field_c = dupTemp$1;
-          if (dk.field_b.status != 1) {
-            GuestPlayConfirmationForm.field_Q = dk.field_c;
+          if (ClientSocketRequestState.field_b.status != 1) {
+            GuestPlayConfirmationForm.field_Q = ClientSocketRequestState.field_c;
           } else {
             try {
-              AwtRasterBuffer.field_i = new BufferedSocket((java.net.Socket) (dk.field_b.result), PrintMineValueAction.field_b);
+              AwtRasterBuffer.field_i = new BufferedSocket((java.net.Socket) (ClientSocketRequestState.field_b.result), PrintMineValueAction.field_b);
               var4 = IncomingGamePacketState.field_a;
               OutgoingGamePacketState.field_c.position = 0;
               var4.position = 0;
@@ -152,12 +152,12 @@ final class AccountServiceResult {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = (IOException) (Object) decompiledCaughtException;
-              GuestPlayConfirmationForm.field_Q = dk.field_c;
-              dk.field_b = null;
+              GuestPlayConfirmationForm.field_Q = ClientSocketRequestState.field_c;
+              ClientSocketRequestState.field_b = null;
               return true;
             }
           }
-          dk.field_b = null;
+          ClientSocketRequestState.field_b = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -174,7 +174,7 @@ final class AccountServiceResult {
         if (!SecondaryNodeDeque.field_b) {
           throw new IllegalStateException();
         }
-        jb.field_q = param0;
+        IntegerArrayQuery.field_q = param0;
         AccountServiceResult.openLoginPanelForGuestUpgrade((byte) -122, true);
         ClientStartupState.field_b = 0;
     }

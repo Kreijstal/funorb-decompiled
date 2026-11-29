@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class ClientPlatformState {
     static PlatformTaskDispatcher field_a;
     static int[] field_c;
     static byte[][] field_b;
@@ -31,7 +31,7 @@ final class qa {
         field_b = (byte[][]) null;
         field_c = null;
         if (param0 >= -40) {
-          qa.getConnectionElapsedMillis(-65);
+          ClientPlatformState.getConnectionElapsedMillis(-65);
         }
     }
 

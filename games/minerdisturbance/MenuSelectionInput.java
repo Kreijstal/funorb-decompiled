@@ -16,7 +16,7 @@ final class MenuSelectionInput {
     private int field_g;
     static boolean field_n;
     static FullscreenNoticeType field_r;
-    static ae field_m;
+    static ClientConnectionState field_m;
     static boolean field_q;
     static Sprite[] field_h;
     static String field_a;
@@ -465,7 +465,7 @@ final class MenuSelectionInput {
           }
           if (this.field_b <= 0) {
             this.field_j = this.field_p;
-            this.field_b = bi.field_q;
+            this.field_b = ClientMetricsRequest.field_q;
             this.field_b = this.field_b - 1;
             if (0 == ContentTransitionDialog.field_ab &&
               CipherPacketBuffer.field_B == 0) {
@@ -522,7 +522,7 @@ final class MenuSelectionInput {
         field_k = 5;
         field_c = new Sprite(540, 140);
         field_r = new FullscreenNoticeType();
-        field_m = new ae();
+        field_m = new ClientConnectionState();
         field_h = new Sprite[2];
         field_a = "<%0> <times> 1,000 = <%1>";
     }

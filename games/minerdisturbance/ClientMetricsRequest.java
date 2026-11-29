@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi extends IntrusiveNode {
+final class ClientMetricsRequest extends IntrusiveNode {
     int field_n;
     static int field_p;
     int field_o;
@@ -56,7 +56,7 @@ final class bi extends IntrusiveNode {
         try {
           for (var2_int = param0; var2_int < param1.length(); var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!ra.isAsciiLetter((byte) 121, (char) var3) &&
+            if (!AccountNameRules.isAsciiLetter((byte) 121, (char) var3) &&
               !ArchiveIndex.isAsciiDigit((char) var3, (byte) -68)) {
               return true;
             }
@@ -81,13 +81,13 @@ final class bi extends IntrusiveNode {
         boolean stackIn_6_0 = false;
         if (param0 != -11) {
           var2 = (CharSequence) null;
-          bi.hasValidDisplayNameCharacters(false, true, (CharSequence) null);
+          ClientMetricsRequest.hasValidDisplayNameCharacters(false, true, (CharSequence) null);
         }
         stackIn_6_0 = (ClientStartupState.field_b >= 10) && (13 <= SavedDataReadRequest.field_u);
         return stackIn_6_0;
     }
 
-    private bi() throws Throwable {
+    private ClientMetricsRequest() throws Throwable {
         throw new Error();
     }
 

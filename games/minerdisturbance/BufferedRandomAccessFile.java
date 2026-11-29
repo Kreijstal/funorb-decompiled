@@ -51,7 +51,7 @@ final class BufferedRandomAccessFile {
           var6 = new int[8];
           var3 = var6;
           for (var4 = 0; 8 > var4; var4++) {
-            var6[var4] = c.bitwiseAnd(param1[var4], ~param2[var4]);
+            var6[var4] = MineResultsProcessor.bitwiseAnd(param1[var4], ~param2[var4]);
           }
           stackIn_7_0 = var3;
           return stackIn_7_0;

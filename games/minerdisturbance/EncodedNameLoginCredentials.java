@@ -29,7 +29,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     }
 
     final static void b(boolean param0, byte param1) {
-        ArchiveIndex.a(true, 98, param0);
+        ArchiveIndex.drawDialogBackdrop(true, 98, param0);
         if (param1 <= 102) {
           EncodedNameLoginCredentials.b(true, (byte) 28);
         }

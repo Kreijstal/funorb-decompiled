@@ -19,7 +19,7 @@ final class WhirlpoolHasher {
     static String field_n;
 
     final static void appendRankingRow(int param0, int param1, int param2, boolean param3, int param4, int param5) {
-        ti.field_I[MineAchievementDescriptions.field_c] = param2;
+        CheckboxWidget.field_I[MineAchievementDescriptions.field_c] = param2;
         BoundedRandomAccessFile.field_a[MineAchievementDescriptions.field_c] = MineAchievementDescriptions.field_c;
         IntrusiveNode.field_h[MineAchievementDescriptions.field_c] = param0;
         if (!(he.field_e <= param0)) {
@@ -29,7 +29,7 @@ final class WhirlpoolHasher {
           PlaceBonesEditorTool.field_c = param0;
         }
         ContentTransitionDialog.field_db[MineAchievementDescriptions.field_c] = param4;
-        qa.field_c[MineAchievementDescriptions.field_c] = param5;
+        ClientPlatformState.field_c[MineAchievementDescriptions.field_c] = param5;
         ToggleEndGameScreenAction.field_a[MineAchievementDescriptions.field_c] = param1;
         int var6 = param1 + (param5 + param4);
         int var7 = var6 == 0 ? 0 : param4 * 1000 / var6;
@@ -60,7 +60,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = MinerDisturbance.field_ab;
         try {
-          this.field_k[this.field_o] = (byte)SpriteState.bitwiseOr((int) this.field_k[this.field_o], 128 >>> c.bitwiseAnd(7, this.field_i));
+          this.field_k[this.field_o] = (byte)SpriteState.bitwiseOr((int) this.field_k[this.field_o], 128 >>> MineResultsProcessor.bitwiseAnd(7, this.field_i));
           this.field_o = this.field_o + 1;
           if (param2 != 8) {
             return;
@@ -169,7 +169,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_l[var3Lifetime1] = PlaceWalrusEditorTool.bitwiseXor(this.field_l[var3Lifetime1], TextFieldValidator.field_h[var4][c.bitwiseAnd((int)(this.field_m[c.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
+              this.field_l[var3Lifetime1] = PlaceWalrusEditorTool.bitwiseXor(this.field_l[var3Lifetime1], TextFieldValidator.field_h[var4][MineResultsProcessor.bitwiseAnd((int)(this.field_m[MineResultsProcessor.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -184,7 +184,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_l[var3Lifetime1Lifetime2] = PlaceWalrusEditorTool.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], TextFieldValidator.field_h[var7][c.bitwiseAnd((int)(this.field_c[c.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_l[var3Lifetime1Lifetime2] = PlaceWalrusEditorTool.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], TextFieldValidator.field_h[var7][MineResultsProcessor.bitwiseAnd((int)(this.field_c[MineResultsProcessor.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -256,7 +256,7 @@ final class WhirlpoolHasher {
                 this.field_i = 0;
                 this.field_o = 0;
               }
-              this.field_k[this.field_o] = (byte)c.bitwiseAnd(var8 << 8 - var7, 255);
+              this.field_k[this.field_o] = (byte)MineResultsProcessor.bitwiseAnd(var8 << 8 - var7, 255);
               this.field_i = this.field_i + var7;
               var5_int++;
               param2 = param2 - 8L;
@@ -281,7 +281,7 @@ final class WhirlpoolHasher {
               this.field_i = 0;
               this.field_o = 0;
             }
-            this.field_k[this.field_o] = (byte)c.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_k[this.field_o] = (byte)MineResultsProcessor.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_i = this.field_i + (int)param2;
           }
           return;

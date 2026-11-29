@@ -1277,7 +1277,7 @@ final class MineFluidGrid {
                         if (var18 != 0) {
                           IntrusiveNode.field_a = IntrusiveNode.field_a + 1;
                           if (2800 <= IntrusiveNode.field_a) {
-                            fn.unlockMineAchievement(26, 229, 3);
+                            DelimitedTextRecord.unlockMineAchievement(26, 229, 3);
                           }
                         }
                       }
@@ -1484,7 +1484,7 @@ final class MineFluidGrid {
             if (param4 != 17761) {
               MineFluidGrid.clearStaticReferences(-117);
             }
-            var10Lifetime1 = jb.field_o[AchievementPopupEntry.field_o];
+            var10Lifetime1 = IntegerArrayQuery.field_o[AchievementPopupEntry.field_o];
             var11Lifetime1 = PlaceSnowEditorTool.field_b[AchievementPopupEntry.field_o];
             for (var12Lifetime1 = param2 * 4; var12Lifetime1 <= 4 + 4 * param0; var12Lifetime1++) {
               for (var13Lifetime1 = param3 * 4; var13Lifetime1 >= 4 * param1 + 4; var13Lifetime1--) {

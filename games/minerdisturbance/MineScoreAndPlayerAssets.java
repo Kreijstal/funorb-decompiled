@@ -8,7 +8,7 @@ final class MineScoreAndPlayerAssets {
     static int field_d;
 
     final static String a(boolean param0) {
-        if (il.field_n) {
+        if (ProgressRecordSubmission.field_n) {
           if (!param0) {
             field_d = -59;
             return null;
@@ -23,7 +23,7 @@ final class MineScoreAndPlayerAssets {
           return null;
         }
         if (ContactListEntry.field_pb < ConfirmedEmailAvailabilityValidator.field_o + ArchiveNetworkClient.field_f) {
-          return fa.field_c;
+          return SessionTransitionSupport.field_c;
         }
         if (!param0) {
           field_d = -59;

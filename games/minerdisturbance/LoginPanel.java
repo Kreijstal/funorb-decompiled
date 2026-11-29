@@ -75,7 +75,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     private final void submitLogin(int param0) {
         int var2;
-        if (dl.isInteractiveLoginEnabled(55) ||
+        if (ClientNoticeAndMouseSupport.isInteractiveLoginEnabled(55) ||
           !(this.field_P.field_s.length() <= 0) &&
           !(0 >= this.field_L.field_s.length())) {
           LoginMethodPreference.a(this.field_L.field_s, 19260, this.field_P.field_s);
@@ -167,7 +167,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           } else {
             this.field_S = new InteractiveWidget(SavedDataReadRequest.field_s, (WidgetEventListener) null);
-            this.field_Q = new InteractiveWidget(o.field_b, (WidgetEventListener) null);
+            this.field_Q = new InteractiveWidget(DialogResizeStage.field_b, (WidgetEventListener) null);
             this.field_P.field_E = false;
           }
           this.field_P.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
@@ -188,10 +188,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_Q.field_n = ClientStartupSupport.field_c;
           } else {
             if (!this.field_O) {
-              this.field_Q.field_A = (WidgetRenderer) ((Object) new nc());
+              this.field_Q.field_A = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
             } else {
               this.field_Q.field_n = ClientConnectionSupport.field_c;
-              this.field_Q.field_A = (WidgetRenderer) ((Object) new nc());
+              this.field_Q.field_A = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
             }
           }
           this.field_t = 15;
@@ -325,8 +325,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void q(int param0) {
-        PlaceMythEditorTool.requestFullscreenAndShowStatus(u.b(-4440) < mk.b(45) ? true : false, (byte) -119);
+    final static void requestFullscreenFromMenu(int param0) {
+        PlaceMythEditorTool.requestFullscreenAndShowStatus(u.getTicksSinceMouseInput(-4440) < LabeledCheckboxRenderer.getKeyboardTickCount(45) ? true : false, (byte) -119);
         if (param0 > -59) {
           field_I = 80;
         }
@@ -358,14 +358,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (ra.isAccountNameSeparator(122, param1.charAt(var2_int))) {
+            if (AccountNameRules.isAccountNameSeparator(122, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (ra.isAccountNameSeparator(122, param1.charAt(-1 + var3))) {
+            if (AccountNameRules.isAccountNameSeparator(122, param1.charAt(-1 + var3))) {
               var3--;
               continue;
             }

@@ -192,7 +192,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return (PcmStream) ((Object) var1_ref.field_w);
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isGameSocketLoggedIn(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 >= -95) {
           return true;
@@ -317,7 +317,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static int a(boolean param0, int param1, NetworkGameClient param2) {
+    final static int pollAccountMenuActions(boolean param0, int param1, NetworkGameClient param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

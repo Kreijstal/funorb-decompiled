@@ -10,7 +10,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static String field_i;
     private boolean field_m;
 
-    final static boolean e(boolean param0) {
+    final static boolean shouldShowAccountDialog(boolean param0) {
         if (param0) {
           ConfirmedEmailAvailabilityValidator.selectLocalizedLoadingMessages(16, -41);
           if (IncomingGamePacketState.isGuestSession(param0)) {
@@ -55,10 +55,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var3_int = 71 / ((param0 - 49) / 56);
           if (this.getValidationStatus(param1, 5) != CsvAndClientPacketSupport.field_d) {
-            stackIn_7_0 = c.field_b;
+            stackIn_7_0 = MineResultsProcessor.field_b;
             return stackIn_7_0;
           }
-          stackIn_5_0 = dl.field_a;
+          stackIn_5_0 = ClientNoticeAndMouseSupport.field_a;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -201,7 +201,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   }
                   if ((decompiledFrameRemainder0) &&
                     (decompiledFrameCompleted0)) {
-                    ii.a(PlaceIronOreEditorTool.field_a[param1], false);
+                    ii.playSoundEffect(PlaceIronOreEditorTool.field_a[param1], false);
                   }
                 }
               } else {
@@ -236,7 +236,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final static void selectLocalizedLoadingMessages(int param0, int param1) {
         GrowableIntArray.field_f = StripedProgressWidget.field_J[param1];
         MineAudioAndAssetSupport.field_d = MembershipExpansionPanel.field_k[param1];
-        ProxySocketConnector.field_g = ra.field_e[param1];
+        ProxySocketConnector.field_g = AccountNameRules.field_e[param1];
         if (param0 < 77) {
           field_i = (String) null;
         }

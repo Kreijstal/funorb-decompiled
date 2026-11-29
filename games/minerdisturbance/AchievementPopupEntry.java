@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AchievementPopupEntry extends IntrusiveNode {
-    static ae field_p;
+    static ClientConnectionState field_p;
     int field_s;
     static int field_r;
     static int field_o;
@@ -19,8 +19,8 @@ final class AchievementPopupEntry extends IntrusiveNode {
         int var6 = 0;
         String var7 = null;
         try {
-          PlaceBonesEditorTool.field_b[0] = dk.field_a.nextInt();
-          PlaceBonesEditorTool.field_b[1] = dk.field_a.nextInt();
+          PlaceBonesEditorTool.field_b[0] = ClientSocketRequestState.field_a.nextInt();
+          PlaceBonesEditorTool.field_b[1] = ClientSocketRequestState.field_a.nextInt();
           rf.field_c.position = 0;
           PlaceBonesEditorTool.field_b[2] = (int)(MusicPatchPcmStream.field_s >> 32);
           PlaceBonesEditorTool.field_b[3] = (int)MusicPatchPcmStream.field_s;
@@ -84,7 +84,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasAppletStartupMarker(boolean param0) {
         if (!param0) {
           field_o = -3;
           return AppletStartupSupport.isAppletStartupMarkerSet((byte) 27, RichTextLayout.getActiveApplet(-118));
@@ -128,12 +128,12 @@ final class AchievementPopupEntry extends IntrusiveNode {
     public static void clearDeclaredStaticReferences(int param0) {
         field_p = null;
         if (param0 != 18) {
-          field_p = (ae) null;
+          field_p = (ClientConnectionState) null;
         }
     }
 
     static {
-        field_p = new ae();
+        field_p = new ClientConnectionState();
         field_n = 0;
     }
 }

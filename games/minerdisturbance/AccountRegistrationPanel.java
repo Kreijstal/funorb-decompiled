@@ -4,7 +4,7 @@
 final class AccountRegistrationPanel extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
     private ValidatedTextField field_P;
     static String field_S;
-    private ti field_V;
+    private CheckboxWidget field_V;
     private RichTextWidget field_L;
     NameSuggestionsPanel field_U;
     static String[] field_N;
@@ -87,7 +87,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var6 = MinerDisturbance.field_ab;
         try {
           if (param2 != 12278) {
-            this.field_V = (ti) null;
+            this.field_V = (CheckboxWidget) null;
           }
           if (param3 != 0) {
             if (param3 != 1) {
@@ -366,7 +366,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_O = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_Q = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_V = new ti("", (WidgetEventListener) null, var1 != 0);
+        this.field_V = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_K = new InteractiveWidget(MusicPatchNode.field_r, (WidgetEventListener) null);
         this.field_R = new InteractiveWidget(WeightedLruCache.field_c, (WidgetEventListener) null);
         this.field_I.field_n = ImageProducerRasterBuffer.field_l;
@@ -375,7 +375,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_n = UiWidget.field_C;
         this.field_O.field_n = AchievementSubmission.field_v;
         this.field_Q.field_n = SocketArchiveNetworkClient.field_t;
-        this.field_V.field_n = ig.field_a;
+        this.field_V.field_n = MineProgressSupport.field_a;
         this.field_I.setFieldValidator(new AccountNameAvailabilityValidator(this.field_I), 1048576);
         this.field_P.setFieldValidator(new EmailFormatValidator(this.field_P), 1048576);
         this.field_M.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_M, this.field_P), 1048576);
@@ -384,7 +384,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Q.setFieldValidator(new AgeValidator(this.field_Q), 1048576);
         this.field_K.field_E = false;
         this.field_K.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
-        this.field_R.field_A = (WidgetRenderer) ((Object) new nc());
+        this.field_R.field_A = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
         this.field_I.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
         GradientBorderTextRenderer dupTemp$0 = new GradientBorderTextRenderer(10000536);
         this.field_M.field_A = (WidgetRenderer) ((Object) dupTemp$0);
@@ -394,7 +394,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         LoadingProgressSupport dupTemp$1 = new LoadingProgressSupport(10000536);
         this.field_O.field_A = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_J.field_A = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = oa.substituteIndexedPlaceholders((byte) -120, ClientStartupSupport.field_g, new String[]{this.getLinkOpenMarkup((byte) 88), this.getLinkCloseMarkup(4979)});
+        String var2 = DefaultTextStyle.substituteIndexedPlaceholders((byte) -120, ClientStartupSupport.field_g, new String[]{this.getLinkOpenMarkup((byte) 88), this.getLinkCloseMarkup(4979)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(170, var3, ChatHistoryEntry.field_i, this.field_P, -2791);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, MidiPcmStream.field_cb, "", this.field_M, var3, (byte) -116, 170));
@@ -484,7 +484,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var1_int = DelimitedTextField.field_p;
           var2 = 0;
-          if (ti.field_M == 2) {
+          if (CheckboxWidget.field_M == 2) {
             var3_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 121) - AlternateEncodedNameLoginCredentials.field_o;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
@@ -503,7 +503,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               var5 = SoftwareMesh.field_K;
             }
             var6 = MarkerSlider.field_K[var3];
-            if (ti.field_M == 2 &&
+            if (CheckboxWidget.field_M == 2 &&
               var2 == 1) {
               if (MouseWheelInput.field_g.length >= MineAchievementMenu.field_c.length) {
                 stackIn_19_0 = MouseWheelInput.field_g.length;
@@ -560,7 +560,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               IntrusiveDeque.field_b.drawString(var6, var8Lifetime1, DiskCacheWorker.field_e + var1_int, var5, -1);
               var1_int = var1_int + (SpriteState.field_z + (OutgoingGamePacketState.field_d + RasterTargetSnapshot.field_u));
             } else {
-              gh.field_b.drawString(var6, var8Lifetime1, var1_int + he.field_a, var5, -1);
+              DialogTransitionStage.field_b.drawString(var6, var8Lifetime1, var1_int + he.field_a, var5, -1);
               var1_int = var1_int + CrossfadingMidiPcmStream.field_z;
             }
           }
@@ -588,7 +588,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 != -100) {
-            this.field_V = (ti) null;
+            this.field_V = (CheckboxWidget) null;
           }
           stackIn_3_0 = this.addLabeledFieldWithValidationMessage(35, param5, param1, param3, param2, (byte) -108, param0);
           return stackIn_3_0;

@@ -154,7 +154,7 @@ final class MineMenuPage {
                                             MineHintPopup.field_v = 3;
                                           } else {
                                             if (this.field_n == 6 &&
-                                              ig.hasNewAchievementFlags(-20144)) {
+                                              MineProgressSupport.hasNewAchievementFlags(-20144)) {
                                               MineHintPopup.field_v = 5;
                                             } else {
                                               if (9 == this.field_n) {
@@ -271,16 +271,16 @@ final class MineMenuPage {
                                                     24 != var3 &&
                                                     0 < PlaceMythEditorTool.field_a) {
                                                     if (21 == var3) {
-                                                      ah.field_f = 1;
+                                                      DialogFadeOutState.field_f = 1;
                                                     }
                                                   } else {
                                                     decompiledFrameRemainder0 = !(!GuestPlayConfirmationForm.field_S);
                                                     if (decompiledFrameRemainder0) {
-                                                      ah.field_f = 0;
+                                                      DialogFadeOutState.field_f = 0;
                                                     }
                                                   }
                                                   if (decompiledFrameRemainder0) {
-                                                    if (nd.a(ah.field_f, param0 ^ 469) ||
+                                                    if (nd.a(DialogFadeOutState.field_f, param0 ^ 469) ||
                                                       MarkerSlider.isMineAchievementUnlocked((byte) 10, 27)) {
                                                       AchievementPopupEntry.field_n = AchievementPopupEntry.field_n + 1;
                                                     }
@@ -328,7 +328,7 @@ final class MineMenuPage {
                                       var4 = 4;
                                       PlaceEffluviumOreEditorTool.field_a = true;
                                       stackIn_142_0 = ExpansionPanelState.field_a;
-                                      stackIn_143_1 = !(u.b(-4440) >= mk.b(58));
+                                      stackIn_143_1 = !(u.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(58));
                                       ((MembershipExpansionPanel) (Object) stackIn_142_0).resetExpansionSlideshow(stackIn_143_1, true);
                                     }
                                   }
@@ -406,7 +406,7 @@ final class MineMenuPage {
                   if (null != MineMenuInitialization.field_d) {
                     MusicPatchEnvelope.leaveFullscreenAndRestoreCanvasFocus((byte) -122);
                   } else {
-                    LoginPanel.q(-64);
+                    LoginPanel.requestFullscreenFromMenu(-64);
                   }
                 }
               }
@@ -796,7 +796,7 @@ final class MineMenuPage {
           if (var5 != 8 &&
             var5 != 3) {
             if (var5 == 5) {
-              jb.drawAchievementGridWithIntGuard(true, -59, false, param2, false);
+              IntegerArrayQuery.drawAchievementGridWithIntGuard(true, -59, false, param2, false);
             } else {
               if (var5 == 7) {
                 this.drawNoHighscoresPanel(80, param2);
@@ -836,7 +836,7 @@ final class MineMenuPage {
                         if (!DefaultTextWidgetRenderer.b(112)) {
                           FullscreenFocusCanvas.field_c.draw(640 - (FullscreenFocusCanvas.field_c.field_x + param2), -FullscreenFocusCanvas.field_c.field_A + 480);
                         } else {
-                          if (!fa.field_e) {
+                          if (!SessionTransitionSupport.field_e) {
                             RequiredMineHintGate.field_c.draw(-param2 + 640 - RequiredMineHintGate.field_c.field_x, -RequiredMineHintGate.field_c.field_A + 480);
                           } else {
                             var5 = -KeyboardInputHandler.field_a.field_A + 480;
@@ -858,7 +858,7 @@ final class MineMenuPage {
             stackIn_37_2 = false;
             stackIn_37_3 = param2;
             stackIn_38_4 = (MinerMarket.field_w == 0);
-            if (!jb.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
+            if (!IntegerArrayQuery.drawAchievementGridWithIntGuard(stackIn_37_0, stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4) &&
               IncomingGamePacketState.isGuestSession(false)) {
               if (this.field_n != 8) {
                 MineAchievementMenu.field_d.drawParagraph(kc.field_c, 170 - param2, 230, 300, 60, 1, -1, 1, 0, 0);
@@ -960,9 +960,9 @@ final class MineMenuPage {
               if (var12 != 0) {
                 if (var12 != 1) {
                   if (var12 != 2) {
-                    var13 = MineAchievementMenu.field_d.wrapText(var19[var12], ti.field_N, MineEntity.field_a);
+                    var13 = MineAchievementMenu.field_d.wrapText(var19[var12], CheckboxWidget.field_N, MineEntity.field_a);
                     for (var14 = 0; var14 < var13; var14++) {
-                      MineAchievementMenu.field_d.drawString(MineEntity.field_a[var14], var6 - (-var7Lifetime1 + ti.field_N[var14]), var11Lifetime1, 1, -1);
+                      MineAchievementMenu.field_d.drawString(MineEntity.field_a[var14], var6 - (-var7Lifetime1 + CheckboxWidget.field_N[var14]), var11Lifetime1, 1, -1);
                       var11Lifetime1 = var11Lifetime1 + var8;
                     }
                   } else {
@@ -1485,7 +1485,7 @@ final class MineMenuPage {
           var9Lifetime2 = ContentTransitionDialog.field_lb;
         }
         if (var6 == 18 &&
-          ArchiveIndex.a(-36)) {
+          ArchiveIndex.hasNoSeenHintsInCurrentGroup(-36)) {
           var15Lifetime2 = 3355443;
           this.drawCenteredOutlinedMenuText(var11, var10, -22542, var8, 6776679, 14013909, var9Lifetime2, var15Lifetime2, param1);
         } else if (this.field_b &&
@@ -1650,7 +1650,7 @@ final class MineMenuPage {
           }
         }
         stackIn_11_0 = this.field_o;
-        stackIn_12_1 = (u.b(-4440) >= mk.b(117)) ? false : true;
+        stackIn_12_1 = (u.getTicksSinceMouseInput(-4440) >= LabeledCheckboxRenderer.getKeyboardTickCount(117)) ? false : true;
         ((MenuSelectionInput) (Object) stackIn_11_0).resetPointerSelection(stackIn_12_1, param0, 116);
     }
 
@@ -1897,13 +1897,13 @@ final class MineMenuPage {
                 if (var13 == 0 &&
                   !(AccountTextSupport.field_b <= 0) &&
                   var10_int != 0) {
-                  var14 = ti.field_J + " " + this.getScoreRankTitle(256, AccountTextSupport.field_b, param1);
+                  var14 = CheckboxWidget.field_J + " " + this.getScoreRankTitle(256, AccountTextSupport.field_b, param1);
                   var9.drawString(var14, param4 + 45, var12, 16724225, -1);
                   var9.drawRightAligned(CanvasSupport.a(0, AccountFormState.field_c, true, (long)Math.abs(AccountTextSupport.field_b), true), param2 + (param4 - 35), var12, 16724225, -1);
                 }
               }
               if (var7_int == 0) {
-                var10 = ae.field_b;
+                var10 = ClientConnectionState.field_b;
                 var11 = 76 + DisplaySupport.field_b.field_I + 100;
                 DisplaySupport.field_b.drawCentred(var10, param4 + param2 / 2, var11, 16689702, -1);
               }
@@ -1961,7 +1961,7 @@ final class MineMenuPage {
           if (3 == this.field_n ||
             this.field_n == 8 ||
             this.field_n == 5) {
-            c.a((byte) -103);
+            MineResultsProcessor.processMineResultsAndAchievements((byte) -103);
           }
         }
         if (param0 != 8779) {
@@ -2088,7 +2088,7 @@ final class MineMenuPage {
         int var4 = var3 + (-param1 + 755);
         StatefulWidgetRenderer.field_x.draw(var3 + (-param1 + 640 + (320 - (StatefulWidgetRenderer.field_x.field_x >> 1))), 15);
         ArchiveIndex.drawNineSliceFrame(param0, 235, var4, 410, (byte) 113, IndexedSpriteState.field_d);
-        String var5 = ae.field_b;
+        String var5 = ClientConnectionState.field_b;
         int var6 = 176 + DisplaySupport.field_b.field_I;
         DisplaySupport.field_b.drawCentred(var5, var3 + (-param1 + 640) + 320, var6, 16689702, -1);
         MineAchievementMenu.field_d.drawParagraph(ArchiveProvider.field_d, var3 + (130 - param1) + 640, 260, 380, 30, 1, -1, 1, 1, 0);
@@ -2168,9 +2168,9 @@ final class MineMenuPage {
           if (this.field_n == 1) {
             for (var10_int = 0; var10_int < 11; var10_int++) {
               if (var10_int < 8) {
-                ti.field_N[var10_int] = -10 - FillGasEditorTool.field_a.field_x + 390;
+                CheckboxWidget.field_N[var10_int] = -10 - FillGasEditorTool.field_a.field_x + 390;
               } else {
-                ti.field_N[var10_int] = 390;
+                CheckboxWidget.field_N[var10_int] = 390;
               }
             }
             return;

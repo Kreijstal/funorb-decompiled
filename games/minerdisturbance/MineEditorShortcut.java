@@ -22,16 +22,16 @@ final class MineEditorShortcut extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        fa.field_c = null;
+        SessionTransitionSupport.field_c = null;
         ContactListEntry.field_pb = 0;
         MusicPatchEnvelope.field_l = -1;
         if (param0 == 9358) {
-          il.field_n = false;
+          ProgressRecordSubmission.field_n = false;
           DelimitedTextField.field_q = -1;
           return;
         }
         field_s = -106;
-        il.field_n = false;
+        ProgressRecordSubmission.field_n = false;
         DelimitedTextField.field_q = -1;
     }
 

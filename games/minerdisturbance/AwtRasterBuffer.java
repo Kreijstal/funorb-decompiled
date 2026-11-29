@@ -52,7 +52,7 @@ abstract class AwtRasterBuffer {
             return false;
           }
           if (!SecondaryNodeDeque.field_b) {
-            return !MusicPatchPcmStream.b((byte) -97) ? true : false;
+            return !MusicPatchPcmStream.isGameSocketLoggedIn((byte) -97) ? true : false;
           }
           return false;
         }
@@ -60,7 +60,7 @@ abstract class AwtRasterBuffer {
           return false;
         }
         if (!SecondaryNodeDeque.field_b) {
-          return !MusicPatchPcmStream.b((byte) -97) ? true : false;
+          return !MusicPatchPcmStream.isGameSocketLoggedIn((byte) -97) ? true : false;
         }
         return false;
     }

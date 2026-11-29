@@ -87,10 +87,10 @@ final class MineAchievementMenu {
                 GameAppletShell.field_e >= var9Lifetime1 &&
                 GameAppletShell.field_e <= 32 + var9Lifetime1) {
                 CheckboxWidgetRenderer.field_c = 0;
-                if (ah.field_e != var12) {
-                  ah.field_e = var12;
+                if (DialogFadeOutState.field_e != var12) {
+                  DialogFadeOutState.field_e = var12;
                 } else {
-                  ah.field_e = -1;
+                  DialogFadeOutState.field_e = -1;
                 }
               }
               var5++;

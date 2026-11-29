@@ -152,11 +152,11 @@ final class AchievementSubmission extends IntrusiveNode {
             }
             var21 = stackIn_40_0;
             var22 = SecondaryNodeQueue.field_d[var15Lifetime1];
-            var23 = ti.field_O[var15Lifetime1];
+            var23 = CheckboxWidget.field_O[var15Lifetime1];
             var24 = SecondaryNodeQueue.field_d[var16];
-            var25 = ti.field_O[var16];
+            var25 = CheckboxWidget.field_O[var16];
             var26 = SecondaryNodeQueue.field_d[var17];
-            var27 = ti.field_O[var17];
+            var27 = CheckboxWidget.field_O[var17];
             if (var18 == var19 &&
               var19 == var20) {
               var28 = var54[var18];
@@ -260,7 +260,7 @@ final class AchievementSubmission extends IntrusiveNode {
           var6 = null;
           if (param1.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param1);
-            var4_long = ah.encodeBase37AccountName(-97, var7);
+            var4_long = DialogFadeOutState.encodeBase37AccountName(-97, var7);
           } else {
             var6 = param1;
           }

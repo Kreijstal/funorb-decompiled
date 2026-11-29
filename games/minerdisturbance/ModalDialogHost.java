@@ -17,7 +17,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (param0 != 22) {
             field_J = (String[]) null;
           }
-          if (PlaceEffluviumOreEditorTool.b(127)) {
+          if (PlaceEffluviumOreEditorTool.hasOpenDialog(127)) {
             BufferedSocket.field_a.processPointerInput(true, MineDepthProfile.field_c, LoginPanel.field_T, 0);
             BufferedSocket.field_a.advanceDialogs(-256);
             while (PrintMineValueAction.pollKeyboardEvent((byte) 118)) {
@@ -73,7 +73,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, ConfirmedEmailAvailabilityValidator.field_n, ae.field_c, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, ConfirmedEmailAvailabilityValidator.field_n, ClientConnectionState.field_c, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_K = new IntrusiveDeque();
     }
 

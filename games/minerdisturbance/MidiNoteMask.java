@@ -90,7 +90,7 @@ final class MidiNoteMask extends IntrusiveNode {
                     } else {
                       var18 = SoftwareRasterizer.field_f[var8];
                       var19 = 16711935 & var16 * (16711935 & var18) + var15 * (var17 & 16711935) >> 8;
-                      SoftwareRasterizer.field_f[var8] = (c.bitwiseAnd(16711707, var16 * c.bitwiseAnd(var18, 65280) + var15 * c.bitwiseAnd(65280, var17)) >> 8) + var19;
+                      SoftwareRasterizer.field_f[var8] = (MineResultsProcessor.bitwiseAnd(16711707, var16 * MineResultsProcessor.bitwiseAnd(var18, 65280) + var15 * MineResultsProcessor.bitwiseAnd(65280, var17)) >> 8) + var19;
                     }
                   }
                   var8++;

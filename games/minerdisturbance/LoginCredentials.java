@@ -54,8 +54,8 @@ abstract class LoginCredentials {
     }
 
     final static void a(byte param0) {
-        ti.field_J = IncomingGamePacketState.field_a.readString(false);
-        CharSequence var2 = (CharSequence) ((Object) ti.field_J);
+        CheckboxWidget.field_J = IncomingGamePacketState.field_a.readString(false);
+        CharSequence var2 = (CharSequence) ((Object) CheckboxWidget.field_J);
         ClientTextSupport.field_b = LoginPanel.normalizeAccountName(-95, var2);
         if (param0 > -22) {
           LoginCredentials.createAccountSuccessResult(true, (byte) 100);

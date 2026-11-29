@@ -24,7 +24,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(boolean param0, String param1, int param2) {
+    final static void showLoginProgressDialog(boolean param0, String param1, int param2) {
         ClearFluidEditorTool.field_b = true;
         StrongCacheValueEntry.field_F = param0 ? true : false;
         LoginMethodPreference.field_h = new ProgressMessageDialog(mb.field_b, Bzip2State.field_g, param1, MusicPatchPcmStream.field_B, StrongCacheValueEntry.field_F);

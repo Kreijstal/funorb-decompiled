@@ -4,7 +4,7 @@
 final class DelayedGamePacket extends IntrusiveNode {
     byte[] field_s;
     long field_o;
-    static ae field_r;
+    static ClientConnectionState field_r;
     int field_q;
     static long field_n;
     static String field_p;
@@ -65,7 +65,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           var4 = var14.readUnsignedByte((byte) -54);
           if (0 != var4) {
             var5 = var3.field_q;
-            MarkerSliderRenderer.field_b[0] = ti.field_J;
+            MarkerSliderRenderer.field_b[0] = CheckboxWidget.field_J;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               MarkerSliderRenderer.field_b[var6_int] = var14.readString(false);
             }
@@ -73,9 +73,9 @@ final class DelayedGamePacket extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               CsvAndClientPacketSupport.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
-                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, DialogFadeOutState.field_b, ArchiveProvider.field_b);
               } else {
-                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
+                WhirlpoolHasher.appendRankingRow(MarkerSliderRenderer.field_c, PlaceEffluviumOreEditorTool.field_h, var6_intLifetime1, true, DialogFadeOutState.field_b, ArchiveProvider.field_b);
               }
             }
             ClientConnectionSupport.sortRankingRows(var5, -14391);
@@ -89,10 +89,10 @@ final class DelayedGamePacket extends IntrusiveNode {
               var6[0][var10] = MarkerSliderRenderer.field_b[var11];
               var18[0][var10 * 4] = IntrusiveNode.field_h[var11];
               var18[0][4 * var10 + 1] = ContentTransitionDialog.field_db[var11];
-              var18[0][2 + 4 * var10] = qa.field_c[var11];
+              var18[0][2 + 4 * var10] = ClientPlatformState.field_c[var11];
               var18[0][var10 * 4 + 3] = ToggleEndGameScreenAction.field_a[var11];
               if (AwtRasterBuffer.matchesLocalDisplayName(-27933, MarkerSliderRenderer.field_b[var11]) &&
-                ToggleEndGameScreenAction.field_a[var11] + (ContentTransitionDialog.field_db[var11] + qa.field_c[var11]) == 0) {
+                ToggleEndGameScreenAction.field_a[var11] + (ContentTransitionDialog.field_db[var11] + ClientPlatformState.field_c[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -107,10 +107,10 @@ final class DelayedGamePacket extends IntrusiveNode {
               var6[1][var13] = MarkerSliderRenderer.field_b[var11Lifetime1];
               var18[1][4 * var13] = IntrusiveNode.field_h[var11Lifetime1];
               var18[1][4 * var13 + 1] = ContentTransitionDialog.field_db[var11Lifetime1];
-              var18[1][var13 * 4 + 2] = qa.field_c[var11Lifetime1];
+              var18[1][var13 * 4 + 2] = ClientPlatformState.field_c[var11Lifetime1];
               var18[1][3 + var13 * 4] = ToggleEndGameScreenAction.field_a[var11Lifetime1];
               if (AwtRasterBuffer.matchesLocalDisplayName(-27933, MarkerSliderRenderer.field_b[var11Lifetime1]) &&
-                ToggleEndGameScreenAction.field_a[var11Lifetime1] + qa.field_c[var11Lifetime1] + ContentTransitionDialog.field_db[var11Lifetime1] == 0) {
+                ToggleEndGameScreenAction.field_a[var11Lifetime1] + ClientPlatformState.field_c[var11Lifetime1] + ContentTransitionDialog.field_db[var11Lifetime1] == 0) {
                 var6[1][var13] = null;
                 var13--;
               }
@@ -197,7 +197,7 @@ final class DelayedGamePacket extends IntrusiveNode {
 
     static {
         field_p = "Look sharp in this greaseproof suit. This fetching non-stick two piece will let you swim through oil as if it were water.";
-        field_r = new ae();
+        field_r = new ClientConnectionState();
         field_t = new String[][]{null, new String[]{"Freezing water: Sparkling water is so cold, it will start to freeze you. Unless you've packed a jumper or picked one up, you should try not stay in it for too long."}};
     }
 }

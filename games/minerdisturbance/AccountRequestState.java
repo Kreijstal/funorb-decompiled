@@ -32,7 +32,7 @@ final class AccountRequestState {
         int var5 = 0;
         int var6 = MinerDisturbance.field_ab;
         try {
-          PacketBuffer.field_n.field_T[0][bi.field_p] = 0;
+          PacketBuffer.field_n.field_T[0][ClientMetricsRequest.field_p] = 0;
           PacketBuffer.field_n.field_T[0][PlaceIronOreEditorTool.field_b] = 14540253;
           for (var4_int = param2; var4_int < PacketBuffer.field_n.field_G; var4_int++) {
             var5 = 169 + -76 * var4_int / PacketBuffer.field_n.field_G;

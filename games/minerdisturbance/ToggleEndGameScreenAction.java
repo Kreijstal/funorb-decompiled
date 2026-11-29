@@ -1168,7 +1168,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-115, "quittowebsite");
                 if (null != var2) {
-                  o.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 73);
+                  DialogResizeStage.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 73);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-114, "connectionrestored");
                 if (null != var2) {
@@ -1580,7 +1580,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-104, "create_optin_news_tooltip");
                 if (null != var2) {
-                  ig.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 118);
+                  MineProgressSupport.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, 118);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-124, "create_u13_email_tooltip");
                 if (var2 != null) {
@@ -1620,7 +1620,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-124, "create_alert_namechars");
                 if (null != var2) {
-                  ti.field_K = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9304);
+                  CheckboxWidget.field_K = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9304);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-106, "create_alert_nameleadingspace");
                 if (null != var2) {
@@ -1628,7 +1628,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-118, "create_alert_doublespace");
                 if (null != var2) {
-                  ra.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, -121);
+                  AccountNameRules.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, -121);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(param0 - 9218, "create_alert_passchars");
                 if (var2 != null) {
@@ -1636,7 +1636,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(82, "create_alert_passrepeated");
                 if (null != var2) {
-                  ra.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, -120);
+                  AccountNameRules.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, -120);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-116, "create_alert_passlength");
                 if (var2 != null) {
@@ -1664,7 +1664,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(110, "create_alert_email_unavailable");
                 if (var2 != null) {
-                  dl.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9311);
+                  ClientNoticeAndMouseSupport.field_a = FullscreenStatusDialog.decodeCp1252Bytes(var2, param0 ^ -9311);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(39, "create_alert_invaliddate");
                 if (null != var2) {
@@ -1688,7 +1688,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-123, "create_emailvalid");
                 if (null != var2) {
-                  c.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -126);
+                  MineResultsProcessor.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -126);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(104, "create_account_success");
                 if (var2 != null) {
@@ -2297,11 +2297,11 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-121, "achieved");
                 if (var2 != null) {
-                  dl.field_f = FullscreenStatusDialog.decodeCp1252Bytes(var2, 51);
+                  ClientNoticeAndMouseSupport.field_f = FullscreenStatusDialog.decodeCp1252Bytes(var2, 51);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-126, "orbpoints");
                 if (null != var2) {
-                  fn.field_q = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
+                  DelimitedTextRecord.field_q = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(120, "orbcoins");
                 if (null != var2) {
@@ -2325,7 +2325,7 @@ final class ToggleEndGameScreenAction implements MineEditorAction {
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-109, "no_highscores");
                 if (null != var2) {
-                  ae.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -128);
+                  ClientConnectionState.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -128);
                 }
                 var2 = PasswordValidator.loadNamedTextResourceBytes(-104, "hs_name");
                 if (null != var2) {

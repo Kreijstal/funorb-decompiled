@@ -129,11 +129,11 @@ final class CsvAndClientPacketSupport {
           }
           var2 = new IntrusiveDeque();
           while (param1.payload.length > param1.position) {
-            var2.addLast((byte) -124, new fn(DisplayNameSelectionPanel.readCsvRow(param1, (byte) -101)));
+            var2.addLast((byte) -124, new DelimitedTextRecord(DisplayNameSelectionPanel.readCsvRow(param1, (byte) -101)));
           }
           var3 = new String[var2.size((byte) -119)][];
           for (var4 = 0; var3.length > var4; var4++) {
-            var3[var4] = ((fn) (var2.removeFirst(DefaultTextWidgetRenderer.bitwiseXor(param0, 63791)))).field_n;
+            var3[var4] = ((DelimitedTextRecord) (var2.removeFirst(DefaultTextWidgetRenderer.bitwiseXor(param0, 63791)))).field_n;
           }
           stackIn_10_0 = var3;
           return stackIn_10_0;
@@ -156,10 +156,10 @@ final class CsvAndClientPacketSupport {
         int var2_intLifetime1;
         int var2_intLifetime2;
         try {
-          ah.field_b = param1.readUnsignedShort(-25) << 5;
+          DialogFadeOutState.field_b = param1.readUnsignedShort(-25) << 5;
           var2_int = param1.readUnsignedByte((byte) -54);
           ArchiveProvider.field_b = (var2_int & 7) << 18;
-          ah.field_b = ah.field_b + (var2_int >> 3);
+          DialogFadeOutState.field_b = DialogFadeOutState.field_b + (var2_int >> 3);
           ArchiveProvider.field_b = ArchiveProvider.field_b + (param1.readUnsignedShort(param0 ^ 41) << 2);
           var2_intLifetime1 = param1.readUnsignedByte((byte) -54);
           PlaceEffluviumOreEditorTool.field_h = var2_intLifetime1 << 15 & 2064384;

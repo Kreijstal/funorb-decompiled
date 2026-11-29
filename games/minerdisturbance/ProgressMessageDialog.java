@@ -175,7 +175,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(11, EncodedNameLoginCredentials.field_i, -89);
-            var6.addActionButton(17, o.field_b, -68);
+            var6.addActionButton(17, DialogResizeStage.field_b, -68);
           }
           if (param1 == 3) {
             var6.addActionButton(7, HighscoreSubmission.field_q, -82);

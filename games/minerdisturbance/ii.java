@@ -6,7 +6,7 @@ final class ii {
     static IntrusiveDeque field_b;
     static int field_a;
 
-    final static SoundEffectPlayback a(PcmSample param0, boolean param1) {
+    final static SoundEffectPlayback playSoundEffect(PcmSample param0, boolean param1) {
         RuntimeException var2 = null;
         SoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -33,7 +33,7 @@ final class ii {
         }
     }
 
-    final static String b(byte param0) {
+    final static String getAccountPasswordForCurrentFlow(byte param0) {
         if (ProxySocketConnector.field_l == AwtRasterBuffer.field_e) {
           return MidiNoteMask.field_r;
         }

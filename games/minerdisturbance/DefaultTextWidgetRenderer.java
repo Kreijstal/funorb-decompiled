@@ -882,14 +882,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var10 = MinerDisturbance.field_ab;
         try {
           var7_int = MineHintHistory.roundUpToMultipleOfEight((byte) 24, param3);
-          if (null == ae.field_d) {
-            ae.field_d = new java.security.SecureRandom();
+          if (null == ClientConnectionState.field_d) {
+            ClientConnectionState.field_d = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = ae.field_d.nextInt();
+            var8[var9] = ClientConnectionState.field_d.nextInt();
           }
           if (null == AccountRequestState.field_f ||
             !(var7_int <= AccountRequestState.field_f.payload.length)) {
@@ -899,24 +899,24 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           AccountRequestState.field_f.writeBytes(param0, param3, true, param2);
           AccountRequestState.field_f.padZerosTo(-1, var7_int);
           AccountRequestState.field_f.encryptXtea(var13, 31747);
-          if (null == c.field_a ||
-            !(c.field_a.payload.length >= 100)) {
-            c.field_a = new PacketBuffer(100);
+          if (null == MineResultsProcessor.field_a ||
+            !(MineResultsProcessor.field_a.payload.length >= 100)) {
+            MineResultsProcessor.field_a = new PacketBuffer(100);
           }
-          c.field_a.position = 0;
-          c.field_a.writeByte(10, 25564);
+          MineResultsProcessor.field_a.position = 0;
+          MineResultsProcessor.field_a.writeByte(10, 25564);
           if (param1 <= 8) {
             return;
           }
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            c.field_a.writeInt((byte) 84, var13[var11]);
+            MineResultsProcessor.field_a.writeInt((byte) 84, var13[var11]);
             var11++;
           }
-          c.field_a.writeShort((byte) 122, param3);
-          c.field_a.applyRsa((byte) -49, param4, param6);
-          param5.writeBytes(0, c.field_a.position, true, c.field_a.payload);
+          MineResultsProcessor.field_a.writeShort((byte) 122, param3);
+          MineResultsProcessor.field_a.applyRsa((byte) -49, param4, param6);
+          param5.writeBytes(0, MineResultsProcessor.field_a.position, true, MineResultsProcessor.field_a.payload);
           param5.writeBytes(0, AccountRequestState.field_f.position, true, AccountRequestState.field_f.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

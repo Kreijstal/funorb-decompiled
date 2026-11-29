@@ -28,9 +28,9 @@ final class ArchiveIndex {
         if (!(2 >= MeshMaterial.field_e)) {
           MeshMaterial.field_e = 2;
         }
-        ra.field_b = (param0 & 13) >> 2;
-        if (ra.field_b > param1) {
-          ra.field_b = 2;
+        AccountNameRules.field_b = (param0 & 13) >> 2;
+        if (AccountNameRules.field_b > param1) {
+          AccountNameRules.field_b = 2;
         }
         TintedButtonRenderer.field_t = param0 & 3;
         if (!(TintedButtonRenderer.field_t <= 2)) {
@@ -38,7 +38,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void drawDialogBackdrop(boolean param0, int param1, boolean param2) {
         int var3 = -2 % ((46 - param1) / 51);
         if (param0) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_c, 0, 192);
@@ -500,11 +500,11 @@ final class ArchiveIndex {
         field_e = null;
         field_j = null;
         if (param0 != 16704) {
-          ArchiveIndex.a(121);
+          ArchiveIndex.hasNoSeenHintsInCurrentGroup(121);
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasNoSeenHintsInCurrentGroup(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

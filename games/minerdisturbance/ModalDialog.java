@@ -59,13 +59,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final static void startTrackedMineBeep(int param0, int param1) {
-        dk.field_e = dk.field_e + 1;
-        if (25 == dk.field_e) {
-          dk.field_e = 0;
+        ClientSocketRequestState.field_e = ClientSocketRequestState.field_e + 1;
+        if (25 == ClientSocketRequestState.field_e) {
+          ClientSocketRequestState.field_e = 0;
         }
-        gl.field_u[dk.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, EmailLoginCredentials.field_f);
-        TextLineMetrics.registerSoundEffectStream(1963987425, gl.field_u[dk.field_e]);
-        IterableNodeHashTable.field_c[dk.field_e] = param0;
+        gl.field_u[ClientSocketRequestState.field_e] = RawPcmStream.createForPlaybackRate(PlaceIronOreEditorTool.field_a[17], 100, EmailLoginCredentials.field_f);
+        TextLineMetrics.registerSoundEffectStream(1963987425, gl.field_u[ClientSocketRequestState.field_e]);
+        IterableNodeHashTable.field_c[ClientSocketRequestState.field_e] = param0;
         if (param1 == 136989569) {
           return;
         }
@@ -74,7 +74,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     final void setCenteredSize(int param0, int param1, byte param2) {
         if (param2 == 55) {
-          this.setBounds(param0, -101, -param1 + ConfirmedEmailAvailabilityValidator.field_n >> 1, param1, ae.field_c - param0 >> 1);
+          this.setBounds(param0, -101, -param1 + ConfirmedEmailAvailabilityValidator.field_n >> 1, param1, ClientConnectionState.field_c - param0 >> 1);
           return;
         }
     }
@@ -207,7 +207,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + ConfirmedEmailAvailabilityValidator.field_n >> 1, ae.field_c - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + ConfirmedEmailAvailabilityValidator.field_n >> 1, ClientConnectionState.field_c - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_K = false;
           this.field_J = 0;

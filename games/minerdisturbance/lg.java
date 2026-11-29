@@ -41,7 +41,7 @@ final class lg {
                 this.var3 = 0;
             }
             void loadCaptionsAchievementsInstructionsAndRankNames() throws java.lang.RuntimeException {
-                fa.field_d = param0;
+                SessionTransitionSupport.field_d = param0;
                 var2 = ByteArrayPoolSupport.b(-1, "caption1");
                 if (var2 != null) {
                   HighscoreSubmissionQueue.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 43);
@@ -711,7 +711,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMacho");
                 if (var2 != null) {
-                  dl.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 58);
+                  ClientNoticeAndMouseSupport.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, 58);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMaestro");
                 if (var2 != null) {
@@ -727,7 +727,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingPitLord");
                 if (var2 != null) {
-                  fn.field_r = FullscreenStatusDialog.decodeCp1252Bytes(var2, -118);
+                  DelimitedTextRecord.field_r = FullscreenStatusDialog.decodeCp1252Bytes(var2, -118);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMhor");
                 if (null != var2) {
@@ -759,7 +759,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingArcticExplorer");
                 if (null != var2) {
-                  ti.field_L = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
+                  CheckboxWidget.field_L = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingIceman");
                 if (null != var2) {
@@ -1293,7 +1293,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseCrushed");
                 if (var2 != null) {
-                  nc.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -127);
+                  UnderlinedLinkRenderer.field_b = FullscreenStatusDialog.decodeCp1252Bytes(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseDrowned");
                 if (var2 != null) {
@@ -1453,7 +1453,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialMoving,0,0");
                 if (null != var2) {
-                  il.field_t[0][0] = FullscreenStatusDialog.decodeCp1252Bytes(var2, -4);
+                  ProgressRecordSubmission.field_t[0][0] = FullscreenStatusDialog.decodeCp1252Bytes(var2, -4);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialMining,0,0");
                 if (var2 != null) {
@@ -1701,7 +1701,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tooltipJetpack");
                 if (var2 != null) {
-                  ti.field_P = FullscreenStatusDialog.decodeCp1252Bytes(var2, -121);
+                  CheckboxWidget.field_P = FullscreenStatusDialog.decodeCp1252Bytes(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "basicKit");
                 if (null != var2) {
@@ -1753,7 +1753,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopCharge");
                 if (var2 != null) {
-                  ig.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
+                  MineProgressSupport.field_d = FullscreenStatusDialog.decodeCp1252Bytes(var2, -122);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "shopFist");
                 if (null != var2) {
@@ -1941,7 +1941,7 @@ final class lg {
                 if (null != var2) {
                   ByteStorage.field_a = var2[0] & 255;
                 }
-                fa.field_d = null;
+                SessionTransitionSupport.field_d = null;
             }
             void run() {
                 var3 = MinerDisturbance.field_ab;

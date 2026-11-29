@@ -61,7 +61,7 @@ final class u {
         }
     }
 
-    final static int b(int param0) {
+    final static int getTicksSinceMouseInput(int param0) {
         if (param0 != -4440) {
           field_a = (String) null;
           return DirectByteStorage.field_c;

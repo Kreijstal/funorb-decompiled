@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
+final class MineResultsProcessor {
     static int[] field_c;
     static String field_b;
     static PacketBuffer field_a;
 
-    final static void a(byte param0) {
+    final static void processMineResultsAndAchievements(byte param0) {
         int fieldTemp$13 = 0;
         int fieldTemp$14 = 0;
         int fieldTemp$10 = 0;
@@ -47,13 +47,13 @@ final class c {
             fieldTemp$14 = ph.field_c;
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$14 & 3)) {
-              if (0 <= ah.field_e &&
+              if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
               CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-              if (ah.field_e < 0) {
-                if (ah.field_e < 0 &&
+              if (DialogFadeOutState.field_e < 0) {
+                if (DialogFadeOutState.field_e < 0 &&
                   CheckboxWidgetRenderer.field_c == 5) {
                   CheckboxWidgetRenderer.field_c = 2;
                 }
@@ -74,13 +74,13 @@ final class c {
               fieldTemp$11 = ph.field_c;
               ph.field_c = ph.field_c + 1;
               if (0 == (fieldTemp$11 & 3)) {
-                if (0 <= ah.field_e &&
+                if (0 <= DialogFadeOutState.field_e &&
                   0 > CheckboxWidgetRenderer.field_c) {
                   return;
                 }
                 CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-                if (ah.field_e < 0) {
-                  if (ah.field_e < 0 &&
+                if (DialogFadeOutState.field_e < 0) {
+                  if (DialogFadeOutState.field_e < 0 &&
                     CheckboxWidgetRenderer.field_c == 5) {
                     CheckboxWidgetRenderer.field_c = 2;
                   }
@@ -96,16 +96,16 @@ final class c {
           fieldTemp$12 = ph.field_c;
           ph.field_c = ph.field_c + 1;
           if (0 == (fieldTemp$12 & 3)) {
-            if (0 > ah.field_e) {
+            if (0 > DialogFadeOutState.field_e) {
               CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-              if (ah.field_e >= 0) {
+              if (DialogFadeOutState.field_e >= 0) {
                 if (10 != CheckboxWidgetRenderer.field_c) {
                   return;
                 }
                 CheckboxWidgetRenderer.field_c = -1;
                 return;
               }
-              if (ah.field_e < 0 &&
+              if (DialogFadeOutState.field_e < 0 &&
                 CheckboxWidgetRenderer.field_c == 5) {
                 CheckboxWidgetRenderer.field_c = 2;
                 return;
@@ -113,8 +113,8 @@ final class c {
             } else {
               if (0 <= CheckboxWidgetRenderer.field_c) {
                 CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-                if (ah.field_e < 0) {
-                  if (ah.field_e < 0 &&
+                if (DialogFadeOutState.field_e < 0) {
+                  if (DialogFadeOutState.field_e < 0 &&
                     CheckboxWidgetRenderer.field_c == 5) {
                     CheckboxWidgetRenderer.field_c = 2;
                   }
@@ -146,13 +146,13 @@ final class c {
             fieldTemp$9 = ph.field_c;
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$9 & 3)) {
-              if (0 <= ah.field_e &&
+              if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
               CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-              if (ah.field_e < 0) {
-                if (ah.field_e < 0 &&
+              if (DialogFadeOutState.field_e < 0) {
+                if (DialogFadeOutState.field_e < 0 &&
                   CheckboxWidgetRenderer.field_c == 5) {
                   CheckboxWidgetRenderer.field_c = 2;
                 }
@@ -173,13 +173,13 @@ final class c {
               fieldTemp$6 = ph.field_c;
               ph.field_c = ph.field_c + 1;
               if (0 == (fieldTemp$6 & 3)) {
-                if (0 <= ah.field_e &&
+                if (0 <= DialogFadeOutState.field_e &&
                   0 > CheckboxWidgetRenderer.field_c) {
                   return;
                 }
                 CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-                if (ah.field_e < 0) {
-                  if (ah.field_e < 0 &&
+                if (DialogFadeOutState.field_e < 0) {
+                  if (DialogFadeOutState.field_e < 0 &&
                     CheckboxWidgetRenderer.field_c == 5) {
                     CheckboxWidgetRenderer.field_c = 2;
                   }
@@ -197,16 +197,16 @@ final class c {
           if (0 != (fieldTemp$7 & 3)) {
             return;
           }
-          if (0 > ah.field_e) {
+          if (0 > DialogFadeOutState.field_e) {
             CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-            if (ah.field_e >= 0) {
+            if (DialogFadeOutState.field_e >= 0) {
               if (10 != CheckboxWidgetRenderer.field_c) {
                 return;
               }
               CheckboxWidgetRenderer.field_c = -1;
               return;
             }
-            if (ah.field_e < 0 &&
+            if (DialogFadeOutState.field_e < 0 &&
               CheckboxWidgetRenderer.field_c == 5) {
               CheckboxWidgetRenderer.field_c = 2;
               return;
@@ -217,8 +217,8 @@ final class c {
             return;
           }
           CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-          if (ah.field_e < 0) {
-            if (ah.field_e < 0 &&
+          if (DialogFadeOutState.field_e < 0) {
+            if (DialogFadeOutState.field_e < 0 &&
               CheckboxWidgetRenderer.field_c == 5) {
               CheckboxWidgetRenderer.field_c = 2;
             }
@@ -252,13 +252,13 @@ final class c {
           fieldTemp$4 = ph.field_c;
           ph.field_c = ph.field_c + 1;
           if (0 == (fieldTemp$4 & 3)) {
-            if (0 <= ah.field_e &&
+            if (0 <= DialogFadeOutState.field_e &&
               0 > CheckboxWidgetRenderer.field_c) {
               return;
             }
             CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-            if (ah.field_e < 0) {
-              if (ah.field_e < 0 &&
+            if (DialogFadeOutState.field_e < 0) {
+              if (DialogFadeOutState.field_e < 0 &&
                 CheckboxWidgetRenderer.field_c == 5) {
                 CheckboxWidgetRenderer.field_c = 2;
               }
@@ -279,19 +279,19 @@ final class c {
             fieldTemp$1 = ph.field_c;
             ph.field_c = ph.field_c + 1;
             if (0 == (fieldTemp$1 & 3)) {
-              if (0 <= ah.field_e &&
+              if (0 <= DialogFadeOutState.field_e &&
                 0 > CheckboxWidgetRenderer.field_c) {
                 return;
               }
               CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-              if (ah.field_e >= 0) {
+              if (DialogFadeOutState.field_e >= 0) {
                 if (10 != CheckboxWidgetRenderer.field_c) {
                   return;
                 }
                 CheckboxWidgetRenderer.field_c = -1;
                 return;
               }
-              if (ah.field_e < 0 &&
+              if (DialogFadeOutState.field_e < 0 &&
                 CheckboxWidgetRenderer.field_c == 5) {
                 CheckboxWidgetRenderer.field_c = 2;
                 return;
@@ -305,19 +305,19 @@ final class c {
         if (0 != (fieldTemp$2 & 3)) {
           return;
         }
-        if (0 <= ah.field_e &&
+        if (0 <= DialogFadeOutState.field_e &&
           0 > CheckboxWidgetRenderer.field_c) {
           return;
         }
         CheckboxWidgetRenderer.field_c = CheckboxWidgetRenderer.field_c + 1;
-        if (ah.field_e >= 0) {
+        if (DialogFadeOutState.field_e >= 0) {
           if (10 != CheckboxWidgetRenderer.field_c) {
             return;
           }
           CheckboxWidgetRenderer.field_c = -1;
           return;
         }
-        if (ah.field_e < 0 &&
+        if (DialogFadeOutState.field_e < 0 &&
           CheckboxWidgetRenderer.field_c == 5) {
           CheckboxWidgetRenderer.field_c = 2;
           return;

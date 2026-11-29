@@ -281,7 +281,7 @@ final class MembershipExpansionPanel {
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "arialish12") &&
           AccountCreationResultPanel.field_xb.tryLoadGroupByName(false, "pump32")) {
           RegistrationAgreementPane.field_K = SoftwareMesh.loadNamedIndexedSprite("members_expansion_screen", ExpansionPanelState.field_c, "frame", (byte) -77);
-          ah.field_d = DelayedGamePacket.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", ExpansionPanelState.field_c);
+          DialogFadeOutState.field_d = DelayedGamePacket.loadNamedRgbSprite("arrow", -29553, "members_expansion_screen", ExpansionPanelState.field_c);
           MineDepthProfile.field_m = AppletStartupSupport.loadNamedBinaryBitmapFont("arialish12", -102, AccountCreationResultPanel.field_xb, ExpansionPanelState.field_c, "");
           DualLinkNode.field_r = EmailLoginCredentials.loadNamedCoverageBitmapFont(AccountCreationResultPanel.field_xb, (byte) 125, "pump32", "", ExpansionPanelState.field_c);
           DisplaySupport.field_c = LoginDialogSupport.loadNamedRgbOrArgbSprite("benefit_orbs", ExpansionPanelState.field_c, -115, "members_expansion_screen");
@@ -297,28 +297,28 @@ final class MembershipExpansionPanel {
         this.field_g.draw(376, 339);
         this.field_q.draw(9, 9);
         RegistrationAgreementPane.field_K.draw(0, 0);
-        if (null != ah.field_d) {
-          ah.field_d.draw(9, 257);
-          ah.field_d.drawHorizontalFlip(558, 257);
+        if (null != DialogFadeOutState.field_d) {
+          DialogFadeOutState.field_d.draw(9, 257);
+          DialogFadeOutState.field_d.drawHorizontalFlip(558, 257);
           if (257 < NodeHashTableIterator.field_e &&
             NodeHashTableIterator.field_e < 290) {
             var2Lifetime2 = 40 + (40 * MineMenuPage.lookupFixedPointSine(this.field_t << 4, (byte) -114) >> 16);
             if (0 < var2Lifetime2) {
               if (RasterTargetSnapshot.field_w > 9 &&
                 82 > RasterTargetSnapshot.field_w) {
-                ah.field_d.drawAdditive(8, 256, var2Lifetime2);
-                ah.field_d.drawAdditive(10, 256, var2Lifetime2);
-                ah.field_d.drawAdditive(8, 258, var2Lifetime2);
-                ah.field_d.drawAdditive(10, 258, var2Lifetime2);
+                DialogFadeOutState.field_d.drawAdditive(8, 256, var2Lifetime2);
+                DialogFadeOutState.field_d.drawAdditive(10, 256, var2Lifetime2);
+                DialogFadeOutState.field_d.drawAdditive(8, 258, var2Lifetime2);
+                DialogFadeOutState.field_d.drawAdditive(10, 258, var2Lifetime2);
               } else {
                 if (RasterTargetSnapshot.field_w > 558 &&
                   RasterTargetSnapshot.field_w < 631) {
-                  ah.field_d.flipHorizontal();
-                  ah.field_d.drawAdditive(557, 256, var2Lifetime2);
-                  ah.field_d.drawAdditive(559, 256, var2Lifetime2);
-                  ah.field_d.drawAdditive(557, 258, var2Lifetime2);
-                  ah.field_d.drawAdditive(559, 258, var2Lifetime2);
-                  ah.field_d.flipHorizontal();
+                  DialogFadeOutState.field_d.flipHorizontal();
+                  DialogFadeOutState.field_d.drawAdditive(557, 256, var2Lifetime2);
+                  DialogFadeOutState.field_d.drawAdditive(559, 256, var2Lifetime2);
+                  DialogFadeOutState.field_d.drawAdditive(557, 258, var2Lifetime2);
+                  DialogFadeOutState.field_d.drawAdditive(559, 258, var2Lifetime2);
+                  DialogFadeOutState.field_d.flipHorizontal();
                 }
               }
             }
@@ -378,7 +378,7 @@ final class MembershipExpansionPanel {
         RuntimeException var9 = null;
         var12 = MinerDisturbance.field_ab;
         try {
-          ti.pushRasterTarget((byte) 127);
+          CheckboxWidget.pushRasterTarget((byte) 127);
           for (var9_int = param5; param6 > var9_int; var9_int++) {
             SoftwareRasterizer.setClip(param7, var9_int, param0, 1 + var9_int);
             var10 = param4.length * var9_int / param6;
@@ -551,7 +551,7 @@ final class MembershipExpansionPanel {
             this.field_o = true;
           }
         }
-        if (ah.field_d != null) {
+        if (DialogFadeOutState.field_d != null) {
           var4 = 0;
           if (ContentTransitionDialog.field_ab != 0 &&
             257 < GameAppletShell.field_e &&

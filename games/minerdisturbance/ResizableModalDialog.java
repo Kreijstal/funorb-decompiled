@@ -38,7 +38,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             ClientConnectionSupport.field_f[var1_intLifetime1] = 0L;
           }
-          ig.field_b = 0;
+          MineProgressSupport.field_b = 0;
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "wf.T(" + param0 + ')');
         }
@@ -194,7 +194,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param2 != 8) {
           field_N = (String) null;
         }
-        ti.pushRasterTarget((byte) 127);
+        CheckboxWidget.pushRasterTarget((byte) 127);
         SoftwareRasterizer.intersectClip(param1, param0, param3, param4);
     }
 

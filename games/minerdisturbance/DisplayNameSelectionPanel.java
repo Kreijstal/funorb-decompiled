@@ -6,8 +6,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private InteractiveWidget field_P;
     NameSuggestionsPanel field_K;
     private ValidatedTextField field_N;
-    static ae field_M;
-    static gh field_O;
+    static ClientConnectionState field_M;
+    static DialogTransitionStage field_O;
     static String field_L;
     static String field_I;
 
@@ -221,7 +221,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_N.setFieldValidator(new AccountNameAvailabilityValidator(this.field_N), 1048576);
         this.field_P.field_E = false;
         this.field_P.field_A = (WidgetRenderer) ((Object) new TintedButtonRenderer());
-        this.field_J.field_A = (WidgetRenderer) ((Object) new nc());
+        this.field_J.field_A = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
         this.field_N.field_A = (WidgetRenderer) ((Object) new GradientBorderTextRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -373,7 +373,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           var4 = var3.getValidationStatus(24595);
           if (param0 < 25) {
-            field_M = (ae) null;
+            field_M = (ClientConnectionState) null;
           }
           stackIn_8_0 = (var4 == BeveledFrameFactory.field_a);
           return stackIn_8_0;
@@ -396,7 +396,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           super.updatePointer(param0, param1, (byte) 103, param3);
           this.field_P.field_E = this.canSubmitDisplayName((byte) -14);
           if (param2 < 49) {
-            field_M = (ae) null;
+            field_M = (ClientConnectionState) null;
           }
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "lm.V(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -564,8 +564,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     }
 
     static {
-        field_M = new ae();
-        field_O = new gh();
+        field_M = new ClientConnectionState();
+        field_O = new DialogTransitionStage();
         field_I = "Fed up of slip-sliding around? Grab these designer crampons and put the latest footwear craze to a practical use! You'll grip the ice as if it were rock.";
     }
 }

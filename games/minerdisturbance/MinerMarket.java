@@ -66,7 +66,7 @@ final class MinerMarket {
             this.field_o = true;
             ValidatedTextField.field_V = true;
             this.field_q.resetMineRun((byte) 78);
-            PcmResampler.a(false);
+            PcmResampler.clearShownMineHintFlags(false);
             return;
           }
           this.field_y = 100;
@@ -74,7 +74,7 @@ final class MinerMarket {
         }
         if (param2 == -2) {
           this.field_j[21] = 2;
-          if (ah.field_f != 0) {
+          if (DialogFadeOutState.field_f != 0) {
             if (MineEquipmentState.field_b[2] &&
               MineEquipmentState.field_b[0] &&
               MineEquipmentState.field_b[16] &&
@@ -150,7 +150,7 @@ final class MinerMarket {
               2 != var5Lifetime1 &&
               var5Lifetime1 != 6 &&
               var5Lifetime1 != 7 &&
-              3 != var5Lifetime1 && (ah.field_f != 1 ||
+              3 != var5Lifetime1 && (DialogFadeOutState.field_f != 1 ||
               var5Lifetime1 != 16) && MineEquipmentState.field_b[var5Lifetime1]) {
               this.field_j[var5Lifetime1] = 2;
               MineEquipmentState.field_b[var5Lifetime1] = false;
@@ -162,13 +162,13 @@ final class MinerMarket {
           MineEquipmentState.field_b[2] = true;
           MineEquipmentState.field_b[3] = true;
           MineEquipmentState.field_b[0] = true;
-          if (ah.field_f == 1) {
+          if (DialogFadeOutState.field_f == 1) {
             stackIn_63_1 = 6;
           } else {
             stackIn_63_1 = 5;
           }
           this.field_f = stackIn_63_1;
-          if (ah.field_f == 1) {
+          if (DialogFadeOutState.field_f == 1) {
             if (!MineEquipmentState.field_b[16]) {
               this.field_j[16] = 2;
             }
@@ -182,7 +182,7 @@ final class MinerMarket {
           }
         } else {
           if (-4 != param2) {
-            param2 = WidgetAppearance.field_g[ah.field_f][param2];
+            param2 = WidgetAppearance.field_g[DialogFadeOutState.field_f][param2];
           } else {
             stackIn_80_0 = !(BeveledFrameFactory.field_b);
             BeveledFrameFactory.field_b = stackIn_80_0;
@@ -350,7 +350,7 @@ final class MinerMarket {
           var1 = MineScoreAndPlayerAssets.field_d;
           if (var1 > 0) {
             if (1 != var1) {
-              ProxySocketConnector.field_i = oa.substituteIndexedPlaceholders((byte) -99, SoftwareMesh.field_A, new String[]{Integer.toString(var1)});
+              ProxySocketConnector.field_i = DefaultTextStyle.substituteIndexedPlaceholders((byte) -99, SoftwareMesh.field_A, new String[]{Integer.toString(var1)});
             } else {
               ProxySocketConnector.field_i = DialWidgetRenderer.field_g;
             }
@@ -392,10 +392,10 @@ final class MinerMarket {
             }
           }
         }
-        if (ah.field_f == 0) {
+        if (DialogFadeOutState.field_f == 0) {
           return (var2 != 5);
         }
-        if (ah.field_f != 1) {
+        if (DialogFadeOutState.field_f != 1) {
           return false;
         }
         return (var2 != 6);
@@ -460,8 +460,8 @@ final class MinerMarket {
           if (this.field_v < -640) {
             this.field_q.field_Q = null;
             if (ValidatedTextField.field_V) {
-              el.playMusicForMine(ah.field_f, param1 - 5624);
-              fa.clearNewAchievementFlags(param1 + 15262);
+              el.playMusicForMine(DialogFadeOutState.field_f, param1 - 5624);
+              SessionTransitionSupport.clearNewAchievementFlags(param1 + 15262);
             } else {
               DialogMessagePane.returnToMineMenu((byte) 81);
             }
@@ -478,8 +478,8 @@ final class MinerMarket {
           }
         }
         this.field_k = 30 + (int)(0.5 + Math.sin((double)(this.field_c >> 2)) * 30.0);
-        var5 = ClearFluidEditorTool.field_c[ah.field_f][0].field_A;
-        var6 = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
+        var5 = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_A;
+        var6 = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_x;
         var7 = 5;
         var8 = 0;
         var9 = 0;
@@ -502,7 +502,7 @@ final class MinerMarket {
           this.field_v >= 0) {
           this.field_a = -1;
           var12 = 3;
-          if (ah.field_f == 1) {
+          if (DialogFadeOutState.field_f == 1) {
             var12 = 4;
           }
           var13 = 0;
@@ -618,7 +618,7 @@ final class MinerMarket {
                 this.field_j[var12Lifetime1] = 2;
               }
             }
-            if (ah.field_f == 0) {
+            if (DialogFadeOutState.field_f == 0) {
               if (MineEquipmentState.field_b[2] &&
                 MineEquipmentState.field_b[0] &&
                 MineEquipmentState.field_b[3] &&
@@ -637,7 +637,7 @@ final class MinerMarket {
                 this.field_j[21] = 2;
               }
             }
-            if (ah.field_f == 1) {
+            if (DialogFadeOutState.field_f == 1) {
               if (MineEquipmentState.field_b[2] &&
                 MineEquipmentState.field_b[0] &&
                 MineEquipmentState.field_b[3] &&
@@ -676,7 +676,7 @@ final class MinerMarket {
           }
           if (97 == DelimitedTextField.field_t) {
             var12Lifetime2 = 1;
-            if (this.field_a < -1 + WidgetAppearance.field_g[ah.field_f].length &&
+            if (this.field_a < -1 + WidgetAppearance.field_g[DialogFadeOutState.field_f].length &&
               -2 < this.field_a) {
               this.field_a = this.field_a + 1;
             } else {
@@ -691,13 +691,13 @@ final class MinerMarket {
           }
           if (99 == DelimitedTextField.field_t) {
             if (this.field_a >= 0 &&
-              5 < -this.field_a + WidgetAppearance.field_g[ah.field_f].length) {
+              5 < -this.field_a + WidgetAppearance.field_g[DialogFadeOutState.field_f].length) {
               this.field_a = this.field_a + 5;
-              if (!(this.field_a < WidgetAppearance.field_g[ah.field_f].length - 1)) {
-                this.field_a = WidgetAppearance.field_g[ah.field_f].length - 1;
+              if (!(this.field_a < WidgetAppearance.field_g[DialogFadeOutState.field_f].length - 1)) {
+                this.field_a = WidgetAppearance.field_g[DialogFadeOutState.field_f].length - 1;
               }
             } else if (this.field_a >= 0 &&
-              -this.field_a + WidgetAppearance.field_g[ah.field_f].length <= 5) {
+              -this.field_a + WidgetAppearance.field_g[DialogFadeOutState.field_f].length <= 5) {
               this.field_l = this.field_a;
               this.field_a = -2;
             } else {
@@ -832,12 +832,12 @@ final class MinerMarket {
         int var11Lifetime2;
         var20 = MinerDisturbance.field_ab;
         if (this.field_v != 0) {
-          FillOilEditorTool.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 100);
+          FillOilEditorTool.field_a[DialogFadeOutState.field_f].drawTransparentWithIntensity(this.field_v, 0, 100);
         } else {
           if (this.field_c <= 40) {
-            FillOilEditorTool.field_a[ah.field_f].drawTransparentWithIntensity(this.field_v, 0, 178 + (int)(60.0 * Math.sin((double)(this.field_c * 2)) + 18.0 * Math.cos((double)(3 * this.field_c))));
+            FillOilEditorTool.field_a[DialogFadeOutState.field_f].drawTransparentWithIntensity(this.field_v, 0, 178 + (int)(60.0 * Math.sin((double)(this.field_c * 2)) + 18.0 * Math.cos((double)(3 * this.field_c))));
           } else {
-            FillOilEditorTool.field_a[ah.field_f].drawOpaque(this.field_v, 0);
+            FillOilEditorTool.field_a[DialogFadeOutState.field_f].drawOpaque(this.field_v, 0);
           }
         }
         SecondaryNodeDeque.field_d.draw(-(SecondaryNodeDeque.field_d.field_x >> 1) + 320, this.field_v);
@@ -856,12 +856,12 @@ final class MinerMarket {
           }
           SoftwareRasterizer.addRadialGlow(var4 << 4, 42 + this.field_v << 4, 800, var2, RadialSelectorWidget.field_I);
         }
-        var2Lifetime1 = ClearFluidEditorTool.field_c[ah.field_f][0].field_A;
-        var3Lifetime1 = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
+        var2Lifetime1 = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_A;
+        var3Lifetime1 = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_x;
         var4Lifetime1 = 5;
         var5 = 0;
         var6 = 3;
-        if (ah.field_f == 1) {
+        if (DialogFadeOutState.field_f == 1) {
           var6 = 4;
         }
         var7 = 0;
@@ -900,13 +900,13 @@ final class MinerMarket {
             if (var21 >= 21) {
               break;
             }
-            var9_intLifetime1 = WidgetAppearance.field_g[ah.field_f][var21];
+            var9_intLifetime1 = WidgetAppearance.field_g[DialogFadeOutState.field_f][var21];
             var10Lifetime1 = this.field_g[var9_intLifetime1];
             var11Lifetime1 = this.field_p[var9_intLifetime1];
             var12 = var11Lifetime1 + var3Lifetime1;
             var13_int = this.field_i[var9_intLifetime1] ? 1 : 0;
-            var22 = ClearFluidEditorTool.field_c[ah.field_f][var9_intLifetime1];
-            var15 = PlaceWalrusEditorTool.field_e[ah.field_f][var9_intLifetime1];
+            var22 = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][var9_intLifetime1];
+            var15 = PlaceWalrusEditorTool.field_e[DialogFadeOutState.field_f][var9_intLifetime1];
             var16 = this.field_v + (var8_intLifetime1 * (16 + var3Lifetime1) + 40);
             var17 = 80 + var7Lifetime1 * (var2Lifetime1 + 4);
             var18 = -(var11Lifetime1 >> 1) + var16;
@@ -1043,18 +1043,18 @@ final class MinerMarket {
         if (this.field_v == 0) {
           var12 = -1;
           if (this.field_a >= 0 &&
-            WidgetAppearance.field_g[ah.field_f].length > this.field_a) {
-            var12 = WidgetAppearance.field_g[ah.field_f][this.field_a];
+            WidgetAppearance.field_g[DialogFadeOutState.field_f].length > this.field_a) {
+            var12 = WidgetAppearance.field_g[DialogFadeOutState.field_f][this.field_a];
           }
           var13 = null;
           if (6 == var12) {
             RichTextWidget.field_K[6].drawOpaque(487, 326);
-            var13_ref = FillOilEditorTool.field_h[ah.field_f];
+            var13_ref = FillOilEditorTool.field_h[DialogFadeOutState.field_f];
           } else {
             if (var12 != 0) {
               if (var12 == 2) {
                 RichTextWidget.field_K[2].drawOpaque(487, 326);
-                var13_ref = gl.field_x[ah.field_f];
+                var13_ref = gl.field_x[DialogFadeOutState.field_f];
               } else {
                 if (var12 != 3) {
                   if (var12 != 7) {
@@ -1089,7 +1089,7 @@ final class MinerMarket {
                                                     RichTextWidget.field_K[19].drawOpaque(487, 326);
                                                     var13_ref = DialogMessagePane.field_K;
                                                   } else {
-                                                    var13_ref = MarkerSlider.field_R[ah.field_f];
+                                                    var13_ref = MarkerSlider.field_R[DialogFadeOutState.field_f];
                                                   }
                                                 }
                                               } else {
@@ -1110,7 +1110,7 @@ final class MinerMarket {
                                         }
                                       } else {
                                         RichTextWidget.field_K[13].drawOpaque(487, 326);
-                                        var13_ref = WidgetStyleProperties.field_kb[ah.field_f];
+                                        var13_ref = WidgetStyleProperties.field_kb[DialogFadeOutState.field_f];
                                       }
                                     } else {
                                       RichTextWidget.field_K[12].drawOpaque(487, 326);
@@ -1133,11 +1133,11 @@ final class MinerMarket {
                         }
                       } else {
                         RichTextWidget.field_K[1].drawOpaque(487, 326);
-                        var13_ref = ig.field_d;
+                        var13_ref = MineProgressSupport.field_d;
                       }
                     } else {
                       RichTextWidget.field_K[9].drawOpaque(487, 326);
-                      var13_ref = LoadingProgressSupport.field_w[ah.field_f];
+                      var13_ref = LoadingProgressSupport.field_w[DialogFadeOutState.field_f];
                     }
                   } else {
                     RichTextWidget.field_K[7].drawOpaque(487, 326);
@@ -1150,7 +1150,7 @@ final class MinerMarket {
               }
             } else {
               RichTextWidget.field_K[0].drawOpaque(487, 326);
-              var13_ref = ModalDialogHost.field_J[ah.field_f];
+              var13_ref = ModalDialogHost.field_J[DialogFadeOutState.field_f];
             }
           }
           if (var13_ref != null) {
@@ -1159,7 +1159,7 @@ final class MinerMarket {
             stackIn_155_2 = 205;
             stackIn_155_3 = 327;
             stackIn_155_4 = 384;
-            if (MarkerSlider.field_R[ah.field_f] == var13_ref) {
+            if (MarkerSlider.field_R[DialogFadeOutState.field_f] == var13_ref) {
               stackIn_156_5 = 0;
             } else {
               stackIn_156_5 = RichTextWidget.field_K[13].field_x + 20;
@@ -1168,14 +1168,14 @@ final class MinerMarket {
           }
           var14 = PrintMineValueAction.field_a;
           if (var12 >= 0) {
-            var14.drawRightAligned(oa.substituteIndexedPlaceholders((byte) -77, SavedDataReadRequest.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
+            var14.drawRightAligned(DefaultTextStyle.substituteIndexedPlaceholders((byte) -77, SavedDataReadRequest.field_r, new String[]{Integer.toString(this.field_g[var12] * 100)}), 462, 418, 1, -1);
           }
           if (this.field_y > 0 &&
             this.field_y % 10 < 5) {
-            var14.drawString(oa.substituteIndexedPlaceholders((byte) -73, MarkerSlider.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
+            var14.drawString(DefaultTextStyle.substituteIndexedPlaceholders((byte) -73, MarkerSlider.field_M, new String[]{Integer.toString(100 * this.field_f)}), 52 + var7Lifetime2, 418, 16711680, -1);
             return;
           }
-          var14.drawString(oa.substituteIndexedPlaceholders((byte) -126, MarkerSlider.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
+          var14.drawString(DefaultTextStyle.substituteIndexedPlaceholders((byte) -126, MarkerSlider.field_M, new String[]{Integer.toString(this.field_f * 100)}), 52 + var7Lifetime2, 418, 1, -1);
         }
         return;
     }
@@ -1211,11 +1211,11 @@ final class MinerMarket {
         try {
           this.field_q = param0;
           this.field_f = 5;
-          if (ah.field_f == 1) {
+          if (DialogFadeOutState.field_f == 1) {
             this.field_f = 6;
           }
           IncomingGamePacketState.setGameScoreMultiplier(1, -22156);
-          if (ah.field_f != AchievementPopupEntry.field_o) {
+          if (DialogFadeOutState.field_f != AchievementPopupEntry.field_o) {
             for (var3_int = 0; var3_int < 21; var3_int++) {
               MineEquipmentState.field_b[var3_int] = false;
             }
@@ -1236,8 +1236,8 @@ final class MinerMarket {
               var5++;
             }
           }
-          this.field_d = ClearFluidEditorTool.field_c[ah.field_f][0].field_x;
-          this.field_h = new Sprite(this.field_d, ClearFluidEditorTool.field_c[ah.field_f][0].field_A);
+          this.field_d = ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_x;
+          this.field_h = new Sprite(this.field_d, ClearFluidEditorTool.field_c[DialogFadeOutState.field_f][0].field_A);
           this.field_l = -1;
           this.field_y = 0;
           this.field_r = new Sprite(MembershipExpansionPanel.field_r.field_x, MembershipExpansionPanel.field_r.field_A);

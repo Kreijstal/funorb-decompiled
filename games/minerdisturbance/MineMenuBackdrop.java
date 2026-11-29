@@ -36,7 +36,7 @@ final class MineMenuBackdrop {
             var13 = param7;
             var14 = param0;
             var15 = var17[var11] >> 1 & 8355711;
-            var10[var11] = var15 + (c.bitwiseAnd(16711680, var12 >> 1) + (c.bitwiseAnd(65280, var13 >> 9) + c.bitwiseAnd(var14 >> 17, 255)));
+            var10[var11] = var15 + (MineResultsProcessor.bitwiseAnd(16711680, var12 >> 1) + (MineResultsProcessor.bitwiseAnd(65280, var13 >> 9) + MineResultsProcessor.bitwiseAnd(var14 >> 17, 255)));
             param3++;
             param0 = param0 + param4;
             param8 = param8 + param2;

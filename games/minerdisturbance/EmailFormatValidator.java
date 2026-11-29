@@ -19,7 +19,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           var3_int = 9 % ((49 - param0) / 56);
-          stackIn_5_0 = c.field_b;
+          stackIn_5_0 = MineResultsProcessor.field_b;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

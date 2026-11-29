@@ -86,7 +86,7 @@ final class GamePacketInput {
             }
             var4 = SecondaryNodeDeque.field_f;
             if (AwtRasterBuffer.field_k != 0.0) {
-              var4 = (int)((double)var4 + dk.field_a.nextGaussian() * AwtRasterBuffer.field_k);
+              var4 = (int)((double)var4 + ClientSocketRequestState.field_a.nextGaussian() * AwtRasterBuffer.field_k);
               if (0 > var4) {
                 var4 = 0;
               }

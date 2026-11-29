@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ig {
+final class MineProgressSupport {
     static int field_e;
     static String field_d;
     static ResourceArchive field_c;
@@ -28,7 +28,7 @@ final class ig {
         return false;
     }
 
-    final static void a(int param0, int param1, il param2) {
+    final static void writeProgressRecordSubmission(int param0, int param1, ProgressRecordSubmission param2) {
         CipherPacketBuffer var3 = null;
         int var4 = 0;
         try {
@@ -50,15 +50,15 @@ final class ig {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearProgressSupportReferences(int param0) {
         field_c = null;
         field_d = null;
         if (param0 >= 44) {
           field_a = null;
           return;
         }
-        il var2 = (il) null;
-        ig.a(7, 86, (il) null);
+        ProgressRecordSubmission var2 = (ProgressRecordSubmission) null;
+        MineProgressSupport.writeProgressRecordSubmission(7, 86, (ProgressRecordSubmission) null);
         field_a = null;
     }
 

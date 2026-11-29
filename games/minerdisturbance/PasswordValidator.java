@@ -65,12 +65,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = MineGridAndClientState.field_a;
             return stackIn_6_0;
           }
-          if (bi.containsNonAsciiAlphanumeric(0, var5)) {
+          if (ClientMetricsRequest.containsNonAsciiAlphanumeric(0, var5)) {
             stackIn_9_0 = ArchiveSourceManager.field_b;
             return stackIn_9_0;
           }
           if (MineMenuBackdrop.isRepeatedCharacterString(var5, (byte) 126)) {
-            stackIn_12_0 = ra.field_d;
+            stackIn_12_0 = AccountNameRules.field_d;
             return stackIn_12_0;
           }
           var6 = -127 % ((param0 - 49) / 56);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh {
+final class DialogTransitionStage {
     static BitmapFont field_b;
     static Sprite field_a;
 
@@ -9,28 +9,28 @@ final class gh {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendProgressRecordRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        il var4 = null;
-        jb var5 = null;
+        ProgressRecordSubmission var4 = null;
+        IntegerArrayQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = MinerDisturbance.field_ab;
         try {
-          var4 = (il) (IsaacRandom.field_h.beginForward(67));
+          var4 = (ProgressRecordSubmission) (IsaacRandom.field_h.beginForward(67));
           while (var4 != null) {
-            ig.a(param0, 1, var4);
-            var4 = (il) (IsaacRandom.field_h.nextForward((byte) 56));
+            MineProgressSupport.writeProgressRecordSubmission(param0, 1, var4);
+            var4 = (ProgressRecordSubmission) (IsaacRandom.field_h.nextForward((byte) 56));
           }
-          var5 = (jb) (IterableNodeHashTable.field_a.beginForward(96));
+          var5 = (IntegerArrayQuery) (IterableNodeHashTable.field_a.beginForward(96));
           while (var5 != null) {
-            ti.a(var5, true, param0);
-            var5 = (jb) (IterableNodeHashTable.field_a.nextForward((byte) 56));
+            CheckboxWidget.writeIntegerArrayQuery(var5, true, param0);
+            var5 = (IntegerArrayQuery) (IterableNodeHashTable.field_a.nextForward((byte) 56));
           }
           if (param1 == 21121) {
             return;
           }
-          gh.a(-85, -101);
+          DialogTransitionStage.resendProgressRecordRequests(-85, -101);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

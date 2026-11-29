@@ -277,7 +277,7 @@ class RichTextWidget extends InteractiveWidget {
         }
         MineEditorTools.c(109);
         BufferedSocket.a(-118);
-        CacheValueEntry.a(true);
+        CacheValueEntry.closeArchiveAndCacheServices(true);
         if (NetworkGameClient.isGameConnectionReady(-1)) {
           OutgoingGamePacketState.field_c.writeCipheredByte((byte) -75, 1);
           ArchiveSourceManager.flushOutgoingPackets((byte) 83, 0);

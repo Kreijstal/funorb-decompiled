@@ -32,7 +32,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        nc var4 = null;
+        UnderlinedLinkRenderer var4 = null;
         int var5 = 0;
         int var7 = 0;
         var7 = MinerDisturbance.field_ab;
@@ -45,7 +45,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_O[var4_int] = MineDebrisParticle.formatBase37DisplayName((CharSequence) ((Object) param1[var4_int]), false).replace(' ', ' ');
             }
-            var4 = new nc(FinishEditingAction.field_d, 0, 1);
+            var4 = new UnderlinedLinkRenderer(FinishEditingAction.field_d, 0, 1);
             var5 = -58 % ((-20 - param0) / 54);
             this.field_N = new InteractiveWidget[1 + var3_int];
             for (var6 = 0; var6 < var3_int; var6++) {

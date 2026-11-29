@@ -258,9 +258,9 @@ final class MineEntity {
                     stackIn_51_0 = (!MineTile.hasWaterAtTileOffset(this.field_n, this.field_p, 1, 1)) ? 0 : 1;
                     var4Lifetime1 = stackIn_51_0;
                     if (var4Lifetime1 == 0) {
-                      stackIn_55_0 = fi.field_b[0];
+                      stackIn_55_0 = MineIntroAndHintSupport.field_b[0];
                     } else {
-                      stackIn_55_0 = fi.field_b[1];
+                      stackIn_55_0 = MineIntroAndHintSupport.field_b[1];
                     }
                     var5_ref_ea = stackIn_55_0;
                     if (0 > this.field_i) {
@@ -533,7 +533,7 @@ final class MineEntity {
             }
             if (NanoFrameTimer.field_k == this.field_n &&
               this.field_p == SavedDataWriteRequest.field_t &&
-              !il.e(param0 ^ -10296)) {
+              !ProgressRecordSubmission.isOutsideMineRun(param0 ^ -10296)) {
               PlaceRockEditorTool.a((byte) -38, 7);
             }
           } else {
@@ -862,7 +862,7 @@ final class MineEntity {
             }
             if (this.field_n == NanoFrameTimer.field_k &&
               SavedDataWriteRequest.field_t == this.field_p &&
-              !il.e(-31391)) {
+              !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
               PlaceRockEditorTool.a((byte) -38, 10);
             }
           }
@@ -1094,7 +1094,7 @@ final class MineEntity {
                 MidiNoteMask.field_p = MidiNoteMask.field_p + 1;
                 if (ValidatedTextField.field_V &&
                   MidiNoteMask.field_p == 5) {
-                  fn.unlockMineAchievement(9, 246, 3);
+                  DelimitedTextRecord.unlockMineAchievement(9, 246, 3);
                 }
                 this.field_h = 4;
                 stackIn_196_0 = (AchievementPopupEntry.field_o != 1) ? 0 : 1;
@@ -1152,14 +1152,14 @@ final class MineEntity {
                   ClientStartupSupport.field_b = ClientStartupSupport.field_b + var4Lifetime1Lifetime1;
                   if (ClientStartupSupport.field_b > 100000 &&
                     AchievementPopupEntry.field_o == 1) {
-                    fn.unlockMineAchievement(19, 236, 3);
+                    DelimitedTextRecord.unlockMineAchievement(19, 236, 3);
                   }
                 }
                 if (!LoginCredentials.field_c) {
                   ClientStartupSupport.field_e = ClientStartupSupport.field_e + var4Lifetime1Lifetime1;
                   if (ClientStartupSupport.field_e > 100000 &&
                     1 == AchievementPopupEntry.field_o) {
-                    fn.unlockMineAchievement(21, 234, 3);
+                    DelimitedTextRecord.unlockMineAchievement(21, 234, 3);
                   }
                 }
                 MineScoreAndPlayerAssets.field_c = MineScoreAndPlayerAssets.field_c + var4Lifetime1Lifetime1;
@@ -1191,38 +1191,38 @@ final class MineEntity {
                   WidgetTheme.field_q = WidgetTheme.field_q + 1;
                   if (WidgetTheme.field_q == 25 &&
                     ValidatedTextField.field_V) {
-                    fn.unlockMineAchievement(11, 244, 3);
+                    DelimitedTextRecord.unlockMineAchievement(11, 244, 3);
                   }
                 }
                 if (ValidatedTextField.field_V &&
                   25 == DiskCacheWorker.field_g[this.field_h] &&
                   0 == this.field_h) {
-                  fn.unlockMineAchievement(4, 251, 3);
+                  DelimitedTextRecord.unlockMineAchievement(4, 251, 3);
                 }
                 if (ValidatedTextField.field_V &&
                   DiskCacheWorker.field_g[this.field_h] == 25 &&
                   this.field_h == 1) {
-                  fn.unlockMineAchievement(5, 250, 3);
+                  DelimitedTextRecord.unlockMineAchievement(5, 250, 3);
                 }
                 if (ValidatedTextField.field_V &&
                   DiskCacheWorker.field_g[this.field_h] == 25 &&
                   this.field_h == 2) {
-                  fn.unlockMineAchievement(6, 249, 3);
+                  DelimitedTextRecord.unlockMineAchievement(6, 249, 3);
                 }
                 if (ValidatedTextField.field_V &&
                   DiskCacheWorker.field_g[this.field_h] == 25 &&
                   3 == this.field_h) {
-                  fn.unlockMineAchievement(7, 248, 3);
+                  DelimitedTextRecord.unlockMineAchievement(7, 248, 3);
                 }
                 if (ValidatedTextField.field_V &&
                   DiskCacheWorker.field_g[this.field_h] == 25 &&
                   this.field_h == 5) {
-                  fn.unlockMineAchievement(18, 237, 3);
+                  DelimitedTextRecord.unlockMineAchievement(18, 237, 3);
                 }
                 if (ValidatedTextField.field_V &&
                   10 == DiskCacheWorker.field_g[this.field_h] &&
                   this.field_h == 4) {
-                  fn.unlockMineAchievement(8, 247, 3);
+                  DelimitedTextRecord.unlockMineAchievement(8, 247, 3);
                 }
               }
               stackIn_225_0 = null;
@@ -1347,7 +1347,7 @@ final class MineEntity {
                   }
                   if (NanoFrameTimer.field_k == this.field_n &&
                     this.field_p == SavedDataWriteRequest.field_t) {
-                    fn.unlockMineAchievement(23, 232, 3);
+                    DelimitedTextRecord.unlockMineAchievement(23, 232, 3);
                     var12 = 1000 * var3Lifetime1;
                     MineScoreAndPlayerAssets.field_c = MineScoreAndPlayerAssets.field_c + var12;
                     var13 = var12;
@@ -1491,7 +1491,7 @@ final class MineEntity {
                 for (var6Lifetime2 = this.field_p - var4Lifetime3Lifetime1; var4Lifetime3Lifetime1 + this.field_p >= var6Lifetime2; var6Lifetime2++) {
                   if (~var5Lifetime2 == ~NanoFrameTimer.field_k &&
                     SavedDataWriteRequest.field_t == var6Lifetime2 &&
-                    !il.e(-31391)) {
+                    !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
                     if (rf.a(13) &&
                       NanoFrameTimer.c(-2302)) {
                       PlaceRockEditorTool.a((byte) -38, 13);
@@ -1725,7 +1725,7 @@ final class MineEntity {
               var5Lifetime6 = -this.field_p + SavedDataWriteRequest.field_t;
               if (var4Lifetime7 * var4Lifetime7 <= 1 &&
                 1 >= var5Lifetime6 * var5Lifetime6 &&
-                !il.e(-31391)) {
+                !ProgressRecordSubmission.isOutsideMineRun(-31391)) {
                 PlaceRockEditorTool.a((byte) -38, 9);
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_a = true;
                 MineGridAndClientState.field_b[NanoFrameTimer.field_k][SavedDataWriteRequest.field_t].field_E = true;
@@ -1757,7 +1757,7 @@ final class MineEntity {
                 }
               }
               if (3 <= var6Lifetime6) {
-                fn.unlockMineAchievement(20, 235, 3);
+                DelimitedTextRecord.unlockMineAchievement(20, 235, 3);
               }
               for (var7Lifetime6Lifetime1 = -1 + this.field_n; 1 + this.field_n >= var7Lifetime6Lifetime1; var7Lifetime6Lifetime1++) {
                 for (var8Lifetime2 = this.field_p - 1; var8Lifetime2 <= this.field_p + 1; var8Lifetime2++) {
@@ -1795,7 +1795,7 @@ final class MineEntity {
                 }
               }
               if (!(PlaceIronOreEditorTool.field_d < 500)) {
-                fn.unlockMineAchievement(28, 227, 3);
+                DelimitedTextRecord.unlockMineAchievement(28, 227, 3);
               }
             }
             if (1 <= this.field_g &&

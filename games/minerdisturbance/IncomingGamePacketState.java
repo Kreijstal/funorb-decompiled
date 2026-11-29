@@ -61,7 +61,7 @@ final class IncomingGamePacketState {
         if (param0 != -123) {
           return;
         }
-        mk.playMusicAtFullVolume(false, GrowableIntArray.field_e, 0);
+        LabeledCheckboxRenderer.playMusicAtFullVolume(false, GrowableIntArray.field_e, 0);
     }
 
     final static boolean readPendingPacketPayload(int param0) {

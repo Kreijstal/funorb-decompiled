@@ -68,7 +68,7 @@ abstract class FrameTimer {
         try {
           if (param1 != null &&
             param1.length() >= MenuSelectionInput.field_k &&
-            param1.length() <= ah.field_h) {
+            param1.length() <= DialogFadeOutState.field_h) {
             if (param0 < -56) {
               return false;
             }

@@ -30,13 +30,13 @@ final class ClientConnectionSupport {
           field_d = 17;
           ValidatedTextField.field_U.pollArchiveSources(0);
           if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
-            return fn.pollArchiveConnection(true);
+            return DelimitedTextRecord.pollArchiveConnection(true);
           }
           return 0;
         }
         ValidatedTextField.field_U.pollArchiveSources(0);
         if (!CenterCameraOnMinerAction.field_c.pollNetwork((byte) -53)) {
-          return fn.pollArchiveConnection(true);
+          return DelimitedTextRecord.pollArchiveConnection(true);
         }
         return 0;
     }

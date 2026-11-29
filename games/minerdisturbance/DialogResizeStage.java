@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o {
-    static gh field_a;
+final class DialogResizeStage {
+    static DialogTransitionStage field_a;
     static String field_b;
     private static String field_z;
 
@@ -17,6 +17,6 @@ final class o {
     static {
         field_z = "o.A(";
         field_b = "Quit to website";
-        field_a = new gh();
+        field_a = new DialogTransitionStage();
     }
 }

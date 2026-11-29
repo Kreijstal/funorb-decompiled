@@ -177,7 +177,7 @@ final class MineHintPopup extends IntrusiveNode {
               else {
                 if (stackIn_61_0 >= stackIn_61_1) {
                   SecondaryNodeQueue.field_d[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  ti.field_O[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
+                  CheckboxWidget.field_O[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
                   }
@@ -503,22 +503,22 @@ final class MineHintPopup extends IntrusiveNode {
           }
           if (stackIn_53_0 != 0) {
             var9Lifetime1 = var7 + 60;
-            var9Lifetime1 = var9Lifetime1 - (ah.field_c[2].field_x + ah.field_c[0].field_x);
+            var9Lifetime1 = var9Lifetime1 - (DialogFadeOutState.field_c[2].field_x + DialogFadeOutState.field_c[0].field_x);
             var10Lifetime1 = this.field_A + 60;
-            var9Lifetime1 = var9Lifetime1 / ah.field_c[1].field_x * ah.field_c[1].field_x;
-            var9Lifetime1 = var9Lifetime1 + (ah.field_c[2].field_x + ah.field_c[0].field_x);
-            var10Lifetime1 = var10Lifetime1 - (ah.field_c[0].field_A + ah.field_c[6].field_A);
-            var10Lifetime1 = (var10Lifetime1 / ah.field_c[3].field_A + 1) * ah.field_c[3].field_A;
+            var9Lifetime1 = var9Lifetime1 / DialogFadeOutState.field_c[1].field_x * DialogFadeOutState.field_c[1].field_x;
+            var9Lifetime1 = var9Lifetime1 + (DialogFadeOutState.field_c[2].field_x + DialogFadeOutState.field_c[0].field_x);
+            var10Lifetime1 = var10Lifetime1 - (DialogFadeOutState.field_c[0].field_A + DialogFadeOutState.field_c[6].field_A);
+            var10Lifetime1 = (var10Lifetime1 / DialogFadeOutState.field_c[3].field_A + 1) * DialogFadeOutState.field_c[3].field_A;
             if ((var7 + 60) > var9Lifetime1) {
-              var9Lifetime1 = var9Lifetime1 + ah.field_c[1].field_x;
+              var9Lifetime1 = var9Lifetime1 + DialogFadeOutState.field_c[1].field_x;
             }
-            var10Lifetime1 = var10Lifetime1 + (ah.field_c[0].field_A + ah.field_c[6].field_A);
+            var10Lifetime1 = var10Lifetime1 + (DialogFadeOutState.field_c[0].field_A + DialogFadeOutState.field_c[6].field_A);
             if (this.field_A + 60 > var10Lifetime1) {
-              var10Lifetime1 = var10Lifetime1 + ah.field_c[1].field_A;
+              var10Lifetime1 = var10Lifetime1 + DialogFadeOutState.field_c[1].field_A;
             }
             var11Lifetime1 = 60 + var7 - var9Lifetime1;
             var12Lifetime1 = -var10Lifetime1 + 60 + this.field_A;
-            ArchiveIndex.drawNineSliceFrame(this.field_C + var4 + var12Lifetime1 / 2, var10Lifetime1, var3 + (this.field_z + var11Lifetime1 / 2), var9Lifetime1, (byte) 31, ah.field_c);
+            ArchiveIndex.drawNineSliceFrame(this.field_C + var4 + var12Lifetime1 / 2, var10Lifetime1, var3 + (this.field_z + var11Lifetime1 / 2), var9Lifetime1, (byte) 31, DialogFadeOutState.field_c);
           }
           if (stackIn_53_0 == 0 ||
             var28 != 0) {
@@ -651,7 +651,7 @@ final class MineHintPopup extends IntrusiveNode {
                 incrementValue$1 = var14Lifetime1;
                 var14Lifetime1++;
                 var27 = GameAppletShell.field_j[incrementValue$1];
-                SoftwareRasterizer.field_f[var23 + SoftwareRasterizer.field_g * var19] = c.bitwiseAnd(16711680, var24 * c.bitwiseAnd(var27, 65280) + c.bitwiseAnd(var26, 65280) * var25) + c.bitwiseAnd(-16711936, var25 * c.bitwiseAnd(var26, 16711935) + c.bitwiseAnd(var27, 16711935) * var24) >> 8;
+                SoftwareRasterizer.field_f[var23 + SoftwareRasterizer.field_g * var19] = MineResultsProcessor.bitwiseAnd(16711680, var24 * MineResultsProcessor.bitwiseAnd(var27, 65280) + MineResultsProcessor.bitwiseAnd(var26, 65280) * var25) + MineResultsProcessor.bitwiseAnd(-16711936, var25 * MineResultsProcessor.bitwiseAnd(var26, 16711935) + MineResultsProcessor.bitwiseAnd(var27, 16711935) * var24) >> 8;
                 var23++;
               }
               var14Lifetime1 = var14Lifetime1 + var22;

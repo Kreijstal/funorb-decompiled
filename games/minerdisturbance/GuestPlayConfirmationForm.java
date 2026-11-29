@@ -3,7 +3,7 @@
  */
 final class GuestPlayConfirmationForm extends DequeWidgetContainer implements WidgetActivationListener {
     static int field_M;
-    static ae field_Q;
+    static ClientConnectionState field_Q;
     private InteractiveWidget field_I;
     static boolean[] field_O;
     static boolean field_S;
@@ -178,10 +178,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         int var7Lifetime1Lifetime1;
         var10 = MinerDisturbance.field_ab;
         try {
-          ti.field_M = param2;
+          CheckboxWidget.field_M = param2;
           MusicPatchNode.field_C = true;
-          if (0 == ti.field_M) {
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, IntrusiveDeque.field_a);
+          if (0 == CheckboxWidget.field_M) {
+            var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, IntrusiveDeque.field_a);
             var4 = 3 + var3_int;
             IsaacRandom.field_m = new int[var4];
             MarkerSlider.field_K = new String[var4];
@@ -199,8 +199,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             MarkerSlider.field_K[-1 + var4] = AccountServiceResult.field_f;
             IsaacRandom.field_m[-1 + var4] = 1;
             ResizableModalDialog.field_P[1] = 5;
-          } else if (ti.field_M == 1) {
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, IntrusiveDeque.field_a);
+          } else if (CheckboxWidget.field_M == 1) {
+            var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, IntrusiveDeque.field_a);
             var4 = var3_int + 2;
             MarkerSlider.field_K = new String[var4];
             IsaacRandom.field_m = new int[var4];
@@ -215,12 +215,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             MarkerSlider.field_K[var4 - 1] = AccountServiceResult.field_f;
             IsaacRandom.field_m[var4 - 1] = 0;
             ResizableModalDialog.field_P[0] = 5;
-          } else if (ti.field_M != 2) {
-            if (ti.field_M == 3) {
-              if (qa.field_a.privilegedTasksEnabled) {
-                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, ShowMinerAndLightAction.field_b);
+          } else if (CheckboxWidget.field_M != 2) {
+            if (CheckboxWidget.field_M == 3) {
+              if (ClientPlatformState.field_a.privilegedTasksEnabled) {
+                var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, ShowMinerAndLightAction.field_b);
               } else {
-                var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, PlaceIceEditorTool.field_d);
+                var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, PlaceIceEditorTool.field_d);
               }
               var4 = 2 + var3_int;
               IsaacRandom.field_m = new int[var4];
@@ -236,8 +236,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               MarkerSlider.field_K[var4 - 1] = AccountServiceResult.field_f;
               IsaacRandom.field_m[-1 + var4] = 0;
               ResizableModalDialog.field_P[0] = 5;
-            } else if (ti.field_M == 4) {
-              var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, SoundCache.field_f);
+            } else if (CheckboxWidget.field_M == 4) {
+              var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, SoundCache.field_f);
               var4 = var3_int + 2;
               IsaacRandom.field_m = new int[var4];
               MarkerSlider.field_K = new String[var4];
@@ -253,10 +253,10 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               IsaacRandom.field_m[var4 - 1] = 0;
               ResizableModalDialog.field_P[0] = 5;
             } else {
-              if (ti.field_M != 5) {
+              if (CheckboxWidget.field_M != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, Bzip2State.field_F);
+              var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, Bzip2State.field_F);
               var4 = 3 + var3_int;
               MarkerSlider.field_K = new String[var4];
               IsaacRandom.field_m = new int[var4];
@@ -276,7 +276,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ResizableModalDialog.field_P[1] = 5;
             }
           } else {
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, oa.substituteIndexedPlaceholders((byte) -74, MineAchievementDescriptions.field_h, new String[]{"<br><%0><br>"}));
+            var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, DefaultTextStyle.substituteIndexedPlaceholders((byte) -74, MineAchievementDescriptions.field_h, new String[]{"<br><%0><br>"}));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(WidgetStyleProperties.field_J[var5])) {
@@ -293,7 +293,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             SecondaryNodeHashTable.field_f = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(WidgetStyleProperties.field_J, 1 + var4, SecondaryNodeHashTable.field_f, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = SingleChildWidgetContainer.a((byte) 106, gh.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, oa.substituteIndexedPlaceholders((byte) -127, MineMenuRenderSupport.field_e, new String[]{"<br><%0><br>"}));
+            var3_int = SingleChildWidgetContainer.a((byte) 106, DialogTransitionStage.field_b, WidgetStyleProperties.field_J, ValidationStatusWidget.field_S, DefaultTextStyle.substituteIndexedPlaceholders((byte) -127, MineMenuRenderSupport.field_e, new String[]{"<br><%0><br>"}));
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(WidgetStyleProperties.field_J[var5])) {
                 continue;
@@ -373,7 +373,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var3_intLifetime1 = var5Lifetime1;
             }
           }
-          if (ti.field_M == 2) {
+          if (CheckboxWidget.field_M == 2) {
             var11 = MouseWheelInput.field_g;
             var4_ref_String__ = var11;
             for (var5Lifetime2 = 0; var5Lifetime2 < var11.length; var5Lifetime2++) {
@@ -426,7 +426,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             var5Lifetime3++;
           }
-          if (ti.field_M == 2) {
+          if (CheckboxWidget.field_M == 2) {
             PlaceIceEditorTool.field_a.initializeSelection(0, -1, -1, param1);
           } else {
             PlaceIceEditorTool.field_a.initializeSelection(0, 0, LoginMethodPreference.findNoticeOptionAtPoint(RasterTargetSnapshot.field_w, (byte) 126, NodeHashTableIterator.field_e), param1);
@@ -489,8 +489,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     }
 
     final static void initializeLocalizedMenuTextAndHintTables(int param0) {
-        MineMenuRenderSupport.field_e = oa.substituteIndexedPlaceholders((byte) -81, MineMenuRenderSupport.field_e, new String[]{"<br><shad=000001><%0></shad><br>"});
-        MineAchievementDescriptions.field_h = oa.substituteIndexedPlaceholders((byte) -72, MineAchievementDescriptions.field_h, new String[]{"<br><shad=000001><%0></shad><br>"});
+        MineMenuRenderSupport.field_e = DefaultTextStyle.substituteIndexedPlaceholders((byte) -81, MineMenuRenderSupport.field_e, new String[]{"<br><shad=000001><%0></shad><br>"});
+        MineAchievementDescriptions.field_h = DefaultTextStyle.substituteIndexedPlaceholders((byte) -72, MineAchievementDescriptions.field_h, new String[]{"<br><shad=000001><%0></shad><br>"});
         GameAppletShell.field_g[0] = LoadingProgressSupport.field_v;
         GameAppletShell.field_g[3] = ArchiveRequest.field_u;
         GameAppletShell.field_g[1] = MusicPatch.field_w;
@@ -544,7 +544,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[param0] = MusicPatchNode.field_K;
         PasswordValidator.field_i[19] = SavedDataReadRequest.field_n;
         PasswordValidator.field_i[18] = DelimitedTextField.field_u;
-        PasswordValidator.field_i[7] = il.field_t;
+        PasswordValidator.field_i[7] = ProgressRecordSubmission.field_t;
         PasswordValidator.field_i[26] = SocketConnector.field_d;
         PasswordValidator.field_i[24] = DelayedGamePacket.field_t;
         PasswordValidator.field_i[34] = MineMenuBackdrop.field_b;

@@ -3,8 +3,8 @@
  */
 import java.util.*;
 
-final class dk {
-    static ae field_c;
+final class ClientSocketRequestState {
+    static ClientConnectionState field_c;
     static PlatformTask field_b;
     static byte[][][] field_d;
     static Random field_a;
@@ -51,8 +51,8 @@ final class dk {
         }
     }
 
-    final static void a(int param0) {
-        bi var1 = (bi) (LoginDialogSupport.field_a.beginForward(param0 - 22211));
+    final static void handleClientMetricsReply(int param0) {
+        ClientMetricsRequest var1 = (ClientMetricsRequest) (LoginDialogSupport.field_a.beginForward(param0 - 22211));
         if (var1 == null) {
           ClientConnectionSupport.closeGameConnection(param0 ^ -22307);
           return;
@@ -66,7 +66,7 @@ final class dk {
           var1.unlink(param0 ^ 22322);
           return;
         }
-        dk.clearStaticReferences(-78);
+        ClientSocketRequestState.clearStaticReferences(-78);
         var1.unlink(param0 ^ 22322);
     }
 
@@ -86,7 +86,7 @@ final class dk {
     }
 
     static {
-        field_c = new ae();
+        field_c = new ClientConnectionState();
         field_e = 0;
         field_a = new Random();
     }

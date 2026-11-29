@@ -42,7 +42,7 @@ final class SoftwareMesh {
     int field_J;
     int field_l;
     static String field_A;
-    static ae field_c;
+    static ClientConnectionState field_c;
     short[] field_i;
     static int field_K;
     static String[][] field_R;
@@ -88,7 +88,7 @@ final class SoftwareMesh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != -77) {
-            field_c = (ae) null;
+            field_c = (ClientConnectionState) null;
           }
           var4_int = param1.getGroupIdByName(param3 ^ -52, param0);
           var5 = param1.getFileIdByName(param2, var4_int, -76);
@@ -227,7 +227,7 @@ final class SoftwareMesh {
     static {
         field_A = "You have <%0> unread messages!";
         field_z = "Tragically Molten";
-        field_c = new ae();
+        field_c = new ClientConnectionState();
         field_R = new String[][]{new String[]{"You have planted an explosive. It will detonate in 5 seconds. Conventional wisdom would be to put a healthy distance between you and it. Remember, it will ignite any gas, too!"}};
     }
 }

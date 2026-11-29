@@ -100,7 +100,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (!this.field_zb) {
               if (5 == param0.statusCode) {
                 var5.addActionButton(11, EncodedNameLoginCredentials.field_i, -56);
-                var5.addActionButton(17, o.field_b, -117);
+                var5.addActionButton(17, DialogResizeStage.field_b, -117);
               } else {
                 var5.addActionButton(-1, WeightedLruCache.field_d, param1 ^ -107);
               }

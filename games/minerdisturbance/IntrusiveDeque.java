@@ -37,7 +37,7 @@ final class IntrusiveDeque {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= param0 &&
-              qa.getConnectionElapsedMillis(param0 - 125) <= 30000L) {
+              ClientPlatformState.getConnectionElapsedMillis(param0 - 125) <= 30000L) {
               return false;
             }
             ClientConnectionSupport.closeGameConnection(-124);

@@ -16,7 +16,7 @@ final class PcmResampler {
         field_g = null;
         field_f = null;
         if (param0 != -7) {
-          PcmResampler.a(false);
+          PcmResampler.clearShownMineHintFlags(false);
         }
         field_d = null;
     }
@@ -109,7 +109,7 @@ final class PcmResampler {
         return param0;
     }
 
-    final static void a(boolean param0) {
+    final static void clearShownMineHintFlags(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -120,7 +120,7 @@ final class PcmResampler {
             ValidatedTextField.field_X[var1_int] = false;
           }
           if (param0) {
-            PcmResampler.a(false);
+            PcmResampler.clearShownMineHintFlags(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

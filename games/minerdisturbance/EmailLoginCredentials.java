@@ -62,7 +62,7 @@ final class EmailLoginCredentials extends LoginCredentials {
                   return;
                 }
                 if (MineGridAndClientState.field_c != AlphaWidgetContainer.field_J) {
-                  ah.field_e = -1;
+                  DialogFadeOutState.field_e = -1;
                   if (AlphaWidgetContainer.field_J == 2) {
                     OutgoingGamePacketState.field_b[0] = null;
                     OutgoingGamePacketState.field_b[1] = null;
@@ -170,7 +170,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               MineAchievementMenu.updateAchievementGridSelection(EditableTextField.field_L, false, false, false);
             }
           }
-          fa.field_e = false;
+          SessionTransitionSupport.field_e = false;
           if (AlphaWidgetContainer.field_J == 4 &&
             DefaultTextWidgetRenderer.b(42)) {
             if (0 < GuestPlayConfirmationForm.field_R) {
@@ -182,7 +182,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               640 > RasterTargetSnapshot.field_w &&
               var4 <= NodeHashTableIterator.field_e &&
               NodeHashTableIterator.field_e < 480) {
-              fa.field_e = true;
+              SessionTransitionSupport.field_e = true;
               if (ContentTransitionDialog.field_ab != 0 &&
                 0 == GuestPlayConfirmationForm.field_R) {
                 try {

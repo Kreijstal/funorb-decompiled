@@ -8,10 +8,10 @@ final class NineSliceFrame {
     final static void playMineVictoryMusic(byte param0) {
         if (param0 != -116) {
           NineSliceFrame.playMineVictoryMusic((byte) 39);
-          mk.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
+          LabeledCheckboxRenderer.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
           return;
         }
-        mk.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
+        LabeledCheckboxRenderer.playMusicAtFullVolume(false, DualLinkNode.field_s, 0);
     }
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
@@ -35,7 +35,7 @@ final class NineSliceFrame {
             return null;
           }
           if (param0 == 23917) {
-            stackIn_7_0 = mk.buildFirstDecodedIndexedSprite(119);
+            stackIn_7_0 = LabeledCheckboxRenderer.buildFirstDecodedIndexedSprite(119);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite) null;

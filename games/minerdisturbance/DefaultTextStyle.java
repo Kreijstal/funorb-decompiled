@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oa {
-    final static DefaultTextWidgetRenderer a(int param0) {
+final class DefaultTextStyle {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(int param0) {
         if (null == IncomingGamePacketState.field_c) {
           IncomingGamePacketState.field_c = new DefaultTextWidgetRenderer(AchievementSubmission.field_q, 20, 0, 0, 0, 11579568, -1, 0, 0, AchievementSubmission.field_q.field_I, -1, 2147483647, true);
         }

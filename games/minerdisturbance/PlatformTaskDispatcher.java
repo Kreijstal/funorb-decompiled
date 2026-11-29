@@ -174,7 +174,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var9.result = ChatHistoryEntry.a((byte) -34, (String) (var9.objectArgument), var9.intArgument).openSocket(0);
+                      var9.result = ChatHistoryEntry.createProxySocketConnector((byte) -34, (String) (var9.objectArgument), var9.intArgument).openSocket(0);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;
                       var3_ref = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

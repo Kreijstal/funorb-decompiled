@@ -33,7 +33,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
             stackIn_6_0 = IntrusiveDeque.field_b.stringWidth(param0);
             return stackIn_6_0;
           }
-          stackIn_4_0 = gh.field_b.stringWidth(param0);
+          stackIn_4_0 = DialogTransitionStage.field_b.stringWidth(param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,7 +54,7 @@ final class PlaceBouldersEditorTool implements MineEditorAction {
         if (20 > SavedDataReadRequest.field_u) {
           return true;
         }
-        if (!bi.a(-11)) {
+        if (!ClientMetricsRequest.a(-11)) {
           return true;
         }
         if (MineScoreAndPlayerAssets.field_d <= 0) {

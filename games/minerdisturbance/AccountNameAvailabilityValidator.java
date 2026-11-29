@@ -49,7 +49,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var8 = new AccountCreationResultPanel(mb.field_b, param2);
           mb.field_b.showDialog(1, var8);
-          if (AchievementPopupEntry.a(true)) {
+          if (AchievementPopupEntry.hasAppletStartupMarker(true)) {
             var8.showAccountCreationConnectionFailure(23101);
             return true;
           }
@@ -112,7 +112,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!ra.isValidDisplayName((byte) -38, var4)) {
+          if (!AccountNameRules.isValidDisplayName((byte) -38, var4)) {
             stackIn_2_0 = CsvAndClientPacketSupport.field_d;
             return stackIn_2_0;
           }
@@ -175,7 +175,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = qa.getAccountNameValidationError((byte) 31, var6);
+          var3 = ClientPlatformState.getAccountNameValidationError((byte) 31, var6);
           var4 = 98 / ((49 - param0) / 56);
           if (var3 != null) {
             stackIn_2_0 = var3;

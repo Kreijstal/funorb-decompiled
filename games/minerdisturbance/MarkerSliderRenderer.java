@@ -106,7 +106,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
           }
           for (var4 = 0; var4 < param1.length(); var4++) {
             if (!MineFluidGrid.isAllowedPlayerNameCharacter((byte) 121, param1.charAt(var4))) {
-              stackIn_9_0 = ti.field_K;
+              stackIn_9_0 = CheckboxWidget.field_K;
               return stackIn_9_0;
             }
           }

@@ -33,7 +33,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
           var4 = ClientException.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
-            var5[var6] = SavedDataReadRequest.field_p[c.bitwiseAnd((int) var4[var6], 255)];
+            var5[var6] = SavedDataReadRequest.field_p[MineResultsProcessor.bitwiseAnd((int) var4[var6], 255)];
           }
           var1[var2] = new Sprite(AccountTextInput.field_c, wd.field_a, QuickChatParameterType.field_d[var2], EmailLoginCredentials.field_e[var2], SpriteDecodeWidths.field_b[var2], MusicPatchEnvelope.field_e[var2], var5);
         }
@@ -59,7 +59,7 @@ final class ClearFluidEditorTool implements MineEditorAction {
               if (ClientStartupState.field_b != 0) {
                 IsaacRandom.a(-752960408, param1);
               } else {
-                ArchiveIndex.a(false, -47, param2);
+                ArchiveIndex.drawDialogBackdrop(false, -47, param2);
                 LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);
               }
             } else {

@@ -135,7 +135,7 @@ final class NodeHashTableIterator implements Iterator {
           return;
         }
         try {
-          DirectByteStorage.a(false, rf.field_a, 0);
+          DirectByteStorage.showLoginProgressDialog(false, rf.field_a, 0);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -127,19 +127,19 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
             var4 = LoginPanel.normalizeAccountName(-95, param1);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!ra.isAccountNameSeparator(118, var4.charAt(0)) &&
-                !ra.isAccountNameSeparator(117, var4.charAt(-1 + var4.length()))) {
+              if (!AccountNameRules.isAccountNameSeparator(118, var4.charAt(0)) &&
+                !AccountNameRules.isAccountNameSeparator(117, var4.charAt(-1 + var4.length()))) {
                 var5 = 0;
                 for (var6 = 0; var6 < param1.length(); var6++) {
                   var7 = param1.charAt(var6);
-                  if (!ra.isAccountNameSeparator(116, (char) var7)) {
+                  if (!AccountNameRules.isAccountNameSeparator(116, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;
                   }
                   if (var5 >= 2 &&
                     !param0) {
-                    stackIn_31_0 = ra.field_a;
+                    stackIn_31_0 = AccountNameRules.field_a;
                     return stackIn_31_0;
                   }
                 }
@@ -171,7 +171,7 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setSavedPointerCoordinates(int param0, int param1, int param2) {
         if (param2 != 1) {
           return;
         }

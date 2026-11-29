@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fi {
+final class MineIntroAndHintSupport {
     static boolean[] field_a;
     static Sprite[] field_b;
 
@@ -13,7 +13,7 @@ final class fi {
         field_a = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
+    final static void loadStartupIntroAssets(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         try {
           kc.field_d = param3 * ViewportSizingController.getTickRate((byte) -116) / 1000;
           StartupMediaSupport.loadLogoJingle(param1, (byte) -101);

@@ -75,7 +75,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param2 >= -100) {
             MatchingFieldValidator.clearStaticReferences((byte) -17);
           }
-          DirectByteStorage.a(param3, rf.field_a, 0);
+          DirectByteStorage.showLoginProgressDialog(param3, rf.field_a, 0);
         } catch (RuntimeException runtimeException) {
           throw DelimitedTextField.wrapClientException((Throwable) ((Object) runtimeException), "jg.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

@@ -17,10 +17,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == -5596) {
-          return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, AccountFormState.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
+          return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, AccountFormState.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, ClientNoticeAndMouseSupport.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
         }
         field_c = -6;
-        return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, AccountFormState.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, dl.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
+        return new QuickChatParameterType[]{GradientBorderTextRenderer.field_s, AccountFormState.field_e, MineMenuRenderSupport.field_a, CanvasSupport.field_b, AlternateEncodedNameLoginCredentials.field_l, ContentTransitionDialog.field_jb, SecondaryNodeDeque.field_a, EmailLoginCredentials.field_i, LoginMethodPreference.field_a, WhirlpoolHasher.field_h, ClientNoticeAndMouseSupport.field_e, IndexedSpriteState.field_i, InteractiveLoginLauncher.field_a, MatchingFieldValidator.field_l};
     }
 
     ProxyAuthenticationRequiredException(String param0) {

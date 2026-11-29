@@ -44,7 +44,7 @@ final class nd {
         RuntimeException var2_ref = null;
         var5 = MinerDisturbance.field_ab;
         try {
-          if (ae.field_a == null) {
+          if (ClientConnectionState.field_a == null) {
             return null;
           }
           if (param1 == null) {
@@ -62,7 +62,7 @@ final class nd {
           if (param0 != 1) {
             field_a = (String) null;
           }
-          var3 = (ContactListEntry) (ae.field_a.findFirstByKey(-7895, (long)var2.hashCode()));
+          var3 = (ContactListEntry) (ClientConnectionState.field_a.findFirstByKey(-7895, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = LoginPanel.normalizeAccountName(-95, var7);
@@ -70,7 +70,7 @@ final class nd {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (ContactListEntry) (ae.field_a.findNextByKey(1));
+            var3 = (ContactListEntry) (ClientConnectionState.field_a.findNextByKey(1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class fn extends IntrusiveNode {
+final class DelimitedTextRecord extends IntrusiveNode {
     static boolean field_o;
     static String field_r;
     String[] field_n;
@@ -22,7 +22,7 @@ final class fn extends IntrusiveNode {
           IOException var1 = null;
           PacketBuffer var2 = null;
           if (!param0) {
-            fn.requestSavedData(-74, -57);
+            DelimitedTextRecord.requestSavedData(-74, -57);
           }
           if (4 <= CenterCameraOnMinerAction.field_c.field_o) {
             if (CenterCameraOnMinerAction.field_c.field_j == -1) {
@@ -156,7 +156,7 @@ final class fn extends IntrusiveNode {
               DialogMessagePane.field_S[0].field_f = null;
               DialogMessagePane.field_S[0].field_g = false;
               var7 = var4_ref.field_v;
-              DialogMessagePane.field_S[0].field_a = ti.field_J;
+              DialogMessagePane.field_S[0].field_a = CheckboxWidget.field_J;
               for (var8_int = 1; var5 > var8_int; var8_int++) {
                 DialogMessagePane.field_S[var8_int].field_a = var27.readString(false);
                 DialogMessagePane.field_S[var8_int].field_g = false;
@@ -200,7 +200,7 @@ final class fn extends IntrusiveNode {
                   }
                   if (var21 != null &&
                     AwtRasterBuffer.matchesLocalDisplayName(-27933, var21)) {
-                    var8[1][var13] = ti.field_J;
+                    var8[1][var13] = CheckboxWidget.field_J;
                     var9[1][var13] = null;
                     var31[1][var13] = var22;
                     var13++;
@@ -295,15 +295,15 @@ final class fn extends IntrusiveNode {
         var6 = LoginMethodPreference.field_d;
         var3 = var6;
         var4Lifetime1 = param0;
-        var3[var4Lifetime1 >> 5] = SpriteState.bitwiseOr(var6[var4Lifetime1 >> 5], 1 << c.bitwiseAnd(31, var4Lifetime1));
+        var3[var4Lifetime1 >> 5] = SpriteState.bitwiseOr(var6[var4Lifetime1 >> 5], 1 << MineResultsProcessor.bitwiseAnd(31, var4Lifetime1));
         var7 = MidiPcmStream.field_x;
         var3Lifetime1 = var7;
         var4Lifetime2 = param0;
-        var3Lifetime1[var4Lifetime2 >> 5] = SpriteState.bitwiseOr(var7[var4Lifetime2 >> 5], 1 << c.bitwiseAnd(var4Lifetime2, 31));
+        var3Lifetime1[var4Lifetime2 >> 5] = SpriteState.bitwiseOr(var7[var4Lifetime2 >> 5], 1 << MineResultsProcessor.bitwiseAnd(var4Lifetime2, 31));
         MineAchievementMenu.field_a.addLast((byte) 40, new AchievementPopupEntry(param0));
         if (!IncomingGamePacketState.isGuestSession(false) &&
           ResizableModalDialog.q(89)) {
-          qa.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, ContactListEntry.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
+          ClientPlatformState.submitMineAchievement(PlaceIceEditorTool.field_b, PlaceBouldersEditorTool.field_b, param0, ContactListEntry.field_sb, (byte) 56, 4, param1, GrowableIntArray.field_b);
           FullscreenNoticeType.field_d = GradientBorderTextRenderer.requestAchievementFlags(4, 1);
           return;
         }
@@ -314,7 +314,7 @@ final class fn extends IntrusiveNode {
     final static boolean isMinerInOilTile(boolean param0) {
         if (!param0) {
           byte[] var2 = (byte[]) null;
-          fn.decodeMineHintHistory((byte[]) null, false);
+          DelimitedTextRecord.decodeMineHintHistory((byte[]) null, false);
         }
         return MineTile.field_O.hasOilInTile(SavedDataWriteRequest.field_t, 2, NanoFrameTimer.field_k);
     }
@@ -341,7 +341,7 @@ final class fn extends IntrusiveNode {
           return;
         }
         if (!param1) {
-          fn.readHighscoreResponse(100);
+          DelimitedTextRecord.readHighscoreResponse(100);
         }
         CipherPacketBuffer var2 = new CipherPacketBuffer(param0);
         if (var2.readUnsignedByte((byte) -54) != 2) {
@@ -365,7 +365,7 @@ final class fn extends IntrusiveNode {
         return var2;
     }
 
-    fn(String[] param0) {
+    DelimitedTextRecord(String[] param0) {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {

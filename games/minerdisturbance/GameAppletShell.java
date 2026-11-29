@@ -177,7 +177,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              fa.field_a = true;
+              SessionTransitionSupport.field_a = true;
             }
             return;
           }
@@ -373,14 +373,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ig.field_b = ClientStartupSupport.field_d.waitAndCountTicks(PlaceRockEditorTool.field_c, -114);
+                    MineProgressSupport.field_b = ClientStartupSupport.field_d.waitAndCountTicks(PlaceRockEditorTool.field_c, -114);
                     stackIn_101_0 = 0;
                   }
                   var3 = stackIn_101_0;
                   do {
-                    if (!(ig.field_b > var3)) {
+                    if (!(MineProgressSupport.field_b > var3)) {
                       this.renderAppletFrame(-23036);
-                      ContentTransitionDialog.postAwtWakeupEvent(-23765, qa.field_a, GameCanvasState.field_c);
+                      ContentTransitionDialog.postAwtWakeupEvent(-23765, ClientPlatformState.field_a, GameCanvasState.field_c);
                       break;
                     }
                     this.processClientTick(0);
@@ -441,9 +441,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (qa.field_a != null) {
+          if (ClientPlatformState.field_a != null) {
             try {
-              qa.field_a.shutdown(-29109);
+              ClientPlatformState.field_a.shutdown(-29109);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -511,10 +511,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var6_int = (int)(-var4 + var2_long);
             nd.field_b = ((var6_int >> 1) + 32000) / var6_int;
           }
-          fieldTemp$1 = jb.field_p;
-          jb.field_p = jb.field_p + 1;
+          fieldTemp$1 = IntegerArrayQuery.field_p;
+          IntegerArrayQuery.field_p = IntegerArrayQuery.field_p + 1;
           if (50 < fieldTemp$1) {
-            jb.field_p = jb.field_p - 50;
+            IntegerArrayQuery.field_p = IntegerArrayQuery.field_p - 50;
             FullscreenStatusDialog.field_cb = true;
             GameCanvasState.field_c.setSize(RasterTargetSnapshot.field_x, MineMenuPage.field_a);
             GameCanvasState.field_c.setVisible(true);
@@ -670,7 +670,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           AppletStartupSupport.field_f = true;
           ContactListEntry.field_rb = true;
           FullscreenStatusDialog.field_cb = true;
-          fa.field_a = false;
+          SessionTransitionSupport.field_a = false;
           DisplaySupport.field_e = MonotonicClientClock.correctedCurrentTimeMillis((byte) 113);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -828,9 +828,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               PcmOutputWorker.field_h = this;
               CenterCameraOnMinerAction.field_d = RichTextLayout.getActiveApplet(-108);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param4, param1, true);
-              qa.field_a = dupTemp$0;
+              ClientPlatformState.field_a = dupTemp$0;
               IndexedSpriteState.field_g = dupTemp$0;
-              var8 = qa.field_a.requestThreadStart((Runnable) (this), (byte) 52, 1);
+              var8 = ClientPlatformState.field_a.requestThreadStart((Runnable) (this), (byte) 52, 1);
               while (true) {
                 if (0 == var8.status) {
                   MineEntity.sleepMillis(10L, -10309);

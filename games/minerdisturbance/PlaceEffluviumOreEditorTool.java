@@ -19,10 +19,10 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         SoftwareRasterizer.setRasterBuffer(var1.field_y, var1.field_n, var1.field_s);
         SoftwareRasterizer.setClip(var1.field_r, var1.field_o, var1.field_t, var1.field_q);
         var1.field_y = null;
-        ah.field_g.addLast((byte) 91, var1);
+        DialogFadeOutState.field_g.addLast((byte) 91, var1);
         if (!param0) {
-          bi var2 = (bi) null;
-          PlaceEffluviumOreEditorTool.a((bi) null, -86, (byte) -122);
+          ClientMetricsRequest var2 = (ClientMetricsRequest) null;
+          PlaceEffluviumOreEditorTool.writeClientMetricsRequest((ClientMetricsRequest) null, -86, (byte) -122);
         }
     }
 
@@ -63,7 +63,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         }
     }
 
-    final static void a(bi param0, int param1, byte param2) {
+    final static void writeClientMetricsRequest(ClientMetricsRequest param0, int param1, byte param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = OutgoingGamePacketState.field_c;
@@ -78,7 +78,7 @@ final class PlaceEffluviumOreEditorTool implements MineEditorAction {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasOpenDialog(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 126) {
           return false;

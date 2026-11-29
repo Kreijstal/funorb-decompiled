@@ -837,7 +837,7 @@ final class ResourceArchive {
 
     final static void playMusicTrack(int param0, MusicTrack param1) {
         try {
-          mk.playMusicAtFullVolume(true, param1, 0);
+          LabeledCheckboxRenderer.playMusicAtFullVolume(true, param1, 0);
           if (param0 != -6358) {
             field_c = (String) null;
           }

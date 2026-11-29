@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GrowableIntArray {
-    static ae field_l;
+    static ClientConnectionState field_l;
     static MineHintHistory field_j;
     static Sprite field_i;
     private int field_a;
@@ -133,7 +133,7 @@ final class GrowableIntArray {
 
     final int size(int param0) {
         if (param0 != 5717) {
-          field_l = (ae) null;
+          field_l = (ClientConnectionState) null;
         }
         return this.field_g + 1;
     }
@@ -143,6 +143,6 @@ final class GrowableIntArray {
     }
 
     static {
-        field_l = new ae();
+        field_l = new ClientConnectionState();
     }
 }

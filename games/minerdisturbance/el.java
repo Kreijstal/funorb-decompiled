@@ -36,7 +36,7 @@ final class el {
             el.playMusicForMine(115, 46);
           }
           if (Bzip2State.decodeSpriteSheetFromArchive(param0, param3 + 256, param1, param2)) {
-            stackIn_6_0 = ti.buildFirstDecodedRgbSprite(0);
+            stackIn_6_0 = CheckboxWidget.buildFirstDecodedRgbSprite(0);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

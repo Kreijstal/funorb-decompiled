@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra {
-    static ae field_c;
+final class AccountNameRules {
+    static ClientConnectionState field_c;
     static String[] field_e;
     static String field_d;
     static int field_b;
@@ -90,11 +90,11 @@ final class ra {
         field_d = null;
         field_e = null;
         if (param0 >= -21) {
-          ra.clearStaticReferences(-11);
+          AccountNameRules.clearStaticReferences(-11);
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void suppressRelatedMineHints(int param0, byte param1) {
         int var3;
         var3 = MinerDisturbance.field_ab;
         if (1 == param0) {
@@ -111,7 +111,7 @@ final class ra {
         if (param1 == -59) {
           return;
         }
-        ra.a(120, (byte) -99);
+        AccountNameRules.suppressRelatedMineHints(120, (byte) -99);
     }
 
     final static boolean isValidDisplayName(byte param0, CharSequence param1) {
@@ -123,7 +123,7 @@ final class ra {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -38) {
-            stackIn_4_0 = bi.hasValidDisplayNameCharacters(false, false, param1);
+            stackIn_4_0 = ClientMetricsRequest.hasValidDisplayNameCharacters(false, false, param1);
             return stackIn_4_0;
           }
           return false;
@@ -143,7 +143,7 @@ final class ra {
 
     static {
         field_e = new String[]{"Loading text", "Lade Text", "Chargement du texte", "Carregando textos", "Tekst laden", "Cargando texto"};
-        field_c = new ae();
+        field_c = new ClientConnectionState();
         field_d = "This password contains repeated characters, and would be easy to guess";
         field_a = "Names cannot contain consecutive spaces";
     }

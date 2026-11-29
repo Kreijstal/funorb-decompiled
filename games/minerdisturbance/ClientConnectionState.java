@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae {
+final class ClientConnectionState {
     static java.security.SecureRandom field_d;
     static SecondaryNodeHashTable field_a;
     static String field_b;
@@ -20,7 +20,7 @@ final class ae {
         field_d = null;
     }
 
-    final boolean a(int param0) {
+    final boolean hasReadyGameSocket(int param0) {
         if (param0 != 18544) {
           this.toString();
           if (this == MenuSelectionInput.field_m) {
