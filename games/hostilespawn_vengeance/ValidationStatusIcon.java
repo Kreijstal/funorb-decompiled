@@ -55,7 +55,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = (this.field_x >> 1) + (this.field_m + param0);
         var8 = this.field_I.getValidationStatus(-95);
         if (var8 != MissionStatisticsAndMenuDefaults.field_c &&
-          m.field_n != var8) {
+          PendingBinarySubmission.field_n != var8) {
           if (var8 == InvalidFieldStatusAndEffectRendering.field_d) {
             var12 = MenuWidgetNode.field_u[2];
             var12.drawAdditive(var5 - (var12.field_z >> 1), -(var12.field_A >> 1) + var6, 256);
@@ -401,7 +401,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var21 = var23;
           var12 = var21;
           if (0 == FullscreenNoticeType.field_c &&
-            hg.field_e != 0) {
+            CredentialPayloadWriter.field_e != 0) {
             if (FullscreenNoticeType.field_d < 50) {
               RoutefindingAndMeshBuckets.updateMissionRoutefinding(2);
               var13_intLifetime1 = -25 + var8;
@@ -572,14 +572,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
             if (InfestStationMissionScript.field_e == 13 &&
-              hg.field_e == 1 &&
+              CredentialPayloadWriter.field_e == 1 &&
               0 == FullscreenNoticeType.field_c) {
               ClientLookupTables.field_h = new GameMenuController(true);
               return;
             }
             if (InfestStationMissionScript.field_e == 84 &&
               MissionMapEditor.field_m[86] &&
-              !StandardContentDialog.p(3) &&
+              !StandardContentDialog.isGuestSession(3) &&
               ResizableModalDialog.field_S > 0) {
               LabeledWidgetContainer.a(false, (byte) -107);
             }
@@ -602,7 +602,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (MenuWidgetNode.field_s < (-50 + MidiPcmStream.field_r)) {
               MenuWidgetNode.field_s = MenuWidgetNode.field_s + 1;
             }
-            if (hg.field_e == 1) {
+            if (CredentialPayloadWriter.field_e == 1) {
               var17Lifetime2 = 0;
               if ((MousePositionAndCp1252Input.field_c != -1 ||
                 CachedArchiveSource.field_m != -1 ||
@@ -610,7 +610,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 MidiNoteMask.updateWorldAndCamera(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);
               }
             } else {
-              if (0 == hg.field_e) {
+              if (0 == CredentialPayloadWriter.field_e) {
                 MissionSelectionAndResourceAccess.field_c = -1;
               }
               if (LogoMesh.field_o == 1 &&
@@ -630,11 +630,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             if (FullscreenNoticeType.field_c == 128) {
               if (NameSuggestionsPanel.field_I == 1) {
-                if (hg.field_e < 0) {
-                  hg.field_e = -1;
+                if (CredentialPayloadWriter.field_e < 0) {
+                  CredentialPayloadWriter.field_e = -1;
                 }
-                hg.field_e = hg.field_e + 1;
-                if (hg.field_e == 0) {
+                CredentialPayloadWriter.field_e = CredentialPayloadWriter.field_e + 1;
+                if (CredentialPayloadWriter.field_e == 0) {
                   stackIn_246_0 = BridgeMissionScript.field_o;
                   stackIn_246_1 = 10;
                   if (om.field_b) {
@@ -646,7 +646,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   stackIn_246_0[stackIn_246_1] = stackIn_247_2;
                   stackIn_255_0 = null;
                   stackIn_255_1 = null;
-                  if (StandardContentDialog.p(3)) {
+                  if (StandardContentDialog.isGuestSession(3)) {
                     if (MidiPcmStream.field_r == 0) {
                       stackIn_255_0Lifetime1 = null;
                       stackIn_255_1Lifetime1 = null;
@@ -665,7 +665,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                       stackIn_255_1Lifetime1Lifetime1 = null;
                       stackIn_254_3 = true;
                     }
-                    if (ResizableModalDialog.a(stackIn_251_2, stackIn_254_3, false, IntHashTable.hasRecordedAchievements((byte) -54)) != null) {
+                    if (ResizableModalDialog.getSaveResultsRequirementMessage(stackIn_251_2, stackIn_254_3, false, IntHashTable.hasRecordedAchievements((byte) -54)) != null) {
                       stackIn_257_0 = null;
                       stackIn_257_1 = null;
                       stackIn_257_2 = 9;
@@ -681,7 +681,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   LogoMeshMaterial.field_f[26] = FullscreenStatusDialog.field_bb;
                   return;
                 }
-                if (hg.field_e == 1) {
+                if (CredentialPayloadWriter.field_e == 1) {
                   MenuWidget.field_D = 0;
                   StandardContentDialog.a((byte) -95, MissionSelectionAndResourceAccess.field_c);
                   ClientLookupTables.field_h = new GameMenuController(8);
@@ -729,7 +729,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
               if (NameSuggestionsPanel.field_I >= 4) {
                 MenuWidget.field_D = 0;
-                hg.field_e = 0;
+                CredentialPayloadWriter.field_e = 0;
                 if (FullscreenStatusDialog.field_ab == 1) {
                   StartupResourceLoadTracker.clearTrackReferencesAndPlay((byte) -127, ProgressDialog.field_ab, true);
                 }
@@ -744,7 +744,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 stackIn_285_0[stackIn_285_1] = stackIn_286_2;
                 stackIn_295_0 = null;
                 stackIn_295_1 = null;
-                if (StandardContentDialog.p(3)) {
+                if (StandardContentDialog.isGuestSession(3)) {
                   if (MidiPcmStream.field_r == 0) {
                     stackIn_295_0Lifetime1 = null;
                     stackIn_295_1Lifetime1 = null;
@@ -765,7 +765,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   }
                   stackIn_295_0Lifetime1Lifetime2 = null;
                   stackIn_295_1Lifetime1Lifetime2 = null;
-                  if (ResizableModalDialog.a(stackIn_290_2, stackIn_293_3, false, IntHashTable.hasRecordedAchievements((byte) 124)) != null) {
+                  if (ResizableModalDialog.getSaveResultsRequirementMessage(stackIn_290_2, stackIn_293_3, false, IntHashTable.hasRecordedAchievements((byte) 124)) != null) {
                     stackIn_296_0 = null;
                     stackIn_296_1 = null;
                     stackIn_296_2 = 9;

@@ -38,7 +38,7 @@ final class ScoreLookupAndRoutefindingState {
 
     final static void a(int param0, int param1, int param2) {
         ne var3 = new ne(param0, param2, param1, 0, 0, 0);
-        if (!StandardContentDialog.p(3)) {
+        if (!StandardContentDialog.isGuestSession(3)) {
           if (ViewportSizingController.field_k[param0] <= param2) {
             ViewportSizingController.field_k[param0] = 1 + param2;
           }

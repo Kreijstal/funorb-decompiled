@@ -37,7 +37,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var6 = var4;
-          if (vg.a(true, var6)) {
+          if (AccountTextAndPasswordRules.hasInvalidPasswordLength(true, var6)) {
             stackIn_6_0 = DelayedPacket.field_k;
             return stackIn_6_0;
           }
@@ -50,7 +50,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(121, param1)) {
-            stackIn_16_0 = hg.field_c;
+            stackIn_16_0 = CredentialPayloadWriter.field_c;
             return stackIn_16_0;
           }
           if (0 >= var7.length()) {

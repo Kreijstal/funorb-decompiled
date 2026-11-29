@@ -86,7 +86,7 @@ final class VerticalScrollbar extends MenuWidget {
         }
     }
 
-    final static Boolean k(int param0) {
+    final static Boolean getEmailAvailabilityReply(int param0) {
         Boolean var1 = EmailAvailabilityRequest.field_h;
         if (param0 != -11401) {
           field_Tb = (HuffmanDecoder) null;
@@ -286,16 +286,16 @@ final class VerticalScrollbar extends MenuWidget {
           return;
         }
         String var10 = (String) null;
-        VerticalScrollbar.a((String) null, 31, false, (String) null, -42, (byte) 83, (String) null);
+        VerticalScrollbar.pollAccountCreation((String) null, 31, false, (String) null, -42, (byte) 83, (String) null);
         this.field_sb = param5;
         this.field_tb = param0;
         this.layoutScrollbarControls(param7, 0, param6, param2);
     }
 
-    final static int a(String param0, int param1, boolean param2, String param3, int param4, byte param5, String param6) {
-        s var7 = null;
+    final static int pollAccountCreation(String param0, int param1, boolean param2, String param3, int param4, byte param5, String param6) {
+        AccountRequestIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        s var8 = null;
+        AccountRequestIdentifier var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -306,12 +306,12 @@ final class VerticalScrollbar extends MenuWidget {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new s(param6);
+          var7 = new AccountRequestIdentifier(param6);
           if (param5 != -8) {
             field_Kb = (RgbSprite[]) null;
           }
-          var8 = new s(param0);
-          stackIn_3_0 = lb.a(param1, (byte) 124, var7, param2, var8, param3, param4);
+          var8 = new AccountRequestIdentifier(param0);
+          stackIn_3_0 = AccountServicePacketHandlers.pollAccountServiceRequest(param1, (byte) 124, var7, param2, var8, param3, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -339,15 +339,15 @@ final class VerticalScrollbar extends MenuWidget {
         }
     }
 
-    final static void a(int param0, m param1, boolean param2) {
+    final static void writeBinarySubmission(int param0, PendingBinarySubmission param1, boolean param2) {
         CipherPacketBuffer var6 = null;
         int var4 = 0;
         try {
           if (!param2) {
             String var5 = (String) null;
-            VerticalScrollbar.a((String) null, 7, true, (String) null, 102, (byte) 5, (String) null);
+            VerticalScrollbar.pollAccountCreation((String) null, 7, true, (String) null, 102, (byte) 5, (String) null);
           }
-          var6 = s.field_b;
+          var6 = AccountRequestIdentifier.field_b;
           CipherPacketBuffer var3 = var6;
           var6.writeCipheredByte(19319, param0);
           var6.field_i = var6.field_i + 1;

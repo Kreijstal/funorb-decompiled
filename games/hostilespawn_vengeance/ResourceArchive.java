@@ -620,7 +620,7 @@ final class ResourceArchive {
             var10 = RasterAndKeyboardOperations.extractBytes(true, this.field_d[param1], false);
           }
           try {
-            var37 = ml.decompressArchiveContainer(var10, (byte) -76);
+            var37 = AccountValidationAndPacketSupport.decompressArchiveContainer(var10, (byte) -76);
             var28 = var37;
             var24 = var28;
             var44 = var24;

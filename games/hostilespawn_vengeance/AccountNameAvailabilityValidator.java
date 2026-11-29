@@ -36,7 +36,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.checkedName = param0;
               this.nameAvailable = var3.success;
             } else {
-              stackIn_9_0 = m.field_n;
+              stackIn_9_0 = PendingBinarySubmission.field_n;
               return stackIn_9_0;
             }
           }
@@ -94,7 +94,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param1);
-          var3 = ml.a((byte) -110, var6);
+          var3 = AccountValidationAndPacketSupport.getDisplayNameValidationError((byte) -110, var6);
           var4 = -71 / ((param0 + 24) / 35);
           if (var3 != null) {
             stackIn_3_0 = var3;
@@ -142,7 +142,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
         AlphaWidgetContainer.stopMusicTrack(0);
         if (param0) {
-          PasswordValidator.playTrackAtVolume(true, 256, vg.field_h);
+          PasswordValidator.playTrackAtVolume(true, 256, AccountTextAndPasswordRules.field_h);
         } else {
           PasswordValidator.playTrackAtVolume(false, 256, ProgressMessageDialog.field_tb);
           return;

@@ -28,13 +28,13 @@ final class wk {
         var3 = var8.readUnsignedByte(32270);
         stackIn_3_0 = (0 != (var3 & 128));
         PlanetsideMissionScript.field_k = stackIn_3_0;
-        lb.field_b = 127 & var3;
+        AccountServicePacketHandlers.field_b = 127 & var3;
         StartupResourceLoadTracker.field_c = var8.readUnsignedByte(32270);
         TextLineMetrics.field_c = var8.readLong(10818);
         if (!param0) {
           return (AccountSessionSnapshot) null;
         }
-        if (lb.field_b != 2) {
+        if (AccountServicePacketHandlers.field_b != 2) {
           TileLightingAndSpriteDecoding.field_e = 0;
           KeyboardInput.field_c = 0;
         } else {
@@ -49,11 +49,11 @@ final class wk {
         } else {
           PositionalAmbientSoundLoop.field_o = var8.readString(32);
         }
-        if (lb.field_b == 1) {
+        if (AccountServicePacketHandlers.field_b == 1) {
           var8.readUnsignedShort(8);
           var8.readString(32);
         } else {
-          if (lb.field_b == 4) {
+          if (AccountServicePacketHandlers.field_b == 4) {
             var8.readUnsignedShort(8);
             var8.readString(32);
           }
@@ -76,7 +76,7 @@ final class wk {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          PendingHighscoreLookup.a((byte) -115, "CC1", (Throwable) ((Object) var6));
+          PendingHighscoreLookup.reportClientError((byte) -115, "CC1", (Throwable) ((Object) var6));
           DirectByteStorage.field_f = null;
           BufferedRandomAccessFile.field_b = null;
           return new AccountSessionSnapshot(param1);

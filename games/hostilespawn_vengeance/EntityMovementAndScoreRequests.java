@@ -220,8 +220,8 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
           }
           var2_intLifetime2 = param0.readUnsignedByte(32270);
           AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J + (var2_intLifetime2 >> 1);
-          s.field_e = (var2_intLifetime2 & 1) << 16;
-          s.field_e = s.field_e + param0.readUnsignedShort(8);
+          AccountRequestIdentifier.field_e = (var2_intLifetime2 & 1) << 16;
+          AccountRequestIdentifier.field_e = AccountRequestIdentifier.field_e + param0.readUnsignedShort(8);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "qj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

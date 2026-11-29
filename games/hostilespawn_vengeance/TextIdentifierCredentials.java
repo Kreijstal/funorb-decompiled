@@ -9,7 +9,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
     static RgbSprite field_h;
     private String field_f;
 
-    final static void a(int param0, String param1, byte param2) {
+    final static void showLoginResult(int param0, String param1, byte param2) {
         int var3_int = 0;
         try {
           DraggableWidgetContainer.field_K = false;
@@ -37,7 +37,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
             }
             if (var3_int != 0) {
               if (DraggableWidgetContainer.field_K) {
-                param1 = vg.substituteIndexedPlaceholders(new String[]{param1}, 21, Bzip2State.field_o);
+                param1 = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{param1}, 21, Bzip2State.field_o);
               }
               if (DirectByteStorage.field_i) {
                 param1 = CursorNodeHashTable.field_h;
@@ -81,7 +81,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
               var3 = (String) (JavaScriptBridge.callWithoutArguments("getcookies", param0, param1 - 10419));
               var4 = RichTextWidget.a(var3, -44, ';');
               if (param1 != 10295) {
-                TextIdentifierCredentials.b(-103);
+                TextIdentifierCredentials.disposeClientAudioOutputs(-103);
               }
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
@@ -115,7 +115,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
         }
     }
 
-    final static void b(int param0) {
+    final static void disposeClientAudioOutputs(int param0) {
         if (param0 != 19659) {
           return;
         }
@@ -145,7 +145,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void initializeLocalizedStartupLabels(int param0, int param1) {
         MouseWheelInput.field_b = PendingScoreLookup.field_k[param1];
         LogoMeshMaterial.field_j = ModalDialogHost.field_C[param1];
         if (param0 == -29828) {
@@ -277,7 +277,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
         return ArchiveProvider.field_a;
     }
 
-    final static int a(int param0, boolean param1) {
+    final static int sampleMenuSineTable(int param0, boolean param1) {
         if (param1) {
           field_h = (RgbSprite) null;
           return RasterProjectionViewport.field_d[2047 & param0];
@@ -285,12 +285,12 @@ final class TextIdentifierCredentials extends LoginCredentials {
         return RasterProjectionViewport.field_d[2047 & param0];
     }
 
-    final static s b(boolean param0) {
+    final static AccountRequestIdentifier buildEmailLookupIdentifier(boolean param0) {
         if (!param0) {
-          return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
+          return new AccountRequestIdentifier(CursorNodeHashTable.getCurrentEmailIdentifier((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
         }
         field_h = (RgbSprite) null;
-        return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
+        return new AccountRequestIdentifier(CursorNodeHashTable.getCurrentEmailIdentifier((byte) 93), PendingAchievementScoreLookup.hasPendingEmailAvailabilityRequest(8));
     }
 
     public static void clearStaticReferences(byte param0) {

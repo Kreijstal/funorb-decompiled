@@ -55,7 +55,7 @@ class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
             field_u = true;
           }
           var3_int = 0;
-          var4 = s.field_g;
+          var4 = AccountRequestIdentifier.field_g;
           while (var3_int < ByteArrayPoolSupport.field_d.length) {
             var5 = FullscreenNoticeType.field_b[var3_int];
             if (0 <= var5) {

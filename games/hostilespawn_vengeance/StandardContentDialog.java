@@ -7,7 +7,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static int[] field_mb;
     static RgbSprite field_jb;
 
-    final static boolean p(int param0) {
+    final static boolean isGuestSession(int param0) {
         if (param0 != 3) {
           field_mb = (int[]) null;
         }
@@ -408,7 +408,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     public static void g(byte param0) {
         field_jb = null;
         if (param0 != 24) {
-          StandardContentDialog.p(-39);
+          StandardContentDialog.isGuestSession(-39);
         }
         field_mb = null;
         field_kb = null;
@@ -419,7 +419,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(int param0, String param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           if (param0 != -320) {

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class m extends IntrusiveNode {
+final class PendingBinarySubmission extends IntrusiveNode {
     static FieldValidationStatus field_n;
     static String field_j;
     static String field_r;
@@ -28,7 +28,7 @@ final class m extends IntrusiveNode {
         field_j = null;
     }
 
-    final static boolean c(int param0) {
+    final static boolean hasOpenGuestPlayDialog(int param0) {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -81 / ((param0 + 27) / 63);
@@ -36,7 +36,7 @@ final class m extends IntrusiveNode {
         return stackIn_4_0;
     }
 
-    final static void a(int param0, boolean param1, PlatformTaskDispatcher param2, int param3, int param4, int param5, int param6, int param7, int param8, long param9, String param10, int param11, int param12, boolean param13) {
+    final static void initializeGameConnectionState(int param0, boolean param1, PlatformTaskDispatcher param2, int param3, int param4, int param5, int param6, int param7, int param8, long param9, String param10, int param11, int param12, boolean param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -49,14 +49,14 @@ final class m extends IntrusiveNode {
           String var16 = null;
           try {
             AsyncUrlDownload.field_g = new CipherPacketBuffer(param7);
-            s.field_b = new CipherPacketBuffer(param4);
+            AccountRequestIdentifier.field_b = new CipherPacketBuffer(param4);
             GzipDecompressor.field_b = param8;
             PendingByteArrayRead.field_k = param2;
             PacketBuffer.field_l = param9;
             StartupLogoMeshRenderer.field_d = param10;
             if (param11 >= -22) {
               var16 = (String) null;
-              m.a(90, false, (PlatformTaskDispatcher) null, 122, -120, -27, -1, 13, 18, -21L, (String) null, 69, -50, true);
+              PendingBinarySubmission.initializeGameConnectionState(90, false, (PlatformTaskDispatcher) null, 122, -120, -27, -1, 13, 18, -21L, (String) null, 69, -50, true);
             }
             MenuWidget.field_bb = param12;
             DualLinkNodeHashTable.field_c = param3;
@@ -100,14 +100,14 @@ final class m extends IntrusiveNode {
         }
     }
 
-    final static long a(boolean param0) {
+    final static long getGameConnectionElapsedMillis(boolean param0) {
         if (!param0) {
           field_q = 69;
         }
         return -MissionMusicAndPacketState.field_c + hn.correctedCurrentTimeMillis((byte) 80);
     }
 
-    private m() throws Throwable {
+    private PendingBinarySubmission() throws Throwable {
         throw new Error();
     }
 

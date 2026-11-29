@@ -70,9 +70,9 @@ final class StartupLogoMeshRenderer {
             var9 = DualLinkNodeHashTable.field_d[9] >> 2;
             var10 = DualLinkNodeHashTable.field_d[10] >> 2;
             var11_int = DualLinkNodeHashTable.field_d[11] >> 2;
-            var12 = var9 * vg.field_a[3] - (-(var10 * vg.field_a[4]) - vg.field_a[5] * var11_int) >> 14;
-            var13 = vg.field_a[6] * var9 + vg.field_a[7] * var10 + vg.field_a[8] * var11_int >> 14;
-            var14 = vg.field_a[9] * var9 + (var10 * vg.field_a[10] + var11_int * vg.field_a[11]) >> 14;
+            var12 = var9 * AccountTextAndPasswordRules.field_a[3] - (-(var10 * AccountTextAndPasswordRules.field_a[4]) - AccountTextAndPasswordRules.field_a[5] * var11_int) >> 14;
+            var13 = AccountTextAndPasswordRules.field_a[6] * var9 + AccountTextAndPasswordRules.field_a[7] * var10 + AccountTextAndPasswordRules.field_a[8] * var11_int >> 14;
+            var14 = AccountTextAndPasswordRules.field_a[9] * var9 + (var10 * AccountTextAndPasswordRules.field_a[10] + var11_int * AccountTextAndPasswordRules.field_a[11]) >> 14;
             var3[var4] = var14 * var8 + (var13 * var7 + var12 * var6) >> 16;
           }
           var4Lifetime1 = DualLinkNodeHashTable.field_d[9] >> 8;
@@ -110,9 +110,9 @@ final class StartupLogoMeshRenderer {
             var18 = ValidationStatusIcon.field_J[var17];
             AccountCreationResultPanel.c(var17, -5878);
             for (var19 = 0; 3 > var19; var19++) {
-              vg.field_a[var19] = vg.field_a[var19] + ClientLookupTables.field_f[var16][var19];
+              AccountTextAndPasswordRules.field_a[var19] = AccountTextAndPasswordRules.field_a[var19] + ClientLookupTables.field_f[var16][var19];
             }
-            ProxySocketFactory.projectMeshAndQueueFaces(vg.field_a, DualLinkNodeHashTable.field_d, -12705, true, var18, false, false);
+            ProxySocketFactory.projectMeshAndQueueFaces(AccountTextAndPasswordRules.field_a, DualLinkNodeHashTable.field_d, -12705, true, var18, false, false);
             ShadedMeshRenderer.shadeAndRasterizeMesh(var10Lifetime1, var9Lifetime1, var18, var13Lifetime1, -536936193, var8Lifetime1, var14Lifetime1, var15);
           }
           return;

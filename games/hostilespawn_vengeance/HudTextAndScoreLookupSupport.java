@@ -97,7 +97,7 @@ final class HudTextAndScoreLookupSupport {
           AccountSessionSnapshot.field_q = 98;
           TextIdentifierCredentials.field_g = MissionScript.field_c;
           StatefulWidgetRenderer.field_v = 96;
-          VerticalScrollbar.field_Ob = m.field_h;
+          VerticalScrollbar.field_Ob = PendingBinarySubmission.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
           TextIdentifierCredentials.field_g = 98;
@@ -106,7 +106,7 @@ final class HudTextAndScoreLookupSupport {
           AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           StatefulWidgetRenderer.field_v = MenuSelectionInput.field_i;
-          DualLinkNodeDeque.field_b = m.field_h;
+          DualLinkNodeDeque.field_b = PendingBinarySubmission.field_h;
         }
     }
 
@@ -155,7 +155,7 @@ final class HudTextAndScoreLookupSupport {
           AccountSessionSnapshot.field_q = 98;
           TextIdentifierCredentials.field_g = MissionScript.field_c;
           StatefulWidgetRenderer.field_v = 96;
-          VerticalScrollbar.field_Ob = m.field_h;
+          VerticalScrollbar.field_Ob = PendingBinarySubmission.field_h;
         } else {
           FullscreenStatusDialog.field_fb = 99;
           TextIdentifierCredentials.field_g = 98;
@@ -164,7 +164,7 @@ final class HudTextAndScoreLookupSupport {
           AccountSessionSnapshot.field_q = MissionScript.field_c;
           VerticalScrollbar.field_Jb = ResourceArchive.field_b;
           StatefulWidgetRenderer.field_v = MenuSelectionInput.field_i;
-          DualLinkNodeDeque.field_b = m.field_h;
+          DualLinkNodeDeque.field_b = PendingBinarySubmission.field_h;
         }
     }
 }

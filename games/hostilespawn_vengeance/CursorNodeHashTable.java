@@ -299,7 +299,7 @@ final class CursorNodeHashTable {
         return null;
     }
 
-    final static String a(byte param0) {
+    final static String getCurrentEmailIdentifier(byte param0) {
         if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return VerticalScrollbar.field_Sb;
         }

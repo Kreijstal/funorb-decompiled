@@ -187,7 +187,7 @@ final class ShadedMeshRenderer {
               var38 = var38 + 65793 * var32;
               var39 = var30 * var35 >>> 8 & -536936193 | 1040252672 & var30 * var36 >>> 8;
               var39 = var39 + var33 * 65793;
-              ml.a(var25, var39 >> 16, var22, var37 & 255, 255 & var38 >> 8, var39 & 255, var27, var37 >> 16, var23, 255 & var38, var24, (var37 & 65322) >> 8, 255 & var39 >> 8, var38 >> 16, false, var26);
+              AccountValidationAndPacketSupport.drawGouraudBlendedTriangle(var25, var39 >> 16, var22, var37 & 255, 255 & var38 >> 8, var39 & 255, var27, var37 >> 16, var23, 255 & var38, var24, (var37 & 65322) >> 8, 255 & var39 >> 8, var38 >> 16, false, var26);
             }
           }
           return;

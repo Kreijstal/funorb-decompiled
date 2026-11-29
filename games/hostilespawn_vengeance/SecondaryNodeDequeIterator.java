@@ -26,24 +26,24 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static s b(int param0) {
+    final static AccountRequestIdentifier buildAccountNameLookupIdentifier(int param0) {
         String var1 = null;
         String var1Lifetime1;
         if (param0 <= -98) {
-          var1 = SpriteGeometry.d(750938499);
+          var1 = SpriteGeometry.getAccountLoginIdentifier(750938499);
           if (var1 != null &&
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          return new s(SpriteGeometry.d(750938499), ia.b(32674));
+          return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), ia.b(32674));
         }
         SecondaryNodeDequeIterator.clearStaticReferences((byte) 44);
-        var1Lifetime1 = SpriteGeometry.d(750938499);
+        var1Lifetime1 = SpriteGeometry.getAccountLoginIdentifier(750938499);
         if (var1Lifetime1 != null &&
           var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
         }
-        return new s(SpriteGeometry.d(750938499), ia.b(32674));
+        return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), ia.b(32674));
     }
 
     final static int getRegistrationAge(int param0) {

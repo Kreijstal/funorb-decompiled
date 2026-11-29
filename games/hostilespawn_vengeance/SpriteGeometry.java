@@ -16,7 +16,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     static RgbSprite field_B;
     static RgbSprite field_q;
 
-    final static String d(int param0) {
+    final static String getAccountLoginIdentifier(int param0) {
         if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return cg.field_e;
         }

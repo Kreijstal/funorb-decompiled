@@ -147,7 +147,7 @@ final class GridPoint {
               return;
             }
             if (var2 != 4) {
-              PendingHighscoreLookup.a((byte) -122, "F1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -123), (Throwable) null);
+              PendingHighscoreLookup.reportClientError((byte) -122, "F1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -123), (Throwable) null);
               MenuWidget.closeGameConnection((byte) 51);
               return;
             }

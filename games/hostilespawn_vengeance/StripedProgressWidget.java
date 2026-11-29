@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
         return var14;
     }
 
-    final static void e(byte param0) {
+    final static void showAccountConnectionResult(byte param0) {
         int var1 = 0;
         int var2 = HostileSpawn.field_I ? 1 : 0;
         GameAppletShell.field_g = null;
@@ -115,7 +115,7 @@ final class StripedProgressWidget extends UiWidget {
           var1 = LoginCredentials.field_a;
           if (0 < var1) {
             if (1 != var1) {
-              GameAppletShell.field_g = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 52, AccountRegistrationPanel.field_Q);
+              GameAppletShell.field_g = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 52, AccountRegistrationPanel.field_Q);
             } else {
               GameAppletShell.field_g = InvasionMissionScript.field_u;
             }

@@ -168,7 +168,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param0 == 100) {
           if (param1 > 0) {
             SoftwareRasterizer.setClip(32, 32, 608, 440);
-            vg.field_c.drawWithAlpha(param2, param3, param1);
+            AccountTextAndPasswordRules.field_c.drawWithAlpha(param2, param3, param1);
             SoftwareRasterizer.resetClip();
           }
           return;
@@ -176,7 +176,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         field_I = (String[]) null;
         if (param1 > 0) {
           SoftwareRasterizer.setClip(32, 32, 608, 440);
-          vg.field_c.drawWithAlpha(param2, param3, param1);
+          AccountTextAndPasswordRules.field_c.drawWithAlpha(param2, param3, param1);
           SoftwareRasterizer.resetClip();
         }
     }

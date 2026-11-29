@@ -193,7 +193,7 @@ final class GameCanvas extends java.awt.Canvas {
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
             ib.field_c = ib.field_c + 1;
             if (5 == param3.field_e) {
-              hg.a((byte) 64, param3);
+              CredentialPayloadWriter.a((byte) 64, param3);
             }
             LogoMeshMaterial.spawnRadialEffects(-1, param3.field_j, true, 16, param3.field_l, 35);
           } else {

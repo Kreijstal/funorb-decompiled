@@ -22,7 +22,7 @@ final class MissionSelectionAndResourceAccess {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
-        m.field_q = param5;
+        PendingBinarySubmission.field_q = param5;
         MissionMapEditor.field_e = param3;
         ni.field_f = param6;
         PositionalAmbientSoundLoop.field_n = param4;
@@ -32,10 +32,10 @@ final class MissionSelectionAndResourceAccess {
           stackIn_3_0 = MissionMapEditor.field_e - param2;
         }
         MissionTextPrompt.field_g = stackIn_3_0;
-        if (m.field_q + param1 <= param2 + ni.field_f) {
+        if (PendingBinarySubmission.field_q + param1 <= param2 + ni.field_f) {
           stackIn_6_0 = param2 + ni.field_f;
         } else {
-          stackIn_6_0 = m.field_q + param1;
+          stackIn_6_0 = PendingBinarySubmission.field_q + param1;
         }
         DefaultTextWidgetRenderer.field_r = stackIn_6_0;
         if (PositionalAmbientSoundLoop.field_n + param1 <= param2 + MissionMapEditor.field_e) {
@@ -44,10 +44,10 @@ final class MissionSelectionAndResourceAccess {
           stackIn_9_0 = param1 + PositionalAmbientSoundLoop.field_n;
         }
         BufferedRandomAccessFile.field_p = stackIn_9_0;
-        if (-param1 + m.field_q >= ni.field_f - param2) {
+        if (-param1 + PendingBinarySubmission.field_q >= ni.field_f - param2) {
           stackIn_12_0 = -param2 + ni.field_f;
         } else {
-          stackIn_12_0 = m.field_q - param1;
+          stackIn_12_0 = PendingBinarySubmission.field_q - param1;
         }
         PlanetsideMissionScript.field_m = stackIn_12_0;
         if (SoftwareRasterizer.field_j << 2 > MissionTextPrompt.field_g) {
@@ -82,7 +82,7 @@ final class MissionSelectionAndResourceAccess {
     final static void writeLeaderboardRequest(int param0, PendingHighscoreLookup param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = s.field_b;
+          var3 = AccountRequestIdentifier.field_b;
           var3.writeCipheredByte(19319, param0);
           if (param2 != 746037954) {
             MissionSelectionAndResourceAccess.clearStaticReferences(40);

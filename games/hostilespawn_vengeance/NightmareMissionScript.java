@@ -231,9 +231,9 @@ final class NightmareMissionScript extends MissionScript {
         this.field_m = new MissionTextPrompt(DebouncedFieldValidator.field_h, this.field_z.field_e * 24, -96 + this.field_z.field_g * 24 - 30);
         this.field_t = new MissionTextPrompt(DualLinkDeque.field_f, 0, this.field_u.field_g * 24);
         this.field_t.field_l = 48 + 24 * this.field_u.field_e;
-        this.field_p = new MissionTextPrompt(m.field_p, 0, this.field_u.field_g * 24);
+        this.field_p = new MissionTextPrompt(PendingBinarySubmission.field_p, 0, this.field_u.field_g * 24);
         this.field_p.field_l = (2 + this.field_u.field_e) * 24;
-        this.field_w = new MissionTextPrompt(m.field_j, this.field_g.field_e * 24, 24 * this.field_g.field_g - 102);
+        this.field_w = new MissionTextPrompt(PendingBinarySubmission.field_j, this.field_g.field_e * 24, 24 * this.field_g.field_g - 102);
         this.field_k = new MissionTextPrompt(InvalidFieldStatusAndEffectRendering.field_e, 0, 0);
         this.field_i = new MissionTextPrompt(MissionBriefingScreen.field_p, 0, 24 * (this.field_G.field_g + 2));
         this.field_i.field_l = 24 * (this.field_G.field_e + 2);

@@ -109,7 +109,7 @@ public final class HostileSpawn extends NetworkGameClient {
           wh.field_d = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, param0 + 201, "digitalserial_16", RegistrationAgreementPane.field_J, "");
           AccountRegistrationPanel.field_L = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, 49, "digitalserial_20", RegistrationAgreementPane.field_J, "");
           MissionMap.field_A = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, -127, "digitalserial_12", RegistrationAgreementPane.field_J, "");
-          ArchiveIndex.loadNamedCoverageFont("basicfont12", ResourceArchive.field_a, 83, wd.field_a, "");
+          ArchiveIndex.loadNamedCoverageFont("basicfont12", ResourceArchive.field_a, 83, IncomingGamePacketReader.field_a, "");
           ClientLookupTables.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, -111, "micro_numbers", RegistrationAgreementPane.field_J, "");
           NetworkArchiveRequest.field_y = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "splat_guard", DequeWidgetContainer.field_C, false);
           NetworkGameClient.field_s = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "splat_dormant", DequeWidgetContainer.field_C, false);
@@ -136,7 +136,7 @@ public final class HostileSpawn extends NetworkGameClient {
               MusicPatchEnvelope.field_f = MouseInput.a("", 114, "secweaponkeys", DequeWidgetContainer.field_C);
               VerticalScrollbar.field_Kb = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "achievements_lrg");
               SpriteGeometry.field_v = SceneryObject.loadNamedIndexedSprite("", 0, "hs_unachieved", DequeWidgetContainer.field_C);
-              PendingScoreLookup.field_i = MouseInput.a("basic", param0 + 222, "locked", wd.field_a);
+              PendingScoreLookup.field_i = MouseInput.a("basic", param0 + 222, "locked", IncomingGamePacketReader.field_a);
               NightmareMissionScript.field_B = ArchiveSourceManager.loadNamedIndexedSprites(true, "", DequeWidgetContainer.field_C, "hs_coins");
               PcmResampler.field_f = MouseInput.a("", -100, "sliderbutton", DequeWidgetContainer.field_C);
               oa.field_m = new RgbSprite[9];
@@ -187,7 +187,7 @@ public final class HostileSpawn extends NetworkGameClient {
               field_J[0] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "hud_health_base", DequeWidgetContainer.field_C, false);
               field_J[1] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "hud_health_slice", DequeWidgetContainer.field_C, false);
               field_J[2] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "hud_health_top", DequeWidgetContainer.field_C, false);
-              vg.field_c = SceneryObject.loadNamedIndexedSprite("", 0, "marine_face", DequeWidgetContainer.field_C);
+              AccountTextAndPasswordRules.field_c = SceneryObject.loadNamedIndexedSprite("", 0, "marine_face", DequeWidgetContainer.field_C);
               ByteStorage.field_d = new IndexedSprite[2][10];
               ByteStorage.field_d[0][0] = SceneryObject.loadNamedIndexedSprite("", 0, "kerrus_1_preview", DequeWidgetContainer.field_C);
               ByteStorage.field_d[0][1] = SceneryObject.loadNamedIndexedSprite("", 0, "kerrus_2_preview", DequeWidgetContainer.field_C);
@@ -302,7 +302,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[41] = SubtilePosition.field_d;
           ia.field_l[120] = AccountConnectionPhase.field_c;
           ia.field_l[210] = QuickChatPhraseDefinition.field_r;
-          ia.field_l[146] = ml.field_a;
+          ia.field_l[146] = AccountValidationAndPacketSupport.field_a;
           ia.field_l[130] = PacketBuffer.field_k;
           ia.field_l[62] = CachedArchiveSource.field_y;
           ia.field_l[89] = tc.field_b;
@@ -360,7 +360,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[202] = EncodedNameCredentials.field_f;
           ia.field_l[84] = GamePacketDiagnostics.field_a;
           ia.field_l[197] = var2;
-          ia.field_l[103] = vg.field_d;
+          ia.field_l[103] = AccountTextAndPasswordRules.field_d;
           ia.field_l[198] = var2;
           ia.field_l[51] = RasterAndMixerState.field_b;
           ia.field_l[121] = RememberedLoginMethod.field_e;
@@ -372,7 +372,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[70] = MembershipExpansionPanel.field_d;
           ia.field_l[182] = GamePacketDiagnostics.field_g;
           ia.field_l[133] = ImageProducerRasterBuffer.field_n;
-          ia.field_l[221] = s.field_d;
+          ia.field_l[221] = AccountRequestIdentifier.field_d;
           ia.field_l[152] = ni.field_b;
           ia.field_l[158] = AlphaWidgetContainer.field_B;
           ia.field_l[63] = FullscreenFocusCanvas.field_h;
@@ -421,7 +421,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[67] = MusicPatchEnvelope.field_j;
           ia.field_l[156] = HighscorePlayerNameEntry.field_e;
           ia.field_l[68] = ProgressDialog.field_hb;
-          ia.field_l[39] = hg.field_a;
+          ia.field_l[39] = CredentialPayloadWriter.field_a;
           ia.field_l[213] = field_C;
           ia.field_l[72] = CheckboxWidgetRenderer.field_d;
           ia.field_l[166] = BufferedRandomAccessFile.field_o;
@@ -451,7 +451,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[161] = KeyboardInput.field_i;
           ia.field_l[86] = LogoMeshMaterial.field_h;
           ia.field_l[52] = lc.field_a;
-          ia.field_l[119] = wd.field_b;
+          ia.field_l[119] = IncomingGamePacketReader.field_b;
           ia.field_l[83] = SecondaryNodeDequeIterator.field_f;
           ia.field_l[172] = DelayedPacket.field_p;
           ia.field_l[124] = ReflectionCheckRequest.field_i;
@@ -754,7 +754,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (null != ImageProducerRasterBuffer.field_q) {
             TickedSliderWidget.closeSecondaryCanvas((byte) -100);
           }
-          TextIdentifierCredentials.b(19659);
+          TextIdentifierCredentials.disposeClientAudioOutputs(19659);
           if (param0 != 21085) {
             field_C = (RgbSprite) null;
           }
@@ -1041,7 +1041,7 @@ public final class HostileSpawn extends NetworkGameClient {
         try {
           StartupProgressAndMeshMaterials.setStartupProgress(20, wh.field_a, 70.0f);
           this.renderFrame((byte) -124);
-          vg.field_h = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawntitle");
+          AccountTextAndPasswordRules.field_h = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawntitle");
           CachedArchiveSource.field_s = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawninstructions");
           ProgressMessageDialog.field_tb = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawnmissioncomplete");
           ProgressDialog.field_ab = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawngameover");
@@ -1055,7 +1055,7 @@ public final class HostileSpawn extends NetworkGameClient {
           InteractiveWidget.field_F = null;
           ModalDialog.field_P = null;
           StartupAudioAndSamplePlayback.field_a = null;
-          StatefulWidgetRenderer.field_w.field_F.prepareTrackSamples(0, vg.field_h, ArchiveNetworkClient.field_h, QuickChatParameterType.field_e, false);
+          StatefulWidgetRenderer.field_w.field_F.prepareTrackSamples(0, AccountTextAndPasswordRules.field_h, ArchiveNetworkClient.field_h, QuickChatParameterType.field_e, false);
           StatefulWidgetRenderer.field_w.field_F.prepareTrackSamples(0, CachedArchiveSource.field_s, ArchiveNetworkClient.field_h, QuickChatParameterType.field_e, false);
           StatefulWidgetRenderer.field_w.field_F.prepareTrackSamples(0, ProgressMessageDialog.field_tb, ArchiveNetworkClient.field_h, QuickChatParameterType.field_e, false);
           StatefulWidgetRenderer.field_w.field_F.prepareTrackSamples(0, ProgressDialog.field_ab, ArchiveNetworkClient.field_h, QuickChatParameterType.field_e, false);
@@ -1110,7 +1110,7 @@ public final class HostileSpawn extends NetworkGameClient {
           PacketBuffer.clearPacketBufferStatics(255);
           hn.a(false);
           ViewportSizingState.clearStaticReferences((byte) 4);
-          vg.a(param0 - 26);
+          AccountTextAndPasswordRules.clearAccountTextAndSceneReferences(param0 - 26);
           HudTextAndScoreLookupSupport.clearStaticReferences(99);
           MissionSelectionAndResourceAccess.clearStaticReferences(719371458);
           tc.clearStaticReferences(true);
@@ -1162,8 +1162,8 @@ public final class HostileSpawn extends NetworkGameClient {
           PcmOutputWorker.clearStaticReferences((byte) 60);
           l.clearStaticReferences((byte) -7);
           ReflectionCheckPacketReader.clearStaticReferences(true);
-          ml.clearStaticReferences((byte) -67);
-          s.a(false);
+          AccountValidationAndPacketSupport.clearStaticReferences((byte) -67);
+          AccountRequestIdentifier.clearAccountRequestStatics(false);
           HighscoreRequestAndHudAssets.clearStaticReferences(param0 ^ param0);
           KerrusDebriefAndSceneryResources.clearStaticReferences(true);
           bl.clearStaticReferences(120);
@@ -1236,11 +1236,11 @@ public final class HostileSpawn extends NetworkGameClient {
           AccountHandshakeAndMissionMusic.clearStaticReferences((byte) 58);
           LogoMeshMaterial.clearStaticReferences(true);
           LogoMesh.clearStaticReferences(true);
-          wd.clearStaticReferences((byte) 69);
+          IncomingGamePacketReader.clearStaticReferences((byte) 69);
           StartupCanvasAndEntityShadows.clearStaticReferences(-24221);
           TileLightingAndSpriteDecoding.clearStaticReferences(true);
           StartupAudioAndSamplePlayback.clearStaticReferences(117);
-          lb.clearStaticReferences(-16182);
+          AccountServicePacketHandlers.clearStaticReferences(-16182);
           DualLinkNodeHashTable.clearStaticReferences((byte) -122);
           GameCanvas.clearStaticReferences(119);
           mf.b(-33);
@@ -1277,7 +1277,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ProxyAuthenticationRequiredException.clearStaticReferences(-128);
           NanoFrameTimer.resetStaticState((byte) -121);
           ImageProducerRasterBuffer.resetStaticState((byte) 107);
-          hg.clearStaticReferences(0);
+          CredentialPayloadWriter.clearStaticReferences(0);
           DisplayMode.clearStaticReferences(param0 - 15701);
           CanvasInputAndScoreSubmissionSupport.clearStaticReferences(0);
           WhirlpoolHasher.clearStaticReferences(2107940192);
@@ -1333,7 +1333,7 @@ public final class HostileSpawn extends NetworkGameClient {
           PendingIntegerArrayRequest.clearStaticReferences(-1);
           PendingAchievementScoreLookup.clearStaticReferences(5);
           PendingByteArrayRead.clearStaticReferences(param0 ^ 29);
-          m.clearStaticReferences(false);
+          PendingBinarySubmission.clearStaticReferences(false);
           PendingScoreLookup.clearStaticReferences(false);
           ne.clearDeclaredStaticReferences((byte) 86);
           EmailAvailabilityRequest.clearStaticReferences(-111);
@@ -1425,7 +1425,7 @@ public final class HostileSpawn extends NetworkGameClient {
           DualLinkNodeHashTable.field_g = new RgbSprite[7][];
           ArchiveIndex.field_f = new RgbSprite[7][];
           Bzip2State.field_y = new RgbSprite[7][];
-          lb.field_a = new RgbSprite[7][];
+          AccountServicePacketHandlers.field_a = new RgbSprite[7][];
           LockdownMissionScript.field_i = new RgbSprite[7][];
           WhirlpoolHasher.field_f = new RgbSprite[7][];
           ConnectionAndRoutefindingState.field_b = new RgbSprite[7][];
@@ -1450,15 +1450,15 @@ public final class HostileSpawn extends NetworkGameClient {
           ConnectionAndRoutefindingState.field_b[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 102, "", "spawn_runner_death");
           ConnectionAndRoutefindingState.field_b[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 69, "", "spawn_runner_idle");
           ConnectionAndRoutefindingState.field_b[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 125, "", "spawn_runner_walk");
-          lb.field_a[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, FieldValidationStatus.bitwiseXor(param0, 74), "", "spawn_spitter_attack");
-          lb.field_a[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 93, "", "spawn_spitter_death");
-          lb.field_a[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 117, "", "spawn_spitter_idle");
-          lb.field_a[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 126, "", "spawn_spitter_walk");
+          AccountServicePacketHandlers.field_a[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, FieldValidationStatus.bitwiseXor(param0, 74), "", "spawn_spitter_attack");
+          AccountServicePacketHandlers.field_a[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 93, "", "spawn_spitter_death");
+          AccountServicePacketHandlers.field_a[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 117, "", "spawn_spitter_idle");
+          AccountServicePacketHandlers.field_a[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 126, "", "spawn_spitter_walk");
           ArchiveIndex.field_f[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 119, "", "spawn_praetorian_attack");
           ArchiveIndex.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 74, "", "spawn_praetorian_death");
           ArchiveIndex.field_f[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, FieldValidationStatus.bitwiseXor(param0, 70), "", "spawn_praetorian_idle");
           ArchiveIndex.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 93, "", "spawn_praetorian_walk");
-          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, LockdownMissionScript.field_i, WhirlpoolHasher.field_f, GameMenuController.field_D, ConnectionAndRoutefindingState.field_b, lb.field_a, DualLinkNodeHashTable.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
+          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, LockdownMissionScript.field_i, WhirlpoolHasher.field_f, GameMenuController.field_D, ConnectionAndRoutefindingState.field_b, AccountServicePacketHandlers.field_a, DualLinkNodeHashTable.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
           var3 = var2;
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -1476,13 +1476,13 @@ public final class HostileSpawn extends NetworkGameClient {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            stackIn_10_0 = lb.field_a;
+            stackIn_10_0 = AccountServicePacketHandlers.field_a;
             stackIn_10_1 = 0;
           }
-          var3_array = new RgbSprite[stackIn_10_0[stackIn_10_1].length + lb.field_a[4].length];
-          ArrayBlockSupport.copyObjectRange(lb.field_a[4], 0, var3_array, 0, lb.field_a[4].length);
-          ArrayBlockSupport.copyObjectRange(lb.field_a[0], 0, var3_array, lb.field_a[4].length, lb.field_a[0].length);
-          lb.field_a[4] = var3_array;
+          var3_array = new RgbSprite[stackIn_10_0[stackIn_10_1].length + AccountServicePacketHandlers.field_a[4].length];
+          ArrayBlockSupport.copyObjectRange(AccountServicePacketHandlers.field_a[4], 0, var3_array, 0, AccountServicePacketHandlers.field_a[4].length);
+          ArrayBlockSupport.copyObjectRange(AccountServicePacketHandlers.field_a[0], 0, var3_array, AccountServicePacketHandlers.field_a[4].length, AccountServicePacketHandlers.field_a[0].length);
+          AccountServicePacketHandlers.field_a[4] = var3_array;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1539,7 +1539,7 @@ public final class HostileSpawn extends NetworkGameClient {
         boolean stackIn_18_1 = false;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
-        m var2 = null;
+        PendingBinarySubmission var2 = null;
         RuntimeException var2_ref = null;
         int var3_int = 0;
         PendingAchievementScoreLookup var3 = null;
@@ -1599,7 +1599,7 @@ public final class HostileSpawn extends NetworkGameClient {
                       break scanLoop1;
                     }
                   }
-                  DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 91, TextInputField.field_Y);
+                  DualLinkNodeDeque.field_g[18] = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 91, TextInputField.field_Y);
                   break;
                 }
                 ArchiveSourceManager.field_j = null;
@@ -1647,9 +1647,9 @@ public final class HostileSpawn extends NetworkGameClient {
             }
             boolean decompiledFrameCompleted1 = true;
             boolean decompiledFrameCompleted0 = true;
-            if (!StandardContentDialog.p(3)) {
+            if (!StandardContentDialog.isGuestSession(3)) {
               while (true) {
-                var2 = (m) (MusicPatchNode.field_o.removeFirst(18120));
+                var2 = (PendingBinarySubmission) (MusicPatchNode.field_o.removeFirst(18120));
                 if (null == var2) {
                   break;
                 }
@@ -1661,7 +1661,7 @@ public final class HostileSpawn extends NetworkGameClient {
               }
             }
             if (decompiledFrameCompleted1) {
-              while (wd.a(23278, ReflectionCheckRequest.field_l)) {
+              while (IncomingGamePacketReader.pollIncomingGamePacket(23278, ReflectionCheckRequest.field_l)) {
                 this.dispatchCommonPacket((byte) 126);
                 if (var4 != 0) {
                   decompiledFrameCompleted0 = false;
@@ -1669,7 +1669,7 @@ public final class HostileSpawn extends NetworkGameClient {
                 }
               }
               if (decompiledFrameCompleted0) {
-                RichTextLayout.d(0, -22370);
+                RichTextLayout.flushOutgoingGamePackets(0, -22370);
               }
             }
             if (!EditableTextField.canProcessAccountUi(false)) {
@@ -1753,7 +1753,7 @@ public final class HostileSpawn extends NetworkGameClient {
         try {
           AsyncUrlDownload.a((byte) 118);
           try {
-            ml.a((byte) 112, AccountValidationError.field_c);
+            AccountValidationAndPacketSupport.updateAccountScreenInput((byte) 112, AccountValidationError.field_c);
           } catch (java.lang.NullPointerException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (NullPointerException) (Object) decompiledCaughtException;
@@ -1850,11 +1850,11 @@ public final class HostileSpawn extends NetworkGameClient {
               return false;
             }
             MatchingFieldValidator.setTargetFrameRate(50, param0 ^ 3);
-            DisplayNameSelectionPanel.playTrackAtFullVolume((byte) -17, vg.field_h);
+            DisplayNameSelectionPanel.playTrackAtFullVolume((byte) -17, AccountTextAndPasswordRules.field_h);
             IntrusiveNode.field_d = this;
             this.configureInterfaceThemeAndCursor(300);
             ClientLookupTables.field_h = new GameMenuController(true);
-            if (!StandardContentDialog.p(3)) {
+            if (!StandardContentDialog.isGuestSession(3)) {
               ArchiveSourceManager.field_j = wk.queueIntegerArrayRequest(4, -2178);
               ClientLookupTables.field_h.refreshCampaignMenuAndScores(-121);
             }
@@ -1876,9 +1876,9 @@ public final class HostileSpawn extends NetworkGameClient {
                       InvalidFieldStatusAndEffectRendering.field_h.tryLoadAllGroups(param0 ^ 4)) {
                       if (IsaacGenerator.field_h.ensureIndexLoaded(-15879) &&
                         IsaacGenerator.field_h.tryLoadAllGroups(0)) {
-                        if (null != wd.field_a && (!wd.field_a.ensureIndexLoaded(param0 ^ -15875) ||
-                          !wd.field_a.tryLoadGroupByName(-8088, "basic"))) {
-                          StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, s.a(wd.field_a, "basic", 47, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 40.0f);
+                        if (null != IncomingGamePacketReader.field_a && (!IncomingGamePacketReader.field_a.ensureIndexLoaded(param0 ^ -15875) ||
+                          !IncomingGamePacketReader.field_a.tryLoadGroupByName(-8088, "basic"))) {
+                          StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, AccountRequestIdentifier.formatNamedArchiveGroupProgress(IncomingGamePacketReader.field_a, "basic", 47, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 40.0f);
                           return false;
                         }
                         if (MissionMusicFader.field_t.ensureIndexLoaded(-15879) &&
@@ -1888,36 +1888,36 @@ public final class HostileSpawn extends NetworkGameClient {
                             StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, DirectByteStorage.formatArchiveLoadProgress(FrameTimer.field_a, RegistrationAgreementPane.field_J, MenuWidgetNode.field_r, (byte) -58), 50.0f);
                             return false;
                           }
-                          if (wd.field_a.ensureIndexLoaded(param0 - 15883) &&
-                            wd.field_a.tryLoadGroupByName(-8088, "basicfont12")) {
+                          if (IncomingGamePacketReader.field_a.ensureIndexLoaded(param0 - 15883) &&
+                            IncomingGamePacketReader.field_a.tryLoadGroupByName(-8088, "basicfont12")) {
                             if (ResourceArchive.field_a.ensureIndexLoaded(-15879) &&
                               ResourceArchive.field_a.tryLoadGroupByName(param0 ^ -8084, "basicfont12")) {
-                              if (wd.field_a.ensureIndexLoaded(-15879) &&
-                                wd.field_a.tryLoadGroupByName(param0 - 8092, "kartika13")) {
+                              if (IncomingGamePacketReader.field_a.ensureIndexLoaded(-15879) &&
+                                IncomingGamePacketReader.field_a.tryLoadGroupByName(param0 - 8092, "kartika13")) {
                                 if (ResourceArchive.field_a.ensureIndexLoaded(-15879) &&
                                   ResourceArchive.field_a.tryLoadGroupByName(-8088, "kartika13")) {
                                   MouseWheelInput.finishDialogAnimations((byte) -43);
                                   LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - MidiPcmStream.field_r;
                                   MidiPcmStream.field_r = 0;
-                                  hg.field_e = 0;
+                                  CredentialPayloadWriter.field_e = 0;
                                   var2_ref = this.loadBaseSoundEffects(-96);
                                   this.loadAdditionalSoundEffects(22, var2_ref);
                                   this.loadAndPreloadMusic(111);
                                   return false;
                                 }
-                                StartupProgressAndMeshMaterials.setStartupProgress(param0 + 16, s.a(ResourceArchive.field_a, "kartika13", 84, MenuWidgetNode.field_r, FrameTimer.field_a), 17.0f);
+                                StartupProgressAndMeshMaterials.setStartupProgress(param0 + 16, AccountRequestIdentifier.formatNamedArchiveGroupProgress(ResourceArchive.field_a, "kartika13", 84, MenuWidgetNode.field_r, FrameTimer.field_a), 17.0f);
                                 return false;
                               }
-                              StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(wd.field_a, "kartika13", 113, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 11.0f);
+                              StartupProgressAndMeshMaterials.setStartupProgress(20, AccountRequestIdentifier.formatNamedArchiveGroupProgress(IncomingGamePacketReader.field_a, "kartika13", 113, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 11.0f);
                               return false;
                             }
-                            StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(ResourceArchive.field_a, "basicfont12", 125, MenuWidgetNode.field_r, FrameTimer.field_a), 15.0f);
+                            StartupProgressAndMeshMaterials.setStartupProgress(20, AccountRequestIdentifier.formatNamedArchiveGroupProgress(ResourceArchive.field_a, "basicfont12", 125, MenuWidgetNode.field_r, FrameTimer.field_a), 15.0f);
                             return false;
                           }
-                          StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(wd.field_a, "basicfont12", param0 ^ 57, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 14.0f);
+                          StartupProgressAndMeshMaterials.setStartupProgress(20, AccountRequestIdentifier.formatNamedArchiveGroupProgress(IncomingGamePacketReader.field_a, "basicfont12", param0 ^ 57, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 14.0f);
                           return false;
                         }
-                        StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(StartupAudioAndSamplePlayback.field_a, "", 66, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 80.0f);
+                        StartupProgressAndMeshMaterials.setStartupProgress(20, AccountRequestIdentifier.formatNamedArchiveGroupProgress(StartupAudioAndSamplePlayback.field_a, "", 66, PendingServerRequest.field_h, WeightedCacheEntry.field_r), 80.0f);
                         return false;
                       }
                       StartupProgressAndMeshMaterials.setStartupProgress(20, DirectByteStorage.formatArchiveLoadProgress(MouseInput.field_f, IsaacGenerator.field_h, ProgressMessageDialog.field_rb, (byte) -82), 35.0f);
@@ -2182,10 +2182,10 @@ public final class HostileSpawn extends NetworkGameClient {
             FrameTimer.field_b = FrameTimer.field_b - LogoMesh.field_o * NanoFrameTimer.field_m;
             RememberedLoginMethod.field_a = RememberedLoginMethod.field_a - LogoMesh.field_o;
           }
-          if (m.field_l) {
+          if (PendingBinarySubmission.field_l) {
             ClientLookupTables.field_h.refreshCampaignMenuAndScores(param0 ^ -35);
             DefaultTextWidgetRenderer.enterFullscreenForNotice(false, (byte) 99);
-            m.field_l = false;
+            PendingBinarySubmission.field_l = false;
           }
           if (AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
             var2_int = WeightedCacheEntry.d(-83);
@@ -2200,7 +2200,7 @@ public final class HostileSpawn extends NetworkGameClient {
               LabeledWidgetContainer.a(true, (byte) -90);
             }
             if (var2_int == 4) {
-              m.field_l = true;
+              PendingBinarySubmission.field_l = true;
               DropTargetWidgetContainer.k(0);
             }
             return;
@@ -2414,7 +2414,7 @@ public final class HostileSpawn extends NetworkGameClient {
           SocketArchiveNetworkClient.field_v = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_5", DequeWidgetContainer.field_C, false);
           ValidationStatusIcon.field_L = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_6", DequeWidgetContainer.field_C, false);
           GridPoint.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_7", DequeWidgetContainer.field_C, false);
-          hg.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_8", DequeWidgetContainer.field_C, false);
+          CredentialPayloadWriter.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_8", DequeWidgetContainer.field_C, false);
           CheckboxWidgetRenderer.field_b = MouseInput.a("", -76, "Scenery_9", DequeWidgetContainer.field_C);
           SubtilePosition.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_10", DequeWidgetContainer.field_C, false);
           MissionTrackAndProjectileSupport.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_11", DequeWidgetContainer.field_C, false);
@@ -2477,7 +2477,7 @@ public final class HostileSpawn extends NetworkGameClient {
           QuickChatParameterType.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_54", DequeWidgetContainer.field_C, false);
           ProxySocketFactory.field_l = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_55", DequeWidgetContainer.field_C, false);
           lh.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_56", DequeWidgetContainer.field_C, false);
-          vg.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_57", DequeWidgetContainer.field_C, false);
+          AccountTextAndPasswordRules.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_57", DequeWidgetContainer.field_C, false);
           DualLinkDeque.field_b = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_58", DequeWidgetContainer.field_C, false);
           EditableTextField.field_R = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_59", DequeWidgetContainer.field_C, false);
           PendingHighscoreLookup.field_k = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_60", DequeWidgetContainer.field_C, false);
@@ -2493,7 +2493,7 @@ public final class HostileSpawn extends NetworkGameClient {
           BridgeMissionScript.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_70", DequeWidgetContainer.field_C, false);
           Bzip2State.field_C = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_71", DequeWidgetContainer.field_C, false);
           TickedSliderWidget.field_L = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_72", DequeWidgetContainer.field_C, false);
-          wd.field_b = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_73", DequeWidgetContainer.field_C, false);
+          IncomingGamePacketReader.field_b = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_73", DequeWidgetContainer.field_C, false);
           AccountConnectionPhase.field_c = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_74", DequeWidgetContainer.field_C, false);
           RememberedLoginMethod.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_75", DequeWidgetContainer.field_C, false);
           ArchiveNetworkClient.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_76", DequeWidgetContainer.field_C, false);
@@ -2542,7 +2542,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ClientContextException.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_94", DequeWidgetContainer.field_C, false);
           AccountHandshakeAndMissionMusic.field_b = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_95", DequeWidgetContainer.field_C, false);
           AccountNameAvailabilityValidator.field_q = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_96", DequeWidgetContainer.field_C, false);
-          ml.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_97", DequeWidgetContainer.field_C, false);
+          AccountValidationAndPacketSupport.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_97", DequeWidgetContainer.field_C, false);
           WorldObject.field_d = MouseInput.a("", -33, "Scenery_98", DequeWidgetContainer.field_C);
           wk.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_99", DequeWidgetContainer.field_C, false);
           ByteArrayPoolSupport.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_100", DequeWidgetContainer.field_C, false);
@@ -2578,7 +2578,7 @@ public final class HostileSpawn extends NetworkGameClient {
           GuestPlayConfirmationForm.field_J = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_125", DequeWidgetContainer.field_C, false);
           AchievementNotification.field_l = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_126", DequeWidgetContainer.field_C, false);
           StartupLogoMeshRenderer.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_127", DequeWidgetContainer.field_C, false);
-          s.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_128", DequeWidgetContainer.field_C, false);
+          AccountRequestIdentifier.field_d = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_128", DequeWidgetContainer.field_C, false);
           PositionalAmbientSoundLoop.field_g = new RgbSprite[106];
           ContactListEntry.field_Kb = new RgbSprite[PositionalAmbientSoundLoop.field_g.length];
           var2_int = 0;

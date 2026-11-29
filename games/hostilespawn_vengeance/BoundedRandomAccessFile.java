@@ -38,7 +38,7 @@ final class BoundedRandomAccessFile {
     final void close(int param0) throws IOException {
         if (param0 != -1) {
           String var3 = (String) null;
-          BoundedRandomAccessFile.a(true, 30, true, -25, (String) null, (String) null);
+          BoundedRandomAccessFile.pollGameLoginHandshake(true, 30, true, -25, (String) null, (String) null);
         }
         if (this.field_i != null) {
           this.field_i.close();
@@ -110,7 +110,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static int a(boolean param0, int param1, boolean param2, int param3, String param4, String param5) {
+    final static int pollGameLoginHandshake(boolean param0, int param1, boolean param2, int param3, String param4, String param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_33_0 = 0;
@@ -149,7 +149,7 @@ final class BoundedRandomAccessFile {
             }
             if (param3 > -85) {
               var10 = (String) null;
-              BoundedRandomAccessFile.a(true, 46, false, -119, (String) null, (String) null);
+              BoundedRandomAccessFile.pollGameLoginHandshake(true, 46, false, -119, (String) null, (String) null);
             }
             if (HuffmanDecoder.field_a == TileLightingAndMenuResources.field_c) {
               if (!param0) {
@@ -158,10 +158,10 @@ final class BoundedRandomAccessFile {
                 var11 = (String) null;
                 AchievementNotification.field_i = ModalDialog.createLoginCredentials(false, (String) null, ib.field_d, param5, 112);
               }
-              s.field_b.field_i = 0;
-              s.field_b.writeByte(94, 14);
-              s.field_b.writeByte(89, AchievementNotification.field_i.getCredentialKind(false).field_a);
-              RichTextLayout.d(-1, -22370);
+              AccountRequestIdentifier.field_b.field_i = 0;
+              AccountRequestIdentifier.field_b.writeByte(94, 14);
+              AccountRequestIdentifier.field_b.writeByte(89, AchievementNotification.field_i.getCredentialKind(false).field_a);
+              RichTextLayout.flushOutgoingGamePackets(-1, -22370);
               HuffmanDecoder.field_a = MouseInput.field_h;
             }
             if (HuffmanDecoder.field_a == MouseInput.field_h &&
@@ -273,7 +273,7 @@ final class BoundedRandomAccessFile {
               if (ResizableModalDialog.field_S > 0) {
                 ArchiveIndex.field_g = true;
               }
-              s.field_b.setCipherSeed(MissionMusicFader.field_s, 8);
+              AccountRequestIdentifier.field_b.setCipherSeed(MissionMusicFader.field_s, 8);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 MissionMusicFader.field_s[var8Lifetime1] = MissionMusicFader.field_s[var8Lifetime1] + 50;
               }
@@ -300,7 +300,7 @@ final class BoundedRandomAccessFile {
             }
             if (UiWidget.field_t == null) {
               if (AlphaWidgetContainer.field_C) {
-                if (m.a(true) <= 30000L) {
+                if (PendingBinarySubmission.getGameConnectionElapsedMillis(true) <= 30000L) {
                   PasswordTextWidgetRenderer.field_x = IntrusiveDequeCursor.field_d;
                 } else {
                   PasswordTextWidgetRenderer.field_x = DropTargetWidgetContainer.field_H;

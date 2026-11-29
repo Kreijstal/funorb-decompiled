@@ -231,7 +231,7 @@ final class PcmResampler {
                   if (1 != var11Lifetime1) {
                     if (var11Lifetime1 != 18) {
                       if (var11Lifetime1 == 19) {
-                        var21 = lb.field_a[var8.field_w][var8.field_z % lb.field_a[var8.field_w].length];
+                        var21 = AccountServicePacketHandlers.field_a[var8.field_w][var8.field_z % AccountServicePacketHandlers.field_a[var8.field_w].length];
                         var21.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                       } else {
                         if (var11Lifetime1 == 3) {

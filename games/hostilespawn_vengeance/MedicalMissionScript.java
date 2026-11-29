@@ -11,78 +11,78 @@ final class MedicalMissionScript extends MissionScript {
 
     final void drawMissionPrompts(byte param0) {
         int var2;
-        if (vg.field_e[0].field_a != 1) {
-          if (vg.field_e[1].field_a == 1 &&
-            !vg.field_e[1].drawIfVisible((byte) -121)) {
-            vg.field_e[1].field_a = 0;
+        if (AccountTextAndPasswordRules.field_e[0].field_a != 1) {
+          if (AccountTextAndPasswordRules.field_e[1].field_a == 1 &&
+            !AccountTextAndPasswordRules.field_e[1].drawIfVisible((byte) -121)) {
+            AccountTextAndPasswordRules.field_e[1].field_a = 0;
             var2 = 52 / ((-48 - param0) / 38);
-            if (vg.field_e[2].field_a == 1) {
-              vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
+            if (AccountTextAndPasswordRules.field_e[2].field_a == 1) {
+              AccountTextAndPasswordRules.field_e[2].drawActivePromptOrMarkOffscreen(-118);
             }
-            if (vg.field_e[3].field_a == 1 &&
-              !vg.field_e[3].drawIfVisible((byte) -65)) {
-              vg.field_e[3].field_a = 0;
+            if (AccountTextAndPasswordRules.field_e[3].field_a == 1 &&
+              !AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
+              AccountTextAndPasswordRules.field_e[3].field_a = 0;
             }
             return;
           }
           var2 = 52 / ((-48 - param0) / 38);
-          if (vg.field_e[2].field_a == 1) {
-            vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
-            if (vg.field_e[3].field_a == 1 &&
-              !vg.field_e[3].drawIfVisible((byte) -65)) {
-              vg.field_e[3].field_a = 0;
+          if (AccountTextAndPasswordRules.field_e[2].field_a == 1) {
+            AccountTextAndPasswordRules.field_e[2].drawActivePromptOrMarkOffscreen(-118);
+            if (AccountTextAndPasswordRules.field_e[3].field_a == 1 &&
+              !AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
+              AccountTextAndPasswordRules.field_e[3].field_a = 0;
             }
             return;
           }
         } else {
           if (70 >= ReflectionCheckRequest.field_u) {
-            if (vg.field_e[1].field_a == 1 &&
-              !vg.field_e[1].drawIfVisible((byte) -121)) {
-              vg.field_e[1].field_a = 0;
+            if (AccountTextAndPasswordRules.field_e[1].field_a == 1 &&
+              !AccountTextAndPasswordRules.field_e[1].drawIfVisible((byte) -121)) {
+              AccountTextAndPasswordRules.field_e[1].field_a = 0;
               var2 = 52 / ((-48 - param0) / 38);
-              if (vg.field_e[2].field_a == 1) {
-                vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
+              if (AccountTextAndPasswordRules.field_e[2].field_a == 1) {
+                AccountTextAndPasswordRules.field_e[2].drawActivePromptOrMarkOffscreen(-118);
               }
-              if (vg.field_e[3].field_a == 1 &&
-                !vg.field_e[3].drawIfVisible((byte) -65)) {
-                vg.field_e[3].field_a = 0;
+              if (AccountTextAndPasswordRules.field_e[3].field_a == 1 &&
+                !AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
+                AccountTextAndPasswordRules.field_e[3].field_a = 0;
               }
               return;
             }
           } else {
-            vg.field_e[0].drawActivePromptOrMarkOffscreen(-106);
-            if (vg.field_e[1].field_a == 1 &&
-              !vg.field_e[1].drawIfVisible((byte) -121)) {
-              vg.field_e[1].field_a = 0;
+            AccountTextAndPasswordRules.field_e[0].drawActivePromptOrMarkOffscreen(-106);
+            if (AccountTextAndPasswordRules.field_e[1].field_a == 1 &&
+              !AccountTextAndPasswordRules.field_e[1].drawIfVisible((byte) -121)) {
+              AccountTextAndPasswordRules.field_e[1].field_a = 0;
               var2 = 52 / ((-48 - param0) / 38);
-              if (vg.field_e[2].field_a != 1) {
-                if (vg.field_e[3].field_a == 1 &&
-                  !vg.field_e[3].drawIfVisible((byte) -65)) {
-                  vg.field_e[3].field_a = 0;
+              if (AccountTextAndPasswordRules.field_e[2].field_a != 1) {
+                if (AccountTextAndPasswordRules.field_e[3].field_a == 1 &&
+                  !AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
+                  AccountTextAndPasswordRules.field_e[3].field_a = 0;
                   return;
                 }
                 return;
               }
-              vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
-              if (vg.field_e[3].field_a == 1 &&
-                !vg.field_e[3].drawIfVisible((byte) -65)) {
-                vg.field_e[3].field_a = 0;
+              AccountTextAndPasswordRules.field_e[2].drawActivePromptOrMarkOffscreen(-118);
+              if (AccountTextAndPasswordRules.field_e[3].field_a == 1 &&
+                !AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
+                AccountTextAndPasswordRules.field_e[3].field_a = 0;
               }
               return;
             }
           }
           var2 = 52 / ((-48 - param0) / 38);
-          if (vg.field_e[2].field_a == 1) {
-            vg.field_e[2].drawActivePromptOrMarkOffscreen(-118);
+          if (AccountTextAndPasswordRules.field_e[2].field_a == 1) {
+            AccountTextAndPasswordRules.field_e[2].drawActivePromptOrMarkOffscreen(-118);
           }
         }
-        if (vg.field_e[3].field_a != 1) {
+        if (AccountTextAndPasswordRules.field_e[3].field_a != 1) {
           return;
         }
-        if (vg.field_e[3].drawIfVisible((byte) -65)) {
+        if (AccountTextAndPasswordRules.field_e[3].drawIfVisible((byte) -65)) {
           return;
         }
-        vg.field_e[3].field_a = 0;
+        AccountTextAndPasswordRules.field_e[3].field_a = 0;
     }
 
     final void initializeMission(int param0) {
@@ -92,12 +92,12 @@ final class MedicalMissionScript extends MissionScript {
         SocketArchiveNetworkClient.field_y[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(6, 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
-        vg.field_e = new MissionTextPrompt[4];
-        vg.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (LinkTextWidgetRenderer.field_f.field_e * 24 + 50), 24 * (-7 + LinkTextWidgetRenderer.field_f.field_g) - 20, 200, false);
-        vg.field_e[1] = new MissionTextPrompt(ProxySocketFactory.field_g, 24 * SocketArchiveNetworkClient.field_y[0].field_e - 140, SocketArchiveNetworkClient.field_y[0].field_g * 24, 200, false);
-        vg.field_e[2] = new MissionTextPrompt(ModalDialogUiState.field_d, 24 + (24 * SocketArchiveNetworkClient.field_y[1].field_e - 100), -90 + SocketArchiveNetworkClient.field_y[1].field_g * 24, 200, false);
-        vg.field_e[3] = new MissionTextPrompt(SocketArchiveNetworkClient.field_z, SocketArchiveNetworkClient.field_y[2].field_e * 24 + 24 + 40, 40 + 24 * SocketArchiveNetworkClient.field_y[2].field_g, 200, false);
-        vg.field_e[param0].field_a = 1;
+        AccountTextAndPasswordRules.field_e = new MissionTextPrompt[4];
+        AccountTextAndPasswordRules.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (LinkTextWidgetRenderer.field_f.field_e * 24 + 50), 24 * (-7 + LinkTextWidgetRenderer.field_f.field_g) - 20, 200, false);
+        AccountTextAndPasswordRules.field_e[1] = new MissionTextPrompt(ProxySocketFactory.field_g, 24 * SocketArchiveNetworkClient.field_y[0].field_e - 140, SocketArchiveNetworkClient.field_y[0].field_g * 24, 200, false);
+        AccountTextAndPasswordRules.field_e[2] = new MissionTextPrompt(ModalDialogUiState.field_d, 24 + (24 * SocketArchiveNetworkClient.field_y[1].field_e - 100), -90 + SocketArchiveNetworkClient.field_y[1].field_g * 24, 200, false);
+        AccountTextAndPasswordRules.field_e[3] = new MissionTextPrompt(SocketArchiveNetworkClient.field_z, SocketArchiveNetworkClient.field_y[2].field_e * 24 + 24 + 40, 40 + 24 * SocketArchiveNetworkClient.field_y[2].field_g, 200, false);
+        AccountTextAndPasswordRules.field_e[param0].field_a = 1;
     }
 
     final boolean isDoorLocked(WorldEntity param0, byte param1) {
@@ -275,15 +275,15 @@ final class MedicalMissionScript extends MissionScript {
           super.updateMission(param0 + 0);
           return;
         }
-        if (vg.field_e[1].field_a != 0) {
+        if (AccountTextAndPasswordRules.field_e[1].field_a != 0) {
           var3 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
           if (2 > var3) {
             LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
             CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
-            vg.field_e[2].field_a = 1;
+            AccountTextAndPasswordRules.field_e[2].field_a = 1;
           }
-          if (0 != vg.field_e[3].field_a) {
+          if (0 != AccountTextAndPasswordRules.field_e[3].field_a) {
             return;
           }
           if (Math.abs(var4.field_e - SocketArchiveNetworkClient.field_y[2].field_e) >= 2) {
@@ -292,13 +292,13 @@ final class MedicalMissionScript extends MissionScript {
           if (Math.abs(var4.field_g - SocketArchiveNetworkClient.field_y[2].field_g) >= 2) {
             return;
           }
-          vg.field_e[3].field_a = 1;
+          AccountTextAndPasswordRules.field_e[3].field_a = 1;
           return;
         }
         var3Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -82, SocketArchiveNetworkClient.field_y[0]);
         if (var3Lifetime1 < 2) {
           CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, 1);
-          vg.field_e[1].field_a = 1;
+          AccountTextAndPasswordRules.field_e[1].field_a = 1;
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[1]);
         }
         var3Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
@@ -306,9 +306,9 @@ final class MedicalMissionScript extends MissionScript {
           LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
           CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
-          vg.field_e[2].field_a = 1;
+          AccountTextAndPasswordRules.field_e[2].field_a = 1;
         }
-        if (0 != vg.field_e[3].field_a) {
+        if (0 != AccountTextAndPasswordRules.field_e[3].field_a) {
           return;
         }
         if (Math.abs(var4.field_e - SocketArchiveNetworkClient.field_y[2].field_e) >= 2) {
@@ -317,7 +317,7 @@ final class MedicalMissionScript extends MissionScript {
         if (Math.abs(var4.field_g - SocketArchiveNetworkClient.field_y[2].field_g) >= 2) {
           return;
         }
-        vg.field_e[3].field_a = 1;
+        AccountTextAndPasswordRules.field_e[3].field_a = 1;
         return;
     }
 

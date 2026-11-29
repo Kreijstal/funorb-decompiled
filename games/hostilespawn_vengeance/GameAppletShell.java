@@ -332,7 +332,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              PendingHighscoreLookup.a((byte) -118, (String) null, var8_ref);
+              PendingHighscoreLookup.reportClientError((byte) -118, (String) null, var8_ref);
               this.showErrorPage(3904, "crash");
             }
             return;
@@ -812,7 +812,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              PendingHighscoreLookup.a((byte) -125, (String) null, (Throwable) (var1));
+              PendingHighscoreLookup.reportClientError((byte) -125, (String) null, (Throwable) (var1));
               this.showErrorPage(3904, "crash");
             }
             this.shutdownApplet(0, true);

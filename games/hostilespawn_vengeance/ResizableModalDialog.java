@@ -220,9 +220,9 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_W = null;
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getSaveResultsRequirementMessage(boolean param0, boolean param1, boolean param2, boolean param3) {
         if (param2) {
-          ResizableModalDialog.a(true, false, true, false);
+          ResizableModalDialog.getSaveResultsRequirementMessage(true, false, true, false);
         }
         int var4 = 0;
         if (param3) {

@@ -627,7 +627,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (RasterAndMixerState.field_g > 0 &&
-            hg.field_e == 1) {
+            CredentialPayloadWriter.field_e == 1) {
             var14Lifetime1 = 0;
             if (50 <= DisplayMode.field_f) {
               var14Lifetime1++;
@@ -654,7 +654,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             RichTextLayout.field_s.fadeToPreset(var14Lifetime1, (byte) 112);
           }
           if (0 < RasterAndMixerState.field_g &&
-            hg.field_e == 1) {
+            CredentialPayloadWriter.field_e == 1) {
             if (256 < WeightedCacheEntry.field_q) {
               WeightedCacheEntry.field_q = 256;
             }
@@ -667,7 +667,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (RasterAndMixerState.field_g > 0 &&
-            1 == hg.field_e) {
+            1 == CredentialPayloadWriter.field_e) {
             if (nl.field_b < 100 &&
               StatefulWidgetRenderer.field_t == 3) {
               nl.field_b = 100;
@@ -771,7 +771,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_p)) {
             var4 = QuickChatParameterType.getOrStartEmailAvailabilityRequest(3888, param0);
             if (!var4.isComplete((byte) -22)) {
-              stackIn_8_0 = m.field_n;
+              stackIn_8_0 = PendingBinarySubmission.field_n;
               return stackIn_8_0;
             }
             this.field_p = param0;

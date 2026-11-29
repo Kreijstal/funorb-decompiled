@@ -29,7 +29,7 @@ abstract class SpriteBase {
 
     final static void initializeAudioOutput(CrossfadingMidiPcmStream param0, int param1, int param2, java.awt.Component param3, boolean param4, PlatformTaskDispatcher param5) {
         try {
-          s.a(param2, param5, 1024, param2, param0, param3, param4, -87);
+          AccountRequestIdentifier.initializeClientAudioOutputs(param2, param5, 1024, param2, param0, param3, param4, -87);
           if (param1 != -25127) {
             field_d = -102;
           }

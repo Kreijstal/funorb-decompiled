@@ -58,7 +58,7 @@ final class ArchiveIndex {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              PendingHighscoreLookup.a((byte) -116, "MGR1: " + param1, (Throwable) null);
+              PendingHighscoreLookup.reportClientError((byte) -116, "MGR1: " + param1, (Throwable) null);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -132,7 +132,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var17 = new PacketBuffer(ml.decompressArchiveContainer(param1, (byte) -76));
+          var17 = new PacketBuffer(AccountValidationAndPacketSupport.decompressArchiveContainer(param1, (byte) -76));
           var4 = var17.readUnsignedByte(32270);
           if (5 <= var4 &&
             var4 <= 7) {

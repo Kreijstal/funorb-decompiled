@@ -27,7 +27,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_pb) {
           return;
         }
-        ProgressDialog.b(true);
+        ProgressDialog.returnToLoginForm(true);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -51,7 +51,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 60 / ((-63 - param4) / 52);
           if (!this.field_mb) {
-            StandardContentDialog.a(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.getActiveApplet(-1));
+            StandardContentDialog.openAppletRelativePage(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.getActiveApplet(-1));
             return;
           }
           RadialSelectorWidget.setAccountUiAction((byte) 62, 3);
@@ -166,7 +166,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_14_1 = param1 + 22753;
               stackIn_14_2 = -1;
               if (!this.field_kb) {
-                stackIn_15_3 = hg.field_d;
+                stackIn_15_3 = CredentialPayloadWriter.field_d;
               } else {
                 stackIn_15_3 = ByteArrayPoolSupport.field_f;
               }

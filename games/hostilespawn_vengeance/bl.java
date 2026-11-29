@@ -20,7 +20,7 @@ final class bl {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = s.field_b;
+          var5 = AccountRequestIdentifier.field_b;
           var5.writeCipheredByte(19319, param2);
           var5.field_i = var5.field_i + 1;
           var4 = var5.field_i;

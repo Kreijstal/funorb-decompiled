@@ -401,7 +401,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if (ResizableModalDialog.field_S <= 0) {
-          var2 = (StandardContentDialog.p(3)) ? 0 : 1;
+          var2 = (StandardContentDialog.isGuestSession(3)) ? 0 : 1;
         } else {
           if (null != ViewportSizingState.field_c) {
             ImageProducerRasterBuffer.field_q = ViewportSizingState.field_c.enterFullscreen(16776960);

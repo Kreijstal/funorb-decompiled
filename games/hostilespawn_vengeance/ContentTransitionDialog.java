@@ -102,7 +102,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             try {
               UiWidget.field_t = new BufferedSocket((java.net.Socket) (oa.field_l.result), PendingByteArrayRead.field_k);
-              s.field_b.field_i = 0;
+              AccountRequestIdentifier.field_b.field_i = 0;
               var2 = AsyncUrlDownload.field_g;
               stackIn_11_0 = (param0) ? -2 : -1;
               DebouncedFieldValidator.field_f = stackIn_11_0;
@@ -110,8 +110,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               ne.field_o = stackIn_11_0;
               HuffmanDecoder.field_a = TileLightingAndMenuResources.field_c;
               var2.field_i = 0;
-              PendingAchievementScoreLookup.writeProtocolHandshakeHeader(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, CanvasInputAndScoreSubmissionSupport.field_c, 4122);
-              RichTextLayout.d(-1, -22370);
+              PendingAchievementScoreLookup.writeProtocolHandshakeHeader(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, AccountRequestIdentifier.field_b, CanvasInputAndScoreSubmissionSupport.field_c, 4122);
+              RichTextLayout.flushOutgoingGamePackets(-1, -22370);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;

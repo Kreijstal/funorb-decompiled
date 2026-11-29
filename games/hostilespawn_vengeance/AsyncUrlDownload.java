@@ -219,12 +219,12 @@ final class AsyncUrlDownload implements Runnable {
         LogoMeshMaterial.field_f[25] = TickCounterAndSoundEffects.field_b;
         LogoMeshMaterial.field_f[33] = AccountSessionSnapshot.field_h;
         LogoMeshMaterial.field_f[24] = ViewportSizingController.field_l;
-        LogoMeshMaterial.field_f[10] = m.field_m[2];
+        LogoMeshMaterial.field_f[10] = PendingBinarySubmission.field_m[2];
         LogoMeshMaterial.field_f[31] = SubtilePosition.field_e;
         LogoMeshMaterial.field_f[21] = IntrusiveNodeHashTable.field_d;
-        LogoMeshMaterial.field_f[9] = m.field_m[1];
+        LogoMeshMaterial.field_f[9] = PendingBinarySubmission.field_m[1];
         LogoMeshMaterial.field_f[30] = KerrusDebriefAndSceneryResources.field_b;
-        LogoMeshMaterial.field_f[8] = m.field_m[0];
+        LogoMeshMaterial.field_f[8] = PendingBinarySubmission.field_m[0];
     }
 
     AsyncUrlDownload(PlatformTaskDispatcher param0, java.net.URL param1, int param2) {

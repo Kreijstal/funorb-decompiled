@@ -150,7 +150,7 @@ final class OverlayMenuAndArchiveSetup {
               FullscreenFocusCanvas.field_k[1] = 5;
             }
           } else {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 53, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 + 108, ImageProducerRasterBuffer.field_l));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -166,7 +166,7 @@ final class OverlayMenuAndArchiveSetup {
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             WorldObject.field_k = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, WorldObject.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -265,7 +265,7 @@ final class OverlayMenuAndArchiveSetup {
             }
           }
           RoutefindingAndMeshBuckets.field_d = -(var3_intLifetime1 >> 1) + (wk.field_c + var3_intLifetime1);
-          hg.field_f = -(var3_intLifetime1 >> 1) + wk.field_c;
+          CredentialPayloadWriter.field_f = -(var3_intLifetime1 >> 1) + wk.field_c;
           ArchiveIndex.field_m = (ProxyAuthenticationRequiredException.field_b + PendingServerRequest.field_l << 1) * NameSuggestionsPanel.field_F.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_d.length; var4Lifetime2++) {
             stackIn_112_0 = ArchiveIndex.field_m;
@@ -279,10 +279,10 @@ final class OverlayMenuAndArchiveSetup {
           if (param0 != 5) {
             OverlayMenuAndArchiveSetup.clearStaticReferences(36);
           }
-          s.field_g = -(ArchiveIndex.field_m >> 1) + PositionalAmbientSoundLoop.field_l;
+          AccountRequestIdentifier.field_g = -(ArchiveIndex.field_m >> 1) + PositionalAmbientSoundLoop.field_l;
           ActiveMissionAndAudioState.field_e = new int[ByteArrayPoolSupport.field_d.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = s.field_g;
+          var5Lifetime3 = AccountRequestIdentifier.field_g;
           while (var4Lifetime3 < ByteArrayPoolSupport.field_d.length) {
             var6Lifetime1 = FullscreenNoticeType.field_b[var4Lifetime3];
             if (0 > var6Lifetime1) {
@@ -517,7 +517,7 @@ final class OverlayMenuAndArchiveSetup {
             stackIn_101_0.field_f = stackIn_102_1;
           }
           if (param1.field_e > 100) {
-            hg.a((byte) 64, param1);
+            CredentialPayloadWriter.a((byte) 64, param1);
             if (param1.field_i == 27) {
               LogoMeshMaterial.spawnRadialEffects(30, param1.field_j, true, 48, param1.field_l, 28);
             }

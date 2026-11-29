@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class AccountTextAndPasswordRules {
     static RgbSprite field_d;
     static String field_f;
     static String field_g;
@@ -11,7 +11,7 @@ final class vg {
     static String field_b;
     static MissionTextPrompt[] field_e;
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean hasInvalidPasswordLength(boolean param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -43,12 +43,12 @@ final class vg {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountTextAndSceneReferences(int param0) {
         field_c = null;
         field_f = null;
         if (param0 != 2) {
           String var2 = (String) null;
-          vg.substituteIndexedPlaceholders((String[]) null, 105, (String) null);
+          AccountTextAndPasswordRules.substituteIndexedPlaceholders((String[]) null, 105, (String) null);
         }
         field_b = null;
         field_g = null;

@@ -50,7 +50,7 @@ final class MissionBriefingScreen {
           }
           return;
         }
-        vg.field_c.drawWithAlpha(0, 0, this.field_y / 2);
+        AccountTextAndPasswordRules.field_c.drawWithAlpha(0, 0, this.field_y / 2);
         if (0 > this.field_z) {
           this.drawBriefingText(-7068);
           return;
@@ -358,7 +358,7 @@ final class MissionBriefingScreen {
         this.field_x = 13684944;
         this.field_b = -1;
         this.field_z = -1;
-        this.field_o = lb.field_c;
+        this.field_o = AccountServicePacketHandlers.field_c;
         this.field_e = 70;
         this.field_m = 18;
         this.field_q = 400;

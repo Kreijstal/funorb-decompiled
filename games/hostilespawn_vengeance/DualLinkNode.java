@@ -50,7 +50,7 @@ class DualLinkNode extends IntrusiveNode {
     final static void writeServerRequest(PendingServerRequest param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = s.field_b;
+          var3 = AccountRequestIdentifier.field_b;
           var3.writeCipheredByte(19319, param1);
           var3.writeByte(param2 ^ 97, param0.field_m);
           if (param2 != 10) {

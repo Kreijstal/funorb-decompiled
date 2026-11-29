@@ -235,7 +235,7 @@ final class HuffmanDecoder {
         int var2 = 0;
         int var3 = 0;
         PendingByteArrayRead var3_ref_uj = null;
-        m var4 = null;
+        PendingBinarySubmission var4 = null;
         int var4_int = 0;
         Object var5 = null;
         int var6 = 0;
@@ -248,10 +248,10 @@ final class HuffmanDecoder {
           if (var2 != 0) {
             if (var2 == 1) {
               var3 = var9.readInt(param0 ^ 8193);
-              var4 = (m) (wk.field_g.beginForward(-90));
+              var4 = (PendingBinarySubmission) (wk.field_g.beginForward(-90));
               while (var4 != null) {
                 if (~var3 != ~var4.field_o) {
-                  var4 = (m) (wk.field_g.nextForward(12684));
+                  var4 = (PendingBinarySubmission) (wk.field_g.nextForward(12684));
                   continue;
                 }
                 break;
@@ -262,7 +262,7 @@ final class HuffmanDecoder {
               }
               var4.unlink(-80);
             } else {
-              PendingHighscoreLookup.a((byte) -119, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -122), (Throwable) null);
+              PendingHighscoreLookup.reportClientError((byte) -119, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -122), (Throwable) null);
               MenuWidget.closeGameConnection((byte) 117);
             }
           } else {

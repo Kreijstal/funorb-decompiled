@@ -40,7 +40,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           }
           var8 = new AccountCreationResultPanel(ModalDialogUiState.field_e, param0);
           ModalDialogUiState.field_e.showDialog(var8, param5 ^ -8686);
-          if (SingleChildWidgetContainer.i(-1)) {
+          if (SingleChildWidgetContainer.isAppletStartupMarkerSet(-1)) {
             var8.showAccountCreationConnectionFailure(-104);
             return true;
           }

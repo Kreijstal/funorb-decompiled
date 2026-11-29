@@ -79,7 +79,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return var2;
     }
 
-    final static boolean i(int param0) {
+    final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 != -1) {
           field_z = -85;
         }

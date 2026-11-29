@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class s {
+final class AccountRequestIdentifier {
     static String field_h;
     private boolean field_f;
     static int field_e;
@@ -11,7 +11,7 @@ final class s {
     static int field_g;
     static CipherPacketBuffer field_b;
 
-    final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, CrossfadingMidiPcmStream param4, java.awt.Component param5, boolean param6, int param7) {
+    final static void initializeClientAudioOutputs(int param0, PlatformTaskDispatcher param1, int param2, int param3, CrossfadingMidiPcmStream param4, java.awt.Component param5, boolean param6, int param7) {
         try {
           AudioOutput.configureAudio(param3, param6, 10);
           PendingByteArrayRead.field_m = AudioOutput.createOutput(param1, param5, 0, param0);
@@ -22,7 +22,7 @@ final class s {
           StatefulWidgetRenderer.field_w = param4;
           if (param7 >= -84) {
             java.awt.Component var9 = (java.awt.Component) null;
-            s.a(-53, (PlatformTaskDispatcher) null, 23, -48, (CrossfadingMidiPcmStream) null, (java.awt.Component) null, false, -17);
+            AccountRequestIdentifier.initializeClientAudioOutputs(-53, (PlatformTaskDispatcher) null, 23, -48, (CrossfadingMidiPcmStream) null, (java.awt.Component) null, false, -17);
           }
           StatefulWidgetRenderer.field_w.setVolume(PackedByteArrayReader.field_b, true);
           PendingByteArrayRead.field_m.setRootStream(StatefulWidgetRenderer.field_w);
@@ -31,18 +31,18 @@ final class s {
         }
     }
 
-    final String a(int param0) {
+    final String getIdentifier(int param0) {
         if (param0 != 16751324) {
           return (String) null;
         }
         return this.field_c;
     }
 
-    s(String param0) {
+    AccountRequestIdentifier(String param0) {
         this(param0, false);
     }
 
-    final boolean a(byte param0) {
+    final boolean shouldIncludeInLookup(byte param0) {
         if (param0 != -80) {
           this.field_c = (String) null;
           return this.field_f;
@@ -50,7 +50,7 @@ final class s {
         return this.field_f;
     }
 
-    final static String a(ResourceArchive param0, String param1, int param2, String param3, String param4) {
+    final static String formatNamedArchiveGroupProgress(ResourceArchive param0, String param1, int param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -66,7 +66,7 @@ final class s {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 < 35) {
-            s.a(66, 36, 47, 70);
+            AccountRequestIdentifier.drawYellowTintedMenuSprite(66, 36, 47, 70);
           }
           if (!param0.ensureIndexLoaded(-15879)) {
             stackIn_5_0 = (String) (param3);
@@ -106,18 +106,18 @@ final class s {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountRequestStatics(boolean param0) {
         field_b = null;
         field_d = null;
         field_a = null;
         field_h = null;
         if (param0) {
           String var2 = (String) null;
-          s.a((ResourceArchive) null, (String) null, 5, (String) null, (String) null);
+          AccountRequestIdentifier.formatNamedArchiveGroupProgress((ResourceArchive) null, (String) null, 5, (String) null, (String) null);
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawYellowTintedMenuSprite(int param0, int param1, int param2, int param3) {
         int var7 = 0;
         int var8 = 0;
         int var5 = 0;
@@ -157,7 +157,7 @@ final class s {
         }
     }
 
-    s(String param0, boolean param1) {
+    AccountRequestIdentifier(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

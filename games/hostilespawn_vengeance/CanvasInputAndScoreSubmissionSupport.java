@@ -73,7 +73,7 @@ final class CanvasInputAndScoreSubmissionSupport {
         int var5 = 0;
         int var6 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var7 = s.field_b;
+          var7 = AccountRequestIdentifier.field_b;
           var8 = var7;
           var8.writeCipheredByte(19319, param1);
           var8.field_i = var8.field_i + 1;

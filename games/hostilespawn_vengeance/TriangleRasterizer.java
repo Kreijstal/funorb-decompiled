@@ -420,8 +420,8 @@ final class TriangleRasterizer {
           WeightedCacheEntry.d((byte) 114);
           DirectByteStorage.closeArchiveServicesAndCacheFiles(51);
           if (DebouncedFieldValidator.c((byte) -29)) {
-            s.field_b.writeCipheredByte(19319, 1);
-            RichTextLayout.d(0, -22370);
+            AccountRequestIdentifier.field_b.writeCipheredByte(19319, 1);
+            RichTextLayout.flushOutgoingGamePackets(0, -22370);
           }
           MenuWidget.closeGameConnection((byte) 99);
           return;

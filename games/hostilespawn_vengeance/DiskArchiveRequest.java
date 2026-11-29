@@ -76,7 +76,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         int var9Lifetime1;
         var11 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var1_int = s.field_g;
+          var1_int = AccountRequestIdentifier.field_g;
           var2 = 0;
           if (2 == MenuSelectionInput.field_e) {
             var3_long = -VerticalScrollbar.field_Rb + hn.correctedCurrentTimeMillis((byte) 80);

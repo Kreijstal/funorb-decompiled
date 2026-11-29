@@ -189,7 +189,7 @@ final class DelayedPacket extends IntrusiveNode {
                           param9.field_w = 1;
                         } else {
                           if (19 == param9.field_i) {
-                            var22 = param9.field_z % lb.field_a[4].length;
+                            var22 = param9.field_z % AccountServicePacketHandlers.field_a[4].length;
                             if (var22 == 4 &&
                               param9.field_p == 2) {
                               param9.field_e = 50;

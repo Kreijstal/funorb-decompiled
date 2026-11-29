@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd {
+final class IncomingGamePacketReader {
     static ResourceArchive field_a;
     static RgbSprite field_b;
 
@@ -13,7 +13,7 @@ final class wd {
         field_b = null;
     }
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(int param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;

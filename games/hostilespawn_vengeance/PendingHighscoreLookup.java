@@ -26,7 +26,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, String param1, Throwable param2) {
+    final static void reportClientError(byte param0, String param1, Throwable param2) {
         try {
           PlatformTaskDispatcher stackIn_12_0;
           int stackIn_12_1;
@@ -105,7 +105,7 @@ final class PendingHighscoreLookup extends IntrusiveNode {
         }
     }
 
-    final static AccountValidationError b(String param0, byte param1) {
+    final static AccountValidationError validateEmailDomain(String param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

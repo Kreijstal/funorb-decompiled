@@ -22,17 +22,17 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void returnToLoginForm(boolean param0) {
         String var2 = null;
         String var2Lifetime1;
         if (param0) {
           var2 = (String) null;
-          DisplayMode.a(false, (String) null, VerticalScrollbar.field_Sb);
+          DisplayMode.showLoginFormWithPrefill(false, (String) null, VerticalScrollbar.field_Sb);
           return;
         }
         field_fb = (RgbSprite[]) null;
         var2Lifetime1 = (String) null;
-        DisplayMode.a(false, (String) null, VerticalScrollbar.field_Sb);
+        DisplayMode.showLoginFormWithPrefill(false, (String) null, VerticalScrollbar.field_Sb);
     }
 
     final void drawDialogBackground(int param0, int param1, int param2) {
@@ -90,12 +90,12 @@ final class ProgressDialog extends ResizableModalDialog {
         if (param0 == 274) {
           return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, wh.field_c, MidiPcmStream.field_S};
         }
-        ProgressDialog.b(true);
+        ProgressDialog.returnToLoginForm(true);
         return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, wh.field_c, MidiPcmStream.field_S};
     }
 
-    final static void a(byte param0, int param1) {
-        CipherPacketBuffer var2 = s.field_b;
+    final static void writeByteArrayReadRequest(byte param0, int param1) {
+        CipherPacketBuffer var2 = AccountRequestIdentifier.field_b;
         if (param0 == 51) {
           var2.writeCipheredByte(19319, param1);
           var2.writeByte(96, 1);

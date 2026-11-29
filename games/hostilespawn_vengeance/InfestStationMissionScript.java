@@ -222,7 +222,7 @@ final class InfestStationMissionScript extends MissionScript {
         }
     }
 
-    final static int a(s param0, s param1, int param2) {
+    final static int pollAccountLookup(AccountRequestIdentifier param0, AccountRequestIdentifier param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -239,7 +239,7 @@ final class InfestStationMissionScript extends MissionScript {
             InfestStationMissionScript.c((byte) 120);
           }
           var4 = (String) null;
-          stackIn_3_0 = lb.a(0, (byte) 125, param1, false, param0, (String) null, 0);
+          stackIn_3_0 = AccountServicePacketHandlers.pollAccountServiceRequest(0, (byte) 125, param1, false, param0, (String) null, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -307,7 +307,7 @@ final class InfestStationMissionScript extends MissionScript {
           CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, param0 + 1);
           this.field_j = new GridPoint(var12[2], var12[3]);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_j);
-          this.field_y = new MissionTextPrompt(m.field_k, var12[4] * 24 - 100, 24 * (-5 + var12[5]) - 30, 200);
+          this.field_y = new MissionTextPrompt(PendingBinarySubmission.field_k, var12[4] * 24 - 100, 24 * (-5 + var12[5]) - 30, 200);
           if (VolumeRampingMidiPcmStream.field_Q[4]) {
             this.field_y.field_l = -1;
           }

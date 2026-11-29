@@ -36,7 +36,7 @@ final class BufferedRandomAccessFile {
           var2 = SpriteBase.getPlayerDisplayName(-30519);
         }
         if (0 == var2.length()) {
-          var2 = vg.field_g;
+          var2 = AccountTextAndPasswordRules.field_g;
         }
         return var2;
     }

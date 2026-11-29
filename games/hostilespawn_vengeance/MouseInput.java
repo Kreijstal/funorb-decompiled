@@ -344,7 +344,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = s.field_b;
+          var5 = AccountRequestIdentifier.field_b;
           var5.writeCipheredByte(param1 ^ 19317, param0);
           var5.field_i = var5.field_i + 1;
           var4 = var5.field_i;

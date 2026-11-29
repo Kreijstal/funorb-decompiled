@@ -20,7 +20,7 @@ final class vf extends InteractiveWidget {
         RuntimeException var1 = null;
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (!m.c(param0 ^ -77)) {
+          if (!PendingBinarySubmission.hasOpenGuestPlayDialog(param0 ^ -77)) {
             if (null != ImageProducerRasterBuffer.field_q &&
               ImageProducerRasterBuffer.field_q.focusLost) {
               TickedSliderWidget.closeSecondaryCanvas((byte) -119);

@@ -171,74 +171,74 @@ final class MidiNoteMask extends IntrusiveNode {
         int var2;
         int[] var3;
         var2 = HostileSpawn.field_I ? 1 : 0;
-        if (vg.field_e == null) {
-          vg.field_e = new MissionTextPrompt[]{};
+        if (AccountTextAndPasswordRules.field_e == null) {
+          AccountTextAndPasswordRules.field_e = new MissionTextPrompt[]{};
         }
         if (MissionSelectionAndResourceAccess.field_c == 0 &&
           FieldValidationStatus.field_c == 0) {
-          if (vg.field_e.length > 0 &&
-            AsyncUrlDownload.field_h == vg.field_e[0].field_k) {
+          if (AccountTextAndPasswordRules.field_e.length > 0 &&
+            AsyncUrlDownload.field_h == AccountTextAndPasswordRules.field_e[0].field_k) {
             return;
           }
-          vg.field_e = new MissionTextPrompt[12];
+          AccountTextAndPasswordRules.field_e = new MissionTextPrompt[12];
           var1 = 0;
           incrementValue$0 = var1;
           var1++;
-          vg.field_e[incrementValue$0] = new MissionTextPrompt(AsyncUrlDownload.field_h, 1048, 1202, 320, 0);
+          AccountTextAndPasswordRules.field_e[incrementValue$0] = new MissionTextPrompt(AsyncUrlDownload.field_h, 1048, 1202, 320, 0);
           incrementValue$1 = var1;
           var1++;
-          vg.field_e[incrementValue$1] = new MissionTextPrompt(IntrusiveNode.field_b, 989, 1151, 256, 1);
+          AccountTextAndPasswordRules.field_e[incrementValue$1] = new MissionTextPrompt(IntrusiveNode.field_b, 989, 1151, 256, 1);
           incrementValue$2 = var1;
           var1++;
-          vg.field_e[incrementValue$2] = new MissionTextPrompt(VolumeRampingMidiPcmStream.field_V, 1375, 1225, 192, 2);
+          AccountTextAndPasswordRules.field_e[incrementValue$2] = new MissionTextPrompt(VolumeRampingMidiPcmStream.field_V, 1375, 1225, 192, 2);
           incrementValue$3 = var1;
           var1++;
-          vg.field_e[incrementValue$3] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 3, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$3] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 3, true);
           incrementValue$4 = var1;
           var1++;
-          vg.field_e[incrementValue$4] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 4, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$4] = new MissionTextPrompt(StartupProgressAndStatusResources.field_a, 822, 1229, 225, 4, true);
           incrementValue$5 = var1;
           var1++;
-          vg.field_e[incrementValue$5] = new MissionTextPrompt(AccountHandshakeAndMissionMusic.field_d, 1264, 1109, 220, 5, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$5] = new MissionTextPrompt(AccountHandshakeAndMissionMusic.field_d, 1264, 1109, 220, 5, true);
           incrementValue$6 = var1;
           var1++;
-          vg.field_e[incrementValue$6] = new MissionTextPrompt(AlphaWidgetContainer.field_E, 1352, 500, 180, 10, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$6] = new MissionTextPrompt(AlphaWidgetContainer.field_E, 1352, 500, 180, 10, true);
           incrementValue$7 = var1;
           var1++;
-          vg.field_e[incrementValue$7] = new MissionTextPrompt(AlphaWidgetContainer.field_E, 1352, 1142, 180, 10);
+          AccountTextAndPasswordRules.field_e[incrementValue$7] = new MissionTextPrompt(AlphaWidgetContainer.field_E, 1352, 1142, 180, 10);
           incrementValue$8 = var1;
           var1++;
-          vg.field_e[incrementValue$8] = new MissionTextPrompt(ValidationStatusIcon.field_G, 1530, 570, 180, 11, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$8] = new MissionTextPrompt(ValidationStatusIcon.field_G, 1530, 570, 180, 11, true);
           incrementValue$9 = var1;
           var1++;
-          vg.field_e[incrementValue$9] = new MissionTextPrompt(ValidationStatusIcon.field_G, 1850, 1104, 200, 12, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$9] = new MissionTextPrompt(ValidationStatusIcon.field_G, 1850, 1104, 200, 12, true);
           incrementValue$10 = var1;
           var1++;
-          vg.field_e[incrementValue$10] = new MissionTextPrompt(LabeledCheckboxRenderer.field_q, 2210, 850, 160, 13, true);
+          AccountTextAndPasswordRules.field_e[incrementValue$10] = new MissionTextPrompt(LabeledCheckboxRenderer.field_q, 2210, 850, 160, 13, true);
           incrementValue$11 = var1;
           var1++;
-          vg.field_e[incrementValue$11] = new MissionTextPrompt(PendingServerRequest.field_k, 2210, 850, 160, 14, true);
-          vg.field_e[-1 + var1].field_h = Math.max(vg.field_e[var1 - 1].field_h, vg.field_e[var1 - 2].field_h);
+          AccountTextAndPasswordRules.field_e[incrementValue$11] = new MissionTextPrompt(PendingServerRequest.field_k, 2210, 850, 160, 14, true);
+          AccountTextAndPasswordRules.field_e[-1 + var1].field_h = Math.max(AccountTextAndPasswordRules.field_e[var1 - 1].field_h, AccountTextAndPasswordRules.field_e[var1 - 2].field_h);
         } else if (0 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 1) {
-          if (vg.field_e.length > 0 &&
-            DirectByteStorage.field_l == vg.field_e[0].field_k) {
+          if (AccountTextAndPasswordRules.field_e.length > 0 &&
+            DirectByteStorage.field_l == AccountTextAndPasswordRules.field_e[0].field_k) {
             return;
           }
-          vg.field_e = new MissionTextPrompt[2];
-          vg.field_e[0] = new MissionTextPrompt(DirectByteStorage.field_l, 600, 650, 200, true);
-          vg.field_e[1] = new MissionTextPrompt(PcmResampler.field_d, 480, 650, 200, true);
+          AccountTextAndPasswordRules.field_e = new MissionTextPrompt[2];
+          AccountTextAndPasswordRules.field_e[0] = new MissionTextPrompt(DirectByteStorage.field_l, 600, 650, 200, true);
+          AccountTextAndPasswordRules.field_e[1] = new MissionTextPrompt(PcmResampler.field_d, 480, 650, 200, true);
         } else if (0 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 3) {
-          if (vg.field_e.length > 0 &&
-            DirectByteStorage.field_l == vg.field_e[0].field_k) {
+          if (AccountTextAndPasswordRules.field_e.length > 0 &&
+            DirectByteStorage.field_l == AccountTextAndPasswordRules.field_e[0].field_k) {
             return;
           }
-          vg.field_e = new MissionTextPrompt[1];
-          vg.field_e[0] = new MissionTextPrompt(TextFieldValidator.field_m, 1800, 2050, 200, false);
+          AccountTextAndPasswordRules.field_e = new MissionTextPrompt[1];
+          AccountTextAndPasswordRules.field_e[0] = new MissionTextPrompt(TextFieldValidator.field_m, 1800, 2050, 200, false);
         } else {
-          if (0 < vg.field_e.length) {
-            vg.field_e = new MissionTextPrompt[]{};
+          if (0 < AccountTextAndPasswordRules.field_e.length) {
+            AccountTextAndPasswordRules.field_e = new MissionTextPrompt[]{};
           }
         }
         if (param0 >= -77) {

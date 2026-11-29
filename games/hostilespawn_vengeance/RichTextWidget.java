@@ -271,7 +271,7 @@ class RichTextWidget extends InteractiveWidget {
         }
         PendingByteArrayRead var2 = new PendingByteArrayRead();
         LeaderboardRankingState.field_b.addLast(var2, 109);
-        ProgressDialog.a((byte) 51, param0);
+        ProgressDialog.writeByteArrayReadRequest((byte) 51, param0);
         return var2;
     }
 

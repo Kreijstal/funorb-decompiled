@@ -155,8 +155,8 @@ final class BridgeMissionScript extends MissionScript {
         try {
           if (MissionSelectionAndResourceAccess.field_c == 9 &&
             om.field_b &&
-            vg.field_e.length > 0) {
-            var7 = vg.field_e;
+            AccountTextAndPasswordRules.field_e.length > 0) {
+            var7 = AccountTextAndPasswordRules.field_e;
             for (var2 = 0; var7.length > var2; var2++) {
               var8 = var7[var2];
               var10 = var8;
@@ -168,7 +168,7 @@ final class BridgeMissionScript extends MissionScript {
             FieldValidationStatus.field_c == 0 &&
             0 <= ModalDialog.field_L) {
             if (WeightedObjectCache.field_i != ClientLookupTables.field_d) {
-              var9 = vg.field_e;
+              var9 = AccountTextAndPasswordRules.field_e;
               for (var2Lifetime1 = 0; var9.length > var2Lifetime1; var2Lifetime1++) {
                 var10Lifetime1 = var9[var2Lifetime1];
                 var10Lifetime1.drawIfCurrentPrompt(32669);
@@ -454,18 +454,18 @@ final class BridgeMissionScript extends MissionScript {
             FieldValidationStatus.field_c == 0) {
             if (!TriangleRasterizer.field_a &&
               TextHotspotBounds.field_m[0].field_j.field_e < 35) {
-              vg.field_e[0].drawIfVisible((byte) -74);
+              AccountTextAndPasswordRules.field_e[0].drawIfVisible((byte) -74);
             }
             if (TriangleRasterizer.field_a &&
               ClientLookupTables.field_d != WeightedObjectCache.field_i) {
-              vg.field_e[1].drawIfVisible((byte) -50);
+              AccountTextAndPasswordRules.field_e[1].drawIfVisible((byte) -50);
             }
           } else {
             if (MissionSelectionAndResourceAccess.field_c == 3 &&
               FieldValidationStatus.field_c == 0 &&
               ReflectionCheckRequest.field_u < 1500) {
-              vg.field_e[0].field_a = 1;
-              vg.field_e[0].drawIfVisible((byte) -71);
+              AccountTextAndPasswordRules.field_e[0].field_a = 1;
+              AccountTextAndPasswordRules.field_e[0].drawIfVisible((byte) -71);
             }
           }
           if (ActiveMissionAndAudioState.field_g != null) {

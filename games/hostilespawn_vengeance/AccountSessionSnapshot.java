@@ -49,16 +49,16 @@ final class AccountSessionSnapshot {
           CheckboxWidgetRenderer.writeClientRandomSeed(24, NightmareMissionScript.field_s);
           NightmareMissionScript.field_s.writeShort((byte) -128, param2);
           param0.writeCredentials(NightmareMissionScript.field_s, -99);
-          s.field_b.field_i = 0;
+          AccountRequestIdentifier.field_b.field_i = 0;
           if (!param3) {
-            s.field_b.writeByte(param1 ^ -41, 16);
+            AccountRequestIdentifier.field_b.writeByte(param1 ^ -41, 16);
           } else {
-            s.field_b.writeByte(120, 18);
+            AccountRequestIdentifier.field_b.writeByte(120, 18);
           }
-          s.field_b.field_i = s.field_b.field_i + 2;
-          var5_int = s.field_b.field_i;
-          s.field_b.writeInt(MenuWidget.field_bb, 25251);
-          s.field_b.writeLong(9201, PacketBuffer.field_l);
+          AccountRequestIdentifier.field_b.field_i = AccountRequestIdentifier.field_b.field_i + 2;
+          var5_int = AccountRequestIdentifier.field_b.field_i;
+          AccountRequestIdentifier.field_b.writeInt(MenuWidget.field_bb, 25251);
+          AccountRequestIdentifier.field_b.writeLong(9201, PacketBuffer.field_l);
           var6 = 0;
           if (ArchiveIndex.field_g) {
             var6 = var6 | 1;
@@ -72,18 +72,18 @@ final class AccountSessionSnapshot {
           if (IntrusiveDequeCursor.field_b != null) {
             var6 = var6 | 16;
           }
-          s.field_b.writeByte(param1 + 185, var6);
+          AccountRequestIdentifier.field_b.writeByte(param1 + 185, var6);
           var7 = PendingScoreLookup.readSavedAppletSettings(-110, BufferedRandomAccessFile.getActiveApplet(-1));
           if (var7 == null) {
             var7 = "";
           }
-          s.field_b.writeString(var7, param1 ^ -73);
+          AccountRequestIdentifier.field_b.writeString(var7, param1 ^ -73);
           if (IntrusiveDequeCursor.field_b != null) {
-            s.field_b.writeCircumfixedString(122, IntrusiveDequeCursor.field_b);
+            AccountRequestIdentifier.field_b.writeCircumfixedString(122, IntrusiveDequeCursor.field_b);
           }
-          ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
-          s.field_b.patchShortLength(true, -var5_int + s.field_b.field_i);
-          RichTextLayout.d(-1, -22370);
+          AccountValidationAndPacketSupport.writeCredentialBufferPayload(AccountRequestIdentifier.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
+          AccountRequestIdentifier.field_b.patchShortLength(true, -var5_int + AccountRequestIdentifier.field_b.field_i);
+          RichTextLayout.flushOutgoingGamePackets(-1, -22370);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -350,7 +350,7 @@ final class AccountSessionSnapshot {
         }
         this.field_r = PositionalAmbientSoundLoop.field_o;
         this.field_s = DirectByteStorage.field_f;
-        this.field_f = lb.field_b;
+        this.field_f = AccountServicePacketHandlers.field_b;
         this.field_k = StartupResourceLoadTracker.field_c;
         this.field_i = KeyboardInput.field_c;
         this.field_d = TextLineMetrics.field_c;

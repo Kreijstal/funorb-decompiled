@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class AccountServicePacketHandlers {
     static int field_b;
     static RgbSprite[][] field_a;
     static String field_c;
 
-    final static void b(int param0) {
+    final static void readAchievementAndIntegerArrayReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -26,7 +26,7 @@ final class lb {
         try {
           var14 = AsyncUrlDownload.field_g;
           if (param0 != -20785) {
-            lb.clearStaticReferences(107);
+            AccountServicePacketHandlers.clearStaticReferences(107);
           }
           var2 = var14.readUnsignedByte(32270);
           if (0 == var2) {
@@ -60,7 +60,7 @@ final class lb {
               var15.field_l = true;
               var15.unlink(param0 ^ 20777);
             } else {
-              PendingHighscoreLookup.a((byte) -118, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -125), (Throwable) null);
+              PendingHighscoreLookup.reportClientError((byte) -118, "A1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -125), (Throwable) null);
               MenuWidget.closeGameConnection((byte) 78);
             }
           } else {
@@ -87,7 +87,7 @@ final class lb {
         field_a = (RgbSprite[][]) null;
     }
 
-    final static int a(int param0, byte param1, s param2, boolean param3, s param4, String param5, int param6) {
+    final static int pollAccountServiceRequest(int param0, byte param1, AccountRequestIdentifier param2, boolean param3, AccountRequestIdentifier param4, String param5, int param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_9_0 = 0;
@@ -129,13 +129,13 @@ final class lb {
         int var9Lifetime3;
         var13 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var14 = param2.a(16751324);
+          var14 = param2.getIdentifier(16751324);
           var11_ref_String = var14;
           if (param1 <= 123) {
             stackIn_3_0 = 6;
             return stackIn_3_0;
           }
-          var8 = param4.a(16751324);
+          var8 = param4.getIdentifier(16751324);
           var11_ref_StringLifetime1 = var8;
           var11_ref_StringLifetime2 = var8;
           if (null == UiWidget.field_t &&
@@ -145,7 +145,7 @@ final class lb {
           }
           if (TileLightingAndMenuResources.field_c == HuffmanDecoder.field_a) {
             EmailAvailabilityRequest.field_h = null;
-            s.field_b.field_i = 0;
+            AccountRequestIdentifier.field_b.field_i = 0;
             if (param5 != null) {
               var9 = 0;
               NightmareMissionScript.field_s.field_i = 0;
@@ -161,23 +161,23 @@ final class lb {
               NightmareMissionScript.field_s.writeShort((byte) -121, param0);
               NightmareMissionScript.field_s.writeByte(81, param6);
               NightmareMissionScript.field_s.writeByte(88, var9);
-              s.field_b.writeByte(94, 18);
-              s.field_b.field_i = s.field_b.field_i + 2;
-              var10 = s.field_b.field_i;
+              AccountRequestIdentifier.field_b.writeByte(94, 18);
+              AccountRequestIdentifier.field_b.field_i = AccountRequestIdentifier.field_b.field_i + 2;
+              var10 = AccountRequestIdentifier.field_b.field_i;
               var11_ref_StringLifetime3 = PendingScoreLookup.readSavedAppletSettings(-120, BufferedRandomAccessFile.getActiveApplet(-1));
               if (var11_ref_StringLifetime3 == null) {
                 var11_ref_StringLifetime3 = "";
               }
-              s.field_b.writeString(var11_ref_StringLifetime3, 0);
-              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
-              s.field_b.patchShortLength(true, s.field_b.field_i - var10);
+              AccountRequestIdentifier.field_b.writeString(var11_ref_StringLifetime3, 0);
+              AccountValidationAndPacketSupport.writeCredentialBufferPayload(AccountRequestIdentifier.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
+              AccountRequestIdentifier.field_b.patchShortLength(true, AccountRequestIdentifier.field_b.field_i - var10);
             } else {
               NightmareMissionScript.field_s.field_i = 0;
               NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
               NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
               stackIn_14_0 = NightmareMissionScript.field_s;
               stackIn_14_1 = 124;
-              if (param2.a((byte) -80)) {
+              if (param2.shouldIncludeInLookup((byte) -80)) {
                 stackIn_15_2 = var14;
               } else {
                 stackIn_15_2 = "";
@@ -185,19 +185,19 @@ final class lb {
               ((PacketBuffer) (Object) stackIn_14_0).writeCircumfixedString(stackIn_14_1, stackIn_15_2);
               stackIn_17_0 = NightmareMissionScript.field_s;
               stackIn_17_1 = 36;
-              if (param4.a((byte) -80)) {
+              if (param4.shouldIncludeInLookup((byte) -80)) {
                 stackIn_18_2 = var8;
               } else {
                 stackIn_18_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_17_0).writeCircumfixedString(stackIn_17_1, stackIn_18_2);
-              s.field_b.writeByte(86, 16);
-              s.field_b.field_i = s.field_b.field_i + 1;
-              var9 = s.field_b.field_i;
-              ml.a(s.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
-              s.field_b.patchByteLength(-var9 + s.field_b.field_i, -19720);
+              AccountRequestIdentifier.field_b.writeByte(86, 16);
+              AccountRequestIdentifier.field_b.field_i = AccountRequestIdentifier.field_b.field_i + 1;
+              var9 = AccountRequestIdentifier.field_b.field_i;
+              AccountValidationAndPacketSupport.writeCredentialBufferPayload(AccountRequestIdentifier.field_b, GuestPlayConfirmationForm.field_L, 0, NetworkArchiveRequest.field_z, NightmareMissionScript.field_s);
+              AccountRequestIdentifier.field_b.patchByteLength(-var9 + AccountRequestIdentifier.field_b.field_i, -19720);
             }
-            RichTextLayout.d(-1, -22370);
+            RichTextLayout.flushOutgoingGamePackets(-1, -22370);
             HuffmanDecoder.field_a = GameMenuController.field_r;
           }
           if (GameMenuController.field_r == HuffmanDecoder.field_a &&
@@ -262,7 +262,7 @@ final class lb {
           }
           if (null == UiWidget.field_t) {
             if (AlphaWidgetContainer.field_C) {
-              if (m.a(true) <= 30000L) {
+              if (PendingBinarySubmission.getGameConnectionElapsedMillis(true) <= 30000L) {
                 PasswordTextWidgetRenderer.field_x = IntrusiveDequeCursor.field_d;
               } else {
                 PasswordTextWidgetRenderer.field_x = DropTargetWidgetContainer.field_H;

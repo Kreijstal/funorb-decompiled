@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml {
+final class AccountValidationAndPacketSupport {
     static String field_b;
     static RgbSprite field_a;
 
-    final static void a(byte param0, int param1) {
+    final static void updateAccountScreenInput(byte param0, int param1) {
         KeyboardInput.processAccountScreenInput(23);
         if (param0 != 112) {
           PacketBuffer var3 = (PacketBuffer) null;
-          ml.a((PacketBuffer) null, (java.math.BigInteger) null, 8, (java.math.BigInteger) null, (PacketBuffer) null);
+          AccountValidationAndPacketSupport.writeCredentialBufferPayload((PacketBuffer) null, (java.math.BigInteger) null, 8, (java.math.BigInteger) null, (PacketBuffer) null);
         }
     }
 
@@ -21,7 +21,7 @@ final class ml {
         field_a = null;
     }
 
-    final static AccountValidationError a(int param0, String param1) {
+    final static AccountValidationError validateEmailLocalPart(int param0, String param1) {
         AccountValidationError stackIn_6_0 = null;
         AccountValidationError stackIn_9_0 = null;
         AccountValidationError stackIn_15_0 = null;
@@ -117,15 +117,15 @@ final class ml {
         }
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
+    final static void writeCredentialBufferPayload(PacketBuffer param0, java.math.BigInteger param1, int param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
-          hg.a(param4.field_n, -120, param4.field_i, param2, param0, param1, param3);
+          CredentialPayloadWriter.writeEncryptedCredentialPayload(param4.field_n, -120, param4.field_i, param2, param0, param1, param3);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ml.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -180,7 +180,7 @@ final class ml {
           var4 = var10.readInt(8195);
           if (param1 != -76) {
             var9 = (CharSequence) null;
-            ml.a((byte) -45, (CharSequence) null);
+            AccountValidationAndPacketSupport.getDisplayNameValidationError((byte) -45, (CharSequence) null);
           }
           if (var4 >= 0 && (AccountRegistrationPanel.field_H == 0 ||
             !(var4 > AccountRegistrationPanel.field_H))) {
@@ -333,7 +333,7 @@ final class ml {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, boolean param14, int param15) {
+    final static void drawGouraudBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, boolean param14, int param15) {
         int var17;
         var17 = HostileSpawn.field_I ? 1 : 0;
         if (param8 < param0) {
@@ -358,7 +358,7 @@ final class ml {
           }
         }
         if (param14) {
-          ml.clearStaticReferences((byte) -43);
+          AccountValidationAndPacketSupport.clearStaticReferences((byte) -43);
         }
     }
 

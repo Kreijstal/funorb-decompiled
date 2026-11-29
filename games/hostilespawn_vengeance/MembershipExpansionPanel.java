@@ -562,7 +562,7 @@ final class MembershipExpansionPanel {
           CursorNodeHashTable.field_b.drawFlippedHorizontal(558, 257);
           if (CachedArchiveSource.field_m > 257 &&
             CachedArchiveSource.field_m < 290) {
-            var2Lifetime2 = 40 + (40 * TextIdentifierCredentials.a(this.field_v << 4, false) >> 16);
+            var2Lifetime2 = 40 + (40 * TextIdentifierCredentials.sampleMenuSineTable(this.field_v << 4, false) >> 16);
             if (var2Lifetime2 > 0) {
               if (MousePositionAndCp1252Input.field_c > 9 &&
                 82 > MousePositionAndCp1252Input.field_c) {

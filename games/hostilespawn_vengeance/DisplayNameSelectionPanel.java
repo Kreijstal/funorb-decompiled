@@ -322,7 +322,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(270, var3, 0, 20, 50);
         this.addChild(51448, var2);
         var3 += 50;
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_G, vg.field_f, (byte) 31, var3, PcmOutputWorker.field_a) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_G, AccountTextAndPasswordRules.field_f, (byte) 31, var3, PcmOutputWorker.field_a) + 5);
         this.field_E.setBounds(var5, var3, 0, -var5 + 496 >> 1, 40);
         this.field_H.setBounds(60, var3 + 15, 0, var4 + 3, 40);
         this.field_H.field_p = (WidgetEventListener) (this);

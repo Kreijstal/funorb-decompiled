@@ -99,7 +99,7 @@ final class lc {
         }
     }
 
-    final static void a(boolean param0, ResourceArchive param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static void initializeAccountFormResources(boolean param0, ResourceArchive param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

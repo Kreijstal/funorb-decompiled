@@ -649,7 +649,7 @@ class PacketBuffer extends IntrusiveNode {
             var6_ref_jd.unlink(-105);
             return;
           }
-          PendingHighscoreLookup.a((byte) -125, "HS1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
+          PendingHighscoreLookup.reportClientError((byte) -125, "HS1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
           MenuWidget.closeGameConnection((byte) 58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

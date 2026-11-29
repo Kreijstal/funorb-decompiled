@@ -48,15 +48,15 @@ final class PendingScoreSubmission extends IntrusiveNode {
         IntrusiveNode var2 = null;
         int var3 = 0;
         String var4 = null;
-        m var5 = null;
+        PendingBinarySubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = (m) (wk.field_g.beginForward(-107));
+          var5 = (PendingBinarySubmission) (wk.field_g.beginForward(-107));
           while (var5 != null) {
-            VerticalScrollbar.a(param0, var5, true);
-            var5 = (m) (wk.field_g.nextForward(12684));
+            VerticalScrollbar.writeBinarySubmission(param0, var5, true);
+            var5 = (PendingBinarySubmission) (wk.field_g.nextForward(12684));
           }
           if (param1 != 65535) {
             var4 = (String) null;
@@ -64,7 +64,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
           }
           var2 = LeaderboardRankingState.field_b.beginForward(-68);
           while (var2 != null) {
-            ProgressDialog.a((byte) 51, param0);
+            ProgressDialog.writeByteArrayReadRequest((byte) 51, param0);
             var2 = LeaderboardRankingState.field_b.nextForward(param1 ^ 52851);
           }
           return;

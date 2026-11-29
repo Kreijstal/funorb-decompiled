@@ -64,7 +64,7 @@ final class LinkTextWidgetRenderer implements WidgetRenderer {
         var7[var4 >> 5] = AccountValidationError.bitwiseOr(var7[var4 >> 5], 1 << PcmOutputWorker.bitwiseAnd(var4, 31));
         int var5 = 20 / ((-70 - param1) / 40);
         QuickChatPhraseArchive.field_i.addLast(new AchievementNotification(param2), 90);
-        if (!StandardContentDialog.p(3)) {
+        if (!StandardContentDialog.isGuestSession(3)) {
           HudTextAndScoreLookupSupport.queueScoreLookup(FrameTimer.field_b, RememberedLoginMethod.field_a, true, 4, NanoFrameTimer.field_m, param0, ActiveMissionAndAudioState.field_n, param2);
           ArchiveSourceManager.field_j = wk.queueIntegerArrayRequest(4, -2178);
           return;

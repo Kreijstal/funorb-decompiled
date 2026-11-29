@@ -16,7 +16,7 @@ final class ib {
           if (param0 != -72) {
             return true;
           }
-          stackIn_10_0 = (!StandardContentDialog.p(3)) && (ResizableModalDialog.field_S > 0);
+          stackIn_10_0 = (!StandardContentDialog.isGuestSession(3)) && (ResizableModalDialog.field_S > 0);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -41,7 +41,7 @@ final class ib {
           if (param3 <= 92) {
             ib.a(-63);
           }
-          if (StandardContentDialog.p(3)) {
+          if (StandardContentDialog.isGuestSession(3)) {
             return;
           }
           var4_int = 20 * (11 * param1 + param2) + IntrusiveDequeCursor.getPlayerRankIndex(-78);
@@ -251,7 +251,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("misdat1", (byte) -122);
                 if (var2 != null) {
-                  vg.field_b = PcmResampler.decodeCp1252Bytes(125, var2);
+                  AccountTextAndPasswordRules.field_b = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("misdat0", (byte) -120);
                 if (null != var2) {
@@ -1100,7 +1100,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("intro_clicktostart", (byte) -120);
                 if (var2 != null) {
-                  lb.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AccountServicePacketHandlers.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("intro_clicktoskip", (byte) -120);
                 if (null != var2) {
@@ -1196,7 +1196,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V4_notice_railgun", (byte) -127);
                 if (var2 != null) {
-                  m.field_k = PcmResampler.decodeCp1252Bytes(126, var2);
+                  PendingBinarySubmission.field_k = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV4_reachlift", (byte) -128);
                 if (var2 != null) {
@@ -1244,7 +1244,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V6_quiet", (byte) -120);
                 if (var2 != null) {
-                  m.field_j = PcmResampler.decodeCp1252Bytes(123, var2);
+                  PendingBinarySubmission.field_j = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V6_crates", (byte) -122);
                 if (var2 != null) {
@@ -1260,7 +1260,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V6_rockets_bad", (byte) -119);
                 if (var2 != null) {
-                  m.field_p = PcmResampler.decodeCp1252Bytes(125, var2);
+                  PendingBinarySubmission.field_p = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("V6_w00t", (byte) -123);
                 if (var2 != null) {
@@ -1356,7 +1356,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_plasma_cannon", (byte) -125);
                 if (null != var2) {
-                  m.field_r = PcmResampler.decodeCp1252Bytes(125, var2);
+                  PendingBinarySubmission.field_r = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_railgun", (byte) -122);
                 if (var2 != null) {
@@ -1520,7 +1520,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("keycode_d", (byte) -120);
                 if (var2 != null) {
-                  m.field_h = 255 & var2[0];
+                  PendingBinarySubmission.field_h = 255 & var2[0];
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("mission_briefing,0,0", (byte) -128);
                 if (null != var2) {

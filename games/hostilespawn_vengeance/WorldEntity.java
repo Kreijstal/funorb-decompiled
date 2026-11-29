@@ -59,7 +59,7 @@ class WorldEntity extends WorldObject {
           return ConnectionAndRoutefindingState.field_b[this.field_w][this.field_z % ConnectionAndRoutefindingState.field_b[this.field_w].length];
         }
         if (19 == var2) {
-          return lb.field_a[this.field_w][this.field_z % lb.field_a[this.field_w].length];
+          return AccountServicePacketHandlers.field_a[this.field_w][this.field_z % AccountServicePacketHandlers.field_a[this.field_w].length];
         }
         if (var2 == 3) {
           return WhirlpoolHasher.field_f[this.field_w][this.field_z % WhirlpoolHasher.field_f[this.field_w].length];
@@ -1332,7 +1332,7 @@ class WorldEntity extends WorldObject {
           return ConnectionAndRoutefindingState.field_b;
         }
         if (var2 == 19) {
-          return lb.field_a;
+          return AccountServicePacketHandlers.field_a;
         }
         if (var2 == 3) {
           return WhirlpoolHasher.field_f;

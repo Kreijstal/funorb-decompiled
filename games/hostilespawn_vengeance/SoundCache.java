@@ -317,7 +317,7 @@ final class SoundCache {
           boolean decompiledFrameRemainder0 = true;
           SoftwareRasterizer.setClip(stackIn_11_0, stackIn_12_1, stackIn_14_2, stackIn_15_3);
           var5 = TextHotspotBounds.field_m[0];
-          if (hg.field_e == 1) {
+          if (CredentialPayloadWriter.field_e == 1) {
             var6_ref_oc = new GridPoint();
             AccountSessionSnapshot.field_a.updateLocalLightingAndCollision(-2, 1);
             var10 = var5.field_j;

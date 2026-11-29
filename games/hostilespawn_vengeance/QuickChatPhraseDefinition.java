@@ -98,7 +98,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_u = new int[var4_int][];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param2.readUnsignedShort(8);
-                  var7 = RichTextLayout.c(param1 - 41805, var6);
+                  var7 = RichTextLayout.findQuickChatParameterTypeById(param1 - 41805, var6);
                   if (var7 != null) {
                     this.field_q[var5] = var6;
                     array$0 = new int[var7.field_b];
@@ -158,9 +158,9 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = ml.a(-99, var3);
+            var5 = AccountValidationAndPacketSupport.validateEmailLocalPart(-99, var3);
             if (var5 == null) {
-              return PendingHighscoreLookup.b(var4, (byte) -36);
+              return PendingHighscoreLookup.validateEmailDomain(var4, (byte) -36);
             }
             stackIn_15_0 = var5;
             return stackIn_15_0;

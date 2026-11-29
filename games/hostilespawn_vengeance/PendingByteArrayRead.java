@@ -93,7 +93,7 @@ final class PendingByteArrayRead extends IntrusiveNode {
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String canonicalizeDisplayName(CharSequence param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_5_0 = null;

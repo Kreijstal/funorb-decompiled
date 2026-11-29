@@ -79,7 +79,7 @@ final class DualLinkNodeDeque {
           param5 = param5 & -4;
           param4 = param4 & -4;
           MissionSelectionAndResourceAccess.setStrokeClipBounds(-19104, param3, param7, param6, param5, param4, param9);
-          var11_int = -m.field_q + ni.field_f;
+          var11_int = -PendingBinarySubmission.field_q + ni.field_f;
           var12 = -PositionalAmbientSoundLoop.field_n + MissionMapEditor.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
           if (param10 != 9233) {
@@ -95,7 +95,7 @@ final class DualLinkNodeDeque {
             var18 = var16 * var12;
             var19 = var16 * var11_int;
             for (var20 = PlanetsideMissionScript.field_m; DefaultTextWidgetRenderer.field_r > var20; var20 += 4) {
-              var21 = -m.field_q + var20;
+              var21 = -PendingBinarySubmission.field_q + var20;
               var22 = var20 - ni.field_f;
               var23 = var21 * var11_int + var18 >> 2;
               if ((param0 != 0 ||

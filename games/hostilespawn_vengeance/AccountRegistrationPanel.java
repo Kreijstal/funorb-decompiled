@@ -293,7 +293,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_N.field_i = PasswordValidator.field_u;
         this.field_E.field_i = EntityMovementAndScoreRequests.field_m;
         this.field_U.field_i = ThemedButtonRenderer.field_x;
-        this.field_F.field_i = s.field_h;
+        this.field_F.field_i = AccountRequestIdentifier.field_h;
         this.field_G.field_i = MissionScript.field_b;
         this.field_P.setInputHandler(new AccountNameAvailabilityValidator(this.field_P), (byte) -77);
         this.field_M.setInputHandler(new EmailFormatValidator(this.field_M), (byte) -52);
@@ -313,13 +313,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         PasswordTextWidgetRenderer dupTemp$1 = new PasswordTextWidgetRenderer(10000536);
         this.field_U.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_E.field_h = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = vg.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(0), this.getLinkCloseMarkup(true)}, 26, DebouncedFieldValidator.field_e);
+        String var2 = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(0), this.getLinkCloseMarkup(true)}, 26, DebouncedFieldValidator.field_e);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(PendingHighscoreLookup.field_o, this.field_M, -99, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(170, var3, 3, "", ValidationStatusIcon.field_K, 20, this.field_N));
         var3 = var3 + this.addLabeledField(MissionMapEditor.field_x, this.field_E, -124, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(MissionMusicFader.field_w, 170, var3, this.field_U, 20, SectorCacheStore.field_h));
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(vg.field_f, 170, var3, this.field_P, 20, PcmOutputWorker.field_a) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(AccountTextAndPasswordRules.field_f, 170, var3, this.field_P, 20, PcmOutputWorker.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_F, 120, ModalDialogHost.field_E, var3, 170);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_s - 90, 25, this.field_G, true, this.field_s - 120, 5, AlphaWidgetContainer.field_G, 11579568, PendingAchievementScoreLookup.field_o);
         this.addChild(51448, var4);

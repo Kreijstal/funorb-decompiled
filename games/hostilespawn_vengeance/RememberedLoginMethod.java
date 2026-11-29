@@ -166,7 +166,7 @@ final class RememberedLoginMethod {
 
     final static void requestGuestLogin(int param0) {
         String var2 = (String) null;
-        DisplayMode.a(false, (String) null, "");
+        DisplayMode.showLoginFormWithPrefill(false, (String) null, "");
         if (param0 != 5109) {
           field_e = (RgbSprite) null;
         }

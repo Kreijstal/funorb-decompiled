@@ -181,7 +181,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var9 = this.field_v + param1;
             var10 = var50.getTextOriginY(-1, (UiWidget) (this), param0) + (var50.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
             if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
-              m.field_n != var6) {
+              PendingBinarySubmission.field_n != var6) {
               if (InvalidFieldStatusAndEffectRendering.field_d == var6) {
                 var20 = MenuWidgetNode.field_u[2];
                 var20.drawAdditive(var9, -(var20.field_A >> 1) + var10, 256);
@@ -215,7 +215,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime5 = this.field_v + param1;
           var10Lifetime5 = var51.getTextOriginY(-1, (UiWidget) (this), param0) + (var51.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
           if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
-            m.field_n != var6) {
+            PendingBinarySubmission.field_n != var6) {
             if (InvalidFieldStatusAndEffectRendering.field_d == var6) {
               var24 = MenuWidgetNode.field_u[2];
               var24.drawAdditive(var9Lifetime5, -(var24.field_A >> 1) + var10Lifetime5, 256);
@@ -253,7 +253,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_P.drawAdditive(-(var25.field_u >> 1) + var9Lifetime5, var10Lifetime5 - var25.field_r, 256);
           return;
         }
-        if (var6 == m.field_n) {
+        if (var6 == PendingBinarySubmission.field_n) {
           var26 = mg.field_d;
           if (!var26.equals(this.field_n)) {
             this.field_n = var26;
@@ -267,7 +267,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var9Lifetime1 = this.field_v + param1;
             var10Lifetime1 = var52.getTextOriginY(-1, (UiWidget) (this), param0) + (var52.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
             if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
-              m.field_n != var6) {
+              PendingBinarySubmission.field_n != var6) {
               if (InvalidFieldStatusAndEffectRendering.field_d == var6) {
                 var29 = MenuWidgetNode.field_u[2];
                 var29.drawAdditive(var9Lifetime1, -(var29.field_A >> 1) + var10Lifetime1, 256);
@@ -301,7 +301,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime1Lifetime1 = this.field_v + param1;
           var10Lifetime1Lifetime1 = var53.getTextOriginY(-1, (UiWidget) (this), param0) + (var53.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
           if (var6 != MissionStatisticsAndMenuDefaults.field_c &&
-            m.field_n != var6) {
+            PendingBinarySubmission.field_n != var6) {
             if (InvalidFieldStatusAndEffectRendering.field_d == var6) {
               var33 = MenuWidgetNode.field_u[2];
               var33.drawAdditive(var9Lifetime1Lifetime1, -(var33.field_A >> 1) + var10Lifetime1Lifetime1, 256);
@@ -356,7 +356,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime2 = this.field_v + param1;
           var10Lifetime2 = var54.getTextOriginY(-1, (UiWidget) (this), param0) + (var54.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
           if (var6Lifetime1 != MissionStatisticsAndMenuDefaults.field_c &&
-            m.field_n != var6Lifetime1) {
+            PendingBinarySubmission.field_n != var6Lifetime1) {
             if (InvalidFieldStatusAndEffectRendering.field_d == var6Lifetime1) {
               var38 = MenuWidgetNode.field_u[2];
               var38.drawAdditive(var9Lifetime2, -(var38.field_A >> 1) + var10Lifetime2, 256);
@@ -406,7 +406,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime3 = this.field_v + param1;
           var10Lifetime3 = var56.getTextOriginY(-1, (UiWidget) (this), param0) + (var56.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
           if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
-            m.field_n != var6Lifetime2) {
+            PendingBinarySubmission.field_n != var6Lifetime2) {
             if (InvalidFieldStatusAndEffectRendering.field_d == var6Lifetime2) {
               var48 = MenuWidgetNode.field_u[2];
               var48.drawAdditive(var9Lifetime3, -(var48.field_A >> 1) + var10Lifetime3, 256);
@@ -441,7 +441,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime4 = this.field_v + param1;
         var10Lifetime4 = var55.getTextOriginY(-1, (UiWidget) (this), param0) + (var55.getTextLayout((UiWidget) (this), 1).getLayoutHeight(true) >> 1);
         if (var6Lifetime2 != MissionStatisticsAndMenuDefaults.field_c &&
-          m.field_n != var6Lifetime2) {
+          PendingBinarySubmission.field_n != var6Lifetime2) {
           if (InvalidFieldStatusAndEffectRendering.field_d == var6Lifetime2) {
             var44 = MenuWidgetNode.field_u[2];
             var44.drawAdditive(var9Lifetime4, -(var44.field_A >> 1) + var10Lifetime4, 256);

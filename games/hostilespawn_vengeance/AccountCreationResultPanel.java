@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var4 = 1;
           var5 = 1;
         }
-        vg.field_a = PendingScoreSubmission.buildFixedPointRotationMatrix(var5 * var2, var2 * var4, (byte) -79);
+        AccountTextAndPasswordRules.field_a = PendingScoreSubmission.buildFixedPointRotationMatrix(var5 * var2, var2 * var4, (byte) -79);
     }
 
     final static ClientContextException wrapClientException(Throwable param0, String param1) {
@@ -191,7 +191,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != -9420) {
           field_yb = -95L;
         }
-        CipherPacketBuffer var2 = s.field_b;
+        CipherPacketBuffer var2 = AccountRequestIdentifier.field_b;
         var2.writeCipheredByte(param0 + 28739, param1);
         var2.writeByte(90, 1);
         var2.writeByte(param0 ^ -9403, 2);
@@ -220,7 +220,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (248 == param0.statusCode) {
                 if (!param2) {
-                  DirectByteStorage.c(-125);
+                  DirectByteStorage.setAppletStartupMarker(-125);
                 }
                 this.field_wb = true;
                 var4 = ProgressMessageDialog.field_sb;
@@ -243,7 +243,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(22770, 11, ModalDialogUiState.field_b);
                 var5.addActionButton(22770, 17, AsyncUrlDownload.field_k);
               } else {
-                var5.addActionButton(22770, -1, hg.field_d);
+                var5.addActionButton(22770, -1, CredentialPayloadWriter.field_d);
               }
             }
             if (param0.statusCode != 3) {

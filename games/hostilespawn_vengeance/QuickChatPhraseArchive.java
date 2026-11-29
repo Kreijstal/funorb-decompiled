@@ -138,11 +138,11 @@ final class QuickChatPhraseArchive {
                           if (var12 != 2) {
                             if (var12 == 4) {
                               if (om.field_b) {
-                                DualLinkNodeDeque.field_g[18] = vg.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 82, TextInputField.field_Y);
-                                vg.field_e = new MissionTextPrompt[1];
+                                DualLinkNodeDeque.field_g[18] = AccountTextAndPasswordRules.substituteIndexedPlaceholders(new String[]{AchievementNamesAndMissionText.field_b[18]}, 82, TextInputField.field_Y);
+                                AccountTextAndPasswordRules.field_e = new MissionTextPrompt[1];
                                 TextLineMetrics.field_h = true;
-                                vg.field_e[0] = new MissionTextPrompt(AudioPresetFader.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
-                                vg.field_e[0].field_a = 1;
+                                AccountTextAndPasswordRules.field_e[0] = new MissionTextPrompt(AudioPresetFader.field_k, 24 * var17.field_j.field_e, var17.field_j.field_g + 3);
+                                AccountTextAndPasswordRules.field_e[0].field_a = 1;
                               }
                             } else {
                               if (5 == var12) {

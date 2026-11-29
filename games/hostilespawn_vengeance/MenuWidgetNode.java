@@ -57,7 +57,7 @@ class MenuWidgetNode extends DualLinkNode {
             AsyncUrlDownload.a((byte) 118);
           }
           if (ResizableModalDialog.field_S <= 0) {
-            ArchiveRequest.setMembershipUiArchives(wd.field_a, 110, ResourceArchive.field_a);
+            ArchiveRequest.setMembershipUiArchives(IncomingGamePacketReader.field_a, 110, ResourceArchive.field_a);
           }
           return;
         }
@@ -78,7 +78,7 @@ class MenuWidgetNode extends DualLinkNode {
           AsyncUrlDownload.a((byte) 118);
         }
         if (ResizableModalDialog.field_S <= 0) {
-          ArchiveRequest.setMembershipUiArchives(wd.field_a, 110, ResourceArchive.field_a);
+          ArchiveRequest.setMembershipUiArchives(IncomingGamePacketReader.field_a, 110, ResourceArchive.field_a);
         }
     }
 

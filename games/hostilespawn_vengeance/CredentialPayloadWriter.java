@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hg {
+final class CredentialPayloadWriter {
     static int field_e;
     static int field_f;
     static String field_c;
@@ -9,7 +9,7 @@ final class hg {
     static String field_d;
     static String[] field_b;
 
-    final static void a(byte[] param0, int param1, int param2, int param3, PacketBuffer param4, java.math.BigInteger param5, java.math.BigInteger param6) {
+    final static void writeEncryptedCredentialPayload(byte[] param0, int param1, int param2, int param3, PacketBuffer param4, java.math.BigInteger param5, java.math.BigInteger param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -131,7 +131,7 @@ final class hg {
             return;
           }
           if (param0 != 64) {
-            hg.clearStaticReferences(-79);
+            CredentialPayloadWriter.clearStaticReferences(-79);
           }
           var13 = TextHotspotBounds.field_m[0];
           var3 = AccountServiceResult.squaredWorldDistance(param1, 1, var13);

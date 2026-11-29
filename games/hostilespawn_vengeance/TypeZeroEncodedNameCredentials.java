@@ -8,7 +8,7 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
         super(param0, param1);
     }
 
-    final static void c(int param0) {
+    final static void writeReadyReflectionReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -20,14 +20,14 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
           if (param0 != 8) {
             field_p = (RgbSprite) null;
           }
-          var1 = s.field_b;
+          var1 = AccountRequestIdentifier.field_b;
           while (QuickChatPhraseArchive.isReflectionResponseReady(24501)) {
             var1.writeCipheredByte(19319, 8);
             fieldTemp$0 = var1.field_i + 1;
             var1.field_i = var1.field_i + 1;
             var2 = fieldTemp$0;
             AccountSessionSnapshot.writeReflectionCheckResponse(var1, (byte) -111);
-            s.field_b.patchByteLength(-var2 + var1.field_i, -19720);
+            AccountRequestIdentifier.field_b.patchByteLength(-var2 + var1.field_i, -19720);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

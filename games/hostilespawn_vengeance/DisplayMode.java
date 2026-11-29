@@ -14,7 +14,7 @@ final class DisplayMode {
     static String field_g;
     static IndexedSprite[] field_h;
 
-    final static void a(boolean param0, String param1, String param2) {
+    final static void showLoginFormWithPrefill(boolean param0, String param1, String param2) {
         try {
           if (null != AccountServiceResult.field_d) {
             AccountServiceResult.field_d.closeDialog((byte) -122);

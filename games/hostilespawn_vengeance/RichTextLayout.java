@@ -189,7 +189,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readIntegerRecordResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -233,7 +233,7 @@ final class RichTextLayout extends TextLayout {
             return;
           }
           if (1 != var2) {
-            PendingHighscoreLookup.a((byte) -116, "LR1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
+            PendingHighscoreLookup.reportClientError((byte) -116, "LR1: " + GamePacketDiagnostics.formatGamePacketDiagnostics((byte) -126), (Throwable) null);
             MenuWidget.closeGameConnection((byte) 93);
             return;
           }
@@ -325,33 +325,33 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void d(int param0, int param1) {
+    final static void flushOutgoingGamePackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (param1 != -22370) {
-            RichTextLayout.c(-64, 48);
+            RichTextLayout.findQuickChatParameterTypeById(-64, 48);
           }
           if (null != UiWidget.field_t && (0 > param0 ||
             MouseInput.field_d == HuffmanDecoder.field_a)) {
-            if (s.field_b.field_i == 0 &&
+            if (AccountRequestIdentifier.field_b.field_i == 0 &&
               10000L + GamePacketDiagnostics.field_h < hn.correctedCurrentTimeMillis((byte) 80)) {
-              s.field_b.writeCipheredByte(param1 + 41689, param0);
+              AccountRequestIdentifier.field_b.writeCipheredByte(param1 + 41689, param0);
             }
-            if (s.field_b.field_i > 0) {
+            if (AccountRequestIdentifier.field_b.field_i > 0) {
               try {
-                UiWidget.field_t.queueWrite(s.field_b.field_i, s.field_b.field_n, (byte) 112, 0);
+                UiWidget.field_t.queueWrite(AccountRequestIdentifier.field_b.field_i, AccountRequestIdentifier.field_b.field_n, (byte) 112, 0);
                 GamePacketDiagnostics.field_h = hn.correctedCurrentTimeMillis((byte) 80);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 MenuWidget.closeGameConnection((byte) 81);
               }
-              s.field_b.field_i = 0;
+              AccountRequestIdentifier.field_b.field_i = 0;
             }
             return;
           }
-          s.field_b.field_i = 0;
+          AccountRequestIdentifier.field_b.field_i = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -359,7 +359,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static QuickChatParameterType c(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterTypeById(int param0, int param1) {
         int var3 = 0;
         QuickChatParameterType[] var2;
         int var4;
@@ -385,7 +385,7 @@ final class RichTextLayout extends TextLayout {
           field_s = null;
           return;
         }
-        RichTextLayout.d(78, 82);
+        RichTextLayout.flushOutgoingGamePackets(78, 82);
         field_m = null;
         field_k = null;
         field_s = null;

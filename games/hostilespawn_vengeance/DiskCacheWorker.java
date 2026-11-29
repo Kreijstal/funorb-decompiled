@@ -64,7 +64,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readChatAvailabilityReply(byte param0) {
         if (param0 == -6) {
           DelayedPacket.field_t = false;
           AsyncUrlDownload.field_g.readUnsignedByte(32270);
@@ -202,7 +202,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              PendingHighscoreLookup.a((byte) -118, (String) null, (Throwable) ((Object) var2_ref));
+              PendingHighscoreLookup.reportClientError((byte) -118, (String) null, (Throwable) ((Object) var2_ref));
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {

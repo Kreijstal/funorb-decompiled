@@ -128,7 +128,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void c(int param0) {
+    final static void setAppletStartupMarker(int param0) {
         if (param0 >= -70) {
           field_l = (String) null;
           RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.getActiveApplet(-1), 0);
@@ -159,7 +159,7 @@ final class DirectByteStorage extends ByteStorage {
           field_m = null;
           return;
         }
-        DirectByteStorage.c(87);
+        DirectByteStorage.setAppletStartupMarker(87);
         field_f = null;
         field_l = null;
         field_j = null;

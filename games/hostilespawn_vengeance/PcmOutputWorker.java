@@ -29,7 +29,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          PendingHighscoreLookup.a((byte) -125, (String) null, (Throwable) ((Object) exception));
+          PendingHighscoreLookup.reportClientError((byte) -125, (String) null, (Throwable) ((Object) exception));
         } finally {
           this.field_e = false;
         }

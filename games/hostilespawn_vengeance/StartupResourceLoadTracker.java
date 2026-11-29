@@ -88,7 +88,7 @@ final class StartupResourceLoadTracker {
           if (AxisScrollbar.hasUniformCharacters(param2 ^ 17032, param0)) {
             return false;
           }
-          if (vg.a(true, param0)) {
+          if (AccountTextAndPasswordRules.hasInvalidPasswordLength(true, param0)) {
             return false;
           }
           if (param1.length() == 0) {

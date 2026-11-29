@@ -1326,7 +1326,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("back", 24);
                 if (null != var2) {
-                  hg.field_d = PcmResampler.decodeCp1252Bytes(126, var2);
+                  CredentialPayloadWriter.field_d = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("exitfullscreenmode", 24);
                 if (null != var2) {
@@ -1662,7 +1662,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_u13terms", 24);
                 if (null != var2) {
-                  s.field_a = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AccountRequestIdentifier.field_a = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("login_username_email", 24);
                 if (var2 != null) {
@@ -1718,7 +1718,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_displayname_hint", 24);
                 if (null != var2) {
-                  vg.field_f = PcmResampler.decodeCp1252Bytes(122, var2);
+                  AccountTextAndPasswordRules.field_f = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_password_tooltip", 24);
                 if (var2 != null) {
@@ -1742,7 +1742,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_age_tooltip", 24);
                 if (null != var2) {
-                  s.field_h = PcmResampler.decodeCp1252Bytes(124, var2);
+                  AccountRequestIdentifier.field_h = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_optin_news_tooltip", 24);
                 if (var2 != null) {
@@ -1814,7 +1814,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_passcontainsemail", 24);
                 if (var2 != null) {
-                  hg.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
+                  CredentialPayloadWriter.field_c = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_passcontainsname_partial", 24);
                 if (null != var2) {
@@ -2472,7 +2472,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("orbpoints_colon", 24);
                 if (var2 != null) {
-                  ml.field_b = PcmResampler.decodeCp1252Bytes(122, var2);
+                  AccountValidationAndPacketSupport.field_b = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("orbcoins_colon", 24);
                 if (var2 != null) {
@@ -2952,15 +2952,15 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("hs_mode_name,0", 24);
                 if (null != var2) {
-                  m.field_m[0] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  PendingBinarySubmission.field_m[0] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("hs_mode_name,1", 24);
                 if (var2 != null) {
-                  m.field_m[1] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  PendingBinarySubmission.field_m[1] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("hs_mode_name,2", 24);
                 if (null != var2) {
-                  m.field_m[2] = PcmResampler.decodeCp1252Bytes(124, var2);
+                  PendingBinarySubmission.field_m[2] = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("rating_mode_name,0", 24);
                 if (null != var2) {
@@ -3032,7 +3032,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("DEFAULT_PLAYER_NAME", 24);
                 if (var2 != null) {
-                  vg.field_g = PcmResampler.decodeCp1252Bytes(123, var2);
+                  AccountTextAndPasswordRules.field_g = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin1", 24);
                 if (null != var2) {
@@ -3100,31 +3100,31 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,1", 24);
                 if (null != var2) {
-                  hg.field_b[1] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  CredentialPayloadWriter.field_b[1] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,2", 24);
                 if (var2 != null) {
-                  hg.field_b[2] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  CredentialPayloadWriter.field_b[2] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,3", 24);
                 if (null != var2) {
-                  hg.field_b[3] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  CredentialPayloadWriter.field_b[3] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,4", 24);
                 if (var2 != null) {
-                  hg.field_b[4] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  CredentialPayloadWriter.field_b[4] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,5", 24);
                 if (var2 != null) {
-                  hg.field_b[5] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  CredentialPayloadWriter.field_b[5] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,6", 24);
                 if (null != var2) {
-                  hg.field_b[6] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  CredentialPayloadWriter.field_b[6] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin4,7", 24);
                 if (null != var2) {
-                  hg.field_b[7] = PcmResampler.decodeCp1252Bytes(127, var2);
+                  CredentialPayloadWriter.field_b[7] = PcmResampler.decodeCp1252Bytes(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("mustlogin_notloggedin", 24);
                 if (var2 != null) {
