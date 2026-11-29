@@ -181,8 +181,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         TextInputField.field_ab.draw(-90 + (this.field_s + param2), 10 + param0);
-        tg.a(110, DualLinkNodeDeque.field_a, -10 + this.field_s, 35 + param0, param2 + 5);
-        tg.a(108, RadialSelectorWidget.field_G, this.field_s, param0 + this.field_x - 22, param2);
+        TriangleRasterizer.drawTiledHorizontalFrame(110, DualLinkNodeDeque.field_a, -10 + this.field_s, 35 + param0, param2 + 5);
+        TriangleRasterizer.drawTiledHorizontalFrame(108, RadialSelectorWidget.field_G, this.field_s, param0 + this.field_x - 22, param2);
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;
         var4Lifetime2 = -79 + this.field_x;

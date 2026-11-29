@@ -72,14 +72,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           tb.field_N = 0;
           ec.setAlternateMovementKeysWithIntGuard(-123, SavedRasterState.field_q);
           ib.a((byte) -72);
-          rl.field_c = param1;
-          stackIn_5_0 = (bm.field_c == 0) && (9 == rl.field_c);
+          MissionSelectionAndResourceAccess.field_c = param1;
+          stackIn_5_0 = (bm.field_c == 0) && (9 == MissionSelectionAndResourceAccess.field_c);
           boolean decompiledFrameRemainder0 = true;
           LockdownMissionScript.field_d = stackIn_5_0;
           FullscreenNoticeType.field_d = 0;
-          if (bm.field_c == 0 && (3 == rl.field_c ||
-            8 == rl.field_c ||
-            rl.field_c == 9)) {
+          if (bm.field_c == 0 && (3 == MissionSelectionAndResourceAccess.field_c ||
+            8 == MissionSelectionAndResourceAccess.field_c ||
+            MissionSelectionAndResourceAccess.field_c == 9)) {
             stackIn_12_0 = true;
             decompiledFrameRemainder0 = false;
           }
@@ -88,14 +88,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ResizableModalDialog.field_Z = stackIn_12_0;
           if (bm.field_c != 0) {
-            if (hh.field_d == rl.field_c) {
+            if (hh.field_d == MissionSelectionAndResourceAccess.field_c) {
               VolumeRampingMidiPcmStream.field_Q[0] = true;
               VolumeRampingMidiPcmStream.field_cb[0] = false;
               for (var2_int = 1; var2_int < VolumeRampingMidiPcmStream.field_Q.length; var2_int++) {
                 VolumeRampingMidiPcmStream.field_Q[var2_int] = false;
                 VolumeRampingMidiPcmStream.field_cb[var2_int] = false;
               }
-              pf.a(VolumeRampingMidiPcmStream.field_ib, false);
+              LogoMesh.clearIntArray(VolumeRampingMidiPcmStream.field_ib, false);
               VolumeRampingMidiPcmStream.field_U[1] = 0;
               VolumeRampingMidiPcmStream.field_U[0] = 0;
             }
@@ -109,8 +109,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
             InvasionMissionScript.field_e[0].a(true, 128, 192, 36, 36);
             TormentMissionScript.field_n.setAsRasterTarget((byte) 125);
           } else {
-            if (rl.field_c == hh.field_d ||
-              3 == rl.field_c) {
+            if (MissionSelectionAndResourceAccess.field_c == hh.field_d ||
+              3 == MissionSelectionAndResourceAccess.field_c) {
               for (var2_int = 0; var2_int < VolumeRampingMidiPcmStream.field_Q.length; var2_int++) {
                 stackIn_20_0 = VolumeRampingMidiPcmStream.field_Q;
                 stackIn_20_1 = var2_int;
@@ -118,12 +118,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 stackIn_20_0[stackIn_20_1] = stackIn_21_2;
                 VolumeRampingMidiPcmStream.field_cb[var2_int] = false;
               }
-              pf.a(VolumeRampingMidiPcmStream.field_ib, false);
+              LogoMesh.clearIntArray(VolumeRampingMidiPcmStream.field_ib, false);
               VolumeRampingMidiPcmStream.field_ib[0] = 1200;
               VolumeRampingMidiPcmStream.field_U[0] = 1;
               VolumeRampingMidiPcmStream.field_U[1] = 0;
             }
-            if (rl.field_c != 3) {
+            if (MissionSelectionAndResourceAccess.field_c != 3) {
               MusicPatchPcmStream.field_n = new RgbSprite(72, 72);
               MusicPatchPcmStream.field_n.bindAsRenderTarget();
               for (var2_int = 0; 3 > var2_int; var2_int++) {
@@ -138,9 +138,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
               MusicPatchPcmStream.field_n = null;
             }
           }
-          tg.field_a = false;
+          TriangleRasterizer.field_a = false;
           DebouncedFieldValidator.field_a = false;
-          if (hh.field_d == rl.field_c) {
+          if (hh.field_d == MissionSelectionAndResourceAccess.field_c) {
             ImageProducerRasterBuffer.field_p = 0;
             ArrayBlockSupport.clearInts(ValidationStatusWidget.field_U, 0, 6);
             ArchiveSourceManager.field_i = 0;
@@ -151,7 +151,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           r.field_a = 1;
           ProxySocketFactory.field_j = 0;
           if (bm.field_c == 0 &&
-            rl.field_c == 0) {
+            MissionSelectionAndResourceAccess.field_c == 0) {
             ModalDialog.field_L = 0;
           } else {
             ModalDialog.field_L = -1;
@@ -168,7 +168,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ti.field_f.setCoordinates(-1, 8360, -1);
           AccountSessionSnapshot.field_a = null;
-          AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[bm.field_c][rl.field_c]);
+          AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[bm.field_c][MissionSelectionAndResourceAccess.field_c]);
           TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
           if (0 > ti.field_f.field_e) {
             System.err.println("Map failed to set player position.");
@@ -176,7 +176,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           ti.field_f.field_g = ti.field_f.field_g + 1;
           ti.field_f.field_e = ti.field_f.field_e + 1;
-          TextHotspotBounds.field_m[0] = new WorldEntity(ti.field_f, 0, rl.field_c);
+          TextHotspotBounds.field_m[0] = new WorldEntity(ti.field_f, 0, MissionSelectionAndResourceAccess.field_c);
           ki.field_c = null;
           ki.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
           ki.field_c.bindAsRenderTarget();
@@ -195,20 +195,20 @@ final class StandardContentDialog extends ContentTransitionDialog {
           MenuWidget.field_D = 0;
           if (!om.field_b) {
             if (bm.field_c == 0 &&
-              rl.field_c == 9) {
+              MissionSelectionAndResourceAccess.field_c == 9) {
               MenuWidget.field_D = 7500;
             } else {
               if (0 == bm.field_c &&
-                3 == rl.field_c) {
+                3 == MissionSelectionAndResourceAccess.field_c) {
                 MenuWidget.field_D = 12000;
               }
             }
           } else {
-            MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][rl.field_c] + 1500;
+            MenuWidget.field_D = 100 * AccountConnectionPhase.field_a[bm.field_c][MissionSelectionAndResourceAccess.field_c] + 1500;
           }
           if (om.field_b &&
             0 == bm.field_c) {
-            if (rl.field_c == 3) {
+            if (MissionSelectionAndResourceAccess.field_c == 3) {
               wh.field_b[AccountValidationError.field_a].field_c = 0.0;
               wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
               wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
@@ -217,7 +217,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               wh.field_b[AccountValidationError.field_a].field_i = 0;
               AccountValidationError.field_a = AccountValidationError.field_a + 1;
             }
-            if (rl.field_c == 5) {
+            if (MissionSelectionAndResourceAccess.field_c == 5) {
               for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
                 for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
                   wh.field_b[AccountValidationError.field_a].field_c = 0.0;
@@ -235,29 +235,29 @@ final class StandardContentDialog extends ContentTransitionDialog {
           StatefulWidgetRenderer.field_t = -1;
           FullscreenFocusCanvas.field_d = 0;
           if (bm.field_c == 0) {
-            if (rl.field_c != 3) {
-              if (rl.field_c == 4) {
+            if (MissionSelectionAndResourceAccess.field_c != 3) {
+              if (MissionSelectionAndResourceAccess.field_c == 4) {
                 CrossfadingMidiPcmStream.a(1, 1);
               } else {
-                if (5 != rl.field_c) {
-                  if (rl.field_c != 6) {
-                    if (rl.field_c == 7) {
+                if (5 != MissionSelectionAndResourceAccess.field_c) {
+                  if (MissionSelectionAndResourceAccess.field_c != 6) {
+                    if (MissionSelectionAndResourceAccess.field_c == 7) {
                       CrossfadingMidiPcmStream.a(2, 1);
                       r.field_a = 2;
                     } else {
-                      if (rl.field_c == 8) {
+                      if (MissionSelectionAndResourceAccess.field_c == 8) {
                         CrossfadingMidiPcmStream.a(3, 1);
                         r.field_a = 2;
                       } else {
-                        if (9 == rl.field_c) {
+                        if (9 == MissionSelectionAndResourceAccess.field_c) {
                           CrossfadingMidiPcmStream.a(0, 1);
                           r.field_a = 0;
                         } else {
-                          if (rl.field_c == 0) {
+                          if (MissionSelectionAndResourceAccess.field_c == 0) {
                             CrossfadingMidiPcmStream.a(4, 1);
                           } else {
-                            if (rl.field_c != 1) {
-                              if (rl.field_c == 2) {
+                            if (MissionSelectionAndResourceAccess.field_c != 1) {
+                              if (MissionSelectionAndResourceAccess.field_c == 2) {
                                 CrossfadingMidiPcmStream.a(1, 1);
                               } else {
                                 CrossfadingMidiPcmStream.a(0, 1);
@@ -315,8 +315,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
           q.field_g = null;
           GameMenuController.field_l = true;
           if (bm.field_c == 1 &&
-            rl.field_c != -1) {
-            var9Lifetime2 = rl.field_c;
+            MissionSelectionAndResourceAccess.field_c != -1) {
+            var9Lifetime2 = MissionSelectionAndResourceAccess.field_c;
             if (var9Lifetime2 != 0) {
               if (1 != var9Lifetime2) {
                 if (2 == var9Lifetime2) {
@@ -364,7 +364,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
           wh.field_f = true;
           if (!om.field_b) {
-            if (VolumeRampingMidiPcmStream.field_ab.a(bm.field_c, -28, rl.field_c)) {
+            if (VolumeRampingMidiPcmStream.field_ab.a(bm.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
               VolumeRampingMidiPcmStream.field_ab.d(64);
             } else {
               VolumeRampingMidiPcmStream.field_ab.c(-32238);

@@ -22,7 +22,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!rl.a(2884, param3, param0, param2)) {
+          if (!MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param3, param0, param2)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }

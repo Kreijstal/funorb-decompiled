@@ -42,7 +42,7 @@ final class vh {
             TextLineMetrics.field_a = true;
             param2.field_w = 1;
             param2.field_n = true;
-            StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 31, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 31, true);
           }
           nl.field_b = 256;
           if (param2.field_e > 0) {
@@ -54,7 +54,7 @@ final class vh {
               Math.abs(var4) <= 512) {
               param2.field_e = param2.field_e - 1;
               if (param2.field_e < 0) {
-                TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, rl.field_c);
+                TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, MissionSelectionAndResourceAccess.field_c);
                 TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_M = 0;
                 ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 param2.field_e = 100;
@@ -123,7 +123,7 @@ final class vh {
               param2.field_z = 0;
               param2.field_w = 4;
               if (1 == uj.field_l) {
-                StartupAudioAndSamplePlayback.playSoundEffect(5, jc.field_c, 35, true);
+                StartupAudioAndSamplePlayback.playSoundEffect(5, MeshFaceBucketsAndSoundEffects.field_c, 35, true);
               }
             }
           }
@@ -140,7 +140,7 @@ final class vh {
             }
             param2.switchToDeathSprite((byte) -86);
             for (var3_intLifetime1 = 0; 10 > var3_intLifetime1; var3_intLifetime1++) {
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2.field_j, 3, MissionSelectionAndResourceAccess.field_c);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (bm.field_c == 0) {

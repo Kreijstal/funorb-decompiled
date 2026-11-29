@@ -193,12 +193,12 @@ final class SubtilePosition {
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
           PacketBuffer.field_p = new WorldEntity[17];
-          PacketBuffer.field_p[0] = new WorldEntity(param1, 8, rl.field_c);
+          PacketBuffer.field_p[0] = new WorldEntity(param1, 8, MissionSelectionAndResourceAccess.field_c);
           PacketBuffer.field_p[0].field_I = 1000;
           var2_int = 1;
           var3 = -18 % ((param0 + 14) / 46);
           while (PacketBuffer.field_p.length > var2_int) {
-            PacketBuffer.field_p[var2_int] = new WorldEntity(param1, 231, rl.field_c);
+            PacketBuffer.field_p[var2_int] = new WorldEntity(param1, 231, MissionSelectionAndResourceAccess.field_c);
             PacketBuffer.field_p[var2_int].field_I = 200;
             var2_int++;
           }

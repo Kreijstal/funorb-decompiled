@@ -70,7 +70,7 @@ class RichTextWidget extends InteractiveWidget {
           if (param1 != 7844) {
             RichTextWidget.clearStaticReferences(false);
           }
-          if (!rl.a(2884, param3, param4, param2)) {
+          if (!MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param3, param4, param2)) {
             return null;
           }
           stackIn_6_0 = MatchingFieldValidator.a(param0.getFile(false, param2, param4), 5116);

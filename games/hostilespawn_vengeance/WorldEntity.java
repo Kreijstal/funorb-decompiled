@@ -296,7 +296,7 @@ class WorldEntity extends WorldObject {
           if (!param0) {
             stackIn_106_0 = ia.field_l;
           } else {
-            stackIn_106_0 = dc.field_a;
+            stackIn_106_0 = StartupLogoAndProgressDisplay.field_a;
           }
           var10 = stackIn_106_0;
           var11 = var10;
@@ -1270,7 +1270,7 @@ class WorldEntity extends WorldObject {
         boolean stackIn_74_0 = false;
         if (this.field_N &&
           1 == bm.field_c &&
-          rl.field_c == 1) {
+          MissionSelectionAndResourceAccess.field_c == 1) {
           stackIn_9_0 = (param0 == 31) || (35 == param0);
           return stackIn_9_0;
         }
@@ -1400,10 +1400,10 @@ class WorldEntity extends WorldObject {
             param0.switchToDeathSprite((byte) -94);
             if (160 > ValidationStatusWidget.field_Q) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, jc.field_c, 3);
+              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 61, 47, MeshFaceBucketsAndSoundEffects.field_c, 3);
             }
             for (var9_int = 0; 3 > var9_int; var9_int++) {
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1, 3, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1, 3, MissionSelectionAndResourceAccess.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_l.setCoordinates(0.9, 0.9, 1);
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }

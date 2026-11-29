@@ -227,7 +227,7 @@ final class NightmareMissionScript extends MissionScript {
         this.field_H = new MissionTextPrompt(TileLightingAndMenuResources.field_e, 24 * var8[6], -30 + (-96 + var8[7] * 24), 150);
         this.field_q = new MissionTextPrompt(TileLightingAndMenuResources.field_b, 0, 48 + 24 * this.field_F.field_g);
         this.field_q.field_l = -this.field_q.field_m + (this.field_F.field_e - 3) * 24;
-        this.field_v = new MissionTextPrompt(u.field_b, 24 * this.field_j.field_e - 24, 48 + this.field_j.field_g * 24);
+        this.field_v = new MissionTextPrompt(LogoMeshMaterial.field_b, 24 * this.field_j.field_e - 24, 48 + this.field_j.field_g * 24);
         this.field_m = new MissionTextPrompt(DebouncedFieldValidator.field_h, this.field_z.field_e * 24, -96 + this.field_z.field_g * 24 - 30);
         this.field_t = new MissionTextPrompt(DualLinkDeque.field_f, 0, this.field_u.field_g * 24);
         this.field_t.field_l = 48 + 24 * this.field_u.field_e;

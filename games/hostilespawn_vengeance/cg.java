@@ -151,7 +151,7 @@ final class cg {
             }
           }
           if (ClientLookupTables.field_h != null) {
-            ClientLookupTables.field_h.updateMenuTick(pf.field_o, CachedArchiveSource.field_m, j.field_c, -99);
+            ClientLookupTables.field_h.updateMenuTick(LogoMesh.field_o, CachedArchiveSource.field_m, j.field_c, -99);
           }
           if (PendingIntegerArrayRequest.field_o) {
             LabeledWidgetContainer.a(false, (byte) -64);

@@ -77,7 +77,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        sb.a(var14, param0 ^ 95);
+        RasterAndKeyboardOperations.pushSpriteRaster(var14, param0 ^ 95);
         if (param0 != -38) {
           return (RgbSprite) null;
         }
@@ -119,10 +119,10 @@ final class StripedProgressWidget extends UiWidget {
             } else {
               GameAppletShell.field_g = InvasionMissionScript.field_u;
             }
-            GameAppletShell.field_g = AccountCreationResultPanel.a((byte) -21, new CharSequence[]{(CharSequence) ((Object) GameAppletShell.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) di.field_a)});
+            GameAppletShell.field_g = AccountCreationResultPanel.a((byte) -21, new CharSequence[]{(CharSequence) ((Object) GameAppletShell.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ShadedMeshRenderer.field_a)});
           }
           AccountServiceResult.field_d.closeDialog((byte) 64);
-          dc.a((byte) -116);
+          StartupLogoAndProgressDisplay.showProgressOverlay((byte) -116);
         }
     }
 
@@ -148,7 +148,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           RasterAndMixerState.popRasterState(false);
           if (this.field_D.field_z + param2 >= SoftwareRasterizer.field_b) {
-            sb.a(this.field_I, -110);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_I, -110);
             param1.draw(-this.field_z, 0);
             param1.draw(-this.field_z + this.field_y * 2, 0);
             this.field_F.drawMultiply(0, 0);
@@ -156,7 +156,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_I.draw(param2, param0);
           }
           if (SoftwareRasterizer.field_l >= -this.field_D.field_z + var5_int) {
-            sb.a(this.field_I, -124);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_I, -124);
             for (var7 = this.field_z - this.field_D.field_z + this.field_s; 2 * this.field_y < var7; var7 = var7 - this.field_y * 2) {
             }
             param1.draw(-var7, 0);
@@ -239,7 +239,7 @@ final class StripedProgressWidget extends UiWidget {
           this.field_A = -87;
         }
         RgbSprite var3 = new RgbSprite(var2, this.field_x);
-        sb.a(var3, -110);
+        RasterAndKeyboardOperations.pushSpriteRaster(var3, -110);
         for (var4 = 0; var4 < this.field_x; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (-var4 + this.field_x));

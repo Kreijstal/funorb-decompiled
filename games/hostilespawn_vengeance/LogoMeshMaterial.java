@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u {
+final class LogoMeshMaterial {
     static je field_d;
     static String field_c;
     int field_i;
@@ -27,7 +27,7 @@ final class u {
         }
     }
 
-    final static void a(GridPoint param0, GridPoint param1, int param2, int param3) {
+    final static void updateLinkedEntityMovement(GridPoint param0, GridPoint param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -52,7 +52,7 @@ final class u {
           if (param3 == 0) {
             return;
           }
-          u.clearStaticReferences(true);
+          LogoMeshMaterial.clearStaticReferences(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,7 +74,7 @@ final class u {
         }
     }
 
-    final static void a(int param0, GridPoint param1, boolean param2, int param3, SubtilePosition param4, int param5) {
+    final static void spawnRadialEffects(int param0, GridPoint param1, boolean param2, int param3, SubtilePosition param4, int param5) {
         int var8 = 0;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -113,7 +113,7 @@ final class u {
           if (param2) {
             return;
           }
-          u.clearStaticReferences(true);
+          LogoMeshMaterial.clearStaticReferences(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

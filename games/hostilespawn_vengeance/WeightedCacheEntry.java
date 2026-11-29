@@ -301,10 +301,10 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     final static void d(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        if (jc.field_b != null) {
-          var1 = jc.field_b;
+        if (MeshFaceBucketsAndSoundEffects.field_b != null) {
+          var1 = MeshFaceBucketsAndSoundEffects.field_b;
           synchronized (var1) {
-            jc.field_b = null;
+            MeshFaceBucketsAndSoundEffects.field_b = null;
           }
         }
         if (param0 != 114) {

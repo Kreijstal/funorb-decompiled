@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sb {
+final class RasterAndKeyboardOperations {
     static double field_a;
 
-    final static void a(int param0) {
+    final static void publishKeyboardState(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -17,13 +17,13 @@ final class sb {
           synchronized (var1) {
             ArchiveRequest.field_s = ArchiveRequest.field_s + 1;
             BoundedRandomAccessFile.field_e = PcmResampler.field_j;
-            if (uc.field_b < 0) {
+            if (StartupLogoMeshRenderer.field_b < 0) {
               for (var2 = 0; var2 < 112; var2++) {
                 qh.field_m[var2] = false;
               }
-              uc.field_b = DirectByteStorage.field_o;
+              StartupLogoMeshRenderer.field_b = DirectByteStorage.field_o;
             } else {
-              while (uc.field_b != DirectByteStorage.field_o) {
+              while (StartupLogoMeshRenderer.field_b != DirectByteStorage.field_o) {
                 var2 = ValidationStatusWidget.field_W[DirectByteStorage.field_o];
                 DirectByteStorage.field_o = 127 & DirectByteStorage.field_o + 1;
                 if (var2 < 0) {
@@ -37,7 +37,7 @@ final class sb {
           }
           if (param0 != -113) {
             var5 = (RgbSprite) null;
-            sb.a((RgbSprite) null, -98);
+            RasterAndKeyboardOperations.pushSpriteRaster((RgbSprite) null, -98);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -47,7 +47,7 @@ final class sb {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9) {
+    final static void blendInterpolatedRgbSpan(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9) {
         int var16 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -111,7 +111,7 @@ final class sb {
         try {
           if (!param0) {
             var4 = (Object) null;
-            sb.extractBytes(true, (Object) null, false);
+            RasterAndKeyboardOperations.extractBytes(true, (Object) null, false);
           }
           if (param1 == null) {
             return null;
@@ -129,7 +129,7 @@ final class sb {
             stackIn_10_0 = var3;
             return stackIn_10_0;
           }
-          stackIn_8_0 = dc.copyBytes(97, var3);
+          stackIn_8_0 = StartupLogoAndProgressDisplay.copyBytes(97, var3);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -145,12 +145,12 @@ final class sb {
         }
     }
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void pushSpriteRaster(RgbSprite param0, int param1) {
         if (param1 > -109) {
           return;
         }
         try {
-          pf.b(511);
+          LogoMesh.pushRasterState(511);
           SoftwareRasterizer.setRasterBuffer(param0.field_D, param0.field_u, param0.field_r);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "sb.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

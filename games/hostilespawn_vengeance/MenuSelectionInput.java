@@ -23,9 +23,9 @@ final class MenuSelectionInput {
           }
           this.field_d = 0;
           this.field_a = 0;
-          if (pf.field_o != 0) {
-            this.field_h = pf.field_o;
-            this.field_d = pf.field_o;
+          if (LogoMesh.field_o != 0) {
+            this.field_h = LogoMesh.field_o;
+            this.field_d = LogoMesh.field_o;
             this.field_j = BreachMissionScript.field_q;
             this.field_f = param2;
             this.field_c = true;
@@ -38,7 +38,7 @@ final class MenuSelectionInput {
             this.field_j = this.field_j - 1;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (0 == pf.field_o) {
+          if (0 == LogoMesh.field_o) {
             if (EditableTextField.field_L != 0) {
               if (this.field_h != 0) {
                 return;
@@ -84,15 +84,15 @@ final class MenuSelectionInput {
         }
         this.field_d = 0;
         this.field_a = 0;
-        if (pf.field_o != 0) {
-          this.field_h = pf.field_o;
-          this.field_d = pf.field_o;
+        if (LogoMesh.field_o != 0) {
+          this.field_h = LogoMesh.field_o;
+          this.field_d = LogoMesh.field_o;
           this.field_j = BreachMissionScript.field_q;
           this.field_f = param2;
           this.field_c = true;
         }
         if (0 == this.field_h) {
-          if (0 == pf.field_o &&
+          if (0 == LogoMesh.field_o &&
             EditableTextField.field_L == 0) {
             this.field_h = 0;
           }
@@ -118,7 +118,7 @@ final class MenuSelectionInput {
           return;
         }
         if (EditableTextField.field_L == 0) {
-          if (0 == pf.field_o &&
+          if (0 == LogoMesh.field_o &&
             EditableTextField.field_L == 0) {
             this.field_h = 0;
           }
@@ -147,7 +147,7 @@ final class MenuSelectionInput {
           this.field_j = PlanetsideMissionScript.field_l;
         }
         this.field_j = this.field_j - 1;
-        if (0 == pf.field_o &&
+        if (0 == LogoMesh.field_o &&
           EditableTextField.field_L == 0) {
           this.field_h = 0;
         }

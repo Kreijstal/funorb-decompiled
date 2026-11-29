@@ -53,7 +53,7 @@ final class m extends IntrusiveNode {
             GzipDecompressor.field_b = param8;
             uj.field_k = param2;
             PacketBuffer.field_l = param9;
-            uc.field_d = param10;
+            StartupLogoMeshRenderer.field_d = param10;
             if (param11 >= -22) {
               var16 = (String) null;
               m.a(90, false, (PlatformTaskDispatcher) null, 122, -120, -27, -1, 13, 18, -21L, (String) null, 69, -50, true);
@@ -61,7 +61,7 @@ final class m extends IntrusiveNode {
             MenuWidget.field_bb = param12;
             DualLinkNodeHashTable.field_c = param3;
             SubtilePosition.field_c = param0;
-            rl.field_b = param5;
+            MissionSelectionAndResourceAccess.field_b = param5;
             ea.field_c = param6;
             ArchiveIndex.field_g = param13;
             sd.field_u = param1;

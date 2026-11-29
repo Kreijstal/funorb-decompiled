@@ -85,8 +85,8 @@ final class PendingScoreSubmission extends IntrusiveNode {
           this.field_m = param5;
           this.field_w = param6;
           this.field_p = param4;
-          fieldTemp$0 = tf.field_c;
-          tf.field_c = tf.field_c + 1;
+          fieldTemp$0 = LogoMeshDecoder.field_c;
+          LogoMeshDecoder.field_c = LogoMeshDecoder.field_c + 1;
           this.field_u = 65535 & fieldTemp$0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "jd.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');

@@ -61,7 +61,7 @@ final class HighscoreRequestAndHudAssets {
           var7.field_j = param3;
           var7.field_h = param4;
           AudioPresetFader.field_p.addLast(var7, 112);
-          rl.a(param2, var7, param1 + 746031541);
+          MissionSelectionAndResourceAccess.writeLeaderboardRequest(param2, var7, param1 + 746031541);
           return var7;
         }
         field_b = (RgbSprite) null;
@@ -69,7 +69,7 @@ final class HighscoreRequestAndHudAssets {
         var7.field_j = param3;
         var7.field_h = param4;
         AudioPresetFader.field_p.addLast(var7, 112);
-        rl.a(param2, var7, param1 + 746031541);
+        MissionSelectionAndResourceAccess.writeLeaderboardRequest(param2, var7, param1 + 746031541);
         return var7;
     }
 

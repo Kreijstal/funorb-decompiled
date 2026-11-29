@@ -200,11 +200,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (this.field_P != null &&
               this.field_P.field_z >= var11 &&
               this.field_P.field_A >= var12) {
-              sb.a(this.field_P, -117);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_P = new RgbSprite(var11, var12);
-              sb.a(this.field_P, -120);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
             }
             var21.drawRotatedAboutBilinear(112, 144, var21.field_u << 4, var21.field_r << 4, -this.field_V << 10, 4096);
             RasterAndMixerState.popRasterState(false);
@@ -233,18 +233,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime5 = var25.field_r << 1;
           if (this.field_P == null) {
             this.field_P = new RgbSprite(var11Lifetime5, var12Lifetime5);
-            sb.a(this.field_P, -120);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
           } else {
             if (this.field_P.field_z < var11Lifetime5) {
               this.field_P = new RgbSprite(var11Lifetime5, var12Lifetime5);
-              sb.a(this.field_P, -120);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
             } else {
               if (this.field_P.field_A >= var12Lifetime5) {
-                sb.a(this.field_P, -117);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_P = new RgbSprite(var11Lifetime5, var12Lifetime5);
-                sb.a(this.field_P, -120);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
               }
             }
           }
@@ -286,11 +286,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (this.field_P != null &&
               this.field_P.field_z >= var11Lifetime1 &&
               this.field_P.field_A >= var12Lifetime1) {
-              sb.a(this.field_P, -117);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_P = new RgbSprite(var11Lifetime1, var12Lifetime1);
-              sb.a(this.field_P, -120);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
             }
             var30.drawRotatedAboutBilinear(112, 144, var30.field_u << 4, var30.field_r << 4, -this.field_V << 10, 4096);
             RasterAndMixerState.popRasterState(false);
@@ -319,17 +319,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1Lifetime1 = var34.field_r << 1;
           if (this.field_P == null) {
             this.field_P = new RgbSprite(var11Lifetime1Lifetime1, var12Lifetime1Lifetime1);
-            sb.a(this.field_P, -120);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
           } else {
             if (this.field_P.field_z < var11Lifetime1Lifetime1) {
               this.field_P = new RgbSprite(var11Lifetime1Lifetime1, var12Lifetime1Lifetime1);
-              sb.a(this.field_P, -120);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
             } else {
               if (this.field_P.field_A < var12Lifetime1Lifetime1) {
                 this.field_P = new RgbSprite(var11Lifetime1Lifetime1, var12Lifetime1Lifetime1);
-                sb.a(this.field_P, -120);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
               } else {
-                sb.a(this.field_P, -117);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -375,18 +375,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var39.field_r << 1;
           if (this.field_P == null) {
             this.field_P = new RgbSprite(var11Lifetime2, var12Lifetime2);
-            sb.a(this.field_P, -120);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
           } else {
             if (this.field_P.field_z < var11Lifetime2) {
               this.field_P = new RgbSprite(var11Lifetime2, var12Lifetime2);
-              sb.a(this.field_P, -120);
+              RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
             } else {
               if (this.field_P.field_A >= var12Lifetime2) {
-                sb.a(this.field_P, -117);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_P = new RgbSprite(var11Lifetime2, var12Lifetime2);
-                sb.a(this.field_P, -120);
+                RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
               }
             }
           }
@@ -425,11 +425,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_P != null &&
             this.field_P.field_z >= var11Lifetime3 &&
             this.field_P.field_A >= var12Lifetime3) {
-            sb.a(this.field_P, -117);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_P = new RgbSprite(var11Lifetime3, var12Lifetime3);
-            sb.a(this.field_P, -120);
+            RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
           }
           var49.drawRotatedAboutBilinear(112, 144, var49.field_u << 4, var49.field_r << 4, -this.field_V << 10, 4096);
           RasterAndMixerState.popRasterState(false);
@@ -460,11 +460,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (this.field_P != null &&
           this.field_P.field_z >= var11Lifetime4 &&
           this.field_P.field_A >= var12Lifetime4) {
-          sb.a(this.field_P, -117);
+          RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -117);
           SoftwareRasterizer.clearRaster();
         } else {
           this.field_P = new RgbSprite(var11Lifetime4, var12Lifetime4);
-          sb.a(this.field_P, -120);
+          RasterAndKeyboardOperations.pushSpriteRaster(this.field_P, -120);
         }
         var45.drawRotatedAboutBilinear(112, 144, var45.field_u << 4, var45.field_r << 4, -this.field_V << 10, 4096);
         RasterAndMixerState.popRasterState(false);

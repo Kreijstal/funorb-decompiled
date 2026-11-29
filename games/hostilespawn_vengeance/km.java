@@ -185,7 +185,7 @@ final class km extends sd {
           param2 = param2 & -4;
           param5 = param5 & -4;
           param4 = param4 & -4;
-          rl.a(-19104, param10, param4, param1, param2, param8, param5);
+          MissionSelectionAndResourceAccess.setStrokeClipBounds(-19104, param10, param4, param1, param2, param8, param5);
           var11_int = -m.field_q + ni.field_f;
           var12 = -PositionalAmbientSoundLoop.field_n + qh.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
@@ -206,7 +206,7 @@ final class km extends sd {
               var22 = var20 - ni.field_f;
               var23 = var18 + var11_int * var21 >> 2;
               if ((param0 != 0 ||
-                !(CipherPacketBuffer.field_s * var16 + var21 * gj.field_h < 0)) && (param6 != 0 ||
+                !(CipherPacketBuffer.field_s * var16 + var21 * StartupProgressAndMeshMaterials.field_h < 0)) && (param6 != 0 ||
                 !(var17 * DebouncedFieldValidator.field_d + var22 * PendingHighscoreLookup.field_n >= 0))) {
                 if (param0 != 2 &&
                   var23 < 0) {

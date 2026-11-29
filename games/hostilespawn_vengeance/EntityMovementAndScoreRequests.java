@@ -147,7 +147,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
           }
           var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.beginForward(-41));
           while (var5 != null) {
-            rl.a(param1, var5, 746037954);
+            MissionSelectionAndResourceAccess.writeLeaderboardRequest(param1, var5, 746037954);
             var5 = (PendingHighscoreLookup) (AudioPresetFader.field_p.nextForward(12684));
           }
           return;
@@ -174,7 +174,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             var6 = (java.applet.Applet) null;
             EntityMovementAndScoreRequests.readRememberedLoginMethod((java.applet.Applet) null, (byte) 22);
           }
-          if (rl.a(2884, param1, param4, param3)) {
+          if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param1, param4, param3)) {
             stackIn_6_0 = th.a(-5427, param0.getFile(false, param3, param4));
             return stackIn_6_0;
           }
@@ -297,7 +297,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             if (0 >= var7.field_I) {
               var7.field_I = 0;
               if (var7.field_s) {
-                StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 27, true);
+                StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 27, true);
               }
               var7.field_s = false;
             } else {
@@ -315,7 +315,7 @@ final class EntityMovementAndScoreRequests extends IntrusiveNode {
             }
           }
           if (1 == bm.field_c &&
-            -1 == rl.field_c) {
+            -1 == MissionSelectionAndResourceAccess.field_c) {
             return;
           }
           DelayedPacket.a(var17, var16, var8, var11 != 0, var9, param3, var15, 6, var12 != 0, var7, var4_int, var13, var10, 81, 8, var14, var6);

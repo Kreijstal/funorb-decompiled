@@ -50,7 +50,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         var24 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (bm.field_c == 1 &&
-            3 == rl.field_c &&
+            3 == MissionSelectionAndResourceAccess.field_c &&
             0 == r.field_a) {
             return;
           }
@@ -429,7 +429,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             }
           }
           var9Lifetime1 = var17.field_A;
-          pf.b(511);
+          LogoMesh.pushRasterState(511);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);

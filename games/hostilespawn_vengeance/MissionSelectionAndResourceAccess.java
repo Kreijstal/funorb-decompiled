@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rl {
+final class MissionSelectionAndResourceAccess {
     static String field_a;
     static RgbSprite field_d;
     static int field_c;
@@ -17,7 +17,7 @@ final class rl {
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void setStrokeClipBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -79,13 +79,13 @@ final class rl {
         }
     }
 
-    final static void a(int param0, PendingHighscoreLookup param1, int param2) {
+    final static void writeLeaderboardRequest(int param0, PendingHighscoreLookup param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = s.field_b;
           var3.writeCipheredByte(19319, param0);
           if (param2 != 746037954) {
-            rl.clearStaticReferences(40);
+            MissionSelectionAndResourceAccess.clearStaticReferences(40);
           }
           var3.writeByte(103, 5);
           var3.writeByte(122, 0);
@@ -97,7 +97,7 @@ final class rl {
         }
     }
 
-    final static boolean a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, ResourceArchive param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         PendingHighscoreLookup var5 = null;
@@ -109,7 +109,7 @@ final class rl {
         try {
           if (param0 != 2884) {
             var5 = (PendingHighscoreLookup) null;
-            rl.a(79, (PendingHighscoreLookup) null, 36);
+            MissionSelectionAndResourceAccess.writeLeaderboardRequest(79, (PendingHighscoreLookup) null, 36);
           }
           var6 = param1.getFile(false, param3, param2);
           var4 = var6;

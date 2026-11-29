@@ -65,30 +65,30 @@ final class ii {
             if (1 != bm.field_c) {
               return false;
             }
-            if (rl.field_c == 8) {
+            if (MissionSelectionAndResourceAccess.field_c == 8) {
               return true;
             }
             return false;
           }
-          if (rl.field_c == 3) {
+          if (MissionSelectionAndResourceAccess.field_c == 3) {
             return true;
           }
           if (1 != bm.field_c) {
             return false;
           }
-          if (rl.field_c == 8) {
+          if (MissionSelectionAndResourceAccess.field_c == 8) {
             return true;
           }
           return false;
         }
         if (bm.field_c == 0) {
-          if (rl.field_c == 3) {
+          if (MissionSelectionAndResourceAccess.field_c == 3) {
             return true;
           }
           if (1 != bm.field_c) {
             return false;
           }
-          if (rl.field_c == 8) {
+          if (MissionSelectionAndResourceAccess.field_c == 8) {
             return true;
           }
           return false;
@@ -96,7 +96,7 @@ final class ii {
         if (1 != bm.field_c) {
           return false;
         }
-        if (rl.field_c == 8) {
+        if (MissionSelectionAndResourceAccess.field_c == 8) {
           return true;
         }
         return false;

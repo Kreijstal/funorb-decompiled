@@ -34,7 +34,7 @@ public final class HostileSpawn extends NetworkGameClient {
         IndexedSprite[] var2_arrayLifetime4;
         var7 = field_I ? 1 : 0;
         try {
-          gj.a(20, EditableTextField.field_H, 77.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, EditableTextField.field_H, 77.0f);
           this.renderFrame((byte) -76);
           this.loadScenerySprites(13119);
           wk.field_b[0] = ia.field_e;
@@ -177,11 +177,11 @@ public final class HostileSpawn extends NetworkGameClient {
               DropTargetWidgetContainer.field_G = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 100, "", "marine_firing");
               DropTargetWidgetContainer.field_G = FullscreenStatusDialog.a(DropTargetWidgetContainer.field_G, 150, 25);
               aa.field_d = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 ^ -7, "", "marine_death");
-              gj.a(param0 ^ -101, EditableTextField.field_H, 84.0f);
+              StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ -101, EditableTextField.field_H, 84.0f);
               this.renderFrame((byte) -106);
               GridPoint.field_c = fg.a("", "hud_gun_big", DequeWidgetContainer.field_C, false);
               KeyboardInput.field_d = fg.a("", "hud_bottom", DequeWidgetContainer.field_C, false);
-              gj.field_d = fg.a("", "hud_progress_bar", DequeWidgetContainer.field_C, false);
+              StartupProgressAndMeshMaterials.field_d = fg.a("", "hud_progress_bar", DequeWidgetContainer.field_C, false);
               ti.field_j = fg.a("", "hud_gun_box", DequeWidgetContainer.field_C, false);
               field_J = new RgbSprite[3];
               field_J[0] = fg.a("", "hud_health_base", DequeWidgetContainer.field_C, false);
@@ -217,10 +217,10 @@ public final class HostileSpawn extends NetworkGameClient {
               PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "spawneyes0");
               ia.field_l[23] = MouseInput.a("", -32, "doorgfx", DequeWidgetContainer.field_C);
               AccountCreationResultPanel.field_zb = fg.a("", "hatching", DequeWidgetContainer.field_C, false);
-              gj.a(param0 + 133, EditableTextField.field_H, 91.0f);
+              StartupProgressAndMeshMaterials.setStartupProgress(param0 + 133, EditableTextField.field_H, 91.0f);
               this.renderFrame((byte) -51);
               TileLightingAndSpriteDecoding.field_g = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 101, "", "guns");
-              di.field_b = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "gun_silhouettes");
+              ShadedMeshRenderer.field_b = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "gun_silhouettes");
               AccountServiceResult.field_j = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 125, "", "bullet_acid");
               sj.field_e = fg.a("", "bullet_plasma", DequeWidgetContainer.field_C, false);
               FullscreenFocusCanvas.field_c = MouseInput.a("", -36, "bullet_rocket", DequeWidgetContainer.field_C);
@@ -241,10 +241,10 @@ public final class HostileSpawn extends NetworkGameClient {
           RegistrationAgreementPane.field_G = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 109, "", "grenade_roll");
           AsyncUrlDownload.field_l = fg.a("", "acid_drop", DequeWidgetContainer.field_C, false);
           MissionTextPrompt.field_j = fg.a("", "battle_damaged_cragturret", DequeWidgetContainer.field_C, false);
-          rl.field_d = fg.a("", "battle_damaged_gunturret", DequeWidgetContainer.field_C, false);
+          MissionSelectionAndResourceAccess.field_d = fg.a("", "battle_damaged_gunturret", DequeWidgetContainer.field_C, false);
           this.populateScenerySpriteTable((byte) 114);
           fa.field_d = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "lights");
-          gj.a(20, EditableTextField.field_H, 99.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, EditableTextField.field_H, 99.0f);
           this.renderFrame((byte) -69);
           HighscoreRequestAndHudAssets.field_a[0] = MouseInput.a("", 116, "shadow0", DequeWidgetContainer.field_C);
           HighscoreRequestAndHudAssets.field_a[1] = MouseInput.a("", 110, "shadow1", DequeWidgetContainer.field_C);
@@ -267,7 +267,7 @@ public final class HostileSpawn extends NetworkGameClient {
               return;
             }
             if (null != ia.field_l[var6]) {
-              dc.field_a[var6] = ne.a(ia.field_l[var6], (byte) -93);
+              StartupLogoAndProgressDisplay.field_a[var6] = ne.a(ia.field_l[var6], (byte) -93);
             }
             var6++;
           }
@@ -321,7 +321,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[60] = MouseInput.field_k;
           ia.field_l[125] = AudioChannelLevels.field_b;
           ia.field_l[127] = hh.field_b;
-          ia.field_l[186] = dc.field_b;
+          ia.field_l[186] = StartupLogoAndProgressDisplay.field_b;
           ia.field_l[138] = DiskArchiveRequest.field_z;
           ia.field_l[149] = ByteArrayPoolSupport.field_e;
           ia.field_l[217] = IntrusiveNodeHashTable.field_a;
@@ -378,7 +378,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[63] = FullscreenFocusCanvas.field_h;
           ia.field_l[113] = AgeValidator.field_p;
           ia.field_l[48] = ByteArrayPoolSupport.field_b;
-          ia.field_l[94] = jc.field_a;
+          ia.field_l[94] = MeshFaceBucketsAndSoundEffects.field_a;
           ia.field_l[187] = bb.field_a;
           ia.field_l[205] = j.field_a;
           ia.field_l[193] = cf.field_t;
@@ -396,7 +396,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[153] = fm.field_b;
           ia.field_l[131] = PendingIntegerArrayRequest.field_k;
           ia.field_l[174] = TextIdentifierCredentials.field_e;
-          ia.field_l[220] = uc.field_a;
+          ia.field_l[220] = StartupLogoMeshRenderer.field_a;
           ia.field_l[69] = CipherPacketBuffer.field_w;
           ia.field_l[132] = MouseInput.field_g;
           ia.field_l[116] = BridgeMissionScript.field_j;
@@ -449,7 +449,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[165] = AwtRasterBuffer.field_d;
           ia.field_l[35] = om.field_c;
           ia.field_l[161] = KeyboardInput.field_i;
-          ia.field_l[86] = u.field_h;
+          ia.field_l[86] = LogoMeshMaterial.field_h;
           ia.field_l[52] = lc.field_a;
           ia.field_l[119] = wd.field_b;
           ia.field_l[83] = SecondaryNodeDequeIterator.field_f;
@@ -758,7 +758,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param0 != 21085) {
             field_C = (RgbSprite) null;
           }
-          tg.a((byte) 75);
+          TriangleRasterizer.shutdownInputAndConnection((byte) 75);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -776,7 +776,7 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         var4 = field_I ? 1 : 0;
         try {
-          gj.a(20, QuickChatPhraseArchive.field_e, 56.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, QuickChatPhraseArchive.field_e, 56.0f);
           this.renderFrame((byte) -80);
           nd.field_e = new SoundCache(ModalDialog.field_P, InteractiveWidget.field_F);
           var2 = new PcmResampler(22050, AudioOutput.field_g);
@@ -905,7 +905,7 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          gj.a(20, QuickChatPhraseArchive.field_e, 63.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, QuickChatPhraseArchive.field_e, 63.0f);
           this.renderFrame((byte) -43);
           TickCounterAndSoundEffects.field_a[0] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bang1").decodeAllToPcm().resample(param1);
           TickCounterAndSoundEffects.field_a[1] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bang4").decodeAllToPcm().resample(param1);
@@ -940,66 +940,66 @@ public final class HostileSpawn extends NetworkGameClient {
           fg.field_b[21] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "pass_card").decodeAllToPcm().resample(param1);
           fg.field_b[22] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "lift_powerup").decodeAllToPcm().resample(param1);
           fg.field_b[24] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "door_locked").decodeAllToPcm().resample(param1);
-          jc.field_c[0] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_attack_01").decodeAllToPcm().resample(param1);
-          jc.field_c[1] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_01").decodeAllToPcm().resample(param1);
-          jc.field_c[2] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_02").decodeAllToPcm().resample(param1);
-          jc.field_c[3] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_03").decodeAllToPcm().resample(param1);
-          jc.field_c[4] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_04").decodeAllToPcm().resample(param1);
-          jc.field_c[5] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_05").decodeAllToPcm().resample(param1);
-          jc.field_c[6] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_06").decodeAllToPcm().resample(param1);
-          jc.field_c[7] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_07").decodeAllToPcm().resample(param1);
-          jc.field_c[8] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_08").decodeAllToPcm().resample(param1);
-          jc.field_c[9] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_01").decodeAllToPcm().resample(param1);
-          jc.field_c[10] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_02").decodeAllToPcm().resample(param1);
-          jc.field_c[11] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_03").decodeAllToPcm().resample(param1);
-          jc.field_c[12] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_01").decodeAllToPcm().resample(param1);
-          jc.field_c[13] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_02").decodeAllToPcm().resample(param1);
-          jc.field_c[14] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_03").decodeAllToPcm().resample(param1);
-          jc.field_c[15] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_04").decodeAllToPcm().resample(param1);
-          jc.field_c[16] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_05").decodeAllToPcm().resample(param1);
-          jc.field_c[17] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_06").decodeAllToPcm().resample(param1);
-          jc.field_c[18] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_01").decodeAllToPcm().resample(param1);
-          jc.field_c[19] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_02").decodeAllToPcm().resample(param1);
-          jc.field_c[20] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_03").decodeAllToPcm().resample(param1);
-          jc.field_c[21] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_01").decodeAllToPcm().resample(param1);
-          jc.field_c[22] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_02").decodeAllToPcm().resample(param1);
-          jc.field_c[23] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_03").decodeAllToPcm().resample(param1);
-          jc.field_c[24] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_die_03").decodeAllToPcm().resample(param1);
-          jc.field_c[26] = jc.field_c[24];
-          jc.field_c[25] = jc.field_c[24];
-          jc.field_c[27] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_hurt_loop_01").decodeAllToPcm().resample(param1);
-          jc.field_c[28] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_01").decodeAllToPcm().resample(param1);
-          jc.field_c[29] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_02").decodeAllToPcm().resample(param1);
-          jc.field_c[30] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_03").decodeAllToPcm().resample(param1);
-          jc.field_c[32] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_01").decodeAllToPcm().resample(param1);
-          jc.field_c[33] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_02").decodeAllToPcm().resample(param1);
-          jc.field_c[34] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_03").decodeAllToPcm().resample(param1);
-          jc.field_c[31] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_big_roar_01").decodeAllToPcm().resample(param1);
-          jc.field_c[35] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_01").decodeAllToPcm().resample(param1);
-          jc.field_c[36] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_02").decodeAllToPcm().resample(param1);
-          jc.field_c[37] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_03").decodeAllToPcm().resample(param1);
-          jc.field_c[38] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_04").decodeAllToPcm().resample(param1);
-          jc.field_c[39] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_05").decodeAllToPcm().resample(param1);
-          jc.field_c[40] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_die_proc_01").decodeAllToPcm().resample(param1);
-          jc.field_c[41] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_01").decodeAllToPcm().resample(param1);
-          jc.field_c[42] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_02").decodeAllToPcm().resample(param1);
-          jc.field_c[43] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_03").decodeAllToPcm().resample(param1);
-          jc.field_c[44] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_04").decodeAllToPcm().resample(param1);
-          jc.field_c[45] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_05").decodeAllToPcm().resample(param1);
-          jc.field_c[46] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_06").decodeAllToPcm().resample(param1);
-          jc.field_c[47] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_01").decodeAllToPcm().resample(param1);
-          jc.field_c[48] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_02").decodeAllToPcm().resample(param1);
-          jc.field_c[49] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_03").decodeAllToPcm().resample(param1);
-          jc.field_c[55] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_01").decodeAllToPcm().resample(param1);
-          jc.field_c[56] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_02").decodeAllToPcm().resample(param1);
-          jc.field_c[57] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_03").decodeAllToPcm().resample(param1);
-          jc.field_c[58] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_04").decodeAllToPcm().resample(param1);
-          jc.field_c[59] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_05").decodeAllToPcm().resample(param1);
-          jc.field_c[60] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_06").decodeAllToPcm().resample(param1);
-          jc.field_c[61] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_07").decodeAllToPcm().resample(param1);
-          jc.field_c[62] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_01").decodeAllToPcm().resample(param1);
-          jc.field_c[63] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_02").decodeAllToPcm().resample(param1);
-          jc.field_c[64] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[0] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_attack_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[1] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[2] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[3] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[4] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_04").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[5] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_05").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[6] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_06").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[7] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_07").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[8] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "bullet_hit_08").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[9] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[10] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[11] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_die_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[12] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[13] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[14] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[15] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_04").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[16] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_05").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[17] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "basic_roar_06").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[18] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[19] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[20] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_roar_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[21] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[22] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[23] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "runner_die_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[24] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_die_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[26] = MeshFaceBucketsAndSoundEffects.field_c[24];
+          MeshFaceBucketsAndSoundEffects.field_c[25] = MeshFaceBucketsAndSoundEffects.field_c[24];
+          MeshFaceBucketsAndSoundEffects.field_c[27] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_hurt_loop_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[28] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[29] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[30] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "guard_roar_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[32] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[33] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[34] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_roar_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[31] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_big_roar_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[35] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[36] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[37] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[38] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_04").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[39] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_bite_05").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[40] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "queen_die_proc_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[41] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[42] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[43] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[44] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_04").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[45] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_05").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[46] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "dormant_hatch_06").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[47] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[48] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[49] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "egg_burst_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[55] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[56] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[57] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_03").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[58] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_04").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[59] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_05").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[60] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_06").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[61] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "larva_die_07").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[62] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_01").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[63] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_02").decodeAllToPcm().resample(param1);
+          MeshFaceBucketsAndSoundEffects.field_c[64] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "spitter_spit_03").decodeAllToPcm().resample(param1);
           NetworkArchiveRequest.field_A[11] = VorbisSample.loadByName(InteractiveWidget.field_F, "", "barrel_hit_mg_only").decodeAllToPcm().resample(param1);
           param1 = null;
           return;
@@ -1039,7 +1039,7 @@ public final class HostileSpawn extends NetworkGameClient {
 
     private final void loadAndPreloadMusic(int param0) {
         try {
-          gj.a(20, wh.field_a, 70.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, wh.field_a, 70.0f);
           this.renderFrame((byte) -124);
           vg.field_h = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawntitle");
           CachedArchiveSource.field_s = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawninstructions");
@@ -1095,7 +1095,7 @@ public final class HostileSpawn extends NetworkGameClient {
           om.clearStaticReferences((byte) 122);
           RasterAndMixerState.clearStaticReferences(true);
           ib.a(121);
-          tg.clearStaticReferences(param0 ^ 111);
+          TriangleRasterizer.clearStaticReferences(param0 ^ 111);
           NetworkGameClient.clearStaticReferences((byte) -106);
           kc.clearStaticReferences(-82);
           GameAppletShell.c((byte) 88);
@@ -1112,7 +1112,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ie.clearStaticReferences((byte) 4);
           vg.a(param0 - 26);
           ec.clearStaticReferences(99);
-          rl.clearStaticReferences(719371458);
+          MissionSelectionAndResourceAccess.clearStaticReferences(719371458);
           tc.clearStaticReferences(true);
           wh.clearStaticReferences(0);
           oa.clearStaticReferences(32);
@@ -1169,8 +1169,8 @@ public final class HostileSpawn extends NetworkGameClient {
           bl.clearStaticReferences(120);
           LoginCredentials.clearSharedSprite(param0 ^ 29);
           CipherPacketBuffer.clearStaticReferences(-10723);
-          jc.clearStaticReferences((byte) 89);
-          uc.resetStaticState(212563556);
+          MeshFaceBucketsAndSoundEffects.clearStaticReferences((byte) 89);
+          StartupLogoMeshRenderer.resetStaticState(212563556);
           ConnectionAndRoutefindingState.clearStaticReferences(126);
           fm.a((byte) -102);
           BitmapFont.clearStaticReferences();
@@ -1234,8 +1234,8 @@ public final class HostileSpawn extends NetworkGameClient {
           DefaultTextWidgetRenderer.clearStaticReferences(param0 ^ 110);
           RasterProjectionViewport.clearStaticReferences();
           sj.clearStaticReferences((byte) 58);
-          u.clearStaticReferences(true);
-          pf.clearStaticReferences(true);
+          LogoMeshMaterial.clearStaticReferences(true);
+          LogoMesh.clearStaticReferences(true);
           wd.clearStaticReferences((byte) 69);
           StartupCanvasAndEntityShadows.clearStaticReferences(-24221);
           TileLightingAndSpriteDecoding.clearStaticReferences(true);
@@ -1263,7 +1263,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ModalDialog.clearStaticReferences(param0 ^ -1847325763);
           DequeWidgetContainer.a((byte) 75);
           IntrusiveDequeCursor.clearStaticReferences((byte) -52);
-          dc.clearStaticReferences(256);
+          StartupLogoAndProgressDisplay.clearStaticReferences(256);
           hh.clearStaticReferences(-1);
           hj.clearStaticReferences(-97);
           ik.clearStaticReferences((byte) -63);
@@ -1300,7 +1300,7 @@ public final class HostileSpawn extends NetworkGameClient {
           RadialSelectorWidget.clearDeclaredStaticReferences(-123);
           tb.clearDeclaredStaticReferences((byte) 83);
           SoundFilter.clearStaticReferences();
-          tf.clearStaticReferences(16976);
+          LogoMeshDecoder.clearStaticReferences(16976);
           RichTextLayout.c(param0 + 99);
           DirectByteStorage.c((byte) 70);
           GrowableIntArray.clearStaticReferences(49);
@@ -1312,7 +1312,7 @@ public final class HostileSpawn extends NetworkGameClient {
           WeightedCacheEntry.f(param0 - 13);
           StrongReferenceCacheEntry.clearStaticReferences(false);
           ProxySocketFactory.b(true);
-          di.a(89);
+          ShadedMeshRenderer.clearSharedSpritesAndText(89);
           NodeHashTableIterator.clearStaticReferences(65);
           SecondaryNodeDequeIterator.clearStaticReferences((byte) -13);
           qb.resetStaticState(false);
@@ -1329,7 +1329,7 @@ public final class HostileSpawn extends NetworkGameClient {
           HighscorePlayerNameEntry.clearStaticReferences(24074);
           vb.clearStaticReferences(17469);
           EntityMovementAndScoreRequests.clearStaticReferences(-13206);
-          gj.clearStaticReferences((byte) -104);
+          StartupProgressAndMeshMaterials.clearStaticReferences((byte) -104);
           PendingIntegerArrayRequest.clearStaticReferences(-1);
           hm.clearStaticReferences(5);
           uj.clearStaticReferences(param0 ^ 29);
@@ -1878,14 +1878,14 @@ public final class HostileSpawn extends NetworkGameClient {
                         IsaacGenerator.field_h.tryLoadAllGroups(0)) {
                         if (null != wd.field_a && (!wd.field_a.ensureIndexLoaded(param0 ^ -15875) ||
                           !wd.field_a.tryLoadGroupByName(-8088, "basic"))) {
-                          gj.a(param0 ^ 16, s.a(wd.field_a, "basic", 47, cl.field_h, WeightedCacheEntry.field_r), 40.0f);
+                          StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, s.a(wd.field_a, "basic", 47, cl.field_h, WeightedCacheEntry.field_r), 40.0f);
                           return false;
                         }
                         if (MissionMusicFader.field_t.ensureIndexLoaded(-15879) &&
                           MissionMusicFader.field_t.tryLoadAllGroups(0)) {
                           if (RegistrationAgreementPane.field_J != null && (!RegistrationAgreementPane.field_J.ensureIndexLoaded(-15879) ||
                             !RegistrationAgreementPane.field_J.tryLoadAllGroups(param0 ^ 4))) {
-                            gj.a(param0 ^ 16, DirectByteStorage.a(FrameTimer.field_a, RegistrationAgreementPane.field_J, cf.field_r, (byte) -58), 50.0f);
+                            StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, DirectByteStorage.a(FrameTimer.field_a, RegistrationAgreementPane.field_J, cf.field_r, (byte) -58), 50.0f);
                             return false;
                           }
                           if (wd.field_a.ensureIndexLoaded(param0 - 15883) &&
@@ -1897,7 +1897,7 @@ public final class HostileSpawn extends NetworkGameClient {
                                 if (ResourceArchive.field_a.ensureIndexLoaded(-15879) &&
                                   ResourceArchive.field_a.tryLoadGroupByName(-8088, "kartika13")) {
                                   MouseWheelInput.b((byte) -43);
-                                  u.field_e = u.field_e - MidiPcmStream.field_r;
+                                  LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - MidiPcmStream.field_r;
                                   MidiPcmStream.field_r = 0;
                                   hg.field_e = 0;
                                   var2_ref = this.loadBaseSoundEffects(-96);
@@ -1905,40 +1905,40 @@ public final class HostileSpawn extends NetworkGameClient {
                                   this.loadAndPreloadMusic(111);
                                   return false;
                                 }
-                                gj.a(param0 + 16, s.a(ResourceArchive.field_a, "kartika13", 84, cf.field_r, FrameTimer.field_a), 17.0f);
+                                StartupProgressAndMeshMaterials.setStartupProgress(param0 + 16, s.a(ResourceArchive.field_a, "kartika13", 84, cf.field_r, FrameTimer.field_a), 17.0f);
                                 return false;
                               }
-                              gj.a(20, s.a(wd.field_a, "kartika13", 113, cl.field_h, WeightedCacheEntry.field_r), 11.0f);
+                              StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(wd.field_a, "kartika13", 113, cl.field_h, WeightedCacheEntry.field_r), 11.0f);
                               return false;
                             }
-                            gj.a(20, s.a(ResourceArchive.field_a, "basicfont12", 125, cf.field_r, FrameTimer.field_a), 15.0f);
+                            StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(ResourceArchive.field_a, "basicfont12", 125, cf.field_r, FrameTimer.field_a), 15.0f);
                             return false;
                           }
-                          gj.a(20, s.a(wd.field_a, "basicfont12", param0 ^ 57, cl.field_h, WeightedCacheEntry.field_r), 14.0f);
+                          StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(wd.field_a, "basicfont12", param0 ^ 57, cl.field_h, WeightedCacheEntry.field_r), 14.0f);
                           return false;
                         }
-                        gj.a(20, s.a(StartupAudioAndSamplePlayback.field_a, "", 66, cl.field_h, WeightedCacheEntry.field_r), 80.0f);
+                        StartupProgressAndMeshMaterials.setStartupProgress(20, s.a(StartupAudioAndSamplePlayback.field_a, "", 66, cl.field_h, WeightedCacheEntry.field_r), 80.0f);
                         return false;
                       }
-                      gj.a(20, DirectByteStorage.a(MouseInput.field_f, IsaacGenerator.field_h, ProgressMessageDialog.field_rb, (byte) -82), 35.0f);
+                      StartupProgressAndMeshMaterials.setStartupProgress(20, DirectByteStorage.a(MouseInput.field_f, IsaacGenerator.field_h, ProgressMessageDialog.field_rb, (byte) -82), 35.0f);
                       return false;
                     }
-                    gj.a(param0 ^ 16, DirectByteStorage.a(MouseInput.field_f, bi.field_h, ProgressMessageDialog.field_rb, (byte) 68), 30.0f);
+                    StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, DirectByteStorage.a(MouseInput.field_f, bi.field_h, ProgressMessageDialog.field_rb, (byte) 68), 30.0f);
                     return false;
                   }
-                  gj.a(20, DirectByteStorage.a(WeightedCacheEntry.field_r, DequeWidgetContainer.field_C, cl.field_h, (byte) -88), 25.0f);
+                  StartupProgressAndMeshMaterials.setStartupProgress(20, DirectByteStorage.a(WeightedCacheEntry.field_r, DequeWidgetContainer.field_C, cl.field_h, (byte) -88), 25.0f);
                   return false;
                 }
-                gj.a(param0 ^ 16, DirectByteStorage.a(GzipDecompressor.field_i, StartupAudioAndSamplePlayback.field_a, SoundCache.field_g, (byte) 79), 20.0f);
+                StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, DirectByteStorage.a(GzipDecompressor.field_i, StartupAudioAndSamplePlayback.field_a, SoundCache.field_g, (byte) 79), 20.0f);
                 return false;
               }
-              gj.a(20, DirectByteStorage.a(GzipDecompressor.field_i, ArchiveNetworkClient.field_h, SoundCache.field_g, (byte) 102), 15.0f);
+              StartupProgressAndMeshMaterials.setStartupProgress(20, DirectByteStorage.a(GzipDecompressor.field_i, ArchiveNetworkClient.field_h, SoundCache.field_g, (byte) 102), 15.0f);
               return false;
             }
-            gj.a(param0 ^ 16, DirectByteStorage.a(sd.field_v, InteractiveWidget.field_F, hn.field_c, (byte) 84), 10.0f);
+            StartupProgressAndMeshMaterials.setStartupProgress(param0 ^ 16, DirectByteStorage.a(sd.field_v, InteractiveWidget.field_F, hn.field_c, (byte) 84), 10.0f);
             return false;
           }
-          gj.a(20, DirectByteStorage.a(sd.field_v, ModalDialog.field_P, hn.field_c, (byte) -112), 5.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, DirectByteStorage.a(sd.field_v, ModalDialog.field_P, hn.field_c, (byte) -112), 5.0f);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
@@ -2179,8 +2179,8 @@ public final class HostileSpawn extends NetworkGameClient {
           if (EditableTextField.field_L != 0) {
             NanoFrameTimer.field_m = NanoFrameTimer.field_m + 1;
             q.field_n = q.field_n + fa.field_a;
-            FrameTimer.field_b = FrameTimer.field_b - pf.field_o * NanoFrameTimer.field_m;
-            fa.field_a = fa.field_a - pf.field_o;
+            FrameTimer.field_b = FrameTimer.field_b - LogoMesh.field_o * NanoFrameTimer.field_m;
+            fa.field_a = fa.field_a - LogoMesh.field_o;
           }
           if (m.field_l) {
             ClientLookupTables.field_h.refreshCampaignMenuAndScores(param0 ^ -35);
@@ -2205,7 +2205,7 @@ public final class HostileSpawn extends NetworkGameClient {
             }
             return;
           }
-          if (pf.a(param0 - 202)) {
+          if (LogoMesh.requestConnectionAndCheckReady(param0 - 202)) {
             stackIn_27_1 = (ImageProducerRasterBuffer.field_q != null);
             var2_intLifetime1 = this.pollAccountUiActions(stackIn_27_1, param0 - 77);
             if (var2_intLifetime1 != 1) {
@@ -2218,7 +2218,7 @@ public final class HostileSpawn extends NetworkGameClient {
                 ImageProducerRasterBuffer.field_q = null;
                 GameAppletShell.field_h.requestFocus();
               }
-              dc.openQuitPage(param0 - 1, BufferedRandomAccessFile.c(-1));
+              StartupLogoAndProgressDisplay.openQuitPage(param0 - 1, BufferedRandomAccessFile.c(-1));
               if (!field_I) {
                 return;
               }
@@ -2233,7 +2233,7 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           if (null != DelayedPacket.field_o) {
             DelayedPacket.field_o.a((byte) -114);
-            if (0 != pf.field_o) {
+            if (0 != LogoMesh.field_o) {
               DelayedPacket.field_o.d(param0 ^ -816);
             }
             if (DelayedPacket.field_o.b((byte) -66)) {
@@ -2359,7 +2359,7 @@ public final class HostileSpawn extends NetworkGameClient {
         try {
           this.drawAchievementNotification(param1 ^ -59);
           if (!jk.a(param1 - 23389)) {
-            if (pf.a(param1 - 178)) {
+            if (LogoMesh.requestConnectionAndCheckReady(param1 - 178)) {
               stackIn_10_0 = (ImageProducerRasterBuffer.field_q != null);
               TextFieldValidator.a(stackIn_10_0, (byte) 127);
               if (field_I) {
@@ -2460,7 +2460,7 @@ public final class HostileSpawn extends NetworkGameClient {
           SecondaryNodeDequeIterator.field_f = fg.a("", "Scenery_37", DequeWidgetContainer.field_C, false);
           GamePacketDiagnostics.field_a = fg.a("", "Scenery_38", DequeWidgetContainer.field_C, false);
           bl.field_c = fg.a("", "Scenery_39", DequeWidgetContainer.field_C, false);
-          u.field_h = fg.a("", "Scenery_40", DequeWidgetContainer.field_C, false);
+          LogoMeshMaterial.field_h = fg.a("", "Scenery_40", DequeWidgetContainer.field_C, false);
           InvasionMissionScript.field_p = fg.a("", "Scenery_41", DequeWidgetContainer.field_C, false);
           ea.field_e = fg.a("", "Scenery_42", DequeWidgetContainer.field_C, false);
           tc.field_b = fg.a("", "Scenery_43", DequeWidgetContainer.field_C, false);
@@ -2468,7 +2468,7 @@ public final class HostileSpawn extends NetworkGameClient {
           km.field_z = fg.a("", "Scenery_45", DequeWidgetContainer.field_C, false);
           ProxyAuthenticationRequiredException.field_a = fg.a("", "Scenery_46", DequeWidgetContainer.field_C, false);
           GameCanvas.field_k = fg.a("", "Scenery_47", DequeWidgetContainer.field_C, false);
-          jc.field_a = fg.a("", "Scenery_48", DequeWidgetContainer.field_C, false);
+          MeshFaceBucketsAndSoundEffects.field_a = fg.a("", "Scenery_48", DequeWidgetContainer.field_C, false);
           hm.field_l = fg.a("", "Scenery_49", DequeWidgetContainer.field_C, false);
           q.field_c = fg.a("", "Scenery_50", DequeWidgetContainer.field_C, false);
           GrowableIntArray.field_a = fg.a("", "Scenery_51", DequeWidgetContainer.field_C, false);
@@ -2577,7 +2577,7 @@ public final class HostileSpawn extends NetworkGameClient {
           IntrusiveNodeHashTable.field_a = fg.a("", "Scenery_124", DequeWidgetContainer.field_C, false);
           GuestPlayConfirmationForm.field_J = fg.a("", "Scenery_125", DequeWidgetContainer.field_C, false);
           AchievementNotification.field_l = fg.a("", "Scenery_126", DequeWidgetContainer.field_C, false);
-          uc.field_a = fg.a("", "Scenery_127", DequeWidgetContainer.field_C, false);
+          StartupLogoMeshRenderer.field_a = fg.a("", "Scenery_127", DequeWidgetContainer.field_C, false);
           s.field_d = fg.a("", "Scenery_128", DequeWidgetContainer.field_C, false);
           PositionalAmbientSoundLoop.field_g = new RgbSprite[106];
           vb.field_Kb = new RgbSprite[PositionalAmbientSoundLoop.field_g.length];

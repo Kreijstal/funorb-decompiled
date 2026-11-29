@@ -83,7 +83,7 @@ final class MembershipExpansionPanel {
         }
         if (CursorNodeHashTable.field_b != null) {
           var4 = 0;
-          if (pf.field_o != 0 &&
+          if (LogoMesh.field_o != 0 &&
             257 < rc.field_b &&
             rc.field_b < 290) {
             if (ec.field_a > 9 &&
@@ -184,7 +184,7 @@ final class MembershipExpansionPanel {
         int var11 = 0;
         int var12 = HostileSpawn.field_I ? 1 : 0;
         try {
-          pf.b(511);
+          LogoMesh.pushRasterState(511);
           if (param4 != 1) {
             discarded$0 = this.handleKeyboardSelection(false);
           }
@@ -329,11 +329,11 @@ final class MembershipExpansionPanel {
           var11_int = (int)((float)param9 / param6);
           var12 = (int)((float)param1 / param6);
           var13 = new RgbSprite(var11_int, var12);
-          sb.a(var13, param4 - 120);
+          RasterAndKeyboardOperations.pushSpriteRaster(var13, param4 - 120);
           param8.drawScaled((int)((float)(-param7) / param6), (int)((float)(-param0) / param6), (int)((float)param8.field_z / param6), (int)((float)param8.field_A / param6));
           this.drawVerticalGradientText(param4, param2, 0, param5, 1, var12, param3, var11_int);
           RasterAndMixerState.popRasterState(false);
-          sb.a(param8, -128);
+          RasterAndKeyboardOperations.pushSpriteRaster(param8, -128);
           var13.drawDownscaledAreaAveraged(param7, param0, param9, param1);
           RasterAndMixerState.popRasterState(false);
           return;
@@ -471,7 +471,7 @@ final class MembershipExpansionPanel {
         if (null == this.field_i &&
           ra.field_e != null) {
           this.field_i = new RgbSprite(622, 47);
-          sb.a(this.field_i, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(this.field_i, -119);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 622, 47, 4540749, 65793);
           var2 = 16448250;
           var3 = 10068666;
@@ -484,7 +484,7 @@ final class MembershipExpansionPanel {
           this.drawScaledGradientText(-4, 24, var9, ra.field_e, 0, eb.field_f, 0.75f, 0, this.field_e, 475);
           var8 = AccountCreationResultPanel.a(true, 526344, 526344);
           var5 = new RgbSprite(121, 122);
-          sb.a(var5, -121);
+          RasterAndKeyboardOperations.pushSpriteRaster(var5, -121);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, var5.field_z, var5.field_A / 2, 16180917, 16306250);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, var5.field_A / 2, var5.field_z, var5.field_A, 16306250, 15568919);
           var6 = FullscreenFocusCanvas.field_b;
@@ -494,7 +494,7 @@ final class MembershipExpansionPanel {
           this.drawScaledGradientText(var5.field_A / 2 - ra.field_e.field_y + 12, var5.field_A / 3, var8, ra.field_e, 0, LoginPanel.field_E[this.field_t], 0.699999988079071f, 0, var5, var5.field_z);
           RasterAndMixerState.popRasterState(false);
           this.field_h = new RgbSprite(121, 122);
-          sb.a(this.field_h, -126);
+          RasterAndKeyboardOperations.pushSpriteRaster(this.field_h, -126);
           var5.drawRotated(this.field_h.field_z / 2, this.field_h.field_A / 2, -2048, 4096);
           RasterAndMixerState.popRasterState(false);
           return;

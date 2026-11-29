@@ -5,7 +5,7 @@ final class ja {
     static int field_d;
     private int field_a;
     private int field_g;
-    private gj[] field_j;
+    private StartupProgressAndMeshMaterials[] field_j;
     static byte[][] field_e;
     private int field_i;
     String field_b;
@@ -40,7 +40,7 @@ final class ja {
 
     final boolean a(byte param0) {
         int var3;
-        gj var4;
+        StartupProgressAndMeshMaterials var4;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if (param0 > -32) {
           this.field_i = -29;
@@ -127,11 +127,11 @@ final class ja {
         }
     }
 
-    private final void a(int param0, int param1, gj param2) {
+    private final void a(int param0, int param1, StartupProgressAndMeshMaterials param2) {
         float var4_float = 0.0f;
         try {
           if (param1 != 20467) {
-            this.field_j = (gj[]) null;
+            this.field_j = (StartupProgressAndMeshMaterials[]) null;
           }
           var4_float = (float)(this.field_i + 1) + (float)param0 / 100.0f;
           if (param0 == 0) {
@@ -164,7 +164,7 @@ final class ja {
             if (1000 < param0.field_e) {
               param0.field_I = param0.field_I - 1;
               param0.field_e = 0;
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2, 1, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param2, 1, MissionSelectionAndResourceAccess.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_F = 1;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }

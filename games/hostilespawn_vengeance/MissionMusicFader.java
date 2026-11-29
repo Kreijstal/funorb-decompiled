@@ -62,9 +62,9 @@ final class MissionMusicFader extends AudioPresetFader {
         int var15 = 0;
         try {
           if (r.field_a != 0 && ((bm.field_c != 0 ||
-            3 != rl.field_c) &&
+            3 != MissionSelectionAndResourceAccess.field_c) &&
             (bm.field_c != 1 ||
-            rl.field_c != 2))) {
+            MissionSelectionAndResourceAccess.field_c != 2))) {
             return;
           }
           var13 = -122 / ((20 - param5) / 48);

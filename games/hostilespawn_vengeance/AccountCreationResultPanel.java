@@ -179,7 +179,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
         if (this.field_F &&
           !this.field_vb) {
-          var2 = jc.pollAccountCreationResult(false);
+          var2 = MeshFaceBucketsAndSoundEffects.pollAccountCreationResult(false);
           if (var2 != null) {
             this.showAccountCreationResult(var2, true, false);
           }
@@ -251,7 +251,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(22770, 9, ArchiveIndex.field_k);
               }
             } else {
-              var5.addActionButton(22770, 7, pf.field_N);
+              var5.addActionButton(22770, 7, LogoMesh.field_N);
             }
           } else {
             if (param0.field_c) {

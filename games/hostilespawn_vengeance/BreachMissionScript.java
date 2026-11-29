@@ -138,24 +138,24 @@ final class BreachMissionScript extends MissionScript {
                     var7 = var7 + AccountSessionSnapshot.field_a.field_d;
                   }
                   var9 = new GridPoint(this.field_h[var3Lifetime1]);
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, MissionSelectionAndResourceAccess.field_c);
                   var9.field_g = var9.field_g - 1;
                   var9.field_e = var9.field_e - 1;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, MissionSelectionAndResourceAccess.field_c);
                   var9.field_e = var9.field_e + 2;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                   var9.field_g = var9.field_g - 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, MissionSelectionAndResourceAccess.field_c);
                   var9.field_g = var9.field_g + 3;
                   var9.field_e = var9.field_e - 3;
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var9, 2, MissionSelectionAndResourceAccess.field_c);
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 } else {
                   AccountSessionSnapshot.field_a.field_c[AccountSessionSnapshot.field_a.field_d + var6] = 4;
                   AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var6] = 4;
-                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_h[var3Lifetime1], 147, rl.field_c, 0, false);
+                  InvasionMissionScript.field_w[DualLinkNode.field_o] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_h[var3Lifetime1], 147, MissionSelectionAndResourceAccess.field_c, 0, false);
                   DualLinkNode.field_o = DualLinkNode.field_o + 1;
                 }
               }

@@ -65,7 +65,7 @@ final class lc {
                   } else {
                     AccountNameAvailabilityValidator.field_o = false;
                     if (bm.field_c == 1 &&
-                      rl.field_c == 3) {
+                      MissionSelectionAndResourceAccess.field_c == 3) {
                       ti.a(231, (byte) -113, 24);
                     }
                     TextHotspotBounds.field_m[var4].switchToDeathSprite((byte) -99);

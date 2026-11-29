@@ -12,7 +12,7 @@ final class StartupCanvasAndEntityShadows {
           if (fa.field_c == 11) {
             StartupCanvasAndEntityShadows.clearDeclaredStaticReferences(95);
           }
-          km.a(HighscorePlayerNameEntry.field_c, tf.field_d, bl.field_f, (byte) 125);
+          km.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, bl.field_f, (byte) 125);
           if (param1) {
             field_c = (String) null;
           }

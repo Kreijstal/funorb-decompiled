@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf {
+final class LogoMesh {
     short[] field_P;
     int field_D;
     short[] field_y;
@@ -46,7 +46,7 @@ final class pf {
     short field_L;
     int[] field_M;
 
-    final void a(int param0, int param1, byte param2, int param3, int param4) {
+    final void scaleVertices(int param0, int param1, byte param2, int param3, int param4) {
         int var6 = 0;
         int var7 = HostileSpawn.field_I ? 1 : 0;
         for (var6 = 0; var6 < this.field_c; var6++) {
@@ -57,22 +57,22 @@ final class pf {
         if (param2 != 40) {
           this.field_n = (short[]) null;
         }
-        this.a((byte) -59);
+        this.invalidateVertexBounds((byte) -59);
     }
 
-    final static void b(int param0) {
+    final static void pushRasterState(int param0) {
         SavedRasterState var1 = (SavedRasterState) (DisplayNameSelectionPanel.field_J.removeLast(-27493));
         if (var1 == null) {
           var1 = new SavedRasterState();
         }
         if (param0 != 511) {
-          pf.b((byte) 22);
+          LogoMesh.showAccountModeLoginDialog((byte) 22);
         }
         var1.captureRasterState(SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -12131, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_k);
         DisplayMode.field_i.addLast(var1, 114);
     }
 
-    final static void a(int param0, boolean param1, WorldObject param2, int param3) {
+    final static void drawExplosionEffectFrame(int param0, boolean param1, WorldObject param2, int param3) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -124,7 +124,7 @@ final class pf {
         }
     }
 
-    final static void a(int[] param0, boolean param1) {
+    final static void clearIntArray(int[] param0, boolean param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -155,7 +155,7 @@ final class pf {
         }
     }
 
-    final static void b(byte param0) {
+    final static void showAccountModeLoginDialog(byte param0) {
         PendingScoreLookup.resetAccountFlowState(-1);
         DraggableWidgetContainer.field_K = true;
         MatchingFieldValidator.field_o = true;
@@ -175,7 +175,7 @@ final class pf {
         field_N = null;
     }
 
-    final static boolean a(CharSequence param0, int param1, boolean param2) {
+    final static boolean isValidDisplayName(CharSequence param0, int param1, boolean param2) {
         int var4 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -210,7 +210,7 @@ final class pf {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawMirroredHudIcon(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         int var8 = 0;
         int var6 = 0;
@@ -222,7 +222,7 @@ final class pf {
         RuntimeException var5 = null;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var11 = di.field_b[param3];
+          var11 = ShadedMeshRenderer.field_b[param3];
           var12 = var11;
           var6 = 0;
           for (var7 = param2; var12.field_r > var7; var7++) {
@@ -245,7 +245,7 @@ final class pf {
         }
     }
 
-    final void a(int param0, byte param1, int param2, int param3) {
+    final void translateVertices(int param0, byte param1, int param2, int param3) {
         int var6 = HostileSpawn.field_I ? 1 : 0;
         int var5 = 0;
         if (param1 >= -15) {
@@ -257,10 +257,10 @@ final class pf {
           this.field_H[var5] = (short)(this.field_H[var5] + param3);
           var5++;
         }
-        this.a((byte) 94);
+        this.invalidateVertexBounds((byte) 94);
     }
 
-    final static boolean a(int param0) {
+    final static boolean requestConnectionAndCheckReady(int param0) {
         if (param0 >= -109) {
           field_j = (int[]) null;
         }
@@ -269,12 +269,12 @@ final class pf {
         return 11 == fa.field_c ? true : false;
     }
 
-    private final void a(byte param0) {
+    private final void invalidateVertexBounds(byte param0) {
         int var2 = 126 % ((28 - param0) / 56);
         this.field_A = false;
     }
 
-    final void c(int param0) {
+    final void computeVertexBounds(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -294,7 +294,7 @@ final class pf {
         this.field_A = true;
         if (param0 >= -71) {
           var13 = (CharSequence) null;
-          pf.a((CharSequence) null, -79, true);
+          LogoMesh.isValidDisplayName((CharSequence) null, -79, true);
         }
         var2 = 32767;
         var3 = 32767;
@@ -333,7 +333,7 @@ final class pf {
         this.field_J = var5;
     }
 
-    pf() {
+    LogoMesh() {
         this.field_A = false;
         this.field_f = (byte) 0;
     }

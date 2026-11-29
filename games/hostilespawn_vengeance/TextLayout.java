@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class TextLayout {
-    static u[] field_f;
+    static LogoMeshMaterial[] field_f;
     static int field_e;
     TextLineMetrics[] field_d;
     static int[] field_b;
@@ -87,7 +87,7 @@ abstract class TextLayout {
           stackIn_20_1 = !(param1);
           IntrusiveNodeHashTable.a(stackIn_19_0, stackIn_20_1);
           if (!param1) {
-            field_f = (u[]) null;
+            field_f = (LogoMeshMaterial[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -19,7 +19,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (param0 != -1) {
           return;
         }
-        dc.a((byte) -100);
+        StartupLogoAndProgressDisplay.showProgressOverlay((byte) -100);
         RadialSelectorWidget.a((byte) -128, 4);
     }
 
@@ -30,7 +30,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != jc.field_b) {
+          if (null != MeshFaceBucketsAndSoundEffects.field_b) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
@@ -106,7 +106,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           var4_int = param3.getGroupIdByName((byte) -2, param0);
           var5 = -39 % ((76 - param1) / 32);
           var6 = param3.getFileIdByName(var4_int, param2, -1);
-          stackIn_1_0 = jc.a(param3, 65, var6, var4_int);
+          stackIn_1_0 = MeshFaceBucketsAndSoundEffects.loadFirstRgbSprite(param3, 65, var6, var4_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -142,16 +142,16 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (jc.field_b != null) {
+          if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             rf.field_o = param0.getX();
             LockdownMissionScript.field_l = param0.getY();
             hn.correctedCurrentTimeMillis((byte) 80);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              dc.field_d = 1;
+              StartupLogoAndProgressDisplay.field_d = 1;
               AccountRegistrationPanel.field_I = 1;
             } else {
-              dc.field_d = 2;
+              StartupLogoAndProgressDisplay.field_d = 2;
               AccountRegistrationPanel.field_I = 2;
             }
             var2_int = param0.getModifiers();
@@ -191,7 +191,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (jc.field_b != null) {
+          if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
@@ -219,7 +219,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (jc.field_b != null) {
+          if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = -1;
             ScoreLookupAndRoutefindingState.field_b = -1;
@@ -247,7 +247,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (jc.field_b != null) {
+          if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             AccountRegistrationPanel.field_I = 0;
           }
           return;
@@ -316,7 +316,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (jc.field_b != null) {
+          if (MeshFaceBucketsAndSoundEffects.field_b != null) {
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             ScoreLookupAndRoutefindingState.field_b = param0.getY();
@@ -391,7 +391,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != jc.field_b) {
+          if (null != MeshFaceBucketsAndSoundEffects.field_b) {
             ArchiveSourceManager.field_o = 0;
             AccountRegistrationPanel.field_I = 0;
             IntHashTable.field_e = true;

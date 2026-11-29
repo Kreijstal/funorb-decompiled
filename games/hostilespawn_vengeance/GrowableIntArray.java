@@ -193,7 +193,7 @@ final class GrowableIntArray {
                 fieldTemp$1 = param1.field_v - 1;
                 param1.field_v = param1.field_v - 1;
                 if (fieldTemp$1 >= 0) {
-                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param8, 4, rl.field_c);
+                  TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param8, 4, MissionSelectionAndResourceAccess.field_c);
                   ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                 }
               }

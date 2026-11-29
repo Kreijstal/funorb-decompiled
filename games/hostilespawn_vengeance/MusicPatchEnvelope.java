@@ -39,11 +39,11 @@ final class MusicPatchEnvelope {
         int var4 = HostileSpawn.field_I ? 1 : 0;
         try {
           var1 = new RgbSprite(540, 140);
-          sb.a(var1, -118);
+          RasterAndKeyboardOperations.pushSpriteRaster(var1, -118);
           RasterProjectionViewport.useRasterClip();
           SoftwareRasterizer.clearRaster();
           StartupAudioAndSamplePlayback.field_e = 0;
-          uc.b(-40);
+          StartupLogoMeshRenderer.drawStartupLogoMeshes(-40);
           var2 = var1.copy();
           if (param0 != -16183) {
             WorldEntity var5 = (WorldEntity) null;
@@ -80,11 +80,11 @@ final class MusicPatchEnvelope {
               0 < nl.field_d) {
               if (ValidationStatusWidget.field_Q < 160) {
                 ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-                FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, jc.field_c, 6);
+                FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 69, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
               }
-              param1.initializeEntity(false, 0, 21963, 1, rl.field_c, param1.field_j);
+              param1.initializeEntity(false, 0, 21963, 1, MissionSelectionAndResourceAccess.field_c, param1.field_j);
               param1.field_l.setCoordinates(0.9, 0.9, 1);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, MissionSelectionAndResourceAccess.field_c);
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_e = 250;
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_b = false;
               TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_w = 0;
@@ -97,7 +97,7 @@ final class MusicPatchEnvelope {
             param1.field_w != 5) {
             if (ValidationStatusWidget.field_Q < 160) {
               ValidationStatusWidget.field_Q = ValidationStatusWidget.field_Q + 50;
-              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 41, 41, jc.field_c, 6);
+              FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 41, 41, MeshFaceBucketsAndSoundEffects.field_c, 6);
             }
             param1.field_z = 0;
             param1.field_w = 5;
@@ -118,9 +118,9 @@ final class MusicPatchEnvelope {
           }
           if (param1.field_I <= 0 &&
             param1.field_i == 24) {
-            param1.initializeEntity(false, 0, 21963, 1, rl.field_c, param1.field_j);
+            param1.initializeEntity(false, 0, 21963, 1, MissionSelectionAndResourceAccess.field_c, param1.field_j);
             param1.field_l.setCoordinates(0.9, 0.9, 1);
-            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, rl.field_c);
+            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param1.field_j, 232, MissionSelectionAndResourceAccess.field_c);
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_e = 250;
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_b = false;
             TextHotspotBounds.field_m[ProxySocketFactory.field_j].field_w = 0;

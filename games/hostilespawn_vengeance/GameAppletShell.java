@@ -90,7 +90,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           i.field_i = true;
           RoutefindingAndMeshBuckets.field_a = true;
           SocketArchiveNetworkClient.field_s = false;
-          uc.field_c = hn.correctedCurrentTimeMillis((byte) 80);
+          StartupLogoMeshRenderer.field_c = hn.correctedCurrentTimeMillis((byte) 80);
           if (param0 >= -35) {
             field_h = (java.awt.Canvas) null;
           }
@@ -201,7 +201,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var1 = null;
         RuntimeException var1_ref = null;
         try {
-          var1 = jc.field_b;
+          var1 = MeshFaceBucketsAndSoundEffects.field_b;
           synchronized (var1) {
             ArchiveSourceManager.field_o = ArchiveSourceManager.field_o + 1;
             EditableTextField.field_L = AccountRegistrationPanel.field_I;
@@ -209,10 +209,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             CachedArchiveSource.field_m = ScoreLookupAndRoutefindingState.field_b;
             SectorCacheStore.field_d = IntHashTable.field_e;
             IntHashTable.field_e = param0;
-            pf.field_o = dc.field_d;
+            LogoMesh.field_o = StartupLogoAndProgressDisplay.field_d;
             ec.field_a = rf.field_o;
             rc.field_b = LockdownMissionScript.field_l;
-            dc.field_d = 0;
+            StartupLogoAndProgressDisplay.field_d = 0;
             ProxySocketFactory.field_m = cg.field_d;
           }
           return;
@@ -922,7 +922,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !SecondaryNodeDequeIterator.field_c) {
             RoutefindingAndMeshBuckets.field_a = true;
             if (DelayedPacket.field_i &&
-              hn.correctedCurrentTimeMillis((byte) 80) - uc.field_c > 1000L) {
+              hn.correctedCurrentTimeMillis((byte) 80) - StartupLogoMeshRenderer.field_c > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (var2.width < WidgetStyleLayer.field_m) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj {
+final class StartupProgressAndMeshMaterials {
     ResourceArchive field_a;
     static int field_h;
     String field_c;
@@ -11,7 +11,7 @@ final class gj {
     static RgbSprite field_d;
     int field_f;
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean isMarkedTileNearPlayer(int param0, int param1, int param2, int param3) {
         GridPoint var4;
         int var5;
         int var6;
@@ -29,11 +29,11 @@ final class gj {
         return stackIn_10_0;
     }
 
-    final static void a(int param0, String param1, float param2) {
+    final static void setStartupProgress(int param0, String param1, float param2) {
         try {
           bl.field_f = param2;
           if (param0 != 20) {
-            gj.a(1.1003973141348942, -79);
+            StartupProgressAndMeshMaterials.tileXToScreenX(1.1003973141348942, -79);
           }
           HighscorePlayerNameEntry.field_c = param1;
         } catch (RuntimeException runtimeException) {
@@ -41,9 +41,9 @@ final class gj {
         }
     }
 
-    final static double a(double param0, int param1) {
+    final static double tileXToScreenX(double param0, int param1) {
         if (param1 >= 0) {
-          gj.a(124, -103, 11, -7);
+          StartupProgressAndMeshMaterials.isMarkedTileNearPlayer(124, -103, 11, -7);
         }
         return -24.0 + (24.0 * param0 - (double)uj.field_p.field_e);
     }
@@ -56,14 +56,14 @@ final class gj {
         field_b = null;
     }
 
-    final static nd[] a(int param0) {
+    final static nd[] listQuickChatParameterTypes(int param0) {
         if (param0 != -17) {
           field_d = (RgbSprite) null;
         }
-        return new nd[]{DualLinkNodeDeque.field_c, QuickChatPhraseArchive.field_c, tf.field_b, MatchingFieldValidator.field_x, LoginPanel.field_N, CrossfadingMidiPcmStream.field_G, BoundedRandomAccessFile.field_h, MusicPatchEnvelope.field_q, NanoFrameTimer.field_e, ResourceArchive.field_f, GzipDecompressor.field_a, MidiNoteMask.field_j, oa.field_g, BoundedRandomAccessFile.field_a};
+        return new nd[]{DualLinkNodeDeque.field_c, QuickChatPhraseArchive.field_c, LogoMeshDecoder.field_b, MatchingFieldValidator.field_x, LoginPanel.field_N, CrossfadingMidiPcmStream.field_G, BoundedRandomAccessFile.field_h, MusicPatchEnvelope.field_q, NanoFrameTimer.field_e, ResourceArchive.field_f, GzipDecompressor.field_a, MidiNoteMask.field_j, oa.field_g, BoundedRandomAccessFile.field_a};
     }
 
-    final static u[] a(boolean param0, CipherPacketBuffer param1) {
+    final static LogoMeshMaterial[] decodeLogoMeshMaterials(boolean param0, CipherPacketBuffer param1) {
         int var5 = 0;
         CipherPacketBuffer stackIn_3_0 = null;
         int stackIn_3_1 = 0;
@@ -72,7 +72,7 @@ final class gj {
         CipherPacketBuffer stackIn_14_0 = null;
         int stackIn_14_1 = 0;
         boolean stackIn_15_2 = false;
-        u[] stackIn_19_0 = null;
+        LogoMeshMaterial[] stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -80,9 +80,9 @@ final class gj {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        u[] var4 = null;
+        LogoMeshMaterial[] var4 = null;
         int var6 = 0;
-        u var6_ref_u = null;
+        LogoMeshMaterial var6_ref_u = null;
         int var7 = 0;
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -92,19 +92,19 @@ final class gj {
           var2_int = ((CipherPacketBuffer) (Object) stackIn_3_0).readBits(stackIn_3_1, stackIn_4_2);
           if (0 < var2_int) {
             stackIn_6_0 = null;
-            return (u[]) (stackIn_6_0);
+            return (LogoMeshMaterial[]) (stackIn_6_0);
           }
           if (param0) {
             field_h = -34;
           }
           var3 = param1.readBits(12, true);
-          var4 = new u[var3];
+          var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!PacketBuffer.readBooleanBit((byte) 124, param1)) {
               var6 = param1.readBits(aa.a(4, var5 - 1), true);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_u = new u();
+              var6_ref_u = new LogoMeshMaterial();
               param1.readBits(24, true);
               param1.readBits(24, true);
               var6_ref_u.field_i = param1.readBits(24, true);
@@ -134,7 +134,7 @@ final class gj {
         }
     }
 
-    private gj() throws Throwable {
+    private StartupProgressAndMeshMaterials() throws Throwable {
         throw new Error();
     }
 

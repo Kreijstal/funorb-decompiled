@@ -173,7 +173,7 @@ final class ResourceArchive {
         RgbSprite var2 = new RgbSprite(param0.getFileByName("", "final_frame.jpg", 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
         int var3 = var2.field_z;
         int var4 = var2.field_A;
-        pf.b(param1 ^ -11731);
+        LogoMesh.pushRasterState(param1 ^ -11731);
         NightmareMissionScript.field_C = new RgbSprite(var3, 3 * var4 / 4);
         NightmareMissionScript.field_C.bindAsRenderTarget();
         var2.drawOpaque(0, 0);
@@ -323,7 +323,7 @@ final class ResourceArchive {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              dc.a((byte) 11, 240, 320);
+              StartupLogoAndProgressDisplay.drawStartupLogoAnimation((byte) 11, 240, 320);
               DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -29, 0);
             }
           }
@@ -609,7 +609,7 @@ final class ResourceArchive {
             param0[1] != 0 ||
             0 != param0[2] ||
             param0[3] != 0)) {
-            var36 = sb.extractBytes(true, this.field_d[param1], true);
+            var36 = RasterAndKeyboardOperations.extractBytes(true, this.field_d[param1], true);
             var26 = var36;
             var10 = var26;
             var27 = new PacketBuffer(var36);
@@ -617,7 +617,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var10 = sb.extractBytes(true, this.field_d[param1], false);
+            var10 = RasterAndKeyboardOperations.extractBytes(true, this.field_d[param1], false);
           }
           try {
             var37 = ml.decompressArchiveContainer(var10, (byte) -76);
@@ -962,7 +962,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_j[param0][param2] != null) {
-            var7 = sb.extractBytes(true, this.field_j[param0][param2], false);
+            var7 = RasterAndKeyboardOperations.extractBytes(true, this.field_j[param0][param2], false);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");

@@ -109,7 +109,7 @@ final class WeightedObjectCache {
         RuntimeException var5 = null;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var11 = di.field_b[param2];
+          var11 = ShadedMeshRenderer.field_b[param2];
           if (param1 >= -104) {
             WeightedObjectCache.drawShadedHudIcon(-84, -125, 40, 39, 44);
           }

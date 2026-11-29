@@ -305,7 +305,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("ticketing_gotowebsite", 24);
                 if (null != var2) {
-                  di.field_a = PcmResampler.a(127, var2);
+                  ShadedMeshRenderer.field_a = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("ticketing_waitingformessages", 24);
                 if (null != var2) {
@@ -1236,7 +1236,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("toserverlist", 24);
                 if (var2 != null) {
-                  pf.field_N = PcmResampler.a(123, var2);
+                  LogoMesh.field_N = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("tocustomersupport", 24);
                 if (var2 != null) {
@@ -1714,7 +1714,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_displayname_tooltip", 24);
                 if (null != var2) {
-                  u.field_g = PcmResampler.a(123, var2);
+                  LogoMeshMaterial.field_g = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_displayname_hint", 24);
                 if (null != var2) {
@@ -1810,7 +1810,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_passcontainsname", 24);
                 if (null != var2) {
-                  jc.field_e = PcmResampler.a(127, var2);
+                  MeshFaceBucketsAndSoundEffects.field_e = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_passcontainsemail", 24);
                 if (var2 != null) {
@@ -1818,7 +1818,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_passcontainsname_partial", 24);
                 if (null != var2) {
-                  dc.field_c = PcmResampler.a(127, var2);
+                  StartupLogoAndProgressDisplay.field_c = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_alert_checkname", 24);
                 if (null != var2) {
@@ -2864,7 +2864,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_accept_countdown_pl", 24);
                 if (null != var2) {
-                  jc.field_d = PcmResampler.a(123, var2);
+                  MeshFaceBucketsAndSoundEffects.field_d = PcmResampler.a(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_nonmember", 24);
                 if (var2 != null) {
@@ -3020,7 +3020,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("createtouse", 24);
                 if (var2 != null) {
-                  u.field_a = PcmResampler.a(127, var2);
+                  LogoMeshMaterial.field_a = PcmResampler.a(127, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("achievementsoffline", 24);
                 if (var2 != null) {

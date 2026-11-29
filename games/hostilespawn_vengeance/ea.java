@@ -28,7 +28,7 @@ final class ea {
         RuntimeException decompiledCaughtException = null;
         try {
           ContentTransitionDialog.attachKeyboardListeners((java.awt.Component) ((Object) param0), 118);
-          dc.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 48);
+          StartupLogoAndProgressDisplay.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 48);
           if (null != h.field_b) {
             h.field_b.attach((java.awt.Component) ((Object) param0), (byte) 86);
           }
@@ -60,7 +60,7 @@ final class ea {
             ea.detachKeyboardListeners(-106, (java.awt.Component) null);
           }
           param1.removeFocusListener(ByteStorage.field_c);
-          uc.field_b = -1;
+          StartupLogoMeshRenderer.field_b = -1;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ea.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

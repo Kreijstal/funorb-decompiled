@@ -78,7 +78,7 @@ final class DualLinkNodeDeque {
           param7 = param7 & -4;
           param5 = param5 & -4;
           param4 = param4 & -4;
-          rl.a(-19104, param3, param7, param6, param5, param4, param9);
+          MissionSelectionAndResourceAccess.setStrokeClipBounds(-19104, param3, param7, param6, param5, param4, param9);
           var11_int = -m.field_q + ni.field_f;
           var12 = -PositionalAmbientSoundLoop.field_n + qh.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
@@ -99,7 +99,7 @@ final class DualLinkNodeDeque {
               var22 = var20 - ni.field_f;
               var23 = var21 * var11_int + var18 >> 2;
               if ((param0 != 0 ||
-                !(gj.field_h * var21 + var16 * CipherPacketBuffer.field_s < 0)) && (param2 != 0 ||
+                !(StartupProgressAndMeshMaterials.field_h * var21 + var16 * CipherPacketBuffer.field_s < 0)) && (param2 != 0 ||
                 !(0 <= var17 * DebouncedFieldValidator.field_d + PendingHighscoreLookup.field_n * var22))) {
                 if (param0 != 2 &&
                   var23 < 0) {

@@ -221,10 +221,10 @@ final class TileLightingAndSpriteDecoding {
                   break regionExit1;
                 }
                 if (!var13[var7_int] &&
-                  rl.field_c >= 0 &&
-                  rl.field_c <= 2 &&
+                  MissionSelectionAndResourceAccess.field_c >= 0 &&
+                  MissionSelectionAndResourceAccess.field_c <= 2 &&
                   bm.field_c == 0) {
-                  if ((rl.field_c != 2 ||
+                  if ((MissionSelectionAndResourceAccess.field_c != 2 ||
                     var35[var7_int] == 0) &&
                     (var12[-1 + var7_int] == 0 &&
                     var12[1 + var7_int] == 0 &&

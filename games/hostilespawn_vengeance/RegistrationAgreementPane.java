@@ -14,10 +14,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void detachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.removeMouseListener(jc.field_b);
-          param0.removeMouseMotionListener(jc.field_b);
+          param0.removeMouseListener(MeshFaceBucketsAndSoundEffects.field_b);
+          param0.removeMouseMotionListener(MeshFaceBucketsAndSoundEffects.field_b);
           int var2_int = -15 / ((31 - param1) / 48);
-          param0.removeFocusListener(jc.field_b);
+          param0.removeFocusListener(MeshFaceBucketsAndSoundEffects.field_b);
           AccountRegistrationPanel.field_I = 0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "te.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

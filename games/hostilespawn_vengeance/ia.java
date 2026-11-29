@@ -224,7 +224,7 @@ final class ia {
 
     final void c(int param0) {
         this.field_a = bm.field_c;
-        this.field_g = rl.field_c;
+        this.field_g = MissionSelectionAndResourceAccess.field_c;
         ArrayBlockSupport.copyIntRange(VolumeRampingMidiPcmStream.field_ib, 0, this.field_c, 0, VolumeRampingMidiPcmStream.field_ib.length);
         ArrayBlockSupport.copyIntRange(VolumeRampingMidiPcmStream.field_U, 0, this.field_d, 0, VolumeRampingMidiPcmStream.field_U.length);
         if (param0 != -32238) {

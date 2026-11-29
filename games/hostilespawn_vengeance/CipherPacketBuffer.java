@@ -61,14 +61,14 @@ final class CipherPacketBuffer extends PacketBuffer {
           while (var4 < param0) {
             incrementValue$0 = var3;
             var3++;
-            var5 = var5 + ((this.field_n[incrementValue$0] & pf.field_j[var4]) << -var4 + param0);
+            var5 = var5 + ((this.field_n[incrementValue$0] & LogoMesh.field_j[var4]) << -var4 + param0);
             param0 = param0 - var4;
             var4 = 8;
           }
           if (param0 == var4) {
-            var5 = var5 + (pf.field_j[var4] & this.field_n[var3]);
+            var5 = var5 + (LogoMesh.field_j[var4] & this.field_n[var3]);
           } else {
-            var5 = var5 + (this.field_n[var3] >> -param0 + var4 & pf.field_j[param0]);
+            var5 = var5 + (this.field_n[var3] >> -param0 + var4 & LogoMesh.field_j[param0]);
           }
           return var5;
         }
@@ -78,14 +78,14 @@ final class CipherPacketBuffer extends PacketBuffer {
         while (var4Lifetime1 < param0) {
           incrementValue$1 = var3;
           var3++;
-          var5Lifetime1 = var5Lifetime1 + ((this.field_n[incrementValue$1] & pf.field_j[var4Lifetime1]) << -var4Lifetime1 + param0);
+          var5Lifetime1 = var5Lifetime1 + ((this.field_n[incrementValue$1] & LogoMesh.field_j[var4Lifetime1]) << -var4Lifetime1 + param0);
           param0 = param0 - var4Lifetime1;
           var4Lifetime1 = 8;
         }
         if (param0 == var4Lifetime1) {
-          var5Lifetime1 = var5Lifetime1 + (pf.field_j[var4Lifetime1] & this.field_n[var3]);
+          var5Lifetime1 = var5Lifetime1 + (LogoMesh.field_j[var4Lifetime1] & this.field_n[var3]);
         } else {
-          var5Lifetime1 = var5Lifetime1 + (this.field_n[var3] >> -param0 + var4Lifetime1 & pf.field_j[param0]);
+          var5Lifetime1 = var5Lifetime1 + (this.field_n[var3] >> -param0 + var4Lifetime1 & LogoMesh.field_j[param0]);
         }
         return var5Lifetime1;
     }

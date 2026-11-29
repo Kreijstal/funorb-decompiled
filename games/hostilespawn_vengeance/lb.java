@@ -207,7 +207,7 @@ final class lb {
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               ea.field_a = new String[var9Lifetime1 - 100];
-              rc.field_a = gj.field_b;
+              rc.field_a = StartupProgressAndMeshMaterials.field_b;
             } else {
               if (var9Lifetime1 == 248) {
                 RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
@@ -228,7 +228,7 @@ final class lb {
               }
             }
           }
-          if (rc.field_a == gj.field_b) {
+          if (rc.field_a == StartupProgressAndMeshMaterials.field_b) {
             var9Lifetime2 = 2;
             if (GameMenuController.readPendingGameSocketBytes((byte) 33, var9Lifetime2)) {
               var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);

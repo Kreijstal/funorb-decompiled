@@ -193,7 +193,7 @@ final class DelayedPacket extends IntrusiveNode {
                             if (var22 == 4 &&
                               param9.field_p == 2) {
                               param9.field_e = 50;
-                              StartupAudioAndSamplePlayback.playSoundEffect(3, jc.field_c, 62, true);
+                              StartupAudioAndSamplePlayback.playSoundEffect(3, MeshFaceBucketsAndSoundEffects.field_c, 62, true);
                               AlphaWidgetContainer.field_F[ib.field_c].field_c = param9.field_c;
                               AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param2);
                               AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(param4, -28860);
@@ -248,7 +248,7 @@ final class DelayedPacket extends IntrusiveNode {
                                       var22 != 25) {
                                       switch (var22) {
                                         case 24:
-                                          StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 0, true);
+                                          StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 0, true);
                                           break regionExit1;
                                         case 27:
                                           break regionExit1;
@@ -262,13 +262,13 @@ final class DelayedPacket extends IntrusiveNode {
                                           break regionExit1;
                                         case 8:
                                           param9.field_e = 60;
-                                          StartupAudioAndSamplePlayback.playSoundEffect(5, jc.field_c, 35, true);
+                                          StartupAudioAndSamplePlayback.playSoundEffect(5, MeshFaceBucketsAndSoundEffects.field_c, 35, true);
                                           break regionExit1;
                                         case 18:
                                           break;
                                       }
                                     }
-                                    StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 0, true);
+                                    StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 0, true);
                                   }
                                 }
                               }
@@ -327,7 +327,7 @@ final class DelayedPacket extends IntrusiveNode {
                         }
                         if (param9.field_i == 8) {
                           for (var24 = 0; var24 < 10; var24++) {
-                            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param9.field_j, 3, rl.field_c);
+                            TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(param9.field_j, 3, MissionSelectionAndResourceAccess.field_c);
                             ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
                           }
                         }
@@ -505,7 +505,7 @@ final class DelayedPacket extends IntrusiveNode {
                             param15 >= 4) {
                             var38 = var38 / 2;
                           }
-                          FullscreenStatusDialog.a(var38, (byte) 49, 12, jc.field_c, 6);
+                          FullscreenStatusDialog.a(var38, (byte) 49, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
                           ClientLookupTables.field_a = 20 + (int)(50.0 * Math.random());
                         }
                       } else {
@@ -520,7 +520,7 @@ final class DelayedPacket extends IntrusiveNode {
                             4 <= param15) {
                             var38 = var38 / 2;
                           }
-                          FullscreenStatusDialog.a(var38, (byte) 40, 12, jc.field_c, 6);
+                          FullscreenStatusDialog.a(var38, (byte) 40, 12, MeshFaceBucketsAndSoundEffects.field_c, 6);
                           ClientLookupTables.field_a = (int)(50.0 * Math.random()) + 20;
                         }
                       }
@@ -922,23 +922,23 @@ final class DelayedPacket extends IntrusiveNode {
             var3 = 0;
             var4 = 1;
             if (bm.field_c == 0) {
-              if (rl.field_c == 0) {
+              if (MissionSelectionAndResourceAccess.field_c == 0) {
                 var4 = 0;
               }
-              if (rl.field_c == 1) {
+              if (MissionSelectionAndResourceAccess.field_c == 1) {
                 var3 = 1;
               }
             } else {
-              if (rl.field_c <= 4) {
+              if (MissionSelectionAndResourceAccess.field_c <= 4) {
                 var3 = 1;
               }
-              if (0 == rl.field_c) {
+              if (0 == MissionSelectionAndResourceAccess.field_c) {
                 var4 = 0;
               }
-              if (rl.field_c == 8) {
+              if (MissionSelectionAndResourceAccess.field_c == 8) {
                 var4 = 0;
               }
-              if (rl.field_c == 9) {
+              if (MissionSelectionAndResourceAccess.field_c == 9) {
                 var4 = 0;
               }
             }
@@ -1015,7 +1015,7 @@ final class DelayedPacket extends IntrusiveNode {
                 if (4 <= var6_int) {
                   param0.field_e = 1;
                 } else {
-                  tg.a(var12, param1 + 30543);
+                  TriangleRasterizer.floodFillConnectedTiles(var12, param1 + 30543);
                 }
               }
               if (param4[var12] == 2) {

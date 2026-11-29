@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc {
+final class MeshFaceBucketsAndSoundEffects {
     static MouseInput field_b;
     static String field_e;
     static PcmSample[] field_c;
@@ -17,10 +17,10 @@ final class jc {
         if (param0 == 89) {
           return;
         }
-        jc.clearStaticReferences((byte) 73);
+        MeshFaceBucketsAndSoundEffects.clearStaticReferences((byte) 73);
     }
 
-    final static void a(int[] param0, int param1, int param2, byte[] param3, int param4) {
+    final static void groupFacesByPriority(int[] param0, int param1, int param2, byte[] param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -84,7 +84,7 @@ final class jc {
         }
     }
 
-    final static RgbSprite a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static RgbSprite loadFirstRgbSprite(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -94,7 +94,7 @@ final class jc {
           if (param1 != 65) {
             field_c = (PcmSample[]) null;
           }
-          if (rl.a(2884, param0, param3, param2)) {
+          if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param0, param3, param2)) {
             return rf.a(-58);
           }
           return null;
@@ -112,7 +112,7 @@ final class jc {
         }
     }
 
-    final static void a(int param0) {
+    final static void compactFaceDepthBuckets(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;

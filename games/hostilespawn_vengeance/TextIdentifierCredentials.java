@@ -147,7 +147,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
 
     final static void a(int param0, int param1) {
         MouseWheelInput.field_b = PendingScoreLookup.field_k[param1];
-        u.field_j = ModalDialogHost.field_C[param1];
+        LogoMeshMaterial.field_j = ModalDialogHost.field_C[param1];
         if (param0 == -29828) {
           StartupCanvasAndEntityShadows.field_b = WidgetStyleLayer.field_k[param1];
           return;

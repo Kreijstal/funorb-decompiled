@@ -23,7 +23,7 @@ final class ne extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!rl.a(param0 + 2840, param1, param3, param2)) {
+          if (!MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(param0 + 2840, param1, param3, param2)) {
             return null;
           }
           if (param0 == 44) {

@@ -19,7 +19,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_gb = 0;
-        this.field_ab = u.field_d;
+        this.field_ab = LogoMeshMaterial.field_d;
         this.installContent(this.field_bb, -9797);
         this.field_bb = null;
         if (param0 == 20) {
@@ -86,7 +86,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == oa.field_l) {
-            oa.field_l = uj.field_k.requestDirectSocket(uc.field_d, 101, DualLinkNodeHashTable.field_c);
+            oa.field_l = uj.field_k.requestDirectSocket(StartupLogoMeshRenderer.field_d, 101, DualLinkNodeHashTable.field_c);
           }
           if (param1 < 87) {
             return true;
@@ -110,7 +110,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               ne.field_o = stackIn_11_0;
               rc.field_a = TileLightingAndMenuResources.field_c;
               var2.field_i = 0;
-              hm.a(SubtilePosition.field_c, rl.field_b, s.field_b, ea.field_c, 4122);
+              hm.a(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, ea.field_c, 4122);
               RichTextLayout.d(-1, -22370);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -153,7 +153,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation(65393);
           }
           if (WhirlpoolHasher.field_j != this.field_ab) {
-            if (this.field_ab == u.field_d) {
+            if (this.field_ab == LogoMeshMaterial.field_d) {
               fieldTemp$7 = this.field_gb + 1;
               this.field_gb = this.field_gb + 1;
               if (this.field_db == fieldTemp$7) {
@@ -174,7 +174,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (fieldTemp$4 != this.field_hb) {
             this.field_fb.field_D = 256 - (this.field_gb << 8) / this.field_hb;
             if (var3 != 0 &&
-              this.field_ab == u.field_d) {
+              this.field_ab == LogoMeshMaterial.field_d) {
               fieldTemp$6 = this.field_gb + 1;
               this.field_gb = this.field_gb + 1;
               if (this.field_db != fieldTemp$6) {
@@ -193,7 +193,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation(65393);
           }
           this.field_fb.field_D = 256 - (this.field_gb << 8) / this.field_hb;
-          if (this.field_ab != u.field_d) {
+          if (this.field_ab != LogoMeshMaterial.field_d) {
             return super.advanceDialogAnimation(65393);
           }
           fieldTemp$5 = this.field_gb + 1;
@@ -209,7 +209,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation(65393);
         }
         if (WhirlpoolHasher.field_j != this.field_ab) {
-          if (this.field_ab != u.field_d) {
+          if (this.field_ab != LogoMeshMaterial.field_d) {
             return super.advanceDialogAnimation(65393);
           }
           fieldTemp$0 = this.field_gb + 1;
@@ -231,7 +231,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (var3 == 0) {
             return super.advanceDialogAnimation(65393);
           }
-          if (this.field_ab != u.field_d) {
+          if (this.field_ab != LogoMeshMaterial.field_d) {
             return super.advanceDialogAnimation(65393);
           }
           fieldTemp$2 = this.field_gb + 1;
@@ -251,7 +251,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation(65393);
         }
         this.field_fb.field_D = 256 - (this.field_gb << 8) / this.field_hb;
-        if (this.field_ab != u.field_d) {
+        if (this.field_ab != LogoMeshMaterial.field_d) {
           return super.advanceDialogAnimation(65393);
         }
         fieldTemp$3 = this.field_gb + 1;
@@ -285,7 +285,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (null != this.field_ab) {
-          if (this.field_ab != u.field_d) {
+          if (this.field_ab != LogoMeshMaterial.field_d) {
             this.setCenteredSize(this.field_bb.field_s + 12, 15767, this.field_bb.field_x + 12 + this.field_cb);
             this.installContent(this.field_bb, -9797);
           } else {

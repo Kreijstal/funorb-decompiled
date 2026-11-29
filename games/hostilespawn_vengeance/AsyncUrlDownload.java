@@ -190,41 +190,41 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static void a(byte param0) {
-        u.field_f = new String[34];
-        u.field_f[4] = GzipDecompressor.field_e;
-        u.field_f[16] = AudioPresetFader.field_d;
-        u.field_f[1] = hn.field_d;
-        u.field_f[14] = NightmareMissionScript.field_E;
-        u.field_f[12] = WidgetTheme.field_q;
-        u.field_f[0] = NanoFrameTimer.field_l;
-        u.field_f[2] = NanoFrameTimer.field_h;
-        u.field_f[6] = ArchiveNetworkClient.field_o;
-        u.field_f[3] = il.field_d;
-        u.field_f[7] = FullscreenStatusDialog.field_bb;
-        u.field_f[15] = IntrusiveNodeHashTable.field_d;
-        u.field_f[13] = ArchiveIndex.field_s;
-        u.field_f[11] = TextHotspotBounds.field_h;
-        u.field_f[5] = ArchiveNetworkClient.field_o;
-        u.field_f[18] = field_p;
-        u.field_f[28] = ia.field_k;
-        u.field_f[29] = SpriteBase.field_g;
-        u.field_f[23] = bl.field_e;
+        LogoMeshMaterial.field_f = new String[34];
+        LogoMeshMaterial.field_f[4] = GzipDecompressor.field_e;
+        LogoMeshMaterial.field_f[16] = AudioPresetFader.field_d;
+        LogoMeshMaterial.field_f[1] = hn.field_d;
+        LogoMeshMaterial.field_f[14] = NightmareMissionScript.field_E;
+        LogoMeshMaterial.field_f[12] = WidgetTheme.field_q;
+        LogoMeshMaterial.field_f[0] = NanoFrameTimer.field_l;
+        LogoMeshMaterial.field_f[2] = NanoFrameTimer.field_h;
+        LogoMeshMaterial.field_f[6] = ArchiveNetworkClient.field_o;
+        LogoMeshMaterial.field_f[3] = il.field_d;
+        LogoMeshMaterial.field_f[7] = FullscreenStatusDialog.field_bb;
+        LogoMeshMaterial.field_f[15] = IntrusiveNodeHashTable.field_d;
+        LogoMeshMaterial.field_f[13] = ArchiveIndex.field_s;
+        LogoMeshMaterial.field_f[11] = TextHotspotBounds.field_h;
+        LogoMeshMaterial.field_f[5] = ArchiveNetworkClient.field_o;
+        LogoMeshMaterial.field_f[18] = field_p;
+        LogoMeshMaterial.field_f[28] = ia.field_k;
+        LogoMeshMaterial.field_f[29] = SpriteBase.field_g;
+        LogoMeshMaterial.field_f[23] = bl.field_e;
         if (param0 != 118) {
           AsyncUrlDownload.clearStaticReferences(-47);
         }
-        u.field_f[17] = DualLinkDeque.field_d;
-        u.field_f[32] = CheckboxWidgetRenderer.field_c;
-        u.field_f[22] = il.field_d;
-        u.field_f[26] = FullscreenNoticeType.field_e;
-        u.field_f[25] = TickCounterAndSoundEffects.field_b;
-        u.field_f[33] = AccountSessionSnapshot.field_h;
-        u.field_f[24] = ViewportSizingController.field_l;
-        u.field_f[10] = m.field_m[2];
-        u.field_f[31] = SubtilePosition.field_e;
-        u.field_f[21] = IntrusiveNodeHashTable.field_d;
-        u.field_f[9] = m.field_m[1];
-        u.field_f[30] = KerrusDebriefAndSceneryResources.field_b;
-        u.field_f[8] = m.field_m[0];
+        LogoMeshMaterial.field_f[17] = DualLinkDeque.field_d;
+        LogoMeshMaterial.field_f[32] = CheckboxWidgetRenderer.field_c;
+        LogoMeshMaterial.field_f[22] = il.field_d;
+        LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
+        LogoMeshMaterial.field_f[25] = TickCounterAndSoundEffects.field_b;
+        LogoMeshMaterial.field_f[33] = AccountSessionSnapshot.field_h;
+        LogoMeshMaterial.field_f[24] = ViewportSizingController.field_l;
+        LogoMeshMaterial.field_f[10] = m.field_m[2];
+        LogoMeshMaterial.field_f[31] = SubtilePosition.field_e;
+        LogoMeshMaterial.field_f[21] = IntrusiveNodeHashTable.field_d;
+        LogoMeshMaterial.field_f[9] = m.field_m[1];
+        LogoMeshMaterial.field_f[30] = KerrusDebriefAndSceneryResources.field_b;
+        LogoMeshMaterial.field_f[8] = m.field_m[0];
     }
 
     AsyncUrlDownload(PlatformTaskDispatcher param0, java.net.URL param1, int param2) {
@@ -305,7 +305,7 @@ final class AsyncUrlDownload implements Runnable {
                   }
                   if (var9.field_b &&
                     var9.field_I > 0) {
-                    StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(8, MeshFaceBucketsAndSoundEffects.field_c, 1, true);
                   }
                 }
                 if ((var10 == 8 ||

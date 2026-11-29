@@ -49,7 +49,7 @@ final class TileLightingAndMenuResources {
             var2_int = 0;
           } else {
             if (bm.field_c == 0 &&
-              rl.field_c == 2 &&
+              MissionSelectionAndResourceAccess.field_c == 2 &&
               StatefulWidgetRenderer.field_t != 14 && (!(AccountSessionSnapshot.field_a.field_y[param1] < 480) ||
               AccountSessionSnapshot.field_a.field_o[param1] >> 8 == 4)) {
               var2_int = 0;

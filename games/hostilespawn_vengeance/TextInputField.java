@@ -29,12 +29,12 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
 
     final static void pushAndIntersectClip(int param0, int param1, int param2, int param3, boolean param4) {
         if (param4) {
-          pf.b(511);
+          LogoMesh.pushRasterState(511);
           SoftwareRasterizer.intersectClip(param3, param1, param0, param2);
           return;
         }
         field_V = (PcmSample[]) null;
-        pf.b(511);
+        LogoMesh.pushRasterState(511);
         SoftwareRasterizer.intersectClip(param3, param1, param0, param2);
     }
 

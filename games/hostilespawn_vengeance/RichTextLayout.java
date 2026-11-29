@@ -365,7 +365,7 @@ final class RichTextLayout extends TextLayout {
         int var4;
         nd[] var5;
         var4 = HostileSpawn.field_I ? 1 : 0;
-        var5 = gj.a(-17);
+        var5 = StartupProgressAndMeshMaterials.listQuickChatParameterTypes(-17);
         var2 = var5;
         if (param0 != -22094) {
           return (nd) null;

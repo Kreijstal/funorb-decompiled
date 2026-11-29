@@ -134,7 +134,7 @@ class UiWidget extends IntrusiveNode {
             UiWidget.d((byte) 54);
             return param2;
           }
-          if (pf.field_o == 0) {
+          if (LogoMesh.field_o == 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
             IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
@@ -158,7 +158,7 @@ class UiWidget extends IntrusiveNode {
           var5 != 0) {
           this.handleWheel(CachedArchiveSource.field_m, param0, param3, 0, this, j.field_c, AccountValidationError.field_c);
         }
-        if (pf.field_o == 0) {
+        if (LogoMesh.field_o == 0) {
           if (EditableTextField.field_L != 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
             IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
@@ -193,7 +193,7 @@ class UiWidget extends IntrusiveNode {
           UiWidget.d((byte) 54);
           return param2;
         }
-        if (this.pointerPressed(ec.field_a, param3, param0, rc.field_b, (byte) 110, this, pf.field_o)) {
+        if (this.pointerPressed(ec.field_a, param3, param0, rc.field_b, (byte) 110, this, LogoMesh.field_o)) {
           param2 = false;
           if (var7 == 0) {
             if (EditableTextField.field_L != 0) {

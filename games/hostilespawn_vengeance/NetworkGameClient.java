@@ -338,7 +338,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            dc.openQuitPage(param1 ^ -64, BufferedRandomAccessFile.c(-1));
+            StartupLogoAndProgressDisplay.openQuitPage(param1 ^ -64, BufferedRandomAccessFile.c(-1));
           }
           if (6 == var4 &&
             EmailFormatValidator.field_r) {
@@ -444,7 +444,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             return;
           }
           if (var3 == 1) {
-            tg.b(-4309);
+            TriangleRasterizer.b(-4309);
           } else {
             if (var3 != 2) {
               if (var3 == 3) {
@@ -546,7 +546,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           ie.field_c.updateViewport(true);
         }
-        sb.a(-113);
+        RasterAndKeyboardOperations.publishKeyboardState(-113);
         GameAppletShell.b(false);
         if (!ScoreLookupAndRoutefindingState.shouldShowStartupProgress((byte) -97) &&
           11 != fa.field_c) {
@@ -645,7 +645,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (DraggableWidgetContainer.field_H == 0 &&
           !EditableTextField.c(false)) {
-          tf.field_d = false;
+          LogoMeshDecoder.field_d = false;
         }
         if (pb.field_Kb == 0 &&
           fg.a(32)) {
@@ -718,7 +718,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (11 == pb.field_Kb) {
           if (EncodedNameCredentials.field_m != null && (!EncodedNameCredentials.field_m.ensureIndexLoaded(-15879) ||
             !EncodedNameCredentials.field_m.tryLoadAllGroups(param1 - 9768))) {
-            gj.a(param1 ^ 9788, DirectByteStorage.a(StartupCanvasAndEntityShadows.field_b, EncodedNameCredentials.field_m, u.field_j, (byte) -69), 0.0f);
+            StartupProgressAndMeshMaterials.setStartupProgress(param1 ^ 9788, DirectByteStorage.a(StartupCanvasAndEntityShadows.field_b, EncodedNameCredentials.field_m, LogoMeshMaterial.field_j, (byte) -69), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -735,7 +735,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (BridgeMissionScript.field_i != null) {
             stackIn_136_0 = (!BridgeMissionScript.field_i.a((byte) -52)) ? 0 : 1;
             var3Lifetime2 = stackIn_136_0;
-            gj.a(20, BridgeMissionScript.field_i.field_b, BridgeMissionScript.field_i.field_f);
+            StartupProgressAndMeshMaterials.setStartupProgress(20, BridgeMissionScript.field_i.field_b, BridgeMissionScript.field_i.field_f);
           }
           if (var3Lifetime2 != 0) {
             pb.field_Kb = 20;

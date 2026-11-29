@@ -8,7 +8,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     static int field_O;
     static String field_G;
     static AccountConnectionPhase field_N;
-    static pf[] field_J;
+    static LogoMesh[] field_J;
     static RgbSprite field_L;
     static AccountServiceResult field_H;
 
@@ -74,11 +74,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (null != ng.field_s &&
           var9 <= ng.field_s.field_z &&
           var10 <= ng.field_s.field_A) {
-          sb.a(ng.field_s, -127);
+          RasterAndKeyboardOperations.pushSpriteRaster(ng.field_s, -127);
           SoftwareRasterizer.clearRaster();
         } else {
           ng.field_s = new RgbSprite(var9, var10);
-          sb.a(ng.field_s, -121);
+          RasterAndKeyboardOperations.pushSpriteRaster(ng.field_s, -121);
         }
         var14.drawRotatedAboutBilinear(112, 144, var14.field_u << 4, var14.field_r << 4, -this.field_M << 10, 4096);
         RasterAndMixerState.popRasterState(false);
@@ -450,23 +450,23 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 var18Lifetime1 = 0;
                 var19Lifetime1 = 1;
                 if (bm.field_c != 0) {
-                  if (4 >= rl.field_c) {
+                  if (4 >= MissionSelectionAndResourceAccess.field_c) {
                     var18Lifetime1 = 1;
                   }
-                  if (rl.field_c == 0) {
+                  if (MissionSelectionAndResourceAccess.field_c == 0) {
                     var19Lifetime1 = 0;
                   }
-                  if (rl.field_c == 8) {
+                  if (MissionSelectionAndResourceAccess.field_c == 8) {
                     var19Lifetime1 = 0;
                   }
-                  if (rl.field_c == 9) {
+                  if (MissionSelectionAndResourceAccess.field_c == 9) {
                     var19Lifetime1 = 0;
                   }
                 } else {
-                  if (1 == rl.field_c) {
+                  if (1 == MissionSelectionAndResourceAccess.field_c) {
                     var18Lifetime1 = 1;
                   }
-                  if (rl.field_c == 0) {
+                  if (MissionSelectionAndResourceAccess.field_c == 0) {
                     var19Lifetime1 = 0;
                   }
                 }
@@ -611,10 +611,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             } else {
               if (0 == hg.field_e) {
-                rl.field_c = -1;
+                MissionSelectionAndResourceAccess.field_c = -1;
               }
-              if (pf.field_o == 1 &&
-                -1 != rl.field_c) {
+              if (LogoMesh.field_o == 1 &&
+                -1 != MissionSelectionAndResourceAccess.field_c) {
                 NameSuggestionsPanel.field_I = 1;
                 FullscreenNoticeType.field_c = 1;
               }
@@ -678,30 +678,30 @@ final class ValidationStatusIcon extends InteractiveWidget {
                     stackIn_257_2 = 10;
                   }
                   ClientLookupTables.field_h = new GameMenuController(stackIn_257_2);
-                  u.field_f[26] = FullscreenStatusDialog.field_bb;
+                  LogoMeshMaterial.field_f[26] = FullscreenStatusDialog.field_bb;
                   return;
                 }
                 if (hg.field_e == 1) {
                   MenuWidget.field_D = 0;
-                  StandardContentDialog.a((byte) -95, rl.field_c);
+                  StandardContentDialog.a((byte) -95, MissionSelectionAndResourceAccess.field_c);
                   ClientLookupTables.field_h = new GameMenuController(8);
                   return;
                 }
               }
               if (NameSuggestionsPanel.field_I == 2) {
-                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, rl.field_c);
+                ScoreLookupAndRoutefindingState.a(bm.field_c, 0, MissionSelectionAndResourceAccess.field_c);
                 MenuWidget.field_D = 0;
-                StandardContentDialog.a((byte) 127, rl.field_c + 1);
+                StandardContentDialog.a((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
                 AccountNameAvailabilityValidator.b(false, (byte) -97);
                 ClientLookupTables.field_h = new GameMenuController(11);
                 return;
               }
               if (NameSuggestionsPanel.field_I == 3) {
                 ScoreLookupAndRoutefindingState.a(bm.field_c, 0, 9);
-                u.field_f[26] = FullscreenNoticeType.field_e;
+                LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
                 if (1 == bm.field_c &&
-                  rl.field_c > 9) {
-                  rl.field_c = 0;
+                  MissionSelectionAndResourceAccess.field_c > 9) {
+                  MissionSelectionAndResourceAccess.field_c = 0;
                   FullscreenNoticeType.field_d = 50;
                   MenuWidget.field_D = 0;
                   AccountNameAvailabilityValidator.b(true, (byte) -89);
@@ -710,7 +710,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   return;
                 }
                 if (bm.field_c == 0 &&
-                  rl.field_c <= 2) {
+                  MissionSelectionAndResourceAccess.field_c <= 2) {
                   FullscreenNoticeType.field_d = 50;
                   MenuWidget.field_D = 0;
                   StandardContentDialog.a((byte) -100, 3);
@@ -721,7 +721,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 FullscreenNoticeType.field_d = 50;
                 MenuWidget.field_D = 0;
-                rl.field_c = 0;
+                MissionSelectionAndResourceAccess.field_c = 0;
                 AccountNameAvailabilityValidator.b(true, (byte) -93);
                 ArchiveProvider.field_e = 0;
                 ClientLookupTables.field_h = new GameMenuController(13);

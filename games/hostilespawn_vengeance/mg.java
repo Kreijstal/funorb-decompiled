@@ -23,7 +23,7 @@ final class mg {
             stackIn_2_0 = (RgbSprite[]) null;
             return stackIn_2_0;
           }
-          if (rl.a(2884, param0, param1, param2)) {
+          if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param0, param1, param2)) {
             stackIn_7_0 = LockdownMissionScript.h(14);
             return stackIn_7_0;
           }

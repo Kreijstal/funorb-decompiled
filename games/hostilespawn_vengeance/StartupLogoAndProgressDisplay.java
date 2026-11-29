@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc {
+final class StartupLogoAndProgressDisplay {
     static String field_c;
     static RgbSprite field_b;
     static AccountConnectionPhase field_e;
     static RgbSprite[] field_a;
     static volatile int field_d;
 
-    final static void a(byte param0) {
+    final static void showProgressOverlay(byte param0) {
         im.field_e.closeAllDialogs((byte) 32);
         if (param0 < -83) {
           if (hj.field_t == null) {
@@ -18,14 +18,14 @@ final class dc {
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
-        dc.attachMouseListeners((java.awt.Component) null, (byte) 101);
+        StartupLogoAndProgressDisplay.attachMouseListeners((java.awt.Component) null, (byte) 101);
         if (hj.field_t == null) {
           hj.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
         }
         im.field_e.showDialog(hj.field_t, 108);
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void drawStartupLogoAnimation(byte param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -56,10 +56,10 @@ final class dc {
         if (StartupAudioAndSamplePlayback.field_e > 200) {
           var5 = (-StartupAudioAndSamplePlayback.field_e + 250 << 8) / 50;
         }
-        sb.a(il.field_f, -120);
+        RasterAndKeyboardOperations.pushSpriteRaster(il.field_f, -120);
         RasterProjectionViewport.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        uc.b(-45);
+        StartupLogoMeshRenderer.drawStartupLogoMeshes(-45);
         if (var5 >= 256) {
           RasterAndMixerState.popRasterState(false);
           if (150 > StartupAudioAndSamplePlayback.field_e) {
@@ -203,13 +203,13 @@ final class dc {
     }
 
     final static void attachMouseListeners(java.awt.Component param0, byte param1) {
-        param0.addMouseListener(jc.field_b);
-        param0.addMouseMotionListener(jc.field_b);
+        param0.addMouseListener(MeshFaceBucketsAndSoundEffects.field_b);
+        param0.addMouseMotionListener(MeshFaceBucketsAndSoundEffects.field_b);
         if (param1 != 48) {
           return;
         }
         try {
-          param0.addFocusListener(jc.field_b);
+          param0.addFocusListener(MeshFaceBucketsAndSoundEffects.field_b);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "dc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

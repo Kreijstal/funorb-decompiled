@@ -592,9 +592,9 @@ final class qh {
             this.field_p = -var3 + 99;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (pf.field_o != 2 && (pf.field_o != 1 ||
+          if (LogoMesh.field_o != 2 && (LogoMesh.field_o != 1 ||
             !this.field_r)) {
-            if ((pf.field_o == 1)) {
+            if ((LogoMesh.field_o == 1)) {
               var4 = this.a(28222);
               if (var4 != -1) {
                 this.field_h[this.field_j][this.field_p] = var4;

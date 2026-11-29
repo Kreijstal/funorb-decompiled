@@ -131,7 +131,7 @@ abstract class ByteStorage {
                         if (var12 != 4 &&
                           var12 != 8) {
                           if (var12 == 17) {
-                            pf.a(var3, true, var8_ref_p, var2);
+                            LogoMesh.drawExplosionEffectFrame(var3, true, var8_ref_p, var2);
                             break regionExit1;
                           }
                           if (var12 != 29) {
@@ -212,7 +212,7 @@ abstract class ByteStorage {
                             break regionExit1;
                           }
                         }
-                        pf.a(var3, true, var8_ref_p, var2);
+                        LogoMesh.drawExplosionEffectFrame(var3, true, var8_ref_p, var2);
                         break regionExit1;
                     }
                   }

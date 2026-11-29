@@ -103,9 +103,9 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[var6 + 1] = 4;
             fieldTemp$0 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
-            InvasionMissionScript.field_w[fieldTemp$0] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_k, 145, rl.field_c, 0, false);
+            InvasionMissionScript.field_w[fieldTemp$0] = new SceneryObject(AccountSessionSnapshot.field_a, this.field_k, 145, MissionSelectionAndResourceAccess.field_c, 0, false);
             tb.field_N = 150;
-            StartupAudioAndSamplePlayback.playSoundEffect(1, jc.field_c, 31, true);
+            StartupAudioAndSamplePlayback.playSoundEffect(1, MeshFaceBucketsAndSoundEffects.field_c, 31, true);
           } else {
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_i.field_j);
           }
@@ -115,7 +115,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             null != this.field_d) {
             var4Lifetime1 = 3 & ng.field_u / 16;
             if (!kc.a((byte) -127, this.field_d[var4Lifetime1])) {
-              var9 = new WorldEntity(this.field_d[var4Lifetime1], 18, rl.field_c);
+              var9 = new WorldEntity(this.field_d[var4Lifetime1], 18, MissionSelectionAndResourceAccess.field_c);
               var5_ref_oj = var9;
               var5_ref_oj.field_M = 0;
               fieldTemp$1 = ProxySocketFactory.field_j;
@@ -166,7 +166,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           var4Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -90, this.field_p);
           if (4 > var4Lifetime2) {
             LoginCredentials.a((double)(this.field_p.field_e + 1), 0, (double)(this.field_p.field_g + 3), true, 0);
-            this.field_o = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, rl.field_c, 0, false);
+            this.field_o = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, MissionSelectionAndResourceAccess.field_c, 0, false);
             this.field_o.field_c = var11.field_c;
             fieldTemp$2 = DualLinkNode.field_o;
             DualLinkNode.field_o = DualLinkNode.field_o + 1;
@@ -264,7 +264,7 @@ final class HostileRevenantMissionScript extends MissionScript {
               var6Lifetime2 = 27;
               var13.field_g = var13.field_g - 4;
             }
-            var10 = new WorldEntity(var13, var6Lifetime2, rl.field_c);
+            var10 = new WorldEntity(var13, var6Lifetime2, MissionSelectionAndResourceAccess.field_c);
             var7 = var10;
             if (var6Lifetime2 == 1) {
               var7.field_B = 100;

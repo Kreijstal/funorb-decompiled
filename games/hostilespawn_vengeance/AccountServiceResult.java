@@ -100,7 +100,7 @@ final class AccountServiceResult {
           AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
           ib.field_c = ib.field_c + 1;
           hg.a((byte) 64, param1);
-          u.a(-1, param1.field_j, true, param0, param1.field_l, 31);
+          LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, param0, param1.field_l, 31);
           param1.field_i = -1;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "jj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

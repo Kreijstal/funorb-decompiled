@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tg {
+final class TriangleRasterizer {
     static GzipDecompressor field_b;
     static boolean field_a;
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
+    final static void drawTiledHorizontalFrame(int param0, RgbSprite[] param1, int param2, int param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -71,7 +71,7 @@ final class tg {
         var1.unlink(-96);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -271,7 +271,7 @@ final class tg {
                     if (0 == var38) {
                       if (0 <= var37 &&
                         var37 < RasterProjectionViewport.field_h) {
-                        sb.a(param11, var21, var36Lifetime2 + var37, var38, var25, 0, 0, 0, var29, (byte) 3);
+                        RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21, var36Lifetime2 + var37, var38, var25, 0, 0, 0, var29, (byte) 3);
                       }
                     } else {
                       var39 = (var22 - var21) / var38;
@@ -281,9 +281,9 @@ final class tg {
                         var38 = -1 - var37 + RasterProjectionViewport.field_h;
                       }
                       if (0 <= var37) {
-                        sb.a(param11, var21, var36Lifetime2 + var37, var38, var25, var41, var39, var40, var29, (byte) 3);
+                        RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21, var36Lifetime2 + var37, var38, var25, var41, var39, var40, var29, (byte) 3);
                       } else {
-                        sb.a(param11, var21 - var37 * var39, var36Lifetime2, var37 + var38, var25 - var40 * var37, var41, var39, var40, var29 - var37 * var41, (byte) 3);
+                        RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21 - var37 * var39, var36Lifetime2, var37 + var38, var25 - var40 * var37, var41, var39, var40, var29 - var37 * var41, (byte) 3);
                       }
                     }
                   }
@@ -363,14 +363,14 @@ final class tg {
                     var37Lifetime1 = RasterProjectionViewport.field_h - (var36Lifetime1 + 1);
                   }
                   if (var36Lifetime1 < 0) {
-                    sb.a(param11, var21 - var36Lifetime1 * var38Lifetime1, var35Lifetime1, var36Lifetime1 + var37Lifetime1, var25 - var39Lifetime1 * var36Lifetime1, var40Lifetime1, var38Lifetime1, var39Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, (byte) 3);
+                    RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21 - var36Lifetime1 * var38Lifetime1, var35Lifetime1, var36Lifetime1 + var37Lifetime1, var25 - var39Lifetime1 * var36Lifetime1, var40Lifetime1, var38Lifetime1, var39Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, (byte) 3);
                   } else {
-                    sb.a(param11, var21, var35Lifetime1 + var36Lifetime1, var37Lifetime1, var25, var40Lifetime1, var38Lifetime1, var39Lifetime1, var29, (byte) 3);
+                    RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21, var35Lifetime1 + var36Lifetime1, var37Lifetime1, var25, var40Lifetime1, var38Lifetime1, var39Lifetime1, var29, (byte) 3);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     RasterProjectionViewport.field_h > var36Lifetime1) {
-                    sb.a(param11, var21, var35Lifetime1 + var36Lifetime1, var37Lifetime1, var25, 0, 0, 0, var29, (byte) 3);
+                    RasterAndKeyboardOperations.blendInterpolatedRgbSpan(param11, var21, var35Lifetime1 + var36Lifetime1, var37Lifetime1, var25, 0, 0, 0, var29, (byte) 3);
                   }
                 }
               }
@@ -410,7 +410,7 @@ final class tg {
         int var1 = -104 % ((36 - param0) / 62);
     }
 
-    final static void a(byte param0) {
+    final static void shutdownInputAndConnection(byte param0) {
         if (param0 == 75) {
           tb.f((byte) -85);
           if (null != GameAppletShell.field_h) {
@@ -428,7 +428,7 @@ final class tg {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void floodFillConnectedTiles(int param0, int param1) {
         int var8 = 0;
         int var9 = 0;
         RuntimeException decompiledCaughtException = null;

@@ -46,7 +46,7 @@ final class QuickChatPhraseArchive {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!rl.a(2884, param3, param0, param1)) {
+          if (!MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param3, param0, param1)) {
             return null;
           }
           if (param2 >= 0) {

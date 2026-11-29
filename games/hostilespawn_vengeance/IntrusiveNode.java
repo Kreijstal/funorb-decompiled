@@ -162,11 +162,11 @@ class IntrusiveNode {
           var2_int = AccountSessionSnapshot.field_a.field_d;
           if (bm.field_c == 0) {
             var3 = 7500;
-            if (rl.field_c != 6) {
-              if (rl.field_c == 7) {
+            if (MissionSelectionAndResourceAccess.field_c != 6) {
+              if (MissionSelectionAndResourceAccess.field_c == 7) {
                 var3 = 6000;
               } else {
-                if (rl.field_c == 2) {
+                if (MissionSelectionAndResourceAccess.field_c == 2) {
                   var3 = 6000;
                 }
               }
@@ -194,7 +194,7 @@ class IntrusiveNode {
               CrossfadingMidiPcmStream.a(1, 1);
             } else {
               if (bm.field_c == 0 &&
-                rl.field_c == 2) {
+                MissionSelectionAndResourceAccess.field_c == 2) {
                 CrossfadingMidiPcmStream.a(14, 1);
                 for (var4_intLifetime2 = 1; var4_intLifetime2 < ProxySocketFactory.field_j; var4_intLifetime2++) {
                   var8 = TextHotspotBounds.field_m[var4_intLifetime2];
@@ -231,7 +231,7 @@ class IntrusiveNode {
             }
           }
           if (1 == bm.field_c &&
-            rl.field_c == 3) {
+            MissionSelectionAndResourceAccess.field_c == 3) {
             return;
           }
           for (var3Lifetime3 = 0; var3Lifetime3 < ProxySocketFactory.field_j; var3Lifetime3++) {

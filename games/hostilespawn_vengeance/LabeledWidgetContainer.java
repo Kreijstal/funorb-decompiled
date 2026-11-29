@@ -128,21 +128,21 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 var2_int != 24) {
                 switch (var2_int) {
                   case 225:
-                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, jc.field_c, 3);
+                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, MeshFaceBucketsAndSoundEffects.field_c, 3);
                     break regionExit1;
                   case 18:
-                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 126, 21, jc.field_c, 3);
+                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 126, 21, MeshFaceBucketsAndSoundEffects.field_c, 3);
                     break regionExit1;
                   case 19:
-                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 26, jc.field_c, 1);
+                    FullscreenStatusDialog.a(EncodedNameCredentials.field_i * 3 / 2, (byte) 118, 26, MeshFaceBucketsAndSoundEffects.field_c, 1);
                     break regionExit1;
                   case 27:
                     break regionExit1;
                   case 8:
-                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 55, 40, jc.field_c, 1);
+                    FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 55, 40, MeshFaceBucketsAndSoundEffects.field_c, 1);
                     break regionExit1;
                   case 3:
-                    StartupAudioAndSamplePlayback.playSoundEffect(7, jc.field_c, 55, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(7, MeshFaceBucketsAndSoundEffects.field_c, 55, true);
                     break regionExit1;
                   case 4:
                     if (1 != uj.field_l) {
@@ -181,7 +181,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     break regionExit1;
                 }
               }
-              FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, jc.field_c, 3);
+              FullscreenStatusDialog.a(3 * EncodedNameCredentials.field_i / 2, (byte) 88, 9, MeshFaceBucketsAndSoundEffects.field_c, 3);
             }
           }
           if (param1 == -29966) {

@@ -70,7 +70,7 @@ final class NanoFrameTimer extends FrameTimer {
                     if (22 != var13.field_i) {
                       if (var13.field_i == 5) {
                         if (var13.field_I <= 0) {
-                          stackIn_26_0 = rl.field_d;
+                          stackIn_26_0 = MissionSelectionAndResourceAccess.field_d;
                         } else {
                           stackIn_26_0 = ia.field_l[12];
                         }
@@ -207,7 +207,7 @@ final class NanoFrameTimer extends FrameTimer {
                     if (0 < var14.field_I) {
                       stackIn_95_0 = ia.field_l[12];
                     } else {
-                      stackIn_95_0 = rl.field_d;
+                      stackIn_95_0 = MissionSelectionAndResourceAccess.field_d;
                     }
                     ((RgbSprite) (Object) stackIn_95_0).a(true, 128, (int)var14.field_c, -8 + var5, -8 + var6);
                   }

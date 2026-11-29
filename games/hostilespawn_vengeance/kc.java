@@ -57,7 +57,7 @@ final class kc extends RuntimeException {
           if (param0 > -123) {
             field_f = (String) null;
           }
-          stackIn_3_0 = gj.a(param1.getClampedTileIndex(-4), param1.field_g, -115, param1.field_e);
+          stackIn_3_0 = StartupProgressAndMeshMaterials.isMarkedTileNearPlayer(param1.getClampedTileIndex(-4), param1.field_g, -115, param1.field_e);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

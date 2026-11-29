@@ -151,7 +151,7 @@ class MenuWidget extends cf {
         var12 = 0;
         if (!NightmareMissionScript.field_n &&
           param3 &&
-          pf.field_o != 0 &&
+          LogoMesh.field_o != 0 &&
           SoftwareRasterizer.field_b <= ec.field_a &&
           SoftwareRasterizer.field_l > ec.field_a &&
           SoftwareRasterizer.field_j <= rc.field_b &&
@@ -159,11 +159,11 @@ class MenuWidget extends cf {
           var12 = 1;
           this.field_E = -this.field_mb + rc.field_b;
           this.field_wb = ec.field_a - this.field_K;
-          this.field_W = pf.field_o;
-          this.field_Q = pf.field_o;
+          this.field_W = LogoMesh.field_o;
+          this.field_Q = LogoMesh.field_o;
         } else {
           this.field_Q = 0;
-          if (pf.field_o != 0) {
+          if (LogoMesh.field_o != 0) {
             this.field_W = 0;
           }
         }

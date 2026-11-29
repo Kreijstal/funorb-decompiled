@@ -58,18 +58,18 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_19_0;
           }
           if (kc.a(var6, true, var7)) {
-            stackIn_23_0 = jc.field_e;
+            stackIn_23_0 = MeshFaceBucketsAndSoundEffects.field_e;
             return stackIn_23_0;
           }
           if (vh.a(var7, 29360, var6)) {
-            stackIn_26_0 = dc.field_c;
+            stackIn_26_0 = StartupLogoAndProgressDisplay.field_c;
             return stackIn_26_0;
           }
           if (!eg.a(false, var7, var6)) {
             stackIn_31_0 = DelayedPacket.field_k;
             return stackIn_31_0;
           }
-          stackIn_29_0 = jc.field_e;
+          stackIn_29_0 = MeshFaceBucketsAndSoundEffects.field_e;
           return stackIn_29_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

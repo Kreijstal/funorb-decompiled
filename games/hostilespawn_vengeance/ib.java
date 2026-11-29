@@ -45,15 +45,15 @@ final class ib {
             return;
           }
           var4_int = 20 * (11 * param1 + param2) + IntrusiveDequeCursor.getPlayerRankIndex(-78);
-          tf.field_a = var4_int;
+          LogoMeshDecoder.field_a = var4_int;
           stackIn_14_0 = (param0 == 0) ? 3 : 1;
           var5 = stackIn_14_0;
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
-          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + u.field_e, MidiPcmStream.field_r + qb.field_k);
+          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, ja.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + qb.field_k);
           AgeValidator.a(false, param0);
           param1 = 0;
-          u.field_e = u.field_e - (ja.field_d + MidiPcmStream.field_r);
+          LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - (ja.field_d + MidiPcmStream.field_r);
           DelayedPacket.field_l = DelayedPacket.field_l + 1;
           MidiPcmStream.field_r = 0;
           return;
@@ -1096,7 +1096,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("vengeance_intro", (byte) -125);
                 if (var2 != null) {
-                  tf.field_e = PcmResampler.a(127, var2);
+                  LogoMeshDecoder.field_e = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("intro_clicktostart", (byte) -120);
                 if (var2 != null) {
@@ -1240,7 +1240,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("V6_moreeggs", (byte) -120);
                 if (var2 != null) {
-                  u.field_b = PcmResampler.a(127, var2);
+                  LogoMeshMaterial.field_b = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("V6_quiet", (byte) -120);
                 if (var2 != null) {
@@ -1364,7 +1364,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("desc_rocket_launcher", (byte) -123);
                 if (var2 != null) {
-                  di.field_c = PcmResampler.a(126, var2);
+                  ShadedMeshRenderer.field_c = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("desc_flamethrower", (byte) -124);
                 if (null != var2) {
@@ -1448,7 +1448,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("openpause", (byte) -124);
                 if (null != var2) {
-                  u.field_c = PcmResampler.a(127, var2);
+                  LogoMeshMaterial.field_c = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("selectprimary", (byte) -128);
                 if (null != var2) {
@@ -1456,7 +1456,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("selectsecondary", (byte) -119);
                 if (null != var2) {
-                  rl.field_a = PcmResampler.a(126, var2);
+                  MissionSelectionAndResourceAccess.field_a = PcmResampler.a(126, var2);
                 }
                 var2 = AccountRegistrationPanel.b("moverelationtomouse", (byte) -120);
                 if (null != var2) {

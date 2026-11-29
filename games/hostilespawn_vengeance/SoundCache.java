@@ -288,7 +288,7 @@ final class SoundCache {
           if (param0) {
             field_h = -14;
           }
-          pf.field_I = null;
+          LogoMesh.field_I = null;
           if ((5 & ProxySocketFactory.field_m) == 0) {
             PendingIntegerArrayRequest.field_h = -1;
           }
@@ -342,24 +342,24 @@ final class SoundCache {
                     !(var12 < -3 + LabeledWidgetContainer.field_E.field_g) &&
                     !(var11 > LabeledWidgetContainer.field_E.field_e + 4) &&
                     !(var12 > 4 + LabeledWidgetContainer.field_E.field_g)) && bm.field_c == 0) {
-                    if (rl.field_c == 0 &&
+                    if (MissionSelectionAndResourceAccess.field_c == 0 &&
                       !DebouncedFieldValidator.field_a) {
                       DebouncedFieldValidator.field_a = true;
                     } else {
-                      if (rl.field_c == 1 &&
-                        !tg.field_a) {
-                        tg.field_a = true;
+                      if (MissionSelectionAndResourceAccess.field_c == 1 &&
+                        !TriangleRasterizer.field_a) {
+                        TriangleRasterizer.field_a = true;
                       } else {
-                        if (rl.field_c == 9) {
+                        if (MissionSelectionAndResourceAccess.field_c == 9) {
                           mf.a(false, 3);
                           ti.a(253, (byte) -122, 2);
                         } else {
-                          if (2 == rl.field_c) {
+                          if (2 == MissionSelectionAndResourceAccess.field_c) {
                             mf.a(false, 2);
                             ti.a(255, (byte) -112, 0);
                           } else {
                             mf.a(false, 2);
-                            if (6 == rl.field_c) {
+                            if (6 == MissionSelectionAndResourceAccess.field_c) {
                               ti.a(254, (byte) -10, 1);
                             }
                           }
@@ -420,7 +420,7 @@ final class SoundCache {
                 var22 = var39[var7];
                 if ((var22 >> 8 != 4 ||
                   bm.field_c != 0 ||
-                  rl.field_c != 2 ||
+                  MissionSelectionAndResourceAccess.field_c != 2 ||
                   StatefulWidgetRenderer.field_t == 14) && (-1 == var39[var7] ||
                   !(0 >= DisplayMode.field_b[var22].field_a)) && (!LockdownMissionScript.field_d ||
                   var16[var7] ||
@@ -452,7 +452,7 @@ final class SoundCache {
             bi.a(var4, -457, var41, var3);
             ViewportSizingController.drawHighlightedMapMarkers(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
-              tg.field_a &&
+              TriangleRasterizer.field_a &&
               ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               var21Lifetime1 = 688 - var3;
               var22Lifetime1 = 560 - var4;
@@ -507,8 +507,8 @@ final class SoundCache {
             TextFieldValidator.b(false);
             TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
             DelayedPacket.d(-114);
-            if (null != pf.field_I) {
-              MissionMap.field_A.drawCentred(pf.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
+            if (null != LogoMesh.field_I) {
+              MissionMap.field_A.drawCentred(LogoMesh.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
             BridgeMissionScript.drawContextualGameplayPrompts(-125);
             decompiledFrameRemainder0 = (null == q.field_g ||
@@ -521,17 +521,17 @@ final class SoundCache {
               }
               var21Lifetime2 = stackIn_140_0;
               if (bm.field_c == 0 &&
-                rl.field_c == 0 &&
+                MissionSelectionAndResourceAccess.field_c == 0 &&
                 ClientLookupTables.field_d == WeightedObjectCache.field_i) {
                 var21Lifetime2 = 0;
               }
               if (0 == bm.field_c &&
-                1 == rl.field_c &&
+                1 == MissionSelectionAndResourceAccess.field_c &&
                 WeightedObjectCache.field_i == ClientLookupTables.field_d) {
                 var21Lifetime2 = 0;
               }
               if (bm.field_c == 0 &&
-                8 == rl.field_c &&
+                8 == MissionSelectionAndResourceAccess.field_c &&
                 3 == StatefulWidgetRenderer.field_t &&
                 TextLineMetrics.field_a) {
                 var21Lifetime2 = 0;

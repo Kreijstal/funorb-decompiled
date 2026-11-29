@@ -288,7 +288,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G = new vf("", (WidgetEventListener) null, var1 != 0);
         this.field_S = new InteractiveWidget(PendingIntegerArrayRequest.field_i, (WidgetEventListener) null);
         this.field_R = new InteractiveWidget(DualLinkNode.field_l, (WidgetEventListener) null);
-        this.field_P.field_i = u.field_g;
+        this.field_P.field_i = LogoMeshMaterial.field_g;
         this.field_M.field_i = ModalDialog.field_M;
         this.field_N.field_i = PasswordValidator.field_u;
         this.field_E.field_i = EntityMovementAndScoreRequests.field_m;

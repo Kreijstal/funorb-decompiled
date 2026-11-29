@@ -191,7 +191,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addActionButton(param1 + 22753, 8, ProgressDialog.field_gb);
             }
           } else {
-            var6.addActionButton(22770, 7, pf.field_N);
+            var6.addActionButton(22770, 7, LogoMesh.field_N);
           }
           this.replaceContent(var6, (byte) 110);
           return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class LogoMeshDecoder {
     static String field_e;
     static nd field_b;
     static boolean field_d;
@@ -18,10 +18,10 @@ final class tf {
         field_b = null;
     }
 
-    final static pf a(int param0, CipherPacketBuffer param1) {
+    final static LogoMesh decodeLogoMesh(int param0, CipherPacketBuffer param1) {
         int var7 = 0;
-        pf stackIn_5_0 = null;
-        pf stackIn_28_0 = null;
+        LogoMesh stackIn_5_0 = null;
+        LogoMesh stackIn_28_0 = null;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -30,7 +30,7 @@ final class tf {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        pf var5 = null;
+        LogoMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = HostileSpawn.field_I ? 1 : 0;
@@ -41,12 +41,12 @@ final class tf {
           }
           var3 = PacketBuffer.readBooleanBit((byte) 122, param1) ? 1 : 0;
           var4 = PacketBuffer.readBooleanBit((byte) 126, param1) ? 1 : 0;
-          var5 = new pf();
+          var5 = new LogoMesh();
           var5.field_c = (short)param1.readBits(16, true);
           var5.field_n = LockdownMissionScript.a((byte) 87, var5.field_n, 16, param1);
           var5.field_E = LockdownMissionScript.a((byte) 87, var5.field_E, 16, param1);
           if (param0 != 4) {
-            stackIn_5_0 = (pf) null;
+            stackIn_5_0 = (LogoMesh) null;
             return stackIn_5_0;
           }
           var5.field_H = LockdownMissionScript.a((byte) 87, var5.field_H, 16, param1);

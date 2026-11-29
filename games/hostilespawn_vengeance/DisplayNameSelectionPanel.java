@@ -310,7 +310,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(bl.field_d, var1, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(GzipDecompressor.field_h, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(SpriteGeometry.field_C, (WidgetEventListener) null);
-        this.field_G.field_i = u.field_g;
+        this.field_G.field_i = LogoMeshMaterial.field_g;
         this.field_G.setInputHandler(new AccountNameAvailabilityValidator(this.field_G), (byte) -105);
         this.field_E.field_D = false;
         this.field_E.field_h = (WidgetRenderer) ((Object) new ke());

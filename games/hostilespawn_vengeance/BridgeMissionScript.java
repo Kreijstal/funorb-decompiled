@@ -153,7 +153,7 @@ final class BridgeMissionScript extends MissionScript {
         int var2Lifetime1Lifetime2;
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (rl.field_c == 9 &&
+          if (MissionSelectionAndResourceAccess.field_c == 9 &&
             om.field_b &&
             vg.field_e.length > 0) {
             var7 = vg.field_e;
@@ -164,7 +164,7 @@ final class BridgeMissionScript extends MissionScript {
               var8.drawActivePromptOrMarkOffscreen(-116);
             }
           }
-          if (rl.field_c == 0 &&
+          if (MissionSelectionAndResourceAccess.field_c == 0 &&
             bm.field_c == 0 &&
             0 <= ModalDialog.field_L) {
             if (WeightedObjectCache.field_i != ClientLookupTables.field_d) {
@@ -179,7 +179,7 @@ final class BridgeMissionScript extends MissionScript {
               58 >= TextHotspotBounds.field_m[0].field_j.field_g) {
               ModalDialog.field_L = 1;
               var11 = new GridPoint(42, 52);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var11, 6, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var11, 6, MissionSelectionAndResourceAccess.field_c);
               AccountSessionSnapshot.field_a.field_c[var11.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
@@ -188,7 +188,7 @@ final class BridgeMissionScript extends MissionScript {
               TextHotspotBounds.field_m[0].field_j.field_g <= 56) {
               ModalDialog.field_L = 2;
               var12 = new GridPoint(42, 52);
-              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var12, 6, rl.field_c);
+              TextHotspotBounds.field_m[ProxySocketFactory.field_j] = new WorldEntity(var12, 6, MissionSelectionAndResourceAccess.field_c);
               AccountSessionSnapshot.field_a.field_c[var12.getClampedTileIndex(-4)] = 3;
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
@@ -450,18 +450,18 @@ final class BridgeMissionScript extends MissionScript {
               StatefulWidgetRenderer.field_t == 0) {
               ModalDialog.field_L = 14;
             }
-          } else if (rl.field_c == 1 &&
+          } else if (MissionSelectionAndResourceAccess.field_c == 1 &&
             bm.field_c == 0) {
-            if (!tg.field_a &&
+            if (!TriangleRasterizer.field_a &&
               TextHotspotBounds.field_m[0].field_j.field_e < 35) {
               vg.field_e[0].drawIfVisible((byte) -74);
             }
-            if (tg.field_a &&
+            if (TriangleRasterizer.field_a &&
               ClientLookupTables.field_d != WeightedObjectCache.field_i) {
               vg.field_e[1].drawIfVisible((byte) -50);
             }
           } else {
-            if (rl.field_c == 3 &&
+            if (MissionSelectionAndResourceAccess.field_c == 3 &&
               bm.field_c == 0 &&
               ng.field_u < 1500) {
               vg.field_e[0].field_a = 1;

@@ -166,7 +166,7 @@ final class hh {
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 0, EmailFormatValidator.field_o, 0, var4);
             WorldObject.field_k = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(GamePacketDiagnostics.field_c, 1 + var4, WorldObject.field_k, 0, -var4 + (var3_int - 1));
-            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, jc.field_d));
+            var3_int = fa.a(GamePacketDiagnostics.field_c, cg.field_a, param0 ^ 102, WeightedCacheEntry.field_u, vg.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, param0 ^ 70, MeshFaceBucketsAndSoundEffects.field_d));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(GamePacketDiagnostics.field_c[var5])) {
@@ -519,7 +519,7 @@ final class hh {
           if (param1.field_e > 100) {
             hg.a((byte) 64, param1);
             if (param1.field_i == 27) {
-              u.a(30, param1.field_j, true, 48, param1.field_l, 28);
+              LogoMeshMaterial.spawnRadialEffects(30, param1.field_j, true, 48, param1.field_l, 28);
             }
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param1.field_j);
@@ -528,7 +528,7 @@ final class hh {
             AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
             AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
             ib.field_c = ib.field_c + 1;
-            u.a(-1, param1.field_j, true, 32, param1.field_l, 35);
+            LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, 32, param1.field_l, 35);
             param1.field_i = -1;
             if (uj.field_l == 1) {
               if (!ArchiveNetworkClient.d((byte) 116)) {

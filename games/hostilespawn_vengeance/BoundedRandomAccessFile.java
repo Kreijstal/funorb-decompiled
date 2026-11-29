@@ -172,11 +172,11 @@ final class BoundedRandomAccessFile {
                 ImageProducerRasterBuffer.field_k = var6_int;
                 rc.field_a = bi.field_a;
               } else {
-                rc.field_a = dc.field_e;
+                rc.field_a = StartupLogoAndProgressDisplay.field_e;
               }
               AsyncUrlDownload.field_g.field_i = 0;
             }
-            if (dc.field_e == rc.field_a &&
+            if (StartupLogoAndProgressDisplay.field_e == rc.field_a &&
               GameMenuController.readPendingGameSocketBytes((byte) 33, 8)) {
               NetworkGameClient.field_y = AsyncUrlDownload.field_g.readLong(10818);
               AsyncUrlDownload.field_g.field_i = 0;

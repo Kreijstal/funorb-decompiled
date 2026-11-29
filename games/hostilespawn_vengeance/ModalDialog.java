@@ -177,7 +177,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           if (q.field_f == null) {
             q.field_f = new RgbSprite(this.field_s, this.field_x);
-            sb.a(q.field_f, -119);
+            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -187,7 +187,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           if (this.field_s > q.field_f.field_z) {
             q.field_f = new RgbSprite(this.field_s, this.field_x);
-            sb.a(q.field_f, -119);
+            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -197,7 +197,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           if (q.field_f.field_A < this.field_x) {
             q.field_f = new RgbSprite(this.field_s, this.field_x);
-            sb.a(q.field_f, -119);
+            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -205,7 +205,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
-          sb.a(q.field_f, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -226,7 +226,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (q.field_f == null) {
           q.field_f = new RgbSprite(this.field_s, this.field_x);
-          sb.a(q.field_f, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -236,7 +236,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_s > q.field_f.field_z) {
           q.field_f = new RgbSprite(this.field_s, this.field_x);
-          sb.a(q.field_f, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -246,7 +246,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (q.field_f.field_A < this.field_x) {
           q.field_f = new RgbSprite(this.field_s, this.field_x);
-          sb.a(q.field_f, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
@@ -254,7 +254,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
-        sb.a(q.field_f, -119);
+        RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, -238948511, 0);
         super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);

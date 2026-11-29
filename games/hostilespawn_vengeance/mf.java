@@ -30,8 +30,8 @@ final class mf {
             }
             regionExit1: {
               if (bm.field_c == 0 &&
-                hh.field_d == rl.field_c) {
-                var2_int = rl.field_c;
+                hh.field_d == MissionSelectionAndResourceAccess.field_c) {
+                var2_int = MissionSelectionAndResourceAccess.field_c;
                 switch ((var3 == 0
                   || var2_int == 4
                   || var2_int == 5
@@ -73,7 +73,7 @@ final class mf {
               }
             }
             if (bm.field_c == 1 &&
-              hh.field_d == rl.field_c) {
+              hh.field_d == MissionSelectionAndResourceAccess.field_c) {
               boolean decompiledFrameRemainder6 = true;
               boolean decompiledFrameRemainder5 = true;
               boolean decompiledFrameRemainder4 = true;
@@ -81,7 +81,7 @@ final class mf {
               boolean decompiledFrameRemainder2 = true;
               boolean decompiledFrameRemainder1 = true;
               boolean decompiledFrameRemainder0 = true;
-              var2_int = rl.field_c;
+              var2_int = MissionSelectionAndResourceAccess.field_c;
               if ((1 != var2_int) &&
                 (decompiledFrameRemainder0 = (var2_int != 2 ||
                 var3 != 0)) &&

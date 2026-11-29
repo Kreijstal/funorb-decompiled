@@ -247,14 +247,14 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           if (bm.field_c != 0) {
             return;
           }
-          if (0 == rl.field_c &&
+          if (0 == MissionSelectionAndResourceAccess.field_c &&
             DebouncedFieldValidator.field_a) {
             LabeledWidgetContainer.field_E.setCoordinates(45, 8360, 37);
           }
-          if (1 != rl.field_c) {
+          if (1 != MissionSelectionAndResourceAccess.field_c) {
             return;
           }
-          if (!tg.field_a) {
+          if (!TriangleRasterizer.field_a) {
             return;
           }
           LabeledWidgetContainer.field_E.setCoordinates(45, 8360, 37);

@@ -140,21 +140,21 @@ final class GameCanvas extends java.awt.Canvas {
                         }
                       } else {
                         if (param3.field_i == 26) {
-                          u.a(17, param3.field_j, true, 16, param3.field_l, 4);
+                          LogoMeshMaterial.spawnRadialEffects(17, param3.field_j, true, 16, param3.field_l, 4);
                         }
                         param3.field_i = -1;
                         if (var15 != 0) {
                           var8.field_I = var8.field_I - 200;
                           if (var8.field_b &&
                             var8.field_I > 0) {
-                            StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
+                            StartupAudioAndSamplePlayback.playSoundEffect(8, MeshFaceBucketsAndSoundEffects.field_c, 1, true);
                           }
                         }
                       }
                       if (var8.field_I <= 0) {
                         var8.field_I = 0;
                         if (26 == param3.field_i) {
-                          u.a(17, param3.field_j, true, 16, param3.field_l, 4);
+                          LogoMeshMaterial.spawnRadialEffects(17, param3.field_j, true, 16, param3.field_l, 4);
                         }
                         param3.field_i = 3;
                         if (var8.field_b &&
@@ -183,7 +183,7 @@ final class GameCanvas extends java.awt.Canvas {
               RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }
             if (26 == param3.field_i) {
-              u.a(-1, param3.field_j, true, 16, param3.field_l, 28);
+              LogoMeshMaterial.spawnRadialEffects(-1, param3.field_j, true, 16, param3.field_l, 28);
             }
             AlphaWidgetContainer.field_F[ib.field_c].field_c = (double)(int)(Math.random() * 256.0);
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);
@@ -195,7 +195,7 @@ final class GameCanvas extends java.awt.Canvas {
             if (5 == param3.field_e) {
               hg.a((byte) 64, param3);
             }
-            u.a(-1, param3.field_j, true, 16, param3.field_l, 35);
+            LogoMeshMaterial.spawnRadialEffects(-1, param3.field_j, true, 16, param3.field_l, 35);
           } else {
             AlphaWidgetContainer.field_F[ib.field_c].field_c = param3.field_c;
             AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, param3.field_j);

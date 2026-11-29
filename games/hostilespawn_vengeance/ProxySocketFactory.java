@@ -79,7 +79,7 @@ final class ProxySocketFactory extends SocketFactory {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 16) {
-            ProxySocketFactory.a((int[]) null, (int[]) null, -25, false, (pf) null, true, true);
+            ProxySocketFactory.projectMeshAndQueueFaces((int[]) null, (int[]) null, -25, false, (LogoMesh) null, true, true);
           }
           stackIn_4_0 = Math.atan2(param0 - param1, param3 - param4) * 128.0 / 3.141592653589793;
           return stackIn_4_0;
@@ -186,7 +186,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static void a(int[] param0, int[] param1, int param2, boolean param3, pf param4, boolean param5, boolean param6) {
+    final static void projectMeshAndQueueFaces(int[] param0, int[] param1, int param2, boolean param3, LogoMesh param4, boolean param5, boolean param6) {
         int stackIn_69_0 = 0;
         int stackIn_69_1 = 0;
         RuntimeException stackIn_74_0 = null;
@@ -409,7 +409,7 @@ final class ProxySocketFactory extends SocketFactory {
             sj.field_e.a(true, 128, (int)param1.field_c, param0, param3);
           }
           if (param2 > -86) {
-            ProxySocketFactory.a((int[]) null, (int[]) null, 87, true, (pf) null, true, true);
+            ProxySocketFactory.projectMeshAndQueueFaces((int[]) null, (int[]) null, 87, true, (LogoMesh) null, true, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

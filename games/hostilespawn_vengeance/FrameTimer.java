@@ -263,7 +263,7 @@ abstract class FrameTimer {
                 WeightedObjectCache.drawShadedHudIcon(var2, -112, var5, var3 - 16, var6);
               } else {
                 GridPoint.field_c.drawFlippedHorizontal(640 - GridPoint.field_c.field_z, 0);
-                pf.a(var2, -16 + var3, 0, var5, var6);
+                LogoMesh.drawMirroredHudIcon(var2, -16 + var3, 0, var5, var6);
               }
               if (var1_int != 0) {
                 SoftwareRasterizer.setClip(515, 0, 640, 480);
@@ -346,17 +346,17 @@ abstract class FrameTimer {
               if (var1_intLifetime2 > 0 &&
                 VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var1_intLifetime2]] <= 0) {
                 var8 = 0;
-                for (var9 = 0; di.field_b[var1_intLifetime2].field_A > var9; var9 += 2) {
-                  for (var10 = 0; di.field_b[var1_intLifetime2].field_z > var10; var10 += 2) {
-                    var11 = di.field_b[var1_intLifetime2].field_D[var8 + var10];
+                for (var9 = 0; ShadedMeshRenderer.field_b[var1_intLifetime2].field_A > var9; var9 += 2) {
+                  for (var10 = 0; ShadedMeshRenderer.field_b[var1_intLifetime2].field_z > var10; var10 += 2) {
+                    var11 = ShadedMeshRenderer.field_b[var1_intLifetime2].field_D[var8 + var10];
                     var11 = (255 & var11 >> 16) / 4;
                     var11 = var11 * 262401;
                     SoftwareRasterizer.addPixel(4 + var10 / 2 + var5Lifetime1, var9 / 2 + var6Lifetime1, var11);
                   }
-                  var8 = var8 + di.field_b[var1_intLifetime2].field_u * 2;
+                  var8 = var8 + ShadedMeshRenderer.field_b[var1_intLifetime2].field_u * 2;
                 }
               } else {
-                di.field_b[var1_intLifetime2].drawScaledAdditive(var5Lifetime1 + 4, var6Lifetime1, di.field_b[var1_intLifetime2].field_z / 2, di.field_b[var1_intLifetime2].field_A / 2, 256);
+                ShadedMeshRenderer.field_b[var1_intLifetime2].drawScaledAdditive(var5Lifetime1 + 4, var6Lifetime1, ShadedMeshRenderer.field_b[var1_intLifetime2].field_z / 2, ShadedMeshRenderer.field_b[var1_intLifetime2].field_A / 2, 256);
               }
               if (VolumeRampingMidiPcmStream.field_cb[var1_intLifetime2]) {
                 var8Lifetime1 = 12 + var5Lifetime1;

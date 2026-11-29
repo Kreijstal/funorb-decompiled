@@ -2686,7 +2686,7 @@ final class RoutefindingAndMeshBuckets {
         }
     }
 
-    final static void bucketProjectedMeshFaces(int param0, int param1, boolean param2, pf param3, byte param4) {
+    final static void bucketProjectedMeshFaces(int param0, int param1, boolean param2, LogoMesh param3, byte param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_26_0 = 0;
@@ -2837,7 +2837,7 @@ final class RoutefindingAndMeshBuckets {
         try {
           QuickChatPhraseArchive.openAccountLoginPanel(param1, param0, -1, (String) null);
           if (param2) {
-            RoutefindingAndMeshBuckets.bucketProjectedMeshFaces(118, 37, true, (pf) null, (byte) -126);
+            RoutefindingAndMeshBuckets.bucketProjectedMeshFaces(118, 37, true, (LogoMesh) null, (byte) -126);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "pc.B(" + param0 + ',' + param1 + ',' + param2 + ')');

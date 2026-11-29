@@ -263,7 +263,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param4 > 1) {
               param2 = param2 + (int)(Math.random() * (double)param4);
             }
-            if (param3 == jc.field_c &&
+            if (param3 == MeshFaceBucketsAndSoundEffects.field_c &&
               param2 >= 1 &&
               param2 < 9) {
               param0 = param0 * 2;

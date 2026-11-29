@@ -21,7 +21,7 @@ final class StartupStatusAndCursorSupport {
           if (GameCanvas.field_d.ensureIndexLoaded(-15879)) {
             return StartupCanvasAndEntityShadows.field_b;
           }
-          return u.field_j;
+          return LogoMeshMaterial.field_j;
         }
         if (!im.field_c.ensureIndexLoaded(-15879)) {
           return cl.field_h;

@@ -32,12 +32,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (0 <= uc.field_b &&
+            if (0 <= StartupLogoMeshRenderer.field_b &&
               var2_int >= 0) {
-              ValidationStatusWidget.field_W[uc.field_b] = ~var2_int;
-              uc.field_b = uc.field_b + 1 & 127;
-              if (DirectByteStorage.field_o == uc.field_b) {
-                uc.field_b = -1;
+              ValidationStatusWidget.field_W[StartupLogoMeshRenderer.field_b] = ~var2_int;
+              StartupLogoMeshRenderer.field_b = StartupLogoMeshRenderer.field_b + 1 & 127;
+              if (DirectByteStorage.field_o == StartupLogoMeshRenderer.field_b) {
+                StartupLogoMeshRenderer.field_b = -1;
               }
             }
           }
@@ -60,7 +60,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != ByteStorage.field_c) {
-            uc.field_b = -1;
+            StartupLogoMeshRenderer.field_b = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "jg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -89,12 +89,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             } else {
               var2_int = -1;
             }
-            if (uc.field_b >= 0 &&
+            if (StartupLogoMeshRenderer.field_b >= 0 &&
               0 <= var2_int) {
-              ValidationStatusWidget.field_W[uc.field_b] = var2_int;
-              uc.field_b = 127 & 1 + uc.field_b;
-              if (uc.field_b == DirectByteStorage.field_o) {
-                uc.field_b = -1;
+              ValidationStatusWidget.field_W[StartupLogoMeshRenderer.field_b] = var2_int;
+              StartupLogoMeshRenderer.field_b = 127 & 1 + StartupLogoMeshRenderer.field_b;
+              if (StartupLogoMeshRenderer.field_b == DirectByteStorage.field_o) {
+                StartupLogoMeshRenderer.field_b = -1;
               }
             }
             if (var2_int >= 0) {

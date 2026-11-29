@@ -87,18 +87,18 @@ class cf extends DualLinkNode {
 
     final static void b(boolean param0) {
         if (fa.field_c == 10) {
-          pf.b((byte) -64);
+          LogoMesh.showAccountModeLoginDialog((byte) -64);
           fa.field_c = 11;
-          tf.field_d = param0;
+          LogoMeshDecoder.field_d = param0;
           return;
         }
         if (!ImageProducerRasterBuffer.b(0)) {
-          pf.b((byte) -64);
+          LogoMesh.showAccountModeLoginDialog((byte) -64);
           fa.field_c = 11;
-          tf.field_d = param0;
+          LogoMeshDecoder.field_d = param0;
           return;
         }
-        tf.field_d = param0;
+        LogoMeshDecoder.field_d = param0;
     }
 
     final static void a(GridPoint param0, byte param1, int param2, GridPoint param3) {

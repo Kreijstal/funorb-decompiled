@@ -23,7 +23,7 @@ final class ByteArrayPoolSupport {
           if (param0 < 29) {
             ByteArrayPoolSupport.acquireByteArray(true, -93);
           }
-          if (rl.a(2884, param1, param2, param3)) {
+          if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param1, param2, param3)) {
             return IntHashTable.b(0);
           }
           return null;

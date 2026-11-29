@@ -235,7 +235,7 @@ final class ViewportSizingController {
               }
               var12 = var10.field_i;
               if (var12 == 0) {
-                pf.a(var14.field_D, false);
+                LogoMesh.clearIntArray(var14.field_D, false);
                 TileLightingAndSpriteDecoding.field_g[var10.field_h + 1].a(true, 128, (int)var10.field_c, param1, param4);
                 var14.bindAsRenderTarget();
                 TileLightingAndSpriteDecoding.field_g[1 + var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
@@ -255,9 +255,9 @@ final class ViewportSizingController {
                   (!(CachedArchiveSource.field_m > 24 + param4))) {
                   if (var10.field_h >= 0 &&
                     var10.field_h < rf.field_s.length) {
-                    pf.field_I = rf.field_s[var10.field_h];
+                    LogoMesh.field_I = rf.field_s[var10.field_h];
                   } else {
-                    pf.field_I = rf.field_s[0];
+                    LogoMesh.field_I = rf.field_s[0];
                   }
                   SpriteBase.field_d = 8 + param4;
                   lh.field_a = param1;
@@ -266,7 +266,7 @@ final class ViewportSizingController {
               }
               else {
                 if (var12 == 1) {
-                  pf.a(var14.field_D, false);
+                  LogoMesh.clearIntArray(var14.field_D, false);
                   hh.field_a[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
                   var14.bindAsRenderTarget();
                   hh.field_a[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
@@ -284,7 +284,7 @@ final class ViewportSizingController {
                     (!(CachedArchiveSource.field_m < -24 + param4)) &&
                     (!(j.field_c > param1 + 24)) &&
                     (!(CachedArchiveSource.field_m > 24 + param4))) {
-                    pf.field_I = NanoFrameTimer.field_n[var10.field_h];
+                    LogoMesh.field_I = NanoFrameTimer.field_n[var10.field_h];
                     lh.field_a = param1;
                     SpriteBase.field_d = param4 + 8;
                   }
@@ -292,7 +292,7 @@ final class ViewportSizingController {
                 }
                 else {
                   if (var12 == 2) {
-                    pf.a(var14.field_D, false);
+                    LogoMesh.clearIntArray(var14.field_D, false);
                     wk.field_b[var10.field_h].a(true, 128, (int)var10.field_c, param1, param4);
                     var14.bindAsRenderTarget();
                     wk.field_b[var10.field_h].a(true, 128, (int)var10.field_c, 32, 32);
@@ -310,7 +310,7 @@ final class ViewportSizingController {
                       !(-24 + param4 > CachedArchiveSource.field_m) &&
                       !(param1 + 24 < j.field_c) &&
                       !(CachedArchiveSource.field_m > 24 + param4)) {
-                      pf.field_I = bm.field_e[var10.field_h];
+                      LogoMesh.field_I = bm.field_e[var10.field_h];
                       lh.field_a = param1;
                       SpriteBase.field_d = 8 + param4;
                     }

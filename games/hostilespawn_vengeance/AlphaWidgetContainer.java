@@ -48,7 +48,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           }
           if (256 != this.field_D) {
             var8 = new RgbSprite(this.field_A.field_s, this.field_A.field_x);
-            sb.a(var8, -125);
+            RasterAndKeyboardOperations.pushSpriteRaster(var8, -125);
             this.field_A.drawWidget(0, 0, (byte) 60, param3);
             RasterAndMixerState.popRasterState(false);
             var8.drawWithOpacity(this.field_v + param1, param0 + this.field_m, this.field_D);
@@ -62,7 +62,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (256 != this.field_D) {
           var9 = new RgbSprite(this.field_A.field_s, this.field_A.field_x);
-          sb.a(var9, -125);
+          RasterAndKeyboardOperations.pushSpriteRaster(var9, -125);
           this.field_A.drawWidget(0, 0, (byte) 60, param3);
           RasterAndMixerState.popRasterState(false);
           var9.drawWithOpacity(this.field_v + param1, param0 + this.field_m, this.field_D);

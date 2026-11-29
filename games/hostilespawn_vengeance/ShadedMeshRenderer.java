@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di {
+final class ShadedMeshRenderer {
     static String field_a;
     static String field_c;
     static RgbSprite[] field_b;
 
-    final static void a(int param0, int param1, pf param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void shadeAndRasterizeMesh(int param0, int param1, LogoMesh param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_16_0 = 0;
         int[] stackIn_18_0 = null;
         int stackIn_19_1 = 0;
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        u stackIn_39_0 = null;
+        LogoMeshMaterial stackIn_39_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -30,7 +30,7 @@ final class di {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        u var21 = null;
+        LogoMeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -51,7 +51,7 @@ final class di {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        pf var44 = null;
+        LogoMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -70,9 +70,9 @@ final class di {
           if (null != var44.field_x &&
             var44.field_f > 1) {
             var60 = var44.field_x;
-            jc.a(ke.field_z, 0, 0, var60, 8965);
+            MeshFaceBucketsAndSoundEffects.groupFacesByPriority(ke.field_z, 0, 0, var60, 8965);
           } else {
-            jc.a(-122);
+            MeshFaceBucketsAndSoundEffects.compactFaceDepthBuckets(-122);
           }
           if (param4 != -536936193) {
             field_b = (RgbSprite[]) null;
@@ -205,17 +205,17 @@ final class di {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedSpritesAndText(int param0) {
         field_b = null;
         field_c = null;
         field_a = null;
         if (param0 <= 51) {
-          pf var2 = (pf) null;
-          di.a(34, -107, (pf) null, 22, 29, -106, 117, -16);
+          LogoMesh var2 = (LogoMesh) null;
+          ShadedMeshRenderer.shadeAndRasterizeMesh(34, -107, (LogoMesh) null, 22, 29, -106, 117, -16);
         }
     }
 
-    final static int a(double param0, int param1, double param2, double param3) {
+    final static int traceWallFacing(double param0, int param1, double param2, double param3) {
         int stackIn_23_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_33_0 = 0;

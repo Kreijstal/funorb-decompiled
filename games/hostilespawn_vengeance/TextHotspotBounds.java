@@ -239,7 +239,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                         } else {
                             /* Inlined CFG state: 10. */
                             {
-                                field_m[ProxySocketFactory.field_j] = new WorldEntity(var6, 20, rl.field_c);
+                                field_m[ProxySocketFactory.field_j] = new WorldEntity(var6, 20, MissionSelectionAndResourceAccess.field_c);
                                 dupTemp$0 = field_m[ProxySocketFactory.field_j].field_j;
                                 dupTemp$0.field_g = dupTemp$0.field_g + 1;
                                 dupTemp$1 = field_m[ProxySocketFactory.field_j].field_l;
@@ -540,7 +540,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                                         stackIn_15_5 = stackIn_16_5;
                                         stackIn_16_6 = -247 + (AccountSessionSnapshot.field_a.field_k[var7] + 233);
                                         stackIn_15_6 = stackIn_16_6;
-                                        stackIn_16_7 = rl.field_c;
+                                        stackIn_16_7 = MissionSelectionAndResourceAccess.field_c;
                                         stackIn_15_7 = stackIn_16_7;
                                         stackIn_16_8 = param0.field_z[var7];
                                         stackIn_15_8 = stackIn_16_8;

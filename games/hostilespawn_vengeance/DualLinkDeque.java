@@ -116,7 +116,7 @@ final class DualLinkDeque implements Iterable {
                       if (var19.field_b &&
                         var19.field_I > 0) {
                         stackIn_59_0 = 8;
-                        stackIn_59_1 = jc.field_c;
+                        stackIn_59_1 = MeshFaceBucketsAndSoundEffects.field_c;
                         stackIn_59_2 = 1;
                         stackIn_60_3 = !(param6);
                         StartupAudioAndSamplePlayback.playSoundEffect(stackIn_59_0, stackIn_59_1, stackIn_59_2, stackIn_60_3);

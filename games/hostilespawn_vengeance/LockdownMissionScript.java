@@ -107,7 +107,7 @@ final class LockdownMissionScript extends MissionScript {
                   param0.field_i = -1;
                 } else {
                   param0.field_i = 33;
-                  param0.field_c = (double)di.a(var11, 124, var9, param0.field_c);
+                  param0.field_c = (double)ShadedMeshRenderer.traceWallFacing(var11, 124, var9, param0.field_c);
                 }
               } else {
                 if (18 == param0.field_i &&
@@ -239,12 +239,12 @@ final class LockdownMissionScript extends MissionScript {
                       }
                     } else {
                       ((WorldEntity) (var20)).field_I = ((WorldEntity) (var20)).field_I - 8;
-                      u.a(17, param0.field_j, true, 16, param0.field_l, 4);
+                      LogoMeshMaterial.spawnRadialEffects(17, param0.field_j, true, 16, param0.field_l, 4);
                     }
                   }
                   if (((WorldEntity) (var20)).field_b &&
                     ((WorldEntity) (var20)).field_I > 0) {
-                    StartupAudioAndSamplePlayback.playSoundEffect(8, jc.field_c, 1, true);
+                    StartupAudioAndSamplePlayback.playSoundEffect(8, MeshFaceBucketsAndSoundEffects.field_c, 1, true);
                   }
                 }
                 if (((WorldEntity) (var20)).field_b) {

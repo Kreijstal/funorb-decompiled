@@ -258,7 +258,7 @@ final class GridPoint {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 1) {
-            stackIn_4_0 = pf.a(param0, 127, false);
+            stackIn_4_0 = LogoMesh.isValidDisplayName(param0, 127, false);
             return stackIn_4_0;
           }
           return true;

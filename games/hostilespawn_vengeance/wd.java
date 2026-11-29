@@ -75,8 +75,8 @@ final class wd {
               return true;
             }
             var4 = bl.field_b;
-            if (sb.field_a != 0.0) {
-              var4 = (int)((double)var4 + jk.field_b.nextGaussian() * sb.field_a);
+            if (RasterAndKeyboardOperations.field_a != 0.0) {
+              var4 = (int)((double)var4 + jk.field_b.nextGaussian() * RasterAndKeyboardOperations.field_a);
               if (0 > var4) {
                 var4 = 0;
               }
