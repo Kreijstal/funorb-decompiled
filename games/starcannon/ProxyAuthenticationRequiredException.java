@@ -43,7 +43,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             FullscreenAndMenuSpriteState.field_a = param3;
             CheckBoxWidget.field_B = param6;
             PlayfieldEntity.field_s = param12;
-            LastLoginAndArchiveState.field_a = param0;
+            MeshMaterial.field_a = param0;
             QuickChatHelpAndProjection.field_i = param7;
             ValidationStatusIcon.field_A = param1;
             AgeAndAchievementMenuResources.field_c = param13;
@@ -84,7 +84,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void dismissSessionMenu(int param0) {
-        if (!CheckBoxWidget.f(-23093)) {
+        if (!CheckBoxWidget.isSessionMenuActive(-23093)) {
           return;
         }
         AccountServiceResult.showSessionMenu((byte) 94, 4, false);

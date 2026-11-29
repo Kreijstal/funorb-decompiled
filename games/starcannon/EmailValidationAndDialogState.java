@@ -12,7 +12,7 @@ final class EmailValidationAndDialogState {
         field_c = null;
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getActiveCanvasContainer(byte param0) {
         if (AppletWindowAndBenefitsState.field_d != null) {
           return (java.awt.Container) ((Object) AppletWindowAndBenefitsState.field_d);
         }
@@ -23,7 +23,7 @@ final class EmailValidationAndDialogState {
         return (java.awt.Container) ((Object) DelayedPacketAndLoginHelpers.getActiveApplet(78));
     }
 
-    final static boolean a(int param0) {
+    final static boolean isAdaptiveCanvasResizeAllowed(int param0) {
         if (param0 != -10214) {
           field_c = (LoginPanel) null;
           if (NameSuggestionsPanel.field_B == null) {

@@ -14,7 +14,7 @@ final class BossSpritesAndAccountHints {
         int var1 = -15 % ((7 - param0) / 62);
     }
 
-    final static boolean a(PlayfieldEffect param0, int param1) {
+    final static boolean insertPlayfieldEffect(PlayfieldEffect param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         RuntimeException stackIn_12_0 = null;

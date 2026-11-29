@@ -89,7 +89,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
             }
           }
           this.field_t.drawWidgetAppearance(param0, 56, param3, this, param4);
-          AchievementUnlockNotice.a(-107);
+          AchievementUnlockNotice.popRasterTarget(-107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -234,7 +234,7 @@ final class StatefulWidgetTheme extends DefaultTextWidgetRenderer {
           }
           GrowableIntArray.field_f.setProgress(param0, param2, param3, true);
           SoftwareRasterizer.clearRaster();
-          HyperlinkRendererAndOfferParameters.a(true, true);
+          HyperlinkRendererAndOfferParameters.drawAccountDialogLayers(true, true);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "w.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

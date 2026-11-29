@@ -49,7 +49,7 @@ final class QuickChatDefinitionCache {
         return var3Lifetime1;
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void setMembershipLogoSprite(Sprite param0, int param1) {
         try {
           SoundCache.field_e = param0;
           int var2_int = -12 / ((-36 - param1) / 50);

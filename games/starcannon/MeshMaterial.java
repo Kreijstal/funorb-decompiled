@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LastLoginAndArchiveState {
+final class MeshMaterial {
     static int[] field_c;
     static int field_d;
     static ResourceArchive field_b;
@@ -50,7 +50,7 @@ final class LastLoginAndArchiveState {
           }
           if (param1 != 84) {
             var6 = (java.applet.Applet) null;
-            LastLoginAndArchiveState.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
+            MeshMaterial.readRememberedLoginMethod((java.applet.Applet) null, (byte) -97);
           }
           var3 = AccountCreationPhaseAndText.listLoginMethodPreferences((byte) 35);
           var4 = 0;

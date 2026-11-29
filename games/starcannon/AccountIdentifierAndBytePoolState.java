@@ -9,7 +9,7 @@ final class AccountIdentifierAndBytePoolState extends IntrusiveNode {
     int field_g;
     static byte[][] field_h;
 
-    final static String a(int param0) {
+    final static String getRequestedAccountDisplayName(int param0) {
         if (DualLinkNode.field_k == MenuScreen.field_a) {
           return LoginAccountCreationResources.field_c;
         }
@@ -113,7 +113,7 @@ final class AccountIdentifierAndBytePoolState extends IntrusiveNode {
 
     public static void clearAccountAndBytePoolReferences(byte param0) {
         if (param0 != 95) {
-          AccountIdentifierAndBytePoolState.a(-107);
+          AccountIdentifierAndBytePoolState.getRequestedAccountDisplayName(-107);
         }
         field_f = null;
         field_h = (byte[][]) null;

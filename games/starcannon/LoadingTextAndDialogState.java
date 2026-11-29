@@ -8,7 +8,7 @@ final class LoadingTextAndDialogState {
     static boolean field_e;
     static int field_c;
 
-    final static void a(int param0, String[] param1, String param2, byte param3) {
+    final static void handleAccountCreationReply(int param0, String[] param1, String param2, byte param3) {
         boolean stackIn_9_0 = false;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;

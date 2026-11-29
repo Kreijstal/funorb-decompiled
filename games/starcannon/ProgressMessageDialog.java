@@ -70,7 +70,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_G = false;
         int var2 = -21 / ((param0 + 47) / 42);
         if (this.field_ib) {
-          InstructionsAndAchievementResources.a(32083);
+          InstructionsAndAchievementResources.reopenLeaderboardLoginPanel(32083);
           return;
         }
         if (this.field_lb) {

@@ -78,7 +78,7 @@ final class StartupAndTriangleRenderingSupport {
             var4 = KeyboardInput.field_c.field_u - 40;
           }
         }
-        AccountSessionAndAchievementIconState.a(KeyboardInput.field_c, param0 ^ 14352, 80, param2, 30, var4, 0, param3, 0);
+        AccountSessionAndAchievementIconState.drawClippedAdditiveSpriteGlow(KeyboardInput.field_c, param0 ^ 14352, 80, param2, 30, var4, 0, param3, 0);
         return;
     }
 
@@ -108,7 +108,7 @@ final class StartupAndTriangleRenderingSupport {
             var4 = KeyboardInput.field_c.field_u - 40;
           }
         }
-        AccountSessionAndAchievementIconState.a(KeyboardInput.field_c, param0 ^ 14352, 80, param2, 30, var4, 0, param3, 0);
+        AccountSessionAndAchievementIconState.drawClippedAdditiveSpriteGlow(KeyboardInput.field_c, param0 ^ 14352, 80, param2, 30, var4, 0, param3, 0);
         return;
     }
 }

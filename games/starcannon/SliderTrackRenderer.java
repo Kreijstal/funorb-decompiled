@@ -13,7 +13,7 @@ final class SliderTrackRenderer implements WidgetRenderer {
     private int field_a;
     private int field_i;
 
-    final static void a(String param0, int param1) {
+    final static void onCountryListResponse(String param0, int param1) {
         try {
           if (param1 != 0) {
             SliderTrackRenderer.clearStaticReferences(-63);

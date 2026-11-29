@@ -218,7 +218,7 @@ final class ClientErrorReportingAndSignupText {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          SpriteState.a(640, param17, param1, param3);
+          SpriteState.configureOverlayFontsAndLayout(640, param17, param1, param3);
           ProxyAuthenticationRequiredException.setMenuTextLayoutMetrics(-4797, param16, param19, param8, param15);
           if (param13 != -11) {
             field_e = (String) null;

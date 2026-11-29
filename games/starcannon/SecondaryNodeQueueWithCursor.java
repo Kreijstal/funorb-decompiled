@@ -65,7 +65,7 @@ final class SecondaryNodeQueueWithCursor {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == QuickChatHelpAndProjection.field_e) {
-            QuickChatHelpAndProjection.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(SliderWidget.field_I, -115, LastLoginAndArchiveState.field_a);
+            QuickChatHelpAndProjection.field_e = FullscreenAndMenuSpriteState.field_a.requestDirectSocket(SliderWidget.field_I, -115, MeshMaterial.field_a);
           }
           if (0 == QuickChatHelpAndProjection.field_e.status) {
             return false;

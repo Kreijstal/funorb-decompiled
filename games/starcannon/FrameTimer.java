@@ -35,7 +35,7 @@ abstract class FrameTimer {
           }
           ArchiveIndex.field_f.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          AchievementUnlockNotice.a(-71);
+          AchievementUnlockNotice.popRasterTarget(-71);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fi.K(" + param0 + ')');
         }

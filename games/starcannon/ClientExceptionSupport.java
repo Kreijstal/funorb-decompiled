@@ -31,7 +31,7 @@ final class ClientExceptionSupport {
         return var2;
     }
 
-    final static void a(byte param0) {
+    final static void resetReflectionCheckQueue(byte param0) {
         CharacterEncodingAndFrameState.field_a = new IntrusiveDeque();
         if (param0 != 38) {
           String var2 = (String) null;

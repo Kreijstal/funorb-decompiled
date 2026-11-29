@@ -4,7 +4,7 @@
 final class HighscoreAndAccountCharacterSupport {
     static int[] field_a;
 
-    final static void a(int param0, int param1) {
+    final static void submitHighscoreForRun(int param0, int param1) {
         if (param1 != 23820) {
           return;
         }
@@ -18,7 +18,7 @@ final class HighscoreAndAccountCharacterSupport {
         }
         if (!MouseInput.isOfflineMode(80)) {
           NameSuggestionsPanel.field_C = param0;
-          StartupAndTriangleRenderingSupport.field_f = NetworkArchiveRequest.a(1, ScoreAndInputEventState.field_d, MenuScreen.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, DialogFrameAndLogoTiming.field_e, 65534, 3);
+          StartupAndTriangleRenderingSupport.field_f = NetworkArchiveRequest.createAndQueueHighscoreSubmission(1, ScoreAndInputEventState.field_d, MenuScreen.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, DialogFrameAndLogoTiming.field_e, 65534, 3);
           return;
         }
         NameSuggestionsPanel.field_C = 0;

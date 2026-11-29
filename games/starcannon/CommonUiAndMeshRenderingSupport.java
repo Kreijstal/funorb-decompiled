@@ -85,7 +85,7 @@ final class CommonUiAndMeshRenderingSupport {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        LastLoginAndArchiveState stackIn_40_0 = null;
+        MeshMaterial stackIn_40_0 = null;
         int stackIn_46_0 = 0;
         int stackIn_50_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -102,7 +102,7 @@ final class CommonUiAndMeshRenderingSupport {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        LastLoginAndArchiveState var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;

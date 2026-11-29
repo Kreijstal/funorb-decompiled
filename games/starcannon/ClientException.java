@@ -35,9 +35,9 @@ final class ClientException extends RuntimeException {
     final static int getOverlayContentWidth(int param0) {
         if (param0 != 6940) {
           field_c = (String) null;
-          return -WeaponInstructionsAndLoginMethod.field_g + LastLoginAndArchiveState.field_d;
+          return -WeaponInstructionsAndLoginMethod.field_g + MeshMaterial.field_d;
         }
-        return -WeaponInstructionsAndLoginMethod.field_g + LastLoginAndArchiveState.field_d;
+        return -WeaponInstructionsAndLoginMethod.field_g + MeshMaterial.field_d;
     }
 
     static {

@@ -50,7 +50,7 @@ final class HighscoreAndBackdropResources {
           KeyboardAndBackdropState.field_a.field_B[var3] = var5 << 1;
         }
         RegistrationAgreementPane.field_A.bindAsRenderTarget();
-        AccountSessionAndAchievementIconState.a(3, KeyboardAndBackdropState.field_a.field_B, 3, 30603);
+        AccountSessionAndAchievementIconState.applyPlayfieldGlowBlur(3, KeyboardAndBackdropState.field_a.field_B, 3, 30603);
         DisplayNameSelectionPanel.field_y.setAsRasterTarget(33);
         if (param0 != 4) {
           return;

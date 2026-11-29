@@ -173,7 +173,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_j = this.field_j + (var7.textHeight(this.field_J, -40 + this.field_i, var7.field_p) + 5);
           }
           var8 = AccountRequestState.field_b;
-          var9 = LastLoginAndArchiveState.readRememberedLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(95), (byte) 84);
+          var9 = MeshMaterial.readRememberedLoginMethod(DelayedPacketAndLoginHelpers.getActiveApplet(95), (byte) 84);
           if (var9 != WeaponInstructionsAndLoginMethod.field_a) {
             if (SecondaryNodeDeque.field_b == var9) {
               var8 = UsernameAndConfirmationResources.field_c;

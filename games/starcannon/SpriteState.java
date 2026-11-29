@@ -26,7 +26,7 @@ abstract class SpriteState extends DualLinkNode {
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
-        SpriteState.a(17, -126, (BitmapFont) null, (BitmapFont) null);
+        SpriteState.configureOverlayFontsAndLayout(17, -126, (BitmapFont) null, (BitmapFont) null);
         field_n = null;
     }
 
@@ -51,7 +51,7 @@ abstract class SpriteState extends DualLinkNode {
         this.drawRotatedAboutNearest(var6Lifetime1, var7Lifetime1, param4, param2, param1, param0);
     }
 
-    final static int a(boolean param0) {
+    final static int getStartupLogoTimingOffset(boolean param0) {
         if (!param0) {
           field_z = (Sprite) null;
           return BrowserCookieAndGameResources.field_c;
@@ -73,7 +73,7 @@ abstract class SpriteState extends DualLinkNode {
     SpriteState() {
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, BitmapFont param3) {
+    final static void configureOverlayFontsAndLayout(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
           ReflectionReplyAndUiResources.field_h = param2;
           NodeHashTableWithCursor.field_h = param3;

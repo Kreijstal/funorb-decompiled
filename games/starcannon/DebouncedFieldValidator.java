@@ -5,7 +5,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     private long field_c;
     static AccountCreationPhaseAndText field_a;
     static IntrusiveDeque field_b;
-    static LastLoginAndArchiveState[] field_d;
+    static MeshMaterial[] field_d;
 
     public final String getValidationMessage(int param0) {
         if (param0 != 26162) {
@@ -36,7 +36,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationStatus(4096);
     }
 
-    final static String c(byte param0) {
+    final static String getPendingBrowserNavigationPath(byte param0) {
         if (param0 <= 47) {
           return (String) null;
         }
@@ -71,7 +71,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract WeaponInstructionsAndLoginMethod evaluateValidationStatus(int param0);
 
-    final static void d(int param0) {
+    final static void advanceStartupLogoTick(int param0) {
         if (AccountValidationResult.field_h == -EmailFormatValidator.field_k + 0) {
           if (param0 == 1) {
             AccountValidationResult.field_h = AccountValidationResult.field_h + 1;

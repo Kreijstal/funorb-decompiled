@@ -22,7 +22,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     }
 
     final static void pushRasterClip(boolean param0, int param1, int param2, int param3, int param4) {
-        LoginAccountCreationResources.b(param0);
+        LoginAccountCreationResources.pushRasterState(param0);
         SoftwareRasterizer.intersectClip(param2, param3, param4, param1);
     }
 

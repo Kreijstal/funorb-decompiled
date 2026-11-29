@@ -32,7 +32,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_t.field_i, this.field_t.field_f);
         ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(var6, 26095);
         this.field_t.drawWidget(param0, 0, param2, 0);
-        AchievementUnlockNotice.a(-110);
+        AchievementUnlockNotice.popRasterTarget(-110);
         var6.drawWithOpacity(this.field_s + param1, this.field_j + param3, this.field_w);
     }
 

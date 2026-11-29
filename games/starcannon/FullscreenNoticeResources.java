@@ -15,7 +15,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         super(param0, param1);
     }
 
-    public static void b(int param0) {
+    public static void clearFullscreenNoticeReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -179,7 +179,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
                   var26Lifetime1Lifetime1 = param4.field_f[var23Lifetime2];
                   FullscreenNoticeType.field_b[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + (var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1) >> 16) + var9;
                   MeshProjectionAndWidgetDefaults.field_b[var23Lifetime2] = (var16 * var25Lifetime1Lifetime1 + var13 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var19 >> 16) + var10;
-                  LastLoginAndArchiveState.field_c[var23Lifetime2] = var11 + (var25Lifetime1Lifetime1 * var17 + (var24Lifetime1Lifetime1 * var14 + var20 * var26Lifetime1Lifetime1) >> 16);
+                  MeshMaterial.field_c[var23Lifetime2] = var11 + (var25Lifetime1Lifetime1 * var17 + (var24Lifetime1Lifetime1 * var14 + var20 * var26Lifetime1Lifetime1) >> 16);
                   var24Lifetime1Lifetime1 = param4.field_E[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param4.field_h[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_C[var23Lifetime2];
@@ -278,7 +278,7 @@ final class FullscreenNoticeResources extends LoginFieldRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            FullscreenNoticeResources.b(-96);
+            FullscreenNoticeResources.clearFullscreenNoticeReferences(-96);
           }
           stackIn_4_0 = DualLinkNode.buildCharacterFilledString(param0.field_k.length(), 0, '*');
           return stackIn_4_0;

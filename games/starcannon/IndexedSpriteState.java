@@ -22,7 +22,7 @@ abstract class IndexedSpriteState {
           }
           StandardContentDialog.field_hb = param2;
           ClientExceptionSupport.field_b = param1;
-          AccountSessionAndAchievementIconState.a(param0, (byte) 93, LoginScreenState.field_c);
+          AccountSessionAndAchievementIconState.showLoginProgressDialog(param0, (byte) 93, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ne.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

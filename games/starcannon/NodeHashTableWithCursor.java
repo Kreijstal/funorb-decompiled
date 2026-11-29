@@ -16,19 +16,19 @@ final class NodeHashTableWithCursor {
         BitmapFont var4Lifetime1;
         if (!param1) {
           SoftwareRasterizer.clearRaster();
-          HyperlinkRendererAndOfferParameters.a(true, param1);
+          HyperlinkRendererAndOfferParameters.drawAccountDialogLayers(true, param1);
           if (param2 <= 83) {
             var4 = (BitmapFont) null;
-            NodeHashTableWithCursor.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
+            NodeHashTableWithCursor.requestLeaderboardReconnect(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
             return;
           }
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, 0, 192);
-        HyperlinkRendererAndOfferParameters.a(true, param1);
+        HyperlinkRendererAndOfferParameters.drawAccountDialogLayers(true, param1);
         if (param2 <= 83) {
           var4Lifetime1 = (BitmapFont) null;
-          NodeHashTableWithCursor.a(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
+          NodeHashTableWithCursor.requestLeaderboardReconnect(-76, (Sprite[]) null, 116, -1, (Sprite[]) null, 61, (BitmapFont) null, 62, (BitmapFont) null, 22, -36, -35, -61, -45);
           return;
         }
     }
@@ -127,7 +127,7 @@ final class NodeHashTableWithCursor {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13) {
+    final static void requestLeaderboardReconnect(int param0, Sprite[] param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, BitmapFont param8, int param9, int param10, int param11, int param12, int param13) {
         try {
           SecondaryNodeDequeIterator.transitionToLeaderboardLoginStage(123);
           if (param12 != 25574) {

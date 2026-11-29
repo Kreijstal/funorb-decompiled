@@ -788,7 +788,7 @@ final class MenuScreen {
                               }
                             }
                             if ((var5 != ByteArrayPoolSupport.field_b)) {
-                              ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
+                              ResizableModalDialog.field_P.setTrackerPlaybackGain(ByteArrayPoolSupport.field_b);
                             }
                             break regionExit1;
                           }
@@ -798,7 +798,7 @@ final class MenuScreen {
                                 var5 = param1 ? 1 : 0;
                                 NanoFrameTimer.applyAccountOverlayTheme(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, PowerupDescriptionsAndTypes.field_b, -11, 12, var5 != 0);
                               } else {
-                                PendingHighscoreSubmission.a(0);
+                                PendingHighscoreSubmission.exitFullscreenAndRestoreCanvas(0);
                               }
                               LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                             }
@@ -859,7 +859,7 @@ final class MenuScreen {
                                   break;
                                 }
                                 if (MenuSelectionInput.field_a != null) {
-                                  PendingHighscoreSubmission.a(0);
+                                  PendingHighscoreSubmission.exitFullscreenAndRestoreCanvas(0);
                                 }
                                 TextLineMetrics.openQuitPage(DelayedPacketAndLoginHelpers.getActiveApplet(113), 337033697);
                                 LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
@@ -869,7 +869,7 @@ final class MenuScreen {
                               case 21:
                                 if (this.field_e.isActivationRequested(-84)) {
                                   if (MenuSelectionInput.field_a != null) {
-                                    PendingHighscoreSubmission.a(0);
+                                    PendingHighscoreSubmission.exitFullscreenAndRestoreCanvas(0);
                                   }
                                   LoginScreenState.openSubscriptionPage(false, DelayedPacketAndLoginHelpers.getActiveApplet(94));
                                   LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
@@ -880,10 +880,10 @@ final class MenuScreen {
                                   if (this.field_f != 4 &&
                                     this.field_f != 2) {
                                     if (6 == this.field_f) {
-                                      PendingRankingTableRequest.a(5, (byte) 60, 6);
+                                      PendingRankingTableRequest.beginAccountMenuFade(5, (byte) 60, 6);
                                     }
                                   } else {
-                                    PendingRankingTableRequest.a(this.field_f, (byte) 60, this.field_f);
+                                    PendingRankingTableRequest.beginAccountMenuFade(this.field_f, (byte) 60, this.field_f);
                                   }
                                   LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
                                 }
@@ -1005,7 +1005,7 @@ final class MenuScreen {
                   ResizableModalDialog.field_P = WeightedObjectCache.field_a;
                 }
                 ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
-                ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
+                ResizableModalDialog.field_P.setTrackerPlaybackGain(ByteArrayPoolSupport.field_b);
               }
               LoginMethodCookie.playSoundEffect(255, 12, 0, 12, 50);
             }
@@ -1240,7 +1240,7 @@ final class MenuScreen {
             return null;
           }
           if (param2 == 64) {
-            stackIn_7_0 = TooltipAndIndexedSpriteSupport.a(14609);
+            stackIn_7_0 = TooltipAndIndexedSpriteSupport.buildFirstDecodedIndexedSprite(14609);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite) null;

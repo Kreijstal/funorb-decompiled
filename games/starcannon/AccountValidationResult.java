@@ -62,7 +62,7 @@ final class AccountValidationResult {
         return this.field_i;
     }
 
-    final static void b(int param0) {
+    final static void resetAccountFlowState(int param0) {
         ModalDialogHost.field_x = false;
         LoginCredentialType.field_c = false;
         GraphicsAndResumeMenuLabels.setAccountDialogResult(param0, 0);

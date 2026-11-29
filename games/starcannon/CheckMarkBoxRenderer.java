@@ -18,7 +18,7 @@ final class CheckMarkBoxRenderer implements WidgetRenderer {
           var7 = 87 % ((param2 - 2) / 54);
           var6_int = param0 + param4.field_s;
           var8 = param4.field_j + param3;
-          PasswordRuleResultAndLinePainter.a(var6_int, param4.field_i, param4.field_f, true, var8);
+          PasswordRuleResultAndLinePainter.drawGradientFieldBorder(var6_int, param4.field_i, param4.field_f, true, var8);
           var9 = FrameTimer.field_g[1];
           if (param4 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param4)).field_z) {

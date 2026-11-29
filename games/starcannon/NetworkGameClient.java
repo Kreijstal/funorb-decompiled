@@ -28,7 +28,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (var2 == 0 ||
           var2 == 1) {
           if (RadialSelectorWidget.field_D[1]) {
-            ArchiveProvider.a(57, 2);
+            ArchiveProvider.resendPendingShortValueRequests(57, 2);
           }
           if (RadialSelectorWidget.field_D[2]) {
             PowerupAndPendingRequests.resendQueuedGameDataRequests(3, param0 - 106);
@@ -46,7 +46,7 @@ abstract class NetworkGameClient extends GameApplet {
             AccountRegistrationPanel.resendPendingRankingRequests(param0 ^ -1101, 7);
           }
           if (RadialSelectorWidget.field_D[8]) {
-            ClientExceptionSupport.a((byte) 38);
+            ClientExceptionSupport.resetReflectionCheckQueue((byte) 38);
           }
         }
         return var2;
@@ -182,7 +182,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void readSessionCookieUpdate(byte param0) {
         int var2 = 24 / ((param0 - 58) / 42);
-        String var3 = IntrusiveNode.c(1);
+        String var3 = IntrusiveNode.readSessionCookiePacketValue(1);
         DelegatingCanvas.writeAppletSessionCookie(0, var3, DelayedPacketAndLoginHelpers.getActiveApplet(110));
     }
 
@@ -214,10 +214,10 @@ abstract class NetworkGameClient extends GameApplet {
           } else {
             if (var2 != 2) {
               if (var2 == 3) {
-                DequeWidgetContainer.f(-96);
+                DequeWidgetContainer.handleAchievementResponsePacket(-96);
               } else {
                 if (var2 == 4) {
-                  HyperlinkRendererAndOfferParameters.b((byte) -101);
+                  HyperlinkRendererAndOfferParameters.handleIntRecordReply((byte) -101);
                 } else {
                   if (var2 == 5) {
                     EventQueueAndGameDataSupport.handleSavedDataResponse((byte) -107);
@@ -241,7 +241,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                InheritableWidgetStyle.f(0);
+                                InheritableWidgetStyle.handleSessionFlagClearPacket(0);
                                 return;
                               }
                               ClientErrorReportingAndSignupText.reportClientError((Throwable) null, "MGS1: " + SocketConnector.formatIncomingPacketDiagnostic(46), (byte) 108);
@@ -289,7 +289,7 @@ abstract class NetworkGameClient extends GameApplet {
         var5 = StarCannon.field_A;
         if (null != NameSuggestionsPanel.field_B) {
           if (null == MenuSelectionInput.field_a) {
-            var6 = EmailValidationAndDialogState.a((byte) 120);
+            var6 = EmailValidationAndDialogState.getActiveCanvasContainer((byte) 120);
             var4 = var6.getSize();
             NameSuggestionsPanel.field_B.setRequestedSize(118, var4.width, var4.height);
           }
@@ -313,7 +313,7 @@ abstract class NetworkGameClient extends GameApplet {
             SignupAndLowGraphicsResources.closeGameSocket((byte) 27);
             SecondaryNodeDequeIterator.transitionToLeaderboardLoginStage(-121);
             AccountFeedbackMessages.showAccountOutcome(AccountSessionAndAchievementIconState.field_e, 2, (byte) -77);
-            ArchiveSourceManager.b(0);
+            ArchiveSourceManager.onGameSocketTimeout(0);
             FrameTimer.field_h = true;
             HyperlinkRendererAndOfferParameters.field_a = 15000L + ClientClockAndFramePresentation.correctedCurrentTimeMillis(56);
           }
@@ -326,7 +326,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (var3Lifetime1 != 0 &&
             AccountValidationResult.field_j == 0 &&
             11 == LoginScreenState.field_a &&
-            !RichTextLayout.b((byte) -91)) {
+            !RichTextLayout.isOnlineLoginStageDisconnected((byte) -91)) {
             StatefulWidgetTheme.finishConnectionAttempt((byte) 14);
           }
           if (-1 != AccountValidationResult.field_j &&
@@ -380,7 +380,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if ((AccountValidationResult.field_j != -1 &&
           AccountValidationResult.field_j != 0 ||
-          RichTextLayout.b((byte) -91)) &&
+          RichTextLayout.isOnlineLoginStageDisconnected((byte) -91)) &&
           ClientClockAndFramePresentation.correctedCurrentTimeMillis(param1 ^ -59) >= HyperlinkRendererAndOfferParameters.field_a) {
           FrameTimer.field_h = false;
           if (AccountValidationResult.field_j != -1 &&
@@ -390,7 +390,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (0 == AccountValidationResult.field_j &&
-          !RichTextLayout.b((byte) -91)) {
+          !RichTextLayout.isOnlineLoginStageDisconnected((byte) -91)) {
           CommonUiAndMeshRenderingSupport.field_a = false;
         }
         if (IntrusiveDeque.field_d == 0 &&
@@ -399,7 +399,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (IntrusiveDeque.field_d == 1) {
           if (InstructionsAndAchievementResources.field_b != 0) {
-            LastLoginAndArchiveState.field_b = HuffmanDecoder.openGameAssetArchive(false, IntrusiveNode.field_c);
+            MeshMaterial.field_b = HuffmanDecoder.openGameAssetArchive(false, IntrusiveNode.field_c);
           }
           PlayfieldEntity.field_y = BufferedSocket.createConfiguredArchive(1, true, false, BossMusicAndConnectionState.field_a, (byte) 104);
           Bzip2State.field_k = BufferedSocket.createConfiguredArchive(1, true, false, SecondaryNodeDequeIterator.field_j, (byte) 104);
@@ -409,19 +409,19 @@ abstract class NetworkGameClient extends GameApplet {
           ProgressDialog.field_eb = Bzip2State.field_k;
         }
         if (IntrusiveDeque.field_d == 2) {
-          if (LastLoginAndArchiveState.field_b != null &&
-            LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 95)) {
-            if (LastLoginAndArchiveState.field_b.hasGroupName(-20955, "")) {
-              if (LastLoginAndArchiveState.field_b.tryLoadGroupByName("", param1 ^ 9882)) {
-                ArchiveNetworkClient.loadSharedInterfaceText((byte) 63, LastLoginAndArchiveState.field_b);
-                LastLoginAndArchiveState.field_b = null;
-                ModalDialogHost.j(32);
+          if (MeshMaterial.field_b != null &&
+            MeshMaterial.field_b.ensureIndexLoaded((byte) 95)) {
+            if (MeshMaterial.field_b.hasGroupName(-20955, "")) {
+              if (MeshMaterial.field_b.tryLoadGroupByName("", param1 ^ 9882)) {
+                ArchiveNetworkClient.loadSharedInterfaceText((byte) 63, MeshMaterial.field_b);
+                MeshMaterial.field_b = null;
+                ModalDialogHost.resetFrameTimingHistory(32);
               }
             } else {
-              LastLoginAndArchiveState.field_b = null;
+              MeshMaterial.field_b = null;
             }
           }
-          if (null == LastLoginAndArchiveState.field_b) {
+          if (null == MeshMaterial.field_b) {
             IntrusiveDeque.field_d = 3;
           }
         }
@@ -445,15 +445,15 @@ abstract class NetworkGameClient extends GameApplet {
             PasswordErrorAndFrameResources.showAccountConnectionProgress((byte) -64);
           }
           if (DualLinkNode.field_l == null) {
-            DualLinkNode.field_l = BaseMenuWidgetStyle.d(param1 - 60);
-            LoadingTextAndAchievementArtwork.field_e = SpriteState.a(true);
+            DualLinkNode.field_l = BaseMenuWidgetStyle.getStartupPcmMixer(param1 - 60);
+            LoadingTextAndAchievementArtwork.field_e = SpriteState.getStartupLogoTimingOffset(true);
           }
           LoginDialogAndElapsedTime.initializeStartupLogo(DualLinkNode.field_l, param1 + 1, LoadingTextAndAchievementArtwork.field_e, SpriteAlignmentAndEntityQueue.field_b);
           PlayfieldEntity.field_y = null;
           SpriteAlignmentAndEntityQueue.field_b = null;
           Bzip2State.field_k = null;
           PacketBuffer.checkAppletUsernameParameter((java.applet.Applet) (this), 65);
-          ModalDialogHost.j(param1 ^ -33);
+          ModalDialogHost.resetFrameTimingHistory(param1 ^ -33);
           IntrusiveDeque.field_d = 10;
         }
         if (10 == IntrusiveDeque.field_d) {
@@ -532,7 +532,7 @@ abstract class NetworkGameClient extends GameApplet {
         BossMusicAndConnectionState.field_a = param2;
         SecondaryNodeDequeIterator.field_j = param5;
         this.initializePacketLengths(-102);
-        ValidatedTextField.k(126);
+        ValidatedTextField.onClientServicesInitialized(126);
     }
 
     private final void enablePacketTypeTwo(int param0) {
@@ -560,7 +560,7 @@ abstract class NetworkGameClient extends GameApplet {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5_int = AccountCreationResultPanel.pollAccountDetailsValidation((byte) -49, DiskArchiveRequest.d((byte) 10), AccountServiceResult.buildAccountValidationIdentifier(-1006263007));
+            var5_int = AccountCreationResultPanel.pollAccountDetailsValidation((byte) -49, DiskArchiveRequest.buildPendingValidationDisplayName((byte) 10), AccountServiceResult.buildAccountValidationIdentifier(-1006263007));
             if (var5_int != -1) {
               AlphaWidgetContainer.applyAccountValidationReply(-111, UiWidget.field_r, ProgressMessageDialog.field_nb, var5_int);
               UiWidget.field_r = null;
@@ -572,9 +572,9 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = FrameTimer.pollAccountCreationRequest(ByteStorage.isAccountCreationCheckboxSelected((byte) 123), this.field_x, QuickChatPhraseDefinition.getCurrentLoginIdentifier(111), ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 96), FullscreenCountdownAndTooltipState.getRequestedAccountAge((byte) -18), AccountIdentifierAndBytePoolState.a(29084), (byte) -3);
+            var5_intLifetime1 = FrameTimer.pollAccountCreationRequest(ByteStorage.isAccountCreationCheckboxSelected((byte) 123), this.field_x, QuickChatPhraseDefinition.getCurrentLoginIdentifier(111), ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 96), FullscreenCountdownAndTooltipState.getRequestedAccountAge((byte) -18), AccountIdentifierAndBytePoolState.getRequestedAccountDisplayName(29084), (byte) -3);
             if (var5_intLifetime1 != -1) {
-              LoadingTextAndDialogState.a(var5_intLifetime1, ProgressMessageDialog.field_nb, UiWidget.field_r, (byte) 70);
+              LoadingTextAndDialogState.handleAccountCreationReply(var5_intLifetime1, ProgressMessageDialog.field_nb, UiWidget.field_r, (byte) 70);
               ProgressMessageDialog.field_nb = null;
               UiWidget.field_r = null;
             }
@@ -588,7 +588,7 @@ abstract class NetworkGameClient extends GameApplet {
             if (param1) {
               FrameTimer.field_h = false;
             } else {
-              var5_intLifetime2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 117), this.field_r, this.field_x, false, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(9));
+              var5_intLifetime2 = FullscreenFocusCanvas.pollGameLoginRequest(ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 117), this.field_r, this.field_x, false, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(9));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   AccountFeedbackMessages.showAccountOutcome(UiWidget.field_r, var5_intLifetime2, (byte) -77);
@@ -633,7 +633,7 @@ abstract class NetworkGameClient extends GameApplet {
             LoginAccountCreationResources.reloadAppletPage(DelayedPacketAndLoginHelpers.getActiveApplet(86), 0);
           }
           if (12 == var4) {
-            DiskCacheWorker.openRelativeBrowserPage(DebouncedFieldValidator.c((byte) 114), DelayedPacketAndLoginHelpers.getActiveApplet(115), param0 + 91);
+            DiskCacheWorker.openRelativeBrowserPage(DebouncedFieldValidator.getPendingBrowserNavigationPath((byte) 114), DelayedPacketAndLoginHelpers.getActiveApplet(115), param0 + 91);
           }
           if (var4 == 13) {
             try {
@@ -644,10 +644,10 @@ abstract class NetworkGameClient extends GameApplet {
                 var10 = LoadingTextAndDialogState.field_b.getDownloadedResponse((byte) 60);
                 if (var10 != null) {
                   var7 = ReflectionCheckRequest.decodeCp1252String(0, 107, var10.payload, var10.position);
-                  SliderTrackRenderer.a(var7, param0 - 11);
+                  SliderTrackRenderer.onCountryListResponse(var7, param0 - 11);
                 } else {
                   var8 = (String) null;
-                  SliderTrackRenderer.a((String) null, 0);
+                  SliderTrackRenderer.onCountryListResponse((String) null, 0);
                 }
                 LoadingTextAndDialogState.field_b = null;
               }
@@ -655,7 +655,7 @@ abstract class NetworkGameClient extends GameApplet {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
               ClientErrorReportingAndSignupText.reportClientError((Throwable) ((Object) var5), "S1", (byte) 111);
-              SliderTrackRenderer.a((String) null, param0 - 11);
+              SliderTrackRenderer.onCountryListResponse((String) null, param0 - 11);
               LoadingTextAndDialogState.field_b = null;
             }
           }
@@ -711,7 +711,7 @@ abstract class NetworkGameClient extends GameApplet {
         } else {
           if (IntrusiveDeque.field_d >= 10) {
             if (!StartupAndTriangleRenderingSupport.isStartupLogoAnimationFinished(-35)) {
-              DebouncedFieldValidator.d(1);
+              DebouncedFieldValidator.advanceStartupLogoTick(1);
             } else {
               if (LoginScreenState.field_a != 0) {
                 IndexedSpriteState.updateAccountDialogInput(MusicTrackData.field_I, 150);
@@ -772,13 +772,13 @@ abstract class NetworkGameClient extends GameApplet {
         if (this.field_b) {
           return -1;
         }
-        if (!RichTextLayout.b((byte) -91)) {
+        if (!RichTextLayout.isOnlineLoginStageDisconnected((byte) -91)) {
           return -1;
         }
         if (FrameTimer.field_h) {
           return -1;
         }
-        var2 = FullscreenFocusCanvas.a(ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 108), this.field_r, this.field_x, true, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(114));
+        var2 = FullscreenFocusCanvas.pollGameLoginRequest(ClientErrorReportingAndSignupText.getLoginPasswordText((byte) 108), this.field_r, this.field_x, true, -1, QuickChatPhraseDefinition.getCurrentLoginIdentifier(114));
         if (var2 == -1) {
           return -1;
         }

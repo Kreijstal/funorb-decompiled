@@ -10,19 +10,19 @@ final class NodeHashTableIterator implements Iterator {
     private int field_c;
     private IntrusiveNode field_d;
 
-    final static void b(int param0) {
-        AccountValidationResult.b(-1);
+    final static void beginLeaderboardLogin(int param0) {
+        AccountValidationResult.resetAccountFlowState(-1);
         AppletWindowAndBenefitsState.field_a = true;
         if (param0 > 63) {
           ModalDialogHost.field_x = true;
           ArchiveProvider.field_b.closeAllDialogs(26756);
-          AccountSessionAndAchievementIconState.a(false, (byte) 118, SpriteState.field_n);
+          AccountSessionAndAchievementIconState.showLoginProgressDialog(false, (byte) 118, SpriteState.field_n);
           return;
         }
-        NodeHashTableIterator.a(false);
+        NodeHashTableIterator.clearHashIteratorClassReference(false);
         ModalDialogHost.field_x = true;
         ArchiveProvider.field_b.closeAllDialogs(26756);
-        AccountSessionAndAchievementIconState.a(false, (byte) 118, SpriteState.field_n);
+        AccountSessionAndAchievementIconState.showLoginProgressDialog(false, (byte) 118, SpriteState.field_n);
     }
 
     public final boolean hasNext() {
@@ -55,7 +55,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_d = null;
     }
 
-    public static void a(boolean param0) {
+    public static void clearHashIteratorClassReference(boolean param0) {
         field_e = null;
         if (param0) {
           return;

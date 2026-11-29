@@ -8,7 +8,7 @@ class IntrusiveNode {
     static PowerupType field_e;
     static int field_c;
 
-    final static String c(int param0) {
+    final static String readSessionCookiePacketValue(int param0) {
         if (param0 != 1) {
           IntrusiveNode.clearDeclaredStaticReferences(false);
           return RichTextLayout.field_p.readString(param0 ^ -14);

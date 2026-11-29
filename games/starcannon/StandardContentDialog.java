@@ -43,7 +43,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var2 = new Sprite(param1.getFileByName("final_frame.jpg", (byte) -76, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
           var3 = var2.field_u;
           var4 = var2.field_v;
-          LoginAccountCreationResources.b(true);
+          LoginAccountCreationResources.pushRasterState(true);
           StartupAndTriangleRenderingSupport.field_a = new Sprite(var3, var4 * 3 / 4);
           StartupAndTriangleRenderingSupport.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
@@ -51,7 +51,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           NodeHashTableWithCursor.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, -StartupAndTriangleRenderingSupport.field_a.field_v);
           NodeHashTableWithCursor.field_g.field_y = StartupAndTriangleRenderingSupport.field_a.field_v;
-          AchievementUnlockNotice.a(-61);
+          AchievementUnlockNotice.popRasterTarget(-61);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "lc.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

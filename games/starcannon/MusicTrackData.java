@@ -87,7 +87,7 @@ final class MusicTrackData {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, 0, 256 - var5);
         }
-        AchievementUnlockNotice.a(-123);
+        AchievementUnlockNotice.popRasterTarget(-123);
         if (AccountValidationResult.field_h >= 150) {
           StartupAndTriangleRenderingSupport.field_a.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {

@@ -42,7 +42,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
-          AchievementUnlockNotice.a(param2 ^ -15);
+          AchievementUnlockNotice.popRasterTarget(param2 ^ -15);
           ProxyAuthenticationRequiredException.field_c.drawWithOpacity(param1 + this.field_s, param3 + this.field_j, this.field_A);
           return;
         }
@@ -52,7 +52,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
-          AchievementUnlockNotice.a(param2 ^ -15);
+          AchievementUnlockNotice.popRasterTarget(param2 ^ -15);
           ProxyAuthenticationRequiredException.field_c.drawWithOpacity(param1 + this.field_s, param3 + this.field_j, this.field_A);
           return;
         }
@@ -61,7 +61,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, (byte) 73, 0);
           super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
-          AchievementUnlockNotice.a(param2 ^ -15);
+          AchievementUnlockNotice.popRasterTarget(param2 ^ -15);
           ProxyAuthenticationRequiredException.field_c.drawWithOpacity(param1 + this.field_s, param3 + this.field_j, this.field_A);
           return;
         }
@@ -70,7 +70,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, (byte) 73, 0);
         super.drawWidget(param0, -param1 - this.field_s, param2, -this.field_j - param3);
-        AchievementUnlockNotice.a(param2 ^ -15);
+        AchievementUnlockNotice.popRasterTarget(param2 ^ -15);
         ProxyAuthenticationRequiredException.field_c.drawWithOpacity(param1 + this.field_s, param3 + this.field_j, this.field_A);
     }
 
@@ -126,7 +126,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4) {
+    final static void drawHalfBlendedFlatSpan(int param0, int param1, int param2, int param3, int[] param4) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;

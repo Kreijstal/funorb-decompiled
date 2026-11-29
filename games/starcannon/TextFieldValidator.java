@@ -10,7 +10,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(String param0, boolean param1);
 
-    final static PowerupType a(int param0, int param1) {
+    final static PowerupType findPowerupTypeById(int param0, int param1) {
         int var3 = 0;
         PowerupType[] var2;
         int var4;
@@ -65,9 +65,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return stackIn_7_0;
     }
 
-    public static void d(byte param0) {
+    public static void clearValidatorClassReference(byte param0) {
         if (param0 <= 87) {
-          TextFieldValidator.a(94, -47);
+          TextFieldValidator.findPowerupTypeById(94, -47);
         }
         field_i = null;
     }

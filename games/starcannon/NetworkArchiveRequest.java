@@ -9,7 +9,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     static String field_y;
     static String field_x;
 
-    final static PendingHighscoreSubmission a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8) {
+    final static PendingHighscoreSubmission createAndQueueHighscoreSubmission(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8) {
         PendingHighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         int[] var10 = null;
@@ -21,11 +21,11 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           if (param5 >= -67) {
             var10 = (int[]) null;
-            NetworkArchiveRequest.a(58, -25, 122, -39, (int[]) null, 47, 64, -83, 118);
+            NetworkArchiveRequest.createAndQueueHighscoreSubmission(58, -25, 122, -39, (int[]) null, 47, 64, -83, 118);
           }
           var9 = new PendingHighscoreSubmission(param0, param7, param1, param2, param6, param3, param4);
           LoginCredentialType.field_e.addLast(68, var9);
-          SocketArchiveNetworkClient.a(param8, var9, 0);
+          SocketArchiveNetworkClient.writeHighscoreSubmissionPacket(param8, var9, 0);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -86,7 +86,7 @@ final class DialogFrameAndLogoTiming {
             }
           }
           var9Lifetime1 = var18.field_v;
-          LoginAccountCreationResources.b(true);
+          LoginAccountCreationResources.pushRasterState(true);
           var18.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f);
           var16 = new Sprite(var9Lifetime1, var9Lifetime1);
@@ -100,7 +100,7 @@ final class DialogFrameAndLogoTiming {
           var12 = new Sprite(var18.field_u - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
-          AchievementUnlockNotice.a(-80);
+          AchievementUnlockNotice.popRasterTarget(-80);
           CachedArchiveSource.field_r = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fc.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

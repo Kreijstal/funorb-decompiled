@@ -6,7 +6,7 @@ final class InstructionsAndAchievementResources {
     static String field_c;
     static String field_a;
 
-    final static void a(int param0) {
+    final static void reopenLeaderboardLoginPanel(int param0) {
         if (!ModalDialogHost.field_x) {
           throw new IllegalStateException();
         }

@@ -1082,7 +1082,7 @@ final class TrackerMusicPlayer extends PcmMixerListener {
         }
     }
 
-    final synchronized void a(int param0) {
+    final synchronized void setTrackerPlaybackGain(int param0) {
         this.field_cb = param0;
     }
 

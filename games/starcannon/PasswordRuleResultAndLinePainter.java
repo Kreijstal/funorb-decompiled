@@ -6,7 +6,7 @@ final class PasswordRuleResultAndLinePainter {
     static boolean field_b;
     static FullscreenAndMenuSpriteState field_c;
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4) {
+    final static void drawGradientFieldBorder(int param0, int param1, int param2, boolean param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -48,11 +48,11 @@ final class PasswordRuleResultAndLinePainter {
         throw new IllegalStateException();
     }
 
-    public static void a(boolean param0) {
+    public static void clearValidationClassReferences(boolean param0) {
         field_a = null;
         field_c = null;
         if (param0) {
-          PasswordRuleResultAndLinePainter.a(89, -5, -15, false, 94);
+          PasswordRuleResultAndLinePainter.drawGradientFieldBorder(89, -5, -15, false, 94);
         }
     }
 

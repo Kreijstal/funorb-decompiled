@@ -97,7 +97,7 @@ final class TooltipAndIndexedSpriteSupport {
         }
     }
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, SpriteButtonRenderer.field_w, DialogFrameAndLogoTiming.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], CheckBoxWidget.field_C[0], FullscreenAndMenuSpriteState.field_c[0], ArchiveDataAndUnreadMessageState.field_g);
         UsernameAndConfirmationResources.clearSpriteDecodeBuffers((byte) 64);
         if (param0 == 14609) {

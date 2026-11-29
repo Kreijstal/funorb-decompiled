@@ -29,16 +29,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_p == null) {
           return null;
         }
-        PendingRankingTableRequest.a(PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d - this.field_K + this.field_i, 1);
+        PendingRankingTableRequest.setTooltipAnchor(PowerupGuideAndOverlaySupport.field_c, AgeAndAchievementMenuResources.field_d - this.field_K + this.field_i, 1);
         if (param0 != 12606) {
           return (String) null;
         }
         return this.field_p;
     }
 
-    final static void k(int param0) {
+    final static void onClientServicesInitialized(int param0) {
         if (param0 <= 65) {
-          ValidatedTextField.k(69);
+          ValidatedTextField.onClientServicesInitialized(69);
         }
     }
 
@@ -124,7 +124,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(var2_int + 1);
-            var5 = DequeWidgetContainer.a((byte) 63, var3);
+            var5 = DequeWidgetContainer.validateEmailLocalPart((byte) 63, var3);
             if (var5 == null) {
               return HuffmanDecoder.validateEmailDomain(var4, 112);
             }

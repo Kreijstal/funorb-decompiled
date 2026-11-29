@@ -53,7 +53,7 @@ final class PowerupGuideAndOverlaySupport {
     }
 
     final static void shutDownGameClient(int param0) {
-        PendingHighscoreSubmission.a(param0 ^ param0);
+        PendingHighscoreSubmission.exitFullscreenAndRestoreCanvas(param0 ^ param0);
         if (DialogMessagePane.field_E != null) {
           AchievementUnlockNotice.detachCanvasInputListeners(DialogMessagePane.field_E, false);
         }

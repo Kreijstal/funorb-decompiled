@@ -75,7 +75,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
         return new int[8];
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void drawAccountDialogLayers(boolean param0, boolean param1) {
         if (!param0) {
           return;
         }
@@ -144,7 +144,7 @@ final class HyperlinkRendererAndOfferParameters implements WidgetRenderer {
         }
     }
 
-    final static void b(byte param0) {
+    final static void handleIntRecordReply(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

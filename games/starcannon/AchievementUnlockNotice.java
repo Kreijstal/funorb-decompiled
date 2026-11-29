@@ -15,7 +15,7 @@ final class AchievementUnlockNotice extends IntrusiveNode {
           DisplayMode.detachKeyboardListeners(param1, (java.awt.Component) ((Object) param0));
           MouseInput.detachMouseListeners((java.awt.Component) ((Object) param0), (byte) -64);
           if (param1) {
-            AchievementUnlockNotice.a(1);
+            AchievementUnlockNotice.popRasterTarget(1);
           }
           if (null == ContentTransitionDialog.field_eb) {
             return;
@@ -40,7 +40,7 @@ final class AchievementUnlockNotice extends IntrusiveNode {
         this.field_g = param0;
     }
 
-    final static boolean d(int param0) {
+    final static boolean shouldValidateCurrentLoginIdentifier(int param0) {
         if (param0 == -15200) {
           return AlphaWidgetContainer.field_x == MenuScreen.field_a ? true : false;
         }
@@ -48,7 +48,7 @@ final class AchievementUnlockNotice extends IntrusiveNode {
         return AlphaWidgetContainer.field_x == MenuScreen.field_a ? true : false;
     }
 
-    final static void a(int param0) {
+    final static void popRasterTarget(int param0) {
         ScoreSubmissionAndVictoryText var1 = (ScoreSubmissionAndVictoryText) (HighscoreAndBackdropResources.field_a.removeLast(46));
         if (var1 == null) {
           throw new IllegalStateException();

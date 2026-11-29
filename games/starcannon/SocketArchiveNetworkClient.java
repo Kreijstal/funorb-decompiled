@@ -162,7 +162,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(int param0, PendingHighscoreSubmission param1, int param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, PendingHighscoreSubmission param1, int param2) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

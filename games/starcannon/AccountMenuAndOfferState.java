@@ -81,7 +81,7 @@ final class AccountMenuAndOfferState {
         return stackIn_50_0;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAchievementQueryPacket(int param0, int param1) {
         BitPacketBuffer var2 = PlayfieldEffect.field_b;
         var2.writeCipheredByte((byte) 61, param0);
         var2.writeByte(param1, -109);
@@ -123,7 +123,7 @@ final class AccountMenuAndOfferState {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void markActiveAppletStarted(boolean param0) {
         if (!param0) {
           return;
         }

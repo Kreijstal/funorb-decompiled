@@ -22,8 +22,8 @@ final class LoadingTextAndAchievementArtwork {
         if (IntrusiveDeque.field_d < 2) {
           return AccountRequestState.field_c;
         }
-        if (null != LastLoginAndArchiveState.field_b) {
-          if (!LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 125)) {
+        if (null != MeshMaterial.field_b) {
+          if (!MeshMaterial.field_b.ensureIndexLoaded((byte) 125)) {
             return MeshVertexData.field_L;
           }
           return HuffmanDecoder.field_e;

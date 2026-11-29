@@ -162,7 +162,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (BoundedRandomAccessFile.field_d == param1) {
               var3 = NameSuggestionsPanel.field_D;
               this.field_f = this.field_f + 10;
-              if (EmailValidationAndDialogState.a(-10214)) {
+              if (EmailValidationAndDialogState.isAdaptiveCanvasResizeAllowed(-10214)) {
                 var3 = ConfirmedEmailAvailabilityValidator.field_m;
                 this.field_f = this.field_f + 20;
               }

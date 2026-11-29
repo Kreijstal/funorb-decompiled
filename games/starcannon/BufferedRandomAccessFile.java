@@ -93,7 +93,7 @@ final class BufferedRandomAccessFile {
 
     }
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int findMembershipSlideshowActionAt(int param0, int param1, boolean param2) {
         if (null == KeyboardInput.field_c) {
           return -1;
         }
@@ -259,12 +259,12 @@ final class BufferedRandomAccessFile {
         field_f = null;
     }
 
-    final static void b(int param0) {
+    final static void initializeAccountDialogHost(int param0) {
         ArchiveNetworkClient.field_j = SocketConnector.getSharedWidgetTheme(param0 - 35671);
         ArchiveProvider.field_b = new ModalDialogHost();
         IntrusiveDequeIterator.openAccountLoginPanel(true, true, 2);
         if (param0 != 30000) {
-          BufferedRandomAccessFile.a(105, -112, false);
+          BufferedRandomAccessFile.findMembershipSlideshowActionAt(105, -112, false);
         }
     }
 

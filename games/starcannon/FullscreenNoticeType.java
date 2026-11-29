@@ -72,7 +72,7 @@ final class FullscreenNoticeType {
     }
 
     final static void showAccountLoginPanel(String param0, boolean param1, int param2, boolean param3) {
-        AccountValidationResult.b(-1);
+        AccountValidationResult.resetAccountFlowState(-1);
         ArchiveProvider.field_b.closeAllDialogs(26756);
         if (param2 != 0) {
           return;

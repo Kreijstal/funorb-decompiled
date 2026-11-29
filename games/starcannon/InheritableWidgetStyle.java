@@ -47,7 +47,7 @@ class InheritableWidgetStyle extends BaseMenuWidgetStyle {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    final static void f(int param0) {
+    final static void handleSessionFlagClearPacket(int param0) {
         WeightedObjectCache.field_g = false;
         RichTextLayout.field_p.readUnsignedByte(7909);
         if (param0 != 0) {

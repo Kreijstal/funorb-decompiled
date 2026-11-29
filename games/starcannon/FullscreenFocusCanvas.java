@@ -10,11 +10,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static int field_g;
     static int field_d;
 
-    final static void a(Sprite[] param0, int param1, int param2, Sprite[] param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, int param12, int param13, BitmapFont param14) {
+    final static void configureAccountOverlayDisplay(Sprite[] param0, int param1, int param2, Sprite[] param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, int param12, int param13, BitmapFont param14) {
         try {
           int var15_int = -85 / ((param5 + 30) / 62);
           Sprite[] var16 = (Sprite[]) null;
-          UsernameAndConfirmationResources.a(0, param2, 0, 31944, ClientExceptionSupport.field_a, param12, 480, param7, BufferedSocket.field_m, param1, AccountServiceResult.field_b, param14, param6, param0, param9, param13, (Sprite[]) null, param3, param11, param10, param4);
+          UsernameAndConfirmationResources.configureInterfaceThemeFromFrameSprites(0, param2, 0, 31944, ClientExceptionSupport.field_a, param12, 480, param7, BufferedSocket.field_m, param1, AccountServiceResult.field_b, param14, param6, param0, param9, param13, (Sprite[]) null, param3, param11, param10, param4);
           RichTextLayout.configureFullscreenAndInput(param8, 480);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qc.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ',' + param12 + ',' + param13 + ',' + (param14 != null ? "{...}" : "null") + ')');
@@ -106,7 +106,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static void a(boolean param0) {
+    final static void showDisplayNameChangePanel(boolean param0) {
         if (null != StripedProgressWidget.field_G) {
           StripedProgressWidget.field_G.closeDialog(-110);
         }
@@ -120,7 +120,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void paint(java.awt.Graphics param0) {
     }
 
-    final static int a(String param0, boolean param1, int param2, boolean param3, int param4, String param5) {
+    final static int pollGameLoginRequest(String param0, boolean param1, int param2, boolean param3, int param4, String param5) {
         try {
           int stackIn_4_0 = 0;
           int stackIn_30_0 = 0;
@@ -170,7 +170,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             }
             if (param4 != -1) {
               var9 = (BitmapFont) null;
-              FullscreenFocusCanvas.a((Sprite[]) null, -12, 123, (Sprite[]) null, 4, 6, -76, 11, true, -78, -110, (BitmapFont) null, 9, 62, (BitmapFont) null);
+              FullscreenFocusCanvas.configureAccountOverlayDisplay((Sprite[]) null, -12, 123, (Sprite[]) null, 4, 6, -76, 11, true, -78, -110, (BitmapFont) null, 9, 62, (BitmapFont) null);
             }
             if (GameTitleAndFullscreenText.field_d == BossMusicAndConnectionState.field_c &&
               NetworkGameClient.pollIncomingPacketBytes(127, 1)) {

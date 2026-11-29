@@ -130,9 +130,9 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static void b(int param0) {
+    final static void onGameSocketTimeout(int param0) {
         if (param0 != 0) {
-          ArchiveSourceManager.b(77);
+          ArchiveSourceManager.onGameSocketTimeout(77);
         }
     }
 

@@ -29,7 +29,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_w = new IntrusiveDeque();
     }
 
-    final static void j(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = StarCannon.field_A;
         WeaponInstructionsAndLoginMethod.field_d.resetTiming((byte) -78);

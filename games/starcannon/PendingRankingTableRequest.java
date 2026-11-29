@@ -13,7 +13,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
     int field_i;
     int field_h;
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void beginAccountMenuFade(int param0, byte param1, int param2) {
         if (param1 == 60) {
           QuickChatPhraseDefinition.field_o = param0;
           TextLineMetrics.field_e = 1;
@@ -39,7 +39,7 @@ final class PendingRankingTableRequest extends IntrusiveNode {
         field_m = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         PowerupDescriptionsAndTypes.field_e = param1;
         if (param2 != 1) {
           return;

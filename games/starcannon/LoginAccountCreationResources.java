@@ -112,7 +112,7 @@ final class LoginAccountCreationResources {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearAccountArtworkReferences(boolean param0) {
         if (!param0) {
           field_d = null;
           field_f = null;
@@ -128,7 +128,7 @@ final class LoginAccountCreationResources {
         field_g = null;
     }
 
-    final static void b(boolean param0) {
+    final static void pushRasterState(boolean param0) {
         ScoreSubmissionAndVictoryText var1 = (ScoreSubmissionAndVictoryText) (ReflectionCheckRequest.field_h.removeLast(77));
         if (var1 == null) {
           var1 = new ScoreSubmissionAndVictoryText();

@@ -11,7 +11,7 @@ final class DirectByteStorage extends ByteStorage {
         PcmOutputWorker.field_f = 0;
         Bzip2State.field_a = param0;
         EventQueueAndGameDataSupport.field_a = new MenuSelectionInput(2);
-        EventQueueAndGameDataSupport.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true));
+        EventQueueAndGameDataSupport.field_a.initializeSelection(false, param1, -1, BufferedRandomAccessFile.findMembershipSlideshowActionAt(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true));
     }
 
     final void setBytes(int param0, byte[] param1) {

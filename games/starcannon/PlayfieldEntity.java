@@ -54,7 +54,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                 param2 > Math.abs(-var10.field_q + this.field_u))) {
                 if (var10.field_i == 3) {
                   for (var11 = 0; var11 < 20; var11++) {
-                    BossSpritesAndAccountHints.a(new PlayfieldEffect(var10.field_d, var10.field_q, HighscoreAndAccountCharacterSupport.field_a[var11], HighscoreAndAccountCharacterSupport.field_a[(var11 + 5) % 20], 65535, 1), -4001);
+                    BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(var10.field_d, var10.field_q, HighscoreAndAccountCharacterSupport.field_a[var11], HighscoreAndAccountCharacterSupport.field_a[(var11 + 5) % 20], 65535, 1), -4001);
                   }
                 }
                 if (var10.field_h == 1 &&
@@ -100,7 +100,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             if (param5 > fieldTemp$0 &&
               this.field_r % (-FullscreenFocusCanvas.field_d + 3) == 0) {
               for (var9 = 0; param0 > var9; var9++) {
-                BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(64, 32) - 16, FullscreenNoticeResources.nextGameplayRandomInt(-126, 64) + 64, 6), -4001);
+                BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(64, 32) - 16, FullscreenNoticeResources.nextGameplayRandomInt(-126, 64) + 64, 6), -4001);
               }
             }
           }
@@ -312,12 +312,12 @@ final class PlayfieldEntity extends IntrusiveNode {
             }
             this.field_r = this.field_r + 1;
             if (this.field_r < 128) {
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(65, 32), -16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(50, 32), FullscreenNoticeResources.nextGameplayRandomInt(-127, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 48), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 48) - 24, FullscreenNoticeResources.nextGameplayRandomInt(47, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(117, 64) - 32, this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 64) - 32, FullscreenNoticeResources.nextGameplayRandomInt(-30, 64) + 64), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(91, 32), 16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(17, 32), 64 + FullscreenNoticeResources.nextGameplayRandomInt(25, 64)), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-24 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-127, 48), 64 + FullscreenNoticeResources.nextGameplayRandomInt(96, 64)), -4001);
-              BossSpritesAndAccountHints.a(new PlayfieldEffect(-16 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(119, 32)), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32) + 32, FullscreenNoticeResources.nextGameplayRandomInt(19, 64) + 64), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(65, 32), -16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(50, 32), FullscreenNoticeResources.nextGameplayRandomInt(-127, 64) + 64), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-24 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-126, 48), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 48) - 24, FullscreenNoticeResources.nextGameplayRandomInt(47, 64) + 64), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(117, 64) - 32, this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(29, 64) - 32, FullscreenNoticeResources.nextGameplayRandomInt(-30, 64) + 64), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-16 + this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(91, 32), 16 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(17, 32), 64 + FullscreenNoticeResources.nextGameplayRandomInt(25, 64)), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-24 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(-128, 48)), -40 + this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-127, 48), 64 + FullscreenNoticeResources.nextGameplayRandomInt(96, 64)), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect(-16 + (this.field_f + FullscreenNoticeResources.nextGameplayRandomInt(119, 32)), this.field_u + FullscreenNoticeResources.nextGameplayRandomInt(-126, 32) + 32, FullscreenNoticeResources.nextGameplayRandomInt(19, 64) + 64), -4001);
             }
             if (this.field_r > 192) {
               this.field_u = 480;
@@ -335,7 +335,7 @@ final class PlayfieldEntity extends IntrusiveNode {
                   this.field_r = 256;
                   if (!MouseInput.isOfflineMode(119)) {
                     ScoreMilestoneState.unlockScoreMilestoneAchievements(true, (byte) -98);
-                    HighscoreAndAccountCharacterSupport.a(WhirlpoolHasher.field_l + 3 * ScoreAndInputEventState.field_a, 23820);
+                    HighscoreAndAccountCharacterSupport.submitHighscoreForRun(WhirlpoolHasher.field_l + 3 * ScoreAndInputEventState.field_a, 23820);
                     DialogFrameAndLogoTiming.field_e = DialogFrameAndLogoTiming.field_e - (BitPacketBuffer.field_k << 1);
                     BitPacketBuffer.field_k = 0;
                   } else {
@@ -970,7 +970,7 @@ final class PlayfieldEntity extends IntrusiveNode {
             this.field_g = -91;
           }
           var10 = new PlayfieldEffect(this.field_f + param8, param0 + this.field_u, param4, param5, param1, param7, param6, 0);
-          if (BossSpritesAndAccountHints.a(var10, -4001)) {
+          if (BossSpritesAndAccountHints.insertPlayfieldEffect(var10, -4001)) {
             var10.field_a = this.field_f;
           }
           return;
@@ -990,9 +990,9 @@ final class PlayfieldEntity extends IntrusiveNode {
 
     final static void submitIdentifierAndStartLogin(byte param0, String param1) {
         try {
-          LastLoginAndArchiveState.setRequestedDisplayName(param1, 8192);
+          MeshMaterial.setRequestedDisplayName(param1, 8192);
           int var2_int = -81 / ((-14 - param0) / 60);
-          AccountSessionAndAchievementIconState.a(false, (byte) 106, LoginScreenState.field_c);
+          AccountSessionAndAchievementIconState.showLoginProgressDialog(false, (byte) 106, LoginScreenState.field_c);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bf.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -1008,7 +1008,7 @@ final class PlayfieldEntity extends IntrusiveNode {
         RuntimeException var11 = null;
         try {
           var13 = new PlayfieldEffect(param9 + param4, param1 + this.field_u, param3, param0, param6, param2, param8, 0);
-          if (BossSpritesAndAccountHints.a(var13, -4001)) {
+          if (BossSpritesAndAccountHints.insertPlayfieldEffect(var13, -4001)) {
             var13.field_a = param9;
           }
           if (param7 != -11) {

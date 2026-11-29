@@ -42,14 +42,14 @@ final class SignupAndLowGraphicsResources {
           }
           return 100;
         }
-        if (LastLoginAndArchiveState.field_b != null) {
-          if (!LastLoginAndArchiveState.field_b.ensureIndexLoaded((byte) 100)) {
+        if (MeshMaterial.field_b != null) {
+          if (!MeshMaterial.field_b.ensureIndexLoaded((byte) 100)) {
             return 14;
           }
-          if (!LastLoginAndArchiveState.field_b.hasGroupName(-20955, "")) {
+          if (!MeshMaterial.field_b.hasGroupName(-20955, "")) {
             return 29;
           }
-          if (!LastLoginAndArchiveState.field_b.tryLoadGroupByName("", -9883)) {
+          if (!MeshMaterial.field_b.tryLoadGroupByName("", -9883)) {
             return 29;
           }
         }

@@ -18,7 +18,7 @@ final class ScoreSubmissionAndVictoryText extends IntrusiveNode {
           if (param1 != 26095) {
             field_l = (String) null;
           }
-          LoginAccountCreationResources.b(true);
+          LoginAccountCreationResources.pushRasterState(true);
           SoftwareRasterizer.setRasterBuffer(param0.field_B, param0.field_x, param0.field_q);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

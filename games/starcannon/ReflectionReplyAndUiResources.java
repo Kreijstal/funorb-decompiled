@@ -34,7 +34,7 @@ final class ReflectionReplyAndUiResources extends IntrusiveNode {
         return stackIn_6_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final static void retintGreenRasterPixels(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

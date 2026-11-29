@@ -20,7 +20,7 @@ abstract class ArchiveProvider {
         return RasterProjectionTables.field_b[param0 & 2047];
     }
 
-    public static void a(byte param0) {
+    public static void clearArchiveProviderReferences(byte param0) {
         field_f = null;
         if (param0 == 13) {
           field_b = null;
@@ -36,7 +36,7 @@ abstract class ArchiveProvider {
         field_e = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingShortValueRequests(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         ReflectionReplyAndUiResources var4 = null;

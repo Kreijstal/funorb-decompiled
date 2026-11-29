@@ -67,7 +67,7 @@ final class PcmOutputWorker implements Runnable {
             }
             if (KeyboardInput.field_a == 1) {
               if (2 == AccountTextComparisonAndLayout.field_d.status) {
-                stackIn_16_0 = StrongCacheEntry.a(2, -1);
+                stackIn_16_0 = StrongCacheEntry.recordArchiveSocketFailureAndRotatePort(2, -1);
                 return stackIn_16_0;
               }
               if (AccountTextComparisonAndLayout.field_d.status == 1) {
@@ -87,13 +87,13 @@ final class PcmOutputWorker implements Runnable {
             if (KeyboardInput.field_a == 3) {
               if (0 >= AccountCreationResultPanel.field_sb.availableBytes(122)) {
                 if (AchievementUnlockNotice.field_f < ClientClockAndFramePresentation.correctedCurrentTimeMillis(63)) {
-                  stackIn_33_0 = StrongCacheEntry.a(2, -2);
+                  stackIn_33_0 = StrongCacheEntry.recordArchiveSocketFailureAndRotatePort(2, -2);
                   return stackIn_33_0;
                 }
               } else {
                 var1_int = AccountCreationResultPanel.field_sb.readByteOrEof(488852616);
                 if (var1_int != 0) {
-                  stackIn_28_0 = StrongCacheEntry.a(2, var1_int);
+                  stackIn_28_0 = StrongCacheEntry.recordArchiveSocketFailureAndRotatePort(2, var1_int);
                   return stackIn_28_0;
                 }
                 KeyboardInput.field_a = KeyboardInput.field_a + 1;
@@ -112,7 +112,7 @@ final class PcmOutputWorker implements Runnable {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return StrongCacheEntry.a(2, -3);
+            return StrongCacheEntry.recordArchiveSocketFailureAndRotatePort(2, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -106,7 +106,7 @@ final class BenefitsScreenResources {
             ReflectionCheckRequest.field_t = null;
             SecondaryNodeQueueWithCursor.field_a = PendingHighscoreSubmission.field_f.copy();
             SecondaryNodeQueueWithCursor.field_a.bindAsRenderTarget();
-            ReflectionReplyAndUiResources.a(0, SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_f / 3, 0, 64, true);
+            ReflectionReplyAndUiResources.retintGreenRasterPixels(0, SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_f / 3, 0, 64, true);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(GameTitleAndFullscreenText.field_b);
             CanvasAndAudioSetup.field_d = (-KeyboardInput.field_c.field_v + PasswordHintAndPopupResources.field_a.field_v) / 2 + 390;
@@ -269,7 +269,7 @@ final class BenefitsScreenResources {
             PasswordHintAndPopupResources.field_a.draw(434, 390);
             SpriteState.field_z.draw(0, 0);
             if (EventQueueAndGameDataSupport.field_a.field_k == 1) {
-              ReflectionReplyAndUiResources.a(392, -4 + PasswordHintAndPopupResources.field_a.field_u, 7 * PasswordHintAndPopupResources.field_a.field_v / 12, 436, 64, true);
+              ReflectionReplyAndUiResources.retintGreenRasterPixels(392, -4 + PasswordHintAndPopupResources.field_a.field_u, 7 * PasswordHintAndPopupResources.field_a.field_v / 12, 436, 64, true);
             }
             stackIn_61_0 = 112;
             stackIn_62_1 = (EventQueueAndGameDataSupport.field_a.field_k == 1);

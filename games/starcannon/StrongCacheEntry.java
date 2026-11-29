@@ -7,7 +7,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_q;
     private Object field_r;
 
-    final static void b(boolean param0, int param1) {
+    final static void decodePackedContactPreferences(boolean param0, int param1) {
         TextLayout.field_a = (55 & param1) >> 4;
         if (2 < TextLayout.field_a) {
           TextLayout.field_a = 2;
@@ -39,7 +39,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         return 255 & param1;
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveSocketFailureAndRotatePort(int param0, int param1) {
         int var2;
         int var3;
         var3 = StarCannon.field_A;

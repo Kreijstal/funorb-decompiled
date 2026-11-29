@@ -20,7 +20,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         var1 = -85 / ((54 - param0) / 61);
         if (LoginScreenState.field_a == 10 ||
           !PacketBuffer.alwaysTrue((byte) -72)) {
-          NodeHashTableIterator.b(81);
+          NodeHashTableIterator.beginLeaderboardLogin(81);
           LoginScreenState.field_a = 11;
         }
         CommonUiAndMeshRenderingSupport.field_a = true;

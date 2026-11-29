@@ -27,11 +27,11 @@ final class FullscreenAndMenuSpriteState {
         PendingAchievementStatusRequest var2 = new PendingAchievementStatusRequest();
         ClientExceptionSupport.field_d.addLast(124, var2);
         if (param1 == 113) {
-          AccountMenuAndOfferState.a(param0, 1);
+          AccountMenuAndOfferState.writeAchievementQueryPacket(param0, 1);
           return var2;
         }
         field_a = (PlatformTaskDispatcher) null;
-        AccountMenuAndOfferState.a(param0, 1);
+        AccountMenuAndOfferState.writeAchievementQueryPacket(param0, 1);
         return var2;
     }
 

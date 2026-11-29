@@ -21,7 +21,7 @@ final class PowerupAndPendingRequests {
           if (!ProxySocketConnector.isSecondaryDialogBlockingInput(897584976)) {
             if (MenuSelectionInput.field_a != null &&
               MenuSelectionInput.field_a.focusLost) {
-              PendingHighscoreSubmission.a(0);
+              PendingHighscoreSubmission.exitFullscreenAndRestoreCanvas(0);
               DelayedPcmStream.field_q.showDialog((byte) 85, (UiWidget) (new FullscreenStatusDialog(DelayedPcmStream.field_q, BoundedRandomAccessFile.field_d)));
             }
             return;
@@ -55,7 +55,7 @@ final class PowerupAndPendingRequests {
           }
           var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.beginForward(-3905));
           while (var4 != null) {
-            SocketArchiveNetworkClient.a(param0, var4, 0);
+            SocketArchiveNetworkClient.writeHighscoreSubmissionPacket(param0, var4, 0);
             var4 = (PendingHighscoreSubmission) (LoginCredentialType.field_e.nextForward(-16913));
           }
           var5 = (PendingRankingTableRequest) (IndexedSpriteState.field_c.beginForward(-3905));

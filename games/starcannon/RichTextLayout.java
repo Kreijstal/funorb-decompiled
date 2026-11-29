@@ -144,7 +144,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isOnlineLoginStageDisconnected(byte param0) {
         if (param0 != -91) {
           field_n = (String[]) null;
           if (LoginScreenState.field_a < 10) {

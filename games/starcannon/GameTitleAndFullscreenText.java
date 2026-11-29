@@ -17,7 +17,7 @@ final class GameTitleAndFullscreenText {
         return (int)(1000000000L / GraphicsAndResumeMenuLabels.field_c);
     }
 
-    final static int d(int param0) {
+    final static int getOverlayContentHeight(int param0) {
         if (param0 != 20) {
           GameTitleAndFullscreenText.isAsciiDigit(-3, 'E');
           return DiskCacheWorker.field_b;

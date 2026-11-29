@@ -30,7 +30,7 @@ final class AccountFeedbackMessages {
               EmailValidationAndDialogState.field_c.setAccountAndClearPassword((byte) -79, StandardContentDialog.field_hb);
             }
             if (10 == param1) {
-              FullscreenFocusCanvas.a(false);
+              FullscreenFocusCanvas.showDisplayNameChangePanel(false);
               var3_int = 0;
             }
             if (var3_int != 0) {

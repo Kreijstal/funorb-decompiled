@@ -327,7 +327,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
             }
             var21.drawRotatedAboutBilinear(112, 144, var21.field_x << 4, var21.field_q << 4, -this.field_N << 10, 4096);
-            AchievementUnlockNotice.a(-85);
+            AchievementUnlockNotice.popRasterTarget(-85);
             this.field_K.drawAdditive(var9 - (var21.field_x >> 1), var10 - var21.field_q, 256);
             return;
           }
@@ -371,7 +371,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var25.drawRotatedAboutBilinear(112, 144, var25.field_x << 4, var25.field_q << 4, -this.field_N << 10, 4096);
-          AchievementUnlockNotice.a(-85);
+          AchievementUnlockNotice.popRasterTarget(-85);
           this.field_K.drawAdditive(var9Lifetime3 - (var25.field_x >> 1), var10Lifetime3 - var25.field_q, 256);
           return;
         }
@@ -424,7 +424,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var34.drawRotatedAboutBilinear(112, 144, var34.field_x << 4, var34.field_q << 4, -this.field_N << 10, 4096);
-          AchievementUnlockNotice.a(-85);
+          AchievementUnlockNotice.popRasterTarget(-85);
           this.field_K.drawAdditive(var9Lifetime1 - (var34.field_x >> 1), var10Lifetime1 - var34.field_q, 256);
           return;
         }
@@ -449,7 +449,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             ScoreSubmissionAndVictoryText.pushSpriteRasterTarget(this.field_K, 26095);
           }
           var27.drawRotatedAboutBilinear(112, 144, var27.field_x << 4, var27.field_q << 4, -this.field_N << 10, 4096);
-          AchievementUnlockNotice.a(-85);
+          AchievementUnlockNotice.popRasterTarget(-85);
           this.field_K.drawAdditive(var9Lifetime2 - (var27.field_x >> 1), var10Lifetime2 - var27.field_q, 256);
           return;
         }
@@ -488,7 +488,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var30.drawRotatedAboutBilinear(112, 144, var30.field_x << 4, var30.field_q << 4, -this.field_N << 10, 4096);
-        AchievementUnlockNotice.a(-85);
+        AchievementUnlockNotice.popRasterTarget(-85);
         this.field_K.drawAdditive(var9Lifetime2 - (var30.field_x >> 1), var10Lifetime2 - var30.field_q, 256);
         return;
     }

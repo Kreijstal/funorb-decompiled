@@ -132,7 +132,7 @@ class UiWidget extends IntrusiveNode {
         this.setBounds(this.field_s, this.field_i, (byte) 126, this.field_f, this.field_j);
     }
 
-    public static void c(byte param0) {
+    public static void clearWidgetClassReference(byte param0) {
         field_r = null;
         if (param0 >= -35) {
           UiWidget.splitOnCharacter(125, ':', (String) null);

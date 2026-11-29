@@ -146,7 +146,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, FullscreenCountdownAndTooltipState param1, int param2) {
+    final static void writeIntValueRequestPacket(byte param0, FullscreenCountdownAndTooltipState param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

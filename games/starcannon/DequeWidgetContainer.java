@@ -87,7 +87,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void f(int param0) {
+    final static void handleAchievementResponsePacket(int param0) {
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -463,7 +463,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static PasswordRuleResultAndLinePainter a(byte param0, String param1) {
+    final static PasswordRuleResultAndLinePainter validateEmailLocalPart(byte param0, String param1) {
         PasswordRuleResultAndLinePainter stackIn_3_0 = null;
         PasswordRuleResultAndLinePainter stackIn_6_0 = null;
         PasswordRuleResultAndLinePainter stackIn_12_0 = null;
@@ -1165,7 +1165,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var4 = var1.readString(-72);
             BrowserCookieAndGameResources.field_a = ((String) (var4)).intern();
             var5 = var1.readUnsignedByte(7909);
-            StrongCacheEntry.b(true, var5);
+            StrongCacheEntry.decodePackedContactPreferences(true, var5);
             return;
           }
           if (StartupAndTriangleRenderingSupport.field_d == null) {

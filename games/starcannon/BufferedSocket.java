@@ -150,9 +150,9 @@ final class BufferedSocket implements Runnable {
         return this.field_d.read();
     }
 
-    final static LastLoginAndArchiveState[] decodeLogoMaterialTable(BitPacketBuffer param0, byte param1) {
+    final static MeshMaterial[] decodeLogoMaterialTable(BitPacketBuffer param0, byte param1) {
         int var5 = 0;
-        LastLoginAndArchiveState[] stackIn_13_0 = null;
+        MeshMaterial[] stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -160,8 +160,8 @@ final class BufferedSocket implements Runnable {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        LastLoginAndArchiveState[] var4 = null;
-        LastLoginAndArchiveState var6 = null;
+        MeshMaterial[] var4 = null;
+        MeshMaterial var6 = null;
         int var6_int = 0;
         int var7 = 0;
         var7 = StarCannon.field_A;
@@ -171,13 +171,13 @@ final class BufferedSocket implements Runnable {
             return null;
           }
           var3 = param0.readBits(param1 - 99, 12);
-          var4 = new LastLoginAndArchiveState[var3];
+          var4 = new MeshMaterial[var3];
           if (param1 != 107) {
             field_o = (String) null;
           }
           for (var5 = 0; var3 > var5; var5++) {
             if (UsernameLoginCredentials.readBooleanBit(-2, param0)) {
-              var6 = new LastLoginAndArchiveState();
+              var6 = new MeshMaterial();
               param0.readBits(8, 24);
               param0.readBits(8, 24);
               var6.field_e = param0.readBits(8, 24);
@@ -187,7 +187,7 @@ final class BufferedSocket implements Runnable {
               param0.readBits(param1 ^ 99, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param0.readBits(8, BrowserCookieAndGameResources.a(false, -1 + var5));
+              var6_int = param0.readBits(8, BrowserCookieAndGameResources.signedBitLength(false, -1 + var5));
               var4[var5] = var4[var6_int];
             }
           }

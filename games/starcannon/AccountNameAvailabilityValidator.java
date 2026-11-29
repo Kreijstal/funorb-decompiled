@@ -222,7 +222,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var2 = RichTextWidget.field_H.beginForward(param1 - 3839);
           while (var2 != null) {
-            AccountSessionAndAchievementIconState.a(param1 ^ -32459, param0);
+            AccountSessionAndAchievementIconState.writeSavedDataStatusQuery(param1 ^ -32459, param0);
             var2 = RichTextWidget.field_H.nextForward(-16913);
           }
           return;

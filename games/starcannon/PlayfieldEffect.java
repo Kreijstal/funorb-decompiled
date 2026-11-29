@@ -129,7 +129,7 @@ final class PlayfieldEffect {
               }
               if (var6 == 11) {
                 var8 = this;
-                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var8), 13), -4001);
+                BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var8), 13), -4001);
                 var4 = -16;
                 var3 = -this.field_d + this.field_a;
                 var5 = (int)Math.sqrt((double)(var3 * var3 + var4 * var4));
@@ -206,17 +206,17 @@ final class PlayfieldEffect {
                   this.field_d = this.field_d - 1;
                   this.field_a = this.field_a - 1;
                   var9 = this;
-                  BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var9), 14), -4001);
+                  BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var9), 14), -4001);
                   this.field_d = this.field_d + 1;
                   this.field_a = this.field_a + 1;
                 }
                 var10 = this;
-                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var10), 14), -4001);
+                BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var10), 14), -4001);
                 this.field_d = this.field_d + 1;
                 this.field_a = this.field_a + 1;
               }
               var11 = this;
-              BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var11), 14), -4001);
+              BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var11), 14), -4001);
               if (this.field_i > 1) {
                 this.field_a = this.field_a + 1;
                 this.field_d = this.field_d + 1;
@@ -224,12 +224,12 @@ final class PlayfieldEffect {
                   this.field_a = this.field_a + 1;
                   this.field_d = this.field_d + 1;
                   var12 = this;
-                  BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var12), 14), -4001);
+                  BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var12), 14), -4001);
                   this.field_a = this.field_a - 1;
                   this.field_d = this.field_d - 1;
                 }
                 var13 = this;
-                BossSpritesAndAccountHints.a(new PlayfieldEffect((PlayfieldEffect) (var13), 14), -4001);
+                BossSpritesAndAccountHints.insertPlayfieldEffect(new PlayfieldEffect((PlayfieldEffect) (var13), 14), -4001);
                 this.field_d = this.field_d - 1;
                 this.field_a = this.field_a - 1;
               }

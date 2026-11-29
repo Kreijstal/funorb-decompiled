@@ -17,7 +17,7 @@ class BaseMenuWidgetStyle extends DualLinkNode {
         field_p = null;
     }
 
-    final static PcmStreamMixer d(int param0) {
+    final static PcmStreamMixer getStartupPcmMixer(int param0) {
         if (param0 >= -8) {
           field_q = (String[]) null;
           return LoginCredentials.field_d;

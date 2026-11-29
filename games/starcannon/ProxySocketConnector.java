@@ -130,14 +130,14 @@ final class ProxySocketConnector extends SocketConnector {
                         var18 = -1 + (RasterProjectionTables.field_f - var17);
                       }
                       if (var17 < 0) {
-                        ModalDialog.a(var17 + var18, 27, var16Lifetime2, param2, param6);
+                        ModalDialog.drawHalfBlendedFlatSpan(var17 + var18, 27, var16Lifetime2, param2, param6);
                       } else {
-                        ModalDialog.a(var18, 56, var16Lifetime2 + var17, param2, param6);
+                        ModalDialog.drawHalfBlendedFlatSpan(var18, 56, var16Lifetime2 + var17, param2, param6);
                       }
                     } else {
                       if (0 <= var17 &&
                         var17 < RasterProjectionTables.field_f) {
-                        ModalDialog.a(var18, 125, var16Lifetime2 + var17, param2, param6);
+                        ModalDialog.drawHalfBlendedFlatSpan(var18, 125, var16Lifetime2 + var17, param2, param6);
                       }
                     }
                   }
@@ -181,14 +181,14 @@ final class ProxySocketConnector extends SocketConnector {
                     var17Lifetime1 = RasterProjectionTables.field_f - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 < 0) {
-                    ModalDialog.a(var17Lifetime1 + var16Lifetime1, 25, var15Lifetime1, param2, param6);
+                    ModalDialog.drawHalfBlendedFlatSpan(var17Lifetime1 + var16Lifetime1, 25, var15Lifetime1, param2, param6);
                   } else {
-                    ModalDialog.a(var17Lifetime1, 38, var16Lifetime1 + var15Lifetime1, param2, param6);
+                    ModalDialog.drawHalfBlendedFlatSpan(var17Lifetime1, 38, var16Lifetime1 + var15Lifetime1, param2, param6);
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
                     var16Lifetime1 < RasterProjectionTables.field_f) {
-                    ModalDialog.a(var17Lifetime1, param7 ^ -45, var15Lifetime1 + var16Lifetime1, param2, param6);
+                    ModalDialog.drawHalfBlendedFlatSpan(var17Lifetime1, param7 ^ -45, var15Lifetime1 + var16Lifetime1, param2, param6);
                   }
                 }
               }

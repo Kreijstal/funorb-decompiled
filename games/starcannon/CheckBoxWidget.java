@@ -33,7 +33,7 @@ final class CheckBoxWidget extends InteractiveWidget {
             field_A = (String) null;
           }
           while (var2 != null) {
-            AccountMenuAndOfferState.a(param1, 1);
+            AccountMenuAndOfferState.writeAchievementQueryPacket(param1, 1);
             var2 = ClientExceptionSupport.field_d.nextForward(-16913);
           }
           return;
@@ -73,9 +73,9 @@ final class CheckBoxWidget extends InteractiveWidget {
         field_A = null;
     }
 
-    final static boolean f(int param0) {
+    final static boolean isSessionMenuActive(int param0) {
         if (param0 != -23093) {
-          CheckBoxWidget.f(-117);
+          CheckBoxWidget.isSessionMenuActive(-117);
           return StartupAndTriangleRenderingSupport.field_c;
         }
         return StartupAndTriangleRenderingSupport.field_c;

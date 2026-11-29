@@ -269,7 +269,7 @@ final class AccountServiceResult {
               }
             }
           }
-          LastLoginAndArchiveState.field_d = CharacterEncodingAndFrameState.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
+          MeshMaterial.field_d = CharacterEncodingAndFrameState.field_b + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           DiskCacheWorker.field_b = SoundCache.field_c.field_b * (ByteArrayPoolSupport.field_h + ResizableModalDialog.field_S << 1);
           WeaponInstructionsAndLoginMethod.field_g = -(var3_intLifetime1 >> 1) + CharacterEncodingAndFrameState.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < DualLinkNode.field_h.length; var4Lifetime2++) {
@@ -324,7 +324,7 @@ final class AccountServiceResult {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new LoginIdentifier(QuickChatPhraseDefinition.getCurrentLoginIdentifier(119), AchievementUnlockNotice.d(-15200));
+        return new LoginIdentifier(QuickChatPhraseDefinition.getCurrentLoginIdentifier(119), AchievementUnlockNotice.shouldValidateCurrentLoginIdentifier(-15200));
     }
 
     public static void clearStaticReferences(int param0) {

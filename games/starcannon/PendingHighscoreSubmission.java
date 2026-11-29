@@ -67,7 +67,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void exitFullscreenAndRestoreCanvas(int param0) {
         if (null == MenuSelectionInput.field_a) {
           return;
         }

@@ -117,7 +117,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param1.message;
               if (param1.statusCode == 248) {
                 if (!param0) {
-                  AccountMenuAndOfferState.a(true);
+                  AccountMenuAndOfferState.markActiveAppletStarted(true);
                 }
                 this.field_ub = true;
                 var4 = KeyboardInput.field_d;

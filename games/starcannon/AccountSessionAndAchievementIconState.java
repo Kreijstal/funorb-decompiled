@@ -8,7 +8,7 @@ final class AccountSessionAndAchievementIconState {
     static String field_c;
     static int field_b;
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void drawClippedAdditiveSpriteGlow(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var9_int = 0;
         int var10 = 0;
         int var11 = 0;
@@ -18,7 +18,7 @@ final class AccountSessionAndAchievementIconState {
           var9_int = -param6 + param3 + (param0.field_w + param5);
           var10 = param4 + (param0.field_w + param3 + param5);
           if (param1 != 14432) {
-            AccountSessionAndAchievementIconState.a((Sprite) null, -46, 99, -84, -72, -58, -75, 1, -19);
+            AccountSessionAndAchievementIconState.drawClippedAdditiveSpriteGlow((Sprite) null, -46, 99, -84, -72, -58, -75, 1, -19);
           }
           var11 = (param0.field_v >> 1) + param0.field_y + param7;
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, var11 + param8);
@@ -44,7 +44,7 @@ final class AccountSessionAndAchievementIconState {
         }
     }
 
-    final static void a(boolean param0, byte param1, String param2) {
+    final static void showLoginProgressDialog(boolean param0, byte param1, String param2) {
         try {
           if (param1 <= 91) {
             field_c = (String) null;
@@ -68,7 +68,7 @@ final class AccountSessionAndAchievementIconState {
         field_c = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeSavedDataStatusQuery(int param0, int param1) {
         BitPacketBuffer var2 = PlayfieldEffect.field_b;
         var2.writeCipheredByte((byte) 28, param1);
         var2.writeByte(1, -63);
@@ -78,13 +78,13 @@ final class AccountSessionAndAchievementIconState {
         var2.writeByte(0, param0 ^ -32447);
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3) {
+    final static void applyPlayfieldGlowBlur(int param0, int[] param1, int param2, int param3) {
         try {
           AccountRegistrationPanel.blurRasterHorizontally(param1, 120, 0, SoftwareRasterizer.field_a, 0, 0, 0, param0, 160, 1920, -93, 0);
-          LogoMeshAndSoftwareDrawing.a(0, 0, 0, SoftwareRasterizer.field_a, 0, 16384, 0, param2, 120, 160);
+          LogoMeshAndSoftwareDrawing.blurRasterVertically(0, 0, 0, SoftwareRasterizer.field_a, 0, 16384, 0, param2, 120, 160);
           if (param3 != 30603) {
             String var5 = (String) null;
-            AccountSessionAndAchievementIconState.a(true, (byte) -89, (String) null);
+            AccountSessionAndAchievementIconState.showLoginProgressDialog(true, (byte) -89, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sc.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

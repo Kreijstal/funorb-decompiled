@@ -16,7 +16,7 @@ final class BrowserCookieAndGameResources {
         }
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int signedBitLength(boolean param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (0 == param1) {
@@ -47,7 +47,7 @@ final class BrowserCookieAndGameResources {
           return var2;
         }
         if (param0) {
-          BrowserCookieAndGameResources.a(false, -64);
+          BrowserCookieAndGameResources.signedBitLength(false, -64);
         }
         var2Lifetime1 = 2;
         if (-65536 > param1) {
@@ -113,7 +113,7 @@ final class BrowserCookieAndGameResources {
             if (param0 >= 82) {
               return;
             }
-            BrowserCookieAndGameResources.a(true, -125);
+            BrowserCookieAndGameResources.signedBitLength(true, -125);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

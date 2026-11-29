@@ -322,7 +322,7 @@ final class GzipDecompressor {
             }
           }
           if (param0) {
-            EventQueueAndGameDataSupport.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true), -104);
+            EventQueueAndGameDataSupport.field_a.updatePointerSelection(BufferedRandomAccessFile.findMembershipSlideshowActionAt(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.findMembershipSlideshowActionAt(AgeAndAchievementMenuResources.field_d, PowerupGuideAndOverlaySupport.field_c, true), -104);
             if (EventQueueAndGameDataSupport.field_a.isClickOrConfirmRequested(0)) {
               if (EventQueueAndGameDataSupport.field_a.field_k == 0) {
                 stackIn_62_0 = 3;
@@ -408,7 +408,7 @@ final class GzipDecompressor {
           return;
         }
         int var1 = ClientException.getOverlayContentWidth(6940);
-        int var2 = GameTitleAndFullscreenText.d(20);
+        int var2 = GameTitleAndFullscreenText.getOverlayContentHeight(20);
         AccountMenuAndOfferState.field_c.drawFrame(-TextFieldValidator.field_g + WeaponInstructionsAndLoginMethod.field_g, (TextFieldValidator.field_g << 1) + var1, 122, AccountNameAvailabilityValidator.field_m - FullscreenFocusCanvas.field_g, var2 + (FullscreenFocusCanvas.field_g << 1));
         KeyboardInput.drawMenuChoices(1000);
     }

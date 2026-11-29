@@ -26,7 +26,7 @@ final class NameValidationAndMenuSelection {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearNameValidationReferences(int param0) {
         field_c = null;
         field_a = null;
         if (param0 != -1) {
