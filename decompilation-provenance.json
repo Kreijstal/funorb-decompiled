@@ -11188,17 +11188,17 @@
       "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
       "sources": {
         "files": 300,
-        "sha256": "17c1552118422d89d5f3aa161ab18a0bb12c9cdb9e1d759acf960181b9c2ada1"
+        "sha256": "ccbf73bfed4274e57ad18b278357c050cd442190fc7fe2f06246bd828932410c"
       },
       "dictionary": {
         "path": "decompilation/torchallenge-naming.json",
-        "sha256": "7d278c2418687927d1dda1763983cf574e2775ad21c46b5a6e7df4a2096e5dfd"
+        "sha256": "7965c12de1e8fab42942f49c05b874137428f682aa4f58474297e3ee7c307743"
       },
       "readingGuide": {
         "path": "games/torchallenge/README.md",
-        "sha256": "f5333a7a5a8620fcb12189e9c3a1d9636c235e21632cb44c0d912ee26e23409c"
+        "sha256": "521ba48cc3efeb37127ca00797da68da5a4d462a505f99d71e0dd92a75027d84"
       },
-      "rulesSha256": "59a17c76cdf822c08b46879df3ffe7318a370fac86daa844d03ee24ea096decd",
+      "rulesSha256": "9fe939a724f8d15ad0a60f29669bd2b1cd8d47120813a1fa28971f0a501f5dd7",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13397,7 +13397,7 @@
         },
         "publishedSources": {
           "files": 300,
-          "sha256": "17c1552118422d89d5f3aa161ab18a0bb12c9cdb9e1d759acf960181b9c2ada1"
+          "sha256": "ccbf73bfed4274e57ad18b278357c050cd442190fc7fe2f06246bd828932410c"
         }
       },
       "torquing": {

@@ -79,15 +79,15 @@ final class mg {
 
     final static void a(boolean param0, int param1, int param2) {
         int var4 = 0;
-        PcmSample var3 = bf.field_c[param2][param1];
+        PcmSample var3 = ReceivedChatMessage.field_c[param2][param1];
         int var4Lifetime1;
         if (param0) {
-          var4 = bf.field_d[param1][param2];
+          var4 = ReceivedChatMessage.field_d[param1][param2];
           ol.playSoundEffectAtRate(-123, var3, var4);
           return;
         }
         mg.a(true, -93, -2);
-        var4Lifetime1 = bf.field_d[param1][param2];
+        var4Lifetime1 = ReceivedChatMessage.field_d[param1][param2];
         ol.playSoundEffectAtRate(-123, var3, var4Lifetime1);
     }
 

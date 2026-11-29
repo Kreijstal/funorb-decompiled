@@ -87,7 +87,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendDecodedRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_13_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
@@ -279,14 +279,14 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               ea.field_e = ea.field_e + 1;
               var4 = ea.field_e;
               var5 = 32 + ea.field_e * 4;
-              ba.field_i = new TowerSceneRenderer(var5, var4);
+              SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5, var4);
               decompiledSharedTail0 = (var6 != 0);
             }
             if (decompiledSharedTail0) {
               ea.field_e = 6 + (ea.field_e + 1 >> 1) - 1;
               var4 = -1 + (-6 + (ea.field_e + 1) << 1);
               var5 = 32;
-              ba.field_i = new TowerSceneRenderer(var5, var4);
+              SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5, var4);
             }
             if (IntHashTable.field_a == null) {
               WeightedCacheEntry.initializeAbsoluteSineTable((byte) -77);
@@ -327,16 +327,16 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               if (!gh.field_x) {
                 var4 = ea.field_e;
                 var5Lifetime1 = 32 + ea.field_e * 4;
-                ba.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
+                SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
                 if (var6 != 0) {
                   var4 = (1 + (ea.field_e - 6) << 1) - 1;
                   var5Lifetime1 = 32;
-                  ba.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
+                  SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
                 }
               } else {
                 var4 = (1 + (ea.field_e - 6) << 1) - 1;
                 var5Lifetime1 = 32;
-                ba.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
+                SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
               }
               if (null == IntHashTable.field_a) {
                 WeightedCacheEntry.initializeAbsoluteSineTable((byte) -112);
@@ -350,7 +350,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               if (ResourceArchive.field_j == null) {
                 ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
               }
-              ol.field_g = ba.field_i;
+              ol.field_g = SpriteAndPanelRenderSupport.field_i;
               ea.field_g = null;
             }
             RichTextWidget.field_O = true;

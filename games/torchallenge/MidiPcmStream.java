@@ -296,7 +296,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (var5Lifetime4 == 64) {
           if (var6Lifetime3 >= 64) {
-            this.field_J[var4Lifetime4] = p.bitwiseOr(this.field_J[var4Lifetime4], 1);
+            this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 1);
           } else {
             this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -2);
           }
@@ -306,7 +306,7 @@ final class MidiPcmStream extends PcmStream {
             this.releaseUnmappedVoices(var4Lifetime4, -101);
             this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -3);
           } else {
-            this.field_J[var4Lifetime4] = p.bitwiseOr(this.field_J[var4Lifetime4], 2);
+            this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 2);
           }
         }
         if (var5Lifetime4 == 99) {
@@ -350,7 +350,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (var5Lifetime4 == 81) {
           if (64 <= var6Lifetime3) {
-            this.field_J[var4Lifetime4] = p.bitwiseOr(this.field_J[var4Lifetime4], 4);
+            this.field_J[var4Lifetime4] = TowerProjectionAndSpriteState.bitwiseOr(this.field_J[var4Lifetime4], 4);
           } else {
             this.resetChannelVoicePhases(var4Lifetime4, -870);
             this.field_J[var4Lifetime4] = jh.bitwiseAnd(this.field_J[var4Lifetime4], -5);

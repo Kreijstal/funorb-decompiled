@@ -541,18 +541,18 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           TriangleRasterViewport.syncViewportToRasterClip();
           IterableNodeHashTable.field_g = 11;
-          ch.field_b = new int[260];
+          TowerAndPanelRenderSupport.field_b = new int[260];
           if (param0 != -50) {
             return;
           }
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            ch.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
+            TowerAndPanelRenderSupport.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < ch.field_b.length) {
-            ch.field_b[var5] = 255;
+          while (var5 < TowerAndPanelRenderSupport.field_b.length) {
+            TowerAndPanelRenderSupport.field_b[var5] = 255;
             var5++;
           }
           return;

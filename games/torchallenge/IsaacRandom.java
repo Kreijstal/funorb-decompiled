@@ -175,23 +175,23 @@ final class IsaacRandom {
         int var2_intLifetime2;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (o.field_l > 0) {
+          if (ShortValueRequest.field_l > 0) {
             if (MusicPatchPcmStream.field_p == null) {
               IterableNodeHashTable.a((byte) -86);
             }
-            o.field_l = o.field_l - 1;
-            if (0 == o.field_l) {
+            ShortValueRequest.field_l = ShortValueRequest.field_l - 1;
+            if (0 == ShortValueRequest.field_l) {
               GameApplet.field_o = 0;
               RichTextWidget.field_O = true;
             }
           }
-          if (o.field_l > 0 &&
+          if (ShortValueRequest.field_l > 0 &&
             BufferedSocket.field_p.field_db <= 0) {
             RichTextWidget.field_O = true;
-            o.field_l = 0;
+            ShortValueRequest.field_l = 0;
             GameApplet.field_o = 0;
           }
-          if (o.field_l == 0 &&
+          if (ShortValueRequest.field_l == 0 &&
             ok.field_a != null) {
             AlternateNumericLoginCredentials.f(127);
           }

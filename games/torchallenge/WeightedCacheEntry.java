@@ -33,7 +33,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           }
           var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var11);
         }
-        p.clearDecodedSpriteData(0);
+        TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
     }
 
@@ -49,7 +49,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawAttackHitPuffs(int param0, int param1, int param2) {
         int var15 = 0;
         int var16 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -90,7 +90,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                   var6 = var6 - (var10 >> 1) * 256 / 64;
                   var5 = var5 + var6 / 256;
                   var6 = var6 % 256;
-                  qb.a(var4, var5, param1, param0, var3_int, var6, -2140919664);
+                  PointerAndTowerProjectionSupport.projectFractionalTowerPosition(var4, var5, param1, param0, var3_int, var6, -2140919664);
                   var14 = SecondaryNodeDeque.field_a[CommonInterfaceAssets.field_c][var12];
                   var7 = MusicPatchNode.field_n[0];
                   var8 = MusicPatchNode.field_n[2];

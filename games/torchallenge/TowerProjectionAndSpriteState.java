@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class TowerProjectionAndSpriteState {
     static int field_b;
     static int[][][] field_f;
     static String[][] field_d;
@@ -25,7 +25,7 @@ final class p {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void projectTowerStripEdges(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int[] dupTemp$0 = null;
         int[] dupTemp$1 = null;
         int var8;
@@ -58,12 +58,12 @@ final class p {
         }
         var12 = IntHashTable.field_a[var8];
         var13 = IntHashTable.field_a[var9];
-        SocketConnector.field_l[param3][param2][0][0] = 320 + var10 * (CrossfadingMidiPcmStream.a(1870096848, var12, 23592960) >> 16);
-        SocketConnector.field_l[param3][param2][0][1] = 320 + var11 * (CrossfadingMidiPcmStream.a(1870096848, var13, 23592960) >> 16);
-        SocketConnector.field_l[param3][param2][1][0] = (CrossfadingMidiPcmStream.a(1870096848, var12, 19398656) >> 16) * var10 + 320;
-        SocketConnector.field_l[param3][param2][1][1] = 320 + var11 * (CrossfadingMidiPcmStream.a(1870096848, var13, 19398656) >> 16);
-        SocketConnector.field_l[param3][param2][2][0] = (CrossfadingMidiPcmStream.a(1870096848, var12, 18874368) >> 16) * var10 + 320;
-        SocketConnector.field_l[param3][param2][2][1] = 320 + var11 * (CrossfadingMidiPcmStream.a(1870096848, var13, 18874368) >> 16);
+        SocketConnector.field_l[param3][param2][0][0] = 320 + var10 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var12, 23592960) >> 16);
+        SocketConnector.field_l[param3][param2][0][1] = 320 + var11 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var13, 23592960) >> 16);
+        SocketConnector.field_l[param3][param2][1][0] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var12, 19398656) >> 16) * var10 + 320;
+        SocketConnector.field_l[param3][param2][1][1] = 320 + var11 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var13, 19398656) >> 16);
+        SocketConnector.field_l[param3][param2][2][0] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var12, 18874368) >> 16) * var10 + 320;
+        SocketConnector.field_l[param3][param2][2][1] = 320 + var11 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var13, 18874368) >> 16);
         ArchiveNetworkClient.field_a[param3][param2] = param4 + param1 / 32;
         if (param6 > -5) {
           return;
@@ -80,11 +80,11 @@ final class p {
           param4 > 64) &&
           (param4 > 0 ||
           param4 < -64)) {
-          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = 360 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16);
-          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = 296 + (CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16);
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = 360 + (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16);
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = 296 + (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16);
         } else {
-          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16) + 360;
-          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = -(CrossfadingMidiPcmStream.a(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16) + 296;
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][0] = -(CrossfadingMidiPcmStream.multiplyFixed16(1870096848, CrossfadingMidiPcmStream.field_m[16 + var8], 23592960) >> 16) + 360;
+          IntrusiveDequeCursor.field_b[ArchiveNetworkClient.field_a[param3][param2]][1] = -(CrossfadingMidiPcmStream.multiplyFixed16(1870096848, CrossfadingMidiPcmStream.field_m[var8 + 16], 19398656) >> 16) + 296;
         }
     }
 
@@ -107,12 +107,12 @@ final class p {
             return false;
           }
           if (param0 != 16) {
-            p.clearDecodedSpriteData(72);
+            TowerProjectionAndSpriteState.clearDecodedSpriteData(72);
           }
           var2_long = ol.correctedCurrentTimeMillis(256);
           if (IntrusiveDeque.field_b != 0 &&
             StandardContentDialog.field_tb < 0) {
-            var4_ref_lc = (lc) (ba.field_a.first((byte) -5));
+            var4_ref_lc = (lc) (SpriteAndPanelRenderSupport.field_a.first((byte) -5));
             if (var4_ref_lc != null &&
               var2_long > var4_ref_lc.field_l) {
               var4_ref_lc.unlink(true);
@@ -160,7 +160,7 @@ final class p {
             for (var6 = 0; var6 < PcmOutputWorker.field_i; var6++) {
               var5.field_q[var6] = ClientTimingAndPacketState.field_b.payload[var6];
             }
-            ba.field_a.addLast(var5, -111);
+            SpriteAndPanelRenderSupport.field_a.addLast(var5, -111);
             StandardContentDialog.field_tb = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -185,7 +185,7 @@ final class p {
         field_d = (String[][]) null;
         field_a = (int[][]) null;
         if (!param0) {
-          p.clearDecodedSpriteData(-93);
+          TowerProjectionAndSpriteState.clearDecodedSpriteData(-93);
         }
         field_f = (int[][][]) null;
         field_c = (String[][]) null;

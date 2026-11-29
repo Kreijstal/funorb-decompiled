@@ -509,7 +509,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime64 = MouseInputHandler.readLocalizedTextResource(95, "HELP_POSTS_OFF");
           if (var2Lifetime64 != null) {
-            o.field_n = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime64);
+            ShortValueRequest.field_n = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime64);
           }
           var2Lifetime65 = MouseInputHandler.readLocalizedTextResource(95, "benefits,0");
           if (var2Lifetime65 != null) {
@@ -940,35 +940,35 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime171 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,0,0");
           if (null != var2Lifetime171) {
-            p.field_c[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime171);
+            TowerProjectionAndSpriteState.field_c[0][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime171);
           }
           var2Lifetime172 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,0,1");
           if (null != var2Lifetime172) {
-            p.field_c[0][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime172);
+            TowerProjectionAndSpriteState.field_c[0][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime172);
           }
           var2Lifetime173 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,1,0");
           if (var2Lifetime173 != null) {
-            p.field_c[1][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime173);
+            TowerProjectionAndSpriteState.field_c[1][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime173);
           }
           var2Lifetime174 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,1,1");
           if (var2Lifetime174 != null) {
-            p.field_c[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime174);
+            TowerProjectionAndSpriteState.field_c[1][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime174);
           }
           var2Lifetime175 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,2,0");
           if (null != var2Lifetime175) {
-            p.field_c[2][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime175);
+            TowerProjectionAndSpriteState.field_c[2][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime175);
           }
           var2Lifetime176 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,2,1");
           if (var2Lifetime176 != null) {
-            p.field_c[2][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime176);
+            TowerProjectionAndSpriteState.field_c[2][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime176);
           }
           var2Lifetime177 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,3,0");
           if (var2Lifetime177 != null) {
-            p.field_c[3][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime177);
+            TowerProjectionAndSpriteState.field_c[3][0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime177);
           }
           var2Lifetime178 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,3,1");
           if (null != var2Lifetime178) {
-            p.field_c[3][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime178);
+            TowerProjectionAndSpriteState.field_c[3][1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime178);
           }
           var2Lifetime179 = MouseInputHandler.readLocalizedTextResource(95, "NOT_AVAILABLE");
           if (var2Lifetime179 != null) {

@@ -4,7 +4,7 @@
 final class TextLineMetrics {
     static String[] field_b;
     int[] field_g;
-    static cf field_a;
+    static GameConnectionState field_a;
     int field_d;
     int field_e;
     static int[] field_h;
@@ -137,7 +137,7 @@ final class TextLineMetrics {
     }
 
     static {
-        field_a = new cf();
+        field_a = new GameConnectionState();
         field_h = new int[8192];
         field_c = null;
         field_f = new int[][]{new int[]{8, 8, 8}, new int[]{8, 8, 8}, new int[]{4, 4, 4}, new int[]{4, 4, 4}, new int[]{8, 8, 8}, new int[]{8, 8, 8}, new int[]{8, 0, 0}, new int[]{4, 4, 4}, new int[]{12, 8, 16}, new int[]{0, 8, 0}, new int[]{0, 8, 0}, new int[]{6, 0, 0}, new int[]{0, 0, 6}, new int[]{6, 0, 0}, new int[]{0, 6, 0}, new int[]{0, 0, 6}};

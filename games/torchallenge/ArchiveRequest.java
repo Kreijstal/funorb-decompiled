@@ -6,7 +6,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_v;
     boolean field_p;
     static int field_r;
-    static cf field_t;
+    static GameConnectionState field_t;
     static int[] field_w;
     static PlatformTaskDispatcher field_u;
     static int[] field_q;
@@ -21,7 +21,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int[][] param4, int[][] param5, int param6) {
+    final static void shadeTowerStripSprites(int param0, int param1, int[] param2, int param3, int[][] param4, int[][] param5, int param6) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -124,7 +124,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           field_r = 30;
         }
         IndexedSprite var1 = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[0], ImageProducerRasterBuffer.field_t[0], MusicPatchPcmStream.field_r[0], TextLayout.field_e[0], NineSliceFrame.field_a[0], WhirlpoolHasher.field_m);
-        p.clearDecodedSpriteData(0);
+        TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
     }
 
@@ -136,7 +136,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     static {
         field_r = 256;
-        field_t = new cf();
+        field_t = new GameConnectionState();
         field_w = new int[4];
         field_q = new int[]{0, 0};
     }

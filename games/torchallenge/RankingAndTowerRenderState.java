@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wc {
+final class RankingAndTowerRenderState {
     static String field_i;
     static int field_b;
     static String field_f;
@@ -12,7 +12,7 @@ final class wc {
     static int[] field_d;
     static int[][] field_c;
 
-    final static void a(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void sortRankingRowIndices(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -65,8 +65,8 @@ final class wc {
                 }
               }
             }
-            wc.a(param0, param1, param2, param3, var9, param5, var8);
-            wc.a(param0, param1, var10, var8, param4, param5, param6);
+            RankingAndTowerRenderState.sortRankingRowIndices(param0, param1, param2, param3, var9, param5, var8);
+            RankingAndTowerRenderState.sortRankingRowIndices(param0, param1, var10, var8, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param6 - 1; var7_intLifetime1 > param3; var7_intLifetime1--) {
@@ -217,7 +217,7 @@ final class wc {
           }
           if (param0 >= -1) {
             var10 = (byte[]) null;
-            wc.encodeCp1252Subsequence((byte) -48, 61, (CharSequence) null, (byte[]) null, -43, 68);
+            RankingAndTowerRenderState.encodeCp1252Subsequence((byte) -48, 61, (CharSequence) null, (byte[]) null, -43, 68);
           }
           stackIn_69_0 = var6_int;
           return stackIn_69_0;

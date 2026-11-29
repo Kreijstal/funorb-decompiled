@@ -122,7 +122,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var23 = 0;
           if (var21 == 0 &&
             var20Lifetime1 == 64 &&
-            var22Lifetime1 < ba.field_i.field_a) {
+            var22Lifetime1 < SpriteAndPanelRenderSupport.field_i.field_a) {
             var24 = SingleChildWidgetContainer.field_E[var15][var22Lifetime1];
             if ((var24 & 1) > 0) {
               var23 = 0;

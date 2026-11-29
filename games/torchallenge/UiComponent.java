@@ -666,7 +666,7 @@ class UiComponent extends IntrusiveNode {
           ClientClockAndInterfaceSupport.configureOverlayFonts(param14, param12, 67, param11);
           qc.a((byte) -118, param5, param18, param15, param16);
           ok.a(param9, param7, (byte) -126);
-          LevelProgressRequest.a(param19, param17, (byte) 27, param20, param0, param8);
+          LevelProgressRequest.configureDialogFrameBorders(param19, param17, (byte) 27, param20, param0, param8);
           AccountServiceResult.a(param4, param2, (byte) 69, param10);
           DirectByteStorage.a(param3, param13, true, param1);
           return;

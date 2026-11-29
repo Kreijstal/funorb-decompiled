@@ -38,10 +38,10 @@ final class cl extends DefaultTextWidgetRenderer {
         try {
           PasswordValidator.field_o.serviceOutput();
           StrongCacheEntry.field_B.serviceOutput();
-          qb.field_b = qb.field_b - 1;
+          PointerAndTowerProjectionSupport.field_b = PointerAndTowerProjectionSupport.field_b - 1;
           var1_int = 120 % ((param0 + 61) / 54);
-          if (qb.field_b == 0) {
-            qb.field_b = 200;
+          if (PointerAndTowerProjectionSupport.field_b == 0) {
+            PointerAndTowerProjectionSupport.field_b = 200;
             var2 = (SoundEffectPlayback) (tj.field_e.first((byte) 112));
             while (var2 != null) {
               if (!var2.field_k.isLinked(11163)) {

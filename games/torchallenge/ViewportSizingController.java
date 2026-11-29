@@ -17,7 +17,7 @@ final class ViewportSizingController {
     private float field_v;
     private int field_u;
     private int field_n;
-    static cf field_s;
+    static GameConnectionState field_s;
     private int field_r;
     private int field_q;
     private int field_m;
@@ -97,8 +97,8 @@ final class ViewportSizingController {
           if (gh.field_x) {
             var7 = -12 + var7 * 2 + 1;
           }
-          ba.field_i.rebuildTowerColumnProjection((byte) 121);
-          ba.field_i.buildCroppedTowerSpriteCache(2, var7);
+          SpriteAndPanelRenderSupport.field_i.rebuildTowerColumnProjection((byte) 121);
+          SpriteAndPanelRenderSupport.field_i.buildCroppedTowerSpriteCache(2, var7);
           MenuAndAccountSupport.field_b = true;
         }
         var6 = 0;
@@ -107,10 +107,10 @@ final class ViewportSizingController {
           var6 = stackIn_9_0;
           ub.field_i = false;
         }
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
         NodeHashTableIterator.field_j = null;
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-        ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
         BufferedSocket.field_p.projectEntityBoundsToScreen(DualLinkNodeHashTable.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
         BufferedSocket.field_p.drawLevelEntity((byte) 79, RichTextWidget.field_R, DualLinkNodeHashTable.field_g);
         if (param1 != -1) {
@@ -434,7 +434,7 @@ final class ViewportSizingController {
 
     static {
         field_c = 0;
-        field_s = new cf();
+        field_s = new GameConnectionState();
         field_p = "Achieved";
         field_d = new int[]{10, 50, 250, 1000};
         field_a = "Creating your account";

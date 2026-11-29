@@ -6,9 +6,9 @@ final class hh {
     static Sprite field_b;
     static int[][][] field_c;
 
-    final static int[] b(int param0, int param1, int param2) {
+    final static int[] buildRotationTransform(int param0, int param1, int param2) {
         if (param1 != 7429) {
-          hh.b(-62, -101, 108);
+          hh.buildRotationTransform(-62, -101, 108);
         }
         int var3 = ai.sampleFixedPointSine(true, param0);
         int var4 = lc.lookupFixedPointCosine(-88, param0);
@@ -21,7 +21,7 @@ final class hh {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void allocateRankingRowBuffers(int param0, int param1, int param2) {
         if (param0 == 2) {
           if (ConfirmedEmailAvailabilityValidator.field_s == null ||
             !(param2 <= ConfirmedEmailAvailabilityValidator.field_s.length)) {

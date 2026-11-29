@@ -81,7 +81,7 @@ final class ik {
           if (param0 != 76) {
             field_b = 6L;
           }
-          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
+          while (65536 <= CrossfadingMidiPcmStream.multiplyFixed16(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
             ub.field_h = ub.field_h + 1;
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
@@ -110,7 +110,7 @@ final class ik {
               }
             }
             if (FullscreenNoticeType.field_d >= SavedGameUpdate.field_m) {
-              p.field_b = DirectByteStorage.field_j;
+              TowerProjectionAndSpriteState.field_b = DirectByteStorage.field_j;
               if (PasswordValidator.field_r) {
                 DirectByteStorage.field_j = DirectByteStorage.field_j + 1;
                 if (var2_int <= DirectByteStorage.field_j) {
@@ -173,7 +173,7 @@ final class ik {
                 return stackIn_61_0;
               }
             }
-            while (DequeWidgetContainer.e((byte) -44)) {
+            while (DequeWidgetContainer.pollKeyboardEvent((byte) -44)) {
               ByteStorage.field_c.handleArrowNavigation(0, 0);
               if (ByteStorage.field_c.isActivationRequested((byte) 79)) {
                 if (ByteStorage.field_c.field_j == 0) {
@@ -228,7 +228,7 @@ final class ik {
           if (param0 != 76) {
             field_b = 6L;
           }
-          while (65536 <= CrossfadingMidiPcmStream.a(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
+          while (65536 <= CrossfadingMidiPcmStream.multiplyFixed16(1870096848, EmailLoginCredentials.field_i, SavedGameUpdate.field_o)) {
             ub.field_h = ub.field_h + 1;
             EmailLoginCredentials.field_i = EmailLoginCredentials.field_i - SavedGameUpdate.field_o;
           }
@@ -257,7 +257,7 @@ final class ik {
               }
             }
             if (FullscreenNoticeType.field_d >= SavedGameUpdate.field_m) {
-              p.field_b = DirectByteStorage.field_j;
+              TowerProjectionAndSpriteState.field_b = DirectByteStorage.field_j;
               if (PasswordValidator.field_r) {
                 DirectByteStorage.field_j = DirectByteStorage.field_j + 1;
                 if (var2_int <= DirectByteStorage.field_j) {
@@ -320,7 +320,7 @@ final class ik {
                 return stackIn_61_0;
               }
             }
-            while (DequeWidgetContainer.e((byte) -44)) {
+            while (DequeWidgetContainer.pollKeyboardEvent((byte) -44)) {
               ByteStorage.field_c.handleArrowNavigation(0, 0);
               if (ByteStorage.field_c.isActivationRequested((byte) 79)) {
                 if (ByteStorage.field_c.field_j == 0) {

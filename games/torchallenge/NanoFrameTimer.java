@@ -22,16 +22,16 @@ final class NanoFrameTimer extends FrameTimer {
           mg.field_b = 2;
         }
         BufferedSocket.field_j = param1 >> 2 & 3;
-        o.field_i = param1 & 3;
+        ShortValueRequest.field_i = param1 & 3;
         if (BufferedSocket.field_j <= 2) {
-          if (!(o.field_i <= 2)) {
-            o.field_i = 2;
+          if (!(ShortValueRequest.field_i <= 2)) {
+            ShortValueRequest.field_i = 2;
           }
           return;
         }
         BufferedSocket.field_j = 2;
-        if (!(o.field_i <= 2)) {
-          o.field_i = 2;
+        if (!(ShortValueRequest.field_i <= 2)) {
+          ShortValueRequest.field_i = 2;
         }
     }
 

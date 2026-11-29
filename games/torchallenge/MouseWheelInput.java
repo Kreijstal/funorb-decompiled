@@ -19,7 +19,7 @@ abstract class MouseWheelInput {
         try {
           var1_int = 0;
           var2 = param0 ? 1 : 0;
-          while (DequeWidgetContainer.e((byte) 118)) {
+          while (DequeWidgetContainer.pollKeyboardEvent((byte) 118)) {
             DebouncedFieldValidator.field_c.handleVerticalNavigation(15275);
             if (DebouncedFieldValidator.field_c.isActivationRequested((byte) 40)) {
               var1_int = 1;
@@ -132,7 +132,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawScrollingBackgroundClouds(int param0, int param1, int param2) {
         int var24 = 0;
         int var25 = 0;
         int var26 = 0;
@@ -221,10 +221,10 @@ abstract class MouseWheelInput {
               }
             }
             for (var25 = 0; var25 < IntrusiveNode.field_e; var25++) {
-              if (wc.field_e[var25] != null) {
-                for (var26 = 0; wc.field_e[var25].length > var26; var26++) {
-                  var15 = wc.field_e[var25][var26][1];
-                  var13 = wc.field_e[var25][var26][0];
+              if (RankingAndTowerRenderState.field_e[var25] != null) {
+                for (var26 = 0; RankingAndTowerRenderState.field_e[var25].length > var26; var26++) {
+                  var15 = RankingAndTowerRenderState.field_e[var25][var26][1];
+                  var13 = RankingAndTowerRenderState.field_e[var25][var26][0];
                   var16 = var18 + var15;
                   var14 = var17 + var13;
                   if (var16 >= var11 &&
@@ -238,7 +238,7 @@ abstract class MouseWheelInput {
                     if (var16 >= var20 &&
                       var21 > var15 && (var13 < var22 ||
                       var23 <= var14)) {
-                      var19 = wc.field_e[var25][var26][2];
+                      var19 = RankingAndTowerRenderState.field_e[var25][var26][2];
                       ResourceArchive.field_h[var19].drawTransparent(var13, var15);
                     }
                   }

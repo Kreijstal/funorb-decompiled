@@ -29,7 +29,7 @@ class rc extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void spawnAttackHitPuffs(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_33_0 = 0;
         int stackIn_34_0 = 0;
         int stackIn_34_1 = 0;
@@ -158,9 +158,9 @@ class rc extends DualLinkNode {
           var32 = var17;
           var27Lifetime2 = 1;
           while (3 > var27Lifetime2) {
-            var28Lifetime1 = SoundEffectPlayback.b((byte) 57, 32);
-            var29 = SoundEffectPlayback.b((byte) 57, 32);
-            var30 = SoundEffectPlayback.b((byte) 57, 6);
+            var28Lifetime1 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 32);
+            var29 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 32);
+            var30 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 6);
             var17Lifetime1 = var29 + var32 - 16;
             ol.field_c[var22][var27Lifetime2][4] = var30 + 24;
             var16Lifetime1 = -16 + var31 + var28Lifetime1;
@@ -189,7 +189,7 @@ class rc extends DualLinkNode {
     rc() {
     }
 
-    final static void d(int param0) {
+    final static void handleContactListPacket(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_15_0 = 0;
@@ -599,7 +599,7 @@ class rc extends DualLinkNode {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, int param3) {
+    final static int pollAccountUiAction(int param0, int param1, boolean param2, int param3) {
         RuntimeException var4 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

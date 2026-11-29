@@ -45,7 +45,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
             return true;
           }
           GameKeyHandler.field_d = param6;
-          cf.field_f = param5;
+          GameConnectionState.field_f = param5;
           PacketBuffer.field_j = param2;
           cj.field_d = param1;
           GameScreen.field_h = null;

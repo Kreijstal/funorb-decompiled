@@ -342,7 +342,7 @@ abstract class ByteStorage {
             }
           }
           if (param4 == 2 &&
-            o.field_l > 0) {
+            ShortValueRequest.field_l > 0) {
             var11Lifetime2 = IsaacRandom.field_i[1] + 4 - (ec.field_a[1].fullWidth >> 2);
             var12Lifetime2 = IsaacRandom.field_i[2];
             var10Lifetime2 = -(ec.field_a[1].fullWidth >> 2) + IsaacRandom.field_i[0] + 1;
@@ -351,7 +351,7 @@ abstract class ByteStorage {
                 ec.field_a[2].drawTransparent(var10Lifetime2, var11Lifetime2);
               } else {
                 ec.field_a[1].drawTransparent(var10Lifetime2, var11Lifetime2);
-                stackIn_101_0 = p.field_f[var20Lifetime3];
+                stackIn_101_0 = TowerProjectionAndSpriteState.field_f[var20Lifetime3];
                 stackIn_101_1 = (ec.field_a[1].fullWidth >> 2) + var11Lifetime2;
                 stackIn_101_2 = ec.field_a[1].fullHeight >> 1;
                 stackIn_101_3 = 4;
@@ -430,7 +430,7 @@ abstract class ByteStorage {
             if (param4 == 2) {
               var11Lifetime5 = TowerWallArtwork.field_f[1];
               var12Lifetime5 = TowerWallArtwork.field_f[2];
-              var9 = DualLinkNode.field_j + (o.field_l / 50 + 1);
+              var9 = DualLinkNode.field_j + (ShortValueRequest.field_l / 50 + 1);
               var10Lifetime5 = TowerWallArtwork.field_f[0];
               var13Lifetime3 = TowerWallArtwork.field_f[3];
               ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5, (var13Lifetime3 - var18Lifetime1 >> 1) + (var11Lifetime5 + 18), 0, -1);

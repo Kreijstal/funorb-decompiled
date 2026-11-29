@@ -10,7 +10,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_bb;
     private AlphaWidgetContainer field_eb;
     static int[][][] field_kb;
-    private p field_mb;
+    private TowerProjectionAndSpriteState field_mb;
     private UiComponent field_ib;
     static PlatformTask field_cb;
     static int field_jb;

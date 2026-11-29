@@ -32,7 +32,7 @@ final class QuickChatPhrase extends DualLinkNode {
         try {
           LoginCredentials.field_b.processPointerInput(SpriteLoader.field_g, false, RandomAccessCacheFile.field_g, true);
           LoginCredentials.field_b.advanceDialogs(-91);
-          while (DequeWidgetContainer.e((byte) -39)) {
+          while (DequeWidgetContainer.pollKeyboardEvent((byte) -39)) {
             LoginCredentials.field_b.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, 104);
           }
           if (-1 != AlternateNumericLoginCredentials.field_i) {
@@ -85,7 +85,7 @@ final class QuickChatPhrase extends DualLinkNode {
         int var3 = TorChallenge.field_F ? 1 : 0;
         if (null != this.field_x) {
           for (var2 = 0; this.field_x.length > var2; var2++) {
-            this.field_x[var2] = p.bitwiseOr(this.field_x[var2], 32768);
+            this.field_x[var2] = TowerProjectionAndSpriteState.bitwiseOr(this.field_x[var2], 32768);
           }
         }
         if (param0 != 0) {
@@ -188,7 +188,7 @@ final class QuickChatPhrase extends DualLinkNode {
         if (param0 <= 44) {
           return;
         }
-        o var1 = (o) (ve.field_c.first((byte) 116));
+        ShortValueRequest var1 = (ShortValueRequest) (ve.field_c.first((byte) 116));
         if (var1 == null) {
           ob.closeGameSocket(-103);
           return;

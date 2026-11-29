@@ -3,7 +3,7 @@
  */
 abstract class ResizableModalDialog extends ModalDialog {
     private int field_T;
-    static p field_Y;
+    static TowerProjectionAndSpriteState field_Y;
     static int[] field_S;
     private int field_O;
     static int field_Z;
@@ -283,11 +283,11 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation(1);
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createSolidPanelSprites(int param0, int param1, int param2, int param3) {
         if (param1 < 66) {
           return (Sprite[]) null;
         }
-        return TextFieldValidator.a(param0, param3, 1, param2, true);
+        return TextFieldValidator.buildSolidColorNineSliceSprites(param0, param3, 1, param2, true);
     }
 
     final void resizeDialog(int param0, int param1, int param2, boolean param3) {
@@ -424,7 +424,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           AccountRegistrationPanel.k(-50);
           WhirlpoolHasher.buildStartupLogoGlowSprite((byte) 112);
           if (param0 != 127) {
-            ResizableModalDialog.a(30, -88, 66, -60);
+            ResizableModalDialog.createSolidPanelSprites(30, -88, 66, -60);
           }
           IndexedSpriteState.field_c = 0 - vk.field_h;
         } catch (RuntimeException runtimeException) {
@@ -518,7 +518,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static int d(int param0, int param1, int param2) {
+    final static int floorModByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = param1 >> 31 & -1 + param2;
         if (param0 >= -70) {
           return -85;
@@ -528,14 +528,14 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     void resizeCompleted(int param0) {
         if (param0 != 0) {
-          field_Y = (p) null;
+          field_Y = (TowerProjectionAndSpriteState) null;
         }
     }
 
     static {
         field_S = new int[]{32, 31, 31};
         field_W = 4;
-        field_Y = new p();
+        field_Y = new TowerProjectionAndSpriteState();
         field_X = new int[][][][]{new int[][][]{new int[][]{new int[]{25, 50}}, new int[][]{new int[]{25, 50}, new int[]{175, 200}}, new int[][]{new int[]{25, 50}, new int[]{150, 175}}, new int[][]{new int[]{25, 50}, new int[]{150, 175}, new int[]{275, 300}}, new int[][]{new int[]{25, 50}}}, new int[][][]{new int[][]{new int[]{250, 275}}, new int[][]{new int[]{150, 175}, new int[]{250, 275}}, new int[][]{new int[]{125, 150}, new int[]{250, 275}}, new int[][]{new int[]{125, 150}, new int[]{250, 275}, new int[]{375, 400}}, new int[][]{new int[]{250, 275}}}};
     }
 

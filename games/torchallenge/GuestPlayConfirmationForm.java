@@ -73,7 +73,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static boolean f(byte param0) {
+    final static boolean isMainUiReady(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 >= -77) {
           GuestPlayConfirmationForm.resetDeclaredStaticState(-21);
@@ -113,7 +113,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           field_O = (int[]) null;
         }
         BufferedCacheFile.field_e = true;
-        o.field_l = 0;
+        ShortValueRequest.field_l = 0;
         FullscreenFocusCanvas.field_a = true;
         ValidationStatusIcon.field_P = false;
         NanoFrameTimer.field_l = false;

@@ -5,7 +5,7 @@ import java.io.*;
 import java.util.*;
 
 final class ProxySocketConnector extends SocketConnector {
-    static cf field_q;
+    static GameConnectionState field_q;
     static int field_o;
     private java.net.ProxySelector field_n;
     static BinaryBitmapFont field_p;
@@ -395,7 +395,7 @@ final class ProxySocketConnector extends SocketConnector {
 
     static {
         field_o = 0;
-        field_q = new cf();
+        field_q = new GameConnectionState();
     }
 
     @SuppressWarnings("unchecked")

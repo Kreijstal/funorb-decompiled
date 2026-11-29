@@ -55,10 +55,10 @@ final class CheckboxWidget extends InteractiveWidget {
             }
             var6 = new byte[24];
             var2 = var6;
-            if (null != cf.field_d) {
+            if (null != GameConnectionState.field_d) {
               try {
-                cf.field_d.seek(0L, 0);
-                cf.field_d.readFully((byte) -128, var6);
+                GameConnectionState.field_d.seek(0L, 0);
+                GameConnectionState.field_d.readFully((byte) -128, var6);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var2[var3_int] == 0) {
                     continue;
@@ -314,7 +314,7 @@ final class CheckboxWidget extends InteractiveWidget {
         boolean decompiledFrameRemainder0 = true;
         var1 = -73 % ((param0 + 52) / 54);
         if (NameSuggestionsPanel.field_K >= 20 &&
-          GuestPlayConfirmationForm.f((byte) -108) && (!(0 < DraggableWidgetContainer.field_H) ||
+          GuestPlayConfirmationForm.isMainUiReady((byte) -108) && (!(0 < DraggableWidgetContainer.field_H) ||
           LevelDecoder.a((byte) -119))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;

@@ -141,7 +141,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_68_0 = qb.isAsciiDigit(var2.charAt(var3), true);
+                      stackIn_68_0 = PointerAndTowerProjectionSupport.isAsciiDigit(var2.charAt(var3), true);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -155,7 +155,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (Bzip2State.a((byte) -117, (CharSequence) ((Object) var4)) &&
-                        !(RegistrationAgreementPane.a((CharSequence) ((Object) var4), (byte) -85) >= 10)) {
+                        !(RegistrationAgreementPane.parseSignedDecimalInt((CharSequence) ((Object) var4), (byte) -85) >= 10)) {
                         this.redirectToErrorPage((byte) -116, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }

@@ -102,7 +102,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset((byte) 7, var8);
             var11 = var18.getLineIndexForTextOffset((byte) 7, var9);
-            DefaultTextWidgetRenderer.a(param5.field_l + (param5.field_i + param1), param5.field_m + param4, param1 + param5.field_i, param5.field_p + (param4 + param5.field_m), 1);
+            DefaultTextWidgetRenderer.pushIntersectedRasterClip(param5.field_l + (param5.field_i + param1), param5.field_m + param4, param1 + param5.field_i, param5.field_p + (param4 + param5.field_m), 1);
             for (var12 = var10; var12 <= var11; var12++) {
               var13 = var17.field_a[var12];
               if (var10 == var12) {
@@ -379,7 +379,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var13.field_a[1 + var7].field_d;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            DefaultTextWidgetRenderer.a(param2.field_l + param1 + param2.field_i, param2.field_m + param0, param2.field_i + param1, param2.field_p + (param2.field_m + param0), 1);
+            DefaultTextWidgetRenderer.pushIntersectedRasterClip(param2.field_l + param1 + param2.field_i, param2.field_m + param0, param2.field_i + param1, param2.field_p + (param2.field_m + param0), 1);
             ArchiveProvider.field_e.drawStyledLine(var10, var11, (byte) -106, var10, this.field_c, var12);
             ie.b((byte) -9);
           }
@@ -494,7 +494,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(int param0, int param1, int param2, int param3, int param4) {
         if (param4 != 1) {
           return;
         }
@@ -683,7 +683,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = TorChallenge.field_F ? 1 : 0;
         try {
-          DefaultTextWidgetRenderer.a(param1.field_i + param3 + param1.field_l, param1.field_m + param0, param3 + param1.field_i, param1.field_p + param1.field_m + param0, 1);
+          DefaultTextWidgetRenderer.pushIntersectedRasterClip(param1.field_i + param3 + param1.field_l, param1.field_m + param0, param3 + param1.field_i, param1.field_p + param1.field_m + param0, 1);
           var9_int = this.getTextAreaWidth(param1, (byte) -1);
           if (param6 != 3) {
             this.field_c = -22;

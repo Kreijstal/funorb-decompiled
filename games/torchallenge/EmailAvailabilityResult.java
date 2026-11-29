@@ -14,7 +14,7 @@ final class EmailAvailabilityResult {
     final static void resendPendingShortValueRequests(int param0, int param1) {
         int var3 = 0;
         CharSequence var4 = null;
-        o var5 = null;
+        ShortValueRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
@@ -23,10 +23,10 @@ final class EmailAvailabilityResult {
             var4 = (CharSequence) null;
             EmailAvailabilityResult.parseIntInRadix((byte) -81, false, -106, (CharSequence) null);
           }
-          var5 = (o) (ve.field_c.first((byte) -72));
+          var5 = (ShortValueRequest) (ve.field_c.first((byte) -72));
           while (var5 != null) {
             KeyboardAndLoginSupport.writeShortValueRequest(param0, 9082, var5);
-            var5 = (o) (ve.field_c.next(-270));
+            var5 = (ShortValueRequest) (ve.field_c.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

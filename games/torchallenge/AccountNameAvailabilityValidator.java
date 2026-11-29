@@ -71,7 +71,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasSingleBitSetOrZero(int param0, int param1) {
         if (param0 == 17004) {
           return param1 == (-param1 & param1) ? true : false;
         }
@@ -123,7 +123,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             return PacketBuffer.field_l;
           }
-          stackIn_17_0 = qb.field_f;
+          stackIn_17_0 = PointerAndTowerProjectionSupport.field_f;
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,7 +161,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param1 >= 77) {
             return;
           }
-          AccountNameAvailabilityValidator.a(31, -60);
+          AccountNameAvailabilityValidator.hasSingleBitSetOrZero(31, -60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

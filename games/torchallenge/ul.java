@@ -102,7 +102,7 @@ final class ul extends IntrusiveNode {
             }
             var14Lifetime2 = stackIn_15_0;
             var15 = var62[var13] * param3 + param4 * var63[var13] + var64[var13] * param2 >> 8;
-            stackIn_17_0 = ch.field_b;
+            stackIn_17_0 = TowerAndPanelRenderSupport.field_b;
             if (0 > var15) {
               stackIn_18_1 = -var15;
             } else {

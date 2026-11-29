@@ -140,7 +140,7 @@ final class LevelDecoder {
           }
           var4_int++;
           for (var8 = 0; var8 < 64; var8++) {
-            for (var9 = 0; var9 < ba.field_i.field_a; var9++) {
+            for (var9 = 0; var9 < SpriteAndPanelRenderSupport.field_i.field_a; var9++) {
               incrementValue$11 = var4_int;
               var4_int++;
               SingleChildWidgetContainer.field_E[var8][var9] = param1[incrementValue$11];
@@ -158,10 +158,10 @@ final class LevelDecoder {
             var14 = 0;
             ea.field_g = new LevelEntity[(var8Lifetime1 << 8) + var9Lifetime1];
             if (ContentTransitionDialog.field_kb == null ||
-              !(ba.field_i.field_a < ContentTransitionDialog.field_kb[0].length)) {
+              !(SpriteAndPanelRenderSupport.field_i.field_a < ContentTransitionDialog.field_kb[0].length)) {
               ContentTransitionDialog.field_kb = new int[64][][];
               for (var5Lifetime2 = 0; var5Lifetime2 < 64; var5Lifetime2++) {
-                array$5 = new int[ba.field_i.field_a][];
+                array$5 = new int[SpriteAndPanelRenderSupport.field_i.field_a][];
                 ContentTransitionDialog.field_kb[var5Lifetime2] = array$5;
               }
             }
@@ -222,8 +222,8 @@ final class LevelDecoder {
               BufferedSocket.field_p.field_r = ((LevelEntity) (var16)).field_r;
               BufferedSocket.field_p.field_f = ((LevelEntity) (var16)).field_f;
             }
-            ol.field_g = ba.field_i;
-            MusicPatchPcmStream.d(0);
+            ol.field_g = SpriteAndPanelRenderSupport.field_i;
+            MusicPatchPcmStream.hasHelpPostEntity(0);
             ContactEntry.field_lb = 0;
             wj.field_a = 0;
             TowerPassageAndCombatState.field_c = new int[DualLinkNode.field_m][4];
@@ -232,7 +232,7 @@ final class LevelDecoder {
                 TowerPassageAndCombatState.field_c[var5Lifetime2Lifetime2][var17] = -1;
               }
             }
-            ch.a(MarkerSliderWidget.field_O[0], MarkerSliderWidget.field_O[1], 0);
+            TowerAndPanelRenderSupport.sortPairedIntArraysDescending(MarkerSliderWidget.field_O[0], MarkerSliderWidget.field_O[1], 0);
             return;
           }
           return;

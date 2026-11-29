@@ -94,8 +94,8 @@ final class GrowableIntArray {
             var6 = MatchingFieldValidator.field_s[var3];
             if (RandomAccessCacheFile.field_c == 2 &&
               var2 == 1) {
-              if (qb.field_c.length > HighscoreSubmission.field_n.length) {
-                stackIn_19_0 = qb.field_c.length;
+              if (PointerAndTowerProjectionSupport.field_c.length > HighscoreSubmission.field_n.length) {
+                stackIn_19_0 = PointerAndTowerProjectionSupport.field_c.length;
               } else {
                 stackIn_19_0 = HighscoreSubmission.field_n.length;
               }
@@ -335,7 +335,7 @@ final class GrowableIntArray {
             MatchingFieldValidator.field_w = mg.createAccountErrorResult((byte) 15, param1, param0);
           } else {
             stackIn_6_0 = -115;
-            stackIn_7_1 = !(cf.field_f >= 13);
+            stackIn_7_1 = !(GameConnectionState.field_f >= 13);
             MatchingFieldValidator.field_w = MenuAndAccountSupport.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
             var7 = (String[]) null;
             HighscoreQuery.publishAccountNameSuggestions((byte) 73, (String[]) null);

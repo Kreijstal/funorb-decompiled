@@ -15,14 +15,14 @@ final class ah {
 
     final static void b(int param0, int param1) {
         int var2;
-        ba.field_i = null;
+        SpriteAndPanelRenderSupport.field_i = null;
         var2 = 32 + 4 * param0;
         kd.field_m = null;
         if (param1 != -22081) {
           return;
         }
         kd.field_m = new TowerSceneRenderer(var2, param0);
-        ba.field_i = kd.field_m;
+        SpriteAndPanelRenderSupport.field_i = kd.field_m;
         if (IntHashTable.field_a == null) {
           WeightedCacheEntry.initializeAbsoluteSineTable((byte) -81);
         }

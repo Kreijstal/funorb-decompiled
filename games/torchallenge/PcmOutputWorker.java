@@ -71,7 +71,7 @@ final class PcmOutputWorker implements Runnable {
 
     final static void a(boolean param0, byte param1) {
         if (!param0) {
-          o.a(7, true);
+          ShortValueRequest.a(7, true);
         }
         int var2 = 68 / ((52 - param1) / 62);
     }

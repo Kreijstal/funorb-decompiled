@@ -5,7 +5,7 @@ final class LoginAndClientSupport {
     static Sprite field_a;
     static int field_d;
     static long field_e;
-    static p field_c;
+    static TowerProjectionAndSpriteState field_c;
     static String field_b;
 
     final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, byte param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
@@ -132,6 +132,6 @@ final class LoginAndClientSupport {
 
     static {
         field_b = "Achievements";
-        field_c = new p();
+        field_c = new TowerProjectionAndSpriteState();
     }
 }

@@ -24,7 +24,7 @@ final class SpriteLoader {
           if (var5 == null) {
             return false;
           }
-          ba.decodeIndexedSpriteSheet(var5, 0);
+          SpriteAndPanelRenderSupport.decodeIndexedSpriteSheet(var5, 0);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

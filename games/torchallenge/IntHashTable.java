@@ -149,10 +149,10 @@ final class IntHashTable {
         if (DialogMessagePane.field_R) {
           return null;
         }
-        if (LevelResultSubmission.field_p < cf.field_a) {
+        if (LevelResultSubmission.field_p < GameConnectionState.field_a) {
           return null;
         }
-        if (!(cf.field_a + AccountServiceResult.field_e <= LevelResultSubmission.field_p)) {
+        if (!(GameConnectionState.field_a + AccountServiceResult.field_e <= LevelResultSubmission.field_p)) {
           return ie.field_g;
         }
         return null;

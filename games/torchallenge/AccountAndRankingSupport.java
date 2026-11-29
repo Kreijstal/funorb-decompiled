@@ -7,7 +7,7 @@ final class AccountAndRankingSupport {
     static String[] field_e;
     static boolean field_h;
     static String field_d;
-    static cf field_c;
+    static GameConnectionState field_c;
     static Sprite[] field_i;
     static java.applet.Applet field_g;
     static int field_b;
@@ -158,16 +158,16 @@ final class AccountAndRankingSupport {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               LevelDecoder.field_b[var6_int] = var13.readString(false);
             }
-            hh.a(param0 ^ 5425, var5, var4);
+            hh.allocateRankingRowBuffers(param0 ^ 5425, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               ob.readPackedScoreRow(-33, var15);
               if (var6_intLifetime1 == 0) {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
+                ImageProducerRasterBuffer.appendDecodedRankingRow(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               } else {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
+                ImageProducerRasterBuffer.appendDecodedRankingRow(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, LogoMeshMaterial.field_e);
               }
             }
-            ClientClockAndInterfaceSupport.a((byte) -44, var5);
+            ClientClockAndInterfaceSupport.sortAndLimitRankingRows((byte) -44, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = PcmOutputWorker.field_c;

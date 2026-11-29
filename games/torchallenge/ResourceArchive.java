@@ -14,7 +14,7 @@ final class ResourceArchive {
     private Object[][] field_p;
     static String field_k;
     static int field_e;
-    static cf field_r;
+    static GameConnectionState field_r;
     static Sprite[] field_h;
     static String field_d;
     static Sprite[] field_o;
@@ -250,7 +250,7 @@ final class ResourceArchive {
           return "";
         }
         if (param0 > -70) {
-          field_r = (cf) null;
+          field_r = (GameConnectionState) null;
         }
         return LevelDecoder.field_a;
     }
@@ -707,7 +707,7 @@ final class ResourceArchive {
         }
         if (param0 != 79) {
           stackIn_15_0 = this.field_c[0];
-          field_r = (cf) (stackIn_15_0);
+          field_r = (GameConnectionState) (stackIn_15_0);
         }
         return var2 != 0;
     }
@@ -878,7 +878,7 @@ final class ResourceArchive {
         field_b = 0;
         field_n = null;
         field_k = "Press <img=2> to exit the tower.";
-        field_r = new cf();
+        field_r = new GameConnectionState();
         field_d = "Quit";
         field_q = true;
     }

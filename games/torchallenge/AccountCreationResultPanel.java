@@ -125,7 +125,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var4 = IsaacPacketBuffer.field_u;
               }
             } else {
-              var4 = qb.field_f;
+              var4 = PointerAndTowerProjectionSupport.field_f;
               if (this.field_Bb != null) {
                 this.field_Bb.onNameSuggestionsRefreshRequested(-23128);
               }

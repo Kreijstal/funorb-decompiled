@@ -262,12 +262,12 @@ final class WidgetStyleLayer {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            qb.field_c = new String[var4];
-            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, qb.field_c, 0, var4);
+            PointerAndTowerProjectionSupport.field_c = new String[var4];
+            ArrayBlockSupport.copyObjectRange(wf.field_e, 0, PointerAndTowerProjectionSupport.field_c, 0, var4);
             TextLineMetrics.field_b = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, 1 + var4, TextLineMetrics.field_b, 0, -1 + (-var4 + var3_int));
-            if (qb.field_c.length > HighscoreSubmission.field_n.length) {
-              stackIn_29_0 = qb.field_c.length;
+            if (PointerAndTowerProjectionSupport.field_c.length > HighscoreSubmission.field_n.length) {
+              stackIn_29_0 = PointerAndTowerProjectionSupport.field_c.length;
             } else {
               stackIn_29_0 = HighscoreSubmission.field_n.length;
             }
@@ -298,10 +298,10 @@ final class WidgetStyleLayer {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_39_0 = MatchingFieldValidator.field_s;
               stackIn_39_1 = 6 + var8Lifetime2;
-              if (0 > -var5 + (var8Lifetime2 + qb.field_c.length)) {
+              if (0 > -var5 + (var8Lifetime2 + PointerAndTowerProjectionSupport.field_c.length)) {
                 stackIn_40_2 = "";
               } else {
-                stackIn_40_2 = qb.field_c[-var5 + (qb.field_c.length + var8Lifetime2)];
+                stackIn_40_2 = PointerAndTowerProjectionSupport.field_c[-var5 + (PointerAndTowerProjectionSupport.field_c.length + var8Lifetime2)];
               }
               stackIn_39_0[stackIn_39_1] = stackIn_40_2;
             }

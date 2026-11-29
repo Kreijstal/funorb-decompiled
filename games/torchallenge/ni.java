@@ -48,7 +48,7 @@ final class ni {
             var6_int = param2.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = 2 + var6_int; var5 < var3_int; var5++) {
-                if (qb.isAsciiDigit(param2.charAt(var5), true)) {
+                if (PointerAndTowerProjectionSupport.isAsciiDigit(param2.charAt(var5), true)) {
                   continue;
                 }
                 break;
@@ -64,7 +64,7 @@ final class ni {
                 continue;
               }
               var5++;
-              var8 = RegistrationAgreementPane.a((CharSequence) ((Object) var7_ref_String), (byte) -68);
+              var8 = RegistrationAgreementPane.parseSignedDecimalInt((CharSequence) ((Object) var7_ref_String), (byte) -68);
               var4 = var4 + (args[var8].length() - (-var6_int + var5));
               continue;
             }
@@ -82,7 +82,7 @@ final class ni {
             }
             stackIn_17_0 = 2 + var8Lifetime1;
             for (var5Lifetime1 = stackIn_17_0; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (qb.isAsciiDigit(param2.charAt(var5Lifetime1), true)) {
+              if (PointerAndTowerProjectionSupport.isAsciiDigit(param2.charAt(var5Lifetime1), true)) {
                 continue;
               }
               break;
@@ -98,7 +98,7 @@ final class ni {
               continue;
             }
             var5Lifetime1++;
-            var10 = RegistrationAgreementPane.a((CharSequence) ((Object) var9), (byte) -96);
+            var10 = RegistrationAgreementPane.parseSignedDecimalInt((CharSequence) ((Object) var9), (byte) -96);
             discarded$0 = var6.append(param2.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(args[var10]);

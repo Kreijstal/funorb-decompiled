@@ -13,11 +13,11 @@ final class SoundEffectPlayback extends IntrusiveNode {
     static volatile int field_o;
     static String field_j;
 
-    final static int b(byte param0, int param1) {
+    final static int nextGameRandomInt(byte param0, int param1) {
         if (param0 != 57) {
           SoundEffectPlayback.b((byte) -85);
         }
-        return ArchiveSourceManager.a((byte) -126, param1, pl.field_d);
+        return ArchiveSourceManager.nextBoundedRandomInt((byte) -126, param1, pl.field_d);
     }
 
     final static Sprite createSolidColorSquare(int param0, int param1, byte param2) {
@@ -25,7 +25,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         Sprite var3 = new Sprite(param1, param1);
         int var4 = 0;
         if (param2 > -44) {
-          SoundEffectPlayback.b((byte) -104, 50);
+          SoundEffectPlayback.nextGameRandomInt((byte) -104, 50);
         }
         while (var4 < var3.pixels.length) {
           var3.pixels[var4] = param0;
@@ -113,7 +113,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] buildBeveledNineSliceSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         Sprite[] var10;
@@ -158,7 +158,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
           }
         }
         if (param3 != 1065) {
-          SoundEffectPlayback.a(32, -20, -114, -96, -32, 54, -99, -97, 73);
+          SoundEffectPlayback.buildBeveledNineSliceSprites(32, -20, -114, -96, -32, 54, -99, -97, 73);
         }
         for (var11Lifetime2 = 0; param0 > var11Lifetime2; var11Lifetime2++) {
           for (var12Lifetime3 = 0; var12Lifetime3 < param2; var12Lifetime3++) {
@@ -182,7 +182,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
     public static void b(byte param0) {
         field_p = (int[][]) null;
         if (param0 != -83) {
-          SoundEffectPlayback.a(-61, 114, -62, 9, 74, -72, 46, -127, -48);
+          SoundEffectPlayback.buildBeveledNineSliceSprites(-61, 114, -62, 9, 74, -72, 46, -127, -48);
         }
         field_j = null;
         field_i = null;

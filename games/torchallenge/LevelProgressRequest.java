@@ -10,11 +10,11 @@ final class LevelProgressRequest extends IntrusiveNode {
     boolean field_i;
     static boolean field_k;
 
-    final static void a(NineSliceFrame param0, NineSliceFrame param1, byte param2, int param3, int param4, int param5) {
+    final static void configureDialogFrameBorders(NineSliceFrame param0, NineSliceFrame param1, byte param2, int param3, int param4, int param5) {
         try {
           EmailLoginCredentials.field_e = param1;
           if (param2 != 27) {
-            LevelProgressRequest.c(-10);
+            LevelProgressRequest.clearMouseListenerReference(-10);
           }
           ai.field_a = param3;
           ArchiveIndex.field_f = param0;
@@ -25,7 +25,7 @@ final class LevelProgressRequest extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void clearMouseListenerReference(int param0) {
         int var1 = 0;
         Object var2 = null;
         Throwable var3 = null;

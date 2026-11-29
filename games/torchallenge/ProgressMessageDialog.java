@@ -98,7 +98,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.onWidgetActivated((InteractiveWidget) null, -14, -19, -46, true);
           }
           if (!this.field_wb) {
-            ob.a("tochangedisplayname.ws", gi.b(12476), (byte) 43);
+            ob.openAppletRelativePage("tochangedisplayname.ws", gi.b(12476), (byte) 43);
             return;
           }
           fk.a(true, 3);
@@ -163,13 +163,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               stackIn_14_1 = -1;
               stackIn_14_2 = 2083;
               if (this.field_tb) {
-                stackIn_15_3 = qb.field_e;
+                stackIn_15_3 = PointerAndTowerProjectionSupport.field_e;
               } else {
                 stackIn_15_3 = ModalDialog.field_R;
               }
               ((DialogMessagePane) (Object) stackIn_14_0).addActionButton(stackIn_14_1, stackIn_14_2, stackIn_15_3);
             } else {
-              var6.addListenerButton((byte) 46, (WidgetEventListener) (this), qb.field_e);
+              var6.addListenerButton((byte) 46, (WidgetEventListener) (this), PointerAndTowerProjectionSupport.field_e);
             }
           }
           if (param2 != 3) {

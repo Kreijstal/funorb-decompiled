@@ -12,7 +12,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = -1;
-            qb.mouseY = -1;
+            PointerAndTowerProjectionSupport.mouseY = -1;
             ua.field_c = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -53,7 +53,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
-            qb.mouseY = param0.getY();
+            PointerAndTowerProjectionSupport.mouseY = param0.getY();
             ua.field_c = true;
           }
           return;
@@ -81,7 +81,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (KeyboardAndLoginSupport.field_b != null) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
-            qb.mouseY = param0.getY();
+            PointerAndTowerProjectionSupport.mouseY = param0.getY();
             ua.field_c = true;
           }
           return;
@@ -217,7 +217,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != KeyboardAndLoginSupport.field_b) {
             DialogMessagePane.field_L = 0;
             ProxyAuthenticationRequiredException.mouseX = param0.getX();
-            qb.mouseY = param0.getY();
+            PointerAndTowerProjectionSupport.mouseY = param0.getY();
             ua.field_c = true;
           }
         } catch (RuntimeException runtimeException) {

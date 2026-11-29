@@ -274,7 +274,7 @@ final class RankingQuery extends IntrusiveNode {
           var5 = 1;
           var4 = 1;
         }
-        PacketBuffer.field_n = hh.b(var4 * var2, 7429, var2 * var5);
+        PacketBuffer.field_n = hh.buildRotationTransform(var4 * var2, 7429, var2 * var5);
     }
 
     static {

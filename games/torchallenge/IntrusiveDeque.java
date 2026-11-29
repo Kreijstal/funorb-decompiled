@@ -169,7 +169,7 @@ final class IntrusiveDeque {
             SoftwareRasterizer.setTarget(var28, var2, var3);
             SoftwareRasterizer.restoreClip(ck.field_c);
             DualLinkNodeDeque.field_a = 390 + (-ub.field_e.storedHeight + NodeHashTableIterator.field_b.storedHeight) / 2;
-            wc.field_b = (NodeHashTableIterator.field_b.storedWidth - ub.field_e.storedWidth) / 2 + 231;
+            RankingAndTowerRenderState.field_b = (NodeHashTableIterator.field_b.storedWidth - ub.field_e.storedWidth) / 2 + 231;
             IterableNodeHashTable.field_c = null;
             pf.field_e = (-ub.field_e.storedWidth + NodeHashTableIterator.field_b.storedWidth) / 2 + 434;
             bi.field_i = 390 + (NodeHashTableIterator.field_b.storedHeight - ub.field_e.storedHeight) / 2;
@@ -235,11 +235,11 @@ final class IntrusiveDeque {
             GuestPlayConfirmationForm.a(var9.fullWidth, 0, 4, var9.fullHeight, 3, var9, 0, 1);
             vk.field_d.bindAsRenderTarget();
             var9.drawTransparent(0, 0);
-            cf.field_c = new Sprite(640, 480);
-            cf.field_c.bindAsRenderTarget();
+            GameConnectionState.field_c = new Sprite(640, 480);
+            GameConnectionState.field_c.bindAsRenderTarget();
             vk.field_d.drawRotated(MenuSelectionInput.field_f + (vk.field_d.fullWidth >> 1), (vk.field_d.fullHeight >> 1) + PasswordValidator.field_t, ImageProducerRasterBuffer.field_u, 4096);
             vk.field_d = null;
-            cf.field_c.trimTransparentBorders();
+            GameConnectionState.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var29, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(ck.field_c);
           }
@@ -289,8 +289,8 @@ final class IntrusiveDeque {
             me.field_e.drawTransparent(0, 0);
           }
           ResourceArchive.field_f.drawTransparent(0, 0);
-          if (cf.field_c != null) {
-            cf.field_c.drawTransparent(0, 0);
+          if (GameConnectionState.field_c != null) {
+            GameConnectionState.field_c.drawTransparent(0, 0);
           }
           if (null != NodeHashTableIterator.field_b &&
             null != ub.field_e) {
@@ -320,7 +320,7 @@ final class IntrusiveDeque {
               var1.drawAdditiveWithIntensity(-1, -1, var2Lifetime4);
             }
             stackIn_59_0 = (ByteStorage.field_c.field_j == 0);
-            tj.a(stackIn_59_0, 5106, bi.field_i, wc.field_b);
+            tj.a(stackIn_59_0, 5106, bi.field_i, RankingAndTowerRenderState.field_b);
           }
           if (null != NodeHashTableIterator.field_b &&
             ub.field_e != null) {

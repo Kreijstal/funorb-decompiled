@@ -205,9 +205,9 @@ final class TooltipAndWidgetTheme {
           this.field_e = 15658734;
           this.field_t = param0;
           this.field_o = 3;
-          var4.createAppearanceForState(0, -27140).setTextColor(-764, 15658734).setFrameSprites((byte) -104, ResizableModalDialog.a(7829367, param1 + 22489, 8947848, 10066329));
-          var4.createAppearanceForState(1, -27140).setFrameSprites((byte) -27, ResizableModalDialog.a(13421772, 67, 11184810, 10066329));
-          var4.createAppearanceForState(3, param1 ^ 15719).setFrameSprites((byte) -62, ResizableModalDialog.a(10066329, param1 + 22463, 8947848, 7829367)).setHorizontalContentOffset(1, (byte) 118).setVerticalContentOffset(1, param1 + 22373);
+          var4.createAppearanceForState(0, -27140).setTextColor(-764, 15658734).setFrameSprites((byte) -104, ResizableModalDialog.createSolidPanelSprites(7829367, param1 + 22489, 8947848, 10066329));
+          var4.createAppearanceForState(1, -27140).setFrameSprites((byte) -27, ResizableModalDialog.createSolidPanelSprites(13421772, 67, 11184810, 10066329));
+          var4.createAppearanceForState(3, param1 ^ 15719).setFrameSprites((byte) -62, ResizableModalDialog.createSolidPanelSprites(10066329, param1 + 22463, 8947848, 7829367)).setHorizontalContentOffset(1, (byte) 118).setVerticalContentOffset(1, param1 + 22373);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -216,7 +216,7 @@ final class TooltipAndWidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var19);
           var4.createAppearanceForState(4, -27140).setPaintBeforeApplying(true, -1).setFrameSprites((byte) -120, var5);
-          var4.createAppearanceForState(5, param1 ^ 15719).setFrameSprites((byte) -124, bf.a(65793, (byte) 50, 0, 0, 0)).setPaintBeforeApplying(true, param1 + 22372).setTextColor(-764, -1);
+          var4.createAppearanceForState(5, param1 ^ 15719).setFrameSprites((byte) -124, ReceivedChatMessage.createBeveledPanelSprites(65793, (byte) 50, 0, 0, 0)).setPaintBeforeApplying(true, param1 + 22372).setTextColor(-764, -1);
           this.field_f = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetStyle(var4, true);
           var6.field_e = 0;
@@ -229,7 +229,7 @@ final class TooltipAndWidgetTheme {
           discarded$1 = new ph(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var18.copyStyleTo(param1 + 22245, var8);
-          var8.createAppearanceForState(0, -27140).setFrameSprites((byte) -57, ResizableModalDialog.a(10066329, 82, 15658734, 7829367)).setTextColor(-764, 1118481).setTextShadowColor(-1, (byte) -113);
+          var8.createAppearanceForState(0, -27140).setFrameSprites((byte) -57, ResizableModalDialog.createSolidPanelSprites(10066329, 82, 15658734, 7829367)).setTextColor(-764, 1118481).setTextShadowColor(-1, (byte) -113);
           var8.createAppearanceForState(4, -27140).setPaintBeforeApplying(true, -1).setFrameSprites((byte) -74, var5);
           this.field_m = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

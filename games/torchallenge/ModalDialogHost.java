@@ -53,7 +53,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (param0 != 125) {
             field_K = (int[]) null;
           }
-          var1_int = ba.field_b[1].fullWidth + ba.field_b[0].fullWidth + ba.field_b[2].fullWidth;
+          var1_int = SpriteAndPanelRenderSupport.field_b[1].fullWidth + SpriteAndPanelRenderSupport.field_b[0].fullWidth + SpriteAndPanelRenderSupport.field_b[2].fullWidth;
           var2 = 3;
           var3 = TextLayout.field_d[var2][8];
           var4 = AccountServiceResult.field_j[0];
@@ -62,7 +62,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var7 = var4 - (var1_int + (var6 << 1) - var6);
           var8 = var5 - var3 >> 1;
           var9 = var8 - (var8 << 1) + var5 - var3;
-          FieldValidationStatus.drawConfiguredPanelFrame(2, var2, var3, ba.field_b, var1_int);
+          FieldValidationStatus.drawConfiguredPanelFrame(2, var2, var3, SpriteAndPanelRenderSupport.field_b, var1_int);
           HighscoreSubmission.field_p = new Sprite[9];
           var12 = SpriteDecodeAndPreviewSupport.field_a;
           for (var15 = 0; var15 < 9; var15++) {
@@ -78,24 +78,24 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
                   if (var16 == 4) {
                     var13 = var12.fullWidth;
                     var14 = var12.fullHeight;
-                    var1_intLifetime1 = -var7 + (var13 - var6) - ba.field_b[var15].fullWidth * 2;
-                    var3Lifetime1 = -(ba.field_b[var15].fullHeight * 2) + (-var8 + var14 - var9);
+                    var1_intLifetime1 = -var7 + (var13 - var6) - SpriteAndPanelRenderSupport.field_b[var15].fullWidth * 2;
+                    var3Lifetime1 = -(SpriteAndPanelRenderSupport.field_b[var15].fullHeight * 2) + (-var8 + var14 - var9);
                     HighscoreSubmission.field_p[var15] = new Sprite(var1_intLifetime1, var3Lifetime1);
                     HighscoreSubmission.field_p[var15].bindAsRenderTarget();
-                    var3Lifetime1 = ba.field_b[var15].fullHeight;
-                    var1_intLifetime1 = ba.field_b[var15].fullWidth;
+                    var3Lifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullHeight;
+                    var1_intLifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullWidth;
                     var10 = -var6 - var1_intLifetime1;
                     var11 = -var3Lifetime1 - var8;
                     var12.drawTransparent(var10, var11);
                   }
                 } else {
                   var14 = var12.fullHeight;
-                  var1_intLifetime1 = ba.field_b[var15].fullWidth;
+                  var1_intLifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullWidth;
                   var13 = var12.fullWidth;
-                  var3Lifetime1 = -var9 + (var14 - var8 - 2 * ba.field_b[var15].fullHeight);
+                  var3Lifetime1 = -var9 + (var14 - var8 - 2 * SpriteAndPanelRenderSupport.field_b[var15].fullHeight);
                   HighscoreSubmission.field_p[var15] = new Sprite(var1_intLifetime1, var3Lifetime1);
                   HighscoreSubmission.field_p[var15].bindAsRenderTarget();
-                  var3Lifetime1 = ba.field_b[var15].fullHeight;
+                  var3Lifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullHeight;
                   if (3 == var15) {
                     var10 = -var6;
                   } else {
@@ -107,11 +107,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               } else {
                 var14 = var12.fullHeight;
                 var13 = var12.fullWidth;
-                var3Lifetime1 = ba.field_b[var15].fullHeight;
-                var1_intLifetime1 = -(ba.field_b[var15].fullWidth * 2) + (-var7 - var6) + var13;
+                var3Lifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullHeight;
+                var1_intLifetime1 = -(SpriteAndPanelRenderSupport.field_b[var15].fullWidth * 2) + (-var7 - var6) + var13;
                 HighscoreSubmission.field_p[var15] = new Sprite(var1_intLifetime1, var3Lifetime1);
                 HighscoreSubmission.field_p[var15].bindAsRenderTarget();
-                var1_intLifetime1 = ba.field_b[var15].fullWidth;
+                var1_intLifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullWidth;
                 var10 = -var6 - var1_intLifetime1;
                 if (1 == var15) {
                   var11 = -var8;
@@ -123,8 +123,8 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             } else {
               var14 = var12.fullHeight;
               var13 = var12.fullWidth;
-              var1_intLifetime1 = ba.field_b[var15].fullWidth;
-              var3Lifetime1 = ba.field_b[var15].fullHeight;
+              var1_intLifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullWidth;
+              var3Lifetime1 = SpriteAndPanelRenderSupport.field_b[var15].fullHeight;
               HighscoreSubmission.field_p[var15] = new Sprite(var1_intLifetime1, var3Lifetime1);
               if (0 != var15 &&
                 var15 != 2) {
@@ -219,7 +219,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         try {
           gb.field_f = new NineSliceFrame(param1);
           if (!param0) {
-            ModalDialogHost.a(-13, (int[][]) null, 101, (int[][][]) null, -87, 90);
+            ModalDialogHost.shadeTowerFaceTiles(-13, (int[][]) null, 101, (int[][][]) null, -87, 90);
           }
           AccountNameAvailabilityValidator.field_m = param3;
           mg.field_d = param2;
@@ -248,7 +248,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return null;
     }
 
-    final static void a(int param0, int[][] param1, int param2, int[][][] param3, int param4, int param5) {
+    final static void shadeTowerFaceTiles(int param0, int[][] param1, int param2, int[][][] param3, int param4, int param5) {
         int var9 = 0;
         int var10 = 0;
         RuntimeException stackIn_15_0 = null;

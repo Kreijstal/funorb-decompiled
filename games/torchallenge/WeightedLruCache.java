@@ -221,8 +221,8 @@ final class WeightedLruCache {
           }
           if (decompiledFrameRemainder0) {
             if (!DialogMessagePane.field_R) {
-              if (LevelResultSubmission.field_p >= cf.field_a) {
-                stackIn_19_0 = (AccountServiceResult.field_e + cf.field_a > LevelResultSubmission.field_p) ? 1 : 0;
+              if (LevelResultSubmission.field_p >= GameConnectionState.field_a) {
+                stackIn_19_0 = (AccountServiceResult.field_e + GameConnectionState.field_a > LevelResultSubmission.field_p) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -234,10 +234,10 @@ final class WeightedLruCache {
               LevelResultSubmission.field_p = 0;
             } else {
               if (DialogMessagePane.field_R) {
-                LevelResultSubmission.field_p = cf.field_a;
+                LevelResultSubmission.field_p = GameConnectionState.field_a;
               } else {
                 if (var2_int != 0) {
-                  LevelResultSubmission.field_p = cf.field_a;
+                  LevelResultSubmission.field_p = GameConnectionState.field_a;
                 } else {
                   LevelResultSubmission.field_p = 0;
                 }
@@ -254,7 +254,7 @@ final class WeightedLruCache {
             bi.field_h = DequeWidgetContainer.field_G;
           }
           if (!DialogMessagePane.field_R &&
-            cf.field_a > LevelResultSubmission.field_p &&
+            GameConnectionState.field_a > LevelResultSubmission.field_p &&
             StripedProgressWidget.field_P) {
             bi.field_h = DequeWidgetContainer.field_G;
             ul.field_n = sd.field_b;

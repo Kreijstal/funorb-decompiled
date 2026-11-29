@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qb {
+final class PointerAndTowerProjectionSupport {
     static int[][] field_a;
     static int field_d;
     static String field_f;
@@ -45,7 +45,7 @@ final class qb {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void projectFractionalTowerPosition(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7;
         int var8;
         int var9;
@@ -70,7 +70,7 @@ final class qb {
           var11 = -var11;
         }
         if (2048 > var9) {
-          var12 = 320 + (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var9], var10 << 16) >> 16) * var11;
+          var12 = 320 + (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, IntHashTable.field_a[var9], var10 << 16) >> 16) * var11;
           var13 = param5 * 64 / 256 + (param1 * 64 - param2);
           MusicPatchNode.field_n[1] = var12;
           MusicPatchNode.field_n[0] = var12;
@@ -84,7 +84,7 @@ final class qb {
         if (var9 > 1024) {
           var11 = -var11;
         }
-        var12Lifetime1 = 320 + (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var9], var10 << 16) >> 16) * var11;
+        var12Lifetime1 = 320 + (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, IntHashTable.field_a[var9], var10 << 16) >> 16) * var11;
         var13Lifetime1 = param5 * 64 / 256 + (param1 * 64 - param2);
         MusicPatchNode.field_n[1] = var12Lifetime1;
         MusicPatchNode.field_n[0] = var12Lifetime1;
@@ -97,7 +97,7 @@ final class qb {
 
     final static boolean isAsciiDigit(char param0, boolean param1) {
         if (!param1) {
-          qb.a(-29);
+          PointerAndTowerProjectionSupport.clearStaticReferences(-29);
           if (param0 < 48) {
             return false;
           }
@@ -115,7 +115,7 @@ final class qb {
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_c = null;
         if (param0 == 2316) {
@@ -123,7 +123,7 @@ final class qb {
           field_f = null;
           return;
         }
-        qb.isAsciiDigit('\177', false);
+        PointerAndTowerProjectionSupport.isAsciiDigit('\177', false);
         field_a = (int[][]) null;
         field_f = null;
     }

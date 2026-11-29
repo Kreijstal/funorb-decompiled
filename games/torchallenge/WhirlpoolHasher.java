@@ -37,7 +37,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = TorChallenge.field_F ? 1 : 0;
         try {
-          this.field_b[this.field_a] = (byte)p.bitwiseOr((int) this.field_b[this.field_a], 128 >>> jh.bitwiseAnd(this.field_g, 7));
+          this.field_b[this.field_a] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) this.field_b[this.field_a], 128 >>> jh.bitwiseAnd(this.field_g, 7));
           this.field_a = this.field_a + 1;
           if (this.field_a > 32) {
             while (this.field_a < 64) {
@@ -167,7 +167,7 @@ final class WhirlpoolHasher {
             var8 = param2[var5_int] << var6 & 255 | (param2[var5_int + 1] & 255) >>> 8 - var6;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_b[this.field_a] = (byte)p.bitwiseOr((int) this.field_b[this.field_a], var8 >>> var7);
+              this.field_b[this.field_a] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) this.field_b[this.field_a], var8 >>> var7);
               this.field_g = this.field_g + (-var7 + 8);
               this.field_a = this.field_a + 1;
               if (this.field_g == 512) {
@@ -187,7 +187,7 @@ final class WhirlpoolHasher {
             stackIn_17_0 = 255;
             stackIn_17_1 = param2[var5_int] << var6;
             var8Lifetime1 = stackIn_17_0 & stackIn_17_1;
-            this.field_b[this.field_a] = (byte)p.bitwiseOr((int) this.field_b[this.field_a], var8Lifetime1 >>> var7);
+            this.field_b[this.field_a] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) this.field_b[this.field_a], var8Lifetime1 >>> var7);
           } else {
             var8Lifetime1 = 0;
           }
@@ -242,7 +242,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_k[var2] = GameClientBase.bitwiseXor(ba.bitwiseAnd((long)this.field_b[var3 + 7], 255L), GameClientBase.bitwiseXor(GameClientBase.bitwiseXor(ba.bitwiseAnd((long)this.field_b[var3 + 5] << 16, 16711680L), GameClientBase.bitwiseXor(ba.bitwiseAnd((long)this.field_b[var3 + 4] << 24, 4278190080L), GameClientBase.bitwiseXor(ba.bitwiseAnd(1095216660480L, (long)this.field_b[var3 + 3] << 32), GameClientBase.bitwiseXor(GameClientBase.bitwiseXor(ba.bitwiseAnd(255L, (long)this.field_b[1 + var3]) << 48, (long)this.field_b[var3] << 56), ba.bitwiseAnd(255L, (long)this.field_b[var3 + 2]) << 40)))), ba.bitwiseAnd(65280L, (long)this.field_b[var3 + 6] << 8)));
+          this.field_k[var2] = GameClientBase.bitwiseXor(SpriteAndPanelRenderSupport.bitwiseAnd((long)this.field_b[var3 + 7], 255L), GameClientBase.bitwiseXor(GameClientBase.bitwiseXor(SpriteAndPanelRenderSupport.bitwiseAnd((long)this.field_b[var3 + 5] << 16, 16711680L), GameClientBase.bitwiseXor(SpriteAndPanelRenderSupport.bitwiseAnd((long)this.field_b[var3 + 4] << 24, 4278190080L), GameClientBase.bitwiseXor(SpriteAndPanelRenderSupport.bitwiseAnd(1095216660480L, (long)this.field_b[var3 + 3] << 32), GameClientBase.bitwiseXor(GameClientBase.bitwiseXor(SpriteAndPanelRenderSupport.bitwiseAnd(255L, (long)this.field_b[1 + var3]) << 48, (long)this.field_b[var3] << 56), SpriteAndPanelRenderSupport.bitwiseAnd(255L, (long)this.field_b[var3 + 2]) << 40)))), SpriteAndPanelRenderSupport.bitwiseAnd(65280L, (long)this.field_b[var3 + 6] << 8)));
           var3 += 8;
           var2++;
         }
@@ -319,7 +319,7 @@ final class WhirlpoolHasher {
               }
               var3 = var3 + param0;
             }
-            cf.a(1, var3);
+            GameConnectionState.printClientError(1, var3);
             var3 = ArchiveProvider.a(var3, "%3a", 0, ":");
             var3 = ArchiveProvider.a(var3, "%40", 0, "@");
             var3 = ArchiveProvider.a(var3, "%26", 0, "&");
@@ -335,14 +335,14 @@ final class WhirlpoolHasher {
             stackIn_16_2 = null;
             stackIn_16_3 = NameSuggestionsPanel.field_O.getCodeBase();
             stackIn_16_4 = new StringBuilder().append("clienterror.ws?c=").append(HighscoreQuery.field_k).append("&u=");
-            if (ch.field_d == null) {
+            if (TowerAndPanelRenderSupport.field_d == null) {
               stackIn_17_1 = null;
               stackIn_17_2 = null;
               stackIn_17_5 = "" + WeightedLruCache.field_a;
             } else {
               stackIn_17_1 = null;
               stackIn_17_2 = null;
-              stackIn_17_5 = ch.field_d;
+              stackIn_17_5 = TowerAndPanelRenderSupport.field_d;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_16_0).requestUrl(new java.net.URL(stackIn_16_3, ((StringBuilder) (Object) stackIn_16_4).append(stackIn_17_5).append("&v1=").append(PlatformTaskDispatcher.field_j).append("&v2=").append(PlatformTaskDispatcher.field_n).append("&e=").append(var7).toString()), -123);
             while (var4.status == 0) {
@@ -365,17 +365,17 @@ final class WhirlpoolHasher {
     }
 
     final static String formatCookieExpiryDate(long param0, byte param1) {
-        cf.field_e.setTime(new Date(param0));
-        int var3 = cf.field_e.get(7);
-        int var4 = cf.field_e.get(5);
-        int var5 = cf.field_e.get(2);
-        int var6 = cf.field_e.get(1);
-        int var7 = cf.field_e.get(11);
+        GameConnectionState.field_e.setTime(new Date(param0));
+        int var3 = GameConnectionState.field_e.get(7);
+        int var4 = GameConnectionState.field_e.get(5);
+        int var5 = GameConnectionState.field_e.get(2);
+        int var6 = GameConnectionState.field_e.get(1);
+        int var7 = GameConnectionState.field_e.get(11);
         if (param1 != -8) {
           field_n = -84;
         }
-        int var8 = cf.field_e.get(12);
-        int var9 = cf.field_e.get(13);
+        int var8 = GameConnectionState.field_e.get(12);
+        int var9 = GameConnectionState.field_e.get(13);
         return EmailFormatValidator.field_s[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + DebouncedFieldValidator.field_h[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
@@ -399,7 +399,7 @@ final class WhirlpoolHasher {
         if (param0 != 20422) {
           field_i = (String) null;
         }
-        stackIn_6_0 = (MenuFontResources.field_a != null) && (AccountAndRankingSupport.field_c.b(668905488));
+        stackIn_6_0 = (MenuFontResources.field_a != null) && (AccountAndRankingSupport.field_c.acceptsGameConnectionTraffic(668905488));
         return stackIn_6_0;
     }
 

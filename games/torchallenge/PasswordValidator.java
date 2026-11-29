@@ -291,7 +291,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_35_0;
           }
           if (ConfirmedEmailAvailabilityValidator.excludesTextAndItsReverse(var6, (byte) 59, var5)) {
-            stackIn_25_0 = wc.field_f;
+            stackIn_25_0 = RankingAndTowerRenderState.field_f;
             return stackIn_25_0;
           }
           if (DefaultTextWidgetRenderer.containsNameOrReverseWithoutUnderscores((byte) -127, var5, var6)) {
@@ -302,7 +302,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_33_0 = oh.field_c;
             return stackIn_33_0;
           }
-          stackIn_31_0 = wc.field_f;
+          stackIn_31_0 = RankingAndTowerRenderState.field_f;
           return stackIn_31_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

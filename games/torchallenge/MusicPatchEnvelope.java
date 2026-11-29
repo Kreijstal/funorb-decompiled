@@ -17,11 +17,11 @@ final class MusicPatchEnvelope {
     int field_f;
     static int[] field_e;
 
-    final static java.awt.Canvas a(int param0) {
+    final static java.awt.Canvas getActiveCanvas(int param0) {
         if (param0 > 26) {
           return null != gi.field_d ? (java.awt.Canvas) ((Object) gi.field_d) : LabeledWidgetContainer.field_P;
         }
-        MusicPatchEnvelope.a(81);
+        MusicPatchEnvelope.getActiveCanvas(81);
         return null != gi.field_d ? (java.awt.Canvas) ((Object) gi.field_d) : LabeledWidgetContainer.field_P;
     }
 
@@ -31,7 +31,7 @@ final class MusicPatchEnvelope {
         field_m = null;
         field_g = null;
         if (!param0) {
-          MusicPatchEnvelope.a(-3);
+          MusicPatchEnvelope.getActiveCanvas(-3);
         }
     }
 

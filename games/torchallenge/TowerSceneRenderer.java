@@ -254,7 +254,7 @@ final class TowerSceneRenderer {
             }
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 25, this.field_a * 64, 14022908, 10533565);
             SoftwareRasterizer.fillRectangleVerticalGradient(615, 0, 25, 64 * this.field_a, 14022908, 10533565);
-            MouseWheelInput.a(param5, param6, -15516);
+            MouseWheelInput.drawScrollingBackgroundClouds(param5, param6, -15516);
             if (ub.field_i) {
               SoftwareRasterizer.restoreClip(vd.field_e);
             }
@@ -283,13 +283,13 @@ final class TowerSceneRenderer {
                   } else {
                     stackIn_26_4 = -var18;
                   }
-                  p.a(stackIn_25_0, stackIn_25_1, stackIn_25_2, stackIn_25_3, stackIn_26_4, param6, -100, var10_int);
+                  TowerProjectionAndSpriteState.projectTowerStripEdges(stackIn_25_0, stackIn_25_1, stackIn_25_2, stackIn_25_3, stackIn_26_4, param6, -100, var10_int);
                   if (var19 == 0) {
                     this.field_n[0][var20] = ArchiveNetworkClient.field_a[var19][var20];
                   }
                   var14 = -SocketConnector.field_l[var19][var20][1][0] + SocketConnector.field_l[var19][var20][1][1];
                   if (var14 > 0) {
-                    cf.a(32, this.field_f, this.field_h[ArchiveNetworkClient.field_a[var19][var20]], var14, false);
+                    GameConnectionState.resampleTowerShadeColumns(32, this.field_f, this.field_h[ArchiveNetworkClient.field_a[var19][var20]], var14, false);
                     this.field_t[var20][0] = SocketConnector.field_l[var19][var20][1][0];
                     this.field_t[var20][1] = SocketConnector.field_l[var19][var20][1][1];
                     this.field_s[var20][0] = SocketConnector.field_l[var19][var20][2][0];
@@ -297,7 +297,7 @@ final class TowerSceneRenderer {
                     this.field_o[var20][0][0] = SocketConnector.field_l[var19][var20][0][0];
                     this.field_o[var20][0][1] = SocketConnector.field_l[var19][var20][0][1];
                     var15 = 1 & ArchiveNetworkClient.field_a[var19][var20];
-                    ArchiveRequest.a(var15, -100, this.field_f, var20, this.field_s, this.field_t, var18);
+                    ArchiveRequest.shadeTowerStripSprites(var15, -100, this.field_f, var20, this.field_s, this.field_t, var18);
                     if (param3 != null) {
                       param3.bindAsRenderTarget();
                     }
@@ -315,7 +315,7 @@ final class TowerSceneRenderer {
                     this.field_o[var20][1][1] = SocketConnector.field_l[var19][var20][1][1];
                   }
                   var15 = ArchiveNetworkClient.field_a[var19][var20] & 1;
-                  ModalDialogHost.a(var18, this.field_e[ArchiveNetworkClient.field_a[var19][var20]], var20, this.field_o, var15, 1);
+                  ModalDialogHost.shadeTowerFaceTiles(var18, this.field_e[ArchiveNetworkClient.field_a[var19][var20]], var20, this.field_o, var15, 1);
                   if (param3 != null) {
                     param3.bindAsRenderTarget();
                   }
@@ -339,7 +339,7 @@ final class TowerSceneRenderer {
                         var21 == 1) {
                         if (param4 == 3 &&
                           param2) {
-                          ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                          ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                           AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
                         }
                       } else {
@@ -363,7 +363,7 @@ final class TowerSceneRenderer {
                           var14 > 0) {
                           if ((64 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20]) <= 0) {
                             var22 = this.field_u[ArchiveNetworkClient.field_a[var19][var21] >> 1][var20];
-                            ModalDialog.a((byte) 114, var22, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
+                            ModalDialog.drawClippedTowerStrip((byte) 114, var22, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                           } else {
                             var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
                             TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
@@ -371,7 +371,7 @@ final class TowerSceneRenderer {
                         }
                         if (param4 == 3 &&
                           param2) {
-                          ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                          ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                           AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                         }
                         if (6 == param4 &&
@@ -431,7 +431,7 @@ final class TowerSceneRenderer {
                     while (true) {
                       if (param4 == 3 &&
                         param2) {
-                        ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                        ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                         AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
                       }
                       while (true) {
@@ -468,7 +468,7 @@ final class TowerSceneRenderer {
                           var14 > 0) {
                           if ((64 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20]) <= 0) {
                             var22Lifetime2 = this.field_u[ArchiveNetworkClient.field_a[var19][var21] >> 1][var20];
-                            ModalDialog.a((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
+                            ModalDialog.drawClippedTowerStrip((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                           } else {
                             var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
                             TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
@@ -476,7 +476,7 @@ final class TowerSceneRenderer {
                         }
                         if (param4 == 3 &&
                           param2) {
-                          ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                          ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                           AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                         }
                         if (6 == param4 &&
@@ -559,7 +559,7 @@ final class TowerSceneRenderer {
                       var14 > 0) {
                       if ((64 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21]][var20]) <= 0) {
                         var22Lifetime2 = this.field_u[ArchiveNetworkClient.field_a[var19][var21] >> 1][var20];
-                        ModalDialog.a((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
+                        ModalDialog.drawClippedTowerStrip((byte) 114, var22Lifetime2, var21, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                       } else {
                         var15 = ArchiveNetworkClient.field_a[var19][var21] & 1;
                         TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20, false, var12Lifetime1 + 64, var19, var21, var15);
@@ -567,7 +567,7 @@ final class TowerSceneRenderer {
                     }
                     if (param4 == 3 &&
                       param2) {
-                      ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                      ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                       AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                     }
                     if (6 == param4 &&
@@ -639,7 +639,7 @@ final class TowerSceneRenderer {
                       if (!param2) {
                         continue;
                       }
-                      ValidationStatusIcon.b(var21, var12Lifetime1, var20, var19, param1 + 46);
+                      ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
                       AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
                     }
                   }
@@ -652,7 +652,7 @@ final class TowerSceneRenderer {
                       var21Lifetime1 == 1) {
                       if (param4 == 3 &&
                         param2) {
-                        ValidationStatusIcon.b(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
+                        ValidationStatusIcon.drawTowerStripDoorways(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
                         AlphaWidgetContainer.b(var21Lifetime1, 5446, var12Lifetime1, var19, var20Lifetime2);
                       }
                     } else {
@@ -676,7 +676,7 @@ final class TowerSceneRenderer {
                         var14Lifetime1 > 0) {
                         if ((64 & SingleChildWidgetContainer.field_E[ArchiveNetworkClient.field_a[var19][var21Lifetime1]][var20Lifetime2]) <= 0) {
                           var22Lifetime1 = this.field_u[ArchiveNetworkClient.field_a[var19][var21Lifetime1] >> 1][var20Lifetime2];
-                          ModalDialog.a((byte) 114, var22Lifetime1, var21Lifetime1, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
+                          ModalDialog.drawClippedTowerStrip((byte) 114, var22Lifetime1, var21Lifetime1, var18, 64 + var12Lifetime1, var19, var12Lifetime1);
                         } else {
                           var15Lifetime1 = ArchiveNetworkClient.field_a[var19][var21Lifetime1] & 1;
                           TorChallenge.drawTowerWallJunction(var18, var12Lifetime1, var20Lifetime2, false, var12Lifetime1 + 64, var19, var21Lifetime1, var15Lifetime1);
@@ -684,7 +684,7 @@ final class TowerSceneRenderer {
                       }
                       if (param4 == 3 &&
                         param2) {
-                        ValidationStatusIcon.b(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
+                        ValidationStatusIcon.drawTowerStripDoorways(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
                         AlphaWidgetContainer.b(var21Lifetime1, param1 ^ 5460, var12Lifetime1, var19, var20Lifetime2);
                       }
                       if (6 == param4 &&
@@ -746,7 +746,7 @@ final class TowerSceneRenderer {
             this.drawTowerScene(false, 6, false, (Sprite) null, 26, -8, -26, -57, 72);
           }
           if (param4 == 3) {
-            ConnectionAndVolumeSupport.a((byte) 42, this.field_n);
+            ConnectionAndVolumeSupport.bucketVisibleEntitiesByTile((byte) 42, this.field_n);
           }
           if (param4 == 6 &&
             ub.field_i) {
@@ -857,7 +857,7 @@ final class TowerSceneRenderer {
             stackIn_13_0 = -1;
           }
           var6Lifetime1 = stackIn_13_0;
-          this.field_e[var13][0][0] = var6Lifetime1 * (CrossfadingMidiPcmStream.a(1870096848, var8, InteractiveWidget.field_H[var9] << 16) >> 16) + InteractiveWidget.field_K[var9];
+          this.field_e[var13][0][0] = var6Lifetime1 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8, InteractiveWidget.field_H[var9] << 16) >> 16) + InteractiveWidget.field_K[var9];
           var5 = (-512 + (-16 + (-var3 + var2))) % 2048;
           this.field_e[var13][0][1] = this.field_e[var13][0][0];
           stackIn_16_0 = (var5 > 0) ? 1 : -1;
@@ -872,7 +872,7 @@ final class TowerSceneRenderer {
           }
           var7Lifetime1 = stackIn_20_0;
           var5Lifetime1 = (496 + (var2 - var3)) % 2048;
-          this.field_e[var13][1][0] = var7Lifetime1 * (CrossfadingMidiPcmStream.a(1870096848, var8Lifetime1, InteractiveWidget.field_H[var9] << 16) >> 16) + InteractiveWidget.field_K[var9];
+          this.field_e[var13][1][0] = var7Lifetime1 * (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime1, InteractiveWidget.field_H[var9] << 16) >> 16) + InteractiveWidget.field_K[var9];
           stackIn_23_0 = (var5Lifetime1 > 0) ? 1 : -1;
           var7Lifetime2 = stackIn_23_0;
           var5Lifetime1 = var7Lifetime2 * var5Lifetime1;
@@ -884,7 +884,7 @@ final class TowerSceneRenderer {
           }
           var7Lifetime3 = stackIn_27_0;
           var8Lifetime2 = CrossfadingMidiPcmStream.field_m[var5Lifetime1];
-          this.field_e[var13][1][1] = (CrossfadingMidiPcmStream.a(1870096848, var8Lifetime2, InteractiveWidget.field_H[var9] << 16) >> 16) * var7Lifetime3 + InteractiveWidget.field_K[var9];
+          this.field_e[var13][1][1] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime2, InteractiveWidget.field_H[var9] << 16) >> 16) * var7Lifetime3 + InteractiveWidget.field_K[var9];
           if (var13 == 0) {
             var10 = (var2 - var3 - 16) % 2048;
             stackIn_32_0 = (var10 <= 0) ? -1 : 1;
@@ -898,7 +898,7 @@ final class TowerSceneRenderer {
               stackIn_36_0 = -1;
             }
             var12Lifetime2 = stackIn_36_0;
-            this.field_h[var13][0] = (CrossfadingMidiPcmStream.a(1870096848, var8Lifetime3, ub.field_k[var9] << 16) >> 16) * var12Lifetime2 + ub.field_a[var9];
+            this.field_h[var13][0] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime3, ub.field_k[var9] << 16) >> 16) * var12Lifetime2 + ub.field_a[var9];
           } else {
             this.field_h[var13][0] = this.field_h[-1 + var13][31];
           }
@@ -917,7 +917,7 @@ final class TowerSceneRenderer {
               stackIn_45_0 = -1;
             }
             var12Lifetime1Lifetime1 = stackIn_45_0;
-            this.field_h[var13][31] = (CrossfadingMidiPcmStream.a(1870096848, var8Lifetime4, ub.field_k[var9] << 16) >> 16) * var12Lifetime1Lifetime1 + ub.field_a[var9];
+            this.field_h[var13][31] = (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var8Lifetime4, ub.field_k[var9] << 16) >> 16) * var12Lifetime1Lifetime1 + ub.field_a[var9];
           }
           NineSliceFrame.interpolateArrayBetweenEndpoints(0, this.field_h[var13][31], this.field_h[var13], this.field_h[var13][0], 32);
           var13++;
@@ -970,7 +970,7 @@ final class TowerSceneRenderer {
         return;
     }
 
-    private final void b(int param0) {
+    private final void generateCloudPlacements(int param0) {
         int var19 = 0;
         int var2;
         int var3;
@@ -1000,7 +1000,7 @@ final class TowerSceneRenderer {
         int var20Lifetime1;
         int var12Lifetime1;
         var21 = TorChallenge.field_F ? 1 : 0;
-        var2 = SoundEffectPlayback.b((byte) 57, 16);
+        var2 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 16);
         if (var2 < 2) {
           var2 = 2;
         }
@@ -1020,7 +1020,7 @@ final class TowerSceneRenderer {
         var24 = new int[1];
         var23 = var24;
         var9 = var23;
-        wc.field_e = new int[IntrusiveNode.field_e][][];
+        RankingAndTowerRenderState.field_e = new int[IntrusiveNode.field_e][][];
         for (var10 = 0; var10 < 0; var10++) {
           var9[var10] = 8 >> var10;
         }
@@ -1032,7 +1032,7 @@ final class TowerSceneRenderer {
         var12 = 0;
         for (var19 = 0; var19 < IntrusiveNode.field_e; var19++) {
           var12Lifetime1 = 0;
-          var11Lifetime1 = SoundEffectPlayback.b((byte) 57, 16);
+          var11Lifetime1 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 16);
           var10Lifetime2 = 0;
           for (var20 = 0; var20 < 1; var20++) {
             var10Lifetime2 = var10Lifetime2 + var24[var20];
@@ -1043,23 +1043,23 @@ final class TowerSceneRenderer {
             break;
           }
           if (var12Lifetime1 != 0) {
-            wc.field_e[var19] = new int[var12Lifetime1][3];
-            var13 = SoundEffectPlayback.b((byte) 57, var4);
-            var14 = SoundEffectPlayback.b((byte) 57, var5);
+            RankingAndTowerRenderState.field_e[var19] = new int[var12Lifetime1][3];
+            var13 = SoundEffectPlayback.nextGameRandomInt((byte) 57, var4);
+            var14 = SoundEffectPlayback.nextGameRandomInt((byte) 57, var5);
             var15 = 32 * var13 + 16;
             var16 = 16 + var14 * 32;
             var22 = 0;
             var20Lifetime1 = var22;
             while (var12Lifetime1 > var22) {
-              var17 = SoundEffectPlayback.b((byte) 57, 33);
-              var18 = SoundEffectPlayback.b((byte) 57, 33);
+              var17 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 33);
+              var18 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 33);
               var17 = -16 + var17;
               var17 = var15 + var17;
               var18 = -16 + var18;
               var18 = var16 + var18;
-              wc.field_e[var19][var22][0] = var17;
-              wc.field_e[var19][var22][1] = var18;
-              wc.field_e[var19][var22][2] = SoundEffectPlayback.b((byte) 57, 5);
+              RankingAndTowerRenderState.field_e[var19][var22][0] = var17;
+              RankingAndTowerRenderState.field_e[var19][var22][1] = var18;
+              RankingAndTowerRenderState.field_e[var19][var22][2] = SoundEffectPlayback.nextGameRandomInt((byte) 57, 5);
               var22++;
             }
           }
@@ -1116,19 +1116,19 @@ final class TowerSceneRenderer {
         this.field_r = new int[64][this.field_a];
         for (var3_intLifetime2 = 0; var3_intLifetime2 < 64; var3_intLifetime2++) {
           for (var4Lifetime1 = 0; this.field_a > var4Lifetime1; var4Lifetime1++) {
-            this.field_r[var3_intLifetime2][var4Lifetime1] = SoundEffectPlayback.b((byte) 57, 2);
+            this.field_r[var3_intLifetime2][var4Lifetime1] = SoundEffectPlayback.nextGameRandomInt((byte) 57, 2);
           }
         }
         this.field_u = new int[32][this.field_a];
         for (var3_intLifetime3 = 0; var3_intLifetime3 < 32; var3_intLifetime3++) {
           for (var4Lifetime2 = 0; this.field_a > var4Lifetime2; var4Lifetime2++) {
-            this.field_u[var3_intLifetime3][var4Lifetime2] = SoundEffectPlayback.b((byte) 57, 3);
+            this.field_u[var3_intLifetime3][var4Lifetime2] = SoundEffectPlayback.nextGameRandomInt((byte) 57, 3);
           }
         }
         this.field_c = new int[32][this.field_a];
         for (var3_intLifetime4 = 0; var3_intLifetime4 < 32; var3_intLifetime4++) {
           for (var4Lifetime3 = 0; var4Lifetime3 < this.field_a; var4Lifetime3++) {
-            this.field_c[var3_intLifetime4][var4Lifetime3] = SoundEffectPlayback.b((byte) 57, 10);
+            this.field_c[var3_intLifetime4][var4Lifetime3] = SoundEffectPlayback.nextGameRandomInt((byte) 57, 10);
           }
         }
         var3 = 1.2217304763960306;
@@ -1136,7 +1136,7 @@ final class TowerSceneRenderer {
         MenuAndAccountSupport.field_b = false;
         RichTextWidget.field_O = false;
         bi.field_g = new int[64][this.field_a][3][];
-        this.b(28026);
+        this.generateCloudPlacements(28026);
     }
 
     static {

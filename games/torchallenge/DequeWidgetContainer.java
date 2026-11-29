@@ -69,7 +69,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         int var2 = 0;
         Throwable var3 = null;
@@ -624,7 +624,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         }
     }
 
-    final static int a(byte param0, CharSequence param1, int param2) {
+    final static int parseSignedIntInRadix(byte param0, CharSequence param1, int param2) {
         RuntimeException var3 = null;
         CharSequence var4 = null;
         int stackIn_3_0 = 0;
@@ -635,7 +635,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         try {
           if (param0 != 74) {
             var4 = (CharSequence) null;
-            DequeWidgetContainer.a((byte) 70, (CharSequence) null, 37);
+            DequeWidgetContainer.parseSignedIntInRadix((byte) 70, (CharSequence) null, 37);
           }
           stackIn_3_0 = EmailAvailabilityResult.parseIntInRadix((byte) 86, true, param2, param1);
           return stackIn_3_0;

@@ -174,7 +174,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           if (!param0) {
             var3 = (CharSequence) null;
-            RegistrationAgreementPane.a((CharSequence) null, (byte) -29);
+            RegistrationAgreementPane.parseSignedDecimalInt((CharSequence) null, (byte) -29);
           }
           for (var1_int = 0; var1_int < 2; var1_int++) {
             if (SpriteState.field_r != null &&
@@ -211,7 +211,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static int a(CharSequence param0, byte param1) {
+    final static int parseSignedDecimalInt(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -287,7 +287,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void a(int param0, int[] param1, byte param2, int[] param3, int param4) {
+    final static void quicksortPairedIntRangeDescending(int param0, int[] param1, byte param2, int[] param3, int param4) {
         int var10 = 0;
         int stackIn_8_0 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -335,8 +335,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             param3[var6] = var7;
             param1[param4] = param1[var6];
             param1[var6] = var8;
-            RegistrationAgreementPane.a(param0, param1, (byte) 75, param3, -1 + var6);
-            RegistrationAgreementPane.a(1 + var6, param1, (byte) 75, param3, param4);
+            RegistrationAgreementPane.quicksortPairedIntRangeDescending(param0, param1, (byte) 75, param3, -1 + var6);
+            RegistrationAgreementPane.quicksortPairedIntRangeDescending(1 + var6, param1, (byte) 75, param3, param4);
             return;
           }
           return;

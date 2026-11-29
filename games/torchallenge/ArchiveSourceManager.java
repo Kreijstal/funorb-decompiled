@@ -91,7 +91,7 @@ final class ArchiveSourceManager {
         field_e = null;
     }
 
-    final static bf a(boolean param0, boolean param1) {
+    final static ReceivedChatMessage a(boolean param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -108,7 +108,7 @@ final class ArchiveSourceManager {
         var9 = ClientTimingAndPacketState.field_b;
         var3 = var9.readUnsignedByte(-98);
         stackIn_3_0 = (0 != (128 & var3));
-        o.field_m = stackIn_3_0;
+        ShortValueRequest.field_m = stackIn_3_0;
         DraggableWidgetContainer.field_L = 127 & var3;
         GuestPlayConfirmationForm.field_K = var9.readUnsignedByte(-85);
         ik.field_b = var9.readLong(-123);
@@ -121,7 +121,7 @@ final class ArchiveSourceManager {
         }
         if (!param1) {
           var8 = (Random) null;
-          ArchiveSourceManager.a((byte) -112, 80, (Random) null);
+          ArchiveSourceManager.nextBoundedRandomInt((byte) -112, 80, (Random) null);
         }
         stackIn_11_0 = (1 != var9.readUnsignedByte(-111)) ? 0 : 1;
         var4 = stackIn_11_0;
@@ -143,7 +143,7 @@ final class ArchiveSourceManager {
         if (!param0) {
           WhirlpoolHasher.field_q = EmailLoginCredentials.readHuffmanCompressedText(var9, -77, 80);
           SavedGameLoadRequest.field_k = null;
-          return new bf(param0);
+          return new ReceivedChatMessage(param0);
         }
         var5 = var9.readUnsignedShort(false);
         try {
@@ -162,7 +162,7 @@ final class ArchiveSourceManager {
           SavedGameLoadRequest.field_k = null;
           WhirlpoolHasher.field_q = null;
         }
-        return new bf(param0);
+        return new ReceivedChatMessage(param0);
     }
 
     final void pollArchiveSources(byte param0) {
@@ -296,7 +296,7 @@ final class ArchiveSourceManager {
         return true;
     }
 
-    final static int a(byte param0, int param1, Random param2) {
+    final static int nextBoundedRandomInt(byte param0, int param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -312,7 +312,7 @@ final class ArchiveSourceManager {
           if (param1 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (AccountNameAvailabilityValidator.a(17004, param1)) {
+          if (AccountNameAvailabilityValidator.hasSingleBitSetOrZero(17004, param1)) {
             stackIn_7_0 = (int)((4294967295L & (long)param2.nextInt()) * (long)param1 >> 32);
             return stackIn_7_0;
           }
@@ -323,7 +323,7 @@ final class ArchiveSourceManager {
           do {
             var4 = param2.nextInt();
           } while (var3_int <= var4);
-          stackIn_13_0 = ResizableModalDialog.d(-110, var4, param1);
+          stackIn_13_0 = ResizableModalDialog.floorModByPositiveDivisor(-110, var4, param1);
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

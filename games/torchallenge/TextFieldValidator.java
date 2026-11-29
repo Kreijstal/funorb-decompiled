@@ -120,7 +120,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static Sprite[] buildSolidColorNineSliceSprites(int param0, int param1, int param2, int param3, boolean param4) {
         if (!param4) {
           return (Sprite[]) null;
         }

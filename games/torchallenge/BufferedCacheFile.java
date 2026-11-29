@@ -5,7 +5,7 @@ import java.io.*;
 
 final class BufferedCacheFile {
     private long field_i;
-    static cf field_n;
+    static GameConnectionState field_n;
     private int field_l;
     private long field_b;
     private long field_q;
@@ -140,7 +140,7 @@ final class BufferedCacheFile {
         field_h = null;
         field_n = null;
         if (!param0) {
-          field_n = (cf) null;
+          field_n = (GameConnectionState) null;
         }
         field_c = null;
     }
@@ -650,7 +650,7 @@ final class BufferedCacheFile {
 
     static {
         field_a = new int[]{4, 8};
-        field_n = new cf();
+        field_n = new GameConnectionState();
         field_e = true;
         field_c = "Email is valid";
         field_h = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_{}~";

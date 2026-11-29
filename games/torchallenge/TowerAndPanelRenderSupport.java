@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ch {
+final class TowerAndPanelRenderSupport {
     static int[] field_c;
     static int[] field_b;
     static String field_d;
     static boolean[][] field_a;
 
-    final static void a(int param0) {
+    final static void clearStartupRenderReferences(int param0) {
         if (param0 < 57) {
-          ch.b(true);
+          TowerAndPanelRenderSupport.clearTowerSceneCaches(true);
         }
         hh.field_a = null;
         PacketBuffer.field_i = null;
     }
 
-    final static void b(boolean param0) {
+    final static void clearTowerSceneCaches(boolean param0) {
         boolean stackIn_29_0 = false;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -68,11 +68,11 @@ final class ch {
             }
             ResourceArchive.field_g = (int[][][]) null;
           }
-          if (null != ba.field_j) {
-            for (var1_intLifetime3 = 0; var1_intLifetime3 < ba.field_j.length; var1_intLifetime3++) {
-              ba.field_j[var1_intLifetime3] = null;
+          if (null != SpriteAndPanelRenderSupport.field_j) {
+            for (var1_intLifetime3 = 0; var1_intLifetime3 < SpriteAndPanelRenderSupport.field_j.length; var1_intLifetime3++) {
+              SpriteAndPanelRenderSupport.field_j[var1_intLifetime3] = null;
             }
-            ba.field_j = (int[][]) null;
+            SpriteAndPanelRenderSupport.field_j = (int[][]) null;
           }
           if (jj.field_a != null) {
             for (var1_intLifetime4 = 0; jj.field_a.length > var1_intLifetime4; var1_intLifetime4++) {
@@ -267,9 +267,9 @@ final class ch {
         }
     }
 
-    final static void a(int[] param0, int[] param1, int param2) {
+    final static void sortPairedIntArraysDescending(int[] param0, int[] param1, int param2) {
         try {
-          RegistrationAgreementPane.a(param2, param1, (byte) 75, param0, -1 + param0.length);
+          RegistrationAgreementPane.quicksortPairedIntRangeDescending(param2, param1, (byte) 75, param0, -1 + param0.length);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ch.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

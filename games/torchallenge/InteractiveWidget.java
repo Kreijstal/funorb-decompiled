@@ -4,13 +4,13 @@
 import java.util.*;
 
 class InteractiveWidget extends UiComponent {
-    static cf field_A;
+    static GameConnectionState field_A;
     boolean field_F;
     private boolean field_B;
     boolean field_D;
     private boolean field_M;
     static String field_E;
-    static p field_C;
+    static TowerProjectionAndSpriteState field_C;
     private static int[] field_N;
     static int field_I;
     private static int[] field_G;
@@ -296,9 +296,9 @@ class InteractiveWidget extends UiComponent {
     }
 
     static {
-        field_A = new cf();
+        field_A = new GameConnectionState();
         field_E = "Names cannot start or end with space or underscore";
-        field_C = new p();
+        field_C = new TowerProjectionAndSpriteState();
         field_G = new int[]{127, 127, 127, 127, 127, 127};
         field_N = new int[]{255, 255, 255, 255, 255, 255};
         field_H = new int[]{-field_G[0] + field_N[0] >> 1, field_N[1] - field_G[1] >> 1, -field_G[2] + field_N[2] >> 1, field_N[3] - field_G[3] >> 1, -field_G[4] + field_N[4] >> 1, -field_G[5] + field_N[5] >> 1};

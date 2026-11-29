@@ -8,9 +8,9 @@ final class kf {
     static HighscoreSubmission field_a;
     static int field_d;
 
-    final static void a(int param0, bf param1) {
+    final static void a(int param0, ReceivedChatMessage param1) {
         int var2_int = 0;
-        bf var3 = null;
+        ReceivedChatMessage var3 = null;
         int var4 = TorChallenge.field_F ? 1 : 0;
         if (param1.field_n == null) {
           return;

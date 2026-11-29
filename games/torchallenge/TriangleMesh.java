@@ -122,7 +122,7 @@ final class TriangleMesh {
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 10; var2_int++) {
-            if (ba.field_g[var2_int] == param0) {
+            if (SpriteAndPanelRenderSupport.field_g[var2_int] == param0) {
               return true;
             }
           }

@@ -54,7 +54,7 @@ final class SpriteDecodeAndPreviewSupport {
               var13 = var16;
               var6 = var13;
               for (var7 = 0; var3 > var7; var7++) {
-                var6[var7] = p.bitwiseOr(jh.bitwiseAnd(255, (int) var28[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var26[var7])]);
+                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(jh.bitwiseAnd(255, (int) var28[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var26[var7])]);
               }
               var1[var2] = (Sprite) ((Object) new ArgbSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
             }
@@ -78,13 +78,13 @@ final class SpriteDecodeAndPreviewSupport {
               var13 = var16;
               var6 = var13;
               for (var7 = 0; var3 > var7; var7++) {
-                var6[var7] = p.bitwiseOr(jh.bitwiseAnd(255, (int) var31[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var29[var7])]);
+                var6[var7] = TowerProjectionAndSpriteState.bitwiseOr(jh.bitwiseAnd(255, (int) var31[var7]) << 24, WhirlpoolHasher.field_m[jh.bitwiseAnd(255, (int) var29[var7])]);
               }
               var1[var2] = (Sprite) ((Object) new ArgbSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var16));
             }
           }
         }
-        p.clearDecodedSpriteData(0);
+        TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
         return var1;
     }
 

@@ -18,7 +18,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         field_R = null;
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawTowerStripDoorways(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_5_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_15_0 = 0;
@@ -188,7 +188,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
 
     final String getTooltipText(boolean param0) {
         if (param0) {
-          ValidationStatusIcon.b(-20, -30, -128, 99, -33);
+          ValidationStatusIcon.drawTowerStripDoorways(-20, -30, -128, 99, -33);
         }
         if (!this.field_w) {
           return null;

@@ -27,7 +27,7 @@ final class cg {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearKeyboardListenerReference(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class cf {
+final class GameConnectionState {
     static Sprite field_c;
     static Calendar field_e;
     static int field_f;
@@ -11,7 +11,7 @@ final class cf {
     static int field_a;
     static int field_b;
 
-    final boolean b(int param0) {
+    final boolean acceptsGameConnectionTraffic(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 668905488) {
           field_f = 71;
@@ -20,11 +20,11 @@ final class cf {
         return stackIn_8_0;
     }
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         System.out.println("Error: " + ArchiveProvider.a(param1, "\n", 0, "%0a"));
         if (param0 != 1) {
           int[] var3 = (int[]) null;
-          cf.a(41, (int[]) null, (int[]) null, -115, false);
+          GameConnectionState.resampleTowerShadeColumns(41, (int[]) null, (int[]) null, -115, false);
         }
     }
 
@@ -39,7 +39,7 @@ final class cf {
         field_c = null;
     }
 
-    final static void a(int param0, int[] param1, int[] param2, int param3, boolean param4) {
+    final static void resampleTowerShadeColumns(int param0, int[] param1, int[] param2, int param3, boolean param4) {
         int var10 = 0;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
@@ -77,11 +77,11 @@ final class cf {
           var8 = 1;
           var9 = 1;
           for (var10 = 1; var10 < param0; var10++) {
-            var5_intLifetime1 = CrossfadingMidiPcmStream.a(1870096848, var10 * param3 << 16, ResourceArchive.field_j[param0]) >> 16;
+            var5_intLifetime1 = CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var10 * param3 << 16, ResourceArchive.field_j[param0]) >> 16;
             if (var6 < var5_intLifetime1) {
               if (var6 > 0 &&
                 var6 < param3) {
-                param1[var6] = CrossfadingMidiPcmStream.a(1870096848, var7 << 16, ResourceArchive.field_j[var10 - var9]) >> 16;
+                param1[var6] = CrossfadingMidiPcmStream.multiplyFixed16(1870096848, var7 << 16, ResourceArchive.field_j[var10 - var9]) >> 16;
               }
               var7 = 0;
               var6 = var5_intLifetime1;

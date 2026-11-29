@@ -197,8 +197,8 @@ final class RandomAccessCacheFile {
             return;
           }
           for (var8 = 0; var8 < 10; var8++) {
-            var6 = SoundEffectPlayback.b((byte) 57, 2 * var5Lifetime2);
-            var7 = SoundEffectPlayback.b((byte) 57, 2 * var5Lifetime2);
+            var6 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 2 * var5Lifetime2);
+            var7 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 2 * var5Lifetime2);
             SoftwareRasterizer.addRadialGlow(var6 + (-var5Lifetime2 + var3_int + 32) << 4, var7 - var5Lifetime2 + (32 + var4) << 4, 64, 128, LevelEntity.field_A);
           }
           return;

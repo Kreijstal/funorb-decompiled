@@ -180,7 +180,7 @@ final class FieldValidationStatus {
                   var24Lifetime1Lifetime1 = param3.field_u[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param3.field_y[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param3.field_J[var23Lifetime2];
-                  ba.field_h[var23Lifetime2] = var9 + (var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 + var18 * var26Lifetime1Lifetime1 >> 16);
+                  SpriteAndPanelRenderSupport.field_h[var23Lifetime2] = var9 + (var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 + var18 * var26Lifetime1Lifetime1 >> 16);
                   DisplayNameSelectionPanel.field_O[var23Lifetime2] = (var24Lifetime1Lifetime1 * var13 + (var25Lifetime1Lifetime1 * var16 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   GuestPlayConfirmationForm.field_O[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + var25Lifetime1Lifetime1 * var17 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param3.field_E[var23Lifetime2];
@@ -301,7 +301,7 @@ final class FieldValidationStatus {
             }
             if (null != vl.field_a.field_d) {
               try {
-                cf.field_d = new BufferedCacheFile(vl.field_a.field_d, 64, 0);
+                GameConnectionState.field_d = new BufferedCacheFile(vl.field_a.field_d, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

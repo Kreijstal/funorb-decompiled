@@ -6,7 +6,7 @@ final class le {
     static String field_d;
     static int field_g;
     static Sprite field_e;
-    static cf field_a;
+    static GameConnectionState field_a;
     static k field_f;
     static String field_c;
     private static String field_z;
@@ -32,7 +32,7 @@ final class le {
         field_z = "le.A(";
         field_d = "Play free version";
         field_b = "Names should contain a maximum of 12 characters";
-        field_a = new cf();
+        field_a = new GameConnectionState();
         field_f = new k(10, 2, 2, 0);
     }
 }

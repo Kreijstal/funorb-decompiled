@@ -10,8 +10,8 @@ final class KeyboardAndLoginSupport {
 
     public static void clearKeyboardAndLoginResources(byte param0) {
         if (param0 != -50) {
-          o var2 = (o) null;
-          KeyboardAndLoginSupport.writeShortValueRequest(-56, 39, (o) null);
+          ShortValueRequest var2 = (ShortValueRequest) null;
+          KeyboardAndLoginSupport.writeShortValueRequest(-56, 39, (ShortValueRequest) null);
         }
         field_d = null;
         field_c = null;
@@ -123,7 +123,7 @@ final class KeyboardAndLoginSupport {
         }
     }
 
-    final static void writeShortValueRequest(int param0, int param1, o param2) {
+    final static void writeShortValueRequest(int param0, int param1, ShortValueRequest param2) {
         IsaacPacketBuffer var3 = null;
         if (param1 != 9082) {
           return;

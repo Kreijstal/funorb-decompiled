@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class ReceivedChatMessage {
     static k field_g;
     static int[][] field_o;
     int field_b;
@@ -23,18 +23,18 @@ final class bf {
         field_g = null;
         field_l = null;
         if (param0 != -14471) {
-          bf.a(-119, 98, (byte) 12);
+          ReceivedChatMessage.a(-119, 98, (byte) 12);
         }
         field_o = (int[][]) null;
         field_d = (int[][]) null;
         field_c = (PcmSample[][]) null;
     }
 
-    final static Sprite[] a(int param0, byte param1, int param2, int param3, int param4) {
+    final static Sprite[] createBeveledPanelSprites(int param0, byte param1, int param2, int param3, int param4) {
         if (param1 <= 30) {
           return (Sprite[]) null;
         }
-        return SoundEffectPlayback.a(3, param2, 1, 1065, 1, param4, param3, param0, 1);
+        return SoundEffectPlayback.buildBeveledNineSliceSprites(3, param2, 1, 1065, 1, param4, param3, param0, 1);
     }
 
     final int a(byte param0) {
@@ -102,7 +102,7 @@ final class bf {
         }
     }
 
-    bf(boolean param0) {
+    ReceivedChatMessage(boolean param0) {
         this.field_e = ik.field_b;
         this.field_k = CheckboxWidget.field_O;
         this.field_b = DraggableWidgetContainer.field_L;
@@ -114,7 +114,7 @@ final class bf {
         }
         this.field_h = GuestPlayConfirmationForm.field_K;
         this.field_n = WhirlpoolHasher.field_q;
-        this.field_i = o.field_m;
+        this.field_i = ShortValueRequest.field_m;
         this.field_m = hf.field_e;
     }
 

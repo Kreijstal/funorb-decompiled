@@ -22,7 +22,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_o;
 
     final static void b(byte param0) {
-        qb.field_c = null;
+        PointerAndTowerProjectionSupport.field_c = null;
         gi.field_c = false;
         if (param0 >= -102) {
           field_C = (int[]) null;
@@ -59,7 +59,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         return null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int multiplyFixed16(int param0, int param1, int param2) {
         int var3 = param1 >> 16;
         int var4 = param1 & 65535;
         int var5 = param2 >> 16;
@@ -187,7 +187,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         field_C = null;
         field_m = null;
         if (param0) {
-          CrossfadingMidiPcmStream.a(34, -118, -79);
+          CrossfadingMidiPcmStream.multiplyFixed16(34, -118, -79);
         }
         field_p = null;
     }

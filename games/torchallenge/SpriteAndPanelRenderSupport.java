@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba {
+final class SpriteAndPanelRenderSupport {
     static Sprite[] field_d;
     static String[] field_c;
     static IntrusiveDeque field_a;
@@ -268,14 +268,14 @@ final class ba {
         }
     }
 
-    final static void c(byte param0) {
+    final static void showProgressDialog(byte param0) {
         LoginCredentials.field_b.closeAllDialogs(param0 + 8389890);
         if (ArchiveSourceManager.field_k == null) {
           ArchiveSourceManager.field_k = new ProgressDialog(LoginCredentials.field_b, jh.field_a);
         }
         LoginCredentials.field_b.showDialog((byte) 53, (UiComponent) (ArchiveSourceManager.field_k));
         if (param0 != 15) {
-          ba.a(-4, 102, 101, -116, -9);
+          SpriteAndPanelRenderSupport.a(-4, 102, 101, -116, -9);
         }
     }
 

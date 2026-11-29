@@ -333,7 +333,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return this.nextSubstream();
     }
 
-    final static boolean d(int param0) {
+    final static boolean hasHelpPostEntity(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;

@@ -38,17 +38,17 @@ final class TowerLevelSession {
             if (gh.field_x) {
               var2 = (var2 - 6) * 2 + 1;
             }
-            ba.field_i.rebuildTowerColumnProjection((byte) 119);
-            ba.field_i.buildCroppedTowerSpriteCache(param0 - 46, var2);
+            SpriteAndPanelRenderSupport.field_i.rebuildTowerColumnProjection((byte) 119);
+            SpriteAndPanelRenderSupport.field_i.buildCroppedTowerSpriteCache(param0 - 46, var2);
             MenuAndAccountSupport.field_b = true;
           }
           if (ub.field_i) {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
           }
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           NodeHashTableIterator.field_j = null;
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-          ba.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
           if (ub.field_i) {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
@@ -58,13 +58,13 @@ final class TowerLevelSession {
           if (!ol.field_a) {
             BufferedSocket.field_p.projectEntityBoundsToScreen(this.field_e, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.drawLevelEntity((byte) -126, RichTextWidget.field_R, this.field_e);
-            WeightedCacheEntry.a(RichTextWidget.field_R, this.field_e, param0 ^ 119);
+            WeightedCacheEntry.drawAttackHitPuffs(RichTextWidget.field_R, this.field_e, param0 ^ 119);
             if (RichTextWidget.field_O) {
               RegistrationAgreementPane.a(GameApplet.field_o, true);
               RichTextWidget.field_O = false;
             }
             if (!gh.field_x) {
-              if (o.field_l <= 0) {
+              if (ShortValueRequest.field_l <= 0) {
                 ByteStorage.a(0, 0, (byte) 90, true, 0);
               } else {
                 ByteStorage.a(0, 0, (byte) 104, true, 2);
@@ -187,7 +187,7 @@ final class TowerLevelSession {
         }
         var2 = stackIn_6_0;
         QuickChatPhraseArchive.a(16);
-        ch.b(false);
+        TowerAndPanelRenderSupport.clearTowerSceneCaches(false);
         AccountServiceResult.field_k = AccountServiceResult.field_k + 1;
         AccountInputValue.field_h = AccountInputValue.field_h + 1;
         if (!(TooltipAndWidgetTheme.field_a <= 4) ||
@@ -230,12 +230,12 @@ final class TowerLevelSession {
             } else {
               ViewportSizingController.field_o = false;
             }
-            o.a(6, true);
+            ShortValueRequest.a(6, true);
             return;
           }
         }
         BufferedSocket.field_p.resetEntityFrameFlags(96);
-        while (DequeWidgetContainer.e((byte) 120)) {
+        while (DequeWidgetContainer.pollKeyboardEvent((byte) 120)) {
           LoginAndClientSupport.field_d = LoginAndClientSupport.field_d ^ 1 << ArchiveIndex.field_o;
           pi.field_a = pi.field_a - ub.field_j;
           HighscoreQuery.field_z = HighscoreQuery.field_z ^ 1 << ArchiveIndex.field_o;
@@ -369,10 +369,10 @@ final class TowerLevelSession {
           pi.field_a = pi.field_a + 1024;
           PasswordValidator.field_p = true;
           GameScreen.field_c = GameScreen.field_c - 128;
-          hf.unlockAchievement(255, 13, qb.field_d);
-          qb.field_d = qb.field_d + 1;
-          if (qb.field_d >= 16) {
-            qb.field_d = 0;
+          hf.unlockAchievement(255, 13, PointerAndTowerProjectionSupport.field_d);
+          PointerAndTowerProjectionSupport.field_d = PointerAndTowerProjectionSupport.field_d + 1;
+          if (PointerAndTowerProjectionSupport.field_d >= 16) {
+            PointerAndTowerProjectionSupport.field_d = 0;
           }
         }
         if (SavedGameLoadRequest.field_n &&
@@ -388,13 +388,13 @@ final class TowerLevelSession {
           RegistrationAgreementPane.d(true);
           sd.a(126);
           sd.b(121);
-          o.a(5, true);
+          ShortValueRequest.a(5, true);
           return;
         }
         if (param0 < 9) {
           field_d = (String) null;
         }
-        ba.field_i.d(-1);
+        SpriteAndPanelRenderSupport.field_i.d(-1);
         ij.field_z = false;
         FieldValidationStatus.field_d = null;
         SavedGameLoadRequest.field_n = false;
@@ -406,8 +406,8 @@ final class TowerLevelSession {
           if (DualLinkNodeHashTable.field_g < 0) {
             DualLinkNodeHashTable.field_g = 0;
           }
-          if (DualLinkNodeHashTable.field_g > -480 + 64 * ba.field_i.field_a) {
-            DualLinkNodeHashTable.field_g = -480 + 64 * ba.field_i.field_a;
+          if (DualLinkNodeHashTable.field_g > -480 + 64 * SpriteAndPanelRenderSupport.field_i.field_a) {
+            DualLinkNodeHashTable.field_g = -480 + 64 * SpriteAndPanelRenderSupport.field_i.field_a;
           }
           boolean decompiledFrameRemainder0 = true;
           this.field_e = DualLinkNodeHashTable.field_g;
@@ -422,11 +422,11 @@ final class TowerLevelSession {
             } else {
               this.field_a = 0;
               this.field_g = true;
-              this.field_k = CrossfadingMidiPcmStream.a(1870096848, 1024, 6553);
-              this.field_k = CrossfadingMidiPcmStream.a(1870096848, this.field_k, this.field_h << 16);
+              this.field_k = CrossfadingMidiPcmStream.multiplyFixed16(1870096848, 1024, 6553);
+              this.field_k = CrossfadingMidiPcmStream.multiplyFixed16(1870096848, this.field_k, this.field_h << 16);
               this.field_e = DualLinkNodeHashTable.field_g;
             }
-            DualLinkNodeHashTable.field_g = this.field_e - (CrossfadingMidiPcmStream.a(1870096848, this.field_k, (-this.field_a + 10) * (this.field_a + 10) << 16) >> 16);
+            DualLinkNodeHashTable.field_g = this.field_e - (CrossfadingMidiPcmStream.multiplyFixed16(1870096848, this.field_k, (-this.field_a + 10) * (this.field_a + 10) << 16) >> 16);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -434,7 +434,7 @@ final class TowerLevelSession {
           }
           if (!gh.field_x) {
             WhirlpoolHasher.field_n = PacketBuffer.field_r[ea.field_e];
-            var3 = ba.field_i.field_a * 64;
+            var3 = SpriteAndPanelRenderSupport.field_i.field_a * 64;
             var4 = var3 - BufferedSocket.field_p.field_z;
             if (WhirlpoolHasher.field_n > var4 &&
               WhirlpoolHasher.field_n > 0) {
@@ -469,7 +469,7 @@ final class TowerLevelSession {
           RegistrationAgreementPane.d(true);
           sd.a(124);
           sd.b(120);
-          o.a(5, true);
+          ShortValueRequest.a(5, true);
         }
         if (cj.field_b) {
           PcmOutputWorker.activeScreenId = 13;
@@ -644,7 +644,7 @@ final class TowerLevelSession {
           var6Lifetime1 = 32;
           var5Lifetime1 = -1 + (ea.field_e - 5 << 1);
         }
-        ba.field_i = new TowerSceneRenderer(var6Lifetime1, var5Lifetime1);
+        SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var6Lifetime1, var5Lifetime1);
         if (IntHashTable.field_a == null) {
           WeightedCacheEntry.initializeAbsoluteSineTable((byte) -79);
         }
@@ -659,7 +659,7 @@ final class TowerLevelSession {
         }
         ve.field_a = this;
         vk.field_i = null;
-        ol.field_g = ba.field_i;
+        ol.field_g = SpriteAndPanelRenderSupport.field_i;
         if (WeightedLruCache.field_c[ea.field_e] != null &&
           !ol.field_a) {
           LevelDecoder.a(false, WeightedLruCache.field_c[ea.field_e], 24233, true);
@@ -670,8 +670,8 @@ final class TowerLevelSession {
           if (DualLinkNodeHashTable.field_g < 0) {
             DualLinkNodeHashTable.field_g = 0;
           }
-          if (DualLinkNodeHashTable.field_g > -480 + ba.field_i.field_a * 64) {
-            DualLinkNodeHashTable.field_g = -480 + 64 * ba.field_i.field_a;
+          if (DualLinkNodeHashTable.field_g > -480 + SpriteAndPanelRenderSupport.field_i.field_a * 64) {
+            DualLinkNodeHashTable.field_g = -480 + 64 * SpriteAndPanelRenderSupport.field_i.field_a;
           }
         }
         MenuAndAccountSupport.field_b = false;

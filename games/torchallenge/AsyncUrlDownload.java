@@ -5,7 +5,7 @@ import java.io.*;
 
 final class AsyncUrlDownload implements Runnable {
     private PlatformTask field_k;
-    static bf[] field_i;
+    static ReceivedChatMessage[] field_i;
     static Sprite[] field_m;
     private PlatformTask field_g;
     private PlatformTask field_n;

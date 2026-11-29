@@ -213,7 +213,7 @@ abstract class GameClientBase extends GameApplet {
         if (NameSuggestionsPanel.field_K == 3 &&
           pl.areStartupUiAssetsReady(MatchingFieldValidator.field_p, FrameTimer.field_b, (byte) -100, IntrusiveDeque.field_a) &&
           SpriteDecodeAndPreviewSupport.tryLoadAllArchiveGroups(30, FrameTimer.field_b)) {
-          ch.a(76);
+          TowerAndPanelRenderSupport.clearStartupRenderReferences(76);
           LoadingStatusAndSavePackets.a(0);
           LoadingStatusAndSavePackets.field_b = BufferedSocket.field_m;
           fh.field_g = false;
@@ -228,11 +228,11 @@ abstract class GameClientBase extends GameApplet {
           if (ViewportSizingController.field_h) {
             hf.a((byte) -116);
           }
-          if (null == o.field_k) {
-            o.field_k = IntrusiveDeque.getSharedPcmMixer(-944);
+          if (null == ShortValueRequest.field_k) {
+            ShortValueRequest.field_k = IntrusiveDeque.getSharedPcmMixer(-944);
             DisplayMode.field_a = gb.getAudioBufferDurationMillis(38);
           }
-          ResizableModalDialog.prepareStartupLogoSequence((byte) 127, o.field_k, DisplayMode.field_a, FrameTimer.field_b);
+          ResizableModalDialog.prepareStartupLogoSequence((byte) 127, ShortValueRequest.field_k, DisplayMode.field_a, FrameTimer.field_b);
           FrameTimer.field_b = null;
           MatchingFieldValidator.field_p = null;
           IntrusiveDeque.field_a = null;
@@ -264,10 +264,10 @@ abstract class GameClientBase extends GameApplet {
         }
         if (NameSuggestionsPanel.field_K == 13) {
           var3Lifetime2 = 1;
-          if (wc.field_h != null) {
-            stackIn_136_0 = (!wc.field_h.pollArchiveRequirements(0)) ? 0 : 1;
+          if (RankingAndTowerRenderState.field_h != null) {
+            stackIn_136_0 = (!RankingAndTowerRenderState.field_h.pollArchiveRequirements(0)) ? 0 : 1;
             var3Lifetime2 = stackIn_136_0;
-            mh.setLoadingProgress(wc.field_h.field_c, (byte) -125, wc.field_h.field_d);
+            mh.setLoadingProgress(RankingAndTowerRenderState.field_h.field_c, (byte) -125, RankingAndTowerRenderState.field_h.field_d);
           }
           if (var3Lifetime2 != 0) {
             NameSuggestionsPanel.field_K = 20;
@@ -317,7 +317,7 @@ abstract class GameClientBase extends GameApplet {
     final void dispatchCommonPacket(int param0) {
         boolean stackIn_33_0 = false;
         int var2;
-        bf var3;
+        ReceivedChatMessage var3;
         int var4;
         var4 = TorChallenge.field_F ? 1 : 0;
         var2 = TowerPassageAndCombatState.field_g;
@@ -349,7 +349,7 @@ abstract class GameClientBase extends GameApplet {
                             if (11 != var2 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                rc.d(param0 ^ 5116);
+                                rc.handleContactListPacket(param0 ^ 5116);
                                 return;
                               }
                               if (var2 == 17) {
@@ -357,7 +357,7 @@ abstract class GameClientBase extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                ba.b((byte) -44);
+                                SpriteAndPanelRenderSupport.b((byte) -44);
                                 return;
                               }
                               WhirlpoolHasher.a("MGS1: " + ck.a(-13299), (Throwable) null, (byte) -52);
@@ -368,7 +368,7 @@ abstract class GameClientBase extends GameApplet {
                             var3 = ArchiveSourceManager.a(stackIn_33_0, true);
                             kf.a(param0 ^ 5001, var3);
                           } else {
-                            pi.a((byte) 7);
+                            pi.readLocalDisplayName((byte) 7);
                           }
                         } else {
                           LabeledWidgetContainer.a(PcmOutputWorker.field_i, (byte) 121, ArchiveRequest.field_u, ClientTimingAndPacketState.field_b);
@@ -505,7 +505,7 @@ abstract class GameClientBase extends GameApplet {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = TorChallenge.field_F ? 1 : 0;
-          var4 = rc.a(kf.field_b, -2, param2, MarkerSliderWidget.field_X);
+          var4 = rc.pollAccountUiAction(kf.field_b, -2, param2, MarkerSliderWidget.field_X);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -522,7 +522,7 @@ abstract class GameClientBase extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = TorChallenge.pollAccountCreationWithTextInputs(EmailFormatValidator.getAccountEmailInput(-24044), GzipDecoder.b((byte) 83), -20031, this.field_s, ModalDialogHost.getLoginIdentifier(127), a.a((byte) 126), vd.c(0));
+            var5_intLifetime1 = TorChallenge.pollAccountCreationWithTextInputs(EmailFormatValidator.getAccountEmailInput(-24044), GzipDecoder.b((byte) 83), -20031, this.field_s, ModalDialogHost.getLoginIdentifier(127), a.a((byte) 126), vd.getRegistrationAge(0));
             if (var5_intLifetime1 != -1) {
               ClientClockAndInterfaceSupport.completeAccountCreationRequest(0, var5_intLifetime1, TowerSceneRenderer.field_d, SecondaryNodeDequeIterator.field_c);
               SecondaryNodeDequeIterator.field_c = null;
@@ -586,7 +586,7 @@ abstract class GameClientBase extends GameApplet {
             StripedProgressWidget.reloadAppletPage((byte) 56, gi.b(12476));
           }
           if (var4 == 12) {
-            ob.a(LoginCredentials.getQueuedAccountPagePath(84), gi.b(12476), (byte) 43);
+            ob.openAppletRelativePage(LoginCredentials.getQueuedAccountPagePath(84), gi.b(12476), (byte) 43);
           }
           if (var4 == 13) {
             try {
@@ -714,7 +714,7 @@ abstract class GameClientBase extends GameApplet {
         Object stackIn_10_0;
         boolean stackIn_10_3;
         var3 = TorChallenge.field_F ? 1 : 0;
-        if (GuestPlayConfirmationForm.f((byte) -123)) {
+        if (GuestPlayConfirmationForm.isMainUiReady((byte) -123)) {
           stackIn_9_1 = false;
           stackIn_9_2 = -42;
           if (gi.field_d == null) {

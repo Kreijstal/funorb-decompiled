@@ -51,7 +51,7 @@ final class SavedGameUpdate extends IntrusiveNode {
             var11 = -param4.field_w + param4.field_z;
             var12 = param4.field_I;
             var13 = param4.field_w;
-            if (o.a(var13, var7, var12, var8, var9, var10, var6, (byte) 9, var11)) {
+            if (ShortValueRequest.rectanglesOverlap(var13, var7, var12, var8, var9, var10, var6, (byte) 9, var11)) {
               return true;
             }
             return false;
@@ -111,7 +111,7 @@ final class SavedGameUpdate extends IntrusiveNode {
     }
 
     static {
-        o.a(28, 50);
+        ShortValueRequest.a(28, 50);
         field_n = 0;
     }
 }

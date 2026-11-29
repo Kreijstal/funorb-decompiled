@@ -140,7 +140,7 @@ class DualLinkNode extends IntrusiveNode {
             }
           }
           if (SavedGameUpdate.field_k > FullscreenNoticeType.field_d) {
-            var7Lifetime2 = gi.field_f[p.field_b];
+            var7Lifetime2 = gi.field_f[TowerProjectionAndSpriteState.field_b];
             if (var7Lifetime2 != null) {
               var2 = (60 + var7Lifetime2.fullWidth) * FullscreenNoticeType.field_d / SavedGameUpdate.field_k;
               var3 = var2 - 30;

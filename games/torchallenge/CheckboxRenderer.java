@@ -45,7 +45,7 @@ final class CheckboxRenderer implements WidgetRenderer {
             jh.field_a = AccountInputValue.joinAllText(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
           }
           IntrusiveNode.field_c.closeDialog(77);
-          ba.c((byte) 15);
+          SpriteAndPanelRenderSupport.showProgressDialog((byte) 15);
         }
     }
 

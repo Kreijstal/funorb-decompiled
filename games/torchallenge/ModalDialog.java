@@ -77,7 +77,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return 92;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawClippedTowerStrip(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7 = SocketConnector.field_l[param5][param2][1][0];
         int var8 = SocketConnector.field_l[param5][param2][1][1];
         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);

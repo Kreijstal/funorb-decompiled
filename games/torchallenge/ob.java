@@ -19,7 +19,7 @@ final class ob {
         field_b = (int[]) null;
     }
 
-    final static void a(String param0, java.applet.Applet param1, byte param2) {
+    final static void openAppletRelativePage(String param0, java.applet.Applet param1, byte param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;

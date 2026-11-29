@@ -38,7 +38,7 @@ final class gb {
             gb.clearStaticReferences(16);
           }
           var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, WhirlpoolHasher.field_m, NineSliceFrame.field_a);
-          p.clearDecodedSpriteData(0);
+          TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1141,7 +1141,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("retry", false);
                 if (var2 != null) {
-                  qb.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  PointerAndTowerProjectionSupport.field_e = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("back", false);
                 if (var2 != null) {
@@ -1593,7 +1593,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_username_unavailable", false);
                 if (null != var2) {
-                  qb.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  PointerAndTowerProjectionSupport.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_username_available", false);
                 if (var2 != null) {
@@ -1629,7 +1629,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_passcontainsname", false);
                 if (null != var2) {
-                  wc.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  RankingAndTowerRenderState.field_f = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_alert_passcontainsemail", false);
                 if (null != var2) {
@@ -1873,7 +1873,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("unpacking_music", false);
                 if (var2 != null) {
-                  wc.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  RankingAndTowerRenderState.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("unpacking_levels", false);
                 if (null != var2) {
@@ -2851,7 +2851,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("DEFAULT_PLAYER_NAME", false);
                 if (null != var2) {
-                  wc.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  RankingAndTowerRenderState.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin1", false);
                 if (null != var2) {
@@ -2951,33 +2951,33 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,1", false);
                 if (var2 != null) {
-                  ba.field_c[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,2", false);
                 if (null != var2) {
-                  ba.field_c[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,3", false);
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  ba.field_c[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[3] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,4", false);
                 if (null != var2) {
-                  ba.field_c[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,5", false);
                 if (null != var2) {
-                  ba.field_c[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[5] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,6", false);
                 if (var2 != null) {
-                  ba.field_c[6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[6] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("mustlogin_alternate,7", false);
                 if (var2 != null) {
-                  ba.field_c[7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  SpriteAndPanelRenderSupport.field_c[7] = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("subscription_cost_monthly,0", false);
                 if (null != var2) {
@@ -3098,7 +3098,7 @@ final class oj {
           var6 = param0.getParameter("currency");
           if (var6 != null &&
             Bzip2State.a((byte) -117, (CharSequence) ((Object) var6))) {
-            CachedArchiveSource.field_A = RegistrationAgreementPane.a((CharSequence) ((Object) var6), (byte) -102);
+            CachedArchiveSource.field_A = RegistrationAgreementPane.parseSignedDecimalInt((CharSequence) ((Object) var6), (byte) -102);
             if (var8 != 0) {
               CachedArchiveSource.field_A = 2;
             }

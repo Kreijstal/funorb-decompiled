@@ -46,7 +46,7 @@ final class ConnectionAndVolumeSupport {
         return false;
     }
 
-    final static void a(byte param0, int[][] param1) {
+    final static void bucketVisibleEntitiesByTile(byte param0, int[][] param1) {
         int var12 = 0;
         int[] dupTemp$0 = null;
         int stackIn_39_0 = 0;

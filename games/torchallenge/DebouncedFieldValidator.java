@@ -127,10 +127,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           MenuFontResources.field_e[7] = ua.field_d[4];
           MenuFontResources.field_e[5] = EditableTextField.field_V[0];
           SoundEffectPlayback.field_p = new int[8][];
-          wc.field_d = new int[8];
+          RankingAndTowerRenderState.field_d = new int[8];
           MenuFontResources.field_e[6] = EditableTextField.field_V[1];
           for (var1_int = 0; var1_int < 8; var1_int++) {
-            wc.field_d[var1_int] = MenuFontResources.field_e[var1_int].field_d;
+            RankingAndTowerRenderState.field_d[var1_int] = MenuFontResources.field_e[var1_int].field_d;
             if (var1_int == 0 ||
               var1_int == 5) {
               array$0 = new int[MenuFontResources.field_e[var1_int].field_l.length];
@@ -140,7 +140,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               }
             }
           }
-          SecondaryNodeDequeIterator.field_e.setInlineSprites(MenuFontResources.field_e, wc.field_d);
+          SecondaryNodeDequeIterator.field_e.setInlineSprites(MenuFontResources.field_e, RankingAndTowerRenderState.field_d);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

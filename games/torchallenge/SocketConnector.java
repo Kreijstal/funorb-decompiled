@@ -88,7 +88,7 @@ abstract class SocketConnector {
             return null;
           }
           var2 = new BinaryBitmapFont(param0, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, NineSliceFrame.field_a);
-          p.clearDecodedSpriteData(0);
+          TowerProjectionAndSpriteState.clearDecodedSpriteData(0);
           if (param1 <= 107) {
             var3 = (byte[]) null;
             SocketConnector.a((byte[]) null, (byte) -57);

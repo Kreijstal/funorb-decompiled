@@ -29,7 +29,7 @@ final class vd {
             }
           }
           if (param0 != 0) {
-            vd.c(-60);
+            vd.getRegistrationAge(-60);
           }
           CommonInterfaceAssets.field_d = null;
           cg.field_g = null;
@@ -41,12 +41,12 @@ final class vd {
         }
     }
 
-    final static int c(int param0) {
+    final static int getRegistrationAge(int param0) {
         if (param0 != 0) {
           field_e = (int[]) null;
-          return cf.field_f;
+          return GameConnectionState.field_f;
         }
-        return cf.field_f;
+        return GameConnectionState.field_f;
     }
 
     static {

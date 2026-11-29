@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qc {
-    static cf field_f;
+    static GameConnectionState field_f;
     static int[] field_g;
     static AccountRequestState field_i;
-    static cf field_d;
+    static GameConnectionState field_d;
     static String field_e;
     static boolean field_j;
     static int[] field_h;
@@ -132,11 +132,11 @@ final class qc {
     }
 
     static {
-        field_f = new cf();
+        field_f = new GameConnectionState();
         field_g = new int[]{0, 0};
         field_i = new AccountRequestState();
         field_e = "You are not currently logged in to the<nbsp>game.";
-        field_d = new cf();
+        field_d = new GameConnectionState();
         field_b = "To Customer Support";
         field_j = false;
         field_h = new int[256];

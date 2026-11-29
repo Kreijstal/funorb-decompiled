@@ -18,7 +18,7 @@ final class TowerPassageAndCombatState {
           DialogMessagePane.field_L = DialogMessagePane.field_L + 1;
           wh.field_e = IndexedSpriteState.field_h;
           ConfirmedEmailAvailabilityValidator.field_u = ProxyAuthenticationRequiredException.mouseX;
-          ph.field_d = qb.mouseY;
+          ph.field_d = PointerAndTowerProjectionSupport.mouseY;
           StripedProgressWidget.field_P = ua.field_c;
           ua.field_c = false;
           ArchiveNetworkClient.field_n = SoundEffectPlayback.field_o;

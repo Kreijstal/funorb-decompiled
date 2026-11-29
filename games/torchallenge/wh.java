@@ -23,7 +23,7 @@ final class wh {
           return;
         }
         PcmSample var3 = TowerLevelSession.field_c[param1][param0];
-        int var4 = wc.field_c[param1][param0];
+        int var4 = RankingAndTowerRenderState.field_c[param1][param0];
         ol.playSoundEffectAtRate(-127, var3, var4);
     }
 

@@ -89,7 +89,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + wc.encodeCp1252Subsequence((byte) -119, 0, var4, this.payload, param1.length(), this.position);
+          this.position = this.position + RankingAndTowerRenderState.encodeCp1252Subsequence((byte) -119, 0, var4, this.payload, param1.length(), this.position);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -748,7 +748,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + wc.encodeCp1252Subsequence((byte) -69, 0, var4, this.payload, param0.length(), this.position);
+          this.position = this.position + RankingAndTowerRenderState.encodeCp1252Subsequence((byte) -69, 0, var4, this.payload, param0.length(), this.position);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;

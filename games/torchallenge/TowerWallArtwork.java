@@ -30,11 +30,11 @@ final class TowerWallArtwork {
         field_e = (int[][][]) null;
         field_d = null;
         if (param0 != -7604) {
-          TowerWallArtwork.a(1, -16);
+          TowerWallArtwork.isBossAttackState(1, -16);
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isBossAttackState(int param0, int param1) {
         if (param1 == 3) {
           return true;
         }

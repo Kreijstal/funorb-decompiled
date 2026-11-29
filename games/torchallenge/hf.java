@@ -94,7 +94,7 @@ final class hf implements WidgetRenderer {
         SavedGameUpdate.field_l = SavedGameUpdate.field_l | var3;
         NetworkArchiveRequest.field_D.addLast(new ul(param2), -83);
         if (!PasswordValidator.field_p) {
-          wc.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, pi.field_a, pi.field_f, ub.field_j), -53);
+          RankingAndTowerRenderState.field_g.addLast(new AchievementSubmission(param2, param0, DiskArchiveRequest.field_z, pi.field_a, pi.field_f, ub.field_j), -53);
         }
     }
 
@@ -168,7 +168,7 @@ final class hf implements WidgetRenderer {
     }
 
     final static void a(byte param0) {
-        ba.c((byte) 15);
+        SpriteAndPanelRenderSupport.showProgressDialog((byte) 15);
         if (param0 >= -105) {
           return;
         }

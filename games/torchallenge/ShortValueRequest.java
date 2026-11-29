@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o extends IntrusiveNode {
+final class ShortValueRequest extends IntrusiveNode {
     int field_o;
     static int field_l;
     static int field_i;
@@ -11,7 +11,7 @@ final class o extends IntrusiveNode {
     int field_p;
     static boolean field_m;
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8) {
+    final static boolean rectanglesOverlap(int param0, int param1, int param2, int param3, int param4, int param5, int param6, byte param7, int param8) {
         int var9;
         int var10;
         int var11;
@@ -542,20 +542,20 @@ final class o extends IntrusiveNode {
           gh.field_x = false;
         }
         if (!param1) {
-          o.resetStaticState(false);
+          ShortValueRequest.resetStaticState(false);
         }
         ValidatedTextField.field_ib = 0;
         RandomAccessCacheFile.field_e = MidiNoteMask.field_k[1 + FieldValidationStatus.field_g];
         DefaultTextWidgetRenderer.field_o = 13;
         PcmOutputWorker.activeScreenId = 13;
-        ch.b(!param1);
+        TowerAndPanelRenderSupport.clearTowerSceneCaches(!param1);
     }
 
-    private o() throws Throwable {
+    private ShortValueRequest() throws Throwable {
         throw new Error();
     }
 
-    final static int a(int param0) {
+    final static int getInterfaceContentHeight(int param0) {
         if (param0 != 18) {
           field_i = 4;
           return fh.field_c;

@@ -27,10 +27,10 @@ final class me implements WidgetRenderer {
           if (!param0) {
             me.a(false);
           }
-          if (cf.field_d != null) {
+          if (GameConnectionState.field_d != null) {
             try {
-              cf.field_d.seek(0L, 0);
-              cf.field_d.write(-4573, ClientTimingAndPacketState.field_b.position, ClientTimingAndPacketState.field_b.payload, 24);
+              GameConnectionState.field_d.seek(0L, 0);
+              GameConnectionState.field_d.write(-4573, ClientTimingAndPacketState.field_b.position, ClientTimingAndPacketState.field_b.payload, 24);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;

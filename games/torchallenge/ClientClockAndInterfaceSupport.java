@@ -108,7 +108,7 @@ final class ClientClockAndInterfaceSupport {
               var5Lifetime2 = var4;
               var5Lifetime3 = var4;
               if (param0 < 104) {
-                ClientClockAndInterfaceSupport.a((byte) -50, -58);
+                ClientClockAndInterfaceSupport.sortAndLimitRankingRows((byte) -50, -58);
               }
               var7 = var6 + "settings=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var7;
@@ -142,14 +142,14 @@ final class ClientClockAndInterfaceSupport {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void sortAndLimitRankingRows(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          wc.a(true, true, TextHotspotBounds.field_q, 0, ol.field_d, param1, PcmOutputWorker.field_c);
+          RankingAndTowerRenderState.sortRankingRowIndices(true, true, TextHotspotBounds.field_q, 0, ol.field_d, param1, PcmOutputWorker.field_c);
           var2_int = 0;
           if (param0 != -44) {
             ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 99);
@@ -158,7 +158,7 @@ final class ClientClockAndInterfaceSupport {
             AlphaWidgetContainer.field_G[param1 + var2_int] = var2_int;
             var2_int++;
           }
-          wc.a(false, true, ResizableModalDialog.field_Z, param1, pi.field_e, param1 + param1, param1 + PcmOutputWorker.field_c);
+          RankingAndTowerRenderState.sortRankingRowIndices(false, true, ResizableModalDialog.field_Z, param1, pi.field_e, param1 + param1, param1 + PcmOutputWorker.field_c);
           if (PcmOutputWorker.field_c > param1) {
             PcmOutputWorker.field_c = param1;
           }
@@ -191,7 +191,7 @@ final class ClientClockAndInterfaceSupport {
           }
           if (255 == param1) {
             stackIn_10_0 = -114;
-            stackIn_11_1 = !(13 <= cf.field_f);
+            stackIn_11_1 = !(13 <= GameConnectionState.field_f);
             GameScreen.field_h = MenuAndAccountSupport.createAccountSuccessResult(stackIn_10_0, stackIn_11_1);
           } else {
             if (param1 >= 100 &&

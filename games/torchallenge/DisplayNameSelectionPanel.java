@@ -13,7 +13,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     final static void a(java.awt.Canvas param0, int param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
-        bf var5 = null;
+        ReceivedChatMessage var5 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -22,8 +22,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param1 != 25) {
-            var5 = (bf) null;
-            DisplayNameSelectionPanel.a(true, (bf) null);
+            var5 = (ReceivedChatMessage) null;
+            DisplayNameSelectionPanel.a(true, (ReceivedChatMessage) null);
           }
           if (10 <= NameSuggestionsPanel.field_K) {
             if (!SavedGameUpdate.hasStartupIntroFinished(param1 ^ 43)) {
@@ -44,7 +44,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               WeightedLruCache.field_f = false;
               var3_int = 1;
             }
-            o.drawStartupProgressBar(TowerSceneRenderer.getStartupGraphicsPercent(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, LoadingStatusAndSavePackets.getLoadingStatusMessage(true));
+            ShortValueRequest.drawStartupProgressBar(TowerSceneRenderer.getStartupGraphicsPercent(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, LoadingStatusAndSavePackets.getLoadingStatusMessage(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -106,7 +106,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(boolean param0, bf param1) {
+    final static void a(boolean param0, ReceivedChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -125,7 +125,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var5 = TorChallenge.field_F ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            o.field_j[var2_int] = 0;
+            ShortValueRequest.field_j[var2_int] = 0;
           }
           var2_intLifetime1 = 0;
           if (!param0) {
@@ -134,19 +134,19 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           while (var2_intLifetime1 < vd.field_f) {
             if (param1.field_b == AsyncUrlDownload.field_i[var2_intLifetime1].field_b) {
               dupTemp$3 = AsyncUrlDownload.field_i[var2_intLifetime1].a((byte) -116);
-              o.field_j[dupTemp$3] = o.field_j[dupTemp$3] + 1;
+              ShortValueRequest.field_j[dupTemp$3] = ShortValueRequest.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
           }
           dupTemp$0 = param1.a((byte) -116);
-          o.field_j[dupTemp$0] = o.field_j[dupTemp$0] + 1;
+          ShortValueRequest.field_j[dupTemp$0] = ShortValueRequest.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; vd.field_f > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_b == AsyncUrlDownload.field_i[var3].field_b) {
               var4 = AsyncUrlDownload.field_i[var3].a((byte) -116);
-              if (o.field_j[var4] > LevelProgressRequest.field_l) {
-                o.field_j[var4] = o.field_j[var4] - 1;
+              if (ShortValueRequest.field_j[var4] > LevelProgressRequest.field_l) {
+                ShortValueRequest.field_j[var4] = ShortValueRequest.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }

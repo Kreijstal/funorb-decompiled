@@ -3,7 +3,7 @@
  */
 final class pf {
     static IntrusiveDeque field_d;
-    static cf field_b;
+    static GameConnectionState field_b;
     static int field_e;
     static BitmapFont field_c;
     static int[] field_g;
@@ -14,7 +14,7 @@ final class pf {
         if (null == ub.field_e) {
           return -1;
         }
-        if (param2 < wc.field_b) {
+        if (param2 < RankingAndTowerRenderState.field_b) {
           if (field_e > param2) {
             if (param1 == -19503) {
               return -1;
@@ -45,7 +45,7 @@ final class pf {
           field_c = (BitmapFont) null;
           return -1;
         }
-        if (ub.field_e.storedWidth + wc.field_b <= param2) {
+        if (ub.field_e.storedWidth + RankingAndTowerRenderState.field_b <= param2) {
           if (field_e > param2) {
             if (param1 == -19503) {
               return -1;
@@ -120,7 +120,7 @@ final class pf {
 
     static {
         field_d = new IntrusiveDeque();
-        field_b = new cf();
+        field_b = new GameConnectionState();
         field_g = new int[4];
     }
 }
