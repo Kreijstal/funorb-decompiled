@@ -27,7 +27,7 @@ class DefaultTextWidgetRenderer implements WidgetActionListener, TextWidgetRende
         Throwable var2 = null;
         boolean stackIn_5_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = th.field_g;
+        var1_ref = BattleMessage.field_g;
         synchronized (var1_ref) {
           if (ModalDialogHost.field_M == BattleUnit.field_V) {
             return false;

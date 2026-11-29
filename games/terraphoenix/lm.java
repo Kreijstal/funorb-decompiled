@@ -87,7 +87,7 @@ final class lm {
             var61 = var45.field_f;
             hk.a(0, -57, var61, 0, LevelMap.field_c);
           } else {
-            th.a(true);
+            BattleMessage.a(true);
           }
           var55 = new int[param0.field_o];
           var50 = var55;

@@ -52,7 +52,7 @@ final class lg {
           } else {
             if (var2 == 2) {
               this.field_f = 20;
-              this.field_i = th.field_e;
+              this.field_i = BattleMessage.field_e;
               this.field_g = 100;
               this.field_e = true;
             } else {

@@ -18,7 +18,7 @@ final class BattleState {
     hk field_e;
     static rh field_l;
     boolean field_M;
-    th field_n;
+    BattleMessage field_n;
     private int field_z;
     int field_N;
     BattleUnit field_q;
@@ -27,7 +27,7 @@ final class BattleState {
     static Sprite[] field_p;
     int field_a;
     boolean field_u;
-    gi[] field_F;
+    BattleProjectile[] field_F;
     int field_i;
     int field_x;
     private boolean field_A;
@@ -43,7 +43,7 @@ final class BattleState {
     int field_y;
     Terraphoenix client;
 
-    private final void a(boolean param0, BattleUnit param1) {
+    private final void moveUnitAwayFromVisibleTiles(boolean param0, BattleUnit param1) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -55,7 +55,7 @@ final class BattleState {
         int var6 = 0;
         var6 = Terraphoenix.field_V;
         try {
-          this.map.b((byte) -109);
+          this.map.refreshSquadVisibilityGrid((byte) -109);
           if (param0) {
             return;
           }
@@ -67,7 +67,7 @@ final class BattleState {
             }
             var5 = -1 + param1.field_H;
             while (param1.field_H + 1 >= var5) {
-              var3 = this.map.a(107, var5, param1.field_E, var4);
+              var3 = this.map.getTileAtLayer(107, var5, param1.field_E, var4);
               if (null != var3 &&
                 this.map.field_g[param1.field_F][param1.field_H] < this.map.field_g[var4][var5] &&
                 var3.getNeighborMovementCost(-param1.field_H + var5, var4 - param1.field_F, -128) <= 50) {
@@ -321,9 +321,9 @@ final class BattleState {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void expireBattleMessageById(int param0, int param1) {
         RuntimeException runtimeException = null;
-        th var3 = null;
+        BattleMessage var3 = null;
         int var4 = 0;
         int stackIn_13_0 = 0;
         int stackIn_13_1 = 0;
@@ -332,7 +332,7 @@ final class BattleState {
         try {
           var3 = this.field_n;
           if (param0 != 29518) {
-            this.a((Terraphoenix) null, false);
+            this.updateBattleInteraction((Terraphoenix) null, false);
           }
           scanLoop1: while (true) {
             if (var3 != null) {
@@ -466,7 +466,7 @@ final class BattleState {
         }
     }
 
-    private final int a(byte param0, BattleUnit param1, BattleUnit param2) {
+    private final int getUnitTileDistance(byte param0, BattleUnit param1, BattleUnit param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -505,7 +505,7 @@ final class BattleState {
         }
     }
 
-    private final void a(Terraphoenix param0, boolean param1) {
+    private final void updateBattleInteraction(Terraphoenix param0, boolean param1) {
         BattleUnit stackIn_47_0 = null;
         BattleUnit stackIn_131_0 = null;
         boolean stackIn_132_1 = false;
@@ -566,7 +566,7 @@ final class BattleState {
           boolean decompiledFrameCompleted1 = true;
           if (null != this.field_q &&
             this.field_q.field_P <= 0) {
-            this.b((byte) -3);
+            this.clearBattleTargetingState((byte) -3);
             var3_int = 0;
             var4 = 0;
             while (var4 < 12) {
@@ -623,7 +623,7 @@ final class BattleState {
                   10 > this.field_B) {
                   this.field_B = this.field_B + 1;
                 }
-                this.a(-1);
+                this.updateVisibleEnemyIndicators(-1);
                 this.field_m = false;
                 this.field_L = 0;
               }
@@ -651,7 +651,7 @@ final class BattleState {
               var3 = null;
               var4_ref = null;
               if (!ConfirmedEmailAvailabilityValidator.field_o) {
-                var5 = this.map.a(94, vf.field_a, cm.field_d, IntrusiveNode.field_c);
+                var5 = this.map.getTileAtLayer(94, vf.field_a, cm.field_d, IntrusiveNode.field_c);
                 if (null != this.field_q &&
                   IntrusiveNode.field_c != -1) {
                   var3 = ByteStorage.field_g;
@@ -726,7 +726,7 @@ final class BattleState {
               }
               if (2 == this.field_N && (!ConfirmedEmailAvailabilityValidator.field_o ||
                 5 <= this.field_B)) {
-                this.b((byte) -3);
+                this.clearBattleTargetingState((byte) -3);
                 MusicPatch.playIndexedSoundEffectWithIntGuard(39, 34);
                 if (this.field_B == 5) {
                   this.field_B = 6;
@@ -771,7 +771,7 @@ final class BattleState {
                   regionExit2: {
                     MusicPatch.playIndexedSoundEffectWithIntGuard(45, 22);
                     ok.field_i = true;
-                    var5Lifetime1 = this.map.a(117, vf.field_a, cm.field_d, IntrusiveNode.field_c);
+                    var5Lifetime1 = this.map.getTileAtLayer(117, vf.field_a, cm.field_d, IntrusiveNode.field_c);
                     this.field_m = false;
                     if (this.field_q != null) {
                       if ((!ConfirmedEmailAvailabilityValidator.field_o ||
@@ -793,7 +793,7 @@ final class BattleState {
                         this.field_q.field_N = cm.field_d;
                       }
                       if (null == var5Lifetime1) {
-                        this.b((byte) -3);
+                        this.clearBattleTargetingState((byte) -3);
                         this.field_q.field_S = false;
                         if (var9 == 0) {
                           break regionExit2;
@@ -808,8 +808,8 @@ final class BattleState {
                           this.field_B < 10) {
                           this.field_B = this.field_B + 1;
                         }
-                        this.field_q = this.map.a(102, vf.field_a, cm.field_d, IntrusiveNode.field_c).unit;
-                        this.a(-1);
+                        this.field_q = this.map.getTileAtLayer(102, vf.field_a, cm.field_d, IntrusiveNode.field_c).unit;
+                        this.updateVisibleEnemyIndicators(-1);
                         this.field_m = false;
                         this.field_L = 0;
                       }
@@ -885,7 +885,7 @@ final class BattleState {
                                 MusicPatch.playIndexedSoundEffectWithIntGuard(125, var7_ref_int__[(int)(Math.random() * (double)var7_ref_int__.length)]);
                               }
                             }
-                            this.b((byte) -3);
+                            this.clearBattleTargetingState((byte) -3);
                             if (this.field_B != 0) {
                               break regionExit2;
                             }
@@ -899,36 +899,36 @@ final class BattleState {
                           AccountRequestState.field_d = -1;
                           this.field_q.field_S = false;
                           this.field_q.tile.unit = null;
-                          EmailFormatValidator.field_m = this.map.a(false, this.field_q.field_n, this.field_q.field_H, -89, true, this.field_q.field_N, this.field_q.field_E, this.field_q.field_X, this.field_q.field_F);
+                          EmailFormatValidator.field_m = this.map.findRouteAcrossLayers(false, this.field_q.field_n, this.field_q.field_H, -89, true, this.field_q.field_N, this.field_q.field_E, this.field_q.field_X, this.field_q.field_F);
                           this.field_q.tile.unit = this.field_q;
                           if (EmailFormatValidator.field_m != null) {
                             AccountRequestState.field_d = EmailFormatValidator.field_m.a(param1);
                             if (var9 != 0) {
-                              this.b((byte) -3);
+                              this.clearBattleTargetingState((byte) -3);
                               if (null != var5Lifetime1 &&
                                 null != var5Lifetime1.unit &&
                                 0 == var5Lifetime1.unit.field_C &&
                                 null != var5Lifetime1.unit.field_Z) {
-                                this.b((byte) -3);
+                                this.clearBattleTargetingState((byte) -3);
                                 this.field_m = false;
                                 this.field_q = var5Lifetime1.unit;
                                 this.field_L = 0;
-                                this.a(-1);
+                                this.updateVisibleEnemyIndicators(-1);
                               }
                             }
                           }
                         }
                       } else {
-                        this.b((byte) -3);
+                        this.clearBattleTargetingState((byte) -3);
                         if ((var9 != 0) && (null != var5Lifetime1 &&
                           null != var5Lifetime1.unit &&
                           0 == var5Lifetime1.unit.field_C &&
                           null != var5Lifetime1.unit.field_Z)) {
-                          this.b((byte) -3);
+                          this.clearBattleTargetingState((byte) -3);
                           this.field_m = false;
                           this.field_q = var5Lifetime1.unit;
                           this.field_L = 0;
-                          this.a(-1);
+                          this.updateVisibleEnemyIndicators(-1);
                         }
                       }
                     } else {
@@ -936,11 +936,11 @@ final class BattleState {
                         null != var5Lifetime1.unit &&
                         0 == var5Lifetime1.unit.field_C &&
                         null != var5Lifetime1.unit.field_Z) {
-                        this.b((byte) -3);
+                        this.clearBattleTargetingState((byte) -3);
                         this.field_m = false;
                         this.field_q = var5Lifetime1.unit;
                         this.field_L = 0;
-                        this.a(-1);
+                        this.updateVisibleEnemyIndicators(-1);
                       }
                     }
                   }
@@ -948,7 +948,7 @@ final class BattleState {
                 }
               }
               if (decompiledFrameRemainder1) {
-                this.b((byte) -3);
+                this.clearBattleTargetingState((byte) -3);
                 this.field_q.field_X = IntrusiveNode.field_c;
                 ok.field_i = true;
                 if (this.field_B == 4) {
@@ -1193,7 +1193,7 @@ final class BattleState {
                   sj.field_b = 32 * (-this.field_q.field_H + this.field_q.field_F);
                   eg.field_p = this.field_q.field_E;
                   this.field_L = 0;
-                  this.a(-1);
+                  this.updateVisibleEnemyIndicators(-1);
                   break;
                 }
               }
@@ -1446,7 +1446,7 @@ final class BattleState {
                 if (this.field_B == 10) {
                   this.field_B = 11;
                 }
-                this.a(param0, (byte) 69);
+                this.advanceBattleTurn(param0, (byte) 69);
                 MusicPatch.playIndexedSoundEffectWithIntGuard(59, 32);
               }
             }
@@ -1469,7 +1469,7 @@ final class BattleState {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void handleBattleKey(byte param0, int param1) {
         boolean stackIn_11_1 = false;
         boolean stackIn_22_0 = false;
         boolean stackIn_33_0 = false;
@@ -1570,7 +1570,7 @@ final class BattleState {
           if (this.field_J &&
             param1 == 69 && (!ConfirmedEmailAvailabilityValidator.field_o ||
             this.field_B >= 7)) {
-            this.b((byte) -3);
+            this.clearBattleTargetingState((byte) -3);
             var3_intLifetime2 = 0;
             var4 = 0;
             while (var4 < 12) {
@@ -1626,7 +1626,7 @@ final class BattleState {
                 this.field_B < 10) {
                 this.field_B = this.field_B + 1;
               }
-              this.a(-1);
+              this.updateVisibleEnemyIndicators(-1);
               this.field_m = false;
               ok.field_i = true;
               this.field_L = 0;
@@ -1668,7 +1668,7 @@ final class BattleState {
                 if (stackIn_330_0 != stackIn_330_1) {
                   continue;
                 }
-                if (!this.map.a((byte) -93, this.field_q, this.units[this.field_s])) {
+                if (!this.map.hasUnitLineOfSight((byte) -93, this.field_q, this.units[this.field_s])) {
                   continue;
                 }
                 sj.field_b = 32 * (-this.units[this.field_s].field_H + this.units[this.field_s].field_F);
@@ -1682,7 +1682,7 @@ final class BattleState {
                 param1 == fl.field_b && (!ConfirmedEmailAvailabilityValidator.field_o ||
                 this.field_B == 3 ||
                 this.field_B >= 5)) {
-                this.b((byte) -3);
+                this.clearBattleTargetingState((byte) -3);
                 if (3 == this.field_B) {
                   this.field_B = 4;
                 }
@@ -1701,7 +1701,7 @@ final class BattleState {
               if (this.field_J &&
                 param1 == 52 && (!ConfirmedEmailAvailabilityValidator.field_o ||
                 14 <= this.field_B)) {
-                this.b((byte) -3);
+                this.clearBattleTargetingState((byte) -3);
                 if (null != this.field_q.field_b) {
                   if (!this.field_m) {
                     this.field_L = 1;
@@ -1721,7 +1721,7 @@ final class BattleState {
                 (decompiledFrameRemainder1 = (param1 == 67)) &&
                 (decompiledFrameRemainder1 = !(ConfirmedEmailAvailabilityValidator.field_o)) &&
                 (decompiledFrameRemainder1 = !(this.field_q.field_jb <= 0))) {
-                this.b((byte) -3);
+                this.clearBattleTargetingState((byte) -3);
                 var3_intLifetime2Lifetime1 = this.field_q.field_U;
                 this.field_q.a(true, IntrusiveNode.field_c, vf.field_a);
                 decompiledFrameRemainder0 = (~this.field_q.field_U != ~var3_intLifetime2Lifetime1);
@@ -1747,7 +1747,7 @@ final class BattleState {
               param1 == 42 &&
               !g.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
-              this.b((byte) -3);
+              this.clearBattleTargetingState((byte) -3);
               eg.field_p = eg.field_p - 1;
               if (this.field_B == 12) {
                 this.field_B = 13;
@@ -1760,7 +1760,7 @@ final class BattleState {
               43 == param1 &&
               !g.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
-              this.b((byte) -3);
+              this.clearBattleTargetingState((byte) -3);
               if (this.field_B == 12) {
                 this.field_B = 13;
               }
@@ -1775,7 +1775,7 @@ final class BattleState {
           if (stackIn_330_0 == stackIn_330_1 &&
             mm.field_e >= 2) {
             this.a(true);
-            this.a(this.client, (byte) -67);
+            this.advanceBattleTurn(this.client, (byte) -67);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1785,13 +1785,13 @@ final class BattleState {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearBattleStateSharedResources(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           field_o = null;
           if (param0 != 20) {
-            BattleState.b(-97);
+            BattleState.clearBattleStateSharedResources(-97);
           }
           field_g = null;
           field_l = null;
@@ -1892,7 +1892,7 @@ final class BattleState {
                   continue;
                 }
               } else {
-                this.a(param1, (byte) 99);
+                this.advanceBattleTurn(param1, (byte) 99);
               }
               break;
             }
@@ -1944,7 +1944,7 @@ final class BattleState {
                     var11_int = this.units[var8].field_gb;
                   }
                   ((BattleUnit) (var4)).a(true, var10, var11_int);
-                  var12 = this.map.a((byte) -93, (BattleUnit) (var4), this.units[var8]) ? 1 : 0;
+                  var12 = this.map.hasUnitLineOfSight((byte) -93, (BattleUnit) (var4), this.units[var8]) ? 1 : 0;
                   var13 = -((BattleUnit) (var4)).field_F + var10;
                   var14 = -((BattleUnit) (var4)).field_H + var11_int;
                   var15 = var13 * var13 + var14 * var14;
@@ -2064,7 +2064,7 @@ final class BattleState {
                 var9 = ((BattleUnit) (var4)).field_a.field_H - ((BattleUnit) (var4)).field_H;
                 var10 = var9 * var9 + var8 * var8;
                 var5 = ((BattleUnit) (var4)).field_a;
-                var6 = this.map.a((byte) -93, (BattleUnit) (var4), (BattleUnit) (var5)) ? 1 : 0;
+                var6 = this.map.hasUnitLineOfSight((byte) -93, (BattleUnit) (var4), (BattleUnit) (var5)) ? 1 : 0;
                 var7 = var10;
               }
               if (var6 != 0) {
@@ -2177,7 +2177,7 @@ final class BattleState {
             boolean decompiledFrameRemainder1 = true;
             if ((!(Math.abs(((BattleUnit) (var4)).field_X - ((BattleUnit) (var4)).field_F) < 2) ||
               !(Math.abs(-((BattleUnit) (var4)).field_H + ((BattleUnit) (var4)).field_n) < 2)) &&
-              null != this.map.a(false, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_F, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_H, 86)) {
+              null != this.map.findPathOnLayer(false, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_F, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_H, 86)) {
               ((BattleUnit) (var4)).field_A = 0;
               ((BattleUnit) (var4)).field_d = ((BattleUnit) (var4)).field_B;
               ((BattleUnit) (var4)).field_S = true;
@@ -2202,7 +2202,7 @@ final class BattleState {
                 if (4 == ((BattleUnit) (var4)).field_z) {
                   ((BattleUnit) (var4)).field_N = 4;
                 }
-                var9_ref_dl = this.map.a(-115, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_X);
+                var9_ref_dl = this.map.getTileAtLayer(-115, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_X);
                 ((BattleUnit) (var4)).tile.unit = null;
                 stackIn_413_0 = null;
                 stackIn_413_1 = var9_ref_dl;
@@ -2224,7 +2224,7 @@ final class BattleState {
                     stackIn_437_4 = ((BattleUnit) (var4)).field_F;
                     stackIn_437_5 = ((BattleUnit) (var4)).field_N;
                     stackIn_438_6 = !(((BattleUnit) (var4)).field_C <= 0);
-                    if (stackIn_437_0 == ((LevelMap) (Object) stackIn_437_1).a(stackIn_437_2, stackIn_437_3, stackIn_437_4, stackIn_437_5, stackIn_438_6, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, true)) {
+                    if (stackIn_437_0 == ((LevelMap) (Object) stackIn_437_1).findMovementPath(stackIn_437_2, stackIn_437_3, stackIn_437_4, stackIn_437_5, stackIn_438_6, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, true)) {
                       var8 = 0;
                     }
                   }
@@ -2262,7 +2262,7 @@ final class BattleState {
               return;
             }
             if (!param2) {
-              this.a(false, (BattleUnit) (var4));
+              this.moveUnitAwayFromVisibleTiles(false, (BattleUnit) (var4));
             }
             ((BattleUnit) (var4)).field_Y = true;
             if (var16 == 0) {
@@ -2297,7 +2297,7 @@ final class BattleState {
                   ((BattleUnit) (var4)).field_X = ((BattleUnit) (var5)).field_F + (int)(9.0 * Math.random() - 4.0);
                   ((BattleUnit) (var4)).field_n = ((BattleUnit) (var5)).field_H + (int)(9.0 * Math.random() - 4.0);
                   ((BattleUnit) (var4)).field_N = ((BattleUnit) (var5)).field_E;
-                  var11_ref = ((BattleUnit) (var4)).tile.map.a(-82, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X);
+                  var11_ref = ((BattleUnit) (var4)).tile.map.getTileAtLayer(-82, ((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X);
                   incrementValue$0 = var10;
                   var10++;
                   stackIn_489_0 = ~incrementValue$0;
@@ -2326,20 +2326,20 @@ final class BattleState {
                     ((BattleUnit) (var4)).tile.unit = null;
                     ((BattleUnit) (var4)).field_r = null;
                     if (((BattleUnit) (var4)).field_C == 0) {
-                      ((BattleUnit) (var4)).field_r = this.map.a(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, ((BattleUnit) (var4)).field_N, false, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, true);
+                      ((BattleUnit) (var4)).field_r = this.map.findMovementPath(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, ((BattleUnit) (var4)).field_N, false, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, true);
                       if (((BattleUnit) (var4)).field_r == null) {
                         var8 = 0;
                         if (var16 != 0) {
-                          this.map.b((byte) 75);
-                          ((BattleUnit) (var4)).field_r = this.map.a(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, true);
+                          this.map.refreshSquadVisibilityGrid((byte) 75);
+                          ((BattleUnit) (var4)).field_r = this.map.findCostedPathToTile(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, true);
                           if (null == ((BattleUnit) (var4)).field_r) {
                             var8 = 0;
                           }
                         }
                       }
                     } else {
-                      this.map.b((byte) 75);
-                      ((BattleUnit) (var4)).field_r = this.map.a(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, true);
+                      this.map.refreshSquadVisibilityGrid((byte) 75);
+                      ((BattleUnit) (var4)).field_r = this.map.findCostedPathToTile(((BattleUnit) (var4)).field_n, ((BattleUnit) (var4)).field_N, ((BattleUnit) (var4)).field_X, ((BattleUnit) (var4)).field_E, ((BattleUnit) (var4)).field_H, ((BattleUnit) (var4)).field_F, true);
                       if (null == ((BattleUnit) (var4)).field_r) {
                         var8 = 0;
                       }
@@ -2390,7 +2390,7 @@ final class BattleState {
                 ((BattleUnit) (var4)).field_d = 2;
                 ((BattleUnit) (var4)).field_S = true;
                 ((BattleUnit) (var4)).field_X = ((BattleUnit) (var5)).field_F;
-                if ((!(this.a((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8)) &&
+                if ((!(this.getUnitTileDistance((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8)) &&
                   (null != ((BattleUnit) (var4)).field_b)) {
                   ((BattleUnit) (var4)).field_d = 4;
                   if (var16 != 0) {
@@ -2420,7 +2420,7 @@ final class BattleState {
               ((BattleUnit) (var4)).field_A = 0;
               ((BattleUnit) (var4)).field_d = 2;
               ((BattleUnit) (var4)).field_N = ((BattleUnit) (var5)).field_E;
-              if (this.a((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8) {
+              if (this.getUnitTileDistance((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8) {
                 return;
               }
               if (null == ((BattleUnit) (var4)).field_b) {
@@ -2438,7 +2438,7 @@ final class BattleState {
               ((BattleUnit) (var4)).field_Y = true;
               return;
             }
-            this.a(false, (BattleUnit) (var4));
+            this.moveUnitAwayFromVisibleTiles(false, (BattleUnit) (var4));
             if (var16 == 0) {
               return;
             }
@@ -2454,7 +2454,7 @@ final class BattleState {
               ((BattleUnit) (var4)).field_Y = true;
               return;
             }
-            this.a(false, (BattleUnit) (var4));
+            this.moveUnitAwayFromVisibleTiles(false, (BattleUnit) (var4));
             if (var16 == 0) {
               return;
             }
@@ -2468,7 +2468,7 @@ final class BattleState {
               ((BattleUnit) (var4)).field_Y = true;
               return;
             }
-            this.a(false, (BattleUnit) (var4));
+            this.moveUnitAwayFromVisibleTiles(false, (BattleUnit) (var4));
             if (var16 == 0) {
               return;
             }
@@ -2485,7 +2485,7 @@ final class BattleState {
           ((BattleUnit) (var4)).field_N = ((BattleUnit) (var5)).field_E;
           ((BattleUnit) (var4)).field_X = ((BattleUnit) (var5)).field_F;
           ((BattleUnit) (var4)).field_n = ((BattleUnit) (var5)).field_H;
-          if (this.a((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8) {
+          if (this.getUnitTileDistance((byte) -60, (BattleUnit) (var5), (BattleUnit) (var4)) >= 8) {
             return;
           }
           if (((BattleUnit) (var4)).field_b == null) {
@@ -2507,7 +2507,7 @@ final class BattleState {
         }
     }
 
-    final void a(gi param0, int param1) {
+    final void addActiveProjectile(BattleProjectile param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -2518,7 +2518,7 @@ final class BattleState {
         var4 = Terraphoenix.field_V;
         try {
           if (param1 != -51) {
-            this.a((Terraphoenix) null, false);
+            this.updateBattleInteraction((Terraphoenix) null, false);
           }
           var3_int = 0;
           while (var3_int < 50) {
@@ -2546,7 +2546,7 @@ final class BattleState {
         }
     }
 
-    final void a(int param0) {
+    final void updateVisibleEnemyIndicators(int param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         int var3 = 0;
@@ -2564,7 +2564,7 @@ final class BattleState {
             if (this.units[var2_int] != null &&
               null == this.units[var2_int].field_Z &&
               this.units[var2_int].field_P > 0) {
-              if (!this.map.a((byte) -93, this.field_q, this.units[var2_int])) {
+              if (!this.map.hasUnitLineOfSight((byte) -93, this.field_q, this.units[var2_int])) {
                 this.units[var2_int].field_ib = false;
               } else {
                 this.units[var2_int].field_ib = true;
@@ -2689,7 +2689,7 @@ final class BattleState {
         var20 = Terraphoenix.field_V;
         try {
           if (param5 != 28144) {
-            this.a(42, 90);
+            this.expireBattleMessageById(42, 90);
           }
           boolean decompiledFrameRemainder0 = true;
           if (!param4) {
@@ -3799,7 +3799,7 @@ final class BattleState {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void drawBattleView(boolean param0, boolean param1) {
         int stackIn_22_0 = 0;
         LevelMap stackIn_156_0 = null;
         int stackIn_156_1 = 0;
@@ -3843,7 +3843,7 @@ final class BattleState {
         int var8 = 0;
         MapTile var8_ref_dl = null;
         Sprite var8_ref_ci = null;
-        th var8_ref_th = null;
+        BattleMessage var8_ref_th = null;
         int var9 = 0;
         Object var9_ref = null;
         int var10_int = 0;
@@ -3896,7 +3896,7 @@ final class BattleState {
           RichTextLayout.field_t = 0;
           li.field_a = false;
           if (!this.field_u) {
-            this.map.a(24, (byte) -122, 92);
+            this.map.drawBattleMinimap(24, (byte) -122, 92);
             return;
           }
           if (this.field_q != null) {
@@ -3927,7 +3927,7 @@ final class BattleState {
           if (!this.field_J) {
             var5 = 0;
           }
-          this.map.a(false, var5 != 0);
+          this.map.drawIsometricBattlefield(false, var5 != 0);
           var6 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (this.units.length <= var6))) {
@@ -3965,7 +3965,7 @@ final class BattleState {
             var6Lifetime1 = var6Lifetime1 + 16 * (vf.field_a + IntrusiveNode.field_c);
             var7Lifetime1 = 0;
             while (!(var7Lifetime1 > eg.field_p)) {
-              var8_ref_dl = this.map.a(-99, vf.field_a, var7Lifetime1, IntrusiveNode.field_c);
+              var8_ref_dl = this.map.getTileAtLayer(-99, vf.field_a, var7Lifetime1, IntrusiveNode.field_c);
               stackIn_573_0 = var8_ref_dl;
               if (var19 != 0) {
                 decompiledFrameCompleted7 = false;
@@ -4014,18 +4014,18 @@ final class BattleState {
                     if (var12 > this.field_q.field_jb && (!(var12 - 10 <= this.field_q.field_jb) ||
                       this.field_m ||
                       !(this.field_q.field_jb >= 10))) {
-                      this.map.a(-(48 * var7Lifetime1) - 36 + var6Lifetime1, 16711680, var4Lifetime1, -2, DropTargetWidgetContainer.field_A);
+                      this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1) - 36 + var6Lifetime1, 16711680, var4Lifetime1, -2, DropTargetWidgetContainer.field_A);
                     } else {
                       if (var12 > this.field_q.field_jb) {
                         var12 = this.field_q.field_jb;
                       }
                       var13 = var12;
-                      this.map.a(-(var7Lifetime1 * 48) + (var6Lifetime1 - 36), 16711680, var4Lifetime1, -2, Integer.toString(var13));
+                      this.map.drawOutlinedBattleLabel(-(var7Lifetime1 * 48) + (var6Lifetime1 - 36), 16711680, var4Lifetime1, -2, Integer.toString(var13));
                     }
                     decompiledFrameRemainder1 = false;
                   }
                   else {
-                    this.map.a(-36 + var6Lifetime1 - 48 * var7Lifetime1, 16711680, var4Lifetime1, -2, ta.field_a);
+                    this.map.drawOutlinedBattleLabel(-36 + var6Lifetime1 - 48 * var7Lifetime1, 16711680, var4Lifetime1, -2, ta.field_a);
                   }
                 }
                 if (hb.field_p[0] == var9_ref &&
@@ -4067,14 +4067,14 @@ final class BattleState {
                 } else {
                   stackIn_157_2 = 65280;
                 }
-                ((LevelMap) (Object) stackIn_156_0).a(stackIn_156_1, stackIn_157_2, var4Lifetime1Lifetime1, -2, Integer.toString(var10_int));
+                ((LevelMap) (Object) stackIn_156_0).drawOutlinedBattleLabel(stackIn_156_1, stackIn_157_2, var4Lifetime1Lifetime1, -2, Integer.toString(var10_int));
                 if (var19 != 0) {
                   var8_ref_ci = hb.field_p[3];
                   var9 = (int)(24.0 + Math.sin(mm.field_f) * 24.0);
                   ve.a(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
                   var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
                   ve.a(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
-                  this.map.a(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
+                  this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
                 }
               } else {
                 var8_ref_ci = hb.field_p[3];
@@ -4082,7 +4082,7 @@ final class BattleState {
                 ve.a(var8_ref_ci, -5353, var9 + var7Lifetime1Lifetime1 * 144, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), var4Lifetime1Lifetime1 - 24);
                 var9 = (int)(24.0 + 24.0 * Math.cos(mm.field_f));
                 ve.a(var8_ref_ci, -5353, 144 * var7Lifetime1Lifetime1 + var9, -(48 * var7Lifetime1Lifetime1) + (var6Lifetime1Lifetime1 - var9), -24 + var4Lifetime1Lifetime1);
-                this.map.a(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
+                this.map.drawOutlinedBattleLabel(-(48 * var7Lifetime1Lifetime1) + (-24 + var6Lifetime1Lifetime1), 16711680, var4Lifetime1Lifetime1, -2, rj.field_f);
               }
             }
             var6Lifetime1Lifetime1 = 0;
@@ -4514,7 +4514,7 @@ final class BattleState {
                       var11_intLifetime1Lifetime1--;
                     }
                     var8 = 384;
-                    if (var4Lifetime1Lifetime1 + (-th.field_i.field_r + var14Lifetime1) <= DisplayMode.field_j &&
+                    if (var4Lifetime1Lifetime1 + (-BattleMessage.field_i.field_r + var14Lifetime1) <= DisplayMode.field_j &&
                       MouseWheelInput.field_b >= 365 &&
                       394 >= MouseWheelInput.field_b &&
                       DisplayMode.field_j <= (var14Lifetime1 + var4Lifetime1Lifetime1) && (!ConfirmedEmailAvailabilityValidator.field_o ||
@@ -4532,7 +4532,7 @@ final class BattleState {
                         eg.field_p = this.field_q.field_E;
                         sj.field_b = (-this.field_q.field_H + this.field_q.field_F) * 32;
                         lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H);
-                        this.a(-1);
+                        this.updateVisibleEnemyIndicators(-1);
                         this.field_L = 0;
                         this.field_m = false;
                       }
@@ -4547,7 +4547,7 @@ final class BattleState {
                       var16 = 13369344;
                     }
                     if (~var10_int != ~var13Lifetime1Lifetime1) {
-                      th.field_i.draw(var4Lifetime1Lifetime1 - th.field_i.field_r + var14Lifetime1, 365);
+                      BattleMessage.field_i.draw(var4Lifetime1Lifetime1 - BattleMessage.field_i.field_r + var14Lifetime1, 365);
                       AccountRequestState.field_f.drawString(this.units[var11_intLifetime1Lifetime1].field_Z.a(-1426, -12 + var14Lifetime1 - 8), var4Lifetime1Lifetime1, var8 - 5, 52224, -1);
                       AccountRequestState.field_f.drawRightAligned(Integer.toString(var15Lifetime1), -5 + (var14Lifetime1 + var4Lifetime1Lifetime1), -5 + var8, var16, -1);
                     } else {
@@ -4575,7 +4575,7 @@ final class BattleState {
               (decompiledFrameRemainder2 = !(!g.field_tb)) &&
               (decompiledFrameRemainder2 = !(mm.field_e < 2))) {
               FrameTimer.field_f.drawString("QA MODE", 10, 70, 16711823, 0);
-              stackIn_573_0 = this.map.a(-111, vf.field_a, eg.field_p, IntrusiveNode.field_c);
+              stackIn_573_0 = this.map.getTileAtLayer(-111, vf.field_a, eg.field_p, IntrusiveNode.field_c);
             }
           }
           if ((decompiledFrameRemainder2) &&
@@ -4796,7 +4796,7 @@ final class BattleState {
             (decompiledFrameCompleted2) &&
             (decompiledFrameCompleted1)) {
             if (this.field_w) {
-              this.map.c(5);
+              this.map.drawCornerMinimap(5);
             }
             stackIn_732_0 = null;
           }
@@ -4956,7 +4956,7 @@ final class BattleState {
         }
     }
 
-    private final void b(byte param0) {
+    private final void clearBattleTargetingState(byte param0) {
         try {
           EmailFormatValidator.field_m = null;
           ProxySocketConnector.field_i = -1;
@@ -5181,8 +5181,8 @@ final class BattleState {
         }
     }
 
-    final void a(int param0, String param1, int param2) {
-        th var4 = null;
+    final void addUniqueBattleMessage(int param0, String param1, int param2) {
+        BattleMessage var4 = null;
         int var5 = 0;
         int stackIn_17_0 = 0;
         int stackIn_17_1 = 0;
@@ -5203,7 +5203,7 @@ final class BattleState {
                 if (0 == var4.field_b.compareTo(param1)) {
                   return;
                 }
-                this.field_n = new th(param0, param1, this.field_n);
+                this.field_n = new BattleMessage(param0, param1, this.field_n);
                 return;
               }
               var4 = var4.field_f;
@@ -5213,7 +5213,7 @@ final class BattleState {
           }
           if (decompiledNaturalLoopExit0) {
             if (null == var4) {
-              this.field_n = new th(param0, param1, this.field_n);
+              this.field_n = new BattleMessage(param0, param1, this.field_n);
             }
             stackIn_17_0 = param2;
             stackIn_17_1 = -3;
@@ -5265,7 +5265,7 @@ final class BattleState {
         }
     }
 
-    final void a(Terraphoenix param0, byte param1) {
+    final void advanceBattleTurn(Terraphoenix param0, byte param1) {
         MapTile dupTemp$0 = null;
         MapTile dupTemp$1 = null;
         boolean stackIn_17_1 = false;
@@ -5312,7 +5312,7 @@ final class BattleState {
               }
             } else {
               var4 = 100 % ((param1 - 17) / 46);
-              this.b((byte) -3);
+              this.clearBattleTargetingState((byte) -3);
               this.field_D = null;
               stackIn_17_1 = !(this.field_J);
               this.field_J = stackIn_17_1;
@@ -5325,7 +5325,7 @@ final class BattleState {
                 13 == param0.field_Bb))) {
                 if (Math.random() * 100.0 < 50.0 &&
                   !this.map.tiles[this.map.field_b / 2][2].field_z &&
-                  !this.map.a(this.map.field_b / 2, false, 0, 2)) {
+                  !this.map.isTileOccupiedOrBlocked(this.map.field_b / 2, false, 0, 2)) {
                   var3_int = 0;
                   var4_ref_r = this.units[0];
                   while (var4_ref_r != null) {
@@ -5362,7 +5362,7 @@ final class BattleState {
                 if (((decompiledFrameCompleted1) && (decompiledFrameCompleted0)) &&
                   (decompiledFrameRemainder0 = !(!(50.0 > Math.random() * 100.0))) &&
                   (decompiledFrameRemainder0 = !(this.map.tiles[2][this.map.field_e / 2].field_z)) &&
-                  (decompiledFrameRemainder0 = !(this.map.a(2, false, 0, this.map.field_e / 2)))) {
+                  (decompiledFrameRemainder0 = !(this.map.isTileOccupiedOrBlocked(2, false, 0, this.map.field_e / 2)))) {
                   var3_int = 0;
                   stackIn_53_0 = this.units[0];
                 }
@@ -5479,7 +5479,7 @@ final class BattleState {
                           this.units[var6Lifetime1].field_C == 0 &&
                           this.units[var6Lifetime1].field_P > 0 &&
                           ~this.units[var5].field_E == ~this.units[var6Lifetime1].field_E &&
-                          this.map.a((byte) -93, this.units[var6Lifetime1], this.units[var5])) {
+                          this.map.hasUnitLineOfSight((byte) -93, this.units[var6Lifetime1], this.units[var5])) {
                           this.units[var5].field_k = true;
                           this.units[var5].field_h = true;
                           this.units[var5].field_i = this.units[var5].field_F;
@@ -5504,7 +5504,7 @@ final class BattleState {
               }
               eg.field_p = stackIn_170_0.field_E;
               sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
-              this.a(-1);
+              this.updateVisibleEnemyIndicators(-1);
               this.field_d = this.field_d + 1;
               this.field_m = false;
               this.field_L = 0;
@@ -5546,7 +5546,7 @@ final class BattleState {
               var3_int == 0) {
               this.a(-125, param0);
             }
-            this.map.b((byte) -19);
+            this.map.refreshSquadVisibilityGrid((byte) -19);
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -5563,7 +5563,7 @@ final class BattleState {
         }
     }
 
-    final void b(int param0, Terraphoenix param1) {
+    final void advanceBattleSimulation(int param0, Terraphoenix param1) {
         BattleUnit dupTemp$0 = null;
         BattleUnit dupTemp$1 = null;
         BattleUnit dupTemp$2 = null;
@@ -5642,7 +5642,7 @@ final class BattleState {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4_int = 0;
-        th var4 = null;
+        BattleMessage var4 = null;
         int var5 = 0;
         int var6 = 0;
         MapTile var7_ref_dl = null;
@@ -5954,7 +5954,7 @@ final class BattleState {
                         this.units[var4_int].field_F = var8;
                         var5++;
                         this.units[var4_int].field_H = var9;
-                        var7_ref_dl = this.map.a(109, this.units[var4_int].field_H, 0, this.units[var4_int].field_F);
+                        var7_ref_dl = this.map.getTileAtLayer(109, this.units[var4_int].field_H, 0, this.units[var4_int].field_F);
                         if (var5 <= 10) {
                             statePc = 38;
                         } else {
@@ -6398,7 +6398,7 @@ final class BattleState {
                         } else {
                             /* Inlined CFG state: 96. */
                             {
-                                stackOut_96_0 = this.map.a(this.units[var4_int].field_F, false, 0, this.units[var4_int].field_H);
+                                stackOut_96_0 = this.map.isTileOccupiedOrBlocked(this.units[var4_int].field_F, false, 0, this.units[var4_int].field_H);
                                 stackIn_27_0 = stackOut_96_0 ? 1 : 0;
                                 stackIn_97_0 = stackOut_96_0;
                                 if (var12 != 0) {
@@ -6486,7 +6486,7 @@ final class BattleState {
                 }
                 case 105: {
                     try {
-                        this.a(-1);
+                        this.updateVisibleEnemyIndicators(-1);
                         if (var12 == 0) {
                             statePc = 108;
                         } else {
@@ -6656,8 +6656,8 @@ final class BattleState {
                         if (var3_int != 0) {
                             /* Inlined CFG state: 128. */
                             {
-                                this.a(29518, 2);
-                                this.a(-1, ArchiveRequest.field_s, -41);
+                                this.expireBattleMessageById(29518, 2);
+                                this.addUniqueBattleMessage(-1, ArchiveRequest.field_s, -41);
                                 this.field_b = true;
                                 statePc = 129;
                                 continue scanLoop1;
@@ -7552,9 +7552,9 @@ final class BattleState {
                         if (stackIn_262_0.tile.field_C.field_v != -1) {
                             /* Inlined CFG state: 265. */
                             {
-                                this.a(29518, 0);
+                                this.expireBattleMessageById(29518, 0);
                                 var5 = 12;
-                                this.a(1, AccountRegistrationPanel.field_G, -84);
+                                this.addUniqueBattleMessage(1, AccountRegistrationPanel.field_G, -84);
                                 if (var12 == 0) {
                                     statePc = 267;
                                 } else {
@@ -7725,7 +7725,7 @@ final class BattleState {
                         if (var3_int != 0) {
                             /* Inlined CFG state: 285. */
                             {
-                                this.a(29518, 1);
+                                this.expireBattleMessageById(29518, 1);
                                 this.field_b = true;
                                 statePc = 286;
                                 continue scanLoop1;
@@ -7883,8 +7883,8 @@ final class BattleState {
                         if (var3_int != 0) {
                             /* Inlined CFG state: 306. */
                             {
-                                this.a(29518, 2);
-                                this.a(-1, ArchiveRequest.field_s, -8);
+                                this.expireBattleMessageById(29518, 2);
+                                this.addUniqueBattleMessage(-1, ArchiveRequest.field_s, -8);
                                 this.field_b = true;
                                 statePc = 307;
                                 continue scanLoop1;
@@ -8021,8 +8021,8 @@ final class BattleState {
                 }
                 case 325: {
                     try {
-                        this.a(param0 ^ -29519, 3);
-                        this.a(9, ValidationStatusWidget.field_Z, -7);
+                        this.expireBattleMessageById(param0 ^ -29519, 3);
+                        this.addUniqueBattleMessage(9, ValidationStatusWidget.field_Z, -7);
                         statePc = 327;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_325) {
@@ -8128,8 +8128,8 @@ final class BattleState {
                                                     if (null != this.units[var5].field_Z) {
                                                         /* Inlined CFG state: 342. */
                                                         {
-                                                            this.a(29518, 9);
-                                                            this.a(4, ch.field_h, -110);
+                                                            this.expireBattleMessageById(29518, 9);
+                                                            this.addUniqueBattleMessage(4, ch.field_h, -110);
                                                             statePc = 343;
                                                             continue scanLoop1;
                                                         }
@@ -8406,7 +8406,7 @@ final class BattleState {
                                 if (var5 != 0) {
                                     /* Inlined CFG state: 385. */
                                     {
-                                        this.a(29518, 4);
+                                        this.expireBattleMessageById(29518, 4);
                                         this.field_b = true;
                                         this.field_v = true;
                                         statePc = 386;
@@ -8702,7 +8702,7 @@ final class BattleState {
                                 if (var5 != 0) {
                                     /* Inlined CFG state: 432. */
                                     {
-                                        this.a(29518, 5);
+                                        this.expireBattleMessageById(29518, 5);
                                         this.field_v = true;
                                         this.field_b = true;
                                         statePc = 433;
@@ -9029,7 +9029,7 @@ final class BattleState {
                                 if (var5 != 0) {
                                     /* Inlined CFG state: 487. */
                                     {
-                                        this.a(param0 ^ -29519, 6);
+                                        this.expireBattleMessageById(param0 ^ -29519, 6);
                                         this.field_v = true;
                                         this.field_b = true;
                                         statePc = 488;
@@ -9183,9 +9183,9 @@ final class BattleState {
                         {
                         }
                         {
-                            this.a(29518, 7);
+                            this.expireBattleMessageById(29518, 7);
                             ValidationStatusIcon.field_M = 8;
-                            this.a(4, va.field_j, param0 - 13);
+                            this.addUniqueBattleMessage(4, va.field_j, param0 - 13);
                             statePc = 509;
                             continue scanLoop1;
                         }
@@ -9343,8 +9343,8 @@ final class BattleState {
                         if (this.field_z == 0) {
                             /* Inlined CFG state: 535. */
                             {
-                                this.a(29518, 8);
-                                this.a(-1, ArchiveRequest.field_s, -104);
+                                this.expireBattleMessageById(29518, 8);
+                                this.addUniqueBattleMessage(-1, ArchiveRequest.field_s, -104);
                                 this.field_b = true;
                                 this.field_r = true;
                                 statePc = 536;
@@ -9861,7 +9861,7 @@ final class BattleState {
                                 {
                                 }
                                 {
-                                    if (this.map.a((byte) -93, this.field_q, this.units[var5])) {
+                                    if (this.map.hasUnitLineOfSight((byte) -93, this.field_q, this.units[var5])) {
                                         statePc = 621;
                                         continue scanLoop1;
                                     } else {
@@ -10322,13 +10322,13 @@ final class BattleState {
                         if (stackIn_686_0.field_P > 0) {
                             /* Inlined CFG state: 689. */
                             {
-                                if ((1 & this.map.a(112, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i) <= 0) {
+                                if ((1 & this.map.getTileAtLayer(112, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i) <= 0) {
                                     statePc = 701;
                                     continue scanLoop1;
                                 } else {
                                     /* Inlined CFG state: 690. */
                                     {
-                                        if (this.map.a(-63, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_g % 4 == 0) {
+                                        if (this.map.getTileAtLayer(-63, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_g % 4 == 0) {
                                             /* Inlined CFG state: 695. */
                                             {
                                                 dupTemp$4 = this.units[var5].tile;
@@ -10410,13 +10410,13 @@ final class BattleState {
                 }
                 case 701: {
                     try {
-                        if ((this.map.a(param0 - 35, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i & 2) <= 0) {
+                        if ((this.map.getTileAtLayer(param0 - 35, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i & 2) <= 0) {
                             statePc = 713;
                             continue scanLoop1;
                         } else {
                             /* Inlined CFG state: 702. */
                             {
-                                if (0 != this.map.a(-124, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_k % 4) {
+                                if (0 != this.map.getTileAtLayer(-124, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_k % 4) {
                                     statePc = 713;
                                     continue scanLoop1;
                                 } else {
@@ -10492,19 +10492,19 @@ final class BattleState {
                 }
                 case 713: {
                     try {
-                        if ((4 & this.map.a(105, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i) <= 0) {
+                        if ((4 & this.map.getTileAtLayer(105, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i) <= 0) {
                             statePc = 725;
                             continue scanLoop1;
                         } else {
                             /* Inlined CFG state: 714. */
                             {
-                                if (this.map.a(127, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).field_g % 4 == 0) {
+                                if (this.map.getTileAtLayer(127, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).field_g % 4 == 0) {
                                     /* Inlined CFG state: 719. */
                                     {
-                                        dupTemp$6 = this.map.a(param0 ^ -112, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1);
+                                        dupTemp$6 = this.map.getTileAtLayer(param0 ^ -112, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1);
                                         dupTemp$6.field_g = dupTemp$6.field_g + 3;
-                                        this.map.a(98, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).a(1, true, -111);
-                                        if (this.map.a(-64, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).field_g < 24) {
+                                        this.map.getTileAtLayer(98, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).a(1, true, -111);
+                                        if (this.map.getTileAtLayer(-64, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F + 1).field_g < 24) {
                                             statePc = 723;
                                         } else {
                                             statePc = 720;
@@ -10572,19 +10572,19 @@ final class BattleState {
                 }
                 case 725: {
                     try {
-                        if ((this.map.a(param0 ^ 72, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i & 8) <= 0) {
+                        if ((this.map.getTileAtLayer(param0 ^ 72, this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_i & 8) <= 0) {
                             statePc = 737;
                             continue scanLoop1;
                         } else {
                             /* Inlined CFG state: 726. */
                             {
-                                if (this.map.a(param0 - 116, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_k % 4 == 0) {
+                                if (this.map.getTileAtLayer(param0 - 116, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).field_k % 4 == 0) {
                                     /* Inlined CFG state: 731. */
                                     {
-                                        dupTemp$7 = this.map.a(91, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F);
+                                        dupTemp$7 = this.map.getTileAtLayer(91, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F);
                                         dupTemp$7.field_k = dupTemp$7.field_k + 3;
-                                        this.map.a(86, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).a(2, true, -113);
-                                        if (this.map.a(param0 - 78, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F).field_k >= 24) {
+                                        this.map.getTileAtLayer(86, 1 + this.units[var5].field_H, this.units[var5].field_E, this.units[var5].field_F).a(2, true, -113);
+                                        if (this.map.getTileAtLayer(param0 - 78, this.units[var5].field_H + 1, this.units[var5].field_E, this.units[var5].field_F).field_k >= 24) {
                                             statePc = 735;
                                         } else {
                                             statePc = 732;
@@ -10862,7 +10862,7 @@ final class BattleState {
                         {
                         }
                         {
-                            if (this.map.a((byte) -93, this.units[var7], this.units[var5])) {
+                            if (this.map.hasUnitLineOfSight((byte) -93, this.units[var7], this.units[var5])) {
                                 /* Inlined CFG state: 777. */
                                 {
                                     this.units[var5].field_k = true;
@@ -11117,7 +11117,7 @@ final class BattleState {
                 }
                 case 808: {
                     try {
-                        if (!this.map.a((byte) -93, this.units[var8], this.units[var5])) {
+                        if (!this.map.hasUnitLineOfSight((byte) -93, this.units[var8], this.units[var5])) {
                             statePc = 812;
                             continue scanLoop1;
                         } else {
@@ -11161,7 +11161,7 @@ final class BattleState {
                                 {
                                 }
                                 {
-                                    if (!this.map.a(param0 + 10057, this.units[var5], this.units[var8], true)) {
+                                    if (!this.map.testUnitLineOfSight(param0 + 10057, this.units[var5], this.units[var8], true)) {
                                         statePc = 819;
                                         continue scanLoop1;
                                     } else {
@@ -11654,7 +11654,7 @@ final class BattleState {
                         if (this.field_w) {
                             /* Inlined CFG state: 877. */
                             {
-                                this.map.c((byte) -96);
+                                this.map.recenterFromMinimapPointer((byte) -96);
                                 statePc = 878;
                                 continue scanLoop1;
                             }
@@ -11821,7 +11821,7 @@ final class BattleState {
                 }
                 case 901: {
                     try {
-                        this.a(param1, true);
+                        this.updateBattleInteraction(param1, true);
                         statePc = 903;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_901) {
@@ -12060,7 +12060,7 @@ final class BattleState {
         int var24 = 0;
         var24 = Terraphoenix.field_V;
         this.field_D = null;
-        this.field_F = new gi[50];
+        this.field_F = new BattleProjectile[50];
         this.field_w = false;
         this.field_n = null;
         this.units = new BattleUnit[100];
@@ -12068,7 +12068,7 @@ final class BattleState {
           System.gc();
           this.field_i = 1;
           AgeValidator.field_q = null;
-          this.b((byte) -3);
+          this.clearBattleTargetingState((byte) -3);
           this.field_f = 0;
           this.client = param0;
           this.field_z = 0;
@@ -12181,12 +12181,12 @@ final class BattleState {
                                             AgeValidator.field_q = new TutorialController(0);
                                             AgeValidator.field_q.field_A = this;
                                             if (Archive.field_a >= 1) {
-                                              this.a(1, TutorialText.field_d[76], -87);
+                                              this.addUniqueBattleMessage(1, TutorialText.field_d[76], -87);
                                               if (var24 != 0) {
-                                                this.a(-1, BufferedRandomAccessFile.field_c, -32);
+                                                this.addUniqueBattleMessage(-1, BufferedRandomAccessFile.field_c, -32);
                                               }
                                             } else {
-                                              this.a(-1, BufferedRandomAccessFile.field_c, -32);
+                                              this.addUniqueBattleMessage(-1, BufferedRandomAccessFile.field_c, -32);
                                             }
                                             if (2 == Archive.field_a) {
                                               var2_int = 14;
@@ -12495,7 +12495,7 @@ final class BattleState {
                       this.units[var15].field_H = this.map.field_e - 8 + var15 / 3;
                       this.units[var15].field_E = 0;
                       this.units[var15].field_U = 5;
-                      var17_ref_dl = this.map.a(-121, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
+                      var17_ref_dl = this.map.getTileAtLayer(-121, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
                       var17_ref_dl.unit = this.units[var15];
                       this.units[var15].tile = var17_ref_dl;
                       this.field_q = this.units[var15];
@@ -12525,7 +12525,7 @@ final class BattleState {
                 this.units[var15].field_H = 4;
                 this.units[var15].field_E = 0;
                 this.units[var15].field_U = 2;
-                var17_ref_dl = this.map.a(120, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
+                var17_ref_dl = this.map.getTileAtLayer(120, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
                 var17_ref_dl.unit = this.units[var15];
                 this.units[var15].tile = var17_ref_dl;
                 this.field_q = this.units[var15];
@@ -12581,7 +12581,7 @@ final class BattleState {
                     }
                     this.units[var15].field_U = 6;
                     this.units[var15].field_E = 0;
-                    var17_ref_dl = this.map.a(-75, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
+                    var17_ref_dl = this.map.getTileAtLayer(-75, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
                     var17_ref_dl.unit = this.units[var15];
                     var17_ref_dl.field_j = -1;
                     var17_ref_dl.field_v = 0;
@@ -12619,7 +12619,7 @@ final class BattleState {
                       this.units[var15].field_H = this.map.field_e - 8 + var15 / 3;
                       this.units[var15].field_E = 0;
                       this.units[var15].field_U = 5;
-                      var17_ref_dl = this.map.a(-121, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
+                      var17_ref_dl = this.map.getTileAtLayer(-121, this.units[var15].field_H, this.units[var15].field_E, this.units[var15].field_F);
                       var17_ref_dl.unit = this.units[var15];
                       this.units[var15].tile = var17_ref_dl;
                       this.field_q = this.units[var15];
@@ -12667,7 +12667,7 @@ final class BattleState {
                         this.units[var16].field_U = 4;
                       }
                       this.units[var16].field_E = 0;
-                      var17_ref_dl = this.map.a(-49, this.units[var16].field_H, this.units[var16].field_E, this.units[var16].field_F);
+                      var17_ref_dl = this.map.getTileAtLayer(-49, this.units[var16].field_H, this.units[var16].field_E, this.units[var16].field_F);
                       var17_ref_dl.unit = this.units[var16];
                       this.units[var16].tile = var17_ref_dl;
                     }
@@ -12868,28 +12868,28 @@ final class BattleState {
                     if (stackIn_528_0.field_t != 0 &&
                       this.units[var15].field_t != 7 &&
                       9 != this.units[var15].field_t) {
-                      var21 = this.map.a(-118, var19, var20, var18);
+                      var21 = this.map.getTileAtLayer(-118, var19, var20, var18);
                       if (var21.field_C != null &&
                         this.units[var15].field_z >= 2) {
                         var20++;
-                        var21 = this.map.a(-51, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-51, var19, var20, var18);
                       }
                       if (null != var21.field_C &&
                         3 <= this.units[var15].field_z) {
                         var20++;
-                        var21 = this.map.a(-48, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-48, var19, var20, var18);
                       }
                       if (var21.field_C != null &&
                         this.units[var15].field_z == 4) {
                         var20++;
-                        var21 = this.map.a(102, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(102, var19, var20, var18);
                       }
                       if (null != var21.field_C &&
                         this.units[var15].field_z == 4) {
                         var20++;
-                        var21 = this.map.a(-63, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-63, var19, var20, var18);
                       }
-                      stackIn_563_0 = (this.map.a(var18, false, var20, var19)) ? 0 : 1;
+                      stackIn_563_0 = (this.map.isTileOccupiedOrBlocked(var18, false, var20, var19)) ? 0 : 1;
                       var22 = stackIn_563_0;
                       if ((this.units[var15].field_z - 1) > var21.field_r) {
                         var22 = 0;
@@ -12899,26 +12899,26 @@ final class BattleState {
                         var22 = 0;
                       }
                     } else {
-                      var21 = this.map.a(124, var19, var20, var18);
+                      var21 = this.map.getTileAtLayer(124, var19, var20, var18);
                       if (var21.field_C != null &&
                         this.units[var15].field_z >= 2) {
                         var20++;
-                        var21 = this.map.a(-32, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-32, var19, var20, var18);
                       }
                       if (var21.field_C != null &&
                         this.units[var15].field_z >= 3) {
                         var20++;
-                        var21 = this.map.a(114, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(114, var19, var20, var18);
                       }
                       if (null != var21.field_C &&
                         this.units[var15].field_z == 4) {
                         var20++;
-                        var21 = this.map.a(-36, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-36, var19, var20, var18);
                       }
                       if (null != var21.field_C &&
                         this.units[var15].field_z == 4) {
                         var20++;
-                        var21 = this.map.a(-111, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(-111, var19, var20, var18);
                       }
                       if (var23 > 1000 &&
                         this.units[var15].field_z == 4) {
@@ -12936,15 +12936,15 @@ final class BattleState {
                         param0.field_db &&
                         Math.random() * 100.0 < 75.0) {
                         var20++;
-                        var21 = this.map.a(88, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(88, var19, var20, var18);
                       }
                       if (var21.field_C != null &&
                         param0.field_db &&
                         75.0 > Math.random() * 100.0) {
                         var20++;
-                        var21 = this.map.a(124, var19, var20, var18);
+                        var21 = this.map.getTileAtLayer(124, var19, var20, var18);
                       }
-                      stackIn_639_0 = (this.map.a(var18, false, var20, var19)) ? 0 : 1;
+                      stackIn_639_0 = (this.map.isTileOccupiedOrBlocked(var18, false, var20, var19)) ? 0 : 1;
                       var22 = stackIn_639_0;
                       if (param0.field_db &&
                         6 == var21.field_b) {
@@ -12985,7 +12985,7 @@ final class BattleState {
                     this.units[var15].field_F = var18;
                     this.units[var15].field_H = var19;
                     this.units[var15].field_E = var20;
-                    var21 = this.map.a(-119, var19, var20, var18);
+                    var21 = this.map.getTileAtLayer(-119, var19, var20, var18);
                     var21.unit = this.units[var15];
                     stackIn_528_0 = this.units[var15];
                     stackIn_528_0.tile = var21;
@@ -13013,7 +13013,7 @@ final class BattleState {
                         if (3 == var20) {
                           var19 = this.map.field_e - (int)(3.0 * Math.random() + 2.0);
                         }
-                        if (this.map.a(var18, false, 0, var19)) {
+                        if (this.map.isTileOccupiedOrBlocked(var18, false, 0, var19)) {
                           continue scanLoop17;
                         }
                         this.units[var15].field_F = var18;
@@ -13030,7 +13030,7 @@ final class BattleState {
                       if (3 == var20) {
                         var19 = this.map.field_e - (int)(3.0 * Math.random() + 2.0);
                       }
-                      if (this.map.a(var18, false, 0, var19)) {
+                      if (this.map.isTileOccupiedOrBlocked(var18, false, 0, var19)) {
                         continue scanLoop17;
                       }
                       this.units[var15].field_F = var18;
@@ -13133,7 +13133,7 @@ final class BattleState {
                   this.units[var15].field_F = var18;
                   this.units[var15].field_H = var19;
                   this.units[var15].field_E = var20;
-                  var21 = this.map.a(-125, var19, var20, var18);
+                  var21 = this.map.getTileAtLayer(-125, var19, var20, var18);
                   var21.unit = this.units[var15];
                   this.units[var15].tile = var21;
                   this.units[var15].field_U = 6;

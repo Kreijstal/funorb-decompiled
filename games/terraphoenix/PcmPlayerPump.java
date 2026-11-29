@@ -33,7 +33,7 @@ final class PcmPlayerPump implements Runnable {
                   var2.serviceOutput();
                 }
               }
-              gi.sleepMillis((byte) -68, 10L);
+              BattleProjectile.sleepMillis((byte) -68, 10L);
               var5 = (Object) null;
               GameKeyHandler.postAwtWakeupEvent(this.field_e, false, (Object) null);
             }

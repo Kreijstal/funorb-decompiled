@@ -16,7 +16,7 @@ final class LevelMap {
     static int[] field_j;
     private int field_k;
 
-    private final boolean a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
+    private final boolean traceTileLineOfSight(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
         int stackIn_92_0 = 0;
         int stackIn_159_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -75,7 +75,7 @@ final class LevelMap {
                 var12 = param1 + var8_int * var19 / var11;
                 var13 = var19 * var9 / var11 + param0;
                 var14 = (var19 * 10 * var10 + var11 * (param2 * 10 + 9)) / (var11 * 10);
-                var18 = this.a(122, var13, var14, var12);
+                var18 = this.getTileAtLayer(122, var13, var14, var12);
                 stackIn_159_0 = ~var19;
                 if (var21 != 0) {
                   break scanLoop1;
@@ -93,7 +93,7 @@ final class LevelMap {
                   var13 = var16;
                   var20 = 0;
                   var14Lifetime1 = (var10 * (10 * var19) + (param2 * 10 + 9) * var11) / (10 * var11);
-                  var18Lifetime1 = this.a(-48, var13, var14Lifetime1, var12);
+                  var18Lifetime1 = this.getTileAtLayer(-48, var13, var14Lifetime1, var12);
                   if (var18Lifetime1 != null) {
                     if (var17 < var14Lifetime1 &&
                       -1 != var18Lifetime1.field_v &&
@@ -114,7 +114,7 @@ final class LevelMap {
                   var13 = var16;
                   var14Lifetime1Lifetime1 = var17;
                   var12 = param1 + var8_int * var19 / var11;
-                  var18Lifetime1Lifetime1 = this.a(-66, var13, var14Lifetime1Lifetime1, var12);
+                  var18Lifetime1Lifetime1 = this.getTileAtLayer(-66, var13, var14Lifetime1Lifetime1, var12);
                   if (var18Lifetime1Lifetime1 != null) {
                     if (var15 < var12 &&
                       (var18Lifetime1Lifetime1.field_e & 1) == 1) {
@@ -127,7 +127,7 @@ final class LevelMap {
                   }
                   var15 = var12;
                   var13 = param0 + var19 * var9 / var11;
-                  var18Lifetime1Lifetime2 = this.a(97, var13, var14Lifetime1Lifetime1, var12);
+                  var18Lifetime1Lifetime2 = this.getTileAtLayer(97, var13, var14Lifetime1Lifetime1, var12);
                   if (null != var18Lifetime1Lifetime2) {
                     if (var13 > var16 &&
                       (2 & var18Lifetime1Lifetime2.field_e) == 2) {
@@ -141,7 +141,7 @@ final class LevelMap {
                   var16 = var13;
                   if (var20 != 0) {
                     var14Lifetime1Lifetime1 = ((param2 * 10 + 9) * var11 + var10 * (10 * var19)) / (var11 * 10);
-                    var18Lifetime1Lifetime3 = this.a(-33, var13, var14Lifetime1Lifetime1, var12);
+                    var18Lifetime1Lifetime3 = this.getTileAtLayer(-33, var13, var14Lifetime1Lifetime1, var12);
                     if (null != var18Lifetime1Lifetime3) {
                       if (var17 < var14Lifetime1Lifetime1 &&
                         var18Lifetime1Lifetime3.field_v != -1 &&
@@ -178,7 +178,7 @@ final class LevelMap {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void recordGroundSightLine(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
         RuntimeException var7 = null;
@@ -263,27 +263,27 @@ final class LevelMap {
         }
     }
 
-    final void c(int param0) {
+    final void drawCornerMinimap(int param0) {
         boolean discarded$0 = false;
         try {
-          this.a(50, (byte) -122, 50);
+          this.drawBattleMinimap(50, (byte) -122, 50);
           if (param0 != 5) {
-            discarded$0 = this.a(-21, -19, -77, -123, -123, (byte) 64, 48);
+            discarded$0 = this.traceTileLineOfSight(-21, -19, -77, -123, -123, (byte) 64, 48);
           }
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "dk.S(" + param0 + ')');
         }
     }
 
-    final ue a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, boolean param7) {
+    final MovementPathStep findMovementPath(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, boolean param7) {
         RuntimeException var9 = null;
-        ue stackIn_4_0 = null;
+        MovementPathStep stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param7) {
-            LevelMap.b(51);
+            LevelMap.clearLevelMapSharedResources(51);
           }
-          stackIn_4_0 = this.a(param4, param0, param1, -93, false, param3, param6, param5, param2);
+          stackIn_4_0 = this.findRouteAcrossLayers(param4, param0, param1, -93, false, param3, param6, param5, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -292,10 +292,10 @@ final class LevelMap {
         }
     }
 
-    final ue a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final MovementPathStep findPathOnLayer(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_13_0 = 0;
         Object stackIn_24_0 = null;
-        ue stackIn_27_0 = null;
+        MovementPathStep stackIn_27_0 = null;
         Object stackIn_32_0 = null;
         int stackIn_35_0 = 0;
         int stackIn_39_0 = 0;
@@ -354,13 +354,13 @@ final class LevelMap {
             (-2 + this.field_b) > param1 &&
             (-2 + this.field_e) > param4) {
             if (param6 < 28) {
-              stackIn_27_0 = (ue) null;
+              stackIn_27_0 = (MovementPathStep) null;
               return stackIn_27_0;
             }
             this.field_d[param1][param4] = 0;
-            if (null == this.a(82, param4, param2, param1)) {
+            if (null == this.getTileAtLayer(82, param4, param2, param1)) {
               stackIn_32_0 = null;
-              return (ue) (stackIn_32_0);
+              return (MovementPathStep) (stackIn_32_0);
             }
             var15_int = 0;
             while (true) {
@@ -401,7 +401,7 @@ final class LevelMap {
                             var16 < (this.field_b - 2)) {
                             var9++;
                           }
-                          var14 = this.a(-41, var17, param2, var16);
+                          var14 = this.getTileAtLayer(-41, var17, param2, var16);
                           if (var14 != null) {
                             if (param0 &&
                               !var14.field_a &&
@@ -482,16 +482,16 @@ final class LevelMap {
                 }
               }
               if (decompiledFrameRemainder0) {
-                stackIn_144_0 = this.a(false, param1, param4, (byte) 88, param2) ? 1 : 0;
+                stackIn_144_0 = this.isTileBlockedForMovement(false, param1, param4, (byte) 88, param2) ? 1 : 0;
               }
               if (stackIn_144_0 != 0) {
                 this.field_d[param1][param4] = 1000;
                 stackIn_146_0 = null;
-                return (ue) (stackIn_146_0);
+                return (MovementPathStep) (stackIn_146_0);
               }
               if (this.field_d[param3][param5] >= 1000) {
                 stackIn_193_0 = null;
-                return (ue) (stackIn_193_0);
+                return (MovementPathStep) (stackIn_193_0);
               }
               var15 = null;
               var19 = param3;
@@ -500,7 +500,7 @@ final class LevelMap {
                 if (~param1 == ~var19 &&
                   var20 == param4) {
                   stackIn_191_0 = var15;
-                  return (ue) (stackIn_191_0);
+                  return (MovementPathStep) (stackIn_191_0);
                 }
                 var17 = 0;
                 var18 = this.field_d[var19][var20];
@@ -521,7 +521,7 @@ final class LevelMap {
                             var13 + var20 > 0 &&
                             var19 + var12 < -1 + this.field_b &&
                             -1 + this.field_e > var20 + var13) {
-                            var14 = this.a(81, var13 + var20, param2, var19 + var12);
+                            var14 = this.getTileAtLayer(81, var13 + var20, param2, var19 + var12);
                             if (this.field_d[var19 + var12][var20 + var13] < var18 &&
                               1000 > var14.getNeighborMovementCost(-var13, -var12, -127)) {
                               var16 = var12;
@@ -536,12 +536,12 @@ final class LevelMap {
                       }
                     } else {
                       if (null != var15) {
-                        ((ue) (var15)).a(this.field_d[var19][var20] - var18, var17, var16, (byte) -48);
+                        ((MovementPathStep) (var15)).a(this.field_d[var19][var20] - var18, var17, var16, (byte) -48);
                         if (var21 != 0) {
-                          var15 = new ue(var16, var17, -var18 + this.field_d[var19][var20]);
+                          var15 = new MovementPathStep(var16, var17, -var18 + this.field_d[var19][var20]);
                         }
                       } else {
-                        var15 = new ue(var16, var17, -var18 + this.field_d[var19][var20]);
+                        var15 = new MovementPathStep(var16, var17, -var18 + this.field_d[var19][var20]);
                       }
                       var20 = var20 + var17;
                       var19 = var19 + var16;
@@ -561,11 +561,11 @@ final class LevelMap {
                 break;
               }
               stackIn_189_0 = null;
-              return (ue) (stackIn_189_0);
+              return (MovementPathStep) (stackIn_189_0);
             }
           }
           stackIn_24_0 = null;
-          return (ue) (stackIn_24_0);
+          return (MovementPathStep) (stackIn_24_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8 = decompiledCaughtException;
@@ -573,7 +573,7 @@ final class LevelMap {
         }
     }
 
-    final void c(byte param0) {
+    final void recenterFromMinimapPointer(byte param0) {
         int stackIn_33_0 = 0;
         int stackIn_33_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -590,7 +590,7 @@ final class LevelMap {
           var2_int = aa.field_m;
           var3 = -(eg.field_p * 2) + AccountServiceResult.field_h;
           if (param0 != -96) {
-            this.a(29, 74, -97, 18, 98, 87, true);
+            this.findCostedPathToTile(29, 74, -97, 18, 98, 87, true);
           }
           var4 = 1;
           while (var4 < -1 + this.field_b) {
@@ -634,7 +634,7 @@ final class LevelMap {
         }
     }
 
-    final boolean a(int param0, BattleUnit param1, BattleUnit param2, boolean param3) {
+    final boolean testUnitLineOfSight(int param0, BattleUnit param1, BattleUnit param2, boolean param3) {
         int stackIn_366_0 = 0;
         int stackIn_446_0 = 0;
         RuntimeException stackIn_466_0 = null;
@@ -682,7 +682,7 @@ final class LevelMap {
             param1 != null) {
             var5 = param1.tile;
             if (param3) {
-              var5 = this.a(114, param1.field_gb, param1.field_R, param1.field_i);
+              var5 = this.getTileAtLayer(114, param1.field_gb, param1.field_R, param1.field_i);
             }
             if (null != param2.tile &&
               null != var5) {
@@ -902,12 +902,12 @@ final class LevelMap {
               scanLoop1: while (true) {
                 var37++;
                 if (var37 < 10000) {
-                  var38 = this.a(param0 - 9965, var27, var28, var26);
+                  var38 = this.getTileAtLayer(param0 - 9965, var27, var28, var26);
                   scanLoop2: while (true) {
                     if (null == var38) {
                       var28--;
                       var35 = var35 + 100.0;
-                      var38 = this.a(-75, var27, var28, var26);
+                      var38 = this.getTileAtLayer(-75, var27, var28, var26);
                       if (var41 != 0) {
                         break scanLoop2;
                       }
@@ -924,7 +924,7 @@ final class LevelMap {
                       var38.field_b == -1) {
                       var28--;
                       var35 = var35 + 100.0;
-                      var38 = this.a(122, var27, var28, var26);
+                      var38 = this.getTileAtLayer(122, var27, var28, var26);
                       decompiledFrameRemainder0 = (var41 != 0);
                     }
                     if (decompiledFrameRemainder0) {
@@ -984,12 +984,12 @@ final class LevelMap {
                   }
                   if (var26 > 0 &&
                     var26 < (this.field_b - 1)) {
-                    var38Lifetime1 = this.a(102, var27, var28, var26);
+                    var38Lifetime1 = this.getTileAtLayer(102, var27, var28, var26);
                     scanLoop3: while (true) {
                       if (null == var38Lifetime1) {
                         var28--;
                         var35 = var35 + 100.0;
-                        var38Lifetime1 = this.a(param0 ^ 10011, var27, var28, var26);
+                        var38Lifetime1 = this.getTileAtLayer(param0 ^ 10011, var27, var28, var26);
                         if (var41 != 0) {
                           break scanLoop3;
                         }
@@ -1046,13 +1046,13 @@ final class LevelMap {
                     }
                     if (var27 > 0 &&
                       var27 < -1 + this.field_e) {
-                      var38Lifetime1Lifetime1 = this.a(-56, var27, var28, var26);
+                      var38Lifetime1Lifetime1 = this.getTileAtLayer(-56, var27, var28, var26);
                       scanLoop5: while (true) {
                         boolean decompiledFrameRemainder1 = true;
                         if (var38Lifetime1Lifetime1 == null) {
                           var35 = var35 + 100.0;
                           var28--;
-                          var38Lifetime1Lifetime1 = this.a(-123, var27, var28, var26);
+                          var38Lifetime1Lifetime1 = this.getTileAtLayer(-123, var27, var28, var26);
                           decompiledFrameRemainder1 = (var41 == 0);
                           if ((decompiledFrameRemainder1) &&
                             (var41 == 0)) {
@@ -1070,7 +1070,7 @@ final class LevelMap {
                             }
                             var28++;
                             var35 = var35 - 100.0;
-                            var38Lifetime1Lifetime1 = this.a(111, var27, var28, var26);
+                            var38Lifetime1Lifetime1 = this.getTileAtLayer(111, var27, var28, var26);
                             if (var41 == 0) {
                               continue;
                             }
@@ -1139,7 +1139,7 @@ final class LevelMap {
         }
     }
 
-    final boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final boolean hasTileLineOfSight(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -1147,7 +1147,7 @@ final class LevelMap {
           if (param4 != -17402) {
             this.field_b = -75;
           }
-          stackIn_10_0 = (this.a(param1, param5, param0, param3, param2, (byte) 94, param6)) || (this.a(param6, param3, param2, param5, param0, (byte) 118, param1));
+          stackIn_10_0 = (this.traceTileLineOfSight(param1, param5, param0, param3, param2, (byte) 94, param6)) || (this.traceTileLineOfSight(param6, param3, param2, param5, param0, (byte) 118, param1));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1507,7 +1507,7 @@ final class LevelMap {
         }
     }
 
-    private final boolean a(boolean param0, int param1, int param2, byte param3, int param4) {
+    private final boolean isTileBlockedForMovement(boolean param0, int param1, int param2, byte param3, int param4) {
         RuntimeException decompiledCaughtException = null;
         MapTile var6 = null;
         RuntimeException var6_ref = null;
@@ -1516,7 +1516,7 @@ final class LevelMap {
             param2 > 0 &&
             -1 + this.field_b > param1 &&
             (-1 + this.field_e) > param2) {
-            var6 = this.a(-30, param2, param4, param1);
+            var6 = this.getTileAtLayer(-30, param2, param4, param1);
             if (var6 == null) {
               return false;
             }
@@ -1551,7 +1551,7 @@ final class LevelMap {
         }
     }
 
-    final boolean a(int param0, boolean param1, int param2, int param3) {
+    final boolean isTileOccupiedOrBlocked(int param0, boolean param1, int param2, int param3) {
         RuntimeException var5 = null;
         boolean stackIn_4_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -1559,7 +1559,7 @@ final class LevelMap {
           if (param1) {
             this.field_g = (int[][]) null;
           }
-          stackIn_4_0 = this.a(true, param0, param3, (byte) 87, param2);
+          stackIn_4_0 = this.isTileBlockedForMovement(true, param0, param3, (byte) 87, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1568,7 +1568,7 @@ final class LevelMap {
         }
     }
 
-    final byte[] a(boolean param0) {
+    final byte[] encodeMapTiles(boolean param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -1781,7 +1781,7 @@ final class LevelMap {
                       }
                     }
                     if (null != var8) {
-                      this.a(var3, (byte) 104, var4, var8);
+                      this.decodeMapTilesAtOffset(var3, (byte) 104, var4, var8);
                     }
                   }
                 }
@@ -1851,8 +1851,8 @@ final class LevelMap {
         }
     }
 
-    final ue a(boolean param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8) {
-        ue stackIn_3_0 = null;
+    final MovementPathStep findRouteAcrossLayers(boolean param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8) {
+        MovementPathStep stackIn_3_0 = null;
         Object stackIn_15_0 = null;
         int stackIn_41_0 = 0;
         int stackIn_43_0 = 0;
@@ -1861,10 +1861,10 @@ final class LevelMap {
         boolean stackIn_100_0 = false;
         int stackIn_101_1 = 0;
         int stackIn_179_0 = 0;
-        ue stackIn_182_0 = null;
-        ue stackIn_187_0 = null;
+        MovementPathStep stackIn_182_0 = null;
+        MovementPathStep stackIn_187_0 = null;
         Object stackIn_190_0 = null;
-        ue stackIn_199_0 = null;
+        MovementPathStep stackIn_199_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var10_int = 0;
         RuntimeException var10 = null;
@@ -1872,7 +1872,7 @@ final class LevelMap {
         MapTile var12 = null;
         int var13 = 0;
         int var14_int = 0;
-        ue var14 = null;
+        MovementPathStep var14 = null;
         int var15 = 0;
         int var16 = 0;
         int var17 = 0;
@@ -1903,9 +1903,9 @@ final class LevelMap {
         try {
           var10_int = param7;
           var11 = param1;
-          var12 = this.a(113, param1, param5, param7);
+          var12 = this.getTileAtLayer(113, param1, param5, param7);
           if (param3 > -78) {
-            stackIn_3_0 = (ue) null;
+            stackIn_3_0 = (MovementPathStep) null;
             return stackIn_3_0;
           }
           var13 = 0;
@@ -1985,7 +1985,7 @@ final class LevelMap {
                           var21 > 1) {
                           var14_int--;
                         }
-                        var12 = this.a(-120, var22, param6, var21);
+                        var12 = this.getTileAtLayer(-120, var22, param6, var21);
                         if (var12 != null) {
                           if (!param4 ||
                             var12.field_a ||
@@ -2095,17 +2095,17 @@ final class LevelMap {
               stackIn_179_0 = param0 ? 1 : 0;
             }
             if (stackIn_179_0 != 0) {
-              stackIn_182_0 = this.a(var11, param6, var10_int, param6, param2, param8, true);
+              stackIn_182_0 = this.findCostedPathToTile(var11, param6, var10_int, param6, param2, param8, true);
               return stackIn_182_0;
             }
             if (param6 == param5) {
-              stackIn_187_0 = this.a(param4, var10_int, param6, param8, var11, param2, 36);
+              stackIn_187_0 = this.findPathOnLayer(param4, var10_int, param6, param8, var11, param2, 36);
               return stackIn_187_0;
             }
-            var14 = this.a(param4, var10_int, param6, param8, var11, param2, 72);
+            var14 = this.findPathOnLayer(param4, var10_int, param6, param8, var11, param2, 72);
             if (null == var14) {
               stackIn_190_0 = null;
-              return (ue) (stackIn_190_0);
+              return (MovementPathStep) (stackIn_190_0);
             }
             var15Lifetime1 = param6;
             if (var15Lifetime1 < param5) {
@@ -2114,12 +2114,12 @@ final class LevelMap {
             if (var15Lifetime1 > param5) {
               var15Lifetime1--;
             }
-            var14.a(-19020, this.a(param0, param1, var11, -128, param4, param5, var15Lifetime1, param7, var10_int));
+            var14.a(-19020, this.findRouteAcrossLayers(param0, param1, var11, -128, param4, param5, var15Lifetime1, param7, var10_int));
             stackIn_199_0 = var14;
             return stackIn_199_0;
           }
           stackIn_15_0 = null;
-          return (ue) (stackIn_15_0);
+          return (MovementPathStep) (stackIn_15_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var10 = decompiledCaughtException;
@@ -2127,7 +2127,7 @@ final class LevelMap {
         }
     }
 
-    final void b(byte param0) {
+    final void refreshSquadVisibilityGrid(byte param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         BattleUnit var2 = null;
@@ -2178,7 +2178,7 @@ final class LevelMap {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, String param4) {
+    final void drawOutlinedBattleLabel(int param0, int param1, int param2, int param3, String param4) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -2208,9 +2208,9 @@ final class LevelMap {
         }
     }
 
-    final void d(int param0) {
+    final void drawEditorMap(int param0) {
         try {
-          this.a(false, true);
+          this.drawIsometricBattlefield(false, true);
           if (param0 > -52) {
             this.field_k = -63;
           }
@@ -2219,7 +2219,7 @@ final class LevelMap {
         }
     }
 
-    final MapTile a(int param0, int param1, int param2, int param3) {
+    final MapTile getTileAtLayer(int param0, int param1, int param2, int param3) {
         MapTile var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -2264,7 +2264,7 @@ final class LevelMap {
         }
     }
 
-    final void a(int param0, byte param1, int param2, byte[] param3) {
+    final void decodeMapTilesAtOffset(int param0, byte param1, int param2, byte[] param3) {
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
@@ -2413,7 +2413,7 @@ final class LevelMap {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearLevelMapSharedResources(int param0) {
         try {
           field_h = null;
           field_j = null;
@@ -2426,7 +2426,7 @@ final class LevelMap {
         }
     }
 
-    final boolean a(byte param0, BattleUnit param1, BattleUnit param2) {
+    final boolean hasUnitLineOfSight(byte param0, BattleUnit param1, BattleUnit param2) {
         boolean discarded$1 = false;
         RuntimeException var4 = null;
         boolean stackIn_4_0 = false;
@@ -2438,9 +2438,9 @@ final class LevelMap {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -93) {
-            discarded$1 = this.a(-66, 2, 104, 35, -6, (byte) -56, 26);
+            discarded$1 = this.traceTileLineOfSight(-66, 2, 104, 35, -6, (byte) -56, 26);
           }
-          stackIn_4_0 = this.a(10056, param2, param1, false);
+          stackIn_4_0 = this.testUnitLineOfSight(10056, param2, param1, false);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2462,12 +2462,12 @@ final class LevelMap {
         }
     }
 
-    final ue a(int param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
-        ue stackIn_3_0 = null;
+    final MovementPathStep findCostedPathToTile(int param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
+        MovementPathStep stackIn_3_0 = null;
         Object stackIn_21_0 = null;
         boolean stackIn_28_0 = false;
         int stackIn_29_1 = 0;
-        ue stackIn_34_0 = null;
+        MovementPathStep stackIn_34_0 = null;
         Object stackIn_48_0 = null;
         int stackIn_51_0 = 0;
         int stackIn_55_0 = 0;
@@ -2526,7 +2526,7 @@ final class LevelMap {
         var22 = Terraphoenix.field_V;
         try {
           if (~param3 != ~param1) {
-            stackIn_3_0 = this.a(param0, param4, param5, param1, true, param2, param3, true);
+            stackIn_3_0 = this.findMovementPath(param0, param4, param5, param1, true, param2, param3, true);
             return stackIn_3_0;
           }
           var8_int = 0;
@@ -2549,8 +2549,8 @@ final class LevelMap {
             }
             break;
           }
-          var8 = this.a(89, param4, param3, param5);
-          var9 = this.a(-88, param0, param1, param2);
+          var8 = this.getTileAtLayer(89, param4, param3, param5);
+          var9 = this.getTileAtLayer(-88, param0, param1, param2);
           if (null != var8 &&
             var9 != null) {
             if (param3 > 0) {
@@ -2562,7 +2562,7 @@ final class LevelMap {
               }
               if ((stackIn_28_0 ? 1 : 0) == stackIn_29_1 &&
                 ~param3 != ~param1) {
-                stackIn_34_0 = this.a(param4, param4, param5, 0, true, param5, param3, true);
+                stackIn_34_0 = this.findMovementPath(param4, param4, param5, 0, true, param5, param3, true);
                 return stackIn_34_0;
               }
             }
@@ -2696,23 +2696,23 @@ final class LevelMap {
                 if (decompiledFrameRemainder0) {
                   stackIn_165_1 = param2;
                   stackIn_166_2 = !(param6);
-                  stackIn_167_0 = this.a(stackIn_165_1, stackIn_166_2, param1, param0) ? 1 : 0;
+                  stackIn_167_0 = this.isTileOccupiedOrBlocked(stackIn_165_1, stackIn_166_2, param1, param0) ? 1 : 0;
                 }
                 if (stackIn_167_0 != 0) {
                   this.field_d[param2][param0] = 1000;
                 }
                 if (!param6) {
-                  this.a(58, (byte) 54, -86);
+                  this.drawBattleMinimap(58, (byte) 54, -86);
                 }
                 stackIn_176_1 = param2;
                 stackIn_177_2 = !(param6);
-                if (this.a(stackIn_176_1, stackIn_177_2, param1, param0)) {
+                if (this.isTileOccupiedOrBlocked(stackIn_176_1, stackIn_177_2, param1, param0)) {
                   stackIn_181_0 = null;
-                  return (ue) (stackIn_181_0);
+                  return (MovementPathStep) (stackIn_181_0);
                 }
                 if (this.field_d[param5][param4] >= 1000) {
                   stackIn_230_0 = null;
-                  return (ue) (stackIn_230_0);
+                  return (MovementPathStep) (stackIn_230_0);
                 }
                 var16 = null;
                 var20 = param5;
@@ -2721,7 +2721,7 @@ final class LevelMap {
                   if (var20 == param2 &&
                     var21 == param0) {
                     stackIn_228_0 = var16;
-                    return (ue) (stackIn_228_0);
+                    return (MovementPathStep) (stackIn_228_0);
                   }
                   var19Lifetime1 = this.field_d[var20][var21];
                   var18Lifetime1 = 0;
@@ -2754,12 +2754,12 @@ final class LevelMap {
                         }
                       } else {
                         if (var16 == null) {
-                          var16 = new ue(var17Lifetime1, var18Lifetime1, this.tiles[var20][var21].getMovementCostAtLevel(var18Lifetime1, 1000, param3, var17Lifetime1));
+                          var16 = new MovementPathStep(var17Lifetime1, var18Lifetime1, this.tiles[var20][var21].getMovementCostAtLevel(var18Lifetime1, 1000, param3, var17Lifetime1));
                           if (var22 != 0) {
-                            ((ue) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
+                            ((MovementPathStep) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
                           }
                         } else {
-                          ((ue) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
+                          ((MovementPathStep) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
                         }
                         var20 = var20 + var17Lifetime1;
                         var21 = var21 + var18Lifetime1;
@@ -2776,17 +2776,17 @@ final class LevelMap {
                         continue scanLoop3;
                       }
                       stackIn_226_0 = null;
-                      return (ue) (stackIn_226_0);
+                      return (MovementPathStep) (stackIn_226_0);
                     }
                   }
                 }
               }
             }
             stackIn_48_0 = null;
-            return (ue) (stackIn_48_0);
+            return (MovementPathStep) (stackIn_48_0);
           }
           stackIn_21_0 = null;
-          return (ue) (stackIn_21_0);
+          return (MovementPathStep) (stackIn_21_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var8_ref = decompiledCaughtException;
@@ -2794,16 +2794,16 @@ final class LevelMap {
         }
     }
 
-    final boolean b(int param0, int param1, int param2, int param3) {
+    final boolean hasTerrainTileAtLayer(int param0, int param1, int param2, int param3) {
         boolean discarded$1 = false;
         MapTile var5 = null;
         RuntimeException var5_ref = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -95) {
-            discarded$1 = this.a(true, 68, -74, (byte) 21, -78);
+            discarded$1 = this.isTileBlockedForMovement(true, 68, -74, (byte) 21, -78);
           }
-          var5 = this.a(-97, param1, param3, param0);
+          var5 = this.getTileAtLayer(-97, param1, param3, param0);
           if (null == var5) {
             return false;
           }
@@ -2829,7 +2829,7 @@ final class LevelMap {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void drawIsometricBattlefield(boolean param0, boolean param1) {
         MapTile stackIn_89_0 = null;
         MapTile stackIn_104_0;
         int stackIn_104_1;
@@ -2954,7 +2954,7 @@ final class LevelMap {
                         }
                         var13 = 0;
                         while (!(eg.field_p < var13)) {
-                          var14 = this.a(-124, vf.field_a, var13, IntrusiveNode.field_c);
+                          var14 = this.getTileAtLayer(-124, vf.field_a, var13, IntrusiveNode.field_c);
                           stackIn_89_0 = var14;
                           if (stackIn_89_0 != null) {
                             var15 = hb.field_p[0];
@@ -3081,7 +3081,7 @@ final class LevelMap {
                           stackIn_104_4 = var6;
                           stackIn_104_5 = 125;
                           stackIn_105_6 = (var11 == IntrusiveNode.field_c) && (~vf.field_a == ~var12) && (param1);
-                          var3_int = ((MapTile) (Object) stackIn_104_0).a(stackIn_104_1, stackIn_104_2, (gi[]) (stackIn_104_3), stackIn_104_4, (byte) stackIn_104_5, stackIn_105_6);
+                          var3_int = ((MapTile) (Object) stackIn_104_0).a(stackIn_104_1, stackIn_104_2, (BattleProjectile[]) (stackIn_104_3), stackIn_104_4, (byte) stackIn_104_5, stackIn_105_6);
                         }
                         if (IntrusiveNode.field_c != var11) {
                           decompiledFrameCompleted3 = false;
@@ -3097,7 +3097,7 @@ final class LevelMap {
                         }
                         var13Lifetime2 = 0;
                         while (!(eg.field_p < var13Lifetime2)) {
-                          var14Lifetime2 = this.a(-124, vf.field_a, var13Lifetime2, IntrusiveNode.field_c);
+                          var14Lifetime2 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime2, IntrusiveNode.field_c);
                           stackIn_89_0Lifetime2 = var14Lifetime2;
                           if (stackIn_89_0Lifetime2 != null) {
                             var15Lifetime2 = hb.field_p[0];
@@ -3197,7 +3197,7 @@ final class LevelMap {
                       }
                       var13Lifetime1 = 0;
                       while (!(eg.field_p < var13Lifetime1)) {
-                        var14Lifetime1 = this.a(-124, vf.field_a, var13Lifetime1, IntrusiveNode.field_c);
+                        var14Lifetime1 = this.getTileAtLayer(-124, vf.field_a, var13Lifetime1, IntrusiveNode.field_c);
                         stackIn_89_0Lifetime1 = var14Lifetime1;
                         if (stackIn_89_0Lifetime1 != null) {
                           var15Lifetime1 = hb.field_p[0];
@@ -3295,7 +3295,7 @@ final class LevelMap {
             break;
           }
           if (stackIn_189_0 != 0) {
-            this.a(true, 75, 67, -64, 52, 26, 57);
+            this.findPathOnLayer(true, 75, 67, -64, 52, 26, 57);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3305,7 +3305,7 @@ final class LevelMap {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawBattleMinimap(int param0, byte param1, int param2) {
         int stackIn_13_0 = 0;
         int stackIn_265_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -3419,7 +3419,7 @@ final class LevelMap {
             eg.field_p = 5;
           }
           if (param1 != -122) {
-            this.a(1, -41, -108, 47, (String) null);
+            this.drawOutlinedBattleLabel(1, -41, -108, 47, (String) null);
           }
           var16_intLifetime1 = 0;
           while (true) {
@@ -3437,7 +3437,7 @@ final class LevelMap {
                   var18 = stackIn_13_0;
                   while (var18 < (this.field_e - 1)) {
                     var7Lifetime1 += 5;
-                    var20 = this.a(120, var18, var16_intLifetime1, var17);
+                    var20 = this.getTileAtLayer(120, var18, var16_intLifetime1, var17);
                     if (var20 != null) {
                       var19 = 0;
                       var21 = 0;
@@ -3713,7 +3713,7 @@ final class LevelMap {
                             rh.field_b[1].drawQuarterSize(var6Lifetime1Lifetime2 - 2, -2 + var7Lifetime1Lifetime2);
                           }
                           if (((null != this.state.field_q)) &&
-                            (!(!this.state.map.a((byte) -93, this.state.field_q, var16)))) {
+                            (!(!this.state.map.hasUnitLineOfSight((byte) -93, this.state.field_q, var16)))) {
                             SoftwareRasterizer.drawCircleOutline(2 + var6Lifetime1Lifetime2, var7Lifetime1Lifetime2 + 2, 4, 16711680);
                             SoftwareRasterizer.drawCircleOutline(var6Lifetime1Lifetime2 + 2, 2 + var7Lifetime1Lifetime2, 5, 8388608);
                           }
@@ -3776,7 +3776,7 @@ final class LevelMap {
                       rh.field_b[1].drawQuarterSize(-2 + var6Lifetime1Lifetime3, -2 + var7Lifetime1Lifetime3);
                     }
                     if (((null != this.state.field_q)) &&
-                      (!(!this.state.map.a((byte) -93, this.state.field_q, var16Lifetime1)))) {
+                      (!(!this.state.map.hasUnitLineOfSight((byte) -93, this.state.field_q, var16Lifetime1)))) {
                       SoftwareRasterizer.drawCircleOutline(2 + var6Lifetime1Lifetime3, 2 + var7Lifetime1Lifetime3, 4, 16711680);
                       SoftwareRasterizer.drawCircleOutline(2 + var6Lifetime1Lifetime3, var7Lifetime1Lifetime3 + 2, 5, 8388608);
                     }
@@ -3826,7 +3826,7 @@ final class LevelMap {
           var2_int++;
           this.field_e = param0[incrementValue$5];
           this.tiles = new MapTile[this.field_b][this.field_e];
-          this.a(0, (byte) 104, 0, param0);
+          this.decodeMapTilesAtOffset(0, (byte) 104, 0, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4222,7 +4222,7 @@ final class LevelMap {
                             var11 = var11 + var10_ref_byte__[0] / 4;
                             var12 = var12 + var10_ref_byte__[1] / 4;
                           }
-                          this.a(-(var10_ref_byte__[0] / 2) + var11, (byte) 104, -(var10_ref_byte__[1] / 2) + var12, var10_ref_byte__);
+                          this.decodeMapTilesAtOffset(-(var10_ref_byte__[0] / 2) + var11, (byte) 104, -(var10_ref_byte__[1] / 2) + var12, var10_ref_byte__);
                         }
                         var14++;
                       }
@@ -4328,7 +4328,7 @@ final class LevelMap {
                   }
                   var12 = var14 * 12 + this.field_b / 2;
                   var11 = var13 * 12 + this.field_b / 2;
-                  this.a(var11 - var10_ref_byte__[0] / 2, (byte) 104, -(var10_ref_byte__[1] / 2) + var12, var10_ref_byte__);
+                  this.decodeMapTilesAtOffset(var11 - var10_ref_byte__[0] / 2, (byte) 104, -(var10_ref_byte__[1] / 2) + var12, var10_ref_byte__);
                   var14++;
                 }
                 var13++;
@@ -4341,7 +4341,7 @@ final class LevelMap {
               var6_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("MissileBase", true)];
               var7 = this.field_b / 2;
               var8 = this.field_e / 2;
-              this.a(var7 - var6_ref_byte__[0] / 2, (byte) 104, -(var6_ref_byte__[1] / 2) + var8, var6_ref_byte__);
+              this.decodeMapTilesAtOffset(var7 - var6_ref_byte__[0] / 2, (byte) 104, -(var6_ref_byte__[1] / 2) + var8, var6_ref_byte__);
             }
             boolean decompiledFrameCompleted2 = true;
             if (var4 == 1 &&
@@ -4447,7 +4447,7 @@ final class LevelMap {
             }
             if (stackIn_387_0 == ~this.field_k) {
               var6_ref_byte__ = ImageProducerRasterBuffer.field_k[wf.a("Tutorial", true)];
-              this.a(0, (byte) 104, 0, var6_ref_byte__);
+              this.decodeMapTilesAtOffset(0, (byte) 104, 0, var6_ref_byte__);
             }
           }
           var6 = 0;
@@ -4640,7 +4640,7 @@ final class LevelMap {
                       } while (var22 != 0);
                       break;
                     }
-                    this.a(-(((byte[]) (var13_ref))[0] / 2) + var15, (byte) 104, -(((byte[]) (var13_ref))[1] / 2) + var16, (byte[]) (var13_ref));
+                    this.decodeMapTilesAtOffset(-(((byte[]) (var13_ref))[0] / 2) + var15, (byte) 104, -(((byte[]) (var13_ref))[1] / 2) + var16, (byte[]) (var13_ref));
                   }
                   if (var12 == 0) {
                     continue scanLoop5;
@@ -4706,7 +4706,7 @@ final class LevelMap {
                       } while (var22 != 0);
                       break;
                     }
-                    this.a(-(((byte[]) (var13_ref))[0] / 2) + var15, (byte) 104, -(((byte[]) (var13_ref))[1] / 2) + var16, (byte[]) (var13_ref));
+                    this.decodeMapTilesAtOffset(-(((byte[]) (var13_ref))[0] / 2) + var15, (byte) 104, -(((byte[]) (var13_ref))[1] / 2) + var16, (byte[]) (var13_ref));
                   }
                   if (var12 == 0) {
                     continue scanLoop5;
@@ -4811,15 +4811,15 @@ final class LevelMap {
                 }
                 if (stackIn_563_0 == stackIn_563_1) {
                   var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Transport", true)];
-                  this.a(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
+                  this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 if (var4 == 2) {
                   var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Invader", true)];
-                  this.a(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
+                  this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 if (3 == var4) {
                   var13_ref = ImageProducerRasterBuffer.field_k[wf.a("UFO-Dominator", true)];
-                  this.a(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
+                  this.decodeMapTilesAtOffset(this.field_b / 2 - ((byte[]) (var13_ref))[0] / 2, (byte) 104, this.field_e / 2 - ((byte[]) (var13_ref))[1] / 2, (byte[]) (var13_ref));
                 }
                 var13 = 0;
                 while (true) {

@@ -156,7 +156,7 @@ class g extends wa {
         if (EquipmentInstance.field_f == 0) {
           this.field_N = 0;
         }
-        stackIn_35_1 = (!gi.field_w) && (DisplayMode.field_j >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_f > DisplayMode.field_j) && (MouseWheelInput.field_b >= SoftwareRasterizer.field_d) && (SoftwareRasterizer.field_c > MouseWheelInput.field_b);
+        stackIn_35_1 = (!BattleProjectile.field_w) && (DisplayMode.field_j >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_f > DisplayMode.field_j) && (MouseWheelInput.field_b >= SoftwareRasterizer.field_d) && (SoftwareRasterizer.field_c > MouseWheelInput.field_b);
         this.field_D = stackIn_35_1;
         stackIn_40_1 = (this.field_D) && (this.field_N == EquipmentInstance.field_f) && (param4);
         this.field_Z = stackIn_40_1;
@@ -171,7 +171,7 @@ class g extends wa {
           mm.field_b = true;
         }
         if (this.field_D) {
-          gi.field_w = true;
+          BattleProjectile.field_w = true;
         }
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_N != 0 &&
@@ -212,7 +212,7 @@ class g extends wa {
     }
 
     final void a(int param0, boolean param1) {
-        gi.field_w = !param1 ? true : false;
+        BattleProjectile.field_w = !param1 ? true : false;
         mm.field_b = !param1 ? true : false;
         this.a(0, SoftwareRasterizer.field_j, (byte) -8, SoftwareRasterizer.field_k, true, 0);
         if (param0 >= -7) {

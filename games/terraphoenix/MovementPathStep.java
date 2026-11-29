@@ -1,29 +1,29 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue {
+final class MovementPathStep {
     int field_b;
-    ue field_d;
+    MovementPathStep field_d;
     int field_a;
     int field_c;
 
     final int a(boolean param0) {
         int var4 = Terraphoenix.field_V;
         Object var2 = this;
-        int var3 = ((ue) (var2)).field_c;
-        while (null != ((ue) (var2)).field_d) {
-          var2 = ((ue) (var2)).field_d;
-          var3 = var3 + ((ue) (var2)).field_c;
+        int var3 = ((MovementPathStep) (var2)).field_c;
+        while (null != ((MovementPathStep) (var2)).field_d) {
+          var2 = ((MovementPathStep) (var2)).field_d;
+          var3 = var3 + ((MovementPathStep) (var2)).field_c;
         }
         if (!param0) {
-          this.field_d = (ue) null;
+          this.field_d = (MovementPathStep) null;
         }
         return var3;
     }
 
     final void a(int param0, int param1, int param2, byte param3) {
         int var5;
-        ue var6;
+        MovementPathStep var6;
         int var7;
         int var8;
         var8 = Terraphoenix.field_V;
@@ -39,14 +39,14 @@ final class ue {
             }
             System.out.println(var7);
           }
-          var6.field_d = new ue(param2, param1, param0);
+          var6.field_d = new MovementPathStep(param2, param1, param0);
         } else {
-          this.field_d = new ue(param2, param1, param0);
+          this.field_d = new MovementPathStep(param2, param1, param0);
         }
     }
 
-    final void a(int param0, ue param1) {
-        ue var3 = null;
+    final void a(int param0, MovementPathStep param1) {
+        MovementPathStep var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -135,7 +135,7 @@ final class ue {
         }
     }
 
-    ue(int param0, int param1, int param2) {
+    MovementPathStep(int param0, int param1, int param2) {
         this.field_c = param2;
         this.field_d = null;
         this.field_b = param0;

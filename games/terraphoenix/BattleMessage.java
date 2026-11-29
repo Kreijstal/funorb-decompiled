@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class th {
+final class BattleMessage {
     static String field_e;
     int field_a;
     String field_b;
-    th field_f;
+    BattleMessage field_f;
     static String[] field_c;
     boolean field_h;
     static GameKeyHandler field_g;
@@ -62,7 +62,7 @@ final class th {
           if (param0) {
             return;
           }
-          th.a(-28, 48, 126, -100, 80, 111);
+          BattleMessage.a(-28, 48, 126, -100, 80, 111);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class th {
         field_i = null;
     }
 
-    th(int param0, String param1, th param2) {
+    BattleMessage(int param0, String param1, BattleMessage param2) {
         try {
           this.field_b = param1;
           this.field_a = param0;

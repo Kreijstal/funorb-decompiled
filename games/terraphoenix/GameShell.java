@@ -202,7 +202,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = gi.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), vl.b(3), pb.a((byte) -47));
+            var5Lifetime1 = BattleProjectile.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), vl.b(3), pb.a((byte) -47));
             if (var5Lifetime1 != -1) {
               bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
@@ -636,7 +636,7 @@ abstract class GameShell extends GameApplet {
                 }
               }
             } else {
-              gi.d(127);
+              BattleProjectile.d(127);
             }
           }
           return;

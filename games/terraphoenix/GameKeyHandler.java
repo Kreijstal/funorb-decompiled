@@ -13,7 +13,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (th.field_g != null) {
+          if (BattleMessage.field_g != null) {
             dj.field_e = -1;
           }
           return;
@@ -41,7 +41,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null != th.field_g) {
+          if (null != BattleMessage.field_g) {
             InteractiveWidget.field_F = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -119,7 +119,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           }
           for (var3_int = 0; var3_int < 50; var3_int++) {
             if (null != param0.field_g.peekEvent()) {
-              gi.sleepMillis((byte) -78, 1L);
+              BattleProjectile.sleepMillis((byte) -78, 1L);
               continue;
             }
             break;
@@ -157,7 +157,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != th.field_g) {
+          if (null != BattleMessage.field_g) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
@@ -196,7 +196,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != th.field_g) {
+          if (null != BattleMessage.field_g) {
             InteractiveWidget.field_F = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&

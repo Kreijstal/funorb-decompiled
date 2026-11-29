@@ -359,7 +359,7 @@ final class AgeValidator extends TextFieldValidator {
               wf.field_n = stackIn_12_0;
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
-              EditableTextField.a(gi.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, hb.field_i);
+              EditableTextField.a(BattleProjectile.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, hb.field_i);
               IntHashTable.a(-1, 0);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

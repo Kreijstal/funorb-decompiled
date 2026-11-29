@@ -391,7 +391,7 @@ class PcmPlayerService {
           if (var1 != 0) {
             field_g.field_b = true;
             while (field_g.field_i) {
-              gi.sleepMillis((byte) -66, 50L);
+              BattleProjectile.sleepMillis((byte) -66, 50L);
             }
             field_g = null;
           }

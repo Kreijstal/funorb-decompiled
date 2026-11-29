@@ -584,7 +584,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
         try {
           DisplayNameSelectionPanel.field_M = ll.correctedCurrentTimeMillis(1000);
-          gi.sleepMillis((byte) -113, 5000L);
+          BattleProjectile.sleepMillis((byte) -113, 5000L);
           ModalDialogHost.field_K = null;
           this.shutdownApplet(true, false);
         } catch (RuntimeException runtimeException) {
@@ -789,7 +789,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var8 = DirectByteStorage.field_l.requestThread((Runnable) (this), (byte) -21, 1);
               while (true) {
                 if (var8.status == 0) {
-                  gi.sleepMillis((byte) -56, 10L);
+                  BattleProjectile.sleepMillis((byte) -56, 10L);
                   if (var9 == 0) {
                     continue;
                   }

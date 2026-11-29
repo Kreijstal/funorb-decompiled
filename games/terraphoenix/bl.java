@@ -468,7 +468,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 102, "remove");
                 if (var2 != null) {
-                  gi.field_q = ll.a(0, var2);
+                  BattleProjectile.field_q = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 95, "andactivateauto");
                 if (null != var2) {
@@ -1534,7 +1534,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 71, "Alien_scale_mail");
                 if (var2 != null) {
-                  th.field_e = ll.a(0, var2);
+                  BattleMessage.field_e = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 124, "Body_Defence_Armour");
                 if (var2 != null) {

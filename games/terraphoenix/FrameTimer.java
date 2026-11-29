@@ -20,7 +20,7 @@ abstract class FrameTimer {
         }
         long var4 = this.getDelayMillis(120);
         if (var4 > 0L) {
-          gi.sleepMillis((byte) -93, var4);
+          BattleProjectile.sleepMillis((byte) -93, var4);
         }
         return this.advanceTicks(0, param0);
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class BattleProjectile {
     private LevelMap field_u;
     static IndexedSprite[] field_j;
     int field_o;
@@ -204,7 +204,7 @@ final class gi {
         }
     }
 
-    private final gi a(int param0, int param1, int param2, byte param3) {
+    private final BattleProjectile a(int param0, int param1, int param2, byte param3) {
         int var5;
         MapTile var6;
         int var7;
@@ -214,7 +214,7 @@ final class gi {
         if ((this.field_s != 0 &&
           2 != this.field_s &&
           this.field_s != 5 || !(this.field_o < 40)) && (Math.random() * 100.0 < (double)this.field_o)) {
-          var6 = this.field_u.a(104, param0, param2, param1);
+          var6 = this.field_u.getTileAtLayer(104, param0, param2, param1);
           if (var6 == null) {
             return this;
           }
@@ -271,13 +271,13 @@ final class gi {
 
     private final void a(byte param0, boolean param1) {
         int var7 = 0;
-        gi discarded$1 = null;
-        gi discarded$2 = null;
-        gi discarded$3 = null;
-        gi discarded$4 = null;
-        gi discarded$5 = null;
-        gi discarded$6 = null;
-        gi discarded$0 = null;
+        BattleProjectile discarded$1 = null;
+        BattleProjectile discarded$2 = null;
+        BattleProjectile discarded$3 = null;
+        BattleProjectile discarded$4 = null;
+        BattleProjectile discarded$5 = null;
+        BattleProjectile discarded$6 = null;
+        BattleProjectile discarded$0 = null;
         MapTile stackIn_45_0 = null;
         int stackIn_46_1 = 0;
         int var3;
@@ -341,8 +341,8 @@ final class gi {
               if (this.field_o > 0 && (this.field_c - var5Lifetime1 == var6Lifetime1 ||
                 var6Lifetime1 == var5Lifetime1 + this.field_c ||
                 var7 == -var5Lifetime1 + this.field_m ||
-                var5Lifetime1 + this.field_m == var7) && this.field_u.a(this.field_x, this.field_m, this.field_x, var6Lifetime1, -17402, this.field_c, var7)) {
-                var11 = this.field_u.a(121, var7, this.field_x, var6Lifetime1);
+                var5Lifetime1 + this.field_m == var7) && this.field_u.hasTileLineOfSight(this.field_x, this.field_m, this.field_x, var6Lifetime1, -17402, this.field_c, var7)) {
+                var11 = this.field_u.getTileAtLayer(121, var7, this.field_x, var6Lifetime1);
                 if (var11 != null) {
                   stackIn_45_0 = var11;
                   if (64 < var4) {
@@ -353,9 +353,9 @@ final class gi {
                   stackIn_45_0.field_p = stackIn_46_1;
                 }
                 discarded$1 = this.a(var11, false, -29593);
-                discarded$2 = this.a(this.field_u.a(param0 + 126, var7, this.field_x, var6Lifetime1 + 1), false, -29593);
-                discarded$3 = this.a((byte) 94, false, this.field_u.a(param0 + 89, var7, this.field_x, var6Lifetime1));
-                discarded$4 = this.a((byte) 94, false, this.field_u.a(126, 1 + var7, this.field_x, var6Lifetime1));
+                discarded$2 = this.a(this.field_u.getTileAtLayer(param0 + 126, var7, this.field_x, var6Lifetime1 + 1), false, -29593);
+                discarded$3 = this.a((byte) 94, false, this.field_u.getTileAtLayer(param0 + 89, var7, this.field_x, var6Lifetime1));
+                discarded$4 = this.a((byte) 94, false, this.field_u.getTileAtLayer(126, 1 + var7, this.field_x, var6Lifetime1));
                 discarded$5 = this.a(var7, var6Lifetime1, this.field_x, (byte) -20);
                 discarded$6 = this.a(var7, var6Lifetime1, 1 + this.field_x, (byte) -124);
                 if (var11 != null &&
@@ -394,17 +394,17 @@ final class gi {
         }
     }
 
-    final gi a(byte param0) {
+    final BattleProjectile a(byte param0) {
         int var2;
         int var3;
         MapTile var4;
-        gi var5;
+        BattleProjectile var5;
         int var6;
         int var7;
         int var8;
         MapTile var9;
-        gi var5Lifetime1;
-        gi var5Lifetime2;
+        BattleProjectile var5Lifetime1;
+        BattleProjectile var5Lifetime2;
         var8 = Terraphoenix.field_V;
         if (this.field_n) {
           this.field_f = this.field_f + 1;
@@ -469,7 +469,7 @@ final class gi {
             this.field_a = this.field_a - 1;
             this.field_k = this.field_k - 1.04;
             var3 = 1;
-            var9 = this.field_u.a(-83, this.field_m, this.field_x, this.field_c);
+            var9 = this.field_u.getTileAtLayer(-83, this.field_m, this.field_x, this.field_c);
             if (this.field_a < 0 &&
               var9 != null &&
               var9.field_v != -1) {
@@ -490,11 +490,11 @@ final class gi {
           if (this.field_s == 4) {
             this.field_k = this.field_k - 0.065;
           }
-          var4 = this.field_u.a(-105, this.field_m, this.field_x, this.field_c);
+          var4 = this.field_u.getTileAtLayer(-105, this.field_m, this.field_x, this.field_c);
           while (var4 == null) {
             this.field_t = this.field_t + 100.0;
             this.field_x = this.field_x - 1;
-            var4 = this.field_u.a(116, this.field_m, this.field_x, this.field_c);
+            var4 = this.field_u.getTileAtLayer(116, this.field_m, this.field_x, this.field_c);
           }
           this.field_t = this.field_t + this.field_k;
           if (this.field_t < (double)(-(var4.field_r * 100) + var4.field_l)) {
@@ -510,7 +510,7 @@ final class gi {
             } else {
               this.field_t = this.field_t + 100.0;
               this.field_x = this.field_x - 1;
-              var4 = this.field_u.a(-54, this.field_m, this.field_x, this.field_c);
+              var4 = this.field_u.getTileAtLayer(-54, this.field_m, this.field_x, this.field_c);
             }
           }
           if (100.0 < this.field_t) {
@@ -572,12 +572,12 @@ final class gi {
           if (50.0 < this.field_y) {
             if ((4 & var4.field_e) == 4) {
               this.field_y = 50.0;
-              return this.a(this.field_u.a(-61, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
+              return this.a(this.field_u.getTileAtLayer(-61, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
             }
             if (64 == (64 & var4.field_e) &&
               50.0 > this.field_t) {
               this.field_y = 50.0;
-              return this.a(this.field_u.a(-62, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
+              return this.a(this.field_u.getTileAtLayer(-62, this.field_m, this.field_x, 1 + this.field_c), true, -29593);
             }
             this.field_y = this.field_y - 100.0;
             this.field_c = this.field_c + 1;
@@ -588,17 +588,17 @@ final class gi {
           if (this.field_u.field_b - 1 <= this.field_c) {
             return null;
           }
-          var4 = this.field_u.a(param0 ^ 126, this.field_m, this.field_x, this.field_c);
+          var4 = this.field_u.getTileAtLayer(param0 ^ 126, this.field_m, this.field_x, this.field_c);
           while (var4 == null) {
             this.field_t = this.field_t + 100.0;
             this.field_x = this.field_x - 1;
-            var4 = this.field_u.a(-111, this.field_m, this.field_x, this.field_c);
+            var4 = this.field_u.getTileAtLayer(-111, this.field_m, this.field_x, this.field_c);
           }
           while (null != var4.field_C) {
             if (100.0 < this.field_t) {
               this.field_x = this.field_x + 1;
               this.field_t = this.field_t - 100.0;
-              var4 = this.field_u.a(108, this.field_m, this.field_x, this.field_c);
+              var4 = this.field_u.getTileAtLayer(108, this.field_m, this.field_x, this.field_c);
               continue;
             }
             break;
@@ -608,12 +608,12 @@ final class gi {
             if (this.field_t <= 100.0) {
               if ((8 & var4.field_e) == 8) {
                 this.field_p = 50.0;
-                return this.a((byte) 94, true, this.field_u.a(param0 ^ -70, 1 + this.field_m, this.field_x, this.field_c));
+                return this.a((byte) 94, true, this.field_u.getTileAtLayer(param0 ^ -70, 1 + this.field_m, this.field_x, this.field_c));
               }
               if ((128 & var4.field_e) == 128 &&
                 this.field_t < 50.0) {
                 this.field_p = 50.0;
-                return this.a((byte) 94, true, this.field_u.a(-26, this.field_m + 1, this.field_x, this.field_c));
+                return this.a((byte) 94, true, this.field_u.getTileAtLayer(-26, this.field_m + 1, this.field_x, this.field_c));
               }
             }
             this.field_m = this.field_m + 1;
@@ -640,17 +640,17 @@ final class gi {
           if (-1 + this.field_u.field_e <= this.field_m) {
             return null;
           }
-          var4 = this.field_u.a(param0 - 46, this.field_m, this.field_x, this.field_c);
+          var4 = this.field_u.getTileAtLayer(param0 - 46, this.field_m, this.field_x, this.field_c);
           while (var4 == null) {
             this.field_t = this.field_t + 100.0;
             this.field_x = this.field_x - 1;
-            var4 = this.field_u.a(-109, this.field_m, this.field_x, this.field_c);
+            var4 = this.field_u.getTileAtLayer(-109, this.field_m, this.field_x, this.field_c);
           }
           while (var4.field_C != null) {
             if (this.field_t > 100.0) {
               this.field_x = this.field_x + 1;
               this.field_t = this.field_t - 100.0;
-              var4 = this.field_u.a(-85, this.field_m, this.field_x, this.field_c);
+              var4 = this.field_u.getTileAtLayer(-85, this.field_m, this.field_x, this.field_c);
               continue;
             }
             break;
@@ -788,13 +788,13 @@ final class gi {
         }
     }
 
-    private final gi a(int param0, int param1, int param2, int param3) {
+    private final BattleProjectile a(int param0, int param1, int param2, int param3) {
         int var6;
         MapTile var7;
         MapTile var8;
         var6 = Terraphoenix.field_V;
         this.field_n = true;
-        var7 = this.field_u.a(param1 ^ -3426, param0, param3, param2);
+        var7 = this.field_u.getTileAtLayer(param1 ^ -3426, param0, param3, param2);
         var8 = var7;
         if (var8 == null) {
           return this;
@@ -1023,8 +1023,8 @@ final class gi {
         }
     }
 
-    private final gi a(MapTile param0, boolean param1, int param2) {
-        gi stackIn_2_0 = null;
+    private final BattleProjectile a(MapTile param0, boolean param1, int param2) {
+        BattleProjectile stackIn_2_0 = null;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
@@ -1033,7 +1033,7 @@ final class gi {
         try {
           this.field_n = true;
           if (param2 != -29593) {
-            stackIn_2_0 = (gi) null;
+            stackIn_2_0 = (BattleProjectile) null;
             return stackIn_2_0;
           }
           if (param0 == null) {
@@ -1058,7 +1058,7 @@ final class gi {
               if (3 == NetworkArchiveRequest.field_E[param0.field_g]) {
                 param0.a(1, true, 96);
                 param0.field_i = 0;
-                this.field_u.a(122, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 0;
+                this.field_u.getTileAtLayer(122, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 0;
               }
               param0.field_g = AgeValidator.field_s[param0.field_g];
               if (param0.field_g >= 0) {
@@ -1071,7 +1071,7 @@ final class gi {
                 if (NetworkArchiveRequest.field_E[param0.field_g] == 3) {
                   param0.a(1, true, param2 + 29485);
                   param0.field_i = 1;
-                  this.field_u.a(-88, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 1;
+                  this.field_u.getTileAtLayer(-88, param0.field_n, param0.field_r, -1 + param0.field_A).field_i = 1;
                 }
               }
             }
@@ -1094,7 +1094,7 @@ final class gi {
         }
     }
 
-    private final gi a(byte param0, boolean param1, MapTile param2) {
+    private final BattleProjectile a(byte param0, boolean param1, MapTile param2) {
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
@@ -1127,7 +1127,7 @@ final class gi {
               if (3 == NetworkArchiveRequest.field_E[param2.field_k]) {
                 param2.a(2, true, -75);
                 param2.field_i = 0;
-                this.field_u.a(82, -1 + param2.field_n, param2.field_r, param2.field_A).field_i = 0;
+                this.field_u.getTileAtLayer(82, -1 + param2.field_n, param2.field_r, param2.field_A).field_i = 0;
               }
               param2.field_k = AgeValidator.field_s[param2.field_k];
               if (param2.field_k >= 0) {
@@ -1140,7 +1140,7 @@ final class gi {
                 if (NetworkArchiveRequest.field_E[param2.field_k] == 3) {
                   param2.a(2, true, -108);
                   param2.field_i = 1;
-                  this.field_u.a(-91, param2.field_n - 1, param2.field_r, param2.field_A).field_i = 1;
+                  this.field_u.getTileAtLayer(-91, param2.field_n - 1, param2.field_r, param2.field_A).field_i = 1;
                 }
               }
             }
@@ -1214,7 +1214,7 @@ final class gi {
           var20[1][var8Lifetime1] = 2394342;
           if (param3 != -2040) {
             String var14 = (String) null;
-            gi.a(-71, (String) null, false, 84, -18, (String) null, (String) null);
+            BattleProjectile.a(-71, (String) null, false, 84, -18, (String) null, (String) null);
           }
           var20[3][var8Lifetime1] = 4767999;
           for (var9 = 0; 3 > var9; var9++) {
@@ -1245,7 +1245,7 @@ final class gi {
         }
     }
 
-    gi(BattleState param0) {
+    BattleProjectile(BattleState param0) {
         try {
           this.field_g = param0;
           this.field_n = false;

@@ -96,7 +96,7 @@ final class PcmResampler {
           RuntimeException var4_ref = null;
           try {
             if (PlatformTaskDispatcher.field_o.startsWith("win") &&
-              ue.openHttpUrlOnWindows(param2, 0)) {
+              MovementPathStep.openHttpUrlOnWindows(param2, 0)) {
               return;
             }
             try {

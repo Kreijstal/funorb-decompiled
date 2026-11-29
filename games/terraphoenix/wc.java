@@ -244,7 +244,7 @@ abstract class wc extends DualLinkNode {
                   param0.units[var9Lifetime1Lifetime1].field_Z != null) {
                   stackIn_119_0 = (param0.units[var9Lifetime1Lifetime1].field_ob) ? 0 : 1;
                   if (stackIn_119_0 == 1 &&
-                    param0.map.a((byte) -93, param0.units[var9Lifetime1Lifetime1], p.field_a[var4_intLifetime1].field_d)) {
+                    param0.map.hasUnitLineOfSight((byte) -93, param0.units[var9Lifetime1Lifetime1], p.field_a[var4_intLifetime1].field_d)) {
                     param0.units[var9Lifetime1Lifetime1].field_ob = true;
                   }
                 }
@@ -259,13 +259,13 @@ abstract class wc extends DualLinkNode {
               }
               if (DefaultTextWidgetRenderer.field_o) {
                 if (var5Lifetime1 != 0 && (param0.field_q == null ||
-                  !param0.map.a((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d))) {
+                  !param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d))) {
                   rh.field_b[p.field_a[var4_intLifetime1].field_b].drawAdditive(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e, 128);
                   break regionExit1;
                 }
                 rh.field_b[p.field_a[var4_intLifetime1].field_b].draw(p.field_a[var4_intLifetime1].field_f, p.field_a[var4_intLifetime1].field_e);
                 if (param0.field_q != null &&
-                  param0.map.a((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d)) {
+                  param0.map.hasUnitLineOfSight((byte) -93, param0.field_q, p.field_a[var4_intLifetime1].field_d)) {
                   SoftwareRasterizer.drawCircleOutline(16 + p.field_a[var4_intLifetime1].field_f, 16 + p.field_a[var4_intLifetime1].field_e, 16, 16711680);
                   SoftwareRasterizer.drawCircleOutline(p.field_a[var4_intLifetime1].field_f + 16, 16 + p.field_a[var4_intLifetime1].field_e, 17, 8388608);
                 }

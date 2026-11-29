@@ -691,7 +691,7 @@ final class vl {
               var11 = var11 + (-var8 + 90);
             }
             if (param1.field_nb[var9] == null) {
-              th.field_i.draw(var10 + (var11 - th.field_i.field_r), -this.field_f + 370);
+              BattleMessage.field_i.draw(var10 + (var11 - BattleMessage.field_i.field_r), -this.field_f + 370);
               var12 = (120 + (int)(Math.sin(mm.field_f) * 120.0)) * 65793;
               if (AccountRequestState.field_f.stringWidth(ViewportSizingController.field_v) <= -5 + var8) {
                 AccountRequestState.field_f.drawString(ViewportSizingController.field_v, var11 + 5, -this.field_f + var4, var12, -1);
@@ -700,7 +700,7 @@ final class vl {
               }
             } else {
               if (var9 != param1.field_qb) {
-                th.field_i.draw(-th.field_i.field_r + (var11 + var10), 370 - this.field_f);
+                BattleMessage.field_i.draw(-BattleMessage.field_i.field_r + (var11 + var10), 370 - this.field_f);
                 AccountRequestState.field_f.drawString(param1.field_nb[var9].a(-1426, -8 + var10), var11, -this.field_f + var4, 52224, -1);
               } else {
                 field_c.draw(var10 + var11 - field_c.field_r, -this.field_f + 370);

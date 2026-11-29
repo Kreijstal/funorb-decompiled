@@ -49,7 +49,7 @@ final class SecondaryNodeDeque implements Iterable {
         RuntimeException var1_ref = null;
         var4 = Terraphoenix.field_V;
         try {
-          var1 = th.field_g;
+          var1 = BattleMessage.field_g;
           synchronized (var1) {
             InteractiveWidget.field_F = InteractiveWidget.field_F + 1;
             BattleUnit.field_V = ModalDialogHost.field_M;

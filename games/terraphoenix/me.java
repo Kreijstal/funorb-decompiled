@@ -13,8 +13,8 @@ final class me extends IntrusiveNode {
 
     final static void detachKeyboardListeners(java.awt.Component param0, byte param1) {
         try {
-          param0.removeKeyListener(th.field_g);
-          param0.removeFocusListener(th.field_g);
+          param0.removeKeyListener(BattleMessage.field_g);
+          param0.removeFocusListener(BattleMessage.field_g);
           dj.field_e = -1;
           if (param1 < 110) {
             String var3 = (String) null;

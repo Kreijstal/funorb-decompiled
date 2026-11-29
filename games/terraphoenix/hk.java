@@ -118,8 +118,8 @@ final class hk {
         try {
           int var2_int = 45 % ((14 - param1) / 43);
           param0.setFocusTraversalKeysEnabled(false);
-          param0.addKeyListener(th.field_g);
-          param0.addFocusListener(th.field_g);
+          param0.addKeyListener(BattleMessage.field_g);
+          param0.addFocusListener(BattleMessage.field_g);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "hk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

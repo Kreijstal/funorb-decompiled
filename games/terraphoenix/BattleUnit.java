@@ -52,7 +52,7 @@ final class BattleUnit {
     SquadMemberProfile field_Z;
     int field_T;
     static IntrusiveDeque field_Q;
-    ue field_r;
+    MovementPathStep field_r;
     int field_mb;
     int field_v;
     boolean field_S;
@@ -108,41 +108,41 @@ final class BattleUnit {
           }
           if (this.field_U <= 1 ||
             this.field_U >= 6) {
-            this.tile.map.a(false, var2 + var5, var4, var3, var2, var3 - var6);
+            this.tile.map.recordGroundSightLine(false, var2 + var5, var4, var3, var2, var3 - var6);
           }
           if (this.field_U <= 2 ||
             this.field_U >= 7) {
-            this.tile.map.a(false, var2 + var5, var4, var3, var2, var6 + var3);
+            this.tile.map.recordGroundSightLine(false, var2 + var5, var4, var3, var2, var6 + var3);
           }
           if (3 >= this.field_U ||
             this.field_U == 0) {
-            this.tile.map.a(false, var2 + var6, var4, var3, var2, var3 + var5);
+            this.tile.map.recordGroundSightLine(false, var2 + var6, var4, var3, var2, var3 + var5);
           }
           if (this.field_U <= 4 &&
             1 <= this.field_U) {
-            this.tile.map.a(false, var2 - var6, var4, var3, var2, var5 + var3);
+            this.tile.map.recordGroundSightLine(false, var2 - var6, var4, var3, var2, var5 + var3);
           }
           if (this.field_U <= 5 &&
             this.field_U >= 2) {
-            this.tile.map.a(false, var2 - var5, var4, var3, var2, var3 + var6);
+            this.tile.map.recordGroundSightLine(false, var2 - var5, var4, var3, var2, var3 + var6);
           }
           if (6 >= this.field_U) {
             if (this.field_U >= 3) {
-              this.tile.map.a(false, var2 - var5, var4, var3, var2, var3 - var6);
+              this.tile.map.recordGroundSightLine(false, var2 - var5, var4, var3, var2, var3 - var6);
             }
             if (this.field_U <= 7 &&
               this.field_U >= 4) {
-              this.tile.map.a(false, var2 - var6, var4, var3, var2, var3 - var5);
+              this.tile.map.recordGroundSightLine(false, var2 - var6, var4, var3, var2, var3 - var5);
             }
           } else {
             if (this.field_U <= 7 &&
               this.field_U >= 4) {
-              this.tile.map.a(false, var2 - var6, var4, var3, var2, var3 - var5);
+              this.tile.map.recordGroundSightLine(false, var2 - var6, var4, var3, var2, var3 - var5);
             }
           }
           if (8 >= this.field_U &&
             this.field_U >= 5) {
-            this.tile.map.a(false, var6 + var2, var4, var3, var2, -var5 + var3);
+            this.tile.map.recordGroundSightLine(false, var6 + var2, var4, var3, var2, -var5 + var3);
           }
           var6++;
         }
@@ -789,12 +789,12 @@ final class BattleUnit {
         int var34;
         int var35;
         int var36;
-        gi var37;
-        gi var38;
+        BattleProjectile var37;
+        BattleProjectile var38;
         double var15Lifetime1;
         double var23Lifetime1;
         double var25Lifetime1;
-        var37 = new gi(this.tile.map.state);
+        var37 = new BattleProjectile(this.tile.map.state);
         var38 = var37;
         this.field_gb = this.field_H;
         this.field_h = true;
@@ -852,8 +852,8 @@ final class BattleUnit {
         }
         var11 = 100 * this.field_N;
         var12 = null;
-        if (null != this.tile.map.a(-66, this.field_n, this.field_N, this.field_X)) {
-          var12 = this.tile.map.a(108, this.field_n, this.field_N, this.field_X).unit;
+        if (null != this.tile.map.getTileAtLayer(-66, this.field_n, this.field_N, this.field_X)) {
+          var12 = this.tile.map.getTileAtLayer(108, this.field_n, this.field_N, this.field_X).unit;
         }
         if (var12 != null) {
           var11 = 100 * ((BattleUnit) (var12)).field_E + 70;
@@ -1002,7 +1002,7 @@ final class BattleUnit {
         var38.field_a = (int)(var17 / var19);
         var38.field_t = (double)(-(this.field_E * 100) + var10);
         var38.field_e = this.field_Z;
-        var38.field_g.a(var38, -51);
+        var38.field_g.addActiveProjectile(var38, -51);
         if (0 != var38.field_s) {
           if (2 != var38.field_s) {
             if (var38.field_s != 4) {
@@ -1426,7 +1426,7 @@ final class BattleUnit {
           this.tile.map.state.client.field_Ab = false;
           this.tile.map.state.client.field_H = false;
         }
-        if (!this.tile.map.a(this.field_E, this.field_H, this.field_N, this.field_X, -17402, this.field_F, this.field_n)) {
+        if (!this.tile.map.hasTileLineOfSight(this.field_E, this.field_H, this.field_N, this.field_X, -17402, this.field_F, this.field_n)) {
           this.d((byte) -11);
         } else {
           this.a(this.field_b.field_g, (byte) 73);
@@ -3019,7 +3019,7 @@ final class BattleUnit {
             if (stackIn_14_0 != stackIn_15_1 &&
               Math.abs(-this.field_F + var6.field_F) <= 30 &&
               Math.abs(-this.field_H + var6.field_H) <= 30 &&
-              this.tile.map.a((byte) -93, var6, this)) {
+              this.tile.map.hasUnitLineOfSight((byte) -93, var6, this)) {
               var6.field_f = true;
               if (var6.field_f) {
                 var8 = param0;
@@ -3112,10 +3112,10 @@ final class BattleUnit {
         double var18;
         double var20;
         double var22;
-        gi var24;
-        gi var25;
+        BattleProjectile var24;
+        BattleProjectile var25;
         double var10Lifetime1;
-        var24 = new gi(this.tile.map.state);
+        var24 = new BattleProjectile(this.tile.map.state);
         var25 = var24;
         this.field_R = this.field_E;
         this.field_db = true;
@@ -3234,7 +3234,7 @@ final class BattleUnit {
         var25.field_a = (int)(var12 / var14);
         var25.field_t = (double)var7;
         var25.field_e = this.field_Z;
-        var25.field_g.a(var25, -51);
+        var25.field_g.addActiveProjectile(var25, -51);
     }
 
     final void a(boolean param0) {
@@ -3262,9 +3262,9 @@ final class BattleUnit {
               var6 = stackIn_3_0;
               while (3 + this.field_E >= var6) {
                 var2 = null;
-                var2_ref = this.tile.map.a(-34, var5, var6, var4);
+                var2_ref = this.tile.map.getTileAtLayer(-34, var5, var6, var4);
                 if (var2_ref != null &&
-                  this.tile.map.a(this.field_E, this.field_H, var6, var4, -17402, this.field_F, var5)) {
+                  this.tile.map.hasTileLineOfSight(this.field_E, this.field_H, var6, var4, -17402, this.field_F, var5)) {
                   var2_ref.field_a = true;
                 }
                 var6++;
@@ -3429,7 +3429,7 @@ final class BattleUnit {
               var8 = this.field_E - 3;
               while (3 + this.field_E >= var8) {
                 var3 = null;
-                var10 = this.tile.map.a(104, var6, var8, var5);
+                var10 = this.tile.map.getTileAtLayer(104, var6, var8, var5);
                 boolean decompiledFrameRemainder0 = true;
                 if (var10 != null) {
                   if (var7 == 0) {
@@ -3439,7 +3439,7 @@ final class BattleUnit {
                     decompiledFrameRemainder0 = false;
                   }
                   else {
-                    var4 = this.tile.map.a(this.field_E, this.field_H, var8, var5, -17402, this.field_F, var6) ? 1 : 0;
+                    var4 = this.tile.map.hasTileLineOfSight(this.field_E, this.field_H, var8, var5, -17402, this.field_F, var6) ? 1 : 0;
                     if (var4 != 0 ||
                       param1) {
                       stackIn_51_0 = var10;
@@ -3569,14 +3569,14 @@ final class BattleUnit {
             } else {
               if (this.field_r != null) {
                 var4Lifetime1 = this.field_E;
-                if (this.tile.map.a(-60, this.field_r.field_a + this.field_H, var4Lifetime1, this.field_r.field_b + this.field_F).field_v == 4) {
+                if (this.tile.map.getTileAtLayer(-60, this.field_r.field_a + this.field_H, var4Lifetime1, this.field_r.field_b + this.field_F).field_v == 4) {
                   var4Lifetime1++;
                 }
-                if (5 == this.tile.map.a(param0 ^ -13954, this.field_H + this.field_r.field_a, var4Lifetime1, this.field_r.field_b + this.field_F).field_v) {
+                if (5 == this.tile.map.getTileAtLayer(param0 ^ -13954, this.field_H + this.field_r.field_a, var4Lifetime1, this.field_r.field_b + this.field_F).field_v) {
                   var4Lifetime1--;
                 }
-                if (null != this.tile.map.a(91, this.field_H + this.field_r.field_a, var4Lifetime1, this.field_r.field_b + this.field_F).unit) {
-                  this.tile.map.a(-33, this.field_r.field_a + this.field_H, var4Lifetime1, this.field_F + this.field_r.field_b).unit.field_k = true;
+                if (null != this.tile.map.getTileAtLayer(91, this.field_H + this.field_r.field_a, var4Lifetime1, this.field_r.field_b + this.field_F).unit) {
+                  this.tile.map.getTileAtLayer(-33, this.field_r.field_a + this.field_H, var4Lifetime1, this.field_F + this.field_r.field_b).unit.field_k = true;
                   if (this.field_r.field_b == 1 &&
                     this.field_r.field_a == 0) {
                     this.field_U = 0;
@@ -3619,12 +3619,12 @@ final class BattleUnit {
                 boolean decompiledFrameRemainder0 = true;
                 this.tile.unit = null;
                 if (0 == this.field_C) {
-                  this.field_r = this.tile.map.a(false, this.field_n, this.field_H, -88, true, this.field_N, this.field_E, this.field_X, this.field_F);
+                  this.field_r = this.tile.map.findRouteAcrossLayers(false, this.field_n, this.field_H, -88, true, this.field_N, this.field_E, this.field_X, this.field_F);
                   decompiledFrameRemainder0 = (var6 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  this.tile.map.b((byte) -106);
-                  this.field_r = this.tile.map.a(this.field_n, this.field_N, this.field_X, this.field_E, this.field_H, this.field_F, true);
+                  this.tile.map.refreshSquadVisibilityGrid((byte) -106);
+                  this.field_r = this.tile.map.findCostedPathToTile(this.field_n, this.field_N, this.field_X, this.field_E, this.field_H, this.field_F, true);
                   if (this.field_r != null) {
                   }
                   if (~this.field_E != ~this.field_N &&
@@ -3707,7 +3707,7 @@ final class BattleUnit {
               0 == this.field_r.field_a) {
               return false;
             }
-            this.tile = this.tile.map.a(-32, this.field_H, this.field_E, this.field_F);
+            this.tile = this.tile.map.getTileAtLayer(-32, this.field_H, this.field_E, this.field_F);
             if (4 != this.tile.field_v) {
               if ((this.tile.field_v == 5 ||
                 -1 == this.tile.field_v) && (this.tile.field_c != null)) {

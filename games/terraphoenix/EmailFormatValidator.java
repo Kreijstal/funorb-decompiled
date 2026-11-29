@@ -5,7 +5,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static int field_q;
     static String field_n;
     static rh field_p;
-    static ue field_m;
+    static MovementPathStep field_m;
     static String field_o;
 
     EmailFormatValidator(EditableTextField param0) {

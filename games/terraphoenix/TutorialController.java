@@ -118,8 +118,8 @@ final class TutorialController {
           }
           if (this.field_d < 6 &&
             this.field_A.field_q.field_v / 2 >= this.field_A.field_q.field_jb) {
-            this.field_A.a(29518, -1);
-            this.field_A.a(param0 + 29518, -2);
+            this.field_A.expireBattleMessageById(29518, -1);
+            this.field_A.expireBattleMessageById(param0 + 29518, -2);
             this.field_B = 6;
             this.field_w = 5;
           }
@@ -411,7 +411,7 @@ final class TutorialController {
         if (0 == this.field_p &&
           this.field_l == 19) {
           AgeValidator.field_q = null;
-          this.field_A.a(this.field_A.client, (byte) 122);
+          this.field_A.advanceBattleTurn(this.field_A.client, (byte) 122);
           this.field_A.units[9].field_jb = this.field_A.units[9].field_v;
           this.field_A.units[10].field_jb = 2 * this.field_A.units[10].field_v;
           this.field_A.units[11].field_jb = this.field_A.units[11].field_v;
@@ -747,18 +747,18 @@ final class TutorialController {
         int var3Lifetime1;
         int var3Lifetime2;
         if (this.field_p == 0) {
-          this.field_A.a(29518, -1);
-          this.field_A.a(29518, -2);
+          this.field_A.expireBattleMessageById(29518, -1);
+          this.field_A.expireBattleMessageById(29518, -2);
           if (this.field_l == 0) {
             this.field_A.units[0].tile = null;
             this.field_A.units[0].field_H = 18;
             this.field_A.units[0].field_F = 3;
-            var5 = this.field_A.map.a(-66, this.field_A.units[0].field_H, this.field_A.units[0].field_E, this.field_A.units[0].field_F);
+            var5 = this.field_A.map.getTileAtLayer(-66, this.field_A.units[0].field_H, this.field_A.units[0].field_E, this.field_A.units[0].field_F);
             var2 = var5;
             if (var5.unit != null) {
               dupTemp$0 = this.field_A.units[0];
               dupTemp$0.field_F = dupTemp$0.field_F + 1;
-              var2 = this.field_A.map.a(-104, this.field_A.units[0].field_H, this.field_A.units[0].field_E, this.field_A.units[0].field_F);
+              var2 = this.field_A.map.getTileAtLayer(-104, this.field_A.units[0].field_H, this.field_A.units[0].field_E, this.field_A.units[0].field_F);
             }
             this.field_A.units[0].tile = var2;
             var2.unit = this.field_A.units[0];
@@ -793,12 +793,12 @@ final class TutorialController {
             this.field_A.units[var3].field_H = 24;
             this.field_A.units[var3].field_E = 0;
             this.field_A.units[var3].field_U = 4;
-            var8 = this.field_A.map.a(88, this.field_A.units[var3].field_H, this.field_A.units[var3].field_E, this.field_A.units[var3].field_F);
+            var8 = this.field_A.map.getTileAtLayer(88, this.field_A.units[var3].field_H, this.field_A.units[var3].field_E, this.field_A.units[var3].field_F);
             var2Lifetime1 = var8;
             if (null != var8.unit) {
               dupTemp$1 = this.field_A.units[var3];
               dupTemp$1.field_F = dupTemp$1.field_F + 1;
-              var2Lifetime1 = this.field_A.map.a(-26, this.field_A.units[var3].field_H, this.field_A.units[var3].field_E, this.field_A.units[var3].field_F);
+              var2Lifetime1 = this.field_A.map.getTileAtLayer(-26, this.field_A.units[var3].field_H, this.field_A.units[var3].field_E, this.field_A.units[var3].field_F);
             }
             var2Lifetime1.unit = this.field_A.units[var3];
             this.field_A.units[var3].tile = var2Lifetime1;
@@ -808,12 +808,12 @@ final class TutorialController {
             this.field_A.units[var3Lifetime1].field_H = 16;
             this.field_A.units[var3Lifetime1].field_E = 0;
             this.field_A.units[var3Lifetime1].field_U = 1;
-            var9 = this.field_A.map.a(-48, this.field_A.units[var3Lifetime1].field_H, this.field_A.units[var3Lifetime1].field_E, this.field_A.units[var3Lifetime1].field_F);
+            var9 = this.field_A.map.getTileAtLayer(-48, this.field_A.units[var3Lifetime1].field_H, this.field_A.units[var3Lifetime1].field_E, this.field_A.units[var3Lifetime1].field_F);
             var2Lifetime1Lifetime1 = var9;
             if (var9.unit != null) {
               dupTemp$2 = this.field_A.units[var3Lifetime1];
               dupTemp$2.field_F = dupTemp$2.field_F + 1;
-              var2Lifetime1Lifetime1 = this.field_A.map.a(112, this.field_A.units[var3Lifetime1].field_H, this.field_A.units[var3Lifetime1].field_E, this.field_A.units[var3Lifetime1].field_F);
+              var2Lifetime1Lifetime1 = this.field_A.map.getTileAtLayer(112, this.field_A.units[var3Lifetime1].field_H, this.field_A.units[var3Lifetime1].field_E, this.field_A.units[var3Lifetime1].field_F);
             }
             var2Lifetime1Lifetime1.unit = this.field_A.units[var3Lifetime1];
             this.field_A.units[var3Lifetime1].tile = var2Lifetime1Lifetime1;
@@ -823,12 +823,12 @@ final class TutorialController {
             this.field_A.units[var3Lifetime2].field_H = 17;
             this.field_A.units[var3Lifetime2].field_E = 0;
             this.field_A.units[var3Lifetime2].field_U = 2;
-            var10 = this.field_A.map.a(102, this.field_A.units[var3Lifetime2].field_H, this.field_A.units[var3Lifetime2].field_E, this.field_A.units[var3Lifetime2].field_F);
+            var10 = this.field_A.map.getTileAtLayer(102, this.field_A.units[var3Lifetime2].field_H, this.field_A.units[var3Lifetime2].field_E, this.field_A.units[var3Lifetime2].field_F);
             var2Lifetime1Lifetime2 = var10;
             if (var10.unit != null) {
               dupTemp$3 = this.field_A.units[var3Lifetime2];
               dupTemp$3.field_F = dupTemp$3.field_F + 1;
-              var2Lifetime1Lifetime2 = this.field_A.map.a(-30, this.field_A.units[var3Lifetime2].field_H, this.field_A.units[var3Lifetime2].field_E, this.field_A.units[var3Lifetime2].field_F);
+              var2Lifetime1Lifetime2 = this.field_A.map.getTileAtLayer(-30, this.field_A.units[var3Lifetime2].field_H, this.field_A.units[var3Lifetime2].field_E, this.field_A.units[var3Lifetime2].field_F);
             }
             var2Lifetime1Lifetime2.unit = this.field_A.units[var3Lifetime2];
             this.field_A.units[var3Lifetime2].tile = var2Lifetime1Lifetime2;
@@ -1134,13 +1134,13 @@ final class TutorialController {
                               this.field_b = TutorialText.field_d[66];
                               this.field_o = TutorialText.field_d[65];
                               if (!param0) {
-                                this.field_A.a(29518, -2);
+                                this.field_A.expireBattleMessageById(29518, -2);
                               }
                               if (!param0) {
-                                this.field_A.a(param1 ^ 12679, -1);
+                                this.field_A.expireBattleMessageById(param1 ^ 12679, -1);
                               }
                               if (!param0) {
-                                this.field_A.a(-2, TutorialText.field_d[67], -18);
+                                this.field_A.addUniqueBattleMessage(-2, TutorialText.field_d[67], -18);
                               }
                               this.field_a = false;
                             } else {
@@ -1152,13 +1152,13 @@ final class TutorialController {
                                         this.field_o = TutorialText.field_d[71];
                                         this.field_b = TutorialText.field_d[72];
                                         if (!param0) {
-                                          this.field_A.a(29518, -2);
+                                          this.field_A.expireBattleMessageById(29518, -2);
                                         }
                                         if (!param0) {
-                                          this.field_A.a(29518, -1);
+                                          this.field_A.expireBattleMessageById(29518, -1);
                                         }
                                         if (!param0) {
-                                          this.field_A.a(-1, TutorialText.field_d[73], -118);
+                                          this.field_A.addUniqueBattleMessage(-1, TutorialText.field_d[73], -118);
                                         }
                                         this.field_a = false;
                                       } else {
@@ -1166,13 +1166,13 @@ final class TutorialController {
                                           this.field_o = TutorialText.field_d[74];
                                           this.field_b = TutorialText.field_d[75];
                                           if (!param0) {
-                                            this.field_A.a(29518, -1);
+                                            this.field_A.expireBattleMessageById(29518, -1);
                                           }
                                           if (!param0) {
-                                            this.field_A.a(29518, -2);
+                                            this.field_A.expireBattleMessageById(29518, -2);
                                           }
                                           if (!param0) {
-                                            this.field_A.a(1, TutorialText.field_d[76], param1 ^ -17124);
+                                            this.field_A.addUniqueBattleMessage(1, TutorialText.field_d[76], param1 ^ -17124);
                                           }
                                         } else {
                                           if (var3_int != 14) {
@@ -1228,12 +1228,12 @@ final class TutorialController {
                                         this.field_A.units[var4].field_H = 24;
                                         this.field_A.units[var4].field_E = 0;
                                         this.field_A.units[var4].field_U = 4;
-                                        var6 = this.field_A.map.a(-41, this.field_A.units[var4].field_H, this.field_A.units[var4].field_E, this.field_A.units[var4].field_F);
+                                        var6 = this.field_A.map.getTileAtLayer(-41, this.field_A.units[var4].field_H, this.field_A.units[var4].field_E, this.field_A.units[var4].field_F);
                                         var3 = var6;
                                         if (null != var6.unit) {
                                           dupTemp$0 = this.field_A.units[var4];
                                           dupTemp$0.field_F = dupTemp$0.field_F + 1;
-                                          var3 = this.field_A.map.a(param1 - 17164, this.field_A.units[var4].field_H, this.field_A.units[var4].field_E, this.field_A.units[var4].field_F);
+                                          var3 = this.field_A.map.getTileAtLayer(param1 - 17164, this.field_A.units[var4].field_H, this.field_A.units[var4].field_E, this.field_A.units[var4].field_F);
                                         }
                                         var3.unit = this.field_A.units[var4];
                                         this.field_A.units[var4].tile = var3;
@@ -1243,12 +1243,12 @@ final class TutorialController {
                                         this.field_A.units[var4Lifetime1].field_H = 16;
                                         this.field_A.units[var4Lifetime1].field_E = 0;
                                         this.field_A.units[var4Lifetime1].field_U = 1;
-                                        var7 = this.field_A.map.a(123, this.field_A.units[var4Lifetime1].field_H, this.field_A.units[var4Lifetime1].field_E, this.field_A.units[var4Lifetime1].field_F);
+                                        var7 = this.field_A.map.getTileAtLayer(123, this.field_A.units[var4Lifetime1].field_H, this.field_A.units[var4Lifetime1].field_E, this.field_A.units[var4Lifetime1].field_F);
                                         var3Lifetime1 = var7;
                                         if (null != var7.unit) {
                                           dupTemp$1 = this.field_A.units[var4Lifetime1];
                                           dupTemp$1.field_F = dupTemp$1.field_F + 1;
-                                          var3Lifetime1 = this.field_A.map.a(param1 ^ -17130, this.field_A.units[var4Lifetime1].field_H, this.field_A.units[var4Lifetime1].field_E, this.field_A.units[var4Lifetime1].field_F);
+                                          var3Lifetime1 = this.field_A.map.getTileAtLayer(param1 ^ -17130, this.field_A.units[var4Lifetime1].field_H, this.field_A.units[var4Lifetime1].field_E, this.field_A.units[var4Lifetime1].field_F);
                                         }
                                         var3Lifetime1.unit = this.field_A.units[var4Lifetime1];
                                         this.field_A.units[var4Lifetime1].tile = var3Lifetime1;
@@ -1258,12 +1258,12 @@ final class TutorialController {
                                         this.field_A.units[var4Lifetime2].field_H = 17;
                                         this.field_A.units[var4Lifetime2].field_E = 0;
                                         this.field_A.units[var4Lifetime2].field_U = 2;
-                                        var8 = this.field_A.map.a(90, this.field_A.units[var4Lifetime2].field_H, this.field_A.units[var4Lifetime2].field_E, this.field_A.units[var4Lifetime2].field_F);
+                                        var8 = this.field_A.map.getTileAtLayer(90, this.field_A.units[var4Lifetime2].field_H, this.field_A.units[var4Lifetime2].field_E, this.field_A.units[var4Lifetime2].field_F);
                                         var3Lifetime2 = var8;
                                         if (null != var8.unit) {
                                           dupTemp$2 = this.field_A.units[var4Lifetime2];
                                           dupTemp$2.field_F = dupTemp$2.field_F + 1;
-                                          var3Lifetime2 = this.field_A.map.a(84, this.field_A.units[var4Lifetime2].field_H, this.field_A.units[var4Lifetime2].field_E, this.field_A.units[var4Lifetime2].field_F);
+                                          var3Lifetime2 = this.field_A.map.getTileAtLayer(84, this.field_A.units[var4Lifetime2].field_H, this.field_A.units[var4Lifetime2].field_E, this.field_A.units[var4Lifetime2].field_F);
                                         }
                                         var3Lifetime2.unit = this.field_A.units[var4Lifetime2];
                                         this.field_A.units[var4Lifetime2].tile = var3Lifetime2;
@@ -1275,7 +1275,7 @@ final class TutorialController {
                                 } else {
                                   this.field_o = "";
                                   if (!param0) {
-                                    this.field_A.a(29518, -1);
+                                    this.field_A.expireBattleMessageById(29518, -1);
                                   }
                                   if (!param0) {
                                     this.field_A.units[4].field_C = 0;
@@ -1295,13 +1295,13 @@ final class TutorialController {
                                 this.field_o = TutorialText.field_d[68];
                                 this.field_b = TutorialText.field_d[69];
                                 if (!param0) {
-                                  this.field_A.a(29518, -2);
+                                  this.field_A.expireBattleMessageById(29518, -2);
                                 }
                                 if (!param0) {
-                                  this.field_A.a(param1 + 12421, -1);
+                                  this.field_A.expireBattleMessageById(param1 + 12421, -1);
                                 }
                                 if (!param0) {
-                                  this.field_A.a(-1, TutorialText.field_d[70], -87);
+                                  this.field_A.addUniqueBattleMessage(-1, TutorialText.field_d[70], -87);
                                 }
                                 this.field_a = false;
                               }
@@ -1310,13 +1310,13 @@ final class TutorialController {
                             this.field_b = TutorialText.field_d[63];
                             this.field_o = TutorialText.field_d[62];
                             if (!param0) {
-                              this.field_A.a(param1 ^ 12679, -2);
+                              this.field_A.expireBattleMessageById(param1 ^ 12679, -2);
                             }
                             if (!param0) {
-                              this.field_A.a(29518, -1);
+                              this.field_A.expireBattleMessageById(29518, -1);
                             }
                             if (!param0) {
-                              this.field_A.a(-1, TutorialText.field_d[64], -110);
+                              this.field_A.addUniqueBattleMessage(-1, TutorialText.field_d[64], -110);
                             }
                             this.field_y = 474;
                             this.field_q = 394;
@@ -1328,13 +1328,13 @@ final class TutorialController {
                         } else {
                           this.field_o = "";
                           if (!param0) {
-                            this.field_A.a(29518, -2);
+                            this.field_A.expireBattleMessageById(29518, -2);
                           }
                           if (!param0) {
-                            this.field_A.a(29518, -1);
+                            this.field_A.expireBattleMessageById(29518, -1);
                           }
                           if (!param0) {
-                            this.field_A.a(-2, TutorialText.field_d[61], -98);
+                            this.field_A.addUniqueBattleMessage(-2, TutorialText.field_d[61], -98);
                           }
                           this.field_a = false;
                         }
@@ -1348,13 +1348,13 @@ final class TutorialController {
                           this.field_C = TextLayout.field_e;
                         }
                         if (!param0) {
-                          this.field_A.a(29518, -2);
+                          this.field_A.expireBattleMessageById(29518, -2);
                         }
                         if (!param0) {
-                          this.field_A.a(29518, -1);
+                          this.field_A.expireBattleMessageById(29518, -1);
                         }
                         if (!param0) {
-                          this.field_A.a(-1, TutorialText.field_d[60], param1 ^ -17095);
+                          this.field_A.addUniqueBattleMessage(-1, TutorialText.field_d[60], param1 ^ -17095);
                         }
                         this.field_a = false;
                       }
@@ -1364,13 +1364,13 @@ final class TutorialController {
                       this.field_r = 4;
                       this.field_C = 3;
                       if (!param0) {
-                        this.field_A.a(29518, -2);
+                        this.field_A.expireBattleMessageById(29518, -2);
                       }
                       if (!param0) {
-                        this.field_A.a(param1 + 12421, -1);
+                        this.field_A.expireBattleMessageById(param1 + 12421, -1);
                       }
                       if (!param0) {
-                        this.field_A.a(-2, TutorialText.field_d[57], -79);
+                        this.field_A.addUniqueBattleMessage(-2, TutorialText.field_d[57], -79);
                       }
                       this.field_a = false;
                     }
@@ -1383,13 +1383,13 @@ final class TutorialController {
                     this.field_q = 452;
                     this.field_o = TutorialText.field_d[52];
                     if (!param0) {
-                      this.field_A.a(29518, -2);
+                      this.field_A.expireBattleMessageById(29518, -2);
                     }
                     if (!param0) {
-                      this.field_A.a(param1 + 12421, -1);
+                      this.field_A.expireBattleMessageById(param1 + 12421, -1);
                     }
                     if (!param0) {
-                      this.field_A.a(-1, TutorialText.field_d[54], -108);
+                      this.field_A.addUniqueBattleMessage(-1, TutorialText.field_d[54], -108);
                     }
                     this.field_a = false;
                   }
@@ -1397,13 +1397,13 @@ final class TutorialController {
                   this.field_b = TutorialText.field_d[50];
                   this.field_o = TutorialText.field_d[49];
                   if (!param0) {
-                    this.field_A.a(param1 + 12421, -2);
+                    this.field_A.expireBattleMessageById(param1 + 12421, -2);
                   }
                   if (!param0) {
-                    this.field_A.a(29518, -1);
+                    this.field_A.expireBattleMessageById(29518, -1);
                   }
                   if (!param0) {
-                    this.field_A.a(-2, TutorialText.field_d[51], -47);
+                    this.field_A.addUniqueBattleMessage(-2, TutorialText.field_d[51], -47);
                   }
                   this.field_a = false;
                 }

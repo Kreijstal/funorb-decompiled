@@ -132,7 +132,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = ra.field_h;
           } else {
             if (ProxySocketConnector.field_e != param1) {
-              if (param1 == gi.field_r) {
+              if (param1 == BattleProjectile.field_r) {
                 this.height = this.height + 30;
                 var3 = va.field_a;
               }

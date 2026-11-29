@@ -362,7 +362,7 @@ final class LevelEditor {
         fg.field_c = "MAP SAVING";
         LabeledWidgetContainer.field_R = 256;
         String var2 = PasswordValidator.field_n[this.field_c] + ".lev";
-        byte[] var3 = this.map.a(true);
+        byte[] var3 = this.map.encodeMapTiles(true);
         ImageProducerRasterBuffer.field_k[wf.a(var2, true)] = var3;
         fg.field_c = "MAP SAVED";
         LabeledWidgetContainer.field_R = 256;
@@ -455,7 +455,7 @@ final class LevelEditor {
             this.map = new LevelMap(var3, var4);
             this.map.editor = this;
             if (var5_array != null) {
-              this.map.a(0, (byte) 104, 0, var5_array);
+              this.map.decodeMapTilesAtOffset(0, (byte) 104, 0, var5_array);
             }
             decompiledSharedTail0 = (Terraphoenix.field_V != 0);
           }
@@ -493,7 +493,7 @@ final class LevelEditor {
         if (this.map != null) {
           FrameTimer.field_f.drawString("MAP: " + this.map.field_b + " x " + this.map.field_e, 24, 48, 16711935, -1);
           FrameTimer.field_f.drawString("Level:" + WhirlpoolHasher.field_l, 24, 72, 16711935, -1);
-          this.map.d(-125);
+          this.map.drawEditorMap(-125);
           if (var7 != 0) {
             FrameTimer.field_f.drawString("MAP IS NULL", 24, 48, 16711680, -1);
           }

@@ -39,12 +39,12 @@ final class ab {
         Throwable var3 = null;
         Throwable decompiledCaughtException = null;
         var1 = 23 / ((-57 - param0) / 59);
-        if (null == th.field_g) {
+        if (null == BattleMessage.field_g) {
           return;
         }
-        var2 = th.field_g;
+        var2 = BattleMessage.field_g;
         synchronized (var2) {
-          th.field_g = null;
+          BattleMessage.field_g = null;
         }
     }
 

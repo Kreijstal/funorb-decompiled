@@ -87,7 +87,7 @@ final class o {
         var4 = Terraphoenix.field_V;
         StripedProgressWidget.field_N = 0;
         bj.field_c = null;
-        gi.field_l = null;
+        BattleProjectile.field_l = null;
         var2 = lg.field_h;
         lg.field_h = ml.field_s;
         StandardContentDialog.field_kb.field_i = StandardContentDialog.field_kb.field_i + 1;
