@@ -19,8 +19,8 @@ final class LoginAndAchievementPackets {
         int var6 = 0;
         String var7 = null;
         try {
-          LeaderboardAndDisplayNameSupport.field_a[0] = ta.field_c.nextInt();
-          LeaderboardAndDisplayNameSupport.field_a[1] = ta.field_c.nextInt();
+          LeaderboardAndDisplayNameSupport.field_a[0] = Cp1252AndAccountSupport.field_c.nextInt();
+          LeaderboardAndDisplayNameSupport.field_a[1] = Cp1252AndAccountSupport.field_c.nextInt();
           LeaderboardAndDisplayNameSupport.field_a[3] = (int)MouseWheelInput.field_d;
           LeaderboardAndDisplayNameSupport.field_a[2] = (int)(MouseWheelInput.field_d >> 32);
           PasswordValidator.field_p.position = 0;
@@ -63,7 +63,7 @@ final class LoginAndAchievementPackets {
           if (null != GameKeyboardAndMusicState.field_a) {
             LevelView.field_C.writePrefixedString(GameKeyboardAndMusicState.field_a, 126);
           }
-          NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
+          NodeHashTableIterator.writeEncryptedCredentialPayload(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, ~param3, PasswordValidator.field_p);
           LevelView.field_C.backpatchShortLength(LevelView.field_C.position - var5_int, (byte) -96);
           MovingBlock.flushPendingGamePackets(param3, -1);
           return;

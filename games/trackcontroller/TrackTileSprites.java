@@ -40,13 +40,13 @@ class TrackTileSprites extends DualLinkNode {
               }
               var1 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.next(10));
             }
-            if (jk.field_c != null) {
-              var1Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.first(2));
+            if (OverlayAndSoundEffectState.field_c != null) {
+              var1Lifetime1 = (PcmSoundEffectVolumeEntry) (OverlayAndSoundEffectState.field_c.first(2));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_k.isLinked(10000536)) {
                   var1Lifetime1.unlink(-29);
                 }
-                var1Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.next(10));
+                var1Lifetime1 = (PcmSoundEffectVolumeEntry) (OverlayAndSoundEffectState.field_c.next(10));
               }
             }
           }

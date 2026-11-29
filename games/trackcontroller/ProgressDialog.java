@@ -213,7 +213,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           var1_int = 0;
           var2 = 0;
-          while (MidiInstrumentPatch.e(param0 + 128)) {
+          while (MidiInstrumentPatch.pollKeyboardEvent(param0 + 128)) {
             GzipDecompressor.field_f.updateSelectionFromUpDownKeys((byte) -84);
             if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
               var1_int = 1;

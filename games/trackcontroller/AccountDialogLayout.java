@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh {
+final class AccountDialogLayout {
     static int field_a;
 
     final static void initializeAccountDialogHost(int param0) {
@@ -32,7 +32,7 @@ final class jh {
         try {
           var4_int = 0;
           if (param3) {
-            jh.initializeAccountDialogHost(91);
+            AccountDialogLayout.initializeAccountDialogHost(91);
           }
           var5 = 0;
           var6 = param1.length();

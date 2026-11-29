@@ -29,7 +29,7 @@ final class PendingReflectionCheck extends IntrusiveNode {
     }
 
     final static IndexedSprite buildFirstDecodedIndexedSprite(byte param0) {
-        IndexedSprite var1 = new IndexedSprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[0], vb.field_a[0], PendingAchievementSubmission.field_p[0], AccountNameValidationResult.field_f[0], SliderWidget.field_M[0], CrossfadingMidiPcmStream.field_z);
+        IndexedSprite var1 = new IndexedSprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, PlayerNameAndScoreState.field_f[0], OverlayAndReflectionConfiguration.field_a[0], PendingAchievementSubmission.field_p[0], AccountNameValidationResult.field_f[0], SliderWidget.field_M[0], CrossfadingMidiPcmStream.field_z);
         if (param0 < 51) {
           return (IndexedSprite) null;
         }

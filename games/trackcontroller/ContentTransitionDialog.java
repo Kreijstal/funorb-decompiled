@@ -25,7 +25,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0 + param0);
           return;
         }
-        if (uj.field_b != this.field_ab) {
+        if (GameConnectionSetup.field_b != this.field_ab) {
           this.setCenteredSize(this.field_V.field_x + 12, (byte) -86, 12 - (-this.field_W - this.field_V.field_u));
           this.installContent((byte) 19, this.field_V);
         } else {
@@ -151,7 +151,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           ContentTransitionDialog.a(99, 48, (Sprite) null, -61, 106, (byte) 90);
           return super.advanceDialogAnimation(-94);
         }
-        if (uj.field_b == this.field_ab) {
+        if (GameConnectionSetup.field_b == this.field_ab) {
           fieldTemp$1 = this.field_U + 1;
           this.field_U = this.field_U + 1;
           if (fieldTemp$1 == this.field_T) {
@@ -185,7 +185,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_U = 0;
-        this.field_ab = uj.field_b;
+        this.field_ab = GameConnectionSetup.field_b;
         this.installContent((byte) 19, this.field_V);
         this.field_V = null;
         if (param0 == -48) {

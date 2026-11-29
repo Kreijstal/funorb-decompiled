@@ -261,7 +261,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         if (param0 != -26998) {
           return false;
         }
-        ka.field_a = true;
+        PlayerNameAndScoreState.field_a = true;
         ProgressDialog.field_eb = ChatHistoryUpdates.correctedCurrentTimeMillis(false) + 15000L;
         return LoginPanel.field_N == 11 ? true : false;
     }

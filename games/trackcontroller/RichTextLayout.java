@@ -246,7 +246,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void d(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -257,7 +257,7 @@ final class RichTextLayout extends TextLayout {
           RasterProjectionViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           StartupProgressPainter.field_a = 0;
-          PacketBuffer.a((byte) -108);
+          PacketBuffer.drawStartupLogoMeshes((byte) -108);
           var2 = var1.copy();
           if (param0 <= 81) {
             field_e = (AccountRequestState) null;

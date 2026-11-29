@@ -186,7 +186,7 @@ final class BufferedSocket implements Runnable {
             var3 = (CharSequence) null;
             BufferedSocket.encodeCp1252Bytes((byte) -122, (CharSequence) null);
           }
-          var2 = new CoverageBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, CrossfadingMidiPcmStream.field_z, SliderWidget.field_M);
+          var2 = new CoverageBitmapFont(param1, PlayerNameAndScoreState.field_f, OverlayAndReflectionConfiguration.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, CrossfadingMidiPcmStream.field_z, SliderWidget.field_M);
           HuffmanTextDecoder.clearSpriteDecodeBuffers(26);
           stackIn_6_0 = var2;
           return stackIn_6_0;

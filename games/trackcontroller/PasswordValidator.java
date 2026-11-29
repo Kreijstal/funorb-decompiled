@@ -9,15 +9,15 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_o;
     static PacketBuffer field_p;
 
-    final ud getValidationStatus(int param0, String param1) {
+    final OverlayAndLoadingStatus getValidationStatus(int param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         String var5 = null;
-        ud stackIn_2_0 = null;
-        ud stackIn_5_0 = null;
-        ud stackIn_10_0 = null;
-        ud stackIn_12_0 = null;
+        OverlayAndLoadingStatus stackIn_2_0 = null;
+        OverlayAndLoadingStatus stackIn_5_0 = null;
+        OverlayAndLoadingStatus stackIn_10_0 = null;
+        OverlayAndLoadingStatus stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -97,7 +97,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (ModalDialogHost.a(param1, param0 ^ -3296)) {
+          if (ModalDialogHost.isAsciiAlphanumeric(param1, param0 ^ -3296)) {
             return true;
           }
           if (param0 != -19050) {

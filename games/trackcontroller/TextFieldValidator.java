@@ -32,7 +32,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final ud evaluateValidationStatus(int param0) {
+    final OverlayAndLoadingStatus evaluateValidationStatus(int param0) {
         int var2 = -119 / ((-30 - param0) / 56);
         return this.getValidationStatus(-120, this.field_k.field_s);
     }
@@ -76,7 +76,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_j = null;
     }
 
-    abstract ud getValidationStatus(int param0, String param1);
+    abstract OverlayAndLoadingStatus getValidationStatus(int param0, String param1);
 
     static {
         field_l = "Orb coins: <%0>";

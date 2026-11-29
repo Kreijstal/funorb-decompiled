@@ -151,7 +151,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             fieldTemp$0 = PendingByteArrayWrite.field_o;
             PendingByteArrayWrite.field_o = PendingByteArrayWrite.field_o + 1;
             var6.field_R = fieldTemp$0;
-            oj.field_d.addLast((byte) -97, var6);
+            FullscreenAndProjectionSupport.field_d.addLast((byte) -97, var6);
           }
           if (var3Lifetime1 != null) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -159,10 +159,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var6.field_ib = (String) (var3Lifetime1);
           var6.field_jb = var4_ref_StringLifetime1;
           var6.unlink(-104);
-          var7 = (SocialContactEntry) (oj.field_d.first(2));
+          var7 = (SocialContactEntry) (FullscreenAndProjectionSupport.field_d.first(2));
           while (var7 != null) {
             if (PendingHighscoreSubmission.sortsAfterContact(true, var7, var6)) {
-              var7 = (SocialContactEntry) (oj.field_d.next(10));
+              var7 = (SocialContactEntry) (FullscreenAndProjectionSupport.field_d.next(10));
               if (var8 == 0) {
                 continue;
               }
@@ -170,7 +170,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             break;
           }
           if (var7 == null) {
-            oj.field_d.addLast((byte) -106, var6);
+            FullscreenAndProjectionSupport.field_d.addLast((byte) -106, var6);
             if (var8 == 0) {
               return;
             }
@@ -224,7 +224,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (param0 <= 45) {
             return;
           }
-          var1 = uj.a(-119);
+          var1 = GameConnectionSetup.getCurrentAccountIdentifier(-119);
           LevelView.field_y = new LoginPanel(var1, (String) null, true, false, false);
           AlphaWidgetContainer.field_E.showDialog((byte) -120, GameApplet.field_g);
           GameApplet.field_g.replaceContent(LevelView.field_y, -82);

@@ -156,14 +156,14 @@ final class PendingByteArrayWrite extends IntrusiveNode {
     }
 
     final static void shutDownClientServices(int param0) {
-        oj.exitFullscreenAndRestoreCanvas(-108);
+        FullscreenAndProjectionSupport.exitFullscreenAndRestoreCanvas(-108);
         if (null != QuickChatPhraseCache.field_f) {
           CanvasInputAndProgressSupport.detachCanvasInputListeners(param0 - 14051, QuickChatPhraseCache.field_f);
         }
         PasswordValidator.releaseKeyHandler(95);
         CrossMarkCheckboxRenderer.releaseMouseInputHandler(13809);
         ValidationStatusWidget.k(10228);
-        if (wf.isAdaptiveCanvasResizeAllowed(-28510)) {
+        if (AccountCreationAndLoadingSupport.isAdaptiveCanvasResizeAllowed(-28510)) {
           LevelView.field_C.writeCipheredByte(1, 7);
           MovingBlock.flushPendingGamePackets(param0 + 18600, 0);
         }

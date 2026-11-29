@@ -11,7 +11,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     boolean snapDialogAnimation(int param0) {
         if (param0 != 0) {
           PacketBuffer var3 = (PacketBuffer) null;
-          ModalDialog.a(47, (PacketBuffer) null, -39, 90, -67);
+          ModalDialog.writeUpdateServerHandshake(47, (PacketBuffer) null, -39, 90, -67);
           this.field_G = this.getTargetAlpha(127);
           if (0 != this.field_G) {
             return false;
@@ -31,7 +31,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return false;
     }
 
-    final static void a(int param0, PacketBuffer param1, int param2, int param3, int param4) {
+    final static void writeUpdateServerHandshake(int param0, PacketBuffer param1, int param2, int param3, int param4) {
         try {
           param1.writeByte(12, (byte) -69);
           param1.writeShort(param2, (byte) -123);
@@ -43,7 +43,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static void m(int param0) {
+    final static void showGuestPlayConfirmation(int param0) {
         if (param0 == -1217366687) {
           GameApplet.field_g.replaceContent(new GuestPlayConfirmationForm(), param0 ^ 1217366722);
           return;
@@ -84,7 +84,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void stopIndexedSoundEffect(int param0, int param1) {
         if (param1 != 0) {
           return;
         }

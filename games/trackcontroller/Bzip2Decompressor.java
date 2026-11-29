@@ -111,8 +111,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_A = 1;
-        if (ca.field_c == null) {
-          ca.field_c = new int[param0.field_A * 100000];
+        if (AccountValidationAndDecoderState.field_c == null) {
+          AccountValidationAndDecoderState.field_c = new int[param0.field_A * 100000];
         }
         var26 = 1;
         while (true) {
@@ -283,14 +283,14 @@ final class Bzip2Decompressor {
                 param0.field_x[var4] = param0.field_x[var4] + param0.field_x[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(ca.field_c[var4] & 255);
+                var1 = (byte)(AccountValidationAndDecoderState.field_c[var4] & 255);
                 dupTemp$1 = param0.field_x[var1 & 255];
-                ca.field_c[dupTemp$1] = ca.field_c[dupTemp$1] | var4 << 8;
+                AccountValidationAndDecoderState.field_c[dupTemp$1] = AccountValidationAndDecoderState.field_c[dupTemp$1] | var4 << 8;
                 param0.field_x[var1 & 255] = param0.field_x[var1 & 255] + 1;
               }
-              param0.field_e = ca.field_c[param0.field_d] >> 8;
+              param0.field_e = AccountValidationAndDecoderState.field_c[param0.field_d] >> 8;
               param0.field_p = 0;
-              param0.field_e = ca.field_c[param0.field_e];
+              param0.field_e = AccountValidationAndDecoderState.field_c[param0.field_e];
               param0.field_v = (byte)(param0.field_e & 255);
               param0.field_e = param0.field_e >> 8;
               param0.field_p = param0.field_p + 1;
@@ -354,7 +354,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_h[var1 & 255] & 255;
               param0.field_n[dupTemp$0] = param0.field_n[dupTemp$0] + 1;
-              ca.field_c[var14] = param0.field_h[var1 & 255] & 255;
+              AccountValidationAndDecoderState.field_c[var14] = param0.field_h[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -411,7 +411,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_h[param0.field_m[param0.field_q[0]] & 255];
             param0.field_n[var1 & 255] = param0.field_n[var1 & 255] + var15;
             while (var15 > 0) {
-              ca.field_c[var14] = var1 & 255;
+              AccountValidationAndDecoderState.field_c[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -440,7 +440,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_f;
         var4 = param0.field_p;
         var5 = param0.field_v;
-        var15 = ca.field_c;
+        var15 = AccountValidationAndDecoderState.field_c;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_e;
@@ -542,7 +542,7 @@ final class Bzip2Decompressor {
         param0.field_f = var3;
         param0.field_p = var4;
         param0.field_v = var5;
-        ca.field_c = var6;
+        AccountValidationAndDecoderState.field_c = var6;
         param0.field_e = var7;
         param0.field_t = var8;
         param0.field_s = var9;

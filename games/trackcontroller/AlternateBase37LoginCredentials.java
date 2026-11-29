@@ -71,10 +71,10 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
           MouseYAndWeekdayNames.mouseY = ArchiveSource.liveMouseY;
           GameScreen.mouseMoved = ConfirmedEmailAvailabilityValidator.inputPending;
           ConfirmedEmailAvailabilityValidator.inputPending = false;
-          uk.clickButton = wf.pendingClick;
+          InboundPacketAndTextSupport.clickButton = AccountCreationAndLoadingSupport.pendingClick;
           ContentTransitionDialog.clickX = LabeledWidgetContainer.pressX;
           ArchiveSourceManager.clickY = GameShell.pressY;
-          wf.pendingClick = 0;
+          AccountCreationAndLoadingSupport.pendingClick = 0;
         }
     }
 

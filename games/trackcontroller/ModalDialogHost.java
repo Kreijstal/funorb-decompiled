@@ -8,12 +8,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static String field_J;
     static Sprite field_K;
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiAlphanumeric(char param0, int param1) {
         String var3;
         boolean stackIn_13_0 = false;
         if (param1 != 18102) {
           var3 = (String) null;
-          ModalDialogHost.a(-21, (String) null);
+          ModalDialogHost.drawHoverTooltip(-21, (String) null);
         }
         stackIn_13_0 = ((!(param0 < 48) &&
           !(param0 > 57)) ||
@@ -24,14 +24,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return stackIn_13_0;
     }
 
-    final static void n(int param0) {
+    final static void resetHoverAndTooltipTimers(int param0) {
         GameApplet.field_k = false;
         RotarySelectionButton.field_L = 0;
         SpriteState.field_y = -1;
         MidiVoice.field_z = -1;
         if (param0 != -27145) {
           String var2 = (String) null;
-          ModalDialogHost.a(124, (String) null);
+          ModalDialogHost.drawHoverTooltip(124, (String) null);
         }
         PendingReflectionCheck.field_o = -1;
     }
@@ -52,7 +52,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_B = (UiWidget) ((Object) this.getTopOpenDialog(-6121));
     }
 
-    final static void m(int param0) {
+    final static void restoreLoginForm(int param0) {
         if (param0 != 1) {
           field_K = (Sprite) null;
         }
@@ -82,7 +82,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         if (param0 != 199) {
-          ModalDialogHost.n(-90);
+          ModalDialogHost.resetHoverAndTooltipTimers(-90);
         }
         var2 = new IntrusiveDequeCursor(this.field_L);
         var3 = (ModalDialog) (var2.first(param0 ^ 148));
@@ -100,7 +100,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_L = new IntrusiveDeque();
     }
 
-    final static void a(int param0, String param1) {
+    final static void drawHoverTooltip(int param0, String param1) {
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -119,7 +119,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (param0 != -21173) {
             field_E = (String) null;
           }
-          var2_int = SpriteState.g(1);
+          var2_int = SpriteState.getHoveredTooltipIndex(1);
           if (var2_int >= 0) {
             var3 = 3158064;
             var4 = 16777120;
@@ -129,7 +129,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var8 = var6;
             if (200 < var5) {
               var7 = (199 + var5) / 200;
-              var5 = jh.measureWrappedTextWidth(GameApplet.field_c, param1, var5 / var7, false);
+              var5 = AccountDialogLayout.measureWrappedTextWidth(GameApplet.field_c, param1, var5 / var7, false);
               var6 = var6 * var7;
             }
             var9 = MidiVoice.field_z;

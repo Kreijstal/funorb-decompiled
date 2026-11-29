@@ -107,7 +107,7 @@ final class IntHashTable {
           LabeledWidgetContainer.field_Q = AccountNameValidationFactory.createAccountNameValidationResult("", param4 + 59176);
           LabeledWidgetContainer.field_Q.setValidationResponse(false, true);
           CommonInterfaceAssets.loadCommonInterfaceAssets(param3, param1, param2, 127);
-          jh.initializeAccountDialogHost(-128);
+          AccountDialogLayout.initializeAccountDialogHost(-128);
           IndexedSpriteState.field_h = DiskArchiveStore.field_f;
           if (param4 != -28484) {
             CharSequence var6 = (CharSequence) null;

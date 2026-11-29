@@ -98,14 +98,14 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract ud evaluateValidationStatus(int param0);
+    abstract OverlayAndLoadingStatus evaluateValidationStatus(int param0);
 
     public final void recordInputChange(int param0) {
         int var2 = 68 / ((-9 - param0) / 50);
         this.field_b = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
     }
 
-    public final ud getValidationStatus(byte param0) {
+    public final OverlayAndLoadingStatus getValidationStatus(byte param0) {
         if (this.hasMissingInput(24685)) {
           return AccountNameValidationFactory.field_a;
         }

@@ -3,7 +3,7 @@
  */
 final class StartupLogoModels {
     static Model[] field_a;
-    static ud field_b;
+    static OverlayAndLoadingStatus field_b;
 
     final static void writeQueuedValuePacket(GameStringTable param0, int param1, int param2) {
         BitPacketBuffer var3 = LevelView.field_C;
@@ -28,6 +28,6 @@ final class StartupLogoModels {
     }
 
     static {
-        field_b = new ud();
+        field_b = new OverlayAndLoadingStatus();
     }
 }

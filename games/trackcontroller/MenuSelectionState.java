@@ -192,16 +192,16 @@ final class MenuSelectionState {
         this.field_m = 0;
         this.field_f = 0;
         this.field_d = 0;
-        if (uk.clickButton != 0) {
+        if (InboundPacketAndTextSupport.clickButton != 0) {
           this.field_e = param2;
           this.field_k = SliderWidget.field_N;
-          this.field_l = uk.clickButton;
+          this.field_l = InboundPacketAndTextSupport.clickButton;
           this.field_a = true;
-          this.field_m = uk.clickButton;
-          this.field_d = uk.clickButton;
+          this.field_m = InboundPacketAndTextSupport.clickButton;
+          this.field_d = InboundPacketAndTextSupport.clickButton;
         }
         if (this.field_l == 0) {
-          if (uk.clickButton == 0) {
+          if (InboundPacketAndTextSupport.clickButton == 0) {
             if (SecondaryNodeDeque.mouseButton != 0) {
               if (0 == this.field_l && (this.field_a ||
                 GameScreen.mouseMoved)) {
@@ -272,7 +272,7 @@ final class MenuSelectionState {
         }
         if (SecondaryNodeDeque.mouseButton == 0) {
           boolean decompiledFrameRemainder0 = true;
-          if (uk.clickButton == 0) {
+          if (InboundPacketAndTextSupport.clickButton == 0) {
             if (SecondaryNodeDeque.mouseButton != 0) {
               if (0 == this.field_l && (this.field_a ||
                 GameScreen.mouseMoved)) {
@@ -346,7 +346,7 @@ final class MenuSelectionState {
             this.field_k = AppletEventSupport.field_a;
           }
           this.field_k = this.field_k - 1;
-          if (uk.clickButton == 0) {
+          if (InboundPacketAndTextSupport.clickButton == 0) {
             if (SecondaryNodeDeque.mouseButton != 0) {
               if (0 == this.field_l && (this.field_a ||
                 GameScreen.mouseMoved)) {

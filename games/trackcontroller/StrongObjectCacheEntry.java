@@ -10,10 +10,10 @@ final class StrongObjectCacheEntry extends WeightedObjectCacheEntry {
         IsaacRandom.field_e = param1;
         if (param2 > -22) {
           StrongObjectCacheEntry.releaseDeclaredStaticReferences(-126);
-          jh.field_a = param0;
+          AccountDialogLayout.field_a = param0;
           return;
         }
-        jh.field_a = param0;
+        AccountDialogLayout.field_a = param0;
     }
 
     final Object getValue(byte param0) {

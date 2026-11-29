@@ -19,13 +19,13 @@ final class PendingAchievementQuery extends IntrusiveNode {
     }
 
     final static LoginIdentifier buildAccountValidationIdentifier(int param0) {
-        String var1 = EmailFormatValidator.h(0);
+        String var1 = EmailFormatValidator.getLoginIdentifierText(0);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
         if (param0 >= 36) {
-          return new LoginIdentifier(EmailFormatValidator.h(0), PendingAchievementSubmission.isAccountNameValidationActive((byte) 41));
+          return new LoginIdentifier(EmailFormatValidator.getLoginIdentifierText(0), PendingAchievementSubmission.isAccountNameValidationActive((byte) 41));
         }
         return (LoginIdentifier) null;
     }

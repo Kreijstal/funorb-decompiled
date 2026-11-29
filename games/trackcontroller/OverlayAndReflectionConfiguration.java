@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb {
+final class OverlayAndReflectionConfiguration {
     static int[] field_a;
 
     public static void clearStaticReferences(boolean param0) {
@@ -11,7 +11,7 @@ final class vb {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayRowGeometry(int param0, int param1, int param2, int param3, int param4) {
         if (param2 < -28) {
           QuickChatParameterLookup.field_a = param3;
           FrameTimingAndBoardControlState.field_h = param0;

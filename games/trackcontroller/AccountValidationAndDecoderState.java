@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca {
+final class AccountValidationAndDecoderState {
     static GameServiceMode field_b;
     static int[] field_c;
     static String[] field_a;
@@ -17,7 +17,7 @@ final class ca {
         }
     }
 
-    final static AccountNameValidationResult a(String param0, int param1) {
+    final static AccountNameValidationResult getOrRefreshAccountNameValidation(String param0, int param1) {
         RuntimeException var2 = null;
         AccountNameValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;

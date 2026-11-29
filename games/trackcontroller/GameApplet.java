@@ -52,7 +52,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           var2 = new Sprite[9];
-          var2[4] = NodeHashTableIterator.a(param1, 64, (byte) 117);
+          var2[4] = NodeHashTableIterator.createSolidSquareSprite(param1, 64, (byte) 117);
           if (param0 <= 115) {
             GameApplet.createCenterOnlyFrameSprites((byte) -81, -92);
           }
@@ -70,7 +70,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (AppletEventSupport.field_c == this &&
-            !jk.field_a) {
+            !OverlayAndSoundEffectState.field_a) {
             DebouncedFieldValidator.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             MidiInstrumentNoteUsage.sleepMillis(5000L, false);
             field_f = null;
@@ -150,7 +150,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          vj.field_b = false;
+          AchievementAndResultResources.field_b = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -204,7 +204,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           QuickChatPhraseCache.field_f = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
-          QuickChatPhraseCache.field_f.setSize(AccountCreationResultPanel.field_pb, wf.field_b);
+          QuickChatPhraseCache.field_f.setSize(AccountCreationResultPanel.field_pb, AccountCreationAndLoadingSupport.field_b);
           QuickChatPhraseCache.field_f.setVisible(true);
           if (param0 >= -54) {
             return;
@@ -221,7 +221,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           QuickChatPhraseCache.field_f.addFocusListener((java.awt.event.FocusListener) (this));
           QuickChatPhraseCache.field_f.requestFocus();
           EditableTextField.field_M = true;
-          vj.field_b = true;
+          AchievementAndResultResources.field_b = true;
           WeightedObjectCacheEntry.field_q = true;
           RotatedTrackSpriteFrames.field_c = false;
           SecondaryNodeDeque.field_c = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
@@ -341,7 +341,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException var2_ref = null;
         try {
           if (AppletEventSupport.field_c == this &&
-            !jk.field_a) {
+            !OverlayAndSoundEffectState.field_a) {
             WeightedObjectCacheEntry.field_q = true;
             if (ButtonWidget.field_F &&
               -SecondaryNodeDeque.field_c + ChatHistoryUpdates.correctedCurrentTimeMillis(false) > 1000L) {
@@ -399,7 +399,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (this == AppletEventSupport.field_c &&
-            !jk.field_a) {
+            !OverlayAndSoundEffectState.field_a) {
             DebouncedFieldValidator.field_a = 4000L + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
             return;
           }
@@ -418,7 +418,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (AppletEventSupport.field_c == this &&
-            !jk.field_a) {
+            !OverlayAndSoundEffectState.field_a) {
             DebouncedFieldValidator.field_a = 0L;
             return;
           }
@@ -441,7 +441,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          vj.field_b = true;
+          AchievementAndResultResources.field_b = true;
           WeightedObjectCacheEntry.field_q = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -517,7 +517,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (AsyncUrlDownload.isDecimalInteger(false, (CharSequence) ((Object) var4)) &&
-                        !(uk.parseDecimalInteger((CharSequence) ((Object) var4), 10) >= 10)) {
+                        !(InboundPacketAndTextSupport.parseDecimalInteger((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", (byte) 100);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -575,7 +575,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 RandomAccessCacheFile.recordMaximumHeapMegabytes((byte) 46);
                 this.replaceGameCanvas(-121);
-                ClientRasterAndDialogState.field_b = EmailAndRasterSupport.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, wf.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
+                ClientRasterAndDialogState.field_b = EmailAndRasterSupport.createComponentRasterBuffer(AccountCreationResultPanel.field_pb, true, AccountCreationAndLoadingSupport.field_b, (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
                 this.initialise((byte) 122);
                 MidiInstrumentNoteUsage.field_i = SliderWidget.createGameClock(-17514);
                 do {
@@ -596,7 +596,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(DebouncedFieldValidator.field_f > var3)) {
                       this.renderAppletFrame(57);
-                      AppletEventSupport.postAwtWakeupEvent(QuickChatPhraseCache.field_f, (byte) -127, rg.field_c);
+                      AppletEventSupport.postAwtWakeupEvent(QuickChatPhraseCache.field_f, (byte) -127, ClientPlatformState.field_c);
                       break;
                     }
                     this.processClientTick(8865);
@@ -679,7 +679,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           var6 = this;
           synchronized (var6) {
-            EditableTextField.field_M = vj.field_b;
+            EditableTextField.field_M = AchievementAndResultResources.field_b;
           }
           this.updateClient(false);
           return;
@@ -785,13 +785,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               GameKeyHandler.field_a = param2;
               ActiveLevel.field_P = 0;
               DualLinkNode.field_i = 0;
-              wf.field_b = param5;
+              AccountCreationAndLoadingSupport.field_b = param5;
               GameScreenMenuLayout.field_g = param5;
               AppletAndFaceSortState.field_b = CachedArchiveSource.b((byte) 77);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param3, param1, true);
-              rg.field_c = dupTemp$0;
+              ClientPlatformState.field_c = dupTemp$0;
               field_f = dupTemp$0;
-              var8 = rg.field_c.requestThreadStart(1, (Runnable) (this), 64);
+              var8 = ClientPlatformState.field_c.requestThreadStart(1, (Runnable) (this), 64);
               while (true) {
                 if (var8.status == 0) {
                   MidiInstrumentNoteUsage.sleepMillis(10L, false);
@@ -865,7 +865,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (50 < fieldTemp$1) {
             WeightedObjectCacheEntry.field_q = true;
             ViewportSizingController.field_g = ViewportSizingController.field_g - 50;
-            QuickChatPhraseCache.field_f.setSize(AccountCreationResultPanel.field_pb, wf.field_b);
+            QuickChatPhraseCache.field_f.setSize(AccountCreationResultPanel.field_pb, AccountCreationAndLoadingSupport.field_b);
             QuickChatPhraseCache.field_f.setVisible(true);
             if (null != TrackTileSprites.field_s &&
               GuestPlayConfirmationForm.field_H == null) {
@@ -896,10 +896,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           var3 = this;
           synchronized (var3) {
-            if (jk.field_a) {
+            if (OverlayAndSoundEffectState.field_a) {
               return;
             }
-            jk.field_a = true;
+            OverlayAndSoundEffectState.field_a = true;
           }
           if (param0 >= -113) {
             this.run();
@@ -922,9 +922,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               exception = (Exception) (Object) decompiledCaughtException;
             }
           }
-          if (rg.field_c != null) {
+          if (ClientPlatformState.field_c != null) {
             try {
-              rg.field_c.shutdown((byte) -126);
+              ClientPlatformState.field_c.shutdown((byte) -126);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;

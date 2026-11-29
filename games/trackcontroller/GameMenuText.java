@@ -35,10 +35,10 @@ final class GameMenuText {
           IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
           IntrusiveDeque.field_c[23] = RotatedTrackSpriteFrames.field_f;
           IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
-          NodeHashTable.field_i = ka.field_e;
+          NodeHashTable.field_i = PlayerNameAndScoreState.field_e;
           GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
           IntrusiveDeque.field_c[5] = ChatMessageRecord.field_j;
-          ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
+          OverlayAndLoadingStatus.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
           return;
         }
         GameMenuText.initializeMenuLabels((byte) -99);
@@ -54,10 +54,10 @@ final class GameMenuText {
         IntrusiveDeque.field_c[24] = AccountCreationResultPanel.field_qb;
         IntrusiveDeque.field_c[23] = RotatedTrackSpriteFrames.field_f;
         IntrusiveDeque.field_c[16] = EmailValidationResult.field_c;
-        NodeHashTable.field_i = ka.field_e;
+        NodeHashTable.field_i = PlayerNameAndScoreState.field_e;
         GzipDecompressor.field_a = IsaacRandom.field_h + StrongObjectCacheEntry.field_s + ".";
         IntrusiveDeque.field_c[5] = ChatMessageRecord.field_j;
-        ud.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
+        OverlayAndLoadingStatus.field_b = LeaderboardPlayerName.field_g + StrongObjectCacheEntry.field_s + ".";
     }
 
     public static void clearQuickChatClassReference(byte param0) {

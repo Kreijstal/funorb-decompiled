@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wf {
+final class AccountCreationAndLoadingSupport {
     static int field_b;
     static String[] field_a;
     static int[] field_c;
@@ -123,7 +123,7 @@ final class wf {
             return stackIn_2_0;
           }
           if (param4 < 3) {
-            wf.isAdaptiveCanvasResizeAllowed(121);
+            AccountCreationAndLoadingSupport.isAdaptiveCanvasResizeAllowed(121);
           }
           stackIn_6_0 = param2 + " - " + param3.getGroupLoadPercentByName(param0, 0) + "%";
           return stackIn_6_0;

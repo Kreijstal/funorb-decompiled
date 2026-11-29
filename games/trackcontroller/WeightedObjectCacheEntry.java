@@ -332,10 +332,10 @@ abstract class WeightedObjectCacheEntry extends DualLinkNode {
 
     final static Archive createConfiguredArchive(int param0, int param1, boolean param2, int param3, boolean param4) {
         if (param1 == 98) {
-          return ByteStorage.a(param4, param0, param2, false, param3, -122);
+          return ByteStorage.openCachedResourceArchive(param4, param0, param2, false, param3, -122);
         }
         field_q = true;
-        return ByteStorage.a(param4, param0, param2, false, param3, -122);
+        return ByteStorage.openCachedResourceArchive(param4, param0, param2, false, param3, -122);
     }
 
     final static void submitLoginFields(String param0, int param1, String param2) {

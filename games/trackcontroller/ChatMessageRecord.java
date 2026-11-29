@@ -42,7 +42,7 @@ final class ChatMessageRecord {
             if (field_a != 2) {
               return 0;
             }
-            if (ie.hasContactWithName(this.field_d, 2)) {
+            if (AccountIdentifierAndResourceSupport.hasContactWithName(this.field_d, 2)) {
               return 1;
             }
             return 0;
@@ -52,7 +52,7 @@ final class ChatMessageRecord {
         if (field_a != 2) {
           return 0;
         }
-        if (!ie.hasContactWithName(this.field_d, 2)) {
+        if (!AccountIdentifierAndResourceSupport.hasContactWithName(this.field_d, 2)) {
           return 0;
         }
         return 1;
@@ -108,7 +108,7 @@ final class ChatMessageRecord {
         this.field_g = LogoMaterialsAndBase37Alphabet.field_a;
         this.field_d = GameMenuText.field_b;
         this.field_b = ClientAudioAndAccountSetup.field_d;
-        this.field_f = ka.field_c;
+        this.field_f = PlayerNameAndScoreState.field_c;
         this.field_n = PcmSoundEffectVolumeEntry.field_l;
     }
 

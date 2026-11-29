@@ -74,7 +74,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = uk.parseDecimalInteger(var13, 10);
+                                  var10 = InboundPacketAndTextSupport.parseDecimalInteger(var13, 10);
                                   var11_ref_fd = this.field_L[var10];
                                   if (this.field_D == null) {
                                     stackIn_27_0 = var11_ref_fd.field_k;
@@ -364,7 +364,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_t = uk.parseDecimalInteger(var4, 10);
+                field_t = InboundPacketAndTextSupport.parseDecimalInteger(var4, 10);
               }
             } else {
               field_y = field_x;
@@ -417,7 +417,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = uk.parseDecimalInteger(var10, 10);
+                                  var9_int = InboundPacketAndTextSupport.parseDecimalInteger(var10, 10);
                                   var4 = var4 + this.field_L[var9_int].field_g;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -543,7 +543,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = uk.parseDecimalInteger(var18, 10);
+                                    var16_int = InboundPacketAndTextSupport.parseDecimalInteger(var18, 10);
                                     var4 = var4 + this.field_L[var16_int].field_g;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -812,7 +812,7 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var8++;
                                   var19 = (CharSequence) ((Object) var12_ref_String.substring(4));
-                                  var15 = uk.parseDecimalInteger(var19, 10);
+                                  var15 = InboundPacketAndTextSupport.parseDecimalInteger(var19, 10);
                                   var16_ref_fd = this.field_L[var15];
                                   if (this.field_D == null) {
                                     stackIn_33_0 = var16_ref_fd.field_k;

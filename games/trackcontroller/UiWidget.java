@@ -144,8 +144,8 @@ class UiWidget extends IntrusiveNode {
             var5 != 0) {
             this.handleWheel(MouseXAndInputSupport.mouseX, param3, NodeHashTableIterator.field_c, param0, MouseYAndWeekdayNames.mouseY, this, (byte) 127);
           }
-          if (uk.clickButton != 0) {
-            if (!this.pointerPressed(this, ArchiveSourceManager.clickY, ContentTransitionDialog.clickX, uk.clickButton, 0, param0, param3)) {
+          if (InboundPacketAndTextSupport.clickButton != 0) {
+            if (!this.pointerPressed(this, ArchiveSourceManager.clickY, ContentTransitionDialog.clickX, InboundPacketAndTextSupport.clickButton, 0, param0, param3)) {
               if (var5 != 0) {
                 this.blur(-24174);
               }
@@ -166,7 +166,7 @@ class UiWidget extends IntrusiveNode {
           }
         } else {
           if (var5 != 0 &&
-            uk.clickButton != 0) {
+            InboundPacketAndTextSupport.clickButton != 0) {
             this.blur(-24174);
           }
         }

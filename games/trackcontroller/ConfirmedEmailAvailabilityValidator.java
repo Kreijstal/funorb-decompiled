@@ -93,20 +93,20 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         mouseHandler = null;
     }
 
-    final ud getValidationStatus(int param0, String param1) {
+    final OverlayAndLoadingStatus getValidationStatus(int param0, String param1) {
         AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        ud stackIn_2_0 = null;
-        ud stackIn_6_0 = null;
-        ud stackIn_12_0 = null;
-        ud stackIn_17_0 = null;
+        OverlayAndLoadingStatus stackIn_2_0 = null;
+        OverlayAndLoadingStatus stackIn_6_0 = null;
+        OverlayAndLoadingStatus stackIn_12_0 = null;
+        OverlayAndLoadingStatus stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -106) {
-            stackIn_2_0 = (ud) null;
+            stackIn_2_0 = (OverlayAndLoadingStatus) null;
             return stackIn_2_0;
           }
           if (this.field_t.getValidationStatus(-112, param1) == StartupLogoModels.field_b) {
@@ -114,7 +114,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!param1.equals(this.field_u)) {
-            var3 = ca.a(param1, 647);
+            var3 = AccountValidationAndDecoderState.getOrRefreshAccountNameValidation(param1, 647);
             if (!var3.hasValidationResponse((byte) 79)) {
               stackIn_12_0 = AsyncRequest.field_t;
               return stackIn_12_0;

@@ -60,7 +60,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var9 = new PendingHighscoreSubmission(param3, param2, param5, param6, param0, param8, param7);
           ImageProducerRasterBuffer.field_e.addLast((byte) -114, var9);
-          we.a(param1, var9, (byte) 125);
+          LeaderboardRequestAndAccountSupport.writeLeaderboardQueryPacket(param1, var9, (byte) 125);
           stackIn_3_0 = var9;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

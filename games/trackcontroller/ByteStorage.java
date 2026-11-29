@@ -10,7 +10,7 @@ abstract class ByteStorage {
     static String field_d;
     static IntrusiveDeque field_b;
 
-    final static Archive a(boolean param0, int param1, boolean param2, boolean param3, int param4, int param5) {
+    final static Archive openCachedResourceArchive(boolean param0, int param1, boolean param2, boolean param3, int param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -57,7 +57,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(byte param0);
 
-    final static int a(int param0, int param1) {
+    final static int decodeLevelTileCharacter(int param0, int param1) {
         param1 = DraggableWidgetContainer.b(param0 ^ -48, param1);
         if (param1 == 32) {
           return 38;
@@ -84,7 +84,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean readLoginResponsePayload(int param0) {
         if (param0 != 520) {
           field_e = (EmailValidationResult) null;
           if (-1 == ConfirmedEmailAvailabilityValidator.field_o) {

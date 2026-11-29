@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ud {
+final class OverlayAndLoadingStatus {
     static int[][] field_a;
     static String field_b;
 
-    final static int a(byte param0, int param1) {
+    final static int getPreferredTrackConnection(byte param0, int param1) {
         int var2 = 108 / ((param0 + 15) / 39);
         if (0 != (TrackConnectionMasks.field_a[param1] & 41)) {
           return 512;
@@ -16,7 +16,7 @@ final class ud {
         return 128;
     }
 
-    final static void a(int param0, float param1, String param2) {
+    final static void setLoadingStatus(int param0, float param1, String param2) {
         try {
           KeyCodeAndFontSupport.field_a = param1;
           if (param0 != 128) {
@@ -32,7 +32,7 @@ final class ud {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFaceDepthBuckets(int param0) {
         int[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -59,7 +59,7 @@ final class ud {
           if (param0 < -78) {
             return;
           }
-          ud.a(30);
+          OverlayAndLoadingStatus.clearMeshFaceDepthBuckets(30);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

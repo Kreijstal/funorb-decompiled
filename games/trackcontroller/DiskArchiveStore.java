@@ -30,10 +30,10 @@ final class DiskArchiveStore {
         NineSliceFrame var22 = null;
         try {
           MidiVoice.configureOverlayFonts(param7, 2, param2, param0);
-          vb.a(param1, param16, -74, param11, param5);
-          jk.setOverlayCenter(param20, -114, param12);
+          OverlayAndReflectionConfiguration.setOverlayRowGeometry(param1, param16, -74, param11, param5);
+          OverlayAndSoundEffectState.setOverlayCenter(param20, -114, param12);
           MidiInstrumentEnvelope.configureSharedChoiceFrames(param8, param10, param17, -97, param13, param14);
-          we.a(param19, 104, param15, param18);
+          LeaderboardRequestAndAccountSupport.checkOverlayConfigurationGuard(param19, 104, param15, param18);
           MenuLevelViews.setPopupMenuGeometry(param9, 0, param3, param6);
           if (param4) {
             var22 = (NineSliceFrame) null;

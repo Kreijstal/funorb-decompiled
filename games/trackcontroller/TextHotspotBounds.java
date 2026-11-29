@@ -53,10 +53,10 @@ final class TextHotspotBounds extends IntrusiveNode {
 
     final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 == 0) {
-          return new QuickChatParameterType[]{ModalDialog.field_C, RotatedTrackSpriteFrames.field_e, ClientRasterAndDialogState.field_a, MouseInputHandler.field_b, ProxyAuthenticationRequiredException.field_b, CrossfadingMidiPcmStream.field_n, LevelGrid.field_e, DualLinkNode.field_n, MouseInputHandler.field_d, StatefulWidgetTheme.field_q, PasswordValidator.field_m, uj.field_a, GamePacketAndLoginState.field_e, oj.field_a};
+          return new QuickChatParameterType[]{ModalDialog.field_C, RotatedTrackSpriteFrames.field_e, ClientRasterAndDialogState.field_a, MouseInputHandler.field_b, ProxyAuthenticationRequiredException.field_b, CrossfadingMidiPcmStream.field_n, LevelGrid.field_e, DualLinkNode.field_n, MouseInputHandler.field_d, StatefulWidgetTheme.field_q, PasswordValidator.field_m, GameConnectionSetup.field_a, GamePacketAndLoginState.field_e, FullscreenAndProjectionSupport.field_a};
         }
         TextHotspotBounds.clearStaticReferences(93);
-        return new QuickChatParameterType[]{ModalDialog.field_C, RotatedTrackSpriteFrames.field_e, ClientRasterAndDialogState.field_a, MouseInputHandler.field_b, ProxyAuthenticationRequiredException.field_b, CrossfadingMidiPcmStream.field_n, LevelGrid.field_e, DualLinkNode.field_n, MouseInputHandler.field_d, StatefulWidgetTheme.field_q, PasswordValidator.field_m, uj.field_a, GamePacketAndLoginState.field_e, oj.field_a};
+        return new QuickChatParameterType[]{ModalDialog.field_C, RotatedTrackSpriteFrames.field_e, ClientRasterAndDialogState.field_a, MouseInputHandler.field_b, ProxyAuthenticationRequiredException.field_b, CrossfadingMidiPcmStream.field_n, LevelGrid.field_e, DualLinkNode.field_n, MouseInputHandler.field_d, StatefulWidgetTheme.field_q, PasswordValidator.field_m, GameConnectionSetup.field_a, GamePacketAndLoginState.field_e, FullscreenAndProjectionSupport.field_a};
     }
 
     TextHotspotBounds(int param0, int param1, int param2, int param3, int param4) {

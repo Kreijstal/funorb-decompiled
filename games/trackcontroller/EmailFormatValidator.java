@@ -9,7 +9,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static String h(int param0) {
+    final static String getLoginIdentifierText(int param0) {
         if (IndexedSpriteState.field_h == IntHashTable.field_b) {
           return PendingAchievementQuery.field_n;
         }
@@ -32,19 +32,19 @@ final class EmailFormatValidator extends TextFieldValidator {
         return WeightedObjectCacheEntry.field_p;
     }
 
-    final ud getValidationStatus(int param0, String param1) {
+    final OverlayAndLoadingStatus getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        ud stackIn_2_0 = null;
+        OverlayAndLoadingStatus stackIn_2_0 = null;
         int stackIn_6_0 = 0;
-        ud stackIn_9_0 = null;
+        OverlayAndLoadingStatus stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -106) {
-            stackIn_2_0 = (ud) null;
+            stackIn_2_0 = (OverlayAndLoadingStatus) null;
             return stackIn_2_0;
           }
           stackIn_6_0 = (MidiVoice.validateEmailAddress(param1, -125) != null) ? 0 : 1;
@@ -162,15 +162,15 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void presentClientRaster(byte param0, java.awt.Canvas param1) {
         try {
           if (LoginPanel.field_N == 11) {
-            rg.clearStaticReferences(false);
+            ClientPlatformState.clearStaticReferences(false);
           }
           QuickChatPhraseDefinition.showLoadingProgressDialog(GrowableIntArray.field_i, 209, KeyCodeAndFontSupport.field_a, SpriteBackedWidgetStyle.field_k);
           if (param0 <= 52) {
             java.awt.Canvas var3 = (java.awt.Canvas) null;
-            EmailFormatValidator.a((byte) 125, (java.awt.Canvas) null);
+            EmailFormatValidator.presentClientRaster((byte) 125, (java.awt.Canvas) null);
           }
           CanvasAndMusicOutput.drawRasterToCanvas(param1, 0, 0, 2901);
         } catch (RuntimeException runtimeException) {
@@ -178,7 +178,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         PendingAchievementSubmission var4 = null;

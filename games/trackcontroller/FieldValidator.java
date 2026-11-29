@@ -8,5 +8,5 @@ interface FieldValidator {
 
     public abstract String getValidationMessage(int param0);
 
-    public abstract ud getValidationStatus(byte param0);
+    public abstract OverlayAndLoadingStatus getValidationStatus(byte param0);
 }

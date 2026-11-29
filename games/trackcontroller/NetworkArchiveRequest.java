@@ -37,7 +37,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
         SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -35, PendingReflectionCheck.field_l);
         RasterProjectionViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
-        PacketBuffer.a((byte) -78);
+        PacketBuffer.drawStartupLogoMeshes((byte) -78);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, -var5 + 256);
           GameShell.restoreRasterState(119);

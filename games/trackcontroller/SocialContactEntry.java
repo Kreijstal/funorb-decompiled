@@ -117,7 +117,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           var7 = -112 % ((0 - param0) / 41);
           var6 = param1 * 3;
           var8 = -10 + var5_int;
-          ud.a(-119);
+          OverlayAndLoadingStatus.clearMeshFaceDepthBuckets(-119);
           if (param3.field_a > 0 &&
             null != param3.field_x) {
             AccountServiceResult.clearMeshFaceBucketCounts((byte) 125);
@@ -143,11 +143,11 @@ final class SocialContactEntry extends InheritableWidgetStyle {
               }
               if (!stackIn_11_0 ||
                 !(-(var16 * var17) + var15 * var18 >= 0)) {
-                var13Lifetime1 = od.field_c[var10];
+                var13Lifetime1 = CameraDepthAndAccountState.field_c[var10];
                 if (-2147483648 != var13Lifetime1) {
-                  var14Lifetime1 = od.field_c[var11];
+                  var14Lifetime1 = CameraDepthAndAccountState.field_c[var11];
                   if (-2147483648 != var14Lifetime1) {
-                    var15 = od.field_c[var12];
+                    var15 = CameraDepthAndAccountState.field_c[var12];
                     if (var15 != -2147483648) {
                       var16 = var15 + var14Lifetime1 + (var13Lifetime1 - var6);
                       stackIn_27_0 = -1;
@@ -274,12 +274,12 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           var2.position = -2 + param1.length;
           StatefulWidgetTheme.field_o = var2.readUnsignedShort((byte) -46);
           InterfaceFontAndSpriteResources.field_d = new byte[StatefulWidgetTheme.field_o][];
-          ka.field_f = new int[StatefulWidgetTheme.field_o];
+          PlayerNameAndScoreState.field_f = new int[StatefulWidgetTheme.field_o];
           AccountNameValidationResult.field_f = new int[StatefulWidgetTheme.field_o];
           PendingAchievementSubmission.field_p = new int[StatefulWidgetTheme.field_o];
           IterableNodeHashTable.field_b = new boolean[StatefulWidgetTheme.field_o];
           SliderWidget.field_M = new byte[StatefulWidgetTheme.field_o][];
-          vb.field_a = new int[StatefulWidgetTheme.field_o];
+          OverlayAndReflectionConfiguration.field_a = new int[StatefulWidgetTheme.field_o];
           var2.position = -(StatefulWidgetTheme.field_o * 8) + (param1.length - 7);
           NamedRgbSpriteLoader.field_a = var2.readUnsignedShort((byte) -57);
           CrossfadingMidiPcmStream.field_p = var2.readUnsignedShort((byte) -119);
@@ -290,7 +290,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
               var4 = 0;
               break;
             }
-            ka.field_f[var4] = var2.readUnsignedShort((byte) -111);
+            PlayerNameAndScoreState.field_f[var4] = var2.readUnsignedShort((byte) -111);
             var4++;
           } while (var15 == 0);
           do {
@@ -298,7 +298,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
               var4 = 0;
               break;
             }
-            vb.field_a[var4] = var2.readUnsignedShort((byte) -101);
+            OverlayAndReflectionConfiguration.field_a[var4] = var2.readUnsignedShort((byte) -101);
             var4++;
           } while (var15 == 0);
           do {

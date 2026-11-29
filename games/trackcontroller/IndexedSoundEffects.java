@@ -9,11 +9,11 @@ final class IndexedSoundEffects {
 
     final static void playIndexedSoundEffect(byte param0, int param1) {
         if (param0 == -68) {
-          SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
+          SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
           return;
         }
         field_a = (IntrusiveDeque) null;
-        SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
+        SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -32,10 +32,10 @@ final class IndexedSoundEffects {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void playIndexedSoundEffectWithIntGuard(int param0, int param1) {
         if (param0 == -68) {
-          SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
+          SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
           return;
         }
         field_a = (IntrusiveDeque) null;
-        SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
+        SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -110);
     }
 }

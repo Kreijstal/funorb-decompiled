@@ -346,7 +346,7 @@ final class IntrusiveDequeCursor {
 
     final static void drawTrackTile(int param0, int param1, byte param2, int param3) {
         param1 = -65 & param1;
-        int var4 = ud.a((byte) 54, param1);
+        int var4 = OverlayAndLoadingStatus.getPreferredTrackConnection((byte) 54, param1);
         if (param2 != 91) {
           IntrusiveDequeCursor.isAllowedAccountNameCharacter(-77, '\037');
         }
@@ -417,7 +417,7 @@ final class IntrusiveDequeCursor {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (ModalDialogHost.a(param1, 18102)) {
+        if (ModalDialogHost.isAsciiAlphanumeric(param1, 18102)) {
           return true;
         }
         if (param1 != 45 &&

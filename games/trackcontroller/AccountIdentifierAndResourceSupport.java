@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie {
+final class AccountIdentifierAndResourceSupport {
     static String field_a;
 
     final static LoginCredentials createLoginCredentials(long param0, String param1, boolean param2, String param3, byte param4) {
@@ -129,7 +129,7 @@ final class ie {
         try {
           if (param3 <= 38) {
             var6 = (String) null;
-            ie.createLoginCredentials(11L, (String) null, false, (String) null, (byte) 116);
+            AccountIdentifierAndResourceSupport.createLoginCredentials(11L, (String) null, false, (String) null, (byte) 116);
           }
           var4_int = param1.getGroupIdByName(true, param0);
           var5 = param1.getFileIdByName(param2, var4_int, -1);

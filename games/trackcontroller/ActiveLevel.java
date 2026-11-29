@@ -53,7 +53,7 @@ final class ActiveLevel extends LevelGrid {
         PendingAchievementQuery.field_l = PendingAchievementQuery.field_l | var4;
         IntHashTable.field_e = IntHashTable.field_e | var4;
         this.field_s = this.field_s | var4;
-        ka.field_d.addLast((byte) -123, new PendingAchievementSubmission(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
+        PlayerNameAndScoreState.field_d.addLast((byte) -123, new PendingAchievementSubmission(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
     }
 
     private final void advanceMovingBlock(IntrusiveDeque param0, int param1, IntrusiveDeque param2, MovingBlock param3) {
@@ -415,11 +415,11 @@ final class ActiveLevel extends LevelGrid {
           }
         }
         if (0 == this.field_X) {
-          ModalDialog.a(10, 0);
+          ModalDialog.stopIndexedSoundEffect(10, 0);
         }
         if (param1) {
           var4Lifetime1 = 0;
-          while (MidiInstrumentPatch.e(127)) {
+          while (MidiInstrumentPatch.pollKeyboardEvent(127)) {
             this.field_A.updateSelectionFromUpDownKeys((byte) -107);
             if (!this.field_A.isSelectionActivated(false)) {
               continue;
@@ -432,7 +432,7 @@ final class ActiveLevel extends LevelGrid {
           }
           if (var4Lifetime1 != 0) {
             this.field_T = Math.abs(this.score);
-            ModalDialog.a(10, 0);
+            ModalDialog.stopIndexedSoundEffect(10, 0);
             EmailLoginCredentials.field_g = -2;
           }
         }
@@ -604,7 +604,7 @@ final class ActiveLevel extends LevelGrid {
     final void exitActiveLevel(int param0, int param1) {
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
-        ModalDialog.a(10, 0);
+        ModalDialog.stopIndexedSoundEffect(10, 0);
         RotarySelectionButton.playMidiScore((param0 == 0), Model.field_P[param0], 256);
         if (param1 <= 110) {
           this.setPhase(27, 2);
@@ -713,7 +713,7 @@ final class ActiveLevel extends LevelGrid {
           this.field_A.field_a = true;
         }
         if (param0 &&
-          uk.clickButton == 1 &&
+          InboundPacketAndTextSupport.clickButton == 1 &&
           this.phase != 2) {
           fieldTemp$1 = this.field_E;
           fieldTemp$2 = this.field_E + 1;
@@ -1139,7 +1139,7 @@ final class ActiveLevel extends LevelGrid {
               TrackTileSprites.tileSprites[50].drawTransparent(this.field_a + 182, 182 + this.field_f);
             }
             if (!param0) {
-              var3Lifetime1 = jk.field_b;
+              var3Lifetime1 = OverlayAndSoundEffectState.field_b;
             }
           } else if ((this.tileFlags[5][8] == 0 ||
             this.tileFlags[4][8] == 0) && !param0) {
@@ -1160,7 +1160,7 @@ final class ActiveLevel extends LevelGrid {
             return;
           }
           NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 58, 72, 64, 332, 4);
-          DisplayNameSelectionPanel.font.drawParagraph(uk.field_d, 73, -DisplayNameSelectionPanel.font.field_G + 74 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
+          DisplayNameSelectionPanel.font.drawParagraph(InboundPacketAndTextSupport.field_d, 73, -DisplayNameSelectionPanel.font.field_G + 74 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
         }
         return;
     }
@@ -1199,8 +1199,8 @@ final class ActiveLevel extends LevelGrid {
         this.field_F = param0 != this.level ? true : false;
         this.level = param0;
         super.loadLevel(param0, 107);
-        this.playerRow = param0.a(-8299);
-        this.playerColumn = param0.c((byte) 107);
+        this.playerRow = param0.findPlayerStartRow(-8299);
+        this.playerColumn = param0.findPlayerStartColumn((byte) 107);
         this.field_w = this.hashTrackLayout(this.targetLayout, (byte) -66);
         this.tickCount = 0;
         this.setPhase(247, 1);
@@ -1219,7 +1219,7 @@ final class ActiveLevel extends LevelGrid {
           this.field_M = this.collectConveyorDirections(123);
           this.field_u = null;
           this.field_t = -1000;
-          ModalDialogHost.n(-27145);
+          ModalDialogHost.resetHoverAndTooltipTimers(-27145);
           SavedRasterState.field_p = true;
           this.field_A.field_e = 0;
           this.field_z = false;
@@ -1514,7 +1514,7 @@ final class ActiveLevel extends LevelGrid {
         }
         this.drawTutorialHints(false, -28786);
         if (CommonInterfaceAssets.field_b != -1) {
-          ModalDialogHost.a(-21173, LeaderboardPlayerName.field_c[CommonInterfaceAssets.field_b]);
+          ModalDialogHost.drawHoverTooltip(-21173, LeaderboardPlayerName.field_c[CommonInterfaceAssets.field_b]);
         }
     }
 
@@ -1528,7 +1528,7 @@ final class ActiveLevel extends LevelGrid {
           if (this.phase != 2) {
           } else {
             this.field_T = Math.abs(this.score);
-            ModalDialog.a(10, 0);
+            ModalDialog.stopIndexedSoundEffect(10, 0);
             this.field_R = this.field_R + this.field_E;
             this.field_cb = this.field_cb - 1;
             if (this.level.levelIndex >= LevelCatalog.levels.length) {

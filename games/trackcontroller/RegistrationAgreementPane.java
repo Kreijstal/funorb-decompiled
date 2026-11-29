@@ -180,7 +180,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var7 = 0;
         var7 = TrackController.field_F ? 1 : 0;
         try {
-          if (SoundCache.field_a != ka.field_b) {
+          if (SoundCache.field_a != PlayerNameAndScoreState.field_b) {
             return false;
           }
           var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(param1);
@@ -197,8 +197,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               }
               GameMenuText.field_a = TrackAnimationParticle.field_o;
               TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
-              DropTargetWidgetContainer.field_L = uk.field_c;
-              uk.field_c = var4_ref_wa.field_i;
+              DropTargetWidgetContainer.field_L = InboundPacketAndTextSupport.field_c;
+              InboundPacketAndTextSupport.field_c = var4_ref_wa.field_i;
               return true;
             }
           }
@@ -212,20 +212,20 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               HyperlinkRenderer.field_a.position = 0;
               ConfirmedEmailAvailabilityValidator.field_o = param0[AccountRegistrationPanel.field_K];
             }
-            if (!ByteStorage.a(520)) {
+            if (!ByteStorage.readLoginResponsePayload(520)) {
               return false;
             }
             if (FullscreenSubscriptionMessage.field_b == 0) {
               GameMenuText.field_a = TrackAnimationParticle.field_o;
               TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
-              DropTargetWidgetContainer.field_L = uk.field_c;
-              uk.field_c = AccountRegistrationPanel.field_K;
+              DropTargetWidgetContainer.field_L = InboundPacketAndTextSupport.field_c;
+              InboundPacketAndTextSupport.field_c = AccountRegistrationPanel.field_K;
               AccountRegistrationPanel.field_K = -1;
               return true;
             }
             var4 = FullscreenSubscriptionMessage.field_b;
             if (0.0 != FullscreenStatusDialog.field_U) {
-              var4 = (int)((double)var4 + ta.field_c.nextGaussian() * FullscreenStatusDialog.field_U);
+              var4 = (int)((double)var4 + Cp1252AndAccountSupport.field_c.nextGaussian() * FullscreenStatusDialog.field_U);
               if (var4 < 0) {
                 var4 = 0;
               }

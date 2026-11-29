@@ -10,7 +10,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
     static Sprite[][] avatarSprites;
     static int field_o;
 
-    final static PcmSoundEffectVolumeEntry a(PcmSample param0, int param1, byte param2) {
+    final static PcmSoundEffectVolumeEntry playSoundEffect(PcmSample param0, int param1, byte param2) {
         RuntimeException var3 = null;
         PcmSoundEffectVolumeEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -19,7 +19,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -108) {
-            SocketArchiveRequestConnection.a(79, (byte) -19);
+            SocketArchiveRequestConnection.setSoundEffectsVolume(79, (byte) -19);
           }
           stackIn_3_0 = QuickChatMenuResources.registerSoundEffectStream(-31085, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
           return stackIn_3_0;
@@ -42,11 +42,11 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           this.field_q.close(param0 ^ 16777114);
         }
         if (param0 != 101) {
-          SocketArchiveRequestConnection.a(-15, (byte) 51);
+          SocketArchiveRequestConnection.setSoundEffectsVolume(-15, (byte) 51);
         }
     }
 
-    final static int a(boolean param0, boolean param1, String param2, String param3, int param4, int param5) {
+    final static int pollGameLogin(boolean param0, boolean param1, String param2, String param3, int param4, int param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_9_0 = 0;
@@ -90,7 +90,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             if (SoundCache.field_a == RankingResponseHandler.field_a) {
               if (param1) {
                 var10 = (String) null;
-                AccountNameAvailabilityValidator.field_o = ie.createLoginCredentials(ClientException.field_e, param3, false, (String) null, (byte) -119);
+                AccountNameAvailabilityValidator.field_o = AccountIdentifierAndResourceSupport.createLoginCredentials(ClientException.field_e, param3, false, (String) null, (byte) -119);
               } else {
                 AccountNameAvailabilityValidator.field_o = LoginPanel.a(20, false, param3, param2);
               }
@@ -107,7 +107,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 SoundCache.field_a = LoginAndAchievementPackets.field_e;
               } else {
                 ConfirmedEmailAvailabilityValidator.field_o = -1;
-                uk.field_c = var6_int;
+                InboundPacketAndTextSupport.field_c = var6_int;
                 SoundCache.field_a = CrossMarkCheckboxRenderer.field_j;
               }
               HyperlinkRenderer.field_a.position = 0;
@@ -117,14 +117,14 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               MouseWheelInput.field_d = HyperlinkRenderer.field_a.readLong((byte) 110);
               HyperlinkRenderer.field_a.position = 0;
               LoginAndAchievementPackets.writeLoginPacket(AccountNameAvailabilityValidator.field_o, param5, param1, -1, param0);
-              SoundCache.field_a = ca.field_b;
+              SoundCache.field_a = AccountValidationAndDecoderState.field_b;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ca.field_b == SoundCache.field_a &&
+            if (AccountValidationAndDecoderState.field_b == SoundCache.field_a &&
               DiskArchiveStore.a(1, false)) {
               var6_intLifetime1 = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               GameKeyboardAndMusicState.field_a = null;
-              uk.field_c = var6_intLifetime1;
+              InboundPacketAndTextSupport.field_c = var6_intLifetime1;
               HyperlinkRenderer.field_a.position = 0;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
@@ -146,7 +146,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
             }
             if (SoundCache.field_a == CrossfadingMidiPcmStream.field_C &&
-              ByteStorage.a(520)) {
+              ByteStorage.readLoginResponsePayload(520)) {
               ClientException.field_e = HyperlinkRenderer.field_a.readLong((byte) 28);
               LevelGrid.field_j = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               HyperlinkRenderer.field_a.readUnsignedByte(16383);
@@ -178,7 +178,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
               HighlightedTextWidgetRenderer.field_p = CanvasInputAndProgressSupport.normalizeAccountName(var11, -11133);
               IndexedSoundEffects.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
-              SoundCache.field_a = ka.field_b;
+              SoundCache.field_a = PlayerNameAndScoreState.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {
                 if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) == DisplayMode.field_a) {
                   SpriteBackedWidgetStyle.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
@@ -214,24 +214,24 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 LeaderboardAndDisplayNameSupport.field_a[var8Lifetime1] = LeaderboardAndDisplayNameSupport.field_a[var8Lifetime1] + 50;
               }
               HyperlinkRenderer.field_a.setCipherSeed((byte) -83, LeaderboardAndDisplayNameSupport.field_a);
-              stackIn_79_0 = uk.field_c;
+              stackIn_79_0 = InboundPacketAndTextSupport.field_c;
               return stackIn_79_0;
             }
             if (SoundCache.field_a == CrossMarkCheckboxRenderer.field_j &&
-              ByteStorage.a(520)) {
+              ByteStorage.readLoginResponsePayload(520)) {
               GameKeyHandler.a((byte) 124);
-              if (uk.field_c == 7 &&
+              if (InboundPacketAndTextSupport.field_c == 7 &&
                 !GameKeyboardAndMusicState.field_f) {
                 GameKeyboardAndMusicState.field_f = true;
                 stackIn_85_0 = -1;
                 return stackIn_85_0;
               }
-              if (uk.field_c == 7) {
-                uk.field_c = 3;
+              if (InboundPacketAndTextSupport.field_c == 7) {
+                InboundPacketAndTextSupport.field_c = 3;
               }
               TextHotspotBounds.field_t = HyperlinkRenderer.field_a.readString(0);
               GameKeyboardAndMusicState.field_f = false;
-              stackIn_90_0 = uk.field_c;
+              stackIn_90_0 = InboundPacketAndTextSupport.field_c;
               return stackIn_90_0;
             }
             if (CanvasInputAndProgressSupport.field_i == null) {
@@ -340,7 +340,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setSoundEffectsVolume(int param0, byte param1) {
         PcmSoundEffectVolumeEntry var2 = null;
         int var3 = 0;
         boolean stackIn_13_0 = false;
@@ -362,8 +362,8 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
             }
             var2 = (PcmSoundEffectVolumeEntry) (LoginCredentials.field_a.next(param1 ^ -68));
           }
-          if (jk.field_c != null) {
-            var2Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.first(2));
+          if (OverlayAndSoundEffectState.field_c != null) {
+            var2Lifetime1 = (PcmSoundEffectVolumeEntry) (OverlayAndSoundEffectState.field_c.first(2));
             while (var2Lifetime1 != null) {
               stackIn_13_0 = var2Lifetime1.field_k.isLinked(param1 ^ -10000594);
               if (!stackIn_13_0) {
@@ -371,7 +371,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               } else {
                 var2Lifetime1.field_j.setVolume(128 + CanvasAndMusicOutput.field_d * var2Lifetime1.field_m >> 8);
               }
-              var2Lifetime1 = (PcmSoundEffectVolumeEntry) (jk.field_c.next(10));
+              var2Lifetime1 = (PcmSoundEffectVolumeEntry) (OverlayAndSoundEffectState.field_c.next(10));
             }
             return;
           }

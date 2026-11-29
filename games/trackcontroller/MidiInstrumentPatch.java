@@ -13,14 +13,14 @@ final class MidiInstrumentPatch extends IntrusiveNode {
     byte[] field_j;
     PcmSample[] field_o;
 
-    final void f(int param0) {
+    final void releaseSampleLookupTable(int param0) {
         if (param0 != 21645) {
-          this.f(21);
+          this.releaseSampleLookupTable(21);
         }
         this.field_n = null;
     }
 
-    final boolean a(byte[] param0, int[] param1, byte param2, SoundCache param3) {
+    final boolean prepareSamples(byte[] param0, int[] param1, byte param2, SoundCache param3) {
         int var8 = 0;
         int stackIn_24_0 = 0;
         RuntimeException stackIn_27_0 = null;
@@ -97,7 +97,7 @@ final class MidiInstrumentPatch extends IntrusiveNode {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;

@@ -289,7 +289,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
             PasswordLengthRules.field_c[0] = 5;
           } else if (TextFieldValidator.field_h != 2) {
             if (TextFieldValidator.field_h == 3) {
-              if (!rg.field_c.privilegedTasksEnabled) {
+              if (!ClientPlatformState.field_c.privilegedTasksEnabled) {
                 var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, WhirlpoolDigest.field_c, SingleChildWidgetContainer.field_C);
               } else {
                 var3_int = MouseWheelInput.a((byte) -8, CanvasInputAndProgressSupport.field_k, EmailLoginCredentials.field_f, GameKeyHandler.field_b, SingleChildWidgetContainer.field_C);
@@ -406,7 +406,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
             RotatedTrackSpriteFrames.field_b[3] = 1;
             LabeledWidgetContainer.field_I[2] = DisplayMode.field_d;
             LabeledWidgetContainer.field_I[4] = MidiInstrumentEnvelope.field_d;
-            LabeledWidgetContainer.field_I[3] = uk.field_e;
+            LabeledWidgetContainer.field_I[3] = InboundPacketAndTextSupport.field_e;
             LabeledWidgetContainer.field_I[5] = "";
             PasswordLengthRules.field_c[0] = 5;
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
@@ -477,7 +477,7 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
             field_j = (GameServiceMode) null;
           }
           MovingBlock.field_q = ViewportSizingController.field_q - (EmailValidationResult.field_b >> 1);
-          ud.field_a = new int[LabeledWidgetContainer.field_I.length][];
+          OverlayAndLoadingStatus.field_a = new int[LabeledWidgetContainer.field_I.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = MovingBlock.field_q;
           while (LabeledWidgetContainer.field_I.length > var4Lifetime3) {
@@ -488,11 +488,11 @@ final class CrossMarkCheckboxRenderer implements WidgetRenderer {
               var7Lifetime2 = GameScreenState.measureSelectedFontTextWidth(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + GuestPlayConfirmationForm.field_F;
               var5Lifetime3 = var5Lifetime3 + NineSliceFrame.field_e;
-              ud.field_a[var4Lifetime3] = new int[4];
-              ud.field_a[var4Lifetime3][0] = -SecondaryNodeQueueWithCursor.field_c + var8Lifetime1;
-              ud.field_a[var4Lifetime3][1] = var5Lifetime3;
-              ud.field_a[var4Lifetime3][2] = (SecondaryNodeQueueWithCursor.field_c << 1) + var7Lifetime2;
-              ud.field_a[var4Lifetime3][3] = ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1);
+              OverlayAndLoadingStatus.field_a[var4Lifetime3] = new int[4];
+              OverlayAndLoadingStatus.field_a[var4Lifetime3][0] = -SecondaryNodeQueueWithCursor.field_c + var8Lifetime1;
+              OverlayAndLoadingStatus.field_a[var4Lifetime3][1] = var5Lifetime3;
+              OverlayAndLoadingStatus.field_a[var4Lifetime3][2] = (SecondaryNodeQueueWithCursor.field_c << 1) + var7Lifetime2;
+              OverlayAndLoadingStatus.field_a[var4Lifetime3][3] = ArchiveIndex.field_m + (AlternateBase37LoginCredentials.field_f << 1);
               var5Lifetime3 = var5Lifetime3 + (NineSliceFrame.field_e + ((AlternateBase37LoginCredentials.field_f << 1) + ArchiveIndex.field_m));
             }
             var4Lifetime3++;

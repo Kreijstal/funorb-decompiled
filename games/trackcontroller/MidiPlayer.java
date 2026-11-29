@@ -69,7 +69,7 @@ final class MidiPlayer extends PcmStream {
         int var3 = TrackController.field_F ? 1 : 0;
         MidiInstrumentPatch var4 = (MidiInstrumentPatch) (this.field_r.first(-48));
         while (var4 != null) {
-          var4.f(21645);
+          var4.releaseSampleLookupTable(21645);
           var4 = (MidiInstrumentPatch) (this.field_r.next((byte) 91));
         }
         if (!param0) {
@@ -992,7 +992,7 @@ final class MidiPlayer extends PcmStream {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = CrossfadingMidiPcmStream.field_z[RandomAccessCacheFile.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var5);
+          var1[var2] = new Sprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, PlayerNameAndScoreState.field_f[var2], OverlayAndReflectionConfiguration.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var5);
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(119);
         return var1;
@@ -1227,10 +1227,10 @@ final class MidiPlayer extends PcmStream {
               }
               else {
                 this.field_r.put(false, (long)var9, var13);
-                decompiledFrameRemainder0 = !(var13.a(var8.field_k, (int[]) (var7), (byte) -61, param3));
+                decompiledFrameRemainder0 = !(var13.prepareSamples(var8.field_k, (int[]) (var7), (byte) -61, param3));
               }
             } else {
-              decompiledFrameRemainder0 = !(var12.a(var8.field_k, (int[]) (var7), (byte) -61, param3));
+              decompiledFrameRemainder0 = !(var12.prepareSamples(var8.field_k, (int[]) (var7), (byte) -61, param3));
             }
             if (decompiledFrameRemainder0) {
               var6_int = 0;

@@ -17,7 +17,7 @@ final class GamePacketAndLoginState {
           }
           if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
             RotarySelectionButton.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
-            SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
+            SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
             return;
           }
           return;
@@ -27,7 +27,7 @@ final class GamePacketAndLoginState {
         }
         if (MidiInstrumentEnvelope.field_b[param2].isLinked(10000536)) {
           RotarySelectionButton.removeSoundEffectStream(MidiInstrumentEnvelope.field_b[param2], 2);
-          SocketArchiveRequestConnection.a(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
+          SocketArchiveRequestConnection.playSoundEffect(TextLineMetrics.field_d[param1], NameSuggestionsPanel.field_G[param1], (byte) -116);
           return;
         }
     }

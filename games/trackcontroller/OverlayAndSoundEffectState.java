@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jk {
+final class OverlayAndSoundEffectState {
     static boolean field_a;
     static IntrusiveDeque field_c;
     static String field_b;
@@ -9,7 +9,7 @@ final class jk {
     final static void setOverlayCenter(int param0, int param1, int param2) {
         ViewportSizingController.field_q = param0;
         if (param1 > -100) {
-          jk.setOverlayCenter(119, 19, 124);
+          OverlayAndSoundEffectState.setOverlayCenter(119, 19, 124);
           GuestPlayConfirmationForm.field_F = param2;
           return;
         }

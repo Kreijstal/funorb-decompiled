@@ -39,7 +39,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var7 = (CharSequence) ((Object) param3);
             var4_long = WeightedObjectCacheEntry.encodeBase37AccountName((byte) -81, var7);
           }
-          stackIn_6_0 = ie.createLoginCredentials(var4_long, param2, param1, (String) (var6), (byte) -124);
+          stackIn_6_0 = AccountIdentifierAndResourceSupport.createLoginCredentials(var4_long, param2, param1, (String) (var6), (byte) -124);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -184,7 +184,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (null != this.field_O) {
             this.field_O.field_y = (WidgetRenderer) ((Object) var6);
           }
-          this.field_H.field_n = ie.field_a;
+          this.field_H.field_n = AccountIdentifierAndResourceSupport.field_a;
           if (this.field_O != null) {
             this.field_O.field_n = DefaultTextWidgetRenderer.field_g;
           }
@@ -357,9 +357,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (param0 == this.field_J) {
                 if (!this.field_L) {
                   if (!this.field_I) {
-                    ie.requestGuestPlay((byte) 93);
+                    AccountIdentifierAndResourceSupport.requestGuestPlay((byte) 93);
                   } else {
-                    ModalDialog.m(param4 ^ 1217388583);
+                    ModalDialog.showGuestPlayConfirmation(param4 ^ 1217388583);
                   }
                 } else {
                   PendingRankingTableRequest.a((byte) -58);

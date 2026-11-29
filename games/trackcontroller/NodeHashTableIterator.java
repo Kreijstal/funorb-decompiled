@@ -43,7 +43,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_d = null;
     }
 
-    final static void a(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, int param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, int param3, PacketBuffer param4) {
         try {
           MidiVoice.writeEncryptedCredentialBlock(param2, param0, param4.position, param4.payload, param3, (byte) 77, param1);
         } catch (RuntimeException runtimeException) {
@@ -83,7 +83,7 @@ final class NodeHashTableIterator implements Iterator {
         return var3;
     }
 
-    final static Sprite a(int param0, int param1, byte param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, byte param2) {
         int var6 = TrackController.field_F ? 1 : 0;
         Sprite var7 = new Sprite(param1, param1);
         Sprite var3 = var7;
@@ -106,13 +106,13 @@ final class NodeHashTableIterator implements Iterator {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearConnectionPromptReference(int param0) {
         if (param0 == 31399) {
           field_f = null;
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        NodeHashTableIterator.a((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -9, (PacketBuffer) null);
+        NodeHashTableIterator.writeEncryptedCredentialPayload((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -9, (PacketBuffer) null);
         field_f = null;
     }
 

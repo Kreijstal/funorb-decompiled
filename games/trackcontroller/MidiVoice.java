@@ -51,8 +51,8 @@ final class MidiVoice extends IntrusiveNode {
         var10 = TrackController.field_F ? 1 : 0;
         try {
           var7_int = ArchiveRequestConnection.a((byte) -39, param2);
-          if (null == oj.field_b) {
-            oj.field_b = new java.security.SecureRandom();
+          if (null == FullscreenAndProjectionSupport.field_b) {
+            FullscreenAndProjectionSupport.field_b = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
@@ -62,7 +62,7 @@ final class MidiVoice extends IntrusiveNode {
             field_E = (Sprite) null;
           }
           while (4 > var9) {
-            var8[var9] = oj.field_b.nextInt();
+            var8[var9] = FullscreenAndProjectionSupport.field_b.nextInt();
             var9++;
           }
           if (null == StripedProgressWidget.field_H ||
@@ -200,8 +200,8 @@ final class MidiVoice extends IntrusiveNode {
           FullscreenNoticeType.field_b = param0;
           CanvasInputAndProgressSupport.field_k = param3;
           EmailLoginCredentials.field_f = param2;
-          jk.setOverlayCenter(SoftwareRasterizer.field_k / param1, -120, SoftwareRasterizer.stride / 2);
-          vb.a(param3.field_H, param0.field_H + param0.field_u, param1 - 107, param0.field_H, param3.field_H + param3.field_u);
+          OverlayAndSoundEffectState.setOverlayCenter(SoftwareRasterizer.field_k / param1, -120, SoftwareRasterizer.stride / 2);
+          OverlayAndReflectionConfiguration.setOverlayRowGeometry(param3.field_H, param0.field_H + param0.field_u, param1 - 107, param0.field_H, param3.field_H + param3.field_u);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ha.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

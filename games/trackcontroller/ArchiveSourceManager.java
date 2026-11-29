@@ -17,7 +17,7 @@ final class ArchiveSourceManager {
           field_h = (String) null;
         }
         MidiFile var2 = (MidiFile) null;
-        rg.a((MidiFile) null, 14915);
+        ClientPlatformState.playMidiScoreAtFullVolume((MidiFile) null, 14915);
     }
 
     final void pollArchiveSources(byte param0) {

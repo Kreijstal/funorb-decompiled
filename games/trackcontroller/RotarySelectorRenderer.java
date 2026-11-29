@@ -29,7 +29,7 @@ final class RotarySelectorRenderer implements WidgetRenderer {
         if (null == CanvasInputAndProgressSupport.field_i) {
           return false;
         }
-        if (ka.field_b != SoundCache.field_a) {
+        if (PlayerNameAndScoreState.field_b != SoundCache.field_a) {
           return false;
         }
         return true;

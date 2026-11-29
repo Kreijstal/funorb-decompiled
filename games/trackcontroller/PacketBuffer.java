@@ -119,7 +119,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static String a(byte param0, int param1, int param2) {
+    final static String formatPageIndicator(byte param0, int param1, int param2) {
         if (param0 != 22) {
           return (String) null;
         }
@@ -233,7 +233,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$6] = (byte)(int)param0;
     }
 
-    final static int d(byte param0, int param1) {
+    final static int signedBitLength(byte param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {
@@ -395,7 +395,7 @@ class PacketBuffer extends IntrusiveNode {
         } while (this.payload[fieldTemp$0] != 0);
         var3 = -1 + (-var2 + this.position);
         if (var3 != param0) {
-          return ka.decodeCp1252String(var2, param0 ^ -129, this.payload, var3);
+          return PlayerNameAndScoreState.decodeCp1252String(var2, param0 ^ -129, this.payload, var3);
         }
         return "";
     }
@@ -412,9 +412,9 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static java.awt.Container c(byte param0) {
+    final static java.awt.Container getActiveAppletContainer(byte param0) {
         if (param0 > -105) {
-          PacketBuffer.a((byte) -126, -44, 61);
+          PacketBuffer.formatPageIndicator((byte) -126, -44, 61);
         }
         if (null != TrackTileSprites.field_s) {
           return (java.awt.Container) ((Object) TrackTileSprites.field_s);
@@ -558,7 +558,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var4 == 0) {
           return "";
         }
-        return ka.decodeCp1252String(var3, param0 - 128, this.payload, var4);
+        return PlayerNameAndScoreState.decodeCp1252String(var3, param0 - 128, this.payload, var4);
     }
 
     final void writeVarInt(byte param0, int param1) {
@@ -580,7 +580,7 @@ class PacketBuffer extends IntrusiveNode {
         this.writeByte(param1 & 127, (byte) -104);
     }
 
-    final static void a(byte param0) {
+    final static void drawStartupLogoMeshes(byte param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -678,7 +678,7 @@ class PacketBuffer extends IntrusiveNode {
             for (var18 = 0; var18 < 3; var18++) {
               GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + AchievementResponsesAndAudioSettings.field_c[var15][var18];
             }
-            oj.projectMeshAndQueueFaces(9, true, false, var17, GameServiceMode.field_a, ByteArrayPoolSupport.field_a, false);
+            FullscreenAndProjectionSupport.projectMeshAndQueueFaces(9, true, false, var17, GameServiceMode.field_a, ByteArrayPoolSupport.field_a, false);
             SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);
           }
           return;

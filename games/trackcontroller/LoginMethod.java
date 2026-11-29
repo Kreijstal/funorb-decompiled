@@ -223,7 +223,7 @@ final class LoginMethod {
             if (DisplayModeAndClientState.field_c == 2) {
               QuickChatPhraseDefinition.field_u = new BufferedSocket((java.net.Socket) (FullscreenStatusDialog.field_V.result), GamePacketAndLoginState.field_d);
               var2 = new PacketBuffer(13);
-              ModalDialog.a(MouseXAndInputSupport.field_a, var2, 17, LabeledWidgetContainer.field_T, GameStringTable.field_j);
+              ModalDialog.writeUpdateServerHandshake(MouseXAndInputSupport.field_a, var2, 17, LabeledWidgetContainer.field_T, GameStringTable.field_j);
               var2.writeByte(15, (byte) -100);
               var2.writeInt(false, StatefulWidgetTheme.field_r);
               QuickChatPhraseDefinition.field_u.enqueueWrite(-128, var2.payload, 13, 0);

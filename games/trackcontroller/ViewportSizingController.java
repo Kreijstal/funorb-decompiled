@@ -42,7 +42,7 @@ final class ViewportSizingController {
             }
           }
           if (this.field_s == AccountCreationResultPanel.field_pb &&
-            wf.field_b == this.field_h) {
+            AccountCreationAndLoadingSupport.field_b == this.field_h) {
             return;
           }
           this.field_b.resizeViewport(this.field_s, this.field_h, (byte) 4);
@@ -117,7 +117,7 @@ final class ViewportSizingController {
               if (AccountCreationResultPanel.field_pb != var2) {
                 this.field_b.resizeViewport(var2, var3, (byte) 4);
               } else {
-                if (var3 != wf.field_b) {
+                if (var3 != AccountCreationAndLoadingSupport.field_b) {
                   this.field_b.resizeViewport(var2, var3, (byte) 4);
                 }
               }
@@ -139,7 +139,7 @@ final class ViewportSizingController {
                 if (AccountCreationResultPanel.field_pb != var2) {
                   this.field_b.resizeViewport(var2, var3, (byte) 4);
                 } else {
-                  if (var3 != wf.field_b) {
+                  if (var3 != AccountCreationAndLoadingSupport.field_b) {
                     this.field_b.resizeViewport(var2, var3, (byte) 4);
                   }
                 }
@@ -152,13 +152,13 @@ final class ViewportSizingController {
                 if (AccountCreationResultPanel.field_pb != var2) {
                   this.field_b.resizeViewport(var2, var3, (byte) 4);
                 } else {
-                  if (var3 != wf.field_b) {
+                  if (var3 != AccountCreationAndLoadingSupport.field_b) {
                     this.field_b.resizeViewport(var2, var3, (byte) 4);
                   }
                 }
               } else {
                 if (AccountCreationResultPanel.field_pb == var2 &&
-                  var3 == wf.field_b) {
+                  var3 == AccountCreationAndLoadingSupport.field_b) {
                   if (0 >= this.field_j) {
                     return;
                   }
@@ -182,7 +182,7 @@ final class ViewportSizingController {
           if (AccountCreationResultPanel.field_pb != var2) {
             this.field_b.resizeViewport(var2, var3, (byte) 4);
           } else {
-            if (var3 != wf.field_b) {
+            if (var3 != AccountCreationAndLoadingSupport.field_b) {
               this.field_b.resizeViewport(var2, var3, (byte) 4);
             }
           }
@@ -202,7 +202,7 @@ final class ViewportSizingController {
               this.canUseAdaptiveSize(-92);
             }
             if (AccountCreationResultPanel.field_pb != var2 ||
-              var3 != wf.field_b) {
+              var3 != AccountCreationAndLoadingSupport.field_b) {
               this.field_b.resizeViewport(var2, var3, (byte) 4);
             }
             decompiledFrameRemainder0 = false;
@@ -213,7 +213,7 @@ final class ViewportSizingController {
             if (AccountCreationResultPanel.field_pb != var2) {
               this.field_b.resizeViewport(var2, var3, (byte) 4);
             } else {
-              if (var3 != wf.field_b) {
+              if (var3 != AccountCreationAndLoadingSupport.field_b) {
                 this.field_b.resizeViewport(var2, var3, (byte) 4);
               }
             }
@@ -226,7 +226,7 @@ final class ViewportSizingController {
               }
               return;
             }
-            if (var3 != wf.field_b) {
+            if (var3 != AccountCreationAndLoadingSupport.field_b) {
               this.field_b.resizeViewport(var2, var3, (byte) 4);
             }
           }
@@ -258,11 +258,11 @@ final class ViewportSizingController {
     }
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
-        this.field_p = wf.field_b;
+        this.field_p = AccountCreationAndLoadingSupport.field_b;
         this.field_n = AccountCreationResultPanel.field_pb;
         this.field_b.resizeViewport(this.field_f, this.field_v, (byte) 4);
         RotatedTrackSpriteFrames.field_c = false;
-        FullscreenFocusCanvas var2 = ProxyAuthenticationRequiredException.createFullscreenCanvas(param0, this.field_v, this.field_f, (byte) 28, rg.field_c, 0);
+        FullscreenFocusCanvas var2 = ProxyAuthenticationRequiredException.createFullscreenCanvas(param0, this.field_v, this.field_f, (byte) 28, ClientPlatformState.field_c, 0);
         if (var2 != null) {
           return var2;
         }

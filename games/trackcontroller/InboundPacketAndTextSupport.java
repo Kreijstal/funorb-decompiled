@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uk {
+final class InboundPacketAndTextSupport {
     static String field_e;
     static String field_d;
     static int field_c;
     static int clickButton;
     static int field_b;
 
-    final static int a(int param0) {
+    final static int getPendingRequestTickCount(int param0) {
         if (param0 != 0) {
           field_d = (String) null;
           return ProgressRequestQueue.idleTicks;
@@ -97,14 +97,14 @@ final class uk {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearTooltipAndCancelText(int param0) {
         if (param0 == 10) {
           field_e = null;
           field_d = null;
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        uk.parseDecimalInteger((CharSequence) null, -37);
+        InboundPacketAndTextSupport.parseDecimalInteger((CharSequence) null, -37);
         field_e = null;
         field_d = null;
     }

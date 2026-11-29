@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ta {
+final class Cp1252AndAccountSupport {
     static Random field_c;
     static String field_a;
     static int[] field_b;
@@ -38,7 +38,7 @@ final class ta {
                 return;
               }
               var9 = (byte[]) null;
-              ta.decodeCp1252Bytes(-89, (byte[]) null);
+              Cp1252AndAccountSupport.decodeCp1252Bytes(-89, (byte[]) null);
               return;
             }
             var10 = param2;
@@ -72,7 +72,7 @@ final class ta {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 32200) {
-            stackIn_4_0 = ka.decodeCp1252String(0, param0 - 32329, param1, param1.length);
+            stackIn_4_0 = PlayerNameAndScoreState.decodeCp1252String(0, param0 - 32329, param1, param1.length);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

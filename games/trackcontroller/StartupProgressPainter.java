@@ -30,7 +30,7 @@ final class StartupProgressPainter {
             }
             if (param0) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, AccountCreationResultPanel.field_pb, wf.field_b);
+              var9.fillRect(0, 0, AccountCreationResultPanel.field_pb, AccountCreationAndLoadingSupport.field_b);
             }
             if (param2 == null) {
               param2 = new java.awt.Color(140, 17, 17);
@@ -49,12 +49,12 @@ final class StartupProgressPainter {
               var10.setFont(SpriteBackedButtonRenderer.field_s);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param3, (304 - param3.length() * 6) / 2, 22);
-              var9.drawImage(WeightedObjectCache.field_i, AccountCreationResultPanel.field_pb / 2 - 152, wf.field_b / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(WeightedObjectCache.field_i, AccountCreationResultPanel.field_pb / 2 - 152, AccountCreationAndLoadingSupport.field_b / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;
               var7 = -152 + AccountCreationResultPanel.field_pb / 2;
-              var8 = wf.field_b / 2 - 18;
+              var8 = AccountCreationAndLoadingSupport.field_b / 2 - 18;
               var9.setColor(param2);
               var9.drawRect(var7, var8, 303, 33);
               var9.fillRect(var7 + 2, var8 + 2, param1 * 3, 30);
@@ -70,7 +70,7 @@ final class StartupProgressPainter {
             }
             var9.setFont(SpriteBackedButtonRenderer.field_s);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(InterfaceFontAndSpriteResources.field_c, AccountCreationResultPanel.field_pb / 2 - 6 * InterfaceFontAndSpriteResources.field_c.length() / 2, wf.field_b / 2 - 26);
+            var9.drawString(InterfaceFontAndSpriteResources.field_c, AccountCreationResultPanel.field_pb / 2 - 6 * InterfaceFontAndSpriteResources.field_c.length() / 2, AccountCreationAndLoadingSupport.field_b / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

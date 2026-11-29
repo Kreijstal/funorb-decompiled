@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od {
+final class CameraDepthAndAccountState {
     static QuickChatPhraseCache field_a;
     static SoundCache field_d;
     static String field_b;

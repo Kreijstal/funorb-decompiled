@@ -41,7 +41,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           String var4 = (String) null;
           discarded$0 = this.addLabeledFieldWithValidationIcon((byte) 51, 67, (UiWidget) null, -67, (String) null);
         }
-        return wf.beginAccountCreation((byte) 29, this.field_F.field_s, this.field_J.field_s, this.field_M.field_s, this, this.field_O.field_G, var2);
+        return AccountCreationAndLoadingSupport.beginAccountCreation((byte) 29, this.field_F.field_s, this.field_J.field_s, this.field_M.field_s, this, this.field_O.field_G, var2);
     }
 
     public AccountRegistrationPanel() {
@@ -83,11 +83,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.field_y = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -56, new String[]{this.getLinkOpenMarkup(-9700), this.getLinkCloseMarkup(true)}, EmailValidationResult.field_d);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(170, we.field_b, 5, var3, this.field_M);
+        var3 = var3 + this.addLabeledField(170, LeaderboardRequestAndAccountSupport.field_b, 5, var3, this.field_M);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", 20, EmailConfirmationResources.field_b, this.field_I, 170, -1, var3) + 5);
         var3 = var3 + this.addLabeledField(170, DisplayModeAndClientState.field_d, 5, var3, this.field_J);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, PendingRankingTableRequest.field_r, 127, 170, SecondaryNodeHashTableWithCursor.field_c, this.field_E) + 5);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, KeyCodeAndFontSupport.field_b, 127, 170, rg.field_a, this.field_F) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, KeyCodeAndFontSupport.field_b, 127, 170, ClientPlatformState.field_a, this.field_F) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon((byte) -128, 170, this.field_L, var3, TextFieldValidator.field_j);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_O, true, -120 + this.field_x, 5, InterfaceFontAndSpriteResources.field_a, 11579568, GameKeyHandler.field_c);
         this.addChild(false, var4);
@@ -193,7 +193,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         boolean discarded$1 = false;
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ud var4 = null;
+        OverlayAndLoadingStatus var4 = null;
         FieldValidatorProvider var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -298,14 +298,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (!KeyCodeAndFontSupport.hasOpenGameDialog((byte) -88)) {
             if (null != AccountCreationResultPanel.field_rb &&
               AccountCreationResultPanel.field_rb.field_b) {
-              oj.exitFullscreenAndRestoreCanvas(-93);
+              FullscreenAndProjectionSupport.exitFullscreenAndRestoreCanvas(-93);
               GameScreen.field_b.showDialog((byte) -84, new FullscreenStatusDialog(GameScreen.field_b, DelegatingCanvas.field_b));
             }
             return;
           }
           GameScreen.field_b.processPointerInput(FullscreenStatusDialog.field_T, true, false, LoginMethod.field_b);
           GameScreen.field_b.advanceDialogs(true);
-          while (MidiInstrumentPatch.e(127)) {
+          while (MidiInstrumentPatch.pollKeyboardEvent(127)) {
             GameScreen.field_b.processKeyInput(LoginAndAchievementPackets.field_d, 3931, GameKeyboardAndMusicState.field_d);
           }
           if (param0 < 87) {
@@ -620,7 +620,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               discarded$1 = this.submitRegistration(-27163);
             }
           } else {
-            ModalDialog.m(-1217366687);
+            ModalDialog.showGuestPlayConfirmation(-1217366687);
           }
           if (param4 != -27322) {
             this.field_E = (ValidatedTextField) null;

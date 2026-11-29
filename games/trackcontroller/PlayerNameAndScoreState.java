@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka {
+final class PlayerNameAndScoreState {
     static boolean field_a;
     static IntrusiveDeque field_d;
     static int[] field_f;

@@ -160,7 +160,7 @@ final class GameScreenMenuLayout {
 
     final static Archive openGameResourceArchive(int param0, byte param1) {
         int var2 = 19 / ((param1 - 24) / 42);
-        return ByteStorage.a(true, param0, false, false, 1, 9);
+        return ByteStorage.openCachedResourceArchive(true, param0, false, false, 1, 9);
     }
 
     static {

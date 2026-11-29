@@ -15,9 +15,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         param1 = param1 & 8191;
         if (4096 > param1) {
-          return param1 >= 2048 ? -ta.field_b[param1 - 2048] : ta.field_b[2048 - param1];
+          return param1 >= 2048 ? -Cp1252AndAccountSupport.field_b[param1 - 2048] : Cp1252AndAccountSupport.field_b[2048 - param1];
         }
-        return param1 >= 6144 ? ta.field_b[-6144 + param1] : -ta.field_b[6144 - param1];
+        return param1 >= 6144 ? Cp1252AndAccountSupport.field_b[-6144 + param1] : -Cp1252AndAccountSupport.field_b[6144 - param1];
     }
 
     final static void k(int param0) {
@@ -62,7 +62,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        ud var6;
+        OverlayAndLoadingStatus var6;
         TextWidgetRenderer var8;
         int var9;
         int var10;
@@ -72,7 +72,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         Sprite var14;
         Sprite var15;
         Sprite var16;
-        ud var6Lifetime1;
+        OverlayAndLoadingStatus var6Lifetime1;
         var13 = TrackController.field_F ? 1 : 0;
         if (param3 != 29221) {
           return;

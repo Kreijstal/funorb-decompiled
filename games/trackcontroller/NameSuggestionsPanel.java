@@ -35,7 +35,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
             }
             var4 = new byte[var3_int];
             param1.position = param1.position + MidiPlayer.field_v.decodeHuffmanBytes(param1.payload, param1.position, 0, 0, var3_int, var4);
-            var5 = ka.decodeCp1252String(0, -129, var4, var3_int);
+            var5 = PlayerNameAndScoreState.decodeCp1252String(0, -129, var4, var3_int);
             stackIn_6_0 = var5;
             return stackIn_6_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

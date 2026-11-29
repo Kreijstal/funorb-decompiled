@@ -18,14 +18,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.nameAvailable = false;
     }
 
-    final ud getValidationStatus(int param0, String param1) {
+    final OverlayAndLoadingStatus getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        ud stackIn_3_0 = null;
-        ud stackIn_6_0 = null;
-        ud stackIn_13_0 = null;
-        ud stackIn_18_0 = null;
+        OverlayAndLoadingStatus stackIn_3_0 = null;
+        OverlayAndLoadingStatus stackIn_6_0 = null;
+        OverlayAndLoadingStatus stackIn_13_0 = null;
+        OverlayAndLoadingStatus stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -37,7 +37,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (param0 > -106) {
-            stackIn_6_0 = (ud) null;
+            stackIn_6_0 = (OverlayAndLoadingStatus) null;
             return stackIn_6_0;
           }
           if (!param1.equals(this.checkedName)) {
@@ -140,7 +140,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
             if (var3_int != 0) {
               if (TrackAnimationParticle.field_i) {
-                param2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, od.field_b);
+                param2 = PendingProgressSubmission.substituteIndexedPlaceholders((byte) -73, new String[]{param2}, CameraDepthAndAccountState.field_b);
               }
               if (ArchiveIndex.field_h) {
                 param2 = MouseInputHandler.field_a;

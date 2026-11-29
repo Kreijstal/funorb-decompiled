@@ -14,9 +14,9 @@ abstract class SpriteState extends DualLinkNode {
     static PendingRankingTableRequest field_w;
     int field_s;
 
-    final static int g(int param0) {
+    final static int getHoveredTooltipIndex(int param0) {
         if (param0 != 1) {
-          SpriteState.f(-106);
+          SpriteState.lowerSoundEffectsVolume(-106);
         }
         if (!GameApplet.field_k && RotarySelectionButton.field_L >= BufferedSocket.field_o &&
           !(BufferedSocket.field_o + NineSliceFramePainter.field_a <= RotarySelectionButton.field_L)) {
@@ -25,22 +25,22 @@ abstract class SpriteState extends DualLinkNode {
         return -1;
     }
 
-    final static void f(int param0) {
+    final static void lowerSoundEffectsVolume(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (32 >= CanvasAndMusicOutput.field_d) {
-          SocketArchiveRequestConnection.a(0, (byte) -74);
+          SocketArchiveRequestConnection.setSoundEffectsVolume(0, (byte) -74);
         } else {
           var1 = CanvasAndMusicOutput.field_d % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          SocketArchiveRequestConnection.a(-var1 + CanvasAndMusicOutput.field_d, (byte) -74);
+          SocketArchiveRequestConnection.setSoundEffectsVolume(-var1 + CanvasAndMusicOutput.field_d, (byte) -74);
         }
         var1Lifetime1 = 67 / ((-19 - param0) / 48);
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] buildNineSlicePanelSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         Sprite[] var10;

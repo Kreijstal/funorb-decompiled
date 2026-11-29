@@ -127,7 +127,7 @@ final class WeightedObjectCache {
               param1.readBits(0, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param1.readBits(0, PacketBuffer.d((byte) -98, -1 + var5));
+              var6_int = param1.readBits(0, PacketBuffer.signedBitLength((byte) -98, -1 + var5));
               var4[var5] = var4[var6_int];
             }
           }

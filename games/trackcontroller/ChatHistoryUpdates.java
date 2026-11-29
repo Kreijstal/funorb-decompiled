@@ -31,10 +31,10 @@ final class ChatHistoryUpdates {
 
     final synchronized static long correctedCurrentTimeMillis(boolean param0) {
         long var1 = System.currentTimeMillis();
-        if (we.field_c > var1) {
-          ProgressRequestQueue.field_b = ProgressRequestQueue.field_b + (we.field_c - var1);
+        if (LeaderboardRequestAndAccountSupport.field_c > var1) {
+          ProgressRequestQueue.field_b = ProgressRequestQueue.field_b + (LeaderboardRequestAndAccountSupport.field_c - var1);
         }
-        we.field_c = var1;
+        LeaderboardRequestAndAccountSupport.field_c = var1;
         if (param0) {
           field_c = (String) null;
         }

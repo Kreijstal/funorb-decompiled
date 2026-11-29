@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oj {
+final class FullscreenAndProjectionSupport {
     static java.security.SecureRandom field_b;
     static IntrusiveDeque field_d;
     static String field_c;
@@ -98,14 +98,14 @@ final class oj {
               stackIn_62_1 = -51;
               if (var30 == 0) {
                 if (stackIn_62_0 > stackIn_62_1) {
-                  od.field_c[var23Lifetime2] = -2147483648;
+                  CameraDepthAndAccountState.field_c[var23Lifetime2] = -2147483648;
                 } else {
                   ProjectedVertexXCoordinates.field_b[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   PasswordValidator.field_r[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
                   }
-                  od.field_c[var23Lifetime2] = var29Lifetime1;
+                  CameraDepthAndAccountState.field_c[var23Lifetime2] = var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
@@ -133,7 +133,7 @@ final class oj {
                   var24Lifetime1 = param3.field_L[var23Lifetime2];
                   var25Lifetime1 = param3.field_h[var23Lifetime2];
                   var26Lifetime1 = param3.field_t[var23Lifetime2];
-                  vj.field_c[var23Lifetime2] = (var25Lifetime1 * var15 + var24Lifetime1 * var12 + var26Lifetime1 * var18 >> 16) + var9;
+                  AchievementAndResultResources.field_c[var23Lifetime2] = (var25Lifetime1 * var15 + var24Lifetime1 * var12 + var26Lifetime1 * var18 >> 16) + var9;
                   NodeHashTable.field_k[var23Lifetime2] = (var25Lifetime1 * var16 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16) + var10;
                   DiskCacheWorker.field_d[var23Lifetime2] = (var14 * var24Lifetime1 - (-(var17 * var25Lifetime1) - var20 * var26Lifetime1) >> 16) + var11;
                   var24Lifetime1 = param3.field_f[var23Lifetime2];
@@ -166,7 +166,7 @@ final class oj {
                 var17 = param4[11];
                 var18 = 0;
                 while (!(var18 >= param3.field_l)) {
-                  stackIn_62_0 = wf.field_c.length;
+                  stackIn_62_0 = AccountCreationAndLoadingSupport.field_c.length;
                   stackIn_62_1 = var18;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -177,7 +177,7 @@ final class oj {
                   var19 = param3.field_j[var18];
                   var20 = param3.field_R[var18];
                   var21Lifetime2 = param3.field_b[var18];
-                  wf.field_c[var18] = var15 * var21Lifetime2 + (var9 * var19 + var20 * var12) >> 16;
+                  AccountCreationAndLoadingSupport.field_c[var18] = var15 * var21Lifetime2 + (var9 * var19 + var20 * var12) >> 16;
                   GameShell.field_y[var18] = var21Lifetime2 * var16 + var10 * var19 + var20 * var13 >> 16;
                   LevelData.field_w[var18] = var21Lifetime2 * var17 + var20 * var14 + var11 * var19 >> 16;
                   var18++;
@@ -255,7 +255,7 @@ final class oj {
             return;
           }
           CanvasInputAndProgressSupport.detachCanvasInputListeners(-32652, AccountCreationResultPanel.field_rb);
-          AccountCreationResultPanel.field_rb.exitFullscreen(rg.field_c, 5474);
+          AccountCreationResultPanel.field_rb.exitFullscreen(ClientPlatformState.field_c, 5474);
           AccountCreationResultPanel.field_rb = null;
           if (param0 > -74) {
             field_b = (java.security.SecureRandom) null;

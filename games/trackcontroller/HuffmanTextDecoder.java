@@ -18,9 +18,9 @@ final class HuffmanTextDecoder {
 
     final static void clearSpriteDecodeBuffers(int param0) {
         PendingAchievementSubmission.field_p = null;
-        ka.field_f = null;
+        PlayerNameAndScoreState.field_f = null;
         CrossfadingMidiPcmStream.field_z = null;
-        vb.field_a = null;
+        OverlayAndReflectionConfiguration.field_a = null;
         if (param0 >= 21) {
           SliderWidget.field_M = (byte[][]) null;
           AccountNameValidationResult.field_f = null;

@@ -5,7 +5,7 @@ final class DiskArchiveRequest extends AsyncRequest {
     int field_y;
     DiskArchiveStore field_A;
     byte[] field_z;
-    static ud field_x;
+    static OverlayAndLoadingStatus field_x;
     static long[][] field_B;
     static long[] field_D;
     static Archive field_C;
@@ -57,7 +57,7 @@ final class DiskArchiveRequest extends AsyncRequest {
         long var10 = 0L;
         long var12 = 0L;
         int var14 = 0;
-        field_x = new ud();
+        field_x = new OverlayAndLoadingStatus();
         field_B = new long[8][256];
         field_D = new long[11];
         int var0 = 0;

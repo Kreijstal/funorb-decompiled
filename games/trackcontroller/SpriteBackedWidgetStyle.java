@@ -205,7 +205,7 @@ final class SpriteBackedWidgetStyle {
           var41 = var50;
           var8 = var41;
           var65 = new int[param7.field_l];
-          var62 = wf.field_c;
+          var62 = AccountCreationAndLoadingSupport.field_c;
           var63 = GameShell.field_y;
           var64 = LevelData.field_w;
           for (var13 = 0; var13 < param7.field_l; var13++) {
@@ -245,19 +245,19 @@ final class SpriteBackedWidgetStyle {
             var15Lifetime1 = param7.field_O[var14Lifetime1];
             var16 = param7.field_g[var14Lifetime1];
             var17 = param7.field_d[var14Lifetime1];
-            if (wf.field_c.length <= param7.field_G[var14Lifetime1]) {
+            if (AccountCreationAndLoadingSupport.field_c.length <= param7.field_G[var14Lifetime1]) {
               stackIn_26_0 = -1;
             } else {
               stackIn_26_0 = param7.field_G[var14Lifetime1];
             }
             var18 = stackIn_26_0;
-            if (param7.field_r[var14Lifetime1] < wf.field_c.length) {
+            if (param7.field_r[var14Lifetime1] < AccountCreationAndLoadingSupport.field_c.length) {
               stackIn_29_0 = param7.field_r[var14Lifetime1];
             } else {
               stackIn_29_0 = -1;
             }
             var19 = stackIn_29_0;
-            if (wf.field_c.length > param7.field_J[var14Lifetime1]) {
+            if (AccountCreationAndLoadingSupport.field_c.length > param7.field_J[var14Lifetime1]) {
               stackIn_32_0 = param7.field_J[var14Lifetime1];
             } else {
               stackIn_32_0 = -1;
@@ -531,7 +531,7 @@ final class SpriteBackedWidgetStyle {
           Model var6 = (Model) null;
           SpriteBackedWidgetStyle.a(-47, 76, (byte) -78, -114, -61, 88, -14, (Model) null);
         }
-        return SpriteState.a(param4, 1, 1, param3, param1, param0, 1, 3, -119);
+        return SpriteState.buildNineSlicePanelSprites(param4, 1, 1, param3, param1, param0, 1, 3, -119);
     }
 
     final SpriteBackedWidgetStyle setHorizontalOffset(int param0, int param1) {

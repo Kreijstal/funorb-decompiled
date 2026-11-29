@@ -116,7 +116,7 @@ final class LevelView extends LevelGrid {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param1, ka.field_f, vb.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, SliderWidget.field_M);
+          var2 = new BinaryBitmapFont(param1, PlayerNameAndScoreState.field_f, OverlayAndReflectionConfiguration.field_a, PendingAchievementSubmission.field_p, AccountNameValidationResult.field_f, SliderWidget.field_M);
           if (param0 != -502) {
             field_v = 93;
           }
@@ -189,7 +189,7 @@ final class LevelView extends LevelGrid {
           this.field_D = var8;
           this.field_u = var7_int;
           this.tileFlags[var7_int][var8] = CheckmarkCheckboxRenderer.bitwiseXor(64, param1[var7_int][var8]);
-          this.field_F = ud.a((byte) -56, this.tileFlags[var7_int][var8]);
+          this.field_F = OverlayAndLoadingStatus.getPreferredTrackConnection((byte) -56, this.tileFlags[var7_int][var8]);
           this.field_s = TrackConnectionMasks.resolveTrackConnectionMask(this.tileFlags[var7_int][var8], -1932340400, this.field_F);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

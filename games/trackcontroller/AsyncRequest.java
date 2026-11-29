@@ -5,7 +5,7 @@ abstract class AsyncRequest extends DualLinkNode {
     boolean field_q;
     volatile boolean field_w;
     static ViewportSizingController field_u;
-    static ud field_t;
+    static OverlayAndLoadingStatus field_t;
     static String field_s;
     boolean field_v;
     static String field_r;
@@ -212,7 +212,7 @@ abstract class AsyncRequest extends DualLinkNode {
     static {
         field_u = null;
         field_s = "Account created successfully!";
-        field_t = new ud();
+        field_t = new OverlayAndLoadingStatus();
         field_o = new char[128];
         field_r = null;
         field_p = new GameScreen[17];

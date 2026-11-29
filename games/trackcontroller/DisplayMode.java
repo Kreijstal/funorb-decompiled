@@ -39,7 +39,7 @@ final class DisplayMode {
               WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, AccountIdentifierAndResourceSupport.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
@@ -50,7 +50,7 @@ final class DisplayMode {
                 QuickChatPhraseCache.a(false, 0, param1);
                 CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
-                EmailFormatValidator.a((byte) 85, param2);
+                EmailFormatValidator.presentClientRaster((byte) 85, param2);
               }
             }
           }
@@ -94,7 +94,7 @@ final class DisplayMode {
               WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, AccountIdentifierAndResourceSupport.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
@@ -105,7 +105,7 @@ final class DisplayMode {
                 QuickChatPhraseCache.a(false, 0, param1);
                 CanvasAndMusicOutput.drawRasterToCanvas(param2, 0, 0, 2901);
               } else {
-                EmailFormatValidator.a((byte) 85, param2);
+                EmailFormatValidator.presentClientRaster((byte) 85, param2);
               }
             }
           }

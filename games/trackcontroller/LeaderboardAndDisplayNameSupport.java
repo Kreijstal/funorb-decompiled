@@ -17,7 +17,7 @@ final class LeaderboardAndDisplayNameSupport {
         RuntimeException decompiledCaughtException = null;
         var4 = TrackController.field_F ? 1 : 0;
         try {
-          if (!ka.isValidAccountName(param1, param2, -2)) {
+          if (!PlayerNameAndScoreState.isValidAccountName(param1, param2, -2)) {
             return false;
           }
           var3_int = 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class we {
+abstract class LeaderboardRequestAndAccountSupport {
     static String field_a;
     static long field_c;
     static String field_b;
@@ -10,7 +10,7 @@ abstract class we {
         try {
           AchievementResponsesAndAudioSettings.writeAppletSessionCookie(param1, param0 ^ 1263, "");
           if (param0 != 0) {
-            we.clearStaticReferences((byte) 108);
+            LeaderboardRequestAndAccountSupport.clearStaticReferences((byte) 108);
           }
           ChatMessageRecord.reloadAppletPage(param1, param0 - 1);
         } catch (RuntimeException runtimeException) {
@@ -18,18 +18,18 @@ abstract class we {
         }
     }
 
-    final static void a(int param0, int param1, int param2, NineSliceFrame param3) {
+    final static void checkOverlayConfigurationGuard(int param0, int param1, int param2, NineSliceFrame param3) {
         try {
           if (param1 <= 64) {
             NineSliceFrame var5 = (NineSliceFrame) null;
-            we.a(-85, 1, -73, (NineSliceFrame) null);
+            LeaderboardRequestAndAccountSupport.checkOverlayConfigurationGuard(-85, 1, -73, (NineSliceFrame) null);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "we.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, PendingHighscoreSubmission param1, byte param2) {
+    final static void writeLeaderboardQueryPacket(int param0, PendingHighscoreSubmission param1, byte param2) {
         BitPacketBuffer var8 = null;
         BitPacketBuffer var9 = null;
         int var4 = 0;

@@ -22,7 +22,7 @@ final class MovingBlock extends IntrusiveNode {
         int var2 = 0;
         int var3 = 112 / ((-44 - param0) / 39);
         while (var2 < StatefulWidgetTheme.field_o) {
-          var1[var2] = new IndexedSprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], SliderWidget.field_M[var2], CrossfadingMidiPcmStream.field_z);
+          var1[var2] = new IndexedSprite(NamedRgbSpriteLoader.field_a, CrossfadingMidiPcmStream.field_p, PlayerNameAndScoreState.field_f[var2], OverlayAndReflectionConfiguration.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], SliderWidget.field_M[var2], CrossfadingMidiPcmStream.field_z);
           var2++;
         }
         HuffmanTextDecoder.clearSpriteDecodeBuffers(112);
@@ -41,7 +41,7 @@ final class MovingBlock extends IntrusiveNode {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (CanvasInputAndProgressSupport.field_i != null && (param1 < 0 ||
-            SoundCache.field_a == ka.field_b)) {
+            SoundCache.field_a == PlayerNameAndScoreState.field_b)) {
             if (param0 != -1) {
               return;
             }
@@ -164,8 +164,8 @@ final class MovingBlock extends IntrusiveNode {
             LevelView.field_C.position = 0;
             if (param0 == null) {
               PasswordValidator.field_p.position = 0;
-              PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
-              PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
+              PasswordValidator.field_p.writeInt(false, Cp1252AndAccountSupport.field_c.nextInt());
+              PasswordValidator.field_p.writeInt(false, Cp1252AndAccountSupport.field_c.nextInt());
               stackIn_17_0 = PasswordValidator.field_p;
               if (param3.shouldIncludeIdentifierInRequest(-107)) {
                 stackIn_18_1 = var14;
@@ -183,7 +183,7 @@ final class MovingBlock extends IntrusiveNode {
               LevelView.field_C.writeByte(16, (byte) -87);
               LevelView.field_C.position = LevelView.field_C.position + 1;
               var9 = LevelView.field_C.position;
-              NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
+              NodeHashTableIterator.writeEncryptedCredentialPayload(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
               LevelView.field_C.backpatchByteLength(true, -var9 + LevelView.field_C.position);
             } else {
               var9 = 0;
@@ -191,8 +191,8 @@ final class MovingBlock extends IntrusiveNode {
               if (param1) {
                 var9 = var9 | 1;
               }
-              PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
-              PasswordValidator.field_p.writeInt(false, ta.field_c.nextInt());
+              PasswordValidator.field_p.writeInt(false, Cp1252AndAccountSupport.field_c.nextInt());
+              PasswordValidator.field_p.writeInt(false, Cp1252AndAccountSupport.field_c.nextInt());
               PasswordValidator.field_p.writePrefixedString(var14, 106);
               PasswordValidator.field_p.writePrefixedString(var8, 124);
               var15 = (CharSequence) ((Object) param0);
@@ -208,7 +208,7 @@ final class MovingBlock extends IntrusiveNode {
                 var11_ref_StringLifetime4 = "";
               }
               LevelView.field_C.writeString((byte) -57, var11_ref_StringLifetime4);
-              NodeHashTableIterator.a(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
+              NodeHashTableIterator.writeEncryptedCredentialPayload(EmailLoginCredentials.field_d, LevelView.field_C, DraggableWidgetContainer.field_N, 0, PasswordValidator.field_p);
               LevelView.field_C.backpatchShortLength(-var10 + LevelView.field_C.position, (byte) -96);
             }
             MovingBlock.flushPendingGamePackets(-1, -1);
@@ -220,7 +220,7 @@ final class MovingBlock extends IntrusiveNode {
             HyperlinkRenderer.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              ca.field_a = new String[var9Lifetime1 - 100];
+              AccountValidationAndDecoderState.field_a = new String[var9Lifetime1 - 100];
               SoundCache.field_a = EmailConfirmationResources.field_a;
             } else {
               if (var9Lifetime1 == 248) {
@@ -236,7 +236,7 @@ final class MovingBlock extends IntrusiveNode {
                 SpriteBackedWidgetStyle.field_c = new Boolean(AppletSettingsAndProjectionState.readBooleanByte(HyperlinkRenderer.field_a, -2));
                 HyperlinkRenderer.field_a.position = 0;
               } else {
-                uk.field_c = var9Lifetime1;
+                InboundPacketAndTextSupport.field_c = var9Lifetime1;
                 SoundCache.field_a = GuestPlayConfirmationForm.field_D;
                 ConfirmedEmailAvailabilityValidator.field_o = -1;
               }
@@ -248,9 +248,9 @@ final class MovingBlock extends IntrusiveNode {
               var10Lifetime1 = HyperlinkRenderer.field_a.readUnsignedShort((byte) -94);
               HyperlinkRenderer.field_a.position = 0;
               if (DiskArchiveStore.a(var10Lifetime1, false)) {
-                var11 = ca.field_a.length;
+                var11 = AccountValidationAndDecoderState.field_a.length;
                 for (var12 = 0; var11 > var12; var12++) {
-                  ca.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
+                  AccountValidationAndDecoderState.field_a[var12] = HyperlinkRenderer.field_a.readPrefixedString(-1);
                 }
                 GameKeyHandler.a((byte) 121);
                 GameKeyboardAndMusicState.field_f = false;
@@ -261,8 +261,8 @@ final class MovingBlock extends IntrusiveNode {
           }
           var9Lifetime3 = 77 / ((param5 - 31) / 47);
           if (SoundCache.field_a == GuestPlayConfirmationForm.field_D &&
-            ByteStorage.a(520)) {
-            if (255 == uk.field_c) {
+            ByteStorage.readLoginResponsePayload(520)) {
+            if (255 == InboundPacketAndTextSupport.field_c) {
               var10_ref_String = HyperlinkRenderer.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
                 PendingProgressSubmission.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
@@ -272,7 +272,7 @@ final class MovingBlock extends IntrusiveNode {
             }
             GameKeyHandler.a((byte) 115);
             GameKeyboardAndMusicState.field_f = false;
-            stackIn_55_0 = uk.field_c;
+            stackIn_55_0 = InboundPacketAndTextSupport.field_c;
             return stackIn_55_0;
           }
           if (null == CanvasInputAndProgressSupport.field_i) {

@@ -51,13 +51,13 @@ final class CommonInterfaceAssets {
           MouseXAndInputSupport.field_d = GameScreenState.loadNamedSpriteFrames(10, "commonui", param1, "frame_bottom");
           MusicPatchPcmStream.field_n = NamedRgbSpriteLoader.loadNamedRgbSprite("commonui", -15383, "jagex_logo_grey", param1);
           BufferedCacheFile.field_l = GameScreenState.loadNamedSpriteFrames(10, "commonui", param1, "button");
-          TrackController.field_D = uj.loadNamedRgbSpriteFrames("validation", param1, (byte) -109, "commonui");
+          TrackController.field_D = GameConnectionSetup.loadNamedRgbSpriteFrames("validation", param1, (byte) -109, "commonui");
           InterfaceFontAndSpriteResources.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo12", param1, "commonui", 1));
           RankingResponseHandler.field_c = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14", param1, "commonui", 1));
           ProgressDialogRefresh.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14bold", param1, "commonui", 1));
           var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));
           PendingRankingTableRequest.loadNamedIndexedSprite("dropdown", param1, "commonui", 17);
-          var5 = ie.loadNamedIndexedSpriteFrames("commonui", param1, "screen_options", 124);
+          var5 = AccountIdentifierAndResourceSupport.loadNamedIndexedSpriteFrames("commonui", param1, "screen_options", 124);
           DraggableWidgetContainer.field_M = new IndexedSprite[4];
           UiWidget.field_j = new IndexedSprite[4];
           WhirlpoolDigest.field_e = new IndexedSprite[4];

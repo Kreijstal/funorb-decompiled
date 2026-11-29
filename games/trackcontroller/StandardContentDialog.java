@@ -29,9 +29,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
         LogoMaterialsAndBase37Alphabet.field_a = var8.readLong((byte) 84);
         if (IndexedSpriteState.field_e == 2) {
           ClientAudioAndAccountSetup.field_d = var8.readUnsignedShort((byte) -124);
-          ka.field_c = var8.readUnsignedMedium(8);
+          PlayerNameAndScoreState.field_c = var8.readUnsignedMedium(8);
         } else {
-          ka.field_c = 0;
+          PlayerNameAndScoreState.field_c = 0;
           ClientAudioAndAccountSetup.field_d = 0;
         }
         stackIn_11_0 = (var8.readUnsignedByte(16383) != 1) ? 0 : 1;
@@ -58,7 +58,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         var5 = var8.readUnsignedShort((byte) -67);
         try {
-          var9 = od.field_a.a(98, var5);
+          var9 = CameraDepthAndAccountState.field_a.a(98, var5);
           PcmSoundEffectVolumeEntry.field_l = var9.formatPhrasePreview((byte) 2);
           if (GameMenuText.field_b.equals(IntrusiveDequeCursor.field_a)) {
             stackIn_24_0 = null;

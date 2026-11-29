@@ -97,19 +97,19 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     final static Sprite[] b(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var7 = new Sprite[9];
         Sprite[] var5 = var7;
-        Sprite dupTemp$0 = NodeHashTableIterator.a(param0, param1, (byte) 104);
+        Sprite dupTemp$0 = NodeHashTableIterator.createSolidSquareSprite(param0, param1, (byte) 104);
         var7[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = NodeHashTableIterator.a(param2, param1, (byte) -74);
+        Sprite dupTemp$1 = NodeHashTableIterator.createSolidSquareSprite(param2, param1, (byte) -74);
         var7[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         int var6 = 87 % ((-23 - param3) / 37);
         if (param4 != 0) {
-          var7[4] = NodeHashTableIterator.a(param4, 64, (byte) 104);
+          var7[4] = NodeHashTableIterator.createSolidSquareSprite(param4, 64, (byte) 104);
         }
         return var5;
     }

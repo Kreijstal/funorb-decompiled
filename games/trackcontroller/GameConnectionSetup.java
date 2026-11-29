@@ -3,12 +3,12 @@
  */
 import java.io.*;
 
-final class uj {
+final class GameConnectionSetup {
     static QuickChatParameterType field_a;
     static ClientAudioAndAccountSetup field_b;
     static WidgetThemeAndTooltipStyle field_c;
 
-    final static String a(int param0) {
+    final static String getCurrentAccountIdentifier(int param0) {
         String var1 = "";
         if (param0 < -98) {
           if (LevelView.field_y != null) {
@@ -100,9 +100,9 @@ final class uj {
             CheckmarkCheckboxRenderer.field_c = param2;
             PendingReflectionCheck.field_k = param11;
             ContentTransitionDialog.field_Z = param12;
-            rg.field_b = param5;
+            ClientPlatformState.field_b = param5;
             ViewportSizingController.field_o = param9;
-            uk.field_b = param3;
+            InboundPacketAndTextSupport.field_b = param3;
             if (!param8) {
               field_c = (WidgetThemeAndTooltipStyle) null;
             }

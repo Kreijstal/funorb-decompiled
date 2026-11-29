@@ -101,334 +101,334 @@ final class GameStringTable extends IntrusiveNode {
           IndexedSoundEffects.field_b = param1;
           var2 = DualLinkNode.readNamedGameTextBytes("game_name", -523);
           if (null != var2) {
-            ta.decodeCp1252Bytes(32200, var2);
+            Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2);
           }
           var2Lifetime1 = DualLinkNode.readNamedGameTextBytes("pauseanim", -523);
           if (var2Lifetime1 != null) {
-            ModalDialogHost.field_E = ta.decodeCp1252Bytes(32200, var2Lifetime1);
+            ModalDialogHost.field_E = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime1);
           }
           var2Lifetime2 = DualLinkNode.readNamedGameTextBytes("first_page", -523);
           if (var2Lifetime2 != null) {
-            EmailFormatValidator.field_n = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime2);
+            EmailFormatValidator.field_n = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime2);
           }
           var2Lifetime3 = DualLinkNode.readNamedGameTextBytes("next_page", -523);
           if (var2Lifetime3 != null) {
-            ChatMessageRecord.field_o = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime3);
+            ChatMessageRecord.field_o = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime3);
           }
           var2Lifetime4 = DualLinkNode.readNamedGameTextBytes("button_pause_options", -523);
           if (var2Lifetime4 != null) {
-            NineSliceFrame.field_d = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime4);
+            NineSliceFrame.field_d = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime4);
           }
           var2Lifetime5 = DualLinkNode.readNamedGameTextBytes("button_esc_key", param0 ^ -522);
           if (null != var2Lifetime5) {
-            LoginMethod.field_d = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime5);
+            LoginMethod.field_d = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime5);
           }
           var2Lifetime6 = DualLinkNode.readNamedGameTextBytes("button_restart_level", -523);
           if (var2Lifetime6 != null) {
-            ca.field_d = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime6);
+            AccountValidationAndDecoderState.field_d = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime6);
           }
           var2Lifetime7 = DualLinkNode.readNamedGameTextBytes("button_bkspc_key", -523);
           if (var2Lifetime7 != null) {
-            PendingAchievementQuery.field_i = ta.decodeCp1252Bytes(32200, var2Lifetime7);
+            PendingAchievementQuery.field_i = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime7);
           }
           var2Lifetime8 = DualLinkNode.readNamedGameTextBytes("level_bonus", param0 ^ -522);
           if (null != var2Lifetime8) {
-            QuickChatPhraseDefinition.field_o = ta.decodeCp1252Bytes(32200, var2Lifetime8);
+            QuickChatPhraseDefinition.field_o = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime8);
           }
           var2Lifetime9 = DualLinkNode.readNamedGameTextBytes("level_bonus_doubled", param0 - 526);
           if (null != var2Lifetime9) {
-            RandomAccessCacheFile.field_e = ta.decodeCp1252Bytes(32200, var2Lifetime9);
+            RandomAccessCacheFile.field_e = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime9);
           }
           var2Lifetime10 = DualLinkNode.readNamedGameTextBytes("hint_level3", -523);
           if (var2Lifetime10 != null) {
-            QuickChatPhraseCache.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime10);
+            QuickChatPhraseCache.field_a = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime10);
           }
           var2Lifetime11 = DualLinkNode.readNamedGameTextBytes("hint_oops", -523);
           if (null != var2Lifetime11) {
-            DelayedInboundPacket.field_n = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime11);
+            DelayedInboundPacket.field_n = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime11);
           }
           var2Lifetime12 = DualLinkNode.readNamedGameTextBytes("hint_controls", -523);
           if (null != var2Lifetime12) {
-            AsyncUrlDownload.field_b = ta.decodeCp1252Bytes(32200, var2Lifetime12);
+            AsyncUrlDownload.field_b = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime12);
           }
           var2Lifetime13 = DualLinkNode.readNamedGameTextBytes("hint_move_push", param0 ^ -522);
           if (null != var2Lifetime13) {
-            TextLineMetrics.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime13);
+            TextLineMetrics.field_a = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime13);
           }
           var2Lifetime14 = DualLinkNode.readNamedGameTextBytes("hint_ditto", -523);
           if (param0 != 3) {
             field_j = -91;
           }
           if (var2Lifetime14 != null) {
-            jk.field_b = ta.decodeCp1252Bytes(32200, var2Lifetime14);
+            OverlayAndSoundEffectState.field_b = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime14);
           }
           var2Lifetime15 = DualLinkNode.readNamedGameTextBytes("hint_finish", -523);
           if (null != var2Lifetime15) {
-            ArchiveLoadingProgress.field_g = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime15);
+            ArchiveLoadingProgress.field_g = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime15);
           }
           var2Lifetime16 = DualLinkNode.readNamedGameTextBytes("hint_tooltips", param0 - 526);
           if (null != var2Lifetime16) {
-            uk.field_d = ta.decodeCp1252Bytes(32200, var2Lifetime16);
+            InboundPacketAndTextSupport.field_d = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime16);
           }
           var2Lifetime17 = DualLinkNode.readNamedGameTextBytes("continu", -523);
           if (var2Lifetime17 != null) {
-            TrackController.field_C = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime17);
+            TrackController.field_C = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime17);
           }
           var2Lifetime18 = DualLinkNode.readNamedGameTextBytes("score_colon", -523);
           if (null != var2Lifetime18) {
-            AccountServiceResult.field_d = ta.decodeCp1252Bytes(32200, var2Lifetime18);
+            AccountServiceResult.field_d = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime18);
           }
           var2Lifetime19 = DualLinkNode.readNamedGameTextBytes("level_value_colon", -523);
           if (null != var2Lifetime19) {
-            GameServiceMode.field_e = ta.decodeCp1252Bytes(32200, var2Lifetime19);
+            GameServiceMode.field_e = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime19);
           }
           var2Lifetime20 = DualLinkNode.readNamedGameTextBytes("time_bonus_colon", param0 - 526);
           if (var2Lifetime20 != null) {
-            WeightedObjectCache.field_c = ta.decodeCp1252Bytes(32200, var2Lifetime20);
+            WeightedObjectCache.field_c = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime20);
           }
           var2Lifetime21 = DualLinkNode.readNamedGameTextBytes("level", -523);
           if (null != var2Lifetime21) {
-            LevelView.field_r = ta.decodeCp1252Bytes(32200, var2Lifetime21);
+            LevelView.field_r = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime21);
           }
           var2Lifetime22 = DualLinkNode.readNamedGameTextBytes("colon_space", -523);
           if (var2Lifetime22 != null) {
-            TrackAnimationParticle.field_k = ta.decodeCp1252Bytes(32200, var2Lifetime22);
+            TrackAnimationParticle.field_k = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime22);
           }
           var2Lifetime23 = DualLinkNode.readNamedGameTextBytes("congratulations", -523);
           if (var2Lifetime23 != null) {
-            DirectByteStorage.field_f = ta.decodeCp1252Bytes(32200, var2Lifetime23);
+            DirectByteStorage.field_f = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime23);
           }
           var2Lifetime24 = DualLinkNode.readNamedGameTextBytes("instructionLabels,0", param0 - 526);
           if (var2Lifetime24 != null) {
-            MovingBlock.field_p[0] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime24);
+            MovingBlock.field_p[0] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime24);
           }
           var2Lifetime25 = DualLinkNode.readNamedGameTextBytes("instructionLabels,1", -523);
           if (null != var2Lifetime25) {
-            MovingBlock.field_p[1] = ta.decodeCp1252Bytes(32200, var2Lifetime25);
+            MovingBlock.field_p[1] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime25);
           }
           var2Lifetime26 = DualLinkNode.readNamedGameTextBytes("instructionLabels,2", param0 ^ -522);
           if (var2Lifetime26 != null) {
-            MovingBlock.field_p[2] = ta.decodeCp1252Bytes(32200, var2Lifetime26);
+            MovingBlock.field_p[2] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime26);
           }
           var2Lifetime27 = DualLinkNode.readNamedGameTextBytes("instructionLabels,3", -523);
           if (var2Lifetime27 != null) {
-            MovingBlock.field_p[3] = ta.decodeCp1252Bytes(32200, var2Lifetime27);
+            MovingBlock.field_p[3] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime27);
           }
           var2Lifetime28 = DualLinkNode.readNamedGameTextBytes("tooltips,0", -523);
           if (null != var2Lifetime28) {
-            LeaderboardPlayerName.field_c[0] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime28);
+            LeaderboardPlayerName.field_c[0] = Cp1252AndAccountSupport.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime28);
           }
           var2Lifetime29 = DualLinkNode.readNamedGameTextBytes("tooltips,1", -523);
           if (null != var2Lifetime29) {
-            LeaderboardPlayerName.field_c[1] = ta.decodeCp1252Bytes(32200, var2Lifetime29);
+            LeaderboardPlayerName.field_c[1] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime29);
           }
           var2Lifetime30 = DualLinkNode.readNamedGameTextBytes("tooltips,2", -523);
           if (null != var2Lifetime30) {
-            LeaderboardPlayerName.field_c[2] = ta.decodeCp1252Bytes(32200, var2Lifetime30);
+            LeaderboardPlayerName.field_c[2] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime30);
           }
           var2Lifetime31 = DualLinkNode.readNamedGameTextBytes("tooltips,3", -523);
           if (var2Lifetime31 != null) {
-            LeaderboardPlayerName.field_c[3] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime31);
+            LeaderboardPlayerName.field_c[3] = Cp1252AndAccountSupport.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime31);
           }
           var2Lifetime32 = DualLinkNode.readNamedGameTextBytes("tooltips,4", -523);
           if (var2Lifetime32 != null) {
-            LeaderboardPlayerName.field_c[4] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime32);
+            LeaderboardPlayerName.field_c[4] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime32);
           }
           var2Lifetime33 = DualLinkNode.readNamedGameTextBytes("tooltips,5", param0 ^ -522);
           if (var2Lifetime33 != null) {
-            LeaderboardPlayerName.field_c[5] = ta.decodeCp1252Bytes(32200, var2Lifetime33);
+            LeaderboardPlayerName.field_c[5] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime33);
           }
           var2Lifetime34 = DualLinkNode.readNamedGameTextBytes("tooltips,6", param0 - 526);
           if (var2Lifetime34 != null) {
-            LeaderboardPlayerName.field_c[6] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime34);
+            LeaderboardPlayerName.field_c[6] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime34);
           }
           var2Lifetime35 = DualLinkNode.readNamedGameTextBytes("tooltips,7", -523);
           if (null != var2Lifetime35) {
-            LeaderboardPlayerName.field_c[7] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime35);
+            LeaderboardPlayerName.field_c[7] = Cp1252AndAccountSupport.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime35);
           }
           var2Lifetime36 = DualLinkNode.readNamedGameTextBytes("tooltips,8", -523);
           if (var2Lifetime36 != null) {
-            LeaderboardPlayerName.field_c[8] = ta.decodeCp1252Bytes(32200, var2Lifetime36);
+            LeaderboardPlayerName.field_c[8] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime36);
           }
           var2Lifetime37 = DualLinkNode.readNamedGameTextBytes("tooltips,9", -523);
           if (var2Lifetime37 != null) {
-            LeaderboardPlayerName.field_c[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime37);
+            LeaderboardPlayerName.field_c[9] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime37);
           }
           var2Lifetime38 = DualLinkNode.readNamedGameTextBytes("tooltips,10", -523);
           if (var2Lifetime38 != null) {
-            LeaderboardPlayerName.field_c[10] = ta.decodeCp1252Bytes(32200, var2Lifetime38);
+            LeaderboardPlayerName.field_c[10] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime38);
           }
           var2Lifetime39 = DualLinkNode.readNamedGameTextBytes("tooltips,11", -523);
           if (null != var2Lifetime39) {
-            LeaderboardPlayerName.field_c[11] = ta.decodeCp1252Bytes(32200, var2Lifetime39);
+            LeaderboardPlayerName.field_c[11] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime39);
           }
           var2Lifetime40 = DualLinkNode.readNamedGameTextBytes("tooltips,12", -523);
           if (null != var2Lifetime40) {
-            LeaderboardPlayerName.field_c[12] = ta.decodeCp1252Bytes(32200, var2Lifetime40);
+            LeaderboardPlayerName.field_c[12] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime40);
           }
           var2Lifetime41 = DualLinkNode.readNamedGameTextBytes("achievement_names,0", param0 - 526);
           if (null != var2Lifetime41) {
-            DelayedInboundPacket.field_k[0] = ta.decodeCp1252Bytes(32200, var2Lifetime41);
+            DelayedInboundPacket.field_k[0] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime41);
           }
           var2Lifetime42 = DualLinkNode.readNamedGameTextBytes("achievement_names,1", -523);
           if (null != var2Lifetime42) {
-            DelayedInboundPacket.field_k[1] = ta.decodeCp1252Bytes(32200, var2Lifetime42);
+            DelayedInboundPacket.field_k[1] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime42);
           }
           var2Lifetime43 = DualLinkNode.readNamedGameTextBytes("achievement_names,2", -523);
           if (var2Lifetime43 != null) {
-            DelayedInboundPacket.field_k[2] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime43);
+            DelayedInboundPacket.field_k[2] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime43);
           }
           var2Lifetime44 = DualLinkNode.readNamedGameTextBytes("achievement_names,3", -523);
           if (var2Lifetime44 != null) {
-            DelayedInboundPacket.field_k[3] = ta.decodeCp1252Bytes(32200, var2Lifetime44);
+            DelayedInboundPacket.field_k[3] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime44);
           }
           var2Lifetime45 = DualLinkNode.readNamedGameTextBytes("achievement_names,4", -523);
           if (null != var2Lifetime45) {
-            DelayedInboundPacket.field_k[4] = ta.decodeCp1252Bytes(32200, var2Lifetime45);
+            DelayedInboundPacket.field_k[4] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime45);
           }
           var2Lifetime46 = DualLinkNode.readNamedGameTextBytes("achievement_names,5", -523);
           if (null != var2Lifetime46) {
-            DelayedInboundPacket.field_k[5] = ta.decodeCp1252Bytes(32200, var2Lifetime46);
+            DelayedInboundPacket.field_k[5] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime46);
           }
           var2Lifetime47 = DualLinkNode.readNamedGameTextBytes("achievement_names,6", -523);
           if (var2Lifetime47 != null) {
-            DelayedInboundPacket.field_k[6] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime47);
+            DelayedInboundPacket.field_k[6] = Cp1252AndAccountSupport.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime47);
           }
           var2Lifetime48 = DualLinkNode.readNamedGameTextBytes("achievement_names,7", -523);
           if (null != var2Lifetime48) {
-            DelayedInboundPacket.field_k[7] = ta.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime48);
+            DelayedInboundPacket.field_k[7] = Cp1252AndAccountSupport.decodeCp1252Bytes(CheckmarkCheckboxRenderer.bitwiseXor(param0, 32203), var2Lifetime48);
           }
           var2Lifetime49 = DualLinkNode.readNamedGameTextBytes("achievement_names,8", param0 ^ -522);
           if (null != var2Lifetime49) {
-            DelayedInboundPacket.field_k[8] = ta.decodeCp1252Bytes(32200, var2Lifetime49);
+            DelayedInboundPacket.field_k[8] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime49);
           }
           var2Lifetime50 = DualLinkNode.readNamedGameTextBytes("achievement_names,9", -523);
           if (var2Lifetime50 != null) {
-            DelayedInboundPacket.field_k[9] = ta.decodeCp1252Bytes(32200, var2Lifetime50);
+            DelayedInboundPacket.field_k[9] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime50);
           }
           var2Lifetime51 = DualLinkNode.readNamedGameTextBytes("achievement_names,10", -523);
           if (var2Lifetime51 != null) {
-            DelayedInboundPacket.field_k[10] = ta.decodeCp1252Bytes(32200, var2Lifetime51);
+            DelayedInboundPacket.field_k[10] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime51);
           }
           var2Lifetime52 = DualLinkNode.readNamedGameTextBytes("achievement_names,11", -523);
           if (null != var2Lifetime52) {
-            DelayedInboundPacket.field_k[11] = ta.decodeCp1252Bytes(32200, var2Lifetime52);
+            DelayedInboundPacket.field_k[11] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime52);
           }
           var2Lifetime53 = DualLinkNode.readNamedGameTextBytes("achievement_names,12", -523);
           if (var2Lifetime53 != null) {
-            DelayedInboundPacket.field_k[12] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime53);
+            DelayedInboundPacket.field_k[12] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime53);
           }
           var2Lifetime54 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,0", -523);
           if (null != var2Lifetime54) {
-            LevelCatalog.field_b[0] = ta.decodeCp1252Bytes(32200, var2Lifetime54);
+            LevelCatalog.field_b[0] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime54);
           }
           var2Lifetime55 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,1", -523);
           if (var2Lifetime55 != null) {
-            LevelCatalog.field_b[1] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime55);
+            LevelCatalog.field_b[1] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime55);
           }
           var2Lifetime56 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,2", -523);
           if (null != var2Lifetime56) {
-            LevelCatalog.field_b[2] = ta.decodeCp1252Bytes(32200, var2Lifetime56);
+            LevelCatalog.field_b[2] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime56);
           }
           var2Lifetime57 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,3", -523);
           if (null != var2Lifetime57) {
-            LevelCatalog.field_b[3] = ta.decodeCp1252Bytes(32200, var2Lifetime57);
+            LevelCatalog.field_b[3] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime57);
           }
           var2Lifetime58 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,4", param0 - 526);
           if (var2Lifetime58 != null) {
-            LevelCatalog.field_b[4] = ta.decodeCp1252Bytes(32200, var2Lifetime58);
+            LevelCatalog.field_b[4] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime58);
           }
           var2Lifetime59 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,5", -523);
           if (var2Lifetime59 != null) {
-            LevelCatalog.field_b[5] = ta.decodeCp1252Bytes(32200, var2Lifetime59);
+            LevelCatalog.field_b[5] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime59);
           }
           var2Lifetime60 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,6", param0 - 526);
           if (null != var2Lifetime60) {
-            LevelCatalog.field_b[6] = ta.decodeCp1252Bytes(32200, var2Lifetime60);
+            LevelCatalog.field_b[6] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime60);
           }
           var2Lifetime61 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,7", -523);
           if (var2Lifetime61 != null) {
-            LevelCatalog.field_b[7] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime61);
+            LevelCatalog.field_b[7] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime61);
           }
           var2Lifetime62 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,8", -523);
           if (var2Lifetime62 != null) {
-            LevelCatalog.field_b[8] = ta.decodeCp1252Bytes(32200, var2Lifetime62);
+            LevelCatalog.field_b[8] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime62);
           }
           var2Lifetime63 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,9", -523);
           if (var2Lifetime63 != null) {
-            LevelCatalog.field_b[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime63);
+            LevelCatalog.field_b[9] = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime63);
           }
           var2Lifetime64 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,10", param0 - 526);
           if (var2Lifetime64 != null) {
-            LevelCatalog.field_b[10] = ta.decodeCp1252Bytes(32200, var2Lifetime64);
+            LevelCatalog.field_b[10] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime64);
           }
           var2Lifetime65 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,11", param0 ^ -522);
           if (null != var2Lifetime65) {
-            LevelCatalog.field_b[11] = ta.decodeCp1252Bytes(32200, var2Lifetime65);
+            LevelCatalog.field_b[11] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime65);
           }
           var2Lifetime66 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,12", -523);
           if (var2Lifetime66 != null) {
-            LevelCatalog.field_b[12] = ta.decodeCp1252Bytes(32200, var2Lifetime66);
+            LevelCatalog.field_b[12] = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime66);
           }
           var2Lifetime67 = DualLinkNode.readNamedGameTextBytes("login_register", param0 ^ -522);
           if (null != var2Lifetime67) {
-            IntrusiveNode.field_a = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime67);
+            IntrusiveNode.field_a = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime67);
           }
           var2Lifetime68 = DualLinkNode.readNamedGameTextBytes("str_tooltips", param0 ^ -522);
           if (var2Lifetime68 != null) {
-            LeaderboardPlayerName.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime68);
+            LeaderboardPlayerName.field_a = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime68);
           }
           var2Lifetime69 = DualLinkNode.readNamedGameTextBytes("okay", -523);
           if (var2Lifetime69 != null) {
-            ProxyAuthenticationRequiredException.field_a = ta.decodeCp1252Bytes(32200, var2Lifetime69);
+            ProxyAuthenticationRequiredException.field_a = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime69);
           }
           var2Lifetime70 = DualLinkNode.readNamedGameTextBytes("all", -523);
           if (null != var2Lifetime70) {
-            RotatedTrackSpriteFrames.field_f = ta.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime70);
+            RotatedTrackSpriteFrames.field_f = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 ^ 32203, var2Lifetime70);
           }
           var2Lifetime71 = DualLinkNode.readNamedGameTextBytes("mine", -523);
           if (null != var2Lifetime71) {
-            AccountCreationResultPanel.field_qb = ta.decodeCp1252Bytes(32200, var2Lifetime71);
+            AccountCreationResultPanel.field_qb = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime71);
           }
           var2Lifetime72 = DualLinkNode.readNamedGameTextBytes("besteach", -523);
           if (var2Lifetime72 != null) {
-            ModalDialogHost.field_J = ta.decodeCp1252Bytes(32200, var2Lifetime72);
+            ModalDialogHost.field_J = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime72);
           }
           var2Lifetime73 = DualLinkNode.readNamedGameTextBytes("showall", -523);
           if (null != var2Lifetime73) {
-            IsaacRandom.field_h = ta.decodeCp1252Bytes(32200, var2Lifetime73);
+            IsaacRandom.field_h = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime73);
           }
           var2Lifetime74 = DualLinkNode.readNamedGameTextBytes("showmine", param0 ^ -522);
           if (var2Lifetime74 != null) {
-            ka.field_e = ta.decodeCp1252Bytes(32200, var2Lifetime74);
+            PlayerNameAndScoreState.field_e = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime74);
           }
           var2Lifetime75 = DualLinkNode.readNamedGameTextBytes("showbesteach", -523);
           if (var2Lifetime75 != null) {
-            LeaderboardPlayerName.field_g = ta.decodeCp1252Bytes(32200, var2Lifetime75);
+            LeaderboardPlayerName.field_g = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime75);
           }
           var2Lifetime76 = DualLinkNode.readNamedGameTextBytes("instructions1", -523);
           if (var2Lifetime76 != null) {
-            EmailAndRasterSupport.field_b = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime76);
+            EmailAndRasterSupport.field_b = Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime76);
           }
           var2Lifetime77 = DualLinkNode.readNamedGameTextBytes("instructions2", -523);
           if (null != var2Lifetime77) {
-            RotarySelectorRenderer.field_e = ta.decodeCp1252Bytes(32200, var2Lifetime77);
+            RotarySelectorRenderer.field_e = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime77);
           }
           var2Lifetime78 = DualLinkNode.readNamedGameTextBytes("congrats_free", -523);
           if (var2Lifetime78 != null) {
-            ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime78);
+            Cp1252AndAccountSupport.decodeCp1252Bytes(param0 + 32197, var2Lifetime78);
           }
           var2Lifetime79 = DualLinkNode.readNamedGameTextBytes("congrats_full", -523);
           if (null != var2Lifetime79) {
-            PasswordValidator.field_n = ta.decodeCp1252Bytes(32200, var2Lifetime79);
+            PasswordValidator.field_n = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime79);
           }
           var2Lifetime80 = DualLinkNode.readNamedGameTextBytes("benefits_25levels", -523);
           if (var2Lifetime80 != null) {
-            ta.decodeCp1252Bytes(32200, var2Lifetime80);
+            Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime80);
           }
           var2Lifetime81 = DualLinkNode.readNamedGameTextBytes("unreachedlevel_custommessage", -523);
           if (var2Lifetime81 != null) {
-            GameKeyHandler.field_f = ta.decodeCp1252Bytes(32200, var2Lifetime81);
+            GameKeyHandler.field_f = Cp1252AndAccountSupport.decodeCp1252Bytes(32200, var2Lifetime81);
           }
           IndexedSoundEffects.field_b = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

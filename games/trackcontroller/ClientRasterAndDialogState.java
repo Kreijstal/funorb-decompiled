@@ -33,7 +33,7 @@ final class ClientRasterAndDialogState {
           }
           AlphaWidgetContainer.field_E.processPointerInput(DiskArchiveStore.field_d, true, param0, LevelView.field_z);
           AlphaWidgetContainer.field_E.advanceDialogs(true);
-          while (MidiInstrumentPatch.e(127)) {
+          while (MidiInstrumentPatch.pollKeyboardEvent(127)) {
             AlphaWidgetContainer.field_E.processKeyInput(LoginAndAchievementPackets.field_d, 3931, GameKeyboardAndMusicState.field_d);
           }
           if (LevelView.field_v != -1) {

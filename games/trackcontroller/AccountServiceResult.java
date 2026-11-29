@@ -14,7 +14,7 @@ final class AccountServiceResult {
         SavedRasterState.field_o = true;
         TrackAnimationParticle.field_i = true;
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
-        MidiPlayer.showAccountLoginDialog(oj.field_c, false, -16257);
+        MidiPlayer.showAccountLoginDialog(FullscreenAndProjectionSupport.field_c, false, -16257);
         if (param0 != -27958) {
           AccountServiceResult.clearLoadingBarResources((byte) -82);
         }

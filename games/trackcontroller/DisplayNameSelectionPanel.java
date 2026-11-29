@@ -99,7 +99,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               this.submitDisplayName(-62);
             }
           } else {
-            ModalDialogHost.m(param4 ^ -27321);
+            ModalDialogHost.restoreLoginForm(param4 ^ -27321);
           }
           if (param4 == -27322) {
             return;
@@ -134,7 +134,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(InterfaceFontAndSpriteResources.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(CanvasAndMusicOutput.field_a, var1, (WidgetEventListener) null);
         this.field_F = new ButtonWidget(WeightedObjectCache.field_a, (WidgetEventListener) null);
-        this.field_H = new ButtonWidget(ta.field_a, (WidgetEventListener) null);
+        this.field_H = new ButtonWidget(Cp1252AndAccountSupport.field_a, (WidgetEventListener) null);
         this.field_K.field_n = CommonInterfaceAssets.field_c;
         this.field_K.setFieldValidator(1, new AccountNameAvailabilityValidator(this.field_K));
         this.field_F.field_B = false;
@@ -147,7 +147,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         int var5 = 200;
         var3 += 50;
         this.addChild(false, var2);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_K, rg.field_a, 170, (byte) -13, var3, KeyCodeAndFontSupport.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_K, ClientPlatformState.field_a, 170, (byte) -13, var3, KeyCodeAndFontSupport.field_b));
         this.field_F.setBounds(40, -3050, var3, var5, -var5 + 496 >> 1);
         this.field_H.setBounds(40, -3050, var3 + 15, 60, var4 + 3);
         this.field_H.field_l = (WidgetEventListener) (this);
@@ -221,7 +221,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(FieldValidatorProvider param0, byte param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ud var4 = null;
+        OverlayAndLoadingStatus var4 = null;
         boolean stackIn_9_0 = false;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

@@ -28,7 +28,7 @@ final class DisplayModeAndClientState {
         try {
           var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.first(param1 + 2));
           while (var4 != null) {
-            we.a(param0, var4, (byte) -47);
+            LeaderboardRequestAndAccountSupport.writeLeaderboardQueryPacket(param0, var4, (byte) -47);
             var4 = (PendingHighscoreSubmission) (ImageProducerRasterBuffer.field_e.next(10));
           }
           if (param1 != 0) {

@@ -74,12 +74,12 @@ final class LevelData extends LevelGrid {
               var22[var8][var9_int] = (byte)(var10 >> 3);
               incrementValue$7 = var5;
               var5++;
-              var23[var8][var9_int] = ByteStorage.a(0, (int) param1.charAt(incrementValue$7));
+              var23[var8][var9_int] = ByteStorage.decodeLevelTileCharacter(0, (int) param1.charAt(incrementValue$7));
               if (var4 > (1 + var9_int)) {
                 var22[var8][var9_int + 1] = (byte)RandomAccessCacheFile.bitwiseAnd(7, var10);
                 incrementValue$8 = var5;
                 var5++;
-                var23[var8][var9_int + 1] = ByteStorage.a(0, (int) param1.charAt(incrementValue$8));
+                var23[var8][var9_int + 1] = ByteStorage.decodeLevelTileCharacter(0, (int) param1.charAt(incrementValue$8));
               }
             }
           }
@@ -88,7 +88,7 @@ final class LevelData extends LevelGrid {
             for (var10Lifetime1 = 0; 6 > var10Lifetime1; var10Lifetime1++) {
               incrementValue$5 = var5;
               var5++;
-              var24[var9_intLifetime1][var10Lifetime1] = ByteStorage.a(0, (int) param1.charAt(incrementValue$5));
+              var24[var9_intLifetime1][var10Lifetime1] = ByteStorage.decodeLevelTileCharacter(0, (int) param1.charAt(incrementValue$5));
             }
           }
           this.setGrids(var23, (byte) 50, var24, var22);
@@ -108,9 +108,9 @@ final class LevelData extends LevelGrid {
           var11 = param1.substring(var5);
           var5Lifetime1 = var11.indexOf('/');
           var27 = (CharSequence) ((Object) var11.substring(0, var5Lifetime1));
-          this.field_r = uk.parseDecimalInteger(var27, 10);
+          this.field_r = InboundPacketAndTextSupport.parseDecimalInteger(var27, 10);
           var28 = (CharSequence) ((Object) var11.substring(1 + var5Lifetime1));
-          this.field_v = uk.parseDecimalInteger(var28, 10);
+          this.field_v = InboundPacketAndTextSupport.parseDecimalInteger(var28, 10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -126,7 +126,7 @@ final class LevelData extends LevelGrid {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -160,7 +160,7 @@ final class LevelData extends LevelGrid {
         }
     }
 
-    final int c(byte param0) {
+    final int findPlayerStartColumn(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = TrackController.field_F ? 1 : 0;
@@ -177,7 +177,7 @@ final class LevelData extends LevelGrid {
         throw new IllegalStateException();
     }
 
-    final int a(int param0) {
+    final int findPlayerStartRow(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = TrackController.field_F ? 1 : 0;

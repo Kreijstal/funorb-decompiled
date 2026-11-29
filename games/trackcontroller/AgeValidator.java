@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AgeValidator extends TextFieldValidator {
-    final ud getValidationStatus(int param0, String param1) {
+    final OverlayAndLoadingStatus getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        ud stackIn_3_0 = null;
-        ud stackIn_10_0 = null;
+        OverlayAndLoadingStatus stackIn_3_0 = null;
+        OverlayAndLoadingStatus stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -25,7 +25,7 @@ final class AgeValidator extends TextFieldValidator {
             this.getValidationStatus(-109, (String) null);
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = uk.parseDecimalInteger(var6, 10);
+          var3_int = InboundPacketAndTextSupport.parseDecimalInteger(var6, 10);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return TrackController.field_G;

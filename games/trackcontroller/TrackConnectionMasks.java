@@ -118,16 +118,16 @@ final class TrackConnectionMasks {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < RasterProjectionViewport.field_g) {
-                        ta.drawHalfBlendedFlatSpan(param6, param7 ^ -19323, param2, var17 + var16Lifetime2, var18);
+                        Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, param7 ^ -19323, param2, var17 + var16Lifetime2, var18);
                       }
                     } else {
                       if (RasterProjectionViewport.field_g <= var17 + var18) {
                         var18 = -1 - var17 + RasterProjectionViewport.field_g;
                       }
                       if (0 <= var17) {
-                        ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2 + var17, var18);
+                        Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2 + var17, var18);
                       } else {
-                        ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2, var17 + var18);
+                        Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2, var17 + var18);
                       }
                     }
                   }
@@ -171,14 +171,14 @@ final class TrackConnectionMasks {
                     var17Lifetime1 = -1 + (RasterProjectionViewport.field_g - var16Lifetime1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime1 + var15Lifetime1, var17Lifetime1);
+                    Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime1 + var15Lifetime1, var17Lifetime1);
                   } else {
-                    ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var15Lifetime1, var17Lifetime1 + var16Lifetime1);
+                    Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, 11650, param2, var15Lifetime1, var17Lifetime1 + var16Lifetime1);
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
                     var16Lifetime1 < RasterProjectionViewport.field_g) {
-                    ta.drawHalfBlendedFlatSpan(param6, param7 + 38011, param2, var15Lifetime1 + var16Lifetime1, var17Lifetime1);
+                    Cp1252AndAccountSupport.drawHalfBlendedFlatSpan(param6, param7 + 38011, param2, var15Lifetime1 + var16Lifetime1, var17Lifetime1);
                   }
                 }
               }
