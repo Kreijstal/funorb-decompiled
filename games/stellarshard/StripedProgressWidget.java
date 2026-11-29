@@ -32,7 +32,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0) {
           discarded$0 = this.createStripeTexture(-65, -14, 113);
         }
-        hj.a(var3, 1);
+        AchievementRecorder.pushSpriteRasterTarget(var3, 1);
         for (var4 = 0; var4 < this.field_t; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (this.field_t - var4));
@@ -153,7 +153,7 @@ final class StripedProgressWidget extends UiWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          fk.attachKeyboardListeners(-28092, (java.awt.Component) ((Object) param0));
+          AchievementUnlockRequest.attachKeyboardListeners(-28092, (java.awt.Component) ((Object) param0));
           if (param1 <= 84) {
             return;
           }
@@ -198,7 +198,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           DefaultTextWidgetRenderer.b((byte) -58);
           if (this.field_P.field_v + param0 >= SoftwareRasterizer.field_e) {
-            hj.a(this.field_I, param1 ^ 47);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_I, param1 ^ 47);
             param3.draw(-this.field_z, 0);
             param3.draw(-this.field_z + 2 * this.field_M, 0);
             this.field_E.drawMultiply(0, 0);
@@ -206,7 +206,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_I.draw(param0, param2);
           }
           if (SoftwareRasterizer.field_c >= var5_int - this.field_P.field_v) {
-            hj.a(this.field_I, 1);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_I, 1);
             for (var7 = this.field_z - this.field_P.field_v + this.field_p; 2 * this.field_M < var7; var7 = var7 - 2 * this.field_M) {
             }
             param3.draw(-var7, 0);
@@ -244,7 +244,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        hj.a(var14, param2 + 1);
+        AchievementRecorder.pushSpriteRasterTarget(var14, param2 + 1);
         int var5 = this.field_t >> 1;
         for (var6 = param2; var6 < this.field_t; var6++) {
           var7 = (-1 + this.field_M * 2) * (var6 >> 1) % (2 * this.field_M);

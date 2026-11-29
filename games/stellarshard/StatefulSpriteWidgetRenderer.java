@@ -35,7 +35,7 @@ final class StatefulSpriteWidgetRenderer extends DefaultTextWidgetRenderer {
         return dupTemp$0;
     }
 
-    final static void requeueProgressSubmission(kl param0, int param1, boolean param2) {
+    final static void requeueProgressSubmission(PendingProgressSubmission param0, int param1, boolean param2) {
         try {
           SocketConnector.field_e.addLast(-104, param0);
           if (param2) {

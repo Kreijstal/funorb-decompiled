@@ -1980,7 +1980,7 @@ final class TriangleRasterizer {
         field_c = param3 - param1;
         TriangleRasterizer.centerProjection();
         if (field_i.length < field_c) {
-          field_i = new int[u.roundUpPowerOfTwo(7527, field_c)];
+          field_i = new int[PendingRankingRequest.roundUpPowerOfTwo(7527, field_c)];
         }
         int var4 = param1 * SoftwareRasterizer.field_i + param0;
         for (var5 = 0; var5 < field_c; var5++) {

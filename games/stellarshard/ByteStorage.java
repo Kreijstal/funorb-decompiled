@@ -16,7 +16,7 @@ abstract class ByteStorage {
           if (param1 >= -96) {
             field_a = 100;
           }
-          nb.a(SpriteButtonRenderer.field_v, RadialSelectorWidget.field_K, LoginIdentifier.field_i, (byte) -120);
+          SliderWidget.showAndDrawProgressDialog(SpriteButtonRenderer.field_v, RadialSelectorWidget.field_K, LoginIdentifier.field_i, (byte) -120);
           RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -79);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "i.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -52,7 +52,7 @@ abstract class ByteStorage {
             var6 = 35 % ((param0 - 58) / 48);
             var5 = ok.a(var3, 1);
             if (var5 == null) {
-              return ScorePopup.a((byte) -96, var4);
+              return ScorePopup.validateEmailDomain((byte) -96, var4);
             }
             stackIn_11_0 = var5;
             return stackIn_11_0;

@@ -24,7 +24,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (param0 != 0) {
           return;
         }
-        BitmapFont var5 = si.field_V;
+        BitmapFont var5 = WidgetStyleProperties.field_V;
         if (null != this.field_E) {
           var5.drawParagraph(DebouncedFieldValidator.field_b, param3 + this.field_w, this.field_k + param2, this.field_p, 20, 16777215, -1, 0, 0, var5.field_r + var5.field_N);
         }
@@ -120,12 +120,12 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param1.length;
             this.field_E = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_E[var4_int] = jf.b((CharSequence) ((Object) param1[var4_int]), true).replace(' ', ' ');
+              this.field_E[var4_int] = AchievementNotification.formatBase37DisplayName((CharSequence) ((Object) param1[var4_int]), true).replace(' ', ' ');
             }
             if (param0 != 2178) {
               field_G = 43;
             }
-            var4 = new ll(si.field_V, 0, 1);
+            var4 = new ll(WidgetStyleProperties.field_V, 0, 1);
             this.field_C = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_E[var5], (WidgetEventListener) (this));

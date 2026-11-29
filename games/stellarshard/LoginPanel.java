@@ -99,10 +99,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_J.field_u = (WidgetRenderer) ((Object) new ll());
             }
           } else {
-            this.field_J.field_x = fk.field_q;
+            this.field_J.field_x = AchievementUnlockRequest.field_q;
           }
           this.field_k = 15;
-          var7 = si.field_V;
+          var7 = WidgetStyleProperties.field_V;
           if (null != this.field_G) {
             this.field_k = this.field_k + (5 + var7.textHeight(this.field_G, -40 + this.field_p, var7.field_N));
           }
@@ -194,7 +194,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         return this.field_Q.field_m;
     }
 
-    final static String a(int param0, char param1, int param2) {
+    final static String repeatCharacter(int param0, char param1, int param2) {
         int var4 = 0;
         int var5 = stellarshard.field_B;
         char[] var6 = new char[param2];
@@ -222,7 +222,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.submitLogin((byte) 107);
           }
           if (param1 != 0) {
-            LoginPanel.a(-12, 'ﾋ', 44);
+            LoginPanel.repeatCharacter(-12, 'ﾋ', 44);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -239,7 +239,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static String a(String param0, byte param1) {
+    final static String reverseString(String param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -325,7 +325,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         if (null != this.field_G) {
-          si.field_V.drawParagraph(this.field_G, param3 + this.field_w + 20, 15 + this.field_k + param2, this.field_p - 40, this.field_t, 16777215, -1, 1, 0, si.field_V.field_N);
+          WidgetStyleProperties.field_V.drawParagraph(this.field_G, param3 + this.field_w + 20, 15 + this.field_k + param2, this.field_p - 40, this.field_t, 16777215, -1, 1, 0, WidgetStyleProperties.field_V.field_N);
         }
         if (this.field_E != null) {
           SoftwareRasterizer.drawHorizontalLine(param3 + 10, 134 + param2, -20 + this.field_p, 4210752);
@@ -357,14 +357,14 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           if (this.field_D != param2) {
             if (this.field_E == param2) {
-              ta.a((byte) 91);
+              PendingRankingListRequest.showAccountCreationForm((byte) 91);
             } else {
               if (param2 == this.field_J) {
                 if (!this.field_P) {
                   if (!this.field_N) {
                     DiskCacheWorker.a(3);
                   } else {
-                    cg.a((byte) 57);
+                    OverlayUiTheme.showAccountOptions((byte) 57);
                   }
                 } else {
                   SingleChildWidgetContainer.g(16608);

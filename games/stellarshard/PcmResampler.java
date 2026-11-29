@@ -39,7 +39,7 @@ final class PcmResampler {
         if (param0 < 52) {
           field_a = (Sprite[]) null;
         }
-        var1_ref = pk.field_e;
+        var1_ref = SessionInputState.field_e;
         synchronized (var1_ref) {
           if (FullscreenNoticeType.field_a == q.field_c) {
             return false;

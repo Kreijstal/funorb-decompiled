@@ -219,13 +219,13 @@ class UiWidget extends IntrusiveNode {
                     if (var7 != 0) {
                       param0 = false;
                       if (0 != ArchiveNetworkClient.field_n) {
-                        nb.field_H = ArchiveNetworkClient.field_n;
-                        cl.a(this.getTooltipText(3690), (byte) 96);
+                        SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                        TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                         return param0;
                       }
-                      if (nb.field_H == 0) {
-                        nb.field_H = ArchiveNetworkClient.field_n;
-                        cl.a(this.getTooltipText(3690), (byte) 96);
+                      if (SliderWidget.field_H == 0) {
+                        SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                        TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                         return param0;
                       }
                       this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -241,20 +241,20 @@ class UiWidget extends IntrusiveNode {
                         gh.field_c != 0) {
                         this.blur(true);
                       }
-                      nb.field_H = ArchiveNetworkClient.field_n;
-                      cl.a(this.getTooltipText(3690), (byte) 96);
+                      SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                      TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                       return param0;
                     }
                   }
                 }
                 if (0 != ArchiveNetworkClient.field_n) {
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
-                if (nb.field_H == 0) {
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                if (SliderWidget.field_H == 0) {
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
                 this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -267,23 +267,23 @@ class UiWidget extends IntrusiveNode {
                   TextFieldValidator.field_e = null;
                 }
                 if (var7 == 0) {
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
                 if (var5 == 0) {
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
                 if (gh.field_c == 0) {
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
                 this.blur(true);
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
               if (gh.field_c != 0) {
@@ -295,9 +295,9 @@ class UiWidget extends IntrusiveNode {
                     if (var7 != 0) {
                       param0 = false;
                       if (0 == ArchiveNetworkClient.field_n) {
-                        if (nb.field_H == 0) {
-                          nb.field_H = ArchiveNetworkClient.field_n;
-                          cl.a(this.getTooltipText(3690), (byte) 96);
+                        if (SliderWidget.field_H == 0) {
+                          SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                          TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                           return param0;
                         }
                         this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -312,13 +312,13 @@ class UiWidget extends IntrusiveNode {
                         if (var5 != 0 &&
                           gh.field_c != 0) {
                           this.blur(true);
-                          nb.field_H = ArchiveNetworkClient.field_n;
-                          cl.a(this.getTooltipText(3690), (byte) 96);
+                          SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                          TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                           return param0;
                         }
                       }
-                      nb.field_H = ArchiveNetworkClient.field_n;
-                      cl.a(this.getTooltipText(3690), (byte) 96);
+                      SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                      TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                       return param0;
                     }
                   }
@@ -327,9 +327,9 @@ class UiWidget extends IntrusiveNode {
               if (0 != ArchiveNetworkClient.field_n) {
                 break regionExit1;
               }
-              if (nb.field_H == 0) {
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+              if (SliderWidget.field_H == 0) {
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
               this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -347,8 +347,8 @@ class UiWidget extends IntrusiveNode {
             if (var5 != 0 &&
               gh.field_c != 0) {
               this.blur(true);
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
           }
@@ -371,13 +371,13 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               if (0 != ArchiveNetworkClient.field_n) {
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              if (nb.field_H == 0) {
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+              if (SliderWidget.field_H == 0) {
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
               this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -394,8 +394,8 @@ class UiWidget extends IntrusiveNode {
                 gh.field_c != 0) {
                 this.blur(true);
               }
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
             if (var5 == 0) {
@@ -404,13 +404,13 @@ class UiWidget extends IntrusiveNode {
                 param0 = false;
               }
               if (0 != ArchiveNetworkClient.field_n) {
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
-              if (nb.field_H == 0) {
-                nb.field_H = ArchiveNetworkClient.field_n;
-                cl.a(this.getTooltipText(3690), (byte) 96);
+              if (SliderWidget.field_H == 0) {
+                SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                 return param0;
               }
               this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -427,8 +427,8 @@ class UiWidget extends IntrusiveNode {
                 gh.field_c != 0) {
                 this.blur(true);
               }
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
             this.handleWheel(param2, KeyHandler.field_a, this, ni.field_e, 63, ke.field_b, param3);
@@ -440,13 +440,13 @@ class UiWidget extends IntrusiveNode {
                 if (var7 != 0) {
                   param0 = false;
                   if (0 != ArchiveNetworkClient.field_n) {
-                    nb.field_H = ArchiveNetworkClient.field_n;
-                    cl.a(this.getTooltipText(3690), (byte) 96);
+                    SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                    TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                     return param0;
                   }
-                  if (nb.field_H == 0) {
-                    nb.field_H = ArchiveNetworkClient.field_n;
-                    cl.a(this.getTooltipText(3690), (byte) 96);
+                  if (SliderWidget.field_H == 0) {
+                    SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                    TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                     return param0;
                   }
                   this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -462,20 +462,20 @@ class UiWidget extends IntrusiveNode {
                     gh.field_c != 0) {
                     this.blur(true);
                   }
-                  nb.field_H = ArchiveNetworkClient.field_n;
-                  cl.a(this.getTooltipText(3690), (byte) 96);
+                  SliderWidget.field_H = ArchiveNetworkClient.field_n;
+                  TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
                   return param0;
                 }
               }
             }
             if (0 != ArchiveNetworkClient.field_n) {
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
-            if (nb.field_H == 0) {
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+            if (SliderWidget.field_H == 0) {
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
             this.pointerReleased(KeyHandler.field_a, -109, this, param3, param2, ni.field_e);
@@ -488,8 +488,8 @@ class UiWidget extends IntrusiveNode {
               TextFieldValidator.field_e = null;
             }
             if (var7 == 0) {
-              nb.field_H = ArchiveNetworkClient.field_n;
-              cl.a(this.getTooltipText(3690), (byte) 96);
+              SliderWidget.field_H = ArchiveNetworkClient.field_n;
+              TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
               return param0;
             }
           }
@@ -498,8 +498,8 @@ class UiWidget extends IntrusiveNode {
             this.blur(true);
           }
         }
-        nb.field_H = ArchiveNetworkClient.field_n;
-        cl.a(this.getTooltipText(3690), (byte) 96);
+        SliderWidget.field_H = ArchiveNetworkClient.field_n;
+        TooltipUpdater.updateTooltipState(this.getTooltipText(3690), (byte) 96);
         return param0;
     }
 
@@ -575,7 +575,7 @@ class UiWidget extends IntrusiveNode {
     final static void c(byte param0) {
         if (param0 != -94) {
           field_s = (Sprite) null;
-          if (cg.field_a) {
+          if (OverlayUiTheme.field_a) {
             PcmResampler.field_d = true;
             FullscreenFocusCanvas.a(true, -844);
             RankingRequestState.field_d = 0;
@@ -583,7 +583,7 @@ class UiWidget extends IntrusiveNode {
           }
           throw new IllegalStateException();
         }
-        if (cg.field_a) {
+        if (OverlayUiTheme.field_a) {
           PcmResampler.field_d = true;
           FullscreenFocusCanvas.a(true, -844);
           RankingRequestState.field_d = 0;
@@ -1052,7 +1052,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
           }
-          ta.field_q = 2147483647;
+          PendingRankingListRequest.field_q = 2147483647;
           FrameTimingHistory.field_b = -2147483648;
           BufferedSocket.field_b = 0;
           if (param0 > -13) {
@@ -1091,7 +1091,7 @@ class UiWidget extends IntrusiveNode {
           !(param1 <= ProjectileAndImpactEffect.field_s.length)) {
           ProjectileAndImpactEffect.field_s = new boolean[param1 * 2];
         }
-        ta.field_q = 2147483647;
+        PendingRankingListRequest.field_q = 2147483647;
         FrameTimingHistory.field_b = -2147483648;
         BufferedSocket.field_b = 0;
         if (param0 > -13) {

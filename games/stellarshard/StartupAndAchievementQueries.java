@@ -4,21 +4,21 @@
 final class StartupAndAchievementQueries {
     static int field_a;
 
-    final static he queueAchievementQuery(int param0, int param1) {
-        he var2 = null;
+    final static PendingProgressReply queueAchievementQuery(int param0, int param1) {
+        PendingProgressReply var2 = null;
         if (param0 == -5094) {
-          var2 = new he();
+          var2 = new PendingProgressReply();
           ValidatedTextField.field_W.addLast(-112, var2);
           bf.a(param1, (byte) -59);
           return var2;
         }
-        return (he) null;
+        return (PendingProgressReply) null;
     }
 
     final static void initializeStartupLogoAnimation(ResourceArchive param0, boolean param1, int param2, PcmStreamMixer param3) {
         try {
           StatefulSpriteWidgetRenderer.field_p = param2 * MatchingFieldValidator.f((byte) -106) / 1000;
-          hj.a(param0, 23987);
+          AchievementRecorder.decodeStartupLogoSound(param0, 23987);
           EditableTextField.a(36, param0);
           k.a(param0, 3);
           if (!param1) {

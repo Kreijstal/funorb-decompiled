@@ -16,7 +16,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     abstract int getProgressPercent(boolean param0);
 
     final static void f(int param0) {
-        jf.d(-1);
+        AchievementNotification.resetAccountFlowState(-1);
         SoundCache.field_a = true;
         SpriteState.field_r = true;
         IsaacRandom.field_d.closeAllDialogs((byte) 67);

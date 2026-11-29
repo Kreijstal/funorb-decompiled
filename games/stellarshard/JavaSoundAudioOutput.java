@@ -43,7 +43,7 @@ final class JavaSoundAudioOutput extends AudioMixer {
           this.field_x = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (DraggableWidgetContainer.countSetBits(1, param0) != 1) {
-            this.openDevice(u.roundUpPowerOfTwo(7527, param0));
+            this.openDevice(PendingRankingRequest.roundUpPowerOfTwo(7527, param0));
             return;
           }
           this.field_w = null;

@@ -109,13 +109,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        cg stackIn_2_0 = null;
-        cg stackIn_10_0 = null;
-        cg stackIn_15_0 = null;
+        OverlayUiTheme stackIn_2_0 = null;
+        OverlayUiTheme stackIn_10_0 = null;
+        OverlayUiTheme stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

@@ -37,7 +37,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final cg evaluateValidationStatus(byte param0) {
+    final OverlayUiTheme evaluateValidationStatus(byte param0) {
         int var2 = 107 / ((-36 - param0) / 52);
         return this.getValidationStatus((byte) 102, this.field_f.field_m);
     }
@@ -98,7 +98,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract cg getValidationStatus(byte param0, String param1);
+    abstract OverlayUiTheme getValidationStatus(byte param0, String param1);
 
     abstract String getValidationMessage(byte param0, String param1);
 

@@ -34,7 +34,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         field_f = true;
     }
 
-    final static void queueAchievementUnlock(fk param0, int param1, int param2) {
+    final static void queueAchievementUnlock(AchievementUnlockRequest param0, int param1, int param2) {
         if (param1 <= 1) {
           return;
         }

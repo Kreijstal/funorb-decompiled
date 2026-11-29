@@ -128,7 +128,7 @@ final class nj {
             return 1;
           }
           if (bi.field_r == 2 &&
-            hj.a((byte) -19, this.field_n)) {
+            AchievementRecorder.hasSecondaryContactByName((byte) -19, this.field_n)) {
             return 1;
           }
           var2 = 53 % ((44 - param0) / 41);

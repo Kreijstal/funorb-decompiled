@@ -4,7 +4,7 @@
 final class oe {
     static String field_b;
     static int field_c;
-    static jj field_a;
+    static MusicTrackDefinition field_a;
     static String field_d;
 
     final static java.awt.Frame a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
@@ -52,7 +52,7 @@ final class oe {
           }
           var11 = param0.requestFullscreenEnter(param5 ^ -2019341457, param4, param2, param1, param3);
           while (var11.status == 0) {
-            jj.sleepMillis((byte) -114, 10L);
+            MusicTrackDefinition.sleepMillis((byte) -114, 10L);
           }
           var7 = (java.awt.Frame) (var11.result);
           if (var7 == null) {

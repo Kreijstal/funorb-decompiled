@@ -12,16 +12,16 @@ final class IterableNodeHashTable implements Iterable {
     IntrusiveNode[] field_e;
     static int field_c;
 
-    final static void a(byte param0) {
+    final static void showLoginWithRememberedCredentials(byte param0) {
         AccountNameValidationResult.showLoginDialogWithCredentials(12, kc.field_c, true, sb.field_a);
         ArchiveGroupLoadingStatus.field_a = true;
         if (param0 <= 62) {
           String var2 = (String) null;
-          IterableNodeHashTable.a((String) null, (String) null, (String) null, -14);
+          IterableNodeHashTable.replaceAllLiteral((String) null, (String) null, (String) null, -14);
         }
     }
 
-    final static String a(String param0, String param1, String param2, int param3) {
+    final static String replaceAllLiteral(String param0, String param1, String param2, int param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -110,9 +110,9 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(boolean param0, int param1, String param2, boolean param3) {
+    final static void openLoginDialog(boolean param0, int param1, String param2, boolean param3) {
         try {
-          jf.d(param1 ^ 0);
+          AchievementNotification.resetAccountFlowState(param1 ^ 0);
           IsaacRandom.field_d.closeAllDialogs((byte) 16);
           PendingProgressQuery.field_r = new LoginPanel(FullscreenFocusCanvas.field_a, (String) null, SoundCache.field_a, param3, param0);
           sf.field_f = new StandardContentDialog(IsaacRandom.field_d, PendingProgressQuery.field_r);
@@ -157,7 +157,7 @@ final class IterableNodeHashTable implements Iterable {
           var5 = this.field_e[(int)((long)(this.field_b - 1) & param2)];
           param1.next = var5;
           if (param0 <= 1) {
-            IterableNodeHashTable.a((byte) 37);
+            IterableNodeHashTable.showLoginWithRememberedCredentials((byte) 37);
           }
           param1.previous = var5.previous;
           param1.previous.next = param1;

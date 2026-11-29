@@ -11,12 +11,12 @@ abstract class tf {
         int var2 = BoundedRandomAccessFile.b((byte) 98);
         if (param0 == 0) {
           HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + od.field_r);
-          kl.a(true);
+          PendingProgressSubmission.drawSessionMenuOptions(true);
           return;
         }
         tf.clearStaticReferences(-92);
         HighscoreResponseHandler.field_a.drawFrame(true, var1 + (PacketBuffer.field_q << 1), var2 + (DirectByteStorage.field_h << 1), RichTextWidget.field_F - DirectByteStorage.field_h, -PacketBuffer.field_q + od.field_r);
-        kl.a(true);
+        PendingProgressSubmission.drawSessionMenuOptions(true);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -54,7 +54,7 @@ abstract class tf {
           }
           var3 = (byte[]) (param2);
           if (param1) {
-            stackIn_11_0 = cl.copyBytes(0, var3);
+            stackIn_11_0 = TooltipUpdater.copyBytes(0, var3);
             return stackIn_11_0;
           }
           stackIn_9_0 = var3;

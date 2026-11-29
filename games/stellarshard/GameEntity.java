@@ -304,7 +304,7 @@ final class GameEntity {
               var6Lifetime6 = 128;
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime6 * pk.field_h / 78);
+              ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime6 * SessionInputState.field_h / 78);
             }
             this.field_i = 0;
             var4Lifetime7Lifetime1 = DisplayMode.entities[0].y - this.y;
@@ -337,7 +337,7 @@ final class GameEntity {
               var6Lifetime1 = 128;
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[5], 100, var6Lifetime1 * pk.field_h / 78);
+              ll.field_c.playSample(sb.field_e[5], 100, var6Lifetime1 * SessionInputState.field_h / 78);
             }
           }
         }
@@ -360,7 +360,7 @@ final class GameEntity {
               var6Lifetime2 = 128;
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[6], 100, var6Lifetime2 * pk.field_h / 78);
+              ll.field_c.playSample(sb.field_e[6], 100, var6Lifetime2 * SessionInputState.field_h / 78);
             }
           }
         }
@@ -440,7 +440,7 @@ final class GameEntity {
           }
           if (this.field_i > 12000) {
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[28], 100, 2 * pk.field_h);
+              ll.field_c.playSample(sb.field_e[28], 100, 2 * SessionInputState.field_h);
             }
             for (var3_intLifetime1 = 0; var3_intLifetime1 < 256; var3_intLifetime1++) {
               var14 = new ProjectileAndImpactEffect(3, this);
@@ -469,7 +469,7 @@ final class GameEntity {
                 var6Lifetime3 = 128;
               }
               if (MouseWheelInput.field_e) {
-                ll.field_c.playSample(sb.field_e[26], 100, pk.field_h * var6Lifetime3 / 78);
+                ll.field_c.playSample(sb.field_e[26], 100, SessionInputState.field_h * var6Lifetime3 / 78);
               }
             }
           } else {
@@ -484,7 +484,7 @@ final class GameEntity {
               var6Lifetime3 = 128;
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[26], 100, pk.field_h * var6Lifetime3 / 78);
+              ll.field_c.playSample(sb.field_e[26], 100, SessionInputState.field_h * var6Lifetime3 / 78);
             }
           }
         }
@@ -504,7 +504,7 @@ final class GameEntity {
               var6Lifetime4 = 128;
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[23], 100, pk.field_h * var6Lifetime4 / 78);
+              ll.field_c.playSample(sb.field_e[23], 100, SessionInputState.field_h * var6Lifetime4 / 78);
             }
           }
           if (this.field_i > 100) {
@@ -537,7 +537,7 @@ final class GameEntity {
                   var6Lifetime5 = 128;
                 }
                 if (MouseWheelInput.field_e) {
-                  ll.field_c.playSample(sb.field_e[8], 100, pk.field_h * var6Lifetime5 / 78);
+                  ll.field_c.playSample(sb.field_e[8], 100, SessionInputState.field_h * var6Lifetime5 / 78);
                 }
                 var15 = new ProjectileAndImpactEffect(3, this);
                 var15.field_j = 4.0 * Math.cos(2.0 * (3.141592653589793 * (double)this.heading) / 256.0);
@@ -562,7 +562,7 @@ final class GameEntity {
                 var6Lifetime5Lifetime1 = 128;
               }
               if (MouseWheelInput.field_e) {
-                ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime5Lifetime1 * pk.field_h / 78);
+                ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime5Lifetime1 * SessionInputState.field_h / 78);
               }
               var16 = new ProjectileAndImpactEffect(3, this);
               var16.field_j = 4.0 * Math.cos((double)(this.heading + 128) * 3.141592653589793 * 2.0 / 256.0);
@@ -613,7 +613,7 @@ final class GameEntity {
             this.velocityX = this.velocityX - Math.sin(2.0 * ((double)this.heading * 3.141592653589793) / 256.0) * 0.1;
             if (MouseWheelInput.field_e &&
               og.field_a <= 0) {
-              ll.field_c.playSample(sb.field_e[35], 100, pk.field_h);
+              ll.field_c.playSample(sb.field_e[35], 100, SessionInputState.field_h);
               og.field_a = 7;
             }
             for (var2Lifetime1 = 0; var2Lifetime1 > this.field_g; var2Lifetime1 -= 10) {
@@ -700,7 +700,7 @@ final class GameEntity {
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(stackIn_13_1, new java.net.URL(stackIn_13_4, ((StringBuilder) (Object) stackIn_13_5).append(stackIn_14_6).append("&v1=").append(PlatformTaskDispatcher.field_g).append("&v2=").append(PlatformTaskDispatcher.field_r).append("&e=").append(var8).toString()));
             var5 = -92 / ((param0 + 65) / 38);
             while (var4.status == 0) {
-              jj.sleepMillis((byte) -120, 1L);
+              MusicTrackDefinition.sleepMillis((byte) -120, 1L);
             }
             if (1 == var4.status) {
               var6 = (DataInputStream) (var4.result);
@@ -1210,7 +1210,7 @@ final class GameEntity {
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(var2 + 24 - ArchiveRequest.field_s / 2, -(ArchiveRequest.field_s / 2) + var3 + 24, 48 + ArchiveRequest.field_s, 48 + ArchiveRequest.field_s, 16711680);
             stackIn_206_0 = qj.field_a;
-            stackIn_206_1 = he.field_k;
+            stackIn_206_1 = PendingProgressReply.field_k;
             stackIn_206_2 = 48 + var2;
             stackIn_206_3 = var3 + 24;
             stackIn_207_4 = (ArchiveRequest.field_s < 5) ? 16777215 : 16711680;
@@ -1243,7 +1243,7 @@ final class GameEntity {
             null == IsaacRandom.field_j) {
             SoftwareRasterizer.drawRectangleOutline(-(ArchiveRequest.field_s / 2) + var2, var3 - ArchiveRequest.field_s / 2, ArchiveRequest.field_s + 96, 96 + ArchiveRequest.field_s, 16711680);
             stackIn_230_0 = qj.field_a;
-            stackIn_230_1 = jf.field_l;
+            stackIn_230_1 = AchievementNotification.field_l;
             stackIn_230_2 = 48 + var2;
             stackIn_230_3 = var3;
             stackIn_231_4 = (ArchiveRequest.field_s < 5) ? 16777215 : 16711680;
@@ -1321,7 +1321,7 @@ final class GameEntity {
               if (gh.field_b == 1) {
                 var10 = 16744576;
               }
-              nd.a(128, var3 + 48, var10, 48 + var2, (byte) -54, 32);
+              CheckboxWidget.drawRadialColorGlow(128, var3 + 48, var10, 48 + var2, (byte) -54, 32);
               if (DiskArchiveRequest.field_I > 0 &&
                 7 <= (DiskArchiveRequest.field_I & 15)) {
                 this.currentSprite(640).drawSilhouette(var2, var3, 16777215);
@@ -1350,7 +1350,7 @@ final class GameEntity {
             }
           }
           if (StripedProgressWidget.field_H == 3) {
-            nd.a(128, var3 + 48, 16777215, 48 + var2, (byte) -79, 32);
+            CheckboxWidget.drawRadialColorGlow(128, var3 + 48, 16777215, 48 + var2, (byte) -79, 32);
             if (!(gh.field_b <= 50) ||
               !(5 <= gh.field_b % 10)) {
               var34 = this.currentSprite(640);
@@ -1774,14 +1774,14 @@ final class GameEntity {
         if (1 == this.kind) {
           var5 = 8947848;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[9], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[9], 100, SessionInputState.field_h * 2);
           }
           var4 = 80;
           stellarshard.field_U[0] = stellarshard.field_U[0] + 1;
         }
         if (this.kind == 3) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[16], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[16], 100, 2 * SessionInputState.field_h);
           }
           var5 = 16777215;
           var4 = 100;
@@ -1789,7 +1789,7 @@ final class GameEntity {
         }
         if (this.kind == 5) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[13], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[13], 100, SessionInputState.field_h * 2);
           }
           var4 = 150;
           var5 = 8947967;
@@ -1797,7 +1797,7 @@ final class GameEntity {
         }
         if (0 == this.kind) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[10], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[10], 100, SessionInputState.field_h * 2);
           }
           var5 = 8947848;
           var4 = 50;
@@ -1805,27 +1805,27 @@ final class GameEntity {
         if (this.kind == 2) {
           var4 = 50;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[17], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[17], 100, 2 * SessionInputState.field_h);
           }
           var5 = 16777215;
         }
         if (this.kind == 4) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[14], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[14], 100, 2 * SessionInputState.field_h);
           }
           var5 = 8947967;
           var4 = 50;
         }
         if (this.kind == 8) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[11], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[11], 100, SessionInputState.field_h * 2);
           }
           var5 = 8947848;
           var4 = 10;
         }
         if (9 == this.kind) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[18], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[18], 100, SessionInputState.field_h * 2);
           }
           var5 = 16777215;
           var4 = 10;
@@ -1834,43 +1834,43 @@ final class GameEntity {
           var4 = 10;
           var5 = 8947967;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[15], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[15], 100, SessionInputState.field_h * 2);
           }
         }
         if (this.kind == 13) {
-          fieldTemp$0 = ta.field_p;
-          ta.field_p = ta.field_p + 1;
+          fieldTemp$0 = PendingRankingListRequest.field_p;
+          PendingRankingListRequest.field_p = PendingRankingListRequest.field_p + 1;
           if (fieldTemp$0 == 20) {
-            hj.a(244, 11, 1);
+            AchievementRecorder.recordAchievementEarned(244, 11, 1);
           }
           var5 = 16711680;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[12], 100, 2 * SessionInputState.field_h);
           }
           var4 = 100;
           stellarshard.field_U[4] = stellarshard.field_U[4] + 1;
         }
         if (this.kind == 12) {
-          fieldTemp$1 = ta.field_p;
-          ta.field_p = ta.field_p + 1;
+          fieldTemp$1 = PendingRankingListRequest.field_p;
+          PendingRankingListRequest.field_p = PendingRankingListRequest.field_p + 1;
           if (fieldTemp$1 == 20) {
-            hj.a(244, 11, 1);
+            AchievementRecorder.recordAchievementEarned(244, 11, 1);
           }
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[12], 100, 2 * SessionInputState.field_h);
           }
           var4 = 100;
           var5 = 16711680;
           stellarshard.field_U[5] = stellarshard.field_U[5] + 1;
         }
         if (14 == this.kind) {
-          fieldTemp$2 = ta.field_p;
-          ta.field_p = ta.field_p + 1;
+          fieldTemp$2 = PendingRankingListRequest.field_p;
+          PendingRankingListRequest.field_p = PendingRankingListRequest.field_p + 1;
           if (fieldTemp$2 == 20) {
-            hj.a(244, 11, 1);
+            AchievementRecorder.recordAchievementEarned(244, 11, 1);
           }
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[12], 100, 2 * SessionInputState.field_h);
           }
           var4 = 1000;
           var5 = 16711680;
@@ -1881,25 +1881,25 @@ final class GameEntity {
           fieldTemp$3 = ScorePopup.field_b;
           ScorePopup.field_b = ScorePopup.field_b + 1;
           if (fieldTemp$3 == 10) {
-            hj.a(243, 12, 1);
+            AchievementRecorder.recordAchievementEarned(243, 12, 1);
           }
           var4 = 250;
           var5 = 16711680;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[12], 100, 2 * SessionInputState.field_h);
           }
           stellarshard.field_U[9] = stellarshard.field_U[9] + 1;
         }
         if (this.kind == 7) {
           var4 = 250;
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[12], 100, 2 * SessionInputState.field_h);
           }
           var5 = 16711680;
         }
         if (6 == this.kind) {
           if (MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[12], 100, pk.field_h * 2);
+            ll.field_c.playSample(sb.field_e[12], 100, SessionInputState.field_h * 2);
           }
           var4 = 250;
           var5 = 16711680;
@@ -1957,7 +1957,7 @@ final class GameEntity {
             ResizableModalDialog.field_K < 1000) {
             ResizableModalDialog.field_K = ResizableModalDialog.field_K + var4;
             if (ResizableModalDialog.field_K >= 1000) {
-              hj.a(254, 1, 1);
+              AchievementRecorder.recordAchievementEarned(254, 1, 1);
             }
           }
         }
@@ -1967,10 +1967,10 @@ final class GameEntity {
           StripedProgressWidget.field_H != 4) {
           var7_int = RewardAndProjectileSupport.consumeCollectedRewardComponents(-118);
           if (var7_int <= -1) {
-            if (pk.a(-12663, 0)) {
+            if (SessionInputState.isSessionFlagSet(-12663, 0)) {
               if ((qi.level < q.field_a) &&
                 (decompiledFrameRemainder0 = !(NetworkArchiveRequest.field_D < 2))) {
-                decompiledFrameRemainder0 = !(!si.field_jb[52]);
+                decompiledFrameRemainder0 = !(!WidgetStyleProperties.field_jb[52]);
               }
               if (decompiledFrameRemainder0) {
                 var8 = 1;
@@ -1986,7 +1986,7 @@ final class GameEntity {
                 if (var8 != 0) {
                   if (var9_int <= 30) {
                     if ((!(NetworkArchiveRequest.field_D < 2)) &&
-                      (si.field_jb[52])) {
+                      (WidgetStyleProperties.field_jb[52])) {
                       q.field_a = q.field_a + 1;
                       stackIn_147_0 = new GameEntity(11);
                       var10 = stackIn_147_0;
@@ -2063,20 +2063,20 @@ final class GameEntity {
           if (param1 == 0 ||
             param1 == 1 ||
             param1 == 8) {
-            ll.field_c.playSample(sb.field_e[2], 100, var7 * pk.field_h / 50);
+            ll.field_c.playSample(sb.field_e[2], 100, var7 * SessionInputState.field_h / 50);
           }
           if (param1 == 2 ||
             param1 == 3 ||
             param1 == 9) {
-            ll.field_c.playSample(sb.field_e[4], 100, var7 * pk.field_h / 50);
+            ll.field_c.playSample(sb.field_e[4], 100, var7 * SessionInputState.field_h / 50);
           }
           if (param1 == 4 ||
             5 == param1 ||
             10 == param1) {
-            ll.field_c.playSample(sb.field_e[3], 100, pk.field_h * var7 / 50);
+            ll.field_c.playSample(sb.field_e[3], 100, SessionInputState.field_h * var7 / 50);
           }
           if (param1 == -1) {
-            ll.field_c.playSample(sb.field_e[40], 100, pk.field_h);
+            ll.field_c.playSample(sb.field_e[40], 100, SessionInputState.field_h);
           }
         }
     }
@@ -2315,7 +2315,7 @@ final class GameEntity {
           this.field_f = MouseWheelInput.field_d[param0];
         }
         if (8 <= param0) {
-          this.field_f = rd.field_a[-8 + param0];
+          this.field_f = AccountPasswordRules.field_a[-8 + param0];
         }
         if (param0 == 0 ||
           param0 == 2 ||

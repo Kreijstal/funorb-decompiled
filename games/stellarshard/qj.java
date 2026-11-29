@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qj {
-    static cg field_c;
+    static OverlayUiTheme field_c;
     static String field_b;
     static BinaryBitmapFont field_a;
 
@@ -63,7 +63,7 @@ final class qj {
         field_b = null;
         field_c = null;
         if (param0 != -69) {
-          field_c = (cg) null;
+          field_c = (OverlayUiTheme) null;
         }
         field_a = null;
     }
@@ -112,7 +112,7 @@ final class qj {
     }
 
     static {
-        field_c = new cg();
+        field_c = new OverlayUiTheme();
         field_b = "You are not currently logged in to the<nbsp>game.";
     }
 }

@@ -70,7 +70,7 @@ final class StartupLogoMesh {
           if (200 < ni.field_d) {
             var5 = (250 - ni.field_d << 8) / 50;
           }
-          hj.a(u.field_m, 1);
+          AchievementRecorder.pushSpriteRasterTarget(PendingRankingRequest.field_m, 1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           TextHotspotBounds.a(param1 + 45);
@@ -82,12 +82,12 @@ final class StartupLogoMesh {
           }
           DefaultTextWidgetRenderer.b((byte) -58);
           if (ni.field_d < 150) {
-            u.field_m.drawHalfSize(var3_int, var4);
+            PendingRankingRequest.field_m.drawHalfSize(var3_int, var4);
             if (var8 != 0) {
-              wh.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
+              MeshFaceMaterial.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
             }
           } else {
-            wh.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
+            MeshFaceMaterial.field_a.drawWithOpacity(var3_int + 15, var4 + 10, var5);
           }
           var6 = ni.field_d - 125;
           if (0 < var6 &&

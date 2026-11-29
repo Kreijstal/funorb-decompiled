@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kl extends IntrusiveNode {
+final class PendingProgressSubmission extends IntrusiveNode {
     int field_q;
     int field_m;
     int field_p;
@@ -12,15 +12,15 @@ final class kl extends IntrusiveNode {
     int field_l;
     static String field_o;
 
-    public static void c(byte param0) {
+    public static void clearProgressSubmissionReferences(byte param0) {
         field_o = null;
         if (param0 != -106) {
-          kl.a(true);
+          PendingProgressSubmission.drawSessionMenuOptions(true);
         }
         field_r = null;
     }
 
-    final static void a(boolean param0) {
+    final static void drawSessionMenuOptions(boolean param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
@@ -52,7 +52,7 @@ final class kl extends IntrusiveNode {
             field_r = (PacketBuffer) null;
           }
           if (NetworkGameClient.field_s == 2) {
-            var3_long = -jj.field_p + ih.correctedCurrentTimeMillis((byte) -98);
+            var3_long = -MusicTrackDefinition.field_p + ih.correctedCurrentTimeMillis((byte) -98);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -115,7 +115,7 @@ final class kl extends IntrusiveNode {
               if (var4 == LoginCredentialKind.field_i.field_f) {
                 stackIn_46_0 = StrongObjectCacheEntry.field_y;
               } else {
-                stackIn_46_0 = pk.field_a;
+                stackIn_46_0 = SessionInputState.field_a;
               }
               var9 = stackIn_46_0;
               var1_int = var1_int + Base37LoginCredentials.field_f;
@@ -272,13 +272,13 @@ final class kl extends IntrusiveNode {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getAccountIdentifierWithFallback(byte param0) {
         String var1 = "";
         if (null != PendingProgressQuery.field_r) {
           var1 = PendingProgressQuery.field_r.getAccountIdentifier((byte) -76);
         }
         if (param0 != 124) {
-          kl.a((byte) 55);
+          PendingProgressSubmission.getAccountIdentifierWithFallback((byte) 55);
         }
         if (var1.length() == 0) {
           var1 = DropTargetWidgetContainer.i(195);
@@ -289,7 +289,7 @@ final class kl extends IntrusiveNode {
         return var1;
     }
 
-    kl(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingProgressSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_s = param1;
         this.field_l = param0;
         this.field_p = param5;

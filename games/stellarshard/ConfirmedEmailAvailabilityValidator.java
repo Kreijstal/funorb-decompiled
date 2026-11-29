@@ -28,12 +28,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
-        cg stackIn_2_0 = null;
-        cg stackIn_7_0 = null;
-        cg stackIn_14_0 = null;
+        OverlayUiTheme stackIn_2_0 = null;
+        OverlayUiTheme stackIn_7_0 = null;
+        OverlayUiTheme stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;

@@ -8,7 +8,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
     static int[] field_b;
     static String field_a;
     static ResourceArchive field_d;
-    static he field_g;
+    static PendingProgressReply field_g;
 
     public static void clearStaticReferences(byte param0) {
         field_g = null;

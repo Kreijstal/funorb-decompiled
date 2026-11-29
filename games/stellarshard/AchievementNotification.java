@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends IntrusiveNode {
+final class AchievementNotification extends IntrusiveNode {
     static int[] field_k;
     static String field_l;
     static ResourceArchive field_m;
     int field_o;
     static Sprite[] field_n;
 
-    final static void e(int param0) {
+    final static void handleProgressResponsePacket(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -20,10 +20,10 @@ final class jf extends IntrusiveNode {
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        kl var12 = null;
-        he var13 = null;
+        PendingProgressSubmission var12 = null;
+        PendingProgressReply var13 = null;
         CipheredBitPacketBuffer var14 = null;
-        he var15 = null;
+        PendingProgressReply var15 = null;
         var8 = stellarshard.field_B;
         try {
           if (param0 <= 79) {
@@ -41,7 +41,7 @@ final class jf extends IntrusiveNode {
             for (var7 = 0; var7 < var6; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt(false);
             }
-            var13 = (he) (ValidatedTextField.field_W.beginForward(-78));
+            var13 = (PendingProgressReply) (ValidatedTextField.field_W.beginForward(-78));
             if (var13 == null) {
               IntrusiveDeque.c(-2290);
               return;
@@ -56,7 +56,7 @@ final class jf extends IntrusiveNode {
               GameEntity.reportClientError(115, "A1: " + bh.b((byte) -121), (Throwable) null);
               IntrusiveDeque.c(-2290);
             } else {
-              var15 = (he) (ValidatedTextField.field_W.beginForward(-98));
+              var15 = (PendingProgressReply) (ValidatedTextField.field_W.beginForward(-98));
               if (var15 == null) {
                 IntrusiveDeque.c(-2290);
                 return;
@@ -66,7 +66,7 @@ final class jf extends IntrusiveNode {
               var15.unlink(20);
             }
           } else {
-            var12 = (kl) (SocketConnector.field_e.beginForward(-97));
+            var12 = (PendingProgressSubmission) (SocketConnector.field_e.beginForward(-97));
             if (var12 == null) {
               IntrusiveDeque.c(-2290);
               return;
@@ -81,17 +81,17 @@ final class jf extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAchievementSupportReferences(int param0) {
         field_m = null;
         if (param0 != -15917) {
-          jf.e(-107);
+          AchievementNotification.handleProgressResponsePacket(-107);
         }
         field_n = null;
         field_k = null;
         field_l = null;
     }
 
-    final static void d(int param0) {
+    final static void resetAccountFlowState(int param0) {
         ProgressMessageDialog.field_db = false;
         SoundCache.field_a = false;
         rh.a(param0, (byte) -72);
@@ -99,7 +99,7 @@ final class jf extends IntrusiveNode {
         IndexedSpriteState.field_l = ok.field_a;
     }
 
-    final static String b(CharSequence param0, boolean param1) {
+    final static String formatBase37DisplayName(CharSequence param0, boolean param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;
@@ -109,9 +109,9 @@ final class jf extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            jf.a(-95);
+            AchievementNotification.clearAchievementSupportReferences(-95);
           }
-          var2 = cj.decodeBase37DisplayName(nd.encodeBase37AccountName(param0, (byte) -35), (byte) -112);
+          var2 = cj.decodeBase37DisplayName(CheckboxWidget.encodeBase37AccountName(param0, (byte) -35), (byte) -112);
           if (var2 == null) {
             var2 = "";
           }
@@ -131,7 +131,7 @@ final class jf extends IntrusiveNode {
         }
     }
 
-    jf(int param0) {
+    AchievementNotification(int param0) {
         this.field_o = param0;
     }
 

@@ -13,7 +13,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        cg var4 = null;
+        OverlayUiTheme var4 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -97,7 +97,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_E = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, si.field_V.field_N, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(RankingRowSorter.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(l.field_d, var1, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(sf.field_e, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(CheckboxRenderer.field_l, (WidgetEventListener) null);
@@ -113,7 +113,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         int var5 = 200;
         var3 += 50;
         this.addChild(4, var2);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, (byte) 64, this.field_E, si.field_I, nk.field_h, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, (byte) 64, this.field_E, WidgetStyleProperties.field_I, nk.field_h, var3));
         this.field_H.setBounds(var5, -var5 + 496 >> 1, var3, 40, 23987);
         this.field_G.setBounds(60, 3 + var4, var3 + 15, 40, 23987);
         this.field_G.field_v = (WidgetEventListener) (this);
@@ -162,7 +162,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param2, param1 + 120, 25, param6, false, 120, 3, si.field_V, 16777215, param0);
+          var11 = new LabeledWidgetContainer(20, param2, param1 + 120, 25, param6, false, 120, 3, WidgetStyleProperties.field_V, 16777215, param0);
           this.addChild(4, var11);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param6)).getFieldValidator((byte) 48), param4, 126, var11.field_t + param2, param1 + 25, param3);
           var9.field_v = (WidgetEventListener) (this);

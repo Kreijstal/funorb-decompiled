@@ -5,7 +5,7 @@ final class cj {
     static int field_c;
     static int field_d;
     static int field_a;
-    static rd field_b;
+    static AccountPasswordRules field_b;
 
     final static void b(int param0) {
         if (param0 > -1) {
@@ -24,7 +24,7 @@ final class cj {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != 0) {
-          field_b = (rd) null;
+          field_b = (AccountPasswordRules) null;
         }
     }
 
@@ -74,6 +74,6 @@ final class cj {
 
     static {
         ConfirmedEmailAvailabilityValidator.a(50, (byte) 63);
-        field_b = new rd();
+        field_b = new AccountPasswordRules();
     }
 }

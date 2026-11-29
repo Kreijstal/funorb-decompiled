@@ -280,7 +280,7 @@ final class ResourceArchive {
             var5.field_c = ArchiveSourceManager.a((byte) 22, var5.field_c, 16, param1);
           }
           if (ImageProducerRasterBuffer.a(param1, (byte) -126)) {
-            var5.field_g = wh.a(16, param1, var5.field_g, (byte) 50);
+            var5.field_g = MeshFaceMaterial.readPackedByteArray(16, param1, var5.field_g, (byte) 50);
             var6 = 0;
             for (var7 = 0; var5.field_g.length > var7; var7++) {
               if ((255 & var5.field_g[var7]) > var6) {

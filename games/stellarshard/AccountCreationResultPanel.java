@@ -45,7 +45,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          IterableNodeHashTable.a((byte) 98);
+          IterableNodeHashTable.showLoginWithRememberedCredentials((byte) 98);
           this.closeDialog(3);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "jg.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
@@ -165,9 +165,9 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     final static int i(byte param0) {
         if (param0 != 113) {
           AccountCreationResultPanel.clearStaticReferences(true);
-          return u.field_k;
+          return PendingRankingRequest.field_k;
         }
-        return u.field_k;
+        return PendingRankingRequest.field_k;
     }
 
     static {

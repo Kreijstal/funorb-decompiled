@@ -29,7 +29,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           Base37LoginCredentials.field_f = param4;
           StrongObjectCacheEntry.field_y = param5;
-          pk.field_a = param1;
+          SessionInputState.field_a = param1;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "ph.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

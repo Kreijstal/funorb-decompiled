@@ -20,7 +20,7 @@ class vg extends DefaultTextWidgetRenderer {
     }
 
     vg(int param0) {
-        this(si.field_V, param0);
+        this(WidgetStyleProperties.field_V, param0);
     }
 
     final static Sprite c(byte param0) {
@@ -51,7 +51,7 @@ class vg extends DefaultTextWidgetRenderer {
     public final void paintWidget(boolean param0, int param1, int param2, UiWidget param3, int param4) {
         try {
           if (param0) {
-            nd.a(param3.field_p, param2 + param3.field_k, param3.field_t, param3.field_w + param1, (byte) -103);
+            CheckboxWidget.drawBeveledBorder(param3.field_p, param2 + param3.field_k, param3.field_t, param3.field_w + param1, (byte) -103);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class MeshFaceMaterial {
     static int field_c;
     static Sprite[] field_e;
     int field_b;
     static String field_d;
     static Sprite field_a;
 
-    final static byte[] a(int param0, CipheredBitPacketBuffer param1, byte[] param2, byte param3) {
+    final static byte[] readPackedByteArray(int param0, CipheredBitPacketBuffer param1, byte[] param2, byte param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -69,26 +69,26 @@ final class wh {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getPendingAccountPassword(byte param0) {
         if (IndexedSpriteState.field_l == AccountUiStep.field_a) {
           return kc.field_c;
         }
         if (param0 < 79) {
-          wh.a(-83);
+          MeshFaceMaterial.queueSingleValueProgressQuery(-83);
         }
         return wb.field_c;
     }
 
-    public static void b(int param0) {
+    public static void clearMaterialSupportReferences(int param0) {
         if (param0 != -1) {
-          wh.a(-125);
+          MeshFaceMaterial.queueSingleValueProgressQuery(-125);
         }
         field_a = null;
         field_d = null;
         field_e = null;
     }
 
-    final static void a(int param0) {
+    final static void queueSingleValueProgressQuery(int param0) {
         if (param0 > -31) {
           return;
         }

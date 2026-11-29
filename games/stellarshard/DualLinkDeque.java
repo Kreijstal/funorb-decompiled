@@ -48,7 +48,7 @@ final class DualLinkDeque implements Iterable {
         AccountNameAvailabilityValidator.field_n[BufferedSocket.field_b] = param5;
         fj.field_b[BufferedSocket.field_b] = BufferedSocket.field_b;
         GuestPlayConfirmationForm.field_B[BufferedSocket.field_b] = param1;
-        if (param1 < ta.field_q) {
+        if (param1 < PendingRankingListRequest.field_q) {
           PendingProgressQuery.field_k = param1;
           if (param0 >= 73) {
             if (param1 > oe.field_c) {
@@ -180,7 +180,7 @@ final class DualLinkDeque implements Iterable {
             var4 = (byte[]) null;
             DualLinkDeque.computeCrc32Prefix(-89, (byte[]) null, 45);
           }
-          stackIn_3_0 = jj.computeCrc32(0, param1, param0, -64);
+          stackIn_3_0 = MusicTrackDefinition.computeCrc32(0, param1, param0, -64);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

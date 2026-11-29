@@ -24,75 +24,75 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = param3 + this.field_w + (this.field_p >> 1);
         int var6 = (this.field_t >> 1) + (param2 + this.field_k);
-        cg var8 = this.field_H.getValidationStatus(-28036);
+        OverlayUiTheme var8 = this.field_H.getValidationStatus(-28036);
         if (HighscoreResponseHandler.field_c == var8) {
           var15 = DualLinkNode.field_p[0];
           var9 = var15.field_w << 1;
           var10 = var15.field_x << 1;
-          if (ta.field_s == null) {
-            ta.field_s = new Sprite(var9, var10);
-            hj.a(ta.field_s, 1);
+          if (PendingRankingListRequest.field_s == null) {
+            PendingRankingListRequest.field_s = new Sprite(var9, var10);
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
-          if (var9 > ta.field_s.field_v) {
-            ta.field_s = new Sprite(var9, var10);
-            hj.a(ta.field_s, 1);
+          if (var9 > PendingRankingListRequest.field_s.field_v) {
+            PendingRankingListRequest.field_s = new Sprite(var9, var10);
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
-          if (ta.field_s.field_y >= var10) {
-            hj.a(ta.field_s, 1);
+          if (PendingRankingListRequest.field_s.field_y >= var10) {
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             SoftwareRasterizer.clearRaster();
             var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
             return;
           }
-          ta.field_s = new Sprite(var9, var10);
-          hj.a(ta.field_s, 1);
+          PendingRankingListRequest.field_s = new Sprite(var9, var10);
+          AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
           var15.drawRotatedAboutBilinear(112, 144, var15.field_w << 4, var15.field_x << 4, -this.field_I << 10, 4096);
           DefaultTextWidgetRenderer.b((byte) -58);
-          ta.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
+          PendingRankingListRequest.field_s.drawAdditive(-var15.field_w + var5, -var15.field_x + var6, 256);
           return;
         }
         if (var8 == TextLayout.field_d) {
           var18 = DualLinkNode.field_p[0];
           var9Lifetime1 = var18.field_w << 1;
           var10Lifetime1 = var18.field_x << 1;
-          if (ta.field_s == null) {
-            ta.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
-            hj.a(ta.field_s, 1);
+          if (PendingRankingListRequest.field_s == null) {
+            PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
-          if (var9Lifetime1 > ta.field_s.field_v) {
-            ta.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
-            hj.a(ta.field_s, 1);
+          if (var9Lifetime1 > PendingRankingListRequest.field_s.field_v) {
+            PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
-          if (ta.field_s.field_y >= var10Lifetime1) {
-            hj.a(ta.field_s, 1);
+          if (PendingRankingListRequest.field_s.field_y >= var10Lifetime1) {
+            AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
             SoftwareRasterizer.clearRaster();
             var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
             DefaultTextWidgetRenderer.b((byte) -58);
-            ta.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
+            PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
             return;
           }
-          ta.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
-          hj.a(ta.field_s, 1);
+          PendingRankingListRequest.field_s = new Sprite(var9Lifetime1, var10Lifetime1);
+          AchievementRecorder.pushSpriteRasterTarget(PendingRankingListRequest.field_s, 1);
           var18.drawRotatedAboutBilinear(112, 144, var18.field_w << 4, var18.field_x << 4, -this.field_I << 10, 4096);
           DefaultTextWidgetRenderer.b((byte) -58);
-          ta.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
+          PendingRankingListRequest.field_s.drawAdditive(-var18.field_w + var5, -var18.field_x + var6, 256);
           return;
         }
         if (var8 == qj.field_c) {
@@ -117,7 +117,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         field_G = null;
     }
 
-    final static void a(u param0, int param1, byte param2) {
+    final static void writeRankingRequestPacket(PendingRankingRequest param0, int param1, byte param2) {
         CipheredBitPacketBuffer var3 = null;
         try {
           if (param2 <= 11) {
@@ -132,7 +132,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void g(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Object var1 = null;
         Throwable decompiledCaughtException = null;
         Object var1_ref = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class si extends bi {
+class WidgetStyleProperties extends bi {
     private int field_bb;
     private int field_W;
     static String field_I;
@@ -49,18 +49,18 @@ class si extends bi {
     public static void clearDeclaredStaticReferences(int param0) {
         field_I = null;
         if (param0 != -16412) {
-          si.clearDeclaredStaticReferences(-65);
+          WidgetStyleProperties.clearDeclaredStaticReferences(-65);
         }
         field_B = null;
         field_jb = null;
         field_V = null;
     }
 
-    si(long param0, si param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private final void a(byte param0, si param1) {
+    private final void inheritDefinedStyleProperties(byte param0, WidgetStyleProperties param1) {
         RuntimeException stackIn_101_0 = null;
         StringBuilder stackIn_101_1 = null;
         String stackIn_102_2 = null;
@@ -181,7 +181,7 @@ class si extends bi {
             }
           }
           if (param0 != -62) {
-            si.clearDeclaredStaticReferences(75);
+            WidgetStyleProperties.clearDeclaredStaticReferences(75);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -198,7 +198,7 @@ class si extends bi {
         }
     }
 
-    private si(long param0, si param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_J = -1;
         this.field_L = -2147483648;
         this.field_K = -2147483648;
@@ -214,7 +214,7 @@ class si extends bi {
         this.field_C = -1;
         try {
           this.key = param0;
-          this.a((byte) -62, param1);
+          this.inheritDefinedStyleProperties((byte) -62, param1);
           if (param6 != null) {
             this.field_G = param6;
           }

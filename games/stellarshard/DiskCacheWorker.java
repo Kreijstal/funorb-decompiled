@@ -261,7 +261,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var2 = param0.requestThreadStart((Runnable) (this), 5, 0);
           while (0 == var2.status) {
-            jj.sleepMillis((byte) -124, 10L);
+            MusicTrackDefinition.sleepMillis((byte) -124, 10L);
           }
           if (var2.status == 2) {
             throw new RuntimeException();

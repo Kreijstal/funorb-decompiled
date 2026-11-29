@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta extends IntrusiveNode {
+final class PendingRankingListRequest extends IntrusiveNode {
     static AccountRequestState field_m;
     static String field_r;
     int field_o;
@@ -14,18 +14,18 @@ final class ta extends IntrusiveNode {
     static boolean field_n;
     static String field_l;
 
-    final static void a(byte param0) {
+    final static void showAccountCreationForm(byte param0) {
         if (param0 == 91) {
           LoginPanel.field_B = new AccountRegistrationPanel();
           sf.field_f.replaceContent(LoginPanel.field_B, 23143);
           return;
         }
-        ta.a(true, -47);
+        PendingRankingListRequest.resetGameTabSelection(true, -47);
         LoginPanel.field_B = new AccountRegistrationPanel();
         sf.field_f.replaceContent(LoginPanel.field_B, 23143);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resetGameTabSelection(boolean param0, int param1) {
         GzipDecompressor.field_b = 0;
         CipheredBitPacketBuffer.field_w = cj.field_c;
         ObjectCacheEntry.field_v = 0;
@@ -35,7 +35,7 @@ final class ta extends IntrusiveNode {
           ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
           return;
         }
-        ta.a(false, -126);
+        PendingRankingListRequest.resetGameTabSelection(false, -126);
         ValidationStatusWidget.field_L.resetSelectionMode(PendingProgressQuery.findGameTabAt(1, ni.field_e, KeyHandler.field_a), -1, param0, false);
     }
 
@@ -56,7 +56,7 @@ final class ta extends IntrusiveNode {
         field_k = null;
     }
 
-    private ta() throws Throwable {
+    private PendingRankingListRequest() throws Throwable {
         throw new Error();
     }
 

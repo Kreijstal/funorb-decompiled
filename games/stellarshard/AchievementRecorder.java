@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj {
-    static rd field_d;
+final class AchievementRecorder {
+    static AccountPasswordRules field_d;
     static String field_b;
     static String field_e;
     static String field_c;
     static String field_a;
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasSecondaryContactByName(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
@@ -34,7 +34,7 @@ final class hj {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void decodeStartupLogoSound(ResourceArchive param0, int param1) {
         VorbisSample.decodeSetup(param0.getFileByName("headers.packvorbis", "", (byte) -12));
         VorbisSample var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
         if (param1 != 23987) {
@@ -47,7 +47,7 @@ final class hj {
         }
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void pushSpriteRasterTarget(Sprite param0, int param1) {
         LabeledWidgetContainer.d(false);
         if (param1 != 1) {
           return;
@@ -59,7 +59,7 @@ final class hj {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void recordAchievementEarned(int param0, int param1, int param2) {
         ArchiveIndex.field_d = ArchiveIndex.field_d + param1;
         lg.field_f = lg.field_f + NineSliceRenderer.field_b * param1;
         int var3 = param2 << param1;
@@ -68,12 +68,12 @@ final class hj {
         }
         ScorePopup.field_d = ScorePopup.field_d | var3;
         ProxyAuthenticationRequiredException.field_a = ProxyAuthenticationRequiredException.field_a | var3;
-        EmailLoginCredentials.field_i.addLast(-46, new jf(param1));
+        EmailLoginCredentials.field_i.addLast(-46, new AchievementNotification(param1));
         if (TooltipState.field_c) {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          ue.field_c.addLast(-47, new kl(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
+          ue.field_c.addLast(-47, new PendingProgressSubmission(param1, param0, PendingRankingTableRequest.field_p, lg.field_f, ArchiveIndex.field_d, NineSliceRenderer.field_b));
           return;
         }
         IntHashTable.queueProgressSubmission(ArchiveIndex.field_d, NineSliceRenderer.field_b, (byte) 15, PendingRankingTableRequest.field_p, lg.field_f, param1, param0, 4);
@@ -89,7 +89,7 @@ final class hj {
     }
 
     static {
-        field_d = new rd();
+        field_d = new AccountPasswordRules();
         field_c = "Collect the powerups shown below to improve your weapons and defences.";
         field_b = "From only <%0>/month";
         field_a = "Connection timed out. Please try using a different server.";

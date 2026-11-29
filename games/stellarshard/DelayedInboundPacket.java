@@ -46,18 +46,18 @@ final class DelayedInboundPacket extends IntrusiveNode {
 
     final static void resendQueuedRankingRequests(int param0, int param1) {
         int var3 = 0;
-        u var4 = null;
+        PendingRankingRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (u) (ByteStorage.field_c.beginForward(-79));
+          var4 = (PendingRankingRequest) (ByteStorage.field_c.beginForward(-79));
           if (param1 > -49) {
             return;
           }
           while (var4 != null) {
-            ValidationStatusIcon.a(var4, param0, (byte) 107);
-            var4 = (u) (ByteStorage.field_c.nextForward((byte) 95));
+            ValidationStatusIcon.writeRankingRequestPacket(var4, param0, (byte) 107);
+            var4 = (PendingRankingRequest) (ByteStorage.field_c.nextForward((byte) 95));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -49,21 +49,21 @@ final class rl {
           }
           DisplayMode.field_b.padZerosTo(var7_int, -18920);
           DisplayMode.field_b.encryptXtea((byte) 12, var13);
-          if (null == kl.field_r ||
-            !(kl.field_r.payload.length >= 100)) {
-            kl.field_r = new PacketBuffer(100);
+          if (null == PendingProgressSubmission.field_r ||
+            !(PendingProgressSubmission.field_r.payload.length >= 100)) {
+            PendingProgressSubmission.field_r = new PacketBuffer(100);
           }
-          kl.field_r.position = 0;
-          kl.field_r.writeByte(false, 10);
+          PendingProgressSubmission.field_r.position = 0;
+          PendingProgressSubmission.field_r.writeByte(false, 10);
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            kl.field_r.writeInt(0, var13[var11]);
+            PendingProgressSubmission.field_r.writeInt(0, var13[var11]);
             var11++;
           }
-          kl.field_r.writeShort(param5, param0 + 13664);
-          kl.field_r.applyRsa(false, param2, param3);
-          param1.writeBytes(kl.field_r.position, 0, (byte) -13, kl.field_r.payload);
+          PendingProgressSubmission.field_r.writeShort(param5, param0 + 13664);
+          PendingProgressSubmission.field_r.applyRsa(false, param2, param3);
+          param1.writeBytes(PendingProgressSubmission.field_r.position, 0, (byte) -13, PendingProgressSubmission.field_r.payload);
           param1.writeBytes(DisplayMode.field_b.position, 0, (byte) -13, DisplayMode.field_b.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

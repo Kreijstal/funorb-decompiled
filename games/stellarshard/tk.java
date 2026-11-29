@@ -12,7 +12,7 @@ final class tk {
           if (ModalDialogHost.field_G != null) {
             ModalDialogHost.field_G.closeDialog(3);
           }
-          var1 = kl.a((byte) 124);
+          var1 = PendingProgressSubmission.getAccountIdentifierWithFallback((byte) 124);
           PendingProgressQuery.field_r = new LoginPanel(var1, (String) null, true, false, false);
           IsaacRandom.field_d.showDialog((byte) 107, (UiWidget) (sf.field_f));
           sf.field_f.replaceContent(PendingProgressQuery.field_r, 23143);

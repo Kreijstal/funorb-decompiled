@@ -10,7 +10,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static String field_k;
     static String field_n;
 
-    final static void a(int param0, nf param1, byte param2) {
+    final static void a(int param0, PendingHighscoreSubmission param1, byte param2) {
         CipheredBitPacketBuffer var7 = null;
         CipheredBitPacketBuffer var8 = null;
         int var4 = 0;
@@ -133,11 +133,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        cg stackIn_5_0 = null;
-        cg stackIn_11_0 = null;
+        OverlayUiTheme stackIn_5_0 = null;
+        OverlayUiTheme stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

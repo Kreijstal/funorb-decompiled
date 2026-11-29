@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk {
+final class SessionInputState {
     static int field_c;
     static int field_g;
     static String field_f;
@@ -13,7 +13,7 @@ final class pk {
     static String field_b;
     static NineSliceFrame field_a;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isSessionFlagSet(int param0, int param1) {
         if (param1 == -1) {
           return true;
         }
@@ -24,7 +24,7 @@ final class pk {
         return (ValidatedTextField.field_U & 1 << param1) != 0 ? true : false;
     }
 
-    final static void a(String param0, String[] param1, int param2, byte param3) {
+    final static void completeAccountCreationRequest(String param0, String[] param1, int param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -37,10 +37,10 @@ final class pk {
         RuntimeException decompiledCaughtException = null;
         var5 = stellarshard.field_B;
         try {
-          IndexedSpriteState.field_l = ta.field_m;
+          IndexedSpriteState.field_l = PendingRankingListRequest.field_m;
           var4_int = 63 / ((-39 - param3) / 62);
           if (255 == param2) {
-            stackIn_5_0 = !(u.field_k >= 13);
+            stackIn_5_0 = !(PendingRankingRequest.field_k >= 13);
             DelegatingCanvas.field_d = SingleChildWidgetContainer.createAccountSuccessResult(stackIn_5_0, 0);
             return;
           }
@@ -74,7 +74,7 @@ final class pk {
         }
     }
 
-    final static void a(int param0) {
+    final static void requestAccountUiRefresh(int param0) {
         if (10 == RankingRequestState.field_d) {
           ArchiveRequest.f(107);
           RankingRequestState.field_d = 11;
@@ -85,12 +85,12 @@ final class pk {
           }
         }
         if (param0 != 4) {
-          pk.a(105, -118);
+          SessionInputState.isSessionFlagSet(105, -118);
         }
         SpriteButtonRenderer.field_v = true;
     }
 
-    public static void a(byte param0) {
+    public static void clearSessionInputReferences(byte param0) {
         field_e = null;
         field_j = null;
         field_b = null;
@@ -101,7 +101,7 @@ final class pk {
           field_d = null;
           return;
         }
-        pk.a(75);
+        SessionInputState.requestAccountUiRefresh(75);
         field_a = null;
         field_f = null;
         field_d = null;

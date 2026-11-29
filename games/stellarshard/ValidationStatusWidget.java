@@ -118,7 +118,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (param1) {
             var7 = var7 | 8;
           }
-          if (null != pk.field_b) {
+          if (null != SessionInputState.field_b) {
             var7 = var7 | 16;
           }
           StandardContentDialog.field_fb.writeByte(false, var7);
@@ -127,10 +127,10 @@ final class ValidationStatusWidget extends RichTextWidget {
             var8 = "";
           }
           StandardContentDialog.field_fb.writeString(var8, -9799);
-          if (null != pk.field_b) {
-            StandardContentDialog.field_fb.writePrefixedString(126, pk.field_b);
+          if (null != SessionInputState.field_b) {
+            StandardContentDialog.field_fb.writePrefixedString(126, SessionInputState.field_b);
           }
-          CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, u.field_o);
+          CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -104, PendingRankingRequest.field_o);
           StandardContentDialog.field_fb.backpatchShortLength(-1, StandardContentDialog.field_fb.position - var6);
           ue.a((byte) -88, -1);
           return;
@@ -150,7 +150,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         String var5;
-        cg var6;
+        OverlayUiTheme var6;
         int var9;
         int var10;
         int var11;
@@ -203,9 +203,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var12Lifetime3;
         int var12Lifetime4;
         int var12Lifetime5;
-        cg var6Lifetime1;
-        cg var6Lifetime2;
-        cg var6Lifetime3;
+        OverlayUiTheme var6Lifetime1;
+        OverlayUiTheme var6Lifetime2;
+        OverlayUiTheme var6Lifetime3;
         var18 = null;
         var23 = null;
         var28 = null;
@@ -243,17 +243,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var19.field_x << 1;
           if (null == this.field_O) {
             this.field_O = new Sprite(var11, var12);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           } else {
             if (this.field_O.field_v < var11) {
               this.field_O = new Sprite(var11, var12);
-              hj.a(this.field_O, param1 ^ -58);
+              AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             } else {
               if (var12 > this.field_O.field_y) {
                 this.field_O = new Sprite(var11, var12);
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
               } else {
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -293,17 +293,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var24.field_x << 1;
           if (null == this.field_O) {
             this.field_O = new Sprite(var11Lifetime1, var12Lifetime1);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           } else {
             if (this.field_O.field_v < var11Lifetime1) {
               this.field_O = new Sprite(var11Lifetime1, var12Lifetime1);
-              hj.a(this.field_O, param1 ^ -58);
+              AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             } else {
               if (var12Lifetime1 > this.field_O.field_y) {
                 this.field_O = new Sprite(var11Lifetime1, var12Lifetime1);
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
               } else {
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -345,18 +345,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var29.field_x << 1;
           if (null == this.field_O) {
             this.field_O = new Sprite(var11Lifetime2, var12Lifetime2);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           } else {
             if (this.field_O.field_v < var11Lifetime2) {
               this.field_O = new Sprite(var11Lifetime2, var12Lifetime2);
-              hj.a(this.field_O, param1 ^ -58);
+              AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             } else {
               if (var12Lifetime2 <= this.field_O.field_y) {
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_O = new Sprite(var11Lifetime2, var12Lifetime2);
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
               }
             }
           }
@@ -392,18 +392,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime3 = var33.field_x << 1;
           if (null == this.field_O) {
             this.field_O = new Sprite(var11Lifetime3, var12Lifetime3);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           } else {
             if (this.field_O.field_v < var11Lifetime3) {
               this.field_O = new Sprite(var11Lifetime3, var12Lifetime3);
-              hj.a(this.field_O, param1 ^ -58);
+              AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             } else {
               if (var12Lifetime3 <= this.field_O.field_y) {
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_O = new Sprite(var11Lifetime3, var12Lifetime3);
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
               }
             }
           }
@@ -423,18 +423,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime4 = var38.field_x << 1;
           if (null == this.field_O) {
             this.field_O = new Sprite(var11Lifetime4, var12Lifetime4);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           } else {
             if (this.field_O.field_v < var11Lifetime4) {
               this.field_O = new Sprite(var11Lifetime4, var12Lifetime4);
-              hj.a(this.field_O, param1 ^ -58);
+              AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             } else {
               if (var12Lifetime4 <= this.field_O.field_y) {
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_O = new Sprite(var11Lifetime4, var12Lifetime4);
-                hj.a(this.field_O, param1 ^ -58);
+                AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
               }
             }
           }
@@ -462,15 +462,15 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (null != this.field_O &&
           this.field_O.field_v >= var11Lifetime5) {
           if (var12Lifetime5 <= this.field_O.field_y) {
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_O = new Sprite(var11Lifetime5, var12Lifetime5);
-            hj.a(this.field_O, param1 ^ -58);
+            AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
           }
         } else {
           this.field_O = new Sprite(var11Lifetime5, var12Lifetime5);
-          hj.a(this.field_O, param1 ^ -58);
+          AchievementRecorder.pushSpriteRasterTarget(this.field_O, param1 ^ -58);
         }
         var37.drawRotatedAboutBilinear(112, 144, var37.field_w << 4, var37.field_x << 4, -this.field_N << 10, 4096);
         DefaultTextWidgetRenderer.b((byte) -58);

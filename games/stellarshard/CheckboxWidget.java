@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static String field_F;
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void drawRadialColorGlow(int param0, int param1, int param2, int param3, byte param4, int param5) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -128,7 +128,7 @@ final class nd extends InteractiveWidget {
         }
     }
 
-    private nd(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, StartupLogoMesh.field_i.field_b, param1);
         try {
           this.field_u = StartupLogoMesh.field_i.field_j;
@@ -142,7 +142,7 @@ final class nd extends InteractiveWidget {
         int var1 = -67 / ((-44 - param0) / 44);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void drawBeveledBorder(int param0, int param1, int param2, int param3, byte param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -180,7 +180,7 @@ final class nd extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         CharSequence var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -192,7 +192,7 @@ final class nd extends InteractiveWidget {
           GzipDecompressor.detachMouseInput((java.awt.Component) ((Object) param1), (byte) 103);
           if (param0 != -26621) {
             var3 = (CharSequence) null;
-            nd.encodeBase37AccountName((CharSequence) null, (byte) -126);
+            CheckboxWidget.encodeBase37AccountName((CharSequence) null, (byte) -126);
           }
           if (og.field_c != null) {
             og.field_c.detach(24186, (java.awt.Component) ((Object) param1));
@@ -212,7 +212,7 @@ final class nd extends InteractiveWidget {
         }
     }
 
-    final static void g(int param0) {
+    final static void storeServerRandomSeed(int param0) {
         try {
           if (null != TooltipState.field_a) {
             try {
@@ -237,7 +237,7 @@ final class nd extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, 107);
         if (param3 < 39) {
           CharSequence var6 = (CharSequence) null;
-          nd.encodeBase37AccountName((CharSequence) null, (byte) 46);
+          CheckboxWidget.encodeBase37AccountName((CharSequence) null, (byte) 46);
         }
     }
 
@@ -307,7 +307,7 @@ final class nd extends InteractiveWidget {
         }
     }
 
-    private nd(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_u = StartupLogoMesh.field_i.field_j;
@@ -316,7 +316,7 @@ final class nd extends InteractiveWidget {
         }
     }
 
-    nd(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_z = param2 ? true : false;

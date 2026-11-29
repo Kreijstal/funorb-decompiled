@@ -17,20 +17,20 @@ final class EmailFormatValidator extends TextFieldValidator {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        cg stackIn_2_0 = null;
+        OverlayUiTheme stackIn_2_0 = null;
         int stackIn_6_0 = 0;
-        cg stackIn_8_0 = null;
-        cg stackIn_10_0 = null;
+        OverlayUiTheme stackIn_8_0 = null;
+        OverlayUiTheme stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 10) {
-            stackIn_2_0 = (cg) null;
+            stackIn_2_0 = (OverlayUiTheme) null;
             return stackIn_2_0;
           }
           stackIn_6_0 = (null != ByteStorage.a(108, param1)) ? 0 : 1;

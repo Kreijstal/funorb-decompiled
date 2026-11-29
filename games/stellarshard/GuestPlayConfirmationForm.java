@@ -77,7 +77,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final static void a(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        kl var4 = null;
+        PendingProgressSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = stellarshard.field_B;
@@ -85,10 +85,10 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (param1 >= -67) {
             field_E = (String[]) null;
           }
-          var4 = (kl) (SocketConnector.field_e.beginForward(-103));
+          var4 = (PendingProgressSubmission) (SocketConnector.field_e.beginForward(-103));
           while (var4 != null) {
             LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param0, var4, (byte) 93);
-            var4 = (kl) (SocketConnector.field_e.nextForward((byte) 117));
+            var4 = (PendingProgressSubmission) (SocketConnector.field_e.nextForward((byte) 117));
           }
           var2 = ValidatedTextField.field_W.beginForward(-79);
           while (var2 != null) {
@@ -120,7 +120,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
             return;
           }
           if (param2 == this.field_D) {
-            ta.a((byte) 91);
+            PendingRankingListRequest.showAccountCreationForm((byte) 91);
             return;
           }
           if (this.field_I != param2) {
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         int var5 = param3 + this.field_w;
         int var6 = param2 + this.field_k;
-        si.field_V.drawParagraph(TooltipState.field_b, 20 + var5, 20 + var6, -40 + this.field_p, this.field_t - 50, 16777215, -1, 1, 0, si.field_V.field_N);
+        WidgetStyleProperties.field_V.drawParagraph(TooltipState.field_b, 20 + var5, 20 + var6, -40 + this.field_p, this.field_t - 50, 16777215, -1, 1, 0, WidgetStyleProperties.field_V.field_N);
         super.drawWidget(param0, param1, param2, param3);
     }
 

@@ -255,7 +255,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime29 = ImageProducerRasterBuffer.a(false, "gravitywell");
           if (var2Lifetime29 != null) {
-            jf.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime29);
+            AchievementNotification.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime29);
           }
           var2Lifetime30 = ImageProducerRasterBuffer.a(false, "splitsinto4");
           if (null != var2Lifetime30) {
@@ -263,7 +263,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime31 = ImageProducerRasterBuffer.a(false, "shootsround");
           if (null != var2Lifetime31) {
-            he.field_k = GuestPlayConfirmationForm.a(0, var2Lifetime31);
+            PendingProgressReply.field_k = GuestPlayConfirmationForm.a(0, var2Lifetime31);
           }
           var2Lifetime32 = ImageProducerRasterBuffer.a(false, "shoots");
           if (null != var2Lifetime32) {
@@ -331,11 +331,11 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime48 = ImageProducerRasterBuffer.a(false, "turnship");
           if (null != var2Lifetime48) {
-            nb.field_N = GuestPlayConfirmationForm.a(0, var2Lifetime48);
+            SliderWidget.field_N = GuestPlayConfirmationForm.a(0, var2Lifetime48);
           }
           var2Lifetime49 = ImageProducerRasterBuffer.a(false, "megalaser");
           if (null != var2Lifetime49) {
-            rd.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime49);
+            AccountPasswordRules.field_b = GuestPlayConfirmationForm.a(param1 - 26949, var2Lifetime49);
           }
           var2Lifetime50 = ImageProducerRasterBuffer.a(false, "lightninggun");
           if (null != var2Lifetime50) {
@@ -343,7 +343,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime51 = ImageProducerRasterBuffer.a(false, "flamecannon");
           if (null != var2Lifetime51) {
-            nb.field_O = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime51);
+            SliderWidget.field_O = GuestPlayConfirmationForm.a(param1 ^ 26949, var2Lifetime51);
           }
           var2Lifetime52 = ImageProducerRasterBuffer.a(false, "phoenixdevice");
           if (null != var2Lifetime52) {
@@ -383,7 +383,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime61 = ImageProducerRasterBuffer.a(false, "heavycannon");
           if (null != var2Lifetime61) {
-            he.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime61);
+            PendingProgressReply.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime61);
           }
           var2Lifetime62 = ImageProducerRasterBuffer.a(false, "bouncegun");
           if (null != var2Lifetime62) {
@@ -403,7 +403,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime66 = ImageProducerRasterBuffer.a(false, "instruct1");
           if (var2Lifetime66 != null) {
-            hj.field_c = GuestPlayConfirmationForm.a(0, var2Lifetime66);
+            AchievementRecorder.field_c = GuestPlayConfirmationForm.a(0, var2Lifetime66);
           }
           var2Lifetime67 = ImageProducerRasterBuffer.a(false, "instruct0");
           if (null != var2Lifetime67) {
@@ -463,7 +463,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime81 = ImageProducerRasterBuffer.a(false, "anomaly_detected");
           if (var2Lifetime81 != null) {
-            nd.field_F = GuestPlayConfirmationForm.a(0, var2Lifetime81);
+            CheckboxWidget.field_F = GuestPlayConfirmationForm.a(0, var2Lifetime81);
           }
           var2Lifetime82 = ImageProducerRasterBuffer.a(false, "captions,0");
           if (null != var2Lifetime82) {

@@ -45,14 +45,14 @@ final class CheckboxRenderer implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        nd var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (!(param3 instanceof nd)) {
+          if (!(param3 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param3);
           }
-          var11 = (nd) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param0 = param0 & var11.field_E;
           }
@@ -91,20 +91,20 @@ final class CheckboxRenderer implements WidgetRenderer {
         }
     }
 
-    final static nf queueAndSendHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
-        nf var9 = null;
+    final static PendingHighscoreSubmission queueAndSendHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
+        PendingHighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        nf stackIn_2_0 = null;
-        nf stackIn_4_0 = null;
+        PendingHighscoreSubmission stackIn_2_0 = null;
+        PendingHighscoreSubmission stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new nf(param0, param6, param3, param1, param8, param2, param5);
+          var9 = new PendingHighscoreSubmission(param0, param6, param3, param1, param8, param2, param5);
           wb.field_f.addLast(-113, var9);
           if (param7 != 0) {
-            stackIn_2_0 = (nf) null;
+            stackIn_2_0 = (PendingHighscoreSubmission) null;
             return stackIn_2_0;
           }
           MatchingFieldValidator.a(param4, var9, (byte) 80);

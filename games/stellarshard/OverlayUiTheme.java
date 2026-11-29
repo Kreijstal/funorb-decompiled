@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
+final class OverlayUiTheme {
     static int[] field_d;
     static boolean field_a;
     static int field_c;
     static String field_b;
 
-    final static void a(byte param0) {
+    final static void showAccountOptions(byte param0) {
         if (param0 >= 54) {
           sf.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
           return;
         }
         BitmapFont var2 = (BitmapFont) null;
-        cg.a(-26, (NineSliceFrame) null, -94, -80, -18, 102, -121, (NineSliceFrame) null, (BitmapFont) null, (byte) 5, 41, -60, 79, (NineSliceFrame) null, -121, 122, 103, 36, 121, (BitmapFont) null, 37);
+        OverlayUiTheme.configureOverlayTheme(-26, (NineSliceFrame) null, -94, -80, -18, 102, -121, (NineSliceFrame) null, (BitmapFont) null, (byte) 5, 41, -60, 79, (NineSliceFrame) null, -121, 122, 103, 36, 121, (BitmapFont) null, 37);
         sf.field_f.replaceContent(new GuestPlayConfirmationForm(), 23143);
     }
 
@@ -29,7 +29,7 @@ final class cg {
         field_b = null;
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, int param3, int param4, int param5, int param6, NineSliceFrame param7, BitmapFont param8, byte param9, int param10, int param11, int param12, NineSliceFrame param13, int param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
+    final static void configureOverlayTheme(int param0, NineSliceFrame param1, int param2, int param3, int param4, int param5, int param6, NineSliceFrame param7, BitmapFont param8, byte param9, int param10, int param11, int param12, NineSliceFrame param13, int param14, int param15, int param16, int param17, int param18, BitmapFont param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -92,7 +92,7 @@ final class cg {
         }
     }
 
-    final static RasterBuffer a(java.awt.Component param0, boolean param1, int param2, int param3) {
+    final static RasterBuffer createComponentRasterBuffer(java.awt.Component param0, boolean param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;

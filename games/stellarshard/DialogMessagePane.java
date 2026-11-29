@@ -82,7 +82,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         try {
-          cg.a(param5, HighscoreResponseHandler.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), kl.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
+          OverlayUiTheme.configureOverlayTheme(param5, HighscoreResponseHandler.field_a, param1, param14, param2, param11, DirectByteStorage.field_h, new NineSliceFrame(param4), param15, (byte) 45, param10, param9, param0, new NineSliceFrame(param8), PendingProgressSubmission.field_k, lg.field_b, PacketBuffer.field_q, 480, NameSuggestionsPanel.field_G, param6, param7);
           NineSliceFrame.configureSessionMenu(param3, param13, 0);
           if (param12 != 260) {
             field_F = -126;

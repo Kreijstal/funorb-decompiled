@@ -34,15 +34,15 @@ final class SliderRenderer implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        nb var12 = null;
+        SliderWidget var12 = null;
         var11 = stellarshard.field_B;
         try {
-          if (param3 instanceof nb) {
+          if (param3 instanceof SliderWidget) {
             stackIn_4_0 = (UiWidget) (param3);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (nb) (stackIn_4_0);
+          var12 = (SliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1 + param3.field_w, param2 + param3.field_k, param3.field_p, param3.field_t, this.field_e);
           if (var12 != null) {
           }
@@ -53,8 +53,8 @@ final class SliderRenderer implements WidgetRenderer {
           if (param4 != 4549) {
             SliderRenderer.clearSessionFlags(-24);
           }
-          for (var10 = -1 + var12.d(true); 0 <= var10; var10--) {
-            SoftwareRasterizer.fillCircle(var7 * var12.b((byte) 95, var10) / var12.g(92) + var8, var9, this.field_h, this.field_g);
+          for (var10 = -1 + var12.getTickCount(true); 0 <= var10; var10--) {
+            SoftwareRasterizer.fillCircle(var7 * var12.getTickValue((byte) 95, var10) / var12.getSliderMaximum(92) + var8, var9, this.field_h, this.field_g);
           }
           if (null != this.field_f) {
             this.field_f.drawCentred(var12.field_m, var7 / 2 + var8, var9 + this.field_f.field_v + var12.field_I, this.field_i, this.field_b);
@@ -105,7 +105,7 @@ final class SliderRenderer implements WidgetRenderer {
 
     final static void setOptionalLoginText(int param0, String param1) {
         try {
-          pk.field_b = param1;
+          SessionInputState.field_b = param1;
           if (param0 > -93) {
             field_d = (BufferedRandomAccessFile[]) null;
           }
@@ -118,7 +118,7 @@ final class SliderRenderer implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ta var3 = null;
+        PendingRankingListRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -146,10 +146,10 @@ final class SliderRenderer implements WidgetRenderer {
           var14 = EditableTextField.field_N;
           var16 = var14;
           var2 = var16.readUnsignedByte(4);
-          var3 = (ta) (RankingRequestState.field_b.beginForward(-97));
+          var3 = (PendingRankingListRequest) (RankingRequestState.field_b.beginForward(-97));
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (ta) (RankingRequestState.field_b.nextForward((byte) -48));
+              var3 = (PendingRankingListRequest) (RankingRequestState.field_b.nextForward((byte) -48));
               continue;
             }
             break;

@@ -3,7 +3,7 @@
  */
 final class TooltipState {
     static BufferedRandomAccessFile field_a;
-    static wh[] field_d;
+    static MeshFaceMaterial[] field_d;
     static String field_b;
     static String[] field_f;
     static Sprite[] field_g;

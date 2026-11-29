@@ -5,7 +5,7 @@ class bi extends DualLinkNode {
     static int field_r;
     static int[][] field_s;
     static String field_t;
-    static nf field_u;
+    static PendingHighscoreSubmission field_u;
 
     public static void clearStaticReferences(int param0) {
         field_s = (int[][]) null;

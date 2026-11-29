@@ -11,7 +11,7 @@ final class fj {
     private vc[] field_d;
     private int field_c;
     private int field_h;
-    static rd field_i;
+    static AccountPasswordRules field_i;
     static java.math.BigInteger field_l;
     static BitmapFont field_f;
     static int[] field_b;
@@ -104,7 +104,7 @@ final class fj {
 
     static {
         field_k = Calendar.getInstance(TimeZone.getTimeZone("GMT"));
-        field_i = new rd();
+        field_i = new AccountPasswordRules();
         field_l = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
     }
 }

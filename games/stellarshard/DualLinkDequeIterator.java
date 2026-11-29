@@ -39,7 +39,7 @@ final class DualLinkDequeIterator implements Iterator {
         var8 = stellarshard.field_B;
         try {
           if (param0 == null) {
-            stackIn_4_0 = cg.field_b;
+            stackIn_4_0 = OverlayUiTheme.field_b;
             return stackIn_4_0;
           }
           var3_int = param0.length();
@@ -76,10 +76,10 @@ final class DualLinkDequeIterator implements Iterator {
               stackIn_21_0 = ViewportSizingController.field_h;
               return stackIn_21_0;
             }
-            stackIn_16_0 = cg.field_b;
+            stackIn_16_0 = OverlayUiTheme.field_b;
             return stackIn_16_0;
           }
-          stackIn_11_0 = cg.field_b;
+          stackIn_11_0 = OverlayUiTheme.field_b;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

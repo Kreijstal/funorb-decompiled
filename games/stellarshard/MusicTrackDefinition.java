@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
+final class MusicTrackDefinition {
     int[] field_v;
     private int field_z;
     int[] field_J;
@@ -55,10 +55,10 @@ final class jj {
         try {
           var4_int = -1;
           if (param3 > -48) {
-            jj.sleepMillis((byte) 14, -35L);
+            MusicTrackDefinition.sleepMillis((byte) 14, -35L);
           }
           for (var5 = param0; var5 < param2; var5++) {
-            var4_int = nb.field_F[255 & (var4_int ^ param1[var5])] ^ var4_int >>> 8;
+            var4_int = SliderWidget.field_F[255 & (var4_int ^ param1[var5])] ^ var4_int >>> 8;
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -77,15 +77,15 @@ final class jj {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearTrackSupportReferences(int param0) {
         if (param0 != 18917) {
           byte[] var2 = (byte[]) null;
-          jj.computeCrc32(-53, (byte[]) null, 76, -35);
+          MusicTrackDefinition.computeCrc32(-53, (byte[]) null, 76, -35);
         }
         field_k = null;
     }
 
-    private final void a(boolean param0) {
+    private final void resolveTrackInstrumentSamples(boolean param0) {
         int var3 = 0;
         int var2;
         int var5;
@@ -132,26 +132,26 @@ final class jj {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, Sprite[] param7, Sprite[] param8, int param9, int param10, int param11, BitmapFont param12, BitmapFont param13) {
+    final static void requestAccountUiRefresh(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, Sprite[] param7, Sprite[] param8, int param9, int param10, int param11, BitmapFont param12, BitmapFont param13) {
         try {
-          pk.a(4);
+          SessionInputState.requestAccountUiRefresh(4);
           if (!param0) {
             byte[] var15 = (byte[]) null;
-            jj.computeCrc32(-44, (byte[]) null, -58, 66);
+            MusicTrackDefinition.computeCrc32(-44, (byte[]) null, -58, 66);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "jj.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + (param12 != null ? "{...}" : "null") + ',' + (param13 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static bh[] b(int param0) {
+    final static bh[] getLoginMethodPreferences(int param0) {
         if (param0 != -1) {
           return (bh[]) null;
         }
         return new bh[]{AgeValidator.field_k, ArchiveGroupLoadingStatus.field_d, SavedRasterState.field_m};
     }
 
-    jj(PacketBuffer param0, SoundCache param1) {
+    MusicTrackDefinition(PacketBuffer param0, SoundCache param1) {
         int var3_int = 0;
         int var4 = 0;
         int dupTemp$0 = 0;
@@ -323,7 +323,7 @@ final class jj {
               }
             }
           }
-          this.a(true);
+          this.resolveTrackInstrumentSamples(true);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "jj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

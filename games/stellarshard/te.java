@@ -29,22 +29,22 @@ final class te {
           SoftwareRasterizer.intersectClip(var9_int, 0, var10, var11 + param7);
           param6.drawAdditive(-1 + param2, param1 - 1, param4);
           param6.drawAdditive(param2 - 1, 1 + param1, param4);
-          SoftwareRasterizer.restoreClip(pk.field_i);
+          SoftwareRasterizer.restoreClip(SessionInputState.field_i);
           SoftwareRasterizer.intersectClip(var9_int + 1, 0, 1 + var10, var11 + param7);
           param6.drawAdditive(1 + param2, param1 - 1, param4);
           param6.drawAdditive(param2 + 1, param1 + 1, param4);
-          SoftwareRasterizer.restoreClip(pk.field_i);
+          SoftwareRasterizer.restoreClip(SessionInputState.field_i);
           int var12 = 39 / ((param8 + 29) / 63);
           var10Lifetime1 = param6.field_t + param6.field_v + param2 - param3 - param5;
           var9_intLifetime1 = param2 + (param6.field_t + param6.field_v) + (-param3 - param0);
           SoftwareRasterizer.intersectClip(var9_intLifetime1, var11 - param7, var10Lifetime1, 480);
           param6.drawAdditive(param2 - 1, param1 - 1, param4);
           param6.drawAdditive(-1 + param2, 1 + param1, param4);
-          SoftwareRasterizer.restoreClip(pk.field_i);
+          SoftwareRasterizer.restoreClip(SessionInputState.field_i);
           SoftwareRasterizer.intersectClip(1 + var9_intLifetime1, -param7 + var11, 1 + var10Lifetime1, 480);
           param6.drawAdditive(1 + param2, -1 + param1, param4);
           param6.drawAdditive(param2 + 1, 1 + param1, param4);
-          SoftwareRasterizer.restoreClip(pk.field_i);
+          SoftwareRasterizer.restoreClip(SessionInputState.field_i);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "te.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
@@ -62,7 +62,7 @@ final class te {
           if (param7 <= 59) {
             field_c = 117;
           }
-          pk.field_g = param5;
+          SessionInputState.field_g = param5;
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "te.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

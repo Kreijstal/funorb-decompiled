@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sf {
-    static cg field_a;
+    static OverlayUiTheme field_a;
     static int field_b;
     static int[] field_d;
     static String field_e;
@@ -28,7 +28,7 @@ final class sf {
 
     final static void a(String param0, int param1) {
         try {
-          kl.field_o = param0;
+          PendingProgressSubmission.field_o = param0;
           rh.a(param1, (byte) -72);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "sf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -49,7 +49,7 @@ final class sf {
     }
 
     static {
-        field_a = new cg();
+        field_a = new OverlayUiTheme();
         field_e = "OK";
         field_d = new int[128];
         field_c = new MouseHandler();

@@ -110,7 +110,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_H = param1;
-        if (!si.field_jb[param0]) {
+        if (!WidgetStyleProperties.field_jb[param0]) {
           this.field_I = this.field_H;
         }
     }
@@ -517,7 +517,7 @@ class EditableTextField extends InteractiveWidget {
               if (param1 == 96) {
                 if (this.field_H > 0) {
                   stackIn_61_1 = 81;
-                  if (!si.field_jb[82]) {
+                  if (!WidgetStyleProperties.field_jb[82]) {
                     stackIn_62_2 = -1 + this.field_H;
                   } else {
                     stackIn_62_2 = this.findPreviousWordBoundary(-1);
@@ -539,17 +539,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(-1);
                     return true;
                   }
-                  if (si.field_jb[82] &&
+                  if (WidgetStyleProperties.field_jb[82] &&
                     param1 == 65) {
                     this.cutSelection((byte) -20);
                     return true;
                   }
-                  if (si.field_jb[82] &&
+                  if (WidgetStyleProperties.field_jb[82] &&
                     param1 == 66) {
                     this.copySelection(0);
                     return true;
                   }
-                  if (si.field_jb[82] &&
+                  if (WidgetStyleProperties.field_jb[82] &&
                     67 == param1) {
                     this.pasteClipboardText(-78);
                     return true;
@@ -557,7 +557,7 @@ class EditableTextField extends InteractiveWidget {
                 } else {
                   if (this.field_H < this.field_m.length()) {
                     stackIn_31_1 = param0 - 29576;
-                    if (si.field_jb[82]) {
+                    if (WidgetStyleProperties.field_jb[82]) {
                       stackIn_32_2 = this.findNextWordBoundary(param0 - 33895);
                     } else {
                       stackIn_32_2 = this.field_H + 1;

@@ -19,15 +19,15 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param1 == ke.field_c) {
             var3 = StrongObjectCacheEntry.field_D;
           } else {
-            if (param1 == nb.field_K) {
+            if (param1 == SliderWidget.field_K) {
               this.field_t = this.field_t + 10;
-              var3 = wh.field_d;
+              var3 = MeshFaceMaterial.field_d;
               if (GameApplet.isAdaptiveCanvasResizeAvailable((byte) 124)) {
                 this.field_t = this.field_t + 20;
                 var3 = DraggableWidgetContainer.field_B;
               }
             } else {
-              if (param1 == jj.field_k) {
+              if (param1 == MusicTrackDefinition.field_k) {
                 var3 = SliderRenderer.field_k;
                 this.field_t = this.field_t + 30;
               }

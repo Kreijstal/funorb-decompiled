@@ -65,7 +65,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != pk.field_e) {
+          if (null != SessionInputState.field_e) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               var2_int != 65535 &&
@@ -94,7 +94,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (pk.field_e != null) {
+          if (SessionInputState.field_e != null) {
             FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -153,7 +153,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != pk.field_e) {
+          if (null != SessionInputState.field_e) {
             FrameTimingHistory.field_e = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -236,7 +236,7 @@ final class KeyHandler implements java.awt.event.KeyListener, java.awt.event.Foc
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (pk.field_e != null) {
+          if (SessionInputState.field_e != null) {
             GuestPlayConfirmationForm.field_H = -1;
           }
         } catch (RuntimeException runtimeException) {

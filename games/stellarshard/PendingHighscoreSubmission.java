@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nf extends IntrusiveNode {
+final class PendingHighscoreSubmission extends IntrusiveNode {
     int field_t;
     int field_p;
     int field_l;
@@ -14,14 +14,14 @@ final class nf extends IntrusiveNode {
     static String field_o;
     int field_u;
 
-    public static void a(int param0) {
+    public static void clearHighscoreSubmissionReferences(int param0) {
         field_o = null;
         if (param0 != 65535) {
-          nf.a((byte) -8);
+          PendingHighscoreSubmission.handleClientRecordAcknowledgement((byte) -8);
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleClientRecordAcknowledgement(byte param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         mk var3_ref_mk = null;
@@ -88,7 +88,7 @@ final class nf extends IntrusiveNode {
         }
     }
 
-    nf(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    PendingHighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_m = param6;

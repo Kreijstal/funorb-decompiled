@@ -12,7 +12,7 @@ final class ScorePopup {
     private int field_c;
     private double y;
 
-    final static wb a(byte param0, String param1) {
+    final static wb validateEmailDomain(byte param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -50,7 +50,7 @@ final class ScorePopup {
           var4 = var3;
           if (param0 != -96) {
             var9 = (String) null;
-            ScorePopup.a((Sprite) null, (byte) 119, (String) null);
+            ScorePopup.configureMembershipOfferArtwork((Sprite) null, (byte) 119, (String) null);
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
@@ -76,7 +76,7 @@ final class ScorePopup {
         }
     }
 
-    private final void a(byte param0) {
+    private final void advancePosition(byte param0) {
         if (param0 != 107) {
           return;
         }
@@ -85,7 +85,7 @@ final class ScorePopup {
     }
 
     final ScorePopup update(int param0) {
-        this.a((byte) 107);
+        this.advancePosition((byte) 107);
         this.velocityY = this.velocityY - 0.1;
         if (this.x < 64.0) {
           this.velocityX = this.velocityX + 0.1;
@@ -104,7 +104,7 @@ final class ScorePopup {
         }
         if (this.x < -384.0) {
           if (this.value > 0) {
-            cl.field_a = cl.field_a - this.value;
+            TooltipUpdater.field_a = TooltipUpdater.field_a - this.value;
             te.field_c = te.field_c + this.value;
           }
           return null;
@@ -120,7 +120,7 @@ final class ScorePopup {
         if (this.y < -304.0) {
           if (this.value > 0) {
             te.field_c = te.field_c + this.value;
-            cl.field_a = cl.field_a - this.value;
+            TooltipUpdater.field_a = TooltipUpdater.field_a - this.value;
           }
           return null;
         }
@@ -135,7 +135,7 @@ final class ScorePopup {
         return null;
     }
 
-    final void a(boolean param0) {
+    final void drawScoreOrPickupLabel(boolean param0) {
         int var2;
         int var3;
         String var4;
@@ -150,7 +150,7 @@ final class ScorePopup {
             var4 = PacketBuffer.field_l;
           }
           if (this.value == -3) {
-            var4 = he.field_l;
+            var4 = PendingProgressReply.field_l;
           }
           if (this.value == -4) {
             var4 = td.field_e;
@@ -180,13 +180,13 @@ final class ScorePopup {
             var4 = ClientException.field_e;
           }
           if (-13 == this.value) {
-            var4 = nb.field_O;
+            var4 = SliderWidget.field_O;
           }
           if (this.value == -14) {
             var4 = TextHotspotBounds.field_k;
           }
           if (this.value == -15) {
-            var4 = rd.field_b;
+            var4 = AccountPasswordRules.field_b;
           }
           if (-16 == this.value) {
             var4 = Integer.toString(AccountServiceResult.field_h);
@@ -208,13 +208,13 @@ final class ScorePopup {
         }
     }
 
-    final static void a(Sprite param0, byte param1, String param2) {
+    final static void configureMembershipOfferArtwork(Sprite param0, byte param1, String param2) {
         try {
           ve.field_a = param0;
           MouseHandler.field_f = param2;
           if (param1 != 60) {
             String var4 = (String) null;
-            ScorePopup.a((byte) 87, (String) null);
+            ScorePopup.validateEmailDomain((byte) 87, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "sd.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb extends InteractiveWidget {
+final class SliderWidget extends InteractiveWidget {
     int field_G;
     private int field_J;
     private GrowableIntArray field_L;
@@ -13,7 +13,7 @@ final class nb extends InteractiveWidget {
     static int[] field_F;
     static String field_O;
 
-    final static void a(boolean param0, float param1, String param2, byte param3) {
+    final static void showAndDrawProgressDialog(boolean param0, float param1, String param2, byte param3) {
         try {
           if (PcmOutputWorker.field_d == null) {
             PcmOutputWorker.field_d = new ProgressDialog(IsaacRandom.field_d, ValidationStatusIcon.field_F);
@@ -21,7 +21,7 @@ final class nb extends InteractiveWidget {
           }
           if (param3 > -117) {
             String var5 = (String) null;
-            nb.a(true, 0.3101823627948761f, (String) null, (byte) 81);
+            SliderWidget.showAndDrawProgressDialog(true, 0.3101823627948761f, (String) null, (byte) 81);
           }
           PcmOutputWorker.field_d.setProgress(param0, param1, true, param2);
           SoftwareRasterizer.clearRaster();
@@ -31,7 +31,7 @@ final class nb extends InteractiveWidget {
         }
     }
 
-    final int g(int param0) {
+    final int getSliderMaximum(int param0) {
         int var2 = 32 / ((param0 + 51) / 48);
         return this.field_J;
     }
@@ -53,7 +53,7 @@ final class nb extends InteractiveWidget {
         try {
           if (!super.pointerPressed(param0, param1, param2, param3, param4, (byte) 65, param6)) {
             if (param5 < 24) {
-              nb.clearStaticReferences((byte) 61);
+              SliderWidget.clearStaticReferences((byte) 61);
             }
             return false;
           }
@@ -101,7 +101,7 @@ final class nb extends InteractiveWidget {
         }
     }
 
-    final int b(byte param0, int param1) {
+    final int getTickValue(byte param0, int param1) {
         if (param1 >= 0 &&
           this.field_L.size(19692) > param1) {
           if (param0 == 95) {
@@ -112,7 +112,7 @@ final class nb extends InteractiveWidget {
         return -1;
     }
 
-    final int d(boolean param0) {
+    final int getTickCount(boolean param0) {
         if (!param0) {
           UiWidget var3 = (UiWidget) null;
           this.pointerPressed((UiWidget) null, -89, -58, -17, 18, (byte) 87, -5);
@@ -131,7 +131,7 @@ final class nb extends InteractiveWidget {
         field_K = null;
     }
 
-    private nb() throws Throwable {
+    private SliderWidget() throws Throwable {
         throw new Error();
     }
 

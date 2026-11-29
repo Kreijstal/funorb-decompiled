@@ -43,7 +43,7 @@ final class ih {
         if (RichTextLayout.field_f == null) {
           return;
         }
-        nd.a(-26621, RichTextLayout.field_f);
+        CheckboxWidget.detachCanvasInputListeners(-26621, RichTextLayout.field_f);
         int var1 = -104 / ((param0 - 71) / 35);
         RichTextLayout.field_f.exitFullscreen(DebouncedFieldValidator.field_d, -79);
         RichTextLayout.field_f = null;

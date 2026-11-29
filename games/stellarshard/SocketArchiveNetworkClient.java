@@ -136,7 +136,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               GameEntity.readPendingGameSocketBytes(64, 1)) {
               var7Lifetime1 = EditableTextField.field_N.readUnsignedByte(4);
               TextHotspotBounds.field_t = var7Lifetime1;
-              pk.field_b = null;
+              SessionInputState.field_b = null;
               EditableTextField.field_N.position = 0;
               if (var7Lifetime1 != 0 &&
                 var7Lifetime1 != 1) {
@@ -147,7 +147,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 }
                 else {
                   IntrusiveDeque.c(-2290);
-                  ta.field_u = false;
+                  PendingRankingListRequest.field_u = false;
                   stackIn_29_0 = var7Lifetime1;
                   return stackIn_29_0;
                 }
@@ -166,13 +166,13 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var7_ref_String = EditableTextField.field_N.readNullableString(0);
               var8 = EditableTextField.field_N.readUnsignedByte(4);
               if ((var8 & 1) != 0) {
-                nd.g(-26923);
+                CheckboxWidget.storeServerRandomSeed(-26923);
               }
               if (!param5) {
                 stackIn_42_0 = ((8 & var8) != 0);
                 wd.field_c = stackIn_42_0;
                 stackIn_45_0 = ((var8 & 4) != 0);
-                ta.field_n = stackIn_45_0;
+                PendingRankingListRequest.field_n = stackIn_45_0;
                 if (wd.field_c) {
                 }
               }
@@ -198,12 +198,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               } else {
                 AgeValidator.field_k.rememberLoginMethod(EmailLoginCredentials.getActiveApplet((byte) -8), (byte) 73);
               }
-              ta.field_u = false;
+              PendingRankingListRequest.field_u = false;
               if (var7_ref_String != null) {
                 AccountUiStep.writeAppletSettingsCookie(false, EmailLoginCredentials.getActiveApplet((byte) -112), var7_ref_String);
               }
               if (0 >= mk.field_k &&
-                !ta.field_n) {
+                !PendingRankingListRequest.field_n) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", EmailLoginCredentials.getActiveApplet((byte) -24), (byte) 78);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -233,8 +233,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               ValidationStatusWidget.e((byte) 123)) {
               IntrusiveDeque.c(-2290);
               if (TextHotspotBounds.field_t == 7 &&
-                !ta.field_u) {
-                ta.field_u = true;
+                !PendingRankingListRequest.field_u) {
+                PendingRankingListRequest.field_u = true;
                 stackIn_84_0 = -1;
                 return stackIn_84_0;
               }
@@ -242,25 +242,25 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 TextHotspotBounds.field_t = 3;
               }
               NodeHashTableIterator.field_a = EditableTextField.field_N.readString((byte) 116);
-              ta.field_u = false;
+              PendingRankingListRequest.field_u = false;
               stackIn_82_0 = TextHotspotBounds.field_t;
               return stackIn_82_0;
             }
             if (ob.field_b == null) {
-              if (ta.field_u) {
+              if (PendingRankingListRequest.field_u) {
                 if (tk.b(125) <= 30000L) {
                   NodeHashTableIterator.field_a = wb.field_h;
                 } else {
-                  NodeHashTableIterator.field_a = hj.field_a;
+                  NodeHashTableIterator.field_a = AchievementRecorder.field_a;
                 }
-                ta.field_u = false;
+                PendingRankingListRequest.field_u = false;
                 stackIn_92_0 = 3;
                 return stackIn_92_0;
               }
               var7Lifetime2 = ue.field_d;
               ue.field_d = wd.field_a;
               wd.field_a = var7Lifetime2;
-              ta.field_u = true;
+              PendingRankingListRequest.field_u = true;
             }
             stackIn_94_0 = -1;
             return stackIn_94_0;
@@ -549,7 +549,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 > -124) {
           SocketArchiveNetworkClient.g(-16);
         }
-        if (!cg.field_a) {
+        if (!OverlayUiTheme.field_a) {
           throw new IllegalStateException();
         }
         PcmResampler.field_d = true;
@@ -729,7 +729,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_b;
-            SoftwareRasterizer.saveClip(pk.field_i);
+            SoftwareRasterizer.saveClip(SessionInputState.field_i);
             var11 = new Sprite(MatchingFieldValidator.field_l.field_v + 4, MatchingFieldValidator.field_l.field_y + 4);
             var11.bindAsRenderTarget();
             MatchingFieldValidator.field_l.drawGrayModulated(2, 2, ArchiveRequest.field_x);
@@ -748,17 +748,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             IntrusiveDeque.a(var12, 1, 0, var12.field_y, 3, 0, var12.field_v, true);
             ValidatedTextField.field_T.bindAsRenderTarget();
             var12.draw(-ValidatedTextField.field_T.field_t + 18, 241 - ValidatedTextField.field_T.field_s);
-            for (var7 = 0; pk.field_d.length > var7; var7++) {
+            for (var7 = 0; SessionInputState.field_d.length > var7; var7++) {
               DraggableWidgetContainer.field_C[var7].bindAsRenderTarget();
-              fj.field_f.drawParagraph(pk.field_d[var7], 3, 3, -6 + DraggableWidgetContainer.field_C[var7].field_v, DraggableWidgetContainer.field_C[var7].field_y - 6, ArchiveRequest.field_x, -1, 1, 1, fj.field_f.field_N + fj.field_f.field_r);
+              fj.field_f.drawParagraph(SessionInputState.field_d[var7], 3, 3, -6 + DraggableWidgetContainer.field_C[var7].field_v, DraggableWidgetContainer.field_C[var7].field_y - 6, ArchiveRequest.field_x, -1, 1, 1, fj.field_f.field_N + fj.field_f.field_r);
               IntrusiveDeque.a(DraggableWidgetContainer.field_C[var7], 1, 0, DraggableWidgetContainer.field_C[var7].field_y, 3, 0, DraggableWidgetContainer.field_C[var7].field_v, true);
             }
-            pk.field_d = null;
+            SessionInputState.field_d = null;
             q.field_b = HuffmanTextDecoder.field_a.copy();
             q.field_b.bindAsRenderTarget();
             ob.a(117, 0, 64, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b * 2 / 3, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
-            SoftwareRasterizer.restoreClip(pk.field_i);
+            SoftwareRasterizer.restoreClip(SessionInputState.field_i);
             CachedArchiveSource.field_y = 231 + (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2;
             FlightControlTextAndShipSprites.field_a = (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2 + 434;
             PendingProgressQuery.field_l = (MouseWheelInput.field_a.field_y - ModalDialog.field_F.field_y) / 2 + 390;
@@ -773,8 +773,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var28 = SoftwareRasterizer.field_a;
             var2Lifetime1 = SoftwareRasterizer.field_i;
             var3Lifetime1 = SoftwareRasterizer.field_b;
-            SoftwareRasterizer.saveClip(pk.field_i);
-            var14 = h.substituteIndexedPlaceholders(hj.field_b, 0, new String[]{IterableNodeHashTable.field_a[DebouncedFieldValidator.field_a]});
+            SoftwareRasterizer.saveClip(SessionInputState.field_i);
+            var14 = h.substituteIndexedPlaceholders(AchievementRecorder.field_b, 0, new String[]{IterableNodeHashTable.field_a[DebouncedFieldValidator.field_a]});
             var5 = IndexedSpriteState.field_h.maxLineWidth(var14, ArchiveSourceManager.field_i);
             var6Lifetime1 = IndexedSpriteState.field_h.textHeight(var14, ArchiveSourceManager.field_i, IndexedSpriteState.field_h.field_N + IndexedSpriteState.field_h.field_r);
             var7Lifetime1 = (ArchiveSourceManager.field_i - var5) / 2 + AgeValidator.field_o;
@@ -787,7 +787,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var9_int = -var7Lifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               IntrusiveDequeCursor.field_f.field_w = IntrusiveDequeCursor.field_f.field_w + 2 * var9_int;
-              pk.field_g = pk.field_g - var9_int;
+              SessionInputState.field_g = SessionInputState.field_g - var9_int;
               var5 = var5 + var9_int * 2;
               IntrusiveDequeCursor.field_f.field_t = IntrusiveDequeCursor.field_f.field_t + var9_int;
               AgeValidator.field_o = AgeValidator.field_o + var9_int;
@@ -796,7 +796,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var9_intLifetime1 = var5 + var7Lifetime1 - IntrusiveDequeCursor.field_f.field_w;
               IntrusiveDequeCursor.field_f.field_w = IntrusiveDequeCursor.field_f.field_w + var9_intLifetime1 * 2;
               var5 = var5 + 2 * var9_intLifetime1;
-              pk.field_g = pk.field_g - var9_intLifetime1;
+              SessionInputState.field_g = SessionInputState.field_g - var9_intLifetime1;
               AgeValidator.field_o = AgeValidator.field_o + var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               IntrusiveDequeCursor.field_f.field_t = IntrusiveDequeCursor.field_f.field_t + var9_intLifetime1;
@@ -828,18 +828,18 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var9.draw(0, 0);
             jd.field_a = new Sprite(640, 480);
             jd.field_a.bindAsRenderTarget();
-            IntrusiveDequeCursor.field_f.drawRotated(pk.field_g + (IntrusiveDequeCursor.field_f.field_w >> 1), (IntrusiveDequeCursor.field_f.field_x >> 1) + t.field_a, KeyboardMappingSupport.field_d, 4096);
+            IntrusiveDequeCursor.field_f.drawRotated(SessionInputState.field_g + (IntrusiveDequeCursor.field_f.field_w >> 1), (IntrusiveDequeCursor.field_f.field_x >> 1) + t.field_a, KeyboardMappingSupport.field_d, 4096);
             IntrusiveDequeCursor.field_f = null;
             jd.field_a.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var28, var2Lifetime1, var3Lifetime1);
-            SoftwareRasterizer.restoreClip(pk.field_i);
+            SoftwareRasterizer.restoreClip(SessionInputState.field_i);
           }
           if (MouseHandler.field_f != null &&
             null != fj.field_f) {
             var29 = SoftwareRasterizer.field_a;
             var2Lifetime2 = SoftwareRasterizer.field_i;
             var3Lifetime2 = SoftwareRasterizer.field_b;
-            SoftwareRasterizer.saveClip(pk.field_i);
+            SoftwareRasterizer.saveClip(SessionInputState.field_i);
             var16 = new Sprite(412, 43);
             var5_ref_String = h.substituteIndexedPlaceholders(ClientException.field_b, 0, new String[]{MouseHandler.field_f});
             MouseHandler.field_f = null;
@@ -849,14 +849,14 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             ve.field_a.bindAsRenderTarget();
             var16.draw(199 - ve.field_a.field_t, 83 - ve.field_a.field_s);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
-            SoftwareRasterizer.restoreClip(pk.field_i);
+            SoftwareRasterizer.restoreClip(SessionInputState.field_i);
           }
           if (null != HighscoreResponseHandler.field_f &&
             null != fj.field_f) {
             var30 = SoftwareRasterizer.field_a;
             var2Lifetime3 = SoftwareRasterizer.field_i;
             var3Lifetime3 = SoftwareRasterizer.field_b;
-            SoftwareRasterizer.saveClip(pk.field_i);
+            SoftwareRasterizer.saveClip(SessionInputState.field_i);
             var4 = 6 + fj.field_f.maxLineWidth(li.field_a, 640);
             var5Lifetime1 = 20 + HighscoreResponseHandler.field_f.field_w + var4;
             var6Lifetime2 = 427 - var5Lifetime1 / 2;
@@ -867,10 +867,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var8Lifetime1 = -ve.field_a.field_s + (155 - (-fj.field_f.field_r - fj.field_f.field_N + (-3 + HighscoreResponseHandler.field_f.field_x)) / 2);
             HighscoreResponseHandler.field_f.draw(-ve.field_a.field_t + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
-            SoftwareRasterizer.restoreClip(pk.field_i);
+            SoftwareRasterizer.restoreClip(SessionInputState.field_i);
             HighscoreResponseHandler.field_f = null;
           }
-          SoftwareRasterizer.saveClip(pk.field_i);
+          SoftwareRasterizer.saveClip(SessionInputState.field_i);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ArchiveRequest.field_t, ViewportSizingController.field_a);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ArchiveRequest.field_t, ViewportSizingController.field_a);
           if (null != tk.field_c) {
@@ -964,8 +964,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static Boolean g(int param0) {
-        Boolean var1 = nb.field_M;
-        nb.field_M = null;
+        Boolean var1 = SliderWidget.field_M;
+        SliderWidget.field_M = null;
         if (param0 >= -111) {
           SocketArchiveNetworkClient.g(115);
         }

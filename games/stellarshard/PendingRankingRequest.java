@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u extends IntrusiveNode {
+final class PendingRankingRequest extends IntrusiveNode {
     static int field_k;
     int field_n;
     static java.math.BigInteger field_o;
@@ -29,7 +29,7 @@ final class u extends IntrusiveNode {
           param1 = param1 | param1 >>> 16;
           return param1 + 1;
         }
-        u.roundUpPowerOfTwo(-49, 96);
+        PendingRankingRequest.roundUpPowerOfTwo(-49, 96);
         param1--;
         param1 = param1 | param1 >>> 1;
         param1 = param1 | param1 >>> 2;
@@ -39,7 +39,7 @@ final class u extends IntrusiveNode {
         return param1 + 1;
     }
 
-    private u() throws Throwable {
+    private PendingRankingRequest() throws Throwable {
         throw new Error();
     }
 

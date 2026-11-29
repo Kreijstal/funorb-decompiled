@@ -27,20 +27,20 @@ final class DisplayMode {
         }
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = cl.a(param0, -41, param2);
+        Sprite dupTemp$0 = TooltipUpdater.createSolidSquareSprite(param0, -41, param2);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = cl.a(param1, -117, param2);
+        Sprite dupTemp$1 = TooltipUpdater.createSolidSquareSprite(param1, -117, param2);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param4 == 0) {
           return var5;
         }
-        var6[4] = cl.a(param4, 119, 64);
+        var6[4] = TooltipUpdater.createSolidSquareSprite(param4, 119, 64);
         return var5;
     }
 

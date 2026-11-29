@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl {
+final class TooltipUpdater {
     static int field_a;
 
-    final static Sprite a(int param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, int param2) {
         int var5 = 0;
         int var6 = stellarshard.field_B;
         int var4 = -71 % ((param1 - 61) / 52);
@@ -16,11 +16,11 @@ final class cl {
         return var3;
     }
 
-    final static void a(byte param0) {
+    final static void checkCleanupGuard(byte param0) {
         int var1 = 19 % ((38 - param0) / 55);
     }
 
-    final static void a(String param0, byte param1) {
+    final static void updateTooltipState(String param0, byte param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;
@@ -95,7 +95,7 @@ final class cl {
           if (param1 > 79) {
             return;
           }
-          cl.a(-42, 42, 30);
+          TooltipUpdater.createSolidSquareSprite(-42, 42, 30);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

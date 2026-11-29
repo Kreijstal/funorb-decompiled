@@ -145,7 +145,7 @@ final class AsyncUrlDownload implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_f.getFile() + "\n\n"));
-              var3.write(kl.encodeCp1252Bytes(var5, -20650));
+              var3.write(PendingProgressSubmission.encodeCp1252Bytes(var5, -20650));
               this.field_i = new DataInputStream(var4.getInputStream());
             }
             this.field_h.position = 0;
@@ -186,7 +186,7 @@ final class AsyncUrlDownload implements Runnable {
         PendingProgressQuery var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        fk var5_ref_fk = null;
+        AchievementUnlockRequest var5_ref_fk = null;
         int[] var6 = null;
         int var8 = 0;
         CipheredBitPacketBuffer var10 = null;
@@ -219,11 +219,11 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             if (var2 == 1) {
               var4_int = var10.readSignedSmart(-64);
-              var5_ref_fk = (fk) (MenuRowController.field_c.beginForward(-93));
+              var5_ref_fk = (AchievementUnlockRequest) (MenuRowController.field_c.beginForward(-93));
               while (var5_ref_fk != null) {
                 if (var3 != var5_ref_fk.field_l ||
                   var5_ref_fk.field_p != var4_int) {
-                  var5_ref_fk = (fk) (MenuRowController.field_c.nextForward((byte) 72));
+                  var5_ref_fk = (AchievementUnlockRequest) (MenuRowController.field_c.nextForward((byte) 72));
                   continue;
                 }
                 break;

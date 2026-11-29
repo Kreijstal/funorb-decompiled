@@ -14,7 +14,7 @@ final class nk {
     final static WidgetThemeAndTooltipStyle a(int param0) {
         if (ue.field_e == null) {
           ue.field_e = new WidgetThemeAndTooltipStyle();
-          ue.field_e.initializeDefaultWidgetTheme(1, si.field_V);
+          ue.field_e.initializeDefaultWidgetTheme(1, WidgetStyleProperties.field_V);
           ue.field_e.field_c = 0;
           ue.field_e.field_p = 2763306;
           ue.field_e.field_i = 7697781;

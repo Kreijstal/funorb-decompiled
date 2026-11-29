@@ -266,8 +266,8 @@ final class WidgetThemeAndTooltipStyle {
           var6.field_h = 0;
           var7 = new StatefulSpriteWidgetRenderer(var4, true);
           var7.field_h = 0;
-          var7.setFrameSpritesForAllStates(-74, he.a((byte) -121, 8947848));
-          var7.createStateStyle((byte) 120, 1).setFrameSprites((byte) 89, he.a((byte) -120, 11184810)).setTextColor(-1, 2236962);
+          var7.setFrameSpritesForAllStates(-74, PendingProgressReply.createSolidCenterFrameSprites((byte) -121, 8947848));
+          var7.createStateStyle((byte) 120, 1).setFrameSprites((byte) 89, PendingProgressReply.createSolidCenterFrameSprites((byte) -120, 11184810)).setTextColor(-1, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new hh(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);

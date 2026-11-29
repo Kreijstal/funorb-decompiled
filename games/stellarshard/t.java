@@ -12,7 +12,7 @@ final class t {
     final static void a(boolean param0) {
         ih.b((byte) 108);
         if (MenuSelectionState.field_j != null) {
-          nd.a(-26621, MenuSelectionState.field_j);
+          CheckboxWidget.detachCanvasInputListeners(-26621, MenuSelectionState.field_j);
         }
         HuffmanTextDecoder.releaseKeyHandler(-91);
         ra.a(126);

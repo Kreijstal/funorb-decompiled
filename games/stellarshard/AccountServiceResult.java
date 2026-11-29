@@ -32,7 +32,7 @@ final class AccountServiceResult {
             stackIn_4_0 = SavedRasterState.field_m;
             return stackIn_4_0;
           }
-          var3 = jj.b(-1);
+          var3 = MusicTrackDefinition.getLoginMethodPreferences(-1);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {

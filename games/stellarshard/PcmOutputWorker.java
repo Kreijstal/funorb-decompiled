@@ -13,13 +13,13 @@ final class PcmOutputWorker implements Runnable {
     static String field_f;
 
     final static void a(byte param0) {
-        fk var3 = null;
+        AchievementUnlockRequest var3 = null;
         int var2 = stellarshard.field_B;
         try {
-          var3 = (fk) (tf.field_a.beginForward(-92));
+          var3 = (AchievementUnlockRequest) (tf.field_a.beginForward(-92));
           while (var3 != null) {
             EmailLoginCredentials.queueAchievementUnlock(var3, 58, 5);
-            var3 = (fk) (tf.field_a.nextForward((byte) 109));
+            var3 = (AchievementUnlockRequest) (tf.field_a.nextForward((byte) 109));
           }
           if (param0 != -125) {
             PcmOutputWorker.a((byte) 102);
@@ -44,7 +44,7 @@ final class PcmOutputWorker implements Runnable {
                 var2.serviceOutput();
               }
             }
-            jj.sleepMillis((byte) -117, 10L);
+            MusicTrackDefinition.sleepMillis((byte) -117, 10L);
             Object var5 = (Object) null;
             ni.postAwtWakeupEvent(this.field_h, (Object) null, -117);
           }

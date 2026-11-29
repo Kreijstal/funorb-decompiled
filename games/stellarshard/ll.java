@@ -19,7 +19,7 @@ final class ll implements WidgetRenderer {
 
     public ll() {
         this.field_f = 1;
-        this.field_a = si.field_V;
+        this.field_a = WidgetStyleProperties.field_V;
         this.field_e = 1;
     }
 
@@ -107,10 +107,10 @@ final class ll implements WidgetRenderer {
         AccountCreationResultPanel.field_pb = 512;
         if (param0 != 16) {
           field_d = 114;
-          wh.field_c = 0;
+          MeshFaceMaterial.field_c = 0;
           return;
         }
-        wh.field_c = 0;
+        MeshFaceMaterial.field_c = 0;
     }
 
     static {

@@ -4,7 +4,7 @@
 final class lg {
     static int field_d;
     static String field_e;
-    static cg field_c;
+    static OverlayUiTheme field_c;
     static int[] field_a;
     static int field_b;
     static int field_f;
@@ -55,7 +55,7 @@ final class lg {
     static {
         field_a = new int[]{2, 7, 4, 5, 6, 7};
         field_e = "Waiting for graphics";
-        field_c = new cg();
+        field_c = new OverlayUiTheme();
         field_f = 34015232;
     }
 }

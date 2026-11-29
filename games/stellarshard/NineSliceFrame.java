@@ -209,17 +209,17 @@ final class NineSliceFrame {
             for (var5 = 0; var5 < var4; var5++) {
               RegistrationAgreementPane.field_J[var5] = -1;
             }
-            pk.field_j = new int[2];
+            SessionInputState.field_j = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
               stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
             }
             stellarshard.field_L[-3 + var4] = "";
             stellarshard.field_L[-2 + var4] = AgeValidator.field_l;
             RegistrationAgreementPane.field_J[-2 + var4] = 0;
-            pk.field_j[0] = 4;
+            SessionInputState.field_j[0] = 4;
             stellarshard.field_L[-1 + var4] = td.field_a;
             RegistrationAgreementPane.field_J[var4 - 1] = 1;
-            pk.field_j[1] = 5;
+            SessionInputState.field_j[1] = 5;
           } else if (NetworkGameClient.field_s == 1) {
             var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, ValidationStatusIcon.field_G);
             var4 = 2 + var3_int;
@@ -228,14 +228,14 @@ final class NineSliceFrame {
             for (var5 = 0; var4 > var5; var5++) {
               RegistrationAgreementPane.field_J[var5] = -1;
             }
-            pk.field_j = new int[1];
+            SessionInputState.field_j = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
               stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
             }
             stellarshard.field_L[-2 + var4] = "";
             stellarshard.field_L[var4 - 1] = td.field_a;
             RegistrationAgreementPane.field_J[var4 - 1] = 0;
-            pk.field_j[0] = 5;
+            SessionInputState.field_j[0] = 5;
           } else if (NetworkGameClient.field_s != 2) {
             if (NetworkGameClient.field_s == 3) {
               if (DebouncedFieldValidator.field_d.privilegedTasksEnabled) {
@@ -249,30 +249,30 @@ final class NineSliceFrame {
               for (var5 = 0; var4 > var5; var5++) {
                 RegistrationAgreementPane.field_J[var5] = -1;
               }
-              pk.field_j = new int[1];
+              SessionInputState.field_j = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
               stellarshard.field_L[-1 + var4] = td.field_a;
               RegistrationAgreementPane.field_J[var4 - 1] = 0;
-              pk.field_j[0] = 5;
+              SessionInputState.field_j[0] = 5;
             } else if (NetworkGameClient.field_s == 4) {
-              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, wh.field_d);
+              var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, MeshFaceMaterial.field_d);
               var4 = var3_int + 2;
               RegistrationAgreementPane.field_J = new int[var4];
               stellarshard.field_L = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 RegistrationAgreementPane.field_J[var5] = -1;
               }
-              pk.field_j = new int[1];
+              SessionInputState.field_j = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 2] = "";
               stellarshard.field_L[var4 - 1] = td.field_a;
               RegistrationAgreementPane.field_J[-1 + var4] = 0;
-              pk.field_j[0] = 5;
+              SessionInputState.field_j[0] = 5;
             } else {
               if (NetworkGameClient.field_s != 5) {
                 throw new IllegalArgumentException();
@@ -284,17 +284,17 @@ final class NineSliceFrame {
               for (var5 = 0; var5 < var4; var5++) {
                 RegistrationAgreementPane.field_J[var5] = -1;
               }
-              pk.field_j = new int[2];
+              SessionInputState.field_j = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
                 stellarshard.field_L[var5] = WidgetThemeAndTooltipStyle.field_m[var5];
               }
               stellarshard.field_L[var4 - 3] = "";
               stellarshard.field_L[var4 - 2] = CipheredBitPacketBuffer.field_v;
               RegistrationAgreementPane.field_J[var4 - 2] = 0;
-              pk.field_j[0] = 3;
+              SessionInputState.field_j[0] = 3;
               stellarshard.field_L[var4 - 1] = td.field_a;
               RegistrationAgreementPane.field_J[-1 + var4] = 1;
-              pk.field_j[1] = 5;
+              SessionInputState.field_j[1] = 5;
             }
           } else {
             var3_int = nj.a(IntrusiveNode.field_d, pe.field_c, WidgetThemeAndTooltipStyle.field_m, (byte) -128, h.substituteIndexedPlaceholders(le.field_q, 0, new String[]{"<br><%0><br>"}));
@@ -349,10 +349,10 @@ final class NineSliceFrame {
             }
             RegistrationAgreementPane.field_J[1] = 0;
             stellarshard.field_L[1] = LoginIdentifier.field_b;
-            pk.field_j = new int[2];
+            SessionInputState.field_j = new int[2];
             stellarshard.field_L[0] = AlphaWidgetContainer.field_B;
-            pk.field_j[0] = 5;
-            pk.field_j[1] = 2;
+            SessionInputState.field_j[0] = 5;
+            SessionInputState.field_j[1] = 2;
             RegistrationAgreementPane.field_J[3] = 1;
             stellarshard.field_L[2] = ProjectileAndImpactEffect.field_i;
             stellarshard.field_L[5] = "";
@@ -380,9 +380,9 @@ final class NineSliceFrame {
               }
               stackIn_66_0[stackIn_66_1] = stackIn_67_2;
             }
-            jj.field_p = ih.correctedCurrentTimeMillis((byte) -98);
+            MusicTrackDefinition.field_p = ih.correctedCurrentTimeMillis((byte) -98);
           }
-          LoginCredentialKind.field_i.field_i = pk.field_j.length;
+          LoginCredentialKind.field_i.field_i = SessionInputState.field_j.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < stellarshard.field_L.length; var4Lifetime1++) {
             stackIn_87_0 = -39;

@@ -24,8 +24,8 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     final static void detachKeyboardListeners(java.awt.Component param0, boolean param1) {
-        param0.removeKeyListener(pk.field_e);
-        param0.removeFocusListener(pk.field_e);
+        param0.removeKeyListener(SessionInputState.field_e);
+        param0.removeFocusListener(SessionInputState.field_e);
         if (param1) {
           return;
         }
@@ -49,9 +49,9 @@ class DualLinkNode extends IntrusiveNode {
     final static boolean a(int param0) {
         if (param0 != -1) {
           DualLinkNode.d(12);
-          return cg.field_a;
+          return OverlayUiTheme.field_a;
         }
-        return cg.field_a;
+        return OverlayUiTheme.field_a;
     }
 
     final static boolean d(int param0) {

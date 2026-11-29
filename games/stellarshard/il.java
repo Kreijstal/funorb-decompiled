@@ -19,7 +19,7 @@ final class il extends vg {
     }
 
     il(int param0) {
-        this(si.field_V, param0);
+        this(WidgetStyleProperties.field_V, param0);
     }
 
     final String resolveDisplayText(UiWidget param0, int param1) {
@@ -32,7 +32,7 @@ final class il extends vg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 0) {
-            stackIn_4_0 = LoginPanel.a(124, '*', param0.field_m.length());
+            stackIn_4_0 = LoginPanel.repeatCharacter(124, '*', param0.field_m.length());
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;
@@ -61,7 +61,7 @@ final class il extends vg {
           if (RankingRequestState.field_d < 10) {
             return false;
           }
-          if (!cg.field_a) {
+          if (!OverlayUiTheme.field_a) {
             return !ih.b(12871) ? true : false;
           }
           return false;
@@ -69,7 +69,7 @@ final class il extends vg {
         if (RankingRequestState.field_d < 10) {
           return false;
         }
-        if (!cg.field_a) {
+        if (!OverlayUiTheme.field_a) {
           return !ih.b(12871) ? true : false;
         }
         return false;

@@ -44,7 +44,7 @@ final class MenuAndResultText {
             return stackIn_6_0;
           }
           if (param1) {
-            stackIn_11_0 = cl.copyBytes(0, param2);
+            stackIn_11_0 = TooltipUpdater.copyBytes(0, param2);
             return stackIn_11_0;
           }
           stackIn_9_0 = (byte[]) (param2);

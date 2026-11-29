@@ -28,7 +28,7 @@ abstract class FrameTimer {
         if (var4 <= 0L) {
           return this.advanceTicks(true, param0);
         }
-        jj.sleepMillis((byte) -114, var4);
+        MusicTrackDefinition.sleepMillis((byte) -114, var4);
         return this.advanceTicks(true, param0);
     }
 
@@ -121,7 +121,7 @@ abstract class FrameTimer {
         RuntimeException var1_ref = null;
         var4 = stellarshard.field_B;
         try {
-          var1 = pk.field_e;
+          var1 = SessionInputState.field_e;
           synchronized (var1) {
             if (param0 <= 30) {
               var5 = (String) null;
@@ -131,7 +131,7 @@ abstract class FrameTimer {
             FullscreenNoticeType.field_a = q.field_c;
             if (GuestPlayConfirmationForm.field_H < 0) {
               for (var2 = 0; var2 < 112; var2++) {
-                si.field_jb[var2] = false;
+                WidgetStyleProperties.field_jb[var2] = false;
               }
               GuestPlayConfirmationForm.field_H = vd.field_e;
             } else {
@@ -139,10 +139,10 @@ abstract class FrameTimer {
                 var2 = ob.field_c[vd.field_e];
                 vd.field_e = 1 + vd.field_e & 127;
                 if (var2 < 0) {
-                  si.field_jb[~var2] = false;
+                  WidgetStyleProperties.field_jb[~var2] = false;
                   continue;
                 }
-                si.field_jb[var2] = true;
+                WidgetStyleProperties.field_jb[var2] = true;
               }
             }
             q.field_c = l.field_h;

@@ -16,7 +16,7 @@ final class LoginHandshakeStage {
 
     final static void showLoginPanel(boolean param0, boolean param1, int param2) {
         String var4 = (String) null;
-        IterableNodeHashTable.a(param1, -1, (String) null, param0);
+        IterableNodeHashTable.openLoginDialog(param1, -1, (String) null, param0);
         if (param2 != 4) {
           LoginHandshakeStage.showLoginPanel(false, true, -6);
         }
@@ -133,7 +133,7 @@ final class LoginHandshakeStage {
         }
     }
 
-    final static void writeAchievementUnlockPacket(int param0, fk param1, int param2) {
+    final static void writeAchievementUnlockPacket(int param0, AchievementUnlockRequest param1, int param2) {
         CipheredBitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -162,7 +162,7 @@ final class LoginHandshakeStage {
         int var5 = stellarshard.field_B;
         try {
           var1 = new Sprite(540, 140);
-          hj.a(var1, 1);
+          AchievementRecorder.pushSpriteRasterTarget(var1, 1);
           TriangleRasterizer.useRasterClip();
           int var2 = 104 / ((param0 + 41) / 39);
           SoftwareRasterizer.clearRaster();

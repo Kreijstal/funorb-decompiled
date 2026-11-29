@@ -7,12 +7,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static int field_a;
     static PlatformTaskDispatcher field_d;
 
-    public final cg getValidationStatus(int param0) {
+    public final OverlayUiTheme getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 28)) {
           return sf.field_a;
         }
         if (param0 != -28036) {
-          return (cg) null;
+          return (OverlayUiTheme) null;
         }
         if (350L + this.field_c <= ih.correctedCurrentTimeMillis((byte) -98)) {
           return this.evaluateValidationStatus((byte) -119);
@@ -33,7 +33,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_d = null;
     }
 
-    abstract cg evaluateValidationStatus(byte param0);
+    abstract OverlayUiTheme evaluateValidationStatus(byte param0);
 
     public final void recordInputChange(int param0) {
         this.field_c = ih.correctedCurrentTimeMillis((byte) -98);
@@ -51,13 +51,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!(l.field_f.stringWidth(param0) <= -nj.field_f[param1] + (var7_int - 48))) {
           var7_int = 48 + (l.field_f.stringWidth(param0) + nj.field_f[param1]);
         }
-        jf.field_n[0].draw(param4 - var7_int / 2, -(jf.field_n[0].field_x / 2) + (2 + param6) + (-(l.field_f.field_N / 2) + 2));
-        SoftwareRasterizer.setClip(-(var7_int / 2) + (param4 + jf.field_n[0].field_w), 0, -jf.field_n[2].field_w + param4 + var7_int / 2, 480);
-        for (var8_int = jf.field_n[0].field_w + param4 - var7_int / 2; -jf.field_n[2].field_w + var7_int / 2 + param4 > var8_int; var8_int = var8_int + jf.field_n[1].field_w) {
-          jf.field_n[1].draw(var8_int, 2 + (2 + param6) + (-(l.field_f.field_N / 2) - jf.field_n[0].field_x / 2));
+        AchievementNotification.field_n[0].draw(param4 - var7_int / 2, -(AchievementNotification.field_n[0].field_x / 2) + (2 + param6) + (-(l.field_f.field_N / 2) + 2));
+        SoftwareRasterizer.setClip(-(var7_int / 2) + (param4 + AchievementNotification.field_n[0].field_w), 0, -AchievementNotification.field_n[2].field_w + param4 + var7_int / 2, 480);
+        for (var8_int = AchievementNotification.field_n[0].field_w + param4 - var7_int / 2; -AchievementNotification.field_n[2].field_w + var7_int / 2 + param4 > var8_int; var8_int = var8_int + AchievementNotification.field_n[1].field_w) {
+          AchievementNotification.field_n[1].draw(var8_int, 2 + (2 + param6) + (-(l.field_f.field_N / 2) - AchievementNotification.field_n[0].field_x / 2));
         }
         SoftwareRasterizer.resetClip();
-        jf.field_n[2].draw(-jf.field_n[2].field_w + (param4 + var7_int / 2), 2 + (param6 - (-2 + l.field_f.field_N / 2)) - jf.field_n[0].field_x / 2);
+        AchievementNotification.field_n[2].draw(-AchievementNotification.field_n[2].field_w + (param4 + var7_int / 2), 2 + (param6 - (-2 + l.field_f.field_N / 2)) - AchievementNotification.field_n[0].field_x / 2);
         if (!(nj.field_f[param1] <= 0)) {
           SoftwareRasterizer.addRadialGlow(param4 - (var7_int / 2 - 12) << 4, param6 + 2 - (l.field_f.field_N / 2 - 2) << 4, 512, nj.field_f[param1] * 4, ModalDialogHost.field_I);
           SoftwareRasterizer.addRadialGlow(-14 + (var7_int / 2 + param4) << 4, -(l.field_f.field_N / 2) + 2 + param6 + 2 << 4, 512, nj.field_f[param1] * 4, ModalDialogHost.field_I);
@@ -68,7 +68,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return;
         }
         try {
-          var8 = IterableNodeHashTable.a(param0, "<col", "<", -101);
+          var8 = IterableNodeHashTable.replaceAllLiteral(param0, "<col", "<", -101);
           l.field_f.drawCentred(var8, -1 + param4, param6, 0, -1);
           l.field_f.drawCentred(var8, 1 + param4, param6, 0, -1);
           l.field_f.drawCentred(var8, param4 + 1, -1 + param6, 0, -1);
@@ -101,16 +101,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        fk var4 = null;
+        AchievementUnlockRequest var4 = null;
         PendingProgressQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (fk) (MenuRowController.field_c.beginForward(-88));
+          var4 = (AchievementUnlockRequest) (MenuRowController.field_c.beginForward(-88));
           while (var4 != null) {
             LoginHandshakeStage.writeAchievementUnlockPacket(param0, var4, 1);
-            var4 = (fk) (MenuRowController.field_c.nextForward((byte) 106));
+            var4 = (AchievementUnlockRequest) (MenuRowController.field_c.nextForward((byte) 106));
           }
           if (param1 < 30) {
             return;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class HighscoreResponseHandler {
-    static cg field_c;
+    static OverlayUiTheme field_c;
     static NineSliceFrame field_a;
     static String field_b;
     static Sprite field_f;
@@ -82,7 +82,7 @@ final class HighscoreResponseHandler {
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        nf var6_ref_nf = null;
+        PendingHighscoreSubmission var6_ref_nf = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -210,10 +210,10 @@ final class HighscoreResponseHandler {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort((byte) 83);
             var4_long = var28.readLong(0);
-            var6_ref_nf = (nf) (wb.field_f.beginForward(-89));
+            var6_ref_nf = (PendingHighscoreSubmission) (wb.field_f.beginForward(-89));
             while (var6_ref_nf != null) {
               if (var6_ref_nf.field_u != var3Lifetime1) {
-                var6_ref_nf = (nf) (wb.field_f.nextForward((byte) -22));
+                var6_ref_nf = (PendingHighscoreSubmission) (wb.field_f.nextForward((byte) -22));
                 continue;
               }
               break;
@@ -305,7 +305,7 @@ final class HighscoreResponseHandler {
     }
 
     static {
-        field_c = new cg();
+        field_c = new OverlayUiTheme();
         field_b = "Sound          ";
     }
 }

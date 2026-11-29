@@ -345,7 +345,7 @@ class AudioMixer {
           if (var1 != 0) {
             field_p.field_b = true;
             while (field_p.field_c) {
-              jj.sleepMillis((byte) -120, 50L);
+              MusicTrackDefinition.sleepMillis((byte) -120, 50L);
             }
             field_p = null;
           }

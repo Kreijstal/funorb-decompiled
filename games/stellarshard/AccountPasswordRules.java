@@ -1,31 +1,31 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd {
+final class AccountPasswordRules {
     static String field_b;
     static Sprite[][] field_a;
 
-    final static void a(byte param0, float param1, String param2) {
+    final static void setStartupProgress(byte param0, float param1, String param2) {
         try {
           LoginIdentifier.field_i = param2;
           RadialSelectorWidget.field_K = param1;
           if (param0 >= -37) {
             String var4 = (String) null;
-            rd.a(false, (String) null, (String) null);
+            AccountPasswordRules.passesPasswordRestrictions(false, (String) null, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearPasswordSupportReferences(byte param0) {
         if (param0 < -26) {
           field_b = null;
           field_a = (Sprite[][]) null;
           return;
         }
         String var2 = (String) null;
-        rd.a((String) null, 105);
+        AccountPasswordRules.hasInvalidPasswordLength((String) null, 105);
         field_b = null;
         field_a = (Sprite[][]) null;
     }
@@ -34,7 +34,7 @@ final class rd {
         throw new IllegalStateException();
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasInvalidPasswordLength(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
@@ -65,7 +65,7 @@ final class rd {
         }
     }
 
-    final static boolean a(boolean param0, String param1, String param2) {
+    final static boolean passesPasswordRestrictions(boolean param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
@@ -75,7 +75,7 @@ final class rd {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            rd.a((byte) 49);
+            AccountPasswordRules.clearPasswordSupportReferences((byte) 49);
           }
           if (lg.a(-117, param1)) {
             return false;
@@ -83,7 +83,7 @@ final class rd {
           if (fl.a(param1, (byte) 19)) {
             return false;
           }
-          if (rd.a(param1, -122)) {
+          if (AccountPasswordRules.hasInvalidPasswordLength(param1, -122)) {
             return false;
           }
           if (param2.length() == 0) {

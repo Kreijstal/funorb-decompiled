@@ -77,13 +77,13 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        cg stackIn_3_0 = null;
-        cg stackIn_10_0 = null;
+        OverlayUiTheme stackIn_3_0 = null;
+        OverlayUiTheme stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

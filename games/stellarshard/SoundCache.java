@@ -82,7 +82,7 @@ final class SoundCache {
           }
           if (GzipDecompressor.field_d == AlphaWidgetContainer.field_C) {
             StandardContentDialog.field_fb.position = 0;
-            nb.field_M = null;
+            SliderWidget.field_M = null;
             if (param3 != null) {
               var9 = 0;
               if (param1) {
@@ -106,7 +106,7 @@ final class SoundCache {
                 var11_ref_StringLifetime4 = "";
               }
               StandardContentDialog.field_fb.writeString(var11_ref_StringLifetime4, -9799);
-              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, u.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -105, PendingRankingRequest.field_o);
               StandardContentDialog.field_fb.backpatchShortLength(-1, -var10 + StandardContentDialog.field_fb.position);
             } else {
               AccountRequestState.field_c.position = 0;
@@ -131,7 +131,7 @@ final class SoundCache {
               StandardContentDialog.field_fb.writeByte(false, 16);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
               var9 = StandardContentDialog.field_fb.position;
-              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, u.field_o);
+              CipheredBitPacketBuffer.writeEncryptedLoginPayload(fj.field_l, StandardContentDialog.field_fb, AccountRequestState.field_c, -121, PendingRankingRequest.field_o);
               StandardContentDialog.field_fb.backpatchByteLength(StandardContentDialog.field_fb.position - var9, (byte) -94);
             }
             ue.a((byte) -108, -1);
@@ -150,13 +150,13 @@ final class SoundCache {
                 aa.setAppletStartupMarker(EmailLoginCredentials.getActiveApplet((byte) -64), false);
                 NodeHashTableIterator.field_a = StandardContentDialog.field_eb;
                 IntrusiveDeque.c(-2290);
-                ta.field_u = false;
+                PendingRankingListRequest.field_u = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
                 GameEntity.readPendingGameSocketBytes(64, IntrusiveDequeCursor.getAccountReplyHeaderLength(1));
-                nb.field_M = new Boolean(h.a(EditableTextField.field_N, 31184));
+                SliderWidget.field_M = new Boolean(h.a(EditableTextField.field_N, 31184));
                 EditableTextField.field_N.position = 0;
               } else {
                 GzipDecompressor.field_d = DualLinkDeque.field_c;
@@ -176,7 +176,7 @@ final class SoundCache {
                   IndexedSpriteLoader.field_b[var12] = EditableTextField.field_N.readPrefixedString((byte) 94);
                 }
                 IntrusiveDeque.c(-2290);
-                ta.field_u = false;
+                PendingRankingListRequest.field_u = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
               }
@@ -193,24 +193,24 @@ final class SoundCache {
               NodeHashTableIterator.field_a = EditableTextField.field_N.readString((byte) 96);
             }
             IntrusiveDeque.c(-2290);
-            ta.field_u = false;
+            PendingRankingListRequest.field_u = false;
             stackIn_55_0 = TextHotspotBounds.field_t;
             return stackIn_55_0;
           }
           if (null == ob.field_b) {
-            if (ta.field_u) {
+            if (PendingRankingListRequest.field_u) {
               if (tk.b(127) > 30000L) {
-                NodeHashTableIterator.field_a = hj.field_a;
+                NodeHashTableIterator.field_a = AchievementRecorder.field_a;
               } else {
                 NodeHashTableIterator.field_a = wb.field_h;
               }
-              ta.field_u = false;
+              PendingRankingListRequest.field_u = false;
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
             var9Lifetime3 = ue.field_d;
             ue.field_d = wd.field_a;
-            ta.field_u = true;
+            PendingRankingListRequest.field_u = true;
             wd.field_a = var9Lifetime3;
           }
           stackIn_66_0 = -1;

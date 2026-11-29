@@ -6,7 +6,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_bb;
     static boolean field_ab;
     static volatile int field_R;
-    private rd field_X;
+    private AccountPasswordRules field_X;
     private int field_U;
     private int field_V;
     private int field_Z;
@@ -77,7 +77,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (this.field_X == hj.field_d) {
+        if (this.field_X == AchievementRecorder.field_d) {
           return;
         }
         this.field_U = 0;
@@ -147,7 +147,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (this.field_X == null) {
             return super.advanceDialogAnimation(true);
           }
-          if (hj.field_d != this.field_X) {
+          if (AchievementRecorder.field_d != this.field_X) {
             if (cj.field_b != this.field_X) {
               return super.advanceDialogAnimation(true);
             }
@@ -177,7 +177,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (this.field_X == null) {
           return super.advanceDialogAnimation(true);
         }
-        if (hj.field_d != this.field_X) {
+        if (AchievementRecorder.field_d != this.field_X) {
           if (cj.field_b != this.field_X) {
             return super.advanceDialogAnimation(true);
           }
@@ -224,9 +224,9 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.resizeDialog(this.field_S, this.field_Y.field_p + 12, (byte) -97, this.field_Z + (12 + this.field_Y.field_t));
             this.field_U = 0;
           } else {
-            if (hj.field_d != this.field_X) {
+            if (AchievementRecorder.field_d != this.field_X) {
               this.field_U = 0;
-              this.field_X = hj.field_d;
+              this.field_X = AchievementRecorder.field_d;
             }
           }
           if (param1 == 23143) {

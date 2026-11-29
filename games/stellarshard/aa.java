@@ -20,7 +20,7 @@ final class aa {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (nd.encodeBase37AccountName(var4, (byte) -35) != 0L) {
+            if (CheckboxWidget.encodeBase37AccountName(var4, (byte) -35) != 0L) {
               return;
             }
           }

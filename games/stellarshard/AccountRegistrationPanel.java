@@ -5,7 +5,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private ValidatedTextField field_C;
     private InteractiveWidget field_I;
     private ValidatedTextField field_K;
-    private nd field_D;
+    private CheckboxWidget field_D;
     private RichTextWidget field_M;
     static int field_F;
     private ValidatedTextField field_H;
@@ -42,7 +42,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             return;
           }
           if (this.field_J == param2) {
-            cg.a((byte) 122);
+            OverlayUiTheme.showAccountOptions((byte) 122);
             return;
           }
           if (this.field_I != param2) {
@@ -71,7 +71,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         if (param0 != 0) {
           return (AccountServiceResult) null;
         }
-        if (ta.field_m == IndexedSpriteState.field_l) {
+        if (PendingRankingListRequest.field_m == IndexedSpriteState.field_l) {
           IndexedSpriteState.field_l = ok.field_a;
           return DelegatingCanvas.field_d;
         }
@@ -328,7 +328,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (param0 != -31909) {
             this.field_M = (RichTextWidget) null;
           }
-          var6 = new LabeledWidgetContainer(20, param3, 120 + param4, 25, param2, false, 120, 3, si.field_V, 16777215, param1);
+          var6 = new LabeledWidgetContainer(20, param3, 120 + param4, 25, param2, false, 120, 3, WidgetStyleProperties.field_V, 16777215, param1);
           this.addChild(param0 ^ -31905, var6);
           stackIn_3_0 = var6.field_t;
           return stackIn_3_0;
@@ -364,7 +364,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = new LabeledWidgetContainer(20, param1, 120 + param4, 25, param2, false, 120, 3, si.field_V, 16777215, param3);
+          var8 = new LabeledWidgetContainer(20, param1, 120 + param4, 25, param2, false, 120, 3, WidgetStyleProperties.field_V, 16777215, param3);
           if (param0 != -17073) {
             this.field_O = (NameSuggestionsPanel) null;
           }
@@ -403,15 +403,15 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_B = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_C = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_D = new nd("", (WidgetEventListener) null, var1 != 0);
-        this.field_I = new InteractiveWidget(ta.field_k, (WidgetEventListener) null);
+        this.field_D = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
+        this.field_I = new InteractiveWidget(PendingRankingListRequest.field_k, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(ProxySocketConnector.field_h, (WidgetEventListener) null);
         this.field_N.field_x = IndexedSpriteLoader.field_d;
-        this.field_H.field_x = fk.field_r;
+        this.field_H.field_x = AchievementUnlockRequest.field_r;
         this.field_K.field_x = MenuRowController.field_m;
         this.field_G.field_x = ClientException.field_d;
         this.field_B.field_x = bi.field_t;
-        this.field_C.field_x = si.field_B;
+        this.field_C.field_x = WidgetStyleProperties.field_B;
         this.field_D.field_x = FrameTimer.field_c;
         this.field_N.setFieldValidator((byte) -2, new AccountNameAvailabilityValidator(this.field_N));
         this.field_H.setFieldValidator((byte) -2, new EmailFormatValidator(this.field_H));
@@ -436,13 +436,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(-31909, t.field_b, this.field_H, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, LocalizedTextAndPacketSupport.field_a, this.field_K, 170, 20, -2) + 5);
         var3 = var3 + this.addLabeledField(-31909, LoginHandshakeStage.field_b, this.field_G, var3, 170);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, u.field_l, ta.field_l) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, si.field_I));
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(170, this.field_B, var3, (byte) -113, PendingRankingRequest.field_l, PendingRankingListRequest.field_l) + 5);
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(170, this.field_N, var3, (byte) -113, nk.field_h, WidgetStyleProperties.field_I));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(-17073, var3, this.field_C, vd.field_c, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, RankingRowSorter.field_c, 11579568, nf.field_o);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_p - 90, 25, this.field_D, true, this.field_p - 120, 5, RankingRowSorter.field_c, 11579568, PendingHighscoreSubmission.field_o);
         this.addChild(4, var4);
         var3 = var3 + var4.field_t;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(si.field_V, 0, 0, 0, 0, 16777215, -1, 0, 0, si.field_V.field_N, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WidgetStyleProperties.field_V, 0, 0, 0, 0, 16777215, -1, 0, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
         this.field_M = new RichTextWidget(var2, var5);
         this.field_M.field_x = "";
         this.field_M.setHotspotTooltip(ni.field_b, 0, 1);
@@ -479,7 +479,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param1, param4 + 120, 25, param3, false, 120, 3, si.field_V, 16777215, param2);
+          var10 = new LabeledWidgetContainer(20, param1, param4 + 120, 25, param3, false, 120, 3, WidgetStyleProperties.field_V, 16777215, param2);
           this.addChild(param6 ^ -6, var10);
           if (param6 != -2) {
             this.field_G = (ValidatedTextField) null;
@@ -535,7 +535,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        cg var4 = null;
+        OverlayUiTheme var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;

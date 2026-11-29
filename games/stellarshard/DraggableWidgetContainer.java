@@ -186,7 +186,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           var8 = param0.requestDisplayModes(103);
           while (var8.status == 0) {
-            jj.sleepMillis((byte) -113, 10L);
+            MusicTrackDefinition.sleepMillis((byte) -113, 10L);
           }
           if (var8.status == 2) {
             stackIn_11_0 = new DisplayMode[]{};

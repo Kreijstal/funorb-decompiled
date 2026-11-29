@@ -30,13 +30,13 @@ final class GzipDecompressor {
     }
 
     final static void a(int param0, byte param1) {
-        ta var5 = null;
+        PendingRankingListRequest var5 = null;
         int var4 = stellarshard.field_B;
         try {
-          var5 = (ta) (RankingRequestState.field_b.beginForward(-86));
+          var5 = (PendingRankingListRequest) (RankingRequestState.field_b.beginForward(-86));
           while (var5 != null) {
             ArchiveNetworkClient.a(param0, (byte) -118, var5);
-            var5 = (ta) (RankingRequestState.field_b.nextForward((byte) 55));
+            var5 = (PendingRankingListRequest) (RankingRequestState.field_b.nextForward((byte) 55));
           }
           int var3 = -66 % ((param1 - 25) / 54);
         } catch (RuntimeException runtimeException) {
@@ -130,12 +130,12 @@ final class GzipDecompressor {
         RuntimeException decompiledCaughtException = null;
         var5 = stellarshard.field_B;
         try {
-          DiskArchiveRequest.field_E = ta.field_m;
+          DiskArchiveRequest.field_E = PendingRankingListRequest.field_m;
           if (param2 >= -15) {
             return;
           }
           if (param1 == 255) {
-            stackIn_13_0 = !(u.field_k >= 13);
+            stackIn_13_0 = !(PendingRankingRequest.field_k >= 13);
             NineSliceRenderer.field_d = SingleChildWidgetContainer.createAccountSuccessResult(stackIn_13_0, 0);
             var6 = (String[]) null;
             mk.a((String[]) null, true);

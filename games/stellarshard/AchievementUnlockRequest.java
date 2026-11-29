@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk extends IntrusiveNode {
+final class AchievementUnlockRequest extends IntrusiveNode {
     static int[] field_k;
     int field_p;
     int field_l;
@@ -18,8 +18,8 @@ final class fk extends IntrusiveNode {
         }
         try {
           param1.setFocusTraversalKeysEnabled(false);
-          param1.addKeyListener(pk.field_e);
-          param1.addFocusListener(pk.field_e);
+          param1.addKeyListener(SessionInputState.field_e);
+          param1.addFocusListener(SessionInputState.field_e);
         } catch (RuntimeException runtimeException) {
           throw SavedRasterState.wrapClientException((Throwable) ((Object) runtimeException), "fk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -36,14 +36,14 @@ final class fk extends IntrusiveNode {
         field_q = null;
     }
 
-    final static PcmStreamMixer d(int param0) {
+    final static PcmStreamMixer getStartupAudioMixer(int param0) {
         if (param0 < 70) {
           return (PcmStreamMixer) null;
         }
         return ok.field_b;
     }
 
-    fk(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementUnlockRequest(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_n = param5;
         this.field_p = param1;
         this.field_o = param4;
@@ -52,7 +52,7 @@ final class fk extends IntrusiveNode {
         this.field_s = param3;
     }
 
-    final static void a(java.applet.Applet param0, boolean param1, String param2, byte param3) {
+    final static void openExternalUrl(java.applet.Applet param0, boolean param1, String param2, byte param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;

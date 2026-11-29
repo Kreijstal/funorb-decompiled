@@ -13,13 +13,13 @@ final class LocalizedTextAndPacketSupport {
         }
     }
 
-    final static jj loadTrackerModuleById(int param0, int param1, int param2, ResourceArchive param3, SoundCache param4) {
+    final static MusicTrackDefinition loadTrackerModuleById(int param0, int param1, int param2, ResourceArchive param3, SoundCache param4) {
         byte[] var5 = null;
         RuntimeException var5_ref = null;
         byte[] var6 = null;
-        jj stackIn_2_0 = null;
+        MusicTrackDefinition stackIn_2_0 = null;
         Object stackIn_5_0 = null;
-        jj stackIn_7_0 = null;
+        MusicTrackDefinition stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -28,17 +28,17 @@ final class LocalizedTextAndPacketSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 24325) {
-            stackIn_2_0 = (jj) null;
+            stackIn_2_0 = (MusicTrackDefinition) null;
             return stackIn_2_0;
           }
           var6 = param3.getFile(param2, 16, param0);
           var5 = var6;
           if (var6 != null) {
-            stackIn_7_0 = new jj(new PacketBuffer(var6), param4);
+            stackIn_7_0 = new MusicTrackDefinition(new PacketBuffer(var6), param4);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
-          return (jj) (stackIn_5_0);
+          return (MusicTrackDefinition) (stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
@@ -59,7 +59,7 @@ final class LocalizedTextAndPacketSupport {
         }
     }
 
-    final static void writeProgressSubmissionPacket(int param0, kl param1, byte param2) {
+    final static void writeProgressSubmissionPacket(int param0, PendingProgressSubmission param1, byte param2) {
         CipheredBitPacketBuffer var4 = null;
         int var5 = 0;
         try {

@@ -37,7 +37,7 @@ final class BufferedSocket implements Runnable {
         ImageProducerRasterBuffer.field_i = AccountServiceResult.a("commonui", (byte) 85, param2, "button");
         DualLinkNode.field_p = ResourceArchive.loadSpriteArrayByName("commonui", (byte) -98, "validation", param2);
         RankingRowSorter.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo12", "commonui", param1, param2, (byte) 63));
-        si.field_V = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14", "commonui", param1, param2, (byte) 63));
+        WidgetStyleProperties.field_V = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14", "commonui", param1, param2, (byte) 63));
         DualLinkDequeIterator.field_c = (BitmapFont) ((Object) HighscoreResponseHandler.loadBitmapFontByName("arezzo14bold", "commonui", param1, param2, (byte) 63));
         Sprite var17 = new Sprite(param0.getFileByName("button.gif", "", (byte) -12), (java.awt.Component) ((Object) MenuSelectionState.field_j));
         DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
@@ -423,7 +423,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.field_f) {
             while (this.field_f.status == 0) {
-              jj.sleepMillis((byte) -125, 1L);
+              MusicTrackDefinition.sleepMillis((byte) -125, 1L);
             }
             if (this.field_f.status == 1) {
               try {

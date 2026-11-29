@@ -75,7 +75,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           this.field_D.field_u = (WidgetRenderer) ((Object) new SpriteButtonRenderer());
           var7 = h.substituteIndexedPlaceholders(nj.field_s, 0, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(0)});
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(si.field_V, 0, 0, 0, 0, 16777215, -1, 3, 0, si.field_V.field_N, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(WidgetStyleProperties.field_V, 0, 0, 0, 0, 16777215, -1, 3, 0, WidgetStyleProperties.field_V.field_N, -1, 2147483647, true);
           this.field_G = new RichTextWidget(var7, var4);
           this.field_G.field_x = "";
           this.field_G.setHotspotTooltip(ni.field_b, 0, 1);
@@ -104,7 +104,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_D == param2) {
-            IterableNodeHashTable.a((byte) 70);
+            IterableNodeHashTable.showLoginWithRememberedCredentials((byte) 70);
             this.field_H.closeDialog(3);
           }
           if (!param3) {

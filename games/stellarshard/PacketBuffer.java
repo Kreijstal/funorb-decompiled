@@ -140,7 +140,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyCrc32(boolean param0) {
         this.position = this.position - 4;
-        int var2 = jj.computeCrc32(0, this.payload, this.position, -107);
+        int var2 = MusicTrackDefinition.computeCrc32(0, this.payload, this.position, -107);
         int var3 = this.readInt(false);
         if (var3 == var2) {
           return true;
@@ -188,11 +188,11 @@ class PacketBuffer extends IntrusiveNode {
         int var3Lifetime1;
         if (param1 != -3) {
           field_l = (String) null;
-          var3 = jj.computeCrc32(param0, this.payload, this.position, -65);
+          var3 = MusicTrackDefinition.computeCrc32(param0, this.payload, this.position, -65);
           this.writeInt(0, var3);
           return var3;
         }
-        var3Lifetime1 = jj.computeCrc32(param0, this.payload, this.position, -65);
+        var3Lifetime1 = MusicTrackDefinition.computeCrc32(param0, this.payload, this.position, -65);
         this.writeInt(0, var3Lifetime1);
         return var3Lifetime1;
     }

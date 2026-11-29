@@ -15,7 +15,7 @@ final class IntrusiveNodeHashTable {
           IntrusiveNodeHashTable.a((PrimaryContactEntry) null, -29, (PrimaryContactEntry) null);
         }
         NameSuggestionsPanel.field_G = param1;
-        kl.field_k = param2;
+        PendingProgressSubmission.field_k = param2;
     }
 
     final IntrusiveNode findByKey(long param0, int param1) {
@@ -116,18 +116,18 @@ final class IntrusiveNodeHashTable {
         return var2;
     }
 
-    final static wh[] a(CipheredBitPacketBuffer param0, int param1) {
+    final static MeshFaceMaterial[] a(CipheredBitPacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        wh[] var4 = null;
-        wh var6_ref_wh = null;
+        MeshFaceMaterial[] var4 = null;
+        MeshFaceMaterial var6_ref_wh = null;
         int var6 = 0;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        wh[] stackIn_6_0 = null;
-        wh[] stackIn_14_0 = null;
+        MeshFaceMaterial[] stackIn_6_0 = null;
+        MeshFaceMaterial[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -137,20 +137,20 @@ final class IntrusiveNodeHashTable {
           var2_int = param0.readBits(8, 8);
           if (0 < var2_int) {
             stackIn_3_0 = null;
-            return (wh[]) (stackIn_3_0);
+            return (MeshFaceMaterial[]) (stackIn_3_0);
           }
           if (param1 != -1) {
-            stackIn_6_0 = (wh[]) null;
+            stackIn_6_0 = (MeshFaceMaterial[]) null;
             return stackIn_6_0;
           }
           var3 = param0.readBits(12, 8);
-          var4 = new wh[var3];
+          var4 = new MeshFaceMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!ImageProducerRasterBuffer.a(param0, (byte) -77)) {
               var6 = param0.readBits(HighscoreResponseHandler.signedBitLength(var5 - 1, (byte) -109), param1 ^ -9);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_wh = new wh();
+              var6_ref_wh = new MeshFaceMaterial();
               param0.readBits(24, 8);
               param0.readBits(24, param1 + 9);
               var6_ref_wh.field_b = param0.readBits(24, 8);

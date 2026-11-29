@@ -160,10 +160,10 @@ final class HuffmanTextDecoder {
         if (param0 > -48) {
           return;
         }
-        if (pk.field_e != null) {
-          var1 = pk.field_e;
+        if (SessionInputState.field_e != null) {
+          var1 = SessionInputState.field_e;
           synchronized (var1) {
-            pk.field_e = null;
+            SessionInputState.field_e = null;
           }
         }
     }

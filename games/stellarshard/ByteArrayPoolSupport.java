@@ -97,11 +97,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
-          u.field_p > 0) {
-          fieldTemp$2 = u.field_p - 1;
-          u.field_p = u.field_p - 1;
+          PendingRankingRequest.field_p > 0) {
+          fieldTemp$2 = PendingRankingRequest.field_p - 1;
+          PendingRankingRequest.field_p = PendingRankingRequest.field_p - 1;
           var2_ref_byte__Lifetime2 = ImageProducerRasterBuffer.field_j[fieldTemp$2];
-          ImageProducerRasterBuffer.field_j[u.field_p] = null;
+          ImageProducerRasterBuffer.field_j[PendingRankingRequest.field_p] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (PcmOutputWorker.field_i != null) {

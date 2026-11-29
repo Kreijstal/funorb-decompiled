@@ -57,7 +57,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var9 = DebouncedFieldValidator.field_d.requestThreadStart((Runnable) (this), 1, 0);
               while (true) {
                 if (var9.status == 0) {
-                  jj.sleepMillis((byte) -127, 10L);
+                  MusicTrackDefinition.sleepMillis((byte) -127, 10L);
                   if (var10 == 0) {
                     continue;
                   }
@@ -492,7 +492,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 k.recordMaximumHeapMegabytes(3);
                 this.recreateGameCanvas(31178);
-                RichTextLayout.field_h = cg.a((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, td.field_d);
+                RichTextLayout.field_h = OverlayUiTheme.createComponentRasterBuffer((java.awt.Component) ((Object) MenuSelectionState.field_j), false, TextFieldValidator.field_j, td.field_d);
                 this.initializeClient(true);
                 NetworkGameClient.field_u = EmailFormatValidator.f(-17887);
                 do {
@@ -867,7 +867,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (this == ProxySocketConnector.field_j &&
             !NineSliceFrame.field_b) {
             SoundCache.field_h = ih.correctedCurrentTimeMillis((byte) -98);
-            jj.sleepMillis((byte) -127, 5000L);
+            MusicTrackDefinition.sleepMillis((byte) -127, 5000L);
             ArchiveNetworkClient.field_d = null;
             this.shutdownApplet(-1, false);
             return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PrimaryContactEntry extends si {
+final class PrimaryContactEntry extends WidgetStyleProperties {
     static int[] field_qb;
     static int field_nb;
     static boolean field_mb;
@@ -43,7 +43,7 @@ final class PrimaryContactEntry extends si {
     }
 
     PrimaryContactEntry() {
-        super(0L, (si) null);
+        super(0L, (WidgetStyleProperties) null);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {

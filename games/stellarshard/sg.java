@@ -37,7 +37,7 @@ final class sg {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
-          if (ta.field_m == DiskArchiveRequest.field_E &&
+          if (PendingRankingListRequest.field_m == DiskArchiveRequest.field_E &&
             param1.equals(SoundCache.field_c)) {
             DiskArchiveRequest.field_E = ok.field_a;
             stackIn_9_0 = NineSliceRenderer.field_d;

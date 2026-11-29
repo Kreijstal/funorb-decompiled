@@ -80,7 +80,7 @@ abstract class ArchiveNetworkClient {
         return this.field_j.size((byte) -7) + this.field_k.size((byte) -7);
     }
 
-    final static void a(int param0, byte param1, ta param2) {
+    final static void a(int param0, byte param1, PendingRankingListRequest param2) {
         CipheredBitPacketBuffer var3 = StandardContentDialog.field_fb;
         var3.writeCipheredByte(param0, 950);
         var3.writeByte(false, param2.field_o);
@@ -212,10 +212,10 @@ abstract class ArchiveNetworkClient {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var9 > var17) {
-                      var12[var17] = he.resolveTypeDescriptor(var10[var17], -61);
+                      var12[var17] = PendingProgressReply.resolveTypeDescriptor(var10[var17], -61);
                       var17++;
                     }
-                    var18.field_q[var5] = param2.requestDeclaredMethod(var8, var12, param3 + 94, he.resolveTypeDescriptor(var7, ih.bitwiseXor(param3, -73)));
+                    var18.field_q[var5] = param2.requestDeclaredMethod(var8, var12, param3 + 94, PendingProgressReply.resolveTypeDescriptor(var7, ih.bitwiseXor(param3, -73)));
                     var18.field_m[var5] = var20;
                   }
                 } else {
@@ -229,7 +229,7 @@ abstract class ArchiveNetworkClient {
                   }
                   var18.field_k[var5] = var6_int;
                   var18.field_n[var5] = var9;
-                  var18.field_r[var5] = param2.requestDeclaredField(he.resolveTypeDescriptor(var15, -112), 0, var16);
+                  var18.field_r[var5] = param2.requestDeclaredField(PendingProgressReply.resolveTypeDescriptor(var15, -112), 0, var16);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -323,7 +323,7 @@ abstract class ArchiveNetworkClient {
             var9 = (PlatformTaskDispatcher) null;
             ArchiveNetworkClient.a((PacketBuffer) null, 60, (PlatformTaskDispatcher) null, 71);
           }
-          pk.field_d = param1;
+          SessionInputState.field_d = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

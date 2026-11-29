@@ -36,7 +36,7 @@ final class wd {
           }
           sb.field_a = param3;
           IndexedSpriteState.field_l = AccountUiStep.field_a;
-          u.field_k = param0;
+          PendingRankingRequest.field_k = param0;
           PasswordValidator.field_p = param5;
           DelegatingCanvas.field_d = null;
           GameEntity.field_o = param1;

@@ -180,7 +180,7 @@ final class mb {
             field_a = (String) null;
           }
           param2 = FrameTimer.replaceCharacter(param2, '_', "", 2619);
-          var3 = LoginPanel.a(param2, (byte) 79);
+          var3 = LoginPanel.reverseString(param2, (byte) 79);
           stackIn_7_0 = (param0.indexOf(param2) != -1) || (-1 != param0.indexOf(var3));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

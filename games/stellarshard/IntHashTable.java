@@ -5,8 +5,8 @@ final class IntHashTable {
     private int[] field_a;
     static String field_b;
 
-    final static kl queueProgressSubmission(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7) {
-        kl var8 = new kl(param5, param6, param3, param4, param0, param1);
+    final static PendingProgressSubmission queueProgressSubmission(int param0, int param1, byte param2, int param3, int param4, int param5, int param6, int param7) {
+        PendingProgressSubmission var8 = new PendingProgressSubmission(param5, param6, param3, param4, param0, param1);
         if (param2 == 15) {
           SocketConnector.field_e.addLast(-127, var8);
           LocalizedTextAndPacketSupport.writeProgressSubmissionPacket(param7, var8, (byte) -70);

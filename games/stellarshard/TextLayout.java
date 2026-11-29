@@ -4,7 +4,7 @@
 abstract class TextLayout {
     static int field_b;
     TextLineMetrics[] field_a;
-    static cg field_d;
+    static OverlayUiTheme field_d;
     static String field_c;
 
     final static void a(int param0, int param1, int param2, int param3, int[] param4, byte param5, int param6, int param7, int param8, int param9) {
@@ -79,7 +79,7 @@ abstract class TextLayout {
     final int getLayoutHeight(int param0) {
         int stackIn_7_0 = 0;
         if (param0 != 17201) {
-          field_d = (cg) null;
+          field_d = (OverlayUiTheme) null;
         }
         if (null != this.field_a &&
           this.field_a.length > 0) {
@@ -238,16 +238,16 @@ abstract class TextLayout {
 
     final static void a(byte param0, int param1) {
         int var3 = 0;
-        nf var4 = null;
+        PendingHighscoreSubmission var4 = null;
         PendingRankingTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = stellarshard.field_B;
         try {
-          var4 = (nf) (wb.field_f.beginForward(-77));
+          var4 = (PendingHighscoreSubmission) (wb.field_f.beginForward(-77));
           while (var4 != null) {
             MatchingFieldValidator.a(param1, var4, (byte) 80);
-            var4 = (nf) (wb.field_f.nextForward((byte) 120));
+            var4 = (PendingHighscoreSubmission) (wb.field_f.nextForward((byte) 120));
           }
           if (param0 >= -104) {
             TextLayout.a((byte) -101, false);
@@ -275,7 +275,7 @@ abstract class TextLayout {
 
     static {
         field_b = -1;
-        field_d = new cg();
+        field_d = new OverlayUiTheme();
         field_c = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_{}~";
     }
 }

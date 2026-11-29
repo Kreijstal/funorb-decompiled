@@ -23,10 +23,10 @@ final class kf implements WidgetRenderer {
           while (true) {
             var3 = param2.requestFullscreenExit(param0, (byte) -107);
             while (var3.status == 0) {
-              jj.sleepMillis((byte) -123, 10L);
+              MusicTrackDefinition.sleepMillis((byte) -123, 10L);
             }
             if (var3.status != 1) {
-              jj.sleepMillis((byte) -128, 100L);
+              MusicTrackDefinition.sleepMillis((byte) -128, 100L);
               continue;
             }
             break;
@@ -82,7 +82,7 @@ final class kf implements WidgetRenderer {
         int stackIn_24_0 = 0;
         int stackIn_27_0 = 0;
         int stackIn_30_0 = 0;
-        wh stackIn_37_0 = null;
+        MeshFaceMaterial stackIn_37_0 = null;
         int stackIn_43_0 = 0;
         int stackIn_47_0 = 0;
         RuntimeException stackIn_52_0 = null;
@@ -99,7 +99,7 @@ final class kf implements WidgetRenderer {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        wh var21 = null;
+        MeshFaceMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -289,7 +289,7 @@ final class kf implements WidgetRenderer {
         try {
           var6_int = param1 + param3.field_w;
           var7 = param2 + param3.field_k;
-          nd.a(param3.field_p, var7, param3.field_t, var6_int, (byte) -103);
+          CheckboxWidget.drawBeveledBorder(param3.field_p, var7, param3.field_t, var6_int, (byte) -103);
           var8 = DualLinkNode.field_p[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_z) {
@@ -320,7 +320,7 @@ final class kf implements WidgetRenderer {
         if (param0 != -940626896) {
           field_c = (String) null;
         }
-        return kl.field_o;
+        return PendingProgressSubmission.field_o;
     }
 
     static {

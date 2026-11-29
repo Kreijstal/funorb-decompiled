@@ -69,7 +69,7 @@ final class gf {
               }
               var3 = new java.net.URL(param0.getCodeBase(), param1);
               var3 = TextFieldValidator.a(param0, var3, 78);
-              fk.a(param0, true, var3.toString(), (byte) 86);
+              AchievementUnlockRequest.openExternalUrl(param0, true, var3.toString(), (byte) 86);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

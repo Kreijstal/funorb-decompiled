@@ -197,18 +197,18 @@ abstract class IndexedSpriteState {
             7 >= param0.field_c ||
             !(param0.field_c < 13) &&
             !(param0.field_c >= 16)) && MouseWheelInput.field_e) {
-            ll.field_c.playSample(sb.field_e[32], 100, 2 * pk.field_h);
+            ll.field_c.playSample(sb.field_e[32], 100, 2 * SessionInputState.field_h);
           }
           SpriteButtonRenderer.recordCollectedComponent(param0.field_c, 6);
           if (0 <= TooltipState.field_e &&
             GameEntity.field_e < 2047) {
             GameEntity.field_e = GameEntity.field_e | 1 << TooltipState.field_e;
             if (GameEntity.field_e == 2047) {
-              hj.a(250, 5, 1);
+              AchievementRecorder.recordAchievementEarned(250, 5, 1);
             }
           }
           if (param0.field_c == 8) {
-            nf.field_r = false;
+            PendingHighscoreSubmission.field_r = false;
             if (gh.field_b >= 5 &&
               StripedProgressWidget.field_H != 3) {
               gh.field_b = gh.field_b + 1;
@@ -218,12 +218,12 @@ abstract class IndexedSpriteState {
             StripedProgressWidget.field_H = 1;
             stellarshard.field_U[10] = stellarshard.field_U[10] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[31], 100, pk.field_h * 2);
+              ll.field_c.playSample(sb.field_e[31], 100, SessionInputState.field_h * 2);
             }
           }
           if (9 == param0.field_c) {
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[28], 100, 2 * pk.field_h);
+              ll.field_c.playSample(sb.field_e[28], 100, 2 * SessionInputState.field_h);
             }
             InteractiveWidget.field_D = 255;
             for (var4 = 0; var4 < 256; var4++) {
@@ -248,28 +248,28 @@ abstract class IndexedSpriteState {
           }
           if (param0.field_c == 10) {
             gh.field_b = 500;
-            nf.field_r = false;
+            PendingHighscoreSubmission.field_r = false;
             StripedProgressWidget.field_H = 2;
             stellarshard.field_U[11] = stellarshard.field_U[11] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[30], 100, pk.field_h * 2);
+              ll.field_c.playSample(sb.field_e[30], 100, SessionInputState.field_h * 2);
             }
           }
           if (11 == param0.field_c) {
-            nf.field_r = false;
+            PendingHighscoreSubmission.field_r = false;
             gh.field_b = 1500;
             StripedProgressWidget.field_H = 3;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[29], 100, 2 * pk.field_h);
+              ll.field_c.playSample(sb.field_e[29], 100, 2 * SessionInputState.field_h);
             }
           }
           if (12 == param0.field_c) {
             gh.field_b = 500;
-            nf.field_r = false;
+            PendingHighscoreSubmission.field_r = false;
             StripedProgressWidget.field_H = 4;
             stellarshard.field_U[13] = stellarshard.field_U[13] + 1;
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[0], 100, pk.field_h * 2);
+              ll.field_c.playSample(sb.field_e[0], 100, SessionInputState.field_h * 2);
             }
           }
           if (param0.field_c == 13) {
@@ -287,11 +287,11 @@ abstract class IndexedSpriteState {
             AccountServiceResult.field_h = AccountServiceResult.field_h + 1;
             gf.field_c = 0;
             if (AccountServiceResult.field_h == 20 &&
-              pk.a(-12663, 0)) {
-              hj.a(242, 13, 1);
+              SessionInputState.isSessionFlagSet(-12663, 0)) {
+              AchievementRecorder.recordAchievementEarned(242, 13, 1);
             }
             if (MouseWheelInput.field_e) {
-              ll.field_c.playSample(sb.field_e[41], 100, 3 * pk.field_h);
+              ll.field_c.playSample(sb.field_e[41], 100, 3 * SessionInputState.field_h);
             }
           }
           var7 = new ScorePopup(-var2_int, param0, 16777215);

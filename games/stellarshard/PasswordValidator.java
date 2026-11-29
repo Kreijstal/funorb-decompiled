@@ -9,14 +9,14 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_l;
     static String field_p;
 
-    final cg getValidationStatus(byte param0, String param1) {
+    final OverlayUiTheme getValidationStatus(byte param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        cg stackIn_3_0 = null;
-        cg stackIn_6_0 = null;
-        cg stackIn_10_0 = null;
-        cg stackIn_14_0 = null;
+        OverlayUiTheme stackIn_3_0 = null;
+        OverlayUiTheme stackIn_6_0 = null;
+        OverlayUiTheme stackIn_10_0 = null;
+        OverlayUiTheme stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -29,10 +29,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (param0 <= 10) {
-            stackIn_6_0 = (cg) null;
+            stackIn_6_0 = (OverlayUiTheme) null;
             return stackIn_6_0;
           }
-          if (!rd.a(true, var4, var3)) {
+          if (!AccountPasswordRules.passesPasswordRestrictions(true, var4, var3)) {
             stackIn_10_0 = qj.field_c;
             return stackIn_10_0;
           }
@@ -214,12 +214,12 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var6 = var5;
-          if (rd.a(var6, -121)) {
+          if (AccountPasswordRules.hasInvalidPasswordLength(var6, -121)) {
             stackIn_5_0 = wi.field_b;
             return stackIn_5_0;
           }
           if (lg.a(-124, var6)) {
-            stackIn_9_0 = pk.field_f;
+            stackIn_9_0 = SessionInputState.field_f;
             return stackIn_9_0;
           }
           if (fl.a(var6, (byte) 19)) {
