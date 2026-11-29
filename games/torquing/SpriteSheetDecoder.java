@@ -57,7 +57,7 @@ final class SpriteSheetDecoder {
           MenuScreenState.field_b = new int[TriangleShadowMask.field_g];
           var17.position = -(8 * TriangleShadowMask.field_g) - 7 + param1.length;
           GuestPlayConfirmationForm.field_E = var17.readUnsignedShort(7088);
-          rh.field_d = var17.readUnsignedShort(7088);
+          NineSliceSpriteSupport.field_d = var17.readUnsignedShort(7088);
           var3 = (255 & var17.readUnsignedByte((byte) -101)) + 1;
           if (param0 < 101) {
             return;

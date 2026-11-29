@@ -71,7 +71,7 @@ final class ColorCacheRow extends IntrusiveNode {
             NormalMapTextureOperation.field_z[-2 + var4] = ol.field_b;
             ProgressMessageDialog.field_Z[var4 - 2] = 0;
             IndexedSpriteLayer.field_e[0] = 4;
-            NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
+            NormalMapTextureOperation.field_z[var4 - 1] = ShapeRasterState.field_i;
             ProgressMessageDialog.field_Z[-1 + var4] = 1;
             IndexedSpriteLayer.field_e[1] = 5;
           } else if (TileTextureOperation.field_x == 1) {
@@ -87,7 +87,7 @@ final class ColorCacheRow extends IntrusiveNode {
               NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
             }
             NormalMapTextureOperation.field_z[-2 + var4] = "";
-            NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
+            NormalMapTextureOperation.field_z[var4 - 1] = ShapeRasterState.field_i;
             ProgressMessageDialog.field_Z[var4 - 1] = 0;
             IndexedSpriteLayer.field_e[0] = 5;
           } else if (TileTextureOperation.field_x != 2) {
@@ -108,7 +108,7 @@ final class ColorCacheRow extends IntrusiveNode {
                 NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
               }
               NormalMapTextureOperation.field_z[var4 - 2] = "";
-              NormalMapTextureOperation.field_z[-1 + var4] = qd.field_i;
+              NormalMapTextureOperation.field_z[-1 + var4] = ShapeRasterState.field_i;
               ProgressMessageDialog.field_Z[-1 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 5;
             } else if (TileTextureOperation.field_x == 4) {
@@ -124,7 +124,7 @@ final class ColorCacheRow extends IntrusiveNode {
                 NormalMapTextureOperation.field_z[var5] = dd.field_e[var5];
               }
               NormalMapTextureOperation.field_z[var4 - 2] = "";
-              NormalMapTextureOperation.field_z[-1 + var4] = qd.field_i;
+              NormalMapTextureOperation.field_z[-1 + var4] = ShapeRasterState.field_i;
               ProgressMessageDialog.field_Z[var4 - 1] = 0;
               IndexedSpriteLayer.field_e[0] = 5;
             } else {
@@ -146,7 +146,7 @@ final class ColorCacheRow extends IntrusiveNode {
               NormalMapTextureOperation.field_z[-2 + var4] = ShadowMaskContribution.field_l;
               ProgressMessageDialog.field_Z[-2 + var4] = 0;
               IndexedSpriteLayer.field_e[0] = 3;
-              NormalMapTextureOperation.field_z[var4 - 1] = qd.field_i;
+              NormalMapTextureOperation.field_z[var4 - 1] = ShapeRasterState.field_i;
               ProgressMessageDialog.field_Z[-1 + var4] = 1;
               IndexedSpriteLayer.field_e[1] = 5;
             }
@@ -179,12 +179,12 @@ final class ColorCacheRow extends IntrusiveNode {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            qh.field_b = new String[var4];
-            ArrayBlockSupport.copyObjectRange(dd.field_e, 0, qh.field_b, 0, var4);
+            CubicCurveRasterizer.field_b = new String[var4];
+            ArrayBlockSupport.copyObjectRange(dd.field_e, 0, CubicCurveRasterizer.field_b, 0, var4);
             ArchiveSource.field_a = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(dd.field_e, 1 + var4, ArchiveSource.field_a, 0, -1 + var3_int - var4);
-            if (ArchiveIndex.field_k.length < qh.field_b.length) {
-              stackIn_30_0 = qh.field_b.length;
+            if (ArchiveIndex.field_k.length < CubicCurveRasterizer.field_b.length) {
+              stackIn_30_0 = CubicCurveRasterizer.field_b.length;
             } else {
               stackIn_30_0 = ArchiveIndex.field_k.length;
             }
@@ -215,8 +215,8 @@ final class ColorCacheRow extends IntrusiveNode {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_40_0 = NormalMapTextureOperation.field_z;
               stackIn_40_1 = 6 + var8Lifetime2;
-              if (-var5 + (var8Lifetime2 + qh.field_b.length) >= 0) {
-                stackIn_41_2 = qh.field_b[-var5 + (qh.field_b.length + var8Lifetime2)];
+              if (-var5 + (var8Lifetime2 + CubicCurveRasterizer.field_b.length) >= 0) {
+                stackIn_41_2 = CubicCurveRasterizer.field_b[-var5 + (CubicCurveRasterizer.field_b.length + var8Lifetime2)];
               } else {
                 stackIn_41_2 = "";
               }
@@ -279,10 +279,10 @@ final class ColorCacheRow extends IntrusiveNode {
             }
             ii.field_k = stackIn_116_0 + stackIn_117_1;
           }
-          a.field_d = RankingRequestWriter.field_b - (ii.field_k >> 1);
+          ClippedEllipseRasterizer.field_d = RankingRequestWriter.field_b - (ii.field_k >> 1);
           DottedFocusRenderer.field_e = new int[NormalMapTextureOperation.field_z.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = a.field_d;
+          var5Lifetime3 = ClippedEllipseRasterizer.field_d;
           while (NormalMapTextureOperation.field_z.length > var4Lifetime3) {
             var6Lifetime1 = ProgressMessageDialog.field_Z[var4Lifetime3];
             if (var6Lifetime1 < 0) {
@@ -301,7 +301,7 @@ final class ColorCacheRow extends IntrusiveNode {
             var4Lifetime3++;
           }
           if (TileTextureOperation.field_x != 2) {
-            DottedFocusRenderer.field_g.initializeSelection(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
+            DottedFocusRenderer.field_g.initializeSelection(ShapeRasterState.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
           } else {
             DottedFocusRenderer.field_g.initializeSelection(-1, (byte) 123, param1, -1);
           }

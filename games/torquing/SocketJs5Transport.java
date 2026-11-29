@@ -581,7 +581,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_ineligible");
                 if (var2 != null) {
-                  a.field_a = SecondaryNodeDeque.a(var2, false);
+                  ClippedEllipseRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "usernameprompt");
                 if (null != var2) {
@@ -1631,7 +1631,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "back");
                 if (var2 != null) {
-                  qh.field_a = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "exitfullscreenmode");
                 if (var2 != null) {
@@ -1894,7 +1894,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_createanaccount");
                 if (var2 != null) {
-                  qh.field_e = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_username");
                 if (var2 != null) {
@@ -1914,7 +1914,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email");
                 if (var2 != null) {
-                  a.field_b = SecondaryNodeDeque.a(var2, false);
+                  ClippedEllipseRasterizer.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_email_confirm");
                 if (null != var2) {
@@ -2440,7 +2440,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_createaccount");
                 if (null != var2) {
-                  r.field_a = SecondaryNodeDeque.a(var2, false);
+                  RasterStateSupport.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "tohighscores");
                 if (null != var2) {
@@ -2768,7 +2768,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "achieved");
                 if (null != var2) {
-                  qh.field_d = SecondaryNodeDeque.a(var2, false);
+                  CubicCurveRasterizer.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "orbpoints");
                 if (var2 != null) {
@@ -3112,7 +3112,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_wait");
                 if (null != var2) {
-                  oh.field_a = SecondaryNodeDeque.a(var2, false);
+                  ShapeLineRasterizer.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_retry");
                 if (var2 != null) {
@@ -3180,7 +3180,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_close");
                 if (null != var2) {
-                  qd.field_i = SecondaryNodeDeque.a(var2, false);
+                  ShapeRasterState.field_i = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_members");
                 if (null != var2) {

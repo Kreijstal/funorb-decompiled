@@ -191,7 +191,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               var10 = LevelCompletionUpdate.field_p;
             }
           }
-          oh.a(var8, var10, var11, (byte) -128, var9, param1);
+          ShapeLineRasterizer.drawUnclippedShapeLine(var8, var10, var11, (byte) -128, var9, param1);
           return;
         }
         if (VoronoiTextureOperation.field_z < param3) {
@@ -227,7 +227,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               var10Lifetime1 = LevelCompletionUpdate.field_p;
             }
           }
-          oh.a(var8Lifetime1, var10Lifetime1, var11Lifetime1, (byte) -128, var9Lifetime1, param1);
+          ShapeLineRasterizer.drawUnclippedShapeLine(var8Lifetime1, var10Lifetime1, var11Lifetime1, (byte) -128, var9Lifetime1, param1);
           return;
         }
         var9Lifetime2 = param3;
@@ -257,7 +257,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 var10Lifetime2 = LevelCompletionUpdate.field_p;
               }
             }
-            oh.a(var8Lifetime2, var10Lifetime2, var11Lifetime2, (byte) -128, var9Lifetime2, param1);
+            ShapeLineRasterizer.drawUnclippedShapeLine(var8Lifetime2, var10Lifetime2, var11Lifetime2, (byte) -128, var9Lifetime2, param1);
             return;
           }
           var8Lifetime2 = param0;
@@ -281,7 +281,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var10Lifetime2 = LevelCompletionUpdate.field_p;
           }
         }
-        oh.a(var8Lifetime2, var10Lifetime2, var11Lifetime2, (byte) -128, var9Lifetime2, param1);
+        ShapeLineRasterizer.drawUnclippedShapeLine(var8Lifetime2, var10Lifetime2, var11Lifetime2, (byte) -128, var9Lifetime2, param1);
         return;
     }
 

@@ -78,7 +78,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, byte param8) {
+    final static void rasterizeHalfAlphaFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, byte param8) {
         RuntimeException stackIn_75_0 = null;
         StringBuilder stackIn_75_1 = null;
         String stackIn_76_2 = null;
@@ -589,7 +589,7 @@ class EditableTextField extends InteractiveWidget {
         long var6 = 0L;
         if (param1 >= -7) {
           int[] var8 = (int[]) null;
-          EditableTextField.a(-25, -56, 58, 91, 83, 87, (int[]) null, 74, (byte) 44);
+          EditableTextField.rasterizeHalfAlphaFlatTriangle(-25, -56, 58, 91, 83, 87, (int[]) null, 74, (byte) 44);
         }
         if (null != this.renderer &&
           param0 == 0) {

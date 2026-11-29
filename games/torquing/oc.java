@@ -9,7 +9,7 @@ final class oc {
         if (param0) {
           oc.clearStaticReferences(true);
         }
-        return oh.field_d;
+        return ShapeLineRasterizer.field_d;
     }
 
     final static void a(byte param0) {

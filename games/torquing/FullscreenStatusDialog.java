@@ -55,7 +55,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.y = 50;
           var4.renderer = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ProgressDialog.field_R, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, -6938);
-          this.field_O = this.createCloseButton((WidgetEventListener) (this), true, qd.field_i);
+          this.field_O = this.createCloseButton((WidgetEventListener) (this), true, ShapeRasterState.field_i);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

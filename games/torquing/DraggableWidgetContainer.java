@@ -190,7 +190,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int var6 = 0;
         var7 = Torquing.field_u;
         try {
-          if (qd.field_d == 2 &&
+          if (ShapeRasterState.field_d == 2 &&
             1000.0 < VectorMath3D.dotProduct3(param2, 3, param2, 3)) {
             if (param1) {
               var5_int = 11;

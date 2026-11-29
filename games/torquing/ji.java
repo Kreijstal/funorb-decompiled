@@ -82,7 +82,7 @@ final class ji {
 
     final static LoginMethod[] b(int param0) {
         if (param0 != 21169) {
-          ji.a(62, 89, 53, 27, -116, 49, 64, -111);
+          ji.fillClippedBorderedRectangle(62, 89, 53, 27, -116, 49, 64, -111);
         }
         return new LoginMethod[]{RangeRemapTextureOperation.field_u, IntArrayReadRequest.field_l, jf.field_c};
     }
@@ -248,7 +248,7 @@ final class ji {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillClippedBorderedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var17 = 0;
         int var8_int = 0;
         int var9 = 0;
@@ -274,19 +274,19 @@ final class ji {
           var8_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param6 + param7, 103);
           var9 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 - param7, 111);
           for (var16 = var12; var8_int > var16; var16++) {
-            IndexedSpriteLayer.a(var14, (byte) -111, param1, qd.field_a[var16], var15);
+            IndexedSpriteLayer.fillShapeSpan(var14, (byte) -111, param1, ShapeRasterState.field_a[var16], var15);
           }
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
-            IndexedSpriteLayer.a(var14, (byte) -108, param1, qd.field_a[var16Lifetime1], var15);
+            IndexedSpriteLayer.fillShapeSpan(var14, (byte) -108, param1, ShapeRasterState.field_a[var16Lifetime1], var15);
           }
           var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0 + param7, 126);
           var11 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param7 + param2, 76);
           var16Lifetime2 = -88 / ((39 - param5) / 39);
           for (var17 = var8_int; var17 <= var9; var17++) {
-            var23 = qd.field_a[var17];
-            IndexedSpriteLayer.a(var14, (byte) -98, param1, var23, var10);
-            IndexedSpriteLayer.a(var10, (byte) 56, param4, var23, var11);
-            IndexedSpriteLayer.a(var11, (byte) 66, param1, var23, var15);
+            var23 = ShapeRasterState.field_a[var17];
+            IndexedSpriteLayer.fillShapeSpan(var14, (byte) -98, param1, var23, var10);
+            IndexedSpriteLayer.fillShapeSpan(var10, (byte) 56, param4, var23, var11);
+            IndexedSpriteLayer.fillShapeSpan(var11, (byte) 66, param1, var23, var15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

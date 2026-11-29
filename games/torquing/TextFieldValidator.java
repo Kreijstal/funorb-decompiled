@@ -3,7 +3,7 @@
  */
 abstract class TextFieldValidator extends DebouncedFieldValidator implements TextFieldListener {
     private EditableTextField field_i;
-    static qd field_j;
+    static ShapeRasterState field_j;
     static int field_h;
     static int field_k;
     static int field_g;
@@ -59,7 +59,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     public static void clearStaticReferences(int param0) {
         field_j = null;
         if (param0 != 0) {
-          field_j = (qd) null;
+          field_j = (ShapeRasterState) null;
         }
     }
 
@@ -83,6 +83,6 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     }
 
     static {
-        field_j = new qd();
+        field_j = new ShapeRasterState();
     }
 }

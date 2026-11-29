@@ -268,29 +268,29 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         int var15_intLifetime1Lifetime1;
         var27 = Torquing.field_u;
         try {
-          var28 = new TooltipPanel[]{new TooltipPanel(qh.field_c, 0, 517, 298, (IndexedSprite) null, 0, 0)};
+          var28 = new TooltipPanel[]{new TooltipPanel(CubicCurveRasterizer.field_c, 0, 517, 298, (IndexedSprite) null, 0, 0)};
           var2 = new int[]{0, 1, 2, 4, 6, 5, 9, 18, 7, 8};
           var3 = new short[]{(short)0, (short)2, (short)4, (short)3, (short)1, (short) 5};
           var4 = new Sprite(8, 1);
           var45 = SoftwareRasterizer.field_e;
           var6 = SoftwareRasterizer.field_j;
           var7 = SoftwareRasterizer.field_d;
-          var29 = rh.a((byte) -101, var28, var4, ClientMusicState.field_a);
+          var29 = NineSliceSpriteSupport.a((byte) -101, var28, var4, ClientMusicState.field_a);
           var1 = var29;
           ModalDialogHost.a(1, 0, var29, (byte) -58);
           if (param0 != -1339942685) {
             field_B = (String) null;
           }
-          var30 = rh.a((byte) 114, var1, DelayedPcmStream.field_p, "");
+          var30 = NineSliceSpriteSupport.a((byte) 114, var1, DelayedPcmStream.field_p, "");
           var30[0].addFlexibleVerticalSpace((byte) -15, 2);
-          var31 = rh.a((byte) 116, var30, var4, LevelPhysicsIntegrator.field_c);
+          var31 = NineSliceSpriteSupport.a((byte) 116, var30, var4, LevelPhysicsIntegrator.field_c);
           var31[0].addFlexibleVerticalSpace((byte) 101, 1);
-          var32 = rh.a((byte) 125, var31, var4, IntrusiveNode.field_i);
+          var32 = NineSliceSpriteSupport.a((byte) 125, var31, var4, IntrusiveNode.field_i);
           var1Lifetime1 = var32;
           ModalDialogHost.a(1, 0, var32, (byte) -58);
           var1Lifetime1[-1 + var32.length].justifyPanelContents(0);
           var1Lifetime1[var32.length - 1].finishPanelLayout(102);
-          var33 = rh.a((byte) -122, var32, var4, DebouncedFieldValidator.field_c);
+          var33 = NineSliceSpriteSupport.a((byte) -122, var32, var4, DebouncedFieldValidator.field_c);
           var1Lifetime2 = var33;
           ModalDialogHost.a(0, dd.field_c.field_x, var33, (byte) -58);
           FullscreenNoticeType.field_e = new Sprite[ViewportSizingController.field_n.length];
@@ -356,13 +356,13 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
                 var36.drawRotatedAbout(var36.field_s << 3, var36.field_t << 3, var37.field_s << 3, var37.field_t << 3, 0, 2048);
                 FullscreenNoticeType.field_e[var10] = var37;
               }
-              var38 = rh.a((byte) 111, var1Lifetime2, var16_ref_t, ViewportSizingController.field_n[var10]);
+              var38 = NineSliceSpriteSupport.a((byte) 111, var1Lifetime2, var16_ref_t, ViewportSizingController.field_n[var10]);
               var1Lifetime2 = var38;
               ModalDialogHost.a(0, dd.field_c.field_x, var38, (byte) -58);
             }
           }
           var1Lifetime2[-1 + var1Lifetime2.length].finishPanelLayout(param0 ^ -1339942758);
-          var39 = rh.a((byte) -110, var1Lifetime2, var4, NameSuggestionsPanel.field_G);
+          var39 = NineSliceSpriteSupport.a((byte) -110, var1Lifetime2, var4, NameSuggestionsPanel.field_G);
           var1Lifetime3 = var39;
           ModalDialogHost.a(0, dd.field_c.field_x, var39, (byte) -58);
           var40 = new Model(new MeshGeometry(8, 2, 2));
@@ -405,7 +405,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             var11.lightMeshSlotIfNeeded(0, 80, 1365, 0, -1, 0);
             TriangleRasterizer.field_b = -var12;
             var11.renderScene(new int[]{0, 0, -1024, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535});
-            var41 = rh.a((byte) 120, var1Lifetime3, var15, ClientException.field_d[var3[var14Lifetime2]]);
+            var41 = NineSliceSpriteSupport.a((byte) 120, var1Lifetime3, var15, ClientException.field_d[var3[var14Lifetime2]]);
             var1Lifetime3 = var41;
             ModalDialogHost.a(0, dd.field_c.field_x, var41, (byte) -58);
           }

@@ -79,11 +79,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 == 82) {
-          return OutgoingPacketState.a((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
+          return OutgoingPacketState.buildBorderedNineSliceSprites((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
         }
         java.applet.Applet var6 = (java.applet.Applet) null;
         MouseInputHandler.a(-53, (String) null, (java.applet.Applet) null);
-        return OutgoingPacketState.a((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
+        return OutgoingPacketState.buildBorderedNineSliceSprites((byte) -63, 1, 1, 1, param3, 3, param1, param2, param0);
     }
 
     public final void focusGained(java.awt.event.FocusEvent param0) {
@@ -177,7 +177,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 return;
               }
               var3 = RankingRequest.applyAppletSessionSettingsToUrl(var3, param2, (byte) -75);
-              a.a(true, var3.toString(), param2, 3);
+              ClippedEllipseRasterizer.a(true, var3.toString(), param2, 3);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

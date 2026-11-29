@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class ShapeLineRasterizer {
     static int field_c;
     static int field_d;
     static String field_a;
@@ -22,7 +22,7 @@ final class oh {
         UiWidget.c(-68);
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static void drawUnclippedShapeLine(int param0, int param1, int param2, byte param3, int param4, int param5) {
         int stackIn_18_0 = 0;
         int stackIn_30_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -49,12 +49,12 @@ final class oh {
           var7 = -param0 + param4;
           if (var7 == 0) {
             if (var6_int != 0) {
-              OutgoingPacketState.a(param5, param0, true, param2, param1);
+              OutgoingPacketState.drawShapeVerticalLine(param5, param0, true, param2, param1);
             }
             return;
           }
           if (var6_int == 0) {
-            rh.a((byte) -115, param4, param1, param0, param5);
+            NineSliceSpriteSupport.drawShapeHorizontalLine((byte) -115, param4, param1, param0, param5);
             return;
           }
           if (var7 < 0) {
@@ -95,7 +95,7 @@ final class oh {
           var13 = stackIn_30_0;
           if (var8 == 0) {
             for (var14 = param0; param4 >= var14; var14++) {
-              qd.field_a[var9Lifetime2][var14] = param5;
+              ShapeRasterState.field_a[var9Lifetime2][var14] = param5;
               var12 = var12 + var11;
               if (0 < var12) {
                 var12 = var12 - var10Lifetime2;
@@ -108,7 +108,7 @@ final class oh {
           var14Lifetime1 = var16;
           while (param4 >= var16) {
             var12 = var12 + var11;
-            qd.field_a[var16][var9Lifetime2] = param5;
+            ShapeRasterState.field_a[var16][var9Lifetime2] = param5;
             if (0 < var12) {
               var9Lifetime2 = var9Lifetime2 + var13;
               var12 = var12 - var10Lifetime2;
@@ -126,7 +126,7 @@ final class oh {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 20269) {
-          oh.clearStaticReferences(-112);
+          ShapeLineRasterizer.clearStaticReferences(-112);
         }
     }
 

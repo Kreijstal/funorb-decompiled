@@ -35,7 +35,7 @@ final class ii extends IntrusiveNode {
         }
     }
 
-    final static void a(java.awt.Canvas param0, boolean param1, byte param2) {
+    final static void drawStartupScreen(java.awt.Canvas param0, boolean param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -199,45 +199,45 @@ final class ii extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillBorderedShapeRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param5 != 2124) {
           field_k = -109;
           if (param4 < RasterBuffer.field_e) {
-            ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (param1 > VoronoiTextureOperation.field_z) {
-            ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (Bzip2State.field_q > param0) {
-            ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (param2 <= LevelCompletionUpdate.field_p) {
-            qm.a(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
+            qm.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
             return;
           }
-          ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param4 < RasterBuffer.field_e) {
-          ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param1 > VoronoiTextureOperation.field_z) {
-          ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (Bzip2State.field_q > param0) {
-          ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param2 <= LevelCompletionUpdate.field_p) {
-          qm.a(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
+          qm.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
           return;
         }
-        ji.a(param4, param6, param1, param2, param7, 105, param0, param3);
+        ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
     }
 
     ii() {

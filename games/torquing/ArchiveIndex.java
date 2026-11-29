@@ -101,9 +101,9 @@ final class ArchiveIndex {
           if (param0 >= -65) {
             field_k = (String[]) null;
           }
-          while (r.field_b.length > var1_int) {
-            if (rn.field_e == r.field_b[var1_int]) {
-              r.field_b[var1_int] = TextureMetadata.field_i;
+          while (RasterStateSupport.field_b.length > var1_int) {
+            if (rn.field_e == RasterStateSupport.field_b[var1_int]) {
+              RasterStateSupport.field_b[var1_int] = TextureMetadata.field_i;
             }
             var1_int++;
           }

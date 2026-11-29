@@ -34,7 +34,7 @@ final class ScaledCubicCurve extends ScaledVectorShape {
           this.field_g = -74;
         }
         int var11 = param0 * this.field_o >> 12;
-        qh.drawCubicCurve(var10, 7503, var4, var11, var5, var6, var7, var9, this.field_c, var8);
+        CubicCurveRasterizer.drawCubicCurve(var10, 7503, var4, var11, var5, var6, var7, var9, this.field_c, var8);
     }
 
     final void drawFill(byte param0, int param1, int param2) {

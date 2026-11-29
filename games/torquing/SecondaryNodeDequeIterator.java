@@ -27,29 +27,29 @@ final class SecondaryNodeDequeIterator implements Iterator {
 
     final static void fillEllipse(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param4 == param2) {
-          ClampTextureOperation.a(param5, param4, param3, (byte) -95, param1);
+          ClampTextureOperation.fillShapeCircle(param5, param4, param3, (byte) -95, param1);
           return;
         }
         if (param0 < 110) {
           SecondaryNodeDequeIterator.a(-31);
         }
         if (param1 - param4 < RasterBuffer.field_e) {
-          a.a(param5, param1, param4, (byte) 123, param3, param2);
+          ClippedEllipseRasterizer.fillClippedEllipse(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
         if (VoronoiTextureOperation.field_z < param1 + param4) {
-          a.a(param5, param1, param4, (byte) 123, param3, param2);
+          ClippedEllipseRasterizer.fillClippedEllipse(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
         if (Bzip2State.field_q > -param2 + param3) {
-          a.a(param5, param1, param4, (byte) 123, param3, param2);
+          ClippedEllipseRasterizer.fillClippedEllipse(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
         if (LevelCompletionUpdate.field_p < param3 + param2) {
-          a.a(param5, param1, param4, (byte) 123, param3, param2);
+          ClippedEllipseRasterizer.fillClippedEllipse(param5, param1, param4, (byte) 123, param3, param2);
           return;
         }
-        NormalMapTextureOperation.a(param5, -1817, param4, param1, param2, param3);
+        NormalMapTextureOperation.fillUnclippedEllipse(param5, -1817, param4, param1, param2, param3);
     }
 
     public static void a(boolean param0) {
@@ -114,15 +114,15 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           incrementValue$0 = param5;
           param5++;
-          IndexedSpriteLayer.a(param0, (byte) -118, param1, qd.field_a[incrementValue$0], param3);
+          IndexedSpriteLayer.fillShapeSpan(param0, (byte) -118, param1, ShapeRasterState.field_a[incrementValue$0], param3);
           if (!param4) {
             return;
           }
           incrementValue$1 = param2;
           param2--;
-          IndexedSpriteLayer.a(param0, (byte) -122, param1, qd.field_a[incrementValue$1], param3);
+          IndexedSpriteLayer.fillShapeSpan(param0, (byte) -122, param1, ShapeRasterState.field_a[incrementValue$1], param3);
           for (var6_int = param5; param2 >= var6_int; var6_int++) {
-            var7 = qd.field_a[var6_int];
+            var7 = ShapeRasterState.field_a[var6_int];
             var7[param3] = param1;
             var7[param0] = param1;
           }

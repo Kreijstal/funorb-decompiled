@@ -424,7 +424,7 @@ final class LevelObject extends LevelEntity {
           this.getObjectModel(-97);
         }
         if (this.isMovingRepulsionObject(25468)) {
-          this.field_g = LevelPhysicsIntegrator.integrateRollingPose(param1, qd.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, qd.field_h);
+          this.field_g = LevelPhysicsIntegrator.integrateRollingPose(param1, ShapeRasterState.field_h, false, param0 - 6076, false, false, 30.0, 0.0, this.field_a, this.field_g, ShapeRasterState.field_h);
           this.updateMeshTransformFromPose(0);
           this.field_h.updateTransformedMeshVertices(this.getObjectModel(-2), this.field_f);
         }

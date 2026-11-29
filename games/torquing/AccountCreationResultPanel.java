@@ -36,7 +36,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != 11) {
           return;
         }
-        this.showAccountCreationResult(true, ArchiveConnectionSupport.createAccountErrorResult(248, a.field_a, -1), (byte) -117);
+        this.showAccountCreationResult(true, ArchiveConnectionSupport.createAccountErrorResult(248, ClippedEllipseRasterizer.field_a, -1), (byte) -117);
     }
 
     final boolean advanceDialogAnimation(int param0) {
@@ -103,11 +103,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param1.statusCode == 248) {
                 if (param0) {
                   this.field_gb = true;
-                  var4 = a.field_a;
+                  var4 = ClippedEllipseRasterizer.field_a;
                 } else {
                   LoginRequestBuilder.a((byte) 57);
                   this.field_gb = true;
-                  var4 = a.field_a;
+                  var4 = ClippedEllipseRasterizer.field_a;
                 }
               }
             }
@@ -128,7 +128,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(DelayedPcmStream.field_n, 5177, 11);
                 var5.addActionButton(PolygonShadowCaster.field_q, 5177, 17);
               } else {
-                var5.addActionButton(qh.field_a, 5177, -1);
+                var5.addActionButton(CubicCurveRasterizer.field_a, 5177, -1);
               }
             } else {
               var5.addListenerButton(0, ClientMusicState.field_d, (WidgetEventListener) (this));

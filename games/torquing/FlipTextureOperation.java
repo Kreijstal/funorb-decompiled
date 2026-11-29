@@ -5,7 +5,7 @@ final class FlipTextureOperation extends TextureOperation {
     private boolean field_t;
     private boolean field_s;
 
-    final static void g(byte param0) {
+    final static void initializeLogoRasterization(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         double var3 = 0.0;
@@ -96,7 +96,7 @@ final class FlipTextureOperation extends TextureOperation {
         var13 = var16;
         var3 = var13;
         if (param0 != -29116) {
-          FlipTextureOperation.g((byte) 122);
+          FlipTextureOperation.initializeLogoRasterization((byte) 122);
         }
         if (this.field_r.field_b) {
           stackIn_5_1 = 24066;
@@ -157,7 +157,7 @@ final class FlipTextureOperation extends TextureOperation {
           SpriteSheetDecoder.a(-93, k.field_d);
         }
         CombineTextureOperation.a(true);
-        qd.b(param0 ^ 1);
+        ShapeRasterState.b(param0 ^ 1);
         AccountValidationSupport.closeClientCacheResources(0);
         if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {
           OutgoingPacketState.field_d.writeCipheredOpcode(121, 1);

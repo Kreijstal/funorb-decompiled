@@ -156,7 +156,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawUnclippedCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var24 = 0;
         int var10_int = 0;
         int var11 = 0;
@@ -188,13 +188,13 @@ final class IsaacPacketBuffer extends PacketBuffer {
         var35 = Torquing.field_u;
         try {
           if (param2 != 26905) {
-            IsaacPacketBuffer.a(0, -73, 61, -97, -92, -87, 106, -79, 59, 91);
+            IsaacPacketBuffer.drawUnclippedCubicCurve(0, -73, 61, -97, -92, -87, 106, -79, 59, 91);
           }
           if (param3 == param4 &&
             param5 == param8 &&
             param6 == param9 &&
             param1 == param0) {
-            oh.a(param3, param5, param1, (byte) -128, param9, param7);
+            ShapeLineRasterizer.drawUnclippedShapeLine(param3, param5, param1, (byte) -128, param9, param7);
             return;
           }
           var10_int = param3;
@@ -222,7 +222,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
             var32 = var24 * var23;
             var33 = param3 + (var27 + (var29 + var31) >> 12);
             var34 = (var30 + var28 + var32 >> 12) + param5;
-            oh.a(var10_int, var11, var34, (byte) -128, var33, param7);
+            ShapeLineRasterizer.drawUnclippedShapeLine(var10_int, var11, var34, (byte) -128, var33, param7);
             var11 = var34;
             var10_int = var33;
           }

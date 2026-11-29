@@ -8,7 +8,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static AccountConnectionPhase field_U;
     private int field_R;
     private int field_N;
-    private qd field_S;
+    private ShapeRasterState field_S;
     static byte[] field_X;
     private UiWidget field_V;
     static volatile long field_Q;

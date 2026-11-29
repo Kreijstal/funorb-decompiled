@@ -236,7 +236,7 @@ abstract class NetworkGameClient extends GameApplet {
           TextureSampleOperation.c(-8431868);
           mk.a(true);
           ob.field_b = MenuScreenState.field_e;
-          r.field_c = false;
+          RasterStateSupport.field_c = false;
           ArchiveIndex.a(SocketConnector.field_b, lp.field_a, 0, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v);
           if (ra.field_a ||
             null != MenuScreenState.field_c) {
@@ -284,10 +284,10 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (HashNoiseTextureOperation.field_x == 13) {
           var3Lifetime2 = 1;
-          if (null != a.field_c) {
-            stackIn_133_0 = (!a.field_c.pollArchiveLoadStages(param0 ^ 23)) ? 0 : 1;
+          if (null != ClippedEllipseRasterizer.field_c) {
+            stackIn_133_0 = (!ClippedEllipseRasterizer.field_c.pollArchiveLoadStages(param0 ^ 23)) ? 0 : 1;
             var3Lifetime2 = stackIn_133_0;
-            IsaacPacketBuffer.a(a.field_c.field_l, 75, a.field_c.field_h);
+            IsaacPacketBuffer.a(ClippedEllipseRasterizer.field_c.field_l, 75, ClippedEllipseRasterizer.field_c.field_h);
           }
           if (var3Lifetime2 != 0) {
             HashNoiseTextureOperation.field_x = 20;
@@ -479,7 +479,7 @@ abstract class NetworkGameClient extends GameApplet {
         int var4 = -1 + oo.field_a;
         byte[] var5 = new byte[var4];
         ScaledVectorShape.field_d.readCipheredBytes(0, param0 + 7, var5, var4);
-        a.a(var3 != 0, SecondaryNodeDeque.a(var5, false), ip.getCurrentApplet(9), 3);
+        ClippedEllipseRasterizer.a(var3 != 0, SecondaryNodeDeque.a(var5, false), ip.getCurrentApplet(9), 3);
     }
 
     private final void enablePacketFive(byte param0) {
@@ -684,7 +684,7 @@ abstract class NetworkGameClient extends GameApplet {
               Model.field_n = null;
               ColorToGrayscaleTextureOperation.field_u = null;
             }
-            var11 = qd.a(-112);
+            var11 = ShapeRasterState.a(-112);
             if (var11 != null) {
               DirectionalLightingTextureOperation.a(-2, var11.booleanValue());
             }
@@ -710,7 +710,7 @@ abstract class NetworkGameClient extends GameApplet {
                   DialogHostState.showAccountDialogResult(var5_intLifetime2, ColorToGrayscaleTextureOperation.field_u, 2);
                   ColorToGrayscaleTextureOperation.field_u = null;
                 } else {
-                  TextFieldValidator.field_f = qd.field_e;
+                  TextFieldValidator.field_f = ShapeRasterState.field_e;
                   TriangleContactSupport.finishAccountDialog((byte) -106);
                   DottedFocusRenderer.field_h = false;
                   CachedTextureProvider.field_i = 10;
@@ -732,7 +732,7 @@ abstract class NetworkGameClient extends GameApplet {
             to.openQuitPage(ip.getCurrentApplet(9), -20);
           }
           if (var4 == 6 &&
-            r.field_c) {
+            RasterStateSupport.field_c) {
             CachedTextureProvider.field_i = 10;
           }
           if (var4 == 7) {

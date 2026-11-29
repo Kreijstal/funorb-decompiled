@@ -55,7 +55,7 @@ final class IntHashTable {
               }
               if (param3 ||
                 var9 != 0) {
-                LevelEntity.field_i = MonochromeRowCache.createLoginCredentials((byte) -51, false, param0, (String) null, qd.field_e);
+                LevelEntity.field_i = MonochromeRowCache.createLoginCredentials((byte) -51, false, param0, (String) null, ShapeRasterState.field_e);
               }
               OutgoingPacketState.field_d.position = 0;
               OutgoingPacketState.field_d.writeByte(90, 14);
@@ -111,7 +111,7 @@ final class IntHashTable {
             }
             if (QuickChatPhrase.field_t == ef.field_a &&
               ah.a(2)) {
-              qd.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
+              ShapeRasterState.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
               MarkerSliderWidget.field_E = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               StripePatternTextureOperation.field_w = ScaledVectorShape.field_d.readUnsignedShort(7088);
@@ -169,7 +169,7 @@ final class IntHashTable {
                 if (!(StripePatternTextureOperation.field_w <= 0) ||
                   PacketBuffer.field_l) {
                   try {
-                    JavaScriptBridge.callWithArguments(ip.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, qd.field_e)}, 28989, "zap");
+                    JavaScriptBridge.callWithArguments(ip.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, ShapeRasterState.field_e)}, 28989, "zap");
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;
@@ -346,7 +346,7 @@ final class IntHashTable {
         }
     }
 
-    final static void a(VertexMesh param0, byte param1, boolean param2, int[] param3, int[] param4, boolean param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(VertexMesh param0, byte param1, boolean param2, int[] param3, int[] param4, boolean param5, boolean param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_72_0 = null;
@@ -479,7 +479,7 @@ final class IntHashTable {
                 var25 = param0.field_v[var23];
                 var26 = param0.field_w[var23];
                 in.field_b[var23] = (var18 * var26 + var12 * var24 + var25 * var15 >> 16) + var9;
-                io.field_s[var23] = var10 + (var19 * var26 + (var25 * var16 + var13 * var24) >> 16);
+                PasswordFieldRenderer.field_s[var23] = var10 + (var19 * var26 + (var25 * var16 + var13 * var24) >> 16);
                 CrossedWaveMaskTextureOperation.field_z[var23] = var11 + (var24 * var14 + var25 * var17 + var26 * var20 >> 16);
                 var24 = param0.field_L[var23];
                 var25 = param0.field_k[var23];
@@ -534,7 +534,7 @@ final class IntHashTable {
             } while (var30 == 0);
             break;
           }
-          ArchiveLoadProgress.a(param0, var7_int, var8, param2, (byte) 120);
+          ArchiveLoadProgress.bucketVisibleFacesByDepth(param0, var7_int, var8, param2, (byte) 120);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -712,7 +712,7 @@ final class IntHashTable {
           DialogHostState.field_a.closeAllDialogs(63);
           TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, ff.field_a, param0, param2);
           if (param3 != 4805) {
-            IntHashTable.a((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
+            IntHashTable.projectMeshAndBucketFaces((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }
           MandelbrotTextureOperation.field_x = new StandardContentDialog(DialogHostState.field_a, TextureMetadata.field_k);
           DialogHostState.field_a.showDialog(MandelbrotTextureOperation.field_x, (byte) 113);

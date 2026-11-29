@@ -42,7 +42,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5 = new Sprite(this.field_C.width, this.field_C.height);
           GzipDecompressor.a((byte) 34, var5);
           this.field_C.drawWidget(param0, (byte) -61, 0, 0);
-          r.popRasterState(122);
+          RasterStateSupport.popRasterState(122);
           var5.drawWithOpacity(param3 + this.x, this.y + param2, this.field_D);
           return;
         }

@@ -163,7 +163,7 @@ final class NormalMapTextureOperation extends TextureOperation {
         var8 = Torquing.field_u;
         try {
           if (param0 < 85) {
-            NormalMapTextureOperation.a(0, -125, 67, -97, -50, -52);
+            NormalMapTextureOperation.fillUnclippedEllipse(0, -125, 67, -97, -50, -52);
           }
           var10 = ScaledVectorShape.field_d;
           var2 = var10.readUnsignedByte((byte) -101);
@@ -216,7 +216,7 @@ final class NormalMapTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillUnclippedEllipse(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -258,7 +258,7 @@ final class NormalMapTextureOperation extends TextureOperation {
           if (param1 != -1817) {
             return;
           }
-          IndexedSpriteLayer.a(param3 - param2, (byte) 108, param0, qd.field_a[param5], param3 + param2);
+          IndexedSpriteLayer.fillShapeSpan(param3 - param2, (byte) 108, param0, ShapeRasterState.field_a[param5], param3 + param2);
           var20 = (-1 + var7) * var15;
           while (0 < var7) {
             if (0 > var13) {
@@ -286,8 +286,8 @@ final class NormalMapTextureOperation extends TextureOperation {
             var22 = param5 + var7;
             var23 = param3 + var6_int;
             var24 = -var6_int + param3;
-            IndexedSpriteLayer.a(var24, (byte) 114, param0, qd.field_a[var21], var23);
-            IndexedSpriteLayer.a(var24, (byte) 37, param0, qd.field_a[var22], var23);
+            IndexedSpriteLayer.fillShapeSpan(var24, (byte) 114, param0, ShapeRasterState.field_a[var21], var23);
+            IndexedSpriteLayer.fillShapeSpan(var24, (byte) 37, param0, ShapeRasterState.field_a[var22], var23);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

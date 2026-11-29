@@ -178,7 +178,7 @@ final class BoxBlurTextureOperation extends TextureOperation {
 
     public static void b(int param0) {
         if (param0 != -445141584) {
-          BoxBlurTextureOperation.a(-70, 86, 23, -112, 121, 125, -7, -25);
+          BoxBlurTextureOperation.drawHalfAlphaFlatTriangle(-70, 86, 23, -112, 121, 125, -7, -25);
         }
         field_t = null;
     }
@@ -189,7 +189,7 @@ final class BoxBlurTextureOperation extends TextureOperation {
         this.field_s = 1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfAlphaFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = Torquing.field_u;
         if (param2 > -69) {
@@ -197,23 +197,23 @@ final class BoxBlurTextureOperation extends TextureOperation {
         }
         if (param3 < param6) {
           if (param6 < param5) {
-            EditableTextField.a(param0, param5, param1, param3, param4, param6, SoftwareRasterizer.field_e, param7, (byte) 122);
+            EditableTextField.rasterizeHalfAlphaFlatTriangle(param0, param5, param1, param3, param4, param6, SoftwareRasterizer.field_e, param7, (byte) 122);
           } else {
             if (param5 > param3) {
-              EditableTextField.a(param0, param6, param1, param3, param7, param5, SoftwareRasterizer.field_e, param4, (byte) 126);
+              EditableTextField.rasterizeHalfAlphaFlatTriangle(param0, param6, param1, param3, param7, param5, SoftwareRasterizer.field_e, param4, (byte) 126);
             } else {
-              EditableTextField.a(param7, param6, param1, param5, param0, param3, SoftwareRasterizer.field_e, param4, (byte) 126);
+              EditableTextField.rasterizeHalfAlphaFlatTriangle(param7, param6, param1, param5, param0, param3, SoftwareRasterizer.field_e, param4, (byte) 126);
             }
           }
         } else {
           if (param5 <= param3) {
             if (param6 < param5) {
-              EditableTextField.a(param4, param3, param1, param6, param7, param5, SoftwareRasterizer.field_e, param0, (byte) 122);
+              EditableTextField.rasterizeHalfAlphaFlatTriangle(param4, param3, param1, param6, param7, param5, SoftwareRasterizer.field_e, param0, (byte) 122);
             } else {
-              EditableTextField.a(param7, param3, param1, param5, param4, param6, SoftwareRasterizer.field_e, param0, (byte) 116);
+              EditableTextField.rasterizeHalfAlphaFlatTriangle(param7, param3, param1, param5, param4, param6, SoftwareRasterizer.field_e, param0, (byte) 116);
             }
           } else {
-            EditableTextField.a(param4, param5, param1, param6, param0, param3, SoftwareRasterizer.field_e, param7, (byte) 119);
+            EditableTextField.rasterizeHalfAlphaFlatTriangle(param4, param5, param1, param6, param0, param3, SoftwareRasterizer.field_e, param7, (byte) 119);
           }
         }
     }

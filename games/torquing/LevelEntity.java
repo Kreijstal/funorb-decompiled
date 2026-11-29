@@ -73,7 +73,7 @@ abstract class LevelEntity {
               var4 = ThresholdTextureOperation.field_t.field_s - 40;
             }
           }
-          DebouncedFieldValidator.a(ThresholdTextureOperation.field_t, 0, 1, var4, param1, param0, 80, 0, 30);
+          DebouncedFieldValidator.drawClippedAdditiveOutline(ThresholdTextureOperation.field_t, 0, 1, var4, param1, param0, 80, 0, 30);
           return;
         }
         LevelEntity.clearDeclaredStaticReferences((byte) -115);
@@ -92,7 +92,7 @@ abstract class LevelEntity {
             var4Lifetime1 = ThresholdTextureOperation.field_t.field_s - 40;
           }
         }
-        DebouncedFieldValidator.a(ThresholdTextureOperation.field_t, 0, 1, var4Lifetime1, param1, param0, 80, 0, 30);
+        DebouncedFieldValidator.drawClippedAdditiveOutline(ThresholdTextureOperation.field_t, 0, 1, var4Lifetime1, param1, param0, 80, 0, 30);
     }
 
     LevelEntity(double param0, double param1, double param2) {

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class io extends ig {
+final class PasswordFieldRenderer extends ig {
     static int[] field_s;
 
-    final static void b(byte param0) {
+    final static void clearMeshPriorityCounts(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -17,7 +17,7 @@ final class io extends ig {
           if (param0 != 78) {
             return;
           }
-          var5 = a.field_f;
+          var5 = ClippedEllipseRasterizer.field_f;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -68,22 +68,22 @@ final class io extends ig {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_s = null;
         if (param0 != -113) {
-          io.b((byte) 20);
+          PasswordFieldRenderer.clearMeshPriorityCounts((byte) 20);
         }
     }
 
-    private io(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
-    io(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(TranslucentSpriteLayer.field_e, param0);
     }
 
-    final static BinaryBitmapFont a(IndexedSprite[] param0, int param1, byte[] param2) {
+    final static BinaryBitmapFont buildTrimmedAlphaBitmapFont(IndexedSprite[] param0, int param1, byte[] param2) {
         int var8_int = 0;
         byte[] array$0 = null;
         int incrementValue$2 = 0;

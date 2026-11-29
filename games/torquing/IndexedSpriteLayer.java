@@ -6,7 +6,7 @@ final class IndexedSpriteLayer extends MenuLayer {
     static String field_c;
     private IndexedSprite field_d;
 
-    final static void a(int param0, byte param1, int param2, int[] param3, int param4) {
+    final static void fillShapeSpan(int param0, byte param1, int param2, int[] param3, int param4) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -58,14 +58,14 @@ final class IndexedSpriteLayer extends MenuLayer {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_e = null;
         if (param0 == -7) {
           return;
         }
         int[] var2 = (int[]) null;
-        IndexedSpriteLayer.a(-29, (byte) -24, 121, (int[]) null, -98);
+        IndexedSpriteLayer.fillShapeSpan(-29, (byte) -24, 121, (int[]) null, -98);
     }
 
     final void drawLayer(int param0) {

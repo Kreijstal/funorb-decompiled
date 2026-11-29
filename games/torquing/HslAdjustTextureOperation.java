@@ -86,10 +86,10 @@ final class HslAdjustTextureOperation extends TextureOperation {
         try {
           IsaacPacketBuffer var4 = null;
           IsaacPacketBuffer var5 = null;
-          if (null == rh.field_b) {
-            rh.field_b = ConstantMonochromeTextureOperation.field_t.requestDirectSocket(TrackerModuleArchiveAccess.field_b, InvertTextureOperation.field_t, param0 ^ -369);
+          if (null == NineSliceSpriteSupport.field_b) {
+            NineSliceSpriteSupport.field_b = ConstantMonochromeTextureOperation.field_t.requestDirectSocket(TrackerModuleArchiveAccess.field_b, InvertTextureOperation.field_t, param0 ^ -369);
           }
-          if (rh.field_b.status == 0) {
+          if (NineSliceSpriteSupport.field_b.status == 0) {
             return false;
           }
           if (param0 != 269) {
@@ -98,11 +98,11 @@ final class HslAdjustTextureOperation extends TextureOperation {
           long dupTemp$0 = km.correctedCurrentTimeMillis(-1);
           ScaledLine.field_k = dupTemp$0;
           RichTextWidget.field_C = dupTemp$0;
-          if (1 != rh.field_b.status) {
+          if (1 != NineSliceSpriteSupport.field_b.status) {
             ef.field_a = AlternateUsernameLoginCredentials.field_i;
           } else {
             try {
-              CrossedWaveMaskTextureOperation.field_E = new BufferedSocket((java.net.Socket) (rh.field_b.result), ConstantMonochromeTextureOperation.field_t);
+              CrossedWaveMaskTextureOperation.field_E = new BufferedSocket((java.net.Socket) (NineSliceSpriteSupport.field_b.result), ConstantMonochromeTextureOperation.field_t);
               OutgoingPacketState.field_d.position = 0;
               var4 = ScaledVectorShape.field_d;
               var5 = var4;
@@ -117,7 +117,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
               ef.field_a = AlternateUsernameLoginCredentials.field_i;
             }
           }
-          rh.field_b = null;
+          NineSliceSpriteSupport.field_b = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

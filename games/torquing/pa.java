@@ -30,10 +30,10 @@ abstract class pa {
         ReflectionCheckRequest.field_r = var8.readLong(9);
         if (n.field_u != 2) {
           RasterState.field_n = 0;
-          oh.field_b = 0;
+          ShapeLineRasterizer.field_b = 0;
         } else {
           RasterState.field_n = var8.readUnsignedShort(7088);
-          oh.field_b = var8.readUnsignedMedium((byte) 62);
+          ShapeLineRasterizer.field_b = var8.readUnsignedMedium((byte) 62);
         }
         stackIn_9_0 = (var8.readUnsignedByte((byte) -101) != 1) ? 0 : 1;
         var4 = stackIn_9_0;

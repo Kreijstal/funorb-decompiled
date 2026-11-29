@@ -31,7 +31,7 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
         super(0, true);
     }
 
-    final static void b(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -129,8 +129,8 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
             for (var18 = 0; 3 > var18; var18++) {
               HslAdjustTextureOperation.field_B[var18] = HslAdjustTextureOperation.field_B[var18] + eo.field_d[var15][var18];
             }
-            IntHashTable.a(var17, (byte) -77, false, TextureSampleOperation.field_t, HslAdjustTextureOperation.field_B, true, false);
-            RandomBlockTextureOperation.a(var7Lifetime1, var14, var17, var9Lifetime1, (byte) 126, var13Lifetime1, var12Lifetime1, var8Lifetime1);
+            IntHashTable.projectMeshAndBucketFaces(var17, (byte) -77, false, TextureSampleOperation.field_t, HslAdjustTextureOperation.field_B, true, false);
+            RandomBlockTextureOperation.drawLitMeshFaces(var7Lifetime1, var14, var17, var9Lifetime1, (byte) 126, var13Lifetime1, var12Lifetime1, var8Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

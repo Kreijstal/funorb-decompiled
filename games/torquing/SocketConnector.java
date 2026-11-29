@@ -87,7 +87,7 @@ abstract class SocketConnector {
           for (var2_int = 0; var2_int < PlayerBall.field_o; var2_int++) {
             lp.field_g[param1 + var2_int] = var2_int;
           }
-          ThresholdTextureOperation.a(param1 + param1, param0 ^ -8153, false, qd.field_g, param1, SecondaryNodeDeque.field_d, param1 + PlayerBall.field_o);
+          ThresholdTextureOperation.a(param1 + param1, param0 ^ -8153, false, ShapeRasterState.field_g, param1, SecondaryNodeDeque.field_d, param1 + PlayerBall.field_o);
           if (PlayerBall.field_o > param1) {
             PlayerBall.field_o = param1;
           }

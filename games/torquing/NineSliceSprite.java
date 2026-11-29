@@ -71,7 +71,7 @@ final class NineSliceSprite {
 
     final void draw(int param0, int param1, int param2, byte param3, int param4) {
         int var6 = 84 / ((param3 + 59) / 54);
-        rh.a(param0, param1, (byte) 71, param4, param2, this.field_d);
+        NineSliceSpriteSupport.drawNineSliceSprites(param0, param1, (byte) 71, param4, param2, this.field_d);
     }
 
     static {

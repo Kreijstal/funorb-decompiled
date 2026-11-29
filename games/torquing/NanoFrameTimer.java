@@ -84,7 +84,7 @@ final class NanoFrameTimer extends FrameTimer {
             TriangleShadowMask.field_e.removeOwnedListener(ClientMusicState.field_c);
           }
           ClientMusicState.field_c = param0;
-          qd.field_b.flushAndMarkDrainCheck();
+          ShapeRasterState.field_b.flushAndMarkDrainCheck();
           if (param2 <= 117) {
             NanoFrameTimer.clearDeclaredStaticReferences(61);
           }

@@ -35,7 +35,7 @@ final class ArchiveClientState {
           MandelbrotTextureOperation.field_u[1] = RasterBuffer.field_b.toUpperCase();
           MandelbrotTextureOperation.field_u[9] = null;
           MandelbrotTextureOperation.field_u[8] = null;
-          MandelbrotTextureOperation.field_u[14] = r.field_a.toUpperCase();
+          MandelbrotTextureOperation.field_u[14] = RasterStateSupport.field_a.toUpperCase();
           MandelbrotTextureOperation.field_u[15] = LoginPanel.field_M.toUpperCase();
           MandelbrotTextureOperation.field_u[16] = CrossGradientTextureOperation.field_y.toUpperCase();
           MandelbrotTextureOperation.field_u[17] = HighscoreTableRequest.field_l.toUpperCase();
@@ -45,7 +45,7 @@ final class ArchiveClientState {
           ConstantColorTextureOperation.field_t[2] = SpriteState.field_q;
           ConstantColorTextureOperation.field_t[1] = FullscreenNoticeType.field_c;
           ConstantColorTextureOperation.field_t[0] = SpriteSampleTextureOperation.field_t;
-          oh.field_a = oh.field_a.toUpperCase();
+          ShapeLineRasterizer.field_a = ShapeLineRasterizer.field_a.toUpperCase();
           ip.field_d = ip.field_d.toUpperCase();
           jn.field_b = jn.field_b.toUpperCase();
           ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
@@ -53,7 +53,7 @@ final class ArchiveClientState {
           ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
           EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
           DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
-          qd.field_i = qd.field_i.toUpperCase();
+          ShapeRasterState.field_i = ShapeRasterState.field_i.toUpperCase();
           ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
           ol.field_b = ol.field_b.toUpperCase();
           return;
@@ -77,7 +77,7 @@ final class ArchiveClientState {
         MandelbrotTextureOperation.field_u[1] = RasterBuffer.field_b.toUpperCase();
         MandelbrotTextureOperation.field_u[9] = null;
         MandelbrotTextureOperation.field_u[8] = null;
-        MandelbrotTextureOperation.field_u[14] = r.field_a.toUpperCase();
+        MandelbrotTextureOperation.field_u[14] = RasterStateSupport.field_a.toUpperCase();
         MandelbrotTextureOperation.field_u[15] = LoginPanel.field_M.toUpperCase();
         MandelbrotTextureOperation.field_u[16] = CrossGradientTextureOperation.field_y.toUpperCase();
         MandelbrotTextureOperation.field_u[17] = HighscoreTableRequest.field_l.toUpperCase();
@@ -87,7 +87,7 @@ final class ArchiveClientState {
         ConstantColorTextureOperation.field_t[2] = SpriteState.field_q;
         ConstantColorTextureOperation.field_t[1] = FullscreenNoticeType.field_c;
         ConstantColorTextureOperation.field_t[0] = SpriteSampleTextureOperation.field_t;
-        oh.field_a = oh.field_a.toUpperCase();
+        ShapeLineRasterizer.field_a = ShapeLineRasterizer.field_a.toUpperCase();
         ip.field_d = ip.field_d.toUpperCase();
         jn.field_b = jn.field_b.toUpperCase();
         ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
@@ -95,7 +95,7 @@ final class ArchiveClientState {
         ScaledVectorShape.field_f = ScaledVectorShape.field_f.toUpperCase();
         EmailFormatValidator.field_m = EmailFormatValidator.field_m.toUpperCase();
         DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
-        qd.field_i = qd.field_i.toUpperCase();
+        ShapeRasterState.field_i = ShapeRasterState.field_i.toUpperCase();
         ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
         ol.field_b = ol.field_b.toUpperCase();
     }
@@ -217,7 +217,7 @@ final class ArchiveClientState {
 
     final static void bindShapeRasterTarget(int[][] param0, byte param1) {
         try {
-          qd.field_a = param0;
+          ShapeRasterState.field_a = param0;
           if (param1 >= -94) {
             byte[] var3 = (byte[]) null;
             ArchiveClientState.computeCrc32(-46, (byte[]) null, -63, -109);

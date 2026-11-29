@@ -50,21 +50,21 @@ abstract class SpriteState extends DualLinkNode {
         this.rotateNearest(var6, var7, param4, param3, param2, param0);
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
+    final static Sprite[] buildSolidNineSliceSprites(int param0, int param1, int param2, int param3, byte param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = hj.a((byte) -87, param1, param2);
+        Sprite dupTemp$0 = hj.createSolidSquareSprite((byte) -87, param1, param2);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = hj.a((byte) -86, param3, param2);
+        Sprite dupTemp$1 = hj.createSolidSquareSprite((byte) -86, param3, param2);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param0 != 0) {
-          var6[4] = hj.a((byte) -88, param0, 64);
+          var6[4] = hj.createSolidSquareSprite((byte) -88, param0, 64);
         }
         if (param4 != 106) {
           return (Sprite[]) null;

@@ -13,7 +13,7 @@ final class ef {
             param2 <= LevelCompletionUpdate.field_p) {
             param3 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param3, 111);
             param0 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param0, 96);
-            rh.a((byte) -111, param0, param2, param3, param1);
+            NineSliceSpriteSupport.drawShapeHorizontalLine((byte) -111, param0, param2, param3, param1);
           }
           return;
         }

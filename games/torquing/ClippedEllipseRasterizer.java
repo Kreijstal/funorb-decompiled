@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class ClippedEllipseRasterizer {
     static ArchiveLoadProgress field_c;
     static int field_d;
     static int field_e;
@@ -19,7 +19,7 @@ final class a {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static void fillClippedEllipse(int param0, int param1, int param2, byte param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -66,7 +66,7 @@ final class a {
             param4 <= LevelCompletionUpdate.field_p) {
             var22 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param2 + param1, 88);
             var23 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param1 - param2, 89);
-            IndexedSpriteLayer.a(var23, (byte) -91, param0, qd.field_a[param4], var22);
+            IndexedSpriteLayer.fillShapeSpan(var23, (byte) -91, param0, ShapeRasterState.field_a[param4], var22);
           }
           var20 = (var7 - 1) * var15;
           while (true) {
@@ -105,12 +105,12 @@ final class a {
             var24 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, var6_int + param1, 112);
             var25 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -var6_int + param1, 94);
             if (Bzip2State.field_q <= var22Lifetime1) {
-              IndexedSpriteLayer.a(var25, (byte) -91, param0, qd.field_a[var22Lifetime1], var24);
+              IndexedSpriteLayer.fillShapeSpan(var25, (byte) -91, param0, ShapeRasterState.field_a[var22Lifetime1], var24);
             }
             if (LevelCompletionUpdate.field_p < var23Lifetime1) {
               continue;
             }
-            IndexedSpriteLayer.a(var25, (byte) 86, param0, qd.field_a[var23Lifetime1], var24);
+            IndexedSpriteLayer.fillShapeSpan(var25, (byte) 86, param0, ShapeRasterState.field_a[var23Lifetime1], var24);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,7 +141,7 @@ final class a {
                 return;
               }
               var5 = (java.applet.Applet) null;
-              a.a(false, (String) null, (java.applet.Applet) null, -43);
+              ClippedEllipseRasterizer.a(false, (String) null, (java.applet.Applet) null, -43);
               return;
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

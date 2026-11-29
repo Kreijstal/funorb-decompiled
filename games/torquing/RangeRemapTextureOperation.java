@@ -63,7 +63,7 @@ final class RangeRemapTextureOperation extends TextureOperation {
         if (!DottedFocusRenderer.field_h) {
           throw new IllegalStateException();
         }
-        r.field_c = param0;
+        RasterStateSupport.field_c = param0;
         ArchiveFileKeyRequest.showLoginScreen(false, -27);
         CachedTextureProvider.field_i = 0;
     }

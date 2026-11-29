@@ -110,7 +110,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfAlphaGouraudTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = Torquing.field_u;
         if (param7 >= param13) {
@@ -137,7 +137,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (param10 == -25) {
           return;
         }
-        DisplayNameSelectionPanel.a(21, -20, -21, -16, -119, -99, 65, 87, -16, -122, -124, -67, -66, 29, 56, -5);
+        DisplayNameSelectionPanel.drawHalfAlphaGouraudTriangle(21, -20, -21, -16, -119, -99, 65, 87, -16, -122, -124, -67, -66, 29, 56, -5);
     }
 
     private final boolean canSubmitDisplayName(boolean param0) {

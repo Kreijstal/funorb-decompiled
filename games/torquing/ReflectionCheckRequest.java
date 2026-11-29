@@ -112,7 +112,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         if (param0 < 73) {
           return;
         }
-        oh.a((byte) 84);
+        ShapeLineRasterizer.a((byte) 84);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -146,11 +146,11 @@ final class VoronoiTextureOperation extends TextureOperation {
           } else {
             DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[28]);
           }
-          if (0 != qd.field_d &&
+          if (0 != ShapeRasterState.field_d &&
             2 == param2) {
             return;
           }
-          qd.field_d = param2;
+          ShapeRasterState.field_d = param2;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

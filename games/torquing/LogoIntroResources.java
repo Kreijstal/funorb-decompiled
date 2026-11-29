@@ -32,8 +32,8 @@ final class LogoIntroResources {
           TriangleShadowMask.predecodeLogoAudio(param3, 28922);
           le.loadIntroLogoMeshes(6, param3);
           DelayedPcmStream.loadIntroFinalFrameSections((byte) 66, param3);
-          FlipTextureOperation.g((byte) 96);
-          MenuLayer.a(true);
+          FlipTextureOperation.initializeLogoRasterization((byte) 96);
+          MenuLayer.buildStartupLogoGlowSprite(true);
           SingleChildWidgetContainer.field_z = 0 - PolygonShadowCaster.field_A;
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "cl.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

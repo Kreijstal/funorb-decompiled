@@ -149,7 +149,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = hj.a((byte) -89, param1, 64);
+        var3[4] = hj.createSolidSquareSprite((byte) -89, param1, 64);
         return var2;
     }
 

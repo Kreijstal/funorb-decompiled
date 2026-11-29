@@ -104,7 +104,7 @@ abstract class FrameTimer {
             field_c = (String) null;
           }
           for (var10 = var6_int; var10 <= var7; var10++) {
-            IndexedSpriteLayer.a(var8, (byte) -113, param1, qd.field_a[var10], var9);
+            IndexedSpriteLayer.fillShapeSpan(var8, (byte) -113, param1, ShapeRasterState.field_a[var10], var9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

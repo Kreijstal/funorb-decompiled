@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class NineSliceSpriteSupport {
     static EmailValidationError field_c;
     static String field_a;
     static int field_d;
     static PlatformTask field_b;
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, Sprite[] param5) {
+    final static void drawNineSliceSprites(int param0, int param1, byte param2, int param3, int param4, Sprite[] param5) {
         int var21 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -78,7 +78,7 @@ final class rh {
             var15 = var11 - var9;
             if (param2 != 71) {
               var23 = (String) null;
-              rh.a(true, (String) null, (String) null);
+              NineSliceSpriteSupport.a(true, (String) null, (String) null);
             }
             var16 = var12;
             var17 = var13;
@@ -231,15 +231,15 @@ final class rh {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void drawShapeHorizontalLine(byte param0, int param1, int param2, int param3, int param4) {
         if (param3 > param1) {
-          IndexedSpriteLayer.a(param1, (byte) 26, param4, qd.field_a[param2], param3);
+          IndexedSpriteLayer.fillShapeSpan(param1, (byte) 26, param4, ShapeRasterState.field_a[param2], param3);
         } else {
-          IndexedSpriteLayer.a(param3, (byte) 56, param4, qd.field_a[param2], param1);
+          IndexedSpriteLayer.fillShapeSpan(param3, (byte) 56, param4, ShapeRasterState.field_a[param2], param1);
         }
         if (param0 > -107) {
           Sprite[] var6 = (Sprite[]) null;
-          rh.a(-75, 48, (byte) 27, -12, -103, (Sprite[]) null);
+          NineSliceSpriteSupport.drawNineSliceSprites(-75, 48, (byte) 27, -12, -103, (Sprite[]) null);
         }
     }
 

@@ -113,7 +113,7 @@ final class rn implements WidgetRenderer {
     }
 
     final static void a(int param0) {
-        oh.field_c = 0;
+        ShapeLineRasterizer.field_c = 0;
         if (param0 > -3) {
           field_j = 64;
         }

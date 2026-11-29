@@ -45,11 +45,11 @@ final class jf {
         GzipDecompressor.a((byte) -106, field_a);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        VerticalCoordinateTextureOperation.b(122);
+        VerticalCoordinateTextureOperation.drawStartupLogoMeshes(122);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d, 0, -var5 + 256);
         }
-        r.popRasterState(125);
+        RasterStateSupport.popRasterState(125);
         if (param0 != 540) {
           field_b = (String) null;
           if (150 > SingleChildWidgetContainer.field_z) {

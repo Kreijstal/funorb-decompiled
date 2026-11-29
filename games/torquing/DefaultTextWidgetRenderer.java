@@ -198,7 +198,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             ld.a(param1.width + (param0 + param1.x), param0 + param1.x, param1.height + param4 + param1.y, param1.y + param4, (byte) -116);
             ah.field_c.drawThemeDivider(var11, var12, false, var10, this.field_j, var10);
-            r.popRasterState(126);
+            RasterStateSupport.popRasterState(126);
           }
           if (!param3) {
             return;
@@ -441,7 +441,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_m.drawParagraph(this.resolveDisplayText((byte) 65, param1), this.getUnalignedTextOriginX(param4, param2, 2, param1), this.getUnalignedTextOriginY((byte) 78, param1, param5, param6), var9_int, var10, param3, param7, this.field_f, this.field_g, this.field_a);
           }
-          r.popRasterState(127);
+          RasterStateSupport.popRasterState(127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -604,7 +604,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var15 = stackIn_20_0;
             ah.field_c.fillThemedHighlight(param3 + 1436133735, -var14 + var15, var13.field_a, this.getUnalignedTextOriginX(var14, param0, param3 ^ -1419356518, param5), this.field_b >>> 24, var13.field_c + param5.field_v + (this.field_p + param5.y) + param4, this.field_b);
           }
-          r.popRasterState(127);
+          RasterStateSupport.popRasterState(127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

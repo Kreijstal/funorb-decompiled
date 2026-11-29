@@ -44,7 +44,7 @@ final class ScaledRectangle extends ScaledVectorShape {
         int var5 = this.field_l * param0 >> 12;
         int var6 = this.field_j * param1 >> 12;
         int var7 = param1 * this.field_h >> 12;
-        ii.a(var6, var5, var7, this.field_e, var4, 2124, this.field_c, this.field_a);
+        ii.fillBorderedShapeRectangle(var6, var5, var7, this.field_e, var4, 2124, this.field_c, this.field_a);
     }
 
     final static double[] solveLinearComplementarity(double[][] param0, double[] param1, byte param2) {

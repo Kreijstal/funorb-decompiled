@@ -545,7 +545,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
         field_v = null;
     }
 
-    final static void a(int param0, int param1, VertexMesh param2, int param3, byte param4, int param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, VertexMesh param2, int param3, byte param4, int param5, int param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -610,7 +610,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
           if (var45.field_i != null &&
             var45.field_M > 1) {
             var61 = var45.field_i;
-            EmailLoginCredentials.a(var61, a.field_f, 0, (byte) -122, 0);
+            EmailLoginCredentials.a(var61, ClippedEllipseRasterizer.field_f, 0, (byte) -122, 0);
           } else {
             ActiveSampleStreamNode.compactMeshFaceBuckets(1559487076);
           }
@@ -707,7 +707,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
               var32 = 65280 & var30;
               var33 = (var28 * var31 & -16711919) >>> 8 | (var32 * var28 & 16711700) >>> 8;
               var33 = var33 + var29 * 65793;
-              BoxBlurTextureOperation.a(var22, 8355711 & var33 >> 1, -87, var23, var24, var27, var25, var26);
+              BoxBlurTextureOperation.drawHalfAlphaFlatTriangle(var22, 8355711 & var33 >> 1, -87, var23, var24, var27, var25, var26);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -729,7 +729,7 @@ final class RandomBlockTextureOperation extends TextureOperation {
               var37 = var37 + var31 * 65793;
               var38 = var38 + var32 * 65793;
               var39 = var39 + 65793 * var33;
-              DisplayNameSelectionPanel.a(var22, var39 >> 16, (65465 & var38) >> 8, 255 & var37, var38 >> 16, var37 >> 16, var39 & 255, var23, 255 & var38, (var37 & 65328) >> 8, -25, var24, var39 >> 8 & 255, var25, var26, var27);
+              DisplayNameSelectionPanel.drawHalfAlphaGouraudTriangle(var22, var39 >> 16, (65465 & var38) >> 8, 255 & var37, var38 >> 16, var37 >> 16, var39 & 255, var23, 255 & var38, (var37 & 65328) >> 8, -25, var24, var39 >> 8 & 255, var25, var26, var27);
             }
             var44++;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r {
+final class RasterStateSupport {
     static boolean field_c;
     static String field_a;
     static byte[] field_b;
@@ -16,7 +16,7 @@ final class r {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void fillUnclippedCircle(int param0, int param1, int param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -40,7 +40,7 @@ final class r {
           var6 = param1;
           var8 = -param1;
           var9 = -1;
-          IndexedSpriteLayer.a(-param1 + param0, (byte) 54, param3, qd.field_a[param4], param0 + param1);
+          IndexedSpriteLayer.fillShapeSpan(-param1 + param0, (byte) 54, param3, ShapeRasterState.field_a[param4], param0 + param1);
           while (var5_int < var6) {
             var9 += 2;
             var5_int++;
@@ -48,19 +48,19 @@ final class r {
             if (var8 >= 0) {
               var6--;
               var8 = var8 - (var6 << 1);
-              var10_ref_int__ = qd.field_a[param4 + var6];
-              var11_ref_int__ = qd.field_a[param4 - var6];
+              var10_ref_int__ = ShapeRasterState.field_a[param4 + var6];
+              var11_ref_int__ = ShapeRasterState.field_a[param4 - var6];
               var12_int = param0 + var5_int;
               var13_int = param0 - var5_int;
-              IndexedSpriteLayer.a(var13_int, (byte) 116, param3, var10_ref_int__, var12_int);
-              IndexedSpriteLayer.a(var13_int, (byte) 123, param3, var11_ref_int__, var12_int);
+              IndexedSpriteLayer.fillShapeSpan(var13_int, (byte) 116, param3, var10_ref_int__, var12_int);
+              IndexedSpriteLayer.fillShapeSpan(var13_int, (byte) 123, param3, var11_ref_int__, var12_int);
             }
             var10 = var6 + param0;
             var11 = param0 - var6;
-            var12 = qd.field_a[var5_int + param4];
-            var13 = qd.field_a[param4 - var5_int];
-            IndexedSpriteLayer.a(var11, (byte) 39, param3, var12, var10);
-            IndexedSpriteLayer.a(var11, (byte) -95, param3, var13, var10);
+            var12 = ShapeRasterState.field_a[var5_int + param4];
+            var13 = ShapeRasterState.field_a[param4 - var5_int];
+            IndexedSpriteLayer.fillShapeSpan(var11, (byte) 39, param3, var12, var10);
+            IndexedSpriteLayer.fillShapeSpan(var11, (byte) -95, param3, var13, var10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

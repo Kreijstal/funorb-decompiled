@@ -107,7 +107,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (!this.field_F) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = qh.field_a;
+              stackIn_19_3 = CubicCurveRasterizer.field_a;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
@@ -115,7 +115,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
             this.field_B = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_I) {
-              this.field_D = new InteractiveWidget(qh.field_e, (WidgetEventListener) (this));
+              this.field_D = new InteractiveWidget(CubicCurveRasterizer.field_e, (WidgetEventListener) (this));
             }
           } else {
             this.field_K = new InteractiveWidget(qm.field_b, (WidgetEventListener) null);
@@ -123,7 +123,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_C.field_x = false;
           }
           this.field_C.renderer = (WidgetRenderer) ((Object) new ig(10000536));
-          this.field_L.renderer = (WidgetRenderer) ((Object) new io(10000536));
+          this.field_L.renderer = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
           var6 = new rf();
           this.field_K.renderer = (WidgetRenderer) ((Object) var6);
           if (null != this.field_B) {

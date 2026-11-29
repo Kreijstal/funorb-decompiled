@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh {
+final class CubicCurveRasterizer {
     static String[] field_b;
     static String field_e;
     static PalettedBitmapFont field_c;
@@ -55,7 +55,7 @@ final class qh {
                       if (LevelCompletionUpdate.field_p < param3) {
                         RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                       } else {
-                        IsaacPacketBuffer.a(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
+                        IsaacPacketBuffer.drawUnclippedCubicCurve(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
                       }
                     }
                   }
@@ -67,7 +67,7 @@ final class qh {
           RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
           return;
         }
-        qh.clearStaticReferences((byte) 30);
+        CubicCurveRasterizer.clearStaticReferences((byte) 30);
         if (RasterBuffer.field_e > param2) {
           RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
         } else {
@@ -116,7 +116,7 @@ final class qh {
                                       if (LevelCompletionUpdate.field_p < param3) {
                                         RasterBuffer.a(param7, param6, param3, param8, param2, param5, param9, param4, param0, -83);
                                       } else {
-                                        IsaacPacketBuffer.a(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
+                                        IsaacPacketBuffer.drawUnclippedCubicCurve(param7, param3, 26905, param2, param5, param4, param9, param8, param6, param0);
                                       }
                                     }
                                   }

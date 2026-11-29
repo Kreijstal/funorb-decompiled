@@ -107,12 +107,12 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var9.setColor(java.awt.Color.white);
               var9.drawString(param4, var7 + (-(6 * param4.length()) + 304) / 2, var8 + 22);
             }
-            if (null == rh.field_a) {
+            if (null == NineSliceSpriteSupport.field_a) {
               return;
             }
             var9.setFont(IntHashTable.field_d);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(rh.field_a, ProceduralTextureArchive.field_d / 2 - rh.field_a.length() * 6 / 2, MouseInputHandler.field_a / 2 - 26);
+            var9.drawString(NineSliceSpriteSupport.field_a, ProceduralTextureArchive.field_d / 2 - NineSliceSpriteSupport.field_a.length() * 6 / 2, MouseInputHandler.field_a / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

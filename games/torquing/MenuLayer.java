@@ -5,7 +5,7 @@ abstract class MenuLayer {
     static String field_a;
     static String field_b;
 
-    final static void a(boolean param0) {
+    final static void buildStartupLogoGlowSprite(boolean param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -16,7 +16,7 @@ abstract class MenuLayer {
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           SingleChildWidgetContainer.field_z = 0;
-          VerticalCoordinateTextureOperation.b(119);
+          VerticalCoordinateTextureOperation.drawStartupLogoMeshes(119);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -27,7 +27,7 @@ abstract class MenuLayer {
           }
           ff.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          r.popRasterState(126);
+          RasterStateSupport.popRasterState(126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "af.C(" + param0 + ')');
         }

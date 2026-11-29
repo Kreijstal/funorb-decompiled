@@ -203,7 +203,7 @@ final class IntrusiveDequeCursor {
           var12 = new Sprite(var17.field_s - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          r.popRasterState(125);
+          RasterStateSupport.popRasterState(125);
           TranslucentSpriteLayer.field_g = new Sprite[]{var15, var12, var11};
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

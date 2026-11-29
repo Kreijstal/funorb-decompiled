@@ -39,7 +39,7 @@ final class ClampTextureOperation extends TextureOperation {
         FullscreenStatusDialog.field_R = false;
         ArchiveSource.field_a = null;
         ib.field_c = null;
-        qh.field_b = null;
+        CubicCurveRasterizer.field_b = null;
         if (param0 != -68) {
           ResourceArchive var2 = (ResourceArchive) null;
           ClampTextureOperation.loadTrackerModuleById(47, -32, -37, (SoundCache) null, (ResourceArchive) null);
@@ -170,7 +170,7 @@ final class ClampTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void fillShapeCircle(int param0, int param1, int param2, byte param3, int param4) {
         if (-param1 + param4 < RasterBuffer.field_e) {
           WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
         } else {
@@ -183,7 +183,7 @@ final class ClampTextureOperation extends TextureOperation {
               if (param2 + param1 > LevelCompletionUpdate.field_p) {
                 WidgetVisualStyle.fillClippedCircle(param2, param4, param0, (byte) 77, param1);
               } else {
-                r.a(param4, param1, -121, param0, param2);
+                RasterStateSupport.fillUnclippedCircle(param4, param1, -121, param0, param2);
               }
             }
           }

@@ -3,7 +3,7 @@
  */
 final class MaskBlendTextureOperation extends TextureOperation {
     static RotationQuaternion field_u;
-    static qd field_s;
+    static ShapeRasterState field_s;
     static boolean field_t;
 
     public static void clearStaticReferences(int param0) {
@@ -310,6 +310,6 @@ final class MaskBlendTextureOperation extends TextureOperation {
 
     static {
         field_u = new RotationQuaternion();
-        field_s = new qd();
+        field_s = new ShapeRasterState();
     }
 }

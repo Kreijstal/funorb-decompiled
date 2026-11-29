@@ -44,7 +44,7 @@ final class jn {
           TileTextureOperation.field_s = new boolean[2 * param2];
         }
         SecondaryNodeDeque.field_d = 2147483647;
-        qd.field_g = -2147483648;
+        ShapeRasterState.field_g = -2147483648;
         ClientException.field_c = 2147483647;
         ActiveSampleStreamNode.field_l = -2147483648;
         PlayerBall.field_o = 0;
@@ -125,7 +125,7 @@ final class jn {
         int var8Lifetime1;
         var10 = Torquing.field_u;
         try {
-          var1_int = a.field_d;
+          var1_int = ClippedEllipseRasterizer.field_d;
           var2 = 0;
           if (param0 <= 51) {
             return;
@@ -151,8 +151,8 @@ final class jn {
             var6 = NormalMapTextureOperation.field_z[var3];
             if (TileTextureOperation.field_x == 2 &&
               var2 == 1) {
-              if (qh.field_b.length > ArchiveIndex.field_k.length) {
-                stackIn_18_0 = qh.field_b.length;
+              if (CubicCurveRasterizer.field_b.length > ArchiveIndex.field_k.length) {
+                stackIn_18_0 = CubicCurveRasterizer.field_b.length;
               } else {
                 stackIn_18_0 = ArchiveIndex.field_k.length;
               }

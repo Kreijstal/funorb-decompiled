@@ -361,7 +361,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, Sprite param3) {
+    final static void drawClippedDarkeningMask(byte param0, int param1, int param2, Sprite param3) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

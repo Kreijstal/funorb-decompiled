@@ -23,7 +23,7 @@ final class MandelbrotTextureOperation extends TextureOperation {
         return new AccountIdentifierState(AccountRegistrationPanel.i(20), DialogHostState.b(true));
     }
 
-    final static void a(int param0, boolean param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void expandSpriteOutline(int param0, boolean param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_43_0 = null;
@@ -127,7 +127,7 @@ final class MandelbrotTextureOperation extends TextureOperation {
         lp.field_g[PlayerBall.field_o] = PlayerBall.field_o;
         AccountNameAvailabilityValidator.field_o[PlayerBall.field_o] = param0;
         if (param0 > ActiveSampleStreamNode.field_l) {
-          qd.field_g = param0;
+          ShapeRasterState.field_g = param0;
         }
         if (param0 < ClientException.field_c) {
           SecondaryNodeDeque.field_d = param0;
@@ -141,8 +141,8 @@ final class MandelbrotTextureOperation extends TextureOperation {
         if (param2) {
           field_s = 26;
         }
-        if (!(var7 <= qd.field_g)) {
-          qd.field_g = var7;
+        if (!(var7 <= ShapeRasterState.field_g)) {
+          ShapeRasterState.field_g = var7;
         }
         if (var7 < SecondaryNodeDeque.field_d) {
           SecondaryNodeDeque.field_d = var7;

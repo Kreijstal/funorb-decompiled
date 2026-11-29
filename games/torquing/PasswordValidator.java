@@ -69,7 +69,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = jn.field_a;
             return stackIn_23_0;
           }
-          if (rh.a(true, var6, var5)) {
+          if (NineSliceSpriteSupport.a(true, var6, var5)) {
             stackIn_26_0 = AchievementStateRequest.field_o;
             return stackIn_26_0;
           }

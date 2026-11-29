@@ -1351,9 +1351,9 @@ final class MenuScreen {
         var12Lifetime1 = stackIn_68_0;
         var13Lifetime1 = 3 * dd.field_c.field_x / 2;
         var14 = 208;
-        stackIn_70_0 = qh.field_c;
+        stackIn_70_0 = CubicCurveRasterizer.field_c;
         if (var12Lifetime1 != 0) {
-          stackIn_71_1 = qh.field_d;
+          stackIn_71_1 = CubicCurveRasterizer.field_d;
         } else {
           stackIn_71_1 = TooltipPanel.field_t;
         }
@@ -1392,19 +1392,19 @@ final class MenuScreen {
         if (var16 != 0) {
           var15 = WeightedLruCache.field_f;
         }
-        qh.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + dd.field_c.field_x * 3) / 2);
+        CubicCurveRasterizer.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + dd.field_c.field_x * 3) / 2);
         var17 = Integer.toString(100 * ef.field_d[var7]);
         if (var16 != 0) {
           var17 = MenuLayer.field_b;
         }
-        qh.field_c.drawString(LevelObject.field_s + var17, 401, var14 - 3 + qh.field_c.field_q, 0, -1);
+        CubicCurveRasterizer.field_c.drawString(LevelObject.field_s + var17, 401, var14 - 3 + CubicCurveRasterizer.field_c.field_q, 0, -1);
         var14 = var14 + var13Lifetime1;
         var3Lifetime1 = 401;
-        qh.field_c.drawString(TextureOperation.field_j, var3Lifetime1, var14 + (-3 + qh.field_c.field_x), 0, -1);
-        var3Lifetime1 = var3Lifetime1 + qh.field_c.stringWidth(TextureOperation.field_j);
+        CubicCurveRasterizer.field_c.drawString(TextureOperation.field_j, var3Lifetime1, var14 + (-3 + CubicCurveRasterizer.field_c.field_x), 0, -1);
+        var3Lifetime1 = var3Lifetime1 + CubicCurveRasterizer.field_c.stringWidth(TextureOperation.field_j);
         if (var16 != 0) {
           Model.field_r.draw(var3Lifetime1, var14 + 1);
-          qh.field_c.drawString(DirectionalLightingTextureOperation.field_u, var3Lifetime1 + Model.field_r.field_s, qh.field_c.field_x + (-3 + var14), 0, -1);
+          CubicCurveRasterizer.field_c.drawString(DirectionalLightingTextureOperation.field_u, var3Lifetime1 + Model.field_r.field_s, CubicCurveRasterizer.field_c.field_x + (-3 + var14), 0, -1);
           if (var19 == 0) {
             return;
           }
@@ -1458,11 +1458,11 @@ final class MenuScreen {
     final boolean isMenuOptionEnabled(int param0, int param1) {
         if (this.field_h == param0) {
           if (param1 == 0 &&
-            a.field_e == 0) {
+            ClippedEllipseRasterizer.field_e == 0) {
             return false;
           }
           if (2 == param1) {
-            if (hg.field_b.length - 1 != a.field_e) {
+            if (hg.field_b.length - 1 != ClippedEllipseRasterizer.field_e) {
               return true;
             }
             return false;
@@ -1517,15 +1517,15 @@ final class MenuScreen {
           var12 = -var8;
           var13 = -1;
           var14 = -1;
-          var35 = qd.field_a[param4];
+          var35 = ShapeRasterState.field_a[param4];
           if (param5 != 15783) {
             return;
           }
           var16 = param1 - var8;
-          IndexedSpriteLayer.a(-param2 + param1, (byte) 77, param3, var35, var16);
+          IndexedSpriteLayer.fillShapeSpan(-param2 + param1, (byte) 77, param3, var35, var16);
           var17 = var8 + param1;
-          IndexedSpriteLayer.a(var16, (byte) 105, param6, var35, var17);
-          IndexedSpriteLayer.a(var17, (byte) 107, param3, var35, param2 + param1);
+          IndexedSpriteLayer.fillShapeSpan(var16, (byte) 105, param6, var35, var17);
+          IndexedSpriteLayer.fillShapeSpan(var17, (byte) 107, param3, var35, param2 + param1);
           while (var9 > var7_int) {
             var14 += 2;
             var13 += 2;
@@ -1544,31 +1544,31 @@ final class MenuScreen {
             if (var10 >= 0) {
               var9--;
               if (var8 > var9) {
-                var27 = qd.field_a[var9 + param4];
-                var28 = qd.field_a[param4 - var9];
+                var27 = ShapeRasterState.field_a[var9 + param4];
+                var28 = ShapeRasterState.field_a[param4 - var9];
                 var20 = MouseWheelInput.field_a[var9];
                 var21 = param1 + var7_int;
                 var22 = -var7_int + param1;
                 var23 = param1 + var20;
                 var24 = param1 - var20;
-                IndexedSpriteLayer.a(var22, (byte) 84, param3, var27, var24);
-                IndexedSpriteLayer.a(var24, (byte) -120, param6, var27, var23);
-                IndexedSpriteLayer.a(var23, (byte) 33, param3, var27, var21);
-                IndexedSpriteLayer.a(var22, (byte) -109, param3, var28, var24);
-                IndexedSpriteLayer.a(var24, (byte) 25, param6, var28, var23);
-                IndexedSpriteLayer.a(var23, (byte) -122, param3, var28, var21);
+                IndexedSpriteLayer.fillShapeSpan(var22, (byte) 84, param3, var27, var24);
+                IndexedSpriteLayer.fillShapeSpan(var24, (byte) -120, param6, var27, var23);
+                IndexedSpriteLayer.fillShapeSpan(var23, (byte) 33, param3, var27, var21);
+                IndexedSpriteLayer.fillShapeSpan(var22, (byte) -109, param3, var28, var24);
+                IndexedSpriteLayer.fillShapeSpan(var24, (byte) 25, param6, var28, var23);
+                IndexedSpriteLayer.fillShapeSpan(var23, (byte) -122, param3, var28, var21);
               } else {
-                var29 = qd.field_a[param4 + var9];
-                var30 = qd.field_a[-var9 + param4];
+                var29 = ShapeRasterState.field_a[param4 + var9];
+                var30 = ShapeRasterState.field_a[-var9 + param4];
                 var20 = param1 + var7_int;
                 var21 = -var7_int + param1;
-                IndexedSpriteLayer.a(var21, (byte) -97, param3, var29, var20);
-                IndexedSpriteLayer.a(var21, (byte) 14, param3, var30, var20);
+                IndexedSpriteLayer.fillShapeSpan(var21, (byte) -97, param3, var29, var20);
+                IndexedSpriteLayer.fillShapeSpan(var21, (byte) 14, param3, var30, var20);
               }
               var10 = var10 - (var9 << 1);
             }
-            var31 = qd.field_a[param4 + var7_int];
-            var32 = qd.field_a[-var7_int + param4];
+            var31 = ShapeRasterState.field_a[param4 + var7_int];
+            var32 = ShapeRasterState.field_a[-var7_int + param4];
             var20Lifetime1 = param1 + var9;
             var21Lifetime1 = -var9 + param1;
             if (var8 > var7_int) {
@@ -1580,15 +1580,15 @@ final class MenuScreen {
               var22Lifetime1 = stackIn_21_0;
               var23Lifetime1 = var22Lifetime1 + param1;
               var24Lifetime1 = param1 - var22Lifetime1;
-              IndexedSpriteLayer.a(var21Lifetime1, (byte) 109, param3, var31, var24Lifetime1);
-              IndexedSpriteLayer.a(var24Lifetime1, (byte) -121, param6, var31, var23Lifetime1);
-              IndexedSpriteLayer.a(var23Lifetime1, (byte) 89, param3, var31, var20Lifetime1);
-              IndexedSpriteLayer.a(var21Lifetime1, (byte) 87, param3, var32, var24Lifetime1);
-              IndexedSpriteLayer.a(var24Lifetime1, (byte) -97, param6, var32, var23Lifetime1);
-              IndexedSpriteLayer.a(var23Lifetime1, (byte) 115, param3, var32, var20Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var21Lifetime1, (byte) 109, param3, var31, var24Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var24Lifetime1, (byte) -121, param6, var31, var23Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var23Lifetime1, (byte) 89, param3, var31, var20Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var21Lifetime1, (byte) 87, param3, var32, var24Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var24Lifetime1, (byte) -97, param6, var32, var23Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var23Lifetime1, (byte) 115, param3, var32, var20Lifetime1);
             } else {
-              IndexedSpriteLayer.a(var21Lifetime1, (byte) 62, param3, var31, var20Lifetime1);
-              IndexedSpriteLayer.a(var21Lifetime1, (byte) 94, param3, var32, var20Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var21Lifetime1, (byte) 62, param3, var31, var20Lifetime1);
+              IndexedSpriteLayer.fillShapeSpan(var21Lifetime1, (byte) 94, param3, var32, var20Lifetime1);
             }
           }
           return;
@@ -1860,7 +1860,7 @@ final class MenuScreen {
                         }
                         this.field_c.transitionGameScreen(true, 4, 1, param1);
                         RichTextLayout.field_m = 0;
-                        a.field_e = 0;
+                        ClippedEllipseRasterizer.field_e = 0;
                         DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                         DualLinkNode.field_n = this.field_h;
                         if (var11 == 0) {
@@ -2200,13 +2200,13 @@ final class MenuScreen {
                   !param3) {
                   break regionExit2;
                 }
-                if (hg.field_b.length <= a.field_e + 1) {
+                if (hg.field_b.length <= ClippedEllipseRasterizer.field_e + 1) {
                   break regionExit1;
                 }
-                a.field_e = a.field_e + 1;
+                ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + 1;
                 RichTextLayout.field_m = RichTextLayout.field_m - 298;
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                if (~(-1 + hg.field_b.length) != ~a.field_e) {
+                if (~(-1 + hg.field_b.length) != ~ClippedEllipseRasterizer.field_e) {
                   break regionExit2;
                 }
                 if (param1) {
@@ -2225,13 +2225,13 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                if (a.field_e <= 0) {
+                if (ClippedEllipseRasterizer.field_e <= 0) {
                   break regionExit1;
                 }
                 RichTextLayout.field_m = RichTextLayout.field_m + 298;
-                a.field_e = a.field_e - 1;
+                ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e - 1;
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                if (0 != a.field_e) {
+                if (0 != ClippedEllipseRasterizer.field_e) {
                   break regionExit2;
                 }
                 if (param1) {
@@ -2524,9 +2524,9 @@ final class MenuScreen {
               }
             }
             var11 = ColorRowCache.field_e;
-            qh.field_c.drawString(var11, 148, MatchingFieldValidator.field_m.field_x + 34, 2, -1);
+            CubicCurveRasterizer.field_c.drawString(var11, 148, MatchingFieldValidator.field_m.field_x + 34, 2, -1);
             var12 = Integer.toString(ie.field_b.field_s);
-            qh.field_c.drawRightAligned(var12, 517, 34 + MatchingFieldValidator.field_m.field_x, 2, -1);
+            CubicCurveRasterizer.field_c.drawRightAligned(var12, 517, 34 + MatchingFieldValidator.field_m.field_x, 2, -1);
             var4 = 135;
             var5 = IntrusiveDequeCursor.countSetBits(252645135, SocketConnector.field_f);
             if (-48 + var5 * 48 < 338) {
@@ -2538,7 +2538,7 @@ final class MenuScreen {
             var7 = 0;
             while (true) {
               if (!(var7 < k.field_b.length)) {
-                stackIn_35_0 = qh.field_c;
+                stackIn_35_0 = CubicCurveRasterizer.field_c;
                 stackIn_36_1 = (0 != ie.field_b.field_s);
                 stackIn_38_2 = 100;
                 stackIn_39_3 = (ie.field_b.field_L != 0);
@@ -2560,7 +2560,7 @@ final class MenuScreen {
             break regionExit1;
           }
           if (this.field_h == 4) {
-            var2 = RichTextLayout.field_m + 298 * a.field_e;
+            var2 = RichTextLayout.field_m + 298 * ClippedEllipseRasterizer.field_e;
             SoftwareRasterizer.setClip(47, 120, 583, 418);
             var3 = 120 - var2;
             var4Lifetime2 = 0;
@@ -2584,7 +2584,7 @@ final class MenuScreen {
             if (this.field_h == 5) {
               ValidationStatusWidget.field_L[DebouncedFieldValidator.field_b].drawOpaque(115, 111);
               SoftwareRasterizer.setClip(0, 150, 640, 480);
-              qd.field_c[DebouncedFieldValidator.field_b].drawOpaque(0, 0);
+              ShapeRasterState.field_c[DebouncedFieldValidator.field_b].drawOpaque(0, 0);
               SoftwareRasterizer.resetClip();
             } else {
               if (this.field_h == 9) {
@@ -2592,7 +2592,7 @@ final class MenuScreen {
                 if (TriangleShadowMask.field_l == null) {
                   TriangleShadowMask.field_l = new TooltipPanel[hg.field_d.length];
                 }
-                dupTemp$0 = new TooltipPanel(qh.field_c, 0, 359, 166, (IndexedSprite) null, 0, 0);
+                dupTemp$0 = new TooltipPanel(CubicCurveRasterizer.field_c, 0, 359, 166, (IndexedSprite) null, 0, 0);
                 TriangleShadowMask.field_l[rn.field_j] = dupTemp$0;
                 var10 = dupTemp$0;
                 var13 = var10;
@@ -2616,20 +2616,20 @@ final class MenuScreen {
                 if (this.field_h != 6 &&
                   this.field_h != 8) {
                   if (7 == this.field_h) {
-                    qh.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (dd.field_c.field_x + 167), 0, -1);
-                    stackIn_58_0 = qh.field_c;
+                    CubicCurveRasterizer.field_c.drawCentred(RangeRemapTextureOperation.field_s, 321, 1 + (dd.field_c.field_x + 167), 0, -1);
+                    stackIn_58_0 = CubicCurveRasterizer.field_c;
                     stackIn_59_1 = (0 != ie.field_b.field_s);
                     stackIn_61_2 = 0;
                     stackIn_62_3 = (ie.field_b.field_L != 0);
                     stackIn_65_4 = (fa.field_b != 0);
                     ((PalettedBitmapFont) (Object) stackIn_58_0).drawCentred(SpriteSheetDecoder.a(stackIn_59_1, stackIn_61_2, stackIn_62_3, stackIn_65_4), 321, 190 + dd.field_c.field_x + 1, 0, -1);
-                    stackIn_67_0 = qh.field_c;
+                    stackIn_67_0 = CubicCurveRasterizer.field_c;
                     stackIn_68_1 = (ie.field_b.field_s != 0);
                     stackIn_71_2 = (fa.field_b != 0);
                     stackIn_73_3 = param0 ^ 95;
                     stackIn_74_4 = (ie.field_b.field_L != 0);
                     ((PalettedBitmapFont) (Object) stackIn_67_0).drawCentred(FullscreenFocusCanvas.a(stackIn_68_1, stackIn_71_2, stackIn_73_3, stackIn_74_4), 321, 280 + dd.field_c.field_x + 1, 0, -1);
-                    stackIn_76_0 = qh.field_c;
+                    stackIn_76_0 = CubicCurveRasterizer.field_c;
                     stackIn_77_1 = (0 != ie.field_b.field_s);
                     stackIn_79_2 = 2;
                     stackIn_80_3 = (ie.field_b.field_L != 0);
@@ -2766,10 +2766,10 @@ final class MenuScreen {
             if ((4 == this.field_h) &&
               (decompiledFrameRemainder1 = !(this.field_a.isPointerHeld((byte) -116)))) {
               if ((104 == UsernameLoginCredentials.field_f) &&
-                (decompiledFrameRemainder1 = !(a.field_e <= 0))) {
-                a.field_e = a.field_e - 1;
+                (decompiledFrameRemainder1 = !(ClippedEllipseRasterizer.field_e <= 0))) {
+                ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e - 1;
                 RichTextLayout.field_m = RichTextLayout.field_m + 298;
-                decompiledFrameRemainder1 = (0 == a.field_e);
+                decompiledFrameRemainder1 = (0 == ClippedEllipseRasterizer.field_e);
                 if ((decompiledFrameRemainder1) &&
                   (decompiledFrameRemainder1 = (this.field_a.field_g == 0))) {
                   this.field_a.field_g = 2;
@@ -2778,10 +2778,10 @@ final class MenuScreen {
               }
               if (decompiledFrameRemainder1) {
                 if ((UsernameLoginCredentials.field_f == 105) &&
-                  (decompiledFrameRemainder1 = !(hg.field_b.length <= (a.field_e + 1)))) {
+                  (decompiledFrameRemainder1 = !(hg.field_b.length <= (ClippedEllipseRasterizer.field_e + 1)))) {
                   RichTextLayout.field_m = RichTextLayout.field_m - 298;
-                  a.field_e = a.field_e + 1;
-                  decompiledFrameRemainder1 = (hg.field_b.length - 1 == a.field_e);
+                  ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + 1;
+                  decompiledFrameRemainder1 = (hg.field_b.length - 1 == ClippedEllipseRasterizer.field_e);
                   if ((decompiledFrameRemainder1) &&
                     (decompiledFrameRemainder1 = (this.field_a.field_g == 2))) {
                     this.field_a.field_g = 1;
@@ -2791,8 +2791,8 @@ final class MenuScreen {
                 if (decompiledFrameRemainder1) {
                   if ((102 != UsernameLoginCredentials.field_f) &&
                     (decompiledFrameRemainder1 = (103 == UsernameLoginCredentials.field_f))) {
-                    var2 = -a.field_e + (-1 + hg.field_b.length);
-                    a.field_e = a.field_e + var2;
+                    var2 = -ClippedEllipseRasterizer.field_e + (-1 + hg.field_b.length);
+                    ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + var2;
                     RichTextLayout.field_m = RichTextLayout.field_m - var2 * 298;
                     if (this.field_a.field_g == 2) {
                       this.field_a.field_g = 1;
@@ -2800,8 +2800,8 @@ final class MenuScreen {
                     decompiledFrameRemainder1 = (var4 != 0);
                   }
                   if (decompiledFrameRemainder1) {
-                    RichTextLayout.field_m = RichTextLayout.field_m + 298 * a.field_e;
-                    a.field_e = 0;
+                    RichTextLayout.field_m = RichTextLayout.field_m + 298 * ClippedEllipseRasterizer.field_e;
+                    ClippedEllipseRasterizer.field_e = 0;
                     decompiledFrameRemainder1 = (this.field_a.field_g == 0);
                     if (decompiledFrameRemainder1) {
                       this.field_a.field_g = 2;
@@ -2967,9 +2967,9 @@ final class MenuScreen {
         var18 = Torquing.field_u;
         if (UnderlinedTextRenderer.isGuestSession((byte) 107)) {
           var3 = 90 + param0;
-          qh.field_c.drawCentred(RandomLineTextureOperation.field_v, 320, var3 + qh.field_c.field_x, 0, -1);
-          var3 = var3 + qh.field_c.field_x * 3;
-          qh.field_c.drawParagraph(TriangleShadowMask.field_m, 130, var3, 380, 1000, 0, -1, 1, 0, qh.field_c.field_x * 3 / 2);
+          CubicCurveRasterizer.field_c.drawCentred(RandomLineTextureOperation.field_v, 320, var3 + CubicCurveRasterizer.field_c.field_x, 0, -1);
+          var3 = var3 + CubicCurveRasterizer.field_c.field_x * 3;
+          CubicCurveRasterizer.field_c.drawParagraph(TriangleShadowMask.field_m, 130, var3, 380, 1000, 0, -1, 1, 0, CubicCurveRasterizer.field_c.field_x * 3 / 2);
           return;
         }
         if (null == IterableNodeHashTable.field_c) {
@@ -3037,11 +3037,11 @@ final class MenuScreen {
                     var15 = "";
                   }
                   if (decompiledFrameRemainder1) {
-                    qh.field_c.drawRightAligned(var15, 148, var10 + qh.field_c.field_x, var12, -1);
+                    CubicCurveRasterizer.field_c.drawRightAligned(var15, 148, var10 + CubicCurveRasterizer.field_c.field_x, var12, -1);
                     var16 = var14;
-                    qh.field_c.drawString(var16, 148, qh.field_c.field_x + var10, var12, -1);
+                    CubicCurveRasterizer.field_c.drawString(var16, 148, CubicCurveRasterizer.field_c.field_x + var10, var12, -1);
                     var17 = Integer.toString(var13);
-                    qh.field_c.drawRightAligned(var17, 517, var10 + qh.field_c.field_x, var12, -1);
+                    CubicCurveRasterizer.field_c.drawRightAligned(var17, 517, var10 + CubicCurveRasterizer.field_c.field_x, var12, -1);
                     var10 += 20;
                   }
                   var11++;
@@ -3056,7 +3056,7 @@ final class MenuScreen {
               var4 = AchievementProgressUpdate.field_o;
             }
           }
-          qh.field_c.drawParagraph(n.field_r, 130, 13 + param0 + 220, 380, 1000, 0, -1, 1, 0, qh.field_c.field_x * 3 / 2);
+          CubicCurveRasterizer.field_c.drawParagraph(n.field_r, 130, 13 + param0 + 220, 380, 1000, 0, -1, 1, 0, CubicCurveRasterizer.field_c.field_x * 3 / 2);
           stackIn_34_0 = param0;
           stackIn_34_1 = 90;
         }

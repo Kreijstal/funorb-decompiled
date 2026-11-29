@@ -181,7 +181,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
-        this.field_C = new InteractiveWidget(qh.field_e, (WidgetEventListener) null);
+        this.field_C = new InteractiveWidget(CubicCurveRasterizer.field_e, (WidgetEventListener) null);
         this.field_D = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(FrameTimer.field_c, (WidgetEventListener) null);
         rf var1 = new rf();

@@ -10,7 +10,7 @@ final class IsaacCipher {
     private int[] field_a;
     private int field_g;
     private int field_j;
-    static qd field_b;
+    static ShapeRasterState field_b;
     static ProgressMessageDialog field_m;
     static String field_i;
     static int field_d;
@@ -273,7 +273,7 @@ final class IsaacCipher {
     static {
         field_l = null;
         field_h = new cd();
-        field_b = new qd();
+        field_b = new ShapeRasterState();
         field_i = "If you are a member, log in to start at any level you've reached.";
         field_d = 0;
         field_f = "to keep fullscreen or";

@@ -18,7 +18,7 @@ final class IntrusiveNodeHashTable {
         if (!DottedFocusRenderer.field_h) {
           throw new IllegalStateException();
         }
-        r.field_c = true;
+        RasterStateSupport.field_c = true;
         ArchiveFileKeyRequest.showLoginScreen(true, 73);
         CachedTextureProvider.field_i = 0;
     }

@@ -34,17 +34,17 @@ final class ThresholdTextureOperation extends TextureOperation {
           var7_int = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param3 + param4, 99);
           var8 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, -param3 + param6, 71);
           for (var15 = var11; var7_int > var15; var15++) {
-            IndexedSpriteLayer.a(var13, (byte) -92, param0, qd.field_a[var15], var14);
+            IndexedSpriteLayer.fillShapeSpan(var13, (byte) -92, param0, ShapeRasterState.field_a[var15], var14);
           }
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
-            IndexedSpriteLayer.a(var13, (byte) 90, param0, qd.field_a[var15Lifetime1], var14);
+            IndexedSpriteLayer.fillShapeSpan(var13, (byte) 90, param0, ShapeRasterState.field_a[var15Lifetime1], var14);
           }
           var9 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, param5 + param3, 75);
           var10 = ModalDialogHost.a(VoronoiTextureOperation.field_z, RasterBuffer.field_e, -param3 + param1, 119);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
-            var21 = qd.field_a[var15Lifetime2];
-            IndexedSpriteLayer.a(var13, (byte) -118, param0, var21, var9);
-            IndexedSpriteLayer.a(var10, (byte) 4, param0, var21, var14);
+            var21 = ShapeRasterState.field_a[var15Lifetime2];
+            IndexedSpriteLayer.fillShapeSpan(var13, (byte) -118, param0, var21, var9);
+            IndexedSpriteLayer.fillShapeSpan(var10, (byte) 4, param0, var21, var14);
           }
           if (param2 >= -108) {
             field_u = (String) null;

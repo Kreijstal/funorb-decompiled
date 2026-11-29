@@ -130,7 +130,7 @@ final class QuickChatPhrase extends DualLinkNode {
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = SelectiveColorScaleTextureOperation.field_y[ie.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new Sprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var5);
+          var1[var2] = new Sprite(GuestPlayConfirmationForm.field_E, NineSliceSpriteSupport.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], MenuScreenState.field_b[var2], PasswordValidator.field_o[var2], var5);
         }
         TileTextureOperation.clearDecodedSpriteData(param0 - 3499);
         if (param0 != 3499) {

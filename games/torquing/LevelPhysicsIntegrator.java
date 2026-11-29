@@ -56,8 +56,8 @@ final class LevelPhysicsIntegrator {
           for (var17 = 0; 4 > var17; var17++) {
             TextLineMetrics.refreshLevelCollisionContacts(param7, 72, param6, RangeRemapTextureOperation.field_z, param8);
             UiWidget.computeRollingPoseDerivative(param4, param10, -128, param6, param1, param0, param5, RangeRemapTextureOperation.field_z, hf.field_b, param2);
-            if (1 != qd.field_d &&
-              qd.field_d != 3) {
+            if (1 != ShapeRasterState.field_d &&
+              ShapeRasterState.field_d != 3) {
               VectorMath3D.accumulateScaledVector(param0 / (double)var19[var17], hf.field_b, var21);
               VectorMath3D.addScaledVector(param9, param0 / (double)var15[var17], hf.field_b, RangeRemapTextureOperation.field_z);
               IsaacPacketBuffer.clampAngularSpeed(param3 ^ -6073, RangeRemapTextureOperation.field_z);

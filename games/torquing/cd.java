@@ -97,7 +97,7 @@ final class cd {
           if (GzipDecompressor.a(true, param0, param2)) {
             return false;
           }
-          if (rh.a(true, param2, param0)) {
+          if (NineSliceSpriteSupport.a(true, param2, param0)) {
             return false;
           }
           if (!CrossedWaveMaskTextureOperation.a(param2, 4096, param0)) {

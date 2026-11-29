@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class ShapeRasterState {
     static int field_g;
     static int field_d;
     static k field_f;
@@ -34,7 +34,7 @@ final class qd {
           }
         }
         if (param0 != 1) {
-          qd.b(60);
+          ShapeRasterState.b(60);
         }
     }
 
@@ -52,7 +52,7 @@ final class qd {
         var8 = Torquing.field_u;
         try {
           var3_int = 0;
-          var4 = a.field_d;
+          var4 = ClippedEllipseRasterizer.field_d;
           if (param0 != 16452) {
             field_g = 47;
           }

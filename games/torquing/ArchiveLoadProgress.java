@@ -120,7 +120,7 @@ final class ArchiveLoadProgress {
         }
     }
 
-    final static void a(VertexMesh param0, int param1, int param2, boolean param3, byte param4) {
+    final static void bucketVisibleFacesByDepth(VertexMesh param0, int param1, int param2, boolean param3, byte param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_36_0 = 0;
@@ -163,7 +163,7 @@ final class ArchiveLoadProgress {
           LevelWorldIndex.clearMeshFaceBucketCounts(0);
           if (param0.field_M > 0 &&
             null != param0.field_i) {
-            io.b((byte) 78);
+            PasswordFieldRenderer.clearMeshPriorityCounts((byte) 78);
           }
           MonochromeCacheRow.field_k = 0;
           var8 = 0;
@@ -223,7 +223,7 @@ final class ArchiveLoadProgress {
                         if (param0.field_M > 0 &&
                           param0.field_i != null) {
                           dupTemp$0 = param0.field_i[var8];
-                          a.field_f[dupTemp$0] = a.field_f[dupTemp$0] + 1;
+                          ClippedEllipseRasterizer.field_f[dupTemp$0] = ClippedEllipseRasterizer.field_f[dupTemp$0] + 1;
                         }
                         MonochromeCacheRow.field_k = MonochromeCacheRow.field_k + 1;
                         break;
@@ -244,9 +244,9 @@ final class ArchiveLoadProgress {
             param0.field_i != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(a.field_f.length <= var9Lifetime1)) {
-              var10Lifetime1 = a.field_f[var9Lifetime1];
-              a.field_f[var9Lifetime1] = var8Lifetime1;
+            while (!(ClippedEllipseRasterizer.field_f.length <= var9Lifetime1)) {
+              var10Lifetime1 = ClippedEllipseRasterizer.field_f[var9Lifetime1];
+              ClippedEllipseRasterizer.field_f[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -280,7 +280,7 @@ final class ArchiveLoadProgress {
           var4_float = (float)param1 / 100.0f + (float)(this.field_k + 1);
           this.field_l = var4_float * (float)this.field_b / (float)(this.field_c + 1);
           if (param2 >= -18) {
-            ArchiveLoadProgress.a((VertexMesh) null, 80, -3, false, (byte) 99);
+            ArchiveLoadProgress.bucketVisibleFacesByDepth((VertexMesh) null, 80, -3, false, (byte) 99);
           }
           if (param1 == 0) {
             this.field_h = param0.field_e;
@@ -348,7 +348,7 @@ final class ArchiveLoadProgress {
             SpriteBase.field_i = param3;
             rf.field_u = param6;
             ol.field_a = param5;
-            oh.field_d = param2;
+            ShapeLineRasterizer.field_d = param2;
             on.field_d = param1;
             ua.field_b = null;
           }

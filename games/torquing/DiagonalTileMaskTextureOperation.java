@@ -190,7 +190,7 @@ final class DiagonalTileMaskTextureOperation extends TextureOperation {
     }
 
     final static void setContactIntegrationMode(int param0) {
-        qd.field_d = param0;
+        ShapeRasterState.field_d = param0;
     }
 
     final static void b(int param0) {

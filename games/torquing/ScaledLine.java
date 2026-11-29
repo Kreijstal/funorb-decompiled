@@ -20,7 +20,7 @@ final class ScaledLine extends ScaledVectorShape {
         if (param3 != -124) {
           return (Sprite[]) null;
         }
-        return SpriteState.a(param2, param0, 1, param1, (byte) 106);
+        return SpriteState.buildSolidNineSliceSprites(param2, param0, 1, param1, (byte) 106);
     }
 
     final void drawFill(byte param0, int param1, int param2) {
@@ -57,7 +57,7 @@ final class ScaledLine extends ScaledVectorShape {
             ConstantColorTextureOperation.field_z = ConstantColorTextureOperation.field_z + 1;
             if (fieldTemp$2 < FullscreenStatusDialog.field_P.length) {
               if (!FullscreenStatusDialog.field_P[ConstantColorTextureOperation.field_z]) {
-                r.field_b[ConstantColorTextureOperation.field_z] = ArchiveClientState.field_b;
+                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = ArchiveClientState.field_b;
                 continue;
               }
               if (ConstantColorTextureOperation.field_z != 13 &&
@@ -65,15 +65,15 @@ final class ScaledLine extends ScaledVectorShape {
                 83 != ConstantColorTextureOperation.field_z &&
                 ConstantColorTextureOperation.field_z != 81 &&
                 ConstantColorTextureOperation.field_z != 80) {
-                if (r.field_b[ConstantColorTextureOperation.field_z] == TextureMetadata.field_i) {
+                if (RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] == TextureMetadata.field_i) {
                   continue;
                 }
-                r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
+                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
               } else {
-                if (r.field_b[ConstantColorTextureOperation.field_z] != ArchiveClientState.field_b) {
+                if (RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] != ArchiveClientState.field_b) {
                   continue;
                 }
-                r.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
+                RasterStateSupport.field_b[ConstantColorTextureOperation.field_z] = rn.field_e;
               }
             }
             break;

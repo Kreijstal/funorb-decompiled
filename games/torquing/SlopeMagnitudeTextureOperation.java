@@ -34,7 +34,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             }
           } else {
             stackIn_4_0 = 74;
-            stackIn_5_1 = !(oh.field_d >= 13);
+            stackIn_5_1 = !(ShapeLineRasterizer.field_d >= 13);
             qi.field_d = pa.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
             var6 = (String[]) null;
             AccountValidationSupport.updateNameSuggestionPanels(102, (String[]) null);
@@ -173,7 +173,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var11 = new Sprite(StandardContentDialog.field_db.field_s + 4, 4 + StandardContentDialog.field_db.field_t);
             var11.bindAsRenderTarget();
             StandardContentDialog.field_db.drawGrayModulated(2, 2, fa.field_c);
-            MandelbrotTextureOperation.a(0, false, var11, var11.field_t, var11.field_s, 1, 0, 2);
+            MandelbrotTextureOperation.expandSpriteOutline(0, false, var11, var11.field_t, var11.field_s, 1, 0, 2);
             StandardContentDialog.field_db = var11;
             QuickChatPhrase.field_w = StandardContentDialog.field_db.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
@@ -185,13 +185,13 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             DelayedPcmStream.field_o.drawCentred(ff.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, TiledSpriteTextureOperation.field_B), var6, 130, 16777215, -1);
             TrackerModule.field_O.drawCentred(rn.field_a, var6, 180, 16777215, -1);
             DelayedPcmStream.field_o.drawCentred(ii.field_o, var6, 200, 16777215, -1);
-            MandelbrotTextureOperation.a(0, false, var12, var12.field_t, var12.field_s, 1, 0, 3);
+            MandelbrotTextureOperation.expandSpriteOutline(0, false, var12, var12.field_t, var12.field_s, 1, 0, 3);
             mk.field_a.bindAsRenderTarget();
             var12.draw(18 - mk.field_a.field_v, -mk.field_a.field_r + 241);
             for (var7 = 0; ik.field_k.length > var7; var7++) {
               ModalDialogHost.field_H[var7].bindAsRenderTarget();
               DelayedPcmStream.field_o.drawParagraph(ik.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, fa.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
-              MandelbrotTextureOperation.a(0, false, ModalDialogHost.field_H[var7], ModalDialogHost.field_H[var7].field_t, ModalDialogHost.field_H[var7].field_s, 1, 0, 3);
+              MandelbrotTextureOperation.expandSpriteOutline(0, false, ModalDialogHost.field_H[var7], ModalDialogHost.field_H[var7].field_t, ModalDialogHost.field_H[var7].field_s, 1, 0, 3);
             }
             ik.field_k = null;
             RandomAccessCacheFile.field_f = UnderlinedTextRenderer.field_e.copy();
@@ -266,7 +266,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var9 = new Sprite(Bzip2State.field_F.field_w, Bzip2State.field_F.field_u);
             var9.bindAsRenderTarget();
             TrackerModule.field_O.drawParagraph(var14, EmailAvailabilityRequest.field_d, DiskArchiveRequest.field_y, WidgetContainer.field_x, NormalMapTextureOperation.field_w, 16777215, -1, 1, 1, TrackerModule.field_O.field_x + TrackerModule.field_O.field_t);
-            MandelbrotTextureOperation.a(0, false, var9, var9.field_u, var9.field_w, 1, 0, 3);
+            MandelbrotTextureOperation.expandSpriteOutline(0, false, var9, var9.field_u, var9.field_w, 1, 0, 3);
             Bzip2State.field_F.bindAsRenderTarget();
             var9.draw(0, 0);
             MouseWheelInput.field_b = new Sprite(640, 480);
@@ -288,7 +288,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             hf.field_a = null;
             var16.bindAsRenderTarget();
             DelayedPcmStream.field_o.drawParagraph(var5_ref_String, 3, 3, var16.field_s - 6, -6 + var16.field_t, 16777215, -1, 0, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
-            MandelbrotTextureOperation.a(0, false, var16, var16.field_t, var16.field_s, 1, 0, 3);
+            MandelbrotTextureOperation.expandSpriteOutline(0, false, var16, var16.field_t, var16.field_s, 1, 0, 3);
             DropTargetWidgetContainer.field_D.bindAsRenderTarget();
             var16.draw(199 - DropTargetWidgetContainer.field_D.field_v, -DropTargetWidgetContainer.field_D.field_r + 83);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
@@ -306,7 +306,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var7Lifetime2 = 20 + var6Lifetime2 + ScaledVectorShape.field_b.field_w;
             DropTargetWidgetContainer.field_D.bindAsRenderTarget();
             DelayedPcmStream.field_o.drawString(LevelEntity.field_e, -DropTargetWidgetContainer.field_D.field_v + var7Lifetime2, DelayedPcmStream.field_o.field_x + (155 - (DropTargetWidgetContainer.field_D.field_r - DelayedPcmStream.field_o.field_t)), 16777215, -1);
-            MandelbrotTextureOperation.a(var7Lifetime2 + (-DropTargetWidgetContainer.field_D.field_v - 4), false, DropTargetWidgetContainer.field_D, 50, var4, 1, 155 - DropTargetWidgetContainer.field_D.field_r, 3);
+            MandelbrotTextureOperation.expandSpriteOutline(var7Lifetime2 + (-DropTargetWidgetContainer.field_D.field_v - 4), false, DropTargetWidgetContainer.field_D, 50, var4, 1, 155 - DropTargetWidgetContainer.field_D.field_r, 3);
             var8Lifetime1 = -((-DelayedPcmStream.field_o.field_t + (-DelayedPcmStream.field_o.field_x + ScaledVectorShape.field_b.field_u) - 3) / 2) + (-DropTargetWidgetContainer.field_D.field_r + 155);
             ScaledVectorShape.field_b.draw(var6Lifetime2 - DropTargetWidgetContainer.field_D.field_v, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);

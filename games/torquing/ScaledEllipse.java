@@ -13,7 +13,7 @@ final class ScaledEllipse extends ScaledVectorShape {
           param0 <= VoronoiTextureOperation.field_z) {
           param4 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param4, param3 ^ -2574);
           param1 = ModalDialogHost.a(LevelCompletionUpdate.field_p, Bzip2State.field_q, param1, param3 ^ -2613);
-          OutgoingPacketState.a(param2, param0, true, param1, param4);
+          OutgoingPacketState.drawShapeVerticalLine(param2, param0, true, param1, param4);
         }
         if (param3 == -2686) {
           return;

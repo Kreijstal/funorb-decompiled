@@ -24,7 +24,7 @@ final class hj {
         var2.writeByte(90, 2);
     }
 
-    final static Sprite a(byte param0, int param1, int param2) {
+    final static Sprite createSolidSquareSprite(byte param0, int param1, int param2) {
         int var4 = 0;
         int var5 = Torquing.field_u;
         Sprite var6 = new Sprite(param2, param2);

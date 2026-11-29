@@ -235,12 +235,12 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_K.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_I.renderer = (WidgetRenderer) ((Object) new ig(10000536));
         this.field_F.renderer = (WidgetRenderer) ((Object) new DottedFocusRenderer());
-        io dupTemp$1 = new io(10000536);
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_L.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_B.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = ff.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField((byte) 106, a.field_b, 170, (UiWidget) (this.field_K), var3);
+        var3 = var3 + this.addLabeledField((byte) 106, ClippedEllipseRasterizer.field_b, 170, (UiWidget) (this.field_K), var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, BrickPatternTextureOperation.field_E, 170, "", 20) + 5);
         var3 = var3 + this.addLabeledField((byte) 115, ColorGradientTextureOperation.field_v, 170, (UiWidget) (this.field_B), var3);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ug.field_a, var3, 170, this.field_L, ValidationStatusWidget.field_K, true) + 5);

@@ -11,7 +11,7 @@ final class OutgoingPacketState extends TrackerModuleArchiveAccess {
         field_d = null;
         field_c = null;
         if (param0 > -40) {
-          OutgoingPacketState.a((byte) 71, -60, -21, -91, 93, 31, -101, 24, -104);
+          OutgoingPacketState.buildBorderedNineSliceSprites((byte) 71, -60, -21, -91, 93, 31, -101, 24, -104);
         }
     }
 
@@ -44,7 +44,7 @@ final class OutgoingPacketState extends TrackerModuleArchiveAccess {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, int param4) {
+    final static void drawShapeVerticalLine(int param0, int param1, boolean param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         PacketBuffer var7 = null;
@@ -60,7 +60,7 @@ final class OutgoingPacketState extends TrackerModuleArchiveAccess {
           if (param3 < param4) {
             var5_int = param3;
             while (var5_int < param4) {
-              qd.field_a[var5_int][param1] = param0;
+              ShapeRasterState.field_a[var5_int][param1] = param0;
               var5_int++;
               if (var6 != 0) {
                 return;
@@ -72,7 +72,7 @@ final class OutgoingPacketState extends TrackerModuleArchiveAccess {
           }
           var5_intLifetime1 = param4;
           while (param3 > var5_intLifetime1) {
-            qd.field_a[var5_intLifetime1][param1] = param0;
+            ShapeRasterState.field_a[var5_intLifetime1][param1] = param0;
             var5_intLifetime1++;
             if (var6 != 0) {
               return;
@@ -100,7 +100,7 @@ final class OutgoingPacketState extends TrackerModuleArchiveAccess {
         return stackIn_12_0;
     }
 
-    final static Sprite[] a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static Sprite[] buildBorderedNineSliceSprites(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int stackIn_11_0 = 0;
         int stackIn_22_0 = 0;
         int stackIn_24_0 = 0;

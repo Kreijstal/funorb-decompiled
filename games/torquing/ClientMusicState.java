@@ -54,19 +54,19 @@ final class ClientMusicState {
             } else {
               incrementValue$0 = param0;
               param0++;
-              IndexedSpriteLayer.a(param4, (byte) -101, param3, qd.field_a[incrementValue$0], param2);
+              IndexedSpriteLayer.fillShapeSpan(param4, (byte) -101, param3, ShapeRasterState.field_a[incrementValue$0], param2);
             }
             if (LevelCompletionUpdate.field_p < param5) {
               param5 = LevelCompletionUpdate.field_p;
             } else {
               incrementValue$1 = param5;
               param5--;
-              IndexedSpriteLayer.a(param4, (byte) 113, param3, qd.field_a[incrementValue$1], param2);
+              IndexedSpriteLayer.fillShapeSpan(param4, (byte) 113, param3, ShapeRasterState.field_a[incrementValue$1], param2);
             }
             if (var7 != 0 &&
               var8 != 0) {
               for (var9 = param0; var9 <= param5; var9++) {
-                var13 = qd.field_a[var9];
+                var13 = ShapeRasterState.field_a[var9];
                 var12 = var13;
                 var10 = var12;
                 var13[param2] = param3;
@@ -75,14 +75,14 @@ final class ClientMusicState {
             } else {
               if (var7 != 0) {
                 for (var9 = param0; var9 <= param5; var9++) {
-                  qd.field_a[var9][param4] = param3;
+                  ShapeRasterState.field_a[var9][param4] = param3;
                 }
               } else {
                 if (var8 == 0) {
                   return;
                 }
                 for (var9 = param0; param5 >= var9; var9++) {
-                  qd.field_a[var9][param2] = param3;
+                  ShapeRasterState.field_a[var9][param2] = param3;
                 }
               }
             }

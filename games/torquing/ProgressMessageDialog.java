@@ -143,7 +143,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_eb) {
                 stackIn_14_1 = qm.field_b;
               } else {
-                stackIn_14_1 = qh.field_a;
+                stackIn_14_1 = CubicCurveRasterizer.field_a;
               }
               ((DialogMessagePane) (Object) stackIn_13_0).addActionButton(stackIn_14_1, param2 ^ -5434, -1);
             }

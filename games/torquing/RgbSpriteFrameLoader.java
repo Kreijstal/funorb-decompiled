@@ -35,7 +35,7 @@ final class RgbSpriteFrameLoader {
             return;
           }
           stackIn_12_0 = 90;
-          stackIn_13_1 = !(13 <= oh.field_d);
+          stackIn_13_1 = !(13 <= ShapeLineRasterizer.field_d);
           ua.field_b = pa.createAccountSuccessResult(stackIn_12_0, stackIn_13_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

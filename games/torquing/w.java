@@ -62,17 +62,17 @@ class w extends to {
           var7_int = param2 + param4;
           var8 = -param2 + param5;
           for (var11 = param4; var11 < var7_int; var11++) {
-            IndexedSpriteLayer.a(param1, (byte) 62, param6, qd.field_a[var11], param3);
+            IndexedSpriteLayer.fillShapeSpan(param1, (byte) 62, param6, ShapeRasterState.field_a[var11], param3);
           }
           var9 = param2 + param1;
           var10 = -param2 + param3;
           for (var11Lifetime1 = param5; var11Lifetime1 > var8; var11Lifetime1--) {
-            IndexedSpriteLayer.a(param1, (byte) 6, param6, qd.field_a[var11Lifetime1], param3);
+            IndexedSpriteLayer.fillShapeSpan(param1, (byte) 6, param6, ShapeRasterState.field_a[var11Lifetime1], param3);
           }
           for (var11Lifetime2 = var7_int; var11Lifetime2 <= var8; var11Lifetime2++) {
-            var17 = qd.field_a[var11Lifetime2];
-            IndexedSpriteLayer.a(param1, (byte) -92, param6, var17, var9);
-            IndexedSpriteLayer.a(var10, (byte) -96, param6, var17, param3);
+            var17 = ShapeRasterState.field_a[var11Lifetime2];
+            IndexedSpriteLayer.fillShapeSpan(param1, (byte) -92, param6, var17, var9);
+            IndexedSpriteLayer.fillShapeSpan(var10, (byte) -96, param6, var17, param3);
           }
           var12 = 36 / ((-33 - param0) / 63);
           return;
@@ -240,7 +240,7 @@ class w extends to {
         if (param0 < 14) {
           w.clearStaticReferences(-77);
         }
-        QuickChatPhrase.field_x.draw(WidgetVisualStyle.field_a - AccountServiceResult.field_h, var2 + (StripePatternTextureOperation.field_y << 1), (AccountServiceResult.field_h << 1) + var1, (byte) 79, a.field_d - StripePatternTextureOperation.field_y);
+        QuickChatPhrase.field_x.draw(WidgetVisualStyle.field_a - AccountServiceResult.field_h, var2 + (StripePatternTextureOperation.field_y << 1), (AccountServiceResult.field_h << 1) + var1, (byte) 79, ClippedEllipseRasterizer.field_d - StripePatternTextureOperation.field_y);
         jn.b((byte) 122);
     }
 
