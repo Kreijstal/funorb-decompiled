@@ -36,13 +36,13 @@ final class ScoreLookupAndRoutefindingState {
         return stackIn_9_0;
     }
 
-    final static void a(int param0, int param1, int param2) {
-        ne var3 = new ne(param0, param2, param1, 0, 0, 0);
+    final static void queueIntegerRecordUpdate(int param0, int param1, int param2) {
+        PendingIntegerRecordUpdate var3 = new PendingIntegerRecordUpdate(param0, param2, param1, 0, 0, 0);
         if (!StandardContentDialog.isGuestSession(3)) {
           if (ViewportSizingController.field_k[param0] <= param2) {
             ViewportSizingController.field_k[param0] = 1 + param2;
           }
-          om.a(var3, 5, -119);
+          om.enqueueAndSendIntegerRecordUpdate(var3, 5, -119);
         } else {
           DelayedPacket.field_q.addLast(var3, 87);
         }

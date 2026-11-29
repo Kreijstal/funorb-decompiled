@@ -117,7 +117,7 @@ class MidiPcmStream extends PcmStream {
             var9 = (int)var8.field_c;
             var12 = (MusicPatch) (this.field_I.findByKey(false, (long)var9));
             if (var12 == null) {
-              var13 = ne.loadMusicPatch(param2, -19, var9);
+              var13 = PendingIntegerRecordUpdate.loadMusicPatch(param2, -19, var9);
               if (var13 == null) {
                 var6_int = 0;
               } else {

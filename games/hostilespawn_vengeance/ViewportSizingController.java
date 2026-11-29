@@ -222,7 +222,7 @@ final class ViewportSizingController {
           var14 = new RgbSprite(64, 64);
           for (var9 = 0; var9 < AccountValidationError.field_a; var9++) {
             boolean decompiledFrameRemainder0 = true;
-            var10 = wh.field_b[var9];
+            var10 = DestructibleTileSupport.field_b[var9];
             param1 = -12 - param2 + (int)(24.0 * ((double)var10.field_j.field_e + var10.field_l.field_f));
             param4 = (int)(((double)var10.field_j.field_g + var10.field_l.field_a) * 24.0) - param0 + 12;
             if (-96 <= param1 &&

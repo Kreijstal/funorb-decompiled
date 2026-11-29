@@ -87,7 +87,7 @@ final class QuickChatPhraseArchive {
         var14 = HostileSpawn.field_I ? 1 : 0;
         try {
           for (var8_int = 0; var8_int < AccountValidationError.field_a; var8_int++) {
-            var15 = wh.field_b[var8_int];
+            var15 = DestructibleTileSupport.field_b[var8_int];
             var17 = var15;
             if (0 >= var17.field_e) {
               var10 = (int)(((double)(-var17.field_j.field_e) + ((double)param0 + param4) - var17.field_l.field_f) * 24.0);
@@ -215,18 +215,18 @@ final class QuickChatPhraseArchive {
             return;
           }
           for (var8_intLifetime1 = -1 + AccountValidationError.field_a; var8_intLifetime1 >= 0; var8_intLifetime1--) {
-            var16 = wh.field_b[var8_intLifetime1];
+            var16 = DestructibleTileSupport.field_b[var8_intLifetime1];
             var18 = var16;
             if (var18.field_i == -1) {
               AccountValidationError.field_a = AccountValidationError.field_a - 1;
-              var16.field_c = wh.field_b[AccountValidationError.field_a].field_c;
-              var16.field_l.copyFrom(wh.field_b[AccountValidationError.field_a].field_l, -28860);
-              var16.field_j.copyCoordinatesFrom((byte) 46, wh.field_b[AccountValidationError.field_a].field_j);
-              var16.field_h = wh.field_b[AccountValidationError.field_a].field_h;
-              var16.field_e = wh.field_b[AccountValidationError.field_a].field_e;
-              var16.field_n = wh.field_b[AccountValidationError.field_a].field_n;
-              var16.field_i = wh.field_b[AccountValidationError.field_a].field_i;
-              var18.field_b = ni.a(var18.field_i, (byte) -64);
+              var16.field_c = DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c;
+              var16.field_l.copyFrom(DestructibleTileSupport.field_b[AccountValidationError.field_a].field_l, -28860);
+              var16.field_j.copyCoordinatesFrom((byte) 46, DestructibleTileSupport.field_b[AccountValidationError.field_a].field_j);
+              var16.field_h = DestructibleTileSupport.field_b[AccountValidationError.field_a].field_h;
+              var16.field_e = DestructibleTileSupport.field_b[AccountValidationError.field_a].field_e;
+              var16.field_n = DestructibleTileSupport.field_b[AccountValidationError.field_a].field_n;
+              var16.field_i = DestructibleTileSupport.field_b[AccountValidationError.field_a].field_i;
+              var18.field_b = EntityTypeAndRenderSupport.isSolidEntityType(var18.field_i, (byte) -64);
             }
           }
           return;

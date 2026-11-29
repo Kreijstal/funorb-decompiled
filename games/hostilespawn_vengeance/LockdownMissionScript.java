@@ -198,8 +198,8 @@ final class LockdownMissionScript extends MissionScript {
                     }
                     if ((decompiledFrameRemainder0) &&
                       (decompiledFrameCompleted0)) {
-                      if (!HostileRevenantMissionScript.a(var25, (byte) 43, var29, var16, var23, var11, var27, var18, var9)) {
-                        stackIn_69_0 = (HostileRevenantMissionScript.a(var29, (byte) 43, var25, var16, var23, var11, var27, var18, var9)) ? 1 : 0;
+                      if (!HostileRevenantMissionScript.segmentsIntersectStrictly(var25, (byte) 43, var29, var16, var23, var11, var27, var18, var9)) {
+                        stackIn_69_0 = (HostileRevenantMissionScript.segmentsIntersectStrictly(var29, (byte) 43, var25, var16, var23, var11, var27, var18, var9)) ? 1 : 0;
                       } else {
                         stackIn_69_0 = 1;
                       }

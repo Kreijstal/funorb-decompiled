@@ -7,7 +7,7 @@ final class NineSliceFrame {
     static byte[][] field_a;
     static String field_c;
 
-    final static void a(WorldEntity param0, int param1, WorldEntity param2) {
+    final static void updateSpawnQueenMovement(WorldEntity param0, int param1, WorldEntity param2) {
         int stackIn_23_0 = 0;
         int stackIn_28_0 = 0;
         RuntimeException stackIn_57_0 = null;
@@ -79,15 +79,15 @@ final class NineSliceFrame {
               var7 = param2.field_l.field_a + ((double)param2.field_j.field_g - 0.5) - Math.cos(var3_double);
               var9 = new GridPoint((int)var5_double, (int)var7);
               var10 = var9.getClampedTileIndex(-4);
-              wh.a(true, var10);
-              wh.a(true, var10 - AccountSessionSnapshot.field_a.field_d);
-              wh.a(true, -1 + var10);
-              wh.a(true, 1 + var10);
-              wh.a(true, var10 + AccountSessionSnapshot.field_a.field_d);
-              wh.a(true, -AccountSessionSnapshot.field_a.field_d + var10 - 1);
-              wh.a(true, var10 - 1 + AccountSessionSnapshot.field_a.field_d);
-              wh.a(true, -AccountSessionSnapshot.field_a.field_d + (var10 + 1));
-              wh.a(true, AccountSessionSnapshot.field_a.field_d + var10 + 1);
+              DestructibleTileSupport.applyTileDestruction(true, var10);
+              DestructibleTileSupport.applyTileDestruction(true, var10 - AccountSessionSnapshot.field_a.field_d);
+              DestructibleTileSupport.applyTileDestruction(true, -1 + var10);
+              DestructibleTileSupport.applyTileDestruction(true, 1 + var10);
+              DestructibleTileSupport.applyTileDestruction(true, var10 + AccountSessionSnapshot.field_a.field_d);
+              DestructibleTileSupport.applyTileDestruction(true, -AccountSessionSnapshot.field_a.field_d + var10 - 1);
+              DestructibleTileSupport.applyTileDestruction(true, var10 - 1 + AccountSessionSnapshot.field_a.field_d);
+              DestructibleTileSupport.applyTileDestruction(true, -AccountSessionSnapshot.field_a.field_d + (var10 + 1));
+              DestructibleTileSupport.applyTileDestruction(true, AccountSessionSnapshot.field_a.field_d + var10 + 1);
               var10Lifetime1 = param2.field_j.getClampedTileIndex(-4);
               stackIn_23_0 = (128.0 > param2.field_c) ? -1 : 1;
               var11 = stackIn_23_0;
@@ -98,10 +98,10 @@ final class NineSliceFrame {
                 stackIn_28_0 = -AccountSessionSnapshot.field_a.field_d;
               }
               var12 = stackIn_28_0;
-              wh.a(true, var10Lifetime1);
-              wh.a(true, var11 + var10Lifetime1);
-              wh.a(true, var12 + var10Lifetime1);
-              wh.a(true, var12 + (var10Lifetime1 + var11));
+              DestructibleTileSupport.applyTileDestruction(true, var10Lifetime1);
+              DestructibleTileSupport.applyTileDestruction(true, var11 + var10Lifetime1);
+              DestructibleTileSupport.applyTileDestruction(true, var12 + var10Lifetime1);
+              DestructibleTileSupport.applyTileDestruction(true, var12 + (var10Lifetime1 + var11));
             }
             if (GameMenuController.field_D[4].length <= param2.field_z) {
               param2.field_z = 0;
@@ -109,14 +109,14 @@ final class NineSliceFrame {
             }
           }
           if (1 == param2.field_w) {
-            var3_doubleLifetime1 = LabeledWidgetContainer.a(-12149, param2, param0);
+            var3_doubleLifetime1 = LabeledWidgetContainer.getWorldObjectHeading(-12149, param2, param0);
             param2.turnTowardHeading(param1 ^ 228, var3_doubleLifetime1, 3);
             MatchingFieldValidator.field_r = param2.moveWithBlockingTileSearch(AccountSessionSnapshot.field_a, 128, param2.field_o);
             var5 = param2.field_j.getClampedTileIndex(param1 - 9);
-            wh.a(true, var5);
-            wh.a(true, var5 - 1);
-            wh.a(true, var5 - AccountSessionSnapshot.field_a.field_d);
-            wh.a(true, -1 + var5 - AccountSessionSnapshot.field_a.field_d);
+            DestructibleTileSupport.applyTileDestruction(true, var5);
+            DestructibleTileSupport.applyTileDestruction(true, var5 - 1);
+            DestructibleTileSupport.applyTileDestruction(true, var5 - AccountSessionSnapshot.field_a.field_d);
+            DestructibleTileSupport.applyTileDestruction(true, -1 + var5 - AccountSessionSnapshot.field_a.field_d);
             if (MatchingFieldValidator.field_r[0] ||
               MatchingFieldValidator.field_r[1]) {
               param2.field_p = 0;
@@ -191,7 +191,7 @@ final class NineSliceFrame {
           if (param1 != 29360) {
             field_a = (byte[][]) null;
           }
-          var3 = ia.reverseString(param2, 10);
+          var3 = MissionCheckpointState.reverseString(param2, 10);
           stackIn_7_0 = (-1 != param0.indexOf(param2)) || (-1 != param0.indexOf(var3));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

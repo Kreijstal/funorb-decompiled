@@ -114,7 +114,7 @@ final class CredentialPayloadWriter {
         field_b = null;
     }
 
-    final static void a(byte param0, WorldObject param1) {
+    final static void applyNearbyPlayerKnockback(byte param0, WorldObject param1) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -138,7 +138,7 @@ final class CredentialPayloadWriter {
           if (var3 > 16.0) {
             return;
           }
-          var5 = LabeledWidgetContainer.a(-12149, param1, var13);
+          var5 = LabeledWidgetContainer.getWorldObjectHeading(-12149, param1, var13);
           var7 = 16.0;
           if (var13.field_t != 0) {
             var9 = (double)var13.field_t * Math.cos(3.141592653589793 * var13.field_K / 128.0);

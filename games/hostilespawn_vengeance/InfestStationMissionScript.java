@@ -326,9 +326,9 @@ final class InfestStationMissionScript extends MissionScript {
           this.field_f = new GridPoint();
           var3Lifetime1 = param0;
           while (AccountValidationError.field_a > var3Lifetime1) {
-            if (wh.field_b[var3Lifetime1].field_i == 0 &&
-              wh.field_b[var3Lifetime1].field_h == 4) {
-              this.field_f.copyCoordinatesFrom((byte) 46, wh.field_b[var3Lifetime1].field_j);
+            if (DestructibleTileSupport.field_b[var3Lifetime1].field_i == 0 &&
+              DestructibleTileSupport.field_b[var3Lifetime1].field_h == 4) {
+              this.field_f.copyCoordinatesFrom((byte) 46, DestructibleTileSupport.field_b[var3Lifetime1].field_j);
             } else {
               var3Lifetime1++;
               continue;

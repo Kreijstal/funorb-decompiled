@@ -37,7 +37,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, WorldObject param3) {
+    final static void drawFadingEffectDot(byte param0, int param1, int param2, WorldObject param3) {
         RuntimeException runtimeException = null;
         int var4_int = 0;
         RuntimeException stackIn_13_0 = null;

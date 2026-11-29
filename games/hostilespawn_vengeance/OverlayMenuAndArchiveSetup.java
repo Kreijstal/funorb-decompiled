@@ -55,7 +55,7 @@ final class OverlayMenuAndArchiveSetup {
           TextInputField.field_U = true;
           MenuSelectionInput.field_e = param1;
           if (MenuSelectionInput.field_e == 0) {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, ne.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 113, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
             var4 = var3_int + 3;
             FullscreenNoticeType.field_b = new int[var4];
             ByteArrayPoolSupport.field_d = new String[var4];
@@ -74,7 +74,7 @@ final class OverlayMenuAndArchiveSetup {
             FullscreenNoticeType.field_b[var4 - 1] = 1;
             FullscreenFocusCanvas.field_k[1] = 5;
           } else if (MenuSelectionInput.field_e == 1) {
-            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, ne.field_p);
+            var3_int = RememberedLoginMethod.wrapMenuText(GamePacketDiagnostics.field_c, cg.field_a, 105, WeightedCacheEntry.field_u, PendingIntegerRecordUpdate.field_p);
             var4 = var3_int + 2;
             ByteArrayPoolSupport.field_d = new String[var4];
             FullscreenNoticeType.field_b = new int[var4];
@@ -517,7 +517,7 @@ final class OverlayMenuAndArchiveSetup {
             stackIn_101_0.field_f = stackIn_102_1;
           }
           if (param1.field_e > 100) {
-            CredentialPayloadWriter.a((byte) 64, param1);
+            CredentialPayloadWriter.applyNearbyPlayerKnockback((byte) 64, param1);
             if (param1.field_i == 27) {
               LogoMeshMaterial.spawnRadialEffects(30, param1.field_j, true, 48, param1.field_l, 28);
             }

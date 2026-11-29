@@ -12,7 +12,7 @@ final class StartupCanvasAndEntityShadows {
           if (RememberedLoginMethod.field_c == 11) {
             StartupCanvasAndEntityShadows.clearDeclaredStaticReferences(95);
           }
-          PasswordTextWidgetRenderer.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, bl.field_f, (byte) 125);
+          PasswordTextWidgetRenderer.a(HighscorePlayerNameEntry.field_c, LogoMeshDecoder.field_d, LoginCredentialKind.field_f, (byte) 125);
           if (param1) {
             field_c = (String) null;
           }
@@ -55,7 +55,7 @@ final class StartupCanvasAndEntityShadows {
                     var3 -= 12;
                     var2 -= 12;
                   }
-                  SpriteSheetAndRadialShading.applyRadialShading(var2 << 4, var3 << 4, 384, 128, ni.field_c);
+                  SpriteSheetAndRadialShading.applyRadialShading(var2 << 4, var3 << 4, 384, 128, EntityTypeAndRenderSupport.field_c);
                 }
               }
             }

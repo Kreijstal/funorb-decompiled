@@ -198,7 +198,7 @@ final class RichTextLayout extends TextLayout {
         PendingScoreLookup var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        ne var5_ref_ne = null;
+        PendingIntegerRecordUpdate var5_ref_ne = null;
         int[] var6 = null;
         int var8 = 0;
         CipherPacketBuffer var10 = null;
@@ -238,11 +238,11 @@ final class RichTextLayout extends TextLayout {
             return;
           }
           var4_int = var10.readSignedSmart(param0 - 1);
-          var5_ref_ne = (ne) (AccountNameAvailabilityValidator.field_v.beginForward(-106));
+          var5_ref_ne = (PendingIntegerRecordUpdate) (AccountNameAvailabilityValidator.field_v.beginForward(-106));
           while (var5_ref_ne != null) {
             if (var3 != var5_ref_ne.field_i ||
               var4_int != var5_ref_ne.field_m) {
-              var5_ref_ne = (ne) (AccountNameAvailabilityValidator.field_v.nextForward(12684));
+              var5_ref_ne = (PendingIntegerRecordUpdate) (AccountNameAvailabilityValidator.field_v.nextForward(12684));
               continue;
             }
             break;

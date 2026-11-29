@@ -110,14 +110,14 @@ final class GridPoint {
             if (var3_int != 0) {
               var1.readString(32);
             }
-            var5 = oa.a((byte) 117, var4_ref_String);
+            var5 = oa.findPrimaryContactByName((byte) 117, var4_ref_String);
             var6 = var1.readString(32);
             var7 = mf.a(false, (CharSequence) ((Object) var4_ref_String));
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
-              var5 = oa.a((byte) 90, var6);
+              var5 = oa.findPrimaryContactByName((byte) 90, var6);
               if (null != var5) {
                 AccountNameAvailabilityValidator.field_t.put((long)var7.hashCode(), var5, 320);
               }

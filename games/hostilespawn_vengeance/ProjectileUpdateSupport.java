@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm {
+final class ProjectileUpdateSupport {
     static RgbSprite field_b;
     static RgbSprite[] field_a;
     static int[] field_c;
 
-    final static void a(WorldObject param0, boolean param1, int param2, int[] param3) {
+    final static void advanceShortLivedProjectile(WorldObject param0, boolean param1, int param2, int[] param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int stackIn_5_0 = 0;
@@ -52,7 +52,7 @@ final class fm {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearProjectileSupportStatics(byte param0) {
         if (param0 < -22) {
           field_a = null;
           field_b = null;
@@ -60,7 +60,7 @@ final class fm {
           return;
         }
         int[] var2 = (int[]) null;
-        fm.a((WorldObject) null, true, -4, (int[]) null);
+        ProjectileUpdateSupport.advanceShortLivedProjectile((WorldObject) null, true, -4, (int[]) null);
         field_a = null;
         field_b = null;
         field_c = null;

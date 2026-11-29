@@ -239,7 +239,7 @@ final class MedicalMissionScript extends MissionScript {
             for (var8Lifetime1 = param5; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = PasswordValidator.field_s[var8Lifetime1];
               var10Lifetime1 = PasswordValidator.field_s[var8Lifetime1 + 1];
-              if (bl.a(var9Lifetime1, param3, (byte) -72, var10Lifetime1)) {
+              if (LoginCredentialKind.rankingRowPrecedes(var9Lifetime1, param3, (byte) -72, var10Lifetime1)) {
                 PasswordValidator.field_s[var8Lifetime1] = var10Lifetime1;
                 PasswordValidator.field_s[1 + var8Lifetime1] = var9Lifetime1;
               }

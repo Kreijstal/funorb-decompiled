@@ -127,7 +127,7 @@ class UiWidget extends IntrusiveNode {
         if (!param2) {
           if (var5 == 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -136,7 +136,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (LogoMesh.field_o == 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -146,7 +146,7 @@ class UiWidget extends IntrusiveNode {
           this.blur((byte) -82);
           if (var7 == 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -161,7 +161,7 @@ class UiWidget extends IntrusiveNode {
         if (LogoMesh.field_o == 0) {
           if (EditableTextField.field_L != 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -170,7 +170,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (AudioChannelLevels.field_c == 0) {
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -186,7 +186,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_D = null;
           }
           AudioChannelLevels.field_c = EditableTextField.field_L;
-          IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+          IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
           if (param1 == 8799) {
             return param2;
           }
@@ -198,7 +198,7 @@ class UiWidget extends IntrusiveNode {
           if (var7 == 0) {
             if (EditableTextField.field_L != 0) {
               AudioChannelLevels.field_c = EditableTextField.field_L;
-              IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+              IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
               if (param1 == 8799) {
                 return param2;
               }
@@ -207,7 +207,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (AudioChannelLevels.field_c == 0) {
               AudioChannelLevels.field_c = EditableTextField.field_L;
-              IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+              IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
               if (param1 == 8799) {
                 return param2;
               }
@@ -223,7 +223,7 @@ class UiWidget extends IntrusiveNode {
               DiskArchiveRequest.field_D = null;
             }
             AudioChannelLevels.field_c = EditableTextField.field_L;
-            IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+            IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
             if (param1 == 8799) {
               return param2;
             }
@@ -242,7 +242,7 @@ class UiWidget extends IntrusiveNode {
                 ((WidgetDropListener) (var10.field_p)).widgetDropped(var10, false, (DropTargetWidgetContainer) null);
                 DiskArchiveRequest.field_D = null;
                 AudioChannelLevels.field_c = EditableTextField.field_L;
-                IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+                IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
                 if (param1 != 8799) {
                   UiWidget.d((byte) 54);
                 }
@@ -252,7 +252,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           AudioChannelLevels.field_c = EditableTextField.field_L;
-          IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+          IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
           if (param1 == 8799) {
             return param2;
           }
@@ -261,7 +261,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (EditableTextField.field_L != 0) {
           AudioChannelLevels.field_c = EditableTextField.field_L;
-          IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+          IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
           if (param1 == 8799) {
             return param2;
           }
@@ -270,7 +270,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (AudioChannelLevels.field_c == 0) {
           AudioChannelLevels.field_c = EditableTextField.field_L;
-          IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+          IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
           if (param1 == 8799) {
             return param2;
           }
@@ -286,7 +286,7 @@ class UiWidget extends IntrusiveNode {
           DiskArchiveRequest.field_D = null;
         }
         AudioChannelLevels.field_c = EditableTextField.field_L;
-        IntrusiveNode.a(this.getTooltipText(34), (byte) -82);
+        IntrusiveNode.updateTooltipState(this.getTooltipText(34), (byte) -82);
         if (param1 == 8799) {
           return param2;
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mg {
+final class SpriteSheetAndEffectSupport {
     static String field_d;
     static RgbSprite field_f;
     static String[] field_a;
@@ -9,7 +9,7 @@ final class mg {
     static int[] field_e;
     static int field_c;
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, int param2, boolean param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive param0, int param1, int param2, boolean param3) {
         RuntimeException var4 = null;
         RgbSprite[] stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -54,7 +54,7 @@ final class mg {
         field_f = null;
     }
 
-    final static void a(WorldObject param0, int param1, int param2, int param3) {
+    final static void drawExpandingCircleEffect(WorldObject param0, int param1, int param2, int param3) {
         try {
           SoftwareRasterizer.fillCircleAlpha(param1, param2, param0.field_e * 2 + 3, 65280, 128 - param0.field_e * 4);
           SoftwareRasterizer.fillCircleAlpha(param1, param2, param0.field_e + 2, 16776960, 128 - 4 * param0.field_e);

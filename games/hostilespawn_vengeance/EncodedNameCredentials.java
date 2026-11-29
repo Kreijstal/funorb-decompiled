@@ -16,7 +16,7 @@ class EncodedNameCredentials extends LoginCredentials {
     static int field_i;
     static String field_g;
 
-    bl getCredentialKind(boolean param0) {
+    LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           this.field_e = (String) null;
           return AccountSessionSnapshot.field_l;

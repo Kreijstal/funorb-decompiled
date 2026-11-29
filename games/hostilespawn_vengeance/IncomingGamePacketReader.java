@@ -32,7 +32,7 @@ final class IncomingGamePacketReader {
             return false;
           }
           var2_long = hn.correctedCurrentTimeMillis((byte) 80);
-          if (bl.field_b != 0 &&
+          if (LoginCredentialKind.field_b != 0 &&
             tc.field_a < 0) {
             var4_ref_ei = (DelayedPacket) (Bzip2State.field_u.beginForward(-69));
             if (var4_ref_ei != null &&
@@ -44,8 +44,8 @@ final class IncomingGamePacketReader {
                 AsyncUrlDownload.field_g.field_n[var5_int] = var4_ref_ei.field_r[var5_int];
               }
               DebouncedFieldValidator.field_f = ArchiveRequest.field_u;
-              ArchiveRequest.field_u = ne.field_o;
-              ne.field_o = ImageProducerRasterBuffer.field_k;
+              ArchiveRequest.field_u = PendingIntegerRecordUpdate.field_o;
+              PendingIntegerRecordUpdate.field_o = ImageProducerRasterBuffer.field_k;
               ImageProducerRasterBuffer.field_k = var4_ref_ei.field_s;
               return true;
             }
@@ -66,15 +66,15 @@ final class IncomingGamePacketReader {
             if (!ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               return false;
             }
-            if (bl.field_b == 0) {
+            if (LoginCredentialKind.field_b == 0) {
               DebouncedFieldValidator.field_f = ArchiveRequest.field_u;
-              ArchiveRequest.field_u = ne.field_o;
-              ne.field_o = ImageProducerRasterBuffer.field_k;
+              ArchiveRequest.field_u = PendingIntegerRecordUpdate.field_o;
+              PendingIntegerRecordUpdate.field_o = ImageProducerRasterBuffer.field_k;
               ImageProducerRasterBuffer.field_k = tc.field_a;
               tc.field_a = -1;
               return true;
             }
-            var4 = bl.field_b;
+            var4 = LoginCredentialKind.field_b;
             if (RasterAndKeyboardOperations.field_a != 0.0) {
               var4 = (int)((double)var4 + AccountNameAndMenuSupport.field_b.nextGaussian() * RasterAndKeyboardOperations.field_a);
               if (0 > var4) {

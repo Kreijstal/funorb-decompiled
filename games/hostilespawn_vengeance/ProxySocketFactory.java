@@ -21,7 +21,7 @@ final class ProxySocketFactory extends SocketFactory {
         RuntimeException var1 = null;
         try {
           if (!param0) {
-            ProxySocketFactory.a(-90, -101, -48);
+            ProxySocketFactory.createSolidSquareSprite(-90, -101, -48);
           }
           field_g = null;
           field_i = null;
@@ -38,7 +38,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static RgbSprite a(int param0, int param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, int param1, int param2) {
         RgbSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -73,7 +73,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static double a(double param0, double param1, int param2, double param3, double param4) {
+    final static double getHeadingBetweenPoints(double param0, double param1, int param2, double param3, double param4) {
         RuntimeException var9 = null;
         double stackIn_4_0 = 0.0;
         RuntimeException decompiledCaughtException = null;
@@ -322,7 +322,7 @@ final class ProxySocketFactory extends SocketFactory {
                   var25Lifetime1 = param4.field_B[var23Lifetime2];
                   var26Lifetime1 = param4.field_M[var23Lifetime2];
                   LoginPanel.field_M[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var26Lifetime1 * var18) >> 16) + var9;
-                  fm.field_c[var23Lifetime2] = (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16) + var10;
+                  ProjectileUpdateSupport.field_c[var23Lifetime2] = (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16) + var10;
                   l.field_c[var23Lifetime2] = (var25Lifetime1 * var17 + var24Lifetime1 * var14 + var20 * var26Lifetime1 >> 16) + var11;
                   var24Lifetime1 = param4.field_h[var23Lifetime2];
                   var25Lifetime1 = param4.field_l[var23Lifetime2];
@@ -398,7 +398,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static void a(int param0, WorldObject param1, int param2, int param3) {
+    final static void drawPlasmaProjectile(int param0, WorldObject param1, int param2, int param3) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

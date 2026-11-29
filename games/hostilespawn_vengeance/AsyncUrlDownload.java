@@ -206,9 +206,9 @@ final class AsyncUrlDownload implements Runnable {
         LogoMeshMaterial.field_f[11] = TextHotspotBounds.field_h;
         LogoMeshMaterial.field_f[5] = ArchiveNetworkClient.field_o;
         LogoMeshMaterial.field_f[18] = field_p;
-        LogoMeshMaterial.field_f[28] = ia.field_k;
+        LogoMeshMaterial.field_f[28] = MissionCheckpointState.field_k;
         LogoMeshMaterial.field_f[29] = SpriteBase.field_g;
-        LogoMeshMaterial.field_f[23] = bl.field_e;
+        LogoMeshMaterial.field_f[23] = LoginCredentialKind.field_e;
         if (param0 != 118) {
           AsyncUrlDownload.clearStaticReferences(-47);
         }

@@ -29,14 +29,14 @@ final class TriangleRasterizer {
             var7 = param1[1].field_u;
             param1[0].draw(param4, param3);
             param1[2].draw(param2 + param4 - var6, param3);
-            SoftwareRasterizer.saveClip(ia.field_i);
+            SoftwareRasterizer.saveClip(MissionCheckpointState.field_i);
             SoftwareRasterizer.intersectClip(param4 + var5_int, param3, param4 - (-param2 + var6), param1[1].field_r + param3);
             var8 = param4 + var5_int;
             var9 = param4 + param2 - var6;
             for (param4 = var8; param4 < var9; param4 = param4 + var7) {
               param1[1].draw(param4, param3);
             }
-            SoftwareRasterizer.restoreClip(ia.field_i);
+            SoftwareRasterizer.restoreClip(MissionCheckpointState.field_i);
             return;
           }
           return;
@@ -55,7 +55,7 @@ final class TriangleRasterizer {
     }
 
     final static void readPendingRequestAcknowledgement(int param0) {
-        PendingServerRequest var1 = (PendingServerRequest) (ne.field_q.beginForward(-64));
+        PendingServerRequest var1 = (PendingServerRequest) (PendingIntegerRecordUpdate.field_q.beginForward(-64));
         if (param0 != -4309) {
           field_a = false;
         }

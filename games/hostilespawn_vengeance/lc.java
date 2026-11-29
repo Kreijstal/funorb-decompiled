@@ -20,7 +20,7 @@ final class lc {
         }
     }
 
-    final static void a(WorldEntity param0, int param1) {
+    final static void deactivatePowerLinkedEntity(WorldEntity param0, int param1) {
         boolean stackIn_14_0 = false;
         int stackIn_45_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -39,7 +39,7 @@ final class lc {
           if (param0.field_i == 125) {
             param0.field_I = 1;
             param0.field_i = 126;
-            param0.field_u = ia.field_l[129];
+            param0.field_u = MissionCheckpointState.field_l[129];
             if (PendingByteArrayRead.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 115)) {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
@@ -112,7 +112,7 @@ final class lc {
         try {
           KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.createEmailAvailabilityRequest(false, "");
           KerrusDebriefAndSceneryResources.field_a.complete(param3 ^ 21648, false);
-          ProxyAuthenticationRequiredException.a(0, param4, param1, param2);
+          ProxyAuthenticationRequiredException.loadCommonInterfaceAssets(0, param4, param1, param2);
           SceneryObject.initializeSharedWidgetResources(false);
           StartupProgressAndStatusResources.field_f = MembershipExpansionPanel.field_q;
           if (param3 != 12789) {

@@ -264,13 +264,13 @@ final class om {
         field_e = null;
     }
 
-    final static void a(ne param0, int param1, int param2) {
+    final static void enqueueAndSendIntegerRecordUpdate(PendingIntegerRecordUpdate param0, int param1, int param2) {
         try {
           AccountNameAvailabilityValidator.field_v.addLast(param0, 121);
           if (param2 > -94) {
             field_a = false;
           }
-          bl.a(1, param0, param1);
+          LoginCredentialKind.writeIntegerRecordUpdate(1, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "om.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

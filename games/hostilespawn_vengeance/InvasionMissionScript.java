@@ -329,7 +329,7 @@ final class InvasionMissionScript extends MissionScript {
             if (!this.field_t[var8]) {
               var4 = SocketArchiveNetworkClient.manhattanDistance(var3, (byte) -102, this.field_k[var8]);
               if (var4 < 2) {
-                var6_int = (int)ProxySocketFactory.a((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
+                var6_int = (int)ProxySocketFactory.getHeadingBetweenPoints((double)var3.field_e, (double)this.field_k[var8].field_e, param0 + 17, (double)var3.field_g, (double)this.field_k[var8].field_g);
                 this.field_n = var8;
                 LoginCredentials.a((double)(this.field_k[var8].field_e + 1), 0, (double)(this.field_k[var8].field_g + 1), true, var6_int);
                 this.field_i = new SceneryObject(AccountSessionSnapshot.field_a, var3, 230, MissionSelectionAndResourceAccess.field_c, 0, false);
@@ -383,9 +383,9 @@ final class InvasionMissionScript extends MissionScript {
         this.field_f = new GridPoint(var8[0], var8[1]);
         var3 = 0;
         for (var4 = 0; var4 < AccountValidationError.field_a; var4++) {
-          if (wh.field_b[var4].field_i == 2 &&
-            wh.field_b[var4].field_h == 3) {
-            this.field_x[var3] = new GridPoint(wh.field_b[var4].field_j);
+          if (DestructibleTileSupport.field_b[var4].field_i == 2 &&
+            DestructibleTileSupport.field_b[var4].field_h == 3) {
+            this.field_x[var3] = new GridPoint(DestructibleTileSupport.field_b[var4].field_j);
             this.field_d[var3] = new ObjectiveWaypointIndicator(this.field_x[var3]);
             var3++;
           }

@@ -50,7 +50,7 @@ final class ib {
           var5 = stackIn_14_0;
           stackIn_18_0 = (param0 != 0) ? 65534 : 65532;
           var6 = stackIn_18_0;
-          AudioPresetFader.field_h = oa.a(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, StartupResourceLoadTracker.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
+          AudioPresetFader.field_h = oa.queueAndSendScoreSubmission(new int[]{var4_int}, 3, var5, DelayedPacket.field_l, StartupResourceLoadTracker.field_d, false, var6, var4_int + LogoMeshMaterial.field_e, MidiPcmStream.field_r + TrackedSoundNode.field_k);
           AgeValidator.a(false, param0);
           param1 = 0;
           LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - (StartupResourceLoadTracker.field_d + MidiPcmStream.field_r);
@@ -802,7 +802,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("enterbriefing", (byte) -128);
                 if (null != var2) {
-                  bl.field_e = PcmResampler.decodeCp1252Bytes(123, var2);
+                  LoginCredentialKind.field_e = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("contbriefing", (byte) -127);
                 if (var2 != null) {
@@ -818,7 +818,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("switch_level_set", (byte) -127);
                 if (var2 != null) {
-                  ia.field_k = PcmResampler.decodeCp1252Bytes(126, var2);
+                  MissionCheckpointState.field_k = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("healthtext", (byte) -120);
                 if (var2 != null) {

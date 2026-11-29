@@ -209,7 +209,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             }
             nl.field_a = BreachMissionScript.createAccountErrorResult(param3, -10, param1);
           } else {
-            stackIn_7_0 = !(13 <= ia.field_h);
+            stackIn_7_0 = !(13 <= MissionCheckpointState.field_h);
             nl.field_a = DialogMessagePane.createAccountSuccessResult(stackIn_7_0, false);
             var6 = (String[]) null;
             AccountServiceResult.updateDisplayNameSuggestions((byte) -112, (String[]) null);

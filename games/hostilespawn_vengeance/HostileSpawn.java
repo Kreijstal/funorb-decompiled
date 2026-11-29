@@ -37,7 +37,7 @@ public final class HostileSpawn extends NetworkGameClient {
           StartupProgressAndMeshMaterials.setStartupProgress(20, EditableTextField.field_H, 77.0f);
           this.renderFrame((byte) -76);
           this.loadScenerySprites(13119);
-          wk.field_b[0] = ia.field_e;
+          wk.field_b[0] = MissionCheckpointState.field_e;
           wk.field_b[3] = SceneryObject.field_P;
           wk.field_b[2] = AsyncUrlDownload.field_a;
           wk.field_b[1] = FullscreenFocusCanvas.field_f;
@@ -47,7 +47,7 @@ public final class HostileSpawn extends NetworkGameClient {
           wk.field_b[10] = BitWidthAndAppletSessionSupport.field_b;
           wk.field_b[5] = MembershipExpansionPanel.field_r;
           wk.field_b[9] = BufferedRandomAccessFile.field_l;
-          wk.field_b[8] = mg.field_b;
+          wk.field_b[8] = SpriteSheetAndEffectSupport.field_b;
           wk.field_b[6] = KeyboardInput.field_h;
           wk.field_b[7] = MissionMapEditor.field_l;
           var2_int = 0;
@@ -106,7 +106,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ArrayBlockSupport.copyObjectRange(var2_arrayLifetime4, 0, DisplayMode.field_b, 1792, 256);
           var4_array = null;
           ValidationStatusWidget.field_Z = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, -124, "digitalserial_10", RegistrationAgreementPane.field_J, "");
-          wh.field_d = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, param0 + 201, "digitalserial_16", RegistrationAgreementPane.field_J, "");
+          DestructibleTileSupport.field_d = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, param0 + 201, "digitalserial_16", RegistrationAgreementPane.field_J, "");
           AccountRegistrationPanel.field_L = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, 49, "digitalserial_20", RegistrationAgreementPane.field_J, "");
           MissionMap.field_A = ScrollableMenuPane.loadNamedColorBitmapFont(DequeWidgetContainer.field_C, -127, "digitalserial_12", RegistrationAgreementPane.field_J, "");
           ArchiveIndex.loadNamedCoverageFont("basicfont12", ResourceArchive.field_a, 83, IncomingGamePacketReader.field_a, "");
@@ -123,7 +123,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ContentTransitionDialog.field_ib = AccountSessionSnapshot.field_m;
           if (!ib.a((byte) -72)) {
             var5 = ArchiveSourceManager.loadNamedIndexedSprites(true, "", DequeWidgetContainer.field_C, "member_benefits");
-            DiskCacheWorker.field_a = new MembershipExpansionPanel(ni.field_g, SpriteBase.field_g, var5, MouseInput.field_i);
+            DiskCacheWorker.field_a = new MembershipExpansionPanel(EntityTypeAndRenderSupport.field_g, SpriteBase.field_g, var5, MouseInput.field_i);
           }
           var5 = ArchiveSourceManager.loadNamedIndexedSprites(true, "", DequeWidgetContainer.field_C, "keys");
           var6 = 0;
@@ -159,7 +159,7 @@ public final class HostileSpawn extends NetworkGameClient {
               oa.field_m[5] = oa.field_m[0];
               oa.field_m[7] = oa.field_m[1];
               SpriteGeometry.field_x = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "level_select_mouseover_frame");
-              fm.field_a = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "level_select_selected_frame");
+              ProjectileUpdateSupport.field_a = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "level_select_selected_frame");
               ModalDialog.field_J = PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "menu_frame");
               ModalDialog.field_J[4] = null;
               TormentMissionScript.field_n.setAsRasterTarget((byte) -36);
@@ -210,12 +210,12 @@ public final class HostileSpawn extends NetworkGameClient {
               ByteStorage.field_d[1][8] = SceneryObject.loadNamedIndexedSprite("", 0, "vengeance_9_preview", DequeWidgetContainer.field_C);
               ByteStorage.field_d[1][9] = SceneryObject.loadNamedIndexedSprite("", 0, "vengeance_10_preview", DequeWidgetContainer.field_C);
               this.loadEnemyAnimationSprites(param0 + 152);
-              ia.field_l[10] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "spawn20", DequeWidgetContainer.field_C, false);
-              ia.field_l[12] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "gunturret", DequeWidgetContainer.field_C, false);
+              MissionCheckpointState.field_l[10] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "spawn20", DequeWidgetContainer.field_C, false);
+              MissionCheckpointState.field_l[12] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "gunturret", DequeWidgetContainer.field_C, false);
               MouseInput.field_b = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "cragturret", DequeWidgetContainer.field_C, false);
-              ia.field_l[13] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "barrel", DequeWidgetContainer.field_C, false);
+              MissionCheckpointState.field_l[13] = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "barrel", DequeWidgetContainer.field_C, false);
               PendingScoreSubmission.a((byte) 33, "", DequeWidgetContainer.field_C, "spawneyes0");
-              ia.field_l[23] = MouseInput.a("", -32, "doorgfx", DequeWidgetContainer.field_C);
+              MissionCheckpointState.field_l[23] = MouseInput.a("", -32, "doorgfx", DequeWidgetContainer.field_C);
               AccountCreationResultPanel.field_zb = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "hatching", DequeWidgetContainer.field_C, false);
               StartupProgressAndMeshMaterials.setStartupProgress(param0 + 133, EditableTextField.field_H, 91.0f);
               this.renderFrame((byte) -51);
@@ -262,12 +262,12 @@ public final class HostileSpawn extends NetworkGameClient {
           DequeWidgetContainer.field_C = null;
           ResourceArchive.field_a = null;
           var6 = 0;
-          while (ia.field_l.length > var6) {
+          while (MissionCheckpointState.field_l.length > var6) {
             if (var7 != 0) {
               return;
             }
-            if (null != ia.field_l[var6]) {
-              StartupLogoAndProgressDisplay.field_a[var6] = ne.copySpriteMirroredHorizontally(ia.field_l[var6], (byte) -93);
+            if (null != MissionCheckpointState.field_l[var6]) {
+              StartupLogoAndProgressDisplay.field_a[var6] = PendingIntegerRecordUpdate.copySpriteMirroredHorizontally(MissionCheckpointState.field_l[var6], (byte) -93);
             }
             var6++;
           }
@@ -285,199 +285,199 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         try {
           var2 = new RgbSprite(1, 1);
-          ia.field_l[99] = vf.field_H;
-          ia.field_l[118] = TickedSliderWidget.field_L;
-          ia.field_l[145] = AccountNameAvailabilityValidator.field_q;
-          ia.field_l[141] = AccountSessionSnapshot.field_g;
-          ia.field_l[164] = HighscoreRequestAndHudAssets.field_c;
-          ia.field_l[108] = DefaultTextWidgetRenderer.field_h;
-          ia.field_l[162] = PackedByteArrayReader.field_a;
-          ia.field_l[115] = BufferedSocket.field_f;
-          ia.field_l[212] = SpriteGeometry.field_q;
-          ia.field_l[140] = IsaacGenerator.field_j;
-          ia.field_l[207] = ArchiveIndex.field_e;
-          ia.field_l[74] = StartupProgressAndStatusResources.field_b;
-          ia.field_l[177] = ProxySocketFactory.field_d;
-          ia.field_l[201] = ContactListEntry.field_Lb;
-          ia.field_l[41] = SubtilePosition.field_d;
-          ia.field_l[120] = AccountConnectionPhase.field_c;
-          ia.field_l[210] = QuickChatPhraseDefinition.field_r;
-          ia.field_l[146] = AccountValidationAndPacketSupport.field_a;
-          ia.field_l[130] = PacketBuffer.field_k;
-          ia.field_l[62] = CachedArchiveSource.field_y;
-          ia.field_l[89] = tc.field_b;
-          ia.field_l[105] = EditableTextField.field_R;
-          ia.field_l[189] = oa.field_i;
-          ia.field_l[128] = FieldValidationStatus.field_f;
-          ia.field_l[54] = PendingServerRequest.field_j;
-          ia.field_l[91] = PasswordTextWidgetRenderer.field_z;
-          ia.field_l[209] = WeightedObjectCache.field_h;
-          ia.field_l[173] = AwtRasterBuffer.field_i;
-          ia.field_l[55] = PendingScoreLookup.field_o;
-          ia.field_l[137] = DiskArchiveRequest.field_C;
-          ia.field_l[129] = LoginCredentials.field_b;
-          ia.field_l[61] = lc.field_b;
-          ia.field_l[135] = mg.field_f;
-          ia.field_l[60] = MouseInput.field_k;
-          ia.field_l[125] = AudioChannelLevels.field_b;
-          ia.field_l[127] = OverlayMenuAndArchiveSetup.field_b;
-          ia.field_l[186] = StartupLogoAndProgressDisplay.field_b;
-          ia.field_l[138] = DiskArchiveRequest.field_z;
-          ia.field_l[149] = ByteArrayPoolSupport.field_e;
-          ia.field_l[217] = IntrusiveNodeHashTable.field_a;
-          ia.field_l[114] = DraggableWidgetContainer.field_N;
-          ia.field_l[208] = DualLinkDeque.field_c;
-          ia.field_l[176] = TextInputField.field_T;
-          ia.field_l[79] = oa.field_e;
-          ia.field_l[136] = MenuWidget.field_xb;
-          ia.field_l[171] = ModalDialog.field_G;
-          ia.field_l[163] = oh.field_a;
-          ia.field_l[75] = LabeledWidgetContainer.field_C;
-          ia.field_l[159] = MouseInput.field_j;
-          ia.field_l[170] = DualLinkNodeDeque.field_h;
-          ia.field_l[219] = AchievementNotification.field_l;
-          ia.field_l[40] = CheckboxWidgetRenderer.field_b;
-          ia.field_l[168] = MissionMap.field_w;
-          ia.field_l[58] = BreachMissionScript.field_l;
-          ia.field_l[77] = IsaacGenerator.field_c;
-          ia.field_l[175] = WidgetStyleLayer.field_j;
-          ia.field_l[123] = MouseInput.field_l;
-          ia.field_l[65] = ImageProducerRasterBuffer.field_o;
-          ia.field_l[66] = AwtRasterBuffer.field_h;
-          ia.field_l[97] = GrowableIntArray.field_a;
-          ia.field_l[203] = MissionMapEditor.field_g;
-          ia.field_l[102] = lh.field_e;
-          ia.field_l[111] = PositionalAmbientSoundLoop.field_m;
-          ia.field_l[92] = ProxyAuthenticationRequiredException.field_a;
-          ia.field_l[184] = RadialSelectorRenderer.field_b;
-          ia.field_l[104] = DualLinkDeque.field_b;
-          ia.field_l[180] = GuestPlayConfirmationForm.field_E;
-          ia.field_l[32] = CrossfadingMidiPcmStream.field_y;
-          ia.field_l[134] = mj.field_a;
-          ia.field_l[93] = GameCanvas.field_k;
-          ia.field_l[211] = InfestStationMissionScript.field_l;
-          ia.field_l[199] = var2;
-          ia.field_l[202] = EncodedNameCredentials.field_f;
-          ia.field_l[84] = GamePacketDiagnostics.field_a;
-          ia.field_l[197] = var2;
-          ia.field_l[103] = AccountTextAndPasswordRules.field_d;
-          ia.field_l[198] = var2;
-          ia.field_l[51] = RasterAndMixerState.field_b;
-          ia.field_l[121] = RememberedLoginMethod.field_e;
-          ia.field_l[206] = TypeZeroEncodedNameCredentials.field_p;
-          ia.field_l[44] = NodeHashTableIterator.field_g;
-          ia.field_l[150] = ResourceArchive.field_l;
-          ia.field_l[190] = om.field_e;
-          ia.field_l[96] = ActiveMissionAndAudioState.field_c;
-          ia.field_l[70] = MembershipExpansionPanel.field_d;
-          ia.field_l[182] = GamePacketDiagnostics.field_g;
-          ia.field_l[133] = ImageProducerRasterBuffer.field_n;
-          ia.field_l[221] = AccountRequestIdentifier.field_d;
-          ia.field_l[152] = ni.field_b;
-          ia.field_l[158] = AlphaWidgetContainer.field_B;
-          ia.field_l[63] = FullscreenFocusCanvas.field_h;
-          ia.field_l[113] = AgeValidator.field_p;
-          ia.field_l[48] = ByteArrayPoolSupport.field_b;
-          ia.field_l[94] = MeshFaceBucketsAndSoundEffects.field_a;
-          ia.field_l[187] = MissionMusicAndPacketState.field_a;
-          ia.field_l[205] = MousePositionAndCp1252Input.field_a;
-          ia.field_l[193] = MenuWidgetNode.field_t;
-          ia.field_l[144] = AccountHandshakeAndMissionMusic.field_b;
-          ia.field_l[139] = FrameTimer.field_d;
+          MissionCheckpointState.field_l[99] = vf.field_H;
+          MissionCheckpointState.field_l[118] = TickedSliderWidget.field_L;
+          MissionCheckpointState.field_l[145] = AccountNameAvailabilityValidator.field_q;
+          MissionCheckpointState.field_l[141] = AccountSessionSnapshot.field_g;
+          MissionCheckpointState.field_l[164] = HighscoreRequestAndHudAssets.field_c;
+          MissionCheckpointState.field_l[108] = DefaultTextWidgetRenderer.field_h;
+          MissionCheckpointState.field_l[162] = PackedByteArrayReader.field_a;
+          MissionCheckpointState.field_l[115] = BufferedSocket.field_f;
+          MissionCheckpointState.field_l[212] = SpriteGeometry.field_q;
+          MissionCheckpointState.field_l[140] = IsaacGenerator.field_j;
+          MissionCheckpointState.field_l[207] = ArchiveIndex.field_e;
+          MissionCheckpointState.field_l[74] = StartupProgressAndStatusResources.field_b;
+          MissionCheckpointState.field_l[177] = ProxySocketFactory.field_d;
+          MissionCheckpointState.field_l[201] = ContactListEntry.field_Lb;
+          MissionCheckpointState.field_l[41] = SubtilePosition.field_d;
+          MissionCheckpointState.field_l[120] = AccountConnectionPhase.field_c;
+          MissionCheckpointState.field_l[210] = QuickChatPhraseDefinition.field_r;
+          MissionCheckpointState.field_l[146] = AccountValidationAndPacketSupport.field_a;
+          MissionCheckpointState.field_l[130] = PacketBuffer.field_k;
+          MissionCheckpointState.field_l[62] = CachedArchiveSource.field_y;
+          MissionCheckpointState.field_l[89] = tc.field_b;
+          MissionCheckpointState.field_l[105] = EditableTextField.field_R;
+          MissionCheckpointState.field_l[189] = oa.field_i;
+          MissionCheckpointState.field_l[128] = FieldValidationStatus.field_f;
+          MissionCheckpointState.field_l[54] = PendingServerRequest.field_j;
+          MissionCheckpointState.field_l[91] = PasswordTextWidgetRenderer.field_z;
+          MissionCheckpointState.field_l[209] = WeightedObjectCache.field_h;
+          MissionCheckpointState.field_l[173] = AwtRasterBuffer.field_i;
+          MissionCheckpointState.field_l[55] = PendingScoreLookup.field_o;
+          MissionCheckpointState.field_l[137] = DiskArchiveRequest.field_C;
+          MissionCheckpointState.field_l[129] = LoginCredentials.field_b;
+          MissionCheckpointState.field_l[61] = lc.field_b;
+          MissionCheckpointState.field_l[135] = SpriteSheetAndEffectSupport.field_f;
+          MissionCheckpointState.field_l[60] = MouseInput.field_k;
+          MissionCheckpointState.field_l[125] = AudioChannelLevels.field_b;
+          MissionCheckpointState.field_l[127] = OverlayMenuAndArchiveSetup.field_b;
+          MissionCheckpointState.field_l[186] = StartupLogoAndProgressDisplay.field_b;
+          MissionCheckpointState.field_l[138] = DiskArchiveRequest.field_z;
+          MissionCheckpointState.field_l[149] = ByteArrayPoolSupport.field_e;
+          MissionCheckpointState.field_l[217] = IntrusiveNodeHashTable.field_a;
+          MissionCheckpointState.field_l[114] = DraggableWidgetContainer.field_N;
+          MissionCheckpointState.field_l[208] = DualLinkDeque.field_c;
+          MissionCheckpointState.field_l[176] = TextInputField.field_T;
+          MissionCheckpointState.field_l[79] = oa.field_e;
+          MissionCheckpointState.field_l[136] = MenuWidget.field_xb;
+          MissionCheckpointState.field_l[171] = ModalDialog.field_G;
+          MissionCheckpointState.field_l[163] = oh.field_a;
+          MissionCheckpointState.field_l[75] = LabeledWidgetContainer.field_C;
+          MissionCheckpointState.field_l[159] = MouseInput.field_j;
+          MissionCheckpointState.field_l[170] = DualLinkNodeDeque.field_h;
+          MissionCheckpointState.field_l[219] = AchievementNotification.field_l;
+          MissionCheckpointState.field_l[40] = CheckboxWidgetRenderer.field_b;
+          MissionCheckpointState.field_l[168] = MissionMap.field_w;
+          MissionCheckpointState.field_l[58] = BreachMissionScript.field_l;
+          MissionCheckpointState.field_l[77] = IsaacGenerator.field_c;
+          MissionCheckpointState.field_l[175] = WidgetStyleLayer.field_j;
+          MissionCheckpointState.field_l[123] = MouseInput.field_l;
+          MissionCheckpointState.field_l[65] = ImageProducerRasterBuffer.field_o;
+          MissionCheckpointState.field_l[66] = AwtRasterBuffer.field_h;
+          MissionCheckpointState.field_l[97] = GrowableIntArray.field_a;
+          MissionCheckpointState.field_l[203] = MissionMapEditor.field_g;
+          MissionCheckpointState.field_l[102] = lh.field_e;
+          MissionCheckpointState.field_l[111] = PositionalAmbientSoundLoop.field_m;
+          MissionCheckpointState.field_l[92] = ProxyAuthenticationRequiredException.field_a;
+          MissionCheckpointState.field_l[184] = RadialSelectorRenderer.field_b;
+          MissionCheckpointState.field_l[104] = DualLinkDeque.field_b;
+          MissionCheckpointState.field_l[180] = GuestPlayConfirmationForm.field_E;
+          MissionCheckpointState.field_l[32] = CrossfadingMidiPcmStream.field_y;
+          MissionCheckpointState.field_l[134] = mj.field_a;
+          MissionCheckpointState.field_l[93] = GameCanvas.field_k;
+          MissionCheckpointState.field_l[211] = InfestStationMissionScript.field_l;
+          MissionCheckpointState.field_l[199] = var2;
+          MissionCheckpointState.field_l[202] = EncodedNameCredentials.field_f;
+          MissionCheckpointState.field_l[84] = GamePacketDiagnostics.field_a;
+          MissionCheckpointState.field_l[197] = var2;
+          MissionCheckpointState.field_l[103] = AccountTextAndPasswordRules.field_d;
+          MissionCheckpointState.field_l[198] = var2;
+          MissionCheckpointState.field_l[51] = RasterAndMixerState.field_b;
+          MissionCheckpointState.field_l[121] = RememberedLoginMethod.field_e;
+          MissionCheckpointState.field_l[206] = TypeZeroEncodedNameCredentials.field_p;
+          MissionCheckpointState.field_l[44] = NodeHashTableIterator.field_g;
+          MissionCheckpointState.field_l[150] = ResourceArchive.field_l;
+          MissionCheckpointState.field_l[190] = om.field_e;
+          MissionCheckpointState.field_l[96] = ActiveMissionAndAudioState.field_c;
+          MissionCheckpointState.field_l[70] = MembershipExpansionPanel.field_d;
+          MissionCheckpointState.field_l[182] = GamePacketDiagnostics.field_g;
+          MissionCheckpointState.field_l[133] = ImageProducerRasterBuffer.field_n;
+          MissionCheckpointState.field_l[221] = AccountRequestIdentifier.field_d;
+          MissionCheckpointState.field_l[152] = EntityTypeAndRenderSupport.field_b;
+          MissionCheckpointState.field_l[158] = AlphaWidgetContainer.field_B;
+          MissionCheckpointState.field_l[63] = FullscreenFocusCanvas.field_h;
+          MissionCheckpointState.field_l[113] = AgeValidator.field_p;
+          MissionCheckpointState.field_l[48] = ByteArrayPoolSupport.field_b;
+          MissionCheckpointState.field_l[94] = MeshFaceBucketsAndSoundEffects.field_a;
+          MissionCheckpointState.field_l[187] = MissionMusicAndPacketState.field_a;
+          MissionCheckpointState.field_l[205] = MousePositionAndCp1252Input.field_a;
+          MissionCheckpointState.field_l[193] = MenuWidgetNode.field_t;
+          MissionCheckpointState.field_l[144] = AccountHandshakeAndMissionMusic.field_b;
+          MissionCheckpointState.field_l[139] = FrameTimer.field_d;
           if (param0 <= 113) {
             this.loadVengeanceCampaignLevels(-63);
           }
-          ia.field_l[42] = MissionTrackAndProjectileSupport.field_e;
-          ia.field_l[78] = ProxySocketFactory.field_f;
-          ia.field_l[218] = GuestPlayConfirmationForm.field_J;
-          ia.field_l[183] = PanelTextWidgetRenderer.field_w;
-          ia.field_l[81] = FullscreenFocusCanvas.field_f;
-          ia.field_l[53] = InvalidFieldStatusAndEffectRendering.field_b;
-          ia.field_l[153] = fm.field_b;
-          ia.field_l[131] = PendingIntegerArrayRequest.field_k;
-          ia.field_l[174] = TextIdentifierCredentials.field_e;
-          ia.field_l[220] = StartupLogoMeshRenderer.field_a;
-          ia.field_l[69] = CipherPacketBuffer.field_w;
-          ia.field_l[132] = MouseInput.field_g;
-          ia.field_l[116] = BridgeMissionScript.field_j;
-          ia.field_l[73] = GameCanvas.field_h;
-          ia.field_l[178] = GrowableIntArray.field_j;
-          ia.field_l[38] = GridPoint.field_d;
-          ia.field_l[64] = KeyboardInput.field_j;
-          ia.field_l[88] = CanvasInputAndScoreSubmissionSupport.field_e;
-          ia.field_l[147] = WorldObject.field_d;
-          ia.field_l[192] = ne.field_n;
-          ia.field_l[155] = TormentMissionScript.field_g;
-          ia.field_l[59] = PacketBuffer.field_j;
-          ia.field_l[169] = AgeValidator.field_o;
-          ia.field_l[117] = Bzip2State.field_C;
-          ia.field_l[80] = TileLightingAndSpriteDecoding.field_g[7];
-          ia.field_l[85] = bl.field_c;
-          ia.field_l[90] = NodeHashTableIterator.field_d;
-          ia.field_l[194] = PendingByteArrayRead.field_r;
-          ia.field_l[36] = SocketArchiveNetworkClient.field_v;
-          ia.field_l[143] = ClientContextException.field_d;
-          ia.field_l[160] = AccountSessionSnapshot.field_j;
-          ia.field_l[67] = MusicPatchEnvelope.field_j;
-          ia.field_l[156] = HighscorePlayerNameEntry.field_e;
-          ia.field_l[68] = ProgressDialog.field_hb;
-          ia.field_l[39] = CredentialPayloadWriter.field_a;
-          ia.field_l[213] = field_C;
-          ia.field_l[72] = CheckboxWidgetRenderer.field_d;
-          ia.field_l[166] = BufferedRandomAccessFile.field_o;
-          ia.field_l[112] = SpriteGeometry.field_B;
-          ia.field_l[56] = BreachMissionScript.field_j;
-          ia.field_l[100] = QuickChatParameterType.field_a;
-          ia.field_l[200] = PanelTextWidgetRenderer.field_t;
-          ia.field_l[196] = ByteArrayPoolSupport.field_j;
-          ia.field_l[98] = AccountHandshakeAndMissionMusic.field_g;
-          ia.field_l[122] = ArchiveNetworkClient.field_d;
-          ia.field_l[216] = GamePacketDiagnostics.field_d;
-          ia.field_l[87] = InvasionMissionScript.field_p;
-          ia.field_l[188] = PositionalAmbientSoundLoop.field_i;
-          ia.field_l[109] = FullscreenStatusDialog.field_cb;
-          ia.field_l[107] = ClientAwtAndPacketSupport.field_b;
-          ia.field_l[191] = DelayedPacket.field_n;
-          ia.field_l[154] = MusicPatchEnvelope.field_p;
-          ia.field_l[148] = wk.field_a;
-          ia.field_l[185] = AchievementNotification.field_j;
-          ia.field_l[110] = SocketFactory.field_c;
-          ia.field_l[82] = ia.field_e;
-          ia.field_l[215] = TextIdentifierCredentials.field_h;
-          ia.field_l[167] = MusicPatchPcmStream.field_r;
-          ia.field_l[195] = var2;
-          ia.field_l[165] = AwtRasterBuffer.field_d;
-          ia.field_l[35] = om.field_c;
-          ia.field_l[161] = KeyboardInput.field_i;
-          ia.field_l[86] = LogoMeshMaterial.field_h;
-          ia.field_l[52] = lc.field_a;
-          ia.field_l[119] = IncomingGamePacketReader.field_b;
-          ia.field_l[83] = SecondaryNodeDequeIterator.field_f;
-          ia.field_l[172] = DelayedPacket.field_p;
-          ia.field_l[124] = ReflectionCheckRequest.field_i;
-          ia.field_l[95] = PendingAchievementScoreLookup.field_l;
-          ia.field_l[37] = ValidationStatusIcon.field_L;
-          ia.field_l[50] = DebouncedFieldValidator.field_j;
-          ia.field_l[71] = EditableTextField.field_S;
-          ia.field_l[46] = ReflectionCheckRequest.field_v;
-          ia.field_l[45] = SoundCache.field_a;
-          ia.field_l[101] = ProxySocketFactory.field_l;
-          ia.field_l[151] = wh.field_e;
-          ia.field_l[179] = DualLinkNode.field_n;
-          ia.field_l[43] = MissionTrackAndProjectileSupport.field_b;
-          ia.field_l[49] = EntityMovementAndScoreRequests.field_l;
-          ia.field_l[126] = AccountSessionSnapshot.field_c;
-          ia.field_l[57] = IsaacGenerator.field_f;
-          ia.field_l[181] = ni.field_d;
-          ia.field_l[34] = PendingScoreSubmission.field_h;
-          ia.field_l[33] = KerrusDebriefAndSceneryResources.field_f[0];
-          ia.field_l[76] = ResizableModalDialog.field_W;
-          ia.field_l[106] = PendingHighscoreLookup.field_k;
-          ia.field_l[142] = MatchingFieldValidator.field_y;
-          ia.field_l[204] = DelayedPacket.field_m;
-          ia.field_l[214] = IntHashTable.field_a;
-          ia.field_l[157] = SpriteLoadingAndHighscoreSupport.field_d;
-          ia.field_l[47] = GameMenuController.field_q;
+          MissionCheckpointState.field_l[42] = MissionTrackAndProjectileSupport.field_e;
+          MissionCheckpointState.field_l[78] = ProxySocketFactory.field_f;
+          MissionCheckpointState.field_l[218] = GuestPlayConfirmationForm.field_J;
+          MissionCheckpointState.field_l[183] = PanelTextWidgetRenderer.field_w;
+          MissionCheckpointState.field_l[81] = FullscreenFocusCanvas.field_f;
+          MissionCheckpointState.field_l[53] = InvalidFieldStatusAndEffectRendering.field_b;
+          MissionCheckpointState.field_l[153] = ProjectileUpdateSupport.field_b;
+          MissionCheckpointState.field_l[131] = PendingIntegerArrayRequest.field_k;
+          MissionCheckpointState.field_l[174] = TextIdentifierCredentials.field_e;
+          MissionCheckpointState.field_l[220] = StartupLogoMeshRenderer.field_a;
+          MissionCheckpointState.field_l[69] = CipherPacketBuffer.field_w;
+          MissionCheckpointState.field_l[132] = MouseInput.field_g;
+          MissionCheckpointState.field_l[116] = BridgeMissionScript.field_j;
+          MissionCheckpointState.field_l[73] = GameCanvas.field_h;
+          MissionCheckpointState.field_l[178] = GrowableIntArray.field_j;
+          MissionCheckpointState.field_l[38] = GridPoint.field_d;
+          MissionCheckpointState.field_l[64] = KeyboardInput.field_j;
+          MissionCheckpointState.field_l[88] = CanvasInputAndScoreSubmissionSupport.field_e;
+          MissionCheckpointState.field_l[147] = WorldObject.field_d;
+          MissionCheckpointState.field_l[192] = PendingIntegerRecordUpdate.field_n;
+          MissionCheckpointState.field_l[155] = TormentMissionScript.field_g;
+          MissionCheckpointState.field_l[59] = PacketBuffer.field_j;
+          MissionCheckpointState.field_l[169] = AgeValidator.field_o;
+          MissionCheckpointState.field_l[117] = Bzip2State.field_C;
+          MissionCheckpointState.field_l[80] = TileLightingAndSpriteDecoding.field_g[7];
+          MissionCheckpointState.field_l[85] = LoginCredentialKind.field_c;
+          MissionCheckpointState.field_l[90] = NodeHashTableIterator.field_d;
+          MissionCheckpointState.field_l[194] = PendingByteArrayRead.field_r;
+          MissionCheckpointState.field_l[36] = SocketArchiveNetworkClient.field_v;
+          MissionCheckpointState.field_l[143] = ClientContextException.field_d;
+          MissionCheckpointState.field_l[160] = AccountSessionSnapshot.field_j;
+          MissionCheckpointState.field_l[67] = MusicPatchEnvelope.field_j;
+          MissionCheckpointState.field_l[156] = HighscorePlayerNameEntry.field_e;
+          MissionCheckpointState.field_l[68] = ProgressDialog.field_hb;
+          MissionCheckpointState.field_l[39] = CredentialPayloadWriter.field_a;
+          MissionCheckpointState.field_l[213] = field_C;
+          MissionCheckpointState.field_l[72] = CheckboxWidgetRenderer.field_d;
+          MissionCheckpointState.field_l[166] = BufferedRandomAccessFile.field_o;
+          MissionCheckpointState.field_l[112] = SpriteGeometry.field_B;
+          MissionCheckpointState.field_l[56] = BreachMissionScript.field_j;
+          MissionCheckpointState.field_l[100] = QuickChatParameterType.field_a;
+          MissionCheckpointState.field_l[200] = PanelTextWidgetRenderer.field_t;
+          MissionCheckpointState.field_l[196] = ByteArrayPoolSupport.field_j;
+          MissionCheckpointState.field_l[98] = AccountHandshakeAndMissionMusic.field_g;
+          MissionCheckpointState.field_l[122] = ArchiveNetworkClient.field_d;
+          MissionCheckpointState.field_l[216] = GamePacketDiagnostics.field_d;
+          MissionCheckpointState.field_l[87] = InvasionMissionScript.field_p;
+          MissionCheckpointState.field_l[188] = PositionalAmbientSoundLoop.field_i;
+          MissionCheckpointState.field_l[109] = FullscreenStatusDialog.field_cb;
+          MissionCheckpointState.field_l[107] = ClientAwtAndPacketSupport.field_b;
+          MissionCheckpointState.field_l[191] = DelayedPacket.field_n;
+          MissionCheckpointState.field_l[154] = MusicPatchEnvelope.field_p;
+          MissionCheckpointState.field_l[148] = wk.field_a;
+          MissionCheckpointState.field_l[185] = AchievementNotification.field_j;
+          MissionCheckpointState.field_l[110] = SocketFactory.field_c;
+          MissionCheckpointState.field_l[82] = MissionCheckpointState.field_e;
+          MissionCheckpointState.field_l[215] = TextIdentifierCredentials.field_h;
+          MissionCheckpointState.field_l[167] = MusicPatchPcmStream.field_r;
+          MissionCheckpointState.field_l[195] = var2;
+          MissionCheckpointState.field_l[165] = AwtRasterBuffer.field_d;
+          MissionCheckpointState.field_l[35] = om.field_c;
+          MissionCheckpointState.field_l[161] = KeyboardInput.field_i;
+          MissionCheckpointState.field_l[86] = LogoMeshMaterial.field_h;
+          MissionCheckpointState.field_l[52] = lc.field_a;
+          MissionCheckpointState.field_l[119] = IncomingGamePacketReader.field_b;
+          MissionCheckpointState.field_l[83] = SecondaryNodeDequeIterator.field_f;
+          MissionCheckpointState.field_l[172] = DelayedPacket.field_p;
+          MissionCheckpointState.field_l[124] = ReflectionCheckRequest.field_i;
+          MissionCheckpointState.field_l[95] = PendingAchievementScoreLookup.field_l;
+          MissionCheckpointState.field_l[37] = ValidationStatusIcon.field_L;
+          MissionCheckpointState.field_l[50] = DebouncedFieldValidator.field_j;
+          MissionCheckpointState.field_l[71] = EditableTextField.field_S;
+          MissionCheckpointState.field_l[46] = ReflectionCheckRequest.field_v;
+          MissionCheckpointState.field_l[45] = SoundCache.field_a;
+          MissionCheckpointState.field_l[101] = ProxySocketFactory.field_l;
+          MissionCheckpointState.field_l[151] = DestructibleTileSupport.field_e;
+          MissionCheckpointState.field_l[179] = DualLinkNode.field_n;
+          MissionCheckpointState.field_l[43] = MissionTrackAndProjectileSupport.field_b;
+          MissionCheckpointState.field_l[49] = EntityMovementAndScoreRequests.field_l;
+          MissionCheckpointState.field_l[126] = AccountSessionSnapshot.field_c;
+          MissionCheckpointState.field_l[57] = IsaacGenerator.field_f;
+          MissionCheckpointState.field_l[181] = EntityTypeAndRenderSupport.field_d;
+          MissionCheckpointState.field_l[34] = PendingScoreSubmission.field_h;
+          MissionCheckpointState.field_l[33] = KerrusDebriefAndSceneryResources.field_f[0];
+          MissionCheckpointState.field_l[76] = ResizableModalDialog.field_W;
+          MissionCheckpointState.field_l[106] = PendingHighscoreLookup.field_k;
+          MissionCheckpointState.field_l[142] = MatchingFieldValidator.field_y;
+          MissionCheckpointState.field_l[204] = DelayedPacket.field_m;
+          MissionCheckpointState.field_l[214] = IntHashTable.field_a;
+          MissionCheckpointState.field_l[157] = SpriteLoadingAndHighscoreSupport.field_d;
+          MissionCheckpointState.field_l[47] = GameMenuController.field_q;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -574,7 +574,7 @@ public final class HostileSpawn extends NetworkGameClient {
           var5Lifetime1 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(AccountValidationError.field_a > var5Lifetime1)))) {
-            var9 = wh.field_b[var5Lifetime1];
+            var9 = DestructibleTileSupport.field_b[var5Lifetime1];
             stackOut_36_0 = AccountSessionSnapshot.field_a.field_B[var9.field_j.getClampedTileIndex(-4)];
             stackIn_43_0 = stackOut_36_0 ? 1 : 0;
             stackIn_37_0 = stackOut_36_0;
@@ -661,7 +661,7 @@ public final class HostileSpawn extends NetworkGameClient {
                     else {
                       if (var12 == 0) {
                         for (var5Lifetime2 = 0; var5Lifetime2 < AccountValidationError.field_a; var5Lifetime2++) {
-                          var9Lifetime1 = wh.field_b[var5Lifetime2];
+                          var9Lifetime1 = DestructibleTileSupport.field_b[var5Lifetime2];
                           stackIn_155_0 = ~var9Lifetime1.field_i;
                           stackIn_155_1 = -3;
                           if (stackIn_155_0 == stackIn_155_1 &&
@@ -1039,7 +1039,7 @@ public final class HostileSpawn extends NetworkGameClient {
 
     private final void loadAndPreloadMusic(int param0) {
         try {
-          StartupProgressAndMeshMaterials.setStartupProgress(20, wh.field_a, 70.0f);
+          StartupProgressAndMeshMaterials.setStartupProgress(20, DestructibleTileSupport.field_a, 70.0f);
           this.renderFrame((byte) -124);
           AccountTextAndPasswordRules.field_h = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawntitle");
           CachedArchiveSource.field_s = MusicTrack.load(StartupAudioAndSamplePlayback.field_a, "", "hostilespawninstructions");
@@ -1114,7 +1114,7 @@ public final class HostileSpawn extends NetworkGameClient {
           HudTextAndScoreLookupSupport.clearStaticReferences(99);
           MissionSelectionAndResourceAccess.clearStaticReferences(719371458);
           tc.clearStaticReferences(true);
-          wh.clearStaticReferences(0);
+          DestructibleTileSupport.clearStaticReferences(0);
           oa.clearStaticReferences(32);
           AccountSessionSnapshot.clearStaticReferences(31311);
           nl.resetStaticState(false);
@@ -1127,7 +1127,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MissionMusicFader.clearDeclaredStaticReferences(true);
           GameMenuController.clearStaticReferences(83);
           cg.clearStaticReferences(false);
-          mg.clearStaticReferences(-12586);
+          SpriteSheetAndEffectSupport.clearStaticReferences(-12586);
           GridPoint.clearMissionMapGlobals(-9575);
           MissionBriefingScreen.clearStaticReferences(-1);
           MissionMapEditor.clearMapEditorStatics((byte) -66);
@@ -1148,7 +1148,7 @@ public final class HostileSpawn extends NetworkGameClient {
           WorldObject.clearStaticReferences(-4676);
           SceneryObject.clearDeclaredStaticReferences(-13);
           MissionMap.clearStaticReferences((byte) 21);
-          ia.clearStaticReferences((byte) -8);
+          MissionCheckpointState.clearStaticReferences((byte) -8);
           SoundCache.clearStaticReferences(1);
           SubtilePosition.resetStaticState((byte) -50);
           MidiPcmStream.clearMidiStatics(false);
@@ -1166,13 +1166,13 @@ public final class HostileSpawn extends NetworkGameClient {
           AccountRequestIdentifier.clearAccountRequestStatics(false);
           HighscoreRequestAndHudAssets.clearStaticReferences(param0 ^ param0);
           KerrusDebriefAndSceneryResources.clearStaticReferences(true);
-          bl.clearStaticReferences(120);
+          LoginCredentialKind.clearStaticReferences(120);
           LoginCredentials.clearSharedSprite(param0 ^ 29);
           CipherPacketBuffer.clearStaticReferences(-10723);
           MeshFaceBucketsAndSoundEffects.clearStaticReferences((byte) 89);
           StartupLogoMeshRenderer.resetStaticState(212563556);
           ConnectionAndRoutefindingState.clearStaticReferences(126);
-          fm.a((byte) -102);
+          ProjectileUpdateSupport.clearProjectileSupportStatics((byte) -102);
           BitmapFont.clearStaticReferences();
           MenuSelectionInput.clearStaticReferences(param0 ^ 28);
           RoutefindingAndMeshBuckets.clearSharedAccountText(1);
@@ -1200,7 +1200,7 @@ public final class HostileSpawn extends NetworkGameClient {
           DualLinkNode.clearDeclaredStaticReferences((byte) 71);
           SpriteBase.clearExpansionTitle(-46);
           NineSliceFrame.clearStaticReferences(false);
-          ni.clearStaticReferences(param0 ^ 107);
+          EntityTypeAndRenderSupport.clearStaticReferences(param0 ^ 107);
           SpriteGeometry.a(true);
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
@@ -1335,7 +1335,7 @@ public final class HostileSpawn extends NetworkGameClient {
           PendingByteArrayRead.clearStaticReferences(param0 ^ 29);
           PendingBinarySubmission.clearStaticReferences(false);
           PendingScoreLookup.clearStaticReferences(false);
-          ne.clearDeclaredStaticReferences((byte) 86);
+          PendingIntegerRecordUpdate.clearDeclaredStaticReferences((byte) 86);
           EmailAvailabilityRequest.clearStaticReferences(-111);
           AccountConnectionPhase.clearStaticReferences(90);
           DelayedPacket.clearDelayedPacketGlobals(3);
@@ -1555,10 +1555,10 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param0 != -35) {
             this.prepareGameShutdown(-72);
           }
-          if (wh.field_f &&
+          if (DestructibleTileSupport.field_f &&
             !StatefulWidgetRenderer.field_w.hasTrackReference(ProgressMessageDialog.field_tb, 105)) {
             AccountHandshakeAndMissionMusic.startMissionSoundtrack(true);
-            wh.field_f = false;
+            DestructibleTileSupport.field_f = false;
           }
           stackIn_18_1 = (null != ImageProducerRasterBuffer.field_q);
           this.serviceFramework(stackIn_18_1, param0 + 9803);
@@ -1734,7 +1734,7 @@ public final class HostileSpawn extends NetworkGameClient {
     public HostileSpawn() {
         this.field_D = 0;
         try {
-          ni.field_g = (java.applet.Applet) (this);
+          EntityTypeAndRenderSupport.field_g = (java.applet.Applet) (this);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "HostileSpawn.<init>()");
         }
@@ -1815,11 +1815,11 @@ public final class HostileSpawn extends NetworkGameClient {
             }
           }
           if ((decompiledFrameCompleted1) &&
-            (wh.field_b == null)) {
-            wh.field_b = new WorldObject[1000];
+            (DestructibleTileSupport.field_b == null)) {
+            DestructibleTileSupport.field_b = new WorldObject[1000];
             var2_intLifetime1 = 0;
             while (var2_intLifetime1 < 1000) {
-              wh.field_b[var2_intLifetime1] = new WorldObject();
+              DestructibleTileSupport.field_b[var2_intLifetime1] = new WorldObject();
               var2_intLifetime1++;
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -2197,7 +2197,7 @@ public final class HostileSpawn extends NetworkGameClient {
               GameAppletShell.field_h.requestFocus();
             }
             if (var2_int == 3) {
-              LabeledWidgetContainer.a(true, (byte) -90);
+              LabeledWidgetContainer.toggleFullscreenNotice(true, (byte) -90);
             }
             if (var2_int == 4) {
               PendingBinarySubmission.field_l = true;
@@ -2369,7 +2369,7 @@ public final class HostileSpawn extends NetworkGameClient {
                 var5 = 16 + NetworkArchiveRequest.getFullscreenOverlayWidth(param1 ^ 67) + 16;
                 var6 = 16 + (LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1) + 16);
                 SoftwareRasterizer.fillRectangle(var3_int - 8, -8 + var4, var5 + 16, var6 + 16, 0);
-                wh.drawFullscreenDialog(param1 + 44);
+                DestructibleTileSupport.drawFullscreenDialog(param1 + 44);
               }
             }
           } else {
@@ -2379,7 +2379,7 @@ public final class HostileSpawn extends NetworkGameClient {
             var5 = 16 + NetworkArchiveRequest.getFullscreenOverlayWidth(param1 ^ 67) + 16;
             var6 = 16 + (LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1) + 16);
             SoftwareRasterizer.fillRectangle(var3_int - 8, -8 + var4, var5 + 16, var6 + 16, 0);
-            wh.drawFullscreenDialog(param1 + 44);
+            DestructibleTileSupport.drawFullscreenDialog(param1 + 44);
           }
           if (param1 != 67) {
             this.field_D = 109;
@@ -2456,10 +2456,10 @@ public final class HostileSpawn extends NetworkGameClient {
           ProxySocketFactory.field_f = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "explosive_crate_s_tga", DequeWidgetContainer.field_C, false);
           oa.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "explosive_crate_w_tga", DequeWidgetContainer.field_C, false);
           FullscreenFocusCanvas.field_f = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "health_big_tga", DequeWidgetContainer.field_C, false);
-          ia.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "health_sm_tga", DequeWidgetContainer.field_C, false);
+          MissionCheckpointState.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "health_sm_tga", DequeWidgetContainer.field_C, false);
           SecondaryNodeDequeIterator.field_f = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_37", DequeWidgetContainer.field_C, false);
           GamePacketDiagnostics.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_38", DequeWidgetContainer.field_C, false);
-          bl.field_c = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_39", DequeWidgetContainer.field_C, false);
+          LoginCredentialKind.field_c = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_39", DequeWidgetContainer.field_C, false);
           LogoMeshMaterial.field_h = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_40", DequeWidgetContainer.field_C, false);
           InvasionMissionScript.field_p = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_41", DequeWidgetContainer.field_C, false);
           CanvasInputAndScoreSubmissionSupport.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_42", DequeWidgetContainer.field_C, false);
@@ -2511,7 +2511,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MembershipExpansionPanel.field_r = MouseInput.a("", -78, "invulnerability_module", DequeWidgetContainer.field_C);
           KeyboardInput.field_h = MouseInput.a("", param0 ^ 13130, "explosive_shells", DequeWidgetContainer.field_C);
           MissionMapEditor.field_l = MouseInput.a("", 120, "fusion_power", DequeWidgetContainer.field_C);
-          mg.field_b = MouseInput.a("", -67, "incendiary_rockets", DequeWidgetContainer.field_C);
+          SpriteSheetAndEffectSupport.field_b = MouseInput.a("", -67, "incendiary_rockets", DequeWidgetContainer.field_C);
           BufferedRandomAccessFile.field_l = MouseInput.a("", 111, "plasma_fire", DequeWidgetContainer.field_C);
           if (param0 != 13119) {
             return;
@@ -2531,7 +2531,7 @@ public final class HostileSpawn extends NetworkGameClient {
           MouseInput.field_g = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_83", DequeWidgetContainer.field_C, false);
           ImageProducerRasterBuffer.field_n = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_84", DequeWidgetContainer.field_C, false);
           mj.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_85", DequeWidgetContainer.field_C, false);
-          mg.field_f = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_86", DequeWidgetContainer.field_C, false);
+          SpriteSheetAndEffectSupport.field_f = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_86", DequeWidgetContainer.field_C, false);
           MenuWidget.field_xb = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_87", DequeWidgetContainer.field_C, false);
           DiskArchiveRequest.field_C = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_88", DequeWidgetContainer.field_C, false);
           DiskArchiveRequest.field_z = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_89", DequeWidgetContainer.field_C, false);
@@ -2547,7 +2547,7 @@ public final class HostileSpawn extends NetworkGameClient {
           wk.field_a = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_99", DequeWidgetContainer.field_C, false);
           ByteArrayPoolSupport.field_e = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("", "Scenery_100", DequeWidgetContainer.field_C, false);
           ResourceArchive.field_l = MouseInput.a("", 110, "Scenery_101", DequeWidgetContainer.field_C);
-          wh.field_e = MouseInput.a("", 120, "bend_a_1", DequeWidgetContainer.field_C);
+          DestructibleTileSupport.field_e = MouseInput.a("", 120, "bend_a_1", DequeWidgetContainer.field_C);
           HighscorePlayerNameEntry.field_e = MouseInput.a("", param0 ^ 13138, "bend_b_2", DequeWidgetContainer.field_C);
           MusicPatchPcmStream.field_r = MouseInput.a("", 123, "corner_c_1", DequeWidgetContainer.field_C);
           MissionMap.field_w = MouseInput.a("", param0 ^ 13121, "corner_c_2", DequeWidgetContainer.field_C);
@@ -2655,7 +2655,7 @@ public final class HostileSpawn extends NetworkGameClient {
           } while (var3 == 0);
           var2_int = 0;
           while (var2_int < 106) {
-            ContactListEntry.field_Kb[var2_int] = ne.copySpriteMirroredHorizontally(PositionalAmbientSoundLoop.field_g[var2_int], (byte) -74);
+            ContactListEntry.field_Kb[var2_int] = PendingIntegerRecordUpdate.copySpriteMirroredHorizontally(PositionalAmbientSoundLoop.field_g[var2_int], (byte) -74);
             var2_int++;
             if (var3 != 0) {
               return;

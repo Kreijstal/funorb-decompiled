@@ -384,7 +384,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = KeyboardInput.field_b;
           var9 = EntityMovementAndScoreRequests.readRememberedLoginMethod(BufferedRandomAccessFile.getActiveApplet(-1), (byte) -116);
           if (AccountConnectionPhase.field_b != var9) {
-            if (var9 == wh.field_c) {
+            if (var9 == DestructibleTileSupport.field_c) {
               var8 = ProgressMessageDialog.field_nb;
             }
           } else {

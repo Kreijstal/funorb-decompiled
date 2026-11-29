@@ -31,7 +31,7 @@ final class StartupProgressAndMeshMaterials {
 
     final static void setStartupProgress(int param0, String param1, float param2) {
         try {
-          bl.field_f = param2;
+          LoginCredentialKind.field_f = param2;
           if (param0 != 20) {
             StartupProgressAndMeshMaterials.tileXToScreenX(1.1003973141348942, -79);
           }

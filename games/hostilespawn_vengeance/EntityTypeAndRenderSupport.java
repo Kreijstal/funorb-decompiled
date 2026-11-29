@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni {
+final class EntityTypeAndRenderSupport {
     static int[] field_c;
     static java.applet.Applet field_g;
     static int field_f;
@@ -18,7 +18,7 @@ final class ni {
         return param0 < 2048 ? DequeWidgetContainer.field_B[param0] : DequeWidgetContainer.field_B[4096 - param0];
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean isSolidEntityType(int param0, byte param1) {
         int var2;
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -95,7 +95,7 @@ final class ni {
 
     final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(int param0) {
         if (param0 < 71) {
-          ni.getDefaultTextWidgetRenderer(123);
+          EntityTypeAndRenderSupport.getDefaultTextWidgetRenderer(123);
         }
         if (null == TileLightingAndMenuResources.field_a) {
           TileLightingAndMenuResources.field_a = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 20, 0, 0, 0, 11579568, -1, 0, 0, AlphaWidgetContainer.field_G.field_y, -1, 2147483647, true);

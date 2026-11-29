@@ -217,9 +217,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               return;
             }
             for (var4Lifetime6 = 0; var4Lifetime6 < AccountValidationError.field_a; var4Lifetime6++) {
-              if (wh.field_b[var4Lifetime6].field_i == 2 &&
-                11 == wh.field_b[var4Lifetime6].field_h) {
-                LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, wh.field_b[var4Lifetime6].field_j);
+              if (DestructibleTileSupport.field_b[var4Lifetime6].field_i == 2 &&
+                11 == DestructibleTileSupport.field_b[var4Lifetime6].field_h) {
+                LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, DestructibleTileSupport.field_b[var4Lifetime6].field_j);
               }
             }
             if (LabeledWidgetContainer.field_E.field_e != -1) {

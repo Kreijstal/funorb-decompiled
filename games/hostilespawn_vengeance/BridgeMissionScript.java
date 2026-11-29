@@ -564,9 +564,9 @@ final class BridgeMissionScript extends MissionScript {
         }
         this.field_k = new GridPoint();
         for (var4Lifetime1 = 0; var4Lifetime1 < AccountValidationError.field_a; var4Lifetime1++) {
-          if (wh.field_b[var4Lifetime1].field_i == 0 &&
-            wh.field_b[var4Lifetime1].field_h == 4) {
-            this.field_k.copyCoordinatesFrom((byte) 46, wh.field_b[var4Lifetime1].field_j);
+          if (DestructibleTileSupport.field_b[var4Lifetime1].field_i == 0 &&
+            DestructibleTileSupport.field_b[var4Lifetime1].field_h == 4) {
+            this.field_k.copyCoordinatesFrom((byte) 46, DestructibleTileSupport.field_b[var4Lifetime1].field_j);
           }
         }
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, param0 ^ 1);

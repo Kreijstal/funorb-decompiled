@@ -91,7 +91,7 @@ final class DelayedPacket extends IntrusiveNode {
         try {
           param9.field_G = 2;
           var17 = TextHotspotBounds.field_m[0];
-          var18 = LabeledWidgetContainer.a(-12149, param9, var17);
+          var18 = LabeledWidgetContainer.getWorldObjectHeading(-12149, param9, var17);
           if (var18 < 0.0) {
             var18 = var18 + 256.0;
           }
@@ -323,7 +323,7 @@ final class DelayedPacket extends IntrusiveNode {
                           CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                         }
                         if (param9.field_i == 23) {
-                          AccountServiceResult.a(16, param9);
+                          AccountServiceResult.replaceEntityWithExplosion(16, param9);
                         }
                         if (param9.field_i == 8) {
                           for (var24 = 0; var24 < 10; var24++) {
@@ -869,10 +869,10 @@ final class DelayedPacket extends IntrusiveNode {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createSolidNineSliceFrame(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = ProxySocketFactory.a(-7, param1, param3);
+        RgbSprite dupTemp$0 = ProxySocketFactory.createSolidSquareSprite(-7, param1, param3);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
@@ -881,12 +881,12 @@ final class DelayedPacket extends IntrusiveNode {
         if (param4 <= 101) {
           field_o = (MissionBriefingScreen) null;
         }
-        RgbSprite dupTemp$1 = ProxySocketFactory.a(-122, param1, param0);
+        RgbSprite dupTemp$1 = ProxySocketFactory.createSolidSquareSprite(-122, param1, param0);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param2 != 0) {
-          var6[4] = ProxySocketFactory.a(-115, 64, param2);
+          var6[4] = ProxySocketFactory.createSolidSquareSprite(-115, 64, param2);
         }
         return var5;
     }
@@ -1100,7 +1100,7 @@ final class DelayedPacket extends IntrusiveNode {
             DelayedPacket.a(36, -95, (GridPoint) null, true, (SubtilePosition) null, (GridPoint) null, 63, -21, false, (WorldEntity) null, -5, 22, 60, 105, 79, 88, (GridPoint) null);
           }
           var5 = param0.getFileIdByName(var4_int, param3, -1);
-          stackIn_3_0 = ne.loadRgbSpriteSheet(44, param0, var5, var4_int);
+          stackIn_3_0 = PendingIntegerRecordUpdate.loadRgbSpriteSheet(44, param0, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

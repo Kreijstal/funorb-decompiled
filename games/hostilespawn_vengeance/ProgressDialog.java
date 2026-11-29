@@ -88,10 +88,10 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final static RememberedLoginMethod[] listRememberedLoginMethods(int param0) {
         if (param0 == 274) {
-          return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, wh.field_c, MidiPcmStream.field_S};
+          return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, DestructibleTileSupport.field_c, MidiPcmStream.field_S};
         }
         ProgressDialog.returnToLoginForm(true);
-        return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, wh.field_c, MidiPcmStream.field_S};
+        return new RememberedLoginMethod[]{AccountConnectionPhase.field_b, DestructibleTileSupport.field_c, MidiPcmStream.field_S};
     }
 
     final static void writeByteArrayReadRequest(byte param0, int param1) {

@@ -440,11 +440,11 @@ class MissionScript {
             return false;
           }
           for (var3_int = 0; var3_int < AccountValidationError.field_a; var3_int++) {
-            if (wh.field_b[var3_int].field_j.hasSameCoordinates(param0, param1 + 52)) {
+            if (DestructibleTileSupport.field_b[var3_int].field_j.hasSameCoordinates(param0, param1 + 52)) {
               return false;
             }
           }
-          var5 = wh.field_b[AccountValidationError.field_a];
+          var5 = DestructibleTileSupport.field_b[AccountValidationError.field_a];
           var6 = var5;
           var5.field_h = BreachMissionScript.field_r[5];
           var6.field_i = 1;

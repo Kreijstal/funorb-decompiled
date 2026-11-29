@@ -158,7 +158,7 @@ final class PcmResampler {
                 AccountSessionSnapshot.field_a.field_e[var9] = true;
                 var10 = -12 + var3;
                 var11 = var4 - 12;
-                SpriteSheetAndRadialShading.applyRadialShading(var10 << 4, var11 << 4, 384, 128, ni.field_c);
+                SpriteSheetAndRadialShading.applyRadialShading(var10 << 4, var11 << 4, 384, 128, EntityTypeAndRenderSupport.field_c);
                 if (SectorCacheStore.field_e > 0) {
                   SoftwareRasterizer.addRadialGlow(var10 << 4, var11 << 4, Math.abs(-SectorCacheStore.field_e + 50) + 24 << 4, SectorCacheStore.field_e, VolumeRampingMidiPcmStream.field_bb);
                 }

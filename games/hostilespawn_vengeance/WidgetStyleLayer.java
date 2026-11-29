@@ -41,7 +41,7 @@ final class WidgetStyleLayer {
               }
             }
           } else {
-            stackIn_5_0 = !(ia.field_h >= 13);
+            stackIn_5_0 = !(MissionCheckpointState.field_h >= 13);
             ValidationStatusIcon.field_H = DialogMessagePane.createAccountSuccessResult(stackIn_5_0, false);
           }
           if (param0 == 26991) {

@@ -35,7 +35,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             var1.indexOf('@') >= 0) {
             var1 = "";
           }
-          return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), ia.b(32674));
+          return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), MissionCheckpointState.isAccountNameLookupPending(32674));
         }
         SecondaryNodeDequeIterator.clearStaticReferences((byte) 44);
         var1Lifetime1 = SpriteGeometry.getAccountLoginIdentifier(750938499);
@@ -43,15 +43,15 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var1Lifetime1.indexOf('@') >= 0) {
           var1Lifetime1 = "";
         }
-        return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), ia.b(32674));
+        return new AccountRequestIdentifier(SpriteGeometry.getAccountLoginIdentifier(750938499), MissionCheckpointState.isAccountNameLookupPending(32674));
     }
 
     final static int getRegistrationAge(int param0) {
         if (param0 > -90) {
           field_e = (String) null;
-          return ia.field_h;
+          return MissionCheckpointState.field_h;
         }
-        return ia.field_h;
+        return MissionCheckpointState.field_h;
     }
 
     public final void remove() {

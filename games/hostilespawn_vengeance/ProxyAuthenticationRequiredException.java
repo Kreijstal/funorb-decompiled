@@ -209,7 +209,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                   }
                   param7.turnTowardHeading(225, (double)(var21Lifetime1 + (-32 + var15)), 2);
                 } else {
-                  var21_double = ProxySocketFactory.a((double)param3.field_e, (double)param6.field_e, 16, (double)param3.field_g, (double)param6.field_g);
+                  var21_double = ProxySocketFactory.getHeadingBetweenPoints((double)param3.field_e, (double)param6.field_e, 16, (double)param3.field_g, (double)param6.field_g);
                   var23 = -var15 + (int)var21_double;
                   if (128 <= var23) {
                     var23 -= 256;
@@ -376,7 +376,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_a = null;
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;

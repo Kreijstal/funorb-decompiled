@@ -65,7 +65,7 @@ final class TextLineMetrics {
         if (param2 != -117) {
           TextLineMetrics.clearStaticReferences((byte) -84);
         }
-        return DelayedPacket.a(param0, 1, param1, param3, 119);
+        return DelayedPacket.createSolidNineSliceFrame(param0, 1, param1, param3, 119);
     }
 
     final static String decodeBase37DisplayName(long param0, byte param1) {

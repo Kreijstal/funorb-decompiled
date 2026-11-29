@@ -37,7 +37,7 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
         }
     }
 
-    final bl getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           this.getCredentialKind(false);
           return GameMenuController.field_i;

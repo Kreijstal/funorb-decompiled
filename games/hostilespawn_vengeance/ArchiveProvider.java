@@ -4,7 +4,7 @@
 abstract class ArchiveProvider {
     static int[] field_c;
     static MusicTrack field_d;
-    static bl field_a;
+    static LoginCredentialKind field_a;
     static int field_e;
     static String field_b;
 
@@ -65,7 +65,7 @@ abstract class ArchiveProvider {
         if (param0 == 27301) {
           return StartupAudioAndSamplePlayback.field_e > 250 ? true : false;
         }
-        field_a = (bl) null;
+        field_a = (LoginCredentialKind) null;
         return StartupAudioAndSamplePlayback.field_e > 250 ? true : false;
     }
 
@@ -146,7 +146,7 @@ abstract class ArchiveProvider {
 
     static {
         field_c = MusicPatch.newEightIntArray(false);
-        field_a = new bl(3);
+        field_a = new LoginCredentialKind(3);
         field_e = 0;
         field_b = "Use this alternative as your account name";
     }

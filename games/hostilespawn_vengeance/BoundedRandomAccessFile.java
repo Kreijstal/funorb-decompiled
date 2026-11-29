@@ -247,7 +247,7 @@ final class BoundedRandomAccessFile {
                 AccountConnectionPhase.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.getActiveApplet(-1));
               } else {
                 if (AchievementNotification.field_i.getCredentialKind(false) == AccountSessionSnapshot.field_l) {
-                  wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.getActiveApplet(-1));
+                  DestructibleTileSupport.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.getActiveApplet(-1));
                 }
               }
               AlphaWidgetContainer.field_C = false;

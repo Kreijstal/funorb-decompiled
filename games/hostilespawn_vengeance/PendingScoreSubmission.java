@@ -25,9 +25,9 @@ final class PendingScoreSubmission extends IntrusiveNode {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = ni.sampleFixedPointSine(param1, param2 ^ -8114);
+        int var3 = EntityTypeAndRenderSupport.sampleFixedPointSine(param1, param2 ^ -8114);
         int var4 = ClientLookupTables.cosineFixedPoint((byte) 75, param1);
-        int var5 = ni.sampleFixedPointSine(param0, 8191);
+        int var5 = EntityTypeAndRenderSupport.sampleFixedPointSine(param0, 8191);
         int var6 = ClientLookupTables.cosineFixedPoint((byte) -81, param0);
         if (param2 == -79) {
           var7 = (int)((long)var5 * (long)var3 >> 16);
@@ -112,7 +112,7 @@ final class PendingScoreSubmission extends IntrusiveNode {
           }
           var4_int = param2.getGroupIdByName((byte) -2, param1);
           var5 = param2.getFileIdByName(var4_int, param3, -1);
-          stackIn_3_0 = mg.a(param2, var4_int, var5, false);
+          stackIn_3_0 = SpriteSheetAndEffectSupport.loadRgbSpriteFramesById(param2, var4_int, var5, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

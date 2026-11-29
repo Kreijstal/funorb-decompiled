@@ -1430,7 +1430,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("checking", 24);
                 if (null != var2) {
-                  mg.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
+                  SpriteSheetAndEffectSupport.field_d = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_namealreadytaken", 24);
                 if (var2 != null) {
@@ -1702,7 +1702,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("login_no_displayname", 24);
                 if (var2 != null) {
-                  bl.field_d = PcmResampler.decodeCp1252Bytes(124, var2);
+                  LoginCredentialKind.field_d = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("create_username_tooltip", 24);
                 if (var2 != null) {
@@ -2054,7 +2054,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("unpacking_music", 24);
                 if (var2 != null) {
-                  wh.field_a = PcmResampler.decodeCp1252Bytes(125, var2);
+                  DestructibleTileSupport.field_a = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("unpacking_levels", 24);
                 if (null != var2) {
@@ -2668,27 +2668,27 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,0", 24);
                 if (var2 != null) {
-                  mg.field_a[0] = PcmResampler.decodeCp1252Bytes(123, var2);
+                  SpriteSheetAndEffectSupport.field_a[0] = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,1", 24);
                 if (null != var2) {
-                  mg.field_a[1] = PcmResampler.decodeCp1252Bytes(125, var2);
+                  SpriteSheetAndEffectSupport.field_a[1] = PcmResampler.decodeCp1252Bytes(125, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,2", 24);
                 if (null != var2) {
-                  mg.field_a[2] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  SpriteSheetAndEffectSupport.field_a[2] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,3", 24);
                 if (null != var2) {
-                  mg.field_a[3] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  SpriteSheetAndEffectSupport.field_a[3] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,4", 24);
                 if (var2 != null) {
-                  mg.field_a[4] = PcmResampler.decodeCp1252Bytes(122, var2);
+                  SpriteSheetAndEffectSupport.field_a[4] = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_help,5", 24);
                 if (null != var2) {
-                  mg.field_a[5] = PcmResampler.decodeCp1252Bytes(126, var2);
+                  SpriteSheetAndEffectSupport.field_a[5] = PcmResampler.decodeCp1252Bytes(126, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("quickchat_shortcut_keys,0", 24);
                 if (var2 != null) {
@@ -2868,7 +2868,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_nonmember", 24);
                 if (var2 != null) {
-                  ne.field_p = PcmResampler.decodeCp1252Bytes(123, var2);
+                  PendingIntegerRecordUpdate.field_p = PcmResampler.decodeCp1252Bytes(123, var2);
                 }
                 var2 = InvasionMissionScript.loadNamedMessageData("fs_button_close", 24);
                 if (null != var2) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ia {
+final class MissionCheckpointState {
     static int[] field_i;
     static int field_h;
     static String field_k;
@@ -15,14 +15,14 @@ final class ia {
     private int[] field_d;
     private boolean[] field_b;
 
-    final static boolean b(int param0) {
+    final static boolean isAccountNameLookupPending(int param0) {
         if (param0 != 32674) {
           field_k = (String) null;
         }
         return LinkTextWidgetRenderer.field_b == StartupProgressAndStatusResources.field_f ? true : false;
     }
 
-    final boolean a(int param0, int param1, int param2) {
+    final boolean matchesMission(int param0, int param1, int param2) {
         boolean stackIn_6_0 = false;
         if (param1 != -28) {
           field_k = (String) null;
@@ -31,7 +31,7 @@ final class ia {
         return stackIn_6_0;
     }
 
-    final void d(int param0) {
+    final void restoreCheckpoint(int param0) {
         ArrayBlockSupport.copyIntRange(this.field_c, 0, VolumeRampingMidiPcmStream.field_ib, 0, VolumeRampingMidiPcmStream.field_ib.length);
         ArrayBlockSupport.copyIntRange(this.field_d, 0, VolumeRampingMidiPcmStream.field_U, 0, VolumeRampingMidiPcmStream.field_U.length);
         ArrayBlockSupport.copyBooleanArrayRange(this.field_b, 0, VolumeRampingMidiPcmStream.field_Q, 0, VolumeRampingMidiPcmStream.field_Q.length);
@@ -113,7 +113,7 @@ final class ia {
           var3_double = var3_double / (double)var5;
           if (param2 != -14808) {
             var15 = (int[]) null;
-            ia.a((WorldObject) null, (int[]) null, 42);
+            MissionCheckpointState.a((WorldObject) null, (int[]) null, 42);
           }
           for (var6 = 0; var6 < var5; var6++) {
             boolean decompiledFrameRemainder0 = true;
@@ -222,7 +222,7 @@ final class ia {
         }
     }
 
-    final void c(int param0) {
+    final void saveCheckpoint(int param0) {
         this.field_a = FieldValidationStatus.field_c;
         this.field_g = MissionSelectionAndResourceAccess.field_c;
         ArrayBlockSupport.copyIntRange(VolumeRampingMidiPcmStream.field_ib, 0, this.field_c, 0, VolumeRampingMidiPcmStream.field_ib.length);
@@ -243,15 +243,15 @@ final class ia {
         field_e = null;
     }
 
-    final void a(int param0) {
+    final void invalidateCheckpoint(int param0) {
         this.field_g = -1;
         if (param0 != 0) {
           String var3 = (String) null;
-          ia.reverseString((String) null, 69);
+          MissionCheckpointState.reverseString((String) null, 69);
         }
     }
 
-    ia() {
+    MissionCheckpointState() {
         this.field_c = new int[VolumeRampingMidiPcmStream.field_ib.length];
         this.field_d = new int[VolumeRampingMidiPcmStream.field_U.length];
         this.field_b = new boolean[VolumeRampingMidiPcmStream.field_Q.length];

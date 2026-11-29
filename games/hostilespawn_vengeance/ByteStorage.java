@@ -155,10 +155,10 @@ abstract class ByteStorage {
                                   BufferedRandomAccessFile.a(true, var3, var8_ref_p, var2);
                                   break regionExit1;
                                 case 6:
-                                  MusicPatchNode.a((byte) 88, var2, var3, var8_ref_p);
+                                  MusicPatchNode.drawFadingEffectDot((byte) 88, var2, var3, var8_ref_p);
                                   break regionExit1;
                                 case 37:
-                                  IntrusiveNode.a(-1, var3, var2, var8_ref_p);
+                                  IntrusiveNode.drawShrinkingWorldEffect(-1, var3, var2, var8_ref_p);
                                   break regionExit1;
                                 case 11:
                                 case 34:
@@ -193,18 +193,18 @@ abstract class ByteStorage {
                                         EmailFormatValidator.a(var2, var8_ref_p, var3, 128);
                                         break regionExit1;
                                       case 14:
-                                        mg.a(var8_ref_p, var2, var3, 2);
+                                        SpriteSheetAndEffectSupport.drawExpandingCircleEffect(var8_ref_p, var2, var3, 2);
                                         break regionExit1;
                                       default:
                                         if (var12 != 22 &&
                                           var12 != 27) {
                                           break regionExit1;
                                         }
-                                        InvalidFieldStatusAndEffectRendering.a(var8_ref_p, var3, var2, -49);
+                                        InvalidFieldStatusAndEffectRendering.drawRotatedRollAnimation(var8_ref_p, var3, var2, -49);
                                         break regionExit1;
                                     }
                                   }
-                                  ProxySocketFactory.a(var2, var8_ref_p, param0 - 11295, var3);
+                                  ProxySocketFactory.drawPlasmaProjectile(var2, var8_ref_p, param0 - 11295, var3);
                                   break regionExit1;
                               }
                             }

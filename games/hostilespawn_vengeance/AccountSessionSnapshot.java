@@ -6,7 +6,7 @@ import java.io.*;
 final class AccountSessionSnapshot {
     private int field_k;
     private String field_r;
-    static bl field_l;
+    static LoginCredentialKind field_l;
     private long field_d;
     int field_e;
     String field_s;
@@ -359,7 +359,7 @@ final class AccountSessionSnapshot {
     }
 
     static {
-        field_l = new bl(2);
+        field_l = new LoginCredentialKind(2);
         field_h = "Options";
         field_p = "Explosive crates will detonate when heavily damaged.";
         field_b = new boolean[]{false, false};

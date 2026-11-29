@@ -173,7 +173,7 @@ final class MissionMusicFader extends AudioPresetFader {
         }
     }
 
-    final static int c(int param0, byte param1) {
+    final static int halveMaskedRgbChannels(int param0, byte param1) {
         int var3 = 122 % ((-73 - param1) / 45);
         int var2 = (16707538 & param0) >> 16;
         int var4 = 254 & param0 >> 8;

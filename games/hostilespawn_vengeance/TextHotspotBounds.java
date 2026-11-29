@@ -611,12 +611,12 @@ final class TextHotspotBounds extends IntrusiveNode {
                         if (0 <= var8) {
                             /* Inlined CFG state: 20. */
                             {
-                                wh.field_b[AccountValidationError.field_a].field_c = (double)var10;
-                                wh.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
-                                wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
-                                wh.field_b[AccountValidationError.field_a].field_e = 0;
-                                wh.field_b[AccountValidationError.field_a].field_h = var9;
-                                wh.field_b[AccountValidationError.field_a].field_i = var8;
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c = (double)var10;
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_e = 0;
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_h = var9;
+                                DestructibleTileSupport.field_b[AccountValidationError.field_a].field_i = var8;
                                 AccountValidationError.field_a = AccountValidationError.field_a + 1;
                                 statePc = 21;
                                 continue scanLoop1;
@@ -834,13 +834,13 @@ final class TextHotspotBounds extends IntrusiveNode {
                 }
                 case 34: {
                     try {
-                        wh.field_b[AccountValidationError.field_a].field_c = 0.0;
-                        wh.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
-                        wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
-                        wh.field_b[AccountValidationError.field_a].field_e = 0;
-                        wh.field_b[AccountValidationError.field_a].field_h = var9;
-                        wh.field_b[AccountValidationError.field_a].field_i = var8;
-                        wh.field_b[AccountValidationError.field_a].field_n = false;
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c = 0.0;
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_j.copyCoordinatesFrom((byte) 46, var6);
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_e = 0;
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_h = var9;
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_i = var8;
+                        DestructibleTileSupport.field_b[AccountValidationError.field_a].field_n = false;
                         AccountValidationError.field_a = AccountValidationError.field_a + 1;
                         statePc = 35;
                         continue scanLoop1;

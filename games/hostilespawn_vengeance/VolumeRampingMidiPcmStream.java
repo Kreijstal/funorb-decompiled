@@ -10,7 +10,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
     static boolean[] field_cb;
     private int[] field_Y;
     private int field_W;
-    static ia field_ab;
+    static MissionCheckpointState field_ab;
     static int[] field_ib;
     static int[] field_U;
     static int[] field_bb;
@@ -274,7 +274,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         field_cb = new boolean[field_Q.length];
         field_U = new int[]{1, 0};
         field_ib = new int[4];
-        field_ab = new ia();
+        field_ab = new MissionCheckpointState();
         field_fb = new String[][]{new String[]{"Power Cut", "Control", "Self Destruct", "Entrance", "Destruction", "Security", "Infiltration", "The Hive", "Regicide", "Escape", ""}, new String[]{"Medical", "Lockdown", "Breach", "Infest Station", "Bridge", "Nightmare", "Invasion", "Torment", "Planet-side", "Hostile Revenant"}};
         field_hb = new char[]{(char)8364, (char)0, (char)8218, (char)402, (char)8222, (char)8230, (char)8224, (char)8225, (char)710, (char)8240, (char)352, (char)8249, (char)338, (char)0, (char)381, (char)0, (char)0, (char)8216, (char)8217, (char)8220, (char)8221, (char)8226, (char)8211, (char)8212, (char)732, (char)8482, (char)353, (char)8250, (char)339, (char)0, (char)382, (char)376};
         field_V = "You found a secret area! There are many areas that don't appear on your scans. Keep your eyes peeled.";

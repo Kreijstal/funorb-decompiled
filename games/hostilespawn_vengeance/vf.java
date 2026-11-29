@@ -266,15 +266,15 @@ final class vf extends InteractiveWidget {
     final static void k(int param0) {
         int var2 = 0;
         String[] var3 = null;
-        ne var4 = null;
+        PendingIntegerRecordUpdate var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = (ne) (DelayedPacket.field_q.beginForward(param0 + 8183));
+          var4 = (PendingIntegerRecordUpdate) (DelayedPacket.field_q.beginForward(param0 + 8183));
           while (var4 != null) {
-            om.a(var4, 5, param0 + 8140);
-            var4 = (ne) (DelayedPacket.field_q.nextForward(12684));
+            om.enqueueAndSendIntegerRecordUpdate(var4, 5, param0 + 8140);
+            var4 = (PendingIntegerRecordUpdate) (DelayedPacket.field_q.nextForward(12684));
           }
           ProxySocketFactory.field_h[0] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 0, 1);
           ProxySocketFactory.field_h[1] = ScoreLookupAndRoutefindingState.queueScoreLookup(128, 5, 1, 1);

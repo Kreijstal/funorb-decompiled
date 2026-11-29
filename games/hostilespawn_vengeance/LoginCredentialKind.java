@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class LoginCredentialKind {
     static RgbSprite field_c;
     static String field_e;
     int field_a;
@@ -16,7 +16,7 @@ final class bl {
         int var1 = 67 % ((47 - param0) / 46);
     }
 
-    final static void a(int param0, ne param1, int param2) {
+    final static void writeIntegerRecordUpdate(int param0, PendingIntegerRecordUpdate param1, int param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -42,13 +42,13 @@ final class bl {
         throw new IllegalStateException();
     }
 
-    final static boolean a(int param0, boolean param1, byte param2, int param3) {
+    final static boolean rankingRowPrecedes(int param0, boolean param1, byte param2, int param3) {
         int var4;
         int var5;
-        ne var6;
+        PendingIntegerRecordUpdate var6;
         int var4Lifetime1;
         int var5Lifetime1;
-        ne var6Lifetime1;
+        PendingIntegerRecordUpdate var6Lifetime1;
         if (param1) {
           if (TileLightingAndSpriteDecoding.field_d[param0] < TileLightingAndSpriteDecoding.field_d[param3]) {
             return true;
@@ -68,8 +68,8 @@ final class bl {
             return true;
           }
           if (param2 != -72) {
-            var6 = (ne) null;
-            bl.a(-109, (ne) null, 30);
+            var6 = (PendingIntegerRecordUpdate) null;
+            LoginCredentialKind.writeIntegerRecordUpdate(-109, (PendingIntegerRecordUpdate) null, 30);
           }
           if (var5 < var4) {
             return false;
@@ -99,8 +99,8 @@ final class bl {
           }
           return !(param0 >= param3);
         }
-        var6Lifetime1 = (ne) null;
-        bl.a(-109, (ne) null, 30);
+        var6Lifetime1 = (PendingIntegerRecordUpdate) null;
+        LoginCredentialKind.writeIntegerRecordUpdate(-109, (PendingIntegerRecordUpdate) null, 30);
         if (var5Lifetime1 < var4Lifetime1) {
           return false;
         }
@@ -110,7 +110,7 @@ final class bl {
         return true;
     }
 
-    bl(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_a = param0;
     }
 

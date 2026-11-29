@@ -274,7 +274,7 @@ final class ArchiveSourceManager {
                                         var23 != 34) {
                                         switch (var23) {
                                           case 33:
-                                            DraggableWidgetContainer.a(var19, -2312);
+                                            DraggableWidgetContainer.advanceEightTickEffect(var19, -2312);
                                             break regionExit1;
                                           case 12:
                                             var19.field_e = var19.field_e + 4;
@@ -297,11 +297,11 @@ final class ArchiveSourceManager {
                                             break regionExit1;
                                           case 17:
                                             var6[var19.field_j.getClampedTileIndex(-4)] = 100;
-                                            fm.a(var19, true, var20, var29);
+                                            ProjectileUpdateSupport.advanceShortLivedProjectile(var19, true, var20, var29);
                                             break regionExit1;
                                           case 30:
                                             var6[var19.field_j.getClampedTileIndex(-4)] = 100;
-                                            fm.a(var19, true, var20, var29);
+                                            ProjectileUpdateSupport.advanceShortLivedProjectile(var19, true, var20, var29);
                                             break regionExit1;
                                           case 36:
                                           default:
@@ -315,7 +315,7 @@ final class ArchiveSourceManager {
                                                     MusicPatch.advanceTimedWorldObject(var19, (byte) 70);
                                                   }
                                                 } else {
-                                                  ia.a(var19, var29, -14808);
+                                                  MissionCheckpointState.a(var19, var29, -14808);
                                                 }
                                               } else {
                                                 OverlayMenuAndArchiveSetup.a(false, var19, var29);

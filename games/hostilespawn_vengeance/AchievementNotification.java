@@ -89,7 +89,7 @@ final class AchievementNotification extends IntrusiveNode {
               var12 = var8 - var3;
               var14 = Math.sqrt(var10 * var10 + var12 * var12);
               if (var14 > 1.0) {
-                var16 = ProxySocketFactory.a(var6, var1_double, 16, var8, var3);
+                var16 = ProxySocketFactory.getHeadingBetweenPoints(var6, var1_double, 16, var8, var3);
                 PacketBuffer.field_p[var5].turnTowardHeading(param0 + 19931, var16, 1);
                 PacketBuffer.field_p[var5].field_l.offsetAlongHeading(-1.0 + var14, var16, 106);
                 PacketBuffer.field_p[var5].normalizeSubtilePosition((byte) 117);

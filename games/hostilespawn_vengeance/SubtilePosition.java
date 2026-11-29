@@ -108,16 +108,16 @@ final class SubtilePosition {
 
     final static void resendAchievementAndScoreQueries(int param0, int param1) {
         int var3 = 0;
-        ne var4 = null;
+        PendingIntegerRecordUpdate var4 = null;
         PendingScoreLookup var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = (ne) (AccountNameAvailabilityValidator.field_v.beginForward(-97));
+          var4 = (PendingIntegerRecordUpdate) (AccountNameAvailabilityValidator.field_v.beginForward(-97));
           while (var4 != null) {
-            bl.a(1, var4, param1);
-            var4 = (ne) (AccountNameAvailabilityValidator.field_v.nextForward(12684));
+            LoginCredentialKind.writeIntegerRecordUpdate(1, var4, param1);
+            var4 = (PendingIntegerRecordUpdate) (AccountNameAvailabilityValidator.field_v.nextForward(12684));
           }
           if (param0 != -22248) {
             SubtilePosition.resendAchievementAndScoreQueries(-73, 61);

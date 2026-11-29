@@ -148,9 +148,9 @@ final class AccountHandshakeAndMissionMusic {
           } else {
             stackIn_9_0 = ActiveMissionAndAudioState.field_g;
           }
-          ni.field_e = ((MissionScript) (Object) stackIn_9_0).isAlternateMusicRegion(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
+          EntityTypeAndRenderSupport.field_e = ((MissionScript) (Object) stackIn_9_0).isAlternateMusicRegion(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
           stackIn_11_0 = StatefulWidgetRenderer.field_w;
-          if (!ni.field_e) {
+          if (!EntityTypeAndRenderSupport.field_e) {
             stackIn_12_1 = 1048576;
           } else {
             stackIn_12_1 = -1048576;

@@ -50,7 +50,7 @@ final class Bzip2State {
         field_u = null;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasDestructibleTileOverlay(int param0, int param1) {
         int var2 = -41 % ((param0 - 36) / 54);
         if (0 > param1) {
           return false;

@@ -23,7 +23,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void c(int param0, int param1) {
+    final static void updateLogoMeshTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;

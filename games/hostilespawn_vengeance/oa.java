@@ -68,7 +68,7 @@ final class oa {
           var11 = 1;
           var9 = 16;
           var22 = 200 * (-param2.field_e + 32) / 32;
-          PasswordTextWidgetRenderer.a((byte) var10, var7, var5, ni.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
+          PasswordTextWidgetRenderer.a((byte) var10, var7, var5, EntityTypeAndRenderSupport.field_c, var9, var6, (byte) var11, param0 + 17752, var4_int, var22, var8);
           var23 = (int)((double)var8 / 1.3);
           var24 = (int)((double)var9 / 1.3);
           DualLinkNodeDeque.drawTaperedGradientStroke((byte) var10, HostileSpawn.field_E, (byte) var11, var23, var4_int, var5, var7, var24, var22, var6, 9233);
@@ -77,7 +77,7 @@ final class oa {
         }
     }
 
-    final static PendingScoreSubmission a(int[] param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int param8) {
+    final static PendingScoreSubmission queueAndSendScoreSubmission(int[] param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7, int param8) {
         PendingScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         PendingScoreSubmission stackIn_2_0 = null;
@@ -110,7 +110,7 @@ final class oa {
         }
     }
 
-    final static ContactListEntry a(byte param0, String param1) {
+    final static ContactListEntry findPrimaryContactByName(byte param0, String param1) {
         String var2 = null;
         int var3 = 0;
         ContactListEntry var4 = null;

@@ -269,7 +269,7 @@ final class TextIdentifierCredentials extends LoginCredentials {
         }
     }
 
-    final bl getCredentialKind(boolean param0) {
+    final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_i = (String) null;
           return ArchiveProvider.field_a;

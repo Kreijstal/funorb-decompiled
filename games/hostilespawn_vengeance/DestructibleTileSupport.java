@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class DestructibleTileSupport {
     static String field_a;
     static RgbSprite field_e;
     static WorldObject[] field_b;
@@ -23,14 +23,14 @@ final class wh {
     final static void drawFullscreenDialog(int param0) {
         int var1 = NetworkArchiveRequest.getFullscreenOverlayWidth(0);
         int var2 = LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1);
-        ne.field_j.drawFrame(var1 + (QuickChatPhraseArchive.field_a << 1), AccountRequestIdentifier.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), CredentialPayloadWriter.field_f - QuickChatPhraseArchive.field_a, 5);
+        PendingIntegerRecordUpdate.field_j.drawFrame(var1 + (QuickChatPhraseArchive.field_a << 1), AccountRequestIdentifier.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), CredentialPayloadWriter.field_f - QuickChatPhraseArchive.field_a, 5);
         DiskArchiveRequest.d((byte) -93);
         if (param0 <= 99) {
           field_e = (RgbSprite) null;
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void applyTileDestruction(boolean param0, int param1) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -42,16 +42,16 @@ final class wh {
             AccountSessionSnapshot.field_a.field_c[param1] = 0;
           }
           if (0 <= AccountSessionSnapshot.field_a.field_o[param1]) {
-            if (Bzip2State.a(-62, -AccountSessionSnapshot.field_a.field_d + param1)) {
+            if (Bzip2State.hasDestructibleTileOverlay(-62, -AccountSessionSnapshot.field_a.field_d + param1)) {
               AccountSessionSnapshot.field_a.field_o[param1 - AccountSessionSnapshot.field_a.field_d] = 664;
             }
-            if (Bzip2State.a(-74, param1 - 1)) {
+            if (Bzip2State.hasDestructibleTileOverlay(-74, param1 - 1)) {
               AccountSessionSnapshot.field_a.field_o[-1 + param1] = 679;
             }
-            if (Bzip2State.a(119, 1 + param1)) {
+            if (Bzip2State.hasDestructibleTileOverlay(119, 1 + param1)) {
               AccountSessionSnapshot.field_a.field_o[1 + param1] = 681;
             }
-            if (Bzip2State.a(-87, AccountSessionSnapshot.field_a.field_d + param1)) {
+            if (Bzip2State.hasDestructibleTileOverlay(-87, AccountSessionSnapshot.field_a.field_d + param1)) {
               AccountSessionSnapshot.field_a.field_o[param1 + AccountSessionSnapshot.field_a.field_d] = 696;
             }
             AccountSessionSnapshot.field_a.field_o[param1] = -1;

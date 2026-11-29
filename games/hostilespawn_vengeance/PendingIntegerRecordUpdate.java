@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne extends IntrusiveNode {
+final class PendingIntegerRecordUpdate extends IntrusiveNode {
     static NineSliceFrame field_j;
     int field_l;
     static int field_o;
@@ -65,7 +65,7 @@ final class ne extends IntrusiveNode {
           var6 = 0;
           var7 = 0;
           if (param0 != 24) {
-            ne.clearDeclaredStaticReferences((byte) 63);
+            PendingIntegerRecordUpdate.clearDeclaredStaticReferences((byte) 63);
           }
           if (0 < var4) {
             var8 = 32;
@@ -187,7 +187,7 @@ final class ne extends IntrusiveNode {
         }
     }
 
-    ne(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingIntegerRecordUpdate(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_m = param1;
         this.field_i = param0;
         this.field_l = param3;

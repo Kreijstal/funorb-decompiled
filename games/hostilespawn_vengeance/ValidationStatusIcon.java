@@ -351,18 +351,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
             } else {
               stackIn_63_0 = FullscreenFocusCanvas.field_a;
             }
-            var10_int = ((MissionScript) (Object) stackIn_63_0).isAlternateMusicRegion(var6, ni.field_e, (byte) 109) ? 1 : 0;
-            if ((ni.field_e ? 1 : 0) != var10_int) {
-              ni.field_e = (var10_int != 0);
+            var10_int = ((MissionScript) (Object) stackIn_63_0).isAlternateMusicRegion(var6, EntityTypeAndRenderSupport.field_e, (byte) 109) ? 1 : 0;
+            if ((EntityTypeAndRenderSupport.field_e ? 1 : 0) != var10_int) {
+              EntityTypeAndRenderSupport.field_e = (var10_int != 0);
               stackIn_69_0 = StatefulWidgetRenderer.field_w;
-              if (ni.field_e) {
+              if (EntityTypeAndRenderSupport.field_e) {
                 stackIn_70_1 = -4;
               } else {
                 stackIn_70_1 = 4;
               }
               stackIn_69_0.field_w = stackIn_70_1;
             }
-            if (!ni.field_e &&
+            if (!EntityTypeAndRenderSupport.field_e &&
               EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) 30)) {
               SceneryObject.field_O = 0.5f;
               GameCanvas.field_a = 1.0f;
@@ -581,7 +581,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               MissionMapEditor.field_m[86] &&
               !StandardContentDialog.isGuestSession(3) &&
               ResizableModalDialog.field_S > 0) {
-              LabeledWidgetContainer.a(false, (byte) -107);
+              LabeledWidgetContainer.toggleFullscreenNotice(false, (byte) -107);
             }
             if (InfestStationMissionScript.field_e == 80) {
               stackIn_201_0 = -123;
@@ -689,7 +689,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               }
               if (NameSuggestionsPanel.field_I == 2) {
-                ScoreLookupAndRoutefindingState.a(FieldValidationStatus.field_c, 0, MissionSelectionAndResourceAccess.field_c);
+                ScoreLookupAndRoutefindingState.queueIntegerRecordUpdate(FieldValidationStatus.field_c, 0, MissionSelectionAndResourceAccess.field_c);
                 MenuWidget.field_D = 0;
                 StandardContentDialog.a((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
                 AccountNameAvailabilityValidator.fadeForMissionMenuTransition(false, (byte) -97);
@@ -697,7 +697,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 return;
               }
               if (NameSuggestionsPanel.field_I == 3) {
-                ScoreLookupAndRoutefindingState.a(FieldValidationStatus.field_c, 0, 9);
+                ScoreLookupAndRoutefindingState.queueIntegerRecordUpdate(FieldValidationStatus.field_c, 0, 9);
                 LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
                 if (1 == FieldValidationStatus.field_c &&
                   MissionSelectionAndResourceAccess.field_c > 9) {

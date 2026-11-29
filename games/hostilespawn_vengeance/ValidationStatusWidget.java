@@ -66,7 +66,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, ni.getDefaultTextWidgetRenderer(101));
+        super(param1, EntityTypeAndRenderSupport.getDefaultTextWidgetRenderer(101));
         try {
           this.field_R = param1;
           this.field_Y = param0;
@@ -168,7 +168,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = HostileSpawn.field_I ? 1 : 0;
         var6 = this.field_Y.getValidationStatus(-110);
         if (MissionStatisticsAndMenuDefaults.field_c == var6) {
-          var17 = mg.field_d;
+          var17 = SpriteSheetAndEffectSupport.field_d;
           if (!var17.equals(this.field_n)) {
             this.field_n = var17;
             this.rebuildHotspotBounds(-25638);
@@ -254,7 +254,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6 == PendingBinarySubmission.field_n) {
-          var26 = mg.field_d;
+          var26 = SpriteSheetAndEffectSupport.field_d;
           if (!var26.equals(this.field_n)) {
             this.field_n = var26;
             this.rebuildHotspotBounds(-25638);

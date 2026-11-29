@@ -65,7 +65,7 @@ class WorldEntity extends WorldObject {
           return WhirlpoolHasher.field_f[this.field_w][this.field_z % WhirlpoolHasher.field_f[this.field_w].length];
         }
         if (4 == var2) {
-          return ia.field_l[10];
+          return MissionCheckpointState.field_l[10];
         }
         if (var2 == 8) {
           return GameMenuController.field_D[this.field_w][this.field_z % GameMenuController.field_D[this.field_w].length];
@@ -294,7 +294,7 @@ class WorldEntity extends WorldObject {
             this.field_I = 10;
           }
           if (!param0) {
-            stackIn_106_0 = ia.field_l;
+            stackIn_106_0 = MissionCheckpointState.field_l;
           } else {
             stackIn_106_0 = StartupLogoAndProgressDisplay.field_a;
           }
@@ -1098,7 +1098,7 @@ class WorldEntity extends WorldObject {
             }
           }
           this.field_x = this.field_I;
-          this.field_b = ni.a(this.field_i, (byte) -64);
+          this.field_b = EntityTypeAndRenderSupport.isSolidEntityType(this.field_i, (byte) -64);
           if (this.field_i != 19) {
             if (this.field_i == 28) {
               this.field_E = 240;

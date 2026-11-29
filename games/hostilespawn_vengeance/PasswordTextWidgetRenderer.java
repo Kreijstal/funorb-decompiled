@@ -28,7 +28,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
             var8 = param3[1].field_u;
             param3[0].drawTintedGray(param1, param0, param4);
             param3[2].drawTintedGray(-var7 + param2 + param1, param0, param4);
-            SoftwareRasterizer.saveClip(ia.field_i);
+            SoftwareRasterizer.saveClip(MissionCheckpointState.field_i);
             SoftwareRasterizer.intersectClip(param1 + var6_int, param0, param2 + (param1 - var7), param0 + param3[1].field_r);
             var9 = param1 + var6_int;
             if (param5 <= 107) {
@@ -38,7 +38,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
             for (param1 = var9; var10 > param1; param1 = param1 + var8) {
               param3[1].drawTintedGray(param1, param0, param4);
             }
-            SoftwareRasterizer.restoreClip(ia.field_i);
+            SoftwareRasterizer.restoreClip(MissionCheckpointState.field_i);
             return;
           }
           return;
@@ -186,7 +186,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
           param5 = param5 & -4;
           param4 = param4 & -4;
           MissionSelectionAndResourceAccess.setStrokeClipBounds(-19104, param10, param4, param1, param2, param8, param5);
-          var11_int = -PendingBinarySubmission.field_q + ni.field_f;
+          var11_int = -PendingBinarySubmission.field_q + EntityTypeAndRenderSupport.field_f;
           var12 = -PositionalAmbientSoundLoop.field_n + MissionMapEditor.field_e;
           var13 = var11_int * var11_int + var12 * var12 >> 2;
           if (var13 == 0) {
@@ -203,7 +203,7 @@ final class PasswordTextWidgetRenderer extends PanelTextWidgetRenderer {
             var19 = var16 * var11_int;
             for (var20 = PlanetsideMissionScript.field_m; DefaultTextWidgetRenderer.field_r > var20; var20 += 4) {
               var21 = -PendingBinarySubmission.field_q + var20;
-              var22 = var20 - ni.field_f;
+              var22 = var20 - EntityTypeAndRenderSupport.field_f;
               var23 = var18 + var11_int * var21 >> 2;
               if ((param0 != 0 ||
                 !(CipherPacketBuffer.field_s * var16 + var21 * StartupProgressAndMeshMaterials.field_h < 0)) && (param6 != 0 ||

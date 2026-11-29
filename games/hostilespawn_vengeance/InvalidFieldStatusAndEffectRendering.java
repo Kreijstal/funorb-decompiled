@@ -119,7 +119,7 @@ final class InvalidFieldStatusAndEffectRendering {
         field_h = null;
     }
 
-    final static void a(WorldObject param0, int param1, int param2, int param3) {
+    final static void drawRotatedRollAnimation(WorldObject param0, int param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         WorldObject var5 = null;
@@ -149,7 +149,7 @@ final class InvalidFieldStatusAndEffectRendering {
             return;
           }
           var5 = (WorldObject) null;
-          InvalidFieldStatusAndEffectRendering.a((WorldObject) null, 117, 10, -118);
+          InvalidFieldStatusAndEffectRendering.drawRotatedRollAnimation((WorldObject) null, 117, 10, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

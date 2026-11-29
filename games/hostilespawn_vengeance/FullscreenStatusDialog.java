@@ -18,10 +18,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = (PendingServerRequest) (ne.field_q.beginForward(-101));
+          var5 = (PendingServerRequest) (PendingIntegerRecordUpdate.field_q.beginForward(-101));
           while (var5 != null) {
             DualLinkNode.writeServerRequest(var5, param0, 10);
-            var5 = (PendingServerRequest) (ne.field_q.nextForward(12684));
+            var5 = (PendingServerRequest) (PendingIntegerRecordUpdate.field_q.nextForward(12684));
           }
           if (param1 >= -82) {
             var4 = (byte[]) null;

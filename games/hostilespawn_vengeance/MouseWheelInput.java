@@ -14,7 +14,7 @@ abstract class MouseWheelInput {
             field_b = (String) null;
           }
           QuickChatPhraseArchive.field_g = param0;
-          ne.field_j = param3;
+          PendingIntegerRecordUpdate.field_j = param3;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "kb.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

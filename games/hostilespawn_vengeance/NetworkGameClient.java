@@ -683,7 +683,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           LoginCredentials.areStartupUiAssetsReady(AccountValidationError.field_b, RichTextLayout.field_m, ModalDialogUiState.field_c, param1 - 9768) &&
           FullscreenStatusDialog.tryLoadAllArchiveGroups(-95, AccountValidationError.field_b)) {
           GzipDecompressor.releaseStartupProgressGraphics(1);
-          ni.clearDeclaredStaticReferences(-30074);
+          EntityTypeAndRenderSupport.clearDeclaredStaticReferences(-30074);
           HighscorePlayerNameEntry.field_c = l.field_e;
           EmailFormatValidator.field_r = false;
           lc.initializeAccountFormResources(ArchiveIndex.field_g, AccountValidationError.field_b, ModalDialogUiState.field_c, 12789, RichTextLayout.field_m);

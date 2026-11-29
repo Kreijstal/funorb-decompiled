@@ -63,7 +63,7 @@ final class StartupLogoMeshRenderer {
           for (var4 = 0; var4 < var2; var4++) {
             var5_ref_pf = ValidationStatusIcon.field_J[var4];
             var5_ref_pf.computeVertexBounds(-103);
-            AccountCreationResultPanel.c(var4, -5878);
+            AccountCreationResultPanel.updateLogoMeshTransform(var4, -5878);
             var6 = var5_ref_pf.field_J + var5_ref_pf.field_d >> 1;
             var7 = var5_ref_pf.field_C + var5_ref_pf.field_a >> 1;
             var8 = var5_ref_pf.field_D + var5_ref_pf.field_t >> 1;
@@ -80,7 +80,7 @@ final class StartupLogoMeshRenderer {
           var6Lifetime1 = DualLinkNodeHashTable.field_d[11] >> 8;
           var7Lifetime1 = StartupAudioAndSamplePlayback.field_e << 4;
           var8Lifetime1 = 0;
-          var9Lifetime1 = ni.sampleFixedPointSine(var7Lifetime1, 8191) >> 8;
+          var9Lifetime1 = EntityTypeAndRenderSupport.sampleFixedPointSine(var7Lifetime1, 8191) >> 8;
           var10Lifetime1 = ClientLookupTables.cosineFixedPoint((byte) -121, var7Lifetime1) >> 8;
           if (-1 != MousePositionAndCp1252Input.field_c &&
             CachedArchiveSource.field_m != -1) {
@@ -108,7 +108,7 @@ final class StartupLogoMeshRenderer {
             }
             var22[var17] = -2147483648;
             var18 = ValidationStatusIcon.field_J[var17];
-            AccountCreationResultPanel.c(var17, -5878);
+            AccountCreationResultPanel.updateLogoMeshTransform(var17, -5878);
             for (var19 = 0; 3 > var19; var19++) {
               AccountTextAndPasswordRules.field_a[var19] = AccountTextAndPasswordRules.field_a[var19] + ClientLookupTables.field_f[var16][var19];
             }

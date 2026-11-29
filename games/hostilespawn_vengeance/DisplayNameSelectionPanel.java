@@ -307,7 +307,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new TextInputField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(AlphaWidgetContainer.field_G, 0, 0, 0, 0, 16777215, -1, 3, 0, PendingScoreSubmission.field_s.field_y, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(bl.field_d, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(LoginCredentialKind.field_d, var1, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(GzipDecompressor.field_h, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(SpriteGeometry.field_C, (WidgetEventListener) null);
         this.field_G.field_i = LogoMeshMaterial.field_g;

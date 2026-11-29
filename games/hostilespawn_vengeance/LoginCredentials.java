@@ -95,7 +95,7 @@ abstract class LoginCredentials {
 
     abstract void writeCredentials(PacketBuffer param0, int param1);
 
-    abstract bl getCredentialKind(boolean param0);
+    abstract LoginCredentialKind getCredentialKind(boolean param0);
 
     static {
         field_c = 0;

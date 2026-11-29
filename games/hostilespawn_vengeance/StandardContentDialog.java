@@ -209,23 +209,23 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (om.field_b &&
             0 == FieldValidationStatus.field_c) {
             if (MissionSelectionAndResourceAccess.field_c == 3) {
-              wh.field_b[AccountValidationError.field_a].field_c = 0.0;
-              wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
-              wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
-              wh.field_b[AccountValidationError.field_a].field_e = 0;
-              wh.field_b[AccountValidationError.field_a].field_h = 1;
-              wh.field_b[AccountValidationError.field_a].field_i = 0;
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c = 0.0;
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_j.setCoordinates(55, 8360, 83);
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_e = 0;
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_h = 1;
+              DestructibleTileSupport.field_b[AccountValidationError.field_a].field_i = 0;
               AccountValidationError.field_a = AccountValidationError.field_a + 1;
             }
             if (MissionSelectionAndResourceAccess.field_c == 5) {
               for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
                 for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
-                  wh.field_b[AccountValidationError.field_a].field_c = 0.0;
-                  wh.field_b[AccountValidationError.field_a].field_j.setCoordinates(var6Lifetime1 + 35, 8360, 36 + var7Lifetime1);
-                  wh.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
-                  wh.field_b[AccountValidationError.field_a].field_e = 0;
-                  wh.field_b[AccountValidationError.field_a].field_h = 3;
-                  wh.field_b[AccountValidationError.field_a].field_i = 1;
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_c = 0.0;
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_j.setCoordinates(var6Lifetime1 + 35, 8360, 36 + var7Lifetime1);
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_l.setCoordinates(0.0, 0.0, 1);
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_e = 0;
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_h = 3;
+                  DestructibleTileSupport.field_b[AccountValidationError.field_a].field_i = 1;
                   AccountValidationError.field_a = AccountValidationError.field_a + 1;
                 }
               }
@@ -362,12 +362,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ActiveMissionAndAudioState.field_g.initializeMission(0);
           }
           RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
-          wh.field_f = true;
+          DestructibleTileSupport.field_f = true;
           if (!om.field_b) {
-            if (VolumeRampingMidiPcmStream.field_ab.a(FieldValidationStatus.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
-              VolumeRampingMidiPcmStream.field_ab.d(64);
+            if (VolumeRampingMidiPcmStream.field_ab.matchesMission(FieldValidationStatus.field_c, -28, MissionSelectionAndResourceAccess.field_c)) {
+              VolumeRampingMidiPcmStream.field_ab.restoreCheckpoint(64);
             } else {
-              VolumeRampingMidiPcmStream.field_ab.c(-32238);
+              VolumeRampingMidiPcmStream.field_ab.saveCheckpoint(-32238);
             }
           }
           return;

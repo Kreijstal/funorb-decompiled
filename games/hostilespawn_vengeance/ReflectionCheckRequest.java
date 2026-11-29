@@ -50,7 +50,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           DropTargetWidgetContainer.field_I = LinkTextWidgetRenderer.field_b;
           ValidationStatusIcon.field_H = null;
           EncodedNameCredentials.field_o = param2;
-          ia.field_h = param1;
+          MissionCheckpointState.field_h = param1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -221,8 +221,8 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  if (!HostileRevenantMissionScript.a(var22, (byte) 43, var26, var13, var20, var9, var24, var15, var7)) {
-                    stackIn_47_0 = (HostileRevenantMissionScript.a(var26, (byte) 43, var22, var13, var20, var9, var24, var15, var7)) ? 1 : 0;
+                  if (!HostileRevenantMissionScript.segmentsIntersectStrictly(var22, (byte) 43, var26, var13, var20, var9, var24, var15, var7)) {
+                    stackIn_47_0 = (HostileRevenantMissionScript.segmentsIntersectStrictly(var26, (byte) 43, var22, var13, var20, var9, var24, var15, var7)) ? 1 : 0;
                   } else {
                     stackIn_47_0 = 1;
                   }

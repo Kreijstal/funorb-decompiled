@@ -86,7 +86,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(int param0, WorldEntity param1) {
+    final static void replaceEntityWithExplosion(int param0, WorldEntity param1) {
         try {
           if (PendingByteArrayRead.field_l == 1 &&
             ArchiveNetworkClient.d((byte) 90)) {
@@ -99,7 +99,7 @@ final class AccountServiceResult {
           AlphaWidgetContainer.field_F[ib.field_c].field_h = 1;
           AlphaWidgetContainer.field_F[ib.field_c].field_i = 12;
           ib.field_c = ib.field_c + 1;
-          CredentialPayloadWriter.a((byte) 64, param1);
+          CredentialPayloadWriter.applyNearbyPlayerKnockback((byte) 64, param1);
           LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, param0, param1.field_l, 31);
           param1.field_i = -1;
         } catch (RuntimeException runtimeException) {

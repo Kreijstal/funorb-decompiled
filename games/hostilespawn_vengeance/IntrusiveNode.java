@@ -10,7 +10,7 @@ class IntrusiveNode {
     long field_c;
     static int field_e;
 
-    final static void a(int param0, int param1, int param2, WorldObject param3) {
+    final static void drawShrinkingWorldEffect(int param0, int param1, int param2, WorldObject param3) {
         int var4_int = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -43,7 +43,7 @@ class IntrusiveNode {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void updateTooltipState(String param0, byte param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_41_0 = null;
         StringBuilder stackIn_41_1 = null;

@@ -17,7 +17,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_F;
     static int field_H;
 
-    final static void a(WorldObject param0, int param1) {
+    final static void advanceEightTickEffect(WorldObject param0, int param1) {
         if (param1 != -2312) {
           return;
         }

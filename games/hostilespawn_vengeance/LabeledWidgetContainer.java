@@ -24,7 +24,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static double a(int param0, WorldObject param1, WorldObject param2) {
+    final static double getWorldObjectHeading(int param0, WorldObject param1, WorldObject param2) {
         RuntimeException var3 = null;
         double stackIn_3_0 = 0.0;
         RuntimeException stackIn_6_0 = null;
@@ -74,7 +74,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void toggleFullscreenNotice(boolean param0, byte param1) {
         if (param1 > -63) {
           field_M = 78;
           if (ImageProducerRasterBuffer.field_q != null) {

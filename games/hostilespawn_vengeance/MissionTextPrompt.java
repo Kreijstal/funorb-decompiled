@@ -214,7 +214,7 @@ final class MissionTextPrompt {
         if (0 > var2 + (var4 + 8)) {
           var6 = 0;
           if (var6 != 0) {
-            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            EntityTypeAndRenderSupport.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -226,7 +226,7 @@ final class MissionTextPrompt {
         if (640 < var2 - 8) {
           var6 = 0;
           if (var6 != 0) {
-            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            EntityTypeAndRenderSupport.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -238,7 +238,7 @@ final class MissionTextPrompt {
         if (8 + (var5 + var3) < 0) {
           var6 = 0;
           if (var6 != 0) {
-            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            EntityTypeAndRenderSupport.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -250,7 +250,7 @@ final class MissionTextPrompt {
         if (-8 + var3 > 480) {
           var6 = 0;
           if (var6 != 0) {
-            ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+            EntityTypeAndRenderSupport.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
             this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
           }
           if (!this.field_e) {
@@ -260,7 +260,7 @@ final class MissionTextPrompt {
           return var6 != 0;
         }
         if (var6 != 0) {
-          ni.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
+          EntityTypeAndRenderSupport.drawShadedPromptFrame(-87, 16 + var4, 256, -8 + var3, var5 + 16, -8 + var2);
           this.field_i.drawParagraph(this.field_k, var2, -6 + var3, var4, var5, this.field_c, -1, 0, 1, this.field_b);
         }
         if (!this.field_e) {

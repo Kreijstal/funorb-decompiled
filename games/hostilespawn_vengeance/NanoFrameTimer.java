@@ -72,7 +72,7 @@ final class NanoFrameTimer extends FrameTimer {
                         if (var13.field_I <= 0) {
                           stackIn_26_0 = MissionSelectionAndResourceAccess.field_d;
                         } else {
-                          stackIn_26_0 = ia.field_l[12];
+                          stackIn_26_0 = MissionCheckpointState.field_l[12];
                         }
                         ((RgbSprite) (Object) stackIn_26_0).a(true, 128, (int)var13.field_c, var5 - 8, -8 + var6);
                       } else {
@@ -105,7 +105,7 @@ final class NanoFrameTimer extends FrameTimer {
                         var13.field_u.a(true, 128, (int)var13.field_c, var5, var6);
                       }
                     } else {
-                      ia.field_l[13].a((double)var6, (double)var5, false, var13.field_c, 128);
+                      MissionCheckpointState.field_l[13].a((double)var6, (double)var5, false, var13.field_c, 128);
                     }
                   }
                   if (246 == var13.field_i) {
@@ -205,7 +205,7 @@ final class NanoFrameTimer extends FrameTimer {
                     (decompiledFrameRemainder0 = !(var5 > 736)) &&
                     (decompiledFrameRemainder0 = !(576 < var6))) {
                     if (0 < var14.field_I) {
-                      stackIn_95_0 = ia.field_l[12];
+                      stackIn_95_0 = MissionCheckpointState.field_l[12];
                     } else {
                       stackIn_95_0 = MissionSelectionAndResourceAccess.field_d;
                     }
@@ -221,7 +221,7 @@ final class NanoFrameTimer extends FrameTimer {
                       (decompiledFrameRemainder0 = !(var6 < -96)) &&
                       (decompiledFrameRemainder0 = !(var5 > 736)) &&
                       (decompiledFrameRemainder0 = !(var6 > 576))) {
-                      ia.field_l[10].a(true, 128, (int)var14.field_c, var5, var6);
+                      MissionCheckpointState.field_l[10].a(true, 128, (int)var14.field_c, var5, var6);
                     }
                   }
                 }
@@ -235,7 +235,7 @@ final class NanoFrameTimer extends FrameTimer {
                     -96 <= var6 &&
                     var5 <= 736 &&
                     var6 <= 576) {
-                    ia.field_l[13].a(true, 128, 0, var5, var6);
+                    MissionCheckpointState.field_l[13].a(true, 128, 0, var5, var6);
                   }
                 } else {
                   if (var14.field_u != null &&

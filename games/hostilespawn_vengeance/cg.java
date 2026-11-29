@@ -154,7 +154,7 @@ final class cg {
             ClientLookupTables.field_h.updateMenuTick(LogoMesh.field_o, CachedArchiveSource.field_m, MousePositionAndCp1252Input.field_c, -99);
           }
           if (PendingIntegerArrayRequest.field_o) {
-            LabeledWidgetContainer.a(false, (byte) -64);
+            LabeledWidgetContainer.toggleFullscreenNotice(false, (byte) -64);
             PendingIntegerArrayRequest.field_o = false;
           }
           if (param0 != -27587) {
