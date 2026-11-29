@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ql extends am {
-    static ed field_u;
+    static RotationQuaternion field_u;
     static qd field_s;
     static boolean field_t;
 
@@ -110,7 +110,7 @@ final class ql extends am {
           }
         }
         if (param0 != -29116) {
-          field_u = (ed) null;
+          field_u = (RotationQuaternion) null;
         }
         return var3;
     }
@@ -128,7 +128,7 @@ final class ql extends am {
             this.field_p = stackIn_5_1;
           }
           if (param1 != 35) {
-            field_u = (ed) null;
+            field_u = (RotationQuaternion) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -149,7 +149,7 @@ final class ql extends am {
         try {
           TextHotspotBounds.field_l = param2;
           if (param0 != -1618866100) {
-            field_u = (ed) null;
+            field_u = (RotationQuaternion) null;
           }
           TextHotspotBounds.field_l.addChildStream(Torquing.field_v);
           ti.field_e = param1;
@@ -309,7 +309,7 @@ final class ql extends am {
     }
 
     static {
-        field_u = new ed();
+        field_u = new RotationQuaternion();
         field_s = new qd();
     }
 }

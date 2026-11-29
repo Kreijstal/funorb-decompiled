@@ -191,13 +191,13 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         var7 = Torquing.field_u;
         try {
           if (qd.field_d == 2 &&
-            1000.0 < ap.a(param2, 3, param2, 3)) {
+            1000.0 < VectorMath3D.dotProduct3(param2, 3, param2, 3)) {
             if (param1) {
               var5_int = 11;
             } else {
               var5_int = (param3 != 0.0) ? 1 : 0;
             }
-            var6 = (int)Math.sqrt(-1000.0 + ap.a(param2, 3, param2, 3)) * 96 >> 7;
+            var6 = (int)Math.sqrt(-1000.0 + VectorMath3D.dotProduct3(param2, 3, param2, 3)) * 96 >> 7;
             if (255 < var6) {
               var6 = 255;
             }

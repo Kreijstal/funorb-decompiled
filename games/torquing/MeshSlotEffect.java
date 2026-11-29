@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kg {
+final class MeshSlotEffect {
     private SceneMeshBatch field_d;
     private int field_b;
     static nh field_c;
     LitModelMesh field_a;
 
-    final static boolean a(int[] param0, byte param1) {
+    final static boolean pollSimulatedPacketDelay(int[] param0, byte param1) {
         int var5_int = 0;
         int var6 = 0;
         int stackIn_20_0 = 0;
@@ -112,14 +112,14 @@ final class kg {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetMouseInputQueue(int param0) {
         MouseInputHandler.field_e = new IntrusiveDeque();
         if (param0 < 81) {
           field_c = (nh) null;
         }
     }
 
-    final void a(boolean param0) {
+    final void advanceAndExpireMeshEffect(boolean param0) {
         short dupTemp$0 = 0;
         if (this.field_a != null) {
           dupTemp$0 = (short)(this.field_a.field_z[0] + 1);
@@ -134,7 +134,7 @@ final class kg {
         }
     }
 
-    kg(SceneMeshBatch param0, int param1, int param2) {
+    MeshSlotEffect(SceneMeshBatch param0, int param1, int param2) {
         MeshGeometry var4 = null;
         Model var5 = null;
         try {
@@ -153,7 +153,7 @@ final class kg {
         }
     }
 
-    final static int a(byte param0) {
+    final static int getStartupArchiveProgress(byte param0) {
         if (b.field_x < 2) {
           return 0;
         }
@@ -208,15 +208,15 @@ final class kg {
           }
         }
         if (param0 != 49) {
-          kg.a(49);
+          MeshSlotEffect.resetMouseInputQueue(49);
         }
         return 100;
     }
 
-    public static void b(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 != -64) {
           int[] var2 = (int[]) null;
-          kg.a((int[]) null, (byte) 104);
+          MeshSlotEffect.pollSimulatedPacketDelay((int[]) null, (byte) 104);
         }
         field_c = null;
     }

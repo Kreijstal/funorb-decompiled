@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class bc {
-    static ed field_a;
+    static RotationQuaternion field_a;
 
     abstract void a(PacketBuffer param0, byte param1);
 
@@ -17,7 +17,7 @@ abstract class bc {
     final static void a(java.applet.Applet param0, byte param1) {
         try {
           if (param1 != 108) {
-            field_a = (ed) null;
+            field_a = (RotationQuaternion) null;
           }
           ol.writeAppletSessionCookie("", true, param0);
           gq.reloadAppletPage(25530, param0);
@@ -29,6 +29,6 @@ abstract class bc {
     abstract gq a(boolean param0);
 
     static {
-        field_a = new ed();
+        field_a = new RotationQuaternion();
     }
 }

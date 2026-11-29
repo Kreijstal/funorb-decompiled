@@ -85,7 +85,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         RuntimeException var2_ref = null;
         var5 = Torquing.field_u;
         try {
-          if (null == ed.field_c) {
+          if (null == RotationQuaternion.field_c) {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
@@ -96,7 +96,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (param1 != 0) {
             field_A = (String) null;
           }
-          var3 = (ae) (ed.field_c.a((long)var2.hashCode(), param1 - 56));
+          var3 = (ae) (RotationQuaternion.field_c.a((long)var2.hashCode(), param1 - 56));
           while (true) {
             if (var3 == null) {
               return null;
@@ -107,7 +107,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var4 = var3.field_ob;
             }
             if (!var4.equals(var2)) {
-              var3 = (ae) (ed.field_c.b(-1));
+              var3 = (ae) (RotationQuaternion.field_c.b(-1));
               continue;
             }
             break;

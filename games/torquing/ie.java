@@ -46,7 +46,7 @@ final class ie {
         RuntimeException decompiledCaughtException = null;
         try {
           var11_int = 88 % ((51 - param10) / 58);
-          stackIn_1_0 = qa.a(param9 * 100, param0, param1 * 100, 100 * param6, param2 * 100, param5 * 100, (byte) -42, param4, param8, param3, param7 * 100);
+          stackIn_1_0 = TriangleContactSupport.findClosestTriangleContact(param9 * 100, param0, param1 * 100, 100 * param6, param2 * 100, param5 * 100, (byte) -42, param4, param8, param3, param7 * 100);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

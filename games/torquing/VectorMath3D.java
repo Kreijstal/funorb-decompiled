@@ -1,35 +1,35 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ap {
-    private static ed field_a;
+final class VectorMath3D {
+    private static RotationQuaternion field_a;
 
-    final static int a(int[] param0, int param1, int[] param2, int param3) {
+    final static int dotProduct3(int[] param0, int param1, int[] param2, int param3) {
         return param0[param1] * param2[param3] + param0[param1 + 1] * param2[param3 + 1] + param0[param1 + 2] * param2[param3 + 2];
     }
 
-    final static double a(double[] param0, int param1, double[] param2, int param3) {
+    final static double dotProduct3(double[] param0, int param1, double[] param2, int param3) {
         return param0[param1] * param2[param3] + param0[param1 + 1] * param2[param3 + 1] + param0[param1 + 2] * param2[param3 + 2];
     }
 
-    private final static double a(double[] param0, int param1, double param2, double param3, double param4) {
-        return ap.a(param0[param1], param0[param1 + 1], param0[param1 + 2], param2, param3, param4);
+    private final static double distanceBetweenPoints(double[] param0, int param1, double param2, double param3, double param4) {
+        return VectorMath3D.distanceBetweenPoints(param0[param1], param0[param1 + 1], param0[param1 + 2], param2, param3, param4);
     }
 
-    final static void a(double[] param0, double param1, double[] param2, double[] param3) {
+    final static void addScaledVector(double[] param0, double param1, double[] param2, double[] param3) {
         int var5 = 0;
         for (var5 = 0; var5 < param3.length; var5++) {
           param3[var5] = param0[var5] + param1 * param2[var5];
         }
     }
 
-    final static void a(int[] param0, int param1, int[] param2, int param3, int[] param4, int param5) {
+    final static void crossProductSecondByFirst(int[] param0, int param1, int[] param2, int param3, int[] param4, int param5) {
         param4[param5] = param0[param1 + 2] * param2[param3 + 1] - param0[param1 + 1] * param2[param3 + 2];
         param4[param5 + 1] = param0[param1] * param2[param3 + 2] - param0[param1 + 2] * param2[param3];
         param4[param5 + 2] = param0[param1 + 1] * param2[param3] - param0[param1] * param2[param3 + 1];
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, double param12, double param13, double param14) {
+    final static boolean isPointInsideProjectedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, double param12, double param13, double param14) {
         int stackIn_7_0 = 0;
         boolean stackIn_19_0 = false;
         int var18;
@@ -97,7 +97,7 @@ final class ap {
         return stackIn_19_0;
     }
 
-    final static void a(double param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, double param9, double param10, double param11, double[] param12) {
+    final static void findClosestPointOnTriangleEdges(double param0, double param1, double param2, double param3, double param4, double param5, double param6, double param7, double param8, double param9, double param10, double param11, double[] param12) {
         double var25;
         double var27;
         double var29;
@@ -113,13 +113,13 @@ final class ap {
         param12[3] = param0 - param6;
         param12[4] = param1 - param7;
         param12[5] = param2 - param8;
-        var25 = ap.a(param12, 0, param12, 3) / ap.a(param12, 0, param12, 0);
+        var25 = VectorMath3D.dotProduct3(param12, 0, param12, 3) / VectorMath3D.dotProduct3(param12, 0, param12, 0);
         var25 = Math.max(Math.min(var25, 1.0), 0.0);
         var27 = 1.0 - var25;
         param12[0] = param3 - param6;
         param12[1] = param4 - param7;
         param12[2] = param5 - param8;
-        var29 = ap.a(param12, 0, param12, 3) / ap.a(param12, 0, param12, 0);
+        var29 = VectorMath3D.dotProduct3(param12, 0, param12, 3) / VectorMath3D.dotProduct3(param12, 0, param12, 0);
         var29 = Math.max(Math.min(var29, 1.0), 0.0);
         var31 = 1.0 - var29;
         param12[0] = param9 - param3;
@@ -128,7 +128,7 @@ final class ap {
         param12[3] = param0 - param3;
         param12[4] = param1 - param4;
         param12[5] = param2 - param5;
-        var33 = ap.a(param12, 0, param12, 3) / ap.a(param12, 0, param12, 0);
+        var33 = VectorMath3D.dotProduct3(param12, 0, param12, 3) / VectorMath3D.dotProduct3(param12, 0, param12, 0);
         var33 = Math.max(Math.min(var33, 1.0), 0.0);
         var35 = 1.0 - var33;
         param12[0] = var27 * param6 + var25 * param9;
@@ -140,9 +140,9 @@ final class ap {
         param12[6] = var35 * param3 + var33 * param9;
         param12[7] = var35 * param4 + var33 * param10;
         param12[8] = var35 * param5 + var33 * param11;
-        var37 = ap.a(param12, 0, param0, param1, param2);
-        var39 = ap.a(param12, 3, param0, param1, param2);
-        var41 = ap.a(param12, 6, param0, param1, param2);
+        var37 = VectorMath3D.distanceBetweenPoints(param12, 0, param0, param1, param2);
+        var39 = VectorMath3D.distanceBetweenPoints(param12, 3, param0, param1, param2);
+        var41 = VectorMath3D.distanceBetweenPoints(param12, 6, param0, param1, param2);
         if (!(var37 < var39)) {
           if (var39 < var41) {
             param12[0] = param12[3];
@@ -163,15 +163,15 @@ final class ap {
         param12[3] = var41;
     }
 
-    final static double b(double[] param0, int param1, double[] param2, int param3) {
-        return ap.a(param0[param1], param0[param1 + 1], param0[param1 + 2], param2[param3], param2[param3 + 1], param2[param3 + 2]);
+    final static double distanceBetweenPoints(double[] param0, int param1, double[] param2, int param3) {
+        return VectorMath3D.distanceBetweenPoints(param0[param1], param0[param1 + 1], param0[param1 + 2], param2[param3], param2[param3 + 1], param2[param3 + 2]);
     }
 
-    final static int[] a(int[] param0, int[] param1) {
-        return ap.a(param0, param1[0], param1[1], param1[2]);
+    final static int[] buildFixedPointRotation(int[] param0, int[] param1) {
+        return VectorMath3D.buildFixedPointRotation(param0, param1[0], param1[1], param1[2]);
     }
 
-    final static void a(double[] param0, int param1) {
+    final static void normalizeVector3(double[] param0, int param1) {
         double var2 = param0[param1];
         double var4 = param0[param1 + 1];
         double var6 = param0[param1 + 2];
@@ -185,7 +185,7 @@ final class ap {
         param0[param1 + 2] = var6 / var8;
     }
 
-    private final static int[] a(int[] param0, int param1, int param2, int param3) {
+    private final static int[] buildFixedPointRotation(int[] param0, int param1, int param2, int param3) {
         if (param0 == null) {
           param0 = new int[12];
         }
@@ -198,13 +198,13 @@ final class ap {
         int var7 = TriangleRasterizer.field_o[param2];
         int var8 = TriangleRasterizer.field_l[param3];
         int var9 = TriangleRasterizer.field_o[param3];
-        ap.a(param0, 3, 65536, 0, 0, param1, param2, param3, var4, var5, var6, var7, var8, var9);
-        ap.a(param0, 6, 0, 65536, 0, param1, param2, param3, var4, var5, var6, var7, var8, var9);
-        ap.a(param0, 9, 0, 0, 65536, param1, param2, param3, var4, var5, var6, var7, var8, var9);
+        VectorMath3D.rotateFixedPointVector(param0, 3, 65536, 0, 0, param1, param2, param3, var4, var5, var6, var7, var8, var9);
+        VectorMath3D.rotateFixedPointVector(param0, 6, 0, 65536, 0, param1, param2, param3, var4, var5, var6, var7, var8, var9);
+        VectorMath3D.rotateFixedPointVector(param0, 9, 0, 0, 65536, param1, param2, param3, var4, var5, var6, var7, var8, var9);
         return param0;
     }
 
-    private final static double a(double param0, double param1, double param2, double param3, double param4, double param5) {
+    private final static double distanceBetweenPoints(double param0, double param1, double param2, double param3, double param4, double param5) {
         double var12 = param0 - param3;
         double var14 = param1 - param4;
         double var16 = param2 - param5;
@@ -215,14 +215,14 @@ final class ap {
         field_a = null;
     }
 
-    final static void a(double param0, double[] param1, double[] param2) {
+    final static void accumulateScaledVector(double param0, double[] param1, double[] param2) {
         int var4 = 0;
         for (var4 = 0; var4 < param2.length; var4++) {
           param2[var4] = param2[var4] + param0 * param1[var4];
         }
     }
 
-    private final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void rotateFixedPointVector(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int var14 = 0;
         int var14Lifetime1;
         int var14Lifetime2;
@@ -252,14 +252,14 @@ final class ap {
         param0[param1 + 2] = param4;
     }
 
-    final static void a(double[] param0, int param1, double[] param2, int param3, double[] param4, int param5, double param6) {
+    final static void computeQuaternionRate(double[] param0, int param1, double[] param2, int param3, double[] param4, int param5, double param6) {
         double[] var10_ref_double__ = null;
         int var11 = 0;
         double[] var16 = null;
         int var13_int = 0;
         double[] var14 = null;
         int var15 = 0;
-        double var8 = ap.a(param2, param3, param2, param3);
+        double var8 = VectorMath3D.dotProduct3(param2, param3, param2, param3);
         if (var8 < 1e-16) {
           var10_ref_double__ = param4;
           var11 = param5;
@@ -275,14 +275,14 @@ final class ap {
           return;
         }
         double var10 = Math.sqrt(var8);
-        field_a.a(param2[param3] / var10, param2[param3 + 1] / var10, param2[param3 + 2] / var10, (byte) 76, -var10 * param6);
-        ed var17 = ql.field_u;
-        ed var18 = var17;
+        field_a.setFromAxisAngle(param2[param3] / var10, param2[param3 + 1] / var10, param2[param3 + 2] / var10, (byte) 76, -var10 * param6);
+        RotationQuaternion var17 = ql.field_u;
+        RotationQuaternion var18 = var17;
         var17.field_a = param0[param1];
         var17.field_d = param0[param1 + 1];
         var17.field_b = param0[param1 + 2];
         var17.field_e = param0[param1 + 3];
-        var18.a(field_a, 65536);
+        var18.multiplyAndNormalize(field_a, 65536);
         double var13 = 1.0 / param6;
         param4[param5] = (var17.field_a - param0[param1]) * var13;
         param4[param5 + 1] = (var17.field_d - param0[param1 + 1]) * var13;
@@ -290,13 +290,13 @@ final class ap {
         param4[param5 + 3] = (var17.field_e - param0[param1 + 3]) * var13;
     }
 
-    final static void a(double[] param0, int param1, double[] param2, int param3, double[] param4, int param5) {
+    final static void crossProductSecondByFirst(double[] param0, int param1, double[] param2, int param3, double[] param4, int param5) {
         param4[param5] = param0[param1 + 2] * param2[param3 + 1] - param0[param1 + 1] * param2[param3 + 2];
         param4[param5 + 1] = param0[param1] * param2[param3 + 2] - param0[param1 + 2] * param2[param3];
         param4[param5 + 2] = param0[param1 + 1] * param2[param3] - param0[param1] * param2[param3 + 1];
     }
 
     static {
-        field_a = new ed();
+        field_a = new RotationQuaternion();
     }
 }

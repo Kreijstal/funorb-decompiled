@@ -3378,31 +3378,31 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "mustlogin3,1");
                 if (var2 != null) {
-                  qa.field_m[1] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[1] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,2");
                 if (null != var2) {
-                  qa.field_m[2] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[2] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,3");
                 if (null != var2) {
-                  qa.field_m[3] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[3] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,4");
                 if (null != var2) {
-                  qa.field_m[4] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[4] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,5");
                 if (null != var2) {
-                  qa.field_m[5] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[5] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,6");
                 if (var2 != null) {
-                  qa.field_m[6] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[6] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "mustlogin3,7");
                 if (null != var2) {
-                  qa.field_m[7] = SecondaryNodeDeque.a(var2, false);
+                  TriangleContactSupport.field_m[7] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "discard");
                 if (var2 != null) {

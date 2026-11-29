@@ -880,7 +880,7 @@ final class ee extends am {
           for (var8_int = 0; var8_int < FramedPanelLayer.field_i; var8_int++) {
             TranslucentSpriteLayer.field_f[var8_int] = new double[3];
             field_t[var8_int] = hj.a(param2, TranslucentSpriteLayer.field_f[var8_int], 0, ie.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
-            var9_double = Math.sqrt(ap.a(ie.field_a[var8_int], 0, ie.field_a[var8_int], 0));
+            var9_double = Math.sqrt(VectorMath3D.dotProduct3(ie.field_a[var8_int], 0, ie.field_a[var8_int], 0));
             if (0.0 != var9_double) {
               dupTemp$3 = ie.field_a[var8_int];
               dupTemp$3[0] = dupTemp$3[0] / var9_double;
@@ -898,7 +898,7 @@ final class ee extends am {
             go.field_w[var8_int] = -var9_double;
             vf.field_e[var8_int] = (-param3 + SpriteBase.field_f[var8_int][3]) / param4;
           }
-          bd.field_y = Math.sqrt(ap.a(param2, 3, param2, 3));
+          bd.field_y = Math.sqrt(VectorMath3D.dotProduct3(param2, 3, param2, 3));
           vf.field_e[8] = -bd.field_y;
           if (param5 < 44) {
             field_s = true;
@@ -914,8 +914,8 @@ final class ee extends am {
           }
           for (var8_intLifetime1 = 0; FramedPanelLayer.field_i > var8_intLifetime1; var8_intLifetime1++) {
             for (var9 = 0; FramedPanelLayer.field_i > var9; var9++) {
-              jl.field_O[var8_intLifetime1][var9] = ap.a(ie.field_a[var8_intLifetime1], 0, ie.field_a[var9], 0);
-              ByteArrayPoolSupport.field_a[var8_intLifetime1][var9] = ap.a(SpriteBase.field_f[var8_intLifetime1], 6, SpriteBase.field_f[var9], 6);
+              jl.field_O[var8_intLifetime1][var9] = VectorMath3D.dotProduct3(ie.field_a[var8_intLifetime1], 0, ie.field_a[var9], 0);
+              ByteArrayPoolSupport.field_a[var8_intLifetime1][var9] = VectorMath3D.dotProduct3(SpriteBase.field_f[var8_intLifetime1], 6, SpriteBase.field_f[var9], 6);
             }
             var12 = jl.field_O[var8_intLifetime1];
             var10 = var8_intLifetime1;

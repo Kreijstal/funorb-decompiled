@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa extends IntrusiveNode {
+final class TriangleContactSupport extends IntrusiveNode {
     static String[] field_k;
     static String field_j;
     static String[] field_m;
     static int field_l;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_m = null;
         field_j = null;
         if (param0 < 66) {
-          qa.a((byte) 106);
+          TriangleContactSupport.finishAccountDialog((byte) 106);
           field_k = null;
           return;
         }
         field_k = null;
     }
 
-    final static void a(byte param0) {
+    final static void finishAccountDialog(byte param0) {
         int var1;
         int var2;
         var2 = Torquing.field_u;
@@ -50,7 +50,7 @@ final class qa extends IntrusiveNode {
         return;
     }
 
-    final static double[] a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8, double[] param9, int param10) {
+    final static double[] findClosestTriangleContact(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7, int param8, double[] param9, int param10) {
         double[] var11 = null;
         RuntimeException var11_ref = null;
         double[] var12 = null;
@@ -93,12 +93,12 @@ final class qa extends IntrusiveNode {
           var12[5] = (double)(-param3 + param4);
           var12[1] = (double)(param8 - param1);
           var12[2] = (double)(-param3 + param2);
-          ap.a(var29, 0, var29, 3, var30, 9);
-          ap.a(var30, 9);
+          VectorMath3D.crossProductSecondByFirst(var29, 0, var29, 3, var30, 9);
+          VectorMath3D.normalizeVector3(var30, 9);
           var12[2] = (double)(-param3) + param9[2];
           var12[1] = (double)(-param1) + param9[1];
           var12[0] = (double)(-param10) + param9[0];
-          var13 = ap.a(var29, 0, var30, 9);
+          var13 = VectorMath3D.dotProduct3(var29, 0, var30, 9);
           var12[3] = -(var13 * var30[9]) + param9[0];
           var12[4] = -(var13 * var30[10]) + param9[1];
           var12[5] = param9[2] - var13 * var30[11];
@@ -109,13 +109,13 @@ final class qa extends IntrusiveNode {
           var19 = -param1 + param7;
           if (param6 >= -24) {
             var24 = (double[]) null;
-            qa.a(71, -82, 59, 85, 8, 90, (byte) -64, -61, -48, (double[]) null, 62);
+            TriangleContactSupport.findClosestTriangleContact(71, -82, 59, 85, 8, 90, (byte) -64, -61, -48, (double[]) null, 62);
           }
           var20 = param4 - param3;
           var21 = -(var20 * var16) + var19 * var17;
           var22 = var15 * var20 - var18 * var17;
           var23 = -(var15 * var19) + var18 * var16;
-          if (ap.a(param0, param8, param2, param10, param1, param3, param5, param7, param4, var21, var22, var23, var29[3], var29[4], var29[5])) {
+          if (VectorMath3D.isPointInsideProjectedTriangle(param0, param8, param2, param10, param1, param3, param5, param7, param4, var21, var22, var23, var29[3], var29[4], var29[5])) {
             var11[2] = var29[5];
             var11[1] = var29[4];
             var11[0] = var29[3];
@@ -124,11 +124,11 @@ final class qa extends IntrusiveNode {
             var11[7] = var31[10];
             var11[6] = var31[9];
           } else {
-            ap.a(param9[0], param9[1], param9[2], (double)param0, (double)param8, (double)param2, (double)param10, (double)param1, (double)param3, (double)param5, (double)param7, (double)param4, var30);
+            VectorMath3D.findClosestPointOnTriangleEdges(param9[0], param9[1], param9[2], (double)param0, (double)param8, (double)param2, (double)param10, (double)param1, (double)param3, (double)param5, (double)param7, (double)param4, var30);
             var25[8] = -var30[2] + param9[2];
             var25[6] = param9[0] - var30[0];
             var25[7] = param9[1] - var30[1];
-            ap.a(var30, 6);
+            VectorMath3D.normalizeVector3(var30, 6);
           }
           stackIn_6_0 = var11;
           return stackIn_6_0;
@@ -146,7 +146,7 @@ final class qa extends IntrusiveNode {
         }
     }
 
-    private qa() throws Throwable {
+    private TriangleContactSupport() throws Throwable {
         throw new Error();
     }
 

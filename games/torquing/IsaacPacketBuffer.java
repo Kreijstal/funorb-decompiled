@@ -245,7 +245,7 @@ final class IsaacPacketBuffer extends PacketBuffer {
 
     final static void a(int param0, double[] param1) {
         double var4 = 0.0;
-        double var2_double = ap.a(param1, 10, param1, 10);
+        double var2_double = VectorMath3D.dotProduct3(param1, 10, param1, 10);
         if (param0 != 3) {
           return;
         }

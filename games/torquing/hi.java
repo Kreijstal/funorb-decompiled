@@ -30,7 +30,7 @@ final class hi {
           if (cn.field_b != 2) {
             return 0;
           }
-          if (!LevelRun.a((byte) 83, this.field_e)) {
+          if (!LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
             return 0;
           }
           return 1;
@@ -45,7 +45,7 @@ final class hi {
           if (cn.field_b != 2) {
             return 0;
           }
-          if (!LevelRun.a((byte) 83, this.field_e)) {
+          if (!LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
             return 0;
           }
           return 1;
@@ -59,7 +59,7 @@ final class hi {
         if (cn.field_b != 2) {
           return 0;
         }
-        if (LevelRun.a((byte) 83, this.field_e)) {
+        if (LevelRun.hasNameListEntry((byte) 83, this.field_e)) {
           return 1;
         }
         return 0;

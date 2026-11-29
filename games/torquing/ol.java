@@ -57,7 +57,7 @@ final class ol {
             return;
           }
           if (!(0.0 > param0[3]) &&
-            !(ap.a(param0, 6, param0, 9) < 0.0)) {
+            !(VectorMath3D.dotProduct3(param0, 6, param0, 9) < 0.0)) {
             if (param0[9] == param0[6]) {
               if (param0[10] == param0[7]) {
                 stackIn_16_0 = (param0[8] != param0[11]) ? 1 : 0;

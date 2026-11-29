@@ -35,9 +35,9 @@ final class ej implements lm {
         field_g[0] = (double)param0 - this.field_e;
         field_g[1] = (double)param1 - this.field_v;
         field_g[2] = (double)param2 - this.field_f;
-        if (ap.a(field_g, 0, field_n, 0) > 0.0) {
-          ap.a(field_g, 0, field_n, 0, field_g, 3);
-          var4 = ap.a(field_g, 3, field_g, 3);
+        if (VectorMath3D.dotProduct3(field_g, 0, field_n, 0) > 0.0) {
+          VectorMath3D.crossProductSecondByFirst(field_g, 0, field_n, 0, field_g, 3);
+          var4 = VectorMath3D.dotProduct3(field_g, 3, field_g, 3);
           if (var4 < this.field_A) {
             return 2;
           }
@@ -68,11 +68,11 @@ final class ej implements lm {
         field_g[6] = (double)param9;
         field_g[7] = (double)param10;
         field_g[8] = (double)param11;
-        var13 = ap.a(field_g, 6, field_n, 0);
+        var13 = VectorMath3D.dotProduct3(field_g, 6, field_n, 0);
         field_g[0] = (double)param3 - this.field_e;
         field_g[1] = (double)param4 - this.field_v;
         field_g[2] = (double)param5 - this.field_f;
-        var15 = ap.a(field_g, 6, field_g, 0) / var13;
+        var15 = VectorMath3D.dotProduct3(field_g, 6, field_g, 0) / var13;
         if (!Double.isInfinite(var15) &&
           !Double.isNaN(var15)) {
           var17 = Math.abs(field_g[6]);
@@ -214,17 +214,17 @@ final class ej implements lm {
         var5[0] = param0[0] - param0[2];
         var5[1] = param1[0] - param1[2];
         var5[2] = param2[0] - param2[2];
-        this.field_p = ap.a(var12, 0, var6, 0);
-        ap.a(var12, 0, var6, 0, var12, 3);
+        this.field_p = VectorMath3D.dotProduct3(var12, 0, var6, 0);
+        VectorMath3D.crossProductSecondByFirst(var12, 0, var6, 0, var12, 3);
         var5[0] = param0[1] - param0[2];
         var5[1] = param1[1] - param1[2];
         var5[2] = param2[1] - param2[2];
-        this.field_h = ap.a(var12, 0, var6, 0);
-        ap.a(var12, 0, var6, 0, var12, 6);
+        this.field_h = VectorMath3D.dotProduct3(var12, 0, var6, 0);
+        VectorMath3D.crossProductSecondByFirst(var12, 0, var6, 0, var12, 6);
         var5[0] = param0[2] - (int)(1.0 + this.field_e);
         var5[1] = param1[2] - (int)(-1.0 + this.field_v);
         var5[2] = param2[2] - (int)(1.0 + this.field_f);
-        int var7 = ke.bitLength(ap.a(var12, 0, var12, 0), (byte) -97);
+        int var7 = ke.bitLength(VectorMath3D.dotProduct3(var12, 0, var12, 0), (byte) -97);
         if (var7 % 2 == 0) {
           var8 = 1 << var7 / 2;
         } else {
@@ -237,18 +237,18 @@ final class ej implements lm {
         var5[0] = var9 * param0[2] - (int)(0.5 + (double)var9 * this.field_e);
         var5[1] = var9 * param1[2] - (int)(-0.5 + (double)var9 * this.field_v);
         var5[2] = var9 * param2[2] - (int)(0.5 + (double)var9 * this.field_f);
-        this.field_x = ap.a(var12, 0, var6, 0) / var9 * param3;
-        ap.a(var12, 0, var6, 0, var12, 9);
+        this.field_x = VectorMath3D.dotProduct3(var12, 0, var6, 0) / var9 * param3;
+        VectorMath3D.crossProductSecondByFirst(var12, 0, var6, 0, var12, 9);
         var5[9] = var5[9] / var9;
         var5[10] = var5[10] / var9;
         var5[11] = var5[11] / var9;
         int var10 = 289;
-        this.field_s = ap.a(var12, 3, var12, 3) / var10;
-        this.field_i = ap.a(var12, 6, var12, 6) / var10;
-        this.field_u = ap.a(var12, 9, var12, 9) / var10;
-        this.field_m = 2 * ap.a(var12, 3, var12, 6) / var10;
-        this.field_b = 2 * ap.a(var12, 3, var12, 9) / var10;
-        this.field_q = 2 * ap.a(var12, 6, var12, 9) / var10;
+        this.field_s = VectorMath3D.dotProduct3(var12, 3, var12, 3) / var10;
+        this.field_i = VectorMath3D.dotProduct3(var12, 6, var12, 6) / var10;
+        this.field_u = VectorMath3D.dotProduct3(var12, 9, var12, 9) / var10;
+        this.field_m = 2 * VectorMath3D.dotProduct3(var12, 3, var12, 6) / var10;
+        this.field_b = 2 * VectorMath3D.dotProduct3(var12, 3, var12, 9) / var10;
+        this.field_q = 2 * VectorMath3D.dotProduct3(var12, 6, var12, 9) / var10;
         this.field_z = param3;
     }
 
@@ -256,21 +256,21 @@ final class ej implements lm {
         field_g[0] = (double)(param0 - param6);
         field_g[1] = (double)(param1 - param7);
         field_g[2] = (double)(param2 - param8);
-        ap.a(field_g, 0, field_n, 0, field_g, 3);
+        VectorMath3D.crossProductSecondByFirst(field_g, 0, field_n, 0, field_g, 3);
         field_g[0] = (double)(param3 - param6);
         field_g[1] = (double)(param4 - param7);
         field_g[2] = (double)(param5 - param8);
-        ap.a(field_g, 0, field_n, 0, field_g, 6);
+        VectorMath3D.crossProductSecondByFirst(field_g, 0, field_n, 0, field_g, 6);
         field_g[0] = (double)param6 - this.field_e;
         field_g[1] = (double)param7 - this.field_v;
         field_g[2] = (double)param8 - this.field_f;
-        ap.a(field_g, 0, field_n, 0, field_g, 9);
-        this.field_t = ap.a(field_g, 3, field_g, 3);
-        this.field_c = ap.a(field_g, 6, field_g, 6);
-        this.field_y = ap.a(field_g, 9, field_g, 9);
-        this.field_d = 2.0 * ap.a(field_g, 3, field_g, 6);
-        this.field_k = 2.0 * ap.a(field_g, 3, field_g, 9);
-        this.field_l = 2.0 * ap.a(field_g, 6, field_g, 9);
+        VectorMath3D.crossProductSecondByFirst(field_g, 0, field_n, 0, field_g, 9);
+        this.field_t = VectorMath3D.dotProduct3(field_g, 3, field_g, 3);
+        this.field_c = VectorMath3D.dotProduct3(field_g, 6, field_g, 6);
+        this.field_y = VectorMath3D.dotProduct3(field_g, 9, field_g, 9);
+        this.field_d = 2.0 * VectorMath3D.dotProduct3(field_g, 3, field_g, 6);
+        this.field_k = 2.0 * VectorMath3D.dotProduct3(field_g, 3, field_g, 9);
+        this.field_l = 2.0 * VectorMath3D.dotProduct3(field_g, 6, field_g, 9);
     }
 
     ej(double param0, double param1, double param2, double param3) {

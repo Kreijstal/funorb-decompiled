@@ -67,10 +67,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var4 += 2;
         }
         if (!param3) {
-          return qa.field_m[var4];
+          return TriangleContactSupport.field_m[var4];
         }
         var4++;
-        return qa.field_m[var4];
+        return TriangleContactSupport.field_m[var4];
     }
 
     public final void update(java.awt.Graphics param0) {

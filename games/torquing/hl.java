@@ -58,12 +58,12 @@ final class hl {
             UiWidget.a(param4, param10, -128, param6, param1, param0, param5, mf.field_z, hf.field_b, param2);
             if (1 != qd.field_d &&
               qd.field_d != 3) {
-              ap.a(param0 / (double)var19[var17], hf.field_b, var21);
-              ap.a(param9, param0 / (double)var15[var17], hf.field_b, mf.field_z);
+              VectorMath3D.accumulateScaledVector(param0 / (double)var19[var17], hf.field_b, var21);
+              VectorMath3D.addScaledVector(param9, param0 / (double)var15[var17], hf.field_b, mf.field_z);
               IsaacPacketBuffer.a(param3 ^ -6073, mf.field_z);
               continue;
             }
-            ap.a(mf.field_z, param0, hf.field_b, var21);
+            VectorMath3D.addScaledVector(mf.field_z, param0, hf.field_b, var21);
             break;
           }
           DraggableWidgetContainer.a((byte) -56, param2, param9, param7);

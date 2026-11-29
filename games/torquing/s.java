@@ -134,7 +134,7 @@ final class s extends am {
                     this.field_v[var4_int] = (kj) ((Object) c.a(FullscreenStatusDialog.bitwiseXor(param1, 40), param0));
                   } else {
                     if (var6 == 3) {
-                      this.field_v[var4_int] = (kj) ((Object) LevelRun.a(param0, (byte) 13));
+                      this.field_v[var4_int] = (kj) ((Object) LevelRun.readScaledShape(param0, (byte) 13));
                     }
                   }
                 } else {

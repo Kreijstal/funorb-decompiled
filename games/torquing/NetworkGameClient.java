@@ -132,7 +132,7 @@ abstract class NetworkGameClient extends GameApplet {
             0 == DraggableWidgetContainer.field_J &&
             op.field_i == 11 &&
             !mk.a((byte) 38)) {
-            qa.a((byte) -72);
+            TriangleContactSupport.finishAccountDialog((byte) -72);
           }
           if (DraggableWidgetContainer.field_J != -1 &&
             DraggableWidgetContainer.field_J != 0) {
@@ -467,7 +467,7 @@ abstract class NetworkGameClient extends GameApplet {
             fa.a(7, -21386);
           }
           if (FullscreenNoticeType.field_d[8]) {
-            kg.a(112);
+            MeshSlotEffect.resetMouseInputQueue(112);
           }
         }
         return var3;
@@ -526,7 +526,7 @@ abstract class NetworkGameClient extends GameApplet {
           var2 == 1) {
           if (op.field_i == 11 &&
             DraggableWidgetContainer.field_J == 0) {
-            qa.a((byte) -95);
+            TriangleContactSupport.finishAccountDialog((byte) -95);
           }
           return var2;
         }
@@ -711,7 +711,7 @@ abstract class NetworkGameClient extends GameApplet {
                   pl.field_u = null;
                 } else {
                   TextFieldValidator.field_f = qd.field_e;
-                  qa.a((byte) -106);
+                  TriangleContactSupport.finishAccountDialog((byte) -106);
                   kb.field_h = false;
                   op.field_i = 10;
                 }

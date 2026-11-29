@@ -85,7 +85,7 @@ final class hj {
             }
             var14Lifetime1 = 1;
           } else {
-            var15 = ap.a(param6, 6, param0, 3);
+            var15 = VectorMath3D.dotProduct3(param6, 6, param0, 3);
             if (1e-10 > Math.abs(var15)) {
               var14Lifetime1 = 2;
             } else {
@@ -100,9 +100,9 @@ final class hj {
           bf.field_b[1] = re.field_d[1] + param8[1];
           bf.field_b[0] = re.field_d[0] + param8[param2];
           var15Lifetime1 = 0.4 * param5 * param5;
-          var17 = -ap.a(bf.field_b, 0, param6, 6);
+          var17 = -VectorMath3D.dotProduct3(bf.field_b, 0, param6, 6);
           var19 = param6[5] * var17;
-          ap.a(param0, 10, param6, 6, b.field_t, 0);
+          VectorMath3D.crossProductSecondByFirst(param0, 10, param6, 6, b.field_t, 0);
           if (var14Lifetime1 != 1) {
             b.field_t[0] = param0[3] - param5 * b.field_t[0];
             b.field_t[2] = param0[5] - param5 * b.field_t[2];
@@ -110,8 +110,8 @@ final class hj {
               var19 = 0.0;
             }
             b.field_t[1] = -(b.field_t[1] * param5) + param0[4];
-            if (!(ap.a(b.field_t, 0, b.field_t, 0) < 1e-14)) {
-              var21 = ap.a(b.field_t, 0, b.field_t, 0);
+            if (!(VectorMath3D.dotProduct3(b.field_t, 0, b.field_t, 0) < 1e-14)) {
+              var21 = VectorMath3D.dotProduct3(b.field_t, 0, b.field_t, 0);
               var23 = 3.5 * (var19 * param4);
               if (var21 < var23 * var23) {
                 var19 = var19 * (Math.sqrt(var21) / var23);
@@ -128,7 +128,7 @@ final class hj {
             if (nl.field_y[param9]) {
               var19 = 0.0;
             }
-            var21 = ap.a(param6, 6, param0, 3);
+            var21 = VectorMath3D.dotProduct3(param6, 6, param0, 3);
             b.field_t[1] = param0[4] - var21 * param6[7] - param5 * b.field_t[1];
             stackIn_21_0 = var21;
             if (!(-3.0 > var21 * param6[4])) {
@@ -142,25 +142,25 @@ final class hj {
             if (0.0 > var19) {
               var19 = -var19;
             }
-            if (ap.a(b.field_t, 0, b.field_t, 0) < 1e-14) {
+            if (VectorMath3D.dotProduct3(b.field_t, 0, b.field_t, 0) < 1e-14) {
               b.field_t[1] = bf.field_b[1] + var17 * param6[7];
               b.field_t[0] = param6[6] * var17 + bf.field_b[0];
               b.field_t[2] = param6[8] * var17 + bf.field_b[2];
-              if (1e-14 > ap.a(b.field_t, 0, b.field_t, 0)) {
+              if (1e-14 > VectorMath3D.dotProduct3(b.field_t, 0, b.field_t, 0)) {
                 var19 = 0.0;
                 b.field_t[0] = 1.0;
               }
             }
             var17 = var17 + var23;
           }
-          ap.a(b.field_t, 0);
+          VectorMath3D.normalizeVector3(b.field_t, 0);
           b.field_t[2] = b.field_t[2] * -var19;
           b.field_t[0] = b.field_t[0] * -var19;
           b.field_t[1] = b.field_t[1] * -var19;
           param3[1] = b.field_t[1] + param6[7] * var17;
           param3[2] = b.field_t[2] + var17 * param6[8];
           param3[0] = b.field_t[0] + param6[6] * var17;
-          ap.a(param6, 6, b.field_t, 0, param1, 0);
+          VectorMath3D.crossProductSecondByFirst(param6, 6, b.field_t, 0, param1, 0);
           param1[2] = param1[2] * (-param5 / var15Lifetime1);
           param1[0] = param1[0] * (-param5 / var15Lifetime1);
           param1[1] = param1[1] * (-param5 / var15Lifetime1);

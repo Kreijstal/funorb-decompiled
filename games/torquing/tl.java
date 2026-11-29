@@ -263,19 +263,19 @@ final class tl extends eh {
                 DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[7]);
               } else {
                 if (var9 == 4) {
-                  param0.c((byte) 122);
+                  param0.enableSpikes((byte) 122);
                   param0.field_e.addFirst((byte) 54, new sb(gi.field_b, var7, var8, 3));
                   DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[9]);
                 } else {
                   if (var9 == 5) {
-                    param0.a((byte) 121);
+                    param0.startLevelRotation((byte) 121);
                     DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[8]);
                     DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[27]);
                   } else {
                     if (var9 != 7) {
                       if (var9 != 6) {
                         if (var9 == 8) {
-                          param0.a(0);
+                          param0.incrementRepulsionCharges(0);
                           param0.field_e.addFirst((byte) 54, new sb(je.field_i, var7, var8, 3));
                           DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[18]);
                         } else {
@@ -288,8 +288,8 @@ final class tl extends eh {
                             var9 != 15) {
                             if (var9 == 16) {
                               param0.field_e.addFirst((byte) 54, new sb(Integer.toString(1000), var7, var8, 2));
-                              param0.a((byte) 124, 1000);
-                              param0.a(-9 + this.field_r, -73);
+                              param0.addRunScore((byte) 124, 1000);
+                              param0.markOrbCollected(-9 + this.field_r, -73);
                               return;
                             }
                             if (var9 != 17 &&
@@ -302,9 +302,9 @@ final class tl extends eh {
                               var9 != 24) {
                               return;
                             }
-                            param0.a((byte) 113, 1000);
+                            param0.addRunScore((byte) 113, 1000);
                             param0.field_e.addFirst((byte) 54, new sb(nc.field_c, var7, var8, 3));
-                            param0.a((byte) -68, MouseWheelInput.field_c[this.field_r], 1092, 72);
+                            param0.setPlayerModel((byte) -68, MouseWheelInput.field_c[this.field_r], 1092, 72);
                             param0.field_i = MouseWheelInput.field_c[this.field_r];
                             param0.field_z = param0.field_z | 1 << param0.field_d.id;
                             ResourceArchive.field_k[10].g();
@@ -312,8 +312,8 @@ final class tl extends eh {
                             return;
                           }
                           param0.field_e.addFirst((byte) 54, new sb(Integer.toString(1000), var7, var8, 2));
-                          param0.a((byte) 124, 1000);
-                          param0.a(-9 + this.field_r, -73);
+                          param0.addRunScore((byte) 124, 1000);
+                          param0.markOrbCollected(-9 + this.field_r, -73);
                         }
                       } else {
                         param0.enableGyroBrake(-7045);
@@ -322,14 +322,14 @@ final class tl extends eh {
                         DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[10]);
                       }
                     } else {
-                      param0.a(this.field_c, this.field_g[1], this.field_g[0], this.field_h, this.field_g[2], 0);
+                      param0.applyObjectRepulsion(this.field_c, this.field_g[1], this.field_g[0], this.field_h, this.field_g[2], 0);
                       DisplayNameSelectionPanel.a(param1 + 81, DisplayNameSelectionPanel.field_F[13]);
                     }
                   }
                 }
               }
             } else {
-              param0.a((byte) 98, this.field_k);
+              param0.addRunScore((byte) 98, this.field_k);
               stackIn_43_0 = param0.field_e;
               stackIn_43_1 = 54;
               stackIn_43_2 = null;
@@ -375,7 +375,7 @@ final class tl extends eh {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3_double = ap.b(param1, param0, this.field_g, 0) - 30.0;
+          var3_double = VectorMath3D.distanceBetweenPoints(param1, param0, this.field_g, 0) - 30.0;
           stackIn_3_0 = !(!((double)this.e(param0 ^ -127) > var3_double));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -428,7 +428,7 @@ final class tl extends eh {
           this.c(0);
           this.field_h.a(this.d(-2), this.field_f);
         }
-        return ap.a(this.field_g, 0, re.field_d, 0);
+        return VectorMath3D.dotProduct3(this.field_g, 0, re.field_d, 0);
     }
 
     final void e(byte param0) {

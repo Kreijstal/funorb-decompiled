@@ -123,7 +123,7 @@ final class qg extends am {
                 var8 = 100;
               }
               if (null != ie.field_b) {
-                var11 = ap.b(ie.field_b.field_P.field_g, 0, param1, 0);
+                var11 = VectorMath3D.distanceBetweenPoints(ie.field_b.field_P.field_g, 0, param1, 0);
                 if (var11 > 200.0) {
                   var7_int = (int)((double)(var7_int * 200) / var11);
                 }

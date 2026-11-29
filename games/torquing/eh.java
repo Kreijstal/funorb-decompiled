@@ -126,12 +126,12 @@ abstract class eh {
         IntrusiveDeque.field_c.field_a = this.field_g[6];
         this.field_f[2] = (int)(0.5 + this.field_g[2]);
         this.field_f[1] = (int)(this.field_g[1] + 0.5);
-        IntrusiveDeque.field_c.a((byte) -127);
+        IntrusiveDeque.field_c.normalize((byte) -127);
         this.field_g[7] = IntrusiveDeque.field_c.field_d;
         this.field_g[9] = IntrusiveDeque.field_c.field_e;
         this.field_g[8] = IntrusiveDeque.field_c.field_b;
         this.field_g[6] = IntrusiveDeque.field_c.field_a;
-        IntrusiveDeque.field_c.a(this.field_f, (byte) 118);
+        IntrusiveDeque.field_c.writeFixedPointRotationMatrix(this.field_f, (byte) 118);
         this.field_h.a(this.field_c, this.field_f[0], this.field_f[1], this.field_f[2]);
     }
 

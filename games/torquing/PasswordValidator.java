@@ -198,7 +198,7 @@ final class PasswordValidator extends TextFieldValidator {
         ni var4_ref_ni = null;
         Object var5 = null;
         int var6 = 0;
-        qa var9 = null;
+        TriangleContactSupport var9 = null;
         IsaacPacketBuffer var10 = null;
         byte[] var14 = null;
         var6 = Torquing.field_u;
@@ -206,7 +206,7 @@ final class PasswordValidator extends TextFieldValidator {
           var10 = kj.field_d;
           var2 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            var9 = (qa) (qf.field_a.beginBackward(0));
+            var9 = (TriangleContactSupport) (qf.field_a.beginBackward(0));
             if (var9 == null) {
               ih.b(true);
               return;

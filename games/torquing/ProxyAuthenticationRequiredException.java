@@ -24,10 +24,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
             var4 += 2;
           }
           if (!param2) {
-            return qa.field_k[var4];
+            return TriangleContactSupport.field_k[var4];
           }
           var4++;
-          return qa.field_k[var4];
+          return TriangleContactSupport.field_k[var4];
         }
         field_a = (String[]) null;
         var4Lifetime1 = 0;
@@ -38,10 +38,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var4Lifetime1 += 2;
         }
         if (!param2) {
-          return qa.field_k[var4Lifetime1];
+          return TriangleContactSupport.field_k[var4Lifetime1];
         }
         var4Lifetime1++;
-        return qa.field_k[var4Lifetime1];
+        return TriangleContactSupport.field_k[var4Lifetime1];
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -100,10 +100,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
             var4 += 2;
           }
           if (!param2) {
-            return qa.field_k[var4];
+            return TriangleContactSupport.field_k[var4];
           }
           var4++;
-          return qa.field_k[var4];
+          return TriangleContactSupport.field_k[var4];
         }
         field_a = (String[]) null;
         var4Lifetime1 = 0;
@@ -114,9 +114,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var4Lifetime1 += 2;
         }
         if (!param2) {
-          return qa.field_k[var4Lifetime1];
+          return TriangleContactSupport.field_k[var4Lifetime1];
         }
         var4Lifetime1++;
-        return qa.field_k[var4Lifetime1];
+        return TriangleContactSupport.field_k[var4Lifetime1];
     }
 }

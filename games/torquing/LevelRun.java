@@ -27,7 +27,7 @@ final class LevelRun {
     private boolean field_w;
     private SceneMeshBatch field_C;
     private int field_H;
-    private kg[] field_Q;
+    private MeshSlotEffect[] field_Q;
     int field_s;
     int field_L;
     private int field_r;
@@ -107,7 +107,7 @@ final class LevelRun {
           for (var5_intLifetime1 = 0; var5_intLifetime1 < this.field_C.field_y; var5_intLifetime1++) {
             this.field_C.a(var5_intLifetime1, 80, 1365, -1, -12, 12);
           }
-          this.a(false, 0);
+          this.setObjectType31FaceValues(false, 0);
           this.field_w = false;
           this.field_T = AccountRegistrationPanel.a("ff9040", "ffffff", 93, this.field_T);
           this.field_z = 0;
@@ -115,7 +115,7 @@ final class LevelRun {
           this.field_r = 3000;
           this.field_c = 0;
           this.field_v = this.field_d.getViewPresetIndex(false);
-          ap.a(ProxySocketConnector.field_i, AccountNameAvailabilityValidator.field_m[this.field_v]);
+          VectorMath3D.buildFixedPointRotation(ProxySocketConnector.field_i, AccountNameAvailabilityValidator.field_m[this.field_v]);
           stackIn_30_1 = (this.field_L == 18);
           this.field_y = stackIn_30_1;
           this.field_J = false;
@@ -352,7 +352,7 @@ final class LevelRun {
             }
             this.initializeLevelRun(67);
           } else {
-            this.b(param0 ^ 8);
+            this.prepareRunScoreDisplay(param0 ^ 8);
             this.field_g = true;
             this.field_q = 9;
             this.field_d = ig.field_q;
@@ -394,7 +394,7 @@ final class LevelRun {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void markOrbCollected(int param0, int param1) {
         StringBuilder var3 = null;
         CharSequence var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -405,7 +405,7 @@ final class LevelRun {
           AccountRequestState.overwriteBuilderRange(-20980, var3, var4, 5 + 13 * param0);
           this.field_T = var3.toString();
           if (param1 >= -26) {
-            this.field_Q = (kg[]) null;
+            this.field_Q = (MeshSlotEffect[]) null;
           }
           if (this.field_T.indexOf("ffffff") != -1) {
             DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[17]);
@@ -421,7 +421,7 @@ final class LevelRun {
         }
     }
 
-    final void a(byte param0) {
+    final void startLevelRotation(byte param0) {
         try {
           int var2_int = -38 % ((param0 - 62) / 48);
           this.field_x = Math.max(10, this.field_x);
@@ -430,7 +430,7 @@ final class LevelRun {
         }
     }
 
-    final void a(byte param0, Model param1, int param2, int param3) {
+    final void setPlayerModel(byte param0, Model param1, int param2, int param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -438,7 +438,7 @@ final class LevelRun {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -68) {
-            this.b((byte) 62);
+            this.leaveLevelRun((byte) 62);
           }
           this.field_H = param3;
           this.field_E = param2;
@@ -458,12 +458,12 @@ final class LevelRun {
         }
     }
 
-    private final void a(int param0, int param1, SceneMeshBatch param2, int param3) {
-        kg var5 = null;
+    private final void addMeshSlotEffect(int param0, int param1, SceneMeshBatch param2, int param3) {
+        MeshSlotEffect var5 = null;
         int var6 = 0;
-        kg[] var7 = null;
+        MeshSlotEffect[] var7 = null;
         int var8 = 0;
-        kg var9 = null;
+        MeshSlotEffect var9 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -472,7 +472,7 @@ final class LevelRun {
         int var6Lifetime1;
         var8 = Torquing.field_u;
         try {
-          var9 = new kg(param2, param3, param1);
+          var9 = new MeshSlotEffect(param2, param3, param1);
           var5 = var9;
           var6 = 0;
           while (this.field_Q.length > var6) {
@@ -485,7 +485,7 @@ final class LevelRun {
             return;
           }
           var6Lifetime1 = this.field_Q.length;
-          var7 = new kg[var6Lifetime1 + 1];
+          var7 = new MeshSlotEffect[var6Lifetime1 + 1];
           ArrayBlockSupport.copyObjectRange(this.field_Q, 0, var7, 0, var6Lifetime1);
           if (param0 != 538) {
             this.field_L = -15;
@@ -507,7 +507,7 @@ final class LevelRun {
         }
     }
 
-    final void b(byte param0) {
+    final void leaveLevelRun(byte param0) {
         int var2_int = 0;
         IndexedSprite var3 = null;
         int stackIn_11_0 = 0;
@@ -524,7 +524,7 @@ final class LevelRun {
             var3 = (IndexedSprite) null;
             LevelRun.createIndexedSpriteLayer((IndexedSprite) null, -1);
           }
-          this.b(9);
+          this.prepareRunScoreDisplay(9);
           this.field_g = true;
           if (!je.a((byte) 77)) {
             stackIn_19_0 = this.field_A;
@@ -563,7 +563,7 @@ final class LevelRun {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void setObjectType31FaceValues(boolean param0, int param1) {
         tl[] var3 = null;
         int var4 = 0;
         tl var5 = null;
@@ -598,7 +598,7 @@ final class LevelRun {
         }
     }
 
-    final static we a(PacketBuffer param0, byte param1) {
+    final static we readScaledShape(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         java.applet.Applet var3 = null;
         we stackIn_3_0 = null;
@@ -627,7 +627,7 @@ final class LevelRun {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean hasNameListEntry(byte param0, String param1) {
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -654,7 +654,7 @@ final class LevelRun {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void addRunScore(byte param0, int param1) {
         SceneMeshBatch var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
@@ -668,7 +668,7 @@ final class LevelRun {
           this.field_s = this.field_U;
           if (param0 < 94) {
             var4 = (SceneMeshBatch) null;
-            this.a(91, -43, (SceneMeshBatch) null, 50);
+            this.addMeshSlotEffect(91, -43, (SceneMeshBatch) null, 50);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -678,7 +678,7 @@ final class LevelRun {
         }
     }
 
-    final void a(int param0, double param1, double param2, SceneMeshBatch param3, double param4, int param5) {
+    final void applyObjectRepulsion(int param0, double param1, double param2, SceneMeshBatch param3, double param4, int param5) {
         int fieldTemp$3 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -692,7 +692,7 @@ final class LevelRun {
             this.field_c = this.field_c - 1;
             if (fieldTemp$3 < 0) {
               this.field_P.a(param5 + 80);
-              this.a(538, 16, param3, this.field_P.field_c);
+              this.addMeshSlotEffect(538, 16, param3, this.field_P.field_c);
               DisplayNameSelectionPanel.a(param5 ^ 100, DisplayNameSelectionPanel.field_F[14]);
               DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[15]);
               decompiledFrameRemainder0 = false;
@@ -702,7 +702,7 @@ final class LevelRun {
             DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[16]);
           }
           this.field_P.a(param1, param4, param5 + 1, param2);
-          this.a(538, 0, param3, param0);
+          this.addMeshSlotEffect(538, 0, param3, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -718,7 +718,7 @@ final class LevelRun {
         }
     }
 
-    final void a(int param0) {
+    final void incrementRepulsionCharges(int param0) {
         try {
           this.field_c = this.field_c + 1;
           if (param0 != 0) {
@@ -739,7 +739,7 @@ final class LevelRun {
           }
           this.field_i = tp.field_a;
           this.field_c = 0;
-          this.a((byte) -68, tp.field_a, 1365, 80);
+          this.setPlayerModel((byte) -68, tp.field_a, 1365, 80);
           this.field_j = this.field_j + this.field_U;
           if (MarkerSliderWidget.field_E < 2) {
             var2_int = this.field_G & 63;
@@ -756,7 +756,7 @@ final class LevelRun {
         }
     }
 
-    final void b(int param0) {
+    final void prepareRunScoreDisplay(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -840,10 +840,10 @@ final class LevelRun {
         }
     }
 
-    final void c(byte param0) {
+    final void enableSpikes(byte param0) {
         try {
           if (param0 < 121) {
-            this.a(-53);
+            this.incrementRepulsionCharges(-53);
           }
           this.field_P.e(66);
         } catch (RuntimeException runtimeException) {
@@ -1095,19 +1095,19 @@ final class LevelRun {
         int var11_int = 0;
         tl var11 = null;
         double var12_double = 0.0;
-        kg var12 = null;
+        MeshSlotEffect var12 = null;
         double var14_double = 0.0;
         tl var14 = null;
-        ed var16 = null;
+        RotationQuaternion var16 = null;
         double var17 = 0.0;
         double var19 = 0.0;
         int var21 = 0;
         Object var22 = null;
         Object var23 = null;
         short[] var24 = null;
-        ed var25 = null;
+        RotationQuaternion var25 = null;
         double[] var26 = null;
-        kg[] var29 = null;
+        MeshSlotEffect[] var29 = null;
         short[] var30 = null;
         double[] var31 = null;
         double[] var36 = null;
@@ -1303,7 +1303,7 @@ final class LevelRun {
             this.field_M = this.field_M ^ var11_int << 3;
             this.field_o = this.field_o ^ var11_int << 3;
           }
-          this.a(false, var7_int);
+          this.setObjectType31FaceValues(false, var7_int);
           var39 = (sb) (this.field_e.beginBackward(0));
           while (var39 != null) {
             var39.a((byte) -114);
@@ -1341,16 +1341,16 @@ final class LevelRun {
             this.field_x < 512) {
             var25 = ql.field_u;
             this.field_x = Math.min(512, this.field_x + 10);
-            bc.field_a.a(true);
-            var25.a(0.0, 0.0, 1.0, (byte) 51, 3.141592653589793 * (double)(AccountNameAvailabilityValidator.field_m[this.field_v][2] * 2) / 2048.0);
-            bc.field_a.a(var25, 65536);
-            var25.a(1.0, 0.0, 0.0, (byte) 54, 3.141592653589793 * (double)(2 * AccountNameAvailabilityValidator.field_m[this.field_v][0]) / 2048.0);
-            bc.field_a.a(var25, 65536);
-            var25.a(0.0, 1.0, 0.0, (byte) 63, (double)(AccountNameAvailabilityValidator.field_m[this.field_v][1] * 2) * 3.141592653589793 / 2048.0);
-            bc.field_a.a(var25, 65536);
-            var25.a(0.0, 0.0, 1.0, (byte) 87, 3.141592653589793 * (double)(2 * -this.field_x) / 2048.0);
-            bc.field_a.a(var25, 65536);
-            bc.field_a.a(ProxySocketConnector.field_i, (byte) 113);
+            bc.field_a.setIdentity(true);
+            var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 51, 3.141592653589793 * (double)(AccountNameAvailabilityValidator.field_m[this.field_v][2] * 2) / 2048.0);
+            bc.field_a.multiplyAndNormalize(var25, 65536);
+            var25.setFromAxisAngle(1.0, 0.0, 0.0, (byte) 54, 3.141592653589793 * (double)(2 * AccountNameAvailabilityValidator.field_m[this.field_v][0]) / 2048.0);
+            bc.field_a.multiplyAndNormalize(var25, 65536);
+            var25.setFromAxisAngle(0.0, 1.0, 0.0, (byte) 63, (double)(AccountNameAvailabilityValidator.field_m[this.field_v][1] * 2) * 3.141592653589793 / 2048.0);
+            bc.field_a.multiplyAndNormalize(var25, 65536);
+            var25.setFromAxisAngle(0.0, 0.0, 1.0, (byte) 87, 3.141592653589793 * (double)(2 * -this.field_x) / 2048.0);
+            bc.field_a.multiplyAndNormalize(var25, 65536);
+            bc.field_a.writeFixedPointRotationMatrix(ProxySocketConnector.field_i, (byte) 113);
             re.field_d[0] = 80.0 * (double)TriangleRasterizer.field_l[this.field_x] / 65535.0;
             re.field_d[1] = (double)TriangleRasterizer.field_o[this.field_x] * 80.0 / 65535.0;
             this.field_h = Double.NEGATIVE_INFINITY;
@@ -1396,7 +1396,7 @@ final class LevelRun {
               var31 = new double[4];
               var26 = var31;
               var9 = var26;
-              ap.a(this.field_P.field_g, 6, this.field_P.field_g, 10, (double[]) (var9), 0, 0.08);
+              VectorMath3D.computeQuaternionRate(this.field_P.field_g, 6, this.field_P.field_g, 10, (double[]) (var9), 0, 0.08);
               for (var10 = 0; var10 < 4; var10++) {
                 this.field_P.field_g[var10 + 6] = this.field_P.field_g[var10 + 6] + var31[var10];
               }
@@ -1428,7 +1428,7 @@ final class LevelRun {
               var16.field_d = this.field_P.field_g[7] * var17;
               var16.field_a = var17 * this.field_P.field_g[6];
               var16.field_e = this.field_P.field_g[9] * var17;
-              var16.a((byte) -123);
+              var16.normalize((byte) -123);
               this.field_P.field_g[8] = var16.field_b;
               this.field_P.field_g[6] = var16.field_a;
               this.field_P.field_g[7] = var16.field_d;
@@ -1449,7 +1449,7 @@ final class LevelRun {
               var12_double = this.field_D[var11_int].a(0, 0.08);
               if (var12_double > this.field_h + 100000.0) {
                 var14 = this.field_D[var11_int];
-                this.a(538, 0, var14.field_h, var14.field_c);
+                this.addMeshSlotEffect(538, 0, var14.field_h, var14.field_c);
                 if (null == ig.field_r[13]) {
                   ig.field_r[13] = PcmSampleStream.createForPlaybackRate(DisplayNameSelectionPanel.field_F[13], 100, 96);
                 }
@@ -1466,7 +1466,7 @@ final class LevelRun {
           }
           for (var9_int = 0; this.field_Q.length > var9_int; var9_int++) {
             if (this.field_Q[var9_int] != null) {
-              this.field_Q[var9_int].a(true);
+              this.field_Q[var9_int].advanceAndExpireMeshEffect(true);
               if (this.field_Q[var9_int].field_a == null) {
                 this.field_Q[var9_int] = null;
               }
@@ -1486,7 +1486,7 @@ final class LevelRun {
             if (ig.field_q != this.field_d &&
               0 >= this.field_k &&
               this.field_k > -20) {
-              this.b(12, 1);
+              this.showRunResultScreen(12, 1);
               DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[21]);
             } else {
               if (var8 != 0) {
@@ -1500,13 +1500,13 @@ final class LevelRun {
                     }
                   }
                   if ((var9_int != 0)) {
-                    this.b(12, 2);
+                    this.showRunResultScreen(12, 2);
                   }
                   decompiledFrameRemainder0 = false;
                 }
                 else {
                   if (0 > this.field_k) {
-                    this.b(9);
+                    this.prepareRunScoreDisplay(9);
                     this.field_g = true;
                     if (je.a((byte) 69)) {
                       if (this.field_U == 0) {
@@ -1540,7 +1540,7 @@ final class LevelRun {
                   }
                 }
               } else {
-                this.b(12, 0);
+                this.showRunResultScreen(12, 0);
               }
             }
           } else {
@@ -1557,7 +1557,7 @@ final class LevelRun {
                 var9_int = this.field_k;
               }
               this.field_k = this.field_k - var9_int;
-              this.a((byte) 115, (1 + this.field_d.id) * var9_int / 100);
+              this.addRunScore((byte) 115, (1 + this.field_d.id) * var9_int / 100);
             }
           }
           if (!this.field_g &&
@@ -1606,9 +1606,9 @@ final class LevelRun {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void showRunResultScreen(int param0, int param1) {
         try {
-          this.b(param0 ^ 5);
+          this.prepareRunScoreDisplay(param0 ^ 5);
           DebouncedFieldValidator.field_b = param1;
           this.field_A.transitionGameScreen(true, 5, 2, false);
           ResourceArchive.field_k[param0].a(false);
@@ -1643,7 +1643,7 @@ final class LevelRun {
         this.field_n = 0;
         this.field_v = 0;
         this.field_a = new int[]{0, 0, 0, 65535, 0, 0, 0, 65535, 0, 0, 0, 65535};
-        this.field_Q = new kg[1];
+        this.field_Q = new MeshSlotEffect[1];
         this.field_c = 0;
         this.field_b = new int[StandardContentDialog.field_ab.length];
         this.field_z = 0;
@@ -1661,7 +1661,7 @@ final class LevelRun {
           this.field_L = param1;
           if (null == ProxySocketConnector.field_i) {
             ProxySocketConnector.field_i = new int[12];
-            ap.a(ProxySocketConnector.field_i, AccountNameAvailabilityValidator.field_m[this.field_v]);
+            VectorMath3D.buildFixedPointRotation(ProxySocketConnector.field_i, AccountNameAvailabilityValidator.field_m[this.field_v]);
           }
           if (this.field_T == null) {
             var6 = new StringBuilder(104);

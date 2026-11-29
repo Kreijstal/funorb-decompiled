@@ -3,7 +3,7 @@
  */
 final class IntrusiveDeque {
     IntrusiveNode sentinel;
-    static ed field_c;
+    static RotationQuaternion field_c;
     private IntrusiveNode iterationCursor;
 
     final static Class resolveTypeDescriptor(byte param0, String param1) throws ClassNotFoundException {
@@ -147,7 +147,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != -6938) {
-          field_c = (ed) null;
+          field_c = (RotationQuaternion) null;
           var2 = this.sentinel.next;
           if (var2 != this.sentinel) {
             this.iterationCursor = var2.next;
@@ -262,6 +262,6 @@ final class IntrusiveDeque {
     }
 
     static {
-        field_c = new ed();
+        field_c = new RotationQuaternion();
     }
 }

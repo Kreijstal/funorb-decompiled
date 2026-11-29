@@ -182,7 +182,7 @@ final class jl extends MeshGeometry {
                 }
                 var38 = this.a(var32 * var6, var36 * var6, var6 * var34, (byte) -116);
                 var64 = new double[3];
-                ap.a(var5, 3 * var14Lifetime1, var5, 3 * var11Lifetime1, var64, 0);
+                VectorMath3D.crossProductSecondByFirst(var5, 3 * var14Lifetime1, var5, 3 * var11Lifetime1, var64, 0);
                 var40 = var34 * var64[1] + var32 * var64[0] + var64[2] * var36;
                 if (var40 > 0.0) {
                   discarded$4 = this.a(var14Lifetime1, var38, 0, var11Lifetime1, false, 127);

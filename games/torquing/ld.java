@@ -107,8 +107,8 @@ final class ld implements WidgetRenderer {
           }
           var2 = var1.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            if (ed.field_c == null) {
-              ed.field_c = new uk(128);
+            if (RotationQuaternion.field_c == null) {
+              RotationQuaternion.field_c = new uk(128);
               vf.field_d = 0;
             }
             stackIn_14_0 = (var1.readUnsignedByte((byte) -101) != 1) ? 0 : 1;
@@ -126,12 +126,12 @@ final class ld implements WidgetRenderer {
             if (var5 == null) {
               var5 = NetworkArchiveRequest.a(var6, 0);
               if (null != var5) {
-                ed.field_c.a(var5, (long)var7.hashCode(), 0);
+                RotationQuaternion.field_c.a(var5, (long)var7.hashCode(), 0);
               }
             }
             if (null == var5) {
               var5 = new ae();
-              ed.field_c.a(var5, (long)var7.hashCode(), 0);
+              RotationQuaternion.field_c.a(var5, (long)var7.hashCode(), 0);
               fieldTemp$0 = vf.field_d;
               vf.field_d = vf.field_d + 1;
               var5.field_kb = fieldTemp$0;

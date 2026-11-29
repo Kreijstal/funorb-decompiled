@@ -275,7 +275,7 @@ final class Level {
                     var42_int = var89[var41_int];
                     var43 = var90[var41_int];
                     var44_int = var91[var41_int];
-                    var81 = qa.a(var92[var42_int] + var38, var93[var43] + var39, var40 + var94[var42_int], var40 + var94[var43], var94[var44_int] + var40, var38 + var92[var44_int], (byte) -80, var93[var44_int] + var39, var93[var42_int] + var39, param1, var92[var43] + var38);
+                    var81 = TriangleContactSupport.findClosestTriangleContact(var92[var42_int] + var38, var93[var43] + var39, var40 + var94[var42_int], var40 + var94[var43], var94[var44_int] + var40, var38 + var92[var44_int], (byte) -80, var93[var44_int] + var39, var93[var42_int] + var39, param1, var92[var43] + var38);
                     var65 = var81;
                     var45 = var65;
                     var45[4] = 0.1;
@@ -297,7 +297,7 @@ final class Level {
                     var44[10] = 0.0;
                     var44[11] = (double)(-var40 - var41[1]) + param1[2];
                     var45Lifetime1[7] = 0.0;
-                    var46 = Math.sqrt(ap.a(var82, 9, var82, 9));
+                    var46 = Math.sqrt(VectorMath3D.dotProduct3(var82, 9, var82, 9));
                     if (0.0 != var46 &&
                       !(1.0 + param0 < var46 - var42)) {
                       dupTemp$0 = var82[11] / var46;
@@ -731,12 +731,12 @@ final class Level {
           var10[2] = (double)((-param1 + param7) * 100);
           var10[4] = (double)(this.field_x[param0][param3] - this.field_x[param2][param1]);
           var10[5] = (double)(100 * (-param1 + param3));
-          ap.a(var26, 0, var26, 3, var27, 9);
-          ap.a(var27, 9);
+          VectorMath3D.crossProductSecondByFirst(var26, 0, var26, 3, var27, 9);
+          VectorMath3D.normalizeVector3(var27, 9);
           var10[0] = param4[0] - (double)(param2 * 100);
           var10[1] = param4[1] - (double)this.field_x[param2][param1];
           var10[2] = param4[2] - (double)(100 * param1);
-          var11 = ap.a(var26, 0, var27, 9);
+          var11 = VectorMath3D.dotProduct3(var26, 0, var27, 9);
           var10[4] = -(var27[10] * var11) + param4[1];
           var10[3] = param4[0] - var11 * var27[9];
           var10[param5] = -(var11 * var27[11]) + param4[2];
@@ -762,11 +762,11 @@ final class Level {
             var9[6] = var28[9];
             var9[8] = var28[11];
           } else {
-            ap.a(param4[0], param4[1], param4[2], (double)(param6 * 100), (double)this.field_x[param6][param7], (double)(100 * param7), (double)(param2 * 100), (double)this.field_x[param2][param1], (double)(100 * param1), (double)(100 * param0), (double)this.field_x[param0][param3], (double)(100 * param3), var27);
+            VectorMath3D.findClosestPointOnTriangleEdges(param4[0], param4[1], param4[2], (double)(param6 * 100), (double)this.field_x[param6][param7], (double)(100 * param7), (double)(param2 * 100), (double)this.field_x[param2][param1], (double)(100 * param1), (double)(100 * param0), (double)this.field_x[param0][param3], (double)(100 * param3), var27);
             var22[8] = -var27[2] + param4[2];
             var22[6] = -var27[0] + param4[0];
             var22[7] = param4[1] - var27[1];
-            ap.a(var27, 6);
+            VectorMath3D.normalizeVector3(var27, 6);
           }
           stackIn_11_0 = var9;
           return stackIn_11_0;

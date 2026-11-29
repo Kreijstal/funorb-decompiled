@@ -167,7 +167,7 @@ class UiWidget extends IntrusiveNode {
         int var15Lifetime1;
         var19 = Torquing.field_u;
         try {
-          ap.a(param7, 6, param7, 10, param8, 6, param5);
+          VectorMath3D.computeQuaternionRate(param7, 6, param7, 10, param8, 6, param5);
           param8[4] = re.field_d[1] + param1[1];
           if (!param6) {
             param8[5] = re.field_d[2] + param1[2];

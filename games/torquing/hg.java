@@ -134,7 +134,7 @@ final class hg {
           }
           var2Lifetime3 = da.a((byte) 110, "benefits_newtwists");
           if (var2Lifetime3 != null) {
-            qa.field_j = SecondaryNodeDeque.a(var2Lifetime3, false);
+            TriangleContactSupport.field_j = SecondaryNodeDeque.a(var2Lifetime3, false);
           }
           var2Lifetime4 = da.a((byte) 106, "spikes");
           if (null != var2Lifetime4) {
@@ -491,35 +491,35 @@ final class hg {
           }
           var2Lifetime92 = da.a((byte) -30, "mustlogin,0");
           if (var2Lifetime92 != null) {
-            qa.field_k[0] = SecondaryNodeDeque.a(var2Lifetime92, false);
+            TriangleContactSupport.field_k[0] = SecondaryNodeDeque.a(var2Lifetime92, false);
           }
           var2Lifetime93 = da.a((byte) -101, "mustlogin,1");
           if (null != var2Lifetime93) {
-            qa.field_k[1] = SecondaryNodeDeque.a(var2Lifetime93, false);
+            TriangleContactSupport.field_k[1] = SecondaryNodeDeque.a(var2Lifetime93, false);
           }
           var2Lifetime94 = da.a((byte) 117, "mustlogin,2");
           if (null != var2Lifetime94) {
-            qa.field_k[2] = SecondaryNodeDeque.a(var2Lifetime94, false);
+            TriangleContactSupport.field_k[2] = SecondaryNodeDeque.a(var2Lifetime94, false);
           }
           var2Lifetime95 = da.a((byte) -26, "mustlogin,3");
           if (var2Lifetime95 != null) {
-            qa.field_k[3] = SecondaryNodeDeque.a(var2Lifetime95, false);
+            TriangleContactSupport.field_k[3] = SecondaryNodeDeque.a(var2Lifetime95, false);
           }
           var2Lifetime96 = da.a((byte) 126, "mustlogin,4");
           if (var2Lifetime96 != null) {
-            qa.field_k[4] = SecondaryNodeDeque.a(var2Lifetime96, false);
+            TriangleContactSupport.field_k[4] = SecondaryNodeDeque.a(var2Lifetime96, false);
           }
           var2Lifetime97 = da.a((byte) 123, "mustlogin,5");
           if (var2Lifetime97 != null) {
-            qa.field_k[5] = SecondaryNodeDeque.a(var2Lifetime97, false);
+            TriangleContactSupport.field_k[5] = SecondaryNodeDeque.a(var2Lifetime97, false);
           }
           var2Lifetime98 = da.a((byte) 126, "mustlogin,6");
           if (var2Lifetime98 != null) {
-            qa.field_k[6] = SecondaryNodeDeque.a(var2Lifetime98, false);
+            TriangleContactSupport.field_k[6] = SecondaryNodeDeque.a(var2Lifetime98, false);
           }
           var2Lifetime99 = da.a((byte) -66, "mustlogin,7");
           if (var2Lifetime99 != null) {
-            qa.field_k[7] = SecondaryNodeDeque.a(var2Lifetime99, false);
+            TriangleContactSupport.field_k[7] = SecondaryNodeDeque.a(var2Lifetime99, false);
           }
           AccountServiceResult.field_i = null;
           return;

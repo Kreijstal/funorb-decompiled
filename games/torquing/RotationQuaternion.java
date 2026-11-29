@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class RotationQuaternion {
     static uk field_c;
     double field_e;
     double field_b;
     double field_d;
     double field_a;
 
-    final void a(ed param0, int param1) {
+    final void multiplyAndNormalize(RotationQuaternion param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
         try {
           if (param1 != 65536) {
-            this.a(true);
+            this.setIdentity(true);
           }
           var3_double = -(this.field_e * param0.field_e) + (-(this.field_b * param0.field_b) + (this.field_a * param0.field_a - this.field_d * param0.field_d));
           var5 = -(param0.field_e * this.field_b) + (this.field_e * param0.field_b + (this.field_d * param0.field_a + param0.field_d * this.field_a));
@@ -23,7 +23,7 @@ final class ed {
           this.field_b = var7;
           this.field_d = var5;
           this.field_a = var3_double;
-          this.a((byte) -126);
+          this.normalize((byte) -126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "ed.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -34,9 +34,9 @@ final class ed {
         int var1 = 60 / ((74 - param0) / 42);
     }
 
-    final void a(byte param0) {
+    final void normalize(byte param0) {
         if (param0 > -120) {
-          this.a((byte) -88);
+          this.normalize((byte) -88);
         }
         double var2 = this.field_e * this.field_e + (this.field_b * this.field_b + (this.field_a * this.field_a + this.field_d * this.field_d));
         if (0.999999999999 > var2) {
@@ -57,7 +57,7 @@ final class ed {
         this.field_e = this.field_e * var2;
     }
 
-    final void a(double param0, double param1, double param2, byte param3, double param4) {
+    final void setFromAxisAngle(double param0, double param1, double param2, byte param3, double param4) {
         param4 = param4 * 0.5;
         double var10 = Math.sin(param4);
         double var12 = Math.cos(param4);
@@ -66,7 +66,7 @@ final class ed {
         this.field_b = param1 * var10;
         this.field_d = param0 * var10;
         if (param3 < 40) {
-          this.a(-0.2909420168175892, 1.7307005239419224, 1.1204517456254055, (byte) -67, 0.31408591430502103);
+          this.setFromAxisAngle(-0.2909420168175892, 1.7307005239419224, 1.1204517456254055, (byte) -67, 0.31408591430502103);
           return;
         }
     }
@@ -83,7 +83,7 @@ final class ed {
         return 76;
     }
 
-    final void a(int[] param0, byte param1) {
+    final void writeFixedPointRotationMatrix(int[] param0, byte param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -103,7 +103,7 @@ final class ed {
           var13 = this.field_b * this.field_d;
           var15 = this.field_d * this.field_e;
           if (param1 < 112) {
-            ed.clearStaticReferences((byte) -77);
+            RotationQuaternion.clearStaticReferences((byte) -77);
           }
           var17 = this.field_b * this.field_b;
           var19 = this.field_e * this.field_b;
@@ -122,7 +122,7 @@ final class ed {
         }
     }
 
-    final static void a(int param0) {
+    final static void tickQueuedNotifications(int param0) {
         int incrementValue$1 = 0;
         int var1_int = 0;
         ik var2 = null;
@@ -155,7 +155,7 @@ final class ed {
         }
     }
 
-    final void a(boolean param0) {
+    final void setIdentity(boolean param0) {
         this.field_b = 0.0;
         if (param0) {
           this.field_d = 0.0;
@@ -169,7 +169,7 @@ final class ed {
         this.field_e = 0.0;
     }
 
-    public ed() {
+    public RotationQuaternion() {
         this.field_a = 1.0;
     }
 

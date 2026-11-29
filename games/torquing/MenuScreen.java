@@ -791,7 +791,7 @@ final class MenuScreen {
         do {
           if (!(var8.field_y > var9)) {
             h.field_j = var7.getViewPresetIndex(false);
-            ap.a(ne.field_a, AccountNameAvailabilityValidator.field_m[h.field_j]);
+            VectorMath3D.buildFixedPointRotation(ne.field_a, AccountNameAvailabilityValidator.field_m[h.field_j]);
             ResizableModalDialog.field_L.a(true, ne.field_a);
             var9 = vf.field_j[h.field_j][0];
             var10 = vf.field_j[h.field_j][1];
@@ -1021,7 +1021,7 @@ final class MenuScreen {
         } else {
           StripedProgressWidget.field_F = -1 + ie.field_b.field_q;
         }
-        ed.a(param1 ^ param1);
+        RotationQuaternion.tickQueuedNotifications(param1 ^ param1);
         if (11 == this.field_h) {
           var3 = mo.updateMembershipSlides(-457010900, param0);
           switch (var3) {
@@ -2145,7 +2145,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                ie.field_b.b((byte) -103);
+                ie.field_b.leaveLevelRun((byte) -103);
                 DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
                 stackIn_171_0 = (0 >= wp.field_w) ? 11 : 0;
                 DualLinkNode.field_n = stackIn_171_0;

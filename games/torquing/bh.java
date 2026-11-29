@@ -18,13 +18,13 @@ final class bh {
         if (param1 == 23) {
           TooltipPanel.field_c = param3;
           cc.field_c = param0;
-          qa.field_l = param2;
+          TriangleContactSupport.field_l = param2;
           return;
         }
         bh.a(60, (byte) 96, -89, -108);
         TooltipPanel.field_c = param3;
         cc.field_c = param0;
-        qa.field_l = param2;
+        TriangleContactSupport.field_l = param2;
     }
 
     static {
