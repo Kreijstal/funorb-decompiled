@@ -17,7 +17,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(ue.field_c, var1, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DebouncedFieldValidator.field_b, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(vi.field_f, (WidgetEventListener) null);
-        this.field_M.field_v = bj.field_c;
+        this.field_M.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_M.setFieldValidator(new AccountNameAvailabilityValidator(this.field_M), (byte) -57);
         this.field_P.field_E = false;
         this.field_P.field_l = (WidgetRenderer) ((Object) new ie());

@@ -85,7 +85,7 @@ class mj extends DefaultTextWidgetRenderer {
         if (param0 != 114) {
           return true;
         }
-        return !ib.field_f.a(false) ? true : false;
+        return !PowerUpPickup.field_f.a(false) ? true : false;
     }
 
     static {

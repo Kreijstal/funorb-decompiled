@@ -35,7 +35,7 @@ final class ld {
               hb.field_g <= 0) {
               AccountAndArchiveServices.field_a.drawOpaque(var5, var6);
             } else {
-              if (var7 > gf.field_D) {
+              if (var7 > LevelProjectile.field_D) {
                 md.field_f.drawOpaque(var5, var6);
               } else {
                 eb.field_e[var7].drawOpaque(var5, var6);
@@ -836,7 +836,7 @@ final class ld {
           param0 >= 3) {
           ek.a(-126, true, 11);
         } else {
-          bf.field_h = null;
+          LevelActor.field_h = null;
           ob.field_b = null;
           sd.field_a = new LevelSession(param0);
           SpriteGeometry.h(-8372);
@@ -868,10 +868,10 @@ final class ld {
           stackIn_3_0 = lf.field_b;
         }
         var3 = stackIn_3_0;
-        if (gf.field_b == 0) {
+        if (LevelProjectile.field_b == 0) {
           var2 = 0;
         } else {
-          if (gf.field_b != 1) {
+          if (LevelProjectile.field_b != 1) {
             var2 = -240 + (int)(Math.cos((double)(var3 + 100) * 0.031415926535897934) * -240.0);
           } else {
             var2 = (int)(-240.0 * Math.cos((double)var3 * 0.031415926535897934)) - 240;
@@ -932,7 +932,7 @@ final class ld {
         var11Lifetime1 = (int)((double)EmailFormatValidator.field_q.field_x * 14.5);
         EmailFormatValidator.field_q.drawParagraph(var7, 50, var8, 540, var11Lifetime1, 0, 16777215, 0, 0, EmailFormatValidator.field_q.field_x);
         SoftwareRasterizer.drawRectangleOutline(40, var8, 560, var11Lifetime1, 1);
-        if (0 == gf.field_b) {
+        if (0 == LevelProjectile.field_b) {
           stackIn_16_0 = lf.field_b;
         } else {
           stackIn_16_0 = 56;
@@ -1061,7 +1061,7 @@ final class ld {
         var11 = var5;
         var12 = lf.field_b * 5;
         if (this.field_c == 3) {
-          stackIn_11_0 = (0 != gf.field_b) ? 1 : 0;
+          stackIn_11_0 = (0 != LevelProjectile.field_b) ? 1 : 0;
         } else {
           stackIn_11_0 = 0;
         }
@@ -1154,7 +1154,7 @@ final class ld {
               hb.field_g <= 0) {
               var18 = AccountAndArchiveServices.field_a;
             } else {
-              if (var14Lifetime1 <= gf.field_D) {
+              if (var14Lifetime1 <= LevelProjectile.field_D) {
                 var18 = eb.field_e[var14Lifetime1];
               } else {
                 var18 = md.field_f;
@@ -1166,7 +1166,7 @@ final class ld {
             var19Lifetime1 = 5;
             SoftwareRasterizer.drawRectangleOutlineAlpha(this.b(param2, true) - var19Lifetime1, -var19Lifetime1 + this.a((byte) -90, param2), var18.field_y + 10, 2 * var19Lifetime1 + var18.field_w, 4227327, (int)(ji.a(65535, (double)lf.field_b / 10.0) * 128.0 + 128.0));
             var18.drawTinted(this.b(param2, true), this.a((byte) -74, param2), (int)(224.0 - 32.0 * ji.a(65535, (double)lf.field_b / 10.0)), 16777215);
-            if (gf.field_D >= var14Lifetime1) {
+            if (LevelProjectile.field_D >= var14Lifetime1) {
               stackIn_82_0 = IterableNodeHashTable.field_b[var14Lifetime1];
             } else {
               stackIn_82_0 = s.field_f;
@@ -1183,7 +1183,7 @@ final class ld {
               var20 = this.g(0);
               var9Lifetime1Lifetime1 = s.field_h;
             } else {
-              if (gf.field_D >= var14Lifetime1) {
+              if (LevelProjectile.field_D >= var14Lifetime1) {
                 var9Lifetime1Lifetime1 = le.field_a[var14Lifetime1];
               } else {
                 var20 = this.g(0);
@@ -1191,7 +1191,7 @@ final class ld {
               }
             }
             cb.field_b.drawParagraph((String) (var9Lifetime1Lifetime1), 285, var17Lifetime1 + 122 + 94, 320, 240, var20, -1, 0, 0, cb.field_b.field_x);
-            if (!(var14Lifetime1 > gf.field_D)) {
+            if (!(var14Lifetime1 > LevelProjectile.field_D)) {
               if (hb.field_g <= 0 &&
                 var14Lifetime1 >= 3) {
                 var9Lifetime1Lifetime2 = null;
@@ -1216,7 +1216,7 @@ final class ld {
         int var3;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (this.field_c == 8 &&
-          9 == gf.field_D) {
+          9 == LevelProjectile.field_D) {
           IterableNodeHashTable.field_d = 5;
         }
         if (11 == this.field_c) {
@@ -1386,7 +1386,7 @@ final class ld {
               sd.field_a.field_G = nb.field_a;
               ek.a(-57, param2, -1);
             } else {
-              bf.field_h = null;
+              LevelActor.field_h = null;
               ob.field_b = null;
               ek.a(-126, param2, 10);
               IterableNodeHashTable.field_d = 0;
@@ -1407,7 +1407,7 @@ final class ld {
                         if (this.field_e.isActivationRequested(-748)) {
                           ek.a(param1 ^ -48, param2, 11);
                           ej.field_h = 0;
-                          gf.field_D = 0;
+                          LevelProjectile.field_D = 0;
                           hi.field_j = 0;
                           MatchingFieldValidator.field_x.clear(255);
                         }
@@ -1480,7 +1480,7 @@ final class ld {
                                                 } else {
                                                   if (var7 == 23) {
                                                     if (this.field_e.isActivationRequested(param1 ^ -700)) {
-                                                      gf.field_b = 1;
+                                                      LevelProjectile.field_b = 1;
                                                       al.a((byte) -40);
                                                       this.a((byte) -86);
                                                     }
@@ -1538,7 +1538,7 @@ final class ld {
                                                               break;
                                                             case 29:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 3 &&
+                                                                if (LevelProjectile.field_D >= 3 &&
                                                                   0 < hb.field_g) {
                                                                   this.a(3, 1);
                                                                 } else {
@@ -1548,7 +1548,7 @@ final class ld {
                                                               break;
                                                             case 31:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 5 &&
+                                                                if (LevelProjectile.field_D >= 5 &&
                                                                   hb.field_g > 0) {
                                                                   this.a(5, 1);
                                                                 } else {
@@ -1558,7 +1558,7 @@ final class ld {
                                                               break;
                                                             case 33:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 7) {
+                                                                if (LevelProjectile.field_D >= 7) {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(7, param1 ^ 81);
                                                                   } else {
@@ -1572,7 +1572,7 @@ final class ld {
                                                             default:
                                                               if (34 == var7 &&
                                                                 this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 8 &&
+                                                                if (LevelProjectile.field_D >= 8 &&
                                                                   hb.field_g > 0) {
                                                                   this.a(8, 1);
                                                                 } else {
@@ -1582,7 +1582,7 @@ final class ld {
                                                               break;
                                                             case 32:
                                                               if (this.field_e.isActivationRequested(param1 - 828)) {
-                                                                if (gf.field_D >= 6) {
+                                                                if (LevelProjectile.field_D >= 6) {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(6, 1);
                                                                   } else {
@@ -1595,7 +1595,7 @@ final class ld {
                                                               break;
                                                             case 30:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 4 &&
+                                                                if (LevelProjectile.field_D >= 4 &&
                                                                   0 < hb.field_g) {
                                                                   this.a(4, param1 - 79);
                                                                 } else {
@@ -1605,7 +1605,7 @@ final class ld {
                                                               break;
                                                             case 28:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D >= 2) {
+                                                                if (LevelProjectile.field_D >= 2) {
                                                                   this.a(2, 1);
                                                                 } else {
                                                                   ArchiveIndex.field_c = -50;
@@ -1614,7 +1614,7 @@ final class ld {
                                                               break;
                                                             case 27:
                                                               if (this.field_e.isActivationRequested(-748)) {
-                                                                if (gf.field_D < 1) {
+                                                                if (LevelProjectile.field_D < 1) {
                                                                   ArchiveIndex.field_c = -50;
                                                                 } else {
                                                                   this.a(1, 1);
@@ -1651,7 +1651,7 @@ final class ld {
                                                       }
                                                     } else {
                                                       if (this.field_e.isActivationRequested(-748)) {
-                                                        gf.field_b = 2;
+                                                        LevelProjectile.field_b = 2;
                                                         al.a((byte) -99);
                                                         this.a((byte) -82);
                                                       }
@@ -1782,7 +1782,7 @@ final class ld {
                   if (this.field_e.isActivationRequested(-748)) {
                     DirectByteStorage.field_g = 31;
                     lf.field_b = 0;
-                    gf.field_b = 0;
+                    LevelProjectile.field_b = 0;
                     kc.field_r = DirectByteStorage.field_g * (1 + DirectByteStorage.field_g) / 2;
                     al.a((byte) -43);
                     ek.a(param1 ^ -57, param2, 3);
@@ -1979,9 +1979,9 @@ final class ld {
           }
           var25.drawString(var16_ref, 166, 150 + var4 + var25.field_E, 0, -1);
           var25.drawString(rc.field_f + StrongCacheEntry.field_J[var14Lifetime1], 390, 150 + var4 + var25.field_E, 0, -1);
-          var25.drawString(bj.field_d, 390, var25.field_x + var4 - (-150 - var25.field_E), 0, -1);
+          var25.drawString(ProgressPacketAndFixedPointSupport.field_d, 390, var25.field_x + var4 - (-150 - var25.field_E), 0, -1);
           var17 = 7 + (-(ce.field_b.field_c / 4) + var25.field_x + (var25.field_E + var4) + 150);
-          var18 = var25.stringWidth(bj.field_d) + 390;
+          var18 = var25.stringWidth(ProgressPacketAndFixedPointSupport.field_d) + 390;
           for (var19 = 0; qh.field_a[var14Lifetime1] > var19; var19++) {
             ce.field_b.drawQuarterSizeAveraged(5 * var19 + var18, var17);
           }
@@ -2064,7 +2064,7 @@ final class ld {
         boolean decompiledFrameRemainder0 = true;
         var8.drawOpaque(0, 0);
         var10 = (int)(Math.exp((double)(-lf.field_b) / 25.0) * -400.0);
-        this.a(gg.field_d, 223, var10, -50);
+        this.a(BranchingArcEffect.field_d, 223, var10, -50);
         var9.drawOpaque(115, var5 + (140 + var10));
         SoftwareRasterizer.drawRectangleOutline(115, 140 + var5 + var10, 160, 120, 0);
         SoftwareRasterizer.drawRectangleOutline(85, var10 + 140 - var5, 465, 14 * var5, 0);
@@ -2093,8 +2093,8 @@ final class ld {
                   var21 = var14[var18];
                   if (IsaacRandom.a(6, var21) &&
                     var13 == 0 &&
-                    null != bf.field_h &&
-                    bf.field_h.field_n == var30[var18] &&
+                    null != LevelActor.field_h &&
+                    LevelActor.field_h.field_n == var30[var18] &&
                     null != sd.field_a &&
                     sd.field_a.field_H == var20) {
                     SoftwareRasterizer.drawRectangleOutlineAlpha(300, -var4.field_x + var17, 241, var5, 0, (int)(64.0 * ji.a(65535, (double)ul.field_d / 30.0)) + 128);

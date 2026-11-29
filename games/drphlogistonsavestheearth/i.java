@@ -41,7 +41,7 @@ final class i {
           }
           var2 = MenuSelectionInput.field_i.beginForward(-11151);
           while (var2 != null) {
-            bj.a(param1 ^ 2591, param0);
+            ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(param1 ^ 2591, param0);
             var2 = MenuSelectionInput.field_i.nextForward(0);
           }
           return;

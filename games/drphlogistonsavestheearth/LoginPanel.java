@@ -223,7 +223,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (null != this.field_P) {
             this.field_P.field_l = (WidgetRenderer) ((Object) var6);
           }
-          this.field_L.field_v = bf.field_x;
+          this.field_L.field_v = LevelActor.field_x;
           if (this.field_K != null) {
             this.field_K.field_l = (WidgetRenderer) ((Object) var6);
           }
@@ -376,7 +376,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   sg.a(param2);
                 } else {
                   if (this.field_U) {
-                    gf.d((byte) 89);
+                    LevelProjectile.showAlternateAccountPanel((byte) 89);
                   } else {
                     oh.a((byte) 75);
                   }
@@ -428,7 +428,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           MatchingFieldValidator.field_w = MatchingFieldValidator.field_w + 65536;
-          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
+          while (65536 <= ProgressPacketAndFixedPointSupport.multiplyFixedPoint16(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
             ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
             MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - StrongCacheEntry.field_G;
           }
@@ -587,7 +587,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           MatchingFieldValidator.field_w = MatchingFieldValidator.field_w + 65536;
-          while (65536 <= bj.a(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
+          while (65536 <= ProgressPacketAndFixedPointSupport.multiplyFixedPoint16(false, MatchingFieldValidator.field_w, StrongCacheEntry.field_G)) {
             ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
             MatchingFieldValidator.field_w = MatchingFieldValidator.field_w - StrongCacheEntry.field_G;
           }

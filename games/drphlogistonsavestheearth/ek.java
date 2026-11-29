@@ -68,7 +68,7 @@ final class ek extends IntrusiveNode {
               WhirlpoolHasher.field_p.position = 0;
               stackIn_10_0 = (!param1) ? -1 : -2;
               DefaultTextWidgetRenderer.field_q = stackIn_10_0;
-              gg.field_l = stackIn_10_0;
+              BranchingArcEffect.field_l = stackIn_10_0;
               field_h = stackIn_10_0;
               var5.position = 0;
               MarkerSliderWidget.field_O = hh.field_b;

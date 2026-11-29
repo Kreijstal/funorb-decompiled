@@ -87,7 +87,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.field_m + param3;
         this.drawStripeTexture((byte) -116, var5, this.field_D[0], var6);
         if (this.field_I < 65536) {
-          ib.a(var6, this.field_k + var6, (byte) 124, this.field_w + var5, (this.field_w * this.field_I >> 16) + var5);
+          PowerUpPickup.setWidgetRasterClip(var6, this.field_k + var6, (byte) 124, this.field_w + var5, (this.field_w * this.field_I >> 16) + var5);
           this.drawStripeTexture((byte) -112, var5, this.field_D[1], var6);
           SocketArchiveNetworkClient.d((byte) -117);
         }
@@ -321,13 +321,13 @@ final class StripedProgressWidget extends UiWidget {
         }
         RgbSprite[] var1 = new RgbSprite[ModalDialog.field_M];
         for (var2 = 0; var2 < ModalDialog.field_M; var2++) {
-          var3 = gf.field_o[var2] * RichTextWidget.field_J[var2];
+          var3 = LevelProjectile.field_o[var2] * RichTextWidget.field_J[var2];
           var4 = a.field_e[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = MouseInput.field_a[rk.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], gf.field_o[var2], RichTextWidget.field_J[var2], var5);
+          var1[var2] = new RgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], var5);
         }
         Bzip2State.a((byte) -21);
         return var1;
@@ -359,7 +359,7 @@ final class StripedProgressWidget extends UiWidget {
           if (param0 > -89) {
             this.setColours(false, 41, 72);
           }
-          ib.a(param3, param3 + this.field_k, (byte) 114, -this.field_C.field_y + var5_int, param1 + this.field_C.field_y);
+          PowerUpPickup.setWidgetRasterClip(param3, param3 + this.field_k, (byte) 114, -this.field_C.field_y + var5_int, param1 + this.field_C.field_y);
           for (var6 = param1 - this.field_z; var5_int > var6; var6 = var6 + param2.field_y) {
             param2.draw(var6, param3);
           }

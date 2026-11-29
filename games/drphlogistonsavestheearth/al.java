@@ -79,7 +79,7 @@ final class al {
     }
 
     final static void a(byte param0) {
-        int var1 = 2 != gf.field_b ? 24 : 23;
+        int var1 = 2 != LevelProjectile.field_b ? 24 : 23;
         ul.field_j[3] = new int[]{6, var1};
         int var2 = th.field_a[3].field_e.field_f;
         th.field_a[3] = new ld(3);
@@ -99,14 +99,14 @@ final class al {
         String var7;
         String var8;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + gg.field_l + " " + ek.field_h + ") " + t.field_b;
+        var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + BranchingArcEffect.field_l + " " + ek.field_h + ") " + t.field_b;
         var1 = var6;
         if (param0 > -43) {
           field_d = (IndexedSprite[]) null;
         }
-        if (gf.field_C > 0) {
+        if (LevelProjectile.field_C > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < gf.field_C; var2++) {
+          for (var2 = 0; var2 < LevelProjectile.field_C; var2++) {
             var7 = var1 + ' ';
             var3 = LabeledWidgetContainer.field_N.payload[var2] & 255;
             var4 = var3 >> 4;

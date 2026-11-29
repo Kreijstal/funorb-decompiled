@@ -209,11 +209,11 @@ final class dd extends u {
             }
             var21 = stackIn_39_0;
             var22 = ImageProducerRasterBuffer.field_j[var15Lifetime1];
-            var23 = gf.field_p[var15Lifetime1];
+            var23 = LevelProjectile.field_p[var15Lifetime1];
             var24 = ImageProducerRasterBuffer.field_j[var16];
-            var25 = gf.field_p[var16];
+            var25 = LevelProjectile.field_p[var16];
             var26 = ImageProducerRasterBuffer.field_j[var17];
-            var27 = gf.field_p[var17];
+            var27 = LevelProjectile.field_p[var17];
             if (var18 == var19 &&
               var19 == var20) {
               var28 = var54[var18];

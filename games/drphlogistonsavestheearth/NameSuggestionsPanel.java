@@ -1485,7 +1485,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_username_tooltip", param0 - 7);
                 if (var2 != null) {
-                  bf.field_x = mj.a((byte) 76, var2);
+                  LevelActor.field_x = mj.a((byte) 76, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("login_password_tooltip", param0 - 7);
                 if (var2 != null) {
@@ -1521,7 +1521,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_displayname_tooltip", 0);
                 if (var2 != null) {
-                  bj.field_c = mj.a((byte) -97, var2);
+                  ProgressPacketAndFixedPointSupport.field_c = mj.a((byte) -97, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_displayname_hint", 0);
                 if (var2 != null) {
@@ -2275,7 +2275,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("orbcoins", 0);
                 if (var2 != null) {
-                  bj.field_d = mj.a((byte) -17, var2);
+                  ProgressPacketAndFixedPointSupport.field_d = mj.a((byte) -17, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("orbpoints_colon", 0);
                 if (null != var2) {

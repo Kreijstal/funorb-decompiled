@@ -105,7 +105,7 @@ final class fg {
     }
 
     fg(boolean param0) {
-        this.field_k = ib.field_o;
+        this.field_k = PowerUpPickup.field_o;
         this.field_i = MusicPatchPcmStream.field_m;
         this.field_f = td.field_f;
         this.field_a = EditableTextField.field_J;

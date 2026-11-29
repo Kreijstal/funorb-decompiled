@@ -20,7 +20,7 @@ final class oh {
           Object var2 = (Object) null;
           oh.postAwtWakeupEvent((PlatformTaskDispatcher) null, -112, (Object) null);
         }
-        return gf.field_G;
+        return LevelProjectile.field_G;
     }
 
     final static void a(int param0, int param1, int param2) {

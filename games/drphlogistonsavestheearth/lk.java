@@ -102,7 +102,7 @@ class lk extends u {
           ll.field_o = new byte[ModalDialog.field_M][];
           ArchiveIndex.field_i = new int[ModalDialog.field_M];
           RichTextWidget.field_J = new int[ModalDialog.field_M];
-          gf.field_o = new int[ModalDialog.field_M];
+          LevelProjectile.field_o = new int[ModalDialog.field_M];
           var17.position = -(ModalDialog.field_M * 8) + (-7 + param0.length);
           oe.field_b = var17.readUnsignedShort(-788751192);
           RegistrationAgreementPane.field_K = var17.readUnsignedShort(-788751192);
@@ -115,7 +115,7 @@ class lk extends u {
           }
           var5 = 35 % ((param1 + 12) / 63);
           for (var4Lifetime2 = 0; ModalDialog.field_M > var4Lifetime2; var4Lifetime2++) {
-            gf.field_o[var4Lifetime2] = var17.readUnsignedShort(-788751192);
+            LevelProjectile.field_o[var4Lifetime2] = var17.readUnsignedShort(-788751192);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < ModalDialog.field_M; var4Lifetime3++) {
             RichTextWidget.field_J[var4Lifetime3] = var17.readUnsignedShort(-788751192);
@@ -130,7 +130,7 @@ class lk extends u {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; ModalDialog.field_M > var4Lifetime5; var4Lifetime5++) {
-            var5Lifetime1 = gf.field_o[var4Lifetime5];
+            var5Lifetime1 = LevelProjectile.field_o[var4Lifetime5];
             var6 = RichTextWidget.field_J[var4Lifetime5];
             var7 = var5Lifetime1 * var6;
             var20 = new byte[var7];

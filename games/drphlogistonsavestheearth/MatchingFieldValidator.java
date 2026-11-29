@@ -76,11 +76,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         if (hg.field_ub == TextHotspotBounds.field_q) {
           return bg.field_q;
         }
-        if (!ib.field_f.a(false)) {
-          return ib.field_f.a((byte) -58);
+        if (!PowerUpPickup.field_f.a(false)) {
+          return PowerUpPickup.field_f.a((byte) -58);
         }
         if (hg.field_ub == lc.field_h) {
-          return ib.field_f.a((byte) -58);
+          return PowerUpPickup.field_f.a((byte) -58);
         }
         if (param0 >= 125) {
           return IntHashTable.field_c;

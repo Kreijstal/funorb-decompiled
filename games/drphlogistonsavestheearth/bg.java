@@ -190,7 +190,7 @@ final class bg extends IntrusiveNode {
             var9.draw(0, 0);
             RichTextWidget.field_L = new RgbSprite(640, 480);
             RichTextWidget.field_L.bindAsRenderTarget();
-            InteractiveWidget.field_z.drawRotated(StripedProgressWidget.field_B + (InteractiveWidget.field_z.field_z >> 1), (InteractiveWidget.field_z.field_C >> 1) + ac.field_a, ib.field_l, 4096);
+            InteractiveWidget.field_z.drawRotated(StripedProgressWidget.field_B + (InteractiveWidget.field_z.field_z >> 1), (InteractiveWidget.field_z.field_C >> 1) + ac.field_a, PowerUpPickup.field_l, 4096);
             InteractiveWidget.field_z = null;
             RichTextWidget.field_L.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);

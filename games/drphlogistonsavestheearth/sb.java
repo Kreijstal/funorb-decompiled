@@ -20,7 +20,7 @@ final class sb {
         if (af.field_b < 10) {
           return false;
         }
-        if (!gf.field_G) {
+        if (!LevelProjectile.field_G) {
           return !DiskCacheWorker.a(param0 + 75) ? true : false;
         }
         return false;
@@ -124,14 +124,14 @@ final class sb {
           MouseWheelInput.b((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
-            if (DrPhlogistonSavesTheEarth.t(18137)) {
+            if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
               WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
               qj.a(0, param0 + 14589);
             }
             eg.a((byte) 126);
             return;
           }
-          if (DrPhlogistonSavesTheEarth.t(18137)) {
+          if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
@@ -142,7 +142,7 @@ final class sb {
         CachedArchiveSource.e(-86);
         MouseWheelInput.b((byte) -120);
         if (param0 == 67) {
-          if (DrPhlogistonSavesTheEarth.t(18137)) {
+          if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
             WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
@@ -150,7 +150,7 @@ final class sb {
           return;
         }
         field_d = (PlatformTaskDispatcher) null;
-        if (DrPhlogistonSavesTheEarth.t(18137)) {
+        if (DrPhlogistonSavesTheEarth.canUseAdaptiveCanvasResize(18137)) {
           WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
           qj.a(0, param0 + 14589);
         }

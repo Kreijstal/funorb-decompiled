@@ -150,7 +150,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         if (param0 != -1) {
           return;
         }
-        ib.field_f.a(param1, -87);
+        PowerUpPickup.field_f.a(param1, -87);
     }
 
     static {

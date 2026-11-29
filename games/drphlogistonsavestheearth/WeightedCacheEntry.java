@@ -122,11 +122,11 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             if (var19 == 0) {
               if (stackIn_11_0) {
                 var12 = ImageProducerRasterBuffer.field_j[var9];
-                var13 = gf.field_p[var9];
+                var13 = LevelProjectile.field_p[var9];
                 var14 = ImageProducerRasterBuffer.field_j[var10] - var12;
                 var15 = ImageProducerRasterBuffer.field_j[var11] - var12;
-                var16 = -var13 + gf.field_p[var10];
-                var17 = gf.field_p[var11] - var13;
+                var16 = -var13 + LevelProjectile.field_p[var10];
+                var17 = LevelProjectile.field_p[var11] - var13;
               }
               if (!stackIn_11_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
@@ -301,8 +301,8 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ib.field_f = MidiPcmStream.a("", param0 ^ param0);
-          ib.field_f.a(false, -87);
+          PowerUpPickup.field_f = MidiPcmStream.a("", param0 ^ param0);
+          PowerUpPickup.field_f.a(false, -87);
           kk.a(param0 + 168, param3, param1, param2);
           lc.c((byte) 109);
           lc.field_h = DequeWidgetContainer.field_D;

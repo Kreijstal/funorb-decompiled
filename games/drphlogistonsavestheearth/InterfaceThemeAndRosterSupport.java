@@ -264,8 +264,8 @@ final class InterfaceThemeAndRosterSupport {
             LabeledWidgetContainer.a(var4, 57);
             return;
           }
-          if (gf.field_r == null) {
-            gf.field_r = new SecondaryNodeHashTable(128);
+          if (LevelProjectile.field_r == null) {
+            LevelProjectile.field_r = new SecondaryNodeHashTable(128);
             al.field_f = 0;
           }
           var3Lifetime1 = var1.readString((byte) -34);
@@ -278,12 +278,12 @@ final class InterfaceThemeAndRosterSupport {
           if (var6_ref == null) {
             var6_ref = pa.a(var5_ref, (byte) 67);
             if (var6_ref != null) {
-              gf.field_r.put((long)DequeCursor.normalizeDisplayName(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
+              LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(param0 + 116, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 126, var6_ref);
             }
           }
           if (null == var6_ref) {
             var6_ref = new hg();
-            gf.field_r.put((long)DequeCursor.normalizeDisplayName(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
+            LevelProjectile.field_r.put((long)DequeCursor.normalizeDisplayName(-30, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), 124, var6_ref);
             fieldTemp$1 = al.field_f;
             al.field_f = al.field_f + 1;
             var6_ref.field_tb = fieldTemp$1;

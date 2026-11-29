@@ -479,7 +479,7 @@ final class BufferedRandomAccessFile {
         if (param1 >= -74) {
           BufferedRandomAccessFile.a(103, (byte) 124);
         }
-        bj.a(2591, param0);
+        ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(2591, param0);
         return var2;
     }
 

@@ -261,7 +261,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     final static void b(int param0) {
         try {
           int var1_int = 127 % ((param0 + 31) / 32);
-          ParticleTrail.a(0, 5, 1, true);
+          ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "li.DA(" + param0 + ')');
         }
@@ -346,24 +346,24 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         boolean stackIn_18_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (gf.field_C == -1) {
+          if (LevelProjectile.field_C == -1) {
             if (!NameSuggestionsPanel.a(1, param0 + 35356)) {
               return false;
             }
-            gf.field_C = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
+            LevelProjectile.field_C = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
             LabeledWidgetContainer.field_N.position = 0;
           }
-          if (-2 == gf.field_C) {
+          if (-2 == LevelProjectile.field_C) {
             if (!NameSuggestionsPanel.a(2, 5929)) {
               return false;
             }
-            gf.field_C = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
+            LevelProjectile.field_C = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
             LabeledWidgetContainer.field_N.position = 0;
           }
           if (param0 != -29427) {
             field_h = (PacketBuffer) null;
           }
-          stackIn_18_0 = NameSuggestionsPanel.a(gf.field_C, 5929);
+          stackIn_18_0 = NameSuggestionsPanel.a(LevelProjectile.field_C, 5929);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

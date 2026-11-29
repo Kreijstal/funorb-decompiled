@@ -68,8 +68,8 @@ abstract class SpriteGeometry extends DualLinkNode {
           sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
           sd.field_a.field_j = 0.0;
           sd.field_a.field_c = 0.0;
-          if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-            ib.field_t = 0;
+          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+            PowerUpPickup.field_t = 0;
           }
           sd.field_a.field_T = 0;
           sd.field_a.field_R = 0;
@@ -110,8 +110,8 @@ abstract class SpriteGeometry extends DualLinkNode {
                   }
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                ib.field_t = 0;
+              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -140,8 +140,8 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (sd.field_a.levelNumber >= 3) {
             if (oh.a(param0 ^ -8372)) {
               sd.field_a.d((byte) 69);
-              if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                ib.field_t = 0;
+              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -154,8 +154,8 @@ abstract class SpriteGeometry extends DualLinkNode {
             else {
               if (0 >= hb.field_g) {
                 sd.field_a.d((byte) 69);
-                if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                  ib.field_t = 0;
+                if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                  PowerUpPickup.field_t = 0;
                 }
                 if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                   ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -168,8 +168,8 @@ abstract class SpriteGeometry extends DualLinkNode {
             }
           }
           if (decompiledFrameRemainder0) {
-            if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-              ib.field_t = 0;
+            if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+              PowerUpPickup.field_t = 0;
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
                 sd.field_a.d((byte) 98);
@@ -194,8 +194,8 @@ abstract class SpriteGeometry extends DualLinkNode {
           sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
           sd.field_a.field_j = 0.0;
           sd.field_a.field_c = 0.0;
-          if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-            ib.field_t = 0;
+          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+            PowerUpPickup.field_t = 0;
           }
           sd.field_a.field_T = 0;
           sd.field_a.field_R = 0;
@@ -220,8 +220,8 @@ abstract class SpriteGeometry extends DualLinkNode {
               if (sd.field_a.levelNumber >= 3) {
                 if (oh.a(param0 ^ -8372)) {
                   sd.field_a.d((byte) 69);
-                  if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                    ib.field_t = 0;
+                  if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                    PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                     ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -236,8 +236,8 @@ abstract class SpriteGeometry extends DualLinkNode {
                 }
                 if (0 >= hb.field_g) {
                   sd.field_a.d((byte) 69);
-                  if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                    ib.field_t = 0;
+                  if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                    PowerUpPickup.field_t = 0;
                   }
                   if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                     ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -251,8 +251,8 @@ abstract class SpriteGeometry extends DualLinkNode {
                   return;
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                ib.field_t = 0;
+              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                PowerUpPickup.field_t = 0;
                 if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                   ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
                   sd.field_a.d((byte) 98);
@@ -295,8 +295,8 @@ abstract class SpriteGeometry extends DualLinkNode {
                   }
                 }
               }
-              if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-                ib.field_t = 0;
+              if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+                PowerUpPickup.field_t = 0;
               }
               if (DiskArchiveRequest.field_K.length <= sd.field_a.levelNumber) {
                 ByteArrayPoolSupport.a(param0 ^ 8371, false, ml.field_l);
@@ -330,8 +330,8 @@ abstract class SpriteGeometry extends DualLinkNode {
               }
             }
           }
-          if (!nc.field_J[sd.field_a.levelNumber][ib.field_t]) {
-            ib.field_t = 0;
+          if (!nc.field_J[sd.field_a.levelNumber][PowerUpPickup.field_t]) {
+            PowerUpPickup.field_t = 0;
           }
           if (DiskArchiveRequest.field_K.length > sd.field_a.levelNumber) {
             sd.field_a.field_G = DiskArchiveRequest.field_K[sd.field_a.levelNumber];

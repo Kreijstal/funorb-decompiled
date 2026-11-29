@@ -175,7 +175,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var11 = (InteractiveWidget) (stackIn_3_0);
-          ib.a(param3 + param2.field_m, param2.field_m + (param3 + param2.field_k), (byte) 16, param4 + param2.field_o + param2.field_w, param4 + param2.field_o);
+          PowerUpPickup.setWidgetRasterClip(param3 + param2.field_m, param2.field_m + (param3 + param2.field_k), (byte) 16, param4 + param2.field_o + param2.field_w, param4 + param2.field_o);
           if (var11 != null) {
             param0 = param0 & var11.field_E;
           }

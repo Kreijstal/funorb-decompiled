@@ -14,28 +14,28 @@ final class QuickChatPhrase extends DualLinkNode {
     static String field_x;
 
     final static void appendRankingSample(int param0, byte param1, int param2, int param3, int param4, int param5) {
-        MutableModelMesh.field_t[gg.field_b] = param3;
-        bj.field_a[gg.field_b] = gg.field_b;
-        rc.field_i[gg.field_b] = param2;
+        MutableModelMesh.field_t[BranchingArcEffect.field_b] = param3;
+        ProgressPacketAndFixedPointSupport.field_a[BranchingArcEffect.field_b] = BranchingArcEffect.field_b;
+        rc.field_i[BranchingArcEffect.field_b] = param2;
         if (!(param2 >= MusicPatchNode.field_B)) {
           ha.field_c = param2;
         }
         if (param2 > BoundedRandomAccessFile.field_f) {
           mh.field_b = param2;
         }
-        AsyncUrlDownload.field_h[gg.field_b] = param0;
-        kk.field_a[gg.field_b] = param4;
-        qj.field_d[gg.field_b] = param5;
+        AsyncUrlDownload.field_h[BranchingArcEffect.field_b] = param0;
+        kk.field_a[BranchingArcEffect.field_b] = param4;
+        qj.field_d[BranchingArcEffect.field_b] = param5;
         int var6 = param4 + param0 + param5;
         if (param1 > -60) {
           QuickChatPhrase.getSharedAudioMixer(-61);
         }
         int var7 = 0 == var6 ? 0 : 1000 * param0 / var6;
-        kf.field_c[gg.field_b] = var7;
+        kf.field_c[BranchingArcEffect.field_b] = var7;
         if (!(var7 <= mh.field_b)) {
           mh.field_b = var7;
         }
-        gg.field_b = gg.field_b + 1;
+        BranchingArcEffect.field_b = BranchingArcEffect.field_b + 1;
         if (var7 < ha.field_c) {
           ha.field_c = var7;
         }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class gg {
+final class BranchingArcEffect {
     private Random field_r;
     static int field_b;
     static int[] field_f;
@@ -23,18 +23,18 @@ final class gg {
     private double field_p;
     private int field_a;
 
-    private final double a(int param0) {
+    private final double sampleBranchRandomFactor(int param0) {
         if (param0 != 1769212228) {
           RgbSprite[] var3 = (RgbSprite[]) null;
-          gg.a(38, (RgbSprite[]) null);
+          BranchingArcEffect.setMembershipSlideshowSprites(38, (RgbSprite[]) null);
         }
         return (double)hi.a(1000, param0 ^ 1769212224, this.field_r) / 1000.0;
     }
 
-    public static void b(int param0) {
+    public static void clearArcEffectStatics(int param0) {
         if (param0 != -339514552) {
           RgbSprite[] var2 = (RgbSprite[]) null;
-          gg.a(-70, (RgbSprite[]) null);
+          BranchingArcEffect.setMembershipSlideshowSprites(-70, (RgbSprite[]) null);
         }
         field_i = null;
         field_f = null;
@@ -42,7 +42,7 @@ final class gg {
         field_n = null;
     }
 
-    final static void a(int param0, RgbSprite[] param1) {
+    final static void setMembershipSlideshowSprites(int param0, RgbSprite[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -72,7 +72,7 @@ final class gg {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2, int param3, byte param4, int param5, int param6, int param7, double param8) {
+    private final void drawArcBranch(int param0, int param1, boolean param2, int param3, byte param4, int param5, int param6, int param7, double param8) {
         int var15 = 0;
         int var11;
         int var12;
@@ -83,7 +83,7 @@ final class gg {
         if (param5 <= 5 &&
           param7 >= 1) {
           if (param4 < 22) {
-            this.a(50, 43, false, -8, (byte) 104, -89, -59, -100, -0.605813202968837);
+            this.drawArcBranch(50, 43, false, -8, (byte) 104, -89, -59, -100, -0.605813202968837);
           }
           var11 = (int)((double)param7 * ji.a(65535, param8)) + param1;
           var12 = param6 + (int)(DequeWidgetContainer.a(param8, 32768) * (double)param7);
@@ -97,13 +97,13 @@ final class gg {
           SoftwareRasterizer.drawLine(param1 + 1, param6, var11, var12, param3);
           SoftwareRasterizer.drawLine(param1, param6 + 1, var11, var12, param3);
           for (var15 = 0; var15 < var13; var15++) {
-            this.a(param0, var11, param2, param3, (byte) 47, 1 + param5, var12, (int)(this.field_g * (double)param7), param8 + (-0.5 + this.a(1769212228)) * this.field_m);
+            this.drawArcBranch(param0, var11, param2, param3, (byte) 47, 1 + param5, var12, (int)(this.field_g * (double)param7), param8 + (-0.5 + this.sampleBranchRandomFactor(1769212228)) * this.field_m);
           }
           return;
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void drawBranchingArc(int param0, int param1, boolean param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -133,12 +133,12 @@ final class gg {
           if (param2) {
             SoftwareRasterizer.addRadialGlow(this.field_a << 4, this.field_j << 4, var8Lifetime1 * this.field_c << 4, 196 / (1 + var8Lifetime1), this.field_q);
           }
-          this.a(param3, this.field_a, param2, param1, (byte) 31, 0, this.field_j, this.field_c, this.field_h + (this.a(1769212228) - 0.5) * this.field_p);
+          this.drawArcBranch(param3, this.field_a, param2, param1, (byte) 31, 0, this.field_j, this.field_c, this.field_h + (this.sampleBranchRandomFactor(1769212228) - 0.5) * this.field_p);
         }
         return;
     }
 
-    gg(int param0, int param1, int param2, double param3, double param4, double param5, int param6, double param7, double param8, int param9) {
+    BranchingArcEffect(int param0, int param1, int param2, double param3, double param4, double param5, int param6, double param7, double param8, int param9) {
         this.field_r = new Random();
         this.field_q = new int[255];
         this.field_j = param1;

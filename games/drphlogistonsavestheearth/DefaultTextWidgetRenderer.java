@@ -100,7 +100,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, -12280);
             var11 = var18.getLineIndexForTextOffset(var9, -12280);
-            ib.a(param1 + param3.field_m, param3.field_k + (param1 + param3.field_m), (byte) 118, param3.field_w + (param3.field_o + param4), param4 + param3.field_o);
+            PowerUpPickup.setWidgetRasterClip(param1 + param3.field_m, param3.field_k + (param1 + param3.field_m), (byte) 118, param3.field_w + (param3.field_o + param4), param4 + param3.field_o);
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_a[var12];
               if (var12 != var10) {
@@ -446,7 +446,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          ib.a(param1 + param7.field_m, param7.field_m + param1 + param7.field_k, (byte) 29, param3 + param7.field_o + param7.field_w, param7.field_o + param3);
+          PowerUpPickup.setWidgetRasterClip(param1 + param7.field_m, param7.field_m + param1 + param7.field_k, (byte) 29, param3 + param7.field_o + param7.field_w, param7.field_o + param3);
           var9_int = this.getTextAreaWidth(param7, 56);
           if (param4 != -128) {
             return;
@@ -674,7 +674,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var8.field_b;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            ib.a(param0 + param2.field_m, param0 + param2.field_m + param2.field_k, (byte) 71, param2.field_w + param1 + param2.field_o, param2.field_o + param1);
+            PowerUpPickup.setWidgetRasterClip(param0 + param2.field_m, param0 + param2.field_m + param2.field_k, (byte) 71, param2.field_w + param1 + param2.field_o, param2.field_o + param1);
             MutableModelMesh.field_Q.drawUiLine((byte) 95, var12, var10, var10, this.field_l, var11);
             SocketArchiveNetworkClient.d((byte) -116);
           }

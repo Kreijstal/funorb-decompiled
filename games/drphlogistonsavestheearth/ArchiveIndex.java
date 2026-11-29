@@ -259,7 +259,7 @@ final class ArchiveIndex {
         boolean decompiledFrameRemainder1 = true;
         boolean decompiledFrameRemainder0 = true;
         if (SocketConnector.field_f >= 20 &&
-          bj.a(13)) {
+          ProgressPacketAndFixedPointSupport.isClientAndArchiveStartupReady(13)) {
           if (DequeCursor.field_a > 0) {
             stackIn_8_0 = !param0;
             decompiledFrameRemainder0 = !(!hc.a(stackIn_8_0));

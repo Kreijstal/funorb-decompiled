@@ -76,7 +76,7 @@ final class f extends IntrusiveNode {
                 MarkerSliderWidget.field_O = ModalDialog.field_T;
               } else {
                 t.field_b = var7;
-                gf.field_C = -1;
+                LevelProjectile.field_C = -1;
                 MarkerSliderWidget.field_O = ProgressDialog.field_qb;
               }
               LabeledWidgetContainer.field_N.position = 0;
@@ -99,7 +99,7 @@ final class f extends IntrusiveNode {
                 var7Lifetime1 != 1) {
                 if (var7Lifetime1 != 8) {
                   MarkerSliderWidget.field_O = ProgressDialog.field_qb;
-                  gf.field_C = -1;
+                  LevelProjectile.field_C = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -111,7 +111,7 @@ final class f extends IntrusiveNode {
               }
               if (decompiledFrameRemainder0) {
                 MarkerSliderWidget.field_O = sg.field_d;
-                gf.field_C = -1;
+                LevelProjectile.field_C = -1;
               }
             }
             if (sg.field_d == MarkerSliderWidget.field_O &&

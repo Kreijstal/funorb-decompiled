@@ -224,7 +224,7 @@ final class s {
                   MouseInput.field_b[var23Lifetime2] = -2147483648;
                 } else {
                   ImageProducerRasterBuffer.field_j[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
-                  gf.field_p[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  LevelProjectile.field_p[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
                   }
@@ -380,7 +380,7 @@ final class s {
         hg.field_ob[7] = StripedProgressWidget.field_L;
         hg.field_ob[13] = AccountCreationResultPanel.field_Db;
         hg.field_ob[2] = bg.field_p;
-        hg.field_ob[0] = gf.field_s;
+        hg.field_ob[0] = LevelProjectile.field_s;
         hg.field_ob[4] = ij.field_c;
         hg.field_ob[9] = DequeCursor.field_k;
         hg.field_ob[14] = RegistrationAgreementPane.field_P;

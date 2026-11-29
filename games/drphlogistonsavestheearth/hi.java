@@ -104,7 +104,7 @@ final class hi {
             var4 = param2.nextInt();
           } while (var4 >= var3_int);
           if (param1 == 4) {
-            stackIn_12_0 = DrPhlogistonSavesTheEarth.a(var4, param0, param1 + 172);
+            stackIn_12_0 = DrPhlogistonSavesTheEarth.positiveModulo(var4, param0, param1 + 172);
             return stackIn_12_0;
           }
           stackIn_10_0 = 120;

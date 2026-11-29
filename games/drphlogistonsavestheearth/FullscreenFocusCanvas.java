@@ -461,14 +461,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime68 = NodeHashTableIterator.a("LEVEL_COMPLETE_PRESS_ANY_KEY_TO_CONTINUE", param1 - 131);
           if (null != var2Lifetime68) {
-            bj.field_b = mj.a((byte) 12, var2Lifetime68);
+            ProgressPacketAndFixedPointSupport.field_b = mj.a((byte) 12, var2Lifetime68);
           }
           var2Lifetime69 = NodeHashTableIterator.a("NEWGAME", 123);
           if (param1 != 255) {
             FullscreenFocusCanvas.a((byte) -3, false, false);
           }
           if (null != var2Lifetime69) {
-            gf.field_s = mj.a((byte) 123, var2Lifetime69);
+            LevelProjectile.field_s = mj.a((byte) 123, var2Lifetime69);
           }
           var2Lifetime70 = NodeHashTableIterator.a("FULLSCREEN", 122);
           if (var2Lifetime70 != null) {

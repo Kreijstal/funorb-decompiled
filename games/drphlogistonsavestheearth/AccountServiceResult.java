@@ -74,7 +74,7 @@ final class AccountServiceResult {
     }
 
     final static void a(byte param0) {
-        if (!gf.field_G) {
+        if (!LevelProjectile.field_G) {
           throw new IllegalStateException();
         }
         ValidationStatusIcon.field_M = true;

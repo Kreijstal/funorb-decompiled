@@ -21,7 +21,7 @@ final class ClientException extends RuntimeException {
           ResizableModalDialog.field_db = param1;
           ac.field_a = param3;
           KeyboardInput.field_a = param7;
-          ib.field_l = param8;
+          PowerUpPickup.field_l = param8;
           StripedProgressWidget.field_B = param4;
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "gl.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');

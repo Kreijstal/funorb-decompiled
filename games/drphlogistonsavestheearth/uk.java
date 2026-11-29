@@ -38,7 +38,7 @@ final class uk implements WidgetRenderer {
               eg.a((byte) 126);
               return;
             }
-            var5 = gf.field_C - var9.position;
+            var5 = LevelProjectile.field_C - var9.position;
             var11 = var4.field_j;
             var10 = var11;
             var6 = var10;
@@ -53,11 +53,11 @@ final class uk implements WidgetRenderer {
           } else {
             if (var2 == 1) {
               var4_int = var9.readSignedSmart(param0 + 33464);
-              var5_ref_nl = (nl) (gf.field_A.beginForward(-11151));
+              var5_ref_nl = (nl) (LevelProjectile.field_A.beginForward(-11151));
               while (var5_ref_nl != null) {
                 if (var3 != var5_ref_nl.field_j ||
                   var5_ref_nl.field_l != var4_int) {
-                  var5_ref_nl = (nl) (gf.field_A.nextForward(0));
+                  var5_ref_nl = (nl) (LevelProjectile.field_A.nextForward(0));
                   continue;
                 }
                 break;

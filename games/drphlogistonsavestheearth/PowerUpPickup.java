@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ib {
+final class PowerUpPickup {
     static IndexedSprite[] field_r;
     private int field_s;
     double field_p;
@@ -26,22 +26,22 @@ final class ib {
     static IndexedSprite[] field_u;
     private boolean field_h;
 
-    ib(double param0, double param1, boolean param2, boolean param3) {
+    PowerUpPickup(double param0, double param1, boolean param2, boolean param3) {
         this(param0, param1, -1, param2, param3);
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void setWidgetRasterClip(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 > 6) {
           MouseInput.a(true);
           SoftwareRasterizer.intersectClip(param4, param0, param3, param1);
           return;
         }
-        ib.a(108, -87, (byte) 42, 13, 35);
+        PowerUpPickup.setWidgetRasterClip(108, -87, (byte) 42, 13, 35);
         MouseInput.a(true);
         SoftwareRasterizer.intersectClip(param4, param0, param3, param1);
     }
 
-    private final void c(byte param0) {
+    private final void refreshSpecialPickupSprite(byte param0) {
         if (this.field_g != 7) {
           if (param0 != 65) {
             this.field_e = 7;
@@ -66,7 +66,7 @@ final class ib {
         this.field_e = 7;
     }
 
-    final boolean a(byte param0) {
+    final boolean advancePickupAndCheckExpiry(byte param0) {
         boolean stackIn_7_0 = false;
         boolean stackIn_13_0 = false;
         boolean stackIn_17_0 = false;
@@ -95,7 +95,7 @@ final class ib {
         if (param0 > -22) {
           return false;
         }
-        this.c((byte) 65);
+        this.refreshSpecialPickupSprite((byte) 65);
         if (!this.field_q &&
           !this.field_h) {
           this.field_c = this.field_c + 1;
@@ -229,7 +229,7 @@ final class ib {
         return stackIn_110_0;
     }
 
-    final void b(byte param0) {
+    final void drawPowerUpPickup(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -283,7 +283,7 @@ final class ib {
         field_r = null;
     }
 
-    ib(double param0, double param1, int param2, boolean param3, boolean param4) {
+    PowerUpPickup(double param0, double param1, int param2, boolean param3, boolean param4) {
         boolean stackIn_3_1 = false;
         boolean stackIn_6_1 = false;
         double var8_double;
@@ -312,7 +312,7 @@ final class ib {
           this.field_n = cj.field_h[this.field_g];
           this.field_m = RadialSelectorWidget.field_R[this.field_g];
           if (this.field_g == 7) {
-            this.c((byte) 65);
+            this.refreshSpecialPickupSprite((byte) 65);
           }
           this.field_e = this.field_n.field_d / 2 + this.field_n.field_a;
           this.field_i = this.field_n.field_f + this.field_n.field_k / 2;
@@ -399,7 +399,7 @@ final class ib {
         this.field_n = cj.field_h[this.field_g];
         this.field_m = RadialSelectorWidget.field_R[this.field_g];
         if (this.field_g == 7) {
-          this.c((byte) 65);
+          this.refreshSpecialPickupSprite((byte) 65);
         }
         this.field_e = this.field_n.field_d / 2 + this.field_n.field_a;
         this.field_i = this.field_n.field_f + this.field_n.field_k / 2;

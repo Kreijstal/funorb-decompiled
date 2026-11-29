@@ -16,14 +16,14 @@ final class DirectByteStorage extends ByteStorage {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ib.field_f.a(false) &&
-            !param1.equals(ib.field_f.a((byte) -58))) {
-            ib.field_f = MidiPcmStream.a(param1, 0);
+          if (PowerUpPickup.field_f.a(false) &&
+            !param1.equals(PowerUpPickup.field_f.a((byte) -58))) {
+            PowerUpPickup.field_f = MidiPcmStream.a(param1, 0);
           }
           if (param0 != 45) {
             DirectByteStorage.resetStaticState((byte) -81);
           }
-          stackIn_7_0 = ib.field_f;
+          stackIn_7_0 = PowerUpPickup.field_f;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

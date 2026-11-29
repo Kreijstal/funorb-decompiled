@@ -111,7 +111,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             if (param2.length() == 0) {
               var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
             } else {
-              var5Lifetime6 = var7 + "; Expires=" + bf.formatCookieExpiryDate(InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 94608000000L, (byte) -29) + "; Max-Age=" + 94608000L;
+              var5Lifetime6 = var7 + "; Expires=" + LevelActor.formatCookieExpiryDate(InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false) + 94608000000L, (byte) -29) + "; Max-Age=" + 94608000L;
             }
             JavaScriptBridge.evaluate(true, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             if (param1 <= 6) {

@@ -213,13 +213,13 @@ final class th {
             if (var4_ref_wk != null &&
               var4_ref_wk.field_k < var2_long) {
               var4_ref_wk.unlink(-16175);
-              gf.field_C = var4_ref_wk.field_j.length;
+              LevelProjectile.field_C = var4_ref_wk.field_j.length;
               LabeledWidgetContainer.field_N.position = 0;
-              for (var5_int = 0; var5_int < gf.field_C; var5_int++) {
+              for (var5_int = 0; var5_int < LevelProjectile.field_C; var5_int++) {
                 LabeledWidgetContainer.field_N.payload[var5_int] = var4_ref_wk.field_j[var5_int];
               }
-              DefaultTextWidgetRenderer.field_q = gg.field_l;
-              gg.field_l = ek.field_h;
+              DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
+              BranchingArcEffect.field_l = ek.field_h;
               ek.field_h = t.field_b;
               t.field_b = var4_ref_wk.field_n;
               return true;
@@ -233,14 +233,14 @@ final class th {
               }
               DialogMessagePane.field_N = LabeledWidgetContainer.field_N.readCipheredByte((byte) 121);
               LabeledWidgetContainer.field_N.position = 0;
-              gf.field_C = param1[DialogMessagePane.field_N];
+              LevelProjectile.field_C = param1[DialogMessagePane.field_N];
             }
             if (!GameAppletShell.pollLengthPrefixedAccountPacket(-29427)) {
               return false;
             }
             if (lc.field_v == 0) {
-              DefaultTextWidgetRenderer.field_q = gg.field_l;
-              gg.field_l = ek.field_h;
+              DefaultTextWidgetRenderer.field_q = BranchingArcEffect.field_l;
+              BranchingArcEffect.field_l = ek.field_h;
               ek.field_h = t.field_b;
               t.field_b = DialogMessagePane.field_N;
               DialogMessagePane.field_N = -1;
@@ -253,8 +253,8 @@ final class th {
                 var4 = 0;
               }
             }
-            var5 = new wk((long)var4 + var2_long, DialogMessagePane.field_N, new byte[gf.field_C]);
-            for (var6 = 0; var6 < gf.field_C; var6++) {
+            var5 = new wk((long)var4 + var2_long, DialogMessagePane.field_N, new byte[LevelProjectile.field_C]);
+            for (var6 = 0; var6 < LevelProjectile.field_C; var6++) {
               var5.field_j[var6] = LabeledWidgetContainer.field_N.payload[var6];
             }
             AccountServiceResult.field_f.addLast(var5, 255);

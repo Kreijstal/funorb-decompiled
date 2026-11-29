@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class bf {
+final class LevelActor {
     private int field_B;
     private PcmSampleStream field_q;
     private IndexedSprite[] field_F;
@@ -44,7 +44,7 @@ final class bf {
     private int field_z;
     private int field_a;
     int field_J;
-    private gf field_b;
+    private LevelProjectile field_b;
     private boolean field_A;
     private hi[] field_i;
     int field_k;
@@ -54,7 +54,7 @@ final class bf {
     int field_Q;
     double field_j;
 
-    private final void d(int param0) {
+    private final void spawnActorReinforcements(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -62,7 +62,7 @@ final class bf {
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
-        bf var6 = null;
+        LevelActor var6 = null;
         int var7 = 0;
         int var6_intLifetime1;
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -203,13 +203,13 @@ final class bf {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearActorSharedResources(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           field_v = null;
           if (param0 != -114) {
-            bf.b(-11);
+            LevelActor.clearActorReferenceWhenGuarded(-11);
           }
           field_S = null;
           field_h = null;
@@ -222,7 +222,7 @@ final class bf {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean updateActorAndCheckRemoval(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         IndexedSprite[] var2 = null;
@@ -288,7 +288,7 @@ final class bf {
             }
           }
           if (null != this.field_y) {
-            this.field_K = (this.field_y.length - 1) * (this.field_V % this.b((byte) -121, this.field_Q)) / this.b((byte) -123, this.field_Q);
+            this.field_K = (this.field_y.length - 1) * (this.field_V % this.getDifficultyScaledAttackInterval((byte) -121, this.field_Q)) / this.getDifficultyScaledAttackInterval((byte) -123, this.field_Q);
           }
           this.field_A = false;
           var5 = this.field_Q;
@@ -300,7 +300,7 @@ final class bf {
             case 5:
             case 11:
             case 18:
-              var3 = 1 + this.field_V % this.b((byte) -125, this.field_Q) / 20;
+              var3 = 1 + this.field_V % this.getDifficultyScaledAttackInterval((byte) -125, this.field_Q) / 20;
               var4 = 2097152;
               var5 = 0;
               while (this.field_L.length > var5) {
@@ -316,7 +316,7 @@ final class bf {
               }
             case 40:
               if (430.0 < (double)this.field_t + this.field_N) {
-                this.e(63);
+                this.fireActorProjectile(63);
                 return true;
               }
             default:
@@ -331,18 +331,18 @@ final class bf {
               this.field_Q == 35) {
               this.field_N = this.field_N + this.field_j;
               this.field_o = this.field_o + this.field_l;
-              this.f(-46);
+              this.advanceActorAttackPattern(-46);
               if (var6 != 0) {
-                this.a((byte) -123);
-                this.f(-46);
+                this.advanceActorMovement((byte) -123);
+                this.advanceActorAttackPattern(-46);
                 this.field_N = this.field_N + this.field_j;
                 this.field_o = this.field_o + this.field_l;
                 this.field_N = this.field_N + this.field_j;
                 this.field_o = this.field_o + this.field_l;
               }
             } else {
-              this.a((byte) -123);
-              this.f(-46);
+              this.advanceActorMovement((byte) -123);
+              this.advanceActorAttackPattern(-46);
               this.field_N = this.field_N + this.field_j;
               this.field_o = this.field_o + this.field_l;
               if (var6 != 0) {
@@ -358,7 +358,7 @@ final class bf {
             this.field_Q == 11 ||
             this.field_Q == 17 ||
             18 == this.field_Q)) {
-            var3_ref_he = this.b((byte) 55);
+            var3_ref_he = this.getCurrentActorSprite((byte) 55);
             if (this.field_o < 0.0) {
               this.field_C = true;
               this.field_g = (640 + var3_ref_he.field_d) / 2;
@@ -396,7 +396,7 @@ final class bf {
             }
           }
           if (decompiledFrameCompleted0) {
-            this.l(-39);
+            this.clampActorAtUpperBoundary(-39);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -406,7 +406,7 @@ final class bf {
         }
     }
 
-    private final void a(byte param0, IndexedSprite param1) {
+    private final void drawActorSpriteLayers(byte param0, IndexedSprite param1) {
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
@@ -414,7 +414,7 @@ final class bf {
         RuntimeException var3 = null;
         try {
           if (param0 < 33) {
-            this.a(47);
+            this.detachActorAudio(47);
           }
           if (!this.field_A) {
             param1.draw((int)((double)(-param1.field_a) + this.field_o) + this.field_F[this.field_E].field_a, this.field_F[this.field_E].field_f + (int)((double)(-param1.field_f) + this.field_N));
@@ -467,7 +467,7 @@ final class bf {
         }
     }
 
-    final boolean m(int param0) {
+    final boolean canBeHitByProjectileRay(int param0) {
         RuntimeException var2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
@@ -509,7 +509,7 @@ final class bf {
         }
     }
 
-    final int e(byte param0) {
+    final int getProjectedImpactVerticalOffset(byte param0) {
         int stackIn_1_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -529,7 +529,7 @@ final class bf {
         }
     }
 
-    private final void l(int param0) {
+    private final void clampActorAtUpperBoundary(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -560,7 +560,7 @@ final class bf {
         }
     }
 
-    private final int f(byte param0) {
+    private final int nextCyclicSpawnSlot(byte param0) {
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -578,7 +578,7 @@ final class bf {
         }
     }
 
-    private final boolean g(byte param0) {
+    private final boolean allowsAttackAtPlayerDistance(byte param0) {
         RuntimeException var2 = null;
         boolean stackIn_16_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -618,7 +618,7 @@ final class bf {
         }
     }
 
-    private final void f(int param0) {
+    private final void advanceActorAttackPattern(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -708,7 +708,7 @@ final class bf {
             if (this.field_c <= 0 &&
               this.field_U <= 0 &&
               Math.random() < (double)(sd.field_a.levelNumber + 1) / 100.0) {
-              this.field_c = this.b((byte) -119, this.field_Q);
+              this.field_c = this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q);
               this.field_U = 5 + hi.a(8, 4, this.field_T);
             }
             this.field_c = this.field_c - 1;
@@ -716,10 +716,10 @@ final class bf {
               0 < this.field_U &&
               (1 & this.field_V) == 0) {
               this.field_U = this.field_U - 1;
-              this.e(param0 ^ -19);
+              this.fireActorProjectile(param0 ^ -19);
             }
-            if (this.field_V % this.a((byte) 79, this.field_Q) == 0) {
-              this.k(0);
+            if (this.field_V % this.getDifficultyScaledBurstInterval((byte) 79, this.field_Q) == 0) {
+              this.fireRadialProjectilePattern(0);
             }
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
             decompiledFrameRemainder15 = (var5 != 0);
@@ -742,7 +742,7 @@ final class bf {
             if (this.field_c < 0 &&
               0 >= this.field_U &&
               Math.random() < (double)(sd.field_a.levelNumber + 1) / 100.0) {
-              this.field_c = this.b((byte) -127, this.field_Q);
+              this.field_c = this.getDifficultyScaledAttackInterval((byte) -127, this.field_Q);
               this.field_U = sd.field_a.levelNumber + 1;
             }
             this.field_c = this.field_c - 1;
@@ -750,7 +750,7 @@ final class bf {
               0 < this.field_U &&
               0 == this.field_V % (10 - sd.field_a.levelNumber)) {
               this.field_U = this.field_U - 1;
-              this.e(63);
+              this.fireActorProjectile(63);
             }
             this.field_g = (int)this.field_o;
             this.field_l = -MouseWheelInput.field_b[this.field_Q];
@@ -777,11 +777,11 @@ final class bf {
             (decompiledFrameRemainder2)) {
             if (Math.random() < 0.01 &&
               0 > this.field_c) {
-              this.field_c = this.b((byte) -124, this.field_Q);
+              this.field_c = this.getDifficultyScaledAttackInterval((byte) -124, this.field_Q);
             }
             this.field_c = this.field_c - 1;
             if (this.field_c == 0) {
-              this.e(63);
+              this.fireActorProjectile(63);
             }
           }
           if ((decompiledFrameRemainder15) &&
@@ -828,14 +828,14 @@ final class bf {
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5)) {
             if (0 == this.field_V % 150) {
-              this.d(param0 + 46);
+              this.spawnActorReinforcements(param0 + 46);
             }
-            if (this.field_V % this.b((byte) -120, this.field_Q) == 0) {
-              this.e(63);
+            if (this.field_V % this.getDifficultyScaledAttackInterval((byte) -120, this.field_Q) == 0) {
+              this.fireActorProjectile(63);
             }
             decompiledFrameRemainder15 = (this.field_V % 50 == 0);
             if (decompiledFrameRemainder15) {
-              this.k(0);
+              this.fireRadialProjectilePattern(0);
               decompiledFrameRemainder15 = (var5 != 0);
             }
           }
@@ -853,7 +853,7 @@ final class bf {
             var3 = (int)(this.field_N - sd.field_a.field_D);
             if (0 > this.field_u &&
               var2_int * var2_int + var3 * var3 > 5625) {
-              this.field_u = this.b((byte) -119, this.field_Q);
+              this.field_u = this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q);
               if (this.field_J == 2) {
                 this.field_u = this.field_u * 2;
               }
@@ -861,7 +861,7 @@ final class bf {
             this.field_u = this.field_u - 1;
             decompiledFrameRemainder15 = (this.field_u == 0);
             if (decompiledFrameRemainder15) {
-              this.d(param0 ^ -46);
+              this.spawnActorReinforcements(param0 ^ -46);
               this.field_u = -1;
               decompiledFrameRemainder15 = (var5 != 0);
             }
@@ -869,7 +869,7 @@ final class bf {
           if (((decompiledFrameRemainder15) && (decompiledFrameRemainder14) && (decompiledFrameRemainder13) && (decompiledFrameRemainder12) && (decompiledFrameRemainder11) && (decompiledFrameRemainder10) && (decompiledFrameRemainder9) && (decompiledFrameRemainder8) && (decompiledFrameRemainder7)) &&
             (decompiledFrameRemainder15 = !(40 <= this.field_V % ModalDialogHost.field_M[this.field_Q])) &&
             (decompiledFrameRemainder15 = ((3 & (int)this.field_o) == 0))) {
-            this.e(63);
+            this.fireActorProjectile(63);
             decompiledFrameRemainder15 = (var5 != 0);
           }
           if ((decompiledFrameRemainder15) &&
@@ -882,51 +882,51 @@ final class bf {
             (decompiledFrameRemainder8)) {
             if (this.field_u < 0 &&
               this.field_V % 125 == 0) {
-              this.field_u = this.b((byte) -128, this.field_Q);
+              this.field_u = this.getDifficultyScaledAttackInterval((byte) -128, this.field_Q);
             }
-            if (this.field_V % this.b((byte) -119, this.field_Q) == 0) {
-              this.e(param0 ^ -19);
+            if (this.field_V % this.getDifficultyScaledAttackInterval((byte) -119, this.field_Q) == 0) {
+              this.fireActorProjectile(param0 ^ -19);
             }
             this.field_u = this.field_u - 1;
             if (this.field_u == 0) {
               if (3 == this.field_J) {
                 if (0.5 > Math.random()) {
-                  this.d(0);
+                  this.spawnActorReinforcements(0);
                   if (var5 != 0) {
-                    this.g(param0 ^ 119);
-                    this.d(0);
-                    this.g(param0 - 31);
+                    this.spawnAlternateActorReinforcement(param0 ^ 119);
+                    this.spawnActorReinforcements(0);
+                    this.spawnAlternateActorReinforcement(param0 - 31);
                   }
                 } else {
-                  this.g(param0 ^ 119);
+                  this.spawnAlternateActorReinforcement(param0 ^ 119);
                   if (var5 != 0) {
-                    this.d(0);
-                    this.g(param0 - 31);
+                    this.spawnActorReinforcements(0);
+                    this.spawnAlternateActorReinforcement(param0 - 31);
                   }
                 }
               } else {
-                this.d(0);
-                this.g(param0 - 31);
+                this.spawnActorReinforcements(0);
+                this.spawnAlternateActorReinforcement(param0 - 31);
               }
               this.field_u = -1;
             }
             decompiledFrameRemainder15 = !(this.field_V % 62 >= 10);
             if (decompiledFrameRemainder15) {
-              this.k(0);
+              this.fireRadialProjectilePattern(0);
               decompiledFrameRemainder15 = (var5 != 0);
             }
           }
           if (((decompiledFrameRemainder15) && (decompiledFrameRemainder14) && (decompiledFrameRemainder13) && (decompiledFrameRemainder12) && (decompiledFrameRemainder11) && (decompiledFrameRemainder10) && (decompiledFrameRemainder9)) &&
-            (decompiledFrameRemainder15 = (this.field_V % this.b((byte) -121, this.field_Q) == 0)) &&
+            (decompiledFrameRemainder15 = (this.field_V % this.getDifficultyScaledAttackInterval((byte) -121, this.field_Q) == 0)) &&
             (decompiledFrameRemainder15 = !(!(635.0 > this.field_o)))) {
-            this.e(63);
+            this.fireActorProjectile(63);
             decompiledFrameRemainder15 = (var5 != 0);
           }
           if (((decompiledFrameRemainder15) && (decompiledFrameRemainder14) && (decompiledFrameRemainder13) && (decompiledFrameRemainder12) && (decompiledFrameRemainder11) && (decompiledFrameRemainder10)) &&
             (decompiledFrameRemainder15 = (3 == this.field_J)) &&
-            (decompiledFrameRemainder15 = (this.field_V % this.b((byte) -125, this.field_Q) == 0)) &&
+            (decompiledFrameRemainder15 = (this.field_V % this.getDifficultyScaledAttackInterval((byte) -125, this.field_Q) == 0)) &&
             (decompiledFrameRemainder15 = !(!(this.field_o < 635.0)))) {
-            this.e(param0 ^ -19);
+            this.fireActorProjectile(param0 ^ -19);
             decompiledFrameRemainder15 = (var5 != 0);
           }
           if ((decompiledFrameRemainder15) &&
@@ -934,20 +934,20 @@ final class bf {
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
-            ((double)(this.field_V % this.b((byte) -118, this.field_Q)) <= 10.0 * cd.a((byte) 106))) {
-            this.e(63);
+            ((double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -118, this.field_Q)) <= 10.0 * cd.a((byte) 106))) {
+            this.fireActorProjectile(63);
           }
           if ((decompiledFrameRemainder15) &&
             (decompiledFrameRemainder14) &&
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder12)) {
             if (this.field_V % 300 == 0) {
-              this.d(0);
+              this.spawnActorReinforcements(0);
             }
-            if (0 == this.field_V % this.b((byte) -127, this.field_Q)) {
-              this.e(param0 + 109);
+            if (0 == this.field_V % this.getDifficultyScaledAttackInterval((byte) -127, this.field_Q)) {
+              this.fireActorProjectile(param0 + 109);
             }
-            this.k(0);
+            this.fireRadialProjectilePattern(0);
             decompiledFrameRemainder15 = (var5 != 0);
           }
           if ((decompiledFrameRemainder15) &&
@@ -955,32 +955,32 @@ final class bf {
             (decompiledFrameRemainder13)) {
             if (this.field_V % 300 == 0) {
               if (Math.random() < 0.5) {
-                this.d(0);
+                this.spawnActorReinforcements(0);
                 if (var5 != 0) {
-                  this.g(param0 ^ 13);
+                  this.spawnAlternateActorReinforcement(param0 ^ 13);
                 }
               } else {
-                this.g(param0 ^ 13);
+                this.spawnAlternateActorReinforcement(param0 ^ 13);
               }
             }
-            if (this.field_V % this.b((byte) -123, this.field_Q) <= 100) {
-              this.e(param0 ^ -19);
+            if (this.field_V % this.getDifficultyScaledAttackInterval((byte) -123, this.field_Q) <= 100) {
+              this.fireActorProjectile(param0 ^ -19);
             }
             decompiledFrameRemainder15 = ((this.field_V & 11) == 0);
             if ((decompiledFrameRemainder15) &&
               (decompiledFrameRemainder15 = (0 == (1 & this.field_V >> 6)))) {
-              this.k(0);
+              this.fireRadialProjectilePattern(0);
               decompiledFrameRemainder15 = (var5 != 0);
             }
           }
           if (((decompiledFrameRemainder15) && (decompiledFrameRemainder14)) &&
             (decompiledFrameRemainder15 = (this.field_V % 120 == 0))) {
-            this.d(0);
+            this.spawnActorReinforcements(0);
             decompiledFrameRemainder15 = (var5 != 0);
           }
-          if ((decompiledFrameRemainder15) && (this.g((byte) -125) &&
+          if ((decompiledFrameRemainder15) && (this.allowsAttackAtPlayerDistance((byte) -125) &&
             0 == (1 & this.field_V))) {
-            this.e(param0 + 109);
+            this.fireActorProjectile(param0 + 109);
           }
           if (param0 != -46) {
             this.field_J = 51;
@@ -993,7 +993,7 @@ final class bf {
         }
     }
 
-    final void j(int param0) {
+    final void drawActorAndEffects(int param0) {
         IndexedSprite stackIn_52_1 = null;
         int stackIn_143_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -1051,7 +1051,7 @@ final class bf {
             (param0 != 30325)) {
             return;
           }
-          var2 = this.b((byte) 55);
+          var2 = this.getCurrentActorSprite((byte) 55);
           if (this.field_Q != 42) {
             if (!this.field_s && (this.field_Q == 62 ||
               this.field_Q == 63)) {
@@ -1088,12 +1088,12 @@ final class bf {
               this.field_d = 20 + ((int)this.field_o - this.field_I);
               this.field_D.draw(this.field_d, this.field_p);
             }
-            this.a((byte) 58, var2);
+            this.drawActorSpriteLayers((byte) 58, var2);
           }
           if ((this.field_Q == 45 ||
             this.field_Q == 44) && !this.field_s) {
             var3 = 1.1764705882352942;
-            var5_double = var3 * 255.0 / this.i(param0 - 30232);
+            var5_double = var3 * 255.0 / this.distanceToPlayer(param0 - 30232);
             if (0.0 < var5_double) {
               if (var5_double > 1.0) {
                 var5_double = 1.0;
@@ -1128,11 +1128,11 @@ final class bf {
           }
           boolean decompiledFrameRemainder2 = true;
           boolean decompiledFrameCompleted0 = true;
-          if (this.b((byte) -123, this.field_Q) > 0) {
+          if (this.getDifficultyScaledAttackInterval((byte) -123, this.field_Q) > 0) {
             boolean decompiledFrameRemainder1 = true;
             boolean decompiledFrameRemainder0 = true;
-            var3_intLifetime1 = this.b((byte) -121, this.field_Q) - this.field_V % this.b((byte) -123, this.field_Q);
-            var4Lifetime1 = -(255 * var3_intLifetime1 / this.b((byte) -122, this.field_Q)) + 255;
+            var3_intLifetime1 = this.getDifficultyScaledAttackInterval((byte) -121, this.field_Q) - this.field_V % this.getDifficultyScaledAttackInterval((byte) -123, this.field_Q);
+            var4Lifetime1 = -(255 * var3_intLifetime1 / this.getDifficultyScaledAttackInterval((byte) -122, this.field_Q)) + 255;
             var6_intLifetime1 = this.field_Q;
             if ((var6_intLifetime1 != 5 && ((11 != var6_intLifetime1 ||
               var13 != 0) &&
@@ -1162,15 +1162,15 @@ final class bf {
             if (((decompiledFrameRemainder2) && (decompiledFrameRemainder1) && (decompiledFrameCompleted0)) &&
               (decompiledFrameRemainder2 = !(0 >= this.field_c))) {
               var3_intLifetime1Lifetime1 = this.field_c;
-              var4Lifetime1Lifetime1 = 255 - var3_intLifetime1Lifetime1 * 255 / this.b((byte) -128, this.field_Q);
+              var4Lifetime1Lifetime1 = 255 - var3_intLifetime1Lifetime1 * 255 / this.getDifficultyScaledAttackInterval((byte) -128, this.field_Q);
               SoftwareRasterizer.fillCircleAlpha((int)this.field_o + this.field_I, this.field_t + (int)this.field_N, var3_intLifetime1Lifetime1, 16777215, var4Lifetime1Lifetime1);
               decompiledFrameRemainder2 = (var13 != 0);
             }
             if ((decompiledFrameRemainder2) &&
               (decompiledFrameCompleted0)) {
-              var5Lifetime1 = this.e((byte) 116);
+              var5Lifetime1 = this.getProjectedImpactVerticalOffset((byte) 116);
               if (var5Lifetime1 > 0) {
-                var6 = new Random((long)(this.field_V / this.b((byte) -120, this.field_Q)));
+                var6 = new Random((long)(this.field_V / this.getDifficultyScaledAttackInterval((byte) -120, this.field_Q)));
                 var7Lifetime1 = hi.a(3, 4, var6);
                 if (var7Lifetime1 == 0) {
                   var8 = AccountServiceResult.field_e;
@@ -1198,7 +1198,7 @@ final class bf {
                 SoftwareRasterizer.addRectangleVerticalGradient(var10, var11Lifetime2, 10, -var11Lifetime2 + 430, 61568, 0);
                 var9.draw(var10, var11Lifetime2 + var5Lifetime1);
               }
-              this.a((byte) 34, var2);
+              this.drawActorSpriteLayers((byte) 34, var2);
             }
           }
           if (this.h(-76) &&
@@ -1226,7 +1226,7 @@ final class bf {
         }
     }
 
-    final void a(int param0) {
+    final void detachActorAudio(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -1292,7 +1292,7 @@ final class bf {
         }
     }
 
-    final void c(int param0) {
+    final void chooseActorMovementTarget(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -1485,7 +1485,7 @@ final class bf {
         }
     }
 
-    private final void k(int param0) {
+    private final void fireRadialProjectilePattern(int param0) {
         RuntimeException decompiledCaughtException = null;
         double var2_double = 0.0;
         RuntimeException var2 = null;
@@ -1531,10 +1531,10 @@ final class bf {
               var12 = var10 + 3.141592653589793;
               var10 = var10 + (double)hi.a(10, 4, this.field_T) / 30.0;
               var12 = var12 + (double)hi.a(10, param0 ^ 4, this.field_T) / 30.0;
-              sd.field_a.a(24, new gf(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
-              sd.field_a.a(24, new gf(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
-              sd.field_a.a(24, new gf(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
-              sd.field_a.a(24, new gf(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
+              sd.field_a.a(24, new LevelProjectile(var16, -60.0 + var2_double, var4, ji.a(param0 ^ 65535, var10) * var14, var14 * DequeWidgetContainer.a(var10, 32768), -10.0, this.field_N));
+              sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, var14 * ji.a(65535, var12), var14 * DequeWidgetContainer.a(var12, param0 ^ 32768), -10.0, this.field_N));
+              sd.field_a.a(24, new LevelProjectile(var16, var2_double - 60.0, var4, ji.a(65535, var10) * -var14, DequeWidgetContainer.a(var10, 32768) * var14, -10.0, this.field_N));
+              sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, var12) * -var14, DequeWidgetContainer.a(var12, 32768) * var14, -10.0, this.field_N));
               return;
             }
             if ((var23 == 18)) {
@@ -1579,12 +1579,12 @@ final class bf {
             var10Lifetime1 = (double)this.field_V / 10.0;
             var16 = 18;
             var10Lifetime1 = var10Lifetime1 + 1.5707963267948966;
-            sd.field_a.a(24, new gf(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
-            sd.field_a.a(24, new gf(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            sd.field_a.a(24, new LevelProjectile(var16, var2_double - 60.0, var4, var14 * ji.a(65535, var10Lifetime1), DequeWidgetContainer.a(var10Lifetime1, 32768) * var14, -10.0, this.field_N));
+            sd.field_a.a(24, new LevelProjectile(var16, 60.0 + var2_double, var4, ji.a(65535, -var10Lifetime1) * var14, DequeWidgetContainer.a(-var10Lifetime1, 32768) * var14, -10.0, this.field_N));
             return;
           }
           if (var16 != -1) {
-            sd.field_a.a(24, new gf(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
+            sd.field_a.a(24, new LevelProjectile(var16, var2_double, var4, var6, var8, -10.0, this.field_N));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1594,7 +1594,7 @@ final class bf {
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getDifficultyScaledBurstInterval(byte param0, int param1) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -1613,7 +1613,7 @@ final class bf {
         }
     }
 
-    private final void e(int param0) {
+    private final void fireActorProjectile(int param0) {
         RuntimeException decompiledCaughtException = null;
         double var2_double = 0.0;
         RuntimeException var2 = null;
@@ -1637,7 +1637,7 @@ final class bf {
           }
           var4 = (double)this.field_I + this.field_o;
           if (param0 != 63) {
-            this.k(45);
+            this.fireRadialProjectilePattern(45);
           }
           regionExit1: {
             boolean decompiledFrameRemainder6 = true;
@@ -1708,7 +1708,7 @@ final class bf {
                       }
                       var10 = 0.0;
                       var8 = 0.0;
-                      this.field_b = new gf(var12, var4, var6, 0.0, 0.0, (double)MusicPatchPcmStream.field_p + sd.field_a.field_N, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
+                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, (double)MusicPatchPcmStream.field_p + sd.field_a.field_N, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
                       sd.field_a.a(24, this.field_b);
                       if (var24 == 0) {
                         break regionExit1;
@@ -1726,7 +1726,7 @@ final class bf {
                           var4 = 41.0 + this.field_o;
                         }
                       }
-                      this.field_b = new gf(var12, var4, var6, 0.0, 0.0, sd.field_a.field_N + (double)MusicPatchPcmStream.field_p, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
+                      this.field_b = new LevelProjectile(var12, var4, var6, 0.0, 0.0, sd.field_a.field_N + (double)MusicPatchPcmStream.field_p, sd.field_a.field_D + (double)MusicPatchEnvelope.field_q);
                       this.field_b.field_l = this.field_V;
                       sd.field_a.a(-2 + sd.field_a.field_gb, param0 - 63);
                       sd.field_a.a(24, this.field_b);
@@ -1862,12 +1862,12 @@ final class bf {
             var19 = -3.0 * var8;
             var4 = var4 - var17 / 2.0;
             var6 = var6 - var19 / 2.0;
-            sd.field_a.a(24, new gf(var12, var4, var6, var8, var10, -10.0, var6, 2));
-            sd.field_a.a(param0 ^ 39, new gf(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
-            sd.field_a.a(param0 - 39, new gf(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
+            sd.field_a.a(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6, 2));
+            sd.field_a.a(param0 ^ 39, new LevelProjectile(var12, var4 + var17, var6 + var19, var8, var10, -10.0, var6, 2));
+            sd.field_a.a(param0 - 39, new LevelProjectile(var12, -var17 + var4, var6 - var19, var8, var10, -10.0, var6, 2));
             return;
           }
-          sd.field_a.a(24, new gf(var12, var4, var6, var8, var10, -10.0, var6));
+          sd.field_a.a(24, new LevelProjectile(var12, var4, var6, var8, var10, -10.0, var6));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1876,18 +1876,18 @@ final class bf {
         }
     }
 
-    final boolean a(int param0, int param1) {
+    final boolean applyDamageAndCheckDestruction(int param0, int param1) {
         int discarded$0 = 0;
         boolean stackIn_19_1 = false;
         boolean stackIn_52_0 = false;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        bf var4 = null;
+        LevelActor var4 = null;
         double var5 = 0.0;
         double var7 = 0.0;
         int var9 = 0;
-        bf var4Lifetime1;
+        LevelActor var4Lifetime1;
         int var3_intLifetime1;
         double var5Lifetime1;
         double var7Lifetime1;
@@ -1898,7 +1898,7 @@ final class bf {
             return false;
           }
           if (param1 != 10) {
-            discarded$0 = this.f((byte) -7);
+            discarded$0 = this.nextCyclicSpawnSlot((byte) -7);
           }
           if (sd.field_a.field_fb > 0 &&
             this.h(-78)) {
@@ -1958,7 +1958,7 @@ final class bf {
               decompiledFrameRemainder1 = !(!th.field_d[this.field_Q]);
             }
             if (decompiledFrameRemainder1) {
-              this.field_f = this.b((byte) 55).toRgbSprite();
+              this.field_f = this.getCurrentActorSprite((byte) 55).toRgbSprite();
             }
             this.field_l = -1.0;
           }
@@ -1991,7 +1991,7 @@ final class bf {
           var7 = FullscreenStatusDialog.field_ib.get(11);
           var8 = FullscreenStatusDialog.field_ib.get(12);
           if (param1 != -29) {
-            bf.reloadAppletPage(29, (java.applet.Applet) null);
+            LevelActor.reloadAppletPage(29, (java.applet.Applet) null);
           }
           var9 = FullscreenStatusDialog.field_ib.get(13);
           stackIn_4_0 = MatchingFieldValidator.field_q[var3_int - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ProxySocketConnector.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
@@ -2003,7 +2003,7 @@ final class bf {
         }
     }
 
-    final IndexedSprite b(byte param0) {
+    final IndexedSprite getCurrentActorSprite(byte param0) {
         IndexedSprite stackIn_32_0 = null;
         IndexedSprite stackIn_34_0 = null;
         IndexedSprite stackIn_37_0 = null;
@@ -2035,7 +2035,7 @@ final class bf {
               }
               if (this.field_Q == 12 &&
                 2 == this.field_J) {
-                stackIn_62_0 = ib.field_j[this.field_E % ib.field_j.length];
+                stackIn_62_0 = PowerUpPickup.field_j[this.field_E % PowerUpPickup.field_j.length];
                 return stackIn_62_0;
               }
               stackIn_60_0 = this.field_F[this.field_E % this.field_F.length];
@@ -2045,7 +2045,7 @@ final class bf {
               stackIn_37_0 = this.field_n[0];
               return stackIn_37_0;
             }
-            if (!this.g((byte) -78)) {
+            if (!this.allowsAttackAtPlayerDistance((byte) -78)) {
               stackIn_42_0 = sh.field_c[this.field_Q][0];
               return stackIn_42_0;
             }
@@ -2065,7 +2065,7 @@ final class bf {
         }
     }
 
-    private final int b(byte param0, int param1) {
+    private final int getDifficultyScaledAttackInterval(byte param0, int param1) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -2084,7 +2084,7 @@ final class bf {
         }
     }
 
-    private final double i(int param0) {
+    private final double distanceToPlayer(int param0) {
         int var2_int = 0;
         RuntimeException var2 = null;
         double stackIn_2_0 = 0.0;
@@ -2105,7 +2105,7 @@ final class bf {
         }
     }
 
-    final static void b(int param0) {
+    final static void clearActorReferenceWhenGuarded(int param0) {
         try {
           if (param0 != 128) {
             field_h = (bg) null;
@@ -2115,7 +2115,7 @@ final class bf {
         }
     }
 
-    private final void g(int param0) {
+    private final void spawnAlternateActorReinforcement(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -2162,7 +2162,7 @@ final class bf {
         }
     }
 
-    private final void a(byte param0) {
+    private final void advanceActorMovement(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -2205,18 +2205,18 @@ final class bf {
           boolean decompiledFrameRemainder0 = true;
           if (var11 == 42 &&
             var12 == 0) {
-            if (0 == this.field_V % this.b((byte) -125, this.field_Q)) {
+            if (0 == this.field_V % this.getDifficultyScaledAttackInterval((byte) -125, this.field_Q)) {
               this.field_j = 0.0;
               this.field_G = 0;
               this.field_l = -1.0;
               this.field_g = (int)this.field_o;
               this.field_M = (int)this.field_N;
             }
-            var9 = (double)(this.field_V % this.b((byte) -124, this.field_Q)) / ((double)this.b((byte) -123, this.field_Q) * 0.5);
+            var9 = (double)(this.field_V % this.getDifficultyScaledAttackInterval((byte) -124, this.field_Q)) / ((double)this.getDifficultyScaledAttackInterval((byte) -123, this.field_Q) * 0.5);
             if (!(0.0 < -var9 + 1.0)) {
               if ((!(!((double)this.field_P > -this.field_o + (double)this.field_g))) &&
                 (!(!((double)this.field_M - this.field_N < (double)this.field_P)))) {
-                this.c(5);
+                this.chooseActorMovementTarget(5);
               }
             } else {
               this.field_l = 0.0;
@@ -2228,7 +2228,7 @@ final class bf {
             if ((40 == var11)) {
               if (this.field_e == 1) {
                 this.field_N = (double)(-this.field_O);
-                this.field_o = (double)(-(this.f((byte) 118) * 100) + 570);
+                this.field_o = (double)(-(this.nextCyclicSpawnSlot((byte) 118) * 100) + 570);
               }
               this.field_l = 0.0;
               this.field_j = var5;
@@ -2254,7 +2254,7 @@ final class bf {
               this.field_G = 0;
               this.field_l = -1.0;
               this.field_j = 0.0;
-              this.c(5);
+              this.chooseActorMovementTarget(5);
               if (var12 == 0) {
                 return;
               }
@@ -2313,7 +2313,7 @@ final class bf {
         }
     }
 
-    bf(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    LevelActor(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
         IndexedSprite var7 = null;
@@ -2400,7 +2400,7 @@ final class bf {
             this.field_F = sh.field_c[this.field_Q];
             this.field_n = ResourceArchive.field_g[this.field_Q];
           }
-          var7 = this.b((byte) 55);
+          var7 = this.getCurrentActorSprite((byte) 55);
           this.field_t = var7.field_k / 2 + var7.field_f;
           this.field_I = var7.field_d / 2 + var7.field_a;
           this.field_O = var7.field_c;
@@ -2457,7 +2457,7 @@ final class bf {
               }
             case 11:
               this.field_r = TextLineMetrics.field_i;
-              this.field_y = ib.field_r;
+              this.field_y = PowerUpPickup.field_r;
               var10 = 0;
               while (this.field_L.length > var10) {
                 this.field_L[var10] = new ParticleTrail();
@@ -2472,7 +2472,7 @@ final class bf {
             case 8:
             case 9:
             case 10:
-              this.c(5);
+              this.chooseActorMovementTarget(5);
               this.field_l = (-this.field_o + (double)this.field_g) / 640.0 * MouseWheelInput.field_b[this.field_Q];
               this.field_j = MouseWheelInput.field_b[this.field_Q] * (((double)this.field_M - this.field_N) / 480.0);
               var8 = Math.random();

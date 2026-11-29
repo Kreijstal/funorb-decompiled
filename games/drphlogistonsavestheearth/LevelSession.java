@@ -21,16 +21,16 @@ final class LevelSession {
     double field_c;
     private int field_o;
     int field_A;
-    private gf[] field_v;
+    private LevelProjectile[] field_v;
     private PcmSampleStream field_M;
     double field_j;
     int field_H;
     int levelNumber;
-    private ib[] field_d;
+    private PowerUpPickup[] field_d;
     int field_T;
-    private gf[] field_m;
+    private LevelProjectile[] field_m;
     mk field_G;
-    private bf[] field_n;
+    private LevelActor[] field_n;
     private int field_x;
     private int field_p;
     private td[] field_hb;
@@ -68,7 +68,7 @@ final class LevelSession {
 
     private final void G(int param0) {
         double stackIn_5_0 = 0.0;
-        gg stackIn_37_0 = null;
+        BranchingArcEffect stackIn_37_0 = null;
         int stackIn_37_1 = 0;
         int stackIn_37_2 = 0;
         boolean stackIn_38_3;
@@ -80,7 +80,7 @@ final class LevelSession {
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        gg var11_ref_gg = null;
+        BranchingArcEffect var11_ref_gg = null;
         int var12 = 0;
         int var13 = 0;
         int var14 = 0;
@@ -269,7 +269,7 @@ final class LevelSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 258, 13932);
         if (sd.field_e != 0 &&
           0 <= DrPhlogistonSavesTheEarth.field_K) {
-          var11_ref_gg = new gg(ib.field_a, StatefulWidgetStyle.field_y, 70, 0.0, 1.0, 1.0, 1, 1.5, 0.99, 1);
+          var11_ref_gg = new BranchingArcEffect(PowerUpPickup.field_a, StatefulWidgetStyle.field_y, 70, 0.0, 1.0, 1.0, 1, 1.5, 0.99, 1);
           var11_ref_gg.field_o = var9 >> 3;
           var12 = DrPhlogistonSavesTheEarth.field_K * 128;
           var13 = 64 * DrPhlogistonSavesTheEarth.field_K;
@@ -283,7 +283,7 @@ final class LevelSession {
           stackIn_37_1 = -1093327740;
           stackIn_37_2 = 16777215;
           stackIn_38_3 = (sd.field_e == 2);
-          ((gg) (Object) stackIn_37_0).a(stackIn_37_1, stackIn_37_2, stackIn_38_3, var14 | (var13 | var12));
+          ((BranchingArcEffect) (Object) stackIn_37_0).drawBranchingArc(stackIn_37_1, stackIn_37_2, stackIn_38_3, var14 | (var13 | var12));
         }
         var3 = uk.field_h.field_d;
         var4 = (int)((double)((var3 - 640) * -var9) / var7);
@@ -377,13 +377,13 @@ final class LevelSession {
           r.field_d = 5;
         }
         if (!oh.a(0)) {
-          bf.field_h = this.j((byte) -68);
+          LevelActor.field_h = this.j((byte) -68);
         }
         var2 = 0;
         while (this.field_n.length > var2) {
           if (var3 == 0) {
             if (null != this.field_n[var2]) {
-              this.field_n[var2].a(7769);
+              this.field_n[var2].detachActorAudio(7769);
             }
             var2++;
             continue;
@@ -402,7 +402,7 @@ final class LevelSession {
         field_K = null;
     }
 
-    private final void c(bf param0, int param1) {
+    private final void c(LevelActor param0, int param1) {
         RuntimeException runtimeException = null;
         double var3_double = 0.0;
         double var5 = 0.0;
@@ -485,7 +485,7 @@ final class LevelSession {
         while (!(decompiledNaturalLoopExit0 = (this.field_n.length <= var2))) {
           if (var3 == 0) {
             if (null != this.field_n[var2]) {
-              this.field_n[var2].a(7769);
+              this.field_n[var2].detachActorAudio(7769);
             }
             this.field_n[var2] = null;
             var2++;
@@ -537,7 +537,7 @@ final class LevelSession {
           if (var3 == 0) {
             if (null != this.field_d[var2]) {
               bc.field_f = bc.field_f | 1 << this.levelNumber;
-              if (this.field_d[var2].a((byte) -127)) {
+              if (this.field_d[var2].advancePickupAndCheckExpiry((byte) -127)) {
                 this.field_d[var2] = null;
                 MatchingFieldValidator.field_u = MatchingFieldValidator.field_u | 1 << this.levelNumber;
               }
@@ -549,7 +549,7 @@ final class LevelSession {
         }
     }
 
-    private final void a(int param0, int param1, int param2, bf param3, int param4) {
+    private final void a(int param0, int param1, int param2, LevelActor param3, int param4) {
         int var6_int = 0;
         td var7 = null;
         try {
@@ -599,7 +599,7 @@ final class LevelSession {
         }
     }
 
-    private final void b(bf param0, int param1) {
+    private final void b(LevelActor param0, int param1) {
         RuntimeException stackIn_38_0 = null;
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
@@ -688,7 +688,7 @@ final class LevelSession {
         this.field_fb = 225;
         scanLoop1: while (true) {
           if (this.field_L > 1) {
-            this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, -6111))] = new ib(this.field_N, this.field_D, 7, true, false);
+            this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, -6111))] = new PowerUpPickup(this.field_N, this.field_D, 7, true, false);
             this.field_L = this.field_L - 1;
             if (var5 != 0) {
               break scanLoop1;
@@ -698,7 +698,7 @@ final class LevelSession {
             }
           }
           while (this.field_A > 1) {
-            this.field_d[this.f(0)] = new ib(this.field_N, this.field_D, 1, true, false);
+            this.field_d[this.f(0)] = new PowerUpPickup(this.field_N, this.field_D, 1, true, false);
             this.field_A = this.field_A - 1;
             if (var5 != 0) {
               break scanLoop1;
@@ -856,12 +856,12 @@ final class LevelSession {
         SoftwareRasterizer.saveClip(this.field_t);
         SoftwareRasterizer.setClip(400, 425, 515, 475);
         if (this.field_J - pa.field_c <= 10) {
-          LabeledWidgetContainer.field_R[ib.field_t].draw(408, -((-pa.field_c + this.field_J) * 5) + 479);
+          LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, -((-pa.field_c + this.field_J) * 5) + 479);
           if (var17 != 0) {
-            LabeledWidgetContainer.field_R[ib.field_t].draw(408, 429);
+            LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, 429);
           }
         } else {
-          LabeledWidgetContainer.field_R[ib.field_t].draw(408, 429);
+          LabeledWidgetContainer.field_R[PowerUpPickup.field_t].draw(408, 429);
         }
         SoftwareRasterizer.restoreClip(this.field_t);
         var10 = "x" + this.field_A;
@@ -928,9 +928,9 @@ final class LevelSession {
 
     private final void p(int param0) {
         int var2_int;
-        gg var2;
+        BranchingArcEffect var2;
         int var3;
-        gg stackIn_13_0 = null;
+        BranchingArcEffect stackIn_13_0 = null;
         int stackIn_13_1 = 0;
         int stackIn_13_2 = 0;
         boolean stackIn_14_3;
@@ -942,7 +942,7 @@ final class LevelSession {
         while (var2_int < 1400) {
           if (var3 == 0) {
             if (this.field_m[var2_int] != null) {
-              this.field_m[var2_int].c((byte) 119);
+              this.field_m[var2_int].drawProjectileAndTrail((byte) 119);
             }
             var2_int++;
             continue;
@@ -950,12 +950,12 @@ final class LevelSession {
           break;
         }
         if (this.field_a) {
-          var2 = new gg((int)((double)MusicPatchPcmStream.field_p + this.field_N), (int)((double)MusicPatchEnvelope.field_q + this.field_D), 15, 0.0, 6.283185307179586, 1.5707963267948966, 3, 1.9, 0.92, this.field_J >> 1);
+          var2 = new BranchingArcEffect((int)((double)MusicPatchPcmStream.field_p + this.field_N), (int)((double)MusicPatchEnvelope.field_q + this.field_D), 15, 0.0, 6.283185307179586, 1.5707963267948966, 3, 1.9, 0.92, this.field_J >> 1);
           stackIn_13_0 = var2;
           stackIn_13_1 = -1093327740;
           stackIn_13_2 = 16777215;
           stackIn_14_3 = (sd.field_e == 2);
-          ((gg) (Object) stackIn_13_0).a(stackIn_13_1, stackIn_13_2, stackIn_14_3, 8405247);
+          ((BranchingArcEffect) (Object) stackIn_13_0).drawBranchingArc(stackIn_13_1, stackIn_13_2, stackIn_14_3, 8405247);
           this.field_a = false;
         }
         return;
@@ -1069,7 +1069,7 @@ final class LevelSession {
 
     private final void q(int param0) {
         int var2;
-        ib var3;
+        PowerUpPickup var3;
         int var4;
         int var5;
         boolean decompiledFrameCompleted0 = true;
@@ -1144,7 +1144,7 @@ final class LevelSession {
         }
         if ((decompiledFrameCompleted0) &&
           (param0 < 91)) {
-          this.field_v = (gf[]) null;
+          this.field_v = (LevelProjectile[]) null;
         }
 
     }
@@ -1156,13 +1156,13 @@ final class LevelSession {
         int var2_int = 0;
         double var2 = 0.0;
         int var4 = 0;
-        bf var5 = null;
+        LevelActor var5 = null;
         RgbSprite var6 = null;
-        bf var7 = null;
-        bf var8 = null;
-        bf var9 = null;
-        bf var8Lifetime1;
-        bf var8Lifetime2;
+        LevelActor var7 = null;
+        LevelActor var8 = null;
+        LevelActor var9 = null;
+        LevelActor var8Lifetime1;
+        LevelActor var8Lifetime2;
         int var2_intLifetime1;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 > -67) {
@@ -1261,8 +1261,8 @@ final class LevelSession {
                         decompiledFrameRemainder0 = false;
                       }
                       else {
-                        this.a(119, (gf) null, var5);
-                        this.field_n[var2_int].a(7769);
+                        this.a(119, (LevelProjectile) null, var5);
+                        this.field_n[var2_int].detachActorAudio(7769);
                         this.field_n[var2_int] = null;
                       }
                     }
@@ -1292,8 +1292,8 @@ final class LevelSession {
               }
               var8Lifetime1 = this.a(0, true, var2_intLifetime1, this.field_J, 0, true);
               var8Lifetime1.field_H = 1;
-              var8Lifetime1.a(2, 10);
-              var8Lifetime1.field_N = (double)(-var8Lifetime1.b((byte) 55).field_c + 430);
+              var8Lifetime1.applyDamageAndCheckDestruction(2, 10);
+              var8Lifetime1.field_N = (double)(-var8Lifetime1.getCurrentActorSprite((byte) 55).field_c + 430);
               var8Lifetime1.field_o = 640.0;
               return;
             } else {
@@ -1309,7 +1309,7 @@ final class LevelSession {
               return;
             }
             var9 = this.a(0, true, 31, this.field_J, 0, true);
-            var9.field_N = (double)(430 - var9.b((byte) 55).field_c);
+            var9.field_N = (double)(430 - var9.getCurrentActorSprite((byte) 55).field_c);
             var9.field_o = 640.0;
             if (var4 == 0) {
               return;
@@ -1336,7 +1336,7 @@ final class LevelSession {
         int stackIn_12_0 = 0;
         int stackIn_18_0 = 0;
         int var2 = 0;
-        bf var3 = null;
+        LevelActor var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -1349,13 +1349,13 @@ final class LevelSession {
             return;
           }
           if (var3 != null &&
-            var3.m(-117) && (ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.b((byte) 55), (int)var3.field_o, (int)var3.field_N) ||
+            var3.canBeHitByProjectileRay(-117) && (ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.getCurrentActorSprite((byte) 55), (int)var3.field_o, (int)var3.field_N) ||
             var3.field_D != null &&
             ne.a(le.field_c, (int)this.field_N, (int)this.field_D, var3.field_D, var3.field_d, var3.field_p))) {
             if (var3.field_s) {
               stackIn_12_0 = 0;
             } else {
-              stackIn_12_0 = var3.a(16, 10) ? 1 : 0;
+              stackIn_12_0 = var3.applyDamageAndCheckDestruction(16, 10) ? 1 : 0;
             }
             var4 = stackIn_12_0;
             if (var3.field_Q != 6 &&
@@ -1378,9 +1378,9 @@ final class LevelSession {
               this.d((byte) -82, WeightedCacheEntry.field_x[var3.field_Q]);
               if (var3.a(false)) {
               }
-              this.a(114, (gf) null, var3);
+              this.a(114, (LevelProjectile) null, var3);
               if (!th.field_d[var3.field_Q]) {
-                this.field_n[var2].a(7769);
+                this.field_n[var2].detachActorAudio(7769);
                 this.field_n[var2] = null;
               }
               if (var3.h(40)) {
@@ -1623,10 +1623,10 @@ final class LevelSession {
         if (ParticleTrail.field_f[81] &&
           this.field_O) {
           pa.field_c = this.field_J;
-          DisplayNameSelectionPanel.field_J = ib.field_t;
+          DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
           scanLoop1: while (true) {
-            ib.field_t = (ib.field_t + 1) % 4;
-            stackIn_15_0 = nc.field_J[this.levelNumber][ib.field_t];
+            PowerUpPickup.field_t = (PowerUpPickup.field_t + 1) % 4;
+            stackIn_15_0 = nc.field_J[this.levelNumber][PowerUpPickup.field_t];
             do {
               if (!stackIn_15_0) {
                 continue scanLoop1;
@@ -1644,33 +1644,33 @@ final class LevelSession {
         }
         boolean decompiledFrameRemainder3 = true;
         if (ParticleTrail.field_f[TextLayout.field_e] &&
-          0 != ib.field_t) {
+          0 != PowerUpPickup.field_t) {
           if (!nc.field_J[this.levelNumber][0]) {
             this.field_Z = 50;
             if (var3 != 0) {
               pa.field_c = this.field_J;
-              DisplayNameSelectionPanel.field_J = ib.field_t;
-              ib.field_t = 0;
+              DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+              PowerUpPickup.field_t = 0;
             }
           } else {
             pa.field_c = this.field_J;
-            DisplayNameSelectionPanel.field_J = ib.field_t;
-            ib.field_t = 0;
+            DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+            PowerUpPickup.field_t = 0;
           }
           s.field_e = true;
           decompiledFrameRemainder3 = (var3 != 0);
         }
         if (decompiledFrameRemainder3) {
           if (!ParticleTrail.field_f[ArchiveRequest.field_A] ||
-            ib.field_t == 1) {
+            PowerUpPickup.field_t == 1) {
             if ((!ParticleTrail.field_f[IntrusiveDeque.field_f] ||
-              2 == ib.field_t) &&
+              2 == PowerUpPickup.field_t) &&
               (decompiledFrameRemainder3 = !(!ParticleTrail.field_f[lf.field_c])) &&
-              (decompiledFrameRemainder3 = (ib.field_t != 3))) {
+              (decompiledFrameRemainder3 = (PowerUpPickup.field_t != 3))) {
               if (nc.field_J[this.levelNumber][3]) {
                 pa.field_c = this.field_J;
-                DisplayNameSelectionPanel.field_J = ib.field_t;
-                ib.field_t = 3;
+                DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+                PowerUpPickup.field_t = 3;
                 if (var3 != 0) {
                   this.field_Z = 50;
                 }
@@ -1685,20 +1685,20 @@ final class LevelSession {
                 this.field_Z = 50;
                 if (var3 != 0) {
                   pa.field_c = this.field_J;
-                  DisplayNameSelectionPanel.field_J = ib.field_t;
-                  ib.field_t = 2;
+                  DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+                  PowerUpPickup.field_t = 2;
                 }
               } else {
                 pa.field_c = this.field_J;
-                DisplayNameSelectionPanel.field_J = ib.field_t;
-                ib.field_t = 2;
+                DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+                PowerUpPickup.field_t = 2;
               }
               s.field_e = true;
               if (var3 != 0) {
                 if (nc.field_J[this.levelNumber][1]) {
                   pa.field_c = this.field_J;
-                  DisplayNameSelectionPanel.field_J = ib.field_t;
-                  ib.field_t = 1;
+                  DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+                  PowerUpPickup.field_t = 1;
                   this.field_Z = 50;
                 } else {
                   this.field_Z = 50;
@@ -1709,8 +1709,8 @@ final class LevelSession {
           } else {
             if (nc.field_J[this.levelNumber][1]) {
               pa.field_c = this.field_J;
-              DisplayNameSelectionPanel.field_J = ib.field_t;
-              ib.field_t = 1;
+              DisplayNameSelectionPanel.field_J = PowerUpPickup.field_t;
+              PowerUpPickup.field_t = 1;
               if (var3 != 0) {
                 this.field_Z = 50;
               }
@@ -1725,7 +1725,7 @@ final class LevelSession {
           (this.field_S == 0 &&
           this.field_J >= this.field_b &&
           0 >= ValidationStatusIcon.field_J)) {
-          if (ib.field_t == 3) {
+          if (PowerUpPickup.field_t == 3) {
             WeightedReferenceCache.field_d = true;
           }
           this.field_S = this.field_A;
@@ -1824,7 +1824,7 @@ final class LevelSession {
                   break;
                 }
                 if (null != this.field_n[var2Lifetime1]) {
-                  this.field_n[var2Lifetime1].a(7769);
+                  this.field_n[var2Lifetime1].detachActorAudio(7769);
                 }
                 this.field_n[var2Lifetime1] = null;
                 var2Lifetime1++;
@@ -1898,26 +1898,26 @@ final class LevelSession {
                   !ParticleTrail.field_f[86]) {
                   this.field_W = true;
                   if (ParticleTrail.field_f[16]) {
-                    this.field_d[this.f(0)] = new ib(640.0, 215.0, 1, false, false);
+                    this.field_d[this.f(0)] = new PowerUpPickup(640.0, 215.0, 1, false, false);
                   }
                   if (ParticleTrail.field_f[17]) {
-                    this.field_d[this.f(0)] = new ib(640.0, 215.0, 2, false, false);
+                    this.field_d[this.f(0)] = new PowerUpPickup(640.0, 215.0, 2, false, false);
                   }
                   if (ParticleTrail.field_f[18]) {
-                    this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new ib(640.0, 215.0, 3, false, false);
+                    this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new PowerUpPickup(640.0, 215.0, 3, false, false);
                   }
                   if (ParticleTrail.field_f[19]) {
-                    this.field_d[this.f(0)] = new ib(640.0, 215.0, 4, false, false);
+                    this.field_d[this.f(0)] = new PowerUpPickup(640.0, 215.0, 4, false, false);
                   }
                   if (ParticleTrail.field_f[20]) {
-                    this.field_d[this.f(0)] = new ib(640.0, 215.0, 5, false, false);
+                    this.field_d[this.f(0)] = new PowerUpPickup(640.0, 215.0, 5, false, false);
                   }
                   if (ParticleTrail.field_f[21]) {
-                    this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new ib(640.0, 215.0, 6, false, false);
+                    this.field_d[this.f(ProxyAuthenticationRequiredException.bitwiseXor(param0, 215))] = new PowerUpPickup(640.0, 215.0, 6, false, false);
                   }
                   decompiledFrameRemainder0 = !(!ParticleTrail.field_f[22]);
                   if (decompiledFrameRemainder0) {
-                    this.field_d[this.f(0)] = new ib(640.0, 215.0, 7, false, false);
+                    this.field_d[this.f(0)] = new PowerUpPickup(640.0, 215.0, 7, false, false);
                     decompiledFrameRemainder0 = (var3 != 0);
                   }
                 }
@@ -2299,9 +2299,9 @@ final class LevelSession {
         int stackIn_17_0 = 0;
         int stackIn_21_0 = 0;
         Object stackIn_57_0 = null;
-        gf stackIn_57_1 = null;
+        LevelProjectile stackIn_57_1 = null;
         int var2 = 0;
-        gf var3_ref_gf = null;
+        LevelProjectile var3_ref_gf = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -2310,22 +2310,22 @@ final class LevelSession {
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (this.field_S > 0 &&
           this.field_b <= this.field_J) {
-          this.a(ib.field_t + 19, (byte) 34);
+          this.a(PowerUpPickup.field_t + 19, (byte) 34);
           if (this.field_S <= 0) {
-            boolean decompiledSharedTail1 = (ib.field_t == 2);
+            boolean decompiledSharedTail1 = (PowerUpPickup.field_t == 2);
             if (!decompiledSharedTail1) {
-              var2 = EmailFormatValidator.field_v[ib.field_t];
+              var2 = EmailFormatValidator.field_v[PowerUpPickup.field_t];
               decompiledSharedTail1 = (var5 != 0);
             }
             if (decompiledSharedTail1) {
-              var2 = (int)((double)EmailFormatValidator.field_v[ib.field_t] / Math.pow(1.25, (double)this.field_A));
+              var2 = (int)((double)EmailFormatValidator.field_v[PowerUpPickup.field_t] / Math.pow(1.25, (double)this.field_A));
             }
             this.field_b = this.field_J + var2;
             if (var5 != 0) {
-              this.field_b = this.field_b + gg.field_i[ib.field_t];
+              this.field_b = this.field_b + BranchingArcEffect.field_i[PowerUpPickup.field_t];
             }
           } else {
-            this.field_b = this.field_b + gg.field_i[ib.field_t];
+            this.field_b = this.field_b + BranchingArcEffect.field_i[PowerUpPickup.field_t];
           }
         }
         var2Lifetime1 = 0;
@@ -2337,7 +2337,7 @@ final class LevelSession {
             if (var5 != 0) {
               while (true) {
                 if (stackIn_57_0 != stackIn_57_1 &&
-                  this.field_v[var2Lifetime1].a((byte) -93)) {
+                  this.field_v[var2Lifetime1].tickProjectile((byte) -93)) {
                   this.field_v[var2Lifetime1] = null;
                 }
                 var2Lifetime1++;
@@ -2347,18 +2347,18 @@ final class LevelSession {
             if (stackIn_57_0 != stackIn_57_1) {
               boolean decompiledSharedTail0 = (28 == var3_ref_gf.field_I);
               if (!decompiledSharedTail0) {
-                stackIn_17_0 = (!var3_ref_gf.a(16510, this.field_D, 640.0)) ? 0 : 1;
+                stackIn_17_0 = (!var3_ref_gf.advanceProjectileMotion(16510, this.field_D, 640.0)) ? 0 : 1;
                 var4 = stackIn_17_0;
                 decompiledSharedTail0 = (var5 != 0);
               }
               if (decompiledSharedTail0) {
-                stackIn_21_0 = (!var3_ref_gf.a(var3_ref_gf.field_d, this.field_D + (double)MusicPatchEnvelope.field_q, this.field_N + (double)MusicPatchPcmStream.field_p, var3_ref_gf.field_F, param0)) ? 0 : 1;
+                stackIn_21_0 = (!var3_ref_gf.repositionAndAdvanceProjectile(var3_ref_gf.field_d, this.field_D + (double)MusicPatchEnvelope.field_q, this.field_N + (double)MusicPatchPcmStream.field_p, var3_ref_gf.field_F, param0)) ? 0 : 1;
                 var4 = stackIn_21_0;
               }
               if (var3_ref_gf.field_I == 20 &&
                 435.0 < var3_ref_gf.field_m) {
                 var4 = 1;
-                this.a(ld.field_h[var3_ref_gf.field_I], (int)var3_ref_gf.field_m, gf.field_k[var3_ref_gf.field_I], (int)var3_ref_gf.field_i, 27396);
+                this.a(ld.field_h[var3_ref_gf.field_I], (int)var3_ref_gf.field_m, LevelProjectile.field_k[var3_ref_gf.field_I], (int)var3_ref_gf.field_i, 27396);
               }
               if (var4 != 0) {
                 this.field_m[var2Lifetime1] = null;
@@ -2375,7 +2375,7 @@ final class LevelSession {
           var2Lifetime1 = 0;
           while (800 > var2Lifetime1) {
             if (null != this.field_v[var2Lifetime1] &&
-              this.field_v[var2Lifetime1].a((byte) -93)) {
+              this.field_v[var2Lifetime1].tickProjectile((byte) -93)) {
               this.field_v[var2Lifetime1] = null;
             }
             var2Lifetime1++;
@@ -2485,7 +2485,7 @@ final class LevelSession {
         }
     }
 
-    final void a(int param0, gf param1) {
+    final void a(int param0, LevelProjectile param1) {
         try {
           if (param0 != 24) {
             this.c(69);
@@ -2533,8 +2533,8 @@ final class LevelSession {
         }
         if (decompiledFrameRemainder0) {
           if (ValidationStatusIcon.field_J == 0) {
-            gf.field_D = Math.max(1 + sd.field_a.levelNumber, gf.field_D);
-            var4 = new nl(0, -1 + gf.field_D, 0, 0, 0, 0);
+            LevelProjectile.field_D = Math.max(1 + sd.field_a.levelNumber, LevelProjectile.field_D);
+            var4 = new nl(0, -1 + LevelProjectile.field_D, 0, 0, 0, 0);
             if (oh.a(param0 - 1)) {
               AlphaWidgetContainer.field_M.addLast(var4, param0 + 254);
               if (var3 != 0) {
@@ -2616,7 +2616,7 @@ final class LevelSession {
                 }
               }
             }
-            cb.field_b.drawCentredAlpha(bj.field_b, 320, 320, 16711680, -1, var3);
+            cb.field_b.drawCentredAlpha(ProgressPacketAndFixedPointSupport.field_b, 320, 320, 16711680, -1, var3);
             if (var6 != 0) {
               SpriteAndRasterEffects.blendRasterRegionWithLuminanceTint(0, 0, 640, 430, 22070844, ValidationStatusIcon.field_J * 5);
             }
@@ -2661,7 +2661,7 @@ final class LevelSession {
         if ((double)var8 < param1) {
           param1 = (double)(-of.field_x.field_c + var8);
         }
-        this.field_d[this.f(0)] = new ib(param2, param1, param3, param4);
+        this.field_d[this.f(0)] = new PowerUpPickup(param2, param1, param3, param4);
     }
 
     private final void a(byte param0) {
@@ -2720,20 +2720,20 @@ final class LevelSession {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        bf var6 = null;
+        LevelActor var6 = null;
         int var7_int = 0;
-        ib var7 = null;
+        PowerUpPickup var7 = null;
         int var8 = 0;
         int var9 = 0;
-        bf var10 = null;
+        LevelActor var10 = null;
         double var11 = 0.0;
         double var13 = 0.0;
         double var15 = 0.0;
         double var17 = 0.0;
         int var19 = 0;
         int var20 = 0;
-        bf var10Lifetime1;
-        bf var10Lifetime2;
+        LevelActor var10Lifetime1;
+        LevelActor var10Lifetime2;
         int var8Lifetime1;
         double var11Lifetime1;
         double var13Lifetime1;
@@ -2774,10 +2774,10 @@ final class LevelSession {
                   }
                   if (var4 > var3 &&
                     var6.field_N + (double)var6.field_O > (double)(430 - this.field_G.field_h[var3]) ||
-                    var6.b((byte) 55).isOpaqueAt((int)var6.field_o, (int)var6.field_N, var8, var2)) {
+                    var6.getCurrentActorSprite((byte) 55).isOpaqueAt((int)var6.field_o, (int)var6.field_N, var8, var2)) {
                     var6.field_j = -2.0;
                     var6.field_N = var6.field_N - 5.0;
-                    var6.c(5);
+                    var6.chooseActorMovementTarget(5);
                   }
                   var8++;
                 }
@@ -2803,7 +2803,7 @@ final class LevelSession {
                   if (var10Lifetime1 != null &&
                     cj.field_c[var10Lifetime1.field_Q] &&
                     !var10Lifetime1.field_s &&
-                    ne.a(var10Lifetime1.b((byte) 55), (int)var10Lifetime1.field_o, (int)var10Lifetime1.field_N, var7.field_n, (int)var7.field_d, (int)var7.field_k)) {
+                    ne.a(var10Lifetime1.getCurrentActorSprite((byte) 55), (int)var10Lifetime1.field_o, (int)var10Lifetime1.field_N, var7.field_n, (int)var7.field_d, (int)var7.field_k)) {
                     var11 = 0.0;
                     var11Lifetime1 = -var7.field_b - 1.0 + -1.0;
                     var13 = 0.0;
@@ -2860,16 +2860,16 @@ final class LevelSession {
         int var29 = 0;
         double var30 = 0.0;
         int var32 = 0;
-        gf var32_ref_gf = null;
+        LevelProjectile var32_ref_gf = null;
         int var33 = 0;
         int var34 = 0;
         double var34_double = 0.0;
         double var36 = 0.0;
         int var38 = 0;
-        bf var39 = null;
-        bf var40 = null;
-        bf var41 = null;
-        bf var42 = null;
+        LevelActor var39 = null;
+        LevelActor var40 = null;
+        LevelActor var41 = null;
+        LevelActor var42 = null;
         var38 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param1 < 21) {
           this.a(-113, -38, 62, 92, 4);
@@ -2957,69 +2957,69 @@ final class LevelSession {
                 ) ? var32 : -1) {
                 case 1:
                   var9 = var9 + 3.0 * (Math.random() - 0.5);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, var7, var9, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit1;
                   }
                 case 2:
                   var11 = 2.0 * (-0.5 + Math.random()) + 0.5;
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3 - 10.0, var5 - 6.0, var7, var9 + var11, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3 - 10.0, 6.0 + var5, var7, var9 - var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3 - 10.0, var5 - 6.0, var7, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3 - 10.0, 6.0 + var5, var7, var9 - var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 3:
                   var11 = (Math.random() - 0.5) * 1.0 + 1.0;
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3 - 10.0, var5 - 6.0, var7, var9 - var11, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, var7, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, -10.0 + var3, 6.0 + var5, var7, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3 - 10.0, var5 - 6.0, var7, var9 - var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, -10.0 + var3, 6.0 + var5, var7, var9 + var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 4:
                   var11 = 0.5 + (Math.random() - 0.5) * 1.0;
-                  this.field_m[this.g((byte) 119)] = new gf(param0, -10.0 + var3, -6.0 + var5, var7, var9 - var11, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3, var5, 2.0 + var7, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, -10.0 + var3, var5 + 6.0, var7, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, -10.0 + var3, -6.0 + var5, var7, var9 - var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3, var5, 2.0 + var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, -10.0 + var3, var5 + 6.0, var7, var9 + var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 5:
                   var11 = 0.5 + 2.0 * (Math.random() - 0.5);
-                  this.field_m[this.g((byte) 119)] = new gf(24, -10.0 + var3, -6.0 + var5, 2.0 + var7, -var11 + var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, var7, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3 - 10.0, var5 + 6.0, var7 + 2.0, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, -10.0 + var3, -6.0 + var5, 2.0 + var7, -var11 + var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3 - 10.0, var5 + 6.0, var7 + 2.0, var9 + var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 6:
                   var11 = 1.0 + 1.5 * (-0.5 + Math.random());
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3 - 10.0, -6.0 + var5, 2.0 + var7, -var11 + var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3, var5, 2.0 + var7, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3 - 10.0, var5 + 6.0, 2.0 + var7, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3 - 10.0, -6.0 + var5, 2.0 + var7, -var11 + var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3, var5, 2.0 + var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3 - 10.0, var5 + 6.0, 2.0 + var7, var9 + var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 7:
                   var11 = 2.0 * (-0.5 + Math.random()) + 0.5;
-                  this.field_m[this.g((byte) 119)] = new gf(24, -10.0 + var3, var5 - 6.0, var7 + 2.0, -var11 + var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(25, var3, var5, 5.0 + var7, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3 - 10.0, var5 + 6.0, 2.0 + var7, var9 + var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, -10.0 + var3, var5 - 6.0, var7 + 2.0, -var11 + var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(25, var3, var5, 5.0 + var7, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3 - 10.0, var5 + 6.0, 2.0 + var7, var9 + var11, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
                   }
                 case 8:
                   var11 = 0.5 + 2.5 * (-0.5 + Math.random());
-                  this.field_m[this.g((byte) 119)] = new gf(25, var3 - 10.0, -3.0 + var5, 5.0 + var7, var9 - var11, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(24, var3, var5, var7 + 2.0, var9, 800.0, this.field_D);
-                  this.field_m[this.g((byte) 119)] = new gf(25, var3 - 10.0, var5 + 3.0, 5.0 + var7, var11 + var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(25, var3 - 10.0, -3.0 + var5, 5.0 + var7, var9 - var11, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(24, var3, var5, var7 + 2.0, var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(25, var3 - 10.0, var5 + 3.0, 5.0 + var7, var11 + var9, 800.0, this.field_D);
                   this.field_S = 0;
                   {
                     break regionExit2;
@@ -3028,9 +3028,9 @@ final class LevelSession {
                   break;
               }
               var11 = 1.0 + (-0.5 + Math.random()) * 2.5;
-              this.field_m[this.g((byte) 119)] = new gf(25, -10.0 + var3, -3.0 + var5, 5.0 + var7, -var11 + var9, 800.0, this.field_D);
-              this.field_m[this.g((byte) 119)] = new gf(25, var3, var5, var7 + 5.0, var9, 800.0, this.field_D);
-              this.field_m[this.g((byte) 119)] = new gf(25, var3 - 10.0, var5 + 3.0, 5.0 + var7, var9 + var11, 800.0, this.field_D);
+              this.field_m[this.g((byte) 119)] = new LevelProjectile(25, -10.0 + var3, -3.0 + var5, 5.0 + var7, -var11 + var9, 800.0, this.field_D);
+              this.field_m[this.g((byte) 119)] = new LevelProjectile(25, var3, var5, var7 + 5.0, var9, 800.0, this.field_D);
+              this.field_m[this.g((byte) 119)] = new LevelProjectile(25, var3 - 10.0, var5 + 3.0, 5.0 + var7, var9 + var11, 800.0, this.field_D);
               if (this.field_S == 9) {
                 this.field_S = 0;
               } else {
@@ -3104,10 +3104,10 @@ final class LevelSession {
                     var42.field_Q == 35) {
                     var22 = var22 - var42.field_t / 2;
                   }
-                  var32_ref_gf = new gf(param0, var3, var5, 0.0, 0.0, (double)var21, (double)var22);
+                  var32_ref_gf = new LevelProjectile(param0, var3, var5, 0.0, 0.0, (double)var21, (double)var22);
                   var32_ref_gf.field_l = this.field_J;
                   this.field_m[this.g((byte) 119)] = var32_ref_gf;
-                  if (var42.a(var32_ref_gf.field_t, 10)) {
+                  if (var42.applyDamageAndCheckDestruction(var32_ref_gf.field_t, 10)) {
                     this.b(var42, 57);
                     this.d((byte) -63, WeightedCacheEntry.field_x[var40.field_Q]);
                     if (!var42.a(false) &&
@@ -3123,9 +3123,9 @@ final class LevelSession {
                         var34--;
                       }
                     }
-                    this.a(116, (gf) null, var40);
+                    this.a(116, (LevelProjectile) null, var40);
                     if (!th.field_d[var40.field_Q]) {
-                      this.field_n[var23].a(7769);
+                      this.field_n[var23].detachActorAudio(7769);
                       this.field_n[var23] = null;
                     }
                     if (var42.h(-120)) {
@@ -3140,7 +3140,7 @@ final class LevelSession {
               boolean decompiledFrameRemainder0 = true;
               if (23 == var32 &&
                 var38 == 0) {
-                this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, var7, var9, 800.0, this.field_D, this.field_u);
+                this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, var7, var9, 800.0, this.field_D, this.field_u);
                 break regionExit2;
               } else {
                 if (var32 != 22) {
@@ -3150,7 +3150,7 @@ final class LevelSession {
               }
               if ((decompiledFrameRemainder1) &&
                 (decompiledFrameRemainder0)) {
-                this.field_m[this.g((byte) 119)] = new gf(22, var3, var5, var7, var9, 800.0, this.field_D);
+                this.field_m[this.g((byte) 119)] = new LevelProjectile(22, var3, var5, var7, var9, 800.0, this.field_D);
                 this.field_S = this.field_S - 1;
                 if (var38 == 0) {
                   break regionExit2;
@@ -3160,7 +3160,7 @@ final class LevelSession {
                 var30 = (double)this.field_S / 4.0;
                 var32 = 0;
                 while (this.field_S > var32) {
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, -var30 + (var7 + (double)var32), var9, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, -var30 + (var7 + (double)var32), var9, 800.0, this.field_D);
                   this.field_S = this.field_S - 1;
                   var32++;
                   if (var38 != 0) {
@@ -3174,7 +3174,7 @@ final class LevelSession {
                 }
               }
               if (decompiledFrameCompleted0) {
-                this.field_m[this.g((byte) 119)] = new gf(param0, var3, var5, var7, var9, 800.0, this.field_D);
+                this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var3, var5, var7, var9, 800.0, this.field_D);
                 this.field_S = this.field_S - 1;
                 break regionExit1;
               }
@@ -3191,7 +3191,7 @@ final class LevelSession {
                 while (var33 < 5) {
                   var34_double = ji.a(65535, (double)this.field_J / 5.0) * var13 * ji.a(65535, var17[var33] + var15);
                   var36 = var13 * ji.a(65535, (double)this.field_J / 5.0) * DequeWidgetContainer.a(var17[var33] + var15, 32768);
-                  this.field_m[this.g((byte) 119)] = new gf(param0, var34_double + (-15.0 + var3), var36 + var5, ji.a(65535, var15 + var17[var33]) * var13, DequeWidgetContainer.a(var15 + var17[var33], 32768) * var13, 800.0, this.field_D);
+                  this.field_m[this.g((byte) 119)] = new LevelProjectile(param0, var34_double + (-15.0 + var3), var36 + var5, ji.a(65535, var15 + var17[var33]) * var13, DequeWidgetContainer.a(var15 + var17[var33], 32768) * var13, 800.0, this.field_D);
                   var33++;
                 }
                 var32++;
@@ -3212,7 +3212,7 @@ final class LevelSession {
             return;
           }
           if (null != this.field_v[var2]) {
-            this.field_v[var2].c((byte) 114);
+            this.field_v[var2].drawProjectileAndTrail((byte) 114);
           }
           var2++;
         }
@@ -3222,7 +3222,7 @@ final class LevelSession {
         return;
     }
 
-    private final void a(int param0, gf param1, bf param2) {
+    private final void a(int param0, LevelProjectile param1, LevelActor param2) {
         int var4_int = 0;
         int stackIn_2_1 = 0;
         int stackIn_2_2 = 0;
@@ -3238,13 +3238,13 @@ final class LevelSession {
           stackIn_2_1 = (int)param2.field_o + param2.field_I;
           stackIn_2_2 = (int)param2.field_N + param2.field_t;
           if (param1 != null) {
-            stackIn_3_3 = gf.field_k[param1.field_I];
+            stackIn_3_3 = LevelProjectile.field_k[param1.field_I];
           } else {
             stackIn_3_3 = -1;
           }
           this.a(stackIn_2_1, stackIn_2_2, stackIn_3_3, param2, -111);
           if (param2.field_Q == 42) {
-            var4_int = param2.e((byte) -122);
+            var4_int = param2.getProjectedImpactVerticalOffset((byte) -122);
             if (0 < var4_int) {
               this.a(11, var4_int + ((int)param2.field_N + param2.field_t), -1, param2.field_I + (int)param2.field_o - 5, 27396);
             }
@@ -3273,15 +3273,15 @@ final class LevelSession {
         }
     }
 
-    final bf a(int param0, boolean param1, int param2, int param3, int param4, boolean param5) {
-        bf dupTemp$1 = null;
+    final LevelActor a(int param0, boolean param1, int param2, int param3, int param4, boolean param5) {
+        LevelActor dupTemp$1 = null;
         int var7;
-        bf var8;
+        LevelActor var8;
         int var9;
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        var8 = new bf(param2, param4, this.field_J, param3, param0, param1);
+        var8 = new LevelActor(param2, param4, this.field_J, param3, param0, param1);
         if (!param5) {
-          this.field_d = (ib[]) null;
+          this.field_d = (PowerUpPickup[]) null;
         }
         if (var8.h(49)) {
           ByteArrayPoolSupport.a(-1, true, BitPacketBuffer.field_l);
@@ -3310,7 +3310,7 @@ final class LevelSession {
         } else {
           this.field_n[var7].field_o = (double)param3;
         }
-        this.field_n[var7].c(5);
+        this.field_n[var7].chooseActorMovementTarget(5);
         return var8;
     }
 
@@ -3385,7 +3385,7 @@ final class LevelSession {
         return;
     }
 
-    private final void a(bf param0, int param1) {
+    private final void a(LevelActor param0, int param1) {
         boolean stackIn_17_1 = false;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -3396,7 +3396,7 @@ final class LevelSession {
         int var4 = 0;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          cj.field_e = param0.b((byte) 55);
+          cj.field_e = param0.getCurrentActorSprite((byte) 55);
           ti.field_a = (int)param0.field_N;
           lc.field_m = (int)param0.field_o;
           var3_int = 0;
@@ -3516,10 +3516,10 @@ final class LevelSession {
           var2 = 0;
           var3 = 0;
           scanLoop1: while (true) {
-            ib.field_a = hi.a(640, 4, this.field_l);
+            PowerUpPickup.field_a = hi.a(640, 4, this.field_l);
             var3++;
             StatefulWidgetStyle.field_y = hi.a(75, param0 + 4, this.field_l);
-            var2 = var2 != 0 | FullscreenFocusCanvas.field_e.isOpaqueAtScreenPosition(0, 0, ib.field_a, StatefulWidgetStyle.field_y) ? 1 : 0;
+            var2 = var2 != 0 | FullscreenFocusCanvas.field_e.isOpaqueAtScreenPosition(0, 0, PowerUpPickup.field_a, StatefulWidgetStyle.field_y) ? 1 : 0;
             do {
               if (var3 < 100 &&
                 var2 == 0) {
@@ -3573,25 +3573,25 @@ final class LevelSession {
     }
 
     private final void b(boolean param0) {
-        bf stackIn_39_0 = null;
+        LevelActor stackIn_39_0 = null;
         boolean stackIn_40_1 = false;
         int stackIn_50_0 = 0;
-        gf stackIn_67_0 = null;
-        gf stackIn_124_0 = null;
+        LevelProjectile stackIn_67_0 = null;
+        LevelProjectile stackIn_124_0 = null;
         int var2 = 0;
-        gf var3 = null;
-        bf var4 = null;
+        LevelProjectile var3 = null;
+        LevelActor var4 = null;
         int var5 = 0;
-        bf var6 = null;
+        LevelActor var6 = null;
         int var6_int = 0;
         int var8 = 0;
         int var9 = 0;
-        gf var10 = null;
-        gf var11 = null;
-        gf var12 = null;
-        gf var13 = null;
-        bf var6Lifetime1;
-        bf var6Lifetime2;
+        LevelProjectile var10 = null;
+        LevelProjectile var11 = null;
+        LevelProjectile var12 = null;
+        LevelProjectile var13 = null;
+        LevelActor var6Lifetime1;
+        LevelActor var6Lifetime2;
         int var5Lifetime1;
         int var5Lifetime2;
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -3611,7 +3611,7 @@ final class LevelSession {
                   var6 = var4;
                   var6 = var4;
                   if (var4 != null &&
-                    !var4.field_s && (ne.a(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.b((byte) 55), (int)var4.field_o, (int)var4.field_N) ||
+                    !var4.field_s && (ne.a(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.getCurrentActorSprite((byte) 55), (int)var4.field_o, (int)var4.field_N) ||
                     var4.field_D != null &&
                     ne.a(var12.field_g, (int)var12.field_i, (int)var12.field_m, var4.field_D, var4.field_d, var4.field_p))) {
                     if (23 == var12.field_I) {
@@ -3622,7 +3622,7 @@ final class LevelSession {
                     } else {
                       var6_int = var12.field_t;
                     }
-                    if (var4.a(var6_int, 10)) {
+                    if (var4.applyDamageAndCheckDestruction(var6_int, 10)) {
                       this.b(var4, 64);
                       this.d((byte) -126, WeightedCacheEntry.field_x[var4.field_Q]);
                       if (!var4.a(false) &&
@@ -3640,7 +3640,7 @@ final class LevelSession {
                       }
                       this.a(102, var10, var4);
                       if (!th.field_d[var4.field_Q]) {
-                        this.field_n[var5].a(7769);
+                        this.field_n[var5].detachActorAudio(7769);
                         this.field_n[var5] = null;
                       }
                       if (var4.h(-65)) {
@@ -3648,7 +3648,7 @@ final class LevelSession {
                       }
                       stackIn_39_0 = var4;
                       stackIn_40_1 = !(param0);
-                      if (((bf) (Object) stackIn_39_0).a(stackIn_40_1)) {
+                      if (((LevelActor) (Object) stackIn_39_0).a(stackIn_40_1)) {
                         SecondaryNodeDeque.field_c = SecondaryNodeDeque.field_c | 1 << this.levelNumber;
                       }
                     }
@@ -3657,9 +3657,9 @@ final class LevelSession {
                       if (var12.field_t <= 0) {
                         this.field_m[var2] = null;
                       }
-                      this.a(ld.field_h[var10.field_I], var12.field_u + (int)var12.field_m, gf.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
+                      this.a(ld.field_h[var10.field_I], var12.field_u + (int)var12.field_m, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
                     } else {
-                      this.a(ld.field_h[var10.field_I], (int)var12.field_m + var12.field_u, gf.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
+                      this.a(ld.field_h[var10.field_I], (int)var12.field_m + var12.field_u, LevelProjectile.field_k[var10.field_I], var12.field_q + (int)var12.field_i, 27396);
                       this.field_m[var2] = null;
                     }
                   }
@@ -3689,7 +3689,7 @@ final class LevelSession {
               if (stackIn_124_0 != null &&
                 ne.a(var13.field_g, (int)var13.field_i, (int)var13.field_m, le.field_c, (int)this.field_N, (int)this.field_D)) {
                 this.a(this.field_gb - var13.field_t, 0);
-                this.a(ld.field_h[var11.field_I], (int)var13.field_m, gf.field_k[var11.field_I], (int)var13.field_i, 27396);
+                this.a(ld.field_h[var11.field_I], (int)var13.field_m, LevelProjectile.field_k[var11.field_I], (int)var13.field_i, 27396);
                 if (!uf.field_f[var11.field_I]) {
                   this.field_v[var2] = null;
                 }
@@ -3698,7 +3698,7 @@ final class LevelSession {
             }
           }
           if (!param0) {
-            this.field_v = (gf[]) null;
+            this.field_v = (LevelProjectile[]) null;
           }
           var2 = 0;
           while (true) {
@@ -3719,12 +3719,12 @@ final class LevelSession {
                   if (!WeightedCacheEntry.field_v[var6Lifetime2.field_Q]) {
                     if ((!(!var6Lifetime2.a(false))) &&
                       (!(var6Lifetime2.field_s)) &&
-                      (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.b((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
-                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, gf.field_k[var3.field_I], (int)var3.field_i, 27396);
-                      if (var6Lifetime2.a(var3.field_t, 10)) {
+                      (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)))) {
+                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                      if (var6Lifetime2.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                         this.a(120, var3, var6Lifetime2);
                         if (!cj.field_c[var6Lifetime2.field_Q]) {
-                          this.field_n[var5Lifetime2].a(7769);
+                          this.field_n[var5Lifetime2].detachActorAudio(7769);
                           this.field_n[var5Lifetime2] = null;
                         }
                       }
@@ -3735,8 +3735,8 @@ final class LevelSession {
                     decompiledFrameRemainder1 = false;
                   }
                   else {
-                    if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.b((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)) {
-                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, gf.field_k[var3.field_I], (int)var3.field_i, 27396);
+                    if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime2.getCurrentActorSprite((byte) 55), (int)var6Lifetime2.field_o, (int)var6Lifetime2.field_N)) {
+                      this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                       this.field_v[var2] = null;
                     }
                   }
@@ -3763,12 +3763,12 @@ final class LevelSession {
                 if (!WeightedCacheEntry.field_v[var6Lifetime1.field_Q]) {
                   if ((!(!var6Lifetime1.a(false))) &&
                     (!(var6Lifetime1.field_s)) &&
-                    (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.b((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
-                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, gf.field_k[var3.field_I], (int)var3.field_i, 27396);
-                    if (var6Lifetime1.a(var3.field_t, 10)) {
+                    (!(!ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)))) {
+                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
+                    if (var6Lifetime1.applyDamageAndCheckDestruction(var3.field_t, 10)) {
                       this.a(120, var3, var6Lifetime1);
                       if (!cj.field_c[var6Lifetime1.field_Q]) {
-                        this.field_n[var5Lifetime1].a(7769);
+                        this.field_n[var5Lifetime1].detachActorAudio(7769);
                         this.field_n[var5Lifetime1] = null;
                       }
                     }
@@ -3779,8 +3779,8 @@ final class LevelSession {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.b((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)) {
-                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, gf.field_k[var3.field_I], (int)var3.field_i, 27396);
+                  if (ne.a(var3.field_g, (int)var3.field_i, (int)var3.field_m, var6Lifetime1.getCurrentActorSprite((byte) 55), (int)var6Lifetime1.field_o, (int)var6Lifetime1.field_N)) {
+                    this.a(ld.field_h[var3.field_I], (int)var3.field_m, LevelProjectile.field_k[var3.field_I], (int)var3.field_i, 27396);
                     this.field_v[var2] = null;
                   }
                 }
@@ -3915,7 +3915,7 @@ final class LevelSession {
         while (var2 < 1600) {
           if (var3 == 0) {
             if (this.field_n[var2] != null) {
-              this.field_n[var2].j(30325);
+              this.field_n[var2].drawActorAndEffects(30325);
             }
             var2++;
             continue;
@@ -3935,7 +3935,7 @@ final class LevelSession {
         while (160 > var2) {
           if (var3 == 0) {
             if (this.field_d[var2] != null) {
-              this.field_d[var2].b((byte) -114);
+              this.field_d[var2].drawPowerUpPickup((byte) -114);
             }
             var2++;
             continue;
@@ -3982,7 +3982,7 @@ final class LevelSession {
 
     private final void a(int param0) {
         int var2;
-        bf var3;
+        LevelActor var3;
         int var4;
         int var5;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -3991,8 +3991,8 @@ final class LevelSession {
           var3 = this.field_n[var2];
           if (var5 == 0) {
             if (var3 != null &&
-              var3.d((byte) 119)) {
-              this.field_n[var2].a(7769);
+              var3.updateActorAndCheckRemoval((byte) 119)) {
+              this.field_n[var2].detachActorAudio(7769);
               this.field_n[var2] = null;
               if (!var3.a(false) &&
                 var3.field_Q != 8 &&
@@ -4038,7 +4038,7 @@ final class LevelSession {
         int var2;
         int var3;
         int var4_int;
-        bf var4;
+        LevelActor var4;
         int var5;
         Object var6;
         int var7;
@@ -4070,8 +4070,8 @@ final class LevelSession {
                 var6 = this.a(var3 + (430 - var4.field_W), false, var4.field_Q, this.field_J, var4.field_J, true);
               }
               if (var6 != null &&
-                ((bf) (var6)).field_Q == 38) {
-                ((bf) (var6)).field_H = ((bf) (var6)).field_H * (1 + this.levelNumber);
+                ((LevelActor) (var6)).field_Q == 38) {
+                ((LevelActor) (var6)).field_H = ((LevelActor) (var6)).field_H * (1 + this.levelNumber);
               }
             }
             var5++;
@@ -4209,15 +4209,15 @@ final class LevelSession {
         this.field_o = 10;
         this.field_c = 0.0;
         this.field_A = 1;
-        this.field_d = new ib[160];
+        this.field_d = new PowerUpPickup[160];
         this.field_gb = 255;
         this.field_t = new int[4];
         this.field_P = 268435455;
         this.field_u = 0;
-        this.field_m = new gf[1400];
+        this.field_m = new LevelProjectile[1400];
         this.field_w = 3;
         this.field_L = 1;
-        this.field_n = new bf[1600];
+        this.field_n = new LevelActor[1600];
         this.field_bb = 0;
         this.field_hb = new td[3801];
         this.field_E = 0;
@@ -4234,7 +4234,7 @@ final class LevelSession {
         this.field_b = 0;
         this.field_h = new ParticleTrail[3];
         this.field_j = 0.0;
-        this.field_v = new gf[800];
+        this.field_v = new LevelProjectile[800];
         this.field_H = 0;
         this.field_cb = new int[77];
         this.field_N = (double)(-MusicPatchPcmStream.field_l);
@@ -4245,7 +4245,7 @@ final class LevelSession {
         this.field_eb = false;
         this.field_fb = -1;
         this.field_J = 0;
-        ib.field_t = 0;
+        PowerUpPickup.field_t = 0;
         ProxyAuthenticationRequiredException.field_c = true;
         ej.field_h = 0;
         this.field_l = new Random(9416L);

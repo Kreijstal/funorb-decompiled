@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class gf {
+final class LevelProjectile {
     private int field_B;
     double field_m;
     private double field_H;
@@ -41,7 +41,7 @@ final class gf {
     static boolean field_G;
     static int field_b;
 
-    final boolean a(int param0, double param1, double param2) {
+    final boolean advanceProjectileMotion(int param0, double param1, double param2) {
         boolean stackIn_39_0 = false;
         boolean stackIn_43_0 = false;
         boolean stackIn_57_0 = false;
@@ -241,23 +241,23 @@ final class gf {
         return true;
     }
 
-    final boolean a(double param0, double param1, double param2, double param3, boolean param4) {
+    final boolean repositionAndAdvanceProjectile(double param0, double param1, double param2, double param3, boolean param4) {
         this.field_i = param2;
         this.field_m = param1;
         if (!param4) {
           field_o = (int[]) null;
         }
-        return this.a(16510, this.field_F, this.field_d);
+        return this.advanceProjectileMotion(16510, this.field_F, this.field_d);
     }
 
-    final boolean a(byte param0) {
+    final boolean tickProjectile(byte param0) {
         if (param0 > -84) {
           return false;
         }
-        return this.a(16510, this.field_F, this.field_d);
+        return this.advanceProjectileMotion(16510, this.field_F, this.field_d);
     }
 
-    final static void b(byte param0) {
+    final static void initializeMenuPageLayouts(byte param0) {
         WidgetStyleLayer.field_b[2] = 240;
         RegistrationAgreementPane.field_O[2] = 180;
         WidgetStyleLayer.field_b[4] = 80;
@@ -286,14 +286,14 @@ final class gf {
         }
     }
 
-    final static void d(byte param0) {
+    final static void showAlternateAccountPanel(byte param0) {
         PcmOutputWorker.field_e.replaceContent(33, new GuestPlayConfirmationForm());
         if (param0 <= 78) {
           field_C = -56;
         }
     }
 
-    gf(int param0, double param1, double param2, double param3, double param4, double param5, double param6) {
+    LevelProjectile(int param0, double param1, double param2, double param3, double param4, double param5, double param6) {
         this(param0, param1, param2, param3, param4, param5, param6, af.field_f[param0]);
     }
 
@@ -310,9 +310,9 @@ final class gf {
         field_r = null;
     }
 
-    final void c(byte param0) {
+    final void drawProjectileAndTrail(byte param0) {
         int var5_int = 0;
-        gg stackIn_15_0 = null;
+        BranchingArcEffect stackIn_15_0 = null;
         int stackIn_15_1 = 0;
         int stackIn_15_2 = 0;
         boolean stackIn_16_3;
@@ -323,7 +323,7 @@ final class gf {
         double var7;
         int var9;
         double var10;
-        gg var12;
+        BranchingArcEffect var12;
         int var13;
         int var14;
         int var15;
@@ -354,7 +354,7 @@ final class gf {
               var9 = 64;
             }
             var10 = 3.141592653589793 + Math.atan2(var5, var7);
-            var12 = new gg((int)this.field_i, (int)this.field_m, var9, var10, 0.5, 0.9, 1, 1.5, 0.92, this.field_l);
+            var12 = new BranchingArcEffect((int)this.field_i, (int)this.field_m, var9, var10, 0.5, 0.9, 1, 1.5, 0.92, this.field_l);
             var2 = 128 * this.field_a;
             var3 = 64 * this.field_a;
             var4 = this.field_a * 255;
@@ -367,7 +367,7 @@ final class gf {
             stackIn_15_1 = -1093327740;
             stackIn_15_2 = 16777215;
             stackIn_16_3 = (sd.field_e == 2);
-            ((gg) (Object) stackIn_15_0).a(stackIn_15_1, stackIn_15_2, stackIn_16_3, var4 | (var2 | var3));
+            ((BranchingArcEffect) (Object) stackIn_15_0).drawBranchingArc(stackIn_15_1, stackIn_15_2, stackIn_16_3, var4 | (var2 | var3));
           } else {
             if (26 == var17) {
               var13 = -this.field_a + 255;
@@ -389,7 +389,7 @@ final class gf {
               }
               SoftwareRasterizer.addRadialGlow(var14 << 4, var15 << 4, var13 << 3, 254, var21);
             } else {
-              if (gg.field_n[this.field_I] != 0) {
+              if (BranchingArcEffect.field_n[this.field_I] != 0) {
                 this.field_g.drawAdditive((int)this.field_i, (int)this.field_m, this.field_a);
               } else {
                 if (this.field_a == 256) {
@@ -406,7 +406,7 @@ final class gf {
         }
     }
 
-    gf(int param0, double param1, double param2, double param3, double param4, double param5, double param6, int param7) {
+    LevelProjectile(int param0, double param1, double param2, double param3, double param4, double param5, double param6, int param7) {
         int var15;
         int var15Lifetime1;
         int var15Lifetime2;

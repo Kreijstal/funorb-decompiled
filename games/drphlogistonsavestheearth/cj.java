@@ -13,7 +13,7 @@ final class cj {
     static IndexedSprite field_g;
 
     final static void b(int param0) {
-        if (!gf.field_G) {
+        if (!LevelProjectile.field_G) {
           throw new IllegalStateException();
         }
         if (param0 == 8227) {

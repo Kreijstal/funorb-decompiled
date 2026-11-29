@@ -125,11 +125,11 @@ final class fm implements WidgetRenderer {
             mk.a(-91, var5);
             var6 = new String[2][var5];
             var18 = new int[2][4 * var5];
-            var8 = gg.field_b;
+            var8 = BranchingArcEffect.field_b;
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = bj.field_a[var9];
+              var11 = ProgressPacketAndFixedPointSupport.field_a[var9];
               var6[0][var10] = gd.field_d[var11];
               var18[0][4 * var10] = rc.field_i[var11];
               var18[0][var10 * 4 + 1] = AsyncUrlDownload.field_h[var11];
@@ -147,7 +147,7 @@ final class fm implements WidgetRenderer {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = bj.field_a[var9Lifetime1 + var5];
+              var11Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[var9Lifetime1 + var5];
               var6[1][var13] = gd.field_d[var11Lifetime1];
               var18[1][4 * var13] = rc.field_i[var11Lifetime1];
               var18[1][1 + var13 * 4] = AsyncUrlDownload.field_h[var11Lifetime1];

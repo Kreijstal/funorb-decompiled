@@ -15,7 +15,7 @@ final class sg {
             sg.clearStaticReferences((byte) -81);
           }
           hg.writeAppletSessionCookie(param1, -1, "");
-          bf.reloadAppletPage(63, param1);
+          LevelActor.reloadAppletPage(63, param1);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "sg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

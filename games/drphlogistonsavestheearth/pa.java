@@ -26,7 +26,7 @@ final class pa {
         RuntimeException var2_ref = null;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          if (gf.field_r == null) {
+          if (LevelProjectile.field_r == null) {
             return null;
           }
           if (param0 == null) {
@@ -45,7 +45,7 @@ final class pa {
           if (var2 == null) {
             return null;
           }
-          var3 = (hg) (gf.field_r.get((long)var2.hashCode(), param1 ^ 24));
+          var3 = (hg) (LevelProjectile.field_r.get((long)var2.hashCode(), param1 ^ 24));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_V);
             var4 = DequeCursor.normalizeDisplayName(6, var7);
@@ -53,7 +53,7 @@ final class pa {
               stackIn_20_0 = var3;
               return stackIn_20_0;
             }
-            var3 = (hg) (gf.field_r.findNextByKey(-1));
+            var3 = (hg) (LevelProjectile.field_r.findNextByKey(-1));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

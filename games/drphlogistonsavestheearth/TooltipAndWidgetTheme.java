@@ -386,10 +386,10 @@ final class TooltipAndWidgetTheme {
           if (1 == var2) {
             var3Lifetime1 = var27.readUnsignedShort(-788751192);
             var4 = var27.readLong((byte) -53);
-            var6 = (bg) (gf.field_h.beginForward(param0 ^ 11149));
+            var6 = (bg) (LevelProjectile.field_h.beginForward(param0 ^ 11149));
             while (var6 != null) {
               if (var6.field_i != var3Lifetime1) {
-                var6 = (bg) (gf.field_h.nextForward(param0 + 4));
+                var6 = (bg) (LevelProjectile.field_h.nextForward(param0 + 4));
                 continue;
               }
               break;

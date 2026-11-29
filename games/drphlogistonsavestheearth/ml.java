@@ -157,7 +157,7 @@ final class ml extends IntrusiveNode {
         try {
           var4_int = -1;
           for (var5 = param1; param2 > var5; var5++) {
-            var4_int = gg.field_f[255 & (var4_int ^ param0[var5])] ^ var4_int >>> 8;
+            var4_int = BranchingArcEffect.field_f[255 & (var4_int ^ param0[var5])] ^ var4_int >>> 8;
           }
           if (param3) {
             field_m = (String) null;

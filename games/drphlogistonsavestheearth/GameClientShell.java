@@ -268,7 +268,7 @@ abstract class GameClientShell extends GameAppletShell {
         hb.field_q = param4;
         field_q = param0;
         this.initializePacketLengths(param3 ^ -7321);
-        bf.b(param3 ^ 7192);
+        LevelActor.clearActorReferenceWhenGuarded(param3 ^ 7192);
     }
 
     private final void readSessionCookieUpdate(int param0) {
@@ -355,7 +355,7 @@ abstract class GameClientShell extends GameAppletShell {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var3 = 42 % ((18 - param0) / 48);
-          var2 = new BinaryBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, gf.field_o, RichTextWidget.field_J, a.field_e);
+          var2 = new BinaryBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, LevelProjectile.field_o, RichTextWidget.field_J, a.field_e);
           Bzip2State.a((byte) -21);
           stackIn_4_0 = var2;
           return stackIn_4_0;
@@ -443,7 +443,7 @@ abstract class GameClientShell extends GameAppletShell {
                             NineSliceFrame.appendUniqueChatMessage(var3, -15980);
                           }
                         } else {
-                          StripedProgressWidget.a((byte) 109, LabeledWidgetContainer.field_N, sb.field_d, gf.field_C);
+                          StripedProgressWidget.a((byte) 109, LabeledWidgetContainer.field_N, sb.field_d, LevelProjectile.field_C);
                         }
                       } else {
                         this.readSessionCookieUpdate(-115);
@@ -565,7 +565,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (param0 >= -111) {
           return;
         }
-        if (!bj.a(13)) {
+        if (!ProgressPacketAndFixedPointSupport.isClientAndArchiveStartupReady(13)) {
           if (SocketConnector.field_f >= 10) {
             if (!s.a((byte) -81)) {
               sa.b(0);
@@ -613,7 +613,7 @@ abstract class GameClientShell extends GameAppletShell {
           GameClientShell.a((byte) 74, (byte[]) null);
         }
         int var3 = (1 & var2) != 0 ? 1 : 0;
-        int var4 = gf.field_C - 1;
+        int var4 = LevelProjectile.field_C - 1;
         byte[] var5 = new byte[var4];
         LabeledWidgetContainer.field_N.readCipheredBytes(var4, 0, var5, (byte) -118);
         LoginPanel.a(mj.a((byte) 127, var5), var3 != 0, nb.a(89), (byte) 9);
@@ -694,7 +694,7 @@ abstract class GameClientShell extends GameAppletShell {
                 } else {
                   TooltipAndWidgetTheme.field_l = ld.field_b;
                   WeightedCacheEntry.handleConnectionProgressNotice(true);
-                  gf.field_G = false;
+                  LevelProjectile.field_G = false;
                   af.field_b = 10;
                 }
               }
@@ -703,7 +703,7 @@ abstract class GameClientShell extends GameAppletShell {
           if (4 == var4) {
             if (!ModalDialog.field_N) {
               af.field_b = 10;
-              gf.field_G = true;
+              LevelProjectile.field_G = true;
             } else {
               sg.a(param2 - 6998, nb.a(-71));
             }
@@ -728,7 +728,7 @@ abstract class GameClientShell extends GameAppletShell {
             WhirlpoolHasher.field_p.writeCipheredByte(17, -18392);
           }
           if (var4 == 11) {
-            bf.reloadAppletPage(63, nb.a(param2 - 75));
+            LevelActor.reloadAppletPage(63, nb.a(param2 - 75));
           }
           if (var4 == 12) {
             GuestPlayConfirmationForm.a(-76, SecondaryNodeHashTable.getPendingAccountPagePath(22812), nb.a(param2 ^ 110));

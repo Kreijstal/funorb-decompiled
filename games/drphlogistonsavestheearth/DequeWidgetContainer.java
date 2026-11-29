@@ -387,7 +387,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               } else {
                 MarkerSliderWidget.field_O = AlphaWidgetContainer.field_L;
                 t.field_b = var9Lifetime1;
-                gf.field_C = -1;
+                LevelProjectile.field_C = -1;
               }
             }
           }

@@ -132,7 +132,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_Z = (RichTextWidget) null;
           }
           if (param3 == this.field_L) {
-            gf.d((byte) 103);
+            LevelProjectile.showAlternateAccountPanel((byte) 103);
             return;
           }
           if (param3 != this.field_R) {
@@ -457,7 +457,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_T = new nc("", (WidgetEventListener) null, var1 != 0);
         this.field_R = new InteractiveWidget(IntrusiveDeque.field_d, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(ej.field_c, (WidgetEventListener) null);
-        this.field_K.field_v = bj.field_c;
+        this.field_K.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_P.field_v = fm.field_i;
         this.field_J.field_v = PasswordValidator.field_r;
         this.field_S.field_v = md.field_b;

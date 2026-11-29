@@ -214,14 +214,14 @@ class hc extends of {
           }
           if (null != vi.field_c) {
             if (vi.field_c == null) {
-              vi.field_c = ParticleTrail.a(0, 5, 1, true);
+              vi.field_c = ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);
             }
             var1 = 0;
             if (null != vi.field_c &&
               vi.field_c.field_i) {
               var1++;
-              if (vi.field_c.field_j[0] > gf.field_D) {
-                gf.field_D = vi.field_c.field_j[0];
+              if (vi.field_c.field_j[0] > LevelProjectile.field_D) {
+                LevelProjectile.field_D = vi.field_c.field_j[0];
               }
             }
             if (var1 == 1) {

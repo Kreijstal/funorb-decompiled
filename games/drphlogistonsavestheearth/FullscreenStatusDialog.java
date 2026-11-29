@@ -143,7 +143,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var9 = param1;
             var10 = param2;
             for (var11 = param5; var11 < param3; var11++) {
-              var12 = bj.field_a[var11];
+              var12 = ProgressPacketAndFixedPointSupport.field_a[var11];
               if (!param4) {
                 stackIn_24_0 = kf.field_c[var12];
               } else {
@@ -151,10 +151,10 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
               var13 = stackIn_24_0;
               if (var7_int < var13) {
-                bj.field_a[var11] = bj.field_a[var8];
+                ProgressPacketAndFixedPointSupport.field_a[var11] = ProgressPacketAndFixedPointSupport.field_a[var8];
                 incrementValue$0 = var8;
                 var8++;
-                bj.field_a[incrementValue$0] = var12;
+                ProgressPacketAndFixedPointSupport.field_a[incrementValue$0] = var12;
                 if (var13 < var9) {
                   var9 = var13;
                 }
@@ -170,11 +170,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           for (var7_intLifetime1 = -1 + param3; param5 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param5; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = bj.field_a[var8Lifetime1];
-              var10Lifetime1 = bj.field_a[1 + var8Lifetime1];
+              var9Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[var8Lifetime1];
+              var10Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[1 + var8Lifetime1];
               if (SecondaryNodeDequeIterator.a((byte) 123, var10Lifetime1, var9Lifetime1, param4)) {
-                bj.field_a[var8Lifetime1] = var10Lifetime1;
-                bj.field_a[1 + var8Lifetime1] = var9Lifetime1;
+                ProgressPacketAndFixedPointSupport.field_a[var8Lifetime1] = var10Lifetime1;
+                ProgressPacketAndFixedPointSupport.field_a[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }

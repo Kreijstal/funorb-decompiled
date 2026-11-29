@@ -94,15 +94,15 @@ final class GzipDecompressor {
               !(param0 <= kf.field_c.length)) {
               kf.field_c = new int[2 * param0];
             }
-            if (null == bj.field_a) {
-              bj.field_a = new int[2 * (param2 + param0)];
+            if (null == ProgressPacketAndFixedPointSupport.field_a) {
+              ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
               if (null == cb.field_c ||
                 !(cb.field_c.length >= param0)) {
                 cb.field_c = new boolean[param0 * 2];
               }
             } else {
-              if (bj.field_a.length < param2 + param0) {
-                bj.field_a = new int[2 * (param2 + param0)];
+              if (ProgressPacketAndFixedPointSupport.field_a.length < param2 + param0) {
+                ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
                 if (null == cb.field_c ||
                   !(cb.field_c.length >= param0)) {
                   cb.field_c = new boolean[param0 * 2];
@@ -128,9 +128,9 @@ final class GzipDecompressor {
                 !(param0 <= kf.field_c.length)) {
                 kf.field_c = new int[2 * param0];
               }
-              if (null == bj.field_a ||
-                !(bj.field_a.length >= param2 + param0)) {
-                bj.field_a = new int[2 * (param2 + param0)];
+              if (null == ProgressPacketAndFixedPointSupport.field_a ||
+                !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
+                ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
               }
             } else {
               if (null == qj.field_d ||
@@ -141,11 +141,11 @@ final class GzipDecompressor {
                 !(param0 <= kf.field_c.length)) {
                 kf.field_c = new int[2 * param0];
               }
-              if (null == bj.field_a) {
-                bj.field_a = new int[2 * (param2 + param0)];
+              if (null == ProgressPacketAndFixedPointSupport.field_a) {
+                ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
               } else {
-                if (bj.field_a.length < param2 + param0) {
-                  bj.field_a = new int[2 * (param2 + param0)];
+                if (ProgressPacketAndFixedPointSupport.field_a.length < param2 + param0) {
+                  ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
                 }
               }
             }
@@ -160,7 +160,7 @@ final class GzipDecompressor {
           BoundedRandomAccessFile.field_f = -2147483648;
           ha.field_c = 2147483647;
           mh.field_b = -2147483648;
-          gg.field_b = 0;
+          BranchingArcEffect.field_b = 0;
           MusicPatchNode.field_B = 2147483647;
           return;
         }
@@ -175,9 +175,9 @@ final class GzipDecompressor {
             !(param0 <= kf.field_c.length)) {
             kf.field_c = new int[2 * param0];
           }
-          if (null == bj.field_a ||
-            !(bj.field_a.length >= param2 + param0)) {
-            bj.field_a = new int[2 * (param2 + param0)];
+          if (null == ProgressPacketAndFixedPointSupport.field_a ||
+            !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
+            ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
           }
           if (null == cb.field_c ||
             !(cb.field_c.length >= param0)) {
@@ -193,9 +193,9 @@ final class GzipDecompressor {
               !(param0 <= kf.field_c.length)) {
               kf.field_c = new int[2 * param0];
             }
-            if (null == bj.field_a ||
-              !(bj.field_a.length >= param2 + param0)) {
-              bj.field_a = new int[2 * (param2 + param0)];
+            if (null == ProgressPacketAndFixedPointSupport.field_a ||
+              !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
+              ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
             }
             if (null == cb.field_c ||
               !(cb.field_c.length >= param0)) {
@@ -211,16 +211,16 @@ final class GzipDecompressor {
               !(param0 <= kf.field_c.length)) {
               kf.field_c = new int[2 * param0];
             }
-            if (null == bj.field_a ||
-              !(bj.field_a.length >= param2 + param0)) {
-              bj.field_a = new int[2 * (param2 + param0)];
+            if (null == ProgressPacketAndFixedPointSupport.field_a ||
+              !(ProgressPacketAndFixedPointSupport.field_a.length >= param2 + param0)) {
+              ProgressPacketAndFixedPointSupport.field_a = new int[2 * (param2 + param0)];
             }
             if (null != cb.field_c &&
               cb.field_c.length >= param0) {
               BoundedRandomAccessFile.field_f = -2147483648;
               ha.field_c = 2147483647;
               mh.field_b = -2147483648;
-              gg.field_b = 0;
+              BranchingArcEffect.field_b = 0;
               MusicPatchNode.field_B = 2147483647;
               return;
             }
@@ -230,7 +230,7 @@ final class GzipDecompressor {
         BoundedRandomAccessFile.field_f = -2147483648;
         ha.field_c = 2147483647;
         mh.field_b = -2147483648;
-        gg.field_b = 0;
+        BranchingArcEffect.field_b = 0;
         MusicPatchNode.field_B = 2147483647;
     }
 

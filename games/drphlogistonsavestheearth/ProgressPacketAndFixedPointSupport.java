@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bj {
+final class ProgressPacketAndFixedPointSupport {
     static int[] field_a;
     static String field_b;
     static String field_d;
     static String field_c;
 
-    public static void a(boolean param0) {
+    public static void clearProgressPacketStatics(boolean param0) {
         field_c = null;
         field_d = null;
         field_a = null;
         field_b = null;
         if (!param0) {
           h var2 = (h) null;
-          bj.a(34, 120, (h) null);
+          ProgressPacketAndFixedPointSupport.writeProgressRequestPacket(34, 120, (h) null);
         }
     }
 
-    final static int a(boolean param0, int param1, int param2) {
+    final static int multiplyFixedPoint16(boolean param0, int param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var3 = param1 >> 16;
@@ -36,9 +36,9 @@ final class bj {
         return var4 * var5Lifetime1 + (var3 * param2 + (var6Lifetime1 * var4 >> 16));
     }
 
-    final static boolean a(int param0) {
+    final static boolean isClientAndArchiveStartupReady(int param0) {
         if (param0 != 13) {
-          bj.a(4, -20);
+          ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(4, -20);
           if (af.field_b < 10) {
             return false;
           }
@@ -56,7 +56,7 @@ final class bj {
         return false;
     }
 
-    final static void a(int param0, int param1, h param2) {
+    final static void writeProgressRequestPacket(int param0, int param1, h param2) {
         BitPacketBuffer var3 = null;
         if (param1 > -15) {
           return;
@@ -72,7 +72,7 @@ final class bj {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeInitialProgressMarkerPacket(int param0, int param1) {
         BitPacketBuffer var2 = WhirlpoolHasher.field_p;
         var2.writeCipheredByte(param1, -18392);
         var2.writeByte(1, (byte) -117);
@@ -80,7 +80,7 @@ final class bj {
         if (param0 == 2591) {
           return;
         }
-        bj.a(-75, -48);
+        ProgressPacketAndFixedPointSupport.writeInitialProgressMarkerPacket(-75, -48);
     }
 
     static {

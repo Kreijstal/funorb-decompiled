@@ -7,7 +7,7 @@ final class mk {
     static IndexedSprite[] field_f;
     static String field_a;
     int[] field_h;
-    bf[] field_c;
+    LevelActor[] field_c;
     static IndexedSprite[] field_e;
     static String field_d;
 
@@ -31,14 +31,14 @@ final class mk {
         RuntimeException var2 = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          FullscreenStatusDialog.a(1, BoundedRandomAccessFile.field_f, MusicPatchNode.field_B, gg.field_b, true, 0, param1);
+          FullscreenStatusDialog.a(1, BoundedRandomAccessFile.field_f, MusicPatchNode.field_B, BranchingArcEffect.field_b, true, 0, param1);
           var3 = 77 / ((param0 - 21) / 63);
-          for (var2_int = 0; gg.field_b > var2_int; var2_int++) {
-            bj.field_a[var2_int + param1] = var2_int;
+          for (var2_int = 0; BranchingArcEffect.field_b > var2_int; var2_int++) {
+            ProgressPacketAndFixedPointSupport.field_a[var2_int + param1] = var2_int;
           }
-          FullscreenStatusDialog.a(1, mh.field_b, ha.field_c, gg.field_b + param1, false, param1, param1 + param1);
-          if (gg.field_b > param1) {
-            gg.field_b = param1;
+          FullscreenStatusDialog.a(1, mh.field_b, ha.field_c, BranchingArcEffect.field_b + param1, false, param1, param1 + param1);
+          if (BranchingArcEffect.field_b > param1) {
+            BranchingArcEffect.field_b = param1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -49,7 +49,7 @@ final class mk {
     }
 
     mk() {
-        this.field_c = new bf[8000];
+        this.field_c = new LevelActor[8000];
     }
 
     mk(byte[] param0, int param1) {
@@ -70,7 +70,7 @@ final class mk {
         PacketBuffer var14 = null;
         PacketBuffer var15 = null;
         int var7Lifetime1;
-        this.field_c = new bf[8000];
+        this.field_c = new LevelActor[8000];
         try {
           var14 = new PacketBuffer(param0);
           var15 = var14;
@@ -97,7 +97,7 @@ final class mk {
               var10 = 0;
               var12 = var15.readUnsignedShort(-788751192);
               if (var8 >= 0) {
-                this.field_c[var7Lifetime1] = new bf(var8, var9, var10, var11, var12, false);
+                this.field_c[var7Lifetime1] = new LevelActor(var8, var9, var10, var11, var12, false);
               }
             }
             return;

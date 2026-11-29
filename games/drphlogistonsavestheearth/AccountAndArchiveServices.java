@@ -43,7 +43,7 @@ final class AccountAndArchiveServices {
             stackIn_12_0 = 1;
             return stackIn_12_0;
           }
-          if (!ib.field_f.a(false)) {
+          if (!PowerUpPickup.field_f.a(false)) {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }

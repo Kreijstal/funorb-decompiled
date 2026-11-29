@@ -251,10 +251,10 @@ final class ProxySocketConnector extends SocketConnector {
         RuntimeException var2 = null;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var4 = (bg) (gf.field_h.beginForward(-11151));
+          var4 = (bg) (LevelProjectile.field_h.beginForward(-11151));
           while (var4 != null) {
             DirectByteStorage.a(param0, var4, -125);
-            var4 = (bg) (gf.field_h.nextForward(0));
+            var4 = (bg) (LevelProjectile.field_h.nextForward(0));
           }
           if (param1 >= -23) {
             field_m = (int[]) null;
