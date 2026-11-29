@@ -38,7 +38,7 @@ final class LobbySocialTabs {
         int integerLocal1;
         NetworkSupport002.rgbSpriteState0008.draw(integerArgument1, integerArgument2);
         if (booleanArgument3) {
-          integerLocal1 = MixedSupport107.integerState0682 % NetworkSupport002.rgbSpriteState0008.integerState0258 * 2;
+          integerLocal1 = AccountDialogAndChatSupport.integerState0682 % NetworkSupport002.rgbSpriteState0008.integerState0258 * 2;
           if (NetworkSupport002.rgbSpriteState0008.integerState0258 <= integerLocal1) {
             integerLocal1 = NetworkSupport002.rgbSpriteState0008.integerState0258 - (integerLocal1 - NetworkSupport002.rgbSpriteState0008.integerState0258);
           }

@@ -148,7 +148,7 @@ final class MultiplayerRankingTable extends HashNode {
               sceneWidgetPart012Local26.sceneWidgetState0122 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
               sceneWidgetPart012Local26.performAction1768(sceneWidgetPart012Local26.sceneWidgetState0122, -16834);
               sceneWidgetPart012Local26.sceneWidgetState0121 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
-              if (MixedSupport097.booleanState0133) {
+              if (ChatHistoryAndReportState.booleanState0133) {
                 sceneWidgetPart012Local26.performAction1768(sceneWidgetPart012Local26.sceneWidgetState0121, -16834);
               }
               sceneWidgetPart012Local26.sceneWidgetState0121.integerState0916 = 2;
@@ -262,7 +262,7 @@ final class MultiplayerRankingTable extends HashNode {
               }
               stackSceneWidgetLocal9 = sceneWidgetPart012Local26.sceneWidgetState0122;
               stackIntegerLocal10 = sceneWidgetPart012Local26.integerState0896;
-              if (MixedSupport097.booleanState0133) {
+              if (ChatHistoryAndReportState.booleanState0133) {
                 stackIntegerLocal11 = 42;
               } else {
                 stackIntegerLocal11 = 0;
@@ -448,7 +448,7 @@ final class MultiplayerRankingTable extends HashNode {
                   if (integerLocal61 != 0) {
                     objectLocal55 = stringLocal53 + "<br>" + HighscoreTableRequests.stringState0036 + (String) (objectLocal42);
                   } else {
-                    objectLocal55 = stringLocal53 + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(101, MixedSupport040.stringState0177, new String[]{(String) (objectLocal42)});
+                    objectLocal55 = stringLocal53 + "<br>" + NodeHashTableIterator.substituteIndexedPlaceholders(101, ClientNoticeAndMenuFrameState.stringState0177, new String[]{(String) (objectLocal42)});
                   }
                 }
                 if (ValidationStatus.sceneWidgetPart008State0006 == sceneWidgetPart008Argument4 &&
@@ -476,7 +476,7 @@ final class MultiplayerRankingTable extends HashNode {
         }
     }
 
-    final static void performAction0298(String stringArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5) {
+    final static void setChatHeaderText(String stringArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5) {
         AccountCreationResultPanel.sceneWidgetState0150.integerState0910 = integerArgument3;
         AccountCreationResultPanel.sceneWidgetState0150.stringState0599 = stringArgument1;
         AccountCreationResultPanel.sceneWidgetState0150.integerState0896 = AccountCreationResultPanel.sceneWidgetState0150.integerState0896 + ContextualClientException.sceneWidgetState0057.integerState0896;
@@ -602,7 +602,7 @@ final class MultiplayerRankingTable extends HashNode {
             if (integerLocal15 >= 0) {
               integerLocal10 = integerLocal10 + BufferedSocket.integerState0665;
               if (MixedSupport066.mixedSupport116State0001.integerState0754 != integerLocal15) {
-                stackMixedSupport015Local8 = MixedSupport022.mixedSupport015State0001;
+                stackMixedSupport015Local8 = AccountTextUtilities.mixedSupport015State0001;
               } else {
                 stackMixedSupport015Local8 = TextLineMetrics.mixedSupport015State0003;
               }
@@ -616,7 +616,7 @@ final class MultiplayerRankingTable extends HashNode {
               MixedSupport010.bitmapFontState0005.drawString(stringLocal17, integerLocal23, DefaultTextWidgetRenderer.integerState0013 + integerLocal10, integerLocal16, -1);
               integerLocal10 = integerLocal10 + (AccountFieldStatusIndicator.integerState0575 - (-BufferedSocket.integerState0665 - NineSliceSprite.integerState0100));
             } else {
-              EditableTextField.bitmapFontState0019.drawString(stringLocal17, integerLocal23, MixedSupport085.integerState0531 + integerLocal10, integerLocal16, -1);
+              EditableTextField.bitmapFontState0019.drawString(stringLocal17, integerLocal23, ClientNoticeLayout.integerState0531 + integerLocal10, integerLocal16, -1);
               integerLocal10 = integerLocal10 + GameMenuPanel.integerState0362;
             }
             integerLocal14++;
@@ -648,8 +648,8 @@ final class MultiplayerRankingTable extends HashNode {
           }
           if (mixedSupport056Argument1.integerState0291 != 0 ||
             mixedSupport056Argument1.integerState0286 != 0) {
-            for (integerLocal1 = 0; integerLocal1 < MixedSupport058.integerState0317; integerLocal1++) {
-              mixedSupport056Local2 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal1];
+            for (integerLocal1 = 0; integerLocal1 < ChatHistoryState.integerState0317; integerLocal1++) {
+              mixedSupport056Local2 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal1];
               if (mixedSupport056Local2.integerState0290 == 2 &&
                 mixedSupport056Local2.integerState0291 == mixedSupport056Argument1.integerState0291 &&
                 mixedSupport056Local2.integerState0286 == mixedSupport056Argument1.integerState0286) {
@@ -663,7 +663,7 @@ final class MultiplayerRankingTable extends HashNode {
             IterableNodeCollection.integerState0802 = mixedSupport056Argument1.integerState0290;
             IntrusiveNodeHashTable.longState0032 = mixedSupport056Argument1.longState0021;
           }
-          MixedSupport107.performAction1406(mixedSupport056Argument1, -3);
+          AccountDialogAndChatSupport.appendBoundedChatHistory(mixedSupport056Argument1, -3);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal7 = caughtParameterLocal9;

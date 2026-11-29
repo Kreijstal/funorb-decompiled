@@ -6,7 +6,7 @@ final class MixedSupport087 {
     static String stringState0369;
     static SceneWidget sceneWidgetState0091;
 
-    final static void performAction1134(int integerArgument1, MusicTrack musicTrackArgument2, boolean booleanArgument3) {
+    final static void startMusicTrack(int integerArgument1, MusicTrack musicTrackArgument2, boolean booleanArgument3) {
         Object objectLocal1 = null;
         Throwable throwableLocal2 = null;
         Object stackObjectLocal3 = null;
@@ -56,7 +56,7 @@ final class MixedSupport087 {
         }
     }
 
-    final static boolean computeBoolean1135(boolean booleanArgument1, String stringArgument2, String stringArgument3) {
+    final static boolean containsTextOrReverse(boolean booleanArgument1, String stringArgument2, String stringArgument3) {
         String stringLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

@@ -290,12 +290,12 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
               if (99 == integerLocal39) {
                 MixedSupport098.computeBoolean1219(25973, ObjectCacheEntry.computeInteger1729(1));
-                SceneWidgetPart014.booleanState0220 = new Boolean(MixedSupport033.computeBoolean0496(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
+                SceneWidgetPart014.booleanState0220 = new Boolean(MixedSupport033.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
                 QuickChatPhraseArchive.integerState0759 = -1;
                 HashNode.integerState0070 = integerLocal39;
-                StandardContentDialog.mixedSupport132State0009 = MixedSupport107.mixedSupport132State0010;
+                StandardContentDialog.mixedSupport132State0009 = AccountDialogAndChatSupport.mixedSupport132State0010;
               }
             }
           }
@@ -316,7 +316,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               }
             }
           }
-          if (MixedSupport107.mixedSupport132State0010 == StandardContentDialog.mixedSupport132State0009 &&
+          if (AccountDialogAndChatSupport.mixedSupport132State0010 == StandardContentDialog.mixedSupport132State0009 &&
             MixedSupport039.pollInboundPacketPayload((byte) 117)) {
             if (255 == HashNode.integerState0070) {
               stringLocal26 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullableString(-16829);

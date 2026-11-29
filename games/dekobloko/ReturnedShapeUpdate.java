@@ -37,9 +37,9 @@ final class ReturnedShapeUpdate extends HashNode {
           TextHotspotBounds.integerState0585 = integerArgument5;
           integerLocal1 = -49 / ((-60 - integerArgument4) / 43);
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-          TextLayout.stringState0081 = ComponentContainer.computeString0894(charSequenceLocal4, (byte) 2);
+          TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal4, (byte) 2);
           LoginCredentialPayload.longState0017 = longArgument2;
-          sceneWidgetPart005Local3 = MixedSupport143.computeSceneWidgetPart0051780(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, MixedSupport040.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
+          sceneWidgetPart005Local3 = MixedSupport143.computeSceneWidgetPart0051780(integerArrayArgument1, ArchiveIndex.sceneWidgetState0001, (byte) -127, ClientNoticeAndMenuFrameState.sceneWidgetState0031, NodeDequeCursor.sceneWidgetState0103);
           DualNode.performAction0127((byte) 120, sceneWidgetPart005Local3);
           return true;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {

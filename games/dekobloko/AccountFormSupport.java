@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport047 {
+final class AccountFormSupport {
     static boolean booleanState0057;
     static RgbSprite rgbSpriteState0018;
     static LoginCredentialKind mixedSupport048State0001;
@@ -13,7 +13,7 @@ final class MixedSupport047 {
     static String stringState0200;
     static String stringState0201;
 
-    final static boolean computeBoolean0576(int integerArgument1, String stringArgument2, String stringArgument3) {
+    final static boolean passesPasswordRestrictions(int integerArgument1, String stringArgument2, String stringArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -23,7 +23,7 @@ final class MixedSupport047 {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (integerArgument1 > -94) {
-            MixedSupport047.performAction0575(-99);
+            AccountFormSupport.performAction0575(-99);
           }
           if (BirthDateValidator.containsNonAsciiAlphanumeric(stringArgument3, 0)) {
             return false;
@@ -37,13 +37,13 @@ final class MixedSupport047 {
           if (stringArgument2.length() == 0) {
             return true;
           }
-          if (MixedSupport087.computeBoolean1135(false, stringArgument2, stringArgument3)) {
+          if (MixedSupport087.containsTextOrReverse(false, stringArgument2, stringArgument3)) {
             return false;
           }
-          if (RememberedLoginMethod.computeBoolean0732(stringArgument3, stringArgument2, (byte) -117)) {
+          if (RememberedLoginMethod.containsNameOrReverseIgnoringUnderscores(stringArgument3, stringArgument2, (byte) -117)) {
             return false;
           }
-          if (!LoginPanel.computeBoolean0627(stringArgument2, (byte) 126, stringArgument3)) {
+          if (!LoginPanel.containsTextOrReverseIgnoringUnderscores(stringArgument2, (byte) 126, stringArgument3)) {
             return true;
           }
           return false;
@@ -85,7 +85,7 @@ final class MixedSupport047 {
         return (String) null;
     }
 
-    final static void performAction0578(String[] args, boolean booleanArgument2) {
+    final static void publishAccountNameSuggestions(String[] args, boolean booleanArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -95,8 +95,8 @@ final class MixedSupport047 {
           if (booleanArgument2) {
             return;
           }
-          if (MixedSupport022.uiComponentPart031State0001 != null) {
-            MixedSupport022.uiComponentPart031State0001.uiComponentPart007State0002.setNameSuggestions(32, args);
+          if (AccountTextUtilities.uiComponentPart031State0001 != null) {
+            AccountTextUtilities.uiComponentPart031State0001.uiComponentPart007State0002.setNameSuggestions(32, args);
           }
           if (null == WidgetStateStyle.uiComponentPart005State0001) {
             return;
@@ -128,7 +128,7 @@ final class MixedSupport047 {
           return;
         }
         String[] stringArrayLocal1 = (String[]) null;
-        MixedSupport047.performAction0578((String[]) null, true);
+        AccountFormSupport.publishAccountNameSuggestions((String[]) null, true);
         RichTextWidget.booleanState0152 = true;
         GameplayControls.performAction1753(false, 841566312);
         MixedSupport052.integerState0269 = 0;
@@ -147,7 +147,7 @@ final class MixedSupport047 {
           mixedSupport106State0002 = null;
           return;
         }
-        MixedSupport047.computeString0577(46, true, false, false);
+        AccountFormSupport.computeString0577(46, true, false, false);
         rgbSpriteState0018 = null;
         sceneWidgetPart008State0003 = null;
         mixedSupport106State0002 = null;

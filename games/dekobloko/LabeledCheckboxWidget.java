@@ -25,11 +25,11 @@ final class LabeledCheckboxWidget extends SceneWidget {
     }
 
     final static void performAction0612(int integerArgument1) {
-        MixedSupport022.uiComponentPart031State0001 = new AccountRegistrationPanel();
+        AccountTextUtilities.uiComponentPart031State0001 = new AccountRegistrationPanel();
         if (integerArgument1 != 0) {
           return;
         }
-        LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport022.uiComponentPart031State0001, (byte) 62);
+        LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(AccountTextUtilities.uiComponentPart031State0001, (byte) 62);
     }
 
     final int measureLabeledCheckboxWidth(int integerArgument1, int integerArgument2) {

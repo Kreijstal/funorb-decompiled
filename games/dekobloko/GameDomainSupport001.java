@@ -40,7 +40,7 @@ final class GameDomainSupport001 {
         }
         AccountRegistrationPanel.performAction1598((byte) -121);
         ProxyAuthenticationRequiredException.performAction0335(booleanArgument1);
-        MixedSupport097.sceneWidgetPart007State0001 = null;
+        ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
         PlayerContextMenu.performAction1230(false);
     }
 
@@ -307,7 +307,7 @@ final class GameDomainSupport001 {
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0066 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "downbutton_mouseheld", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0065 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument2, "downbutton_disabled", "lobby", 8192);
           MixedSupport123.sceneWidgetPart006State0002 = new VerticalScrollbar(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
-          DropTargetWidgetContainer.sceneWidgetPart010State0002 = new LobbyListPane(0L, (SceneWidget) null, MixedSupport047.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
+          DropTargetWidgetContainer.sceneWidgetPart010State0002 = new LobbyListPane(0L, (SceneWidget) null, AccountFormSupport.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal41) {
           caughtExceptionLocal25 = caughtParameterLocal41;

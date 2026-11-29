@@ -280,7 +280,7 @@ final class StartupArchiveLoadQueue {
           integerLocal6 = charSequenceArgument2.length();
           if (integerLocal6 >= 1 &&
             integerLocal6 <= 12) {
-            stringLocal8 = ComponentContainer.computeString0894(charSequenceArgument2, (byte) 2);
+            stringLocal8 = ComponentContainer.normalizeAccountName(charSequenceArgument2, (byte) 2);
             if (stringLocal8 != null &&
               stringLocal8.length() >= 1) {
               if (!MixedSupport129.computeBoolean1650(stringLocal8.charAt(0), 32) &&

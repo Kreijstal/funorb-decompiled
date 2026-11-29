@@ -168,7 +168,7 @@ final class StartupArchiveLoadStep {
             integerLocal32 = SoftwareRaster.integerState0285;
             integerLocal37 = SoftwareRaster.integerState0284;
             SoftwareRaster.saveClip(LoginPanel.integerArrayState0055);
-            stringLocal25 = NodeHashTableIterator.substituteIndexedPlaceholders(120, MixedSupport097.stringState0413, new String[]{ComponentDecorator.stringArrayState0020[MixedSupport107.integerState0683]});
+            stringLocal25 = NodeHashTableIterator.substituteIndexedPlaceholders(120, ChatHistoryAndReportState.stringState0413, new String[]{ComponentDecorator.stringArrayState0020[AccountDialogAndChatSupport.integerState0683]});
             integerLocal16 = AppletPageNavigation.bitmapFontState0002.maxLineWidth(stringLocal25, UiComponent.integerState0106);
             integerLocal41 = AppletPageNavigation.bitmapFontState0002.textHeight(stringLocal25, UiComponent.integerState0106, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
             integerLocal43 = MixedSupport101.integerState0591 + (-integerLocal16 + UiComponent.integerState0106) / 2;
@@ -288,7 +288,7 @@ final class StartupArchiveLoadStep {
               rgbSpriteLocal10 = AsyncUrlDownload.rgbSpriteState0037;
             }
             rgbSpriteLocal10.draw(0, 0);
-            stackIntegerLocal1 = MixedSupport107.integerState0682;
+            stackIntegerLocal1 = AccountDialogAndChatSupport.integerState0682;
             if (0 == MixedSupport109.mixedSupport116State0003.integerState0754) {
               stackIntegerLocal2 = 4;
             } else {
@@ -328,7 +328,7 @@ final class StartupArchiveLoadStep {
             MixedSupport073.rgbSpriteState0028.draw(586, integerLocal11);
             if (integerLocal11 < MixedSupport101.integerState0590 &&
               integerLocal11 + RenderingSupport003.rgbSpriteState0017.integerState0255 > MixedSupport101.integerState0590) {
-              integerLocal36 = (40 * MixedSupport051.computeInteger0603(MixedSupport107.integerState0682 << 4, (byte) -122) >> 16) + 40;
+              integerLocal36 = (40 * MixedSupport051.computeInteger0603(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
               if (0 < integerLocal36) {
                 if (HashNode.integerState0069 > 269 - RenderingSupport003.rgbSpriteState0017.integerState0258 &&
                   HashNode.integerState0069 < 269) {

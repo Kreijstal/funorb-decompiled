@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport107 {
+final class AccountDialogAndChatSupport {
     static MixedSupport132 mixedSupport132State0010;
     static int integerState0681;
     static String stringState0462;
@@ -17,7 +17,7 @@ final class MixedSupport107 {
     static String stringState0465;
     static RgbSprite[][] rgbSpriteArrayArrayState0010;
 
-    final static String computeString1407(boolean booleanArgument1, byte byteArgument2, CharSequence charSequenceArgument3) {
+    final static String getDisplayNameFormatError(boolean booleanArgument1, byte byteArgument2, CharSequence charSequenceArgument3) {
         int integerLocal1 = 0;
         String stackStringLocal2 = null;
         String stackStringLocal3 = null;
@@ -45,7 +45,7 @@ final class MixedSupport107 {
           integerLocal13 = charSequenceArgument3.length();
           if (integerLocal13 >= 1 &&
             integerLocal13 <= 12) {
-            stringLocal15 = ComponentContainer.computeString0894(charSequenceArgument3, (byte) 2);
+            stringLocal15 = ComponentContainer.normalizeAccountName(charSequenceArgument3, (byte) 2);
             if (stringLocal15 != null &&
               1 <= stringLocal15.length()) {
               if (!MixedSupport129.computeBoolean1650(stringLocal15.charAt(0), 32) &&
@@ -98,7 +98,7 @@ final class MixedSupport107 {
 
     final static void performAction1405(long longArgument1, String stringArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         try {
-          MixedSupport034.stringState0164 = stringArgument2;
+          MultiplayerSessionState.stringState0164 = stringArgument2;
           AlternateUsernameLoginCredentials.integerState0596 = integerArgument4;
           AccountValidationResult.integerState0102 = integerArgument5;
           if (integerArgument3 > -21) {
@@ -111,7 +111,7 @@ final class MixedSupport107 {
         }
     }
 
-    final static boolean computeBoolean1404(int integerArgument1, int integerArgument2, int[] integerArrayArgument3) {
+    final static boolean isPackedBitSet(int integerArgument1, int integerArgument2, int[] integerArrayArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -138,14 +138,14 @@ final class MixedSupport107 {
         }
     }
 
-    final static void performAction1408(boolean booleanArgument1, byte byteArgument2, String stringArgument3, boolean booleanArgument4) {
+    final static void openLoginDialog(boolean booleanArgument1, byte byteArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
           AccountCreationResultPanel.performAction1819(-61);
           MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
           MixedSupport025.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (byteArgument2 > -13) {
             String stringLocal1 = (String) null;
-            MixedSupport107.performAction1402(false, -65, (String) null, false);
+            AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(false, -65, (String) null, false);
           }
           LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(MixedSupport005.uiComponentPart016State0001, MixedSupport025.uiComponentPart013State0001);
           MixedSupport005.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);
@@ -170,7 +170,7 @@ final class MixedSupport107 {
         stringState0464 = null;
     }
 
-    final static String computeString1403(int integerArgument1, int integerArgument2, String stringArgument3) {
+    final static String requestAddFriend(int integerArgument1, int integerArgument2, String stringArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         CipherPacketBuffer cipherPacketBufferLocal3 = null;
@@ -214,7 +214,7 @@ final class MixedSupport107 {
             stackStringLocal10 = HashNode.stringState0053;
             return stackStringLocal10;
           }
-          if (MixedSupport062.computeBoolean0736(stringArgument3, (byte) -118)) {
+          if (MixedSupport062.isIgnoredPlayerName(stringArgument3, (byte) -118)) {
             stackStringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(82, MixedSupport098.stringState0414, new String[]{stringArgument3});
             return stackStringLocal11;
           }
@@ -241,7 +241,7 @@ final class MixedSupport107 {
         }
     }
 
-    final static void performAction1406(ChatMessage mixedSupport056Argument1, int integerArgument2) {
+    final static void appendBoundedChatHistory(ChatMessage mixedSupport056Argument1, int integerArgument2) {
         int cachedIntegerLocal1 = 0;
         int cachedIntegerLocal2 = 0;
         int integerLocal3 = 0;
@@ -265,19 +265,19 @@ final class MixedSupport107 {
           if (integerArgument2 != -3) {
             mixedSupport057State0004 = (ArchiveContainerDecoder) null;
           }
-          for (integerLocal14 = 0; MixedSupport058.integerState0317 > integerLocal14; integerLocal14++) {
-            if (MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].integerState0290 == mixedSupport056Argument1.integerState0290) {
-              cachedIntegerLocal1 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal14].getChatMessageVisibilityLevel((byte) 94);
+          for (integerLocal14 = 0; ChatHistoryState.integerState0317 > integerLocal14; integerLocal14++) {
+            if (ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal14].integerState0290 == mixedSupport056Argument1.integerState0290) {
+              cachedIntegerLocal1 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal14].getChatMessageVisibilityLevel((byte) 94);
               FullscreenCanvas.integerArrayState0198[cachedIntegerLocal1] = FullscreenCanvas.integerArrayState0198[cachedIntegerLocal1] + 1;
             }
           }
           cachedIntegerLocal2 = mixedSupport056Argument1.getChatMessageVisibilityLevel((byte) 94);
           FullscreenCanvas.integerArrayState0198[cachedIntegerLocal2] = FullscreenCanvas.integerArrayState0198[cachedIntegerLocal2] + 1;
           integerLocal15 = 0;
-          for (integerLocal3 = 0; MixedSupport058.integerState0317 > integerLocal3; integerLocal3++) {
+          for (integerLocal3 = 0; ChatHistoryState.integerState0317 > integerLocal3; integerLocal3++) {
             boolean frameRemainderLocal16 = true;
-            if (mixedSupport056Argument1.integerState0290 == MixedSupport097.mixedSupport056ArrayState0001[integerLocal3].integerState0290) {
-              integerLocal12 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal3].getChatMessageVisibilityLevel((byte) 94);
+            if (mixedSupport056Argument1.integerState0290 == ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal3].integerState0290) {
+              integerLocal12 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal3].getChatMessageVisibilityLevel((byte) 94);
               if (FullscreenCanvas.integerArrayState0198[integerLocal12] > ComponentContainer.integerState0376) {
                 FullscreenCanvas.integerArrayState0198[integerLocal12] = FullscreenCanvas.integerArrayState0198[integerLocal12] - 1;
                 frameRemainderLocal16 = false;
@@ -286,13 +286,13 @@ final class MixedSupport107 {
             if (frameRemainderLocal16) {
               previousIntegerLocal4 = integerLocal15;
               integerLocal15++;
-              MixedSupport097.mixedSupport056ArrayState0001[previousIntegerLocal4] = MixedSupport097.mixedSupport056ArrayState0001[integerLocal3];
+              ChatHistoryAndReportState.mixedSupport056ArrayState0001[previousIntegerLocal4] = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal3];
             }
           }
-          MixedSupport058.integerState0317 = integerLocal15;
-          integerLocal5 = MixedSupport058.integerState0317;
-          MixedSupport058.integerState0317 = MixedSupport058.integerState0317 + 1;
-          MixedSupport097.mixedSupport056ArrayState0001[integerLocal5] = mixedSupport056Argument1;
+          ChatHistoryState.integerState0317 = integerLocal15;
+          integerLocal5 = ChatHistoryState.integerState0317;
+          ChatHistoryState.integerState0317 = ChatHistoryState.integerState0317 + 1;
+          ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal5] = mixedSupport056Argument1;
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal17) {
           caughtExceptionLocal9 = caughtParameterLocal17;
@@ -322,14 +322,14 @@ final class MixedSupport107 {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void performAction1402(boolean booleanArgument1, int integerArgument2, String stringArgument3, boolean booleanArgument4) {
+    final static void openLoginDialogWithIntegerArgument(boolean booleanArgument1, int integerArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
           AccountCreationResultPanel.performAction1819(-61);
           MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
           MixedSupport025.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (integerArgument2 > -13) {
             String stringLocal1 = (String) null;
-            MixedSupport107.performAction1402(false, -65, (String) null, false);
+            AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(false, -65, (String) null, false);
           }
           LabeledWidgetContainer.uiComponentPart023State0001 = new StandardContentDialog(MixedSupport005.uiComponentPart016State0001, MixedSupport025.uiComponentPart013State0001);
           MixedSupport005.uiComponentPart016State0001.showDialog((byte) -109, LabeledWidgetContainer.uiComponentPart023State0001);

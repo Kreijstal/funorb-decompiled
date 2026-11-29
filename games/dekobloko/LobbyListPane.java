@@ -105,7 +105,7 @@ final class LobbyListPane extends SceneWidget {
 
     final static void performAction1460(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
         DefaultTextWidgetRenderer.integerState0013 = integerArgument4;
-        MixedSupport085.integerState0531 = integerArgument1;
+        ClientNoticeLayout.integerState0531 = integerArgument1;
         if (byteArgument3 != -91) {
           LobbyListPane.bitLength((byte) 18, 119);
         }

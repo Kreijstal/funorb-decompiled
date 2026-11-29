@@ -382,7 +382,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[3] = 16736511;
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[4] = 16711935;
           ConfirmedEmailAvailabilityValidator.integerArrayState0207[2] = 9474303;
-          MixedSupport040.sceneWidgetState0032 = sceneWidgetArgument2;
+          ClientNoticeAndMenuFrameState.sceneWidgetState0032 = sceneWidgetArgument2;
           EmailFormatValidator.booleanState0077 = booleanArgument6;
           LevelProgressUpdate.bitmapFontState0013 = bitmapFontArgument9;
           MultiplayerRankingResponses.integerArrayState0234[0] = 16764000;
@@ -446,10 +446,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
               }
               if (frameRemainderLocal37) {
                 ClientException.sceneWidgetArrayState0001[integerLocal33] = new SceneWidget(0L, sceneWidgetArgument4);
-                MusicTrack.sceneWidgetArrayState0007[integerLocal33] = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, stringLocal34);
+                MusicTrack.sceneWidgetArrayState0007[integerLocal33] = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, stringLocal34);
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal33] = new SceneWidget(0L, (SceneWidget) null);
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal33].integerState0885 = 1;
-                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33] = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
+                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33] = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032);
                 CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33].integerState0885 = 1;
                 ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(MusicTrack.sceneWidgetArrayState0007[integerLocal33], -16834);
                 ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(NodeHashTable.sceneWidgetArrayState0004[integerLocal33], byteArgument11 - 16937);

@@ -9,13 +9,13 @@ final class MixedSupport050 extends MixedSupport024 {
     final static void performAction0596(int integerArgument1, int integerArgument2) {
         FullscreenCanvas.integerArrayState0198 = new int[3];
         ComponentContainer.integerState0376 = integerArgument2;
-        MixedSupport097.mixedSupport056ArrayState0001 = new ChatMessage[integerArgument2 * 15];
+        ChatHistoryAndReportState.mixedSupport056ArrayState0001 = new ChatMessage[integerArgument2 * 15];
         if (integerArgument1 == -3504) {
-          MixedSupport058.integerState0317 = 0;
+          ChatHistoryState.integerState0317 = 0;
           return;
         }
         stringState0208 = (String) null;
-        MixedSupport058.integerState0317 = 0;
+        ChatHistoryState.integerState0317 = 0;
     }
 
     private MixedSupport050(BitmapFont bitmapFontArgument1, int integerArgument2) {
@@ -23,7 +23,7 @@ final class MixedSupport050 extends MixedSupport024 {
     }
 
     MixedSupport050(int integerArgument1) {
-        this(GameDomainSupport003.bitmapFontState0015, integerArgument1);
+        this(MenuBackgroundState.bitmapFontState0015, integerArgument1);
     }
 
     public static void releaseDeclaredStaticReferences(int integerArgument1) {

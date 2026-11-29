@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport034 extends HashNode {
+final class MultiplayerSessionState extends HashNode {
     static boolean booleanState0042;
     static String stringState0163;
     static int[] integerArrayState0043;
@@ -12,7 +12,7 @@ final class MixedSupport034 extends HashNode {
     public static void clearStaticReferences(byte byteArgument1) {
         stringState0163 = null;
         if (byteArgument1 != -74) {
-          MixedSupport034.clearStaticReferences((byte) -12);
+          MultiplayerSessionState.clearStaticReferences((byte) -12);
           stringState0164 = null;
           integerArrayState0043 = null;
           return;
@@ -21,7 +21,7 @@ final class MixedSupport034 extends HashNode {
         integerArrayState0043 = null;
     }
 
-    private MixedSupport034() throws Throwable {
+    private MultiplayerSessionState() throws Throwable {
         throw new Error();
     }
 

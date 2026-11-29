@@ -77,7 +77,7 @@ final class TileSpriteRenderer {
             rgbSpriteLocal39 = rgbSpriteLocal8;
             rgbSpriteLocal42 = rgbSpriteLocal39;
             rgbSpriteLocal40 = rgbSpriteLocal8;
-            stringLocal9 = MixedSupport047.stringState0201;
+            stringLocal9 = AccountFormSupport.stringState0201;
             mixedSupport099Local7.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 13, rgbSpriteLocal8, stringLocal9);
           }
           if (integerArgument1 == integerArgument3) {
@@ -107,7 +107,7 @@ final class TileSpriteRenderer {
             mixedSupport099Local18.sceneWidgetPart002State0002.addIconAction(4193, 11, rgbSpriteLocal35, stringLocal19);
             mixedSupport099Local20 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal21 = AlphaWidgetContainer.rgbSpriteArrayState0010[1];
-            stringLocal22 = MixedSupport093.stringState0392;
+            stringLocal22 = LobbyLabelsAndMode.stringState0392;
             mixedSupport099Local20.sceneWidgetPart002State0002.addIconAction(integerArgument1 ^ 4192, 12, rgbSpriteLocal21, stringLocal22);
             mixedSupport099Local23 = SceneWidget.mixedSupport099State0001;
             rgbSpriteLocal24 = AlphaWidgetContainer.rgbSpriteArrayState0010[2];
@@ -165,7 +165,7 @@ final class TileSpriteRenderer {
         int integerLocal2 = 0;
         int integerLocal3 = 0;
         int[] integerArrayLocal4 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
-        byte[] byteArrayLocal5 = MixedSupport047.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
+        byte[] byteArrayLocal5 = AccountFormSupport.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
         int[] integerArrayLocal6 = ArchiveIndex.rgbSpriteState0003.integerArrayState0024;
         int integerLocal7 = 0;
         int integerLocal8 = 0;
@@ -328,7 +328,7 @@ final class TileSpriteRenderer {
         int integerLocal3 = 0;
         RgbSprite rgbSpriteLocal4 = new RgbSprite(36, 36);
         int[] integerArrayLocal5 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
-        byte[] byteArrayLocal6 = MixedSupport047.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
+        byte[] byteArrayLocal6 = AccountFormSupport.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
         int[] integerArrayLocal7 = rgbSpriteLocal4.integerArrayState0024;
         int integerLocal8 = 0;
         int integerLocal9 = 0;

@@ -64,7 +64,7 @@ class MixedSupport024 extends DefaultTextWidgetRenderer {
     }
 
     MixedSupport024(int integerArgument1) {
-        this(GameDomainSupport003.bitmapFontState0015, integerArgument1);
+        this(MenuBackgroundState.bitmapFontState0015, integerArgument1);
     }
 
     static {

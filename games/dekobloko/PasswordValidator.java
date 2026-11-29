@@ -63,19 +63,19 @@ final class PasswordValidator extends TextFieldValidator {
             stackStringLocal15 = MixedSupport027.stringState0130;
             return stackStringLocal15;
           }
-          if (MixedSupport087.computeBoolean1135(false, stringLocal5, stringLocal3)) {
-            stackStringLocal11 = MixedSupport107.stringState0463;
+          if (MixedSupport087.containsTextOrReverse(false, stringLocal5, stringLocal3)) {
+            stackStringLocal11 = AccountDialogAndChatSupport.stringState0463;
             return stackStringLocal11;
           }
-          if (RememberedLoginMethod.computeBoolean0732(stringLocal3, stringLocal5, (byte) -126)) {
+          if (RememberedLoginMethod.containsNameOrReverseIgnoringUnderscores(stringLocal3, stringLocal5, (byte) -126)) {
             stackStringLocal12 = IntrusiveNodeHashTable.stringState0364;
             return stackStringLocal12;
           }
-          if (!LoginPanel.computeBoolean0627(stringLocal5, (byte) -11, stringLocal3)) {
+          if (!LoginPanel.containsTextOrReverseIgnoringUnderscores(stringLocal5, (byte) -11, stringLocal3)) {
             stackStringLocal14 = MixedSupport098.stringState0415;
             return stackStringLocal14;
           }
-          stackStringLocal13 = MixedSupport107.stringState0463;
+          stackStringLocal13 = AccountDialogAndChatSupport.stringState0463;
           return stackStringLocal13;
         } catch (java.lang.RuntimeException caughtParameterLocal20) {
           caughtExceptionLocal19 = caughtParameterLocal20;
@@ -273,7 +273,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackValidationStatusLocal4 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal4;
           }
-          if (!MixedSupport047.computeBoolean0576(-118, stringLocal1, stringLocal3)) {
+          if (!AccountFormSupport.passesPasswordRestrictions(-118, stringLocal1, stringLocal3)) {
             stackValidationStatusLocal5 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal5;
           }

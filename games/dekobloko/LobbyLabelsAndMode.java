@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport093 {
+final class LobbyLabelsAndMode {
     static String stringState0389;
     static String stringState0390;
     static int integerState0568;

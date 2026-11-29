@@ -46,7 +46,7 @@ final class MixedSupport066 {
             return false;
           }
           charSequenceLocal2 = (CharSequence) ((Object) stringArgument1);
-          stackBooleanLocal3 = MixedSupport051.stringState0212.equals(ComponentContainer.computeString0894(charSequenceLocal2, (byte) 2));
+          stackBooleanLocal3 = MixedSupport051.stringState0212.equals(ComponentContainer.normalizeAccountName(charSequenceLocal2, (byte) 2));
           return stackBooleanLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

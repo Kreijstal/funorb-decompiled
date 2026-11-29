@@ -152,7 +152,7 @@ final class Js5ArchiveManager {
         BirthDateInput.booleanState0198 = true;
         LobbyPlayerRow.booleanState0188 = true;
         MixedSupport005.uiComponentPart016State0001.closeAllDialogs(true);
-        MixedSupport147.performAction1811(false, integerArgument1 ^ 49, LobbySocialTabs.stringState0027);
+        LoginProgressSupport.showLoginProgressDialog(false, integerArgument1 ^ 49, LobbySocialTabs.stringState0027);
     }
 
     final static java.awt.Canvas getActiveCanvas(int integerArgument1) {

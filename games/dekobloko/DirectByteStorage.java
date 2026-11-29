@@ -42,15 +42,15 @@ final class DirectByteStorage extends ByteStorage {
           MixedSupport110.rgbSpriteArrayState0024 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "button");
           ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028 = QuickChatCategory.loadSpriteFramesByName(0, "commonui", "validation", resourceArchiveArgument1);
           InterfaceSpriteThemeBuilder.bitmapFontState0006 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 110, "arezzo12"));
-          GameDomainSupport003.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
+          MenuBackgroundState.bitmapFontState0015 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) 93, "arezzo14"));
           GameMenuOption.bitmapFontState0012 = (BitmapFont) ((Object) ObjectCacheEntry.loadCoverageBitmapFontByName(resourceArchiveArgument3, resourceArchiveArgument1, "commonui", (byte) -121, "arezzo14bold"));
           rgbSpriteLocal1 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
           GameApplet.loadNamedIndexedSprite("dropdown", resourceArchiveArgument1, "commonui", (byte) 73);
           indexedSpriteArrayLocal2 = ResizableModalDialog.loadIndexedSpriteFramesByName("screen_options", resourceArchiveArgument1, false, "commonui");
           NameSuggestionsPanel.indexedSpriteArrayState0002 = new IndexedSprite[4];
           ThemeTips.indexedSpriteArrayState0004 = new IndexedSprite[4];
-          MixedSupport002.indexedSpriteArrayState0001 = new IndexedSprite[4];
-          indexedSpriteArrayArrayLocal3 = new IndexedSprite[][]{NameSuggestionsPanel.indexedSpriteArrayState0002, ThemeTips.indexedSpriteArrayState0004, MixedSupport002.indexedSpriteArrayState0001};
+          AccountNameState.indexedSpriteArrayState0001 = new IndexedSprite[4];
+          indexedSpriteArrayArrayLocal3 = new IndexedSprite[][]{NameSuggestionsPanel.indexedSpriteArrayState0002, ThemeTips.indexedSpriteArrayState0004, AccountNameState.indexedSpriteArrayState0001};
           integerArrayArrayLocal4 = new int[4][];
           integerArrayArrayLocal5 = integerArrayArrayLocal4;
           integerArrayArrayLocal6 = integerArrayArrayLocal5;

@@ -187,11 +187,11 @@ final class ContextualClientException extends RuntimeException {
             }
           }
           stringLocal14 = (String) null;
-          MultiplayerRankingTable.performAction0298((String) null, 0, RememberedLoginMethod.integerState0332, stringLocal11, -24503);
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0906 = ((MixedSupport040.sceneWidgetState0032.integerState0906 & 16711422) >> 1) - (8355711 & RememberedLoginMethod.integerState0332 >> 1) + RememberedLoginMethod.integerState0332;
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = RememberedLoginMethod.integerState0332 + (-(8355711 & RememberedLoginMethod.integerState0332 >> 1) + ((16711423 & MixedSupport040.sceneWidgetState0032.integerState0899) >> 1));
+          MultiplayerRankingTable.setChatHeaderText((String) null, 0, RememberedLoginMethod.integerState0332, stringLocal11, -24503);
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0906 = ((ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0906 & 16711422) >> 1) - (8355711 & RememberedLoginMethod.integerState0332 >> 1) + RememberedLoginMethod.integerState0332;
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0899 = RememberedLoginMethod.integerState0332 + (-(8355711 & RememberedLoginMethod.integerState0332 >> 1) + ((16711423 & ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0899) >> 1));
           ComponentContainer.sceneWidgetState0069 = AccountCreationResultPanel.sceneWidgetState0150;
-          AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = RememberedLoginMethod.integerState0332 - (((RememberedLoginMethod.integerState0332 & 16711423) >> 1) - (8355711 & MixedSupport040.sceneWidgetState0032.integerState0889 >> 1));
+          AccountCreationResultPanel.sceneWidgetState0150.integerState0889 = RememberedLoginMethod.integerState0332 - (((RememberedLoginMethod.integerState0332 & 16711423) >> 1) - (8355711 & ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0889 >> 1));
           MixedSupport065.sceneWidgetState0067 = sceneWidgetState0057;
           AccountRegistrationPanel.sceneWidgetState0116 = new SceneWidget(0L, sceneWidgetArgument5);
           MixedSupport066.sceneWidgetState0068 = new SceneWidget(0L, sceneWidgetArgument1);
@@ -202,8 +202,8 @@ final class ContextualClientException extends RuntimeException {
           MouseWheelInput.sceneWidgetState0050.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
           sceneWidgetState0057 = new SceneWidget(0L, MixedSupport065.sceneWidgetState0067);
           MouseWheelInput.sceneWidgetState0050.performAction1768(sceneWidgetState0057, -16834);
-          LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, MixedSupport100.stringState0420);
-          DelayedInboundPacket.sceneWidgetState0004 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
+          LobbyRoomRow.sceneWidgetState0139 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, MixedSupport100.stringState0420);
+          DelayedInboundPacket.sceneWidgetState0004 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032);
           AccountRegistrationPanel.sceneWidgetState0116.performAction1768(MixedSupport066.sceneWidgetState0068, -16834);
           if (integerArgument4 >= -32) {
             validationStatusState0002 = (ValidationStatus) null;

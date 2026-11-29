@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport147 {
+final class LoginProgressSupport {
     static String stringState0622;
     static int integerState0933;
 
-    final static void performAction1808(byte byteArgument1, ResourceArchive resourceArchiveArgument2) {
+    final static void loadStartupLogoAudio(byte byteArgument1, ResourceArchive resourceArchiveArgument2) {
         VorbisSample vorbisSampleLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -35,7 +35,7 @@ final class MixedSupport147 {
         }
     }
 
-    final static AccountValidationResult computeMixedSupport0161812(String[] args, int integerArgument2) {
+    final static AccountValidationResult createAccountNameSuggestionsResult(String[] args, int integerArgument2) {
         AccountValidationResult mixedSupport016Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         AccountValidationResult stackMixedSupport016Local3 = null;
@@ -65,7 +65,7 @@ final class MixedSupport147 {
         }
     }
 
-    final static boolean computeBoolean1810(int integerArgument1, String stringArgument2) {
+    final static boolean isActivePrivateChatRecipient(int integerArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         CharSequence charSequenceLocal3 = null;
@@ -80,7 +80,7 @@ final class MixedSupport147 {
           if (TextHotspotBounds.integerState0585 == 2 &&
             TextLayout.stringState0081 != null) {
             charSequenceLocal3 = (CharSequence) ((Object) stringArgument2);
-            if (TextLayout.stringState0081.equals(ComponentContainer.computeString0894(charSequenceLocal3, (byte) 2))) {
+            if (TextLayout.stringState0081.equals(ComponentContainer.normalizeAccountName(charSequenceLocal3, (byte) 2))) {
               integerLocal1 = 82 / ((-50 - integerArgument1) / 34);
               return true;
             }
@@ -104,11 +104,11 @@ final class MixedSupport147 {
         stringState0622 = null;
         if (integerArgument1 != 0) {
           String[] stringArrayLocal1 = (String[]) null;
-          MixedSupport147.computeMixedSupport0161812((String[]) null, 103);
+          LoginProgressSupport.createAccountNameSuggestionsResult((String[]) null, 103);
         }
     }
 
-    final static void performAction1811(boolean booleanArgument1, int integerArgument2, String stringArgument3) {
+    final static void showLoginProgressDialog(boolean booleanArgument1, int integerArgument2, String stringArgument3) {
         try {
           DisplayMode.booleanState0025 = booleanArgument1;
           AbuseReportPanel.booleanState0113 = true;

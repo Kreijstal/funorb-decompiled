@@ -105,7 +105,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         if (integerArgument2 > -103) {
           this.drawWidget(-127, -2, -30, -66);
         }
-        BitmapFont bitmapFontLocal1 = GameDomainSupport003.bitmapFontState0015;
+        BitmapFont bitmapFontLocal1 = MenuBackgroundState.bitmapFontState0015;
         if (this.stringArrayState0005 != null) {
           bitmapFontLocal1.drawParagraph(ValidationStatusIcon.stringState0188, integerArgument1 + this.integerState0110, integerArgument4 + this.integerState0104, this.integerState0107, 20, 16777215, -1, 0, 0, bitmapFontLocal1.integerState0518 + bitmapFontLocal1.integerState0523);
         }
@@ -160,7 +160,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
             for (integerLocal1 = 0; integerLocal7 > integerLocal1; integerLocal1++) {
               this.stringArrayState0005[integerLocal1] = StrongObjectCacheEntry.computeString1621((CharSequence) ((Object) stringArrayArgument2[integerLocal1]), true).replace(' ', ' ');
             }
-            mixedSupport094Local9 = new LinkWidgetPainter(GameDomainSupport003.bitmapFontState0015, 0, 1);
+            mixedSupport094Local9 = new LinkWidgetPainter(MenuBackgroundState.bitmapFontState0015, 0, 1);
             this.interactiveComponentArrayState0001 = new InteractiveComponent[1 + integerLocal7];
             for (integerLocal2 = 0; integerLocal7 > integerLocal2; integerLocal2++) {
               this.interactiveComponentArrayState0001[integerLocal2] = new InteractiveComponent(this.stringArrayState0005[integerLocal2], (WidgetEventListener) (this));

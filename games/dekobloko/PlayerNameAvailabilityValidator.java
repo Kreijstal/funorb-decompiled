@@ -245,18 +245,18 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         int integerLocal7 = 0;
         String stringLocal8 = null;
         try {
-          MixedSupport097.integerArrayState0179[0] = AbstractSprite.randomState0002.nextInt();
-          MixedSupport097.integerArrayState0179[1] = AbstractSprite.randomState0002.nextInt();
-          MixedSupport097.integerArrayState0179[2] = (int)(Sprite.longState0027 >> 32);
+          ChatHistoryAndReportState.integerArrayState0179[0] = AbstractSprite.randomState0002.nextInt();
+          ChatHistoryAndReportState.integerArrayState0179[1] = AbstractSprite.randomState0002.nextInt();
+          ChatHistoryAndReportState.integerArrayState0179[2] = (int)(Sprite.longState0027 >> 32);
           ObjectCacheEntry.packetBufferState0008.position = 0;
-          MixedSupport097.integerArrayState0179[3] = (int)Sprite.longState0027;
-          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[0], false);
-          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[1], false);
+          ChatHistoryAndReportState.integerArrayState0179[3] = (int)Sprite.longState0027;
+          ObjectCacheEntry.packetBufferState0008.writeInt(ChatHistoryAndReportState.integerArrayState0179[0], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(ChatHistoryAndReportState.integerArrayState0179[1], false);
           if (byteArgument4 < 123) {
             PlayerNameAvailabilityValidator.clearStaticReferences(2);
           }
-          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[2], false);
-          ObjectCacheEntry.packetBufferState0008.writeInt(MixedSupport097.integerArrayState0179[3], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(ChatHistoryAndReportState.integerArrayState0179[2], false);
+          ObjectCacheEntry.packetBufferState0008.writeInt(ChatHistoryAndReportState.integerArrayState0179[3], false);
           ArchiveContainerDecoder.writeClientRandomSeed(ObjectCacheEntry.packetBufferState0008, 0);
           ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument3);
           mixedSupport043Argument2.writeLoginCredentials(ObjectCacheEntry.packetBufferState0008, (byte) 124);

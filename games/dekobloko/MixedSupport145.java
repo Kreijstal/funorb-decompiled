@@ -130,7 +130,7 @@ final class MixedSupport145 {
           }
           renderingSupport007Local4.gameDomainSupport002ArrayState0001[-1 + renderingSupport007Local3.mixedSupport116State0002.integerState0756].integerState0176 = 46 + integerLocal1;
         }
-        renderingSupport007Local4.addMenuOption(new GameMenuOption(18, MixedSupport093.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), 104);
+        renderingSupport007Local4.addMenuOption(new GameMenuOption(18, LobbyLabelsAndMode.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), 104);
         renderingSupport007Local4.initializeMenuSelection(-1, booleanArgument2, -129);
         renderingSupport007Local4.layoutCenteredMenuRows(integerArgument1, 320, false, -117, 28);
         return renderingSupport007Local4;

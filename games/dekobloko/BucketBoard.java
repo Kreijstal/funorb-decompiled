@@ -1511,7 +1511,7 @@ final class BucketBoard {
             }
             if (this.booleanState0103) {
               this.booleanState0110 = true;
-              RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, MixedSupport040.rawSoundState0008);
+              RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, ClientNoticeAndMenuFrameState.rawSoundState0008);
             }
             if (this.booleanState0105) {
               RenderingSupport003.performAction0571(this.integerState0458, this.integerState0446, (byte) 127, SceneWidget.rawSoundState0022);
@@ -2130,7 +2130,7 @@ final class BucketBoard {
     final static void configureClientNoticeFonts(BitmapFont bitmapFontArgument1, boolean booleanArgument2, BitmapFont bitmapFontArgument3, int integerArgument4) {
         try {
           EditableTextField.bitmapFontState0019 = bitmapFontArgument3;
-          MixedSupport093.integerState0568 = integerArgument4;
+          LobbyLabelsAndMode.integerState0568 = integerArgument4;
           MixedSupport010.bitmapFontState0005 = bitmapFontArgument1;
           NetworkArchiveRequest.performAction1247(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
           LobbyListPane.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);

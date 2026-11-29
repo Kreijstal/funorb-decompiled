@@ -39,7 +39,7 @@ final class MixedSupport079 {
         }
         if (MixedSupport139.sceneWidgetPart004State0001.stringState0598.charAt(0) != 91) {
           charSequenceLocal5 = (CharSequence) ((Object) MixedSupport139.sceneWidgetPart004State0001.stringState0598);
-          stringLocal2 = ComponentContainer.computeString0894(charSequenceLocal5, (byte) 2);
+          stringLocal2 = ComponentContainer.normalizeAccountName(charSequenceLocal5, (byte) 2);
           objectLocal3 = stringLocal2;
           objectLocal7 = stringLocal2;
         } else {
@@ -47,7 +47,7 @@ final class MixedSupport079 {
         }
         objectLocal6 = null;
         if (ArchiveProvider.integerState0555 == 0) {
-          objectLocal6 = MixedSupport107.computeString1403(integerArgument3, integerArgument2 + 0, stringLocal2);
+          objectLocal6 = AccountDialogAndChatSupport.requestAddFriend(integerArgument3, integerArgument2 + 0, stringLocal2);
         }
         if (ArchiveProvider.integerState0555 == 1) {
           objectLocal6 = RegistrationAgreementPane.computeString1033(integerArgument3, stringLocal2, false);

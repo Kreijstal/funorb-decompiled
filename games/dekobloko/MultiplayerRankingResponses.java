@@ -71,7 +71,7 @@ final class MultiplayerRankingResponses {
                 DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, LobbyPlayerRow.integerState0783, IntHashTable.integerState0549);
               }
             }
-            MixedSupport097.performAction1215(integerLocal8, (byte) 6);
+            ChatHistoryAndReportState.sortAndLimitRankingRows(integerLocal8, (byte) 6);
             cachedStringArrayArrayLocal1 = new String[2][integerLocal8];
             mixedSupport020Local6.stringArrayArrayState0001 = cachedStringArrayArrayLocal1;
             stringArrayArrayLocal10 = cachedStringArrayArrayLocal1;

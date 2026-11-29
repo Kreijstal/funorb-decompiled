@@ -130,7 +130,7 @@ final class QuickChatPhraseArchive {
         return TextLayout.booleanState0019;
     }
 
-    QuickChatPhraseArchive(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, CallbackContract007 callbackContract007Argument4) {
+    QuickChatPhraseArchive(int integerArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, QuickChatArchiveMarker callbackContract007Argument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

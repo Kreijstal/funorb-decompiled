@@ -27,7 +27,7 @@ final class MixedSupport109 {
           RuntimeException runtimeExceptionLocal13 = null;
           integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
-            if (MixedSupport137.booleanState0209) {
+            if (MenuTransitionTimer.booleanState0209) {
               return true;
             }
             try {

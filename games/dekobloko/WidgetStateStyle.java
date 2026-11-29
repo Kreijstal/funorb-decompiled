@@ -316,7 +316,7 @@ final class WidgetStateStyle {
                 }
               }
               stackBooleanLocal7 = (0 != (16 & integerLocal22));
-              MixedSupport047.booleanState0057 = stackBooleanLocal7;
+              AccountFormSupport.booleanState0057 = stackBooleanLocal7;
               if (ChatAndSpriteSupport.booleanState0021) {
                 LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -25);
                 LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -71);
@@ -329,7 +329,7 @@ final class WidgetStateStyle {
               }
               AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
               charSequenceLocal27 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
-              MixedSupport051.stringState0212 = ComponentContainer.computeString0894(charSequenceLocal27, (byte) 2);
+              MixedSupport051.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal27, (byte) 2);
               GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
               if (SceneWidgetPart014.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
@@ -362,11 +362,11 @@ final class WidgetStateStyle {
               if (Framebuffer.integerState0192 > 0) {
                 UiComponent.booleanState0017 = true;
               }
-              SocketFactory.cipherPacketBufferState0002.setCipherSeed(MixedSupport097.integerArrayState0179, (byte) 63);
+              SocketFactory.cipherPacketBufferState0002.setCipherSeed(ChatHistoryAndReportState.integerArrayState0179, (byte) 63);
               for (integerLocal30 = 0; integerLocal30 < 4; integerLocal30++) {
-                MixedSupport097.integerArrayState0179[integerLocal30] = MixedSupport097.integerArrayState0179[integerLocal30] + 50;
+                ChatHistoryAndReportState.integerArrayState0179[integerLocal30] = ChatHistoryAndReportState.integerArrayState0179[integerLocal30] + 50;
               }
-              LabeledWidgetContainer.cipherPacketBufferState0001.setCipherSeed(MixedSupport097.integerArrayState0179, (byte) 123);
+              LabeledWidgetContainer.cipherPacketBufferState0001.setCipherSeed(ChatHistoryAndReportState.integerArrayState0179, (byte) 123);
               stackIntegerLocal8 = HashNode.integerState0070;
               return stackIntegerLocal8;
             }

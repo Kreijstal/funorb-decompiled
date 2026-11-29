@@ -143,7 +143,7 @@ final class IntrusiveNodeHashTable {
             return stackEmailValidationErrorLocal1;
           }
           if (integerLocal12 > 64) {
-            stackEmailValidationErrorLocal2 = MixedSupport045.emailValidationErrorState0003;
+            stackEmailValidationErrorLocal2 = EmailDomainLabelValidator.emailValidationErrorState0003;
             return stackEmailValidationErrorLocal2;
           }
           if (integerArgument1 != -1) {

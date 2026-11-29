@@ -348,7 +348,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
 
     public LinkWidgetPainter() {
         try {
-          this.bitmapFontState0017 = GameDomainSupport003.bitmapFontState0015;
+          this.bitmapFontState0017 = MenuBackgroundState.bitmapFontState0015;
           this.integerState0571 = 1;
           this.integerState0570 = 1;
         } catch (RuntimeException runtimeException) {

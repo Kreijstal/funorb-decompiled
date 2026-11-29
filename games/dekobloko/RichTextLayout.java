@@ -414,7 +414,7 @@ final class RichTextLayout extends TextLayout {
           if (IconLabelWidget.computeBoolean1339(-6)) {
             return true;
           }
-          if (MixedSupport097.sceneWidgetPart007State0001 != null) {
+          if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {
             return true;
           }
           if (!DualNodeDeque.computeBoolean0035(48)) {
@@ -428,7 +428,7 @@ final class RichTextLayout extends TextLayout {
         if (IconLabelWidget.computeBoolean1339(-6)) {
           return true;
         }
-        if (MixedSupport097.sceneWidgetPart007State0001 != null) {
+        if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {
           return true;
         }
         if (!DualNodeDeque.computeBoolean0035(48)) {

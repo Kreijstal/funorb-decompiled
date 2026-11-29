@@ -342,11 +342,11 @@ final class SectorCacheStore {
           if (!booleanArgument1) {
             stringState0311 = (String) null;
           }
-          while (MixedSupport058.integerState0317 > integerLocal1) {
-            MixedSupport097.mixedSupport056ArrayState0001[integerLocal1] = null;
+          while (ChatHistoryState.integerState0317 > integerLocal1) {
+            ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal1] = null;
             integerLocal1++;
           }
-          MixedSupport058.integerState0317 = 0;
+          ChatHistoryState.integerState0317 = 0;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "kh.E(" + booleanArgument1 + ')');
         }

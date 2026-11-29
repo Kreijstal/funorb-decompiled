@@ -35,7 +35,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.interactiveComponentState0013 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
         this.uiComponentPart021State0002.stringState0080 = RichTextLayout.stringState0136;
         this.uiComponentPart021State0007.stringState0080 = ArchiveIndex.stringState0011;
-        this.uiComponentPart021State0004.stringState0080 = MixedSupport002.stringState0004;
+        this.uiComponentPart021State0004.stringState0080 = AccountNameState.stringState0004;
         this.uiComponentPart021State0005.stringState0080 = MixedSupport145.stringState0609;
         this.uiComponentPart021State0006.stringState0080 = StrongObjectCacheEntry.stringState0547;
         this.uiComponentPart021State0003.stringState0080 = MixedSupport035.stringState0165;
@@ -63,17 +63,17 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0007, integerLocal5, MixedSupport031.stringState0153, 170);
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithValidationMessage(this.uiComponentPart021State0004, IntHashTable.stringState0378, 20, (byte) -44, 170, integerLocal5, ""));
         integerLocal5 = integerLocal5 + this.addLabeledField(9828, this.uiComponentPart021State0005, integerLocal5, MixedSupport017.stringState0087, 170);
-        integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, MixedSupport117.stringState0518, MixedSupport045.stringState0191, 170) + 5);
+        integerLocal5 = integerLocal5 + (this.addLabeledFieldWithDefaultValidationMessage(125, this.uiComponentPart021State0006, integerLocal5, MixedSupport117.stringState0518, EmailDomainLabelValidator.stringState0191, 170) + 5);
         integerLocal5 = integerLocal5 + (5 + this.addLabeledFieldWithDefaultValidationMessage(114, this.uiComponentPart021State0002, integerLocal5, MixedSupport109.stringState0476, RememberedLoginMethod.stringState0260, 170));
         integerLocal5 = integerLocal5 + this.addLabeledFieldWithValidationIcon(WhirlpoolHasher.stringState0444, (byte) -107, this.uiComponentPart021State0003, 170, integerLocal5);
         LabeledWidgetContainer uiComponentPart006Local6 = new LabeledWidgetContainer(46, integerLocal5, -90 + this.integerState0107, 25, this.uiComponentPart009State0001, true, -120 + this.integerState0107, 5, InterfaceSpriteThemeBuilder.bitmapFontState0006, 11579568, MixedSupport051.stringState0211);
         this.addChild(uiComponentPart006Local6, (byte) -55);
         integerLocal5 = integerLocal5 + uiComponentPart006Local6.integerState0108;
-        DefaultTextWidgetRenderer mixedSupport001Local7 = new DefaultTextWidgetRenderer(GameDomainSupport003.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 0, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
+        DefaultTextWidgetRenderer mixedSupport001Local7 = new DefaultTextWidgetRenderer(MenuBackgroundState.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 0, 0, MenuBackgroundState.bitmapFontState0015.integerState0518, -1, 2147483647, true);
         this.uiComponentPart025State0002 = new RichTextWidget(stringLocal4, mixedSupport001Local7);
         this.uiComponentPart025State0002.stringState0080 = "";
-        this.uiComponentPart025State0002.setHotspotTooltip(MixedSupport107.stringState0464, 0, 1);
-        this.uiComponentPart025State0002.setHotspotTooltip(MixedSupport107.stringState0464, 1, 1);
+        this.uiComponentPart025State0002.setHotspotTooltip(AccountDialogAndChatSupport.stringState0464, 0, 1);
+        this.uiComponentPart025State0002.setHotspotTooltip(AccountDialogAndChatSupport.stringState0464, 1, 1);
         this.uiComponentPart025State0002.callbackContract006State0001 = (WidgetEventListener) (this);
         this.uiComponentPart025State0002.setTextBounds(-114, 46, integerLocal5, -90 + this.integerState0107);
         integerLocal5 = integerLocal5 + (15 + this.uiComponentPart025State0002.integerState0108);
@@ -268,7 +268,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         String stackStringLocal11 = null;
         RuntimeException caughtExceptionLocal12 = null;
         try {
-          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument6, 120 + integerArgument5, 25, uiComponentArgument1, false, 120, 3, GameDomainSupport003.bitmapFontState0015, 16777215, stringArgument2);
+          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument6, 120 + integerArgument5, 25, uiComponentArgument1, false, 120, 3, MenuBackgroundState.bitmapFontState0015, 16777215, stringArgument2);
           this.addChild(uiComponentPart006Local3, (byte) -55);
           uiComponentPart022Local2 = new AccountFieldStatusIndicator(((FieldValidatorProvider) ((Object) uiComponentArgument1)).getFieldValidator(-122), stringArgument7, 126, integerArgument6 + uiComponentPart006Local3.integerState0108, integerArgument5 + 50, integerArgument3);
           uiComponentPart022Local2.callbackContract006State0001 = (WidgetEventListener) (this);
@@ -523,7 +523,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
             }
           }
           if (NetworkArchiveRequestManager.sceneWidgetState0098.integerState0891 != 0) {
-            MixedSupport097.sceneWidgetPart007State0001 = new AbuseReportPanel(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
+            ChatHistoryAndReportState.sceneWidgetPart007State0001 = new AbuseReportPanel(NetworkArchiveRequestManager.sceneWidgetState0098.integerState0892, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0886, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0896, NetworkArchiveRequestManager.sceneWidgetState0098.integerState0915, integerArgument1, MusicTrack.sceneWidgetState0127, MixedSupport121.sceneWidgetState0119, FullscreenStatusDialog.sceneWidgetState0053, StrongObjectCacheEntry.sceneWidgetState0125, DialWidgetPainter.sceneWidgetPart003State0001, NameSuggestionsPanel.sceneWidgetState0019, (String) null, 0L);
           }
           mixedSupport056Local8 = AccountCreationResultPanel.computeMixedSupport0561813((byte) 55, ComponentContainer.integerState0377, integerArgument4, SecondaryNodeHashTable.integerState0540);
           if (mixedSupport056Local8 != null) {
@@ -553,7 +553,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         String stackStringLocal9 = null;
         RuntimeException caughtExceptionLocal10 = null;
         try {
-          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument5, 120 + integerArgument4, 25, uiComponentArgument3, false, 120, 3, GameDomainSupport003.bitmapFontState0015, 16777215, stringArgument1);
+          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument5, 120 + integerArgument4, 25, uiComponentArgument3, false, 120, 3, MenuBackgroundState.bitmapFontState0015, 16777215, stringArgument1);
           this.addChild(uiComponentPart006Local3, (byte) -55);
           uiComponentPart011Local2 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) uiComponentArgument3)).getFieldValidator(-126));
           this.addChild(uiComponentPart011Local2, (byte) -55);
@@ -596,7 +596,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         String stackStringLocal10 = null;
         RuntimeException caughtExceptionLocal11 = null;
         try {
-          uiComponentPart006Local2 = new LabeledWidgetContainer(20, integerArgument3, integerArgument5 + 120, 25, uiComponentArgument2, false, 120, 3, GameDomainSupport003.bitmapFontState0015, 16777215, stringArgument4);
+          uiComponentPart006Local2 = new LabeledWidgetContainer(20, integerArgument3, integerArgument5 + 120, 25, uiComponentArgument2, false, 120, 3, MenuBackgroundState.bitmapFontState0015, 16777215, stringArgument4);
           this.addChild(uiComponentPart006Local2, (byte) -55);
           if (integerArgument1 != 9828) {
             stringLocal4 = (String) null;

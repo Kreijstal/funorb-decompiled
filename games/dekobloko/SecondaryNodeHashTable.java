@@ -138,17 +138,17 @@ final class SecondaryNodeHashTable {
         int integerLocal14 = 0;
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport107.byteArrayState0026 = byteArrayArgument7;
+          AccountDialogAndChatSupport.byteArrayState0026 = byteArrayArgument7;
           MixedSupport127.longState0050 = -1L;
           MixedSupport054.integerState0277 = integerArgument4;
           MixedSupport063.integerState0336 = byteArrayArgument7.length;
           MixedSupport070.byteArrayState0011 = new byte[(MixedSupport054.integerState0277 + 7) / 8];
-          MixedSupport040.booleanState0047 = false;
+          ClientNoticeAndMenuFrameState.booleanState0047 = false;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
           AccountValidationResult.sceneWidgetPart013State0001 = null;
           integerLocal12 = integerArgument3;
-          for (integerLocal1 = 0; integerLocal1 < MixedSupport107.byteArrayState0026.length; integerLocal1++) {
-            integerLocal12 = integerLocal12 + (255 & MixedSupport107.byteArrayState0026[integerLocal1]);
+          for (integerLocal1 = 0; integerLocal1 < AccountDialogAndChatSupport.byteArrayState0026.length; integerLocal1++) {
+            integerLocal12 = integerLocal12 + (255 & AccountDialogAndChatSupport.byteArrayState0026[integerLocal1]);
           }
           integerLocal12 = (7 + integerLocal12) / 8;
           MixedSupport134.byteArrayState0029 = new byte[integerLocal12];

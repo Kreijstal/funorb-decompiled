@@ -55,9 +55,9 @@ final class MixedSupport128 {
         integerArgument1 = integerArgument1 & 8191;
         int integerLocal1 = -44 % ((integerArgument2 + 3) / 44);
         if (integerArgument1 >= 4096) {
-          return integerArgument1 >= 6144 ? MixedSupport097.integerArrayState0180[-6144 + integerArgument1] : -MixedSupport097.integerArrayState0180[-integerArgument1 + 6144];
+          return integerArgument1 >= 6144 ? ChatHistoryAndReportState.integerArrayState0180[-6144 + integerArgument1] : -ChatHistoryAndReportState.integerArrayState0180[-integerArgument1 + 6144];
         }
-        return 2048 <= integerArgument1 ? -MixedSupport097.integerArrayState0180[-2048 + integerArgument1] : MixedSupport097.integerArrayState0180[-integerArgument1 + 2048];
+        return 2048 <= integerArgument1 ? -ChatHistoryAndReportState.integerArrayState0180[-2048 + integerArgument1] : ChatHistoryAndReportState.integerArrayState0180[-integerArgument1 + 2048];
     }
 
     static {

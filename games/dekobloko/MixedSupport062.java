@@ -64,7 +64,7 @@ final class MixedSupport062 {
         return 200 * (-1 + integerArgument2) * integerArgument2;
     }
 
-    final static boolean computeBoolean0736(String stringArgument1, byte byteArgument2) {
+    final static boolean isIgnoredPlayerName(String stringArgument1, byte byteArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

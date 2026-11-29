@@ -14,7 +14,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.interactiveComponentState0009 = new InteractiveComponent(ArchiveContainerDecoder.stringState0246, (WidgetEventListener) null);
         this.interactiveComponentState0008 = new InteractiveComponent(GameMenuOption.stringState0146, (WidgetEventListener) null);
-        this.interactiveComponentState0007 = new InteractiveComponent(MixedSupport058.stringState0250, (WidgetEventListener) null);
+        this.interactiveComponentState0007 = new InteractiveComponent(ChatHistoryState.stringState0250, (WidgetEventListener) null);
         FramedButtonPainter mixedSupport041Local1 = new FramedButtonPainter();
         this.interactiveComponentState0009.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
         this.interactiveComponentState0008.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local1);
@@ -66,7 +66,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
           ProxySocketFactory.integerState0732 = ProxySocketFactory.integerState0732 + 65536;
           while (MixedSupport132.computeInteger1674(DelegatingCanvas.integerState0148, ProxySocketFactory.integerState0732, integerArgument1 + 11469) >= 65536) {
             ProxySocketFactory.integerState0732 = ProxySocketFactory.integerState0732 - DelegatingCanvas.integerState0148;
-            MixedSupport107.integerState0682 = MixedSupport107.integerState0682 + 1;
+            AccountDialogAndChatSupport.integerState0682 = AccountDialogAndChatSupport.integerState0682 + 1;
           }
           integerLocal10 = -1;
           if (null != MixedSupport021.rgbSpriteArrayState0008) {
@@ -218,14 +218,14 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         if (integerArgument2 < -103) {
           integerLocal1 = integerArgument1 + this.integerState0110;
           integerLocal2 = this.integerState0104 + integerArgument4;
-          GameDomainSupport003.bitmapFontState0015.drawParagraph(GameDomainSupport003.stringState0234, integerLocal1 + 20, integerLocal2 + 20, this.integerState0107 - 40, this.integerState0108 - 50, 16777215, -1, 1, 0, GameDomainSupport003.bitmapFontState0015.integerState0518);
+          MenuBackgroundState.bitmapFontState0015.drawParagraph(MenuBackgroundState.stringState0234, integerLocal1 + 20, integerLocal2 + 20, this.integerState0107 - 40, this.integerState0108 - 50, 16777215, -1, 1, 0, MenuBackgroundState.bitmapFontState0015.integerState0518);
           super.drawWidget(integerArgument1, -109, integerArgument3, integerArgument4);
           return;
         }
         integerState0437 = 48;
         integerLocal3 = integerArgument1 + this.integerState0110;
         integerLocal4 = this.integerState0104 + integerArgument4;
-        GameDomainSupport003.bitmapFontState0015.drawParagraph(GameDomainSupport003.stringState0234, integerLocal3 + 20, integerLocal4 + 20, this.integerState0107 - 40, this.integerState0108 - 50, 16777215, -1, 1, 0, GameDomainSupport003.bitmapFontState0015.integerState0518);
+        MenuBackgroundState.bitmapFontState0015.drawParagraph(MenuBackgroundState.stringState0234, integerLocal3 + 20, integerLocal4 + 20, this.integerState0107 - 40, this.integerState0108 - 50, 16777215, -1, 1, 0, MenuBackgroundState.bitmapFontState0015.integerState0518);
         super.drawWidget(integerArgument1, -109, integerArgument3, integerArgument4);
     }
 

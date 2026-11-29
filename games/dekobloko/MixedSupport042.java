@@ -151,9 +151,9 @@ final class MixedSupport042 {
     final static int computeInteger0533(byte byteArgument1) {
         if (byteArgument1 != -108) {
           MixedSupport042.computeInteger0536(29, -113, -26, -55, -110);
-          return MixedSupport093.integerState0569;
+          return LobbyLabelsAndMode.integerState0569;
         }
-        return MixedSupport093.integerState0569;
+        return LobbyLabelsAndMode.integerState0569;
     }
 
     static {

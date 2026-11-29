@@ -12,7 +12,7 @@ final class MixedSupport133 {
         UiComponent.gameSessionState0001 = null;
     }
 
-    final static AccountValidationResult computeMixedSupport0161680(int integerArgument1, String stringArgument2, int integerArgument3) {
+    final static AccountValidationResult createAccountErrorResult(int integerArgument1, String stringArgument2, int integerArgument3) {
         AccountValidationResult mixedSupport016Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -181,7 +181,7 @@ final class MixedSupport133 {
         }
     }
 
-    final static boolean computeBoolean1679(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
+    final static boolean isValidDayOfMonth(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
         if (byteArgument4 != 52) {
           stringState0574 = (String) null;
         }

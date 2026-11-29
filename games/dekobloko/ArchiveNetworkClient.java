@@ -49,7 +49,7 @@ abstract class ArchiveNetworkClient {
             stackStringLocal3 = WhirlpoolHasher.stringState0441;
             return stackStringLocal3;
           }
-          if (MixedSupport062.computeBoolean0736(stringArgument1, (byte) -118)) {
+          if (MixedSupport062.isIgnoredPlayerName(stringArgument1, (byte) -118)) {
             stackStringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(114, StandardContentDialog.stringState0422, new String[]{stringArgument1});
             return stackStringLocal4;
           }
@@ -205,12 +205,12 @@ abstract class ArchiveNetworkClient {
         String stringLocal2;
         if (byteArgument3 == 66) {
           stringLocal1 = (String) null;
-          MixedSupport107.performAction1402(booleanArgument1, -85, (String) null, booleanArgument2);
+          AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(booleanArgument1, -85, (String) null, booleanArgument2);
           return;
         }
         sceneWidgetState0018 = (SceneWidget) null;
         stringLocal2 = (String) null;
-        MixedSupport107.performAction1402(booleanArgument1, -85, (String) null, booleanArgument2);
+        AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(booleanArgument1, -85, (String) null, booleanArgument2);
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

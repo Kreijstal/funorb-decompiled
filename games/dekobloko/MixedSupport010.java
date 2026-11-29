@@ -13,7 +13,7 @@ final class MixedSupport010 {
     final static NetworkSupport002 computeNetworkSupport0020142(boolean booleanArgument1) {
         if (MixedSupport053.networkSupport002State0002 == null) {
           MixedSupport053.networkSupport002State0002 = new NetworkSupport002();
-          MixedSupport053.networkSupport002State0002.performAction0179(13421772, GameDomainSupport003.bitmapFontState0015);
+          MixedSupport053.networkSupport002State0002.performAction0179(13421772, MenuBackgroundState.bitmapFontState0015);
           MixedSupport053.networkSupport002State0002.integerState0086 = 14;
           MixedSupport053.networkSupport002State0002.bitmapFontState0008 = InterfaceSpriteThemeBuilder.bitmapFontState0006;
           MixedSupport053.networkSupport002State0002.integerState0081 = 0;

@@ -27,7 +27,7 @@ final class MixedSupport098 {
         int integerLocal3 = 0;
         int integerLocal4 = 0;
         int integerLocal5 = 0;
-        MixedSupport034 mixedSupport034Local6 = null;
+        MultiplayerSessionState mixedSupport034Local6 = null;
         Object objectLocal7 = null;
         int integerLocal8 = 0;
         MixedSupport053 mixedSupport053Local9 = null;
@@ -62,10 +62,10 @@ final class MixedSupport098 {
           } else {
             if (integerLocal3 == 1) {
               integerLocal4 = cipherPacketBufferLocal10.readInt(7553);
-              mixedSupport034Local6 = (MixedSupport034) (ScorePopup.nodeDequeState0030.beginBackward((byte) 46));
+              mixedSupport034Local6 = (MultiplayerSessionState) (ScorePopup.nodeDequeState0030.beginBackward((byte) 46));
               while (mixedSupport034Local6 != null) {
                 if (integerLocal4 != mixedSupport034Local6.integerState0218) {
-                  mixedSupport034Local6 = (MixedSupport034) (ScorePopup.nodeDequeState0030.nextBackward(true));
+                  mixedSupport034Local6 = (MultiplayerSessionState) (ScorePopup.nodeDequeState0030.nextBackward(true));
                   continue;
                 }
                 break;

@@ -52,7 +52,7 @@ final class QuickChatMenu extends SceneWidget {
               }
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, MixedSupport029.stringState0149, integerLocal2, (String) null);
-              MixedSupport107.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
+              AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, MixedSupport029.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               PlayerContextMenu.performAction1230(false);
               MixedSupport051.performAction0601((byte) 11);
             } else {
@@ -95,7 +95,7 @@ final class QuickChatMenu extends SceneWidget {
         }
         integerLocal3 = ArchiveRequestManager.characterState0002;
         if (integerLocal3 > 0) {
-          if (MixedSupport002.characterState0001 == integerLocal3) {
+          if (AccountNameState.characterState0001 == integerLocal3) {
             integerLocal3 = 63;
           }
           for (integerLocal1 = 0; this.characterArrayState0005.length > integerLocal1; integerLocal1++) {
@@ -240,9 +240,9 @@ final class QuickChatMenu extends SceneWidget {
           AccountRegistrationPanel.performAction1598((byte) -125);
           return true;
         }
-        if (MixedSupport097.sceneWidgetPart007State0001 != null &&
-          MixedSupport097.sceneWidgetPart007State0001.pollReportKeyboardDismissal(false)) {
-          MixedSupport097.sceneWidgetPart007State0001 = null;
+        if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null &&
+          ChatHistoryAndReportState.sceneWidgetPart007State0001.pollReportKeyboardDismissal(false)) {
+          ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
           AccountRegistrationPanel.performAction1598((byte) -97);
           return true;
         }

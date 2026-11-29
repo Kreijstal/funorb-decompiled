@@ -237,9 +237,9 @@ final class MenuSelectionInput {
         }
         integerArgument1 = integerArgument1 & 8191;
         if (integerArgument1 < 4096) {
-          return integerArgument1 < 2048 ? MixedSupport097.integerArrayState0180[integerArgument1] : MixedSupport097.integerArrayState0180[4096 - integerArgument1];
+          return integerArgument1 < 2048 ? ChatHistoryAndReportState.integerArrayState0180[integerArgument1] : ChatHistoryAndReportState.integerArrayState0180[4096 - integerArgument1];
         }
-        return integerArgument1 >= 6144 ? -MixedSupport097.integerArrayState0180[-integerArgument1 + 8192] : -MixedSupport097.integerArrayState0180[-4096 + integerArgument1];
+        return integerArgument1 >= 6144 ? -ChatHistoryAndReportState.integerArrayState0180[-integerArgument1 + 8192] : -ChatHistoryAndReportState.integerArrayState0180[-4096 + integerArgument1];
     }
 
     final void captureCurrentKey(int integerArgument1) {

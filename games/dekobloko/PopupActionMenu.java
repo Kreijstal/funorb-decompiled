@@ -98,7 +98,7 @@ final class PopupActionMenu extends SceneWidget {
           return;
         }
         try {
-          MixedSupport147.performAction1811(false, -106, EmailValidationError.stringState0273);
+          LoginProgressSupport.showLoginProgressDialog(false, -106, EmailValidationError.stringState0273);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }

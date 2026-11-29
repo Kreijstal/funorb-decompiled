@@ -189,7 +189,7 @@ final class DelayedInboundPacket extends HashNode {
     }
 
     final static void performAction0139(byte byteArgument1) {
-        LoginCredentialKind.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!MixedSupport097.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
+        LoginCredentialKind.sceneWidgetState0041.performAction1764(AbstractSprite.sceneWidgetState0039.integerState0896 - (!ChatHistoryAndReportState.booleanState0133 ? 0 : 44 + MixedSupport139.integerState0855), 0, 0, 18, 0);
         int integerLocal1 = 44 / ((-28 - byteArgument1) / 43);
         HighscoreSubmission.sceneWidgetState0071.performAction1764(MixedSupport139.integerState0855 + 42, 0, 0, 18, -2 + AbstractSprite.sceneWidgetState0039.integerState0896 - MixedSupport139.integerState0855 - 40);
         GameMenuOption.sceneWidgetPart008State0002.setScrollPaneBounds(6, 20, MixedSupport139.integerState0855, 0, -20 + AbstractSprite.sceneWidgetState0039.integerState0915, AbstractSprite.sceneWidgetState0039.integerState0896, 2);
@@ -207,7 +207,7 @@ final class DelayedInboundPacket extends HashNode {
 
     final static void resetClientNotice(boolean booleanArgument1) {
         ClientException.stringArrayState0006 = null;
-        MixedSupport040.booleanState0046 = booleanArgument1 ? true : false;
+        ClientNoticeAndMenuFrameState.booleanState0046 = booleanArgument1 ? true : false;
         BirthDateInput.stringArrayState0051 = null;
         SceneWidgetPart014.stringArrayState0057 = null;
         MixedSupport121.stringArrayState0047 = null;

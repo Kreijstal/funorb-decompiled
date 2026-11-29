@@ -16,7 +16,7 @@ final class MixedSupport033 extends HashNode {
     static GameMenuPanel renderingSupport007State0004;
     static String stringState0162;
 
-    final static boolean computeBoolean0496(PacketBuffer packetBufferArgument1, int integerArgument2) {
+    final static boolean readAccountResponseFlag(PacketBuffer packetBufferArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -102,7 +102,7 @@ final class MixedSupport033 extends HashNode {
           MixedSupport033.buildGameMenu(false, true, 98, true, false, 42, false, false);
         }
         gameDomainSupport002Local10 = new GameMenuOption(6, MixedSupport101.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
-        gameDomainSupport002Local11 = new GameMenuOption(7, MixedSupport040.stringState0179, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        gameDomainSupport002Local11 = new GameMenuOption(7, ClientNoticeAndMenuFrameState.stringState0179, DefaultTextWidgetRenderer.renderingSupport009State0001);
         stackGameDomainSupport002Local5 = gameDomainSupport002Local10;
         stackGameDomainSupport002Local6 = gameDomainSupport002Local11;
         if (gameDomainSupport002Local11.integerState0176 < gameDomainSupport002Local10.integerState0176) {
@@ -181,7 +181,7 @@ final class MixedSupport033 extends HashNode {
               }
               renderingSupport007Local19.gameDomainSupport002ArrayState0001[-1 + renderingSupport007Local19.mixedSupport116State0002.integerState0756].integerState0176 = 46 + integerLocal20;
             }
-            renderingSupport007Local19.addMenuOption(new GameMenuOption(18, MixedSupport093.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32248);
+            renderingSupport007Local19.addMenuOption(new GameMenuOption(18, LobbyLabelsAndMode.stringState0389, DefaultTextWidgetRenderer.renderingSupport009State0001), integerArgument6 - 32248);
           } else {
             renderingSupport007Local19.addMenuOption(new GameMenuOption(14, WeightedObjectCache.stringState0322, DefaultTextWidgetRenderer.renderingSupport009State0001), 99);
           }
@@ -300,7 +300,7 @@ final class MixedSupport033 extends HashNode {
         }
     }
 
-    public static void performAction0498(int integerArgument1) {
+    public static void clearStaticReferences(int integerArgument1) {
         stringState0158 = null;
         stringState0162 = null;
         stringState0161 = null;
@@ -324,7 +324,7 @@ final class MixedSupport033 extends HashNode {
           SoftwareRaster.darkenRectangleHalf(PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0890, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0903, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0896, PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.integerState0915);
           PcmResampler.mixedSupport006State0002.sceneWidgetPart011State0001.performAction1767(integerArgument1 ^ 1141039776, booleanArgument2);
         }
-        MixedSupport029.performAction0405((byte) 127, booleanArgument2);
+        MixedSupport029.drawChatPanelAndOverlay((byte) 127, booleanArgument2);
         if (integerArgument1 != 2) {
           MixedSupport033.performAction0494(123, false);
         }

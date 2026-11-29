@@ -44,7 +44,7 @@ final class CheckboxWidget extends InteractiveComponent {
             MixedSupport078.performAction0960(integerArgument5, integerArgument4, 0, true);
           }
           if (booleanArgument2) {
-            MixedSupport040.drawMenuBackgroundFrame(0, integerArgument5, -26, integerArgument4);
+            ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, integerArgument5, -26, integerArgument4);
           }
           if (byteArgument1 >= 40) {
             return;

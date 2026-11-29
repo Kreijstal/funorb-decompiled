@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport022 {
+final class AccountTextUtilities {
     static byte[] byteArrayState0005;
     static ArchiveContainerDecoder mixedSupport057State0002;
     static NineSliceSprite mixedSupport015State0001;
     static boolean[] booleanArrayState0004;
     static AccountRegistrationPanel uiComponentPart031State0001;
 
-    final static EmailValidationError computeEmailValidationError0328(String stringArgument1, int integerArgument2) {
+    final static EmailValidationError validateEmailDomain(String stringArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -34,7 +34,7 @@ final class MixedSupport022 {
             return stackEmailValidationErrorLocal9;
           }
           if (integerLocal2 > 255) {
-            stackEmailValidationErrorLocal10 = MixedSupport045.emailValidationErrorState0003;
+            stackEmailValidationErrorLocal10 = EmailDomainLabelValidator.emailValidationErrorState0003;
             return stackEmailValidationErrorLocal10;
           }
           stringArrayLocal4 = ResourceArchive.splitOnCharacter('.', (byte) 66, stringArgument1);
@@ -45,14 +45,14 @@ final class MixedSupport022 {
           stringArrayLocal5 = stringArrayLocal4;
           for (integerLocal1 = 0; stringArrayLocal5.length > integerLocal1; integerLocal1++) {
             stringLocal6 = stringArrayLocal5[integerLocal1];
-            emailValidationErrorLocal7 = MixedSupport045.computeEmailValidationError0553(integerArgument2 ^ -4549, stringLocal6);
+            emailValidationErrorLocal7 = EmailDomainLabelValidator.validateEmailDomainLabel(integerArgument2 ^ -4549, stringLocal6);
             if (emailValidationErrorLocal7 != null) {
               stackEmailValidationErrorLocal12 = emailValidationErrorLocal7;
               return stackEmailValidationErrorLocal12;
             }
           }
           if (integerArgument2 != -2734) {
-            MixedSupport022.clearStaticReferences((byte) 4);
+            AccountTextUtilities.clearStaticReferences((byte) 4);
           }
           stackEmailValidationErrorLocal13 = ArrayWidgetContainer.computeEmailValidationError1152((byte) 86, stringArrayLocal4[stringArrayLocal4.length - 1]);
           return stackEmailValidationErrorLocal13;
@@ -86,9 +86,9 @@ final class MixedSupport022 {
         MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0302, 82 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;
         MixedSupport035.rgbSpriteArrayArrayState0006[0][0].drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
-        integerLocal2 = integerLocal2 + (MixedSupport045.computeInteger0552(188, 0, integerLocal2, NineSliceSprite.stringState0072, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -124, 0, 110 + integerArgument1) * 16 + 16);
+        integerLocal2 = integerLocal2 + (EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, NineSliceSprite.stringState0072, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -124, 0, 110 + integerArgument1) * 16 + 16);
         MixedSupport035.rgbSpriteArrayArrayState0006[1][3].drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
-        integerLocal2 = integerLocal2 + (16 + MixedSupport045.computeInteger0552(188, 0, integerLocal2, NanoFrameTimer.stringState0129, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1) * 16);
+        integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, NanoFrameTimer.stringState0129, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1) * 16);
         DisplayModeController.drawStackedTilePreview(integerLocal2, MixedSupport070.integerState0396, MixedSupport049.integerState0264, -115, 190 + integerArgument1, TextLineMetrics.integerState0534, 0);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         integerLocal1 = 116;
@@ -106,7 +106,7 @@ final class MixedSupport022 {
         integerLocal1 += 18;
         MixedSupport042.performAction0537(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[3], integerArgument1 + 322, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[4].draw(integerArgument1 + 480, integerLocal1 + 1);
-        MixedSupport029.performAction0407(16777215, 506 + integerArgument1, GameplayControls.stringArrayState0056[4], integerLocal1 + 13, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
+        MixedSupport029.drawOutlinedCenteredText(16777215, 506 + integerArgument1, GameplayControls.stringArrayState0056[4], integerLocal1 + 13, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[2].draw(516 + integerArgument1, integerLocal1 + 1);
         integerLocal1 += 34;
         MixedSupport042.performAction0537(integerLocal1 + 13, 256, 16777215, GameplayControls.stringArrayState0056[5], 322 + integerArgument1, DraggableWidgetContainer.renderingSupport009State0005);
@@ -121,10 +121,10 @@ final class MixedSupport022 {
         StandardContentDialog.rgbSpriteArrayState0021[6].draw(480 + integerArgument1, 1 + integerLocal1);
     }
 
-    final static void performAction0326(byte byteArgument1, String stringArgument2, String stringArgument3) {
+    final static void beginLoginWithCredentials(byte byteArgument1, String stringArgument2, String stringArgument3) {
         try {
           if (byteArgument1 != -109) {
-            MixedSupport022.clearStaticReferences((byte) -7);
+            AccountTextUtilities.clearStaticReferences((byte) -7);
           }
           ProxyAuthenticationRequiredException.performAction0332(-127, stringArgument2, stringArgument3, false);
         } catch (RuntimeException runtimeException) {
@@ -150,7 +150,7 @@ final class MixedSupport022 {
           integerLocal8 = -integerArgument6 + integerArgument1;
           integerLocal10 = 0;
           if (integerArgument3 != -8218) {
-            MixedSupport022.performAction0329(true, false);
+            AccountTextUtilities.performAction0329(true, false);
           }
           while (integerLocal10 < integerLocal8) {
             {

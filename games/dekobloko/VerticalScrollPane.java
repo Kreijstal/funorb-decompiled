@@ -11,7 +11,7 @@ final class VerticalScrollPane extends SceneWidget {
 
     final static void performAction1129(int integerArgument1) {
         int integerLocal1 = -114 % ((integerArgument1 - 79) / 35);
-        MixedSupport040.playCenteredSoundEffect(48, (byte) -89, MouseWheelInput.rawSoundState0009);
+        ClientNoticeAndMenuFrameState.playCenteredSoundEffect(48, (byte) -89, MouseWheelInput.rawSoundState0009);
     }
 
     public static void discardDeclaredStaticReferences(int integerArgument1) {
@@ -229,7 +229,7 @@ final class VerticalScrollPane extends SceneWidget {
         if (KeyboardEventState.integerState0931 == 85) {
           if (integerLocal2 != 0 &&
             0 < DialogMessagePane.stringBuilderState0001.length()) {
-            MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
+            MenuTransitionTimer.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
             return true;
           }
           return true;
@@ -282,7 +282,7 @@ final class VerticalScrollPane extends SceneWidget {
             integerLocal22 = integerLocal22 - LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal18);
           }
           if (LevelProgressUpdate.bitmapFontState0013.stringWidth(DialogMessagePane.stringBuilderState0001.toString()) > integerLocal22) {
-            MixedSupport137.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
+            MenuTransitionTimer.resizeBuilderWithPadding(DialogMessagePane.stringBuilderState0001, -23510, DialogMessagePane.stringBuilderState0001.length() - 1, ' ');
           }
         }
         return true;

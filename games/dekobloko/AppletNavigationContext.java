@@ -37,9 +37,9 @@ final class AppletNavigationContext {
             stackURLLocal3 = (java.net.URL) null;
             return stackURLLocal3;
           }
-          if (null != MixedSupport107.stringState0462 &&
-            !MixedSupport107.stringState0462.equals(appletArgument3.getParameter("settings"))) {
-            objectLocal1 = MixedSupport107.stringState0462;
+          if (null != AccountDialogAndChatSupport.stringState0462 &&
+            !AccountDialogAndChatSupport.stringState0462.equals(appletArgument3.getParameter("settings"))) {
+            objectLocal1 = AccountDialogAndChatSupport.stringState0462;
             objectLocal2 = objectLocal1;
             objectLocal12 = objectLocal1;
           }

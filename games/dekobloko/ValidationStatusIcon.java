@@ -169,7 +169,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
             return null;
           }
           charSequenceLocal5 = (CharSequence) ((Object) stringArgument2);
-          stringLocal1 = ComponentContainer.computeString0894(charSequenceLocal5, (byte) 2);
+          stringLocal1 = ComponentContainer.normalizeAccountName(charSequenceLocal5, (byte) 2);
           if (stringLocal1 == null) {
             stringLocal1 = stringArgument2;
           }
@@ -179,7 +179,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
           sceneWidgetPart014Local2 = (SceneWidgetPart014) (MixedSupport054.secondaryNodeHashTableState0001.get(24710, (long)stringLocal1.hashCode()));
           while (sceneWidgetPart014Local2 != null) {
             charSequenceLocal6 = (CharSequence) ((Object) sceneWidgetPart014Local2.stringState0606);
-            stringLocal3 = ComponentContainer.computeString0894(charSequenceLocal6, (byte) 2);
+            stringLocal3 = ComponentContainer.normalizeAccountName(charSequenceLocal6, (byte) 2);
             if (stringLocal3 == null) {
               stringLocal3 = sceneWidgetPart014Local2.stringState0606;
             }

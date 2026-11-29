@@ -266,7 +266,7 @@ final class MixedSupport083 {
                       stringLocal41 = NodeHashTableIterator.substituteIndexedPlaceholders(119, DirectByteStorage.stringState0187, new String[]{(String) (objectLocal35)});
                     }
                   } else {
-                    stringLocal39 = GameDomainSupport003.stringState0235;
+                    stringLocal39 = MenuBackgroundState.stringState0235;
                     if (integerLocal36 == 0) {
                       stringLocal41 = NodeHashTableIterator.substituteIndexedPlaceholders(82, ChatAndSpriteSupport.stringState0090, new String[]{(String) (objectLocal35)});
                       if (integerLocal49 != 0) {

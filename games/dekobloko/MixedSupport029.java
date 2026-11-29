@@ -12,7 +12,7 @@ final class MixedSupport029 {
     static int integerState0182;
     static String stringState0149;
 
-    final static void performAction0407(int integerArgument1, int integerArgument2, String stringArgument3, int integerArgument4, byte byteArgument5, BitmapFont bitmapFontArgument6) {
+    final static void drawOutlinedCenteredText(int integerArgument1, int integerArgument2, String stringArgument3, int integerArgument4, byte byteArgument5, BitmapFont bitmapFontArgument6) {
         int integerLocal1 = 0;
         try {
           integerLocal1 = 2;
@@ -55,7 +55,7 @@ final class MixedSupport029 {
         stringState0149 = null;
     }
 
-    final static void performAction0405(byte byteArgument1, boolean booleanArgument2) {
+    final static void drawChatPanelAndOverlay(byte byteArgument1, boolean booleanArgument2) {
         int integerLocal1 = -33 / ((byteArgument1 - 79) / 41);
         RichTextLayout.sceneWidgetState0021.performAction1767(1141039778, booleanArgument2);
         BirthDateChatEnableForm uiComponentPart019Local2 = StatefulWidgetPainter.uiComponentPart019State0001;
@@ -65,13 +65,13 @@ final class MixedSupport029 {
         uiComponentPart019Local2.drawAllLayers(RichTextLayout.sceneWidgetState0021.integerState0886, RichTextLayout.sceneWidgetState0021.integerState0892, (byte) -72);
     }
 
-    final static void performAction0409(ResourceArchive resourceArchiveArgument1, int integerArgument2, PcmStreamMixer pcmStreamMixerArgument3, int integerArgument4) {
+    final static void initializeStartupLogoAnimation(ResourceArchive resourceArchiveArgument1, int integerArgument2, PcmStreamMixer pcmStreamMixerArgument3, int integerArgument4) {
         GameAssets.integerState0747 = integerArgument2 * KeyboardInputHandler.getTickRate((byte) -74) / 1000;
         if (integerArgument4 != 20350) {
           return;
         }
         try {
-          MixedSupport147.performAction1808((byte) -51, resourceArchiveArgument1);
+          LoginProgressSupport.loadStartupLogoAudio((byte) -51, resourceArchiveArgument1);
           StartupArchiveLoadStep.performAction1210(resourceArchiveArgument1, -2);
           QuickChatCategoryArchive.performAction0471((byte) -113, resourceArchiveArgument1);
           MixedSupport010.performAction0141(-120);
@@ -93,10 +93,10 @@ final class MixedSupport029 {
           return;
         }
         String stringLocal1 = (String) null;
-        MixedSupport029.computeSceneWidgetPart0140408((String) null, (byte) -16);
+        MixedSupport029.findFriendByName((String) null, (byte) -16);
     }
 
-    final static SceneWidgetPart014 computeSceneWidgetPart0140408(String stringArgument1, byte byteArgument2) {
+    final static SceneWidgetPart014 findFriendByName(String stringArgument1, byte byteArgument2) {
         String stringLocal1 = null;
         int integerLocal2 = 0;
         SceneWidgetPart014 sceneWidgetPart014Local3 = null;
@@ -122,7 +122,7 @@ final class MixedSupport029 {
             return null;
           }
           charSequenceLocal6 = (CharSequence) ((Object) stringArgument1);
-          stringLocal1 = ComponentContainer.computeString0894(charSequenceLocal6, (byte) 2);
+          stringLocal1 = ComponentContainer.normalizeAccountName(charSequenceLocal6, (byte) 2);
           integerLocal2 = 38 % ((-44 - byteArgument2) / 47);
           if (stringLocal1 == null) {
             return null;
@@ -130,7 +130,7 @@ final class MixedSupport029 {
           sceneWidgetPart014Local3 = (SceneWidgetPart014) (MixedSupport081.secondaryNodeHashTableState0003.get(24710, (long)stringLocal1.hashCode()));
           while (sceneWidgetPart014Local3 != null) {
             charSequenceLocal7 = (CharSequence) ((Object) sceneWidgetPart014Local3.stringState0606);
-            stringLocal4 = ComponentContainer.computeString0894(charSequenceLocal7, (byte) 2);
+            stringLocal4 = ComponentContainer.normalizeAccountName(charSequenceLocal7, (byte) 2);
             if (stringLocal4.equals(stringLocal1)) {
               stackSceneWidgetPart014Local8 = sceneWidgetPart014Local3;
               return stackSceneWidgetPart014Local8;

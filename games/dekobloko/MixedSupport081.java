@@ -149,7 +149,7 @@ final class MixedSupport081 {
         integerLocal86 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (booleanArgument2) {
-            stackIntegerLocal5 = (MixedSupport040.booleanState0047) ? 0 : 1;
+            stackIntegerLocal5 = (ClientNoticeAndMenuFrameState.booleanState0047) ? 0 : 1;
             integerLocal59 = stackIntegerLocal5;
           } else {
             if (QuickChatMenu.computeBoolean0716(true)) {
@@ -190,7 +190,7 @@ final class MixedSupport081 {
               stackSceneWidgetPart009Local7 = AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][1 + integerLocal62];
               stackBooleanLocal8 = (integerLocal59 != 0);
               stackSceneWidgetPart009Local7.booleanState0212 = stackBooleanLocal8;
-              if (!MixedSupport097.booleanState0133 &&
+              if (!ChatHistoryAndReportState.booleanState0133 &&
                 3 == integerLocal62) {
                 AlternateUsernameLoginCredentials.sceneWidgetPart009ArrayArrayState0001[0][integerLocal62 + 1].booleanState0212 = false;
               }
@@ -442,7 +442,7 @@ final class MixedSupport081 {
               if (integerLocal101 == 0 &&
                 integerLocal67 >= 0 &&
                 StatefulWidgetPainter.integerArrayArrayState0004 != null && (!booleanArgument2 ||
-                !MixedSupport040.booleanState0047)) {
+                !ClientNoticeAndMenuFrameState.booleanState0047)) {
                 if (null == SceneWidgetNode.byteArrayState0012) {
                   NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
@@ -640,7 +640,7 @@ final class MixedSupport081 {
               stackBooleanLocal54 = (integerLocal59 != 0) && (integerLocal101 == 0);
               stackSceneWidgetPart009Local53.booleanState0212 = stackBooleanLocal54;
             }
-            integerLocal99 = integerLocal99 + (255 & MixedSupport107.byteArrayState0026[integerLocal63]);
+            integerLocal99 = integerLocal99 + (255 & AccountDialogAndChatSupport.byteArrayState0026[integerLocal63]);
           }
           if (integerLocal61 != 0 &&
             !booleanArgument2) {

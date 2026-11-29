@@ -38,10 +38,10 @@ final class AchievementSubmission extends HashNode {
         MixedSupport036.longState0015 = cipherPacketBufferLocal10.readLong((byte) -108);
         if (BirthDateChatEnableForm.integerState0505 != 2) {
           Bzip2State.integerState0873 = 0;
-          MixedSupport058.integerState0318 = 0;
+          ChatHistoryState.integerState0318 = 0;
         } else {
           Bzip2State.integerState0873 = cipherPacketBufferLocal10.readUnsignedShort(integerArgument1 + 3);
-          MixedSupport058.integerState0318 = cipherPacketBufferLocal10.readUnsignedMedium(integerArgument1 + 65280);
+          ChatHistoryState.integerState0318 = cipherPacketBufferLocal10.readUnsignedMedium(integerArgument1 + 65280);
         }
         stackIntegerLocal2 = (1 != cipherPacketBufferLocal10.readUnsignedByte((byte) -32)) ? 0 : 1;
         integerLocal6 = stackIntegerLocal2;
@@ -65,7 +65,7 @@ final class AchievementSubmission extends HashNode {
         }
         if (!booleanArgument2) {
           FullscreenStatusDialog.stringState0248 = MixedSupport077.readHuffmanCompressedText(80, 0, cipherPacketBufferLocal10);
-          MixedSupport034.integerArrayState0043 = null;
+          MultiplayerSessionState.integerArrayState0043 = null;
           return new ChatMessage(booleanArgument2);
         }
         integerLocal7 = cipherPacketBufferLocal10.readUnsignedShort(3);
@@ -77,13 +77,13 @@ final class AchievementSubmission extends HashNode {
           } else {
             stackIntegerArrayLocal3 = networkSupport007Local11.integerArrayState0154;
           }
-          MixedSupport034.integerArrayState0043 = stackIntegerArrayLocal3;
+          MultiplayerSessionState.integerArrayState0043 = stackIntegerArrayLocal3;
         } catch (java.lang.Exception caughtParameterLocal12) {
           caughtExceptionLocal4 = caughtParameterLocal12;
           exceptionLocal8 = (Exception) (Object) caughtExceptionLocal4;
           NetworkArchiveRequestManager.reportClientError((Throwable) ((Object) exceptionLocal8), 16408, "CC1");
           FullscreenStatusDialog.stringState0248 = null;
-          MixedSupport034.integerArrayState0043 = null;
+          MultiplayerSessionState.integerArrayState0043 = null;
           return new ChatMessage(booleanArgument2);
         }
         return new ChatMessage(booleanArgument2);

@@ -74,7 +74,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
               PcmPlayerService.musicTrackState0005 = musicTrackArgument2;
               AccountCreationResultPanel.midiSynthesizerState0001.setTempoScale(integerArgument1);
             } else {
-              MixedSupport087.performAction1134(integerArgument1, musicTrackArgument2, true);
+              MixedSupport087.startMusicTrack(integerArgument1, musicTrackArgument2, true);
             }
           } else {
             AccountCreationResultPanel.midiSynthesizerState0001.setTempoScale(integerArgument1);

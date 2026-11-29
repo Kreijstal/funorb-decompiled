@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport002 {
+final class AccountNameState {
     static NodeDeque nodeDequeState0001;
     static String stringState0004;
     static IndexedSprite[] indexedSpriteArrayState0001;
@@ -9,7 +9,7 @@ final class MixedSupport002 {
     static String stringState0005;
     static RgbSprite rgbSpriteState0002;
 
-    public static void performAction0026(boolean booleanArgument1) {
+    public static void clearStaticReferences(boolean booleanArgument1) {
         nodeDequeState0001 = null;
         stringState0004 = null;
         if (booleanArgument1) {
@@ -18,13 +18,13 @@ final class MixedSupport002 {
           rgbSpriteState0002 = null;
           return;
         }
-        MixedSupport002.computeString0025(73);
+        AccountNameState.getDisplayNameForAccountRequest(73);
         indexedSpriteArrayState0001 = null;
         stringState0005 = null;
         rgbSpriteState0002 = null;
     }
 
-    final static String computeString0025(int integerArgument1) {
+    final static String getDisplayNameForAccountRequest(int integerArgument1) {
         if (AccountFieldStatusIndicator.mixedSupport004State0003 == GameAssets.mixedSupport004State0004) {
           return NetworkArchiveRequestManager.stringState0438;
         }

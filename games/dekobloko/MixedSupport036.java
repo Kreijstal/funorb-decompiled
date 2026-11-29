@@ -31,7 +31,7 @@ final class MixedSupport036 {
         integerArgument1 += 16;
         MixedSupport042.performAction0537(integerArgument1 + 12, 256, 16777215, GameplayControls.stringArrayState0056[3], 4 + integerArgument4, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[2].draw(integerArgument4 + 100, integerArgument1);
-        MixedSupport029.performAction0407(16777215, 119 + integerArgument4, "/", 12 + integerArgument1, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
+        MixedSupport029.drawOutlinedCenteredText(16777215, 119 + integerArgument4, "/", 12 + integerArgument1, (byte) 75, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[4].draw(122 + integerArgument4, integerArgument1);
         integerArgument1 += 23;
         MixedSupport042.performAction0537(integerArgument1 + 12, 256, 16777215, GameplayControls.stringArrayState0056[5], integerArgument4 + 4, DraggableWidgetContainer.renderingSupport009State0005);

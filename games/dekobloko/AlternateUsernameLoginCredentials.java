@@ -66,7 +66,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         if (integerArgument1 != 18) {
           return (LoginCredentialKind) null;
         }
-        return MixedSupport047.mixedSupport048State0001;
+        return AccountFormSupport.mixedSupport048State0001;
     }
 
     static {

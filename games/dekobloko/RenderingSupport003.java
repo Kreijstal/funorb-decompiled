@@ -73,7 +73,7 @@ final class RenderingSupport003 {
     }
 
     final static LoginCredentials computeLoginCredentials0573(byte byteArgument1) {
-        String stringLocal1 = MixedSupport002.computeString0025(byteArgument1 + 35);
+        String stringLocal1 = AccountNameState.getDisplayNameForAccountRequest(byteArgument1 + 35);
         if (stringLocal1 != null &&
           stringLocal1.indexOf('@') >= 0) {
           stringLocal1 = "";
@@ -81,7 +81,7 @@ final class RenderingSupport003 {
         if (byteArgument1 != -89) {
           integerState0252 = 0;
         }
-        return new LoginCredentials(MixedSupport002.computeString0025(-65), AnimatedTileRegion.computeBoolean1668((byte) -17));
+        return new LoginCredentials(AccountNameState.getDisplayNameForAccountRequest(-65), AnimatedTileRegion.computeBoolean1668((byte) -17));
     }
 
     public static void clearStaticReferences(boolean booleanArgument1) {

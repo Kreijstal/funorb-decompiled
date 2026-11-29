@@ -75,7 +75,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             } else {
               stackInteractiveComponentLocal8 = null;
               stackInteractiveComponentLocal9 = null;
-              stackStringLocal10 = MixedSupport058.stringState0250;
+              stackStringLocal10 = ChatHistoryState.stringState0250;
             }
             this.interactiveComponentState0003 = new InteractiveComponent(stackStringLocal10, (WidgetEventListener) null);
             if (this.booleanState0069) {
@@ -107,7 +107,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.interactiveComponentState0003.stringState0080 = MixedSupport049.stringState0205;
           }
           this.integerState0104 = 15;
-          bitmapFontLocal19 = GameDomainSupport003.bitmapFontState0015;
+          bitmapFontLocal19 = MenuBackgroundState.bitmapFontState0015;
           if (this.stringState0225 != null) {
             this.integerState0104 = this.integerState0104 + (5 + bitmapFontLocal19.textHeight(this.stringState0225, this.integerState0107 - 40, bitmapFontLocal19.integerState0518));
           }
@@ -196,7 +196,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.uiComponentPart028State0002.takeFocus(false, (UiComponent) (this));
           }
           if (uiComponentPart028Argument2 == this.uiComponentPart028State0002) {
-            this.performAction0632((byte) -29);
+            this.submitLogin((byte) -29);
           }
           if (integerArgument1 != -2569) {
             stringState0224 = (String) null;
@@ -278,11 +278,11 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         }
     }
 
-    private final void performAction0632(byte byteArgument1) {
+    private final void submitLogin(byte byteArgument1) {
         if (DisplayModeController.isEmptyLoginAllowed(71) ||
           !(this.uiComponentPart028State0001.stringState0078.length() <= 0) &&
           !(this.uiComponentPart028State0002.stringState0078.length() <= 0)) {
-          MixedSupport022.performAction0326((byte) -109, this.uiComponentPart028State0001.stringState0078, this.uiComponentPart028State0002.stringState0078);
+          AccountTextUtilities.beginLoginWithCredentials((byte) -109, this.uiComponentPart028State0001.stringState0078, this.uiComponentPart028State0002.stringState0078);
         }
         if (byteArgument1 > -26) {
           stringState0227 = (String) null;
@@ -465,7 +465,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         }
     }
 
-    final static boolean computeBoolean0627(String stringArgument1, byte byteArgument2, String stringArgument3) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(String stringArgument1, byte byteArgument2, String stringArgument3) {
         String stringLocal1 = null;
         int integerLocal2 = 0;
         boolean stackBooleanLocal3 = false;
@@ -575,7 +575,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
 
     final void drawWidget(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (this.stringState0225 != null) {
-          GameDomainSupport003.bitmapFontState0015.drawParagraph(this.stringState0225, integerArgument1 + (this.integerState0110 + 20), integerArgument4 + (this.integerState0104 + 15), this.integerState0107 - 40, this.integerState0108, 16777215, -1, 1, 0, GameDomainSupport003.bitmapFontState0015.integerState0518);
+          MenuBackgroundState.bitmapFontState0015.drawParagraph(this.stringState0225, integerArgument1 + (this.integerState0110 + 20), integerArgument4 + (this.integerState0104 + 15), this.integerState0107 - 40, this.integerState0108, 16777215, -1, 1, 0, MenuBackgroundState.bitmapFontState0015.integerState0518);
         }
         if (integerArgument2 > -103) {
           sceneWidgetState0048 = (SceneWidget) null;
@@ -612,7 +612,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
               }
             }
           } else {
-            this.performAction0632((byte) -37);
+            this.submitLogin((byte) -37);
           }
           if (byteArgument1 != 67) {
             this.getAccountIdentifier(-21);

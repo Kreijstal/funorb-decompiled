@@ -149,19 +149,19 @@ abstract class MouseWheelInput {
         StripedProgressWidget.performAction1398(booleanArgument2, 4028);
         if (integerArgument1 != -1) {
           rawSoundState0009 = (RawSound) null;
-          if (null != MixedSupport097.sceneWidgetPart007State0001) {
-            MixedSupport097.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
+          if (null != ChatHistoryAndReportState.sceneWidgetPart007State0001) {
+            ChatHistoryAndReportState.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
             GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
             return;
           }
           GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
           return;
         }
-        if (null == MixedSupport097.sceneWidgetPart007State0001) {
+        if (null == ChatHistoryAndReportState.sceneWidgetPart007State0001) {
           GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
           return;
         }
-        MixedSupport097.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
+        ChatHistoryAndReportState.sceneWidgetPart007State0001.performAction1767(1141039778, booleanArgument2);
         GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
     }
 

@@ -147,7 +147,7 @@ final class VerticalScrollbar extends SceneWidget {
           if (integerArgument1 <= 4) {
             return;
           }
-          MixedSupport040.booleanState0047 = false;
+          ClientNoticeAndMenuFrameState.booleanState0047 = false;
           AccountValidationResult.sceneWidgetPart013State0001 = null;
           ValidationStatusIcon.sceneWidgetPart013State0002 = null;
           if (null != ArchiveContainerDecoder.nodeDequeState0010) {

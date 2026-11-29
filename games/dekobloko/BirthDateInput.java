@@ -94,7 +94,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           LoginPanel.sceneWidgetState0048.performAction1764(AnimatedTextPopup.sceneWidgetState0056.integerState0896, integerArgument2 ^ -2, 0, ComponentContainer.integerState0377, 0);
           stackSceneWidgetLocal4 = ReflectionCheckRequest.sceneWidgetState0070;
           stackIntegerLocal5 = AnimatedTextPopup.sceneWidgetState0056.integerState0896;
-          if (!MixedSupport097.booleanState0133) {
+          if (!ChatHistoryAndReportState.booleanState0133) {
             stackIntegerLocal6 = 0;
           } else {
             stackIntegerLocal6 = 2 + (40 + MixedSupport139.integerState0855 + 2);

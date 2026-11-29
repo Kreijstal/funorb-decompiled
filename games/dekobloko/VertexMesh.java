@@ -213,7 +213,7 @@ final class VertexMesh {
               }
             }
             MixedSupport087.sceneWidgetState0091.booleanState0212 = true;
-            if (MixedSupport040.booleanState0047) {
+            if (ClientNoticeAndMenuFrameState.booleanState0047) {
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = false;
               MultiplayerRankingTable.sceneWidgetState0012.stringState0598 = CacheWorkQueue.stringState0263;
               if (integerLocal22 == 0) {
@@ -326,7 +326,7 @@ final class VertexMesh {
               MultiplayerRankingResponses.performAction1671(integerArgument1, integerArgument4 ^ 52);
             }
             if (MixedSupport087.sceneWidgetState0091.integerState0891 != 0) {
-              if (MixedSupport040.booleanState0047) {
+              if (ClientNoticeAndMenuFrameState.booleanState0047) {
                 ResourceArchive.writeTwoByteCommand(integerArgument1, 1);
               } else {
                 MixedSupport122.performAction1603(integerArgument1, true);

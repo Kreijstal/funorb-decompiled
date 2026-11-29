@@ -67,12 +67,12 @@ abstract class Framebuffer {
           packetBufferLocal26 = packetBufferLocal25;
           packetBufferLocal26.position = -2 + byteArrayArgument2.length;
           GameMenuOption.integerState0177 = packetBufferLocal26.readUnsignedShort(3);
-          MixedSupport022.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
+          AccountTextUtilities.booleanArrayState0004 = new boolean[GameMenuOption.integerState0177];
           HighscorePlayerNameEntry.integerArrayState0206 = new int[GameMenuOption.integerState0177];
           MixedSupport039.integerArrayState0047 = new int[GameMenuOption.integerState0177];
           MixedSupport123.integerArrayState0208 = new int[GameMenuOption.integerState0177];
           MixedSupport052.integerArrayState0054 = new int[GameMenuOption.integerState0177];
-          MixedSupport097.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
+          ChatHistoryAndReportState.byteArrayArrayState0007 = new byte[GameMenuOption.integerState0177][];
           TabbedPane.byteArrayArrayState0008 = new byte[GameMenuOption.integerState0177][];
           packetBufferLocal26.position = -(GameMenuOption.integerState0177 * 8) + (byteArrayArgument2.length - 7);
           MixedSupport029.integerState0181 = packetBufferLocal26.readUnsignedShort(3);
@@ -110,7 +110,7 @@ abstract class Framebuffer {
             byteArrayLocal30 = new byte[integerLocal16];
             byteArrayLocal28 = byteArrayLocal30;
             byteArrayLocal18 = byteArrayLocal28;
-            MixedSupport097.byteArrayArrayState0007[integerLocal35] = byteArrayLocal30;
+            ChatHistoryAndReportState.byteArrayArrayState0007[integerLocal35] = byteArrayLocal30;
             integerLocal19 = 0;
             integerLocal20 = packetBufferLocal26.readUnsignedByte((byte) -35);
             if ((integerLocal20 & 1) == 0) {
@@ -154,7 +154,7 @@ abstract class Framebuffer {
                 }
               }
             }
-            MixedSupport022.booleanArrayState0004[integerLocal35] = integerLocal19 != 0;
+            AccountTextUtilities.booleanArrayState0004[integerLocal35] = integerLocal19 != 0;
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal36) {

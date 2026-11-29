@@ -285,7 +285,7 @@ final class HighscorePlayerNameEntry {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          sceneWidgetPart014Local1 = MixedSupport029.computeSceneWidgetPart0140408(stringArgument1, (byte) 16);
+          sceneWidgetPart014Local1 = MixedSupport029.findFriendByName(stringArgument1, (byte) 16);
           if (integerArgument2 <= 111) {
             sceneWidgetState0110 = (SceneWidget) null;
           }

@@ -18,7 +18,7 @@ final class BirthDateTextFields extends BirthDateInput {
           MixedSupport029.stringState0149 = stringArgument3;
           TextHotspotBounds.integerState0585 = 2;
           charSequenceLocal1 = (CharSequence) ((Object) stringArgument3);
-          TextLayout.stringState0081 = ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
+          TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
           int integerLocal2 = -54 / ((-27 - integerArgument1) / 54);
           LoginCredentialPayload.longState0017 = longArgument2;
           MixedSupport134.performAction1685(0);
@@ -384,7 +384,7 @@ final class BirthDateTextFields extends BirthDateInput {
           for (integerLocal4 = 0; integerLocal4 < 8; integerLocal4++) {
             integerArrayLocal1[integerLocal4] = 0;
           }
-          MixedSupport087.performAction1134(ComponentContainer.gameSessionState0002.getGameMusicVariant(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
+          MixedSupport087.startMusicTrack(ComponentContainer.gameSessionState0002.getGameMusicVariant(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
         }

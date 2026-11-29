@@ -146,7 +146,7 @@ final class MixedSupport013 {
         }
     }
 
-    final static AccountValidationResult computeMixedSupport0160173(boolean booleanArgument1, boolean booleanArgument2) {
+    final static AccountValidationResult createAccountSuccessResult(boolean booleanArgument1, boolean booleanArgument2) {
         AccountValidationResult mixedSupport016Local1 = null;
         AccountValidationResult mixedSupport016Local2;
         if (!booleanArgument1) {

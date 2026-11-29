@@ -549,7 +549,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             }
             sceneWidgetPart014Local16 = ValidationStatusIcon.computeSceneWidgetPart0140551(-3805, stringLocal14);
             stringLocal18 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
-            stringLocal19 = ComponentContainer.computeString0894((CharSequence) ((Object) stringLocal14), (byte) 2);
+            stringLocal19 = ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal14), (byte) 2);
             if (null == stringLocal19) {
               stringLocal19 = stringLocal14;
             }
@@ -607,16 +607,16 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           }
           stringLocal22 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
           stringLocal23 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
-          sceneWidgetPart014Local24 = MixedSupport029.computeSceneWidgetPart0140408(stringLocal22, (byte) -109);
+          sceneWidgetPart014Local24 = MixedSupport029.findFriendByName(stringLocal22, (byte) -109);
           if (null == sceneWidgetPart014Local24) {
-            sceneWidgetPart014Local24 = MixedSupport029.computeSceneWidgetPart0140408(stringLocal23, (byte) 71);
+            sceneWidgetPart014Local24 = MixedSupport029.findFriendByName(stringLocal23, (byte) 71);
             if (null != sceneWidgetPart014Local24) {
-              MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.computeString0894((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
+              MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             }
           }
           if (sceneWidgetPart014Local24 == null) {
             sceneWidgetPart014Local24 = new SceneWidgetPart014();
-            MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.computeString0894((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
+            MixedSupport081.secondaryNodeHashTableState0003.put(sceneWidgetPart014Local24, -1, (long)ComponentContainer.normalizeAccountName((CharSequence) ((Object) stringLocal22), (byte) 2).hashCode());
             integerLocal2 = RegistrationAgreementPane.integerState0502;
             RegistrationAgreementPane.integerState0502 = RegistrationAgreementPane.integerState0502 + 1;
             sceneWidgetPart014Local24.integerState0920 = integerLocal2;

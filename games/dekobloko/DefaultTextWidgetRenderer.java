@@ -299,7 +299,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           String stringLocal17;
           String stringLocal18;
           try {
-            MixedSupport107.stringState0462 = stringArgument1;
+            AccountDialogAndChatSupport.stringState0462 = stringArgument1;
             try {
               stringLocal3 = appletArgument3.getParameter("cookieprefix");
               stringLocal2 = stringLocal3;
@@ -723,11 +723,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               caughtExceptionLocal15 = caughtParameterLocal18;
               throwableLocal16 = caughtExceptionLocal15;
             }
-            if (null == MixedSupport107.stringState0462) {
+            if (null == AccountDialogAndChatSupport.stringState0462) {
               stackStringLocal11 = appletArgument1.getParameter("settings");
               return stackStringLocal11;
             }
-            stackStringLocal10 = MixedSupport107.stringState0462;
+            stackStringLocal10 = AccountDialogAndChatSupport.stringState0462;
             return stackStringLocal10;
           } catch (java.lang.RuntimeException caughtParameterLocal19) {
             caughtExceptionLocal15 = caughtParameterLocal19;

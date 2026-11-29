@@ -59,15 +59,15 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
         int integerLocal5 = 0;
         try {
           this.uiComponentPart033State0001 = uiComponentPart033Argument1;
-          this.interactiveComponentState0010 = new InteractiveComponent(MixedSupport034.stringState0163, (WidgetEventListener) null);
+          this.interactiveComponentState0010 = new InteractiveComponent(MultiplayerSessionState.stringState0163, (WidgetEventListener) null);
           this.interactiveComponentState0010.callbackContract004State0006 = (WidgetRenderer) ((Object) new FramedButtonPainter());
           stringLocal1 = NodeHashTableIterator.substituteIndexedPlaceholders(118, ArchiveContainerDecoder.stringState0247, new String[]{this.getAgreementLinkOpeningTag((byte) 60), this.getAgreementLinkClosingTag((byte) 57)});
           integerLocal2 = 20;
-          mixedSupport001Local3 = new DefaultTextWidgetRenderer(GameDomainSupport003.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 3, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
+          mixedSupport001Local3 = new DefaultTextWidgetRenderer(MenuBackgroundState.bitmapFontState0015, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuBackgroundState.bitmapFontState0015.integerState0518, -1, 2147483647, true);
           this.uiComponentPart025State0001 = new RichTextWidget(stringLocal1, mixedSupport001Local3);
           this.uiComponentPart025State0001.stringState0080 = "";
-          this.uiComponentPart025State0001.setHotspotTooltip(MixedSupport107.stringState0464, 0, 1);
-          this.uiComponentPart025State0001.setHotspotTooltip(MixedSupport107.stringState0464, 1, 1);
+          this.uiComponentPart025State0001.setHotspotTooltip(AccountDialogAndChatSupport.stringState0464, 0, 1);
+          this.uiComponentPart025State0001.setHotspotTooltip(AccountDialogAndChatSupport.stringState0464, 1, 1);
           this.uiComponentPart025State0001.integerState0107 = -40 + this.integerState0107;
           this.uiComponentPart025State0001.callbackContract006State0001 = (WidgetEventListener) (this);
           this.uiComponentPart025State0001.setTextBounds(15, 26, integerLocal2, this.integerState0107 - 40);
@@ -115,7 +115,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
             stackStringLocal2 = ReflectionCheckRequest.stringState0316;
             return stackStringLocal2;
           }
-          sceneWidgetPart014Local17 = MixedSupport029.computeSceneWidgetPart0140408(stringArgument2, (byte) -94);
+          sceneWidgetPart014Local17 = MixedSupport029.findFriendByName(stringArgument2, (byte) -94);
           if (sceneWidgetPart014Local17 == null) {
             stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(94, RasterStateSnapshot.stringState0607, new String[]{stringArgument2});
             return stackStringLocal3;

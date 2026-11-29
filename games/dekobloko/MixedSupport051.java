@@ -41,7 +41,7 @@ final class MixedSupport051 {
         MixedSupport042.performAction0537(130, 256, 16694016, InterfaceSpriteThemeBuilder.stringState0054, integerArgument1 + 82, SceneWidget.renderingSupport009State0007);
         int integerLocal1 = 1 == AgeValidator.integerState0360 ? 140 : 145;
         MixedSupport035.rgbSpriteArrayArrayState0006[0][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
-        integerLocal1 = integerLocal1 + ((AgeValidator.integerState0360 != 1 ? 16 : 8) + 16 * MixedSupport045.computeInteger0552(198, 0, integerLocal1, ReturnedShape.stringState0474, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1));
+        integerLocal1 = integerLocal1 + ((AgeValidator.integerState0360 != 1 ? 16 : 8) + 16 * EmailDomainLabelValidator.drawOutlinedWrappedText(198, 0, integerLocal1, ReturnedShape.stringState0474, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -125, 0, 110 + integerArgument1));
         MixedSupport035.rgbSpriteArrayArrayState0006[0][2].drawScaled(integerArgument1 + 108, integerLocal1, 18, 18);
         MixedSupport035.rgbSpriteArrayArrayState0006[0][2].drawScaled(integerArgument1 + 108, integerLocal1 + 18, 18, 18);
         MixedSupport035.rgbSpriteArrayArrayState0006[0][2].drawScaled(108 + integerArgument1, integerLocal1 + 36, 18, 18);
@@ -53,16 +53,16 @@ final class MixedSupport051 {
         TileSpriteRenderer.drawHalfSizeMaskedTile(0, 2, 1, integerArgument1 + 248, integerLocal1 + 36, 2, -2);
         integerLocal1 = integerLocal1 + (54 + (AgeValidator.integerState0360 == 1 ? 8 : 16));
         MixedSupport035.rgbSpriteArrayArrayState0006[3][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
-        integerLocal1 = integerLocal1 + MixedSupport045.computeInteger0552(140, 0, integerLocal1, EditableTextField.stringState0480, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 110 + integerArgument1) * 16;
+        integerLocal1 = integerLocal1 + EmailDomainLabelValidator.drawOutlinedWrappedText(140, 0, integerLocal1, EditableTextField.stringState0480, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 110 + integerArgument1) * 16;
         MixedSupport143.performAction1778(MixedSupport049.integerState0264, TextLineMetrics.integerState0534, integerLocal1 - (90 + (AgeValidator.integerState0360 != 1 ? 0 : 16)), integerArgument1 + 242, -1, 0, MixedSupport070.integerState0396);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
         MixedSupport042.performAction0537(130, 256, 16694016, HighscoreTableRequest.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
-        MixedSupport045.computeInteger0552(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
+        EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 145, MixedSupport024.stringState0116, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 320);
         AppletPageNavigation.rgbSpriteState0005.draw(455 + integerArgument1, 123);
         if (!booleanArgument2) {
           MixedSupport042.performAction0537(240, 256, 16694016, LoginCredentialPayload.stringState0185, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);
-          MixedSupport045.computeInteger0552(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
+          EmailDomainLabelValidator.drawOutlinedWrappedText(120, 0, 255, MixedSupport005.stringState0019, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 320 + integerArgument1);
           MixedSupport077.rgbSpriteState0032.draw(465 + integerArgument1, 235);
           return;
         }
@@ -119,10 +119,10 @@ final class MixedSupport051 {
             ComponentContainer.renderingSupport007State0006.integerState0363 > 0) {
             ComponentContainer.renderingSupport007State0006.integerState0363 = ComponentContainer.renderingSupport007State0006.integerState0363 - 1;
           }
-          if (MixedSupport097.renderingSupport007State0007 != null &&
-            renderingSupport007Argument1 != MixedSupport097.renderingSupport007State0007 &&
-            0 < MixedSupport097.renderingSupport007State0007.integerState0363) {
-            MixedSupport097.renderingSupport007State0007.integerState0363 = MixedSupport097.renderingSupport007State0007.integerState0363 - 1;
+          if (ChatHistoryAndReportState.renderingSupport007State0007 != null &&
+            renderingSupport007Argument1 != ChatHistoryAndReportState.renderingSupport007State0007 &&
+            0 < ChatHistoryAndReportState.renderingSupport007State0007.integerState0363) {
+            ChatHistoryAndReportState.renderingSupport007State0007.integerState0363 = ChatHistoryAndReportState.renderingSupport007State0007.integerState0363 - 1;
           }
           if (renderingSupport007State0005 != null &&
             renderingSupport007State0005 != renderingSupport007Argument1 &&
@@ -149,16 +149,16 @@ final class MixedSupport051 {
             MixedSupport033.renderingSupport007State0004.integerState0363 > 0) {
             MixedSupport033.renderingSupport007State0004.integerState0363 = MixedSupport033.renderingSupport007State0004.integerState0363 - 1;
           }
-          if (GameDomainSupport003.rgbSpriteState0020 == MixedSupport128.rgbSpriteState0060 &&
+          if (MenuBackgroundState.rgbSpriteState0020 == MixedSupport128.rgbSpriteState0060 &&
             renderingSupport007Argument1 != null &&
             20 > renderingSupport007Argument1.integerState0363) {
             renderingSupport007Argument1.integerState0365 = renderingSupport007Argument1.integerState0365 + 16;
             renderingSupport007Argument1.integerState0363 = renderingSupport007Argument1.integerState0363 + 1;
           }
-          if (null != MixedSupport097.renderingSupport007State0007 &&
+          if (null != ChatHistoryAndReportState.renderingSupport007State0007 &&
             !DebouncedFieldValidator.booleanState0006 &&
-            MixedSupport097.renderingSupport007State0007.integerState0363 == 0) {
-            MixedSupport097.renderingSupport007State0007 = null;
+            ChatHistoryAndReportState.renderingSupport007State0007.integerState0363 == 0) {
+            ChatHistoryAndReportState.renderingSupport007State0007 = null;
           }
           if (HighscoreTableRequests.renderingSupport007State0001 != null &&
             !LoginCredentialPayload.booleanState0048 &&
@@ -188,8 +188,8 @@ final class MixedSupport051 {
           if (null != ComponentContainer.renderingSupport007State0006) {
             ComponentContainer.renderingSupport007State0006.advanceMenuTransitionSpring((byte) 111);
           }
-          if (MixedSupport097.renderingSupport007State0007 != null) {
-            MixedSupport097.renderingSupport007State0007.advanceMenuTransitionSpring((byte) 118);
+          if (ChatHistoryAndReportState.renderingSupport007State0007 != null) {
+            ChatHistoryAndReportState.renderingSupport007State0007.advanceMenuTransitionSpring((byte) 118);
           }
           if (byteArgument2 != 95) {
             return;

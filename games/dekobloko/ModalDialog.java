@@ -118,10 +118,10 @@ abstract class ModalDialog extends ComponentContainer {
         int integerLocal42;
         integerLocal23 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport040.booleanState0046 = true;
+          ClientNoticeAndMenuFrameState.booleanState0046 = true;
           StatefulWidgetPainter.integerState0054 = integerArgument2;
           if (StatefulWidgetPainter.integerState0054 == 0) {
-            integerLocal15 = PasswordValidator.wrapBalancedText(NameSuggestionsPanel.stringState0112, 124, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+            integerLocal15 = PasswordValidator.wrapBalancedText(NameSuggestionsPanel.stringState0112, 124, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
             integerLocal17 = 3 + integerLocal15;
             EditableTextField.stringArrayState0039 = new String[integerLocal17];
             MixedSupport066.integerArrayState0119 = new int[integerLocal17];
@@ -140,7 +140,7 @@ abstract class ModalDialog extends ComponentContainer {
             MixedSupport066.integerArrayState0119[-1 + integerLocal17] = 1;
             BirthDateValidator.integerArrayState0192[1] = 5;
           } else if (StatefulWidgetPainter.integerState0054 == 1) {
-            integerLocal15 = PasswordValidator.wrapBalancedText(NameSuggestionsPanel.stringState0112, 96, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+            integerLocal15 = PasswordValidator.wrapBalancedText(NameSuggestionsPanel.stringState0112, 96, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
             integerLocal17 = integerLocal15 + 2;
             MixedSupport066.integerArrayState0119 = new int[integerLocal17];
             EditableTextField.stringArrayState0039 = new String[integerLocal17];
@@ -158,9 +158,9 @@ abstract class ModalDialog extends ComponentContainer {
           } else if (StatefulWidgetPainter.integerState0054 != 2) {
             if (StatefulWidgetPainter.integerState0054 == 3) {
               if (!GzipDecompressor.platformServiceState0003.booleanState0043) {
-                integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTable.stringState0507, 81, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+                integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTable.stringState0507, 81, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               } else {
-                integerLocal15 = PasswordValidator.wrapBalancedText(MixedSupport107.stringState0465, 99, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+                integerLocal15 = PasswordValidator.wrapBalancedText(AccountDialogAndChatSupport.stringState0465, 99, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               }
               integerLocal17 = 2 + integerLocal15;
               EditableTextField.stringArrayState0039 = new String[integerLocal17];
@@ -177,7 +177,7 @@ abstract class ModalDialog extends ComponentContainer {
               MixedSupport066.integerArrayState0119[-1 + integerLocal17] = 0;
               BirthDateValidator.integerArrayState0192[0] = 5;
             } else if (StatefulWidgetPainter.integerState0054 == 4) {
-              integerLocal15 = PasswordValidator.wrapBalancedText(DisplayMode.stringState0103, 117, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+              integerLocal15 = PasswordValidator.wrapBalancedText(DisplayMode.stringState0103, 117, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               integerLocal17 = 2 + integerLocal15;
               MixedSupport066.integerArrayState0119 = new int[integerLocal17];
               EditableTextField.stringArrayState0039 = new String[integerLocal17];
@@ -196,7 +196,7 @@ abstract class ModalDialog extends ComponentContainer {
               if (StatefulWidgetPainter.integerState0054 != 5) {
                 throw new IllegalArgumentException();
               }
-              integerLocal15 = PasswordValidator.wrapBalancedText(MixedSupport046.stringState0197, 76, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+              integerLocal15 = PasswordValidator.wrapBalancedText(MixedSupport046.stringState0197, 76, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               integerLocal17 = 3 + integerLocal15;
               EditableTextField.stringArrayState0039 = new String[integerLocal17];
               MixedSupport066.integerArrayState0119 = new int[integerLocal17];
@@ -208,7 +208,7 @@ abstract class ModalDialog extends ComponentContainer {
                 EditableTextField.stringArrayState0039[integerLocal19] = VertexMesh.stringArrayState0053[integerLocal19];
               }
               EditableTextField.stringArrayState0039[-3 + integerLocal17] = "";
-              EditableTextField.stringArrayState0039[integerLocal17 - 2] = MixedSupport040.stringState0178;
+              EditableTextField.stringArrayState0039[integerLocal17 - 2] = ClientNoticeAndMenuFrameState.stringState0178;
               MixedSupport066.integerArrayState0119[-2 + integerLocal17] = 0;
               BirthDateValidator.integerArrayState0192[0] = 3;
               EditableTextField.stringArrayState0039[integerLocal17 - 1] = ValidatedTextField.stringState0383;
@@ -216,7 +216,7 @@ abstract class ModalDialog extends ComponentContainer {
               BirthDateValidator.integerArrayState0192[1] = 5;
             }
           } else {
-            integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTableIterator.substituteIndexedPlaceholders(91, LabeledWidgetContainer.stringState0108, new String[]{"<br><%0><br>"}), 86, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+            integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTableIterator.substituteIndexedPlaceholders(91, LabeledWidgetContainer.stringState0108, new String[]{"<br><%0><br>"}), 86, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
             integerLocal17 = -1;
             for (integerLocal19 = 0; integerLocal19 < integerLocal15; integerLocal19++) {
               if (!"<%0>".equals(VertexMesh.stringArrayState0053[integerLocal19])) {
@@ -233,7 +233,7 @@ abstract class ModalDialog extends ComponentContainer {
             ClientException.stringArrayState0006 = new String[-1 + (integerLocal15 - integerLocal17)];
             ArrayBlockSupport.copyObjectRange(VertexMesh.stringArrayState0053, 1 + integerLocal17, ClientException.stringArrayState0006, 0, -integerLocal17 + integerLocal15 - 1);
             integerLocal17 = -1;
-            integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTableIterator.substituteIndexedPlaceholders(86, MixedSupport045.stringState0189, new String[]{"<br><%0><br>"}), 112, MixedSupport093.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+            integerLocal15 = PasswordValidator.wrapBalancedText(NodeHashTableIterator.substituteIndexedPlaceholders(86, EmailDomainLabelValidator.stringState0189, new String[]{"<br><%0><br>"}), 112, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
             for (integerLocal19 = 0; integerLocal19 < integerLocal15; integerLocal19++) {
               if (!"<%0>".equals(VertexMesh.stringArrayState0053[integerLocal19])) {
                 continue;
@@ -271,7 +271,7 @@ abstract class ModalDialog extends ComponentContainer {
             MixedSupport066.integerArrayState0119[1] = 0;
             EditableTextField.stringArrayState0039[0] = AccountRegistrationPanel.stringState0528;
             BirthDateValidator.integerArrayState0192[0] = 5;
-            EditableTextField.stringArrayState0039[2] = MixedSupport147.stringState0622;
+            EditableTextField.stringArrayState0039[2] = LoginProgressSupport.stringState0622;
             MixedSupport066.integerArrayState0119[3] = 1;
             EditableTextField.stringArrayState0039[3] = ProxySocketFactory.stringState0494;
             EditableTextField.stringArrayState0039[4] = ByteArrayPoolSupport.stringState0565;
@@ -385,23 +385,23 @@ abstract class ModalDialog extends ComponentContainer {
         MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, GrowableIntArray.stringState0339, 80 + integerArgument1, SceneWidget.renderingSupport009State0007);
         int integerLocal2 = 145;
         AgeValidator.rgbSpriteState0026.drawScaled(integerArgument1 + 82, integerLocal2, 18, 18);
-        integerLocal2 = integerLocal2 + (16 + MixedSupport045.computeInteger0552(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
+        integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
         MixedSupport121.computeRgbSprite1601(true, 2).drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
-        integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + MixedSupport045.computeInteger0552(188, 0, integerLocal2, GameTextResources.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
+        integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, GameTextResources.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
         GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, MixedSupport049.integerState0264, MixedSupport070.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);
         MixedSupport042.performAction0537(130, integerArgument2 ^ 12362, 16694016, MixedSupport054.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);
         integerLocal1 = 145;
         MixedSupport121.computeRgbSprite1601(true, 0).drawScaled(320 + integerArgument1, integerLocal1, 18, 18);
-        integerLocal1 = integerLocal1 + (16 * MixedSupport045.computeInteger0552(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
+        integerLocal1 = integerLocal1 + (16 * EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, DelegatingCanvas.stringState0123, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) + 16);
         if (integerArgument2 != 12618) {
           ModalDialog.showClientNotice(105, 85, false);
         }
         MixedSupport042.performAction0537(integerLocal1 + 14, 256, 16694016, HighscoreTableRequest.stringState0303, integerArgument1 + 320, SceneWidget.renderingSupport009State0007);
         integerLocal1 += 29;
         MixedSupport121.computeRgbSprite1601(true, 3).drawScaled(integerArgument1 + 320, integerLocal1, 18, 18);
-        integerLocal1 = integerLocal1 + (16 + MixedSupport045.computeInteger0552(212, 0, integerLocal1, AchievementSubmission.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);
+        integerLocal1 = integerLocal1 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(212, 0, integerLocal1, AchievementSubmission.stringState0313, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -128, 0, 348 + integerArgument1) * 16);
     }
 
     boolean snapDialogAnimation(byte byteArgument1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport037 {
+final class ClientStartupRouteState {
     static String stringState0174;
     static int integerState0224;
     private static String stringState0175;

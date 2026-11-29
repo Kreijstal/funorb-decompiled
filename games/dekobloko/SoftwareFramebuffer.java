@@ -208,17 +208,17 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
               mixedSupport132State0011 = (MixedSupport132) null;
             }
             ArchiveRequest.integerState0746 = RichTextLayout.integerState0160;
-            MixedSupport093.integerState0569 = MixedSupport093.integerState0569 + 1;
-            if (MixedSupport147.integerState0933 < 0) {
+            LobbyLabelsAndMode.integerState0569 = LobbyLabelsAndMode.integerState0569 + 1;
+            if (LoginProgressSupport.integerState0933 < 0) {
               integerLocal6 = 0;
               integerLocal2 = integerLocal6;
               while (integerLocal6 < 112) {
                 InterfaceSpriteThemeBuilder.booleanArrayState0002[integerLocal6] = false;
                 integerLocal6++;
               }
-              MixedSupport147.integerState0933 = PcmPlayerService.integerState0685;
+              LoginProgressSupport.integerState0933 = PcmPlayerService.integerState0685;
             } else {
-              while (MixedSupport147.integerState0933 != PcmPlayerService.integerState0685) {
+              while (LoginProgressSupport.integerState0933 != PcmPlayerService.integerState0685) {
                 integerLocal2 = WeightedObjectCache.integerArrayState0141[PcmPlayerService.integerState0685];
                 PcmPlayerService.integerState0685 = 1 + PcmPlayerService.integerState0685 & 127;
                 if (0 > integerLocal2) {

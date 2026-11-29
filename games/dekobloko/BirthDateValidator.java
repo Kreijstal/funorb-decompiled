@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, CallbackContract018 {
+final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, BirthDateValidatorMarker {
     static String stringState0445;
     static RgbSprite[] rgbSpriteArrayState0022;
     static String stringState0446;
@@ -38,7 +38,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             stackValidationStatusLocal8 = (ValidationStatus) null;
             return stackValidationStatusLocal8;
           }
-          if (!MixedSupport133.computeBoolean1679(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
+          if (!MixedSupport133.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
             stackValidationStatusLocal9 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal9;
           }
@@ -71,7 +71,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           integerLocal5 = ThemeTips.computeInteger0821(-125);
           if (integerLocal4 >= 1890 &&
             integerLocal4 <= integerLocal5 - 3) {
-            if (MixedSupport133.computeBoolean1679(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
+            if (MixedSupport133.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
               stackObjectLocal8 = null;
               return (String) (stackObjectLocal8);
             }
@@ -239,7 +239,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         }
     }
 
-    final static void performAction1353(String stringArgument1, String[] stringArrayArgument2, int integerArgument3, int integerArgument4) {
+    final static void handleAccountCreationResponse(String stringArgument1, String[] stringArrayArgument2, int integerArgument3, int integerArgument4) {
         String[] stringArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -262,18 +262,18 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             if (integerArgument3 >= 100 &&
               105 >= integerArgument3) {
               stringArrayLocal1 = stringArrayArgument2;
-              MixedSupport047.performAction0578(stringArrayLocal1, false);
-              PcmResampler.mixedSupport016State0002 = MixedSupport147.computeMixedSupport0161812(stringArrayArgument2, integerArgument4 + 674);
+              AccountFormSupport.publishAccountNameSuggestions(stringArrayLocal1, false);
+              PcmResampler.mixedSupport016State0002 = LoginProgressSupport.createAccountNameSuggestionsResult(stringArrayArgument2, integerArgument4 + 674);
               return;
             }
-            PcmResampler.mixedSupport016State0002 = MixedSupport133.computeMixedSupport0161680(integerArgument3, stringArgument1, integerArgument4 + 780);
+            PcmResampler.mixedSupport016State0002 = MixedSupport133.createAccountErrorResult(integerArgument3, stringArgument1, integerArgument4 + 780);
             return;
           }
           stackBooleanLocal5 = false;
           stackBooleanLocal6 = !(13 <= HuffmanCodec.integerState0352);
-          PcmResampler.mixedSupport016State0002 = MixedSupport013.computeMixedSupport0160173(stackBooleanLocal5, stackBooleanLocal6);
+          PcmResampler.mixedSupport016State0002 = MixedSupport013.createAccountSuccessResult(stackBooleanLocal5, stackBooleanLocal6);
           stringArrayLocal4 = (String[]) null;
-          MixedSupport047.performAction0578((String[]) null, false);
+          AccountFormSupport.publishAccountNameSuggestions((String[]) null, false);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal12 = caughtParameterLocal13;

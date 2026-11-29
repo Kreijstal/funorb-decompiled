@@ -107,7 +107,7 @@ final class ModalDialogHost extends ComponentDecorator {
         int stackIntegerLocal15;
         boolean stackBooleanLocal16;
         LevelProgressStateRequest.performAction1473((byte) 123);
-        if (GameDomainSupport003.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
+        if (MenuBackgroundState.rgbSpriteState0020 == TabbedPane.rgbSpriteState0058) {
           AppletNavigationContext.advanceMenuScrollAndTransition(integerArgument2 - 26499);
         } else {
           if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
@@ -116,7 +116,7 @@ final class ModalDialogHost extends ComponentDecorator {
             stackIntegerLocal3 = 0;
           }
           integerLocal1 = stackIntegerLocal3;
-          stackIntegerLocal4 = (GameDomainSupport003.rgbSpriteState0020 == null) ? 0 : 1;
+          stackIntegerLocal4 = (MenuBackgroundState.rgbSpriteState0020 == null) ? 0 : 1;
           integerLocal2 = stackIntegerLocal4;
           stackIntegerLocal5 = 0;
           stackBooleanLocal6 = true;
@@ -124,7 +124,7 @@ final class ModalDialogHost extends ComponentDecorator {
           stackIntegerLocal8 = 11;
           stackIntegerLocal9 = 13;
           stackIntegerLocal10 = HuffmanCodec.integerState0353;
-          stackBooleanLocal11 = (LoginCredentialPayload.booleanState0049) || (MixedSupport034.booleanState0042) || (integerLocal2 != 0);
+          stackBooleanLocal11 = (LoginCredentialPayload.booleanState0049) || (MultiplayerSessionState.booleanState0042) || (integerLocal2 != 0);
           stackIntegerLocal12 = 15;
           stackBooleanLocal13 = booleanArgument1;
           stackBooleanLocal14 = true;

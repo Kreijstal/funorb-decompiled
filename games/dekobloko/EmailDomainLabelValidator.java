@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport045 implements CallbackContract007 {
+final class EmailDomainLabelValidator implements QuickChatArchiveMarker {
     static String stringState0189;
     static EmailValidationError emailValidationErrorState0003;
     static String stringState0190;
     static String stringState0191;
     static String stringState0192;
 
-    final static int computeInteger0552(int integerArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5, int integerArgument6, int integerArgument7, BitmapFont bitmapFontArgument8, byte byteArgument9, int integerArgument10, int integerArgument11) {
+    final static int drawOutlinedWrappedText(int integerArgument1, int integerArgument2, int integerArgument3, String stringArgument4, int integerArgument5, int integerArgument6, int integerArgument7, BitmapFont bitmapFontArgument8, byte byteArgument9, int integerArgument10, int integerArgument11) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -28,7 +28,7 @@ final class MixedSupport045 implements CallbackContract007 {
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11 - integerLocal1, integerArgument3 + integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11, -integerLocal1 + integerArgument3, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           if (byteArgument9 > -123) {
-            MixedSupport045.performAction0554(false, -18, 81);
+            EmailDomainLabelValidator.performAction0554(false, -18, 81);
           }
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11, integerArgument3 + integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
           bitmapFontArgument8.drawParagraph(stringArgument4, integerArgument11 + integerLocal1, integerArgument3 - integerLocal1, integerArgument1, integerArgument6, 65793, -1, integerArgument10, integerArgument2, integerArgument5);
@@ -78,7 +78,7 @@ final class MixedSupport045 implements CallbackContract007 {
     }
 
     final static void performAction0555(byte byteArgument1) {
-        MixedSupport002.nodeDequeState0001 = new NodeDeque();
+        AccountNameState.nodeDequeState0001 = new NodeDeque();
         if (byteArgument1 != -112) {
           emailValidationErrorState0003 = (EmailValidationError) null;
         }
@@ -95,7 +95,7 @@ final class MixedSupport045 implements CallbackContract007 {
         cipherPacketBufferLocal1.writeShort(-1, integerArgument2);
     }
 
-    final static EmailValidationError computeEmailValidationError0553(int integerArgument1, String stringArgument2) {
+    final static EmailValidationError validateEmailDomainLabel(int integerArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

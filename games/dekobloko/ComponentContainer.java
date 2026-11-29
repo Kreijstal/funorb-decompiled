@@ -167,7 +167,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
         }
     }
 
-    final static String computeString0894(CharSequence charSequenceArgument1, byte byteArgument2) {
+    final static String normalizeAccountName(CharSequence charSequenceArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         StringBuilder discarded$0 = null;
         Object stackObjectLocal3 = null;

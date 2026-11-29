@@ -78,7 +78,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         String stackStringLocal11 = null;
         RuntimeException caughtExceptionLocal12 = null;
         try {
-          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument6, 120 + integerArgument7, 25, uiComponentArgument3, booleanArgument5, 120, 3, GameDomainSupport003.bitmapFontState0015, 16777215, stringArgument4);
+          uiComponentPart006Local3 = new LabeledWidgetContainer(20, integerArgument6, 120 + integerArgument7, 25, uiComponentArgument3, booleanArgument5, 120, 3, MenuBackgroundState.bitmapFontState0015, 16777215, stringArgument4);
           this.addChild(uiComponentPart006Local3, (byte) -55);
           uiComponentPart022Local2 = new AccountFieldStatusIndicator(((FieldValidatorProvider) ((Object) uiComponentArgument3)).getFieldValidator(-126), stringArgument2, 126, integerArgument6 + uiComponentPart006Local3.integerState0108, integerArgument7 + 25, integerArgument1);
           uiComponentPart022Local2.callbackContract006State0001 = (WidgetEventListener) (this);
@@ -384,7 +384,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.uiComponentPart021State0001 = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer mixedSupport001Local1 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 0, 0, 0, 0, 16777215, -1, 3, 0, GameDomainSupport003.bitmapFontState0015.integerState0518, -1, 2147483647, true);
+        DefaultTextWidgetRenderer mixedSupport001Local1 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuBackgroundState.bitmapFontState0015.integerState0518, -1, 2147483647, true);
         UiComponent uiComponentLocal2 = new UiComponent(stringState0102, mixedSupport001Local1, (WidgetEventListener) null);
         this.interactiveComponentState0002 = new InteractiveComponent(MixedSupport050.stringState0208, (WidgetEventListener) null);
         this.interactiveComponentState0001 = new InteractiveComponent(MixedSupport036.stringState0167, (WidgetEventListener) null);

@@ -63,7 +63,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException runtimeExceptionLocal6 = null;
         try {
           LabeledWidgetContainer.performAction0355(booleanArgument5, -5540, stringArgument6, integerArgument1, booleanArgument3);
-          MixedSupport037.integerState0224 = integerArgument4;
+          ClientStartupRouteState.integerState0224 = integerArgument4;
           CacheWorkQueue.booleanState0079 = !booleanArgument3;
           if (integerArgument2 >= -70) {
             rgbSpriteLocal1 = (RgbSprite) null;
@@ -217,7 +217,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 uiComponentPart008Local7.addActionButton(ModalDialog.stringState0060, -1, 14);
               }
             } else {
-              uiComponentPart008Local7.addListenerButton(115, MixedSupport034.stringState0163, (WidgetEventListener) (this));
+              uiComponentPart008Local7.addListenerButton(115, MultiplayerSessionState.stringState0163, (WidgetEventListener) (this));
             }
             if (mixedSupport016Argument2.integerState0101 == 3) {
               uiComponentPart008Local7.addActionButton(UiComponent.stringState0079, 7, 14);
@@ -231,7 +231,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), (byte) 79);
               return;
             }
-            uiComponentPart008Local7.addListenerButton(119, MixedSupport034.stringState0163, (WidgetEventListener) (this));
+            uiComponentPart008Local7.addListenerButton(119, MultiplayerSessionState.stringState0163, (WidgetEventListener) (this));
           }
           this.replaceContent(uiComponentPart008Local7, (byte) 68);
           if (booleanArgument3) {
@@ -253,7 +253,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(boolean booleanArgument1) {
-        this.showAccountCreationResult(booleanArgument1, MixedSupport133.computeMixedSupport0161680(248, DualNodeDeque.stringState0007, -12), false);
+        this.showAccountCreationResult(booleanArgument1, MixedSupport133.createAccountErrorResult(248, DualNodeDeque.stringState0007, -12), false);
     }
 
     public static void performAction1821(int integerArgument1) {
@@ -300,14 +300,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.nodeDequeState0034.clear(115);
         integerLocal3 = 0;
         integerLocal4 = 0;
-        for (integerLocal5 = MixedSupport058.integerState0317 - 1; integerLocal5 >= 0; integerLocal5--) {
-          mixedSupport056Local7 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal5];
+        for (integerLocal5 = ChatHistoryState.integerState0317 - 1; integerLocal5 >= 0; integerLocal5--) {
+          mixedSupport056Local7 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal5];
           integerLocal8 = 0;
           if (!RasterStateSnapshot.booleanState0221 &&
             integerLocal3 < ComponentContainer.integerState0376) {
             integerLocal10 = ReturnedShape.computeInteger1429(0, mixedSupport056Local7.integerState0290);
             if (mixedSupport056Local7.getChatMessageVisibilityLevel((byte) 94) >= integerLocal10 && (mixedSupport056Local7.booleanState0070 ||
-              !MixedSupport062.computeBoolean0736(mixedSupport056Local7.stringState0238, (byte) -118))) {
+              !MixedSupport062.isIgnoredPlayerName(mixedSupport056Local7.stringState0238, (byte) -118))) {
               integerLocal8 = 1;
             }
           }
@@ -320,12 +320,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               stringLocal11 = GrowableIntArray.computeString1023(106, mixedSupport056Local7);
               stringLocal12 = stringLocal11 + BitmapFont.escapeMarkup(mixedSupport056Local7.stringState0241);
               integerLocal13 = TabbedPane.computeInteger1572(byteArgument1 ^ 4651, mixedSupport056Local7);
-              mixedSupport056Local7.sceneWidgetState0049 = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, stringLocal12);
+              mixedSupport056Local7.sceneWidgetState0049 = new SceneWidget(0L, ClientNoticeAndMenuFrameState.sceneWidgetState0032, stringLocal12);
               integerLocal4 = integerLocal4 + integerArgument2;
               mixedSupport056Local7.sceneWidgetState0049.bitmapFontState0020 = LevelProgressUpdate.bitmapFontState0013;
-              mixedSupport056Local7.sceneWidgetState0049.integerState0899 = integerLocal13 - ((16711422 & integerLocal13) >> 1) + ((MixedSupport040.sceneWidgetState0032.integerState0899 & 16711422) >> 1);
+              mixedSupport056Local7.sceneWidgetState0049.integerState0899 = integerLocal13 - ((16711422 & integerLocal13) >> 1) + ((ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0899 & 16711422) >> 1);
               mixedSupport056Local7.sceneWidgetState0049.integerState0910 = integerLocal13;
-              mixedSupport056Local7.sceneWidgetState0049.integerState0889 = ((16711423 & MixedSupport040.sceneWidgetState0032.integerState0889) >> 1) - ((16711423 & integerLocal13) >> 1) + integerLocal13;
+              mixedSupport056Local7.sceneWidgetState0049.integerState0889 = ((16711423 & ClientNoticeAndMenuFrameState.sceneWidgetState0032.integerState0889) >> 1) - ((16711423 & integerLocal13) >> 1) + integerLocal13;
             }
             integerLocal3++;
           } else {
@@ -337,8 +337,8 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (byteArgument1 != 55) {
           return (ChatMessage) null;
         }
-        while (integerLocal6 < MixedSupport058.integerState0317) {
-          mixedSupport056Local9 = MixedSupport097.mixedSupport056ArrayState0001[integerLocal6];
+        while (integerLocal6 < ChatHistoryState.integerState0317) {
+          mixedSupport056Local9 = ChatHistoryAndReportState.mixedSupport056ArrayState0001[integerLocal6];
           if (null != mixedSupport056Local9.sceneWidgetState0049) {
             NanoFrameTimer.sceneWidgetPart008State0001.sceneWidgetState0090.performAction1768(mixedSupport056Local9.sceneWidgetState0049, -16834);
             mixedSupport056Local9.sceneWidgetState0049.performAction1764(mixedSupport056Local9.sceneWidgetState0049.computeInteger1770(true), 0, integerLocal15, integerArgument2, integerArgument4);

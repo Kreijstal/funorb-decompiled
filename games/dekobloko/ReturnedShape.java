@@ -143,7 +143,7 @@ final class ReturnedShape {
           }
           componentArgument2.removeKeyListener(MixedSupport033.keyboardInputHandlerState0001);
           componentArgument2.removeFocusListener(MixedSupport033.keyboardInputHandlerState0001);
-          MixedSupport147.integerState0933 = -1;
+          LoginProgressSupport.integerState0933 = -1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "rf.F(" + integerArgument1 + ',' + (componentArgument2 != null ? "{...}" : "null") + ')');
         }
@@ -189,12 +189,12 @@ final class ReturnedShape {
           }
           stringLocal2 = appletArgument6.getParameter("currency");
           if (stringLocal2 == null) {
-            MixedSupport107.integerState0683 = 2;
+            AccountDialogAndChatSupport.integerState0683 = 2;
           } else {
             if (!DualNode.computeBoolean0128((byte) 98, (CharSequence) ((Object) stringLocal2))) {
-              MixedSupport107.integerState0683 = 2;
+              AccountDialogAndChatSupport.integerState0683 = 2;
             } else {
-              MixedSupport107.integerState0683 = StartupArchiveLoadQueue.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));
+              AccountDialogAndChatSupport.integerState0683 = StartupArchiveLoadQueue.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));
             }
           }
           SceneWidget.integerState0909 = integerArgument3;

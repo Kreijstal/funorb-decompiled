@@ -66,7 +66,7 @@ final class RememberedLoginMethod {
           packetBufferArgument2.position = packetBufferArgument2.position + QuickChatPhrase.huffmanCodecState0001.compress(packetBufferArgument2.payload, byteArrayLocal3, byteArrayLocal3.length, packetBufferArgument2.position, 0, 8);
           if (integerArgument1 != -20539) {
             stringLocal4 = (String) null;
-            RememberedLoginMethod.computeBoolean0732((String) null, (String) null, (byte) -115);
+            RememberedLoginMethod.containsNameOrReverseIgnoringUnderscores((String) null, (String) null, (byte) -115);
           }
           stackIntegerLocal6 = -integerLocal1 + packetBufferArgument2.position;
           return stackIntegerLocal6;
@@ -97,7 +97,7 @@ final class RememberedLoginMethod {
           return;
         }
         String stringLocal1 = (String) null;
-        RememberedLoginMethod.computeBoolean0732((String) null, (String) null, (byte) -11);
+        RememberedLoginMethod.containsNameOrReverseIgnoringUnderscores((String) null, (String) null, (byte) -11);
         rgbSpriteState0021 = null;
         stringState0260 = null;
     }
@@ -135,7 +135,7 @@ final class RememberedLoginMethod {
         throw new IllegalStateException();
     }
 
-    final static boolean computeBoolean0732(String stringArgument1, String stringArgument2, byte byteArgument3) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(String stringArgument1, String stringArgument2, byte byteArgument3) {
         String stringLocal1 = null;
         boolean stackBooleanLocal2 = false;
         RuntimeException stackRuntimeExceptionLocal3 = null;

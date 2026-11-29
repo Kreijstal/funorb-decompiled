@@ -34,7 +34,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             ProxyAuthenticationRequiredException.attachKeyboardListeners((java.awt.Component) null, true);
           }
           PlayerNamePrompt.stringState0217 = stringArgument2;
-          MixedSupport147.performAction1811(booleanArgument4, -83, EmailValidationError.stringState0273);
+          LoginProgressSupport.showLoginProgressDialog(booleanArgument4, -83, EmailValidationError.stringState0273);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "db.A(" + integerArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + booleanArgument4 + ')');
         }

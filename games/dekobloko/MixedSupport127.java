@@ -156,7 +156,7 @@ final class MixedSupport127 {
                   integerLocal14 = 0;
                   break;
                 }
-                integerArgument4 = integerArgument4 + (255 & MixedSupport107.byteArrayState0026[integerArgument3]);
+                integerArgument4 = integerArgument4 + (255 & AccountDialogAndChatSupport.byteArrayState0026[integerArgument3]);
               } else {
                 integerLocal16 = 0;
                 while (!(MarkerSliderWidget.integerArrayState0014.length <= integerLocal16)) {

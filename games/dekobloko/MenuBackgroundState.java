@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class GameDomainSupport003 {
+final class MenuBackgroundState {
     static String stringState0234;
     static int integerState0278;
     static RgbSprite rgbSpriteState0020;

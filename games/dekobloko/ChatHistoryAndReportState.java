@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport097 {
+final class ChatHistoryAndReportState {
     static String stringState0412;
     static boolean booleanState0133;
     static GameMenuPanel renderingSupport007State0007;
@@ -24,7 +24,7 @@ final class MixedSupport097 {
         stringState0412 = null;
     }
 
-    final static void performAction1215(int integerArgument1, byte byteArgument2) {
+    final static void sortAndLimitRankingRows(int integerArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

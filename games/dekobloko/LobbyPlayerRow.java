@@ -105,7 +105,7 @@ final class LobbyPlayerRow extends SceneWidget {
     final static void performAction1608(boolean booleanArgument1, int integerArgument2) {
         ProxySocketFactory.integerState0732 = 0;
         if (integerArgument2 >= 97) {
-          MixedSupport107.integerState0682 = 0;
+          AccountDialogAndChatSupport.integerState0682 = 0;
           QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
           KeyboardEventState.integerState0930 = 0;
           MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
@@ -113,7 +113,7 @@ final class LobbyPlayerRow extends SceneWidget {
           return;
         }
         LobbyPlayerRow.discardDeclaredStaticReferences(-61);
-        MixedSupport107.integerState0682 = 0;
+        AccountDialogAndChatSupport.integerState0682 = 0;
         QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
         KeyboardEventState.integerState0930 = 0;
         MixedSupport109.mixedSupport116State0003 = new MenuSelectionInput(2);
@@ -157,7 +157,7 @@ final class LobbyPlayerRow extends SceneWidget {
           return;
         }
         AppletPageNavigation.sceneWidgetState0003 = new SceneWidget(0L, (SceneWidget) null);
-        if (!MixedSupport097.booleanState0133) {
+        if (!ChatHistoryAndReportState.booleanState0133) {
           AppletPageNavigation.sceneWidgetState0003.performAction1768(AbstractSprite.sceneWidgetState0039, -16834);
           DisplayMode.mixedSupport006State0001 = new LobbySocialTabs(MixedSupport127.stringState0554, AppletPageNavigation.sceneWidgetState0003);
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
@@ -183,7 +183,7 @@ final class LobbyPlayerRow extends SceneWidget {
           this.stringState0534 = stringArgument2;
           this.longState0048 = longArgument3;
           charSequenceLocal1 = (CharSequence) ((Object) this.stringState0532);
-          ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
+          ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "tj.<init>(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + longArgument3 + ')');
         }
@@ -198,7 +198,7 @@ final class LobbyPlayerRow extends SceneWidget {
           }
           this.stringState0534 = stringArgument2;
           charSequenceLocal1 = (CharSequence) ((Object) this.stringState0532);
-          ComponentContainer.computeString0894(charSequenceLocal1, (byte) 2);
+          ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "tj.K(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }

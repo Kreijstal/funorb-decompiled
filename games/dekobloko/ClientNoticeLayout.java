@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport085 {
+final class ClientNoticeLayout {
     static int[] integerArrayState0166;
     static int integerState0531;
     private static String stringState0359;

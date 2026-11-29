@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport137 {
+final class MenuTransitionTimer {
     static String stringState0588;
     static boolean booleanState0209;
     static String stringState0589;

@@ -29,7 +29,7 @@ abstract class ByteStorage {
           PcmResampler.integerState0344 = integerArgument2;
           FullscreenCanvas.mixedSupport015State0004 = mixedSupport015Argument6;
           DebouncedFieldValidator.integerState0050 = integerArgument5;
-          MixedSupport047.mixedSupport015State0002 = mixedSupport015Argument4;
+          AccountFormSupport.mixedSupport015State0002 = mixedSupport015Argument4;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "mk.C(" + integerArgument1 + ',' + integerArgument2 + ',' + byteArgument3 + ',' + (mixedSupport015Argument4 != null ? "{...}" : "null") + ',' + integerArgument5 + ',' + (mixedSupport015Argument6 != null ? "{...}" : "null") + ')');
         }

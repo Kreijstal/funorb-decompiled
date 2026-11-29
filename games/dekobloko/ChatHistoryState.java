@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport058 {
+final class ChatHistoryState {
     static int integerState0317;
     static String stringState0249;
     static int integerState0318;

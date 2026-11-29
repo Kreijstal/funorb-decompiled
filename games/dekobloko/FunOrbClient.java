@@ -65,7 +65,7 @@ abstract class FunOrbClient extends GameApplet {
             if (integerLocal7 == 1) {
               integerLocal8 = QuickChatPhraseArchive.computeInteger1536(RenderingSupport003.computeLoginCredentials0573((byte) -89), EmailLoginCredentials.computeLoginCredentials1145((byte) -117), 125);
               if (-1 != integerLocal8) {
-                BirthDateValidator.performAction1353(EditableTextField.stringState0483, StandardContentDialog.stringArrayState0030, integerLocal8, -677);
+                BirthDateValidator.handleAccountCreationResponse(EditableTextField.stringState0483, StandardContentDialog.stringArrayState0030, integerLocal8, -677);
                 EditableTextField.stringState0483 = null;
                 StandardContentDialog.stringArrayState0030 = null;
               }
@@ -75,7 +75,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 2) {
-              integerLocal16 = NodeDequeCursor.computeInteger1419(MixedSupport096.computeString1212(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), MixedSupport033.computeString0493(116), MixedSupport002.computeString0025(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
+              integerLocal16 = NodeDequeCursor.computeInteger1419(MixedSupport096.computeString1212(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), MixedSupport033.computeString0493(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
               if (integerLocal16 != -1) {
                 EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
@@ -89,7 +89,7 @@ abstract class FunOrbClient extends GameApplet {
                 WidgetStateStyle.performAction1551((byte) -115);
               }
               if (!booleanArgument3) {
-                integerLocal17 = WidgetStateStyle.computeInteger1545(MixedSupport002.computeString0025(-48), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, false);
+                integerLocal17 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(-48), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, false);
                 if (-1 != integerLocal17) {
                   if (integerLocal17 != 0) {
                     ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, 0, integerLocal17);
@@ -346,7 +346,7 @@ abstract class FunOrbClient extends GameApplet {
               if (MixedSupport052.integerState0269 >= 10) {
                 LoginCredentialKind.performAction0583(false);
                 if (LobbyListPane.integerState0722 == 3) {
-                  ArchiveNetworkClient.performAction0345(MixedSupport058.stringState0249, 0, 256);
+                  ArchiveNetworkClient.performAction0345(ChatHistoryState.stringState0249, 0, 256);
                 } else {
                   if (4 == LobbyListPane.integerState0722) {
                     ArchiveNetworkClient.performAction0345(MixedSupport126.stringState0549, integerArgument2 + 11, 256);
@@ -434,16 +434,16 @@ abstract class FunOrbClient extends GameApplet {
                 stackIntegerLocal6 = stackIntegerLocal2;
                 stackBooleanLocal7 = true;
               }
-              MixedSupport107.performAction1402(stackIntegerLocal6 != 0, stackIntegerLocal4, stackStringLocal5, stackBooleanLocal7);
+              AccountDialogAndChatSupport.openLoginDialogWithIntegerArgument(stackIntegerLocal6 != 0, stackIntegerLocal4, stackStringLocal5, stackBooleanLocal7);
             }
-            if (MixedSupport093.booleanState0131) {
+            if (LobbyLabelsAndMode.booleanState0131) {
               EditableTextField.performAction1445(false);
             }
             if (null == MouseWheelInput.pcmStreamMixerState0002) {
               MouseWheelInput.pcmStreamMixerState0002 = TextHotspotBounds.getSharedPcmMixer(15000);
               RichTextLayout.integerState0161 = ArchiveContainerDecoder.computeInteger0683(1);
             }
-            MixedSupport029.performAction0409(StandardContentDialog.resourceArchiveState0016, RichTextLayout.integerState0161, MouseWheelInput.pcmStreamMixerState0002, 20350);
+            MixedSupport029.initializeStartupLogoAnimation(StandardContentDialog.resourceArchiveState0016, RichTextLayout.integerState0161, MouseWheelInput.pcmStreamMixerState0002, 20350);
             MenuSelectionInput.resourceArchiveState0021 = null;
             PcmPlayerService.resourceArchiveState0020 = null;
             StandardContentDialog.resourceArchiveState0016 = null;
@@ -461,7 +461,7 @@ abstract class FunOrbClient extends GameApplet {
           if (ContentTransitionDialog.integerState0091 == 11) {
             if (null != UsernameLoginCredentials.resourceArchiveState0027 && (!UsernameLoginCredentials.resourceArchiveState0027.ensureIndexLoaded((byte) 121) ||
               !UsernameLoginCredentials.resourceArchiveState0027.tryLoadAllGroups(false))) {
-              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.formatArchiveLoadingProgress(UsernameLoginCredentials.resourceArchiveState0027, MixedSupport037.stringState0174, true, GameBoardSet.stringState0137));
+              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.formatArchiveLoadingProgress(UsernameLoginCredentials.resourceArchiveState0027, ClientStartupRouteState.stringState0174, true, GameBoardSet.stringState0137));
               frameRemainderLocal17 = false;
             }
             else {
@@ -684,7 +684,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal3 = -1;
             return stackIntegerLocal3;
           }
-          integerLocal8 = WidgetStateStyle.computeInteger1545(MixedSupport002.computeString0025(integerArgument1 - 68), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, true);
+          integerLocal8 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(integerArgument1 - 68), this.booleanState0008, MixedSupport096.computeString1212(2), (byte) 55, this.integerState0056, true);
           if (-1 == integerLocal8) {
             stackIntegerLocal4 = -1;
             return stackIntegerLocal4;
@@ -847,7 +847,7 @@ abstract class FunOrbClient extends GameApplet {
             if (stringLocal18 != null) {
               this.integerState0056 = Integer.parseInt(stringLocal18);
             }
-            MixedSupport093.booleanState0131 = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
+            LobbyLabelsAndMode.booleanState0131 = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
             if (booleanArgument2) {
               return;
             }
@@ -968,7 +968,7 @@ abstract class FunOrbClient extends GameApplet {
               CheckboxWidget.resendPendingRankingRequests(640, 7);
             }
             if (PasswordValidator.booleanArrayState0010[8]) {
-              MixedSupport045.performAction0555((byte) -112);
+              EmailDomainLabelValidator.performAction0555((byte) -112);
             }
           }
           stackIntegerLocal3 = integerLocal1;

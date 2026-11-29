@@ -29,15 +29,15 @@ final class EmailValidationError {
           if (integerArgument2 == 255) {
             stackBooleanLocal2 = false;
             stackBooleanLocal3 = !(HuffmanCodec.integerState0352 >= 13);
-            RichTextLayout.mixedSupport016State0001 = MixedSupport013.computeMixedSupport0160173(stackBooleanLocal2, stackBooleanLocal3);
+            RichTextLayout.mixedSupport016State0001 = MixedSupport013.createAccountSuccessResult(stackBooleanLocal2, stackBooleanLocal3);
           } else {
             if (100 > integerArgument2) {
-              RichTextLayout.mixedSupport016State0001 = MixedSupport133.computeMixedSupport0161680(integerArgument2, stringArgument3, 127);
+              RichTextLayout.mixedSupport016State0001 = MixedSupport133.createAccountErrorResult(integerArgument2, stringArgument3, 127);
             } else {
               if (integerArgument2 > 105) {
-                RichTextLayout.mixedSupport016State0001 = MixedSupport133.computeMixedSupport0161680(integerArgument2, stringArgument3, 127);
+                RichTextLayout.mixedSupport016State0001 = MixedSupport133.createAccountErrorResult(integerArgument2, stringArgument3, 127);
               } else {
-                RichTextLayout.mixedSupport016State0001 = MixedSupport147.computeMixedSupport0161812(args, -3);
+                RichTextLayout.mixedSupport016State0001 = LoginProgressSupport.createAccountNameSuggestionsResult(args, -3);
               }
             }
           }

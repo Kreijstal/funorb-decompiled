@@ -78,7 +78,7 @@ final class ChatAndSpriteSupport {
             stringState0092 = (String) null;
           }
           TextLineMetrics.mixedSupport015State0003 = mixedSupport015Argument1;
-          MixedSupport022.mixedSupport015State0001 = mixedSupport015Argument6;
+          AccountTextUtilities.mixedSupport015State0001 = mixedSupport015Argument6;
           GrowableIntArray.integerState0499 = integerArgument2;
           BufferedSocket.integerState0665 = integerArgument5;
           AccountFieldStatusIndicator.integerState0575 = integerArgument3;

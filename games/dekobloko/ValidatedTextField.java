@@ -54,16 +54,16 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void performAction1167(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3) {
+    final static void setPostLoginRoute(boolean booleanArgument1, int integerArgument2, boolean booleanArgument3) {
         CacheWorkQueue.booleanState0079 = booleanArgument1 ? true : false;
         if (booleanArgument3) {
           PopupActionMenu.integerState0249 = LobbyRoomRow.integerState0847;
-          MixedSupport037.integerState0224 = integerArgument2;
+          ClientStartupRouteState.integerState0224 = integerArgument2;
           return;
         }
-        ValidatedTextField.performAction1167(false, -59, false);
+        ValidatedTextField.setPostLoginRoute(false, -59, false);
         PopupActionMenu.integerState0249 = LobbyRoomRow.integerState0847;
-        MixedSupport037.integerState0224 = integerArgument2;
+        ClientStartupRouteState.integerState0224 = integerArgument2;
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

@@ -108,20 +108,20 @@ final class DialWidget extends InteractiveComponent {
         int integerLocal10;
         if (!ProxyAuthenticationRequiredException.booleanState0024) {
           rgbSpriteLocal5 = MixedSupport128.rgbSpriteState0060;
-          integerLocal9 = 320 * (MixedSupport137.integerState0848 * MixedSupport137.integerState0848) / 900;
+          integerLocal9 = 320 * (MenuTransitionTimer.integerState0848 * MenuTransitionTimer.integerState0848) / 900;
           stackIntegerLocal3 = (!IconLabelWidget.booleanState0151) ? 0 : 1;
           integerLocal8 = stackIntegerLocal3;
           stackIntegerLocal4 = (!MouseInput.booleanState0223) ? 0 : 1;
           integerLocal7 = stackIntegerLocal4;
-          rgbSpriteLocal6 = GameDomainSupport003.rgbSpriteState0020;
+          rgbSpriteLocal6 = MenuBackgroundState.rgbSpriteState0020;
         } else {
-          rgbSpriteLocal5 = GameDomainSupport003.rgbSpriteState0020;
+          rgbSpriteLocal5 = MenuBackgroundState.rgbSpriteState0020;
           stackIntegerLocal1 = (!MouseInput.booleanState0223) ? 0 : 1;
           integerLocal8 = stackIntegerLocal1;
           rgbSpriteLocal6 = MixedSupport128.rgbSpriteState0060;
           stackIntegerLocal2 = (!IconLabelWidget.booleanState0151) ? 0 : 1;
           integerLocal7 = stackIntegerLocal2;
-          integerLocal9 = 320 - MixedSupport137.integerState0848 * MixedSupport137.integerState0848 * 320 / 900;
+          integerLocal9 = 320 - MenuTransitionTimer.integerState0848 * MenuTransitionTimer.integerState0848 * 320 / 900;
         }
         if (integerLocal7 != 0 &&
           integerLocal8 != 0) {
@@ -156,7 +156,7 @@ final class DialWidget extends InteractiveComponent {
           if (MixedSupport049.booleanState0058) {
             return;
           }
-          MixedSupport040.drawMenuBackgroundFrame(0, 256, -71, 0);
+          ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, 256, -71, 0);
           return;
         }
         stringState0025 = (String) null;
@@ -172,13 +172,13 @@ final class DialWidget extends InteractiveComponent {
           return;
         }
         if (!MixedSupport049.booleanState0058) {
-          MixedSupport040.drawMenuBackgroundFrame(0, 256, -71, 0);
+          ClientNoticeAndMenuFrameState.drawMenuBackgroundFrame(0, 256, -71, 0);
         }
     }
 
     final static boolean isClientNoticeVisible(byte byteArgument1) {
         int integerLocal1 = -28 % ((byteArgument1 + 57) / 39);
-        return MixedSupport040.booleanState0046;
+        return ClientNoticeAndMenuFrameState.booleanState0046;
     }
 
     final static void showLoginFormForCurrentAccount(int integerArgument1) {

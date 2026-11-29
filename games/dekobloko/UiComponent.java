@@ -299,7 +299,7 @@ class UiComponent extends HashNode {
         MixedSupport039.integerState0233 = integerArgument3;
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
         MixedSupport050.integerState0265 = integerArgument1;
-        GameDomainSupport003.integerState0278 = integerArgument9;
+        MenuBackgroundState.integerState0278 = integerArgument9;
         MixedSupport098.stringState0416 = stringArgument6;
         DisplayNameSelectionPanel.integerState0122 = integerArgument4;
         if (integerArgument8 != 0) {

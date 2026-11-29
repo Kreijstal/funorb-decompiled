@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport040 {
+final class ClientNoticeAndMenuFrameState {
     static boolean booleanState0046;
     static String stringState0177;
     static String stringState0178;
@@ -38,7 +38,7 @@ final class MixedSupport040 {
           sceneWidgetState0031 = null;
           return;
         }
-        MixedSupport040.clearStaticReferences(-61);
+        ClientNoticeAndMenuFrameState.clearStaticReferences(-61);
         stringState0179 = null;
         rgbSpriteArrayState0011 = null;
         stringState0177 = null;

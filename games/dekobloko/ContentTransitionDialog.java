@@ -17,10 +17,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static String stringState0065;
 
     final void resizeCompleted(byte byteArgument1) {
-        if (this.mixedSupport057State0001 != MixedSupport022.mixedSupport057State0002) {
+        if (this.mixedSupport057State0001 != AccountTextUtilities.mixedSupport057State0002) {
           int integerLocal1 = -119 % ((byteArgument1 - 30) / 39);
           this.integerState0093 = 0;
-          this.mixedSupport057State0001 = MixedSupport107.mixedSupport057State0004;
+          this.mixedSupport057State0001 = AccountDialogAndChatSupport.mixedSupport057State0004;
           this.installContent(this.uiComponentState0001, -29870);
           this.uiComponentPart010State0001.integerState0187 = 0;
           this.uiComponentState0001 = null;
@@ -73,7 +73,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         ChatMessage mixedSupport056Local1 = null;
         try {
           mixedSupport056Local1 = new ChatMessage(integerArgument5, stringArgument1, integerArgument6, stringArgument2, stringArgument3);
-          MixedSupport107.performAction1406(mixedSupport056Local1, -3);
+          AccountDialogAndChatSupport.appendBoundedChatHistory(mixedSupport056Local1, -3);
           int integerLocal2 = 121 % ((20 - byteArgument4) / 42);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ca.W(" + (stringArgument1 != null ? "{...}" : "null") + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ',' + byteArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ')');
@@ -238,8 +238,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               return;
             }
           }
-          if (MixedSupport022.mixedSupport057State0002 != this.mixedSupport057State0001) {
-            this.mixedSupport057State0001 = MixedSupport022.mixedSupport057State0002;
+          if (AccountTextUtilities.mixedSupport057State0002 != this.mixedSupport057State0001) {
+            this.mixedSupport057State0001 = AccountTextUtilities.mixedSupport057State0002;
             this.integerState0093 = 0;
             return;
           }
@@ -281,7 +281,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         while (!(naturalLoopExitLocal16 = (!(integerLocal5 < GameMenuOption.integerState0177)))) {
           integerLocal6 = MixedSupport052.integerArrayState0054[integerLocal5] * MixedSupport123.integerArrayState0208[integerLocal5];
           byteArrayLocal14 = TabbedPane.byteArrayArrayState0008[integerLocal5];
-          stackOut_2_0 = MixedSupport022.booleanArrayState0004[integerLocal5];
+          stackOut_2_0 = AccountTextUtilities.booleanArrayState0004[integerLocal5];
           stackIntegerLocal2 = stackOut_2_0 ? 1 : 0;
           stackBooleanLocal1 = stackOut_2_0;
           if (integerLocal10 == 0) {
@@ -297,7 +297,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               frameRemainderLocal17 = false;
             }
             else {
-              byteArrayLocal15 = MixedSupport097.byteArrayArrayState0007[integerLocal5];
+              byteArrayLocal15 = ChatHistoryAndReportState.byteArrayArrayState0007[integerLocal5];
               integerArrayLocal13 = new int[integerLocal6];
               integerArrayLocal12 = integerArrayLocal13;
               integerArrayLocal8 = integerArrayLocal12;
@@ -367,7 +367,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int integerArgument1) {
         if (null != this.mixedSupport057State0001) {
-          if (this.mixedSupport057State0001 != MixedSupport107.mixedSupport057State0004) {
+          if (this.mixedSupport057State0001 != AccountDialogAndChatSupport.mixedSupport057State0004) {
             this.setCenteredSize(108, this.uiComponentState0001.integerState0107 + 12, this.integerState0089 + 12 + this.uiComponentState0001.integerState0108);
             this.installContent(this.uiComponentState0001, -29870);
           }
@@ -388,8 +388,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
         boolean frameRemainderLocal4 = true;
         if (this.mixedSupport057State0001 != null) {
-          if ((MixedSupport022.mixedSupport057State0002 != this.mixedSupport057State0001) &&
-            (frameRemainderLocal4 = (this.mixedSupport057State0001 == MixedSupport107.mixedSupport057State0004))) {
+          if ((AccountTextUtilities.mixedSupport057State0002 != this.mixedSupport057State0001) &&
+            (frameRemainderLocal4 = (this.mixedSupport057State0001 == AccountDialogAndChatSupport.mixedSupport057State0004))) {
             integerLocal1 = this.integerState0093 + 1;
             this.integerState0093 = this.integerState0093 + 1;
             if (integerLocal1 != this.integerState0094) {

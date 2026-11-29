@@ -45,7 +45,7 @@ class PacketBuffer extends HashNode {
             throw new IllegalArgumentException("");
           }
           charSequenceLocal2 = (CharSequence) ((Object) stringArgument2);
-          this.position = this.position + MixedSupport022.encodeCp1252(stringArgument2.length(), this.position, -8218, charSequenceLocal2, this.payload, integerArgument1);
+          this.position = this.position + AccountTextUtilities.encodeCp1252(stringArgument2.length(), this.position, -8218, charSequenceLocal2, this.payload, integerArgument1);
           integerLocal3 = this.position;
           this.position = this.position + 1;
           this.payload[integerLocal3] = (byte) 0;
@@ -655,7 +655,7 @@ class PacketBuffer extends HashNode {
           this.position = this.position + 1;
           this.payload[integerLocal2] = (byte) 0;
           charSequenceLocal3 = (CharSequence) ((Object) stringArgument2);
-          this.position = this.position + MixedSupport022.encodeCp1252(stringArgument2.length(), this.position, -8218, charSequenceLocal3, this.payload, 0);
+          this.position = this.position + AccountTextUtilities.encodeCp1252(stringArgument2.length(), this.position, -8218, charSequenceLocal3, this.payload, 0);
           integerLocal4 = this.position;
           this.position = this.position + 1;
           this.payload[integerLocal4] = (byte) 0;

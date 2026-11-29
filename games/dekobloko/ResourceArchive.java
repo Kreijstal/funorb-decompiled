@@ -668,14 +668,14 @@ final class ResourceArchive {
     final static void pollTextEntryDialog(int integerArgument1, int integerArgument2, boolean booleanArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
-        if (null != MixedSupport097.sceneWidgetPart007State0001) {
-          integerLocal1 = MixedSupport097.sceneWidgetPart007State0001.pollReportAction(497, booleanArgument3);
+        if (null != ChatHistoryAndReportState.sceneWidgetPart007State0001) {
+          integerLocal1 = ChatHistoryAndReportState.sceneWidgetPart007State0001.pollReportAction(497, booleanArgument3);
           if (-2 != integerLocal1) {
             if (integerLocal1 != -1) {
-              integerLocal2 = MixedSupport097.sceneWidgetPart007State0001.isReportOptionChecked(5658) ? 1 : 0;
-              WidgetStateStyle.writeAbuseReport(MixedSupport097.sceneWidgetPart007State0001.longState0031, integerArgument1, MixedSupport097.sceneWidgetPart007State0001.getReportedPlayerName((byte) -96), 97, integerLocal2 != 0, integerLocal1);
+              integerLocal2 = ChatHistoryAndReportState.sceneWidgetPart007State0001.isReportOptionChecked(5658) ? 1 : 0;
+              WidgetStateStyle.writeAbuseReport(ChatHistoryAndReportState.sceneWidgetPart007State0001.longState0031, integerArgument1, ChatHistoryAndReportState.sceneWidgetPart007State0001.getReportedPlayerName((byte) -96), 97, integerLocal2 != 0, integerLocal1);
             }
-            MixedSupport097.sceneWidgetPart007State0001 = null;
+            ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
             AccountRegistrationPanel.performAction1598((byte) -76);
           }
         }

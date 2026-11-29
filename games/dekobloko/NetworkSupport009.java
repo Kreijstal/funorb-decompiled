@@ -379,7 +379,7 @@ final class NetworkSupport009 {
             if (MixedSupport053.integerState0273 == 2) {
               EditableTextField.bufferedSocketState0003 = new BufferedSocket((java.net.Socket) (MixedSupport021.asyncTaskState0001.objectState0004), ModalDialog.platformServiceState0001);
               packetBufferLocal9 = new PacketBuffer(13);
-              MixedSupport049.performAction0587(GameDomainSupport003.integerState0278, MixedSupport039.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
+              MixedSupport049.performAction0587(MenuBackgroundState.integerState0278, MixedSupport039.integerState0233, 17, packetBufferLocal9, DisplayNameSelectionPanel.integerState0122);
               packetBufferLocal9.writeByte(true, 15);
               packetBufferLocal9.writeInt(ReturnedShapeUpdate.integerState0880, false);
               EditableTextField.bufferedSocketState0003.enqueueWrite(0, 13, integerArgument1 + 1, packetBufferLocal9.payload);

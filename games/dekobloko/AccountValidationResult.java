@@ -85,7 +85,7 @@ final class AccountValidationResult {
         SecondaryNodeHashTable.booleanState0121 = false;
         MixedSupport051.renderingSupport007State0005 = null;
         MixedSupport033.renderingSupport007State0004 = null;
-        MixedSupport097.renderingSupport007State0007 = null;
+        ChatHistoryAndReportState.renderingSupport007State0007 = null;
         ContentTransitionDialog.renderingSupport007State0002 = null;
         ComponentContainer.renderingSupport007State0006 = null;
         MultiplayerRankingTable.renderingSupport007State0003 = null;

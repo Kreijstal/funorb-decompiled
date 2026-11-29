@@ -154,7 +154,7 @@ final class AnimatedTextPopup extends HashNode {
             integerLocal19 += 8;
           }
           objectLocal17 = EmailLoginCredentials.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerLocal15 & 7];
-          objectLocal18 = MixedSupport047.indexedSpriteArrayState0003[integerLocal19];
+          objectLocal18 = AccountFormSupport.indexedSpriteArrayState0003[integerLocal19];
         }
         integerLocal22 = this.integerArrayState0110[integerArgument12 * this.rgbSpriteState0022.integerState0254 + integerArgument11];
         integerLocal23 = (byte)integerLocal22;

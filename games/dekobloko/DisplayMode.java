@@ -39,7 +39,7 @@ final class DisplayMode {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 == 2 &&
-            !HighscorePlayerNameEntry.computeBoolean1490(MixedSupport034.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
+            !HighscorePlayerNameEntry.computeBoolean1490(MultiplayerSessionState.stringState0164, integerArgument3 ^ 6671, MixedSupport077.longState0029)) {
             return false;
           }
           if (AlternateUsernameLoginCredentials.integerState0596 != 2 &&
@@ -48,7 +48,7 @@ final class DisplayMode {
           }
           if (MixedSupport139.computeBoolean1724((byte) 70)) {
             String stringLocal2 = (String) null;
-            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MixedSupport034.stringState0164, AccountValidationResult.integerState0102, (String) null);
+            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MultiplayerSessionState.stringState0164, AccountValidationResult.integerState0102, (String) null);
           }
           return true;
         }
@@ -66,7 +66,7 @@ final class DisplayMode {
           stackBooleanLocal1 = true;
           stackBooleanLocal2 = !(DropTargetWidgetContainer.integerState0319 <= 0);
           stackBooleanLocal3 = (null != LoginCredentialKind.mixedSupport072State0001);
-          MixedSupport097.renderingSupport007State0007 = PcmPlayerService.computeRenderingSupport0071410(stackBooleanLocal1, stackBooleanLocal2, stackBooleanLocal3, (byte) -61, booleanArgument1);
+          ChatHistoryAndReportState.renderingSupport007State0007 = PcmPlayerService.computeRenderingSupport0071410(stackBooleanLocal1, stackBooleanLocal2, stackBooleanLocal3, (byte) -61, booleanArgument1);
           return;
         }
         DebouncedFieldValidator.booleanState0006 = false;

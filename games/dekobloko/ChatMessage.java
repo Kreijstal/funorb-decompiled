@@ -94,12 +94,12 @@ final class ChatMessage {
         this.longState0021 = MixedSupport036.longState0015;
         this.stringState0244 = QuickChatParameterKind.stringState0456;
         this.stringState0243 = ArchiveIndex.stringState0012;
-        this.integerState0286 = MixedSupport058.integerState0318;
+        this.integerState0286 = ChatHistoryState.integerState0318;
         this.integerState0288 = MixedSupport121.integerState0777;
         if (!booleanArgument1) {
           this.integerArrayState0065 = null;
         } else {
-          this.integerArrayState0065 = MixedSupport034.integerArrayState0043;
+          this.integerArrayState0065 = MultiplayerSessionState.integerArrayState0043;
         }
         this.integerState0290 = BirthDateChatEnableForm.integerState0505;
         this.booleanState0070 = LoginCredentialPayload.booleanState0050;

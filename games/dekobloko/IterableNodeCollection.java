@@ -175,7 +175,7 @@ final class IterableNodeCollection implements Iterable {
               if (integerLocal10 != AccountCreationResultPanel.mixedSupport116State0004.integerState0754) {
                 stackMixedSupport015Local5 = FullscreenCanvas.mixedSupport015State0004;
               } else {
-                stackMixedSupport015Local5 = MixedSupport047.mixedSupport015State0002;
+                stackMixedSupport015Local5 = AccountFormSupport.mixedSupport015State0002;
               }
               mixedSupport015Local15 = stackMixedSupport015Local5;
               if (mixedSupport015Local15 != null) {

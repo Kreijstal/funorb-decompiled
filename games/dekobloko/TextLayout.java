@@ -158,7 +158,7 @@ abstract class TextLayout {
         }
         if (null != NodeDeque.resourceArchiveState0025) {
           if (!NodeDeque.resourceArchiveState0025.ensureIndexLoaded((byte) 121)) {
-            return MixedSupport037.stringState0174;
+            return ClientStartupRouteState.stringState0174;
           }
           return GameBoardSet.stringState0137;
         }

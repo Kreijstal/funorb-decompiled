@@ -31,7 +31,7 @@ final class LoginCredentials {
         String stringLocal2 = null;
         long longLocal3 = 0L;
         try {
-          MixedSupport137.booleanState0209 = true;
+          MenuTransitionTimer.booleanState0209 = true;
           if (integerArgument2 != 0) {
             integerArrayState0115 = (int[]) null;
           }
@@ -110,11 +110,11 @@ final class LoginCredentials {
 
     final static SceneWidget computeSceneWidget0795(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          return MixedSupport047.sceneWidgetPart008State0003.sceneWidgetState0090;
+          return AccountFormSupport.sceneWidgetPart008State0003.sceneWidgetState0090;
         }
         ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
         LoginCredentials.computeMusicTrack0793(true, (SoundCache) null, 58, 53, (ResourceArchive) null);
-        return MixedSupport047.sceneWidgetPart008State0003.sceneWidgetState0090;
+        return AccountFormSupport.sceneWidgetPart008State0003.sceneWidgetState0090;
     }
 
     static long bitwiseAnd(long longArgument1, long longArgument2) {

@@ -95,7 +95,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (MixedSupport033.keyboardInputHandlerState0001 == null) {
             return;
           }
-          MixedSupport093.integerState0569 = 0;
+          LobbyLabelsAndMode.integerState0569 = 0;
           integerLocal1 = keyEventArgument1.getKeyCode();
           if (0 <= integerLocal1 &&
             integerLocal1 < DualNode.integerArrayState0018.length) {
@@ -106,12 +106,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             integerLocal1 = -1;
           }
-          if (MixedSupport147.integerState0933 >= 0 &&
+          if (LoginProgressSupport.integerState0933 >= 0 &&
             integerLocal1 >= 0) {
-            WeightedObjectCache.integerArrayState0141[MixedSupport147.integerState0933] = integerLocal1;
-            MixedSupport147.integerState0933 = MixedSupport147.integerState0933 + 1 & 127;
-            if (MixedSupport147.integerState0933 == PcmPlayerService.integerState0685) {
-              MixedSupport147.integerState0933 = -1;
+            WeightedObjectCache.integerArrayState0141[LoginProgressSupport.integerState0933] = integerLocal1;
+            LoginProgressSupport.integerState0933 = LoginProgressSupport.integerState0933 + 1 & 127;
+            if (LoginProgressSupport.integerState0933 == PcmPlayerService.integerState0685) {
+              LoginProgressSupport.integerState0933 = -1;
             }
           }
           if (integerLocal1 >= 0) {
@@ -156,7 +156,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public final synchronized void focusLost(java.awt.event.FocusEvent focusEventArgument1) {
         try {
           if (null != MixedSupport033.keyboardInputHandlerState0001) {
-            MixedSupport147.integerState0933 = -1;
+            LoginProgressSupport.integerState0933 = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "n.focusLost(" + (focusEventArgument1 != null ? "{...}" : "null") + ')');
@@ -194,7 +194,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException caughtExceptionLocal6 = null;
         try {
           if (MixedSupport033.keyboardInputHandlerState0001 != null) {
-            MixedSupport093.integerState0569 = 0;
+            LobbyLabelsAndMode.integerState0569 = 0;
             integerLocal2 = keyEventArgument1.getKeyCode();
             if (integerLocal2 >= 0 &&
               integerLocal2 < DualNode.integerArrayState0018.length) {
@@ -202,12 +202,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               integerLocal2 = -1;
             }
-            if (MixedSupport147.integerState0933 >= 0 &&
+            if (LoginProgressSupport.integerState0933 >= 0 &&
               integerLocal2 >= 0) {
-              WeightedObjectCache.integerArrayState0141[MixedSupport147.integerState0933] = ~integerLocal2;
-              MixedSupport147.integerState0933 = 127 & MixedSupport147.integerState0933 + 1;
-              if (PcmPlayerService.integerState0685 == MixedSupport147.integerState0933) {
-                MixedSupport147.integerState0933 = -1;
+              WeightedObjectCache.integerArrayState0141[LoginProgressSupport.integerState0933] = ~integerLocal2;
+              LoginProgressSupport.integerState0933 = 127 & LoginProgressSupport.integerState0933 + 1;
+              if (PcmPlayerService.integerState0685 == LoginProgressSupport.integerState0933) {
+                LoginProgressSupport.integerState0933 = -1;
               }
             }
           }
@@ -250,7 +250,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           integerLocal1 = GameDomainSupport001.integerState0052;
           if (0 < integerLocal1) {
             if (integerLocal1 == 1) {
-              MixedSupport029.stringState0148 = MixedSupport002.stringState0005;
+              MixedSupport029.stringState0148 = AccountNameState.stringState0005;
             } else {
               MixedSupport029.stringState0148 = NodeHashTableIterator.substituteIndexedPlaceholders(87, EmailValidationError.stringState0274, new String[]{Integer.toString(integerLocal1)});
             }

@@ -473,7 +473,7 @@ final class GameAssets {
           }
           byteArrayLocal14 = GameTextResources.readNamedGameText(-68, "loading_backgrounds");
           if (null != byteArrayLocal14) {
-            MixedSupport045.stringState0192 = MarkerSliderPainter.computeString1370(byteArrayLocal14, 2);
+            EmailDomainLabelValidator.stringState0192 = MarkerSliderPainter.computeString1370(byteArrayLocal14, 2);
           }
           byteArrayLocal15 = GameTextResources.readNamedGameText(-75, "mp_x_players_wanttodraw");
           if (byteArrayLocal15 != null) {
@@ -636,7 +636,7 @@ final class GameAssets {
           }
           byteArrayLocal54 = GameTextResources.readNamedGameText(-33, "fruit");
           if (null != byteArrayLocal54) {
-            MixedSupport137.stringState0588 = MarkerSliderPainter.computeString1370(byteArrayLocal54, 2);
+            MenuTransitionTimer.stringState0588 = MarkerSliderPainter.computeString1370(byteArrayLocal54, 2);
           }
           byteArrayLocal55 = GameTextResources.readNamedGameText(-90, "animals");
           if (null != byteArrayLocal55) {

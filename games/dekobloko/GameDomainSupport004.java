@@ -126,7 +126,7 @@ final class GameDomainSupport004 {
           resourceArchiveArgument3.booleanState0088 = false;
           resourceArchiveArgument3.integerState0350 = 0;
           ReturnedShapeCache.mixedSupport032State0001 = new QuickChatCategoryArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3);
-          AccountCreationResultPanel.networkSupport012State0001 = new QuickChatPhraseArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3, new MixedSupport045());
+          AccountCreationResultPanel.networkSupport012State0001 = new QuickChatPhraseArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3, new EmailDomainLabelValidator());
           mixedSupport003Local10 = NanoFrameTimer.computeMixedSupport0030383((byte) 124);
           if (mixedSupport003Local10 == null) {
             throwableLocal15 = (Throwable) null;
@@ -135,7 +135,7 @@ final class GameDomainSupport004 {
           }
           EmailValidationError.performAction0769(mixedSupport003Local10, -1);
           bitmapFontLocal16 = (BitmapFont) null;
-          MixedSupport040.sceneWidgetState0031 = MixedSupport143.computeSceneWidget1779(2245737, 1513239, 0, 8947848, 5138823, 1127256, 65793, 65793, 4020342, 1513239, 65793, -24447, (BitmapFont) null);
+          ClientNoticeAndMenuFrameState.sceneWidgetState0031 = MixedSupport143.computeSceneWidget1779(2245737, 1513239, 0, 8947848, 5138823, 1127256, 65793, 65793, 4020342, 1513239, 65793, -24447, (BitmapFont) null);
           NodeDequeCursor.sceneWidgetState0103 = MixedSupport143.computeSceneWidget1779(0, 0, 16764006, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);
           ArchiveIndex.sceneWidgetState0001 = MixedSupport143.computeSceneWidget1779(0, 0, 16777215, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);
           integerLocal11 = SoftwareRaster.integerState0285;
@@ -147,7 +147,7 @@ final class GameDomainSupport004 {
             SoftwareRaster.drawVerticalLine(integerLocal1, integerLocal1 + 1, 14 - (integerLocal1 << 1), 16777215);
           }
           SoftwareRaster.setRasterBuffer(integerArrayLocal17, integerLocal11, integerLocal12);
-          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.buildQuickChatCategoryMenu(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, MixedSupport040.sceneWidgetState0031, 0);
+          GameplayControls.sceneWidgetPart005State0003 = MixedSupport079.buildQuickChatCategoryMenu(ArchiveIndex.sceneWidgetState0001, NodeDequeCursor.sceneWidgetState0103, mixedSupport003Local10, ClientNoticeAndMenuFrameState.sceneWidgetState0031, 0);
           if (byteArgument1 <= 61) {
             return;
           }

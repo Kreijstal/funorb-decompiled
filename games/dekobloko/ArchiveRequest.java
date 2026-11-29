@@ -57,7 +57,7 @@ abstract class ArchiveRequest extends DualNode {
             objectLocal5 = ModalDialog.stringState0059;
           }
           if (null != objectLocal5) {
-            MultiplayerRankingTable.performAction0298((String) null, 0, RememberedLoginMethod.integerState0332, (String) (objectLocal5), -24503);
+            MultiplayerRankingTable.setChatHeaderText((String) null, 0, RememberedLoginMethod.integerState0332, (String) (objectLocal5), -24503);
           } else {
             stringLocal6 = AppletSessionCookie.stringState0372;
             stringLocal6 = MarkerSliderWidget.computeString0079(107, stringLocal6);
@@ -130,12 +130,12 @@ abstract class ArchiveRequest extends DualNode {
                 }
               }
             }
-            MultiplayerRankingTable.performAction0298(stringLocal9, integerLocal11, ConfirmedEmailAvailabilityValidator.integerArrayState0207[integerLocal10], stringLocal8 + BitmapFont.escapeMarkup(DialogMessagePane.stringBuilderState0001.toString()), -24503);
+            MultiplayerRankingTable.setChatHeaderText(stringLocal9, integerLocal11, ConfirmedEmailAvailabilityValidator.integerArrayState0207[integerLocal10], stringLocal8 + BitmapFont.escapeMarkup(DialogMessagePane.stringBuilderState0001.toString()), -24503);
             if (!LoginCredentials.booleanState0085) {
               ContextualClientException.sceneWidgetState0057.booleanState0218 = false;
             }
             if (ContextualClientException.sceneWidgetState0057.booleanState0218) {
-              objectLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(126, MixedSupport137.stringState0590, new String[]{stringLocal6, MixedSupport029.stringState0149});
+              objectLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(126, MenuTransitionTimer.stringState0590, new String[]{stringLocal6, MixedSupport029.stringState0149});
             }
           }
           integerLocal7 = 125 % ((30 - integerArgument1) / 41);

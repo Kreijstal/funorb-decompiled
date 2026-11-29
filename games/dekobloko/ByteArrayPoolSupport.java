@@ -90,11 +90,11 @@ final class ByteArrayPoolSupport {
         byte[] byteArrayLocal9;
         byte[] byteArrayLocal10;
         if (integerArgument2 == 100 &&
-          MixedSupport107.integerState0684 > 0) {
-          integerLocal1 = MixedSupport107.integerState0684 - 1;
-          MixedSupport107.integerState0684 = MixedSupport107.integerState0684 - 1;
+          AccountDialogAndChatSupport.integerState0684 > 0) {
+          integerLocal1 = AccountDialogAndChatSupport.integerState0684 - 1;
+          AccountDialogAndChatSupport.integerState0684 = AccountDialogAndChatSupport.integerState0684 - 1;
           byteArrayLocal7 = ArchiveProvider.byteArrayArrayState0006[integerLocal1];
-          ArchiveProvider.byteArrayArrayState0006[MixedSupport107.integerState0684] = null;
+          ArchiveProvider.byteArrayArrayState0006[AccountDialogAndChatSupport.integerState0684] = null;
           return byteArrayLocal7;
         }
         if (integerArgument2 == 5000 &&

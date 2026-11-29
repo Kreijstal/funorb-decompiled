@@ -54,7 +54,7 @@ final class RasterStateSnapshot extends HashNode {
         RuntimeException runtimeExceptionLocal10 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          stringLocal2 = MixedSupport107.computeString1407(booleanArgument1, (byte) 19, charSequenceArgument2);
+          stringLocal2 = AccountDialogAndChatSupport.getDisplayNameFormatError(booleanArgument1, (byte) 19, charSequenceArgument2);
           if (stringLocal2 != null) {
             stackStringLocal4 = stringLocal2;
             return stackStringLocal4;

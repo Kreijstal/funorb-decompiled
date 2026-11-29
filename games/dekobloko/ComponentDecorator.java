@@ -421,7 +421,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                       MixedSupport117.performAction1526(stringLocal30, (int[]) null, 101, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetPart008State0005, sceneWidgetPart014Local21, (String) null, 0L, -1, -1);
                       objectLocal19 = sceneWidgetPart014Local21;
                       if (sceneWidgetPart014Local21.stringState0604 != null &&
-                        !MixedSupport147.computeBoolean1810(-103, SceneWidget.mixedSupport099State0001.stringState0418) &&
+                        !LoginProgressSupport.isActivePrivateChatRecipient(-103, SceneWidget.mixedSupport099State0001.stringState0418) &&
                         !RasterStateSnapshot.booleanState0221) {
                         if (!PacketBuffer.booleanState0228) {
                           mixedSupport099Local31 = SceneWidget.mixedSupport099State0001;
@@ -453,7 +453,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
               if (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
                 break;
               }
-              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, MixedSupport040.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
+              MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, ClientNoticeAndMenuFrameState.stringState0180, MixedSupport005.sceneWidgetState0002, StrongObjectCacheEntry.sceneWidgetState0125, StrongObjectCacheEntry.sceneWidgetState0125);
               ArchiveProvider.integerState0555 = 1;
               break;
             }

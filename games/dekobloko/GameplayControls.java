@@ -376,7 +376,7 @@ final class GameplayControls {
           if (integerArgument2 != 14) {
             return null;
           }
-          stackStringLocal9 = NodeHashTableIterator.substituteIndexedPlaceholders(119, MixedSupport097.stringState0412, new String[]{stringArgument1});
+          stackStringLocal9 = NodeHashTableIterator.substituteIndexedPlaceholders(119, ChatHistoryAndReportState.stringState0412, new String[]{stringArgument1});
           return stackStringLocal9;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal13 = caughtParameterLocal14;

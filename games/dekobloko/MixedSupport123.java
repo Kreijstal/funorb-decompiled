@@ -97,7 +97,7 @@ final class MixedSupport123 {
         RegistrationAgreementPane.stringArrayState0021[6] = MixedSupport073.stringState0321;
         if (byteArgument1 <= -30) {
           RegistrationAgreementPane.stringArrayState0021[5] = RichTextLayout.stringState0135;
-          RegistrationAgreementPane.stringArrayState0021[0] = MixedSupport137.stringState0588;
+          RegistrationAgreementPane.stringArrayState0021[0] = MenuTransitionTimer.stringState0588;
           QuickChatCategory.stringArrayState0001[QuickChatCategory.stringArrayState0001.length - 2] = AccountValidationRequest.stringState0522;
           QuickChatCategory.stringArrayState0001[-1 + QuickChatCategory.stringArrayState0001.length] = StandardContentDialog.stringState0426;
           return;

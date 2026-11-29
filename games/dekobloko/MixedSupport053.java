@@ -34,7 +34,7 @@ final class MixedSupport053 extends HashNode {
         String stringLocal15 = null;
         PlayerContextMenu mixedSupport099Local16 = null;
         try {
-          MixedSupport117.performAction1526((String) null, (int[]) null, 105, MixedSupport047.sceneWidgetPart008State0003, sceneWidgetPart013Argument3, (String) null, 0L, -1, sceneWidgetPart013Argument3.getRoomId(-88));
+          MixedSupport117.performAction1526((String) null, (int[]) null, 105, AccountFormSupport.sceneWidgetPart008State0003, sceneWidgetPart013Argument3, (String) null, 0L, -1, sceneWidgetPart013Argument3.getRoomId(-88));
           if (sceneWidgetPart013Argument3.booleanState0204 && (2 == sceneWidgetPart013Argument3.integerState0845 ||
             !(PasswordValidator.integerState0776 < 2))) {
             mixedSupport099Local10 = SceneWidget.mixedSupport099State0001;
