@@ -491,12 +491,12 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static void a(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
+    final static void initializeStartupLogoResources(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
           BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.d(-31137) / 1000;
-          fd.a((byte) -103, param3);
+          fd.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
-          cd.a((byte) 127, param3);
+          cd.loadLogoFinalFrame((byte) 127, param3);
           tl.a(false);
           ie.b(540);
           if (param0 > -121) {

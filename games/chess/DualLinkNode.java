@@ -20,7 +20,7 @@ class DualLinkNode extends IntrusiveNode {
     final static dm a(boolean param0, String param1, byte param2, String param3, long param4) {
         RuntimeException var6 = null;
         sk stackIn_5_0 = null;
-        ec stackIn_7_0 = null;
+        PasswordLoginCredentials stackIn_7_0 = null;
         ph stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -31,7 +31,7 @@ class DualLinkNode extends IntrusiveNode {
         try {
           if (param4 == 0L &&
             param3 != null) {
-            stackIn_7_0 = new ec(param3, param1);
+            stackIn_7_0 = new PasswordLoginCredentials(param3, param1);
             return (dm) ((Object) stackIn_7_0);
           }
           if (param0) {
@@ -39,7 +39,7 @@ class DualLinkNode extends IntrusiveNode {
             return (dm) ((Object) stackIn_5_0);
           }
           if (param2 <= 32) {
-            DualLinkNode.a(true, -31, (byte) -69, false);
+            DualLinkNode.drawCurrentChessScreen(true, -31, (byte) -69, false);
           }
           stackIn_11_0 = new ph(param4, param1);
           return (dm) ((Object) stackIn_11_0);
@@ -76,7 +76,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, int param1, byte param2, boolean param3) {
+    final static void drawCurrentChessScreen(boolean param0, int param1, byte param2, boolean param3) {
         int var4;
         int var5;
         int stackIn_14_0 = 0;
@@ -133,7 +133,7 @@ class DualLinkNode extends IntrusiveNode {
                     DebouncedFieldValidator.a(stackIn_99_0, stackIn_100_1);
                   }
                 } else {
-                  ClientContextException.field_e[param1].d((byte) 59);
+                  ClientContextException.field_e[param1].drawChessScreen((byte) 59);
                   if (param1 == 3) {
                     if (ArchiveSourceManager.field_i) {
                       stackIn_112_0 = (!SingleChildWidgetContainer.field_L) ? 0 : 1;
@@ -171,7 +171,7 @@ class DualLinkNode extends IntrusiveNode {
                     if (param2 == -86) {
                       return;
                     }
-                    DualLinkNode.a(true, -111, (byte) 19, true);
+                    DualLinkNode.drawCurrentChessScreen(true, -111, (byte) 19, true);
                     return;
                   }
                   if (ArchiveSourceManager.field_i) {
@@ -184,11 +184,11 @@ class DualLinkNode extends IntrusiveNode {
                   stackIn_44_1 = (param3) && (ChessMatchStatsSubmission.a(true)) && (var4 == 0);
                   DebouncedFieldValidator.a(stackIn_43_0, stackIn_44_1);
                   if (param2 != -86) {
-                    DualLinkNode.a(true, -111, (byte) 19, true);
+                    DualLinkNode.drawCurrentChessScreen(true, -111, (byte) 19, true);
                   }
                   return;
                 }
-                ClientContextException.field_e[param1].d((byte) 59);
+                ClientContextException.field_e[param1].drawChessScreen((byte) 59);
                 if (param1 == 3) {
                   if (ArchiveSourceManager.field_i) {
                     stackIn_58_0 = (!SingleChildWidgetContainer.field_L) ? 0 : 1;
@@ -207,7 +207,7 @@ class DualLinkNode extends IntrusiveNode {
         if (param2 == -86) {
           return;
         }
-        DualLinkNode.a(true, -111, (byte) 19, true);
+        DualLinkNode.drawCurrentChessScreen(true, -111, (byte) 19, true);
     }
 
     final void setSecondaryKey(long param0, byte param1) {

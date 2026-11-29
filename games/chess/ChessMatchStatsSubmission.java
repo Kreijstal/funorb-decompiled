@@ -142,7 +142,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         }
     }
 
-    final static void a(RgbSprite[][] param0, byte[] param1, int[] param2, ResourceArchive param3, byte[] param4, int param5, IndexedSprite[] param6, int param7, String[] param8, String[][] param9, int[] param10, int param11, RgbSprite[][] param12, ResourceArchive param13, ResourceArchive param14, boolean param15, String[][] param16) {
+    final static void configureLobbyInterfaceResources(RgbSprite[][] param0, byte[] param1, int[] param2, ResourceArchive param3, byte[] param4, int param5, IndexedSprite[] param6, int param7, String[] param8, String[][] param9, int[] param10, int param11, RgbSprite[][] param12, ResourceArchive param13, ResourceArchive param14, boolean param15, String[][] param16) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -339,17 +339,17 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
         field_r = new int[12];
         field_k = new int[12];
         field_m = new int[12];
-        sa.a(new int[]{0, 1, 14, 15, 5, 26, 3, 16, 4, 13}, 455, 27, 170, 0, 185, 27690);
-        sa.a(new int[]{2, 14, 15, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
-        sa.a(new int[]{2, 14, 15, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
-        sa.a(new int[]{32, 35, 11}, 208, 25, 133, 3, 31, 27690);
-        sa.a(new int[]{17, 6}, 440, 27, 410, 4, 200, 27690);
-        sa.a(new int[]{19, 20, 21, 22, 23, 24, 25, 35, 35, 7}, 620, 27, 155, 5, 485, 27690);
-        sa.a(new int[]{17, 7}, 420, 27, 410, 6, 220, 27690);
-        sa.a(new int[]{17, 18}, 540, 27, 170, 7, 50, 27690);
-        sa.a(new int[]{6}, 590, 27, 400, 8, 500, 27690);
-        sa.a(new int[]{30, 28, 29, 27, 31}, 480, 27, 200, 9, 160, 27690);
-        sa.a(new int[]{32, 35, 6}, 208, 25, 133, 10, 31, 27690);
-        sa.a(new int[]{37, 14, 15, 26, 4, 11}, 540, 27, 190, 11, 50, 27690);
+        sa.setChessScreenMenuLayout(new int[]{0, 1, 14, 15, 5, 26, 3, 16, 4, 13}, 455, 27, 170, 0, 185, 27690);
+        sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
+        sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
+        sa.setChessScreenMenuLayout(new int[]{32, 35, 11}, 208, 25, 133, 3, 31, 27690);
+        sa.setChessScreenMenuLayout(new int[]{17, 6}, 440, 27, 410, 4, 200, 27690);
+        sa.setChessScreenMenuLayout(new int[]{19, 20, 21, 22, 23, 24, 25, 35, 35, 7}, 620, 27, 155, 5, 485, 27690);
+        sa.setChessScreenMenuLayout(new int[]{17, 7}, 420, 27, 410, 6, 220, 27690);
+        sa.setChessScreenMenuLayout(new int[]{17, 18}, 540, 27, 170, 7, 50, 27690);
+        sa.setChessScreenMenuLayout(new int[]{6}, 590, 27, 400, 8, 500, 27690);
+        sa.setChessScreenMenuLayout(new int[]{30, 28, 29, 27, 31}, 480, 27, 200, 9, 160, 27690);
+        sa.setChessScreenMenuLayout(new int[]{32, 35, 6}, 208, 25, 133, 10, 31, 27690);
+        sa.setChessScreenMenuLayout(new int[]{37, 14, 15, 26, 4, 11}, 540, 27, 190, 11, 50, 27690);
     }
 }

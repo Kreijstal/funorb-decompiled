@@ -27,7 +27,7 @@ final class jj {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            de.a(var1, (byte) 67);
+            ChessScreenTransitionSupport.a(var1, (byte) 67);
             EditableTextField.field_U.backpatchByteLength(var1.position - var2, -1);
           }
           return;

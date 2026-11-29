@@ -278,7 +278,7 @@ final class IntrusiveDeque {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
         if (sl.field_a >= 150) {
           v.field_i.drawWithOpacity(15 + var3, var4 + 10, var5);
         } else {

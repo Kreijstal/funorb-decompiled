@@ -3,7 +3,7 @@
  */
 final class ie {
     static int field_a;
-    static le field_b;
+    static NineSlicePanelSprites field_b;
     static String field_c;
 
     public static void resetStaticState(int param0) {
@@ -46,7 +46,7 @@ final class ie {
           }
           tg.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ie.C(" + param0 + ')');
         }

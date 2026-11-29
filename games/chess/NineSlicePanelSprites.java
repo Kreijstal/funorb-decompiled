@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le {
+final class NineSlicePanelSprites {
     static ci field_e;
     static jd field_g;
     private RgbSprite[] field_a;
@@ -22,7 +22,7 @@ final class le {
           try {
             try {
               if (param0 < 107) {
-                le.a(96);
+                NineSlicePanelSprites.a(96);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
               param1.getAppletContext().showDocument(rh.a(var2, param1, (byte) -87), "_top");
@@ -51,7 +51,7 @@ final class le {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3, int param4) {
+    final void drawNineSlicePanelFrame(int param0, int param1, int param2, boolean param3, int param4) {
         try {
           LogoMeshData.a(param4, this.field_a, param1, param0, 24599, param2);
           if (!param3) {
@@ -92,7 +92,7 @@ final class le {
           }
           if (vk.field_g == 2 &&
             !jd.b((byte) 75)) {
-            boolean decompiledSharedTail0 = !(RichTextLayout.a(ec.field_f, 75));
+            boolean decompiledSharedTail0 = !(RichTextLayout.a(PasswordLoginCredentials.field_f, 75));
             if (!decompiledSharedTail0) {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(el.field_x, new String[]{FullscreenNoticeType.field_c}, (byte) -57);
               decompiledSharedTail0 = (var10 != 0);
@@ -216,7 +216,7 @@ final class le {
         }
     }
 
-    le(RgbSprite[] param0) {
+    NineSlicePanelSprites(RgbSprite[] param0) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -243,7 +243,7 @@ final class le {
         String stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         boolean stackIn_17_2 = false;
-        le stackIn_24_0 = null;
+        NineSlicePanelSprites stackIn_24_0 = null;
         int stackIn_33_0 = 0;
         int stackIn_33_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -256,7 +256,7 @@ final class le {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        le var9 = null;
+        NineSlicePanelSprites var9 = null;
         int var10 = 0;
         var10 = Chess.field_G;
         try {
@@ -268,7 +268,7 @@ final class le {
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var3 < bd.field_e.length)))) {
-            var4 = ec.field_l[var3];
+            var4 = PasswordLoginCredentials.field_l[var3];
             stackIn_33_0 = 0;
             stackIn_33_1 = var4;
             if (var10 == 0) {
@@ -296,7 +296,7 @@ final class le {
                 var9 = stackIn_24_0;
                 var2 = var2 + UiWidget.field_z;
                 if (var9 != null) {
-                  var9.a(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (fh.field_e << 1) + ug.field_a, true, var2);
+                  var9.drawNineSlicePanelFrame(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (fh.field_e << 1) + ug.field_a, true, var2);
                 }
                 var2 = var2 + fh.field_e;
               }

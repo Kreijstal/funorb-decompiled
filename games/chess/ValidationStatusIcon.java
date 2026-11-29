@@ -146,7 +146,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
             var16.drawRotatedAboutBilinear(112, 144, var16.field_v << 4, var16.field_u << 4, -this.field_N << 10, 4096);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             ca.field_a.drawAdditive(var5 - var16.field_v, var6 - var16.field_u, 256);
             return;
           }
@@ -176,7 +176,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             tl.a((byte) -67, ca.field_a);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_v << 4, var15.field_u << 4, -this.field_N << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ca.field_a.drawAdditive(var5 - var15.field_v, var6 - var15.field_u, 256);
           return;
         }
@@ -210,7 +210,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var20.drawRotatedAboutBilinear(112, 144, var20.field_v << 4, var20.field_u << 4, -this.field_N << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ca.field_a.drawAdditive(var5Lifetime1 - var20.field_v, var6Lifetime1 - var20.field_u, 256);
           return;
         }
@@ -244,7 +244,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
         }
         var19.drawRotatedAboutBilinear(112, 144, var19.field_v << 4, var19.field_u << 4, -this.field_N << 10, 4096);
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
         ca.field_a.drawAdditive(var5Lifetime1 - var19.field_v, var6Lifetime1 - var19.field_u, 256);
     }
 

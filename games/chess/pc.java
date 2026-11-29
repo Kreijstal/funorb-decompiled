@@ -955,7 +955,7 @@ final class pc extends ci {
               }
               var8.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(pa.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
             }
-            ec.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
+            PasswordLoginCredentials.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
           }
           stackIn_184_0 = ModalDialogHost.field_T;
           stackIn_185_1 = (param0) && (!param3) && (!jh.field_a);

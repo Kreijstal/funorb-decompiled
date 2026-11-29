@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class ChessTextAndInterfaceSupport {
     static String field_c;
     static SoftwareModelMesh[] field_b;
     static String field_a;
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadLocalizedChessText(int param0, ResourceArchive param1) {
         RuntimeException stackIn_315_0 = null;
         StringBuilder stackIn_315_1 = null;
         String stackIn_316_2 = null;
@@ -323,7 +323,7 @@ final class q {
           }
           var2Lifetime55 = vh.a((byte) 121, "MENU_TEXT_ROOK");
           if (var2Lifetime55 != null) {
-            ec.field_g = ad.a(-29410, var2Lifetime55);
+            PasswordLoginCredentials.field_g = ad.a(-29410, var2Lifetime55);
           }
           var2Lifetime56 = vh.a((byte) 81, "MENU_TEXT_KNIGHT");
           if (var2Lifetime56 != null) {
@@ -442,7 +442,7 @@ final class q {
           }
           var2Lifetime84 = vh.a((byte) 66, "PLAYERNAME_YOUR_FRIEND");
           if (null != var2Lifetime84) {
-            mm.field_c = ad.a(-29410, var2Lifetime84);
+            ChessBoardAndInterfaceAssets.field_c = ad.a(-29410, var2Lifetime84);
           }
           var2Lifetime85 = vh.a((byte) 119, "_2D_MODE");
           if (var2Lifetime85 != null) {
@@ -573,7 +573,7 @@ final class q {
           field_a = null;
           field_c = null;
           if (param0 != 5) {
-            q.a((CharSequence) null, (byte) 34);
+            ChessTextAndInterfaceSupport.a((CharSequence) null, (byte) 34);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "q.C(" + param0 + ')');
@@ -648,7 +648,7 @@ final class q {
             }
           }
           if (param0 != -6844) {
-            q.a((CharSequence) null, (byte) 55);
+            ChessTextAndInterfaceSupport.a((CharSequence) null, (byte) 55);
           }
           var4_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -679,7 +679,7 @@ final class q {
           if (var4 != null) {
             ce.a(var4, -90);
           }
-          var5_ref = le.b((byte) 93);
+          var5_ref = NineSlicePanelSprites.b((byte) 93);
           if (var5_ref != null) {
             pc.field_Mb = var5_ref;
           }

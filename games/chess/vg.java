@@ -169,7 +169,7 @@ final class vg {
                       }
                     }
                   }
-                  pc.field_Mb = "<col=A00000>" + sk.field_q + "<br>" + mm.field_b + (String) (var9);
+                  pc.field_Mb = "<col=A00000>" + sk.field_q + "<br>" + ChessBoardAndInterfaceAssets.field_b + (String) (var9);
                 }
               }
             } else {

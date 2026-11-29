@@ -30,7 +30,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         MusicPatchPcmStream.field_t[19] = SingleChildWidgetContainer.field_K;
         MusicPatchPcmStream.field_t[15] = va.field_e;
         if (param0 == 6) {
-          MusicPatchPcmStream.field_t[21] = le.field_b;
+          MusicPatchPcmStream.field_t[21] = NineSlicePanelSprites.field_b;
           MusicPatchPcmStream.field_t[7] = SecondaryNodeDequeIterator.field_e;
           MusicPatchPcmStream.field_t[18] = SingleChildWidgetContainer.field_J;
           MusicPatchPcmStream.field_t[16] = InteractiveWidget.field_G;
@@ -38,7 +38,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         field_Eb = (String) null;
-        MusicPatchPcmStream.field_t[21] = le.field_b;
+        MusicPatchPcmStream.field_t[21] = NineSlicePanelSprites.field_b;
         MusicPatchPcmStream.field_t[7] = SecondaryNodeDequeIterator.field_e;
         MusicPatchPcmStream.field_t[18] = SingleChildWidgetContainer.field_J;
         MusicPatchPcmStream.field_t[16] = InteractiveWidget.field_G;
@@ -211,14 +211,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           ProgressMessageDialog.m(-26);
           if (null != ArchiveProvider.field_d) {
             ArchiveProvider.field_d.closeDialog((byte) -113);
-            var3 = ec.e((byte) -64);
+            var3 = PasswordLoginCredentials.getAccountIdentifierWithFallback((byte) -64);
             ResourceArchive.field_b = new LoginPanel(var3, (String) null, true, false, false);
             jh.field_e.showDialog(nj.field_w, (byte) -46);
             nj.field_w.replaceContent(ResourceArchive.field_b, 88);
             nj.field_w.finishResize((byte) -126);
             return;
           }
-          var2 = ec.e((byte) -64);
+          var2 = PasswordLoginCredentials.getAccountIdentifierWithFallback((byte) -64);
           ResourceArchive.field_b = new LoginPanel(var2, (String) null, true, false, false);
           jh.field_e.showDialog(nj.field_w, (byte) -46);
           nj.field_w.replaceContent(ResourceArchive.field_b, 88);
@@ -226,7 +226,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (null == ArchiveProvider.field_d) {
-          var5 = ec.e((byte) -64);
+          var5 = PasswordLoginCredentials.getAccountIdentifierWithFallback((byte) -64);
           ResourceArchive.field_b = new LoginPanel(var5, (String) null, true, false, false);
           jh.field_e.showDialog(nj.field_w, (byte) -46);
           nj.field_w.replaceContent(ResourceArchive.field_b, 88);
@@ -234,7 +234,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         ArchiveProvider.field_d.closeDialog((byte) -113);
-        String var4 = ec.e((byte) -64);
+        String var4 = PasswordLoginCredentials.getAccountIdentifierWithFallback((byte) -64);
         ResourceArchive.field_b = new LoginPanel(var4, (String) null, true, false, false);
         jh.field_e.showDialog(nj.field_w, (byte) -46);
         nj.field_w.replaceContent(ResourceArchive.field_b, 88);

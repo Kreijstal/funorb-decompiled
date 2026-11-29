@@ -312,7 +312,7 @@ class EditableTextField extends InteractiveWidget {
           var3_int = 0;
           var4 = id.field_c;
           while (var3_int < bd.field_e.length) {
-            var5 = ec.field_l[var3_int];
+            var5 = PasswordLoginCredentials.field_l[var3_int];
             if (var5 < 0) {
               var4 = var4 + MusicPatchNode.field_r;
             } else {

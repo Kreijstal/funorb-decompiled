@@ -49,7 +49,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitIndexed(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    final void c(int param0, int param1, int param2, int param3) {
+    final void drawScaled(int param0, int param1, int param2, int param3) {
         int var13 = 0;
         int var15 = 0;
         int var5 = this.field_k;
@@ -106,7 +106,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_d, this.field_p, this.field_o, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
-    final void c(int param0, int param1) {
+    final void drawQuarterSizeAveraged(int param0, int param1) {
         int var9 = 0;
         int var10 = 0;
         int var16 = 0;
@@ -436,7 +436,7 @@ final class IndexedSprite extends IndexedSpriteState {
         return this.field_p[param3 * this.field_k + param2] != 0 ? true : false;
     }
 
-    final void b(int param0, int param1) {
+    final void drawOpaque(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;

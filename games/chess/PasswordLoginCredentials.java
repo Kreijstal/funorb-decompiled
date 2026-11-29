@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec extends dm {
+final class PasswordLoginCredentials extends dm {
     private String field_h;
     private String field_k;
     static ug field_i;
@@ -12,7 +12,7 @@ final class ec extends dm {
     static String field_f;
     static String field_g;
 
-    final static String e(byte param0) {
+    final static String getAccountIdentifierWithFallback(byte param0) {
         String var1;
         String var1Lifetime1;
         if (param0 <= -42) {
@@ -28,7 +28,7 @@ final class ec extends dm {
           }
           return var1;
         }
-        ec.clearStaticReferences((byte) 58);
+        PasswordLoginCredentials.clearStaticReferences((byte) 58);
         var1Lifetime1 = "";
         if (null != ResourceArchive.field_b) {
           var1Lifetime1 = ResourceArchive.field_b.getAccountIdentifier((byte) 52);
@@ -42,7 +42,7 @@ final class ec extends dm {
         return var1Lifetime1;
     }
 
-    final static int c(byte param0) {
+    final static int getBoardVerticalOffset(byte param0) {
         int var2 = 0;
         ChessMatchSession var1 = AccountNameAvailabilityValidator.i(param0 ^ -23115);
         int var2Lifetime1;
@@ -80,7 +80,7 @@ final class ec extends dm {
         field_d = null;
     }
 
-    final static boolean a(byte param0, int param1, int param2, boolean param3) {
+    final static boolean rankingRowPrecedes(byte param0, int param1, int param2, boolean param3) {
         int var4;
         int var5;
         int var6;
@@ -150,7 +150,7 @@ final class ec extends dm {
         }
     }
 
-    ec(String param0, String param1) {
+    PasswordLoginCredentials(String param0, String param1) {
         try {
           this.field_h = param1;
           this.field_k = param0;

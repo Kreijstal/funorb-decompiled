@@ -58,10 +58,10 @@ final class LogoMeshData {
           this.field_a[var6] = (short)(param1 * this.field_a[var6] / param4);
           this.field_H[var6] = (short)(param3 * this.field_H[var6] / param4);
         }
-        this.a(true);
+        this.invalidateMeshBounds(true);
     }
 
-    final void a(int param0, int param1, int param2, byte param3) {
+    final void translateMeshVertices(int param0, int param1, int param2, byte param3) {
         int var5 = 0;
         int var6 = Chess.field_G;
         for (var5 = 0; var5 < this.field_d; var5++) {
@@ -70,14 +70,14 @@ final class LogoMeshData {
           this.field_H[var5] = (short)(this.field_H[var5] + param2);
         }
         if (param3 != -81) {
-          this.a(-105, 51, -27, (byte) -74);
+          this.translateMeshVertices(-105, 51, -27, (byte) -74);
         }
-        this.a(true);
+        this.invalidateMeshBounds(true);
     }
 
-    private final void a(boolean param0) {
+    private final void invalidateMeshBounds(boolean param0) {
         if (!param0) {
-          this.a(121, 113, -33, (byte) 80);
+          this.translateMeshVertices(121, 113, -33, (byte) 80);
         }
         this.field_c = false;
     }

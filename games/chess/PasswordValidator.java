@@ -40,11 +40,11 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_8_0;
           }
           if (RichTextLayout.a(var5, (byte) -29)) {
-            stackIn_12_0 = q.field_a;
+            stackIn_12_0 = ChessTextAndInterfaceSupport.field_a;
             return stackIn_12_0;
           }
           if (pd.a(var5, (byte) 90)) {
-            stackIn_16_0 = de.field_b;
+            stackIn_16_0 = ChessScreenTransitionSupport.field_b;
             return stackIn_16_0;
           }
           if (this.containsEmailComponent((byte) -108, param0)) {

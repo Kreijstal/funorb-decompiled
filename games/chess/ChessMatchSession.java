@@ -155,7 +155,7 @@ final class ChessMatchSession {
         var9 = (int)(32768.0 * Math.cos(var4));
         TriangleRasterizer.useRasterClip();
         var10 = new int[]{0, 0, 0, var9, 0, var8, 0, 32768, 0, -var8, 0, var9};
-        TriangleRasterizer.setProjectionCenter(370, 240 + ec.c((byte) -63));
+        TriangleRasterizer.setProjectionCenter(370, 240 + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63));
         DebouncedFieldValidator.field_e.projectAndDrawWithTransforms(var7, var10);
         if (qb.field_a >= 200) {
           array$0 = new String[1];
@@ -332,7 +332,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
         ph.field_l.draw(8, 173);
-        RichTextWidget.a(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
+        RichTextWidget.drawChessClockDigits(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
         stackIn_14_0 = DirectByteStorage.field_g;
         stackIn_14_1 = var2;
         stackIn_14_2 = 111;
@@ -341,7 +341,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
         ph.field_l.draw(8, 115);
-        RichTextWidget.a(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
+        RichTextWidget.drawChessClockDigits(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
         var4 = 4;
         var5 = 70;
         var6 = 30;
@@ -484,7 +484,7 @@ final class ChessMatchSession {
         if (param0 != -106) {
           return;
         }
-        var16Lifetime1 = ec.field_d.field_k - 72;
+        var16Lifetime1 = PasswordLoginCredentials.field_d.field_k - 72;
         var17Lifetime1 = var16Lifetime1 + 4;
         SoftwareRasterizer.fillRoundedRectangleAlpha(548, var16Lifetime1, 89, 50, 8, 65793, 64);
         SoftwareRasterizer.fillRoundedRectangleAlpha(552, var17Lifetime1, 81, 42, 8, 65793, 128);
@@ -842,7 +842,7 @@ final class ChessMatchSession {
           this.isMatchResultTransitionActive(25)) {
           if (!this.field_y) {
             if (!this.field_g) {
-              this.field_t.drawFlatChessBoard(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, ec.c((byte) -63), (byte) -102, true);
+              this.field_t.drawFlatChessBoard(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, PasswordLoginCredentials.getBoardVerticalOffset((byte) -63), (byte) -102, true);
             } else {
               this.field_t.drawProjectedChessBoard(-63);
             }
@@ -909,8 +909,8 @@ final class ChessMatchSession {
             var10 = v.field_k;
             var11 = var6;
             var12 = ((BitmapFont) ((Object) var10)).stringWidth(var9) + 2 * var7;
-            var13 = -var12 + (ec.field_d.field_i + ec.field_d.field_l);
-            var14 = ec.field_d.field_k - 2 - var6;
+            var13 = -var12 + (PasswordLoginCredentials.field_d.field_i + PasswordLoginCredentials.field_d.field_l);
+            var14 = PasswordLoginCredentials.field_d.field_k - 2 - var6;
             stackIn_54_0 = (this.field_B.field_l != this.field_B.field_k) ? 1 : 0;
             var15 = stackIn_54_0;
             stackIn_57_0 = (var15 == 0) ? 16777215 : 1;
@@ -960,13 +960,13 @@ final class ChessMatchSession {
           }
         }
         if (!DefaultTextWidgetRenderer.field_h) {
-          ec.field_d.field_i = wc.field_s.field_i - (-wc.field_s.field_l + ec.field_d.field_l);
-          ec.field_d.field_k = IntHashTable.field_b.field_k;
-          if (ec.field_d.field_q == null) {
+          PasswordLoginCredentials.field_d.field_i = wc.field_s.field_i - (-wc.field_s.field_l + PasswordLoginCredentials.field_d.field_l);
+          PasswordLoginCredentials.field_d.field_k = IntHashTable.field_b.field_k;
+          if (PasswordLoginCredentials.field_d.field_q == null) {
             rf.b(-124);
           }
-          WhirlpoolHasher.a(ec.field_d, param0 - 16777215);
-          ec.field_d.d((byte) 126);
+          WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, param0 - 16777215);
+          PasswordLoginCredentials.field_d.d((byte) 126);
         }
         if (sk.field_t >= 2 &&
           ByteArrayPoolSupport.field_c) {
@@ -1144,16 +1144,16 @@ final class ChessMatchSession {
           !DefaultTextWidgetRenderer.field_h &&
           qb.field_a >= 400 && (-1 == IntrusiveDeque.field_f ||
           -1 == AsyncUrlDownload.field_h)) {
-          ec.field_d.field_C = true;
-          if (!(!ec.field_d.field_d)) {
+          PasswordLoginCredentials.field_d.field_C = true;
+          if (!(!PasswordLoginCredentials.field_d.field_d)) {
             this.sendResignRequest(57);
           }
           decompiledFrameRemainder0 = false;
         }
         else {
-          ec.field_d.field_C = false;
+          PasswordLoginCredentials.field_d.field_C = false;
         }
-        ec.field_d.c((byte) -95);
+        PasswordLoginCredentials.field_d.c((byte) -95);
     }
 
     ChessMatchSession(boolean param0, int param1, String[] param2, int param3, int param4, boolean param5) {
@@ -1195,7 +1195,7 @@ final class ChessMatchSession {
           qb.field_a = stackIn_10_0;
           this.field_w = -1;
           wc.field_s = new eb(552, 10, 81, 24, vh.field_f);
-          WhirlpoolHasher.a(wc.field_s, 0);
+          WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);
           EmailFormatValidator.field_n = new ta(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
           IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
           rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);

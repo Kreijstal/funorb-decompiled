@@ -95,8 +95,8 @@ final class am {
             field_b = (String) null;
           }
           if (vk.field_g == 2 &&
-            ec.field_f != null &&
-            ec.field_f.equals(ad.a((CharSequence) ((Object) param1), -2))) {
+            PasswordLoginCredentials.field_f != null &&
+            PasswordLoginCredentials.field_f.equals(ad.a((CharSequence) ((Object) param1), -2))) {
             return true;
           }
           return false;

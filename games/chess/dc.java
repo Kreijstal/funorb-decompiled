@@ -94,7 +94,7 @@ final class dc extends IntrusiveNode {
             for (var8Lifetime1 = param6; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = ProgressMessageDialog.field_Ab[var8Lifetime1];
               var10Lifetime1 = ProgressMessageDialog.field_Ab[1 + var8Lifetime1];
-              if (ec.a((byte) 126, var9Lifetime1, var10Lifetime1, param2)) {
+              if (PasswordLoginCredentials.rankingRowPrecedes((byte) 126, var9Lifetime1, var10Lifetime1, param2)) {
                 ProgressMessageDialog.field_Ab[var8Lifetime1] = var10Lifetime1;
                 ProgressMessageDialog.field_Ab[1 + var8Lifetime1] = var9Lifetime1;
               }

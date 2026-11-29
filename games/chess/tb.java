@@ -165,7 +165,7 @@ final class tb {
           if (param2 != -26472) {
             return;
           }
-          wj.a(new le(param11), param13, param17, new le(param6), param18, param8, param7, param15, param14, param10, param5, param4, param9, new le(param3), param2 ^ 26425, param19, param0, param12, param1, param20, param16);
+          wj.a(new NineSlicePanelSprites(param11), param13, param17, new NineSlicePanelSprites(param6), param18, param8, param7, param15, param14, param10, param5, param4, param9, new NineSlicePanelSprites(param3), param2 ^ 26425, param19, param0, param12, param1, param20, param16);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

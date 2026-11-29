@@ -71,12 +71,12 @@ final class rf {
 
     final static void b(int param0) {
         int var2 = Chess.field_G;
-        ec.field_d.field_C = true;
+        PasswordLoginCredentials.field_d.field_C = true;
         if ((1 << MatchingFieldValidator.field_p.field_a & MatchingFieldValidator.field_p.field_B.field_m) != 0) {
           ModalDialogHost.field_R[9] = wc.field_A;
         } else {
           if (MatchingFieldValidator.field_p.field_B.field_m == 0) {
-            ec.field_d.field_C = false;
+            PasswordLoginCredentials.field_d.field_C = false;
             ModalDialogHost.field_R[9] = gl.field_a;
           } else {
             ModalDialogHost.field_R[9] = UiWidget.field_x;
@@ -85,8 +85,8 @@ final class rf {
         if (param0 > -74) {
           return;
         }
-        ec.field_d.field_q = ModalDialogHost.field_R[9];
-        WhirlpoolHasher.a(ec.field_d, 0);
+        PasswordLoginCredentials.field_d.field_q = ModalDialogHost.field_R[9];
+        WhirlpoolHasher.applyMatchButtonStyle(PasswordLoginCredentials.field_d, 0);
     }
 
     final static int a(int param0, int param1) {

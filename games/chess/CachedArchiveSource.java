@@ -298,7 +298,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               ProxySocketConnector.field_h.writeInt(ph.field_d.nextInt(), (byte) -81);
               ProxySocketConnector.field_h.writePrefixedString(true, var7);
               ProxySocketConnector.field_h.writePrefixedString(true, var8);
-              ProxySocketConnector.field_h.writePrefixedString(true, q.a((CharSequence) ((Object) param2), (byte) -57));
+              ProxySocketConnector.field_h.writePrefixedString(true, ChessTextAndInterfaceSupport.a((CharSequence) ((Object) param2), (byte) -57));
               ProxySocketConnector.field_h.writeShort(param0, 86);
               ProxySocketConnector.field_h.writeByte(param4, (byte) 92);
               ProxySocketConnector.field_h.writeByte(var9, (byte) -107);

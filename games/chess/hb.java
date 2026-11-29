@@ -13,7 +13,7 @@ final class hb {
           if (param0 != 2) {
             field_a = (ci) null;
           }
-          stackIn_4_0 = new jd[]{ph.field_g, le.field_g, dn.field_f};
+          stackIn_4_0 = new jd[]{ph.field_g, NineSlicePanelSprites.field_g, dn.field_f};
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

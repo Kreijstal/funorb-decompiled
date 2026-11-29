@@ -130,7 +130,7 @@ abstract class ArchiveNetworkClient {
           he.field_Hb = new ci((long)param2, DequeWidgetContainer.field_G, LogoMeshData.field_M.toUpperCase());
           oh.field_a = new ci(0L, DefaultTextWidgetRenderer.field_d);
           ue.field_d = new ci(0L, bo.field_e, ByteArrayPoolSupport.field_b);
-          in.field_b = new ci(0L, DialogMessagePane.field_M, de.field_a);
+          in.field_b = new ci(0L, DialogMessagePane.field_M, ChessScreenTransitionSupport.field_a);
           ca.field_g = new ci(0L, DialogMessagePane.field_M, qj.field_h);
           NanoFrameTimer.field_l = new ci(0L, DialogMessagePane.field_M, uj.field_l);
           lg.field_c = new ci(0L, DialogMessagePane.field_M, vh.field_d);
@@ -180,18 +180,18 @@ abstract class ArchiveNetworkClient {
           var16 = ao.field_b;
           ao.field_b.field_cb = 1;
           var16.field_fb = 1;
-          de.field_d = new ci(0L, (ci) null);
-          ec.field_j = new ci(0L, EditableTextField.field_P);
-          ec.field_j.field_fb = 1;
+          ChessScreenTransitionSupport.field_d = new ci(0L, (ci) null);
+          PasswordLoginCredentials.field_j = new ci(0L, EditableTextField.field_P);
+          PasswordLoginCredentials.field_j.field_fb = 1;
           ln.field_vc = new ci(0L, bo.field_e, ei.field_s);
           nb.field_Ib = new ci(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
           RichTextWidget.field_S = new nb(0L, new ci(0L, (ci) null), FrameTimer.field_b, Bzip2State.field_o);
-          de.field_d.a((byte) 127, ec.field_j);
-          de.field_d.a((byte) 124, ln.field_vc);
+          ChessScreenTransitionSupport.field_d.a((byte) 127, PasswordLoginCredentials.field_j);
+          ChessScreenTransitionSupport.field_d.a((byte) 124, ln.field_vc);
           if (bo.field_c) {
-            de.field_d.a((byte) 123, nb.field_Ib);
+            ChessScreenTransitionSupport.field_d.a((byte) 123, nb.field_Ib);
           }
-          de.field_d.a((byte) 125, RichTextWidget.field_S);
+          ChessScreenTransitionSupport.field_d.a((byte) 125, RichTextWidget.field_S);
           sc.field_d = new ci(0L, sc.field_h, IntrusiveNodeHashTable.field_f.toUpperCase());
           sc.field_f = new ci(0L, DequeWidgetContainer.field_G);
           ce.field_d = new ci(0L, DefaultTextWidgetRenderer.field_d);

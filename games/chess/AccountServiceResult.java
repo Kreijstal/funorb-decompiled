@@ -21,7 +21,7 @@ final class AccountServiceResult {
     }
 
     final static void a(boolean param0, boolean param1) {
-        qa.field_f = param0 ? new id(jf.field_d, ao.field_b) : new id(sg.field_b, de.field_d);
+        qa.field_f = param0 ? new id(jf.field_d, ao.field_b) : new id(sg.field_b, ChessScreenTransitionSupport.field_d);
         ModalDialogHost.field_T = new ci(0L, (ci) null);
         ModalDialogHost.field_T.a((byte) 127, qa.field_f.field_a);
         ModalDialogHost.field_T.a((byte) 123, sc.field_d);

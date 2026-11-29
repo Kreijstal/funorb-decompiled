@@ -359,7 +359,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_gamelist_owner", -87);
                 if (null != var2) {
-                  de.field_a = ad.a(-29410, var2);
+                  ChessScreenTransitionSupport.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_gamelist_players", -111);
                 if (var2 != null) {
@@ -995,7 +995,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_pleasetrychanging", -110);
                 if (null != var2) {
-                  mm.field_b = ad.a(-29410, var2);
+                  ChessBoardAndInterfaceAssets.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("ra_title", -105);
                 if (null != var2) {
@@ -1085,7 +1085,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("rule_2_1", -121);
                 if (null != var2) {
-                  le.field_b = ad.a(-29410, var2);
+                  NineSlicePanelSprites.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("rule_2_2", -87);
                 if (null != var2) {
@@ -1693,11 +1693,11 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("create_alert_passchars", -96);
                 if (var2 != null) {
-                  q.field_a = ad.a(-29410, var2);
+                  ChessTextAndInterfaceSupport.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("create_alert_passrepeated", -115);
                 if (var2 != null) {
-                  de.field_b = ad.a(-29410, var2);
+                  ChessScreenTransitionSupport.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("create_alert_passlength", -83);
                 if (var2 != null) {
@@ -1940,11 +1940,11 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("unpacking_graphics", -112);
                 if (var2 != null) {
-                  mm.field_e = ad.a(-29410, var2);
+                  ChessBoardAndInterfaceAssets.field_e = ad.a(-29410, var2);
                 }
                 var2 = cd.a("unpacking_models", -90);
                 if (null != var2) {
-                  q.field_c = ad.a(-29410, var2);
+                  ChessTextAndInterfaceSupport.field_c = ad.a(-29410, var2);
                 }
                 var2 = cd.a("unpacking_soundeffects", -121);
                 if (null != var2) {
@@ -2786,11 +2786,11 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("fs_focus", -119);
                 if (var2 != null) {
-                  le.field_c = ad.a(-29410, var2);
+                  NineSlicePanelSprites.field_c = ad.a(-29410, var2);
                 }
                 var2 = cd.a("fs_focus_or_resolution", -86);
                 if (null != var2) {
-                  le.field_d = ad.a(-29410, var2);
+                  NineSlicePanelSprites.field_d = ad.a(-29410, var2);
                 }
                 var2 = cd.a("fs_timeout", -77);
                 if (null != var2) {

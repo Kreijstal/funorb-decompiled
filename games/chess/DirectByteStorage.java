@@ -44,11 +44,11 @@ final class DirectByteStorage extends ByteStorage {
           hb.field_a = new ci(0L, (ci) null);
           ChessMoveRecord.field_c = new ci(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;
-          le.field_e = new ci(0L, bo.field_e, ei.field_s);
+          NineSlicePanelSprites.field_e = new ci(0L, bo.field_e, ei.field_s);
           MusicPatch.field_t = new ci(0L, DualLinkNode.field_j, hm.field_b);
           SecondaryNodeHashTable.field_h = new ci(0L, sj.field_k);
           hb.field_a.a((byte) 123, ChessMoveRecord.field_c);
-          hb.field_a.a((byte) 124, le.field_e);
+          hb.field_a.a((byte) 124, NineSlicePanelSprites.field_e);
           hb.field_a.a((byte) 123, MusicPatch.field_t);
           hb.field_a.a((byte) 125, ValidationStatusWidget.field_bb);
           hb.field_a.a((byte) 127, SecondaryNodeHashTable.field_h);

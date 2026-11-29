@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm {
+final class ChessBoardAndInterfaceAssets {
     static ResourceArchive field_d;
     static String field_c;
     static SoftwareModelMesh field_a;
@@ -13,7 +13,7 @@ final class mm {
         int var4 = rf.a(param0, 255);
         int var5 = GzipInflater.sampleFixedPointSine(110, param2);
         if (param1 != -1) {
-          mm.clearStaticReferences(44);
+          ChessBoardAndInterfaceAssets.clearStaticReferences(44);
         }
         int var6 = rf.a(param2, 255);
         int var7 = (int)((long)var5 * (long)var3 >> 16);

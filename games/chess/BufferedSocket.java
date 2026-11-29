@@ -250,7 +250,7 @@ final class BufferedSocket implements Runnable {
         tk.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo14bold", param3, param1));
         RgbSprite var17 = new RgbSprite(param2.getFileByName("button.gif", 30045, ""), (java.awt.Component) ((Object) DirectByteStorage.field_h));
         ValidationStatusIcon.a("dropdown", 8221, "commonui", param3);
-        IndexedSprite[] var5 = qm.a(1, "commonui", "screen_options", param3);
+        IndexedSprite[] var5 = qm.loadIndexedSpriteFramesByName(1, "commonui", "screen_options", param3);
         UiWidget.field_s = new IndexedSprite[4];
         Bzip2State.field_e = new IndexedSprite[4];
         dn.field_g = new IndexedSprite[4];
@@ -291,7 +291,7 @@ final class BufferedSocket implements Runnable {
           var12 = new RgbSprite(var17.field_w - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ContentTransitionDialog.field_db = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "hn.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

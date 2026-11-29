@@ -844,7 +844,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
             DirectByteStorage.field_h.setVisible(true);
             boolean decompiledSharedTail0 = (null != lk.field_a &&
-              null == ec.field_e);
+              null == PasswordLoginCredentials.field_e);
             if (!decompiledSharedTail0) {
               DirectByteStorage.field_h.setLocation(ConfirmedEmailAvailabilityValidator.field_p, ka.field_c);
               decompiledSharedTail0 = (Chess.field_G != 0);
@@ -902,7 +902,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             DirectByteStorage.field_h.getParent().remove((java.awt.Component) ((Object) DirectByteStorage.field_h));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (ec.field_e == null) {
+          if (PasswordLoginCredentials.field_e == null) {
             if (lk.field_a != null) {
               var2 = lk.field_a;
               decompiledFrameRemainder0 = (var4 != 0);
@@ -912,17 +912,17 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 var2 = BitPacketBuffer.field_w;
                 if (var4 != 0) {
                   var2 = ChessBoardRenderer.field_B;
-                  var2 = ec.field_e;
+                  var2 = PasswordLoginCredentials.field_e;
                 }
               } else {
                 var2 = ChessBoardRenderer.field_B;
                 if (var4 != 0) {
-                  var2 = ec.field_e;
+                  var2 = PasswordLoginCredentials.field_e;
                 }
               }
             }
           } else {
-            var2 = ec.field_e;
+            var2 = PasswordLoginCredentials.field_e;
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DirectByteStorage.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));

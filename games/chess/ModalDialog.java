@@ -150,13 +150,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$4 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -167,13 +167,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$5 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -183,13 +183,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$7 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -199,13 +199,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
         this.drawDialogBackground(-14239, 0, 0);
         if (param2 < -80) {
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
         discarded$6 = this.getTargetAlpha(125);
         super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
         ud.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
         return;
     }

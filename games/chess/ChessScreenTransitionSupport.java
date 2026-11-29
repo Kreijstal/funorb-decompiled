@@ -3,10 +3,10 @@
  */
 import java.io.*;
 
-final class de {
+final class ChessScreenTransitionSupport {
     static ci field_d;
     static String field_a;
-    static le field_c;
+    static NineSlicePanelSprites field_c;
     static String field_b;
 
     final static void a(BitPacketBuffer param0, byte param1) {
@@ -197,7 +197,7 @@ final class de {
             }
             if (param1 != 67) {
               var13 = (BitPacketBuffer) null;
-              de.a((BitPacketBuffer) null, (byte) -43);
+              ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -43);
             }
             param0.appendCrc32(var4, (byte) -126);
             var18.unlink(-2193);
@@ -234,7 +234,7 @@ final class de {
     final static void a(int param0, boolean param1) {
         if (param0 != 0) {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
-          de.a((BitPacketBuffer) null, (byte) -114);
+          ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
         }
         if (pc.field_Mb != null) {
           sj.a(pc.field_Mb, (byte) 85);
@@ -249,12 +249,12 @@ final class de {
         vk.a(false, param1);
     }
 
-    final static void a(int param0) {
+    final static void applyPendingScreenTransition(int param0) {
         if (AsyncUrlDownload.field_h == IntrusiveDeque.field_f) {
           return;
         }
         if (0 <= IntrusiveDeque.field_f) {
-          ClientContextException.field_e[IntrusiveDeque.field_f].c((byte) -57);
+          ClientContextException.field_e[IntrusiveDeque.field_f].releaseRankingsScreenData((byte) -57);
         }
         if (param0 != -31645) {
           return;

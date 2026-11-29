@@ -267,7 +267,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var7 = new RgbSprite(this.field_M.field_y, this.field_M.field_C);
           tl.a((byte) -67, var7);
           this.field_M.drawWidget(0, param1, -110, 0);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           var7.drawWithOpacity(this.field_u + param3, param0 + this.field_r, this.field_R);
           if (param2 > -80) {
             LogoMeshData var6 = (LogoMeshData) null;

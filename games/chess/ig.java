@@ -3,7 +3,7 @@
  */
 final class ig {
     static String field_e;
-    static le field_b;
+    static NineSlicePanelSprites field_b;
     static hg field_d;
     static int field_c;
     static RgbSprite field_h;

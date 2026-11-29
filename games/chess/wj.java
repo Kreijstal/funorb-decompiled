@@ -10,7 +10,7 @@ final class wj implements WidgetRenderer {
     private int field_f;
     static ci field_g;
 
-    final static void a(le param0, int param1, int param2, le param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, BitmapFont param11, int param12, le param13, int param14, int param15, int param16, int param17, BitmapFont param18, int param19, int param20) {
+    final static void a(NineSlicePanelSprites param0, int param1, int param2, NineSlicePanelSprites param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, BitmapFont param11, int param12, NineSlicePanelSprites param13, int param14, int param15, int param16, int param17, BitmapFont param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;

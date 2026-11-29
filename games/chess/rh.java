@@ -161,7 +161,7 @@ final class rh {
           }
           if (param1 != -9568) {
             var5 = (BitmapFont) null;
-            rh.a(-18, 113, (BitmapFont) null, -30, 5, -1, -31, -128, (le) null, 37, (le) null, (le) null, 40, 88, 107, (BitmapFont) null, -119, (byte) -45, 84, -5);
+            rh.a(-18, 113, (BitmapFont) null, -30, 5, -1, -31, -128, (NineSlicePanelSprites) null, 37, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 40, 88, 107, (BitmapFont) null, -119, (byte) -45, 84, -5);
           }
           stackIn_7_0 = (RgbSprite[]) (param0);
           return stackIn_7_0;
@@ -185,7 +185,7 @@ final class rh {
         field_e = null;
         if (param0 <= 95) {
           BitmapFont var2 = (BitmapFont) null;
-          rh.a(32, 87, (BitmapFont) null, 23, -22, -34, -8, 31, (le) null, 115, (le) null, (le) null, 85, -66, 50, (BitmapFont) null, 94, (byte) 105, 6, 74);
+          rh.a(32, 87, (BitmapFont) null, 23, -22, -34, -8, 31, (NineSlicePanelSprites) null, 115, (NineSlicePanelSprites) null, (NineSlicePanelSprites) null, 85, -66, 50, (BitmapFont) null, 94, (byte) 105, 6, 74);
         }
     }
 
@@ -193,7 +193,7 @@ final class rh {
         throw new Error();
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, int param7, le param8, int param9, le param10, le param11, int param12, int param13, int param14, BitmapFont param15, int param16, byte param17, int param18, int param19) {
+    final static void a(int param0, int param1, BitmapFont param2, int param3, int param4, int param5, int param6, int param7, NineSlicePanelSprites param8, int param9, NineSlicePanelSprites param10, NineSlicePanelSprites param11, int param12, int param13, int param14, BitmapFont param15, int param16, byte param17, int param18, int param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

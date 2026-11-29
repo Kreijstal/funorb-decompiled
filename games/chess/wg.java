@@ -32,7 +32,7 @@ final class wg extends pk {
           this.field_n.draw(var2, this.field_k);
           var2 = var2 + this.field_n.field_k;
         }
-        this.field_A.c(var2, this.field_k, this.field_u - var3, this.field_A.field_i);
+        this.field_A.drawScaled(var2, this.field_k, this.field_u - var3, this.field_A.field_i);
         int var4 = 126 % ((param0 + 4) / 63);
         var2 = var2 + (-var3 + this.field_u);
         if (this.field_m != null) {
@@ -56,7 +56,7 @@ final class wg extends pk {
           FullscreenNoticeType.field_c = param0;
           vk.field_g = 2;
           var5 = (CharSequence) ((Object) param0);
-          ec.field_f = ad.a(var5, -2);
+          PasswordLoginCredentials.field_f = ad.a(var5, -2);
           TextHotspotBounds.field_p = param2;
           if (param1 > -74) {
             wg.resetStaticState(88);

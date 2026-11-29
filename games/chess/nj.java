@@ -114,7 +114,7 @@ final class nj extends DefaultTextWidgetRenderer {
             }
           }
           this.field_s.a(param1, this, -79, param4, param2);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -247,7 +247,7 @@ final class nj extends DefaultTextWidgetRenderer {
 
     final static void a(RgbSprite[] param0, byte param1, int param2, int param3) {
         try {
-          IterableNodeHashTable.field_d = new le(param0);
+          IterableNodeHashTable.field_d = new NineSlicePanelSprites(param0);
           tn.field_m = param3;
           DisplayMode.field_d = param2;
           bi.a(115);

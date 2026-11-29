@@ -153,7 +153,7 @@ final class ProxySocketConnector extends SocketConnector {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
-            var5 = qm.a((byte) -24, var3);
+            var5 = qm.validateEmailLocalPart((byte) -24, var3);
             if (var5 == null) {
               stackIn_15_0 = ChessMoveRecord.validateEmailDomain(var4, (byte) 86);
               return stackIn_15_0;

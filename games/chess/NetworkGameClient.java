@@ -565,7 +565,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             pe.field_f = IsaacCipher.a(-27212);
             qf.field_i = rb.a((byte) 46);
           }
-          NanoFrameTimer.a((byte) -127, pe.field_f, qf.field_i, bi.field_a);
+          NanoFrameTimer.initializeStartupLogoResources((byte) -127, pe.field_f, qf.field_i, bi.field_a);
           bi.field_a = null;
           Chess.field_B = null;
           fl.field_m = null;
@@ -743,7 +743,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             gh.a(ArrayWidgetContainer.i(81), -161);
           }
           if (var4 == 9) {
-            le.openSupportPage(126, ArrayWidgetContainer.i(81));
+            NineSlicePanelSprites.openSupportPage(126, ArrayWidgetContainer.i(81));
           }
           if (var4 == 10) {
             EditableTextField.field_U.writeCipheredByte(17, -93);

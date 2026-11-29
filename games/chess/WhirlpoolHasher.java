@@ -93,7 +93,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(eb param0, int param1) {
+    final static void applyMatchButtonStyle(eb param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -113,7 +113,7 @@ final class WhirlpoolHasher {
           param0.field_K = 2;
           param0.field_r = 1;
           if (param1 != 0) {
-            WhirlpoolHasher.a((byte) -26);
+            WhirlpoolHasher.configureMatchScreenMenus((byte) -26);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -195,20 +195,20 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(byte param0) {
-        sa.a(new int[]{6}, 342, 27, 410, 6, 297, 27690);
+    final static void configureMatchScreenMenus(byte param0) {
+        sa.setChessScreenMenuLayout(new int[]{6}, 342, 27, 410, 6, 297, 27690);
         if (param0 != 102) {
-          WhirlpoolHasher.a((byte) 124);
+          WhirlpoolHasher.configureMatchScreenMenus((byte) 124);
         }
         ClientContextException.field_e[6] = new ChessScreenController(6);
-        sa.a(new int[]{12, 6}, 440, 27, 410, 4, 200, 27690);
+        sa.setChessScreenMenuLayout(new int[]{12, 6}, 440, 27, 410, 4, 200, 27690);
         ClientContextException.field_e[4] = new ChessScreenController(4);
         if (!PcmOutputWorker.a(-3)) {
-          sa.a(new int[]{2, 14, 15, 5, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
+          sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 8}, 455, 27, 190, 1, 185, 27690);
           ClientContextException.field_e[1] = new ChessScreenController(1);
-          sa.a(new int[]{2, 14, 15, 5, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
+          sa.setChessScreenMenuLayout(new int[]{2, 14, 15, 5, 26, 4, 9, 10, 11}, 455, 27, 190, 2, 185, 27690);
           ClientContextException.field_e[2] = new ChessScreenController(2);
-          sa.a(new int[]{37, 14, 15, 5, 26, 4, 11}, 455, 27, 190, 11, 185, 27690);
+          sa.setChessScreenMenuLayout(new int[]{37, 14, 15, 5, 26, 4, 11}, 455, 27, 190, 11, 185, 27690);
           ClientContextException.field_e[11] = new ChessScreenController(11);
         }
     }

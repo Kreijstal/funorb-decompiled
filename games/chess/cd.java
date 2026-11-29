@@ -215,7 +215,7 @@ final class cd extends pk {
         cd.a(67, (byte[]) null, true, -63, -46, 41);
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLogoFinalFrame(byte param0, ResourceArchive param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -235,7 +235,7 @@ final class cd extends pk {
           TextHotspotBounds.field_u.bindAsRenderTarget();
           var2.drawOpaque(0, -v.field_i.field_t);
           TextHotspotBounds.field_u.field_r = v.field_i.field_t;
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cd.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

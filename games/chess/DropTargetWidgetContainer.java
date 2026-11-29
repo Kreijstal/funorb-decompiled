@@ -257,11 +257,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               NetworkArchiveRequest.field_A = ad.a(var12, -2);
               FrameTimer.field_d = tk.field_h.readUnsignedByte(-114);
               tb.field_f = NodeHashTableIterator.field_e;
-              if (ModalDialog.field_K.b((byte) 31) == ec.field_i) {
+              if (ModalDialog.field_K.b((byte) 31) == PasswordLoginCredentials.field_i) {
                 ph.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
               } else {
                 if (ModalDialog.field_K.b((byte) 68) == SingleChildWidgetContainer.field_H) {
-                  le.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
+                  NineSlicePanelSprites.field_g.rememberLoginMethod(25799, ArrayWidgetContainer.i(81));
                 }
               }
               DirectByteStorage.field_f = false;

@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class IterableNodeHashTable implements Iterable {
-    static le field_d;
+    static NineSlicePanelSprites field_d;
     IntrusiveNode[] buckets;
     private IntrusiveNode lookupCursor;
     static String field_b;
@@ -134,7 +134,7 @@ final class IterableNodeHashTable implements Iterable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var20 = null;
         try {
-          bb.a(param16, param10, param18, (byte) -105, param4);
+          bb.loadLobbyInterfaceSprites(param16, param10, param18, (byte) -105, param4);
           DirectByteStorage.a(param16, 1);
           ArchiveNetworkClient.a(args, param11, 0, param6, param17, param16, param3, param14, param15, param19, param12, param1, param7, param8, param13);
           FullscreenNoticeType.a(param5, param9, param16, (byte) 91);

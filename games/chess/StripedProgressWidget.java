@@ -68,13 +68,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = param3 - this.field_G; var5_int > var6; var6 = var6 + param1.field_w) {
             param1.draw(var6, param0);
           }
-          fd.a(param2 + 28773);
+          fd.restoreRasterTargetFromStack(param2 + 28773);
           if (SoftwareRasterizer.field_i <= param3 + this.field_P.field_w) {
             tl.a((byte) -67, this.field_I);
             param1.draw(-this.field_G, 0);
             param1.draw(this.field_T * 2 - this.field_G, 0);
             this.field_N.drawMultiply(0, 0);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             this.field_I.draw(param3, param0);
           }
           if (-this.field_P.field_w + var5_int <= SoftwareRasterizer.field_j) {
@@ -84,7 +84,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(2 * this.field_T - var7, 0);
             this.field_P.drawMultiply(0, 0);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
             this.field_I.draw(var5_int - this.field_P.field_w, param0);
           }
           if (param2 != 0) {
@@ -118,7 +118,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_L < 65536) {
           cf.b(this.field_C + var6, this.field_y + var5, var6, 80, var5 + (this.field_y * this.field_L >> 16));
           this.drawStripeTexture(var6, this.field_O[1], 0, var5);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
         }
     }
 
@@ -189,7 +189,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        fd.a(param0 + 28765);
+        fd.restoreRasterTargetFromStack(param0 + 28765);
         return var3;
     }
 
@@ -284,7 +284,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 > -14) {
           field_Q = -78;
         }
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
         return var14;
     }
 

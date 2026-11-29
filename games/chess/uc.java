@@ -6,7 +6,7 @@ final class uc {
     static Boolean field_b;
     static int field_d;
     static int field_a;
-    static le field_g;
+    static NineSlicePanelSprites field_g;
     static ci field_c;
     static int[] field_e;
 
@@ -31,7 +31,7 @@ final class uc {
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
         if (param0 > -33) {
-          field_g = (le) null;
+          field_g = (NineSlicePanelSprites) null;
         }
         if (ContentTransitionDialog.field_cb == null) {
           return;

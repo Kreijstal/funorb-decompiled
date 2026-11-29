@@ -12,7 +12,7 @@ final class ChessScreenController {
     private MenuSelectionInput field_e;
     static int field_f;
 
-    private final int d(int param0, int param1) {
+    private final int getMenuItemRightEdge(int param0, int param1) {
         if (this.field_c == 4 &&
           !PcmOutputWorker.a(-3)) {
           return param1 >= 2 ? 380 : 300 + 240 * param1;
@@ -23,7 +23,7 @@ final class ChessScreenController {
           }
           return ChessMatchStatsSubmission.field_r[this.field_c];
         }
-        return this.e(0, param1) + 140;
+        return this.getMenuItemLeftEdge(0, param1) + 140;
     }
 
     private final int findMenuItemAtPointer(int param0, byte param1, int param2) {
@@ -40,23 +40,23 @@ final class ChessScreenController {
           if (ChessMatchStatsSubmission.field_q[this.field_c].length <= var4) {
             return -1;
           }
-          var5 = this.a(var4, 210);
-          stackIn_7_0 = this.a(var4, (byte) 113);
+          var5 = this.getMenuItemTopEdge(var4, 210);
+          stackIn_7_0 = this.isMenuItemSelectable(var4, (byte) 113);
           if (var6 != 0) {
             return stackIn_7_0 ? 1 : 0;
           }
           if (stackIn_7_0 &&
-            param0 >= this.e(0, var4) &&
-            param0 < this.d(-3, var4) &&
+            param0 >= this.getMenuItemLeftEdge(0, var4) &&
+            param0 < this.getMenuItemRightEdge(-3, var4) &&
             param2 >= var5 &&
-            var5 + this.c(32, var4) > param2) {
+            var5 + this.getMenuItemHeight(32, var4) > param2) {
             return var4;
           }
           var4++;
         }
     }
 
-    final void d(byte param0) {
+    final void drawChessScreen(byte param0) {
         int stackIn_5_0 = 0;
         int stackIn_51_0;
         IndexedSprite[] stackIn_51_1;
@@ -96,7 +96,7 @@ final class ChessScreenController {
         int var10 = 0;
         int[] var14 = null;
         var10 = Chess.field_G;
-        var2 = this.c(param0 ^ -40);
+        var2 = this.getScreenTransitionOffset(param0 ^ -40);
         if (nc.field_T != 0 &&
           16 <= nc.field_T) {
           stackIn_5_0 = AsyncUrlDownload.field_h;
@@ -107,7 +107,7 @@ final class ChessScreenController {
         var4 = 64;
         var14 = SoftwareRasterizer.field_d;
         if (param0 != 59) {
-          this.a(108);
+          this.drawMatchReplayScreen(108);
         }
         var6 = SoftwareRasterizer.field_h;
         var7 = SoftwareRasterizer.field_c;
@@ -122,7 +122,7 @@ final class ChessScreenController {
           }
           b.field_a.bindAsRenderTarget();
           TriangleRasterizer.useRasterClip();
-          TriangleRasterizer.setProjectionCenter(370, 240 + ec.c((byte) -63));
+          TriangleRasterizer.setProjectionCenter(370, 240 + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63));
         }
         boolean decompiledFrameRemainder1 = true;
         if (var3 == 0 ||
@@ -134,7 +134,7 @@ final class ChessScreenController {
           var3 == 8) {
           MusicPatchNode.field_w.drawProjectedChessBoard(param0 ^ -113);
           var4 = 32;
-          this.a(var4, -var2, 13551);
+          this.drawMenuBackgroundHatching(var4, -var2, 13551);
           decompiledFrameRemainder1 = (var10 != 0);
         }
         if (decompiledFrameRemainder1) {
@@ -146,21 +146,21 @@ final class ChessScreenController {
             pg.field_s == 0)) {
             if (3 == var3 ||
               var3 == 10) {
-              this.a(17922);
+              this.drawMatchReplayScreen(17922);
               var4 = 128;
               if (var10 != 0) {
-                this.b(130);
+                this.drawMatchBoardBackdrop(130);
                 var4 = 128;
-                this.a(var4 / 2, -var2, param0 ^ 13524);
+                this.drawMenuBackgroundHatching(var4 / 2, -var2, param0 ^ 13524);
               }
             }
           } else {
-            this.b(130);
+            this.drawMatchBoardBackdrop(130);
             var4 = 128;
-            this.a(var4 / 2, -var2, param0 ^ 13524);
+            this.drawMenuBackgroundHatching(var4 / 2, -var2, param0 ^ 13524);
           }
         }
-        this.f(var2, -7098);
+        this.drawMenuFrame(var2, -7098);
         if (AccountNameAvailabilityValidator.i(param0 + 23097) != null &&
           (this.field_c == 1 ||
           2 == this.field_c ||
@@ -182,7 +182,7 @@ final class ChessScreenController {
           } else {
             stackIn_55_9 = 32;
           }
-          RichTextWidget.a(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_51_7, stackIn_51_8 | stackIn_55_9, CachedArchiveSource.field_y);
+          RichTextWidget.drawChessClockDigits(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_51_7, stackIn_51_8 | stackIn_55_9, CachedArchiveSource.field_y);
           stackIn_57_0 = 16711680;
           stackIn_57_1 = pg.field_v;
           stackIn_57_2 = 10 + (320 + var2);
@@ -198,7 +198,7 @@ final class ChessScreenController {
           } else {
             stackIn_61_8 = 0;
           }
-          RichTextWidget.a(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_57_4, stackIn_57_5, stackIn_57_6, stackIn_57_7, stackIn_61_8 | 3, CachedArchiveSource.field_y);
+          RichTextWidget.drawChessClockDigits(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_57_4, stackIn_57_5, stackIn_57_6, stackIn_57_7, stackIn_61_8 | 3, CachedArchiveSource.field_y);
         }
         if (this.field_c < dc.field_n.length &&
           dc.field_n[this.field_c] != null) {
@@ -216,7 +216,7 @@ final class ChessScreenController {
             if (var10 == 0) {
               stackIn_70_0 = this;
               stackIn_71_4 = (this.field_e.field_h == var8);
-              this.a(stackIn_92_1 != 0, stackIn_92_2, stackIn_92_3, stackIn_71_4, var2);
+              this.drawScreenMenuItem(stackIn_92_1 != 0, stackIn_92_2, stackIn_92_3, stackIn_71_4, var2);
               var9 = var9 + ChessMatchStatsSubmission.field_y[this.field_c];
               var8++;
               continue;
@@ -237,14 +237,14 @@ final class ChessScreenController {
             if ((decompiledFrameCompleted0) &&
               (decompiledFrameRemainder0 = (this.field_c != 4))) {
               if (5 == this.field_c) {
-                this.b(var2, true);
+                this.drawHelpTopic(var2, true);
                 if (var10 == 0) {
                   break scanLoop1;
                 }
               }
               if (this.field_c != 6) {
                 if (this.field_c == 7) {
-                  this.a(-18210, true, var2);
+                  this.drawAchievementList(-18210, true, var2);
                   if (var10 == 0) {
                     break scanLoop1;
                   }
@@ -265,12 +265,12 @@ final class ChessScreenController {
           }
           if ((decompiledFrameRemainder0) &&
             (decompiledFrameCompleted0)) {
-            this.a(stackIn_92_1, stackIn_92_2 != 0, stackIn_92_3);
+            this.drawAchievementList(stackIn_92_1, stackIn_92_2 != 0, stackIn_92_3);
             if (var10 == 0) {
               break scanLoop1;
             }
           }
-          this.b(-481, var2);
+          this.drawRankingsPanel(-481, var2);
           break;
         }
         SoftwareRasterizer.setRasterBuffer(var14, var6, var7);
@@ -286,17 +286,17 @@ final class ChessScreenController {
         return;
     }
 
-    private final int c(int param0, int param1) {
+    private final int getMenuItemHeight(int param0, int param1) {
         if (param0 != 32) {
-          this.a(true, -60, -103, true, -118);
+          this.drawScreenMenuItem(true, -60, -103, true, -118);
         }
         return 30;
     }
 
-    private final boolean a(int param0, byte param1) {
+    private final boolean isMenuItemSelectable(int param0, byte param1) {
         if (param1 <= 111) {
           RgbSprite var4 = (RgbSprite) null;
-          ChessScreenController.a((RgbSprite) null, 106);
+          ChessScreenController.createSingleTileFrameSprites((RgbSprite) null, 106);
           return true;
         }
         return true;
@@ -348,11 +348,11 @@ final class ChessScreenController {
           }
         }
         if (param0 <= 89) {
-          this.a(-113, -38, -3);
+          this.drawMenuBackgroundHatching(-113, -38, -3);
         }
     }
 
-    private final void f(int param0, int param1) {
+    private final void drawMenuFrame(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -386,9 +386,9 @@ final class ChessScreenController {
         }
     }
 
-    private final int a(int param0, int param1) {
+    private final int getMenuItemTopEdge(int param0, int param1) {
         if (param1 != 210) {
-          this.a(124, false, -22);
+          this.drawAchievementList(124, false, -22);
         }
         if (this.field_c == 4 &&
           !PcmOutputWorker.a(-3)) {
@@ -476,7 +476,7 @@ final class ChessScreenController {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2, boolean param3, int param4) {
+    private final void drawScreenMenuItem(boolean param0, int param1, int param2, boolean param3, int param4) {
         int stackIn_26_0 = 0;
         int stackIn_35_0 = 0;
         wg stackIn_38_0 = null;
@@ -611,7 +611,7 @@ final class ChessScreenController {
         return;
     }
 
-    private final void b(int param0, boolean param1) {
+    private final void drawHelpTopic(int param0, boolean param1) {
         String var3;
         String var4;
         int var5;
@@ -682,13 +682,13 @@ final class ChessScreenController {
           var6 = jd.field_c[var5];
           var7 = 285 - param0;
           var8 = 148;
-          var6.b(var7, var8);
+          var6.drawOpaque(var7, var8);
           SoftwareRasterizer.drawRectangleBorder(var7 - 2, var8 - 2, var6.field_k + 4, 4 + var6.field_h, 2, 1);
           SoftwareRasterizer.drawRectangleShadow(-1 + var7, var8 - 1, var6.field_k + 3, var6.field_h + 3, 1);
         }
     }
 
-    private final int c(int param0) {
+    private final int getScreenTransitionOffset(int param0) {
         int var2;
         int var3;
         var2 = 0;
@@ -706,7 +706,7 @@ final class ChessScreenController {
         return var2;
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void drawMenuBackgroundHatching(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -790,7 +790,7 @@ final class ChessScreenController {
             var5.a(param0 ^ -24341);
             var6 = new int[]{var5.field_K + var5.field_P >> 1, var5.field_I + var5.field_v >> 1, var5.field_x + var5.field_n >> 1};
             ByteArrayPoolSupport.field_a[var4] = var6;
-            var5.a(-var6[1], -var6[0], -var6[2], (byte) -81);
+            var5.translateMeshVertices(-var6[1], -var6[0], -var6[2], (byte) -81);
             var4++;
             if (var7 != 0) {
               return;
@@ -811,7 +811,7 @@ final class ChessScreenController {
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void leaveActiveMatchScreen(int param0, boolean param1) {
         int var3 = 0;
         if (ArchiveSourceManager.field_i) {
           var3 = param1 ? 1 : 0;
@@ -1510,7 +1510,7 @@ final class ChessScreenController {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 92)) {
                     break regionExit1;
                   }
-                  this.a(param1 + 9, param0);
+                  this.leaveActiveMatchScreen(param1 + 9, param0);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1694,7 +1694,7 @@ final class ChessScreenController {
         }
     }
 
-    final void a(byte param0) {
+    final void updateScreenMenuInput(byte param0) {
         int var2 = 0;
         int var3 = 0;
         wg var4 = null;
@@ -1773,7 +1773,7 @@ final class ChessScreenController {
         }
     }
 
-    final void c(byte param0) {
+    final void releaseRankingsScreenData(byte param0) {
         if (param0 != -57) {
           return;
         }
@@ -1789,7 +1789,7 @@ final class ChessScreenController {
         this.field_e = new MenuSelectionInput(ChessMatchStatsSubmission.field_q[this.field_c].length);
     }
 
-    private final void a(int param0, boolean param1, int param2) {
+    private final void drawAchievementList(int param0, boolean param1, int param2) {
         int stackIn_4_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_18_0 = 0;
@@ -1833,7 +1833,7 @@ final class ChessScreenController {
         var7Lifetime1 = 5189423;
         var8 = 0;
         if (param0 != -18210) {
-          this.c((byte) 94);
+          this.releaseRankingsScreenData((byte) 94);
         }
         var9 = 16;
         while (true) {
@@ -1911,15 +1911,15 @@ final class ChessScreenController {
                   decompiledFrameRemainder0 = !(param1);
                   if (decompiledFrameRemainder0) {
                     if (var13 == qf.field_e) {
-                      ArchiveIndex.field_n.c(6 + var10Lifetime1 + param2, var11);
+                      ArchiveIndex.field_n.drawQuarterSizeAveraged(6 + var10Lifetime1 + param2, var11);
                     } else if (var13 != ad.field_a) {
-                      ArchiveIndex.field_n.c(param2 + 6 + var10Lifetime1, var11);
+                      ArchiveIndex.field_n.drawQuarterSizeAveraged(param2 + 6 + var10Lifetime1, var11);
                     } else {
-                      ArchiveIndex.field_n.c(6 + (var10Lifetime1 + param2), var11);
+                      ArchiveIndex.field_n.drawQuarterSizeAveraged(6 + (var10Lifetime1 + param2), var11);
                     }
                   }
                 } else {
-                  me.field_c[var13].c(6 + var10Lifetime1, var11);
+                  me.field_c[var13].drawQuarterSizeAveraged(6 + var10Lifetime1, var11);
                 }
                 if (decompiledFrameRemainder0) {
                   if (ad.field_a == var13) {
@@ -1969,7 +1969,7 @@ final class ChessScreenController {
             var21.drawString(SecondaryNodeDequeIterator.field_d, var10Lifetime1, var21.field_C + var11, 1, -1);
             var17 = 0;
             while (var17 < RichTextWidget.field_ab[var13Lifetime1]) {
-              ao.field_e.c(var17 * 5 + var21.stringWidth(SecondaryNodeDequeIterator.field_d) + (10 + var10Lifetime1), var11);
+              ao.field_e.drawQuarterSizeAveraged(var17 * 5 + var21.stringWidth(SecondaryNodeDequeIterator.field_d) + (10 + var10Lifetime1), var11);
               var17++;
               if (var18 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -1998,7 +1998,7 @@ final class ChessScreenController {
         }
     }
 
-    final static RgbSprite[] a(RgbSprite param0, int param1) {
+    final static RgbSprite[] createSingleTileFrameSprites(RgbSprite param0, int param1) {
         RgbSprite[] var2 = null;
         RuntimeException var2_ref = null;
         RgbSprite[] var3 = null;
@@ -2035,7 +2035,7 @@ final class ChessScreenController {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void drawRankingsPanel(int param0, int param1) {
         int stackIn_4_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_17_0 = 0;
@@ -2261,7 +2261,7 @@ final class ChessScreenController {
         }
     }
 
-    private final int e(int param0, int param1) {
+    private final int getMenuItemLeftEdge(int param0, int param1) {
         if (param0 != 0) {
           this.field_h = -33;
         }
@@ -2275,7 +2275,7 @@ final class ChessScreenController {
         return ChessMatchStatsSubmission.field_k[this.field_c];
     }
 
-    private final void a(int param0) {
+    private final void drawMatchReplayScreen(int param0) {
         int stackIn_51_0 = 0;
         int stackIn_51_1 = 0;
         eb stackIn_57_0 = null;
@@ -2320,7 +2320,7 @@ final class ChessScreenController {
               }
               if (decompiledFrameRemainder0) {
                 if (AccountNameAvailabilityValidator.i(23156).field_B.field_d) {
-                  var4 = BoundedRandomAccessFile.a(AccountNameAvailabilityValidator.i(param0 ^ 7286).field_B.field_l, 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
+                  var4 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.i(param0 ^ 7286).field_B.field_l, 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
                   if (var15 != 0) {
                     var4 = -1;
                     var4 = 0;
@@ -2363,13 +2363,13 @@ final class ChessScreenController {
           }
           boolean decompiledSharedTail0 = !(16 <= nc.field_T);
           if (!decompiledSharedTail0) {
-            this.b(param0 - 17792);
+            this.drawMatchBoardBackdrop(param0 - 17792);
             var2_ref.drawWithOpacity(0, 0, (-4096 + nc.field_T * 256) / 16);
             decompiledSharedTail0 = (var15 != 0);
           }
           if (decompiledSharedTail0) {
             var2_ref.drawOpaque(0, 0);
-            SoftwareRasterizer.fillRoundedRectangleAlpha(15, 16, 210, 2 * ec.c((byte) -63) + 435, 9, 13421772, 96);
+            SoftwareRasterizer.fillRoundedRectangleAlpha(15, 16, 210, 2 * PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) + 435, 9, 13421772, 96);
           }
           var5 = nb.field_Fb;
           if (var5 != null) {
@@ -2378,7 +2378,7 @@ final class ChessScreenController {
               var5.field_x = var5.field_y;
             }
           }
-          var6 = ec.c((byte) -63) * 2 + 435;
+          var6 = PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) * 2 + 435;
           var7 = ChessMatchStatsSubmission.field_m[3] + this.field_e.field_f * ChessMatchStatsSubmission.field_y[this.field_c];
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, 218, 198, var6 - var7, 9, 1, 170);
           var8 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_L;
@@ -2445,7 +2445,7 @@ final class ChessScreenController {
           var16 = (String) null;
           ChessScreenController.writeAppletSettingsCookie((java.applet.Applet) null, -125, (String) null);
         }
-        nb.b(0, 25);
+        nb.updateReplayPositionAndResult(0, 25);
         IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
         stackIn_57_0 = IntHashTable.field_b;
         stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (pk.field_j);
@@ -2453,7 +2453,7 @@ final class ChessScreenController {
         IntHashTable.field_b.d((byte) -2);
     }
 
-    private final void b(int param0) {
+    private final void drawMatchBoardBackdrop(int param0) {
         ChessBoardRenderer stackIn_10_0 = null;
         boolean stackIn_10_1 = false;
         boolean stackIn_11_2 = false;

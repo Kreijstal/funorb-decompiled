@@ -8,7 +8,7 @@ final class bb {
     static IntrusiveDeque field_d;
     static String field_a;
 
-    final static void a(ResourceArchive param0, IndexedSprite[] param1, ResourceArchive param2, byte param3, int[] param4) {
+    final static void loadLobbyInterfaceSprites(ResourceArchive param0, IndexedSprite[] param1, ResourceArchive param2, byte param3, int[] param4) {
         RgbSprite[] dupTemp$0 = null;
         RgbSprite[] dupTemp$1 = null;
         RgbSprite[] dupTemp$2 = null;
@@ -50,7 +50,7 @@ final class bb {
         var18 = Chess.field_G;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var20 = qm.a(1, "lobby", "crowns", param0);
+          var20 = qm.loadIndexedSpriteFramesByName(1, "lobby", "crowns", param0);
           var5 = var20;
           ChessMatchState.field_g = var20.length;
           if (param1 != null) {
@@ -263,10 +263,10 @@ final class bb {
           var17 = ao.a(param0, "checkbox", 2993, "lobby");
           kj.field_g = new he(0L, var17[1], var17[0], 1, sj.field_k, (String) null);
           ContentTransitionDialog.field_ob = new ci(0L, (ci) null);
-          ContentTransitionDialog.field_ob.field_Ab = ChessScreenController.a(wk.a(param0, 1, "slideregion", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_Q = ChessScreenController.a(wk.a(param0, 1, "slideregion_mouseover", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_Z = ChessScreenController.a(wk.a(param0, 1, "slideregion_mouseheld", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_D = ChessScreenController.a(wk.a(param0, 1, "slideregion_disabled", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Ab = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Q = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_mouseover", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Z = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_mouseheld", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_D = ChessScreenController.createSingleTileFrameSprites(wk.a(param0, 1, "slideregion_disabled", "lobby"), 4);
           DateInputWidget.field_K = new ci(0L, (ci) null);
           DateInputWidget.field_K.field_Ab = rh.a(ao.a(param0, "dragbar", 2993, "lobby"), -9568);
           DateInputWidget.field_K.field_Q = rh.a(ao.a(param0, "dragbar_mouseover", 2993, "lobby"), param3 - 9463);
@@ -325,22 +325,22 @@ final class bb {
         }
         if (param3 > param5) {
           if (param3 < param7) {
-            mm.a((byte) -123, param7, SoftwareRasterizer.field_d, param1, param2, param5, param4, param0, param3);
+            ChessBoardAndInterfaceAssets.a((byte) -123, param7, SoftwareRasterizer.field_d, param1, param2, param5, param4, param0, param3);
           } else {
             if (param7 <= param5) {
-              mm.a((byte) 108, param3, SoftwareRasterizer.field_d, param4, param2, param7, param0, param1, param5);
+              ChessBoardAndInterfaceAssets.a((byte) 108, param3, SoftwareRasterizer.field_d, param4, param2, param7, param0, param1, param5);
             } else {
-              mm.a((byte) -69, param3, SoftwareRasterizer.field_d, param4, param2, param5, param1, param0, param7);
+              ChessBoardAndInterfaceAssets.a((byte) -69, param3, SoftwareRasterizer.field_d, param4, param2, param5, param1, param0, param7);
             }
           }
         } else {
           if (param7 > param5) {
-            mm.a((byte) -69, param7, SoftwareRasterizer.field_d, param1, param2, param3, param0, param4, param5);
+            ChessBoardAndInterfaceAssets.a((byte) -69, param7, SoftwareRasterizer.field_d, param1, param2, param3, param0, param4, param5);
           } else {
             if (param3 >= param7) {
-              mm.a((byte) -37, param5, SoftwareRasterizer.field_d, param0, param2, param7, param4, param1, param3);
+              ChessBoardAndInterfaceAssets.a((byte) -37, param5, SoftwareRasterizer.field_d, param0, param2, param7, param4, param1, param3);
             } else {
-              mm.a((byte) 119, param5, SoftwareRasterizer.field_d, param0, param2, param3, param1, param4, param7);
+              ChessBoardAndInterfaceAssets.a((byte) 119, param5, SoftwareRasterizer.field_d, param0, param2, param3, param1, param4, param7);
             }
           }
         }
@@ -397,7 +397,7 @@ final class bb {
         }
     }
 
-    final static int a(CharSequence param0, int param1, int param2) {
+    final static int parseIntegerWithRadix(CharSequence param0, int param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -445,7 +445,7 @@ final class bb {
         }
         if (param1 <= 1) {
           int[] var6 = (int[]) null;
-          bb.a((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
+          bb.loadLobbyInterfaceSprites((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
         }
         int var5 = tl.field_Fb.l(49) + tl.field_Fb.field_U;
         if (var5 > 640) {

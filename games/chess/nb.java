@@ -78,7 +78,7 @@ final class nb extends ci {
         return this.a(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
     }
 
-    final static void b(int param0, int param1) {
+    final static void updateReplayPositionAndResult(int param0, int param1) {
         Object var3;
         ChessBoardRenderer var4;
         int var5;
@@ -111,7 +111,7 @@ final class nb extends ci {
               if (!AccountNameAvailabilityValidator.i(param0 ^ 23156).field_B.field_d) {
                 var5 = -1;
               } else {
-                var5 = BoundedRandomAccessFile.a(AccountNameAvailabilityValidator.i(param0 + 23156).field_B.field_l, param0 + 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
+                var5 = BoundedRandomAccessFile.getPlayerRelativeSide(AccountNameAvailabilityValidator.i(param0 + 23156).field_B.field_l, param0 + 0, AccountNameAvailabilityValidator.i(23156).field_B.field_k);
               }
             }
           } else {

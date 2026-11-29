@@ -105,9 +105,9 @@ final class cg {
             var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = 3 + var7;
             bd.field_e = new String[var8];
-            ec.field_l = new int[var8];
+            PasswordLoginCredentials.field_l = new int[var8];
             for (var9 = 0; var9 < var8; var9++) {
-              ec.field_l[var9] = -1;
+              PasswordLoginCredentials.field_l[var9] = -1;
             }
             ModalDialog.field_L = new int[2];
             for (var9 = 0; var7 > var9; var9++) {
@@ -115,10 +115,10 @@ final class cg {
             }
             bd.field_e[-3 + var8] = "";
             bd.field_e[var8 - 2] = var6;
-            ec.field_l[-2 + var8] = 0;
+            PasswordLoginCredentials.field_l[-2 + var8] = 0;
             ModalDialog.field_L[0] = 1;
             bd.field_e[-1 + var8] = sj.field_m;
-            ec.field_l[-1 + var8] = 1;
+            PasswordLoginCredentials.field_l[-1 + var8] = 1;
             ModalDialog.field_L[1] = 2;
           } else {
             if (TextLineMetrics.field_g != 1) {
@@ -127,9 +127,9 @@ final class cg {
             var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = var7 + 2;
             bd.field_e = new String[var8];
-            ec.field_l = new int[var8];
+            PasswordLoginCredentials.field_l = new int[var8];
             for (var9 = 0; var9 < var8; var9++) {
-              ec.field_l[var9] = -1;
+              PasswordLoginCredentials.field_l[var9] = -1;
             }
             ModalDialog.field_L = new int[1];
             for (var9 = 0; var9 < var7; var9++) {
@@ -137,7 +137,7 @@ final class cg {
             }
             bd.field_e[-2 + var8] = "";
             bd.field_e[var8 - 1] = sj.field_m;
-            ec.field_l[-1 + var8] = 0;
+            PasswordLoginCredentials.field_l[-1 + var8] = 0;
             ModalDialog.field_L[0] = 2;
           }
           nj.field_u.field_f = ModalDialog.field_L.length;
@@ -145,9 +145,9 @@ final class cg {
           for (var8Lifetime1 = 0; bd.field_e.length > var8Lifetime1; var8Lifetime1++) {
             stackIn_25_0 = bd.field_e[var8Lifetime1];
             stackIn_25_1 = param0 ^ -70;
-            stackIn_26_2 = !(ec.field_l[var8Lifetime1] < 0);
+            stackIn_26_2 = !(PasswordLoginCredentials.field_l[var8Lifetime1] < 0);
             var9Lifetime1 = in.a(stackIn_25_0, stackIn_25_1, stackIn_26_2);
-            if (-1 != ec.field_l[var8Lifetime1]) {
+            if (-1 != PasswordLoginCredentials.field_l[var8Lifetime1]) {
               var9Lifetime1 = var9Lifetime1 + 2 * FrameTimer.field_e;
             }
             if (var7Lifetime1 < var9Lifetime1) {
@@ -162,7 +162,7 @@ final class cg {
           }
           for (var8Lifetime2 = 0; var8Lifetime2 < bd.field_e.length; var8Lifetime2++) {
             stackIn_38_0 = bd.field_d;
-            if (ec.field_l[var8Lifetime2] >= 0) {
+            if (PasswordLoginCredentials.field_l[var8Lifetime2] >= 0) {
               stackIn_39_1 = ug.field_a;
             } else {
               stackIn_39_1 = MusicPatchNode.field_r;

@@ -104,10 +104,10 @@ final class r extends ci {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, le param3) {
+    final static void a(int param0, byte param1, int param2, NineSlicePanelSprites param3) {
         try {
           IntrusiveNode.field_f = param2;
-          de.field_c = param3;
+          ChessScreenTransitionSupport.field_c = param3;
           bb.field_b = param0;
           if (param1 > -46) {
             field_Ib = (SecondaryNodeHashTable) null;

@@ -297,7 +297,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_e.drawString(this.resolveDisplayText(-29558, param2), this.getUnalignedTextOriginX(param6, 2668, param3, param2), this.getUnalignedTextOriginY(117, param2, param7, param1) + var12, param5, param4);
             }
           }
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -376,7 +376,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             ((ci) (Object) stackIn_27_0).a(stackIn_27_1, stackIn_28_2);
           }
         }
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
     }
 
     public final int getPreferredWidth(byte param0, UiWidget param1) {
@@ -510,7 +510,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             cf.b(param4.field_C + param2 + param4.field_r, param4.field_y + param4.field_u + param0, param2 + param4.field_r, 80, param4.field_u + param0);
             FullscreenFocusCanvas.field_a.a(var10, this.field_i, var10, var11, var12, false);
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
           }
           if (param3 <= -66) {
             return;
@@ -750,7 +750,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_18_0;
               FullscreenFocusCanvas.field_a.a(126, param0.field_k + this.field_m + (param0.field_r + param3) + var13.field_d, this.field_p, this.getUnalignedTextOriginX(var14, 2668, param1, param0), var15 - var14, var13.field_e, this.field_p >>> 24);
             }
-            fd.a(28773);
+            fd.restoreRasterTargetFromStack(28773);
           }
           var7_int = -16 % ((73 - param4) / 49);
           return;

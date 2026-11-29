@@ -124,7 +124,7 @@ final class IntHashTable {
               cb.field_k[-1 + var4] = 0;
               fi.field_c[0] = 5;
             } else if (FrameTimer.field_f == 4) {
-              var3_int = TextFieldValidator.a(le.field_c, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
+              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, n.field_d, mk.field_a);
               var4 = var3_int + 2;
               cb.field_k = new int[var4];
               ka.field_g = new String[var4];

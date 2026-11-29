@@ -136,7 +136,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var21.drawRotatedAboutBilinear(112, 144, var21.field_v << 4, var21.field_u << 4, -this.field_db << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           this.field_T.drawAdditive(-(var21.field_v >> 1) + var9, -var21.field_u + var10, 256);
           return;
         }
@@ -186,7 +186,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var26.drawRotatedAboutBilinear(112, 144, var26.field_v << 4, var26.field_u << 4, -this.field_db << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           this.field_T.drawAdditive(-(var26.field_v >> 1) + var9Lifetime1, -var26.field_u + var10Lifetime1, 256);
           return;
         }
@@ -232,7 +232,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             tl.a((byte) -67, this.field_T);
           }
           var42.drawRotatedAboutBilinear(112, 144, var42.field_v << 4, var42.field_u << 4, -this.field_db << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           this.field_T.drawAdditive(-(var42.field_v >> 1) + var9Lifetime2, -var42.field_u + var10Lifetime2, 256);
           return;
         }
@@ -270,7 +270,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var29.drawRotatedAboutBilinear(112, 144, var29.field_v << 4, var29.field_u << 4, -this.field_db << 10, 4096);
-          fd.a(28773);
+          fd.restoreRasterTargetFromStack(28773);
           this.field_T.drawAdditive(-(var29.field_v >> 1) + var9Lifetime3, -var29.field_u + var10Lifetime3, 256);
           return;
         }
@@ -309,7 +309,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var31.drawRotatedAboutBilinear(112, 144, var31.field_v << 4, var31.field_u << 4, -this.field_db << 10, 4096);
-        fd.a(28773);
+        fd.restoreRasterTargetFromStack(28773);
         this.field_T.drawAdditive(-(var31.field_v >> 1) + var9Lifetime3, -var31.field_u + var10Lifetime3, 256);
     }
 

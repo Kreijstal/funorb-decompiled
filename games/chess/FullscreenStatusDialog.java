@@ -262,7 +262,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             if (NanoFrameTimer.field_k == param1) {
               this.field_C = this.field_C + 10;
-              var5 = le.field_c;
+              var5 = NineSlicePanelSprites.field_c;
               if (!jj.d(124)) {
                 var6 = new UiWidget(var5, (WidgetEventListener) null);
                 var6.field_C = 80;
@@ -274,7 +274,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 this.field_gb = this.createCloseButton(sj.field_m, (WidgetEventListener) (this), 30);
                 return;
               }
-              var3 = le.field_d;
+              var3 = NineSlicePanelSprites.field_d;
               this.field_C = this.field_C + 20;
             } else {
               if (cm.field_t == param1) {

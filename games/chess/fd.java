@@ -9,7 +9,7 @@ final class fd extends IntrusiveNode {
     static String field_o;
     static String field_l;
 
-    final static void a(int param0) {
+    final static void restoreRasterTargetFromStack(int param0) {
         h var1_ref = null;
         Object var1 = null;
         h var1_refLifetime1;
@@ -37,14 +37,14 @@ final class fd extends IntrusiveNode {
 
     final static void a(int param0, int param1, int param2, int param3) {
         if (param1 == 7) {
-          le.field_f = param3;
+          NineSlicePanelSprites.field_f = param3;
           kj.field_h = param0;
           LabeledWidgetContainer.field_V = param2;
           return;
         }
         ResourceArchive var5 = (ResourceArchive) null;
-        fd.a((byte) 74, (ResourceArchive) null);
-        le.field_f = param3;
+        fd.loadLogoAudio((byte) 74, (ResourceArchive) null);
+        NineSlicePanelSprites.field_f = param3;
         kj.field_h = param0;
         LabeledWidgetContainer.field_V = param2;
     }
@@ -55,7 +55,7 @@ final class fd extends IntrusiveNode {
         field_l = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLogoAudio(byte param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           VorbisSample.decodeSetup(param1.getFileByName("headers.packvorbis", 30045, ""));

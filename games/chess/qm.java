@@ -18,7 +18,7 @@ final class qm {
             RgbSprite[] var5 = (RgbSprite[]) null;
             qm.a((RgbSprite[]) null, 95, 62, -2);
           }
-          de.field_c = new le(param0);
+          ChessScreenTransitionSupport.field_c = new NineSlicePanelSprites(param0);
           bb.field_b = param2;
           IntrusiveNode.field_f = param3;
           fi.a((byte) 6);
@@ -145,7 +145,7 @@ final class qm {
         }
     }
 
-    final static sa a(byte param0, String param1) {
+    final static sa validateEmailLocalPart(byte param0, String param1) {
         sa stackIn_3_0 = null;
         sa stackIn_7_0 = null;
         sa stackIn_13_0 = null;
@@ -204,7 +204,7 @@ final class qm {
           var4Lifetime1 = 0;
           if (param0 != -24) {
             var7 = (String) null;
-            qm.a((byte) 111, (String) null);
+            qm.validateEmailLocalPart((byte) 111, (String) null);
           }
           while (var4Lifetime1 < var2_int) {
             boolean decompiledFrameRemainder0 = true;
@@ -321,7 +321,7 @@ final class qm {
         }
     }
 
-    final static IndexedSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -455,7 +455,7 @@ final class qm {
         }
         if (hm.field_g) {
           dn.a(true);
-          WhirlpoolHasher.a((byte) 102);
+          WhirlpoolHasher.configureMatchScreenMenus((byte) 102);
           if (6 == IntrusiveDeque.field_f &&
             vk.field_b == 0) {
             IntrusiveDeque.field_f = 0;

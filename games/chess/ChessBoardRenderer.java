@@ -109,7 +109,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           } else {
             var20 = RichTextWidget.field_N[var19];
             var21 = jj.field_c[var19];
-            var22 = q.field_b[var19];
+            var22 = ChessTextAndInterfaceSupport.field_b[var19];
           }
           boolean decompiledFrameRemainder0 = true;
           if (var20 != null) {
@@ -503,7 +503,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             var14 = this.shouldHighlightBoardSquare(var10, var11, -103) ? 1 : 0;
             if (GzipInflater.field_b[var11] == 0) {
               if (var14 != 0) {
-                var13 = mm.field_a;
+                var13 = ChessBoardAndInterfaceAssets.field_a;
               } else {
                 var13 = StripedProgressWidget.field_H;
               }
@@ -614,7 +614,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           vk.field_e = false;
           AsyncUrlDownload.field_k.field_x = SoftwareRasterizer.field_d;
           this.field_F.bindAsRenderTarget();
-          var5_int = 170 + ((int)(500.0 * this.field_t) + ec.c((byte) -63) / 2);
+          var5_int = 170 + ((int)(500.0 * this.field_t) + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) / 2);
           SoftwareRasterizer.clearRaster();
           if (ph.field_f != null) {
             var6_int = -(int)((double)ph.field_f.field_w * this.field_T / 6.283185307179586);
@@ -811,7 +811,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         if (!param5) {
           SoftwareRasterizer.clearRaster();
         } else {
-          SocketArchiveNetworkClient.field_B.b(0, param3);
+          SocketArchiveNetworkClient.field_B.drawOpaque(0, param3);
         }
         var7 = -1;
         if (null != MatchingFieldValidator.field_p &&
@@ -1115,7 +1115,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           var7 = this.field_K.drawFlatChessBoard(false, false, param1, 0, (byte) -100, false);
         }
         SoftwareRasterizer.setRasterBuffer(var8, var5, var6);
-        this.field_q.drawWithOpacity(120, ec.c((byte) -63) / 2 - 21, 196);
+        this.field_q.drawWithOpacity(120, PasswordLoginCredentials.getBoardVerticalOffset((byte) -63) / 2 - 21, 196);
         return var7;
     }
 

@@ -49,7 +49,7 @@ final class di extends ci {
         String stackIn_23_0 = null;
         int stackIn_27_0 = 0;
         String stackIn_33_0 = null;
-        le stackIn_45_0 = null;
+        NineSlicePanelSprites stackIn_45_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -60,7 +60,7 @@ final class di extends ci {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        le var9 = null;
+        NineSlicePanelSprites var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -84,7 +84,7 @@ final class di extends ci {
                 var5 = LabeledWidgetContainer.field_V;
               }
             } else {
-              var5 = le.field_f;
+              var5 = NineSlicePanelSprites.field_f;
             }
             var6 = ka.field_g[var3];
             if (FrameTimer.field_f == 2 &&
@@ -134,7 +134,7 @@ final class di extends ci {
               var9 = stackIn_45_0;
               var1_int = var1_int + MouseWheelInput.field_b;
               if (var9 != null) {
-                var9.a(-m.field_d + var8Lifetime1, var7Lifetime1 + (m.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
+                var9.drawNineSlicePanelFrame(-m.field_d + var8Lifetime1, var7Lifetime1 + (m.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
               }
               var1_int = var1_int + IntrusiveNodeHashTable.field_i;
             }
@@ -215,7 +215,7 @@ final class di extends ci {
             this.a(0, (byte) -120);
             this.field_Jb = param2;
             this.field_Kb = this.field_Mb[this.field_Jb];
-            q.a(this.field_Kb, 0);
+            ChessTextAndInterfaceSupport.a(this.field_Kb, 0);
             this.field_Kb.a(12, (byte) -73);
           } else {
             if (this.field_Gb[param2] == -1) {

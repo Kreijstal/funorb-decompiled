@@ -89,7 +89,7 @@ class ph extends dm {
         }
     }
 
-    final static void a(java.awt.Canvas param0, boolean param1, boolean param2) {
+    final static void drawClientLoadingOrMenu(java.awt.Canvas param0, boolean param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

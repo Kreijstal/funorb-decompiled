@@ -40,12 +40,12 @@ final class gi {
         }
     }
 
-    final static void a(int param0, le param1, int param2, boolean param3, le param4, int param5) {
+    final static void a(int param0, NineSlicePanelSprites param1, int param2, boolean param3, NineSlicePanelSprites param4, int param5) {
         try {
           MouseWheelInput.field_b = param5;
           if (param3) {
-            le var7 = (le) null;
-            gi.a(-26, (le) null, 18, false, (le) null, 96);
+            NineSlicePanelSprites var7 = (NineSlicePanelSprites) null;
+            gi.a(-26, (NineSlicePanelSprites) null, 18, false, (NineSlicePanelSprites) null, 96);
           }
           IntrusiveNodeHashTable.field_i = param2;
           ie.field_b = param4;
@@ -66,8 +66,8 @@ final class gi {
           field_d = null;
           return;
         }
-        le var2 = (le) null;
-        gi.a(108, (le) null, -27, false, (le) null, -31);
+        NineSlicePanelSprites var2 = (NineSlicePanelSprites) null;
+        gi.a(108, (NineSlicePanelSprites) null, -27, false, (NineSlicePanelSprites) null, -31);
         field_g = null;
         field_a = null;
         field_c = null;

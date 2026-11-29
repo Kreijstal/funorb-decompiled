@@ -180,7 +180,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[16] = SecondaryNodeDeque.field_a;
         ModalDialogHost.field_R[17] = ChessScreenController.field_a;
         ModalDialogHost.field_R[7] = BirthDateChatEnableForm.field_L;
-        ModalDialogHost.field_R[27] = ec.field_g;
+        ModalDialogHost.field_R[27] = PasswordLoginCredentials.field_g;
         ModalDialogHost.field_R[15] = qa.field_b;
         ModalDialogHost.field_R[20] = sh.field_c;
         ModalDialogHost.field_R[28] = RichTextWidget.field_Z;
@@ -188,7 +188,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[34] = ca.field_e;
         ModalDialogHost.field_R[33] = qm.field_a;
         ModalDialogHost.field_R[13] = rc.field_b;
-        ModalDialogHost.field_R[21] = ec.field_g;
+        ModalDialogHost.field_R[21] = PasswordLoginCredentials.field_g;
         ModalDialogHost.field_R[30] = DequeWidgetContainer.field_H;
         ModalDialogHost.field_R[32] = ArchiveSourceManager.field_k;
         ModalDialogHost.field_R[3] = TextFieldValidator.field_g;
@@ -212,7 +212,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[5] = KeyboardInputHandler.field_c;
         ModalDialogHost.field_R[25] = ChessAchievementSubmission.field_p;
         ModalDialogHost.field_R[1] = qa.field_a;
-        ec.field_d = new eb(0, 0, 120, 24, ModalDialogHost.field_R[9]);
+        PasswordLoginCredentials.field_d = new eb(0, 0, 120, 24, ModalDialogHost.field_R[9]);
         IntHashTable.field_b = new eb(0, 0, 120, 24, AchievementNotification.field_l);
     }
 
