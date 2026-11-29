@@ -224,7 +224,7 @@ final class vl {
                 this.field_d = var6;
                 MusicPatch.playIndexedSoundEffectWithIntGuard(67, 28);
               }
-              if (oh.field_f == 1 &&
+              if (EquipmentInstance.field_f == 1 &&
                 param1.field_wb == null) {
                 if (param1.field_hb != var6) {
                   param1.field_G = 0;
@@ -588,7 +588,7 @@ final class vl {
           SoftwareRasterizer.resetClip();
           var4 = var4 + param1.field_G;
           var4 -= 84;
-          if (oh.field_f != 1) {
+          if (EquipmentInstance.field_f != 1) {
             param1.field_J = false;
           }
           boolean decompiledFrameRemainder1 = true;
@@ -602,7 +602,7 @@ final class vl {
             }
             if ((decompiledFrameRemainder1) && (62 <= MouseWheelInput.field_b &&
               363 > MouseWheelInput.field_b &&
-              oh.field_f == 1)) {
+              EquipmentInstance.field_f == 1)) {
               var8 = var6 / 2 + 73;
               var9 = -(var6 / 2) + 352;
               if (param1.field_J &&

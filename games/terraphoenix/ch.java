@@ -288,7 +288,7 @@ final class ch {
               if (var5 == 5) {
                 param1.field_Eb[0] = lb.field_c[5];
               }
-              if (oh.field_f == 1 &&
+              if (EquipmentInstance.field_f == 1 &&
                 param1.field_wb == null) {
                 if (param1.field_hb != var5) {
                   this.field_e = -1;
@@ -565,7 +565,7 @@ final class ch {
           }
           SoftwareRasterizer.resetClip();
           var3_int = var3_int + param1.field_G;
-          if (1 != oh.field_f) {
+          if (1 != EquipmentInstance.field_f) {
             param1.field_J = false;
           }
           var3_int -= 62;
@@ -573,7 +573,7 @@ final class ch {
             var6_int = 116137 / var3_int;
             var7 = param1.field_G * (329 - var6_int) / (var3_int - 353);
             StandardContentDialog.field_hb.drawScaledTinted(this.field_i + 337, var7 + 74, StandardContentDialog.field_hb.field_r, var6_int, 7381200);
-            if (1 == oh.field_f && (param1.field_J ||
+            if (1 == EquipmentInstance.field_f && (param1.field_J ||
               !(337 + this.field_i > DisplayMode.field_j) &&
               !(StandardContentDialog.field_hb.field_r + 337 + this.field_i <= DisplayMode.field_j)) && (MouseWheelInput.field_b >= 64 &&
               414 > MouseWheelInput.field_b)) {
@@ -642,7 +642,7 @@ final class ch {
                   }
                 }
                 cc.field_i[var6_int].draw(-cc.field_i[var6_int].field_p + (362 - this.field_i), 100 - cc.field_i[var6_int].field_v);
-                param1.a(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, param0 - 28085, od.field_c[var6_int].field_k);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, param0 - 28085, od.field_c[var6_int].field_k);
                 var7 = AccountRequestState.field_f.lineCount(od.field_c[var6_int].field_i, 263);
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 - 14 * var7 + 8), 268, 14 * var7 + 4, 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(360 - this.field_i, 397 + (-(var7 * 14) - 90) + 8, 268, 16777215, 192);
@@ -658,8 +658,8 @@ final class ch {
                   var7_ref_ci.rotateClockwise();
                   var7_ref_ci.draw(362 - (var7_ref_ci.field_p + this.field_i) + 16, 16 + (-var7_ref_ci.field_v + 100));
                 }
-                param1.a(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, od.field_c[var6_int].field_j);
-                param1.a(FrameTimer.field_f, 154, 0, 16777215, 493 - this.field_i + 64, -31335, od.field_c[var6_int].field_r);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, od.field_c[var6_int].field_j);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 154, 0, 16777215, 493 - this.field_i + 64, -31335, od.field_c[var6_int].field_r);
                 var7 = AccountRequestState.field_f.lineCount(od.field_c[var6_int].field_e, 263);
                 SoftwareRasterizer.fillRectangleAlpha(-this.field_i + 360, -(var7 * 14) + 397 - 82, 268, 14 + (var7 * 14 - 10), 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, 307 - (var7 * 14 - 8), 268, 16777215, 192);
@@ -746,8 +746,8 @@ final class ch {
               if (sj.field_a[var6_int].field_l) {
                 bl.field_b[1].draw(357 - this.field_i, 386);
                 Bzip2State.field_a[var6_int].draw(-Bzip2State.field_a[var6_int].field_p + 362 - this.field_i, 100 - Bzip2State.field_a[var6_int].field_v);
-                param1.a(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, sj.field_a[var6_int].field_m);
-                param1.a(FrameTimer.field_f, 154, 0, 16777215, 493 - (this.field_i - 64), -31335, sj.field_a[var6_int].field_i);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, sj.field_a[var6_int].field_m);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 154, 0, 16777215, 493 - (this.field_i - 64), -31335, sj.field_a[var6_int].field_i);
                 AccountRequestState.field_f.drawString(ImageProducerRasterBuffer.field_n + sj.field_a[var6_int].field_g, -this.field_i + 362, 362, 0, -1);
                 AccountRequestState.field_f.drawString(ai.field_e + sj.field_a[var6_int].field_f, 362 - this.field_i, 377, 0, -1);
                 var7 = AccountRequestState.field_f.lineCount(sj.field_a[var6_int].field_k, 263);
@@ -767,7 +767,7 @@ final class ch {
                   }
                 }
                 Bzip2State.field_a[var6_int].draw(362 - Bzip2State.field_a[var6_int].field_p - this.field_i, 100 - Bzip2State.field_a[var6_int].field_v);
-                param1.a(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, sj.field_a[var6_int].field_b);
+                param1.drawCenteredTextWithOutline(FrameTimer.field_f, 124, 0, 16777215, -this.field_i + 493, -31335, sj.field_a[var6_int].field_b);
                 var7 = AccountRequestState.field_f.lineCount(sj.field_a[var6_int].field_k, 263);
                 SoftwareRasterizer.fillRectangleAlpha(360 - this.field_i, -90 + (397 + (-(14 * var7) + 8)), 268, -10 + (14 * var7 + 14), 0, 96);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-this.field_i + 360, -90 + (397 - (14 * var7 - 8)), 268, 16777215, 192);

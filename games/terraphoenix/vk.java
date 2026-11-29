@@ -16,7 +16,7 @@ final class vk {
           if (!ProgressMessageDialog.o(param0 + 8187)) {
             if (null != a.field_b &&
               a.field_b.field_d) {
-              ga.b((byte) 82);
+              SquadMemberProfile.b((byte) 82);
               RegistrationAgreementPane.field_J.showDialog((UiWidget) (new FullscreenStatusDialog(RegistrationAgreementPane.field_J, ProxySocketConnector.field_e)), (byte) -1);
             }
             return;

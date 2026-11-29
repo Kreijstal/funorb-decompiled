@@ -17,8 +17,8 @@ final class BattleUnit {
     boolean field_l;
     int field_gb;
     int field_C;
-    oh field_b;
-    oh field_nb;
+    EquipmentInstance field_b;
+    EquipmentInstance field_nb;
     int field_ab;
     boolean field_s;
     static String field_lb;
@@ -32,7 +32,7 @@ final class BattleUnit {
     boolean field_k;
     boolean field_ib;
     int field_N;
-    oh field_eb;
+    EquipmentInstance field_eb;
     int field_R;
     int field_m;
     boolean field_ob;
@@ -49,7 +49,7 @@ final class BattleUnit {
     int field_J;
     int field_z;
     boolean field_h;
-    ga field_Z;
+    SquadMemberProfile field_Z;
     int field_T;
     static IntrusiveDeque field_Q;
     ue field_r;
@@ -1939,40 +1939,40 @@ final class BattleUnit {
           }
           var5Lifetime1 = 42 / ((-1 - param0) / 42);
           var6 = null;
-          stackIn_31_0 = (this.tile.a(-120, this.field_U) >= 1000) ? 0 : 1;
+          stackIn_31_0 = (this.tile.getDirectionalMovementCost(-120, this.field_U) >= 1000) ? 0 : 1;
           var7 = stackIn_31_0;
           if (var7 == 0 &&
-            this.tile.a(101, (this.field_U + 7) % 8) < 1000) {
+            this.tile.getDirectionalMovementCost(101, (this.field_U + 7) % 8) < 1000) {
             var7 = 1;
             this.field_U = (this.field_U - 1 + 8) % 8;
           }
           if (var7 == 0 &&
-            this.tile.a(70, (1 + this.field_U + 8) % 8) < 1000) {
+            this.tile.getDirectionalMovementCost(70, (1 + this.field_U + 8) % 8) < 1000) {
             this.field_U = (this.field_U + 1 + 8) % 8;
             var7 = 1;
           }
           if (var7 == 0 &&
-            1000 > this.tile.a(47, (6 + this.field_U) % 8)) {
+            1000 > this.tile.getDirectionalMovementCost(47, (6 + this.field_U) % 8)) {
             var7 = 1;
             this.field_U = (this.field_U - 2 + 8) % 8;
           }
           if (var7 == 0 &&
-            this.tile.a(29, (this.field_U + 10) % 8) < 1000) {
+            this.tile.getDirectionalMovementCost(29, (this.field_U + 10) % 8) < 1000) {
             this.field_U = (2 + this.field_U + 8) % 8;
             var7 = 1;
           }
           if (var7 == 0 &&
-            this.tile.a(113, (8 + this.field_U - 3) % 8) < 1000) {
+            this.tile.getDirectionalMovementCost(113, (8 + this.field_U - 3) % 8) < 1000) {
             var7 = 1;
             this.field_U = (this.field_U - 3 + 8) % 8;
           }
           if (var7 == 0 &&
-            1000 > this.tile.a(-114, (3 + (this.field_U + 8)) % 8)) {
+            1000 > this.tile.getDirectionalMovementCost(-114, (3 + (this.field_U + 8)) % 8)) {
             var7 = 1;
             this.field_U = (8 + this.field_U + 3) % 8;
           }
           if (var7 == 0 &&
-            this.tile.a(33, (-4 + (this.field_U + 8)) % 8) < 1000) {
+            this.tile.getDirectionalMovementCost(33, (-4 + (this.field_U + 8)) % 8) < 1000) {
             var7 = 1;
             this.field_U = (4 + this.field_U) % 8;
           }
@@ -4090,15 +4090,15 @@ final class BattleUnit {
           }
           var4 = 20;
         }
-        this.field_nb = new oh(var4);
+        this.field_nb = new EquipmentInstance(var4);
         this.field_nb.field_c = 1000;
         if (var5 > 0) {
           if (param0 != 0) {
-            this.field_b = new oh(11);
+            this.field_b = new EquipmentInstance(11);
             this.field_b.field_d = var5;
           }
           if (param0 == 0) {
-            this.field_b = new oh(5);
+            this.field_b = new EquipmentInstance(5);
             this.field_b.field_d = var5;
           }
         }
@@ -4108,7 +4108,7 @@ final class BattleUnit {
         this.field_fb = this.field_u;
     }
 
-    BattleUnit(ga param0) {
+    BattleUnit(SquadMemberProfile param0) {
         RuntimeException stackIn_40_0 = null;
         StringBuilder stackIn_40_1 = null;
         String stackIn_41_2 = null;
@@ -4186,7 +4186,7 @@ final class BattleUnit {
           this.field_S = false;
           this.field_A = 0;
           if (this.field_Z.field_A == null) {
-            this.field_Z.field_A = new oh(0);
+            this.field_Z.field_A = new EquipmentInstance(0);
             this.field_Z.field_A.field_d = 8;
           }
           if (this.field_nb == null) {

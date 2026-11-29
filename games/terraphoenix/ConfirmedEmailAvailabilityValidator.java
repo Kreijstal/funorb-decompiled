@@ -30,7 +30,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_t)) {
             var3 = ResizableModalDialog.a(-110, param0);
             if (!var3.a(-72)) {
-              stackIn_9_0 = oh.field_b;
+              stackIn_9_0 = EquipmentInstance.field_b;
               return stackIn_9_0;
             }
             this.field_t = param0;

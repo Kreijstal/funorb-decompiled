@@ -21,10 +21,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final static Sprite[] a(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 == -123) {
-          return oh.a(param2, 1, 1, 3, param1, 1, 1, param0, param3);
+          return EquipmentInstance.a(param2, 1, 1, 3, param1, 1, 1, param0, param3);
         }
         field_bb = (int[]) null;
-        return oh.a(param2, 1, 1, 3, param1, 1, 1, param0, param3);
+        return EquipmentInstance.a(param2, 1, 1, 3, param1, 1, 1, param0, param3);
     }
 
     private final void installContent(UiWidget param0, byte param1) {

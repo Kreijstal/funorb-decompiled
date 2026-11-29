@@ -325,7 +325,7 @@ final class GrowableIntArray {
         Object var1 = null;
         var1 = a.mouseHandler;
         synchronized (var1) {
-          oh.field_f = wa.field_p;
+          EquipmentInstance.field_f = wa.field_p;
           ng.field_t = ng.field_t + 1;
           DisplayMode.field_j = ie.mouseX;
           if (param0 != 43) {

@@ -32,7 +32,7 @@ final class lf {
           }
           var4_int = param3.getGroupIdByName(-1, param1);
           var5 = param3.getFileIdByName(-79, var4_int, param2);
-          stackIn_4_0 = ga.a((byte) 103, var5, param3, var4_int);
+          stackIn_4_0 = SquadMemberProfile.a((byte) 103, var5, param3, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

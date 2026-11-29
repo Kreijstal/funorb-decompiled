@@ -94,7 +94,7 @@ final class gj {
           if (AccountRequestState.field_e != null) {
             TextFieldValidator.field_l.writePrefixedString(AccountRequestState.field_e, -108);
           }
-          ea.a(ga.field_o, nc.field_c, 0, dj.field_c, TextFieldValidator.field_l);
+          ea.a(SquadMemberProfile.field_o, nc.field_c, 0, dj.field_c, TextFieldValidator.field_l);
           TextFieldValidator.field_l.backpatchShortLength(-var5_int + TextFieldValidator.field_l.position, -20125);
           IntHashTable.a(-1, param2 - 1);
           return;

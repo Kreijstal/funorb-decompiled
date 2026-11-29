@@ -198,7 +198,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             TextLayout.field_c.drawAdditive(var5 - var16.field_q, -var16.field_u + var6, 256);
             return;
           }
-          if (oh.field_b != var8) {
+          if (EquipmentInstance.field_b != var8) {
             if (FullscreenNoticeType.field_d == var8) {
               var17 = AccountRequestState.field_c[2];
               var17.drawAdditive(var5 - (var17.field_r >> 1), var6 - (var17.field_t >> 1), 256);
@@ -257,7 +257,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           TextLayout.field_c.drawAdditive(var5 - var20.field_q, -var20.field_u + var6Lifetime1, 256);
           return;
         }
-        if (oh.field_b != var8Lifetime1) {
+        if (EquipmentInstance.field_b != var8Lifetime1) {
           if (FullscreenNoticeType.field_d == var8Lifetime1) {
             var21 = AccountRequestState.field_c[2];
             var21.drawAdditive(var5 - (var21.field_r >> 1), var6Lifetime1 - (var21.field_t >> 1), 256);

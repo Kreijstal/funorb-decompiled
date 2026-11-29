@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class EquipmentInstance {
     boolean field_a;
     int field_c;
     static int field_e;
@@ -60,7 +60,7 @@ final class oh {
         }
     }
 
-    final oh a(rk param0, rk param1, int param2) {
+    final EquipmentInstance a(rk param0, rk param1, int param2) {
         Object stackIn_10_0 = null;
         Object stackIn_19_0 = null;
         Object stackIn_27_0 = null;
@@ -98,7 +98,7 @@ final class oh {
               if (decompiledFrameRemainder1) {
                 if (param1.field_a[var4_int] <= 0) {
                   stackIn_10_0 = null;
-                  return (oh) (stackIn_10_0);
+                  return (EquipmentInstance) (stackIn_10_0);
                 }
                 param1.field_a[var4_int] = param1.field_a[var4_int] - 1;
               }
@@ -114,7 +114,7 @@ final class oh {
                 param1.field_a[var4_intLifetime1] = param1.field_a[var4_intLifetime1] - 1;
                 if (var5 != 0) {
                   stackIn_19_0 = null;
-                  return (oh) (stackIn_19_0);
+                  return (EquipmentInstance) (stackIn_19_0);
                 }
               }
             }
@@ -128,7 +128,7 @@ final class oh {
               if (decompiledFrameRemainder0) {
                 if (param1.field_a[var4_intLifetime2] <= 0) {
                   stackIn_27_0 = null;
-                  return (oh) (stackIn_27_0);
+                  return (EquipmentInstance) (stackIn_27_0);
                 }
                 param1.field_a[var4_intLifetime2] = param1.field_a[var4_intLifetime2] - 1;
               }
@@ -144,7 +144,7 @@ final class oh {
                 param1.field_a[var4_intLifetime3] = param1.field_a[var4_intLifetime3] - 1;
                 if (var5 != 0) {
                   stackIn_35_0 = null;
-                  return (oh) (stackIn_35_0);
+                  return (EquipmentInstance) (stackIn_35_0);
                 }
               }
             }
@@ -157,7 +157,7 @@ final class oh {
               if (decompiledFrameRemainder2) {
                 if (param1.field_a[var4_intLifetime4] <= 0) {
                   stackIn_43_0 = null;
-                  return (oh) (stackIn_43_0);
+                  return (EquipmentInstance) (stackIn_43_0);
                 }
                 param1.field_a[var4_intLifetime4] = param1.field_a[var4_intLifetime4] - 1;
               }
@@ -339,7 +339,7 @@ final class oh {
         }
     }
 
-    oh(int param0) {
+    EquipmentInstance(int param0) {
         this.field_d = 8;
         this.field_g = param0;
         this.field_c = od.field_c[param0].field_o;

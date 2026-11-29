@@ -296,7 +296,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = oh.field_f;
+          ab.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -311,7 +311,7 @@ class UiWidget extends IntrusiveNode {
               }
               if (var5 != 0) {
                 this.blur(-23);
-                if (oh.field_f == 0 &&
+                if (EquipmentInstance.field_f == 0 &&
                   0 != ab.field_k) {
                   this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
                   var8 = SpriteState.field_w;
@@ -328,19 +328,19 @@ class UiWidget extends IntrusiveNode {
                     this.blur(-31);
                   }
                 }
-                ab.field_k = oh.field_f;
+                ab.field_k = EquipmentInstance.field_f;
                 RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
                 return param0;
               }
             }
           }
-          if (oh.field_f != 0) {
-            ab.field_k = oh.field_f;
+          if (EquipmentInstance.field_f != 0) {
+            ab.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
           if (0 == ab.field_k) {
-            ab.field_k = oh.field_f;
+            ab.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
@@ -357,7 +357,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = oh.field_f;
+          ab.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -373,13 +373,13 @@ class UiWidget extends IntrusiveNode {
               this.blur(-23);
             }
           }
-          if (oh.field_f != 0) {
-            ab.field_k = oh.field_f;
+          if (EquipmentInstance.field_f != 0) {
+            ab.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
           if (0 == ab.field_k) {
-            ab.field_k = oh.field_f;
+            ab.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
@@ -395,7 +395,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = oh.field_f;
+          ab.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -405,13 +405,13 @@ class UiWidget extends IntrusiveNode {
           if (var7 == 0) {
           }
         }
-        if (oh.field_f != 0) {
-          ab.field_k = oh.field_f;
+        if (EquipmentInstance.field_f != 0) {
+          ab.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
         if (0 == ab.field_k) {
-          ab.field_k = oh.field_f;
+          ab.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
           DiskArchiveRequest.field_I != 0) {
           this.blur(-31);
         }
-        ab.field_k = oh.field_f;
+        ab.field_k = EquipmentInstance.field_f;
         RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
         return param0;
     }

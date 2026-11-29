@@ -22,10 +22,10 @@ final class bm {
     final static void a(int param0, byte param1) {
         if (param1 != 1) {
           bm.a(0, (byte) -88);
-          ga.field_c = param0;
+          SquadMemberProfile.field_c = param0;
           return;
         }
-        ga.field_c = param0;
+        SquadMemberProfile.field_c = param0;
     }
 
     final static void a(int param0, int param1, byte param2) {

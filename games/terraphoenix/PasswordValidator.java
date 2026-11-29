@@ -406,7 +406,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = SecondaryNodeDeque.field_b;
             return stackIn_25_0;
           }
-          if (!oh.a((byte) -85, var7, var5)) {
+          if (!EquipmentInstance.a((byte) -85, var7, var5)) {
             return ModalDialog.field_M;
           }
           stackIn_29_0 = NanoFrameTimer.field_i;

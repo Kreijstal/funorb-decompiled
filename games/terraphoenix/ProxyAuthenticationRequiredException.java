@@ -16,7 +16,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     final static void b(int param0) {
         ArchiveProvider.field_c = false;
         ea.field_m = -1;
-        ga.field_j = 0;
+        SquadMemberProfile.field_j = 0;
         if (param0 > 77) {
           cc.field_j = null;
           lb.field_b = -1;

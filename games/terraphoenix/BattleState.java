@@ -70,7 +70,7 @@ final class BattleState {
               var3 = this.map.a(107, var5, param1.field_E, var4);
               if (null != var3 &&
                 this.map.field_g[param1.field_F][param1.field_H] < this.map.field_g[var4][var5] &&
-                var3.a(-param1.field_H + var5, var4 - param1.field_F, -128) <= 50) {
+                var3.getNeighborMovementCost(-param1.field_H + var5, var4 - param1.field_F, -128) <= 50) {
                 param1.field_jb = 20;
                 param1.field_d = param1.field_B;
                 param1.field_w = 0;
@@ -517,7 +517,7 @@ final class BattleState {
         int stackIn_558_1 = 0;
         boolean stackIn_562_0 = false;
         BattleUnit stackIn_670_0 = null;
-        ga stackIn_673_0 = null;
+        SquadMemberProfile stackIn_673_0 = null;
         int stackIn_826_0 = 0;
         int stackIn_827_1 = 0;
         int stackIn_927_0 = 0;
@@ -532,7 +532,7 @@ final class BattleState {
         Object var4_ref = null;
         MapTile var5 = null;
         int var5_int = 0;
-        oh var5_ref = null;
+        EquipmentInstance var5_ref = null;
         int var6 = 0;
         int[] var6_ref_int__ = null;
         int var7 = 0;
@@ -540,7 +540,7 @@ final class BattleState {
         int var8 = 0;
         int var9 = 0;
         MapTile var5Lifetime1;
-        oh var5_refLifetime1;
+        EquipmentInstance var5_refLifetime1;
         int var5_intLifetime1;
         int var6Lifetime1;
         int var6Lifetime2;
@@ -666,7 +666,7 @@ final class BattleState {
                   }
                   if (this.field_w) {
                     var3 = rl.field_c;
-                    if (oh.field_f != 0) {
+                    if (EquipmentInstance.field_f != 0) {
                       sj.field_b = 32 * IntrusiveNode.field_c - 32 * vf.field_a;
                       lg.field_c = -(eg.field_p * 48) + vf.field_a * 16 + 16 * IntrusiveNode.field_c;
                     }
@@ -754,7 +754,7 @@ final class BattleState {
               }
               boolean decompiledFrameRemainder1 = true;
               regionExit1: {
-                if (IntrusiveNode.field_c != -1 && (oh.field_f == 1 &&
+                if (IntrusiveNode.field_c != -1 && (EquipmentInstance.field_f == 1 &&
                   !this.field_m ||
                   this.field_N == 1) && this.field_L > 0 && (!ConfirmedEmailAvailabilityValidator.field_o ||
                   4 <= this.field_B)) {
@@ -1484,7 +1484,7 @@ final class BattleState {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        oh var4_ref_oh = null;
+        EquipmentInstance var4_ref_oh = null;
         int var4 = 0;
         int var5 = 0;
         int var3_intLifetime1;
@@ -3098,17 +3098,17 @@ final class BattleState {
         int dupTemp$2 = 0;
         int dupTemp$3 = 0;
         BattleUnit dupTemp$4 = null;
-        ga dupTemp$5 = null;
-        ga dupTemp$6 = null;
-        ga dupTemp$7 = null;
-        ga dupTemp$8 = null;
-        ga dupTemp$9 = null;
-        ga dupTemp$10 = null;
-        ga dupTemp$11 = null;
-        ga dupTemp$12 = null;
-        ga dupTemp$13 = null;
-        ga dupTemp$14 = null;
-        ga dupTemp$15 = null;
+        SquadMemberProfile dupTemp$5 = null;
+        SquadMemberProfile dupTemp$6 = null;
+        SquadMemberProfile dupTemp$7 = null;
+        SquadMemberProfile dupTemp$8 = null;
+        SquadMemberProfile dupTemp$9 = null;
+        SquadMemberProfile dupTemp$10 = null;
+        SquadMemberProfile dupTemp$11 = null;
+        SquadMemberProfile dupTemp$12 = null;
+        SquadMemberProfile dupTemp$13 = null;
+        SquadMemberProfile dupTemp$14 = null;
+        SquadMemberProfile dupTemp$15 = null;
         int dupTemp$16 = 0;
         int dupTemp$17 = 0;
         int dupTemp$18 = 0;
@@ -3117,7 +3117,7 @@ final class BattleState {
         hk stackIn_149_0 = null;
         int stackIn_150_1 = 0;
         BattleUnit stackIn_209_0 = null;
-        ga stackIn_210_0 = null;
+        SquadMemberProfile stackIn_210_0 = null;
         hk stackIn_270_0 = null;
         int stackIn_271_1 = 0;
         hk stackIn_293_0 = null;
@@ -3141,7 +3141,7 @@ final class BattleState {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        oh var11_ref_oh = null;
+        EquipmentInstance var11_ref_oh = null;
         int var11 = 0;
         int var12 = 0;
         int stackIn_476_0Lifetime1;
@@ -4169,10 +4169,10 @@ final class BattleState {
                   this.field_J) {
                   PcmPlayerPump.field_g[this.field_q.field_Z.field_d].draw(10, 9 + var8);
                   var9_refLifetime2 = this.field_q.field_nb;
-                  if (null != var9_refLifetime2 && (((oh) (var9_refLifetime2)).field_g == 0 ||
-                    ((oh) (var9_refLifetime2)).field_g == 3 ||
-                    ((oh) (var9_refLifetime2)).field_g == 8 ||
-                    ((oh) (var9_refLifetime2)).field_g == 12)) {
+                  if (null != var9_refLifetime2 && (((EquipmentInstance) (var9_refLifetime2)).field_g == 0 ||
+                    ((EquipmentInstance) (var9_refLifetime2)).field_g == 3 ||
+                    ((EquipmentInstance) (var9_refLifetime2)).field_g == 8 ||
+                    ((EquipmentInstance) (var9_refLifetime2)).field_g == 12)) {
                     var9_refLifetime2 = this.field_q.field_eb;
                   }
                   regionExit1: {
@@ -4192,7 +4192,7 @@ final class BattleState {
                               break regionExit4;
                             }
                           }
-                          cc.field_i[((oh) (var9_refLifetime2)).field_g].a(192, 93, 383, var8 + 46, (byte) 21);
+                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, 383, var8 + 46, (byte) 21);
                           if (this.field_q.field_nb == var9_refLifetime2) {
                             SoftwareRasterizer.drawRectangleOutline(310, var8 + 10, 148, 73, 16777215);
                             if (this.field_L == 1) {
@@ -4207,15 +4207,15 @@ final class BattleState {
                               }
                             }
                           }
-                          if (0 < ((oh) (var9_refLifetime2)).a(true)) {
-                            var10_int = 73 / ((oh) (var9_refLifetime2)).a(true);
+                          if (0 < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
+                            var10_int = 73 / ((EquipmentInstance) (var9_refLifetime2)).a(true);
                             if (var10_int < 1) {
                               var10_int = 1;
                             }
                             if (1 <= var10_int) {
                               var12Lifetime2 = 1;
-                              while (!(var12Lifetime2 > ((oh) (var9_refLifetime2)).a(true))) {
-                                var11_intLifetime1 = (int)(((double)(-var12Lifetime2) + (double)((oh) (var9_refLifetime2)).a(param0) / 2.0) * (double)var10_int + (double)(var8 + 47));
+                              while (!(var12Lifetime2 > ((EquipmentInstance) (var9_refLifetime2)).a(true))) {
+                                var11_intLifetime1 = (int)(((double)(-var12Lifetime2) + (double)((EquipmentInstance) (var9_refLifetime2)).a(param0) / 2.0) * (double)var10_int + (double)(var8 + 47));
                                 stackIn_329_0 = 314;
                                 stackIn_329_1 = var11_intLifetime1;
                                 stackIn_329_2 = 4;
@@ -4230,7 +4230,7 @@ final class BattleState {
                                 } else {
                                   stackIn_273_3 = 1;
                                 }
-                                if (((oh) (var9_refLifetime2)).field_c < var12Lifetime2) {
+                                if (((EquipmentInstance) (var9_refLifetime2)).field_c < var12Lifetime2) {
                                   stackIn_277_4 = 16711680;
                                 } else {
                                   stackIn_277_4 = 65280;
@@ -4247,9 +4247,9 @@ final class BattleState {
                               var10_int = 95;
                             }
                             AccountRequestState.field_f.drawRightAligned(var10_int + "%", 449, 80 + var8, 16777215, -1);
-                            if (6 != ((oh) (var9_refLifetime2)).field_g &&
-                              7 != ((oh) (var9_refLifetime2)).field_g &&
-                              ((oh) (var9_refLifetime2)).field_c < ((oh) (var9_refLifetime2)).a(true)) {
+                            if (6 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
+                              7 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
+                              ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
                               nb.field_d[7].draw(324, 50 + var8);
                               if (DisplayMode.field_j >= 324 &&
                                 DisplayMode.field_j <= 354 &&
@@ -4257,7 +4257,7 @@ final class BattleState {
                                 80 + var8 >= MouseWheelInput.field_b) {
                                 nb.field_d[15].draw(324, 50 + var8);
                               }
-                              if (((oh) (var9_refLifetime2)).field_c <= 0 &&
+                              if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
                                 mm.field_f <= 3.14) {
                                 SoftwareRasterizer.fillRectangleAlpha(324, 50 + var8, 30, 30, 16711680, 128);
                               }
@@ -4267,10 +4267,10 @@ final class BattleState {
                         if (decompiledFrameCompleted4) {
                           var9_refLifetime2 = this.field_q.field_eb;
                           if (var9_refLifetime2 == null ||
-                            ((oh) (var9_refLifetime2)).field_g != 0 &&
-                            3 != ((oh) (var9_refLifetime2)).field_g &&
-                            8 != ((oh) (var9_refLifetime2)).field_g &&
-                            12 != ((oh) (var9_refLifetime2)).field_g) {
+                            ((EquipmentInstance) (var9_refLifetime2)).field_g != 0 &&
+                            3 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
+                            8 != ((EquipmentInstance) (var9_refLifetime2)).field_g &&
+                            12 != ((EquipmentInstance) (var9_refLifetime2)).field_g) {
                             var9_refLifetime2 = this.field_q.field_nb;
                           }
                           if (var9_refLifetime2 == null) {
@@ -4284,13 +4284,13 @@ final class BattleState {
                           stackIn_329_4 = 73;
                         }
                         SoftwareRasterizer.setClip(stackIn_329_0, stackIn_329_1, stackIn_329_2, stackIn_329_3 + stackIn_329_4);
-                        if (((oh) (var9_refLifetime2)).field_g == 0) {
-                          cc.field_i[((oh) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 81, var8 + 46, (byte) 21);
+                        if (((EquipmentInstance) (var9_refLifetime2)).field_g == 0) {
+                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 81, var8 + 46, (byte) 21);
                           if (var19 != 0) {
-                            cc.field_i[((oh) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                            cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                           }
                         } else {
-                          cc.field_i[((oh) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
+                          cc.field_i[((EquipmentInstance) (var9_refLifetime2)).field_g].a(192, 93, var10_int + 73, 36 + var8 + 10, (byte) 21);
                         }
                         SoftwareRasterizer.resetClip();
                         if (var9_refLifetime2 == this.field_q.field_nb) {
@@ -4300,15 +4300,15 @@ final class BattleState {
                             SoftwareRasterizer.drawRectangleOutline(1 + var10_int, var8 + 11, 71, 71, 16711680);
                           }
                         }
-                        if (0 < ((oh) (var9_refLifetime2)).a(true)) {
-                          var11_intLifetime1 = 73 / ((oh) (var9_refLifetime2)).a(true);
+                        if (0 < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
+                          var11_intLifetime1 = 73 / ((EquipmentInstance) (var9_refLifetime2)).a(true);
                           if (var11_intLifetime1 < 1) {
                             var11_intLifetime1 = 1;
                           }
                           if (1 <= var11_intLifetime1) {
                             var13Lifetime1 = 1;
-                            while (!(((oh) (var9_refLifetime2)).a(true) < var13Lifetime1)) {
-                              var12Lifetime2 = (int)((double)(var8 + 47) + ((double)(-var13Lifetime1) + (double)((oh) (var9_refLifetime2)).a(true) / 2.0) * (double)var11_intLifetime1);
+                            while (!(((EquipmentInstance) (var9_refLifetime2)).a(true) < var13Lifetime1)) {
+                              var12Lifetime2 = (int)((double)(var8 + 47) + ((double)(-var13Lifetime1) + (double)((EquipmentInstance) (var9_refLifetime2)).a(true) / 2.0) * (double)var11_intLifetime1);
                               stackIn_426_0 = var10_int + 4;
                               stackIn_426_1 = var12Lifetime2;
                               stackIn_426_2 = 4;
@@ -4322,7 +4322,7 @@ final class BattleState {
                               } else {
                                 stackIn_364_3 = -1 + var11_intLifetime1;
                               }
-                              if (((oh) (var9_refLifetime2)).field_c < var13Lifetime1) {
+                              if (((EquipmentInstance) (var9_refLifetime2)).field_c < var13Lifetime1) {
                                 stackIn_368_4 = 16711680;
                               } else {
                                 stackIn_368_4 = 65280;
@@ -4331,11 +4331,11 @@ final class BattleState {
                               var13Lifetime1++;
                             }
                           }
-                          if (((oh) (var9_refLifetime2)).field_g != 6 &&
-                            ((oh) (var9_refLifetime2)).field_g != 7 &&
-                            ((oh) (var9_refLifetime2)).field_c < ((oh) (var9_refLifetime2)).a(true)) {
+                          if (((EquipmentInstance) (var9_refLifetime2)).field_g != 6 &&
+                            ((EquipmentInstance) (var9_refLifetime2)).field_g != 7 &&
+                            ((EquipmentInstance) (var9_refLifetime2)).field_c < ((EquipmentInstance) (var9_refLifetime2)).a(true)) {
                             nb.field_d[7].draw(478, var8 + 50);
-                            if (((oh) (var9_refLifetime2)).field_c <= 0 &&
+                            if (((EquipmentInstance) (var9_refLifetime2)).field_c <= 0 &&
                               3.14 >= mm.field_f) {
                               SoftwareRasterizer.fillRectangleAlpha(478, var8 + 50, 30, 30, 16711680, 128);
                               if (-464 + (var10_int + 478) <= DisplayMode.field_j &&
@@ -4521,7 +4521,7 @@ final class BattleState {
                       this.field_B >= 7)) {
                       this.client.field_Eb = new String[1];
                       this.client.field_Eb[0] = SecondaryNodeDequeIterator.field_b + this.units[var11_intLifetime1Lifetime1].field_Z.b(1);
-                      if (oh.field_f == 1) {
+                      if (EquipmentInstance.field_f == 1) {
                         if (this.field_B >= 7 &&
                           this.field_B < 10 &&
                           sj.field_b != 32 * (this.field_q.field_F - this.field_q.field_H) &&
@@ -12020,7 +12020,7 @@ final class BattleState {
         boolean stackIn_13_1 = false;
         Terraphoenix stackIn_16_0 = null;
         boolean stackIn_17_1 = false;
-        ga stackIn_306_0 = null;
+        SquadMemberProfile stackIn_306_0 = null;
         int stackIn_333_0 = 0;
         int stackIn_333_1 = 0;
         BattleUnit stackIn_336_0 = null;
@@ -13049,11 +13049,11 @@ final class BattleState {
                   if (~var15 == ~(0 + BufferedRandomAccessFile.field_q)) {
                     var19 = 16;
                     var20 = 0;
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                     var18 = 20;
                   }
                   if (BufferedRandomAccessFile.field_q + 1 == var15) {
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                     var19 = 20;
                     var18 = 19;
                     var20 = 0;
@@ -13062,34 +13062,34 @@ final class BattleState {
                     var20 = 0;
                     var18 = 26;
                     var19 = 21;
-                    this.units[var15].field_nb = new oh(1);
+                    this.units[var15].field_nb = new EquipmentInstance(1);
                   }
                   if (~(BufferedRandomAccessFile.field_q + 3) == ~var15) {
                     var20 = 0;
                     var18 = 27;
-                    this.units[var15].field_nb = new oh(1);
+                    this.units[var15].field_nb = new EquipmentInstance(1);
                     var19 = 18;
                   }
                   if (4 + BufferedRandomAccessFile.field_q == var15) {
                     var20 = 0;
                     var19 = 30;
-                    this.units[var15].field_nb = new oh(0);
+                    this.units[var15].field_nb = new EquipmentInstance(0);
                     var18 = 28;
                   }
                   if (var15 == BufferedRandomAccessFile.field_q + 5) {
-                    this.units[var15].field_nb = new oh(1);
+                    this.units[var15].field_nb = new EquipmentInstance(1);
                     var19 = 33;
                     var20 = 0;
                     var18 = 27;
                   }
                   if (var15 == BufferedRandomAccessFile.field_q + 6) {
                     var19 = 31;
-                    this.units[var15].field_nb = new oh(1);
+                    this.units[var15].field_nb = new EquipmentInstance(1);
                     var20 = 0;
                     var18 = 29;
                   }
                   if (~(7 + BufferedRandomAccessFile.field_q) == ~var15) {
-                    this.units[var15].field_nb = new oh(3);
+                    this.units[var15].field_nb = new EquipmentInstance(3);
                     var20 = 0;
                     var18 = 25;
                     var19 = 5;
@@ -13097,11 +13097,11 @@ final class BattleState {
                   if (var15 == BufferedRandomAccessFile.field_q + 8) {
                     var18 = 26;
                     var19 = 5;
-                    this.units[var15].field_nb = new oh(1);
+                    this.units[var15].field_nb = new EquipmentInstance(1);
                     var20 = 0;
                   }
                   if (~var15 == ~(BufferedRandomAccessFile.field_q + 9)) {
-                    this.units[var15].field_nb = new oh(3);
+                    this.units[var15].field_nb = new EquipmentInstance(3);
                     var20 = 0;
                     var18 = 27;
                     var19 = 5;
@@ -13110,10 +13110,10 @@ final class BattleState {
                     var19 = 37;
                     var20 = 0;
                     var18 = 2;
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                   }
                   if (var15 == BufferedRandomAccessFile.field_q + 11) {
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                     var18 = 3;
                     var20 = 0;
                     var19 = 38;
@@ -13122,12 +13122,12 @@ final class BattleState {
                     var18 = 29;
                     var19 = 2;
                     var20 = 0;
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                   }
                   if (13 + BufferedRandomAccessFile.field_q == var15) {
                     var20 = 0;
                     var18 = 29;
-                    this.units[var15].field_nb = new oh(2);
+                    this.units[var15].field_nb = new EquipmentInstance(2);
                     var19 = 1;
                   }
                   this.units[var15].field_F = var18;

@@ -161,7 +161,7 @@ final class RandomAccessCacheFile {
         int var2_intLifetime1;
         var3 = Terraphoenix.field_V;
         try {
-          ga.field_j = ga.field_j + 1;
+          SquadMemberProfile.field_j = SquadMemberProfile.field_j + 1;
           if (BufferedSocket.field_k == -1 &&
             -1 == ll.field_a) {
             BufferedSocket.field_k = DisplayMode.field_j;
@@ -175,8 +175,8 @@ final class RandomAccessCacheFile {
           }
           if (decompiledFrameRemainder0) {
             if (!ArchiveProvider.field_c) {
-              if (MusicPatch.field_l <= ga.field_j) {
-                stackIn_18_0 = (MusicPatch.field_l + fh.field_h > ga.field_j) ? 1 : 0;
+              if (MusicPatch.field_l <= SquadMemberProfile.field_j) {
+                stackIn_18_0 = (MusicPatch.field_l + fh.field_h > SquadMemberProfile.field_j) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }
@@ -187,11 +187,11 @@ final class RandomAccessCacheFile {
             var2_int = stackIn_18_0;
             if (param1 != null && (ArchiveProvider.field_c ||
               var2_int != 0)) {
-              ga.field_j = MusicPatch.field_l;
+              SquadMemberProfile.field_j = MusicPatch.field_l;
               decompiledFrameRemainder1 = false;
             }
             else {
-              ga.field_j = 0;
+              SquadMemberProfile.field_j = 0;
             }
             if (param1 == null) {
               if (var2_int != 0) {
@@ -204,9 +204,9 @@ final class RandomAccessCacheFile {
             lb.field_b = ll.field_a;
           }
           if (!ArchiveProvider.field_c &&
-            MusicPatch.field_l > ga.field_j &&
+            MusicPatch.field_l > SquadMemberProfile.field_j &&
             ja.field_l) {
-            ga.field_j = 0;
+            SquadMemberProfile.field_j = 0;
             lb.field_b = ll.field_a;
             ea.field_m = BufferedSocket.field_k;
           }
@@ -214,8 +214,8 @@ final class RandomAccessCacheFile {
           ll.field_a = -1;
           var2_intLifetime1 = 92 / ((param0 + 28) / 44);
           if (ArchiveProvider.field_c &&
-            ga.field_j == PacketBuffer.field_l) {
-            ga.field_j = 0;
+            SquadMemberProfile.field_j == PacketBuffer.field_l) {
+            SquadMemberProfile.field_j = 0;
             ArchiveProvider.field_c = false;
           }
           BufferedSocket.field_k = -1;

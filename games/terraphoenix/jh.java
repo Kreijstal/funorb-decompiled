@@ -53,10 +53,10 @@ final class jh extends IntrusiveNode {
           if (param1 != -31890) {
             field_l = (String[]) null;
           }
-          var5 = (me) (ga.field_r.beginBackward(9272));
+          var5 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
           while (var5 != null) {
             rj.a(param0, -119, var5);
-            var5 = (me) (ga.field_r.nextBackward((byte) -119));
+            var5 = (me) (SquadMemberProfile.field_r.nextBackward((byte) -119));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

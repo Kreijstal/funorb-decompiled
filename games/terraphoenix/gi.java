@@ -14,7 +14,7 @@ final class gi {
     double field_p;
     double field_i;
     int field_c;
-    ga field_e;
+    SquadMemberProfile field_e;
     static int field_v;
     private int field_f;
     int field_x;

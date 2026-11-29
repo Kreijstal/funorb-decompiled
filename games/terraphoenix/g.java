@@ -153,12 +153,12 @@ class g extends wa {
             this.field_N = 0;
           }
         }
-        if (oh.field_f == 0) {
+        if (EquipmentInstance.field_f == 0) {
           this.field_N = 0;
         }
         stackIn_35_1 = (!gi.field_w) && (DisplayMode.field_j >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_f > DisplayMode.field_j) && (MouseWheelInput.field_b >= SoftwareRasterizer.field_d) && (SoftwareRasterizer.field_c > MouseWheelInput.field_b);
         this.field_D = stackIn_35_1;
-        stackIn_40_1 = (this.field_D) && (this.field_N == oh.field_f) && (param4);
+        stackIn_40_1 = (this.field_D) && (this.field_N == EquipmentInstance.field_f) && (param4);
         this.field_Z = stackIn_40_1;
         if (null != this.field_L) {
           var13 = (g) (this.field_L.beginForward((byte) 127));

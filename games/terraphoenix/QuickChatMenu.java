@@ -330,14 +330,14 @@ final class QuickChatMenu {
           this.field_b = UiWidget.field_m;
         }
         if (this.field_j != 0 &&
-          oh.field_f != 0) {
+          EquipmentInstance.field_f != 0) {
           if (this.field_b <= 0) {
             this.field_b = bd.field_d;
           }
           this.field_b = this.field_b - 1;
         }
         if (DiskArchiveRequest.field_I == 0 &&
-          oh.field_f == 0) {
+          EquipmentInstance.field_f == 0) {
           this.field_j = 0;
         }
         if (param1 <= 122) {

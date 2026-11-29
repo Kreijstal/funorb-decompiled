@@ -411,61 +411,61 @@ final class LevelMap {
                             if (var16 > 1) {
                               var12 = -1;
                               var13 = 0;
-                              if (this.field_d[var12 + var16][var13 + var17] > var14.a(var13, var12, -114) + var15_int) {
-                                this.field_d[var12 + var16][var13 + var17] = var14.a(var13, var12, -124) + var15_int;
+                              if (this.field_d[var12 + var16][var13 + var17] > var14.getNeighborMovementCost(var13, var12, -114) + var15_int) {
+                                this.field_d[var12 + var16][var13 + var17] = var14.getNeighborMovementCost(var13, var12, -124) + var15_int;
                               }
                             }
                             if (var16 > 1 &&
                               var17 > 1) {
                               var12 = -1;
                               var13 = -1;
-                              if (this.field_d[var16 + var12][var13 + var17] > (var15_int + var14.a(var13, var12, -116))) {
-                                this.field_d[var16 + var12][var13 + var17] = var15_int + var14.a(var13, var12, -128);
+                              if (this.field_d[var16 + var12][var13 + var17] > (var15_int + var14.getNeighborMovementCost(var13, var12, -116))) {
+                                this.field_d[var16 + var12][var13 + var17] = var15_int + var14.getNeighborMovementCost(var13, var12, -128);
                               }
                             }
                             if (1 < var16 &&
                               var17 < this.field_e - 2) {
                               var12 = -1;
                               var13 = 1;
-                              if (this.field_d[var12 + var16][var17 + var13] > var14.a(var13, var12, -116) + var15_int) {
-                                this.field_d[var16 + var12][var17 + var13] = var14.a(var13, var12, -109) + var15_int;
+                              if (this.field_d[var12 + var16][var17 + var13] > var14.getNeighborMovementCost(var13, var12, -116) + var15_int) {
+                                this.field_d[var16 + var12][var17 + var13] = var14.getNeighborMovementCost(var13, var12, -109) + var15_int;
                               }
                             }
                             if (var16 < (this.field_b - 2)) {
                               var12 = 1;
                               var13 = 0;
-                              if (this.field_d[var12 + var16][var17 + var13] > (var14.a(var13, var12, -123) + var15_int)) {
-                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.a(var13, var12, -120);
+                              if (this.field_d[var12 + var16][var17 + var13] > (var14.getNeighborMovementCost(var13, var12, -123) + var15_int)) {
+                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.getNeighborMovementCost(var13, var12, -120);
                               }
                             }
                             if ((this.field_b - 2) > var16 &&
                               var17 > 1) {
                               var12 = 1;
                               var13 = -1;
-                              if (this.field_d[var12 + var16][var13 + var17] > var14.a(var13, var12, -115) + var15_int) {
-                                this.field_d[var16 + var12][var13 + var17] = var15_int + var14.a(var13, var12, -114);
+                              if (this.field_d[var12 + var16][var13 + var17] > var14.getNeighborMovementCost(var13, var12, -115) + var15_int) {
+                                this.field_d[var16 + var12][var13 + var17] = var15_int + var14.getNeighborMovementCost(var13, var12, -114);
                               }
                             }
                             if (-2 + this.field_b > var16 &&
                               var17 < (this.field_e - 2)) {
                               var13 = 1;
                               var12 = 1;
-                              if (this.field_d[var12 + var16][var17 + var13] > var15_int + var14.a(var13, var12, -120)) {
-                                this.field_d[var12 + var16][var13 + var17] = var14.a(var13, var12, -118) + var15_int;
+                              if (this.field_d[var12 + var16][var17 + var13] > var15_int + var14.getNeighborMovementCost(var13, var12, -120)) {
+                                this.field_d[var12 + var16][var13 + var17] = var14.getNeighborMovementCost(var13, var12, -118) + var15_int;
                               }
                             }
                             if (1 < var17) {
                               var13 = -1;
                               var12 = 0;
-                              if (this.field_d[var16 + var12][var13 + var17] > (var14.a(var13, var12, -108) + var15_int)) {
-                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.a(var13, var12, -123);
+                              if (this.field_d[var16 + var12][var13 + var17] > (var14.getNeighborMovementCost(var13, var12, -108) + var15_int)) {
+                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.getNeighborMovementCost(var13, var12, -123);
                               }
                             }
                             if ((-2 + this.field_e) > var17) {
                               var13 = 1;
                               var12 = 0;
-                              if (this.field_d[var12 + var16][var13 + var17] > (var14.a(var13, var12, -124) + var15_int)) {
-                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.a(var13, var12, -118);
+                              if (this.field_d[var12 + var16][var13 + var17] > (var14.getNeighborMovementCost(var13, var12, -124) + var15_int)) {
+                                this.field_d[var12 + var16][var13 + var17] = var15_int + var14.getNeighborMovementCost(var13, var12, -118);
                               }
                             }
                           }
@@ -523,7 +523,7 @@ final class LevelMap {
                             -1 + this.field_e > var20 + var13) {
                             var14 = this.a(81, var13 + var20, param2, var19 + var12);
                             if (this.field_d[var19 + var12][var20 + var13] < var18 &&
-                              1000 > var14.a(-var13, -var12, -127)) {
+                              1000 > var14.getNeighborMovementCost(-var13, -var12, -127)) {
                               var16 = var12;
                               var18 = this.field_d[var19 + var12][var20 + var13];
                               var17 = var13;
@@ -2013,61 +2013,61 @@ final class LevelMap {
                             if (1 < var21) {
                               var18 = -1;
                               var19 = 0;
-                              if (this.field_d[var18 + var21][var19 + var22] > (var20 + var12.a(var19, var18, -108))) {
-                                this.field_d[var21 + var18][var22 + var19] = var20 + var12.a(var19, var18, -110);
+                              if (this.field_d[var18 + var21][var19 + var22] > (var20 + var12.getNeighborMovementCost(var19, var18, -108))) {
+                                this.field_d[var21 + var18][var22 + var19] = var20 + var12.getNeighborMovementCost(var19, var18, -110);
                               }
                             }
                             if (var21 > 1 &&
                               var22 > 1) {
                               var18Lifetime1 = -1;
                               var19Lifetime1 = -1;
-                              if (this.field_d[var21 + var18Lifetime1][var22 + var19Lifetime1] > (var12.a(var19Lifetime1, var18Lifetime1, -122) + var20)) {
-                                this.field_d[var18Lifetime1 + var21][var22 + var19Lifetime1] = var12.a(var19Lifetime1, var18Lifetime1, -128) + var20;
+                              if (this.field_d[var21 + var18Lifetime1][var22 + var19Lifetime1] > (var12.getNeighborMovementCost(var19Lifetime1, var18Lifetime1, -122) + var20)) {
+                                this.field_d[var18Lifetime1 + var21][var22 + var19Lifetime1] = var12.getNeighborMovementCost(var19Lifetime1, var18Lifetime1, -128) + var20;
                               }
                             }
                             if (var21 > 1 &&
                               (-2 + this.field_e) > var22) {
                               var18Lifetime2 = -1;
                               var19Lifetime2 = 1;
-                              if (this.field_d[var21 + var18Lifetime2][var19Lifetime2 + var22] > var20 + var12.a(var19Lifetime2, var18Lifetime2, -122)) {
-                                this.field_d[var18Lifetime2 + var21][var19Lifetime2 + var22] = var12.a(var19Lifetime2, var18Lifetime2, -128) + var20;
+                              if (this.field_d[var21 + var18Lifetime2][var19Lifetime2 + var22] > var20 + var12.getNeighborMovementCost(var19Lifetime2, var18Lifetime2, -122)) {
+                                this.field_d[var18Lifetime2 + var21][var19Lifetime2 + var22] = var12.getNeighborMovementCost(var19Lifetime2, var18Lifetime2, -128) + var20;
                               }
                             }
                             if (-2 + this.field_b > var21) {
                               var19Lifetime3 = 0;
                               var18Lifetime3 = 1;
-                              if (this.field_d[var21 + var18Lifetime3][var22 + var19Lifetime3] > (var20 + var12.a(var19Lifetime3, var18Lifetime3, -113))) {
-                                this.field_d[var21 + var18Lifetime3][var22 + var19Lifetime3] = var20 + var12.a(var19Lifetime3, var18Lifetime3, -118);
+                              if (this.field_d[var21 + var18Lifetime3][var22 + var19Lifetime3] > (var20 + var12.getNeighborMovementCost(var19Lifetime3, var18Lifetime3, -113))) {
+                                this.field_d[var21 + var18Lifetime3][var22 + var19Lifetime3] = var20 + var12.getNeighborMovementCost(var19Lifetime3, var18Lifetime3, -118);
                               }
                             }
                             if (var21 < this.field_b - 2 &&
                               var22 > 1) {
                               var19Lifetime4 = -1;
                               var18Lifetime4 = 1;
-                              if (this.field_d[var21 + var18Lifetime4][var22 + var19Lifetime4] > (var20 + var12.a(var19Lifetime4, var18Lifetime4, -110))) {
-                                this.field_d[var21 + var18Lifetime4][var22 + var19Lifetime4] = var20 + var12.a(var19Lifetime4, var18Lifetime4, -124);
+                              if (this.field_d[var21 + var18Lifetime4][var22 + var19Lifetime4] > (var20 + var12.getNeighborMovementCost(var19Lifetime4, var18Lifetime4, -110))) {
+                                this.field_d[var21 + var18Lifetime4][var22 + var19Lifetime4] = var20 + var12.getNeighborMovementCost(var19Lifetime4, var18Lifetime4, -124);
                               }
                             }
                             if (this.field_b - 2 > var21 &&
                               (-2 + this.field_e) > var22) {
                               var18Lifetime5 = 1;
                               var19Lifetime5 = 1;
-                              if (this.field_d[var21 + var18Lifetime5][var22 + var19Lifetime5] > (var20 + var12.a(var19Lifetime5, var18Lifetime5, -125))) {
-                                this.field_d[var21 + var18Lifetime5][var22 + var19Lifetime5] = var12.a(var19Lifetime5, var18Lifetime5, -118) + var20;
+                              if (this.field_d[var21 + var18Lifetime5][var22 + var19Lifetime5] > (var20 + var12.getNeighborMovementCost(var19Lifetime5, var18Lifetime5, -125))) {
+                                this.field_d[var21 + var18Lifetime5][var22 + var19Lifetime5] = var12.getNeighborMovementCost(var19Lifetime5, var18Lifetime5, -118) + var20;
                               }
                             }
                             if (var22 > 1) {
                               var18Lifetime6 = 0;
                               var19Lifetime6 = -1;
-                              if (this.field_d[var18Lifetime6 + var21][var22 + var19Lifetime6] > var12.a(var19Lifetime6, var18Lifetime6, -119) + var20) {
-                                this.field_d[var18Lifetime6 + var21][var22 + var19Lifetime6] = var20 + var12.a(var19Lifetime6, var18Lifetime6, -113);
+                              if (this.field_d[var18Lifetime6 + var21][var22 + var19Lifetime6] > var12.getNeighborMovementCost(var19Lifetime6, var18Lifetime6, -119) + var20) {
+                                this.field_d[var18Lifetime6 + var21][var22 + var19Lifetime6] = var20 + var12.getNeighborMovementCost(var19Lifetime6, var18Lifetime6, -113);
                               }
                             }
                             if (!(var22 >= -2 + this.field_e)) {
                               var19Lifetime7 = 1;
                               var18Lifetime7 = 0;
-                              if (!(this.field_d[var21 + var18Lifetime7][var19Lifetime7 + var22] <= var12.a(var19Lifetime7, var18Lifetime7, -113) + var20)) {
-                                this.field_d[var18Lifetime7 + var21][var22 + var19Lifetime7] = var12.a(var19Lifetime7, var18Lifetime7, -106) + var20;
+                              if (!(this.field_d[var21 + var18Lifetime7][var19Lifetime7 + var22] <= var12.getNeighborMovementCost(var19Lifetime7, var18Lifetime7, -113) + var20)) {
+                                this.field_d[var18Lifetime7 + var21][var22 + var19Lifetime7] = var12.getNeighborMovementCost(var19Lifetime7, var18Lifetime7, -106) + var20;
                               }
                             }
                             decompiledFrameRemainder0 = false;
@@ -2624,61 +2624,61 @@ final class LevelMap {
                             if (var17 > 1) {
                               var15 = 0;
                               var14 = -1;
-                              if (this.field_d[var17 + var14][var15 + var18] > var16_int - (-this.tiles[var17][var18].a(var15, 1000, param3, var14) - var19)) {
-                                this.field_d[var14 + var17][var15 + var18] = var19 + this.tiles[var17][var18].a(var15, 1000, param3, var14) + var16_int;
+                              if (this.field_d[var17 + var14][var15 + var18] > var16_int - (-this.tiles[var17][var18].getMovementCostAtLevel(var15, 1000, param3, var14) - var19)) {
+                                this.field_d[var14 + var17][var15 + var18] = var19 + this.tiles[var17][var18].getMovementCostAtLevel(var15, 1000, param3, var14) + var16_int;
                               }
                             }
                             if (var17 > 1 &&
                               var18 > 1) {
                               var15Lifetime2 = -1;
                               var14Lifetime2 = -1;
-                              if (this.field_d[var14Lifetime2 + var17][var15Lifetime2 + var18] > (var16_int + this.tiles[var17][var18].a(var15Lifetime2, 1000, param3, var14Lifetime2) + var19)) {
-                                this.field_d[var17 + var14Lifetime2][var18 + var15Lifetime2] = var19 + (this.tiles[var17][var18].a(var15Lifetime2, 1000, param3, var14Lifetime2) + var16_int);
+                              if (this.field_d[var14Lifetime2 + var17][var15Lifetime2 + var18] > (var16_int + this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime2, 1000, param3, var14Lifetime2) + var19)) {
+                                this.field_d[var17 + var14Lifetime2][var18 + var15Lifetime2] = var19 + (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime2, 1000, param3, var14Lifetime2) + var16_int);
                               }
                             }
                             if (var17 > 1 &&
                               var18 < (-2 + this.field_e)) {
                               var14Lifetime3 = -1;
                               var15Lifetime3 = 1;
-                              if (this.field_d[var17 + var14Lifetime3][var18 + var15Lifetime3] > (this.tiles[var17][var18].a(var15Lifetime3, 1000, param3, var14Lifetime3) + var16_int + var19)) {
-                                this.field_d[var17 + var14Lifetime3][var15Lifetime3 + var18] = var19 + (var16_int + this.tiles[var17][var18].a(var15Lifetime3, 1000, param3, var14Lifetime3));
+                              if (this.field_d[var17 + var14Lifetime3][var18 + var15Lifetime3] > (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime3, 1000, param3, var14Lifetime3) + var16_int + var19)) {
+                                this.field_d[var17 + var14Lifetime3][var15Lifetime3 + var18] = var19 + (var16_int + this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime3, 1000, param3, var14Lifetime3));
                               }
                             }
                             if (-2 + this.field_b > var17) {
                               var14Lifetime4 = 1;
                               var15Lifetime4 = 0;
-                              if (this.field_d[var17 + var14Lifetime4][var18 + var15Lifetime4] > this.tiles[var17][var18].a(var15Lifetime4, 1000, param3, var14Lifetime4) + var16_int + var19) {
-                                this.field_d[var17 + var14Lifetime4][var15Lifetime4 + var18] = var16_int + (this.tiles[var17][var18].a(var15Lifetime4, 1000, param3, var14Lifetime4) + var19);
+                              if (this.field_d[var17 + var14Lifetime4][var18 + var15Lifetime4] > this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime4, 1000, param3, var14Lifetime4) + var16_int + var19) {
+                                this.field_d[var17 + var14Lifetime4][var15Lifetime4 + var18] = var16_int + (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime4, 1000, param3, var14Lifetime4) + var19);
                               }
                             }
                             if ((-2 + this.field_b) > var17 &&
                               1 < var18) {
                               var14Lifetime5 = 1;
                               var15Lifetime5 = -1;
-                              if (this.field_d[var14Lifetime5 + var17][var18 + var15Lifetime5] > (this.tiles[var17][var18].a(var15Lifetime5, 1000, param3, var14Lifetime5) + var16_int + var19)) {
-                                this.field_d[var14Lifetime5 + var17][var15Lifetime5 + var18] = var19 + var16_int + this.tiles[var17][var18].a(var15Lifetime5, 1000, param3, var14Lifetime5);
+                              if (this.field_d[var14Lifetime5 + var17][var18 + var15Lifetime5] > (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime5, 1000, param3, var14Lifetime5) + var16_int + var19)) {
+                                this.field_d[var14Lifetime5 + var17][var15Lifetime5 + var18] = var19 + var16_int + this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime5, 1000, param3, var14Lifetime5);
                               }
                             }
                             if (var17 < (-2 + this.field_b) &&
                               this.field_e - 2 > var18) {
                               var14Lifetime6 = 1;
                               var15Lifetime6 = 1;
-                              if (this.field_d[var17 + var14Lifetime6][var18 + var15Lifetime6] > (var19 + (this.tiles[var17][var18].a(var15Lifetime6, 1000, param3, var14Lifetime6) + var16_int))) {
-                                this.field_d[var17 + var14Lifetime6][var18 + var15Lifetime6] = this.tiles[var17][var18].a(var15Lifetime6, 1000, param3, var14Lifetime6) + var16_int + var19;
+                              if (this.field_d[var17 + var14Lifetime6][var18 + var15Lifetime6] > (var19 + (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime6, 1000, param3, var14Lifetime6) + var16_int))) {
+                                this.field_d[var17 + var14Lifetime6][var18 + var15Lifetime6] = this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime6, 1000, param3, var14Lifetime6) + var16_int + var19;
                               }
                             }
                             if (var18 > 1) {
                               var14Lifetime7 = 0;
                               var15Lifetime7 = -1;
-                              if (this.field_d[var17 + var14Lifetime7][var18 + var15Lifetime7] > var19 + (this.tiles[var17][var18].a(var15Lifetime7, 1000, param3, var14Lifetime7) + var16_int)) {
-                                this.field_d[var14Lifetime7 + var17][var15Lifetime7 + var18] = var16_int + this.tiles[var17][var18].a(var15Lifetime7, 1000, param3, var14Lifetime7) + var19;
+                              if (this.field_d[var17 + var14Lifetime7][var18 + var15Lifetime7] > var19 + (this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime7, 1000, param3, var14Lifetime7) + var16_int)) {
+                                this.field_d[var14Lifetime7 + var17][var15Lifetime7 + var18] = var16_int + this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime7, 1000, param3, var14Lifetime7) + var19;
                               }
                             }
                             if (this.field_e - 2 > var18) {
                               var15Lifetime8 = 1;
                               var14Lifetime8 = 0;
-                              if (this.field_d[var17 + var14Lifetime8][var15Lifetime8 + var18] > var19 + (var16_int + this.tiles[var17][var18].a(var15Lifetime8, 1000, param3, var14Lifetime8))) {
-                                this.field_d[var14Lifetime8 + var17][var18 + var15Lifetime8] = this.tiles[var17][var18].a(var15Lifetime8, 1000, param3, var14Lifetime8) + var16_int + var19;
+                              if (this.field_d[var17 + var14Lifetime8][var15Lifetime8 + var18] > var19 + (var16_int + this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime8, 1000, param3, var14Lifetime8))) {
+                                this.field_d[var14Lifetime8 + var17][var18 + var15Lifetime8] = this.tiles[var17][var18].getMovementCostAtLevel(var15Lifetime8, 1000, param3, var14Lifetime8) + var16_int + var19;
                               }
                             }
                           }
@@ -2742,7 +2742,7 @@ final class LevelMap {
                               (var20 + var14Lifetime1) < (this.field_b - 1) &&
                               (-1 + this.field_e) > (var21 + var15Lifetime1) &&
                               var19Lifetime1 > this.field_d[var20 + var14Lifetime1][var21 + var15Lifetime1] &&
-                              1000 > this.tiles[var20 + var14Lifetime1][var15Lifetime1 + var21].a(-var15Lifetime1, 1000, param3, -var14Lifetime1)) {
+                              1000 > this.tiles[var20 + var14Lifetime1][var15Lifetime1 + var21].getMovementCostAtLevel(-var15Lifetime1, 1000, param3, -var14Lifetime1)) {
                               var19Lifetime1 = this.field_d[var20 + var14Lifetime1][var15Lifetime1 + var21];
                               var17Lifetime1 = var14Lifetime1;
                               var18Lifetime1 = var15Lifetime1;
@@ -2754,7 +2754,7 @@ final class LevelMap {
                         }
                       } else {
                         if (var16 == null) {
-                          var16 = new ue(var17Lifetime1, var18Lifetime1, this.tiles[var20][var21].a(var18Lifetime1, 1000, param3, var17Lifetime1));
+                          var16 = new ue(var17Lifetime1, var18Lifetime1, this.tiles[var20][var21].getMovementCostAtLevel(var18Lifetime1, 1000, param3, var17Lifetime1));
                           if (var22 != 0) {
                             ((ue) (var16)).a(-var19Lifetime1 + this.field_d[var20][var21], var18Lifetime1, var17Lifetime1, (byte) -91);
                           }
@@ -4792,7 +4792,7 @@ final class LevelMap {
                           stackIn_548_1 = ~var14;
                           if (stackIn_548_0 >= stackIn_548_1 &&
                             (double)var14 * Math.random() > (double)var19) {
-                            this.tiles[var20][var21].a(false);
+                            this.tiles[var20][var21].remapTileAssetIdentifiers(false);
                           }
                           var21++;
                         }
@@ -4831,7 +4831,7 @@ final class LevelMap {
                     }
                     var14 = 0;
                     while (var14 < this.field_e) {
-                      this.tiles[var13][var14].a(0);
+                      this.tiles[var13][var14].rebuildTileMovementFlags(0);
                       stackIn_571_0 = param0.client.field_Bb;
                       stackIn_571_1 = 1;
                       if (stackIn_571_0 == stackIn_571_1) {

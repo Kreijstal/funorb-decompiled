@@ -52,7 +52,7 @@ final class MapTile {
         }
     }
 
-    private final int a(boolean param0, byte param1, int param2, int param3) {
+    private final int computeNeighborMovementCost(boolean param0, byte param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -388,14 +388,14 @@ final class MapTile {
         }
     }
 
-    final int a(int param0, int param1, int param2) {
+    final int getNeighborMovementCost(int param0, int param1, int param2) {
         if (param2 >= -105) {
           this.field_i = -65;
         }
-        return this.a(true, (byte) -14, param1, param0);
+        return this.computeNeighborMovementCost(true, (byte) -14, param1, param0);
     }
 
-    final void a(boolean param0) {
+    final void remapTileAssetIdentifiers(boolean param0) {
         if (-1 != this.field_b) {
           this.field_b = FullscreenFocusCanvas.field_f[this.field_b];
         }
@@ -420,7 +420,7 @@ final class MapTile {
         field_f = null;
     }
 
-    final int a(int param0, int param1, int param2, int param3) {
+    final int getMovementCostAtLevel(int param0, int param1, int param2, int param3) {
         Object var5;
         int var6;
         var6 = Terraphoenix.field_V;
@@ -434,7 +434,7 @@ final class MapTile {
             return 1000;
           }
         }
-        return ((MapTile) (var5)).a(true, (byte) -14, param3, param0);
+        return ((MapTile) (var5)).computeNeighborMovementCost(true, (byte) -14, param3, param0);
     }
 
     private final void a(int param0, int param1, Sprite param2, int param3, int param4) {
@@ -513,31 +513,31 @@ final class MapTile {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getDirectionalMovementCost(int param0, int param1) {
         if (param1 == 0) {
-          return this.a(false, (byte) -14, 1, 0);
+          return this.computeNeighborMovementCost(false, (byte) -14, 1, 0);
         }
         if (param1 == 1) {
-          return this.a(false, (byte) -14, 1, 1);
+          return this.computeNeighborMovementCost(false, (byte) -14, 1, 1);
         }
         if (2 == param1) {
-          return this.a(false, (byte) -14, 0, 1);
+          return this.computeNeighborMovementCost(false, (byte) -14, 0, 1);
         }
         if (3 == param1) {
-          return this.a(false, (byte) -14, -1, 1);
+          return this.computeNeighborMovementCost(false, (byte) -14, -1, 1);
         }
         int var3 = -62 % ((param0 + 46) / 50);
         if (param1 == 4) {
-          return this.a(false, (byte) -14, -1, 0);
+          return this.computeNeighborMovementCost(false, (byte) -14, -1, 0);
         }
         if (param1 == 5) {
-          return this.a(false, (byte) -14, -1, -1);
+          return this.computeNeighborMovementCost(false, (byte) -14, -1, -1);
         }
         if (param1 == 6) {
-          return this.a(false, (byte) -14, 0, -1);
+          return this.computeNeighborMovementCost(false, (byte) -14, 0, -1);
         }
         if (param1 == 7) {
-          return this.a(false, (byte) -14, 1, -1);
+          return this.computeNeighborMovementCost(false, (byte) -14, 1, -1);
         }
         return 1000;
     }
@@ -1828,7 +1828,7 @@ final class MapTile {
         }
     }
 
-    final void a(int param0) {
+    final void rebuildTileMovementFlags(int param0) {
         MapTile dupTemp$0 = null;
         MapTile dupTemp$1 = null;
         double stackIn_116_0 = 0.0;
@@ -1945,11 +1945,11 @@ final class MapTile {
           if (this.field_v != -1) {
             this.field_C = new MapTile(this.field_A, this.field_n, 1 + this.field_r, this.map);
             this.field_C.field_c = this;
-            this.field_C.a(0);
+            this.field_C.rebuildTileMovementFlags(0);
           }
         } else {
           this.field_C.field_c = this;
-          this.field_C.a(param0 + 0);
+          this.field_C.rebuildTileMovementFlags(param0 + 0);
         }
         if (this.field_c != null &&
           this.field_c.field_j == 7) {

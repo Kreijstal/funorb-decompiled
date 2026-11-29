@@ -1710,7 +1710,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_email_confirm_tooltip", false);
                 if (var2 != null) {
-                  ga.field_p = ll.a(0, var2);
+                  SquadMemberProfile.field_p = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("create_age_tooltip", false);
                 if (var2 != null) {
@@ -2820,7 +2820,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("fs_accept_afteraccept", false);
                 if (var2 != null) {
-                  ga.field_l = ll.a(0, var2);
+                  SquadMemberProfile.field_l = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("fs_button_cancel", false);
                 if (null != var2) {
@@ -2892,7 +2892,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("mb_full_access_2", false);
                 if (null != var2) {
-                  ga.field_a = ll.a(0, var2);
+                  SquadMemberProfile.field_a = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("mb_achievement_count_1", false);
                 if (null != var2) {

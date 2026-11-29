@@ -3,10 +3,10 @@
  */
 import java.io.*;
 
-final class ga {
-    oh field_b;
+final class SquadMemberProfile {
+    EquipmentInstance field_b;
     boolean field_y;
-    oh field_A;
+    EquipmentInstance field_A;
     int field_w;
     int field_u;
     int field_d;
@@ -22,7 +22,7 @@ final class ga {
     String field_n;
     pc field_m;
     int field_s;
-    oh field_i;
+    EquipmentInstance field_i;
     int field_h;
     String field_z;
     static String field_p;
@@ -341,7 +341,7 @@ final class ga {
         try {
           qb.field_a.addFirst(param2, -16611);
           if (param0 != 7) {
-            ga.d(113);
+            SquadMemberProfile.d(113);
           }
           AccountNameAvailabilityValidator.a(param1, param2, -74);
         } catch (RuntimeException runtimeException) {
@@ -489,7 +489,7 @@ final class ga {
         return this.field_n + " " + this.field_z;
     }
 
-    ga() {
+    SquadMemberProfile() {
         this.field_b = null;
         this.field_A = null;
         this.field_i = null;
@@ -508,11 +508,11 @@ final class ga {
         this.field_d = (int)(12.0 * Math.random());
         this.a((byte) 85);
         this.c((byte) 41);
-        this.field_b = new oh((int)(2.0 * Math.random()) + 2);
+        this.field_b = new EquipmentInstance((int)(2.0 * Math.random()) + 2);
         this.field_b.field_d = 8;
-        this.field_A = new oh(0);
+        this.field_A = new EquipmentInstance(0);
         this.field_A.field_d = 8;
-        this.field_i = new oh(5);
+        this.field_i = new EquipmentInstance(5);
         this.field_s = this.field_w;
         this.field_i.field_c = 2;
         this.field_u = this.field_v;

@@ -277,7 +277,7 @@ final class ja extends IntrusiveNode {
             ViewportSizingController.field_l[1] = 2;
             rb.field_d[4] = ProxySocketConnector.field_h;
             rb.field_d[3] = q.field_Ob;
-            rb.field_d[2] = ga.field_l;
+            rb.field_d[2] = SquadMemberProfile.field_l;
             ViewportSizingController.field_l[0] = 5;
             for (var9Lifetime2 = 0; var9Lifetime2 < var6; var9Lifetime2++) {
               stackIn_68_0 = rb.field_d;

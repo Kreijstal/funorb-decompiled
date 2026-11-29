@@ -97,7 +97,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var6 = var12.field_r / 2;
             var12.bindAsRenderTarget();
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
-            ja.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, ga.field_a), var6, 60, 16777215, -1);
+            ja.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, SquadMemberProfile.field_a), var6, 60, 16777215, -1);
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
             ja.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, bd.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
@@ -397,7 +397,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var13 = Terraphoenix.field_V;
         var6 = this.field_X.getValidationStatus(-16323);
         if (var6 != kj.field_d &&
-          var6 != oh.field_b) {
+          var6 != EquipmentInstance.field_b) {
           var5 = this.field_X.getValidationMessage((byte) 124);
           if (var5 == null) {
             var5 = this.field_V;
@@ -418,7 +418,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9 = param0 + this.x;
         var10 = var8.getTextOriginY((UiWidget) (this), param3, (byte) -72) + (var8.getTextLayout((UiWidget) (this), -19302).getLayoutHeight(5859) >> 1);
         if (kj.field_d != var6Lifetime1 &&
-          var6Lifetime1 != oh.field_b) {
+          var6Lifetime1 != EquipmentInstance.field_b) {
           if (FullscreenNoticeType.field_d == var6Lifetime1) {
             var14 = AccountRequestState.field_c[2];
             var14.drawAdditive(var9, -(var14.field_t >> 1) + var10, 256);

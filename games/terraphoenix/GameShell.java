@@ -619,7 +619,7 @@ abstract class GameShell extends GameApplet {
                             var4 = bm.a(stackIn_32_0, 0);
                             od.a(var4, (byte) -97);
                           } else {
-                            Terraphoenix.q(320);
+                            Terraphoenix.readLocalDisplayNamePacket(320);
                           }
                         } else {
                           QuickChatMenu.a((byte) 43, DirectByteStorage.field_l, LevelEditor.field_j, qh.field_d);

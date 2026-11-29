@@ -69,9 +69,9 @@ class InteractiveWidget extends UiWidget {
             this.takeFocus((byte) -51, (UiWidget) null);
           }
           if (this.field_j != 0 &&
-            this.field_j != oh.field_f) {
+            this.field_j != EquipmentInstance.field_f) {
             if (this.containsPointer(param2, param1, false, MouseWheelInput.field_b, DisplayMode.field_j) &&
-              oh.field_f == 0) {
+              EquipmentInstance.field_f == 0) {
               this.activateFromInput(MouseWheelInput.field_b - param1, this.field_j, (byte) -2, DisplayMode.field_j - param2);
             }
             this.pointerReleased(110, DisplayMode.field_j, param1, param2, MouseWheelInput.field_b, param0);

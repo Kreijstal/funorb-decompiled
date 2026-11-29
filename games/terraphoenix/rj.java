@@ -141,7 +141,7 @@ final class rj {
             rj.a(-113, (int[]) null);
           }
           if (0 == var2) {
-            var4 = (me) (ga.field_r.beginBackward(9272));
+            var4 = (me) (SquadMemberProfile.field_r.beginBackward(9272));
             if (var4 == null) {
               WidgetContainer.g(-17464);
               return;

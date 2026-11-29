@@ -115,7 +115,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_M = new InteractiveWidget(sl.field_f, (WidgetEventListener) null);
         this.field_J.field_x = p.field_g;
         this.field_S.field_x = WhirlpoolHasher.field_h;
-        this.field_I.field_x = ga.field_p;
+        this.field_I.field_x = SquadMemberProfile.field_p;
         this.field_H.field_x = ValidationStatusWidget.field_Y;
         this.field_U.field_x = be.field_y;
         this.field_R.field_x = bl.field_c;

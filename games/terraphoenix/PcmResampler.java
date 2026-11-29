@@ -33,8 +33,8 @@ final class PcmResampler {
           while (DefaultTextWidgetRenderer.d(1)) {
             AlphaWidgetContainer.field_I.processKeyInput(lf.field_c, SectorCacheStore.field_g, (byte) -121);
           }
-          if (ga.field_c != -1) {
-            var1_int = ga.field_c;
+          if (SquadMemberProfile.field_c != -1) {
+            var1_int = SquadMemberProfile.field_c;
             bm.a(-1, (byte) 1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
