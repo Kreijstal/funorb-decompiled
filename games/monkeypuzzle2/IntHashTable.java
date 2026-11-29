@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntHashTable {
-    static sd field_c;
+    static AccountNameEncodingAndStartupState field_c;
     private int[] field_a;
     static java.awt.Canvas field_e;
     static String field_d;
@@ -135,7 +135,7 @@ final class IntHashTable {
     }
 
     static {
-        field_c = new sd();
+        field_c = new AccountNameEncodingAndStartupState();
         field_d = "ON";
     }
 }

@@ -104,7 +104,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var3_int = 0;
         RuntimeException var3 = null;
         FieldValidator var4 = null;
-        na var5 = null;
+        FieldValidationState var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -122,7 +122,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var5 == AchievementNoticeAndErrorSupport.field_d) {
             return false;
           }
-          if (var5 != uc.field_e) {
+          if (var5 != RasterAndAppletSupport.field_e) {
             return true;
           }
           return false;
@@ -428,7 +428,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           }
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!uc.a((char) var3, false) &&
+            if (!RasterAndAppletSupport.a((char) var3, false) &&
               !DistortionFalloffTables.isAsciiDigit(param0 ^ -4843, (char) var3)) {
               return true;
             }
@@ -547,7 +547,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_J.setFieldValidator(new MatchingFieldValidator(this.field_J, this.field_H), true);
         this.field_F.setFieldValidator(new AgeValidator(this.field_F), true);
         this.field_z.field_w = false;
-        this.field_z.field_h = (WidgetRenderer) ((Object) new hd());
+        this.field_z.field_h = (WidgetRenderer) ((Object) new MenuButtonPainter());
         this.field_K.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
         this.field_N.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
         BeveledTextWidget dupTemp$0 = new BeveledTextWidget(10000536);
@@ -555,15 +555,15 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_D.field_h = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_F.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
         this.field_O.field_h = (WidgetRenderer) ((Object) new CheckboxPainter());
-        ve dupTemp$1 = new ve(10000536);
+        PasswordFieldPainter dupTemp$1 = new PasswordFieldPainter(10000536);
         this.field_J.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_h = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -95), this.getLinkCloseMarkup(false)}, EmailFormatValidator.field_p, true);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(-107, TextLineMetrics.field_e, this.field_D, 170, var3);
-        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, var3, ef.field_a, 170, this.field_I, 3, ""));
+        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, var3, TooltipStateSupport.field_a, 170, this.field_I, 3, ""));
         var3 = var3 + this.addLabeledField(-112, ClientStartupAndDialogSupport.field_c, this.field_H, 170, var3);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 98, 170, this.field_J, ce.field_a, var3, RichTextWidget.field_B));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 98, 170, this.field_J, ConfirmPasswordLabel.field_a, var3, RichTextWidget.field_B));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage((byte) 122, 170, this.field_N, AchievementNoticeAndErrorSupport.field_e, var3, TextFieldValidator.field_l));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(var3, 93, 170, BeveledTextWidget.field_v, this.field_F);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_l, 25, this.field_O, true, -120 + this.field_l, 5, ClientClockAndRandomSupport.field_c, 11579568, WeightedObjectCache.field_f);

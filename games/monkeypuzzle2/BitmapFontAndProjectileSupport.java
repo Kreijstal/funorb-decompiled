@@ -80,7 +80,7 @@ final class BitmapFontAndProjectileSupport {
         var5.field_v = (float)param1 * var6;
         var5.field_u = 0;
         var5.field_D = var6 * (float)param0;
-        hd.field_u.addLast(var5, (byte) 13);
+        MenuButtonPainter.field_u.addLast(var5, (byte) 13);
         ArchiveShutdownAndResponseSupport.field_c = ArchiveShutdownAndResponseSupport.field_c + 1;
         if (ArchiveShutdownAndResponseSupport.field_c >= 300) {
           IntroAndAchievementSupport.unlockAchievement(255, (byte) 40, 0);

@@ -34,13 +34,13 @@ final class GamePacketBuffer extends PacketBuffer {
     }
 
     final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
-        nc.field_b[ConfirmedEmailAvailabilityValidator.field_n] = param1;
+        StartupLogoAndLoginSupport.field_b[ConfirmedEmailAvailabilityValidator.field_n] = param1;
         ChatMessage.field_f[ConfirmedEmailAvailabilityValidator.field_n] = ConfirmedEmailAvailabilityValidator.field_n;
         WhirlpoolHasher.field_e[ConfirmedEmailAvailabilityValidator.field_n] = param3;
         if (param3 > ModalDialogHost.field_G) {
           ClientNoticeTextResources.field_g = param3;
         }
-        if (ah.field_j > param3) {
+        if (HighscoreAndArchiveState.field_j > param3) {
           ModalDialog.field_C = param3;
         }
         EmailQueryAndPieceConnectionSupport.field_a[ConfirmedEmailAvailabilityValidator.field_n] = param2;
@@ -154,14 +154,14 @@ final class GamePacketBuffer extends PacketBuffer {
         RuntimeException var2 = null;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          w.sortRankingRowRange((byte) -92, ModalDialogHost.field_G, ConfirmedEmailAvailabilityValidator.field_n, 0, true, ah.field_j, param1);
+          RankingAndMusicSupport.sortRankingRowRange((byte) -92, ModalDialogHost.field_G, ConfirmedEmailAvailabilityValidator.field_n, 0, true, HighscoreAndArchiveState.field_j, param1);
           for (var2_int = 0; var2_int < ConfirmedEmailAvailabilityValidator.field_n; var2_int++) {
             ChatMessage.field_f[var2_int + param1] = var2_int;
           }
           if (param0 <= 90) {
             GamePacketBuffer.appendRankingRow(-29, -107, -3, 17, 7, 5);
           }
-          w.sortRankingRowRange((byte) -78, ClientNoticeTextResources.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
+          RankingAndMusicSupport.sortRankingRowRange((byte) -78, ClientNoticeTextResources.field_g, param1 + ConfirmedEmailAvailabilityValidator.field_n, param1, false, ModalDialog.field_C, param1 + param1);
           if (ConfirmedEmailAvailabilityValidator.field_n > param1) {
             ConfirmedEmailAvailabilityValidator.field_n = param1;
           }

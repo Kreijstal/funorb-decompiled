@@ -282,7 +282,7 @@ final class IntrusiveDeque {
             stackIn_5_0 = (BinaryBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new BinaryBitmapFont(param1, ValidatedTextField.field_P, mb.field_b, da.field_c, StandardContentDialog.field_ab, GameSocketAndFontSupport.field_b);
+          var2 = new BinaryBitmapFont(param1, ValidatedTextField.field_P, AchievementQueueAndSpriteState.field_b, SpriteDecodeAndCanvasSupport.field_c, StandardContentDialog.field_ab, GameSocketAndFontSupport.field_b);
           VineDistanceConstraint.clearDecodedSpriteBuffers(-63);
           stackIn_7_0 = var2;
           return stackIn_7_0;
@@ -471,7 +471,7 @@ final class IntrusiveDeque {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = BytePayloadRequest.decodeBase37DisplayName(sd.encodeBase37AccountName(37, param1), 480);
+          var2 = BytePayloadRequest.decodeBase37DisplayName(AccountNameEncodingAndStartupState.encodeBase37AccountName(37, param1), 480);
           if (param0 < 78) {
             var3 = (byte[]) null;
             IntrusiveDeque.buildDecodedBinaryBitmapFont((byte) -73, (byte[]) null);
@@ -565,11 +565,11 @@ final class IntrusiveDeque {
             }
           }
           if (EmailFormatValidator.field_r < 0 &&
-            fj.field_E != null &&
-            fj.field_E.field_j) {
-            EmailFormatValidator.field_r = fj.field_E.field_e;
+            RadialSelectorWidget.field_E != null &&
+            RadialSelectorWidget.field_E.field_j) {
+            EmailFormatValidator.field_r = RadialSelectorWidget.field_E.field_e;
             FrameTimer.field_b = FrameTimer.field_b & ~EmailFormatValidator.field_r;
-            fj.field_E = null;
+            RadialSelectorWidget.field_E = null;
             ProgressMarkerRequest.field_i = true;
             FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | EmailFormatValidator.field_r;
           }

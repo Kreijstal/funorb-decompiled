@@ -108,8 +108,8 @@ abstract class CacheValueEntry extends DualLinkNode {
           var21Lifetime1 = -param2[0] + param0[0];
           var22Lifetime1 = -param2[1] + param0[1];
           var23Lifetime1 = param0[2] - param2[2];
-          var9 = param2[3] * var21Lifetime1 + var22Lifetime1 * param2[4] + var23Lifetime1 * param2[5] >> 16 - uc.field_b;
-          var10 = param2[8] * var23Lifetime1 + (var22Lifetime1 * param2[7] + param2[6] * var21Lifetime1) >> 16 - uc.field_b;
+          var9 = param2[3] * var21Lifetime1 + var22Lifetime1 * param2[4] + var23Lifetime1 * param2[5] >> 16 - RasterAndAppletSupport.field_b;
+          var10 = param2[8] * var23Lifetime1 + (var22Lifetime1 * param2[7] + param2[6] * var21Lifetime1) >> 16 - RasterAndAppletSupport.field_b;
           var11 = var21Lifetime1 * param2[9] - (-(param2[10] * var22Lifetime1) - var23Lifetime1 * param2[11]) >> 16;
           var21Lifetime2 = MeshViewport.field_h;
           var22Lifetime2 = MeshViewport.field_f;
@@ -119,8 +119,8 @@ abstract class CacheValueEntry extends DualLinkNode {
               var24Lifetime1 = param4.field_O[var23Lifetime2];
               var25Lifetime1 = param4.field_M[var23Lifetime2];
               var26Lifetime1 = param4.field_z[var23Lifetime2];
-              var27Lifetime1 = (var18 * var26Lifetime1 + var25Lifetime1 * var15 + var12 * var24Lifetime1 >> 16 - uc.field_b) + var9;
-              var28Lifetime1 = var10 + (var24Lifetime1 * var13 + var25Lifetime1 * var16 + var26Lifetime1 * var19 >> 16 - uc.field_b);
+              var27Lifetime1 = (var18 * var26Lifetime1 + var25Lifetime1 * var15 + var12 * var24Lifetime1 >> 16 - RasterAndAppletSupport.field_b) + var9;
+              var28Lifetime1 = var10 + (var24Lifetime1 * var13 + var25Lifetime1 * var16 + var26Lifetime1 * var19 >> 16 - RasterAndAppletSupport.field_b);
               var29Lifetime1 = (var20 * var26Lifetime1 + var25Lifetime1 * var17 + var24Lifetime1 * var14 >> 16) + var11;
               stackIn_55_0 = 50;
               stackIn_55_1 = var29Lifetime1;
@@ -128,7 +128,7 @@ abstract class CacheValueEntry extends DualLinkNode {
                 if (stackIn_55_0 <= stackIn_55_1) {
                   AccountRegistrationPanel.field_L[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   RichTextLayout.field_l[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
-                  ah.field_i[var23Lifetime2] = var29Lifetime1;
+                  HighscoreAndArchiveState.field_i[var23Lifetime2] = var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
@@ -136,11 +136,11 @@ abstract class CacheValueEntry extends DualLinkNode {
                     var8 = var29Lifetime1;
                   }
                 } else {
-                  ah.field_i[var23Lifetime2] = -2147483648;
+                  HighscoreAndArchiveState.field_i[var23Lifetime2] = -2147483648;
                 }
                 if (param1) {
-                  PendingIntegerRecordWrite.field_m[var23Lifetime2] = var27Lifetime1 >> uc.field_b;
-                  fi.field_c[var23Lifetime2] = var28Lifetime1 >> uc.field_b;
+                  PendingIntegerRecordWrite.field_m[var23Lifetime2] = var27Lifetime1 >> RasterAndAppletSupport.field_b;
+                  RiverAssetsAndShutdownSupport.field_c[var23Lifetime2] = var28Lifetime1 >> RasterAndAppletSupport.field_b;
                   StripedProgressWidget.field_y[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -163,7 +163,7 @@ abstract class CacheValueEntry extends DualLinkNode {
                   var26Lifetime1 = param4.field_s[var23Lifetime2];
                   VineAndMenuLayoutSupport.field_c[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> 16);
                   HighscoreAndAccountResponseSupport.field_d[var23Lifetime2] = var10 + (var25Lifetime1 * var16 + (var24Lifetime1 * var13 + var19 * var26Lifetime1) >> 16);
-                  ea.field_d[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var20 * var26Lifetime1) >> 16) + var11;
+                  CompressedChatTextSupport.field_d[var23Lifetime2] = (var25Lifetime1 * var17 + (var14 * var24Lifetime1 + var20 * var26Lifetime1) >> 16) + var11;
                   var24Lifetime1 = param4.field_F[var23Lifetime2];
                   var25Lifetime1 = param4.field_v[var23Lifetime2];
                   var26Lifetime1 = param4.field_o[var23Lifetime2];
@@ -175,7 +175,7 @@ abstract class CacheValueEntry extends DualLinkNode {
                   var26Lifetime1 = param4.field_J[var23Lifetime2];
                   ShortValueWriteRequest.field_j[var23Lifetime2] = (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16) + var9;
                   WhirlpoolHasher.field_j[var23Lifetime2] = (var13 * var24Lifetime1 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16) + var10;
-                  wk.field_e[var23Lifetime2] = (var26Lifetime1 * var20 + (var24Lifetime1 * var14 + var25Lifetime1 * var17) >> 16) + var11;
+                  RadixParsingAndLoginState.field_e[var23Lifetime2] = (var26Lifetime1 * var20 + (var24Lifetime1 * var14 + var25Lifetime1 * var17) >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -313,7 +313,7 @@ abstract class CacheValueEntry extends DualLinkNode {
           if (param1 != 10) {
             field_l = (TrackerMusicModule) null;
           }
-          stackIn_7_0 = hk.a((byte) 1);
+          stackIn_7_0 = ActiveSoundEffect.a((byte) 1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

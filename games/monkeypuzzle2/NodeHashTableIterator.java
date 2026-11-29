@@ -117,14 +117,14 @@ final class NodeHashTableIterator implements Iterator {
 
     final static void increaseSoundEffectVolume(int param0) {
         if (224 > DistortionFalloffTables.field_e) {
-          qb.setSoundEffectVolume(param0 + 17332, DistortionFalloffTables.field_e + 32);
+          SoundEffectsAndAccountTextSupport.setSoundEffectVolume(param0 + 17332, DistortionFalloffTables.field_e + 32);
           if (param0 != -17076) {
             NodeHashTableIterator.a((byte) -100);
             return;
           }
           return;
         }
-        qb.setSoundEffectVolume(256, 256);
+        SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, 256);
         if (param0 != -17076) {
           NodeHashTableIterator.a((byte) -100);
           return;

@@ -226,14 +226,14 @@ final class DiskCacheWorker implements Runnable {
     }
 
     final static void resetLevelObjects(int param0) {
-        hd.field_u.moveAllToFront(GameAssetsAndSpriteSupport.field_b, param0 + 0);
+        MenuButtonPainter.field_u.moveAllToFront(GameAssetsAndSpriteSupport.field_b, param0 + 0);
         GameMenuAndGuestPlaySupport.field_a.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveIndex.field_h.moveAllToFront(GameAssetsAndSpriteSupport.field_b, 0);
         ArchiveProvider.field_a.moveAllToFront(AccountFormTextValue.field_b, param0 + param0);
         RichTextLayout.field_m.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 114);
-        ek.field_b = 0;
+        MouseAndClearanceState.field_b = 0;
         IterableNodeHashTable.field_e = 0;
         GameMenuAndGuestPlaySupport.field_d = false;
         ArchiveShutdownAndResponseSupport.field_c = 0;

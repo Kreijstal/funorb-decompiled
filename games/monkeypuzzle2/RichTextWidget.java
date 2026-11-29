@@ -24,7 +24,7 @@ class RichTextWidget extends ButtonWidget {
             this.field_D = (String[]) null;
           }
           if (this.field_g) {
-            var5_int = ei.field_a + (-param2 - this.field_r);
+            var5_int = PointerAndAppletSupport.field_a + (-param2 - this.field_r);
             var6 = -this.field_e - param1 + HighscoreAndAccountResponseSupport.field_a;
             this.field_C = this.findHotspotAt(var6, var5_int, 2);
           }
@@ -378,8 +378,8 @@ class RichTextWidget extends ButtonWidget {
                   param1.field_q = (float)(GameMenuAndGuestPlaySupport.field_b - param1.field_y);
                 }
                 if (var29Lifetime1 == 0 &&
-                  100.0f > ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B)) {
-                  param1.field_B = (float)ll.field_a;
+                  100.0f > ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B) * ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B)) {
+                  param1.field_B = (float)AppletAndLocalizedTextSupport.field_a;
                 }
               }
               if (param1.field_m == 0) {
@@ -399,8 +399,8 @@ class RichTextWidget extends ButtonWidget {
                     param1.field_q = (float)(GameMenuAndGuestPlaySupport.field_b + param1.field_y);
                   }
                   if (var29Lifetime1 == 0 &&
-                    ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B) < 100.0f) {
-                    param1.field_B = (float)ll.field_a;
+                    ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B) * ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B) < 100.0f) {
+                    param1.field_B = (float)AppletAndLocalizedTextSupport.field_a;
                   }
                 }
                 if (param1.field_m != 0) {
@@ -422,8 +422,8 @@ class RichTextWidget extends ButtonWidget {
                   100.0f > (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b)) {
                   param1.field_q = (float)GameMenuAndGuestPlaySupport.field_b;
                 }
-                if (100.0f > ((float)(-ll.field_a) + param1.field_B) * ((float)(-ll.field_a) + param1.field_B)) {
-                  param1.field_B = (float)(ll.field_a - param1.field_G);
+                if (100.0f > ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B) * ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B)) {
+                  param1.field_B = (float)(AppletAndLocalizedTextSupport.field_a - param1.field_G);
                 }
               }
               if (param1.field_m == 0) {
@@ -439,8 +439,8 @@ class RichTextWidget extends ButtonWidget {
                 var31Lifetime2Lifetime1 = var25 / RichTextLayout.field_m.field_k;
                 var32Lifetime1Lifetime1 = 80 + var25 - var31Lifetime2Lifetime1 * RichTextLayout.field_m.field_k;
                 if (DelayedIncomingPacket.computeLineIntersection(var32Lifetime1Lifetime1, var31Lifetime2Lifetime1, (int)param1.field_q, (int)(param1.field_D + param1.field_q), -5425, var32Lifetime1Lifetime1, (int)(param1.field_B + param1.field_v), (int)param1.field_B, var31Lifetime2Lifetime1 - 1)) {
-                  if (100.0f > ((float)(-ll.field_a) + param1.field_B) * (param1.field_B - (float)ll.field_a)) {
-                    param1.field_B = (float)(ll.field_a + param1.field_G);
+                  if (100.0f > ((float)(-AppletAndLocalizedTextSupport.field_a) + param1.field_B) * (param1.field_B - (float)AppletAndLocalizedTextSupport.field_a)) {
+                    param1.field_B = (float)(AppletAndLocalizedTextSupport.field_a + param1.field_G);
                   }
                   if (var30Lifetime1 == 0 &&
                     100.0f > (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b) * (param1.field_q - (float)GameMenuAndGuestPlaySupport.field_b)) {
@@ -492,8 +492,8 @@ class RichTextWidget extends ButtonWidget {
           var1_int = 0;
           var2_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.beginBackward((byte) -117));
           while (var2_ref_ki != null) {
-            var2_ref_ki.field_B = rl.field_c[var1_int][0];
-            var2_ref_ki.field_q = rl.field_c[var1_int][1];
+            var2_ref_ki.field_B = SpriteFontAndIntroLayoutSupport.field_c[var1_int][0];
+            var2_ref_ki.field_q = SpriteFontAndIntroLayoutSupport.field_c[var1_int][1];
             var2_ref_ki = (PuzzlePiece) (LoginDialogAndPreviewState.field_b.nextBackward((byte) 63));
           }
           var4 = 0;
@@ -502,7 +502,7 @@ class RichTextWidget extends ButtonWidget {
             WidgetStyleProperties.field_U[var4] = -1;
             var4++;
           }
-          TextHotspotBounds.a(50, uh.field_e);
+          TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
           int var2 = 93 / ((-18 - param0) / 35);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ')');
@@ -519,12 +519,12 @@ class RichTextWidget extends ButtonWidget {
           if (!param0) {
             field_B = (String) null;
           }
-          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (MenuButtonPainter.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (!var1.field_E) {
               return false;
             }
-            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (MenuButtonPainter.field_u.nextBackward((byte) 63));
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -548,7 +548,7 @@ class RichTextWidget extends ButtonWidget {
           var7 = var5.getTextOriginX(param3, (byte) 113, (UiWidget) (this));
           var8 = var5.getTextOriginY((UiWidget) (this), -94, param2);
           do {
-            hk.drawClippedDottedRectangle(var6.field_l + var7 - 2, -2 + var8 + var6.field_n, 53, 2 + var6.field_i, var6.field_j + 2);
+            ActiveSoundEffect.drawClippedDottedRectangle(var6.field_l + var7 - 2, -2 + var8 + var6.field_n, 53, 2 + var6.field_i, var6.field_j + 2);
             var6 = var6.field_e;
           } while (var6 != null);
         }

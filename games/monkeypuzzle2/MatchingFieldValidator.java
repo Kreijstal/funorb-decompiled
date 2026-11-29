@@ -3,7 +3,7 @@
  */
 final class MatchingFieldValidator extends TextFieldValidator {
     static char field_p;
-    static te field_o;
+    static QuickChatParameterType field_o;
     private EditableTextField field_n;
 
     final static Sprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
@@ -176,12 +176,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        na stackIn_6_0 = null;
-        na stackIn_9_0 = null;
-        na stackIn_13_0 = null;
+        FieldValidationState stackIn_6_0 = null;
+        FieldValidationState stackIn_9_0 = null;
+        FieldValidationState stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -196,7 +196,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param1 != 3917) {
-            stackIn_9_0 = (na) null;
+            stackIn_9_0 = (FieldValidationState) null;
             return stackIn_9_0;
           }
           if (!param0.equals(this.field_n.field_s)) {
@@ -220,6 +220,6 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     static {
-        field_o = new te(0, 2, 2, 1);
+        field_o = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

@@ -29,10 +29,10 @@ final class SocialContactEntry extends WidgetStyleProperties {
               return 29;
             }
           }
-          if (!fj.field_B.ensureIndexLoaded(93)) {
+          if (!RadialSelectorWidget.field_B.ensureIndexLoaded(93)) {
             return 43;
           }
-          if (!fj.field_B.tryLoadGroupByName(0, "commonui")) {
+          if (!RadialSelectorWidget.field_B.tryLoadGroupByName(0, "commonui")) {
             return 57;
           }
           if (!DebouncedFieldValidator.field_a.ensureIndexLoaded(-90)) {
@@ -48,10 +48,10 @@ final class SocialContactEntry extends WidgetStyleProperties {
             return 86;
           }
         } else {
-          if (!fj.field_B.ensureIndexLoaded(-46)) {
+          if (!RadialSelectorWidget.field_B.ensureIndexLoaded(-46)) {
             return 20;
           }
-          if (!fj.field_B.tryLoadGroupByName(0, "commonui")) {
+          if (!RadialSelectorWidget.field_B.tryLoadGroupByName(0, "commonui")) {
             return 40;
           }
           if (!DebouncedFieldValidator.field_a.ensureIndexLoaded(-59)) {
@@ -120,9 +120,9 @@ final class SocialContactEntry extends WidgetStyleProperties {
             return;
           }
           var3 = new PacketBuffer(var22);
-          stackIn_6_0 = (var3.readUnsignedByte((byte) 114) != el.field_a) ? 0 : 1;
+          stackIn_6_0 = (var3.readUnsignedByte((byte) 114) != SceneModeSupport.field_a) ? 0 : 1;
           var4 = stackIn_6_0;
-          el.a(true, var3.readUnsignedByte((byte) 114));
+          SceneModeSupport.setSceneMode(true, var3.readUnsignedByte((byte) 114));
           var5 = var3.readUnsignedShort(17277);
           if (var4 != 0) {
             for (var6_int = 0; var5 > var6_int; var6_int++) {

@@ -48,7 +48,7 @@ final class ArchiveConnectionSupport {
           }
           try {
             if (WidgetStyleProperties.field_T == 0) {
-              ArchiveSocketRequestState.field_a = rk.field_g.requestDirectSocket(fi.field_d, 0, oh.field_c);
+              ArchiveSocketRequestState.field_a = ArchiveLoadStage.field_g.requestDirectSocket(RiverAssetsAndShutdownSupport.field_d, 0, RasterCanvasAndPointerSupport.field_c);
               WidgetStyleProperties.field_T = WidgetStyleProperties.field_T + 1;
             }
             if (WidgetStyleProperties.field_T == 1) {
@@ -61,7 +61,7 @@ final class ArchiveConnectionSupport {
               }
             }
             if (WidgetStyleProperties.field_T == 2) {
-              ProxyAuthenticationRequiredException.field_a = new BufferedSocket((java.net.Socket) (ArchiveSocketRequestState.field_a.result), rk.field_g);
+              ProxyAuthenticationRequiredException.field_a = new BufferedSocket((java.net.Socket) (ArchiveSocketRequestState.field_a.result), ArchiveLoadStage.field_g);
               var2 = new PacketBuffer(13);
               LoginPanel.a(VineAndMusicSupport.field_d, var2, SocketArchiveNetworkClient.field_q, false, SocialContactEntry.field_eb);
               var2.writeByte(15, -49152);

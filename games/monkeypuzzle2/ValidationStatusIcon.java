@@ -16,7 +16,7 @@ final class ValidationStatusIcon extends ButtonWidget {
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        na var8;
+        FieldValidationState var8;
         int var9;
         int var10;
         int var11;
@@ -35,18 +35,18 @@ final class ValidationStatusIcon extends ButtonWidget {
           if (var8 != AchievementNoticeAndErrorSupport.field_d &&
             AccountIdCredentials.field_g != var8) {
             if (IsaacRandom.field_h == var8) {
-              var14 = hk.field_i[2];
+              var14 = ActiveSoundEffect.field_i[2];
               var14.drawAdditive(-(var14.field_k >> 1) + var5, var6 - (var14.field_j >> 1), 256);
             } else {
               if (var8 == TextFieldValidator.field_i) {
-                var13 = hk.field_i[1];
+                var13 = ActiveSoundEffect.field_i[1];
                 var13.drawAdditive(var5 - (var13.field_k >> 1), -(var13.field_j >> 1) + var6, 256);
                 break regionExit1;
               }
             }
             break regionExit1;
           }
-          var12 = hk.field_i[0];
+          var12 = ActiveSoundEffect.field_i[0];
           var9 = var12.field_m << 1;
           var10 = var12.field_n << 1;
           if (null != CheckboxPainter.field_e &&
@@ -106,9 +106,9 @@ final class ValidationStatusIcon extends ButtonWidget {
                 MonkeyPuzzle2.field_D.payload[var5_int] = var4_ref_nh.field_h[var5_int];
               }
               PendingIntegerArrayRead.field_f = PuzzlePieceConnection.field_e;
-              PuzzlePieceConnection.field_e = hk.field_l;
-              hk.field_l = wk.field_a;
-              wk.field_a = var4_ref_nh.field_g;
+              PuzzlePieceConnection.field_e = ActiveSoundEffect.field_l;
+              ActiveSoundEffect.field_l = RadixParsingAndLoginState.field_a;
+              RadixParsingAndLoginState.field_a = var4_ref_nh.field_g;
               return true;
             }
           }
@@ -130,9 +130,9 @@ final class ValidationStatusIcon extends ButtonWidget {
             }
             if (PcmOutputWorker.field_g == 0) {
               PendingIntegerArrayRead.field_f = PuzzlePieceConnection.field_e;
-              PuzzlePieceConnection.field_e = hk.field_l;
-              hk.field_l = wk.field_a;
-              wk.field_a = RichTextLayout.field_f;
+              PuzzlePieceConnection.field_e = ActiveSoundEffect.field_l;
+              ActiveSoundEffect.field_l = RadixParsingAndLoginState.field_a;
+              RadixParsingAndLoginState.field_a = RichTextLayout.field_f;
               RichTextLayout.field_f = -1;
               return true;
             }
@@ -199,8 +199,8 @@ final class ValidationStatusIcon extends ButtonWidget {
           if (ShortValueWriteRequest.field_f != null) {
             ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           }
-          j.field_e = new LoginPanel(param0, param1, false, true, true);
-          StripedProgressWidget.field_C.replaceContent((byte) 67, j.field_e);
+          NoticeAndStartupArtwork.field_e = new LoginPanel(param0, param1, false, true, true);
+          StripedProgressWidget.field_C.replaceContent((byte) 67, NoticeAndStartupArtwork.field_e);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "vh.G(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

@@ -25,13 +25,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         DisplayNameSelectionPanel.applyPieceGroupTransitions(param0 - 8377);
     }
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        na stackIn_2_0 = null;
-        na stackIn_10_0 = null;
-        na stackIn_15_0 = null;
+        FieldValidationState stackIn_2_0 = null;
+        FieldValidationState stackIn_10_0 = null;
+        FieldValidationState stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

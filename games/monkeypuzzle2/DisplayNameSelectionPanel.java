@@ -55,7 +55,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     private final boolean isFieldValid(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        na var4 = null;
+        FieldValidationState var4 = null;
         boolean stackIn_10_0 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -179,7 +179,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             stackIn_5_0 = var1.field_F;
             stackIn_5_1 = 1;
             if (stackIn_5_0 > stackIn_5_1) {
-              var1.field_t = hd.field_u;
+              var1.field_t = MenuButtonPainter.field_u;
               for (var2 = 0; var2 < var1.field_m; var2++) {
                 var3 = var1.field_o[var2].field_l;
                 if (var1.field_l != var3) {
@@ -204,8 +204,8 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     }
                     var8 = stackIn_30_0;
                     if (var8 != 0) {
-                      var1.field_o[var2].field_t = hd.field_u;
-                      var1.field_o[var5].field_t = hd.field_u;
+                      var1.field_o[var2].field_t = MenuButtonPainter.field_u;
+                      var1.field_o[var5].field_t = MenuButtonPainter.field_u;
                     }
                   }
                 }
@@ -231,7 +231,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_G.field_m = DropTargetWidgetContainer.field_E;
         this.field_G.setFieldValidator(new AccountNameAvailabilityValidator(this.field_G), true);
         this.field_D.field_w = false;
-        this.field_D.field_h = (WidgetRenderer) ((Object) new hd());
+        this.field_D.field_h = (WidgetRenderer) ((Object) new MenuButtonPainter());
         this.field_z.field_h = (WidgetRenderer) ((Object) new UnderlinedLinkPainter());
         this.field_G.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
         int var3 = 20;
@@ -297,7 +297,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         var11 = null;
         var16 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (MenuButtonPainter.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (var1.field_t == GameMenuAndGuestPlaySupport.field_a) {
               var1.drawPieceCollisionMask((byte) -94);
@@ -314,7 +314,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               }
             }
             var1.field_t = null;
-            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (MenuButtonPainter.field_u.nextBackward((byte) 63));
           }
           var1_int = 0;
           var2 = 0;
@@ -330,7 +330,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               var4.unlink(-19822);
               var4.unlinkSecondary(7847);
               var4.clearPieceCollisionMask(120);
-              if (var4.field_t == hd.field_u) {
+              if (var4.field_t == MenuButtonPainter.field_u) {
                 var1_int = 1;
                 if (!var4.field_A) {
                   var3++;
@@ -342,7 +342,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                 if (5 == var4.field_w) {
                   for (var5_int = 0; var4.field_m > var5_int; var5_int++) {
                     if (var4.field_o[var5_int].field_w == 4) {
-                      var4.field_o[var5_int].field_t = hd.field_u;
+                      var4.field_o[var5_int].field_t = MenuButtonPainter.field_u;
                       UnderlinedLinkPainter.field_f = true;
                       if (!var4.field_o[var5_int].field_A) {
                         var4.field_o[var5_int].field_A = true;
@@ -355,7 +355,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                   for (var5_intLifetime1 = 0; var5_intLifetime1 < var4.field_m; var5_intLifetime1++) {
                     if (1 == var4.field_o[var5_intLifetime1].field_w ||
                       6 == var4.field_o[var5_intLifetime1].field_w) {
-                      var4.field_o[var5_intLifetime1].field_t = hd.field_u;
+                      var4.field_o[var5_intLifetime1].field_t = MenuButtonPainter.field_u;
                       UnderlinedLinkPainter.field_f = true;
                       if (!var4.field_o[var5_intLifetime1].field_A) {
                         var4.field_o[var5_intLifetime1].field_A = true;
@@ -381,7 +381,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     }
                     var4.field_E = true;
                     var4.field_m = 0;
-                    hd.field_u.addFirst(-8212, var4);
+                    MenuButtonPainter.field_u.addFirst(-8212, var4);
                     var4.field_v = -1.0f + (float)(2.0 * Math.random());
                     if (0.009999999776482582f > Math.abs(var4.field_v)) {
                       var4.field_v = -1.0f;
@@ -413,7 +413,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                       }
                       var11_int = stackIn_55_0;
                       if (var17_ref.field_w == 0 &&
-                        hd.field_u != var17_ref.field_t) {
+                        MenuButtonPainter.field_u != var17_ref.field_t) {
                         stackIn_67_0 = 1;
                       } else {
                         if (var17_ref.field_w != 5) {
@@ -437,7 +437,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           boolean decompiledFrameCompleted6 = true;
                           boolean decompiledFrameCompleted5 = true;
                           var18 = var17_ref.field_o[var13_int];
-                          if (hd.field_u != var18.field_t) {
+                          if (MenuButtonPainter.field_u != var18.field_t) {
                             var15 = (PuzzlePiece) (var7.beginForward(true));
                             while (var15 != null) {
                               if (var18 == var15) {
@@ -483,7 +483,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                           var3++;
                           var10.field_A = true;
                         }
-                        var10.field_t = hd.field_u;
+                        var10.field_t = MenuButtonPainter.field_u;
                         var10 = (PuzzlePiece) (var7.removeFirst((byte) -120));
                       }
                       decompiledFrameRemainder0 = (var9 != 0);
@@ -511,7 +511,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               var12Lifetime1--;
                               var11_ref.field_m = var11_ref.field_m - 1;
                             } else {
-                              if (hd.field_u != var13.field_t) {
+                              if (MenuButtonPainter.field_u != var13.field_t) {
                                 var14 = (PuzzlePiece) (var7.beginForward(true));
                                 while (var14 != null) {
                                   if (var14 == var13) {
@@ -581,7 +581,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                               if (null == var13Lifetime1) {
                                 break;
                               }
-                              if (hd.field_u == var13Lifetime1.field_t) {
+                              if (MenuButtonPainter.field_u == var13Lifetime1.field_t) {
                                 continue;
                               }
                               var14Lifetime1 = (PuzzlePiece) (var7.beginForward(true));
@@ -605,7 +605,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                         while (true) {
                           boolean decompiledFrameCompleted1 = true;
                           boolean decompiledFrameCompleted0 = true;
-                          if (hd.field_u != var13Lifetime1.field_t) {
+                          if (MenuButtonPainter.field_u != var13Lifetime1.field_t) {
                             var14Lifetime1Lifetime1 = (PuzzlePiece) (var7.beginForward(true));
                             while (var14Lifetime1Lifetime1 != null) {
                               if (var14Lifetime1Lifetime1 == var13Lifetime1) {
@@ -676,13 +676,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             AchievementNoticeAndErrorSupport.field_c = var3;
             if (var2 == 0) {
               IterableNodeHashTable.field_e = 0;
-              ek.field_b = ek.field_b + 1;
+              MouseAndClearanceState.field_b = MouseAndClearanceState.field_b + 1;
               if (var3 >= 30) {
                 IntroAndAchievementSupport.unlockAchievement(253, (byte) 40, 2);
               }
             } else {
               IterableNodeHashTable.field_e = IterableNodeHashTable.field_e + 1;
-              ek.field_b = 0;
+              MouseAndClearanceState.field_b = 0;
               if (var3 > 10) {
                 IntroAndAchievementSupport.unlockAchievement(248, (byte) 40, 7);
               }
@@ -702,7 +702,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             if (IterableNodeHashTable.field_e >= 6) {
               IntroAndAchievementSupport.unlockAchievement(250, (byte) 40, 5);
             }
-            if (ek.field_b >= 50) {
+            if (MouseAndClearanceState.field_b >= 50) {
               IntroAndAchievementSupport.unlockAchievement(249, (byte) 40, 6);
             }
           }

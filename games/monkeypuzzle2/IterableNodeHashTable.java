@@ -34,7 +34,7 @@ final class IterableNodeHashTable implements Iterable {
           }
           var5_int = param4.getGroupIdByName(param2, (byte) -105);
           var6 = param4.getFileIdByName(param1, var5_int, -28459);
-          stackIn_4_0 = ei.loadTrackerMusicById(param4, (byte) 115, param3, var6, var5_int);
+          stackIn_4_0 = PointerAndAppletSupport.loadTrackerMusicById(param4, (byte) 115, param3, var6, var5_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

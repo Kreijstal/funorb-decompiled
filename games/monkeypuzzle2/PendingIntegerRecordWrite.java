@@ -32,7 +32,7 @@ final class PendingIntegerRecordWrite extends IntrusiveNode {
     }
 
     final static void setMenuTextLayoutMetrics(int param0, int param1, int param2, int param3, int param4) {
-        da.field_a = param2;
+        SpriteDecodeAndCanvasSupport.field_a = param2;
         if (param3 == 8192) {
           ResizableModalDialog.field_M = param1;
           GamePacketBuffer.field_n = param0;

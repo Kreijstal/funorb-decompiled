@@ -66,7 +66,7 @@ final class RememberedLoginMethod {
             return;
           }
           var1_int = 63 / ((59 - param0) / 47);
-          DiskArchiveRequest.field_o.processPointerInput(mb.field_a, mb.field_d, true, true);
+          DiskArchiveRequest.field_o.processPointerInput(AchievementQueueAndSpriteState.field_a, AchievementQueueAndSpriteState.field_d, true, true);
           DiskArchiveRequest.field_o.advanceDialogs(-43);
           while (AwtRasterBuffer.a(-1)) {
             DiskArchiveRequest.field_o.processKeyInput(DropTargetWidgetContainer.field_H, 121, MatchingFieldValidator.field_p);
@@ -81,7 +81,7 @@ final class RememberedLoginMethod {
 
     final static void resetAccountFlowState(int param0) {
         LoginCredentialKind.field_a = false;
-        ah.field_h = false;
+        HighscoreAndArchiveState.field_h = false;
         MouseInputHandler.queueAccountDialogAction(param0, true);
         LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
         BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
@@ -103,7 +103,7 @@ final class RememberedLoginMethod {
           }
           if (param0.field_g != 0 ||
             param0.field_k != 0) {
-            for (var2_int = 0; var2_int < ea.field_c; var2_int++) {
+            for (var2_int = 0; var2_int < CompressedChatTextSupport.field_c; var2_int++) {
               var3 = ProxyAuthenticationRequiredException.field_e[var2_int];
               if (var3.field_i == 2 &&
                 var3.field_g == param0.field_g &&

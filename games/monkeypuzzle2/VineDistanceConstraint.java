@@ -32,8 +32,8 @@ final class VineDistanceConstraint extends IntrusiveNode {
           return;
         }
         ValidatedTextField.field_P = null;
-        da.field_c = null;
-        mb.field_b = null;
+        SpriteDecodeAndCanvasSupport.field_c = null;
+        AchievementQueueAndSpriteState.field_b = null;
         StandardContentDialog.field_ab = null;
         GameSocketAndFontSupport.field_b = (byte[][]) null;
     }

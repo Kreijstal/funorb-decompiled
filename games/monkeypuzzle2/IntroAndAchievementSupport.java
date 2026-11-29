@@ -87,25 +87,25 @@ final class IntroAndAchievementSupport {
           FrameTimer.field_b = FrameTimer.field_b | var3;
           FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | var3;
           if (param1 == 40) {
-            var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-            mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
+            var4 = AchievementQueueAndSpriteState.field_e.isEmpty(11253) ? 1 : 0;
+            AchievementQueueAndSpriteState.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
             if (var4 == 0) {
-              CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+              CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
               return;
             }
             AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
-            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           field_a = (PuzzlePiece[]) null;
-          var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-          mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
+          var4 = AchievementQueueAndSpriteState.field_e.isEmpty(11253) ? 1 : 0;
+          AchievementQueueAndSpriteState.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
-          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
@@ -113,24 +113,24 @@ final class IntroAndAchievementSupport {
         FullscreenNoticeType.field_c = FullscreenNoticeType.field_c | var3;
         if (param1 != 40) {
           field_a = (PuzzlePiece[]) null;
-          var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-          mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
+          var4 = AchievementQueueAndSpriteState.field_e.isEmpty(11253) ? 1 : 0;
+          AchievementQueueAndSpriteState.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
           if (var4 == 0) {
-            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+            CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
             return;
           }
           AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
-          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
-        var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
-        mb.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
+        var4 = AchievementQueueAndSpriteState.field_e.isEmpty(11253) ? 1 : 0;
+        AchievementQueueAndSpriteState.field_e.addFirst(param1 - 8252, new AchievementNotificationEntry(param2));
         if (var4 == 0) {
-          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+          CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
           return;
         }
         AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
-        CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
+        CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, AccountNameEncodingAndStartupState.field_e, EmailQueryAndPieceConnectionSupport.field_e));
     }
 
     final static void drawAnimatedTitleScene(byte param0) {
@@ -147,7 +147,7 @@ final class IntroAndAchievementSupport {
         int var8 = 0;
         var8 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          j.field_c.drawOpaque(0, 0);
+          NoticeAndStartupArtwork.field_c.drawOpaque(0, 0);
           var1_int = -290 + PlayerStatsRequest.field_h;
           if (var1_int < 0) {
             var1_int = 0;
@@ -187,7 +187,7 @@ final class IntroAndAchievementSupport {
           }
           for (var7 = 0; WidgetStyleProperties.field_E > var7; var7++) {
             if (WidgetStyleProperties.field_U[var7] >= 0) {
-              w.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(w.field_b[0].field_m >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][0]) + var2, (int)((float)(-(w.field_b[0].field_n >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][1] + (float)var1_int));
+              RankingAndMusicSupport.field_b[WidgetStyleProperties.field_U[var7]].draw((int)((float)(-(RankingAndMusicSupport.field_b[0].field_m >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][0]) + var2, (int)((float)(-(RankingAndMusicSupport.field_b[0].field_n >> 1)) + EmailQueryAndPieceConnectionSupport.field_f[var7][1] + (float)var1_int));
             }
           }
           AccountIdCredentials.drawBackgroundTileReveal(PlayerStatsRequest.field_h - 374, (byte) 84);

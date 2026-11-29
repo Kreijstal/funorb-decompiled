@@ -70,7 +70,7 @@ final class HuffmanDecoder {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            tf.a((byte) -53, param2);
+            NoticeLayoutAndBrowserLinks.updateBrowserNavigationLinks((byte) -53, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -101,7 +101,7 @@ final class HuffmanDecoder {
         int var1 = 69 / ((param0 + 50) / 44);
         if (GameMenuAndGuestPlaySupport.field_e) {
           BoundedRandomAccessFile.field_e.drawRightAligned("Clearances With Monkeys: " + IterableNodeHashTable.field_e, 635, 30, 16711680, 1);
-          BoundedRandomAccessFile.field_e.drawRightAligned("Clearances WithOut Monkeys: " + ek.field_b, 635, 50, 16711680, 1);
+          BoundedRandomAccessFile.field_e.drawRightAligned("Clearances WithOut Monkeys: " + MouseAndClearanceState.field_b, 635, 50, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("Nuts Fired: " + ArchiveShutdownAndResponseSupport.field_c, 635, 70, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("Size of last detatched clump " + AchievementNoticeAndErrorSupport.field_c, 635, 90, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("FPS: " + FullscreenStatusDialog.field_T, 635, 110, 16711680, 1);

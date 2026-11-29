@@ -117,7 +117,7 @@ final class ModelMesh {
           RichTextLayout.field_r = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "", param0, param3, "big_font");
           BoundedRandomAccessFile.field_e = SecondaryNodeHashTable.loadBinaryBitmapFontByName(true, "kartika13", param2, param1, "");
           AchievementNoticeAndErrorSupport.field_i = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "background", param4 + 16711680, "");
-          fi.field_a = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "river_background");
+          RiverAssetsAndShutdownSupport.field_a = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "river_background");
           var13 = DiskCacheWorker.loadIndexedSpriteFramesByName("", "jungle_background", param3, false);
           PlayerStatsRequest.field_k = var13[0];
           PlayerStatsRequest.field_k.encodeTransparentRuns();
@@ -140,7 +140,7 @@ final class ModelMesh {
           SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param1, "locked", 16711680, "basic");
           GuestPlayConfirmationForm.field_E = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "totems");
           StartupStatusAndSpriteResources.field_a = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "vines");
-          j.field_f = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "birds");
+          NoticeAndStartupArtwork.field_f = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "birds");
           LoginPanel.field_K = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "blocks");
           for (var6_intLifetime2 = 0; StartupStatusAndSpriteResources.field_a.length > var6_intLifetime2; var6_intLifetime2++) {
             var14 = new Sprite(2 + StartupStatusAndSpriteResources.field_a[var6_intLifetime2].field_m, StartupStatusAndSpriteResources.field_a[var6_intLifetime2].field_n + 1);
@@ -157,15 +157,15 @@ final class ModelMesh {
           AwtRasterBuffer.field_a[1] = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "sprite_explorer_shoot");
           AwtRasterBuffer.field_a[5] = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "sprite_explorer_lose");
           AwtRasterBuffer.field_a[6] = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "sprite_explorer_idle_panic");
-          kb.field_a = new Sprite[8];
+          MenuArtworkAndPointerTiming.field_a = new Sprite[8];
           var6 = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "menu_titles");
-          kb.field_a[6] = var6[6];
-          kb.field_a[2] = var6[2];
-          kb.field_a[5] = var6[4];
-          kb.field_a[3] = var6[3];
-          kb.field_a[1] = var6[1];
-          kb.field_a[0] = var6[0];
-          kb.field_a[7] = var6[5];
+          MenuArtworkAndPointerTiming.field_a[6] = var6[6];
+          MenuArtworkAndPointerTiming.field_a[2] = var6[2];
+          MenuArtworkAndPointerTiming.field_a[5] = var6[4];
+          MenuArtworkAndPointerTiming.field_a[3] = var6[3];
+          MenuArtworkAndPointerTiming.field_a[1] = var6[1];
+          MenuArtworkAndPointerTiming.field_a[0] = var6[0];
+          MenuArtworkAndPointerTiming.field_a[7] = var6[5];
           NameSuggestionsPanel.field_F = new Sprite[AwtRasterBuffer.field_a[0].length];
           for (var7 = 0; NameSuggestionsPanel.field_F.length > var7; var7++) {
             NameSuggestionsPanel.field_F[var7] = new Sprite(6 + AwtRasterBuffer.field_a[0][var7].field_m, AwtRasterBuffer.field_a[0][var7].field_n + 6);
@@ -211,7 +211,7 @@ final class ModelMesh {
             }
           }
           DequeCursor.field_a = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "basket");
-          j.field_g = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "raft", 16711680, "");
+          NoticeAndStartupArtwork.field_g = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "raft", 16711680, "");
           VineAndMenuLayoutSupport.field_d = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "arrow", 16711680, "");
           StatefulStyledWidget.field_t = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "sprite_coconuts");
           MouseInputHandler.field_a = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "gecko");
@@ -227,12 +227,12 @@ final class ModelMesh {
           ModalDialogHost.field_F = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "menu_vine", 16711680, "");
           VineParticle.field_g = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "title_logo", 16711680, "");
           UiWidget.field_f = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "title_monkey");
-          w.field_b = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "title_flashes");
-          j.field_c = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "intro_screen", 16711680, "");
+          RankingAndMusicSupport.field_b = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "title_flashes");
+          NoticeAndStartupArtwork.field_c = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "intro_screen", 16711680, "");
           EmailFormatValidator.field_n = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "title_2", 16711680, "");
           ClientNoticeTextResources.field_f = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "", param3, "river");
           HighscoreTableRequest.field_f = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "slider", param4 ^ 16711680, "");
-          sd.field_f = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "bar", 16711680, "");
+          AccountNameEncodingAndStartupState.field_f = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "bar", 16711680, "");
           NodeHashTableIterator.field_h = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "web", 16711680, "");
           TutorialAndRasterBlendSupport.field_b = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param3, "heavy_nut", 16711680, "");
           SecondaryNodeDeque.field_c[0] = PasswordValidator.loadFirstIndexedSpriteByName("", param3, (byte) 118, "x1");

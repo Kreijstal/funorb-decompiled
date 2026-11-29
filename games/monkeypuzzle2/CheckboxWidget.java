@@ -44,21 +44,21 @@ final class CheckboxWidget extends ButtonWidget {
           Throwable decompiledCaughtException = null;
           try {
             var6 = null;
-            if (null != rk.field_g.field_t) {
-              ah.field_f = new BufferedRandomAccessFile(rk.field_g.field_t, 5200, 0);
-              rk.field_g.field_t = null;
-              var6 = new SectorCacheStore(255, ah.field_f, new BufferedRandomAccessFile(rk.field_g.field_i, 12000, 0), 2097152);
+            if (null != ArchiveLoadStage.field_g.field_t) {
+              HighscoreAndArchiveState.field_f = new BufferedRandomAccessFile(ArchiveLoadStage.field_g.field_t, 5200, 0);
+              ArchiveLoadStage.field_g.field_t = null;
+              var6 = new SectorCacheStore(255, HighscoreAndArchiveState.field_f, new BufferedRandomAccessFile(ArchiveLoadStage.field_g.field_i, 12000, 0), 2097152);
             }
             var7 = null;
-            if (ah.field_f != null) {
+            if (HighscoreAndArchiveState.field_f != null) {
               if (TextHotspotBounds.field_o == null) {
-                TextHotspotBounds.field_o = new BufferedRandomAccessFile[rk.field_g.field_e.length];
+                TextHotspotBounds.field_o = new BufferedRandomAccessFile[ArchiveLoadStage.field_g.field_e.length];
               }
               if (null == TextHotspotBounds.field_o[param1]) {
-                TextHotspotBounds.field_o[param1] = new BufferedRandomAccessFile(rk.field_g.field_e[param1], 12000, 0);
-                rk.field_g.field_e[param1] = null;
+                TextHotspotBounds.field_o[param1] = new BufferedRandomAccessFile(ArchiveLoadStage.field_g.field_e[param1], 12000, 0);
+                ArchiveLoadStage.field_g.field_e[param1] = null;
               }
-              var7 = new SectorCacheStore(param1, ah.field_f, TextHotspotBounds.field_o[param1], 2097152);
+              var7 = new SectorCacheStore(param1, HighscoreAndArchiveState.field_f, TextHotspotBounds.field_o[param1], 2097152);
             }
             var8 = ArchiveSourceManager.field_h.getOrCreateArchiveSource(-24559, (SectorCacheStore) (var6), param1, (SectorCacheStore) (var7), param0);
             if (param5 != 50) {

@@ -3,7 +3,7 @@
  */
 final class VineAndMusicSupport {
     static int field_b;
-    static sd field_c;
+    static AccountNameEncodingAndStartupState field_c;
     static int field_d;
     static int[] field_a;
 
@@ -38,14 +38,14 @@ final class VineAndMusicSupport {
 
     final static void increaseMusicVolume(int param0) {
         if (~IsaacRandom.field_e > param0) {
-          w.setMusicVolume(-1, 32 + IsaacRandom.field_e);
+          RankingAndMusicSupport.setMusicVolume(-1, 32 + IsaacRandom.field_e);
           return;
         }
-        w.setMusicVolume(-1, 256);
+        RankingAndMusicSupport.setMusicVolume(-1, 256);
     }
 
     static {
         field_a = new int[11];
-        field_c = new sd();
+        field_c = new AccountNameEncodingAndStartupState();
     }
 }

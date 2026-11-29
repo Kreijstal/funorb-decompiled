@@ -99,11 +99,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(byte param0) {
         if (param0 >= 79) {
-          this.showAccountCreationResult(lh.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
+          this.showAccountCreationResult(SharedInterfaceAssets.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
           return;
         }
         field_kb = (String) null;
-        this.showAccountCreationResult(lh.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
+        this.showAccountCreationResult(SharedInterfaceAssets.createAccountErrorResult(true, ClientNoticeTextResources.field_e, 248), 9, true);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -121,7 +121,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.onWidgetActivated(63, -42, -38, 66, (ButtonWidget) null);
         }
         if (this.field_nb) {
-          ll.showLoginDialogWithOptions((byte) 91, true, false);
+          AppletAndLocalizedTextSupport.showLoginDialogWithOptions((byte) 91, true, false);
           return;
         }
         try {

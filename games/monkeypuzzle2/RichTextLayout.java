@@ -406,7 +406,7 @@ final class RichTextLayout extends TextLayout {
             stackIn_14_0 = DomainValidationAndNoticeSupport.validateEmailDomain(var4, (byte) -98);
             return stackIn_14_0;
           }
-          stackIn_4_0 = qb.field_a;
+          stackIn_4_0 = SoundEffectsAndAccountTextSupport.field_a;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -436,11 +436,11 @@ final class RichTextLayout extends TextLayout {
     final static void b(int param0, int param1, int param2) {
         String var4;
         String var4Lifetime1;
-        if (null == nc.field_b) {
-          nc.field_b = new int[2 * param2];
+        if (null == StartupLogoAndLoginSupport.field_b) {
+          StartupLogoAndLoginSupport.field_b = new int[2 * param2];
         } else {
-          if (param2 > nc.field_b.length) {
-            nc.field_b = new int[2 * param2];
+          if (param2 > StartupLogoAndLoginSupport.field_b.length) {
+            StartupLogoAndLoginSupport.field_b = new int[2 * param2];
             if (WhirlpoolHasher.field_e == null) {
               WhirlpoolHasher.field_e = new int[param2 * 2];
               if (param0 != 2) {
@@ -536,7 +536,7 @@ final class RichTextLayout extends TextLayout {
             ModalDialog.field_C = 2147483647;
             ModalDialogHost.field_G = -2147483648;
             ClientNoticeTextResources.field_g = -2147483648;
-            ah.field_j = 2147483647;
+            HighscoreAndArchiveState.field_j = 2147483647;
             ConfirmedEmailAvailabilityValidator.field_n = 0;
             return;
           }
@@ -669,7 +669,7 @@ final class RichTextLayout extends TextLayout {
         ModalDialog.field_C = 2147483647;
         ModalDialogHost.field_G = -2147483648;
         ClientNoticeTextResources.field_g = -2147483648;
-        ah.field_j = 2147483647;
+        HighscoreAndArchiveState.field_j = 2147483647;
         ConfirmedEmailAvailabilityValidator.field_n = 0;
     }
 

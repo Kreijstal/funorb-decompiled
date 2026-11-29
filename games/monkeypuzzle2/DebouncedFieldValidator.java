@@ -10,9 +10,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static String field_b;
     static MonkeyPuzzleGame field_f;
 
-    public final na getValidationStatus(boolean param0) {
+    public final FieldValidationState getValidationStatus(boolean param0) {
         if (this.hasMissingInput(true)) {
-          return uc.field_e;
+          return RasterAndAppletSupport.field_e;
         }
         if (ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) < 350L + this.field_e) {
           return AchievementNoticeAndErrorSupport.field_d;
@@ -20,13 +20,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           return this.evaluateValidationStatus(1);
         }
-        return (na) null;
+        return (FieldValidationState) null;
     }
 
     final static String b(int param0) {
         String var1 = "";
-        if (null != j.field_e) {
-          var1 = j.field_e.getAccountIdentifier(32);
+        if (null != NoticeAndStartupArtwork.field_e) {
+          var1 = NoticeAndStartupArtwork.field_e.getAccountIdentifier(32);
         }
         if (0 == var1.length()) {
           var1 = ByteStorage.getLocalDisplayName(10367);
@@ -49,7 +49,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_g = null;
     }
 
-    abstract na evaluateValidationStatus(int param0);
+    abstract FieldValidationState evaluateValidationStatus(int param0);
 
     public final String getValidationMessage(byte param0) {
         int var2 = -15 / ((param0 - 20) / 44);

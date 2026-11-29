@@ -8,7 +8,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     static int field_z;
     private ButtonWidget field_G;
     static Sprite field_H;
-    static te field_I;
+    static QuickChatParameterType field_I;
     static String field_A;
     static ArchiveLoadingProgress field_C;
     static int[] field_D;
@@ -51,13 +51,13 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     }
 
     final static String d(byte param0) {
-        if (BufferedRandomAccessFile.field_d == cf.field_b) {
+        if (BufferedRandomAccessFile.field_d == ConnectionAndSpriteSupport.field_b) {
           return LabeledWidgetContainer.field_F;
         }
         if (param0 != -56) {
           return (String) null;
         }
-        if (LogoMeshMaterial.field_c == cf.field_b) {
+        if (LogoMeshMaterial.field_c == ConnectionAndSpriteSupport.field_b) {
           return QuickChatPhraseDefinition.field_p;
         }
         if (EmailQueryState.field_a.isComplete(param0 + 56)) {
@@ -122,7 +122,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_G = new ButtonWidget(GrowableIntArray.field_g, (WidgetEventListener) null);
         this.field_F = new ButtonWidget(AccountFormTextValue.field_d, (WidgetEventListener) null);
         this.field_B = new ButtonWidget(GrowableIntArray.field_d, (WidgetEventListener) null);
-        hd var1 = new hd();
+        MenuButtonPainter var1 = new MenuButtonPainter();
         this.field_G.field_h = (WidgetRenderer) ((Object) var1);
         this.field_F.field_h = (WidgetRenderer) ((Object) var1);
         this.field_B.field_h = (WidgetRenderer) ((Object) var1);
@@ -175,7 +175,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           }
           var3 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -103, 4);
           BitmapFontAndProjectileSupport.field_b[var2] = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[var3 + 8], 100, 96);
-          na.queueSoundSamplePlayback((byte) 42, BitmapFontAndProjectileSupport.field_b[var2]);
+          FieldValidationState.queueSoundSamplePlayback((byte) 42, BitmapFontAndProjectileSupport.field_b[var2]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -399,7 +399,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     static {
         field_H = new Sprite(640, 480);
         field_A = "Press 'ENTER'";
-        field_I = new te(6, 0, 4, 2);
+        field_I = new QuickChatParameterType(6, 0, 4, 2);
         field_D = new int[10];
     }
 }

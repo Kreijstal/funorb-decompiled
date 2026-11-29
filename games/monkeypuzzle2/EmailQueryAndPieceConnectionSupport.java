@@ -178,9 +178,9 @@ final class EmailQueryAndPieceConnectionSupport {
 
     final static void decreaseSoundEffectVolume(int param0) {
         if (DistortionFalloffTables.field_e > 32) {
-          qb.setSoundEffectVolume(256, -32 + DistortionFalloffTables.field_e);
+          SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, -32 + DistortionFalloffTables.field_e);
         } else {
-          qb.setSoundEffectVolume(256, 0);
+          SoundEffectsAndAccountTextSupport.setSoundEffectVolume(256, 0);
         }
         int var1 = -54 / ((65 - param0) / 61);
     }

@@ -19,7 +19,7 @@ abstract class MouseWheelInput {
         try {
           MeshViewport.syncViewportToRasterClip();
           FullscreenFocusCanvas.field_a = new int[260];
-          uc.field_b = 11;
+          RasterAndAppletSupport.field_b = 11;
           for (var1_int = 0; 256 > var1_int; var1_int++) {
             var2 = 15.0;
             FullscreenFocusCanvas.field_a[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);

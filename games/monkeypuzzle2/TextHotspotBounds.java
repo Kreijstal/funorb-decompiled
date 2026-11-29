@@ -28,7 +28,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           if (param0 != 50) {
             TextHotspotBounds.clearDeclaredStaticReferences(87);
           }
-          ve.switchTrackerMusic(82, 0, 0, param1);
+          PasswordFieldPainter.switchTrackerMusic(82, 0, 0, param1);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "bl.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

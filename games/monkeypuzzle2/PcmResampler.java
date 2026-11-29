@@ -5,7 +5,7 @@ final class PcmResampler {
     static int field_b;
     private int field_g;
     private int[][] field_e;
-    static te field_d;
+    static QuickChatParameterType field_d;
     private int field_f;
     static int field_a;
     static int field_c;
@@ -35,13 +35,13 @@ final class PcmResampler {
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         Sprite[] var1 = new Sprite[DisplayMode.field_c];
         for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
-          var3 = StandardContentDialog.field_ab[var2] * da.field_c[var2];
+          var3 = StandardContentDialog.field_ab[var2] * SpriteDecodeAndCanvasSupport.field_c[var2];
           var4 = GameSocketAndFontSupport.field_b[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], var5);
+          var1[var2] = new Sprite(ByteArrayPoolSupport.field_d, LoginNoticeAndSpriteState.field_a, ValidatedTextField.field_P[var2], AchievementQueueAndSpriteState.field_b[var2], SpriteDecodeAndCanvasSupport.field_c[var2], StandardContentDialog.field_ab[var2], var5);
         }
         VineDistanceConstraint.clearDecodedSpriteBuffers(-85);
         if (!param0) {
@@ -168,7 +168,7 @@ final class PcmResampler {
         var5.field_h = param1;
         var5.field_k = param0;
         AsyncUrlDownload.field_d.addFirst(-8212, var5);
-        w.writeHighscoreTableRequest(-95, param2, var5);
+        RankingAndMusicSupport.writeHighscoreTableRequest(-95, param2, var5);
         return var5;
     }
 
@@ -249,6 +249,6 @@ final class PcmResampler {
 
     static {
         field_b = 0;
-        field_d = new te(10, 2, 2, 0);
+        field_d = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

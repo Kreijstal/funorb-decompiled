@@ -23,17 +23,17 @@ final class StartupStatusAndSpriteResources {
           }
           return KeyboardInputHandler.field_a;
         }
-        if (!fj.field_B.ensureIndexLoaded(116)) {
-          return vb.field_i;
+        if (!RadialSelectorWidget.field_B.ensureIndexLoaded(116)) {
+          return MenuAndReconnectSupport.field_i;
         }
-        if (!fj.field_B.tryLoadGroupByName(0, "commonui")) {
-          return LogoMeshMaterial.field_a + " - " + fj.field_B.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
+        if (!RadialSelectorWidget.field_B.tryLoadGroupByName(0, "commonui")) {
+          return LogoMeshMaterial.field_a + " - " + RadialSelectorWidget.field_B.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
         }
         if (!DebouncedFieldValidator.field_a.ensureIndexLoaded(102)) {
           return DiskCacheWorker.field_b;
         }
         if (!DebouncedFieldValidator.field_a.tryLoadGroupByName(0, "commonui")) {
-          return ek.field_e + " - " + DebouncedFieldValidator.field_a.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
+          return MouseAndClearanceState.field_e + " - " + DebouncedFieldValidator.field_a.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
         }
         var1 = 112 % ((param0 - 21) / 62);
         if (!WidgetStyleProperties.field_m.ensureIndexLoaded(-108)) {

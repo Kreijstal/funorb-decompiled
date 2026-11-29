@@ -63,7 +63,7 @@ final class CheckboxPainter implements WidgetRenderer {
           var6_int = param3 + param1.field_r;
           var7 = param1.field_e + param2;
           DisplayNameSelectionPanel.drawBeveledWidgetBorder(var6_int, 0, param1.field_p, param1.field_l, var7);
-          var8 = hk.field_i[1];
+          var8 = ActiveSoundEffect.field_i[1];
           if (param1 instanceof ButtonWidget &&
             ((ButtonWidget) (param1)).field_u) {
             var8.drawAdditive((-var8.field_m + param1.field_l >> 1) + var6_int + 1, (param1.field_p - var8.field_n >> 1) + (1 + var7), 256);
@@ -71,7 +71,7 @@ final class CheckboxPainter implements WidgetRenderer {
           if (!param1.isFocused((byte) 64)) {
             return;
           }
-          hk.drawClippedDottedRectangle(2 + var6_int, var7 + 2, 2, param1.field_l - 4, param1.field_p - 4);
+          ActiveSoundEffect.drawClippedDottedRectangle(2 + var6_int, var7 + 2, 2, param1.field_l - 4, param1.field_p - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

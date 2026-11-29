@@ -6,7 +6,7 @@ final class DisplayMode {
     int field_b;
     int field_g;
     int field_a;
-    static te field_i;
+    static QuickChatParameterType field_i;
     int field_e;
     static boolean field_j;
     static boolean[] field_k;
@@ -137,7 +137,7 @@ final class DisplayMode {
 
     static {
         field_f = "Connection lost - attempting to reconnect";
-        field_i = new te(2, 4, 4, 0);
+        field_i = new QuickChatParameterType(2, 4, 4, 0);
         field_h = "Please wait...";
         field_k = new boolean[64];
     }

@@ -116,7 +116,7 @@ final class ViewportSizingController {
             ViewportSizingController.resetStaticState(-61);
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            ve.field_w[var1_intLifetime1] = 0L;
+            PasswordFieldPainter.field_w[var1_intLifetime1] = 0L;
           }
           AccountRegistrationPanel.field_E = 0;
         } catch (RuntimeException runtimeException) {

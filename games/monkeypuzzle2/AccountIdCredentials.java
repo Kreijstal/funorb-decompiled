@@ -4,7 +4,7 @@
 class AccountIdCredentials extends LoginCredentials {
     private String field_k;
     private long field_h;
-    static na field_g;
+    static FieldValidationState field_g;
     static int[] field_j;
     static String field_f;
     static String field_e;
@@ -124,7 +124,7 @@ class AccountIdCredentials extends LoginCredentials {
     }
 
     static {
-        field_g = new na();
+        field_g = new FieldValidationState();
         field_j = new int[]{5, 5, 3, 1, 2, 3, 3, 1, 2, 3};
         field_e = "Quit";
         field_f = "You are not currently logged in to the<nbsp>game.";

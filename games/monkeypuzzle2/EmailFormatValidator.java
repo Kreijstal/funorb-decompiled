@@ -38,19 +38,19 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        na stackIn_2_0 = null;
+        FieldValidationState stackIn_2_0 = null;
         int stackIn_6_0 = 0;
-        na stackIn_9_0 = null;
+        FieldValidationState stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 3917) {
-            stackIn_2_0 = (na) null;
+            stackIn_2_0 = (FieldValidationState) null;
             return stackIn_2_0;
           }
           stackIn_6_0 = (RichTextLayout.validateEmailAddress(28079, param0) != null) ? 0 : 1;
@@ -78,7 +78,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param0 != 20) {
           field_p = (String) null;
         }
-        return cf.field_b == LogoMeshMaterial.field_c ? true : false;
+        return ConnectionAndSpriteSupport.field_b == LogoMeshMaterial.field_c ? true : false;
     }
 
     EmailFormatValidator(EditableTextField param0) {

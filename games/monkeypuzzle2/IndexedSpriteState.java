@@ -47,7 +47,7 @@ abstract class IndexedSpriteState {
         String var1Lifetime3;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 < 0) {
-          var18 = "(" + PendingIntegerArrayRead.field_f + " " + PuzzlePieceConnection.field_e + " " + hk.field_l + ") " + wk.field_a;
+          var18 = "(" + PendingIntegerArrayRead.field_f + " " + PuzzlePieceConnection.field_e + " " + ActiveSoundEffect.field_l + ") " + RadixParsingAndLoginState.field_a;
           var1 = var18;
           if (TextAccountCredentials.field_f <= 0) {
             return var1;
@@ -74,7 +74,7 @@ abstract class IndexedSpriteState {
           return var1Lifetime3;
         }
         field_j = -79;
-        var12 = "(" + PendingIntegerArrayRead.field_f + " " + PuzzlePieceConnection.field_e + " " + hk.field_l + ") " + wk.field_a;
+        var12 = "(" + PendingIntegerArrayRead.field_f + " " + PuzzlePieceConnection.field_e + " " + ActiveSoundEffect.field_l + ") " + RadixParsingAndLoginState.field_a;
         var1Lifetime1 = var12;
         if (TextAccountCredentials.field_f <= 0) {
           return var1Lifetime1;

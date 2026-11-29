@@ -431,7 +431,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static void f(int param0) {
         int var2 = 0;
-        AchievementNotificationEntry var3 = (AchievementNotificationEntry) (mb.field_e.beginBackward((byte) -117));
+        AchievementNotificationEntry var3 = (AchievementNotificationEntry) (AchievementQueueAndSpriteState.field_e.beginBackward((byte) -117));
         AchievementNotificationEntry var1 = var3;
         if (var1 != null) {
           var2 = CheckboxWidget.field_B;

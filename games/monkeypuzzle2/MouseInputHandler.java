@@ -20,7 +20,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = -1;
             ArchiveRetryAndInputState.field_b = -1;
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qh.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -38,7 +38,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             ArchiveRetryAndInputState.field_b = param0.getY();
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -69,7 +69,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             ArchiveRetryAndInputState.field_b = param0.getY();
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qh.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -87,7 +87,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             BeveledTextWidget.field_s = 0;
             CacheValueEntry.field_k = param0.getX();
             ArchiveRetryAndInputState.field_b = param0.getY();
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -162,17 +162,17 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             LoginCredentials.field_b = null;
             SectorCacheStore.field_c.position = 0;
             if (param6 == null) {
-              uc.field_a.position = 0;
-              uc.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
-              uc.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
-              stackIn_19_0 = uc.field_a;
+              RasterAndAppletSupport.field_a.position = 0;
+              RasterAndAppletSupport.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
+              RasterAndAppletSupport.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
+              stackIn_19_0 = RasterAndAppletSupport.field_a;
               if (!param4.shouldIncludeText(0)) {
                 stackIn_20_1 = "";
               } else {
                 stackIn_20_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_19_0).writePrefixedString(stackIn_20_1, -84);
-              stackIn_22_0 = uc.field_a;
+              stackIn_22_0 = RasterAndAppletSupport.field_a;
               if (!param1.shouldIncludeText(0)) {
                 stackIn_23_1 = "";
               } else {
@@ -182,23 +182,23 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.writeByte(16, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 1;
               var9 = SectorCacheStore.field_c.position;
-              IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) 113, SectorCacheStore.field_c, uc.field_a);
+              IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 113, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
               SectorCacheStore.field_c.backpatchByteLength(SectorCacheStore.field_c.position - var9, (byte) -114);
             } else {
               var9 = 0;
-              uc.field_a.position = 0;
+              RasterAndAppletSupport.field_a.position = 0;
               if (param3) {
                 var9 = var9 | 1;
               }
-              uc.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
-              uc.field_a.writeInt(param2 ^ 803539343, QuickChatPhraseDefinition.field_l.nextInt());
-              uc.field_a.writePrefixedString(var14, param2 ^ 103);
-              uc.field_a.writePrefixedString(var8, -64);
+              RasterAndAppletSupport.field_a.writeInt(-803539344, QuickChatPhraseDefinition.field_l.nextInt());
+              RasterAndAppletSupport.field_a.writeInt(param2 ^ 803539343, QuickChatPhraseDefinition.field_l.nextInt());
+              RasterAndAppletSupport.field_a.writePrefixedString(var14, param2 ^ 103);
+              RasterAndAppletSupport.field_a.writePrefixedString(var8, -64);
               var15 = (CharSequence) ((Object) param6);
-              uc.field_a.writePrefixedString(AccountNameAndNoticeHitTesting.a(var15, 20), 122);
-              uc.field_a.writeShort(param0, 127);
-              uc.field_a.writeByte(param5, param2 - 49151);
-              uc.field_a.writeByte(var9, -49152);
+              RasterAndAppletSupport.field_a.writePrefixedString(AccountNameAndNoticeHitTesting.a(var15, 20), 122);
+              RasterAndAppletSupport.field_a.writeShort(param0, 127);
+              RasterAndAppletSupport.field_a.writeByte(param5, param2 - 49151);
+              RasterAndAppletSupport.field_a.writeByte(var9, -49152);
               SectorCacheStore.field_c.writeByte(18, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 2;
               var10 = SectorCacheStore.field_c.position;
@@ -207,7 +207,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var11_ref_StringLifetime4 = "";
               }
               SectorCacheStore.field_c.writeString(param2 + 69, var11_ref_StringLifetime4);
-              IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) -112, SectorCacheStore.field_c, uc.field_a);
+              IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) -112, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
               SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var10);
             }
             SocketConnector.flushGamePackets((byte) -71, -1);
@@ -237,7 +237,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               } else {
                 TooltipAndWidgetTheme.field_h = SceneDistortionAndSpriteSupport.field_d;
                 TextAccountCredentials.field_f = -1;
-                wk.field_a = var9Lifetime1;
+                RadixParsingAndLoginState.field_a = var9Lifetime1;
               }
             }
           }
@@ -260,7 +260,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           if (TooltipAndWidgetTheme.field_h == SceneDistortionAndSpriteSupport.field_d &&
             VineDistanceConstraint.pollVariableLengthPacket(true)) {
-            if (wk.field_a != 255) {
+            if (RadixParsingAndLoginState.field_a != 255) {
               ImageProducerRasterBuffer.field_n = MonkeyPuzzle2.field_D.readString(-1);
             } else {
               var9_ref_String = MonkeyPuzzle2.field_D.readNullableString(-1185292952);
@@ -270,7 +270,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             PacketBuffer.a(param2 ^ 0);
             DequeCursor.field_e = false;
-            stackIn_57_0 = wk.field_a;
+            stackIn_57_0 = RadixParsingAndLoginState.field_a;
             return stackIn_57_0;
           }
           if (IsaacRandom.field_g == null) {
@@ -336,23 +336,23 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            ek.field_d[var2_int] = 0;
+            MouseAndClearanceState.field_d[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; ea.field_c > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; CompressedChatTextSupport.field_c > var2_intLifetime1; var2_intLifetime1++) {
             if (ProxyAuthenticationRequiredException.field_e[var2_intLifetime1].field_i == param0.field_i) {
               dupTemp$3 = ProxyAuthenticationRequiredException.field_e[var2_intLifetime1].getChatMessageRetentionPriority(2147483647);
-              ek.field_d[dupTemp$3] = ek.field_d[dupTemp$3] + 1;
+              MouseAndClearanceState.field_d[dupTemp$3] = MouseAndClearanceState.field_d[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.getChatMessageRetentionPriority(2147483647);
-          ek.field_d[dupTemp$0] = ek.field_d[dupTemp$0] + 1;
+          MouseAndClearanceState.field_d[dupTemp$0] = MouseAndClearanceState.field_d[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; ea.field_c > var3; var3++) {
+          for (var3 = 0; CompressedChatTextSupport.field_c > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (~param0.field_i == ~ProxyAuthenticationRequiredException.field_e[var3].field_i) {
               var4 = ProxyAuthenticationRequiredException.field_e[var3].getChatMessageRetentionPriority(2147483647);
-              if (DiskCacheWorker.field_g < ek.field_d[var4]) {
-                ek.field_d[var4] = ek.field_d[var4] - 1;
+              if (DiskCacheWorker.field_g < MouseAndClearanceState.field_d[var4]) {
+                MouseAndClearanceState.field_d[var4] = MouseAndClearanceState.field_d[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }
@@ -362,12 +362,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               ProxyAuthenticationRequiredException.field_e[incrementValue$2] = ProxyAuthenticationRequiredException.field_e[var3];
             }
           }
-          ea.field_c = var2_intLifetime2;
+          CompressedChatTextSupport.field_c = var2_intLifetime2;
           if (param1 != 6191) {
             field_b = -73;
           }
-          fieldTemp$1 = ea.field_c;
-          ea.field_c = ea.field_c + 1;
+          fieldTemp$1 = CompressedChatTextSupport.field_c;
+          CompressedChatTextSupport.field_c = CompressedChatTextSupport.field_c + 1;
           ProxyAuthenticationRequiredException.field_e[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -405,7 +405,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (UiWidget.field_n != null) {
             BeveledTextWidget.field_s = 0;
             AccountServiceResult.field_d = param0.getX();
-            ek.field_a = param0.getY();
+            MouseAndClearanceState.field_a = param0.getY();
             ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               AchievementNoticeAndErrorSupport.field_g = 1;
@@ -417,7 +417,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
             }
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
             if ((var2_int & 16) == 0) {
             }
             if ((4 & var2_int) != 0) {
@@ -480,7 +480,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (UiWidget.field_n != null) {
             BeveledTextWidget.field_s = 0;
             ArchiveConnectionSupport.field_a = 0;
-            oh.field_b = true;
+            RasterCanvasAndPointerSupport.field_b = true;
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
             }

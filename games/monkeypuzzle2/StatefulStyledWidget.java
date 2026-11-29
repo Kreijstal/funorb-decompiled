@@ -226,8 +226,8 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
     }
 
     final static void a(byte param0) {
-        if (DiskCacheWorker.field_i != -ea.field_b + 0 &&
-          DiskCacheWorker.field_i == -ea.field_b + 250) {
+        if (DiskCacheWorker.field_i != -CompressedChatTextSupport.field_b + 0 &&
+          DiskCacheWorker.field_i == -CompressedChatTextSupport.field_b + 250) {
         }
         if (param0 != 99) {
           return;

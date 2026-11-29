@@ -299,7 +299,7 @@ class EditableTextField extends ButtonWidget {
           if (this.field_t == 1) {
             if (this.field_h instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_h);
-              var6 = var7.findTextOffsetAtScreenPosition(param2, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), ei.field_a, true, param1);
+              var6 = var7.findTextOffsetAtScreenPosition(param2, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), PointerAndAppletSupport.field_a, true, param1);
               if (-1 != var6) {
                 if (this.field_C &&
                   var6 < this.field_J &&
@@ -330,7 +330,7 @@ class EditableTextField extends ButtonWidget {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
-            if (!vb.a((byte) 115, param1.charAt(var3_int))) {
+            if (!MenuAndReconnectSupport.isDisplayNameCharacterAllowed((byte) 115, param1.charAt(var3_int))) {
               return false;
             }
           }
@@ -577,7 +577,7 @@ class EditableTextField extends ButtonWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3 ^ 0, param4, param5, param6) &&
             this.field_h instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_h)).findTextOffsetAtScreenPosition(param6, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), ei.field_a, true, param0);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_h)).findTextOffsetAtScreenPosition(param6, HighscoreAndAccountResponseSupport.field_a, (UiWidget) (this), PointerAndAppletSupport.field_a, true, param0);
             if (var8_int == -1) {
               stackIn_7_1 = 0;
             } else {

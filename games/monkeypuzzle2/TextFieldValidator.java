@@ -6,7 +6,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     private EditableTextField field_m;
     static String field_l;
     static KeyboardInputHandler field_k;
-    static na field_i;
+    static FieldValidationState field_i;
     static ResourceArchive field_j;
 
     public final void onTextSubmitted(int param0, EditableTextField param1) {
@@ -19,7 +19,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final na evaluateValidationStatus(int param0) {
+    final FieldValidationState evaluateValidationStatus(int param0) {
         if (param0 == 1) {
           return this.getValidationStatus(this.field_m.field_s, param0 ^ 3916);
         }
@@ -150,13 +150,13 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (AlphaWidgetContainer.field_G <= 0) {
           return false;
         }
-        if (!ej.a(12931)) {
+        if (!PreviousPageTextSupport.a(12931)) {
           return true;
         }
         return false;
     }
 
-    abstract na getValidationStatus(String param0, int param1);
+    abstract FieldValidationState getValidationStatus(String param0, int param1);
 
     public final boolean hasMissingInput(boolean param0) {
         if (!param0) {
@@ -215,6 +215,6 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_h = "Well done!";
         field_l = "Player names can be up to 12 letters, numbers and underscores";
         field_k = new KeyboardInputHandler();
-        field_i = new na();
+        field_i = new FieldValidationState();
     }
 }

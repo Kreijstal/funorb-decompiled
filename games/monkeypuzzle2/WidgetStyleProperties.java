@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyleProperties extends vb {
+class WidgetStyleProperties extends MenuAndReconnectSupport {
     private Sprite[] field_k;
     private String field_I;
     private Sprite field_O;
@@ -49,12 +49,12 @@ class WidgetStyleProperties extends vb {
 
     final static void initializeArchiveServices(PlatformTaskDispatcher param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
-          rk.field_g = param0;
+          ArchiveLoadStage.field_g = param0;
           SocketArchiveNetworkClient.field_q = param5;
           VineAndMusicSupport.field_d = param7;
-          fi.field_d = param1;
+          RiverAssetsAndShutdownSupport.field_d = param1;
           QuickChatPhraseDefinition.field_o = param2;
-          oh.field_c = param4;
+          RasterCanvasAndPointerSupport.field_c = param4;
           SocialContactEntry.field_eb = param3;
           BytePayloadRequest.field_f = param6;
           TrackerMusicModule.field_n = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
@@ -69,8 +69,8 @@ class WidgetStyleProperties extends vb {
     }
 
     final static java.applet.Applet getActiveApplet(boolean param0) {
-        if (ll.field_b != null) {
-          return ll.field_b;
+        if (AppletAndLocalizedTextSupport.field_b != null) {
+          return AppletAndLocalizedTextSupport.field_b;
         }
         if (param0) {
           field_r = (GameConnectionPhase) null;

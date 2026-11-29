@@ -47,12 +47,12 @@ final class ClientException extends RuntimeException {
             return stackIn_3_0;
           }
           if (var2_int > 64) {
-            stackIn_6_0 = wk.field_f;
+            stackIn_6_0 = RadixParsingAndLoginState.field_f;
             return stackIn_6_0;
           }
           if (34 == param0.charAt(0)) {
             if (param0.charAt(-1 + var2_int) != 34) {
-              stackIn_10_0 = lh.field_c;
+              stackIn_10_0 = SharedInterfaceAssets.field_c;
               return stackIn_10_0;
             }
             var3 = 0;
@@ -64,7 +64,7 @@ final class ClientException extends RuntimeException {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_23_0 = lh.field_c;
+                  stackIn_23_0 = SharedInterfaceAssets.field_c;
                   return stackIn_23_0;
                 }
                 var3 = 0;
@@ -84,13 +84,13 @@ final class ClientException extends RuntimeException {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_36_0 = lh.field_c;
+                stackIn_36_0 = SharedInterfaceAssets.field_c;
                 return stackIn_36_0;
               }
             }
             if (decompiledFrameRemainder0) {
-              if (-1 == qd.field_b.indexOf(var5Lifetime1)) {
-                stackIn_41_0 = lh.field_c;
+              if (-1 == EmailAndMembershipTextSupport.field_b.indexOf(var5Lifetime1)) {
+                stackIn_41_0 = SharedInterfaceAssets.field_c;
                 return stackIn_41_0;
               }
               var3Lifetime1 = 0;

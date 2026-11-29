@@ -81,7 +81,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        na var6;
+        FieldValidationState var6;
         int var9;
         int var10;
         int var11;
@@ -115,7 +115,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var11Lifetime3;
         int var12Lifetime2;
         int var12Lifetime3;
-        na var6Lifetime1;
+        FieldValidationState var6Lifetime1;
         var18 = null;
         var22 = null;
         var28 = null;
@@ -136,18 +136,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != AchievementNoticeAndErrorSupport.field_d &&
               var6 != AccountIdCredentials.field_g) {
               if (IsaacRandom.field_h == var6) {
-                var30 = hk.field_i[2];
+                var30 = ActiveSoundEffect.field_i[2];
                 var30.drawAdditive(var9, var10 - (var30.field_j >> 1), 256);
                 return;
               }
               if (var6 != TextFieldValidator.field_i) {
                 return;
               }
-              var29 = hk.field_i[1];
+              var29 = ActiveSoundEffect.field_i[1];
               var29.drawAdditive(var9, var10 - (var29.field_j >> 1), 256);
               return;
             }
-            var31 = hk.field_i[0];
+            var31 = ActiveSoundEffect.field_i[0];
             var11 = var31.field_m << 1;
             var12 = var31.field_n << 1;
             if (this.field_I == null) {
@@ -180,7 +180,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime2 = this.field_r + param3;
           var10Lifetime2 = var33.getTextOriginY((UiWidget) (this), -73, param2) + (var33.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
           if (var6 == AchievementNoticeAndErrorSupport.field_d) {
-            var23 = hk.field_i[0];
+            var23 = ActiveSoundEffect.field_i[0];
             var11Lifetime2 = var23.field_m << 1;
             var12Lifetime2 = var23.field_n << 1;
             if (this.field_I != null &&
@@ -199,18 +199,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (var6 != AccountIdCredentials.field_g) {
             if (IsaacRandom.field_h == var6) {
-              var25 = hk.field_i[2];
+              var25 = ActiveSoundEffect.field_i[2];
               var25.drawAdditive(var9Lifetime2, var10Lifetime2 - (var25.field_j >> 1), 256);
               return;
             }
             if (var6 != TextFieldValidator.field_i) {
               return;
             }
-            var24 = hk.field_i[1];
+            var24 = ActiveSoundEffect.field_i[1];
             var24.drawAdditive(var9Lifetime2, var10Lifetime2 - (var24.field_j >> 1), 256);
             return;
           }
-          var26 = hk.field_i[0];
+          var26 = ActiveSoundEffect.field_i[0];
           var16 = var26;
           var11Lifetime3 = var26.field_m << 1;
           var12Lifetime3 = var26.field_n << 1;
@@ -236,7 +236,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_I.drawAdditive(-(var26.field_m >> 1) + var9Lifetime2, var10Lifetime2 - var26.field_n, 256);
           return;
         }
-        var17 = w.field_a;
+        var17 = RankingAndMusicSupport.field_a;
         if (!var17.equals(this.field_s)) {
           this.field_s = var17;
           this.rebuildHotspotBounds(true);
@@ -247,7 +247,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime1 = this.field_r + param3;
         var10Lifetime1 = var32.getTextOriginY((UiWidget) (this), -73, param2) + (var32.getTextLayout(-1, (UiWidget) (this)).getLayoutHeight(62) >> 1);
         if (var6Lifetime1 == AchievementNoticeAndErrorSupport.field_d) {
-          var21 = hk.field_i[0];
+          var21 = ActiveSoundEffect.field_i[0];
           var11Lifetime1 = var21.field_m << 1;
           var12Lifetime1 = var21.field_n << 1;
           if (this.field_I != null &&
@@ -262,18 +262,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         } else {
           if (var6Lifetime1 != AccountIdCredentials.field_g) {
             if (IsaacRandom.field_h == var6Lifetime1) {
-              var20 = hk.field_i[2];
+              var20 = ActiveSoundEffect.field_i[2];
               var20.drawAdditive(var9Lifetime1, var10Lifetime1 - (var20.field_j >> 1), 256);
               return;
             }
             if (var6Lifetime1 != TextFieldValidator.field_i) {
               return;
             }
-            var19 = hk.field_i[1];
+            var19 = ActiveSoundEffect.field_i[1];
             var19.drawAdditive(var9Lifetime1, var10Lifetime1 - (var19.field_j >> 1), 256);
             return;
           }
-          var21 = hk.field_i[0];
+          var21 = ActiveSoundEffect.field_i[0];
           var11Lifetime1 = var21.field_m << 1;
           var12Lifetime1 = var21.field_n << 1;
           if (this.field_I != null &&
@@ -333,10 +333,10 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (IsaacRandom.field_e > 32) {
-          w.setMusicVolume(-1, -32 + IsaacRandom.field_e);
+          RankingAndMusicSupport.setMusicVolume(-1, -32 + IsaacRandom.field_e);
           return;
         }
-        w.setMusicVolume(-1, 0);
+        RankingAndMusicSupport.setMusicVolume(-1, 0);
     }
 
     static {

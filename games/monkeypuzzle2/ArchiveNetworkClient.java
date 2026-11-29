@@ -122,7 +122,7 @@ abstract class ArchiveNetworkClient {
           if (param1 != -26348) {
             field_f = (Sprite[]) null;
           }
-          stackIn_6_0 = rl.a(param1 - 6118, param0.getFile(255, param3, param4));
+          stackIn_6_0 = SpriteFontAndIntroLayoutSupport.buildDecodedSpriteFont(param1 - 6118, param0.getFile(255, param3, param4));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

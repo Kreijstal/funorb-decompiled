@@ -96,9 +96,9 @@ final class WidgetAppearanceState {
           return;
         }
         try {
-          qd.field_a = param1.readUnsignedShort(param0 + 17195) << 5;
+          EmailAndMembershipTextSupport.field_a = param1.readUnsignedShort(param0 + 17195) << 5;
           var2_int = param1.readUnsignedByte((byte) 114);
-          qd.field_a = qd.field_a + (var2_int >> 3);
+          EmailAndMembershipTextSupport.field_a = EmailAndMembershipTextSupport.field_a + (var2_int >> 3);
           HighscoreTableRequest.field_m = (7 & var2_int) << 18;
           HighscoreTableRequest.field_m = HighscoreTableRequest.field_m + (param1.readUnsignedShort(17277) << 2);
           var2_intLifetime1 = param1.readUnsignedByte((byte) 114);

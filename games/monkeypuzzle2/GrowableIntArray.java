@@ -24,22 +24,22 @@ final class GrowableIntArray {
         var17 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param2 <= param5) {
           if (param5 < param0) {
-            hk.a(param3, param11, SoftwareRasterizer.field_i, param1, param0, param10, param7, param15, param6, param13, param8, param9, param2, param5, param14, param12, param4 ^ -972948596);
+            ActiveSoundEffect.a(param3, param11, SoftwareRasterizer.field_i, param1, param0, param10, param7, param15, param6, param13, param8, param9, param2, param5, param14, param12, param4 ^ -972948596);
           } else {
             if (param0 > param2) {
-              hk.a(param11, param3, SoftwareRasterizer.field_i, param1, param5, param7, param10, param14, param9, param13, param8, param6, param2, param0, param15, param12, -972948528);
+              ActiveSoundEffect.a(param11, param3, SoftwareRasterizer.field_i, param1, param5, param7, param10, param14, param9, param13, param8, param6, param2, param0, param15, param12, -972948528);
             } else {
-              hk.a(param1, param3, SoftwareRasterizer.field_i, param11, param5, param13, param10, param12, param9, param7, param6, param8, param0, param2, param15, param14, -972948528);
+              ActiveSoundEffect.a(param1, param3, SoftwareRasterizer.field_i, param11, param5, param13, param10, param12, param9, param7, param6, param8, param0, param2, param15, param14, -972948528);
             }
           }
         } else {
           if (param2 < param0) {
-            hk.a(param1, param11, SoftwareRasterizer.field_i, param3, param0, param13, param7, param12, param6, param10, param9, param8, param5, param2, param14, param15, param4 - 972948620);
+            ActiveSoundEffect.a(param1, param11, SoftwareRasterizer.field_i, param3, param0, param13, param7, param12, param6, param10, param9, param8, param5, param2, param14, param15, param4 - 972948620);
           } else {
             if (param0 > param5) {
-              hk.a(param11, param1, SoftwareRasterizer.field_i, param3, param2, param7, param13, param14, param8, param10, param9, param6, param5, param0, param12, param15, -972948528);
+              ActiveSoundEffect.a(param11, param1, SoftwareRasterizer.field_i, param3, param2, param7, param13, param14, param8, param10, param9, param6, param5, param0, param12, param15, -972948528);
             } else {
-              hk.a(param3, param1, SoftwareRasterizer.field_i, param11, param2, param10, param13, param15, param8, param7, param6, param9, param0, param5, param12, param14, -972948528);
+              ActiveSoundEffect.a(param3, param1, SoftwareRasterizer.field_i, param11, param2, param10, param13, param15, param8, param7, param6, param9, param0, param5, param12, param14, -972948528);
             }
           }
         }
@@ -105,7 +105,7 @@ final class GrowableIntArray {
         if (param0 != -2) {
           GrowableIntArray.a(-67);
         }
-        ll.showLoginDialogWithOptions((byte) 91, true, true);
+        AppletAndLocalizedTextSupport.showLoginDialogWithOptions((byte) 91, true, true);
     }
 
     final void removeAt(byte param0, int param1) {
@@ -188,7 +188,7 @@ final class GrowableIntArray {
             var4_ref_ki = (PuzzlePiece) (ArchiveIndex.field_h.nextBackward((byte) 63));
           }
           if (ArchiveIndex.field_h.size(-113) < 6 &&
-            hd.field_u.isEmpty(11253) &&
+            MenuButtonPainter.field_u.isEmpty(11253) &&
             !RasterBufferAndIntroSupport.field_a &&
             !UnderlinedLinkPainter.field_f) {
             var4 = 0;

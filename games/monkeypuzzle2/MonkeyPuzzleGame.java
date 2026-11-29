@@ -301,7 +301,7 @@ final class MonkeyPuzzleGame {
           if (this.field_A > 0 &&
             !this.field_o &&
             null == ProxyAuthenticationRequiredException.field_b) {
-            ProxyAuthenticationRequiredException.field_b = HighscoreSubmissionAndStartupSupport.queueHighscoreSubmission(rk.field_d, 65494, EmailAvailabilityQuery.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, HighscoreAndMeshSupport.field_d, 3, (byte) 100);
+            ProxyAuthenticationRequiredException.field_b = HighscoreSubmissionAndStartupSupport.queueHighscoreSubmission(ArchiveLoadStage.field_d, 65494, EmailAvailabilityQuery.field_a, ByteArrayPoolSupport.field_b, new int[]{this.field_A}, 41, HighscoreAndMeshSupport.field_d, 3, (byte) 100);
           }
           int var2_int = -67 / ((param0 + 63) / 42);
         } catch (RuntimeException runtimeException) {
@@ -415,10 +415,10 @@ final class MonkeyPuzzleGame {
             this.field_e = stackIn_10_1;
             this.field_b = -20 - ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -91, 50);
           }
-          this.field_bb = (int)(var2_float * (float)j.field_f[0].field_n);
+          this.field_bb = (int)(var2_float * (float)NoticeAndStartupArtwork.field_f[0].field_n);
           this.field_ob = (int)((float)(this.field_b - this.field_kb) * var2_float) + this.field_kb;
           this.field_a = this.field_Q + (int)(var2_float * (float)(-this.field_Q + this.field_e));
-          this.field_i = (int)((float)j.field_f[0].field_m * var2_float);
+          this.field_i = (int)((float)NoticeAndStartupArtwork.field_f[0].field_m * var2_float);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -451,7 +451,7 @@ final class MonkeyPuzzleGame {
               }
             }
           }
-          TextHotspotBounds.a(50, uh.field_e);
+          TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -614,7 +614,7 @@ final class MonkeyPuzzleGame {
             13 == this.field_jb) {
             this.selectPostGameMenu(false);
             ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) -87);
-            ej.field_b = 0;
+            PreviousPageTextSupport.field_b = 0;
             return;
           }
           if (!DualLinkNodeDeque.field_c[96] &&
@@ -645,32 +645,32 @@ final class MonkeyPuzzleGame {
               var4 = (DropTargetWidgetContainer.field_H ^ DebouncedFieldValidator.field_f.field_d) % 8;
               if (0 != var4) {
                 if (var4 == 1) {
-                  rk.field_d = rk.field_d - 1;
+                  ArchiveLoadStage.field_d = ArchiveLoadStage.field_d - 1;
                   HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + EmailAvailabilityQuery.field_a;
                 } else {
                   if (var4 == 2) {
                     EmailAvailabilityQuery.field_a = EmailAvailabilityQuery.field_a + 1;
-                    HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d - rk.field_d;
+                    HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d - ArchiveLoadStage.field_d;
                   } else {
                     if (var4 == 3) {
-                      rk.field_d = rk.field_d + 1;
+                      ArchiveLoadStage.field_d = ArchiveLoadStage.field_d + 1;
                       HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d - EmailAvailabilityQuery.field_a;
                     } else {
                       if (var4 == 4) {
                         EmailAvailabilityQuery.field_a = EmailAvailabilityQuery.field_a + 1;
-                        ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b + rk.field_d;
+                        ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b + ArchiveLoadStage.field_d;
                       } else {
                         if (var4 == 5) {
-                          rk.field_d = rk.field_d + 1;
+                          ArchiveLoadStage.field_d = ArchiveLoadStage.field_d + 1;
                           ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b + EmailAvailabilityQuery.field_a;
                         } else {
                           if (6 == var4) {
-                            ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - rk.field_d;
+                            ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - ArchiveLoadStage.field_d;
                             EmailAvailabilityQuery.field_a = EmailAvailabilityQuery.field_a - 1;
                           } else {
                             if (var4 == 7) {
                               ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - EmailAvailabilityQuery.field_a;
-                              rk.field_d = rk.field_d - 1;
+                              ArchiveLoadStage.field_d = ArchiveLoadStage.field_d - 1;
                             }
                           }
                         }
@@ -679,7 +679,7 @@ final class MonkeyPuzzleGame {
                   }
                 }
               } else {
-                HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + rk.field_d;
+                HighscoreAndMeshSupport.field_d = HighscoreAndMeshSupport.field_d + ArchiveLoadStage.field_d;
                 EmailAvailabilityQuery.field_a = EmailAvailabilityQuery.field_a - 1;
               }
               var4Lifetime4 = (DebouncedFieldValidator.field_f.field_d ^ DropTargetWidgetContainer.field_H + DebouncedFieldValidator.field_f.field_A) % 5;
@@ -687,21 +687,21 @@ final class MonkeyPuzzleGame {
                 IndexedSpriteState.field_g = IndexedSpriteState.field_g | EmailQueryAndPieceConnectionSupport.field_e + CacheValueEntry.field_m << 17;
               } else {
                 if (var4Lifetime4 == 1) {
-                  CacheValueEntry.field_m = CacheValueEntry.field_m + sd.field_e;
+                  CacheValueEntry.field_m = CacheValueEntry.field_m + AccountNameEncodingAndStartupState.field_e;
                   EmailQueryAndPieceConnectionSupport.field_e = EmailQueryAndPieceConnectionSupport.field_e + 1;
                 } else {
                   if (var4Lifetime4 == 2) {
                     EmailQueryAndPieceConnectionSupport.field_e = EmailQueryAndPieceConnectionSupport.field_e - 1;
-                    CacheValueEntry.field_m = CacheValueEntry.field_m - sd.field_e;
+                    CacheValueEntry.field_m = CacheValueEntry.field_m - AccountNameEncodingAndStartupState.field_e;
                   } else {
                     if (var4Lifetime4 != 3) {
                       if (var4Lifetime4 == 4) {
                         CacheValueEntry.field_m = CacheValueEntry.field_m - EmailQueryAndPieceConnectionSupport.field_e;
-                        sd.field_e = sd.field_e - 1;
+                        AccountNameEncodingAndStartupState.field_e = AccountNameEncodingAndStartupState.field_e - 1;
                       }
                     } else {
                       CacheValueEntry.field_m = CacheValueEntry.field_m + EmailQueryAndPieceConnectionSupport.field_e;
-                      sd.field_e = sd.field_e + 1;
+                      AccountNameEncodingAndStartupState.field_e = AccountNameEncodingAndStartupState.field_e + 1;
                     }
                   }
                 }
@@ -715,7 +715,7 @@ final class MonkeyPuzzleGame {
               }
               ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) 73);
               ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].updatePointerSelection(false, false);
-              ej.field_b = 0;
+              PreviousPageTextSupport.field_b = 0;
               return;
             }
             if (ClientStartupAndDialogSupport.field_d >= 2) {
@@ -739,7 +739,7 @@ final class MonkeyPuzzleGame {
             if ((this.field_u == 0 ||
               this.field_u == 6) && (DropTargetWidgetContainer.field_H == 83 ||
               DropTargetWidgetContainer.field_H == 82) && (RichTextWidget.canLaunchNextProjectile(true) &&
-              this.field_jb == 0) && (!qb.field_b ||
+              this.field_jb == 0) && (!SoundEffectsAndAccountTextSupport.field_b ||
               !(DequeCursor.field_b >= 0))) {
               this.field_u = 1;
               this.field_Y = 0;
@@ -782,19 +782,19 @@ final class MonkeyPuzzleGame {
               }
               if (DropTargetWidgetContainer.field_H == 9) {
                 this.field_o = true;
-                el.a(true, 0);
+                SceneModeSupport.setSceneMode(true, 0);
               }
               if (DropTargetWidgetContainer.field_H == 10) {
                 this.field_o = true;
-                el.a(true, 1);
+                SceneModeSupport.setSceneMode(true, 1);
               }
               if (DropTargetWidgetContainer.field_H == 11) {
                 this.field_o = true;
-                el.a(true, 2);
+                SceneModeSupport.setSceneMode(true, 2);
               }
               if (DropTargetWidgetContainer.field_H == 12) {
                 this.field_o = true;
-                el.a(true, 3);
+                SceneModeSupport.setSceneMode(true, 3);
               }
             }
             if (DropTargetWidgetContainer.field_H != 84) {
@@ -827,7 +827,7 @@ final class MonkeyPuzzleGame {
             if (VineDistanceConstraint.field_o == this.field_r &&
               this.field_t > 500 &&
               !GameMenuAndGuestPlaySupport.field_d &&
-              hd.field_u.isEmpty(11253)) {
+              MenuButtonPainter.field_u.isEmpty(11253)) {
               SocketConnector.playRandomLevelAmbientSound((byte) -103);
               this.field_t = 0;
               this.field_r = -1;
@@ -864,7 +864,7 @@ final class MonkeyPuzzleGame {
               this.field_h = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 76, 64);
             }
             ModalDialogHost.a(var3 != 0, -1);
-            if (qb.field_b &&
+            if (SoundEffectsAndAccountTextSupport.field_b &&
               DequeCursor.field_b >= 0) {
               this.field_d = this.field_d + 2;
             } else {
@@ -941,7 +941,7 @@ final class MonkeyPuzzleGame {
               if (this.field_u == 0 &&
                 50 > -90 + this.field_O - this.field_W) {
                 this.field_u = 6;
-                ve.switchTrackerMusic(125, 8, 0, WeightedObjectCache.field_i);
+                PasswordFieldPainter.switchTrackerMusic(125, 8, 0, WeightedObjectCache.field_i);
               } else {
                 if (((this.field_u == 6)) &&
                   (!(-90 + this.field_O - this.field_W <= 50))) {
@@ -986,12 +986,12 @@ final class MonkeyPuzzleGame {
                   }
                   this.field_nb = this.field_nb + 4;
                   if (this.field_nb > 2120) {
-                    TextHotspotBounds.a(50, uh.field_e);
+                    TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
                     if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
                       if (0 >= this.field_P &&
                         this.field_A <= 0) {
                         Bzip2State.field_f = 0;
-                        TextHotspotBounds.a(50, uh.field_e);
+                        TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
                       } else {
                         Bzip2State.field_f = 7;
                       }
@@ -1003,7 +1003,7 @@ final class MonkeyPuzzleGame {
                       }
                     }
                     ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) -98);
-                    ej.field_b = 0;
+                    PreviousPageTextSupport.field_b = 0;
                   }
                   if ((this.field_d & 15) == 0) {
                     var7 = AwtRasterBuffer.field_a[this.field_u].length;
@@ -1029,7 +1029,7 @@ final class MonkeyPuzzleGame {
                         if (0 == this.field_d) {
                           this.field_A = this.field_A + (10000 + this.field_I);
                           var7 = this.field_I + 10000;
-                          var8Lifetime2 = ej.field_b % 3;
+                          var8Lifetime2 = PreviousPageTextSupport.field_b % 3;
                           if (0 != var8Lifetime2) {
                             if (var8Lifetime2 != 1) {
                               var9 = var7 / 3;
@@ -1094,9 +1094,9 @@ final class MonkeyPuzzleGame {
                             }
                             ProxyAuthenticationRequiredException.field_d[Bzip2State.field_f].resetPageTransition((byte) 93);
                             this.field_nb = 0;
-                            ej.field_b = 0;
+                            PreviousPageTextSupport.field_b = 0;
                             this.field_d = 0;
-                            TextHotspotBounds.a(50, uh.field_e);
+                            TextHotspotBounds.a(50, BytePayloadReadRequest.field_e);
                           }
                           if ((this.field_d & 15) == 0) {
                             var7 = AwtRasterBuffer.field_a[this.field_u].length;
@@ -1117,7 +1117,7 @@ final class MonkeyPuzzleGame {
                         this.field_I = 0;
                       }
                       this.field_Y = 0;
-                      TextHotspotBounds.a(50, kb.field_d);
+                      TextHotspotBounds.a(50, MenuArtworkAndPointerTiming.field_d);
                       this.field_R.bindAsRenderTarget();
                       GuestPlayConfirmationForm.drawNineSliceFrame(0, 340, (byte) 24, NodeHashTableIterator.field_e, 0, 40);
                       RichTextLayout.field_r.drawCentred(NineSliceFrame.substituteIndexedPlaceholders(new String[]{Integer.toString(10000)}, ArchiveShutdownAndResponseSupport.field_d, true), 170, RichTextLayout.field_r.field_C, 1, -1);
@@ -1421,10 +1421,10 @@ final class MonkeyPuzzleGame {
             if (TextLayout.field_a != 3) {
               if (TextLayout.field_a == 0) {
                 var2_int = -((-30 + this.field_ib) * 255 / 65) + 255;
-                fi.field_a[fi.field_a.length - 1].drawBlendedTowardColor(0, 0, var2_int, 15387868);
+                RiverAssetsAndShutdownSupport.field_a[RiverAssetsAndShutdownSupport.field_a.length - 1].drawBlendedTowardColor(0, 0, var2_int, 15387868);
                 DebouncedFieldValidator.field_d.drawHalfSize(-(DebouncedFieldValidator.field_d.field_m >> 2) + 320, this.field_ib);
                 SoftwareRasterizer.setClip(0, 0, 640, 70);
-                SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 2) + this.field_ib << 4, DebouncedFieldValidator.field_d.field_m << 3, 50, cf.field_a);
+                SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 2) + this.field_ib << 4, DebouncedFieldValidator.field_d.field_m << 3, 50, ConnectionAndSpriteSupport.field_a);
                 SoftwareRasterizer.setClip(0, 0, 640, 480);
               }
             } else {
@@ -1469,7 +1469,7 @@ final class MonkeyPuzzleGame {
             }
             SoftwareRasterizer.setClip(0, 0, 640, 145);
             if (this.field_ib < 250) {
-              SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 1) + this.field_ib << 4, DebouncedFieldValidator.field_d.field_m << 4, -var6 + 50, cf.field_a);
+              SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 1) + this.field_ib << 4, DebouncedFieldValidator.field_d.field_m << 4, -var6 + 50, ConnectionAndSpriteSupport.field_a);
             }
             if (var2_intLifetime1 != 0) {
               SoftwareRasterizer.addRadialGlow(320 - AsyncUrlDownload.field_i.field_m << 4, var3Lifetime1 - (-(AsyncUrlDownload.field_i.field_n >> 1) + 8) << 4, AsyncUrlDownload.field_i.field_m << 4, 50, DialogMessagePane.field_D);
@@ -1479,7 +1479,7 @@ final class MonkeyPuzzleGame {
               var8 = 0;
               while (var7_int < 290) {
                 SoftwareRasterizer.setClip(0, var7_int, 640, 2 + var7_int);
-                SoftwareRasterizer.addRadialGlow(5120, -(4 * var8) + this.field_ib + (DebouncedFieldValidator.field_d.field_m >> 1) << 4, DebouncedFieldValidator.field_d.field_m << 4, 50 - var6, cf.field_a);
+                SoftwareRasterizer.addRadialGlow(5120, -(4 * var8) + this.field_ib + (DebouncedFieldValidator.field_d.field_m >> 1) << 4, DebouncedFieldValidator.field_d.field_m << 4, 50 - var6, ConnectionAndSpriteSupport.field_a);
                 var8 += 2;
                 var7_int += 2;
               }
@@ -1503,8 +1503,8 @@ final class MonkeyPuzzleGame {
           } else {
             if (TextLayout.field_a == 0) {
               SoftwareRasterizer.setClip(0, 0, 640, 480);
-              fi.field_a[0].draw(0, 0);
-              j.field_f[this.field_p].drawScaled(this.field_a, this.field_ob, this.field_i, this.field_bb);
+              RiverAssetsAndShutdownSupport.field_a[0].draw(0, 0);
+              NoticeAndStartupArtwork.field_f[this.field_p].drawScaled(this.field_a, this.field_ob, this.field_i, this.field_bb);
               var2_intLifetime1 = 80;
               var3Lifetime1 = 0;
               for (var4Lifetime1 = 95999; var4Lifetime1 >= 0; var4Lifetime1--) {
@@ -1522,20 +1522,20 @@ final class MonkeyPuzzleGame {
               this.field_N.drawRotatedAboutNearest(this.field_N.field_m << 3, this.field_N.field_n << 3, 3200, 1600, 63535, 4096);
               ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 116);
               SoftwareRasterizer.setClip(80, 0, 560, 480);
-              fi.field_a[1].draw(0, 0);
+              RiverAssetsAndShutdownSupport.field_a[1].draw(0, 0);
               this.field_q.drawScaledAdditive(80, 317, 580, 200, 100);
               SoftwareRasterizer.setClip(80, 316, 560, 371);
               var3Lifetime1 = 70;
-              fi.field_a[0].draw(0, 0);
+              RiverAssetsAndShutdownSupport.field_a[0].draw(0, 0);
               var4Lifetime1 = 0;
               while (var3Lifetime1 < 290) {
                 SoftwareRasterizer.setClip(0, var3Lifetime1, 640, var3Lifetime1 + 2);
-                SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 2) + (this.field_ib - 2 * var4Lifetime1) << 4, DebouncedFieldValidator.field_d.field_m << 3, 50, cf.field_a);
+                SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 2) + (this.field_ib - 2 * var4Lifetime1) << 4, DebouncedFieldValidator.field_d.field_m << 3, 50, ConnectionAndSpriteSupport.field_a);
                 var3Lifetime1 += 2;
                 var4Lifetime1 += 2;
               }
               SoftwareRasterizer.setClip(80, 0, 560, 480);
-              j.field_f[this.field_p].drawScaled(this.field_a, this.field_ob, this.field_i, this.field_bb);
+              NoticeAndStartupArtwork.field_f[this.field_p].drawScaled(this.field_a, this.field_ob, this.field_i, this.field_bb);
               SoftwareRasterizer.resetClip();
             }
           }
@@ -1551,7 +1551,7 @@ final class MonkeyPuzzleGame {
               var4Lifetime2 = var4Lifetime2 + (StartupStatusAndSpriteResources.field_a[var5Lifetime2].field_n - 1);
             }
           }
-          ll.drawActivePuzzlePieces(24733);
+          AppletAndLocalizedTextSupport.drawActivePuzzlePieces(24733);
           VineAndMenuLayoutSupport.drawVine(-2865);
           DequeCursor.field_a[1].draw(20 + this.field_M, -ArchiveNetworkClient.field_f[0].field_n + (this.field_k - 13));
           if (!ArchiveIndex.field_h.isEmpty(11253)) {
@@ -1660,9 +1660,9 @@ final class MonkeyPuzzleGame {
                 var8Lifetime3 = 255;
               }
               for (var9Lifetime2 = 0; var9Lifetime2 < 10; var9Lifetime2++) {
-                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.a(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, ll.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], cf.field_a);
+                SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.a(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, AppletAndLocalizedTextSupport.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], ConnectionAndSpriteSupport.field_a);
               }
-              uc.a(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
+              RasterAndAppletSupport.a(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
             }
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);
@@ -1725,7 +1725,7 @@ final class MonkeyPuzzleGame {
           }
           boolean decompiledFrameRemainder0 = true;
           SoftwareRasterizer.fillRectangleAlpha(37, 460, 4, 20, 1203134, 120);
-          j.field_g.draw(-(j.field_g.field_m >> 1) + this.field_M - 20, -j.field_g.field_n + this.field_k);
+          NoticeAndStartupArtwork.field_g.draw(-(NoticeAndStartupArtwork.field_g.field_m >> 1) + this.field_M - 20, -NoticeAndStartupArtwork.field_g.field_n + this.field_k);
           if (2 == this.field_u && (2 <= this.field_Y ||
             4 == this.field_jb)) {
             var24 = AwtRasterBuffer.field_a[2][this.field_Y];
@@ -1775,7 +1775,7 @@ final class MonkeyPuzzleGame {
                         }
                         PasswordPolicySupport.field_d.drawOpaque(0, 0);
                         for (var12 = 0; var12 < SecondaryNodeDeque.field_c.length; var12++) {
-                          SecondaryNodeDeque.field_c[var12].drawOpaque(el.field_b[var12][0], el.field_b[var12][1]);
+                          SecondaryNodeDeque.field_c[var12].drawOpaque(SceneModeSupport.field_b[var12][0], SceneModeSupport.field_b[var12][1]);
                         }
                         if (this.field_d / 2 < 255) {
                           stackIn_291_0 = this.field_d / 2;
@@ -1819,7 +1819,7 @@ final class MonkeyPuzzleGame {
                     } else {
                       if (this.field_d < 400) {
                         PasswordPolicySupport.field_d.drawOpaque(0, 0);
-                        SecondaryNodeDeque.field_c[0].drawOpaque(el.field_b[0][0], el.field_b[0][1]);
+                        SecondaryNodeDeque.field_c[0].drawOpaque(SceneModeSupport.field_b[0][0], SceneModeSupport.field_b[0][1]);
                         NameSuggestionsPanel.field_F[this.field_Y].draw(WidgetAppearanceState.field_h[TextLayout.field_a][0], this.getBouncingBannerY(-97, 0, TextLayout.field_a));
                       }
                       if (this.field_d > 350 &&
@@ -1849,7 +1849,7 @@ final class MonkeyPuzzleGame {
                       3 > TextLayout.field_a) {
                       PasswordPolicySupport.field_d.drawOpaque(0, 0);
                       for (var13_int = 0; var13_int <= TextLayout.field_a + 1; var13_int++) {
-                        SecondaryNodeDeque.field_c[var13_int].drawOpaque(el.field_b[var13_int][0], el.field_b[var13_int][1]);
+                        SecondaryNodeDeque.field_c[var13_int].drawOpaque(SceneModeSupport.field_b[var13_int][0], SceneModeSupport.field_b[var13_int][1]);
                       }
                       var13_int = WidgetAppearanceState.field_h[1 + TextLayout.field_a][0] + (NameSuggestionsPanel.field_F[this.field_Y].field_m - ValidatedTextField.field_L[this.field_Y].field_m) / 2;
                       var14 = (-ValidatedTextField.field_L[this.field_Y].field_n + NameSuggestionsPanel.field_F[this.field_Y].field_n) / 2 + WidgetAppearanceState.field_h[1 + TextLayout.field_a][1];
@@ -1948,10 +1948,10 @@ final class MonkeyPuzzleGame {
         this.field_C = false;
         this.field_x = 1;
         try {
-          rk.field_d = 5180;
+          ArchiveLoadStage.field_d = 5180;
           CacheValueEntry.field_m = 212;
           EmailAvailabilityQuery.field_a = 9170;
-          sd.field_e = 4180;
+          AccountNameEncodingAndStartupState.field_e = 4180;
           IndexedSpriteState.field_g = 0;
           HighscoreAndMeshSupport.field_d = 8768;
           EmailQueryAndPieceConnectionSupport.field_e = 9419;
@@ -1992,7 +1992,7 @@ final class MonkeyPuzzleGame {
           this.field_f = new Sprite(340, 40);
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 10; var1_intLifetime1++) {
             RasterStateSnapshot.field_f[var1_intLifetime1] = 55 + (ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 119, 12) - 6);
-            ll.field_c[var1_intLifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -91, 4) + 2;
+            AppletAndLocalizedTextSupport.field_c[var1_intLifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -91, 4) + 2;
             GuestPlayConfirmationForm.field_D[var1_intLifetime1] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -101, 20);
           }
           this.field_fb = new int[WidgetContainer.field_w.length];

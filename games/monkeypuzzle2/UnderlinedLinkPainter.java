@@ -58,7 +58,7 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
                 var10 = var10 + (-var8 + param1.field_p >> 1);
               }
             }
-            hk.drawClippedDottedRectangle(var9 - 2, var10 + 2, 117, 4 + var7, var8);
+            ActiveSoundEffect.drawClippedDottedRectangle(var9 - 2, var10 + 2, 117, 4 + var7, var8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -147,7 +147,7 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
           }
           EmailQueryState.field_a = ProxySocketConnector.createAvailabilityQuery(-66, "");
           EmailQueryState.field_a.complete(16564, false);
-          lh.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
+          SharedInterfaceAssets.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
           GrowableIntArray.a(-2);
           LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
           BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;

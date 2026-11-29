@@ -84,12 +84,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite var1 = null;
         IndexedSprite var1Lifetime1;
         if (param0 == 15090) {
-          var1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
+          var1 = new IndexedSprite(ByteArrayPoolSupport.field_d, LoginNoticeAndSpriteState.field_a, ValidatedTextField.field_P[0], AchievementQueueAndSpriteState.field_b[0], SpriteDecodeAndCanvasSupport.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
           VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
           return var1;
         }
         DraggableWidgetContainer.j(94);
-        var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
+        var1Lifetime1 = new IndexedSprite(ByteArrayPoolSupport.field_d, LoginNoticeAndSpriteState.field_a, ValidatedTextField.field_P[0], AchievementQueueAndSpriteState.field_b[0], SpriteDecodeAndCanvasSupport.field_c[0], StandardContentDialog.field_ab[0], GameSocketAndFontSupport.field_b[0], LoginCredentialKind.field_d);
         VineDistanceConstraint.clearDecodedSpriteBuffers(-45);
         return var1Lifetime1;
     }
@@ -119,7 +119,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_v instanceof ButtonWidget) ||
             ((ButtonWidget) (this.field_v)).field_w) &&
             this.field_t == 1) {
-            var5_int = -param2 + (-this.field_E + ei.field_a);
+            var5_int = -param2 + (-this.field_E + PointerAndAppletSupport.field_a);
             var6 = -this.field_I + HighscoreAndAccountResponseSupport.field_a - param1;
             if (this.field_r != var5_int ||
               this.field_e != var6) {
@@ -220,12 +220,12 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static te[] j(int param0) {
+    final static QuickChatParameterType[] j(int param0) {
         if (param0 == 44) {
-          return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, ClientNoticeAndLevelHeaderSupport.field_a, PasswordPolicySupport.field_b, AchievementNotificationEntry.field_e};
+          return new QuickChatParameterType[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, SignInPromptTextSupport.field_b, PasswordFieldPainter.field_A, ClientNoticeAndLevelHeaderSupport.field_a, PasswordPolicySupport.field_b, AchievementNotificationEntry.field_e};
         }
         field_F = -9;
-        return new te[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, wa.field_b, ve.field_A, ClientNoticeAndLevelHeaderSupport.field_a, PasswordPolicySupport.field_b, AchievementNotificationEntry.field_e};
+        return new QuickChatParameterType[]{MatchingFieldValidator.field_o, GameApplet.field_g, DisplayMode.field_i, NameSuggestionsPanel.field_D, GuestPlayConfirmationForm.field_I, RegistrationAgreementPane.field_B, GameApplet.field_j, TrackerMusicModule.field_E, PcmResampler.field_d, SignInPromptTextSupport.field_b, PasswordFieldPainter.field_A, ClientNoticeAndLevelHeaderSupport.field_a, PasswordPolicySupport.field_b, AchievementNotificationEntry.field_e};
     }
 
     static {

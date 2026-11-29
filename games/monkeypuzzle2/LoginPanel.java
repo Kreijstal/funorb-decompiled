@@ -38,8 +38,8 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (param1 >= -82) {
             field_A = (String) null;
           }
-          FullscreenNoticeType.a(TextLineMetrics.field_d, lh.field_e, IntrusiveDeque.field_h, -9089);
-          oh.drawRasterToCanvas(0, (byte) 63, 0, param0);
+          FullscreenNoticeType.a(TextLineMetrics.field_d, SharedInterfaceAssets.field_e, IntrusiveDeque.field_h, -9089);
+          RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 63, 0, param0);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qi.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -201,7 +201,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        hd var6 = null;
+        MenuButtonPainter var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -223,7 +223,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_L = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_H = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_z) {
-            this.field_I = new ButtonWidget(qd.field_c, (WidgetEventListener) null);
+            this.field_I = new ButtonWidget(EmailAndMembershipTextSupport.field_c, (WidgetEventListener) null);
             this.field_C = new ButtonWidget(ValidationStatusIcon.field_L, (WidgetEventListener) null);
             this.field_L.field_w = false;
           } else {
@@ -245,8 +245,8 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           }
           this.field_L.field_h = (WidgetRenderer) ((Object) new BeveledTextWidget(10000536));
-          this.field_H.field_h = (WidgetRenderer) ((Object) new ve(10000536));
-          var6 = new hd();
+          this.field_H.field_h = (WidgetRenderer) ((Object) new PasswordFieldPainter(10000536));
+          var6 = new MenuButtonPainter();
           this.field_I.field_h = (WidgetRenderer) ((Object) var6);
           if (null != this.field_C) {
             this.field_C.field_h = (WidgetRenderer) ((Object) var6);
@@ -274,7 +274,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_e = this.field_e + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_C) + 5);
           }
           var8 = PendingIntegerRecordWrite.field_i;
-          var9 = ei.readRememberedLoginMethod(WidgetStyleProperties.getActiveApplet(false), (byte) 125);
+          var9 = PointerAndAppletSupport.readRememberedLoginMethod(WidgetStyleProperties.getActiveApplet(false), (byte) 125);
           if (var9 != ViewportSizingController.field_l) {
             if (ArchiveRetryAndInputState.field_d == var9) {
               var8 = RasterRestoreAndSpriteSupport.field_e;
@@ -422,7 +422,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           var5 = (PendingIntegerArrayRead) (VineParticle.field_k.beginBackward((byte) -117));
           while (var5 != null) {
-            vb.a(param1, var5, true);
+            MenuAndReconnectSupport.writeProgressQueryPacket(param1, var5, true);
             var5 = (PendingIntegerArrayRead) (VineParticle.field_k.nextBackward((byte) 63));
           }
           return;

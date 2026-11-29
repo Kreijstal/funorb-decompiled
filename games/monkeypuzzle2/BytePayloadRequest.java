@@ -15,7 +15,7 @@ final class BytePayloadRequest extends IntrusiveNode {
         int var1;
         int var2;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
-        if (mb.field_e.beginBackward((byte) -117) == null) {
+        if (AchievementQueueAndSpriteState.field_e.beginBackward((byte) -117) == null) {
           if (param0 > 125) {
             return;
           }
@@ -57,7 +57,7 @@ final class BytePayloadRequest extends IntrusiveNode {
         fieldTemp$1 = CheckboxWidget.field_B;
         CheckboxWidget.field_B = CheckboxWidget.field_B + 1;
         if (480 < fieldTemp$1) {
-          mb.field_e.removeLast(4011);
+          AchievementQueueAndSpriteState.field_e.removeLast(4011);
           AchievementNoticeAndErrorSupport.initializeAchievementNotification(8192);
         }
         if (param0 > 125) {
@@ -78,10 +78,10 @@ final class BytePayloadRequest extends IntrusiveNode {
         if (param0 != 0) {
           return (String) null;
         }
-        if (cf.field_b == BufferedRandomAccessFile.field_d) {
+        if (ConnectionAndSpriteSupport.field_b == BufferedRandomAccessFile.field_d) {
           return ClientRasterAndVectorSupport.field_c;
         }
-        return wk.field_d;
+        return RadixParsingAndLoginState.field_d;
     }
 
     private BytePayloadRequest() throws Throwable {
@@ -187,7 +187,7 @@ final class BytePayloadRequest extends IntrusiveNode {
             return;
           }
           try {
-            tf.a((byte) -85, param2);
+            NoticeLayoutAndBrowserLinks.updateBrowserNavigationLinks((byte) -85, param2);
           } catch (RuntimeException runtimeException) {
             throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "mk.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

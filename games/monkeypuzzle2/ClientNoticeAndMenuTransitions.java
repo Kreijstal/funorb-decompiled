@@ -51,10 +51,10 @@ final class ClientNoticeAndMenuTransitions {
           if (param15 >= -88) {
             field_c = (int[]) null;
           }
-          tf.a((byte) 33, param6, param13);
+          NoticeLayoutAndBrowserLinks.setNoticeCenter((byte) 33, param6, param13);
           IntroAndAchievementSupport.a(param19, param8, param11, param18, -1, param20);
           AsyncUrlDownload.a((byte) -39, param14, param1, param5);
-          w.a(param7, param4, param2, -21734);
+          RankingAndMusicSupport.setNoticeTextColors(param7, param4, param2, -21734);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class ClientNoticeAndMenuTransitions {
     final static void beginMenuPageTransition(int param0, int param1, int param2) {
         HighscoreSubmissionAndStartupSupport.field_c = param1;
         ArchiveShutdownAndResponseSupport.field_e = 1;
-        ej.field_b = param0;
+        PreviousPageTextSupport.field_b = param0;
         ArchiveRetryAndInputState.field_c = param2;
     }
 

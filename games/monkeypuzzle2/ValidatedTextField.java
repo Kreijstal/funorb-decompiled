@@ -46,11 +46,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 54) {
-          oh.a(HighscoreAndAccountResponseSupport.field_a, ei.field_a + this.field_l - this.field_Q, 94);
+          RasterCanvasAndPointerSupport.setTooltipAnchor(HighscoreAndAccountResponseSupport.field_a, PointerAndAppletSupport.field_a + this.field_l - this.field_Q, 94);
           return this.field_m;
         }
         this.notifyTextChanged(90);
-        oh.a(HighscoreAndAccountResponseSupport.field_a, ei.field_a + this.field_l - this.field_Q, 94);
+        RasterCanvasAndPointerSupport.setTooltipAnchor(HighscoreAndAccountResponseSupport.field_a, PointerAndAppletSupport.field_a + this.field_l - this.field_Q, 94);
         return this.field_m;
     }
 
@@ -71,7 +71,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             FieldValidator var6 = (FieldValidator) null;
             this.setFieldValidator((FieldValidator) null, false);
           }
-          this.field_Q = -param2 + (ei.field_a - this.field_r);
+          this.field_Q = -param2 + (PointerAndAppletSupport.field_a - this.field_r);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "qc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

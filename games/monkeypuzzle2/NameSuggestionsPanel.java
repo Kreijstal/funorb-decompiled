@@ -6,7 +6,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
     static String[] field_E;
     static Sprite[] field_F;
     private ButtonWidget[] field_A;
-    static te field_D;
+    static QuickChatParameterType field_D;
     static String[] field_z;
     private NameSuggestionListener field_H;
     static String field_B;
@@ -231,7 +231,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
 
     static {
         field_z = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};
-        field_D = new te(4, 1, 1, 1);
+        field_D = new QuickChatParameterType(4, 1, 1, 1);
         field_B = "Names should contain a maximum of 12 characters";
     }
 }

@@ -19,7 +19,7 @@ final class AccountDialogAndFishSupport {
 
     final static void showAccountDialog(String param0, int param1, boolean param2) {
         RegistrationAgreementPane.field_F = param2;
-        ah.field_h = true;
+        HighscoreAndArchiveState.field_h = true;
         if (param1 != 12345) {
           return;
         }
@@ -44,7 +44,7 @@ final class AccountDialogAndFishSupport {
             var3 = (String) null;
             AccountDialogAndFishSupport.showAccountDialog((String) null, 30, false);
           }
-          stackIn_3_0 = wk.parseIntInRadix(90, 10, param1, true);
+          stackIn_3_0 = RadixParsingAndLoginState.parseIntInRadix(90, 10, param1, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -166,7 +166,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           var1_int = 0;
           var2_ref = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
           while (var2_ref != null) {
-            if (qb.field_b) {
+            if (SoundEffectsAndAccountTextSupport.field_b) {
               if (2 != var2_ref.field_w) {
                 if (var2_ref.field_w == 3) {
                   EmailAvailabilityQuery.queueTutorialHint(4, true);
@@ -208,13 +208,13 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (var4 != 0) {
                 var2_ref.field_q = var2_ref.field_q + 2.0f;
               } else {
-                var2_ref.field_t = hd.field_u;
+                var2_ref.field_t = MenuButtonPainter.field_u;
               }
             } else {
               if (var2_ref.field_x &&
                 var2_ref.field_w == 6 &&
                 var2_ref.field_m == 0) {
-                var2_ref.field_t = hd.field_u;
+                var2_ref.field_t = MenuButtonPainter.field_u;
               }
             }
             var2_ref = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));

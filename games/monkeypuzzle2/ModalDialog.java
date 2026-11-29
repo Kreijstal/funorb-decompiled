@@ -72,7 +72,7 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(tf.field_b - param1 >> 1, DiskCacheWorker.field_l - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(NoticeLayoutAndBrowserLinks.field_b - param1 >> 1, DiskCacheWorker.field_l - param2 >> 1, param1, param2, (WidgetRenderer) null);
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -394,7 +394,7 @@ abstract class ModalDialog extends WidgetContainer {
 
     final void setCenteredSize(int param0, byte param1, int param2) {
         try {
-          this.setBounds(param0, 13361, tf.field_b - param2 >> 1, param2, -param0 + DiskCacheWorker.field_l >> 1);
+          this.setBounds(param0, 13361, NoticeLayoutAndBrowserLinks.field_b - param2 >> 1, param2, -param0 + DiskCacheWorker.field_l >> 1);
           int var4_int = -46 / ((60 - param1) / 49);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rh.AB(" + param0 + ',' + param1 + ',' + param2 + ')');
@@ -457,8 +457,8 @@ abstract class ModalDialog extends WidgetContainer {
           var2 = -22 % ((param0 - 37) / 33);
           var3 = var1.readUnsignedByte((byte) 114);
           if (var3 == 0) {
-            if (null == ah.field_b) {
-              ah.field_b = new SecondaryNodeHashTable(128);
+            if (null == HighscoreAndArchiveState.field_b) {
+              HighscoreAndArchiveState.field_b = new SecondaryNodeHashTable(128);
               RichTextWidget.field_F = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte((byte) 114) != 1) ? 0 : 1;
@@ -476,12 +476,12 @@ abstract class ModalDialog extends WidgetContainer {
             if (null == var6_ref) {
               var6_ref = RegistrationAgreementPane.a(var7_ref, -1684349368);
               if (var6_ref != null) {
-                ah.field_b.put(var6_ref, (long)var8_ref.hashCode(), -90);
+                HighscoreAndArchiveState.field_b.put(var6_ref, (long)var8_ref.hashCode(), -90);
               }
             }
             if (var6_ref == null) {
               var6_ref = new SocialContactEntry();
-              ah.field_b.put(var6_ref, (long)var8_ref.hashCode(), -98);
+              HighscoreAndArchiveState.field_b.put(var6_ref, (long)var8_ref.hashCode(), -98);
               fieldTemp$1 = RichTextWidget.field_F;
               RichTextWidget.field_F = RichTextWidget.field_F + 1;
               var6_ref.field_gb = fieldTemp$1;
@@ -517,7 +517,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           if (null == IntrusiveDeque.field_a) {
             IntrusiveDeque.field_a = new SecondaryNodeHashTable(128);
-            nc.field_f = 0;
+            StartupLogoAndLoginSupport.field_f = 0;
           }
           var4Lifetime1 = var1.readString(-1);
           if (((String) (var4Lifetime1)).equals("")) {
@@ -535,8 +535,8 @@ abstract class ModalDialog extends WidgetContainer {
           if (null == var7) {
             var7 = new SocialContactEntry();
             IntrusiveDeque.field_a.put(var7, (long)BoundedRandomAccessFile.a((byte) 109, (CharSequence) ((Object) var5_ref_StringLifetime1)).hashCode(), -98);
-            fieldTemp$0 = nc.field_f;
-            nc.field_f = nc.field_f + 1;
+            fieldTemp$0 = StartupLogoAndLoginSupport.field_f;
+            StartupLogoAndLoginSupport.field_f = StartupLogoAndLoginSupport.field_f + 1;
             var7.field_gb = fieldTemp$0;
             LoginCredentials.field_a.addFirst(-8212, var7);
           }

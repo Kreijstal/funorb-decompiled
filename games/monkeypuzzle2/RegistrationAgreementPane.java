@@ -4,7 +4,7 @@
 final class RegistrationAgreementPane extends WidgetContainer implements TextHotspotListener, WidgetActivationListener {
     private RichTextWidget field_z;
     private AccountCreationResultPanel field_C;
-    static te field_B;
+    static QuickChatParameterType field_B;
     private ButtonWidget field_D;
     static boolean field_F;
     static int[][] field_A;
@@ -33,7 +33,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         RuntimeException var2_ref = null;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (null == ah.field_b) {
+          if (null == HighscoreAndArchiveState.field_b) {
             stackIn_3_0 = null;
             return (SocialContactEntry) (stackIn_3_0);
           }
@@ -46,7 +46,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             var6 = (String) null;
             RegistrationAgreementPane.a((String) null, -90);
           }
-          var3 = (SocialContactEntry) (ah.field_b.findFirstByKey((long)var2.hashCode(), false));
+          var3 = (SocialContactEntry) (HighscoreAndArchiveState.field_b.findFirstByKey((long)var2.hashCode(), false));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_db);
             var4 = BoundedRandomAccessFile.a((byte) 108, var8);
@@ -57,7 +57,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (SocialContactEntry) (ah.field_b.findNextByKey(param1 + 1684349273));
+            var3 = (SocialContactEntry) (HighscoreAndArchiveState.field_b.findNextByKey(param1 + 1684349273));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -163,7 +163,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           this.field_C = param0;
           this.field_D = new ButtonWidget(QuickChatPhraseDefinition.field_i, (WidgetEventListener) null);
-          this.field_D.field_h = (WidgetRenderer) ((Object) new hd());
+          this.field_D.field_h = (WidgetRenderer) ((Object) new MenuButtonPainter());
           var7 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(1971849544), this.getAgreementLinkClosingTag((byte) 106)}, GrowableIntArray.field_i, true);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ButtonWidget.field_z, 0, 0, 0, 0, 16777215, -1, 3, 0, ButtonWidget.field_z.field_C, -1, 2147483647, true);
@@ -453,7 +453,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
     }
 
     static {
-        field_B = new te(7, 0, 1, 1);
+        field_B = new QuickChatParameterType(7, 0, 1, 1);
         field_F = false;
     }
 }

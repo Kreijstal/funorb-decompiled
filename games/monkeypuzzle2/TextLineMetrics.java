@@ -30,7 +30,7 @@ final class TextLineMetrics {
         }
         ClientNoticeAndMenuTransitions.field_a = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[5], 100, 96);
         int var1 = 39 / ((param0 + 87) / 39);
-        na.queueSoundSamplePlayback((byte) 125, ClientNoticeAndMenuTransitions.field_a);
+        FieldValidationState.queueSoundSamplePlayback((byte) 125, ClientNoticeAndMenuTransitions.field_a);
     }
 
     final int findNearestCharacterIndex(int param0, int param1) {
@@ -85,15 +85,15 @@ final class TextLineMetrics {
         int var9Lifetime1;
         var10 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var7_int = vb.alignLengthToEightBytes(105, param4);
-          if (pb.field_b == null) {
-            pb.field_b = new java.security.SecureRandom();
+          var7_int = MenuAndReconnectSupport.alignLengthToEightBytes(105, param4);
+          if (LabeledCheckboxPainter.field_b == null) {
+            LabeledCheckboxPainter.field_b = new java.security.SecureRandom();
           }
           var14 = new int[4];
           var13 = var14;
           var8 = var13;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = pb.field_b.nextInt();
+            var8[var9] = LabeledCheckboxPainter.field_b.nextInt();
           }
           if (SingleChildWidgetContainer.field_z == null ||
             !(var7_int <= SingleChildWidgetContainer.field_z.payload.length)) {

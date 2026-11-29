@@ -149,7 +149,7 @@ final class MenuSelectionController {
         this.field_d = 0;
         this.field_c = 0;
         if (LoginCredentials.field_d != 0) {
-          this.field_e = kb.field_b;
+          this.field_e = MenuArtworkAndPointerTiming.field_b;
           this.field_f = LoginCredentials.field_d;
           this.field_b = true;
           this.field_c = LoginCredentials.field_d;

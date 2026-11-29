@@ -129,7 +129,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         int var4 = 0;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
+          var1 = (PuzzlePiece) (MenuButtonPainter.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (var1.field_t == null) {
               var1.advanceMovingPiece((byte) -106);
@@ -153,7 +153,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                       RichTextWidget.testPieceAgainstCollisionMask(-32680, var1, var1.field_G + ((int)var1.field_B - 80), (int)var1.field_q + var1.field_y);
                       if (0 >= var1.field_m &&
                         !var1.field_x) {
-                        var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
+                        var1 = (PuzzlePiece) (MenuButtonPainter.field_u.nextBackward((byte) 63));
                         continue;
                       }
                       var1.field_t = GameMenuAndGuestPlaySupport.field_a;
@@ -176,7 +176,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
                 }
               }
             }
-            var1 = (PuzzlePiece) (hd.field_u.nextBackward((byte) 63));
+            var1 = (PuzzlePiece) (MenuButtonPainter.field_u.nextBackward((byte) 63));
           }
           if (!param0) {
             ImageProducerRasterBuffer.resendPendingPlayerStatsRequests(6, (byte) 31);

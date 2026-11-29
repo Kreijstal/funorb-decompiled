@@ -85,7 +85,7 @@ final class ChatMessage {
     }
 
     final static void a(byte param0, boolean param1) {
-        ll.showLoginDialogWithOptions((byte) 91, false, param1);
+        AppletAndLocalizedTextSupport.showLoginDialogWithOptions((byte) 91, false, param1);
         if (param0 == -60) {
           return;
         }
@@ -113,7 +113,7 @@ final class ChatMessage {
     ChatMessage(boolean param0) {
         this.field_e = PcmResampler.field_c;
         this.field_k = ArchiveSourceManager.field_b;
-        this.field_g = sd.field_b;
+        this.field_g = AccountNameEncodingAndStartupState.field_b;
         if (!param0) {
           this.field_l = null;
         } else {

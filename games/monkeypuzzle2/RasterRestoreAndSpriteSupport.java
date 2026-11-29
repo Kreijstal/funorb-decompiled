@@ -41,7 +41,7 @@ final class RasterRestoreAndSpriteSupport {
             return null;
           }
           if (param3 < -14) {
-            stackIn_7_0 = cf.buildDecodedRgbOrArgbSpriteFrames((byte) 16);
+            stackIn_7_0 = ConnectionAndSpriteSupport.buildDecodedRgbOrArgbSpriteFrames((byte) 16);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite[]) null;

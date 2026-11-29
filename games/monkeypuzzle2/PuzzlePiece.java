@@ -153,13 +153,13 @@ final class PuzzlePiece extends DualLinkNode {
             stackIn_17_0 = (!DelayedIncomingPacket.computeLineIntersection(560, 0, (int)this.field_q, (int)(this.field_D + this.field_q), -5425, 560, (int)(this.field_B + this.field_v), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_17_0;
             if (var2Lifetime1 != 0) {
-              this.field_B = (float)(ll.field_a + this.field_G);
+              this.field_B = (float)(AppletAndLocalizedTextSupport.field_a + this.field_G);
             }
           } else {
             stackIn_11_0 = (!DelayedIncomingPacket.computeLineIntersection(80, 0, (int)this.field_q, (int)(this.field_q + this.field_D), -5425, 80, (int)(this.field_v + this.field_B), (int)this.field_B, 480)) ? 0 : 1;
             var2Lifetime1 = stackIn_11_0;
             if (var2Lifetime1 != 0) {
-              this.field_B = (float)(ll.field_a - this.field_G);
+              this.field_B = (float)(AppletAndLocalizedTextSupport.field_a - this.field_G);
             }
           }
           if (var2Lifetime1 != 0 &&
@@ -206,17 +206,17 @@ final class PuzzlePiece extends DualLinkNode {
           IntroAndAchievementSupport.field_b[1] = QuickChatPhraseDefinition.field_l.nextInt();
           IntroAndAchievementSupport.field_b[3] = (int)SessionAndAudioSupport.field_a;
           IntroAndAchievementSupport.field_b[2] = (int)(SessionAndAudioSupport.field_a >> 32);
-          uc.field_a.position = 0;
-          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[0]);
-          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[1]);
-          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[2]);
-          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[3]);
-          PasswordValidator.a(uc.field_a, false);
-          uc.field_a.writeShort(param0, 80);
+          RasterAndAppletSupport.field_a.position = 0;
+          RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[0]);
+          RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[1]);
+          RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[2]);
+          RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[3]);
+          PasswordValidator.a(RasterAndAppletSupport.field_a, false);
+          RasterAndAppletSupport.field_a.writeShort(param0, 80);
           if (!param2) {
             return;
           }
-          param1.writeCredentials(121, uc.field_a);
+          param1.writeCredentials(121, RasterAndAppletSupport.field_a);
           SectorCacheStore.field_c.position = 0;
           if (param3) {
             SectorCacheStore.field_c.writeByte(18, -49152);
@@ -228,7 +228,7 @@ final class PuzzlePiece extends DualLinkNode {
           SectorCacheStore.field_c.writeInt(-803539344, BytePayloadRequest.field_h);
           SectorCacheStore.field_c.writeLong(AlternateAccountIdCredentials.field_l, (byte) -102);
           var6 = 0;
-          if (mb.field_c) {
+          if (AchievementQueueAndSpriteState.field_c) {
             var6 = var6 | 1;
           }
           if (ShortValueWriteRequest.field_e) {
@@ -249,7 +249,7 @@ final class PuzzlePiece extends DualLinkNode {
           if (PasswordValidator.field_o != null) {
             SectorCacheStore.field_c.writePrefixedString(PasswordValidator.field_o, -57);
           }
-          IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) 92, SectorCacheStore.field_c, uc.field_a);
+          IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 92, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
           SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var5_int);
           SocketConnector.flushGamePackets((byte) -71, -1);
           return;

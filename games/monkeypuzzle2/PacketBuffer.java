@@ -416,13 +416,13 @@ class PacketBuffer extends IntrusiveNode {
             if (!RasterBufferAndIntroSupport.hasStartupIntroFinished(true)) {
               SoftwareRasterizer.clearRaster();
               ByteArrayPoolSupport.drawStartupLogoAnimation(-21639, 320, 240);
-              oh.drawRasterToCanvas(0, (byte) 76, 0, param0);
+              RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 76, 0, param0);
             } else {
               if (ProgressMarkerRequest.field_g != 0) {
                 LoginPanel.a(param0, (byte) -114);
               } else {
                 MouseWheelInput.drawAccountDialogBackdrop(192, false, param2);
-                oh.drawRasterToCanvas(0, (byte) 15, 0, param0);
+                RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 15, 0, param0);
               }
             }
           } else {

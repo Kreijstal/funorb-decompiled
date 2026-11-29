@@ -113,7 +113,7 @@ final class GameAssetsAndSpriteSupport {
               }
             }
           }
-          var9Lifetime1 = -116 + ei.field_a;
+          var9Lifetime1 = -116 + PointerAndAppletSupport.field_a;
           var10 = HighscoreAndAccountResponseSupport.field_a - 90;
           var11 = 10 + var8;
           var20.drawCentred(QuickChatPhraseDefinition.field_m, var6 >> 1, 56, 1, -1);
@@ -200,7 +200,7 @@ final class GameAssetsAndSpriteSupport {
             var12Lifetime1 = 135;
             var20.drawString(DefaultTextWidgetRenderer.field_c, 15, var12Lifetime1, 1, -1);
             var12Lifetime1 = var12Lifetime1 - var13Lifetime1;
-            var20.drawString(wk.field_c + ve.field_y[var5], 15, var12Lifetime1, 1, -1);
+            var20.drawString(RadixParsingAndLoginState.field_c + PasswordFieldPainter.field_y[var5], 15, var12Lifetime1, 1, -1);
             for (var18Lifetime1 = 0; AccountIdCredentials.field_j[var5] > var18Lifetime1; var18Lifetime1++) {
               AccountFormTextValue.field_e.drawQuarterSizeAveraged(15 * var18Lifetime1 + 15, 143);
             }
@@ -212,7 +212,7 @@ final class GameAssetsAndSpriteSupport {
             }
           } else {
             if (GameMenuAndGuestPlaySupport.isGuestPlay(false)) {
-              RichTextLayout.field_r.drawParagraph(el.field_c, 20, 15, -40 + AchievementNoticeAndErrorSupport.field_f[1].field_k, AchievementNoticeAndErrorSupport.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
+              RichTextLayout.field_r.drawParagraph(SceneModeSupport.field_c, 20, 15, -40 + AchievementNoticeAndErrorSupport.field_f[1].field_k, AchievementNoticeAndErrorSupport.field_f[1].field_j - 40, 9330743, -1, 1, 1, 0);
             }
           }
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 109);
@@ -254,12 +254,12 @@ final class GameAssetsAndSpriteSupport {
           WidgetStyleProperties.field_D = new PcmResampler(22050, AudioOutput.field_i);
           ArchiveIndex.field_i = new SoundCache(param2, param3);
           WeightedObjectCache.field_i = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle Panic", "", ArchiveIndex.field_i, param0);
-          uh.field_e = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle TitleScreen", "", ArchiveIndex.field_i, param0);
-          ah.field_g[0] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle countryside", "", ArchiveIndex.field_i, param0);
-          ah.field_g[1] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle jungle", "", ArchiveIndex.field_i, param0);
-          ah.field_g[2] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle water", "", ArchiveIndex.field_i, param0);
-          ah.field_g[3] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle aztec", "", ArchiveIndex.field_i, param0);
-          kb.field_d = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/monkey_puzzle_level_complete_jingle", "", ArchiveIndex.field_i, param0);
+          BytePayloadReadRequest.field_e = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle TitleScreen", "", ArchiveIndex.field_i, param0);
+          HighscoreAndArchiveState.field_g[0] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle countryside", "", ArchiveIndex.field_i, param0);
+          HighscoreAndArchiveState.field_g[1] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle jungle", "", ArchiveIndex.field_i, param0);
+          HighscoreAndArchiveState.field_g[2] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle water", "", ArchiveIndex.field_i, param0);
+          HighscoreAndArchiveState.field_g[3] = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey Puzzle aztec", "", ArchiveIndex.field_i, param0);
+          MenuArtworkAndPointerTiming.field_d = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/monkey_puzzle_level_complete_jingle", "", ArchiveIndex.field_i, param0);
           TextHotspotBounds.field_g = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_game_over_Jingle", "", ArchiveIndex.field_i, param0);
           CacheValueEntry.field_l = IterableNodeHashTable.loadTrackerMusicByName(param1 ^ 2570, "music/Monkey_Puzzle_world_Complete_Jingle", "", ArchiveIndex.field_i, param0);
           PendingIntegerRecordWrite.field_h = IterableNodeHashTable.loadTrackerMusicByName(2570, "music/Monkey_Puzzle_Game_Complete_Jingle", "", ArchiveIndex.field_i, param0);

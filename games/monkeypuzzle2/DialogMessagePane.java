@@ -136,7 +136,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         if (!ProgressMessageDialog.field_db) {
           throw new IllegalStateException();
         }
-        cf.field_c = true;
+        ConnectionAndSpriteSupport.field_c = true;
         ChatMessage.a((byte) -60, true);
         ProgressMarkerRequest.field_g = 0;
     }
@@ -191,7 +191,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new ButtonWidget(param2, param1);
-          var4.field_h = (WidgetRenderer) ((Object) new hd());
+          var4.field_h = (WidgetRenderer) ((Object) new MenuButtonPainter());
           var5 = -2 + this.field_p;
           this.setBounds(this.field_p + 34, 13361, 0, this.field_l, param0);
           var4.setBounds(30, 13361, 7, this.field_l - 14, var5);

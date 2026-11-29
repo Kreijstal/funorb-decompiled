@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArchiveLoadingProgress {
-    private rk[] field_d;
+    private ArchiveLoadStage[] field_d;
     private int field_a;
     String field_g;
     float field_b;
@@ -14,7 +14,7 @@ final class ArchiveLoadingProgress {
 
     final boolean pollRequiredArchives(int param0) {
         int var3;
-        rk var4;
+        ArchiveLoadStage var4;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param0 != 28296) {
           return true;
@@ -131,7 +131,7 @@ final class ArchiveLoadingProgress {
     }
 
     final static void drawTutorialHintPopup(boolean param0) {
-        if (!qb.field_b) {
+        if (!SoundEffectsAndAccountTextSupport.field_b) {
           return;
         }
         if (DequeCursor.field_b < 0) {
@@ -147,7 +147,7 @@ final class ArchiveLoadingProgress {
         ValidationStatusIcon.field_E[DequeCursor.field_b].drawScaled(ImageProducerRasterBuffer.field_k[DequeCursor.field_b], -((var1 - AgeValidator.field_o[DequeCursor.field_b]) / 2) + DiskArchiveRequest.field_v[DequeCursor.field_b], PlayerStatsRequest.field_e[DequeCursor.field_b], var1);
     }
 
-    private final void updateDisplayedLoadProgress(int param0, int param1, rk param2) {
+    private final void updateDisplayedLoadProgress(int param0, int param1, ArchiveLoadStage param2) {
         float var4_float = 0.0f;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -241,7 +241,7 @@ final class ArchiveLoadingProgress {
             stackIn_39_0 = var7;
             return stackIn_39_0;
           }
-          rk.exitFullscreenFrame(param2, var7, false);
+          ArchiveLoadStage.exitFullscreenFrame(param2, var7, false);
           stackIn_37_0 = null;
           return (java.awt.Frame) (stackIn_37_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

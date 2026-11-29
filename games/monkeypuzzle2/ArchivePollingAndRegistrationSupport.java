@@ -54,7 +54,7 @@ final class ArchivePollingAndRegistrationSupport {
             LevelArchiveAndAudioSupport.field_b = param6;
             LevelArchiveAndAudioSupport.field_c = param2;
             ClientException.field_d = param4;
-            BufferedRandomAccessFile.field_d = cf.field_b;
+            BufferedRandomAccessFile.field_d = ConnectionAndSpriteSupport.field_b;
             LabeledWidgetContainer.field_F = param3;
           } else {
             var8.showAccountCreationConnectionFailure((byte) 114);

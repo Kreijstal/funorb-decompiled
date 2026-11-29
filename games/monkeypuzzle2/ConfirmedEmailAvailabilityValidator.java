@@ -10,12 +10,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int field_n;
     static boolean[] field_o;
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         EmailAvailabilityQuery var3 = null;
         RuntimeException var3_ref = null;
-        na stackIn_3_0 = null;
-        na stackIn_10_0 = null;
-        na stackIn_15_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_10_0 = null;
+        FieldValidationState stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

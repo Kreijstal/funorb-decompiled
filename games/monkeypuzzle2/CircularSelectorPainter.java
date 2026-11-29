@@ -20,13 +20,13 @@ final class CircularSelectorPainter implements WidgetRenderer {
         synchronized (var1) {
           SecondaryNodeDeque.field_a = ArchiveConnectionSupport.field_a;
           BeveledTextWidget.field_s = BeveledTextWidget.field_s + 1;
-          ei.field_a = CacheValueEntry.field_k;
+          PointerAndAppletSupport.field_a = CacheValueEntry.field_k;
           HighscoreAndAccountResponseSupport.field_a = ArchiveRetryAndInputState.field_b;
-          ViewportSizingController.field_d = oh.field_b;
-          oh.field_b = false;
+          ViewportSizingController.field_d = RasterCanvasAndPointerSupport.field_b;
+          RasterCanvasAndPointerSupport.field_b = false;
           LoginCredentials.field_d = AchievementNoticeAndErrorSupport.field_g;
           GameSocketAndFullscreenSupport.field_c = AccountServiceResult.field_d;
-          DirectByteStorage.field_e = ek.field_a;
+          DirectByteStorage.field_e = MouseAndClearanceState.field_a;
           AchievementNoticeAndErrorSupport.field_g = param0;
         }
     }
@@ -35,7 +35,7 @@ final class CircularSelectorPainter implements WidgetRenderer {
         int var1;
         int var2;
         var2 = MonkeyPuzzle2.field_F ? 1 : 0;
-        ah.field_h = param0;
+        HighscoreAndArchiveState.field_h = param0;
         TextAccountCredentials.field_i = null;
         if (LoginCredentialKind.field_a) {
           ShortValueWriteRequest.field_f.showConnectionFailure(105);
@@ -64,14 +64,14 @@ final class CircularSelectorPainter implements WidgetRenderer {
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var2_int = -108 % ((param1 + 28) / 61);
-          var3 = (HighscoreSubmission) (wk.field_b.beginBackward((byte) -117));
+          var3 = (HighscoreSubmission) (RadixParsingAndLoginState.field_b.beginBackward((byte) -117));
           while (var3 != null) {
             IntrusiveDeque.writeHighscoreSubmission(param0, var3, true);
-            var3 = (HighscoreSubmission) (wk.field_b.nextBackward((byte) 63));
+            var3 = (HighscoreSubmission) (RadixParsingAndLoginState.field_b.nextBackward((byte) 63));
           }
           var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
           while (var5 != null) {
-            w.writeHighscoreTableRequest(-94, param0, var5);
+            RankingAndMusicSupport.writeHighscoreTableRequest(-94, param0, var5);
             var5 = (HighscoreTableRequest) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
           }
           return;
@@ -90,7 +90,7 @@ final class CircularSelectorPainter implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        fj var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -100,12 +100,12 @@ final class CircularSelectorPainter implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param1 instanceof fj) {
+          if (param1 instanceof RadialSelectorWidget) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var14 = (fj) (stackIn_3_0);
+          var14 = (RadialSelectorWidget) (stackIn_3_0);
           SoftwareRasterizer.fillRectangle(param1.field_r + param3, param1.field_e + param2, param1.field_l, param1.field_p, this.field_i);
           if (var14 != null) {
           }
@@ -176,10 +176,10 @@ final class CircularSelectorPainter implements WidgetRenderer {
           VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
           VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
           VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
-          lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
+          SharedInterfaceAssets.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
           var2 = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[12]);
-          if (!(var2 <= lh.field_b)) {
-            lh.field_b = var2;
+          if (!(var2 <= SharedInterfaceAssets.field_b)) {
+            SharedInterfaceAssets.field_b = var2;
           }
           var3 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
           ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3);
@@ -195,10 +195,10 @@ final class CircularSelectorPainter implements WidgetRenderer {
         VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
         VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
         VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
-        lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
+        SharedInterfaceAssets.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
         var2Lifetime1 = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[12]);
-        if (!(var2Lifetime1 <= lh.field_b)) {
-          lh.field_b = var2Lifetime1;
+        if (!(var2Lifetime1 <= SharedInterfaceAssets.field_b)) {
+          SharedInterfaceAssets.field_b = var2Lifetime1;
         }
         var3Lifetime1 = 4 + BoundedRandomAccessFile.field_e.field_j + BoundedRandomAccessFile.field_e.field_D;
         ReflectionCheckRequest.field_r[7] = BoundedRandomAccessFile.field_e.field_D + 200 + (BoundedRandomAccessFile.field_e.field_C + var3Lifetime1);

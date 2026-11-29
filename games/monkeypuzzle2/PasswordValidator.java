@@ -67,7 +67,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (!ProgressMessageDialog.field_db) {
           throw new IllegalStateException();
         }
-        cf.field_c = true;
+        ConnectionAndSpriteSupport.field_c = true;
         ChatMessage.a((byte) -60, false);
         int var1 = -79 % ((21 - param0) / 46);
         ProgressMarkerRequest.field_g = 0;
@@ -129,7 +129,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_18_0;
           }
           if (var6.length() <= 0) {
-            stackIn_33_0 = pb.field_i;
+            stackIn_33_0 = LabeledCheckboxPainter.field_i;
             return stackIn_33_0;
           }
           if (DiscreteSliderWidget.excludesTextAndItsReverse(var5, false, var6)) {
@@ -331,13 +331,13 @@ final class PasswordValidator extends TextFieldValidator {
         WidgetContainer.field_v = new IntrusiveDeque();
     }
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        na stackIn_4_0 = null;
-        na stackIn_7_0 = null;
-        na stackIn_11_0 = null;
+        FieldValidationState stackIn_4_0 = null;
+        FieldValidationState stackIn_7_0 = null;
+        FieldValidationState stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

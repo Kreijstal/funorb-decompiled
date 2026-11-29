@@ -32,7 +32,7 @@ final class ArchiveRetryAndInputState {
             return stackIn_5_0;
           }
           if (var2_int > 63) {
-            stackIn_9_0 = wk.field_f;
+            stackIn_9_0 = RadixParsingAndLoginState.field_f;
             return stackIn_9_0;
           }
           for (var3 = 0; var2_int > var3; var3++) {
@@ -40,12 +40,12 @@ final class ArchiveRetryAndInputState {
             if (var4 == 45) {
               if (0 == var3 ||
                 var2_int - 1 == var3) {
-                stackIn_19_0 = lh.field_c;
+                stackIn_19_0 = SharedInterfaceAssets.field_c;
                 return stackIn_19_0;
               }
             } else {
               if (ArchiveRequest.field_i.indexOf(var4) == -1) {
-                stackIn_23_0 = lh.field_c;
+                stackIn_23_0 = SharedInterfaceAssets.field_c;
                 return stackIn_23_0;
               }
             }
@@ -74,8 +74,8 @@ final class ArchiveRetryAndInputState {
         ProxyAuthenticationRequiredException.field_a = null;
         if (!param0) {
           field_a = (String) null;
-          var2 = oh.field_c;
-          oh.field_c = QuickChatPhraseDefinition.field_o;
+          var2 = RasterCanvasAndPointerSupport.field_c;
+          RasterCanvasAndPointerSupport.field_c = QuickChatPhraseDefinition.field_o;
           if (param1 == 51) {
             TrackerMusicModule.field_n.field_a = 2;
             QuickChatPhraseDefinition.field_o = var2;
@@ -168,8 +168,8 @@ final class ArchiveRetryAndInputState {
           }
           return -1;
         }
-        var2Lifetime1 = oh.field_c;
-        oh.field_c = QuickChatPhraseDefinition.field_o;
+        var2Lifetime1 = RasterCanvasAndPointerSupport.field_c;
+        RasterCanvasAndPointerSupport.field_c = QuickChatPhraseDefinition.field_o;
         if (param1 == 51) {
           TrackerMusicModule.field_n.field_a = 2;
           QuickChatPhraseDefinition.field_o = var2Lifetime1;

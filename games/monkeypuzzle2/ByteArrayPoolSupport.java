@@ -25,16 +25,16 @@ final class ByteArrayPoolSupport {
           ConfirmedEmailAvailabilityValidator.field_r > 0) {
           fieldTemp$3 = ConfirmedEmailAvailabilityValidator.field_r - 1;
           ConfirmedEmailAvailabilityValidator.field_r = ConfirmedEmailAvailabilityValidator.field_r - 1;
-          var2_ref_byte__ = wa.field_a[fieldTemp$3];
-          wa.field_a[ConfirmedEmailAvailabilityValidator.field_r] = null;
+          var2_ref_byte__ = SignInPromptTextSupport.field_a[fieldTemp$3];
+          SignInPromptTextSupport.field_a[ConfirmedEmailAvailabilityValidator.field_r] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&
           StatefulStyledWidget.field_r > 0) {
           fieldTemp$4 = StatefulStyledWidget.field_r - 1;
           StatefulStyledWidget.field_r = StatefulStyledWidget.field_r - 1;
-          var2_ref_byte__Lifetime1 = hk.field_f[fieldTemp$4];
-          hk.field_f[StatefulStyledWidget.field_r] = null;
+          var2_ref_byte__Lifetime1 = ActiveSoundEffect.field_f[fieldTemp$4];
+          ActiveSoundEffect.field_f[StatefulStyledWidget.field_r] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
@@ -46,8 +46,8 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime2;
         }
         if (ShortValueWriteRequest.field_g != null) {
-          for (var2 = 0; var2 < tf.field_c.length; var2++) {
-            if (tf.field_c[var2] == param1 &&
+          for (var2 = 0; var2 < NoticeLayoutAndBrowserLinks.field_c.length; var2++) {
+            if (NoticeLayoutAndBrowserLinks.field_c[var2] == param1 &&
               ShortValueWriteRequest.field_i[var2] > 0) {
               dupTemp$6 = ShortValueWriteRequest.field_i[var2] - 1;
               arrayValue$7 = ShortValueWriteRequest.field_g[var2];

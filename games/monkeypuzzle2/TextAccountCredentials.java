@@ -15,7 +15,7 @@ final class TextAccountCredentials extends LoginCredentials {
         if (param0) {
           return (LoginCredentialKind) null;
         }
-        return te.field_a;
+        return QuickChatParameterType.field_a;
     }
 
     final static int computeCrc32(int param0, int param1, int param2, byte[] param3) {

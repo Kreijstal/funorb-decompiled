@@ -35,10 +35,10 @@ final class GameSocketAndFontSupport {
               stackIn_10_0 = (!param1) ? -1 : -2;
               PendingIntegerArrayRead.field_f = stackIn_10_0;
               PuzzlePieceConnection.field_e = stackIn_10_0;
-              hk.field_l = stackIn_10_0;
+              ActiveSoundEffect.field_l = stackIn_10_0;
               TooltipAndWidgetTheme.field_h = WidgetStyleProperties.field_r;
               var2_ref_hb.position = 0;
-              LoginPanel.a(j.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, rl.field_a);
+              LoginPanel.a(NoticeAndStartupArtwork.field_a, SectorCacheStore.field_c, LoginCredentials.field_c, false, SpriteFontAndIntroLayoutSupport.field_a);
               SocketConnector.flushGamePackets((byte) -71, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

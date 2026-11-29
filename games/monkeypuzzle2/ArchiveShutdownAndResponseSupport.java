@@ -29,9 +29,9 @@ final class ArchiveShutdownAndResponseSupport {
             if (null != EmailQueryAndPieceConnectionSupport.field_c) {
               EmailQueryAndPieceConnectionSupport.field_c.shutdown(true);
             }
-            if (null != ah.field_f) {
+            if (null != HighscoreAndArchiveState.field_f) {
               try {
-                ah.field_f.close(true);
+                HighscoreAndArchiveState.field_f.close(true);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -68,7 +68,7 @@ final class ArchiveShutdownAndResponseSupport {
 
     final static void handleBytePayloadResponse(boolean param0) {
         int var2 = 0;
-        uh var3_ref_uh = null;
+        BytePayloadReadRequest var3_ref_uh = null;
         int var3 = 0;
         int var4_int = 0;
         BytePayloadRequest var4 = null;
@@ -106,7 +106,7 @@ final class ArchiveShutdownAndResponseSupport {
             GameMenuPage.reportClientError("A1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -21), (byte) 126, (Throwable) null);
             PacketBuffer.a(-1);
           } else {
-            var3_ref_uh = (uh) (ButtonWidget.field_v.beginBackward((byte) -117));
+            var3_ref_uh = (BytePayloadReadRequest) (ButtonWidget.field_v.beginBackward((byte) -117));
             if (var3_ref_uh == null) {
               PacketBuffer.a(-1);
               return;

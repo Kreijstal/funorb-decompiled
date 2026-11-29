@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PasswordPolicySupport {
-    static te field_b;
+    static QuickChatParameterType field_b;
     static Sprite field_d;
     static String field_a;
     static int field_c;
@@ -70,7 +70,7 @@ final class PasswordPolicySupport {
     }
 
     static {
-        field_b = new te(14, 0, 4, 1);
+        field_b = new QuickChatParameterType(14, 0, 4, 1);
         field_a = "Next";
     }
 }

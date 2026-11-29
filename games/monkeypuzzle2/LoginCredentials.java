@@ -12,7 +12,7 @@ abstract class LoginCredentials {
     final static void b(boolean param0) {
         if (null == ProgressMessageDialog.field_Z) {
           ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[4], 100, 96);
-          na.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
+          FieldValidationState.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
           if (!param0) {
             field_b = (Boolean) null;
           }
@@ -22,7 +22,7 @@ abstract class LoginCredentials {
           return;
         }
         ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[4], 100, 96);
-        na.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
+        FieldValidationState.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);
         if (!param0) {
           field_b = (Boolean) null;
         }

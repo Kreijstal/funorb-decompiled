@@ -18,7 +18,7 @@ final class SessionAndAudioSupport {
     }
 
     final static void serviceAudioAndPruneStreams(boolean param0) {
-        hk var1 = null;
+        ActiveSoundEffect var1 = null;
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           ValidationStatusIcon.field_B.serviceOutput();
@@ -29,12 +29,12 @@ final class SessionAndAudioSupport {
           }
           if (ValidationStatusWidget.field_J == 0) {
             ValidationStatusWidget.field_J = 200;
-            var1 = (hk) (LoginDialogAndPreviewState.field_c.beginBackward((byte) -117));
+            var1 = (ActiveSoundEffect) (LoginDialogAndPreviewState.field_c.beginBackward((byte) -117));
             while (var1 != null) {
               if (!var1.field_h.isLinked(-3548)) {
                 var1.unlink(-19822);
               }
-              var1 = (hk) (LoginDialogAndPreviewState.field_c.nextBackward((byte) 63));
+              var1 = (ActiveSoundEffect) (LoginDialogAndPreviewState.field_c.nextBackward((byte) 63));
             }
           }
         } catch (RuntimeException runtimeException) {

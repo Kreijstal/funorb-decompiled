@@ -5,7 +5,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static int field_R;
     private int field_Q;
     private int field_W;
-    private sd field_O;
+    private AccountNameEncodingAndStartupState field_O;
     private int field_S;
     private AlphaWidgetContainer field_Y;
     private int field_V;
@@ -403,7 +403,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
-          ah.field_h = false;
+          HighscoreAndArchiveState.field_h = false;
           if (param0 != -46) {
             field_R = 44;
           }
@@ -422,7 +422,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               } else {
                 param2 = FullscreenFocusCanvas.field_b;
               }
-              j.field_e.setAccountAndClearPassword(IndexedSpriteState.field_b, (byte) -34);
+              NoticeAndStartupArtwork.field_e.setAccountAndClearPassword(IndexedSpriteState.field_b, (byte) -34);
             }
             var3_int = 1;
             if (param1 == 10) {
@@ -431,7 +431,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             if (var3_int != 0) {
               if (MonkeyPuzzleGame.field_L) {
-                param2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{param2}, ek.field_c, true);
+                param2 = NineSliceFrame.substituteIndexedPlaceholders(new String[]{param2}, MouseAndClearanceState.field_c, true);
               }
               if (RegistrationAgreementPane.field_F) {
                 param2 = DropTargetWidgetContainer.field_F;
@@ -443,7 +443,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 return;
               }
               if (!LoginCredentialKind.field_a) {
-                j.field_e.clearCredentials(-112);
+                NoticeAndStartupArtwork.field_e.clearCredentials(-112);
                 return;
               }
             }

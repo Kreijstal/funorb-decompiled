@@ -64,31 +64,31 @@ final class GameMenuAndGuestPlaySupport {
         SceneDistortionAndSpriteSupport.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
         SceneDistortionAndSpriteSupport.field_a[4] = ValidationStatusIcon.field_F;
         SceneDistortionAndSpriteSupport.field_a[13] = AccountNameAvailabilityValidator.field_t;
-        SceneDistortionAndSpriteSupport.field_a[11] = rk.field_a;
+        SceneDistortionAndSpriteSupport.field_a[11] = ArchiveLoadStage.field_a;
         SceneDistortionAndSpriteSupport.field_a[5] = ClientNoticeAndLevelHeaderSupport.field_c;
         SceneDistortionAndSpriteSupport.field_a[14] = NineSliceFrame.field_b;
         SceneDistortionAndSpriteSupport.field_a[6] = ShortValueWriteRequest.field_n;
-        SceneDistortionAndSpriteSupport.field_a[15] = lh.field_a;
+        SceneDistortionAndSpriteSupport.field_a[15] = SharedInterfaceAssets.field_a;
         if (param0 == -29387) {
           SceneDistortionAndSpriteSupport.field_a[3] = DiscreteSliderWidget.field_E;
-          SceneDistortionAndSpriteSupport.field_a[1] = nc.field_a;
+          SceneDistortionAndSpriteSupport.field_a[1] = StartupLogoAndLoginSupport.field_a;
           SceneDistortionAndSpriteSupport.field_a[8] = AccountRegistrationPanel.field_B[1];
-          SceneDistortionAndSpriteSupport.field_a[17] = wa.field_c;
+          SceneDistortionAndSpriteSupport.field_a[17] = SignInPromptTextSupport.field_c;
           SceneDistortionAndSpriteSupport.field_a[19] = PasswordPolicySupport.field_a;
           SceneDistortionAndSpriteSupport.field_a[7] = AccountRegistrationPanel.field_B[0];
-          SceneDistortionAndSpriteSupport.field_a[18] = ej.field_a;
+          SceneDistortionAndSpriteSupport.field_a[18] = PreviousPageTextSupport.field_a;
           SceneDistortionAndSpriteSupport.field_a[16] = HuffmanDecoder.field_c;
           SceneDistortionAndSpriteSupport.field_a[9] = AccountRegistrationPanel.field_B[2];
           return;
         }
         field_e = true;
         SceneDistortionAndSpriteSupport.field_a[3] = DiscreteSliderWidget.field_E;
-        SceneDistortionAndSpriteSupport.field_a[1] = nc.field_a;
+        SceneDistortionAndSpriteSupport.field_a[1] = StartupLogoAndLoginSupport.field_a;
         SceneDistortionAndSpriteSupport.field_a[8] = AccountRegistrationPanel.field_B[1];
-        SceneDistortionAndSpriteSupport.field_a[17] = wa.field_c;
+        SceneDistortionAndSpriteSupport.field_a[17] = SignInPromptTextSupport.field_c;
         SceneDistortionAndSpriteSupport.field_a[19] = PasswordPolicySupport.field_a;
         SceneDistortionAndSpriteSupport.field_a[7] = AccountRegistrationPanel.field_B[0];
-        SceneDistortionAndSpriteSupport.field_a[18] = ej.field_a;
+        SceneDistortionAndSpriteSupport.field_a[18] = PreviousPageTextSupport.field_a;
         SceneDistortionAndSpriteSupport.field_a[16] = HuffmanDecoder.field_c;
         SceneDistortionAndSpriteSupport.field_a[9] = AccountRegistrationPanel.field_B[2];
     }

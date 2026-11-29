@@ -70,11 +70,11 @@ abstract class ArchiveProvider {
               }
               if (!stackIn_10_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
-                var12Lifetime1 = ah.field_i[var9];
+                var12Lifetime1 = HighscoreAndArchiveState.field_i[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = ah.field_i[var10];
+                  var13Lifetime1 = HighscoreAndArchiveState.field_i[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = ah.field_i[var11];
+                    var14 = HighscoreAndArchiveState.field_i[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var14 + var12Lifetime1) + var13Lifetime1;
                       stackIn_29_0 = GamePacketBuffer.field_l.length - 1;

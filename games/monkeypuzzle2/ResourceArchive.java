@@ -435,7 +435,7 @@ final class ResourceArchive {
             stackIn_34_0 = var11_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param1 != null);
-            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(w.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
+            throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(RankingAndMusicSupport.computeCrc32Prefix(var9.length, var9, -18694)).append(" ").append(RankingAndMusicSupport.computeCrc32Prefix(-2 + var9.length, var9, param0 ^ 18702)).append(" ").append(this.field_a.field_j[param3]).append(" ").append(this.field_a.field_d).toString());
           }
           if (param0 != -12) {
             this.getGroupLoadPercentByName((String) (this.field_h[11]), (byte) 73);
@@ -855,7 +855,7 @@ final class ResourceArchive {
               if (var6_int != 0) {
                 TooltipAndWidgetTheme.field_h = TooltipAndWidgetTheme.field_d;
                 TextAccountCredentials.field_f = -1;
-                wk.field_a = var6_int;
+                RadixParsingAndLoginState.field_a = var6_int;
               } else {
                 TooltipAndWidgetTheme.field_h = TextLayout.field_b;
               }
@@ -866,14 +866,14 @@ final class ResourceArchive {
               SessionAndAudioSupport.field_a = MonkeyPuzzle2.field_D.readLong(127);
               MonkeyPuzzle2.field_D.position = 0;
               PuzzlePiece.writeLoginPacket(param0, IntrusiveDeque.field_b, true, param3, param2);
-              TooltipAndWidgetTheme.field_h = qk.field_c;
+              TooltipAndWidgetTheme.field_h = LoginNoticeAndSpriteState.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (qk.field_c == TooltipAndWidgetTheme.field_h &&
+            if (LoginNoticeAndSpriteState.field_c == TooltipAndWidgetTheme.field_h &&
               MonkeyPuzzleGame.pollIncomingBytes(1, true)) {
               var6_intLifetime1 = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               PasswordValidator.field_o = null;
-              wk.field_a = var6_intLifetime1;
+              RadixParsingAndLoginState.field_a = var6_intLifetime1;
               MonkeyPuzzle2.field_D.position = 0;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
@@ -890,11 +890,11 @@ final class ResourceArchive {
                 }
               }
               if (decompiledFrameRemainder0) {
-                TooltipAndWidgetTheme.field_h = ea.field_a;
+                TooltipAndWidgetTheme.field_h = CompressedChatTextSupport.field_a;
                 TextAccountCredentials.field_f = -1;
               }
             }
-            if (TooltipAndWidgetTheme.field_h == ea.field_a &&
+            if (TooltipAndWidgetTheme.field_h == CompressedChatTextSupport.field_a &&
               VineDistanceConstraint.pollVariableLengthPacket(true)) {
               ProxySocketConnector.field_f = MonkeyPuzzle2.field_D.readLong(103);
               ClientStartupAndDialogSupport.field_d = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
@@ -909,7 +909,7 @@ final class ResourceArchive {
                 stackIn_43_0 = ((8 & var7) != 0);
                 ModalDialog.field_B = stackIn_43_0;
                 stackIn_46_0 = (0 != (var7 & 4));
-                fj.field_J = stackIn_46_0;
+                RadialSelectorWidget.field_J = stackIn_46_0;
                 if (ModalDialog.field_B) {
                 }
               }
@@ -928,7 +928,7 @@ final class ResourceArchive {
               DiskCacheWorker.field_f = BoundedRandomAccessFile.a((byte) 109, var12);
               AlphaWidgetContainer.field_G = MonkeyPuzzle2.field_D.readUnsignedByte((byte) 114);
               TooltipAndWidgetTheme.field_h = QuickChatPhraseArchive.field_b;
-              if (IntrusiveDeque.field_b.getCredentialKind(false) != te.field_a) {
+              if (IntrusiveDeque.field_b.getCredentialKind(false) != QuickChatParameterType.field_a) {
                 if (IntrusiveDeque.field_b.getCredentialKind(false) == ModelMesh.field_g) {
                   ArchiveRetryAndInputState.field_d.rememberLoginMethod(false, WidgetStyleProperties.getActiveApplet(false));
                 }
@@ -940,7 +940,7 @@ final class ResourceArchive {
                 HuffmanDecoder.writeAppletSettingsCookie(var6, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
               }
               if (CanvasInputAndNoticeSupport.field_c <= 0 &&
-                !fj.field_J) {
+                !RadialSelectorWidget.field_J) {
                 try {
                   JavaScriptBridge.callWithoutArguments(-26159, "unzap", WidgetStyleProperties.getActiveApplet(false));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -956,31 +956,31 @@ final class ResourceArchive {
                 }
               }
               if (CanvasInputAndNoticeSupport.field_c > 0) {
-                mb.field_c = true;
+                AchievementQueueAndSpriteState.field_c = true;
               }
               SectorCacheStore.field_c.initializeCipher(IntroAndAchievementSupport.field_b, param1 ^ 650);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 IntroAndAchievementSupport.field_b[var8Lifetime1] = IntroAndAchievementSupport.field_b[var8Lifetime1] + 50;
               }
               MonkeyPuzzle2.field_D.initializeCipher(IntroAndAchievementSupport.field_b, 0);
-              stackIn_75_0 = wk.field_a;
+              stackIn_75_0 = RadixParsingAndLoginState.field_a;
               return stackIn_75_0;
             }
             if (TooltipAndWidgetTheme.field_h == TooltipAndWidgetTheme.field_d &&
               VineDistanceConstraint.pollVariableLengthPacket(true)) {
               PacketBuffer.a(param1 - 651);
-              if (wk.field_a == 7 &&
+              if (RadixParsingAndLoginState.field_a == 7 &&
                 !DequeCursor.field_e) {
                 DequeCursor.field_e = true;
                 stackIn_82_0 = -1;
                 return stackIn_82_0;
               }
-              if (wk.field_a == 7) {
-                wk.field_a = 3;
+              if (RadixParsingAndLoginState.field_a == 7) {
+                RadixParsingAndLoginState.field_a = 3;
               }
               ImageProducerRasterBuffer.field_n = MonkeyPuzzle2.field_D.readString(-1);
               DequeCursor.field_e = false;
-              stackIn_86_0 = wk.field_a;
+              stackIn_86_0 = RadixParsingAndLoginState.field_a;
               return stackIn_86_0;
             }
             if (param1 != 650) {

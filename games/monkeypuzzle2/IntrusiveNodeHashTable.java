@@ -28,8 +28,8 @@ final class IntrusiveNodeHashTable {
         if (GameMenuAndGuestPlaySupport.isGuestPlay(param0)) {
           return;
         }
-        if (null == fj.field_E) {
-          fj.field_E = WeightedObjectCache.queueProgressMarkerRequest(4, -128);
+        if (null == RadialSelectorWidget.field_E) {
+          RadialSelectorWidget.field_E = WeightedObjectCache.queueProgressMarkerRequest(4, -128);
         }
     }
 

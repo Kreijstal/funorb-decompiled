@@ -17,7 +17,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         try {
-          rk.exitFullscreenFrame(param1, this.fullscreenFrame, false);
+          ArchiveLoadStage.exitFullscreenFrame(param1, this.fullscreenFrame, false);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "r.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

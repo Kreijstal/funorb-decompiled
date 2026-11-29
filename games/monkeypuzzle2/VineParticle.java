@@ -228,7 +228,7 @@ final class VineParticle extends IntrusiveNode {
     final void integratePosition(int param0) {
         float var2 = this.field_e[0];
         float var3 = this.field_e[1];
-        TextFieldValidator.addVectorInPlace(this.field_e, -110, ClientNoticeAndLevelHeaderSupport.addVectors(uh.scaleVector(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ClientRasterAndVectorSupport.subtractVectors(this.field_i, 117, this.field_e)));
+        TextFieldValidator.addVectorInPlace(this.field_e, -110, ClientNoticeAndLevelHeaderSupport.addVectors(BytePayloadReadRequest.scaleVector(this.field_f, 0.00009999999747378752f, (byte) 40), (byte) -2, ClientRasterAndVectorSupport.subtractVectors(this.field_i, 117, this.field_e)));
         this.field_i[0] = var2;
         this.field_i[1] = var3;
         if (param0 >= -81) {
@@ -256,7 +256,7 @@ final class VineParticle extends IntrusiveNode {
             return stackIn_3_0;
           }
           for (var4 = 0; param1.length() > var4; var4++) {
-            if (!vb.a((byte) 110, param1.charAt(var4))) {
+            if (!MenuAndReconnectSupport.isDisplayNameCharacterAllowed((byte) 110, param1.charAt(var4))) {
               stackIn_9_0 = ArchiveSocketRequestState.field_b;
               return stackIn_9_0;
             }

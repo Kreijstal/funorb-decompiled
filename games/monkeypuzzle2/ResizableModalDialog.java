@@ -348,7 +348,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     final static void a(int param0, byte param1, int param2, int param3) {
-        ve.switchTrackerMusic(74, param2, param3, ah.field_g[param0]);
+        PasswordFieldPainter.switchTrackerMusic(74, param2, param3, HighscoreAndArchiveState.field_g[param0]);
         if (param1 != 115) {
           field_M = 40;
         }
@@ -464,8 +464,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var7Lifetime1++;
         }
         CanvasInputAndNoticeSupport.field_e.draw(this.field_l + param1 - 90, 10 + param2);
-        qb.a(param2 + 35, HuffmanDecoder.field_a, (byte) -108, 5 + param1, this.field_l - 10);
-        qb.a(-22 + param2 + this.field_p, StandardContentDialog.field_Z, (byte) -109, param1, this.field_l);
+        SoundEffectsAndAccountTextSupport.drawThreeSliceHorizontal(param2 + 35, HuffmanDecoder.field_a, (byte) -108, 5 + param1, this.field_l - 10);
+        SoundEffectsAndAccountTextSupport.drawThreeSliceHorizontal(-22 + param2 + this.field_p, StandardContentDialog.field_Z, (byte) -109, param1, this.field_l);
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;
         var4Lifetime2 = -79 + this.field_p;

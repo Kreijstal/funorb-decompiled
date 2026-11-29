@@ -45,10 +45,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
         PcmResampler.field_c = var8.readUnsignedByte((byte) 114);
         NetworkGameClient.field_z = var8.readLong(66);
         if (2 == ArchiveConnectionSupport.field_c) {
-          sd.field_b = var8.readUnsignedShort(param1 + 17277);
+          AccountNameEncodingAndStartupState.field_b = var8.readUnsignedShort(param1 + 17277);
           ArchiveSourceManager.field_b = var8.readUnsignedMedium((byte) 115);
         } else {
-          sd.field_b = 0;
+          AccountNameEncodingAndStartupState.field_b = 0;
           ArchiveSourceManager.field_b = 0;
         }
         stackIn_11_0 = (var8.readUnsignedByte((byte) 114) != 1) ? 0 : 1;
@@ -69,7 +69,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
         }
         if (!param0) {
-          AwtRasterBuffer.field_h = ea.readHuffmanCompressedText((byte) 90, var8, 80);
+          AwtRasterBuffer.field_h = CompressedChatTextSupport.readHuffmanCompressedText((byte) 90, var8, 80);
           QuickChatPhraseArchive.field_e = null;
           return new ChatMessage(param0);
         }

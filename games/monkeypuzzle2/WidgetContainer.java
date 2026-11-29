@@ -145,7 +145,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         ChatMessage.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[6], 100, 96);
-        na.queueSoundSamplePlayback((byte) 35, ChatMessage.field_d);
+        FieldValidationState.queueSoundSamplePlayback((byte) 35, ChatMessage.field_d);
     }
 
     private final void appendChildDebugTrees(Hashtable param0, int param1, StringBuilder param2, int param3) {

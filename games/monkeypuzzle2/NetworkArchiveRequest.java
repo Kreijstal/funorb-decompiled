@@ -21,7 +21,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             NetworkArchiveRequest.clearDeclaredStaticReferences(119);
           }
           RasterRestoreAndSpriteSupport.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
-          na.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
+          FieldValidationState.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
           return;
         }
         if (RasterRestoreAndSpriteSupport.field_d.isSamplePositionOutOfRange()) {
@@ -29,7 +29,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             NetworkArchiveRequest.clearDeclaredStaticReferences(119);
           }
           RasterRestoreAndSpriteSupport.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
-          na.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
+          FieldValidationState.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
           return;
         }
     }

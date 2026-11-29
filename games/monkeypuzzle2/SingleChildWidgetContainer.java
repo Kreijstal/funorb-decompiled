@@ -449,7 +449,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           ArchiveIndex.field_g = true;
           SoundCache.field_b = param2;
           if (0 == SoundCache.field_b) {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
             var4 = 3 + var3_int;
             ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
             BoundedRandomAccessFile.field_k = new String[var4];
@@ -461,14 +461,14 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
             }
             BoundedRandomAccessFile.field_k[-3 + var4] = "";
-            BoundedRandomAccessFile.field_k[var4 - 2] = qd.field_d;
+            BoundedRandomAccessFile.field_k[var4 - 2] = EmailAndMembershipTextSupport.field_d;
             ArchiveIndexAndRegistrationSupport.field_a[-2 + var4] = 0;
             NetworkGameClient.field_B[0] = 4;
             BoundedRandomAccessFile.field_k[-1 + var4] = CircularSelectorPainter.field_e;
             ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 1;
             NetworkGameClient.field_B[1] = 5;
           } else if (SoundCache.field_b == 1) {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, ContentTransitionDialog.field_P, true, AccountDialogAndFishSupport.field_b);
             var4 = var3_int + 2;
             BoundedRandomAccessFile.field_k = new String[var4];
             ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
@@ -486,9 +486,9 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else if (SoundCache.field_b != 2) {
             if (SoundCache.field_b == 3) {
               if (TextAccountCredentials.field_k.privilegedTasksEnabled) {
-                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, uc.field_d, true, AccountDialogAndFishSupport.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, RasterAndAppletSupport.field_d, true, AccountDialogAndFishSupport.field_b);
               } else {
-                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, SessionAndAudioSupport.field_b, true, AccountDialogAndFishSupport.field_b);
+                var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, SessionAndAudioSupport.field_b, true, AccountDialogAndFishSupport.field_b);
               }
               var4 = 2 + var3_int;
               ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
@@ -505,7 +505,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else if (SoundCache.field_b == 4) {
-              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ArchiveLoadingProgress.field_e, true, AccountDialogAndFishSupport.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, ArchiveLoadingProgress.field_e, true, AccountDialogAndFishSupport.field_b);
               var4 = var3_int + 2;
               BoundedRandomAccessFile.field_k = new String[var4];
               ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
@@ -524,7 +524,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               if (SoundCache.field_b != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, BeveledTextWidget.field_r, true, AccountDialogAndFishSupport.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, BeveledTextWidget.field_r, true, AccountDialogAndFishSupport.field_b);
               var4 = 3 + var3_int;
               ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
               BoundedRandomAccessFile.field_k = new String[var4];
@@ -536,7 +536,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 BoundedRandomAccessFile.field_k[var5] = AccountDialogAndFishSupport.field_b[var5];
               }
               BoundedRandomAccessFile.field_k[var4 - 3] = "";
-              BoundedRandomAccessFile.field_k[var4 - 2] = j.field_b;
+              BoundedRandomAccessFile.field_k[var4 - 2] = NoticeAndStartupArtwork.field_b;
               ArchiveIndexAndRegistrationSupport.field_a[var4 - 2] = 0;
               NetworkGameClient.field_B[0] = 3;
               BoundedRandomAccessFile.field_k[var4 - 1] = CircularSelectorPainter.field_e;
@@ -544,7 +544,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               NetworkGameClient.field_B[1] = 5;
             }
           } else {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ArchiveLoadingProgress.field_h, true), true, AccountDialogAndFishSupport.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ArchiveLoadingProgress.field_h, true), true, AccountDialogAndFishSupport.field_b);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(AccountDialogAndFishSupport.field_b[var5])) {
@@ -560,7 +560,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 0, CheckboxPainter.field_b, 0, var4);
             SoundCache.field_e = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(AccountDialogAndFishSupport.field_b, 1 + var4, SoundCache.field_e, 0, var3_int - var4 - 1);
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, wa.field_d, true), true, AccountDialogAndFishSupport.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, ArchiveLoadStage.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, SignInPromptTextSupport.field_d, true), true, AccountDialogAndFishSupport.field_b);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(AccountDialogAndFishSupport.field_b[var5])) {
@@ -595,7 +595,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               ArchiveIndexAndRegistrationSupport.field_a[var8] = -1;
             }
             NetworkGameClient.field_B = new int[2];
-            BoundedRandomAccessFile.field_k[0] = qb.field_d;
+            BoundedRandomAccessFile.field_k[0] = SoundEffectsAndAccountTextSupport.field_d;
             ArchiveIndexAndRegistrationSupport.field_a[1] = 0;
             BoundedRandomAccessFile.field_k[1] = RasterStateSnapshot.field_p;
             ArchiveIndexAndRegistrationSupport.field_a[3] = 1;
@@ -700,7 +700,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (SoundCache.field_b == 2) {
             ModelMesh.field_f.setSelectionState(-1, -1, 0, param1);
           } else {
-            ModelMesh.field_f.setSelectionState(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(HighscoreAndAccountResponseSupport.field_a, (byte) -36, ei.field_a), 0, param1);
+            ModelMesh.field_f.setSelectionState(0, AccountNameAndNoticeHitTesting.findNoticeActionAt(HighscoreAndAccountResponseSupport.field_a, (byte) -36, PointerAndAppletSupport.field_a), 0, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

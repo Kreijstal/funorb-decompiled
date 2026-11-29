@@ -96,12 +96,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var8 = ClientStartupAndDialogSupport.field_b.get(11);
         int var9 = ClientStartupAndDialogSupport.field_b.get(12);
         int var10 = ClientStartupAndDialogSupport.field_b.get(13);
-        return SingleChildWidgetContainer.field_y[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + uc.field_f[var5] + "-" + var6 + " " + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + ":" + var10 / 10 + var10 % 10 + " GMT";
+        return SingleChildWidgetContainer.field_y[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + RasterAndAppletSupport.field_f[var5] + "-" + var6 + " " + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + ":" + var10 / 10 + var10 % 10 + " GMT";
     }
 
     final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, Sprite[] param5, int param6, int param7, int param8, int param9, BitmapFont param10) {
         try {
-          cf.enterConnectionLostState((byte) 66);
+          ConnectionAndSpriteSupport.enterConnectionLostState((byte) 66);
           int var11_int = -74 / ((68 - param1) / 47);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ')');
@@ -141,10 +141,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_z = false;
         if (this.field_hb) {
-          vb.a((byte) 28);
+          MenuAndReconnectSupport.showReconnectLoginForm((byte) 28);
         } else {
           if (this.field_eb) {
-            nc.a(1);
+            StartupLogoAndLoginSupport.showLoginForRegistrationEmail(1);
           }
         }
         if (param0 == -75) {
@@ -183,13 +183,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var6.addActionButton((byte) 102, 17, ValidationStatusIcon.field_L);
           } else {
             if (param2 == 256) {
-              var6.addListenerButton(0, (WidgetEventListener) (this), qd.field_c);
+              var6.addListenerButton(0, (WidgetEventListener) (this), EmailAndMembershipTextSupport.field_c);
             } else {
               stackIn_11_0 = var6;
               stackIn_11_1 = 92;
               stackIn_11_2 = -1;
               if (this.field_hb) {
-                stackIn_12_3 = qd.field_c;
+                stackIn_12_3 = EmailAndMembershipTextSupport.field_c;
               } else {
                 stackIn_12_3 = ResizableModalDialog.field_E;
               }

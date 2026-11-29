@@ -107,11 +107,11 @@ class ButtonWidget extends UiWidget {
           super.updatePointer(param0, param1, param2, (byte) -48);
           if (this.field_t != 0 &&
             this.field_t != SecondaryNodeDeque.field_a) {
-            if (this.containsPointer(ei.field_a, param1, param2, HighscoreAndAccountResponseSupport.field_a, (byte) 45) &&
+            if (this.containsPointer(PointerAndAppletSupport.field_a, param1, param2, HighscoreAndAccountResponseSupport.field_a, (byte) 45) &&
               0 == SecondaryNodeDeque.field_a) {
-              this.activateFromInput(-93, ei.field_a - param2, -param1 + HighscoreAndAccountResponseSupport.field_a, this.field_t);
+              this.activateFromInput(-93, PointerAndAppletSupport.field_a - param2, -param1 + HighscoreAndAccountResponseSupport.field_a, this.field_t);
             }
-            this.pointerReleased(param1, ei.field_a, param0, HighscoreAndAccountResponseSupport.field_a, 0, param2);
+            this.pointerReleased(param1, PointerAndAppletSupport.field_a, param0, HighscoreAndAccountResponseSupport.field_a, 0, param2);
           }
           if (param3 < -13) {
             return;

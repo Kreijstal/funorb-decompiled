@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ClientNoticeAndLevelHeaderSupport {
-    static te field_a;
+    static QuickChatParameterType field_a;
     static IndexedSprite[] field_d;
     static String field_e;
     static String field_c;
@@ -96,7 +96,7 @@ final class ClientNoticeAndLevelHeaderSupport {
     }
 
     static {
-        field_a = new te(13, 0, 1, 0);
+        field_a = new QuickChatParameterType(13, 0, 1, 0);
         field_c = "Return to Main Menu";
         field_e = "Achieved";
         field_b = new String[]{null, "To store your progress, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score, you must log in or create a free account.#Alternatively, click <%0> to discard it and continue.", "To store your score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements and score, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue.", "To store your achievements, score and progress, you must log in or create a free account.#Alternatively, click <%0> to discard them and continue."};

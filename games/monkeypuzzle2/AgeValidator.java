@@ -114,14 +114,14 @@ final class AgeValidator extends TextFieldValidator {
         return stackIn_50_0;
     }
 
-    final na getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        na stackIn_3_0 = null;
-        na stackIn_8_0 = null;
-        na stackIn_12_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_8_0 = null;
+        FieldValidationState stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

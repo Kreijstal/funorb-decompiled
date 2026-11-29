@@ -156,19 +156,19 @@ class UiWidget extends IntrusiveNode {
           if (param1 > -61) {
             field_f = (Sprite[]) null;
           }
-          if (LogoMeshMaterial.field_c == cf.field_b) {
+          if (LogoMeshMaterial.field_c == ConnectionAndSpriteSupport.field_b) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (AccountIdCredentials.field_i == LogoMeshMaterial.field_c &&
             param0.equals(QuickChatPhraseDefinition.field_p)) {
             LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
-            stackIn_11_0 = w.field_c;
+            stackIn_11_0 = RankingAndMusicSupport.field_c;
             return stackIn_11_0;
           }
-          LogoMeshMaterial.field_c = cf.field_b;
+          LogoMeshMaterial.field_c = ConnectionAndSpriteSupport.field_b;
           QuickChatPhraseDefinition.field_p = param0;
-          w.field_c = null;
+          RankingAndMusicSupport.field_c = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -421,7 +421,7 @@ class UiWidget extends IntrusiveNode {
             var6 = (StringBuilder) null;
             this.beginDebugTreeEntry((Hashtable) null, (byte) 43, -49, (StringBuilder) null);
           }
-          var5_int = this.containsPointer(ei.field_a, param1, param2, HighscoreAndAccountResponseSupport.field_a, (byte) 45) ? 1 : 0;
+          var5_int = this.containsPointer(PointerAndAppletSupport.field_a, param1, param2, HighscoreAndAccountResponseSupport.field_a, (byte) 45) ? 1 : 0;
           if (var5_int != (this.field_g ? 1 : 0)) {
             stackIn_6_1 = (var5_int != 0);
             this.field_g = stackIn_6_1;
@@ -641,7 +641,7 @@ class UiWidget extends IntrusiveNode {
           if (param3) {
             if (0 != DirectByteStorage.field_d &&
               var5 != 0) {
-              this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
+              this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, PointerAndAppletSupport.field_a, param1, param0, DirectByteStorage.field_d, -118);
             }
             if (LoginCredentials.field_d != 0) {
               if (!this.pointerPressed(param1, GameSocketAndFullscreenSupport.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
@@ -657,15 +657,15 @@ class UiWidget extends IntrusiveNode {
             }
             if (SecondaryNodeDeque.field_a != 0) {
               AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-              ef.a(107, this.getTooltipText((byte) 54));
+              TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
               return param3;
             }
             if (0 == AccountNameAndNoticeHitTesting.field_a) {
               AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-              ef.a(107, this.getTooltipText((byte) 54));
+              TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
               return param3;
             }
-            this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+            this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
             var8 = AlternateAccountIdCredentials.field_n;
             if (var8 != null) {
               if (var8.field_o instanceof WidgetDropListener) {
@@ -674,28 +674,28 @@ class UiWidget extends IntrusiveNode {
               AlternateAccountIdCredentials.field_n = null;
             }
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (var5 == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (LoginCredentials.field_d == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           this.blur(13104);
           if (var7 == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (0 != DirectByteStorage.field_d &&
             var5 != 0) {
-            this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
+            this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, PointerAndAppletSupport.field_a, param1, param0, DirectByteStorage.field_d, -118);
           }
           boolean decompiledFrameRemainder0 = true;
           if (LoginCredentials.field_d != 0) {
@@ -709,15 +709,15 @@ class UiWidget extends IntrusiveNode {
           }
           if (SecondaryNodeDeque.field_a != 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (0 == AccountNameAndNoticeHitTesting.field_a) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+          this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
           var17 = AlternateAccountIdCredentials.field_n;
           if (var17 != null) {
             if (var17.field_o instanceof WidgetDropListener) {
@@ -726,30 +726,30 @@ class UiWidget extends IntrusiveNode {
             AlternateAccountIdCredentials.field_n = null;
           }
           AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-          ef.a(107, this.getTooltipText((byte) 54));
+          TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
           return param3;
         }
         var5Lifetime1 = this.isFocused((byte) 74) ? 1 : 0;
         if (!param3) {
           if (var5Lifetime1 == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (LoginCredentials.field_d == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           this.blur(13104);
           if (var7 == 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (0 != DirectByteStorage.field_d &&
             var5Lifetime1 != 0) {
-            this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
+            this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, PointerAndAppletSupport.field_a, param1, param0, DirectByteStorage.field_d, -118);
           }
           if (LoginCredentials.field_d != 0) {
             if (!this.pointerPressed(param1, GameSocketAndFullscreenSupport.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
@@ -759,15 +759,15 @@ class UiWidget extends IntrusiveNode {
           }
           if (SecondaryNodeDeque.field_a != 0) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
           if (0 == AccountNameAndNoticeHitTesting.field_a) {
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+          this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
           var21 = AlternateAccountIdCredentials.field_n;
           if (var21 != null) {
             if (var21.field_o instanceof WidgetDropListener) {
@@ -776,7 +776,7 @@ class UiWidget extends IntrusiveNode {
             AlternateAccountIdCredentials.field_n = null;
           }
           AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-          ef.a(107, this.getTooltipText((byte) 54));
+          TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
           return param3;
         }
         if (0 != DirectByteStorage.field_d) {
@@ -784,15 +784,15 @@ class UiWidget extends IntrusiveNode {
             if (LoginCredentials.field_d == 0) {
               if (SecondaryNodeDeque.field_a != 0) {
                 AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-                ef.a(107, this.getTooltipText((byte) 54));
+                TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
                 return param3;
               }
               if (0 == AccountNameAndNoticeHitTesting.field_a) {
                 AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-                ef.a(107, this.getTooltipText((byte) 54));
+                TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
                 return param3;
               }
-              this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+              this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
               var22 = AlternateAccountIdCredentials.field_n;
               var6 = var22;
               if (var22 != null) {
@@ -802,7 +802,7 @@ class UiWidget extends IntrusiveNode {
                 AlternateAccountIdCredentials.field_n = null;
               }
               AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-              ef.a(107, this.getTooltipText((byte) 54));
+              TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
               return param3;
             }
             if (this.pointerPressed(param1, GameSocketAndFullscreenSupport.field_c, LoginCredentials.field_d, -1625, this, DirectByteStorage.field_e, param0)) {
@@ -811,15 +811,15 @@ class UiWidget extends IntrusiveNode {
             }
             if (SecondaryNodeDeque.field_a != 0) {
               AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-              ef.a(107, this.getTooltipText((byte) 54));
+              TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
               return param3;
             }
             if (0 == AccountNameAndNoticeHitTesting.field_a) {
               AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-              ef.a(107, this.getTooltipText((byte) 54));
+              TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
               return param3;
             }
-            this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+            this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
             var29 = AlternateAccountIdCredentials.field_n;
             var6Lifetime2 = var29;
             if (var29 != null) {
@@ -829,16 +829,16 @@ class UiWidget extends IntrusiveNode {
               AlternateAccountIdCredentials.field_n = null;
             }
             AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-            ef.a(107, this.getTooltipText((byte) 54));
+            TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
             return param3;
           }
-          this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, ei.field_a, param1, param0, DirectByteStorage.field_d, -118);
+          this.handleWheel(HighscoreAndAccountResponseSupport.field_a, this, PointerAndAppletSupport.field_a, param1, param0, DirectByteStorage.field_d, -118);
         }
         regionExit1: {
           if (LoginCredentials.field_d == 0) {
             if (((SecondaryNodeDeque.field_a == 0)) &&
               ((0 != AccountNameAndNoticeHitTesting.field_a))) {
-              this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+              this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
               var30 = AlternateAccountIdCredentials.field_n;
               var6Lifetime1 = var30;
               if (var30 != null) {
@@ -860,7 +860,7 @@ class UiWidget extends IntrusiveNode {
                   param3 = false;
                   if (SecondaryNodeDeque.field_a == 0 &&
                     0 != AccountNameAndNoticeHitTesting.field_a) {
-                    this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+                    this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
                     var31 = AlternateAccountIdCredentials.field_n;
                     var6Lifetime1Lifetime1 = var31;
                     if (var31 == null) {
@@ -877,7 +877,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (SecondaryNodeDeque.field_a == 0 &&
               0 != AccountNameAndNoticeHitTesting.field_a) {
-              this.pointerReleased(param1, ei.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
+              this.pointerReleased(param1, PointerAndAppletSupport.field_a, this, HighscoreAndAccountResponseSupport.field_a, 0, param0);
               var32 = AlternateAccountIdCredentials.field_n;
               if (var32 == null) {
                 break regionExit1;
@@ -890,7 +890,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         AccountNameAndNoticeHitTesting.field_a = SecondaryNodeDeque.field_a;
-        ef.a(107, this.getTooltipText((byte) 54));
+        TooltipStateSupport.updateTooltipState(107, this.getTooltipText((byte) 54));
         return param3;
     }
 

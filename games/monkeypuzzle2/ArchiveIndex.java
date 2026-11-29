@@ -280,7 +280,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_d = w.computeCrc32Prefix(param0.length, param0, -18694);
+          this.field_d = RankingAndMusicSupport.computeCrc32Prefix(param0.length, param0, -18694);
           if (param1 != this.field_d) {
             throw new RuntimeException();
           }

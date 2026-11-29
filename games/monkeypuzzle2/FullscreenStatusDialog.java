@@ -30,7 +30,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               var3 = ArchiveLoadingProgress.field_e;
               this.field_p = this.field_p + 10;
-              if (da.a(352)) {
+              if (SpriteDecodeAndCanvasSupport.canUseAdaptiveCanvasSize(352)) {
                 var3 = GameMenuPage.field_h;
                 this.field_p = this.field_p + 20;
               }
@@ -88,7 +88,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new ButtonWidget(param2, param1);
-          var4.field_h = (WidgetRenderer) ((Object) new hd());
+          var4.field_h = (WidgetRenderer) ((Object) new MenuButtonPainter());
           var5 = this.field_p - 6;
           this.field_p = this.field_p + 38;
           var4.setBounds(30, 13361, 15, -30 + this.field_l, var5);

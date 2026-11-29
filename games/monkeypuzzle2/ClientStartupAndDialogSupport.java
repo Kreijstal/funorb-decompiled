@@ -35,11 +35,11 @@ final class ClientStartupAndDialogSupport {
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
-          if (ah.field_h) {
+          if (HighscoreAndArchiveState.field_h) {
             stackIn_10_0 = 3;
             return stackIn_10_0;
           }
-          if (cf.field_b == LogoMeshMaterial.field_c) {
+          if (ConnectionAndSpriteSupport.field_b == LogoMeshMaterial.field_c) {
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
@@ -51,7 +51,7 @@ final class ClientStartupAndDialogSupport {
             stackIn_20_0 = 1;
             return stackIn_20_0;
           }
-          if (BufferedRandomAccessFile.field_d != cf.field_b) {
+          if (BufferedRandomAccessFile.field_d != ConnectionAndSpriteSupport.field_b) {
             stackIn_25_0 = -1;
             return stackIn_25_0;
           }
@@ -139,10 +139,10 @@ final class ClientStartupAndDialogSupport {
           var7Lifetime1 = 0;
           var8Lifetime1 = RichTextLayout.sampleFixedPointSine((byte) 79, var6Lifetime1) >> 8;
           var9Lifetime1 = FullscreenFocusCanvas.sampleFixedPointCosine((byte) 71, var6Lifetime1) >> 8;
-          if (ei.field_a != -1 &&
+          if (PointerAndAppletSupport.field_a != -1 &&
             HighscoreAndAccountResponseSupport.field_a != -1) {
             var8Lifetime1 = 240 - HighscoreAndAccountResponseSupport.field_a;
-            var7Lifetime1 = -320 + ei.field_a;
+            var7Lifetime1 = -320 + PointerAndAppletSupport.field_a;
             var9Lifetime1 = -128;
           }
           var10 = 256.0 / Math.sqrt((double)(var8Lifetime1 * var8Lifetime1 + (var7Lifetime1 * var7Lifetime1 + var9Lifetime1 * var9Lifetime1)));
@@ -170,7 +170,7 @@ final class ClientStartupAndDialogSupport {
             var17 = WidgetContainer.field_x[var16];
             AccountRegistrationPanel.a(var16, param0 + 255);
             for (var18 = 0; var18 < 3; var18++) {
-              SpriteState.field_i[var18] = SpriteState.field_i[var18] + nl.field_a[var15][var18];
+              SpriteState.field_i[var18] = SpriteState.field_i[var18] + StartupLogoMeshCenters.field_a[var15][var18];
             }
             CacheValueEntry.projectMeshAndQueueFaces(SpriteState.field_i, false, SceneDistortionAndSpriteSupport.field_c, false, var17, (byte) -91, true);
             RegistrationAgreementPane.a(var14, var9Lifetime1, 46, var13Lifetime1, var8Lifetime1, var17, var12Lifetime1, var7Lifetime1);

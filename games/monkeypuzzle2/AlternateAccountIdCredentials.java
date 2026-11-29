@@ -11,14 +11,14 @@ final class AlternateAccountIdCredentials extends AccountIdCredentials {
         int var4_int = 0;
         Sprite var4 = null;
         int var5 = MonkeyPuzzle2.field_F ? 1 : 0;
-        int var1 = StandardContentDialog.field_ab[0] * da.field_c[0];
+        int var1 = StandardContentDialog.field_ab[0] * SpriteDecodeAndCanvasSupport.field_c[0];
         byte[] var2 = GameSocketAndFontSupport.field_b[0];
         int[] var3 = new int[var1];
         if (param0 >= 55) {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = LoginCredentialKind.field_d[BufferedRandomAccessFile.bitwiseAnd(255, (int) var2[var4_int])];
           }
-          var4 = new Sprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[0], mb.field_b[0], da.field_c[0], StandardContentDialog.field_ab[0], var3);
+          var4 = new Sprite(ByteArrayPoolSupport.field_d, LoginNoticeAndSpriteState.field_a, ValidatedTextField.field_P[0], AchievementQueueAndSpriteState.field_b[0], SpriteDecodeAndCanvasSupport.field_c[0], StandardContentDialog.field_ab[0], var3);
           VineDistanceConstraint.clearDecodedSpriteBuffers(-112);
           return var4;
         }
@@ -35,9 +35,9 @@ final class AlternateAccountIdCredentials extends AccountIdCredentials {
     final LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_o = (String) null;
-          return wa.field_e;
+          return SignInPromptTextSupport.field_e;
         }
-        return wa.field_e;
+        return SignInPromptTextSupport.field_e;
     }
 
     AlternateAccountIdCredentials(long param0, String param1) {

@@ -53,8 +53,8 @@ final class BufferedRandomAccessFile {
         try {
           CheckboxWidget.field_B = 480;
           FrameTimer.field_b = 0;
-          while (mb.field_e.size(127) > 0) {
-            mb.field_e.removeLast(4011);
+          while (AchievementQueueAndSpriteState.field_e.size(127) > 0) {
+            AchievementQueueAndSpriteState.field_e.removeLast(4011);
           }
           if (param0 > -106) {
             field_j = (ResourceArchive) null;

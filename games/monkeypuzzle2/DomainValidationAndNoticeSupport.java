@@ -32,7 +32,7 @@ final class DomainValidationAndNoticeSupport {
             return stackIn_4_0;
           }
           if (255 < var2_int) {
-            stackIn_8_0 = wk.field_f;
+            stackIn_8_0 = RadixParsingAndLoginState.field_f;
             return stackIn_8_0;
           }
           var3 = SceneDistortionAndSpriteSupport.splitOnCharacter(126, '.', param0);
@@ -173,7 +173,7 @@ final class DomainValidationAndNoticeSupport {
               var1_int = var1_int + RasterStateSupport.field_b;
             }
             if (var4 >= 0) {
-              ImageProducerRasterBuffer.field_o.drawString(var6, var8Lifetime1, da.field_a + var1_int, var5, -1);
+              ImageProducerRasterBuffer.field_o.drawString(var6, var8Lifetime1, SpriteDecodeAndCanvasSupport.field_a + var1_int, var5, -1);
               var1_int = var1_int + (GamePacketBuffer.field_n + RasterStateSupport.field_b + SoundCache.field_a);
             } else {
               ClientNoticeTextResources.field_a.drawString(var6, var8Lifetime1, ResizableModalDialog.field_M + var1_int, var5, -1);
@@ -213,7 +213,7 @@ final class DomainValidationAndNoticeSupport {
         if (null != PendingGameProgressWrite.field_f) {
           PendingGameProgressWrite.field_f.freezeNormalProgressAnimation(true);
         }
-        vb.g(81);
+        MenuAndReconnectSupport.resetTooltipState(81);
     }
 
     static {

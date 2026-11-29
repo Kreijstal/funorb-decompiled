@@ -7,7 +7,7 @@ final class TrackerMusicModule {
     int[] field_k;
     int[] field_J;
     byte[][] field_L;
-    static te field_E;
+    static QuickChatParameterType field_E;
     int[] field_q;
     int[] field_a;
     int field_K;
@@ -159,7 +159,7 @@ final class TrackerMusicModule {
           this.field_x = new int[256];
           ArrayBlockSupport.fillInts(this.field_x, 0, 256, 64);
           for (var5Lifetime1 = 0; var5Lifetime1 < 256; var5Lifetime1++) {
-            this.field_L[var5Lifetime1] = ah.field_c;
+            this.field_L[var5Lifetime1] = HighscoreAndArchiveState.field_c;
           }
           for (var5Lifetime2 = 0; this.field_D > var5Lifetime2; var5Lifetime2++) {
             this.field_x[var5Lifetime2] = 1 + param0.readUnsignedByte((byte) 114);
@@ -277,7 +277,7 @@ final class TrackerMusicModule {
     }
 
     static {
-        field_E = new te(9, 0, 4, 1);
+        field_E = new QuickChatParameterType(9, 0, 4, 1);
         field_I = "The tips are currently off.";
     }
 }

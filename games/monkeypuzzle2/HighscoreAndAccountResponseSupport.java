@@ -68,16 +68,16 @@ final class HighscoreAndAccountResponseSupport {
             if (var5 != 0) {
               var6 = var4.field_h;
               var7 = var4.field_e;
-              ah.field_a[0].field_d = HighscoreAndMeshSupport.field_e;
-              ah.field_a[0].field_c = null;
-              ah.field_a[0].field_a = false;
+              HighscoreAndArchiveState.field_a[0].field_d = HighscoreAndMeshSupport.field_e;
+              HighscoreAndArchiveState.field_a[0].field_c = null;
+              HighscoreAndArchiveState.field_a[0].field_a = false;
               for (var8_int = 1; var8_int < var5; var8_int++) {
-                ah.field_a[var8_int].field_d = var28.readString(-1);
-                ah.field_a[var8_int].field_a = false;
+                HighscoreAndArchiveState.field_a[var8_int].field_d = var28.readString(-1);
+                HighscoreAndArchiveState.field_a[var8_int].field_a = false;
                 if (1 != var28.readUnsignedByte((byte) 114)) {
-                  ah.field_a[var8_int].field_c = null;
+                  HighscoreAndArchiveState.field_a[var8_int].field_c = null;
                 } else {
-                  ah.field_a[var8_int].field_c = var28.readString(-1);
+                  HighscoreAndArchiveState.field_a[var8_int].field_c = var28.readString(-1);
                 }
               }
               dupTemp$0 = new String[3][var6];
@@ -100,12 +100,12 @@ final class HighscoreAndAccountResponseSupport {
               if (var18 > 0) {
                 for (var19 = 0; var18 > var19; var19++) {
                   var20 = var28.readUnsignedByte((byte) 114);
-                  var21 = ah.field_a[var20].field_d;
+                  var21 = HighscoreAndArchiveState.field_a[var20].field_d;
                   var22 = var28.readLong(89);
                   var24 = var28.position;
                   if (var19 < var6) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = ah.field_a[var20].field_c;
+                    var9[0][var12] = HighscoreAndArchiveState.field_a[var20].field_c;
                     var10[0][var12] = var22;
                     for (var25 = 0; var7 > var25; var25++) {
                       incrementValue$3 = var15;
@@ -128,10 +128,10 @@ final class HighscoreAndAccountResponseSupport {
                     }
                   }
                   if (var14 < var6 &&
-                    !ah.field_a[var20].field_a) {
-                    ah.field_a[var20].field_a = true;
+                    !HighscoreAndArchiveState.field_a[var20].field_a) {
+                    HighscoreAndArchiveState.field_a[var20].field_a = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = ah.field_a[var20].field_c;
+                    var9[2][var14] = HighscoreAndArchiveState.field_a[var20].field_c;
                     var10[2][var14] = var22;
                     var14++;
                     var28.position = var24;
@@ -149,10 +149,10 @@ final class HighscoreAndAccountResponseSupport {
           } else if (1 == var2) {
             var3 = var28.readUnsignedShort(17277);
             var4_long = var28.readLong(58);
-            var6_ref_d = (HighscoreSubmission) (wk.field_b.beginBackward((byte) -117));
+            var6_ref_d = (HighscoreSubmission) (RadixParsingAndLoginState.field_b.beginBackward((byte) -117));
             while (var6_ref_d != null) {
               if (~var6_ref_d.field_n != ~var3) {
-                var6_ref_d = (HighscoreSubmission) (wk.field_b.nextBackward((byte) 63));
+                var6_ref_d = (HighscoreSubmission) (RadixParsingAndLoginState.field_b.nextBackward((byte) 63));
                 continue;
               }
               break;
@@ -200,7 +200,7 @@ final class HighscoreAndAccountResponseSupport {
           if (255 == param2) {
             stackIn_11_0 = -89;
             stackIn_12_1 = !(ClientException.field_d >= 13);
-            w.field_c = MonkeyPuzzleGame.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
+            RankingAndMusicSupport.field_c = MonkeyPuzzleGame.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
             var6 = (String[]) null;
             QuickChatPhraseArchive.publishAccountNameSuggestions((String[]) null, true);
           } else {
@@ -208,10 +208,10 @@ final class HighscoreAndAccountResponseSupport {
               105 >= param2) {
               var4 = param3;
               QuickChatPhraseArchive.publishAccountNameSuggestions(var4, true);
-              w.field_c = RichTextWidget.createAccountSuggestionsResult(param3, true);
+              RankingAndMusicSupport.field_c = RichTextWidget.createAccountSuggestionsResult(param3, true);
               return;
             }
-            w.field_c = lh.createAccountErrorResult(true, param0, param2);
+            RankingAndMusicSupport.field_c = SharedInterfaceAssets.createAccountErrorResult(true, param0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

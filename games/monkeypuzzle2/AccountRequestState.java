@@ -19,7 +19,7 @@ final class AccountRequestState {
           if (param3) {
             var4++;
           }
-          return lh.field_d[var4];
+          return SharedInterfaceAssets.field_d[var4];
         }
         AccountRequestState.a(-28, false, true, true);
         var4Lifetime1 = 0;
@@ -32,7 +32,7 @@ final class AccountRequestState {
         if (param3) {
           var4Lifetime1++;
         }
-        return lh.field_d[var4Lifetime1];
+        return SharedInterfaceAssets.field_d[var4Lifetime1];
     }
 
     public static void clearStaticReferences(boolean param0) {

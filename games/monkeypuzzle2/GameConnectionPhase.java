@@ -16,7 +16,7 @@ final class GameConnectionPhase {
         if (param0 != 2) {
           return true;
         }
-        stackIn_8_0 = (this == qk.field_c) || (ea.field_a == this) || (this == QuickChatPhraseArchive.field_b);
+        stackIn_8_0 = (this == LoginNoticeAndSpriteState.field_c) || (CompressedChatTextSupport.field_a == this) || (this == QuickChatPhraseArchive.field_b);
         return stackIn_8_0;
     }
 
@@ -36,7 +36,7 @@ final class GameConnectionPhase {
         }
         try {
           SingleChildWidgetContainer.field_C[var2] = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[2], param0, 96);
-          na.queueSoundSamplePlayback((byte) 38, SingleChildWidgetContainer.field_C[var2]);
+          FieldValidationState.queueSoundSamplePlayback((byte) 38, SingleChildWidgetContainer.field_C[var2]);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ib.B(" + param0 + ')');
         }

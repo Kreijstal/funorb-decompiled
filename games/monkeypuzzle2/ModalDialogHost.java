@@ -28,7 +28,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, tf.field_b, DiskCacheWorker.field_l, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, NoticeLayoutAndBrowserLinks.field_b, DiskCacheWorker.field_l, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_D = new IntrusiveDeque();
     }
 
@@ -208,13 +208,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             MonkeyPuzzle2.field_D = new GamePacketBuffer(param9);
             SectorCacheStore.field_c = new GamePacketBuffer(param3);
             IntrusiveDeque.field_g = param13;
-            j.field_a = param10;
-            mb.field_c = param2;
+            NoticeAndStartupArtwork.field_a = param10;
+            AchievementQueueAndSpriteState.field_c = param2;
             ShortValueWriteRequest.field_e = param8;
             AlternateAccountIdCredentials.field_l = param7;
             LoginCredentials.field_c = param4;
             BytePayloadRequest.field_h = param5;
-            rl.field_a = param0;
+            SpriteFontAndIntroLayoutSupport.field_a = param0;
             HighscoreSubmissionAndStartupSupport.field_d = param6;
             if (param11 > -105) {
               ModalDialogHost.a(true, -74);

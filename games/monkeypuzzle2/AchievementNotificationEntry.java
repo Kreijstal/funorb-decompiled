@@ -4,7 +4,7 @@
 final class AchievementNotificationEntry extends IntrusiveNode {
     static String[] field_f;
     int field_h;
-    static te field_e;
+    static QuickChatParameterType field_e;
     static int[] field_g;
 
     final static void initializePuzzlePiecePools(int param0) {
@@ -21,7 +21,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
           SecondaryNodeDequeIterator.field_b.bindAsRenderTarget();
           SoftwareRasterizer.fillCircle(SecondaryNodeDequeIterator.field_b.field_m >> 1, SecondaryNodeDequeIterator.field_b.field_n >> 1, (SecondaryNodeDequeIterator.field_b.field_m >> 1) - 1, 16711680);
           ClientRasterAndVectorSupport.field_a.setAsRasterTarget((byte) 115);
-          ek.field_b = 0;
+          MouseAndClearanceState.field_b = 0;
           IterableNodeHashTable.field_e = 0;
           GameMenuAndGuestPlaySupport.field_d = false;
           ArchiveShutdownAndResponseSupport.field_c = 0;
@@ -98,7 +98,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
 
     static {
         field_f = new String[]{"Waiting for text", "Warte auf Text", "En attente du texte", "Aguardando textos", "Op tekst wachten", "Esperando a texto"};
-        field_e = new te(15, 0, 1, 0);
+        field_e = new QuickChatParameterType(15, 0, 1, 0);
         field_g = new int[8192];
     }
 }

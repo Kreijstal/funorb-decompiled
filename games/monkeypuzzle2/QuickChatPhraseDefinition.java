@@ -61,7 +61,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        te var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -215,8 +215,8 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                   WidgetStyleProperties.field_U[var7] = 0;
                   AccountServiceResult.a((byte) 113, AchievementNoticeAndErrorSupport.field_h[5]);
                 }
-                var3.field_B = rl.field_c[var7][0] + (-rl.field_c[var7][0] + da.field_b[var7][0]) * var5;
-                var3.field_q = rl.field_c[var7][1] + (da.field_b[var7][1] - rl.field_c[var7][1]) * var5;
+                var3.field_B = SpriteFontAndIntroLayoutSupport.field_c[var7][0] + (-SpriteFontAndIntroLayoutSupport.field_c[var7][0] + SpriteDecodeAndCanvasSupport.field_b[var7][0]) * var5;
+                var3.field_q = SpriteFontAndIntroLayoutSupport.field_c[var7][1] + (SpriteDecodeAndCanvasSupport.field_b[var7][1] - SpriteFontAndIntroLayoutSupport.field_c[var7][1]) * var5;
                 var7++;
               } else {
                 var7++;

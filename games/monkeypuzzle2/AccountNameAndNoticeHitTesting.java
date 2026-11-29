@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountNameAndNoticeHitTesting {
-    static sd field_c;
+    static AccountNameEncodingAndStartupState field_c;
     static String field_b;
     static int field_a;
 
@@ -112,7 +112,7 @@ final class AccountNameAndNoticeHitTesting {
         try {
           var3_int = 0;
           if (param1 != -36) {
-            field_c = (sd) null;
+            field_c = (AccountNameEncodingAndStartupState) null;
           }
           var4 = ArchiveRequest.field_k;
           while (BoundedRandomAccessFile.field_k.length > var3_int) {
@@ -141,7 +141,7 @@ final class AccountNameAndNoticeHitTesting {
     }
 
     static {
-        field_c = new sd();
+        field_c = new AccountNameEncodingAndStartupState();
         field_b = "Unpacking levels";
         field_a = 0;
     }

@@ -60,7 +60,7 @@ final class PcmOutputWorker implements Runnable {
         BitmapFont var10 = null;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          kb.field_c = kb.field_c + 1;
+          MenuArtworkAndPointerTiming.field_c = MenuArtworkAndPointerTiming.field_c + 1;
           if (FrameTimer.field_a < (480 - param0) / 10 &&
             20 > FrameTimer.field_a) {
             ProgressDialog.field_O[FrameTimer.field_a] = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -110, 3);
@@ -71,7 +71,7 @@ final class PcmOutputWorker implements Runnable {
             BoundedRandomAccessFile.field_f[FrameTimer.field_a][1] = 490.0f;
             FrameTimer.field_a = FrameTimer.field_a + 1;
           }
-          stackIn_7_0 = ((kb.field_c & 7) != 0) ? 0 : 1;
+          stackIn_7_0 = ((MenuArtworkAndPointerTiming.field_c & 7) != 0) ? 0 : 1;
           var2_int = stackIn_7_0;
           if (param1 != -6961) {
             var10 = (BitmapFont) null;
@@ -203,8 +203,8 @@ final class PcmOutputWorker implements Runnable {
         try {
           ImageProducerRasterBuffer.field_o = param2;
           ClientNoticeTextResources.field_a = param1;
-          rk.field_h = param3;
-          tf.a((byte) 56, SoftwareRasterizer.field_g / 2, SoftwareRasterizer.field_h / 2);
+          ArchiveLoadStage.field_h = param3;
+          NoticeLayoutAndBrowserLinks.setNoticeCenter((byte) 56, SoftwareRasterizer.field_g / 2, SoftwareRasterizer.field_h / 2);
           PendingIntegerRecordWrite.setMenuTextLayoutMetrics(param2.field_D + param2.field_j, param1.field_j, param2.field_j, 8192, param1.field_j + param1.field_D);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "ff.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -214,7 +214,7 @@ final class PcmOutputWorker implements Runnable {
     final static void showLoginDialogWithCredentials(boolean param0, int param1, String param2, String param3) {
         try {
           IndexedSpriteState.field_b = param3;
-          wk.field_d = param2;
+          RadixParsingAndLoginState.field_d = param2;
           AccountDialogAndFishSupport.showAccountDialog(ProgressMarkerRequest.field_k, 12345, param0);
           if (param1 > -69) {
             field_a = (String) null;

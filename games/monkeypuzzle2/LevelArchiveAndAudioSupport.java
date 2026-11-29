@@ -24,8 +24,8 @@ final class LevelArchiveAndAudioSupport {
           AudioOutput.configureAudio(param0, param1, 10);
           ValidationStatusIcon.field_B = AudioOutput.createOutput(param3, param4, 1, param2);
           GameApplet.field_k = AudioOutput.createOutput(param3, param4, 0, 22050);
-          qb.field_c = new PcmStreamMixer();
-          ValidationStatusIcon.field_B.setRootStream(qb.field_c);
+          SoundEffectsAndAccountTextSupport.field_c = new PcmStreamMixer();
+          ValidationStatusIcon.field_B.setRootStream(SoundEffectsAndAccountTextSupport.field_c);
           ReflectionCheckRequest.field_p = new PcmStreamMixer();
           GameApplet.field_k.setRootStream(ReflectionCheckRequest.field_p);
         } catch (RuntimeException runtimeException) {

@@ -7,7 +7,7 @@ final class AchievementNoticeAndErrorSupport {
     static int field_c;
     static int[] field_b;
     static boolean field_a;
-    static na field_d;
+    static FieldValidationState field_d;
     static Sprite[] field_f;
     static String field_e;
     static PcmSample[] field_h;
@@ -28,7 +28,7 @@ final class AchievementNoticeAndErrorSupport {
         if (param0 != 8192) {
           return;
         }
-        AchievementNotificationEntry var3 = (AchievementNotificationEntry) (mb.field_e.beginBackward((byte) -117));
+        AchievementNotificationEntry var3 = (AchievementNotificationEntry) (AchievementQueueAndSpriteState.field_e.beginBackward((byte) -117));
         var3 = var3;
         if (var3 == null) {
           return;
@@ -60,6 +60,6 @@ final class AchievementNoticeAndErrorSupport {
         field_b = new int[8192];
         field_e = "Player Name: ";
         field_h = new PcmSample[32];
-        field_d = new na();
+        field_d = new FieldValidationState();
     }
 }

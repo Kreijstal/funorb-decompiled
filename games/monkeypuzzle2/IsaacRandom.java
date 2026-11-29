@@ -6,7 +6,7 @@ final class IsaacRandom {
     private int[] field_i;
     private int[] field_a;
     private int field_d;
-    static na field_h;
+    static FieldValidationState field_h;
     private int field_f;
     private int field_c;
     static BufferedSocket field_g;
@@ -15,7 +15,7 @@ final class IsaacRandom {
     public static void clearStaticReferences(int param0) {
         field_g = null;
         if (param0 < 108) {
-          field_h = (na) null;
+          field_h = (FieldValidationState) null;
         }
         field_h = null;
     }
@@ -205,15 +205,15 @@ final class IsaacRandom {
           var17.position = -2 + param0.length;
           DisplayMode.field_c = var17.readUnsignedShort(17277);
           StandardContentDialog.field_ab = new int[DisplayMode.field_c];
-          j.field_d = new boolean[DisplayMode.field_c];
+          NoticeAndStartupArtwork.field_d = new boolean[DisplayMode.field_c];
           GameSocketAndFontSupport.field_b = new byte[DisplayMode.field_c][];
           ValidatedTextField.field_P = new int[DisplayMode.field_c];
-          da.field_c = new int[DisplayMode.field_c];
-          mb.field_b = new int[DisplayMode.field_c];
+          SpriteDecodeAndCanvasSupport.field_c = new int[DisplayMode.field_c];
+          AchievementQueueAndSpriteState.field_b = new int[DisplayMode.field_c];
           RichTextWidget.field_E = new byte[DisplayMode.field_c][];
           var17.position = -7 + param0.length - 8 * DisplayMode.field_c;
           ByteArrayPoolSupport.field_d = var17.readUnsignedShort(17277);
-          qk.field_a = var17.readUnsignedShort(17277);
+          LoginNoticeAndSpriteState.field_a = var17.readUnsignedShort(17277);
           var3 = (255 & var17.readUnsignedByte((byte) 114)) + 1;
           for (var4 = 0; var4 < DisplayMode.field_c; var4++) {
             ValidatedTextField.field_P[var4] = var16.readUnsignedShort(17277);
@@ -222,10 +222,10 @@ final class IsaacRandom {
             field_e = 83;
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < DisplayMode.field_c; var4Lifetime1++) {
-            mb.field_b[var4Lifetime1] = var17.readUnsignedShort(17277);
+            AchievementQueueAndSpriteState.field_b[var4Lifetime1] = var17.readUnsignedShort(17277);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < DisplayMode.field_c; var4Lifetime2++) {
-            da.field_c[var4Lifetime2] = var17.readUnsignedShort(17277);
+            SpriteDecodeAndCanvasSupport.field_c[var4Lifetime2] = var17.readUnsignedShort(17277);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < DisplayMode.field_c; var4Lifetime3++) {
             StandardContentDialog.field_ab[var4Lifetime3] = var17.readUnsignedShort(17277);
@@ -240,7 +240,7 @@ final class IsaacRandom {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < DisplayMode.field_c; var4Lifetime5++) {
-            var5 = da.field_c[var4Lifetime5];
+            var5 = SpriteDecodeAndCanvasSupport.field_c[var4Lifetime5];
             var6 = StandardContentDialog.field_ab[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
@@ -296,7 +296,7 @@ final class IsaacRandom {
                 }
               }
             }
-            j.field_d[var4Lifetime5] = var10 != 0;
+            NoticeAndStartupArtwork.field_d[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -371,7 +371,7 @@ final class IsaacRandom {
     }
 
     static {
-        field_h = new na();
+        field_h = new FieldValidationState();
         field_e = 256;
     }
 }

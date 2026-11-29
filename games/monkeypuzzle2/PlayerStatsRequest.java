@@ -154,10 +154,10 @@ final class PlayerStatsRequest extends IntrusiveNode {
               param1 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (ei.field_b == null) {
-                ei.field_b = IntHashTable.field_e.createImage(304, 34);
+              if (PointerAndAppletSupport.field_b == null) {
+                PointerAndAppletSupport.field_b = IntHashTable.field_e.createImage(304, 34);
               }
-              var10 = ei.field_b.getGraphics();
+              var10 = PointerAndAppletSupport.field_b.getGraphics();
               var10.setColor(param1);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param2, 30);
@@ -167,7 +167,7 @@ final class PlayerStatsRequest extends IntrusiveNode {
               var10.setFont(HighscoreTableRequest.field_o);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(param0.length() * 6) + 304) / 2, 22);
-              var9.drawImage(ei.field_b, -152 + RasterBufferAndIntroSupport.field_b / 2, -18 + GuestPlayConfirmationForm.field_z / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(PointerAndAppletSupport.field_b, -152 + RasterBufferAndIntroSupport.field_b / 2, -18 + GuestPlayConfirmationForm.field_z / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
@@ -270,9 +270,9 @@ final class PlayerStatsRequest extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               WidgetAppearanceState.readPackedScoreRow((byte) 82, var15);
               if (var6_intLifetime1 != 0) {
-                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, BytePayloadRequest.field_i, 1000, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, EmailAndMembershipTextSupport.field_a, BytePayloadRequest.field_i, 1000, AccountRequestState.field_a);
               } else {
-                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, qd.field_a, BytePayloadRequest.field_i, param0 ^ -898, AccountRequestState.field_a);
+                GamePacketBuffer.appendRankingRow(HighscoreTableRequest.field_m, var6_intLifetime1, EmailAndMembershipTextSupport.field_a, BytePayloadRequest.field_i, param0 ^ -898, AccountRequestState.field_a);
               }
             }
             GamePacketBuffer.sortAndLimitRankingRows((byte) 115, var5);

@@ -26,12 +26,12 @@ final class DirectByteStorage extends ByteStorage {
     DirectByteStorage() {
     }
 
-    final static te a(byte param0, int param1) {
-        te[] var2;
+    final static QuickChatParameterType a(byte param0, int param1) {
+        QuickChatParameterType[] var2;
         int var3;
         int var4;
         int var5;
-        te[] var6;
+        QuickChatParameterType[] var6;
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         var6 = DraggableWidgetContainer.j(44);
         var2 = var6;

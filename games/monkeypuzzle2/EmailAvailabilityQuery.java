@@ -15,7 +15,7 @@ final class EmailAvailabilityQuery {
     }
 
     final static void queueTutorialHint(int param0, boolean param1) {
-        if (!qb.field_b ||
+        if (!SoundEffectsAndAccountTextSupport.field_b ||
           ConfirmedEmailAvailabilityValidator.field_o[param0] ||
           DequeCursor.field_b >= 0) {
           return;
@@ -61,7 +61,7 @@ final class EmailAvailabilityQuery {
           var7 = null;
           if (param3.indexOf('@') == -1) {
             var8 = (CharSequence) ((Object) param3);
-            var4_long = sd.encodeBase37AccountName(37, var8);
+            var4_long = AccountNameEncodingAndStartupState.encodeBase37AccountName(37, var8);
           } else {
             var7 = param3;
           }
