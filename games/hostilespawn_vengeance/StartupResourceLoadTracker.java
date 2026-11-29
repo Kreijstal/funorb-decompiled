@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja {
+final class StartupResourceLoadTracker {
     static int field_d;
     private int field_a;
     private int field_g;
@@ -13,17 +13,17 @@ final class ja {
     static int[] field_h;
     float field_f;
 
-    public static void a(int param0) {
+    public static void clearStartupLoadTrackerStatics(int param0) {
         field_e = (byte[][]) null;
         field_h = null;
         if (param0 == 26) {
           return;
         }
         MusicTrack var2 = (MusicTrack) null;
-        ja.a((byte) -91, (MusicTrack) null, false);
+        StartupResourceLoadTracker.clearTrackReferencesAndPlay((byte) -91, (MusicTrack) null, false);
     }
 
-    final static void a(byte param0, MusicTrack param1, boolean param2) {
+    final static void clearTrackReferencesAndPlay(byte param0, MusicTrack param1, boolean param2) {
         try {
           if (StatefulWidgetRenderer.field_w.field_p == param1) {
             StatefulWidgetRenderer.field_w.field_p = null;
@@ -31,14 +31,14 @@ final class ja {
           if (StatefulWidgetRenderer.field_w.field_u == param1) {
             StatefulWidgetRenderer.field_w.field_u = null;
           }
-          PasswordValidator.a(true, 256, param1);
+          PasswordValidator.playTrackAtVolume(true, 256, param1);
           int var3_int = -47 % ((param0 + 45) / 56);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ja.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean pollStartupResourcesLoaded(byte param0) {
         int var3;
         StartupProgressAndMeshMaterials var4;
         var3 = HostileSpawn.field_I ? 1 : 0;
@@ -48,24 +48,24 @@ final class ja {
         while (this.field_a > this.field_i) {
           var4 = this.field_j[this.field_i];
           if (!var4.field_a.ensureIndexLoaded(-15879)) {
-            this.a(0, 20467, var4);
+            this.updateStartupTaskProgress(0, 20467, var4);
             return false;
           }
           if (var4.field_f >= 0 &&
             !var4.field_a.tryLoadGroup(var4.field_f, (byte) 8)) {
-            this.a(var4.field_a.getGroupLoadPercent(-8102, var4.field_f), 20467, var4);
+            this.updateStartupTaskProgress(var4.field_a.getGroupLoadPercent(-8102, var4.field_f), 20467, var4);
             return false;
           }
           if (null != var4.field_c &&
             !var4.field_a.tryLoadGroupByName(-8088, var4.field_c)) {
-            this.a(var4.field_a.getGroupLoadPercentByName(-113, var4.field_c), 20467, var4);
+            this.updateStartupTaskProgress(var4.field_a.getGroupLoadPercentByName(-113, var4.field_c), 20467, var4);
             return false;
           }
           if (var4.field_f < 0 &&
             null == var4.field_c &&
             var4.field_g != null &&
             !var4.field_a.tryLoadAllGroups(0)) {
-            this.a(var4.field_a.getArchiveLoadPercent(0), 20467, var4);
+            this.updateStartupTaskProgress(var4.field_a.getArchiveLoadPercent(0), 20467, var4);
             return false;
           }
           this.field_i = this.field_i + 1;
@@ -73,7 +73,7 @@ final class ja {
         return true;
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean meetsPasswordContentRules(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
@@ -82,7 +82,7 @@ final class ja {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (MusicPatch.a(param0, param2 ^ -29205)) {
+          if (MusicPatch.containsNonAsciiAlphanumeric(param0, param2 ^ -29205)) {
             return false;
           }
           if (AxisScrollbar.hasUniformCharacters(param2 ^ 17032, param0)) {
@@ -127,7 +127,7 @@ final class ja {
         }
     }
 
-    private final void a(int param0, int param1, StartupProgressAndMeshMaterials param2) {
+    private final void updateStartupTaskProgress(int param0, int param1, StartupProgressAndMeshMaterials param2) {
         float var4_float = 0.0f;
         try {
           if (param1 != 20467) {
@@ -145,7 +145,7 @@ final class ja {
         }
     }
 
-    final static void a(WorldEntity param0, byte param1, GridPoint param2) {
+    final static void advanceTimedEnemySpawn(WorldEntity param0, byte param1, GridPoint param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -203,7 +203,7 @@ final class ja {
         return var3;
     }
 
-    private ja() throws Throwable {
+    private StartupResourceLoadTracker() throws Throwable {
         throw new Error();
     }
 

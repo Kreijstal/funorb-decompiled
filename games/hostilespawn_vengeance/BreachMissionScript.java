@@ -119,7 +119,7 @@ final class BreachMissionScript extends MissionScript {
                 AccountSessionSnapshot.field_a.field_c[var6 + AccountSessionSnapshot.field_a.field_d] = 4;
                 AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var6] = 4;
                 AccountSessionSnapshot.field_a.field_c[var6] = 4;
-                CrossfadingMidiPcmStream.a(0, 1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_g);
                 this.field_i[var3Lifetime1].field_l = 24 * var12.field_j.field_e - 100;
                 this.field_i[var3Lifetime1].field_d = var12.field_j.field_g * 24 - 98;
@@ -230,7 +230,7 @@ final class BreachMissionScript extends MissionScript {
         for (var2Lifetime1 = 0; var2Lifetime1 < 2; var2Lifetime1++) {
           this.field_i[var2Lifetime1] = new MissionTextPrompt(ra.field_f, 0, 0, 200, false);
         }
-        CrossfadingMidiPcmStream.a(9, 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
         this.field_o = false;
     }
@@ -245,7 +245,7 @@ final class BreachMissionScript extends MissionScript {
           return SocketArchiveNetworkClient.field_u;
         }
         if (var2 == 0) {
-          return q.field_a;
+          return ActiveMissionAndAudioState.field_a;
         }
         return null;
     }

@@ -96,10 +96,10 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
           try {
             var6 = new byte[param0];
             var2 = var6;
-            if (q.field_b != null) {
+            if (ActiveMissionAndAudioState.field_b != null) {
               try {
-                q.field_b.seek(0L, (byte) 117);
-                q.field_b.readFully(var6, (byte) -117);
+                ActiveMissionAndAudioState.field_b.seek(0L, (byte) 117);
+                ActiveMissionAndAudioState.field_b.readFully(var6, (byte) -117);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (0 == var2[var3_int]) {
                     continue;

@@ -35,7 +35,7 @@ final class uj extends IntrusiveNode {
         WhirlpoolHasher.field_d = null;
         TextInputField.field_X = null;
         ConfirmedEmailAvailabilityValidator.field_r = null;
-        ja.field_e = (byte[][]) null;
+        StartupResourceLoadTracker.field_e = (byte[][]) null;
         LabeledWidgetContainer.field_O = null;
         ScrollableMenuPane.field_Jb = null;
     }

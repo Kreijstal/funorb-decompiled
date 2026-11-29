@@ -34,7 +34,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_l.field_n, (byte) 120);
     }
 
-    final static void b(boolean param0) {
+    final static void drawSpawnSpatterEffects(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -64,7 +64,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               var6.field_i == 24)) {
               var7 = var6.field_i;
               if (var7 == 36) {
-                SpriteLoadingAndHighscoreSupport.a(var2, var3, 25, var6);
+                SpriteLoadingAndHighscoreSupport.drawFadingSpawnSpatter(var2, var3, 25, var6);
               }
             }
           }

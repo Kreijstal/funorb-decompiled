@@ -167,7 +167,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           throw new IllegalStateException();
         }
         EmailFormatValidator.field_r = true;
-        MidiPcmStream.b(false, -23960);
+        MidiPcmStream.openAccountLoginForm(false, -23960);
         fa.field_c = param0;
     }
 

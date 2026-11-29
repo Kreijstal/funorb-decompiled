@@ -173,11 +173,11 @@ final class NightmareMissionScript extends MissionScript {
             }
           }
           if (this.field_f == 0) {
-            r.field_a = 0;
+            MissionTrackAndProjectileSupport.field_a = 0;
             MenuWidget.field_D = 500;
             TickedSliderWidget.field_N = MenuWidget.field_D;
           } else {
-            r.field_a = 1;
+            MissionTrackAndProjectileSupport.field_a = 1;
             TextLineMetrics.field_d = TextLineMetrics.field_d - 7;
             TickedSliderWidget.field_N = 150;
           }
@@ -270,7 +270,7 @@ final class NightmareMissionScript extends MissionScript {
           break;
         }
         this.field_d = new MissionTextPrompt(MembershipExpansionPanel.field_k, 0, 0);
-        CrossfadingMidiPcmStream.a(param0, param0 ^ 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(param0, param0 ^ 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_o);
         return;
     }

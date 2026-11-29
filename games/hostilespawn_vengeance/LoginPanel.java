@@ -42,7 +42,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (IsaacGenerator.b((byte) -86) ||
           !(this.field_O.field_n.length() <= 0) &&
           !(this.field_L.field_n.length() <= 0)) {
-          r.a(this.field_O.field_n, this.field_L.field_n, -125);
+          MissionTrackAndProjectileSupport.showAccountNotice(this.field_O.field_n, this.field_L.field_n, -125);
         }
         var2 = -47 / ((29 - param0) / 34);
     }

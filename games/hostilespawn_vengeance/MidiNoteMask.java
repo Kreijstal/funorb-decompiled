@@ -124,8 +124,8 @@ final class MidiNoteMask extends IntrusiveNode {
           QuickChatPhraseArchive.collectNearbyPickups(param3, param8, param6, param4 - 5176, param9, param5);
           ConfirmedEmailAvailabilityValidator.a((byte) 61, EmailAvailabilityRequest.field_d);
           ConfirmedEmailAvailabilityValidator.a(param3, param6, param0, param5, 0);
-          if (null != q.field_g) {
-            q.field_g.updateMission(-1);
+          if (null != ActiveMissionAndAudioState.field_g) {
+            ActiveMissionAndAudioState.field_g.updateMission(-1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -199,7 +199,7 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e[incrementValue$4] = new MissionTextPrompt(ki.field_a, 822, 1229, 225, 4, true);
           incrementValue$5 = var1;
           var1++;
-          vg.field_e[incrementValue$5] = new MissionTextPrompt(sj.field_d, 1264, 1109, 220, 5, true);
+          vg.field_e[incrementValue$5] = new MissionTextPrompt(AccountHandshakeAndMissionMusic.field_d, 1264, 1109, 220, 5, true);
           incrementValue$6 = var1;
           var1++;
           vg.field_e[incrementValue$6] = new MissionTextPrompt(AlphaWidgetContainer.field_E, 1352, 500, 180, 10, true);
@@ -217,7 +217,7 @@ final class MidiNoteMask extends IntrusiveNode {
           vg.field_e[incrementValue$10] = new MissionTextPrompt(rf.field_q, 2210, 850, 160, 13, true);
           incrementValue$11 = var1;
           var1++;
-          vg.field_e[incrementValue$11] = new MissionTextPrompt(cl.field_k, 2210, 850, 160, 14, true);
+          vg.field_e[incrementValue$11] = new MissionTextPrompt(PendingServerRequest.field_k, 2210, 850, 160, 14, true);
           vg.field_e[-1 + var1].field_h = Math.max(vg.field_e[var1 - 1].field_h, vg.field_e[var1 - 2].field_h);
         } else if (0 == FieldValidationStatus.field_c &&
           MissionSelectionAndResourceAccess.field_c == 1) {

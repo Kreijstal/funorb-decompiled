@@ -23,7 +23,7 @@ final class IntHashTable {
     }
 
     final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], ja.field_e[param0], WhirlpoolHasher.field_d);
+        IndexedSprite var1 = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], StartupResourceLoadTracker.field_e[param0], WhirlpoolHasher.field_d);
         uj.d(param0 ^ -43);
         return var1;
     }

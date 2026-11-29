@@ -25,8 +25,8 @@ final class mf {
               param1 != 2) {
               return;
             }
-            if (q.field_g != null) {
-              q.field_g.onMissionEnded(0);
+            if (ActiveMissionAndAudioState.field_g != null) {
+              ActiveMissionAndAudioState.field_g.onMissionEnded(0);
             }
             regionExit1: {
               if (FieldValidationStatus.field_c == 0 &&

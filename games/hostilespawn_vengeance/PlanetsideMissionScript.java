@@ -44,7 +44,7 @@ final class PlanetsideMissionScript extends MissionScript {
         this.field_h.field_l = -24 + 24 * this.field_f.field_e;
         this.field_h.field_a = 1;
         this.field_h.field_d = 24 * this.field_f.field_g - 120;
-        CrossfadingMidiPcmStream.a(0, 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
         if (6 <= AccountSessionSnapshot.field_a.field_v.length) {
           LabeledWidgetContainer.field_E.setCoordinates(AccountSessionSnapshot.field_a.field_v[4], 8360, AccountSessionSnapshot.field_a.field_v[5]);
         }

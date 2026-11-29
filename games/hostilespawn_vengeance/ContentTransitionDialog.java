@@ -96,7 +96,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           dupTemp$1 = hn.correctedCurrentTimeMillis((byte) 80);
           GamePacketDiagnostics.field_h = dupTemp$1;
-          bb.field_c = dupTemp$1;
+          MissionMusicAndPacketState.field_c = dupTemp$1;
           if (oa.field_l.status != 1) {
             rc.field_a = ArchiveSourceManager.field_c;
           } else {

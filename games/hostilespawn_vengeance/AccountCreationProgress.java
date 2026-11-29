@@ -7,17 +7,17 @@ final class AccountCreationProgress {
     final static int pollAccountCreationProgress(int param0) {
         if (param0 != 0) {
           field_a = (String) null;
-          sj.field_a.pollArchiveSources(param0 ^ -11);
+          AccountHandshakeAndMissionMusic.field_a.pollArchiveSources(param0 ^ -11);
           if (EditableTextField.field_N.pollNetwork(-95)) {
             return 0;
           }
-          return sj.a(true);
+          return AccountHandshakeAndMissionMusic.pollAccountSocketHandshake(true);
         }
-        sj.field_a.pollArchiveSources(param0 ^ -11);
+        AccountHandshakeAndMissionMusic.field_a.pollArchiveSources(param0 ^ -11);
         if (EditableTextField.field_N.pollNetwork(-95)) {
           return 0;
         }
-        return sj.a(true);
+        return AccountHandshakeAndMissionMusic.pollAccountSocketHandshake(true);
     }
 
     public static void clearStaticReferences(byte param0) {

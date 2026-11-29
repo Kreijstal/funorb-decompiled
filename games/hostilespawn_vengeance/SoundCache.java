@@ -330,7 +330,7 @@ final class SoundCache {
                   LabeledWidgetContainer.field_E.field_g <= var12 &&
                   LabeledWidgetContainer.field_E.field_e + 2 >= var11 &&
                   var12 <= 2 + LabeledWidgetContainer.field_E.field_g) {
-                  CrossfadingMidiPcmStream.a(9, 1);
+                  CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, 1);
                 } else {
                   if ((StatefulWidgetRenderer.field_t == 0 &&
                     var11 >= LabeledWidgetContainer.field_E.field_e &&
@@ -379,7 +379,7 @@ final class SoundCache {
                 }
                 if (var13 < 10 &&
                   var14 < 10) {
-                  CrossfadingMidiPcmStream.a(6, 1);
+                  CrossfadingMidiPcmStream.selectObjectiveWaypoint(6, 1);
                 }
               }
               if (RasterAndMixerState.field_g <= 0) {
@@ -497,22 +497,22 @@ final class SoundCache {
                 StartupCanvasAndEntityShadows.drawEntityShadows((byte) -118);
               }
             } else {
-              AmbientSoundLoop.a((byte) -122);
+              AmbientSoundLoop.drawEntityShadows((byte) -122);
             }
             vf.a(var1_int, var2, var11Lifetime1, 28, var12Lifetime1, var14Lifetime1, var13Lifetime1);
             NanoFrameTimer.drawSceneryLayer(var4, 0, 1, var3);
             SocketArchiveNetworkClient.drawAnimatedScenery(-15587, var1_int);
             ByteStorage.a(11178);
             PcmResampler.a(var1_int, 3);
-            TextFieldValidator.b(false);
+            TextFieldValidator.drawSpawnSpatterEffects(false);
             TileLightingAndSpriteDecoding.drawTerrainLighting(var11Lifetime1, 18, var12Lifetime1, var13Lifetime1, var14Lifetime1, var1_int, var2);
             DelayedPacket.d(-114);
             if (null != LogoMesh.field_I) {
               MissionMap.field_A.drawCentred(LogoMesh.field_I, lh.field_a, -8 + SpriteBase.field_d, 16772608, 0);
             }
             BridgeMissionScript.drawContextualGameplayPrompts(-125);
-            decompiledFrameRemainder0 = (null == q.field_g ||
-              q.field_g.drawMarkersAndAllowDefaultOverlay(96));
+            decompiledFrameRemainder0 = (null == ActiveMissionAndAudioState.field_g ||
+              ActiveMissionAndAudioState.field_g.drawMarkersAndAllowDefaultOverlay(96));
             if (decompiledFrameRemainder0) {
               if (ModalDialog.field_L <= 1) {
                 stackIn_140_0 = (ModalDialog.field_L == -1) ? 1 : 0;
@@ -602,10 +602,10 @@ final class SoundCache {
           if (param0 != -6) {
             SoundCache.drawGameplayFrame(false);
           }
-          if (null != q.field_b) {
+          if (null != ActiveMissionAndAudioState.field_b) {
             try {
-              q.field_b.seek(0L, (byte) 109);
-              q.field_b.write(24, AsyncUrlDownload.field_g.field_i, AsyncUrlDownload.field_g.field_n, (byte) 60);
+              ActiveMissionAndAudioState.field_b.seek(0L, (byte) 109);
+              ActiveMissionAndAudioState.field_b.write(24, AsyncUrlDownload.field_g.field_i, AsyncUrlDownload.field_g.field_n, (byte) 60);
             } catch (Exception exception) {
             }
           }

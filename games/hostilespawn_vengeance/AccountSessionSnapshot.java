@@ -351,7 +351,7 @@ final class AccountSessionSnapshot {
         this.field_r = PositionalAmbientSoundLoop.field_o;
         this.field_s = DirectByteStorage.field_f;
         this.field_f = lb.field_b;
-        this.field_k = ja.field_c;
+        this.field_k = StartupResourceLoadTracker.field_c;
         this.field_i = KeyboardInput.field_c;
         this.field_d = TextLineMetrics.field_c;
         this.field_e = TileLightingAndSpriteDecoding.field_e;

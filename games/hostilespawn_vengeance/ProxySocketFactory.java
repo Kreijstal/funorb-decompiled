@@ -294,7 +294,7 @@ final class ProxySocketFactory extends SocketFactory {
                 }
                 if (param5) {
                   DualLinkNode.field_m[var23Lifetime2] = var27Lifetime1 >> SocketArchiveNetworkClient.field_w;
-                  sj.field_f[var23Lifetime2] = var28Lifetime1 >> SocketArchiveNetworkClient.field_w;
+                  AccountHandshakeAndMissionMusic.field_f[var23Lifetime2] = var28Lifetime1 >> SocketArchiveNetworkClient.field_w;
                   EmailAvailabilityRequest.field_c[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -406,7 +406,7 @@ final class ProxySocketFactory extends SocketFactory {
         RuntimeException var4 = null;
         try {
           if (param1.field_e >= 0) {
-            sj.field_e.a(true, 128, (int)param1.field_c, param0, param3);
+            AccountHandshakeAndMissionMusic.field_e.a(true, 128, (int)param1.field_c, param0, param3);
           }
           if (param2 > -86) {
             ProxySocketFactory.projectMeshAndQueueFaces((int[]) null, (int[]) null, 87, true, (LogoMesh) null, true, true);

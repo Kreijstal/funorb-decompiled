@@ -97,7 +97,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void readSessionCookieUpdate(int param0) {
-        String var2 = bb.readIncomingPacketString((byte) 99);
+        String var2 = MissionMusicAndPacketState.readIncomingPacketString((byte) 99);
         if (param0 != -1431) {
           field_y = 69L;
         }
@@ -114,7 +114,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ReflectionCheckPacketReader.field_d) {
           return -1;
         }
-        int var2 = BoundedRandomAccessFile.a(true, this.field_A, this.field_r, -109, SpriteGeometry.d(750938499), q.c(-1));
+        int var2 = BoundedRandomAccessFile.a(true, this.field_A, this.field_r, -109, SpriteGeometry.d(750938499), ActiveMissionAndAudioState.getActiveAccountIdentifier(-1));
         if (-1 == var2) {
           return -1;
         }
@@ -172,7 +172,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = -1 + PendingScoreSubmission.field_q;
         byte[] var5 = new byte[var4];
         AsyncUrlDownload.field_g.readCipheredBytes(0, var4, var5, (byte) 82);
-        ArchiveIndex.a(BufferedRandomAccessFile.c(-1), PcmResampler.a(125, var5), (byte) -97, var3 != 0);
+        ArchiveIndex.a(BufferedRandomAccessFile.c(-1), PcmResampler.decodeCp1252Bytes(125, var5), (byte) -97, var3 != 0);
     }
 
     private final void readAppletParameters(int param0, String param1, int param2, int param3, byte param4) {
@@ -299,7 +299,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = VerticalScrollbar.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
+            var5_intLifetime1 = VerticalScrollbar.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), ActiveMissionAndAudioState.getActiveAccountIdentifier(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
             if (var5_intLifetime1 != -1) {
               WidgetStyleLayer.showAccountCreationResult(26991, km.field_x, ea.field_a, var5_intLifetime1);
               km.field_x = null;
@@ -310,12 +310,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (DraggableWidgetContainer.field_H != -1 &&
               DraggableWidgetContainer.field_H != 0) {
               DraggableWidgetContainer.field_H = -1;
-              NanoFrameTimer.c(true);
+              NanoFrameTimer.resetAccountConnectionRetries(true);
             }
             if (param0) {
               ReflectionCheckPacketReader.field_d = false;
             } else {
-              var5_intLifetime2 = BoundedRandomAccessFile.a(false, this.field_A, this.field_r, -124, SpriteGeometry.d(750938499), q.c(-1));
+              var5_intLifetime2 = BoundedRandomAccessFile.a(false, this.field_A, this.field_r, -124, SpriteGeometry.d(750938499), ActiveMissionAndAudioState.getActiveAccountIdentifier(-1));
               if (var5_intLifetime2 != -1) {
                 if (0 != var5_intLifetime2) {
                   TextIdentifierCredentials.a(var5_intLifetime2, km.field_x, (byte) 51);
@@ -444,7 +444,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             return;
           }
           if (var3 == 1) {
-            TriangleRasterizer.b(-4309);
+            TriangleRasterizer.readPendingRequestAcknowledgement(-4309);
           } else {
             if (var3 != 2) {
               if (var3 == 3) {
@@ -538,13 +538,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = HostileSpawn.field_I ? 1 : 0;
-        if (ie.field_c != null) {
+        if (ViewportSizingState.field_c != null) {
           if (null == ImageProducerRasterBuffer.field_q) {
             var6 = SpriteLoadingAndHighscoreSupport.getAppletContainer((byte) -31);
             var4 = var6.getSize();
-            ie.field_c.setRequestedSize(var4.height, 1, var4.width);
+            ViewportSizingState.field_c.setRequestedSize(var4.height, 1, var4.width);
           }
-          ie.field_c.updateViewport(true);
+          ViewportSizingState.field_c.updateViewport(true);
         }
         RasterAndKeyboardOperations.publishKeyboardState(-113);
         GameAppletShell.b(false);
@@ -640,7 +640,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (DraggableWidgetContainer.field_H != -1 &&
             DraggableWidgetContainer.field_H != 0) {
             DraggableWidgetContainer.field_H = -1;
-            NanoFrameTimer.c(true);
+            NanoFrameTimer.resetAccountConnectionRetries(true);
           }
         }
         if (DraggableWidgetContainer.field_H == 0 &&
@@ -733,7 +733,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (AxisScrollbar.field_Kb == 13) {
           var3Lifetime2 = 1;
           if (BridgeMissionScript.field_i != null) {
-            stackIn_136_0 = (!BridgeMissionScript.field_i.a((byte) -52)) ? 0 : 1;
+            stackIn_136_0 = (!BridgeMissionScript.field_i.pollStartupResourcesLoaded((byte) -52)) ? 0 : 1;
             var3Lifetime2 = stackIn_136_0;
             StartupProgressAndMeshMaterials.setStartupProgress(20, BridgeMissionScript.field_i.field_b, BridgeMissionScript.field_i.field_f);
           }

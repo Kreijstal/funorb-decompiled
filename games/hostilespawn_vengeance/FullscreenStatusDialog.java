@@ -13,15 +13,15 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     final static void b(int param0, int param1) {
         int var3 = 0;
         byte[] var4 = null;
-        cl var5 = null;
+        PendingServerRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = (cl) (ne.field_q.beginForward(-101));
+          var5 = (PendingServerRequest) (ne.field_q.beginForward(-101));
           while (var5 != null) {
             DualLinkNode.a(var5, param0, 10);
-            var5 = (cl) (ne.field_q.nextForward(12684));
+            var5 = (PendingServerRequest) (ne.field_q.nextForward(12684));
           }
           if (param1 >= -82) {
             var4 = (byte[]) null;
@@ -135,7 +135,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var18.field_i = param1.length - 2;
           AsyncUrlDownload.field_c = var18.readUnsignedShort(8);
           vh.field_a = new byte[AsyncUrlDownload.field_c][];
-          ja.field_e = new byte[AsyncUrlDownload.field_c][];
+          StartupResourceLoadTracker.field_e = new byte[AsyncUrlDownload.field_c][];
           ScrollableMenuPane.field_Jb = new int[AsyncUrlDownload.field_c];
           ConfirmedEmailAvailabilityValidator.field_r = new int[AsyncUrlDownload.field_c];
           TextInputField.field_X = new int[AsyncUrlDownload.field_c];
@@ -177,7 +177,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var21 = new byte[var7];
             var19 = var21;
             var8 = var19;
-            ja.field_e[var4Lifetime5] = var21;
+            StartupResourceLoadTracker.field_e[var4Lifetime5] = var21;
             var22 = new byte[var7];
             var20 = var22;
             var9 = var20;
@@ -357,7 +357,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               this.field_x = this.field_x + 10;
               var3 = StatefulWidgetRenderer.field_y;
-              if (CrossfadingMidiPcmStream.a((byte) -114)) {
+              if (CrossfadingMidiPcmStream.canAdaptViewportSize((byte) -114)) {
                 this.field_x = this.field_x + 20;
                 var3 = ByteStorage.field_b;
               }

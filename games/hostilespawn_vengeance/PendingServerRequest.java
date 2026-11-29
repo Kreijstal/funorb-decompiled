@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl extends IntrusiveNode {
+final class PendingServerRequest extends IntrusiveNode {
     static RgbSprite field_j;
     static String field_h;
     static MusicTrack field_o;
@@ -22,7 +22,7 @@ final class cl extends IntrusiveNode {
         field_k = null;
     }
 
-    private cl() throws Throwable {
+    private PendingServerRequest() throws Throwable {
         throw new Error();
     }
 

@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r {
+final class MissionTrackAndProjectileSupport {
     static RgbSprite field_c;
     static RgbSprite field_b;
     static int field_a;
     static int[] field_d;
     static RgbSprite field_e;
 
-    final static void a(int param0, int param1, MusicTrack param2, int param3, boolean param4) {
+    final static void switchMissionTrack(int param0, int param1, MusicTrack param2, int param3, boolean param4) {
         try {
           if (param1 != 14654) {
             MusicTrack var6 = (MusicTrack) null;
-            r.a(-25, -74, (MusicTrack) null, -65, false);
+            MissionTrackAndProjectileSupport.switchMissionTrack(-25, -74, (MusicTrack) null, -65, false);
           }
           StatefulWidgetRenderer.field_w.switchTrack(param0, (byte) -4, !param4 ? true : false, param3, param2, 1000000);
         } catch (RuntimeException runtimeException) {
@@ -20,7 +20,7 @@ final class r {
         }
     }
 
-    final static void a(int param0, int param1, WorldObject param2, int param3, WorldEntity param4) {
+    final static void initializePlayerProjectile(int param0, int param1, WorldObject param2, int param3, WorldEntity param4) {
         int stackIn_24_0 = 0;
         int stackIn_27_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -148,11 +148,11 @@ final class r {
         }
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void showAccountNotice(String param0, String param1, int param2) {
         try {
           if (param2 >= -20) {
             MusicTrack var4 = (MusicTrack) null;
-            r.a(60, -88, (MusicTrack) null, 75, false);
+            MissionTrackAndProjectileSupport.switchMissionTrack(60, -88, (MusicTrack) null, 75, false);
           }
           PendingIntegerArrayRequest.setAccountNoticeAndShow((byte) 115, false, param1, param0);
         } catch (RuntimeException runtimeException) {

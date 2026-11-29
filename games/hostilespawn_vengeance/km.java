@@ -111,7 +111,7 @@ final class km extends PanelTextWidgetRenderer {
             int[] var5 = (int[]) null;
             km.a((byte) -37, 35, -17, (int[]) null, 25, -125, (byte) 42, 124, 121, 123, 63);
           }
-          AmbientSoundLoop.a((byte) 80, true);
+          AmbientSoundLoop.drawModalDialogLayers((byte) 80, true);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "km.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

@@ -75,8 +75,8 @@ final class lc {
               }
             }
             if (decompiledFrameCompleted0) {
-              if (q.field_g != null) {
-                q.field_g.onSecurityConsoleActivated(-45, param0);
+              if (ActiveMissionAndAudioState.field_g != null) {
+                ActiveMissionAndAudioState.field_g.onSecurityConsoleActivated(-45, param0);
               }
               stackIn_45_0 = 100;
             }

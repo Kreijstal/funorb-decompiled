@@ -51,7 +51,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         try {
           if (FieldValidationStatus.field_c == 1 &&
             3 == MissionSelectionAndResourceAccess.field_c &&
-            0 == r.field_a) {
+            0 == MissionTrackAndProjectileSupport.field_a) {
             return;
           }
           var15 = 0;

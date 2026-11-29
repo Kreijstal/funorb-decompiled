@@ -352,7 +352,7 @@ final class PcmResampler {
                       }
                     }
                   } else {
-                    if (0 == r.field_a &&
+                    if (0 == MissionTrackAndProjectileSupport.field_a &&
                       var8.field_F > 250) {
                       AccountSessionSnapshot.field_a.field_c[var9] = 3;
                     }
@@ -416,7 +416,7 @@ final class PcmResampler {
         return param0;
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

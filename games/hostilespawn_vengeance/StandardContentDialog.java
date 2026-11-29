@@ -148,7 +148,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           StartupCanvasAndEntityShadows.field_a = ReflectionCheckRequest.field_u;
           ReflectionCheckRequest.field_u = 0;
           TormentMissionScript.field_n.setAsRasterTarget((byte) -20);
-          r.field_a = 1;
+          MissionTrackAndProjectileSupport.field_a = 1;
           ProxySocketFactory.field_j = 0;
           if (FieldValidationStatus.field_c == 0 &&
             MissionSelectionAndResourceAccess.field_c == 0) {
@@ -237,47 +237,47 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (FieldValidationStatus.field_c == 0) {
             if (MissionSelectionAndResourceAccess.field_c != 3) {
               if (MissionSelectionAndResourceAccess.field_c == 4) {
-                CrossfadingMidiPcmStream.a(1, 1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(1, 1);
               } else {
                 if (5 != MissionSelectionAndResourceAccess.field_c) {
                   if (MissionSelectionAndResourceAccess.field_c != 6) {
                     if (MissionSelectionAndResourceAccess.field_c == 7) {
-                      CrossfadingMidiPcmStream.a(2, 1);
-                      r.field_a = 2;
+                      CrossfadingMidiPcmStream.selectObjectiveWaypoint(2, 1);
+                      MissionTrackAndProjectileSupport.field_a = 2;
                     } else {
                       if (MissionSelectionAndResourceAccess.field_c == 8) {
-                        CrossfadingMidiPcmStream.a(3, 1);
-                        r.field_a = 2;
+                        CrossfadingMidiPcmStream.selectObjectiveWaypoint(3, 1);
+                        MissionTrackAndProjectileSupport.field_a = 2;
                       } else {
                         if (9 == MissionSelectionAndResourceAccess.field_c) {
-                          CrossfadingMidiPcmStream.a(0, 1);
-                          r.field_a = 0;
+                          CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
+                          MissionTrackAndProjectileSupport.field_a = 0;
                         } else {
                           if (MissionSelectionAndResourceAccess.field_c == 0) {
-                            CrossfadingMidiPcmStream.a(4, 1);
+                            CrossfadingMidiPcmStream.selectObjectiveWaypoint(4, 1);
                           } else {
                             if (MissionSelectionAndResourceAccess.field_c != 1) {
                               if (MissionSelectionAndResourceAccess.field_c == 2) {
-                                CrossfadingMidiPcmStream.a(1, 1);
+                                CrossfadingMidiPcmStream.selectObjectiveWaypoint(1, 1);
                               } else {
-                                CrossfadingMidiPcmStream.a(0, 1);
+                                CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                               }
                             } else {
-                              CrossfadingMidiPcmStream.a(10, 1);
+                              CrossfadingMidiPcmStream.selectObjectiveWaypoint(10, 1);
                             }
                           }
                         }
                       }
                     }
                   } else {
-                    CrossfadingMidiPcmStream.a(0, 1);
+                    CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                   }
                 } else {
-                  CrossfadingMidiPcmStream.a(0, 1);
+                  CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 }
               }
             } else {
-              CrossfadingMidiPcmStream.a(0, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             }
           }
           uj.field_p.field_g = (int)(24.0 * (TextHotspotBounds.field_m[0].field_l.field_a + (double)TextHotspotBounds.field_m[0].field_j.field_g) - 240.0);
@@ -312,7 +312,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var9Lifetime1++;
           }
-          q.field_g = null;
+          ActiveMissionAndAudioState.field_g = null;
           GameMenuController.field_l = true;
           if (FieldValidationStatus.field_c == 1 &&
             MissionSelectionAndResourceAccess.field_c != -1) {
@@ -320,46 +320,46 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if (var9Lifetime2 != 0) {
               if (1 != var9Lifetime2) {
                 if (2 == var9Lifetime2) {
-                  q.field_g = (MissionScript) ((Object) new BreachMissionScript());
+                  ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new BreachMissionScript());
                 } else {
                   if (var9Lifetime2 == 3) {
-                    q.field_g = (MissionScript) ((Object) new InfestStationMissionScript());
+                    ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new InfestStationMissionScript());
                   } else {
                     if (4 != var9Lifetime2) {
                       if (var9Lifetime2 != 5) {
                         if (var9Lifetime2 != 6) {
                           if (var9Lifetime2 == 7) {
-                            q.field_g = (MissionScript) ((Object) new TormentMissionScript());
+                            ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new TormentMissionScript());
                           } else {
                             if (8 != var9Lifetime2) {
                               if (var9Lifetime2 == 9) {
-                                q.field_g = (MissionScript) ((Object) new HostileRevenantMissionScript());
+                                ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new HostileRevenantMissionScript());
                               }
                             } else {
-                              q.field_g = (MissionScript) ((Object) new PlanetsideMissionScript());
+                              ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new PlanetsideMissionScript());
                             }
                           }
                         } else {
-                          q.field_g = (MissionScript) ((Object) new InvasionMissionScript());
+                          ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new InvasionMissionScript());
                         }
                       } else {
-                        q.field_g = (MissionScript) ((Object) new NightmareMissionScript());
+                        ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new NightmareMissionScript());
                       }
                     } else {
-                      q.field_g = (MissionScript) ((Object) new BridgeMissionScript());
+                      ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new BridgeMissionScript());
                     }
                   }
                 }
               } else {
-                q.field_g = (MissionScript) ((Object) new LockdownMissionScript());
+                ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new LockdownMissionScript());
               }
             } else {
-              q.field_g = (MissionScript) ((Object) new MedicalMissionScript());
+              ActiveMissionAndAudioState.field_g = (MissionScript) ((Object) new MedicalMissionScript());
             }
           }
           MidiNoteMask.initializeMissionPrompts(-102);
-          if (q.field_g != null) {
-            q.field_g.initializeMission(0);
+          if (ActiveMissionAndAudioState.field_g != null) {
+            ActiveMissionAndAudioState.field_g.initializeMission(0);
           }
           RichTextLayout.field_s.fadeToDefaultPreset(500, 8000);
           wh.field_f = true;

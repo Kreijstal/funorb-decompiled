@@ -24,7 +24,7 @@ final class StartupStatusAndCursorSupport {
           return LogoMeshMaterial.field_j;
         }
         if (!im.field_c.ensureIndexLoaded(-15879)) {
-          return cl.field_h;
+          return PendingServerRequest.field_h;
         }
         if (!im.field_c.tryLoadGroupByName(-8088, "commonui")) {
           return WeightedCacheEntry.field_r + " - " + im.field_c.getGroupLoadPercentByName(123, "commonui") + "%";

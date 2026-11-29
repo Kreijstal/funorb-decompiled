@@ -119,16 +119,16 @@ final class TickedSliderWidget extends InteractiveWidget {
         ImageProducerRasterBuffer.field_q.exitFullscreen(true, GamePacketDiagnostics.field_b);
         if (param0 < -84) {
           ImageProducerRasterBuffer.field_q = null;
-          if (ie.field_c != null) {
-            ie.field_c.restoreWindowedSize(73);
+          if (ViewportSizingState.field_c != null) {
+            ViewportSizingState.field_c.restoreWindowedSize(73);
           }
           GameAppletShell.field_h.requestFocus();
           return;
         }
         TickedSliderWidget.clearDeclaredStaticReferences((byte) -36);
         ImageProducerRasterBuffer.field_q = null;
-        if (ie.field_c != null) {
-          ie.field_c.restoreWindowedSize(73);
+        if (ViewportSizingState.field_c != null) {
+          ViewportSizingState.field_c.restoreWindowedSize(73);
         }
         GameAppletShell.field_h.requestFocus();
     }

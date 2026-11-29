@@ -175,42 +175,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
             }
             return;
           }
-          if (q.field_f == null) {
-            q.field_f = new RgbSprite(this.field_s, this.field_x);
-            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+          if (ActiveMissionAndAudioState.field_f == null) {
+            ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+            RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
             RasterAndMixerState.popRasterState(false);
-            q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+            ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
-          if (this.field_s > q.field_f.field_z) {
-            q.field_f = new RgbSprite(this.field_s, this.field_x);
-            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+          if (this.field_s > ActiveMissionAndAudioState.field_f.field_z) {
+            ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+            RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
             RasterAndMixerState.popRasterState(false);
-            q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+            ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
-          if (q.field_f.field_A < this.field_x) {
-            q.field_f = new RgbSprite(this.field_s, this.field_x);
-            RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+          if (ActiveMissionAndAudioState.field_f.field_A < this.field_x) {
+            ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+            RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, -238948511, 0);
             super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
             RasterAndMixerState.popRasterState(false);
-            q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+            ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
             return;
           }
-          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+          RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
           RasterAndMixerState.popRasterState(false);
-          q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+          ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
         if (0 == this.field_I) {
@@ -224,42 +224,42 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           return;
         }
-        if (q.field_f == null) {
-          q.field_f = new RgbSprite(this.field_s, this.field_x);
-          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+        if (ActiveMissionAndAudioState.field_f == null) {
+          ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+          RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
           RasterAndMixerState.popRasterState(false);
-          q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+          ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
-        if (this.field_s > q.field_f.field_z) {
-          q.field_f = new RgbSprite(this.field_s, this.field_x);
-          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+        if (this.field_s > ActiveMissionAndAudioState.field_f.field_z) {
+          ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+          RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
           RasterAndMixerState.popRasterState(false);
-          q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+          ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
-        if (q.field_f.field_A < this.field_x) {
-          q.field_f = new RgbSprite(this.field_s, this.field_x);
-          RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+        if (ActiveMissionAndAudioState.field_f.field_A < this.field_x) {
+          ActiveMissionAndAudioState.field_f = new RgbSprite(this.field_s, this.field_x);
+          RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -238948511, 0);
           super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
           RasterAndMixerState.popRasterState(false);
-          q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+          ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
           return;
         }
-        RasterAndKeyboardOperations.pushSpriteRaster(q.field_f, -119);
+        RasterAndKeyboardOperations.pushSpriteRaster(ActiveMissionAndAudioState.field_f, -119);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, -238948511, 0);
         super.drawWidget(-this.field_m - param0, -this.field_v - param1, (byte) 47, param3);
         RasterAndMixerState.popRasterState(false);
-        q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
+        ActiveMissionAndAudioState.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
     }
 
     final static void requestLoginAfterRegistration(byte param0) {

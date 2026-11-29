@@ -139,7 +139,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             var8Lifetime1 = ResizableModalDialog.a(stackIn_37_0, stackIn_38_1, var7);
             var9Lifetime1 = wk.field_c - (var8Lifetime1 >> 1);
             if (var5 >= 0) {
-              var1_int = var1_int + cl.field_l;
+              var1_int = var1_int + PendingServerRequest.field_l;
               if (NameSuggestionsPanel.field_F.field_f == var5) {
                 stackIn_43_0 = ValidationStatusWidget.field_N;
               } else {
@@ -156,7 +156,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               var1_int = var1_int + MouseWheelInput.field_d;
             } else {
               WidgetTheme.field_c.drawString(var7, var9Lifetime1, PanelTextWidgetRenderer.field_s + var1_int, var6, -1);
-              var1_int = var1_int + (RasterAndMixerState.field_d + ProxyAuthenticationRequiredException.field_b + cl.field_l);
+              var1_int = var1_int + (RasterAndMixerState.field_d + ProxyAuthenticationRequiredException.field_b + PendingServerRequest.field_l);
             }
           }
           return;

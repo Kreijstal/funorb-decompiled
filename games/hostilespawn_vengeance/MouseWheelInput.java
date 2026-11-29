@@ -75,7 +75,7 @@ abstract class MouseWheelInput {
             QuickChatPhraseDefinition.field_t.freezeNormalProgressAnimation((byte) -79);
           }
           if (param0 == -43) {
-            AudioPresetFader.a((byte) 115);
+            AudioPresetFader.resetTooltipState((byte) 115);
             return;
           }
           return;
@@ -84,7 +84,7 @@ abstract class MouseWheelInput {
           QuickChatPhraseDefinition.field_t.freezeNormalProgressAnimation((byte) -79);
         }
         if (param0 == -43) {
-          AudioPresetFader.a((byte) 115);
+          AudioPresetFader.resetTooltipState((byte) 115);
           return;
         }
     }

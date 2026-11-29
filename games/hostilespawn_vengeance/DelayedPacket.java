@@ -320,7 +320,7 @@ final class DelayedPacket extends IntrusiveNode {
                         if (3 == StatefulWidgetRenderer.field_t &&
                           param9.field_i == 8 &&
                           0 == FieldValidationStatus.field_c) {
-                          CrossfadingMidiPcmStream.a(0, 1);
+                          CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                         }
                         if (param9.field_i == 23) {
                           AccountServiceResult.a(16, param9);

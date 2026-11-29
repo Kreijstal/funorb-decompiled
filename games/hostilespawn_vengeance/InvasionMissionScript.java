@@ -83,7 +83,7 @@ final class InvasionMissionScript extends MissionScript {
               ImageProducerRasterBuffer.field_p = ImageProducerRasterBuffer.field_p + 1;
               if (this.field_m + ImageProducerRasterBuffer.field_p >= 3 &&
                 15 == StatefulWidgetRenderer.field_t) {
-                CrossfadingMidiPcmStream.a(16, 1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(16, 1);
                 LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
                 var5 = this.field_x[var4];
                 this.field_o.field_a = 1;
@@ -294,7 +294,7 @@ final class InvasionMissionScript extends MissionScript {
           ImageProducerRasterBuffer.field_p = ImageProducerRasterBuffer.field_p - 1;
           this.field_t[this.field_n] = true;
           if (this.field_m == 3) {
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_f);
             var4_ref_oc = this.field_k[this.field_n];
             this.field_r.field_a = 1;
@@ -408,7 +408,7 @@ final class InvasionMissionScript extends MissionScript {
         this.field_o = new MissionTextPrompt(CrossfadingMidiPcmStream.field_E, 0, 0, 200);
         this.field_r = new MissionTextPrompt(ea.field_b, param0, 0, 200);
         this.field_l = false;
-        CrossfadingMidiPcmStream.a(15, 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(15, 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
         return;
     }

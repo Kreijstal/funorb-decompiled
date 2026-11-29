@@ -41,7 +41,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = DelayedPacket.field_k;
             return stackIn_6_0;
           }
-          if (MusicPatch.a(var6, -29205)) {
+          if (MusicPatch.containsNonAsciiAlphanumeric(var6, -29205)) {
             stackIn_9_0 = RadialSelectorWidget.field_R;
             return stackIn_9_0;
           }
@@ -234,7 +234,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_2_0 = bi.field_d;
             return stackIn_2_0;
           }
-          if (!ja.a(var4, var3, 0)) {
+          if (!StartupResourceLoadTracker.meetsPasswordContentRules(var4, var3, 0)) {
             stackIn_5_0 = bi.field_d;
             return stackIn_5_0;
           }
@@ -259,9 +259,9 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0, int param1, MusicTrack param2) {
+    final static void playTrackAtVolume(boolean param0, int param1, MusicTrack param2) {
         try {
-          VolumeRampingMidiPcmStream.a(param2, param1, (byte) -105, param0);
+          VolumeRampingMidiPcmStream.playTrackAtVolume(param2, param1, (byte) -105, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "db.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

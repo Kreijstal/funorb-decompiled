@@ -178,9 +178,9 @@ class MissionScript {
           var5_int = stackIn_4_0;
           var6 = 0;
           var7 = 0;
-          if (q.field_g != null) {
-            if (null != q.field_g) {
-              stackIn_11_0 = (q.field_g.isDoorLocked(param3, (byte) -5)) ? 1 : 0;
+          if (ActiveMissionAndAudioState.field_g != null) {
+            if (null != ActiveMissionAndAudioState.field_g) {
+              stackIn_11_0 = (ActiveMissionAndAudioState.field_g.isDoorLocked(param3, (byte) -5)) ? 1 : 0;
             } else {
               stackIn_11_0 = 0;
             }

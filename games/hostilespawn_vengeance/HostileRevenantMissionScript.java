@@ -131,10 +131,10 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[var4Lifetime1Lifetime1 - 1] = 0;
             AccountSessionSnapshot.field_a.field_c[1 + var4Lifetime1Lifetime1] = 0;
             if (0 < ImageProducerRasterBuffer.field_p) {
-              CrossfadingMidiPcmStream.a(16, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(16, 1);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_p);
             } else {
-              CrossfadingMidiPcmStream.a(17, param0 + 2);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(17, param0 + 2);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_r);
             }
             MenuWidget.field_D = 9000;
@@ -178,7 +178,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_n = this.field_o;
           this.field_g = 1000;
           this.field_o = null;
-          CrossfadingMidiPcmStream.a(17, param0 + 2);
+          CrossfadingMidiPcmStream.selectObjectiveWaypoint(17, param0 + 2);
           LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
         }
         if (0 <= this.field_g) {
@@ -187,7 +187,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             ScoreLookupAndRoutefindingState.removeNearbySceneryItem(this.field_p, false);
             this.field_n.field_u = null;
             this.field_n.field_i = -1;
-            CrossfadingMidiPcmStream.a(14, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(14, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_q);
             var4Lifetime3 = this.field_p.getClampedTileIndex(-4);
             AccountSessionSnapshot.field_a.field_c[var4Lifetime3] = 0;
@@ -355,7 +355,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           this.field_d = null;
         }
         this.field_m = new MissionTextPrompt(je.field_b, 24 * this.field_k.field_e, 24 + this.field_k.field_g * 24);
-        CrossfadingMidiPcmStream.a(3, 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(3, 1);
         this.field_g = -1;
         this.field_s = false;
         if (TextLineMetrics.field_h &&

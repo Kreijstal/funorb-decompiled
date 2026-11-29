@@ -132,7 +132,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(boolean param0, byte param1) {
+    final static void fadeForMissionMenuTransition(boolean param0, byte param1) {
         if (param1 >= -86) {
           return;
         }
@@ -142,12 +142,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
         AlphaWidgetContainer.l(0);
         if (param0) {
-          PasswordValidator.a(true, 256, vg.field_h);
+          PasswordValidator.playTrackAtVolume(true, 256, vg.field_h);
         } else {
-          PasswordValidator.a(false, 256, ProgressMessageDialog.field_tb);
+          PasswordValidator.playTrackAtVolume(false, 256, ProgressMessageDialog.field_tb);
           return;
         }
-        PasswordValidator.a(false, 256, ProgressMessageDialog.field_tb);
+        PasswordValidator.playTrackAtVolume(false, 256, ProgressMessageDialog.field_tb);
     }
 
     final void invalidateCheckedName(int param0) {

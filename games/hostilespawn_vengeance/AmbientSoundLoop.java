@@ -8,7 +8,7 @@ class AmbientSoundLoop {
     int field_c;
     int field_b;
 
-    final static void a(byte param0) {
+    final static void drawEntityShadows(byte param0) {
         int var5 = 0;
         int var7 = 0;
         RgbSprite stackIn_6_0 = null;
@@ -118,7 +118,7 @@ class AmbientSoundLoop {
         this.field_d = this.field_b;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawModalDialogLayers(byte param0, boolean param1) {
         int var2 = 80 % ((param0 - 32) / 39);
         im.field_e.drawAllLayers(0, 0, (byte) 126);
     }
@@ -143,7 +143,7 @@ class AmbientSoundLoop {
           }
         }
         if (param0 <= 25) {
-          AmbientSoundLoop.a((byte) -50);
+          AmbientSoundLoop.drawEntityShadows((byte) -50);
         }
         if (this.field_e != null) {
           this.field_e.setVolume(this.field_d * EncodedNameCredentials.field_i / 64);

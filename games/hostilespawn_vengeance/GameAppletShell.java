@@ -77,12 +77,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           field_h.setVisible(true);
           boolean decompiledSharedTail0 = (DirectByteStorage.field_n == var2);
           if (!decompiledSharedTail0) {
-            field_h.setLocation(ArchiveSourceManager.field_a, bb.field_d);
+            field_h.setLocation(ArchiveSourceManager.field_a, MissionMusicAndPacketState.field_d);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = DirectByteStorage.field_n.getInsets();
-            field_h.setLocation(var3.left + ArchiveSourceManager.field_a, bb.field_d + var3.top);
+            field_h.setLocation(var3.left + ArchiveSourceManager.field_a, MissionMusicAndPacketState.field_d + var3.top);
           }
           field_h.addFocusListener((java.awt.event.FocusListener) (this));
           field_h.requestFocus();
@@ -179,12 +179,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledSharedTail0 = (DirectByteStorage.field_n != null &&
               PasswordValidator.field_r == null);
             if (!decompiledSharedTail0) {
-              field_h.setLocation(ArchiveSourceManager.field_a, bb.field_d);
+              field_h.setLocation(ArchiveSourceManager.field_a, MissionMusicAndPacketState.field_d);
               decompiledSharedTail0 = (HostileSpawn.field_I);
             }
             if (decompiledSharedTail0) {
               var6 = DirectByteStorage.field_n.getInsets();
-              field_h.setLocation(ArchiveSourceManager.field_a + var6.left, bb.field_d + var6.top);
+              field_h.setLocation(ArchiveSourceManager.field_a + var6.left, MissionMusicAndPacketState.field_d + var6.top);
             }
           }
           this.renderFrame((byte) -48);
@@ -311,7 +311,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               RegistrationAgreementPane.field_E = this;
               ByteArrayPoolSupport.field_h = param1;
               WidgetStyleLayer.field_m = param1;
-              bb.field_d = 0;
+              MissionMusicAndPacketState.field_d = 0;
               HostileSpawn.field_B = BufferedRandomAccessFile.c(-1);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param4, true);
               GamePacketDiagnostics.field_b = dupTemp$0;

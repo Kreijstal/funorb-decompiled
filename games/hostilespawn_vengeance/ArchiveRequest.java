@@ -88,7 +88,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     }
 
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
-        cl.field_i = param2;
+        PendingServerRequest.field_i = param2;
         if (param1 < 27) {
           return;
         }

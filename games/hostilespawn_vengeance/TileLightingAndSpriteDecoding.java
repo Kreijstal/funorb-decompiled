@@ -31,7 +31,7 @@ final class TileLightingAndSpriteDecoding {
         var1 = new RgbSprite[AsyncUrlDownload.field_c];
         for (var2 = 0; var2 < AsyncUrlDownload.field_c; var2++) {
           var3 = ConfirmedEmailAvailabilityValidator.field_r[var2] * TextInputField.field_X[var2];
-          var21 = ja.field_e[var2];
+          var21 = StartupResourceLoadTracker.field_e[var2];
           if (!EntityMovementAndScoreRequests.field_k[var2]) {
             var10 = new int[var3];
             var22 = var10;
@@ -135,7 +135,7 @@ final class TileLightingAndSpriteDecoding {
               var22 = var18;
               var21 = var18;
               var24 = var18;
-              if (r.field_a != 0 &&
+              if (MissionTrackAndProjectileSupport.field_a != 0 &&
                 var19 < 0) {
                 var25 = BoundedRandomAccessFile.sampleAdjacentTileLight(var18, -param5 + var7_int - 1, false);
                 var21 = var21 + var25;
@@ -215,7 +215,7 @@ final class TileLightingAndSpriteDecoding {
               regionExit1: {
                 if (var19 >= 0 &&
                   DisplayMode.field_b[var19].field_a > 0) {
-                  if (r.field_a != 0) {
+                  if (MissionTrackAndProjectileSupport.field_a != 0) {
                     break regionExit1;
                   }
                   break regionExit1;

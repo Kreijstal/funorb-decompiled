@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie {
+final class ViewportSizingState {
     static String field_a;
     static ViewportSizingController field_c;
     static RgbSprite[] field_b;
@@ -14,7 +14,7 @@ final class ie {
           field_c = null;
           return;
         }
-        ie.clearStaticReferences((byte) 100);
+        ViewportSizingState.clearStaticReferences((byte) 100);
         field_a = null;
         field_b = null;
         field_c = null;

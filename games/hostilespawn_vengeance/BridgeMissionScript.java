@@ -12,7 +12,7 @@ final class BridgeMissionScript extends MissionScript {
     private GridPoint field_m;
     private GridPoint field_f;
     private boolean field_g;
-    static ja field_i;
+    static StartupResourceLoadTracker field_i;
     private MissionTextPrompt field_p;
     static IndexedSprite[] field_n;
 
@@ -468,8 +468,8 @@ final class BridgeMissionScript extends MissionScript {
               vg.field_e[0].drawIfVisible((byte) -71);
             }
           }
-          if (q.field_g != null) {
-            q.field_g.drawMissionPrompts((byte) 115);
+          if (ActiveMissionAndAudioState.field_g != null) {
+            ActiveMissionAndAudioState.field_g.drawMissionPrompts((byte) 115);
           }
           var1_intLifetime1 = -98 / ((param0 + 81) / 35);
           return;
@@ -482,7 +482,7 @@ final class BridgeMissionScript extends MissionScript {
 
     final static FrameTimer createNanoFrameTimer(boolean param0) {
         if (param0) {
-          field_i = (ja) null;
+          field_i = (StartupResourceLoadTracker) null;
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
@@ -569,7 +569,7 @@ final class BridgeMissionScript extends MissionScript {
             this.field_k.copyCoordinatesFrom((byte) 46, wh.field_b[var4Lifetime1].field_j);
           }
         }
-        CrossfadingMidiPcmStream.a(9, param0 ^ 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, param0 ^ 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_l);
         if (om.field_b) {
           TextHotspotBounds.field_m[0].field_j.copyCoordinatesFrom((byte) 46, this.field_l);
@@ -626,7 +626,7 @@ final class BridgeMissionScript extends MissionScript {
             this.field_g &&
             ClientLookupTables.field_d != WeightedObjectCache.field_i) {
             ti.a(236, (byte) 103, 19);
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_f);
             this.field_d.field_l = -1;
             this.field_p.field_l = -1;

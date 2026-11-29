@@ -29,7 +29,7 @@ final class wk {
         stackIn_3_0 = (0 != (var3 & 128));
         PlanetsideMissionScript.field_k = stackIn_3_0;
         lb.field_b = 127 & var3;
-        ja.field_c = var8.readUnsignedByte(32270);
+        StartupResourceLoadTracker.field_c = var8.readUnsignedByte(32270);
         TextLineMetrics.field_c = var8.readLong(10818);
         if (!param0) {
           return (AccountSessionSnapshot) null;

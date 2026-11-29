@@ -52,7 +52,7 @@ final class ti implements WidgetRenderer {
         if (StrongReferenceCacheEntry.isPackedBitSet(param2, ArchiveProvider.field_c, false)) {
           return;
         }
-        q.field_n = q.field_n + NanoFrameTimer.field_m;
+        ActiveMissionAndAudioState.field_n = ActiveMissionAndAudioState.field_n + NanoFrameTimer.field_m;
         fa.field_a = fa.field_a + 1;
         int[] var6 = ArchiveProvider.field_c;
         int[] var3 = var6;
@@ -65,11 +65,11 @@ final class ti implements WidgetRenderer {
         int var5 = 20 / ((-70 - param1) / 40);
         QuickChatPhraseArchive.field_i.addLast(new AchievementNotification(param2), 90);
         if (!StandardContentDialog.p(3)) {
-          HudTextAndScoreLookupSupport.queueScoreLookup(FrameTimer.field_b, fa.field_a, true, 4, NanoFrameTimer.field_m, param0, q.field_n, param2);
+          HudTextAndScoreLookupSupport.queueScoreLookup(FrameTimer.field_b, fa.field_a, true, 4, NanoFrameTimer.field_m, param0, ActiveMissionAndAudioState.field_n, param2);
           ArchiveSourceManager.field_j = wk.a(4, -2178);
           return;
         }
-        IntrusiveDeque.field_c.addLast(new hm(param2, param0, q.field_n, FrameTimer.field_b, NanoFrameTimer.field_m, fa.field_a), 89);
+        IntrusiveDeque.field_c.addLast(new hm(param2, param0, ActiveMissionAndAudioState.field_n, FrameTimer.field_b, NanoFrameTimer.field_m, fa.field_a), 89);
     }
 
     public final void paintWidget(int param0, int param1, int param2, UiWidget param3, boolean param4) {

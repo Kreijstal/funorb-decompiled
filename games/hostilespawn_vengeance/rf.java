@@ -137,7 +137,7 @@ final class rf implements WidgetRenderer {
         RgbSprite var4 = null;
         int var5 = HostileSpawn.field_I ? 1 : 0;
         int var1 = ConfirmedEmailAvailabilityValidator.field_r[0] * TextInputField.field_X[0];
-        byte[] var7 = ja.field_e[0];
+        byte[] var7 = StartupResourceLoadTracker.field_e[0];
         int[] var3 = new int[var1];
         RgbSprite var4Lifetime1;
         int var4_intLifetime1;

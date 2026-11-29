@@ -13,19 +13,19 @@ class MenuWidgetNode extends DualLinkNode {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, 192);
           if (param2 <= 5) {
             field_u = (RgbSprite[]) null;
-            AmbientSoundLoop.a((byte) 84, param0);
+            AmbientSoundLoop.drawModalDialogLayers((byte) 84, param0);
             return;
           }
-          AmbientSoundLoop.a((byte) 84, param0);
+          AmbientSoundLoop.drawModalDialogLayers((byte) 84, param0);
           return;
         }
         SoftwareRasterizer.clearRaster();
         if (param2 <= 5) {
           field_u = (RgbSprite[]) null;
-          AmbientSoundLoop.a((byte) 84, param0);
+          AmbientSoundLoop.drawModalDialogLayers((byte) 84, param0);
           return;
         }
-        AmbientSoundLoop.a((byte) 84, param0);
+        AmbientSoundLoop.drawModalDialogLayers((byte) 84, param0);
     }
 
     public static void clearSharedGraphicsAndText(boolean param0) {

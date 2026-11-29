@@ -31,7 +31,7 @@ final class MissionMusicFader extends AudioPresetFader {
         }
         IndexedSprite[] var1 = new IndexedSprite[AsyncUrlDownload.field_c];
         for (var2 = 0; AsyncUrlDownload.field_c > var2; var2++) {
-          var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], ja.field_e[var2], WhirlpoolHasher.field_d);
+          var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], StartupResourceLoadTracker.field_e[var2], WhirlpoolHasher.field_d);
         }
         uj.d(113);
         return var1;
@@ -61,7 +61,7 @@ final class MissionMusicFader extends AudioPresetFader {
         int var14 = 0;
         int var15 = 0;
         try {
-          if (r.field_a != 0 && ((FieldValidationStatus.field_c != 0 ||
+          if (MissionTrackAndProjectileSupport.field_a != 0 && ((FieldValidationStatus.field_c != 0 ||
             3 != MissionSelectionAndResourceAccess.field_c) &&
             (FieldValidationStatus.field_c != 1 ||
             MissionSelectionAndResourceAccess.field_c != 2))) {

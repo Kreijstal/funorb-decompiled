@@ -62,7 +62,7 @@ final class InfestStationMissionScript extends MissionScript {
             }
           }
           if (this.field_n) {
-            if (0 == r.field_a &&
+            if (0 == MissionTrackAndProjectileSupport.field_a &&
               !this.field_k.drawIfVisible((byte) -125)) {
               this.field_n = false;
               this.field_k.field_l = 0;
@@ -111,7 +111,7 @@ final class InfestStationMissionScript extends MissionScript {
           }
           if (param0 >= ~this.field_x[0].field_l &&
             !this.field_o &&
-            r.field_a != 0) {
+            MissionTrackAndProjectileSupport.field_a != 0) {
             for (var3 = 0; 2 > var3; var3++) {
               if (this.field_o) {
                 break;
@@ -133,7 +133,7 @@ final class InfestStationMissionScript extends MissionScript {
               }
             }
           }
-          if (r.field_a == 0 &&
+          if (MissionTrackAndProjectileSupport.field_a == 0 &&
             !this.field_q) {
             var9 = 0;
             var5_intLifetime1 = var9;
@@ -150,19 +150,19 @@ final class InfestStationMissionScript extends MissionScript {
               var9++;
             }
           }
-          if (r.field_a == 0 &&
+          if (MissionTrackAndProjectileSupport.field_a == 0 &&
             this.field_q &&
             ClientLookupTables.field_d != WeightedObjectCache.field_i) {
-            r.field_a = 1;
+            MissionTrackAndProjectileSupport.field_a = 1;
             this.field_q = false;
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_j);
           }
           if (var3Lifetime1 > this.field_d) {
             this.field_d = var3Lifetime1;
             if (this.field_A[2]) {
-              r.field_a = 0;
-              CrossfadingMidiPcmStream.a(4, param0 ^ -2);
+              MissionTrackAndProjectileSupport.field_a = 0;
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(4, param0 ^ -2);
               LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
               if (var3Lifetime1 == 3) {
                 MenuWidget.field_D = 5;
@@ -175,7 +175,7 @@ final class InfestStationMissionScript extends MissionScript {
                 }
               }
             } else {
-              r.field_a = 1;
+              MissionTrackAndProjectileSupport.field_a = 1;
             }
             if (AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] > 0 &&
               AccountSessionSnapshot.field_a.field_g[((WorldEntity) (var4)).field_j.getClampedTileIndex(-4)] == AccountSessionSnapshot.field_a.field_g[this.field_z.field_j.getClampedTileIndex(-4)]) {
@@ -304,7 +304,7 @@ final class InfestStationMissionScript extends MissionScript {
           var10 = var12;
           var9 = var10;
           var15 = var9;
-          CrossfadingMidiPcmStream.a(0, param0 + 1);
+          CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, param0 + 1);
           this.field_j = new GridPoint(var12[2], var12[3]);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_j);
           this.field_y = new MissionTextPrompt(m.field_k, var12[4] * 24 - 100, 24 * (-5 + var12[5]) - 30, 200);
@@ -396,7 +396,7 @@ final class InfestStationMissionScript extends MissionScript {
             InfestStationMissionScript.c((byte) 57);
           }
           if (4 == StatefulWidgetRenderer.field_t) {
-            stackIn_6_0 = q.field_l;
+            stackIn_6_0 = ActiveMissionAndAudioState.field_l;
             return stackIn_6_0;
           }
           stackIn_8_0 = tc.field_c;

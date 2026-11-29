@@ -19,7 +19,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
     static String field_V;
     static char[] field_hb;
 
-    final static void a(MusicTrack param0, int param1, byte param2, boolean param3) {
+    final static void playTrackAtVolume(MusicTrack param0, int param1, byte param2, boolean param3) {
         Object var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -29,7 +29,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         RuntimeException var4_ref2 = null;
         try {
           if (StatefulWidgetRenderer.field_w != null) {
-            r.a(1048576, 14654, param0, param1, param3);
+            MissionTrackAndProjectileSupport.switchMissionTrack(1048576, 14654, param0, param1, param3);
           }
           if (param2 != -105) {
             return;
@@ -72,12 +72,12 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         super.setChannelVolumeScale(param0, param1, (byte) -113);
         if (param2 >= -47) {
           MusicTrack var5 = (MusicTrack) null;
-          VolumeRampingMidiPcmStream.a((MusicTrack) null, 55, (byte) -98, false);
+          VolumeRampingMidiPcmStream.playTrackAtVolume((MusicTrack) null, 55, (byte) -98, false);
         }
         this.field_db[param1] = param0 << 12;
     }
 
-    private final synchronized void b(int param0, int param1, int param2, int param3) {
+    private final synchronized void setChannelVolumeTarget(int param0, int param1, int param2, int param3) {
         this.field_Z = false;
         if (null == this.field_gb) {
           this.field_gb = new AudioChannelLevels();
@@ -159,7 +159,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         }
     }
 
-    final synchronized void a(AudioChannelLevels param0, int param1, int param2) {
+    final synchronized void rampChannelVolumesOverMillis(AudioChannelLevels param0, int param1, int param2) {
         int var4_int = 0;
         try {
           if (param2 != -1702) {
@@ -167,13 +167,13 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
             this.startTrack(false, (byte) 48, false, (MusicTrack) null);
           }
           var4_int = param1 * AudioOutput.field_g / 1000;
-          this.a(var4_int, -17, param0);
+          this.setChannelVolumeRamp(var4_int, -17, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "kh.GB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    private final void h(int param0) {
+    private final void resetChannelVolumeScales(int param0) {
         int var2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
         for (var2 = 0; var2 < 16; var2++) {
@@ -206,10 +206,10 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         this.field_db = new int[16];
         this.field_Y = new int[16];
         this.field_W = 256;
-        this.h(381);
+        this.resetChannelVolumeScales(381);
     }
 
-    private final synchronized void a(int param0, int param1, AudioChannelLevels param2) {
+    private final synchronized void setChannelVolumeRamp(int param0, int param1, AudioChannelLevels param2) {
         int var4_int = 0;
         int var5 = 0;
         MusicTrack var6 = null;
@@ -222,11 +222,11 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         try {
           this.field_gb = param2;
           for (var4_int = 0; var4_int < 16; var4_int++) {
-            this.b(var4_int, param0, param1 ^ -128, this.field_gb.field_d[var4_int]);
+            this.setChannelVolumeTarget(var4_int, param0, param1 ^ -128, this.field_gb.field_d[var4_int]);
           }
           if (param1 != -17) {
             var6 = (MusicTrack) null;
-            VolumeRampingMidiPcmStream.a((MusicTrack) null, -104, (byte) -19, false);
+            VolumeRampingMidiPcmStream.playTrackAtVolume((MusicTrack) null, -104, (byte) -19, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -249,7 +249,7 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         this.field_Y = new int[16];
         this.field_W = 256;
         try {
-          this.h(381);
+          this.resetChannelVolumeScales(381);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "kh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
@@ -259,9 +259,9 @@ final class VolumeRampingMidiPcmStream extends MidiPcmStream {
         try {
           if (param1 < 123) {
             MusicTrack var6 = (MusicTrack) null;
-            VolumeRampingMidiPcmStream.a((MusicTrack) null, -112, (byte) 83, true);
+            VolumeRampingMidiPcmStream.playTrackAtVolume((MusicTrack) null, -112, (byte) 83, true);
           }
-          this.h(381);
+          this.resetChannelVolumeScales(381);
           super.startTrack(param0, (byte) 125, param2, param3);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "kh.Q(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

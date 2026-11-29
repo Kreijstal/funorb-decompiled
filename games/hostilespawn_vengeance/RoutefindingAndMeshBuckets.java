@@ -963,7 +963,7 @@ final class RoutefindingAndMeshBuckets {
                                                         {
                                                         }
                                                         {
-                                                            if (null == q.field_g) {
+                                                            if (null == ActiveMissionAndAudioState.field_g) {
                                                                 statePc = 102;
                                                                 continue scanLoop1;
                                                             } else {
@@ -973,7 +973,7 @@ final class RoutefindingAndMeshBuckets {
                                                                     {
                                                                     }
                                                                     {
-                                                                        if (q.field_g.isDoorLocked(var22_ref_oj, (byte) -5)) {
+                                                                        if (ActiveMissionAndAudioState.field_g.isDoorLocked(var22_ref_oj, (byte) -5)) {
                                                                             statePc = 156;
                                                                         } else {
                                                                             statePc = 100;

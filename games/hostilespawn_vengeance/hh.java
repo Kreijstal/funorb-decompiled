@@ -266,7 +266,7 @@ final class hh {
           }
           RoutefindingAndMeshBuckets.field_d = -(var3_intLifetime1 >> 1) + (wk.field_c + var3_intLifetime1);
           hg.field_f = -(var3_intLifetime1 >> 1) + wk.field_c;
-          ArchiveIndex.field_m = (ProxyAuthenticationRequiredException.field_b + cl.field_l << 1) * NameSuggestionsPanel.field_F.field_b;
+          ArchiveIndex.field_m = (ProxyAuthenticationRequiredException.field_b + PendingServerRequest.field_l << 1) * NameSuggestionsPanel.field_F.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_d.length; var4Lifetime2++) {
             stackIn_112_0 = ArchiveIndex.field_m;
             if (FullscreenNoticeType.field_b[var4Lifetime2] < 0) {
@@ -280,7 +280,7 @@ final class hh {
             hh.clearStaticReferences(36);
           }
           s.field_g = -(ArchiveIndex.field_m >> 1) + PositionalAmbientSoundLoop.field_l;
-          q.field_e = new int[ByteArrayPoolSupport.field_d.length][];
+          ActiveMissionAndAudioState.field_e = new int[ByteArrayPoolSupport.field_d.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = s.field_g;
           while (var4Lifetime3 < ByteArrayPoolSupport.field_d.length) {
@@ -289,14 +289,14 @@ final class hh {
               var5Lifetime3 = var5Lifetime3 + MouseWheelInput.field_d;
             } else {
               var7Lifetime2 = ResizableModalDialog.a(103, true, ByteArrayPoolSupport.field_d[var4Lifetime3]);
-              var5Lifetime3 = var5Lifetime3 + cl.field_l;
+              var5Lifetime3 = var5Lifetime3 + PendingServerRequest.field_l;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + wk.field_c;
-              q.field_e[var4Lifetime3] = new int[4];
-              q.field_e[var4Lifetime3][0] = -PendingScoreSubmission.field_l + var8Lifetime1;
-              q.field_e[var4Lifetime3][1] = var5Lifetime3;
-              q.field_e[var4Lifetime3][2] = (PendingScoreSubmission.field_l << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + (RasterAndMixerState.field_d + (cl.field_l + (ProxyAuthenticationRequiredException.field_b << 1)));
-              q.field_e[var4Lifetime3][3] = (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d;
+              ActiveMissionAndAudioState.field_e[var4Lifetime3] = new int[4];
+              ActiveMissionAndAudioState.field_e[var4Lifetime3][0] = -PendingScoreSubmission.field_l + var8Lifetime1;
+              ActiveMissionAndAudioState.field_e[var4Lifetime3][1] = var5Lifetime3;
+              ActiveMissionAndAudioState.field_e[var4Lifetime3][2] = (PendingScoreSubmission.field_l << 1) + var7Lifetime2;
+              var5Lifetime3 = var5Lifetime3 + (RasterAndMixerState.field_d + (PendingServerRequest.field_l + (ProxyAuthenticationRequiredException.field_b << 1)));
+              ActiveMissionAndAudioState.field_e[var4Lifetime3][3] = (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d;
             }
             var4Lifetime3++;
           }
@@ -328,7 +328,7 @@ final class hh {
           TextHotspotBounds.field_s = param5;
           EditableTextField.field_N = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           GameCanvas.field_c = new DiskCacheWorker(param2);
-          sj.field_a = new ArchiveSourceManager(EditableTextField.field_N, GameCanvas.field_c);
+          AccountHandshakeAndMissionMusic.field_a = new ArchiveSourceManager(EditableTextField.field_N, GameCanvas.field_c);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "hh.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

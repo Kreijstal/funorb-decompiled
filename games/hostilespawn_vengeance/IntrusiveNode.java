@@ -178,7 +178,7 @@ class IntrusiveNode {
               MenuWidget.field_D = var3;
             }
           }
-          r.field_a = 0;
+          MissionTrackAndProjectileSupport.field_a = 0;
           if (StatefulWidgetRenderer.field_t == 1) {
             FullscreenFocusCanvas.a(250, false);
             var3Lifetime1 = 1;
@@ -191,11 +191,11 @@ class IntrusiveNode {
             }
             if (var3Lifetime1 == 0) {
               StatefulWidgetRenderer.field_t = -1;
-              CrossfadingMidiPcmStream.a(1, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(1, 1);
             } else {
               if (FieldValidationStatus.field_c == 0 &&
                 MissionSelectionAndResourceAccess.field_c == 2) {
-                CrossfadingMidiPcmStream.a(14, 1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(14, 1);
                 for (var4_intLifetime2 = 1; var4_intLifetime2 < ProxySocketFactory.field_j; var4_intLifetime2++) {
                   var8 = TextHotspotBounds.field_m[var4_intLifetime2];
                   if (15 == var8.field_i) {
@@ -208,7 +208,7 @@ class IntrusiveNode {
               } else {
                 stackIn_32_0 = 0;
                 stackIn_32_1 = 1;
-                CrossfadingMidiPcmStream.a(stackIn_32_0, stackIn_32_1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(stackIn_32_0, stackIn_32_1);
               }
             }
           }

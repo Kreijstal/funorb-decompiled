@@ -264,7 +264,7 @@ final class AgeValidator extends TextFieldValidator {
                 VolumeRampingMidiPcmStream.field_ib[dupTemp$0] = VolumeRampingMidiPcmStream.field_ib[dupTemp$0] - 9;
                 for (var6Lifetime1 = -17; 17 >= var6Lifetime1; var6Lifetime1 += 4) {
                   var13Lifetime1 = AlphaWidgetContainer.field_F[ib.field_c];
-                  r.a(var6Lifetime1, param1, var13Lifetime1, -5, var11);
+                  MissionTrackAndProjectileSupport.initializePlayerProjectile(var6Lifetime1, param1, var13Lifetime1, -5, var11);
                   ib.field_c = ib.field_c + 1;
                 }
                 InfestStationMissionScript.field_v = 4;
@@ -273,7 +273,7 @@ final class AgeValidator extends TextFieldValidator {
                   for (var6Lifetime1 = -1; var6Lifetime1 <= 1; var6Lifetime1++) {
                     var14 = AlphaWidgetContainer.field_F[ib.field_c];
                     var5 = var14;
-                    r.a(var6Lifetime1, param1, var14, -5, var11);
+                    MissionTrackAndProjectileSupport.initializePlayerProjectile(var6Lifetime1, param1, var14, -5, var11);
                     ib.field_c = ib.field_c + 1;
                   }
                 } else {
@@ -283,13 +283,13 @@ final class AgeValidator extends TextFieldValidator {
                         if (7 != var6Lifetime1) {
                           return 0;
                         }
-                        r.a(0, param1, var10, -5, var11);
+                        MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
                         if (0.5 > Math.random()) {
                           var5.field_f = true;
                         }
                         ib.field_c = ib.field_c + 1;
                       } else {
-                        r.a(0, param1, var10, -5, var11);
+                        MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
                         ib.field_c = ib.field_c + 1;
                         if (!(10 <= InfestStationMissionScript.field_v) ||
                           !(InfestStationMissionScript.field_v < 12)) {
@@ -297,13 +297,13 @@ final class AgeValidator extends TextFieldValidator {
                         }
                       }
                     } else {
-                      r.a(0, param1, var10, -5, var11);
+                      MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
                       ib.field_c = ib.field_c + 1;
                     }
                   } else {
                     dupTemp$1 = BreachMissionScript.field_r[param1];
                     VolumeRampingMidiPcmStream.field_ib[dupTemp$1] = VolumeRampingMidiPcmStream.field_ib[dupTemp$1] - 4;
-                    r.a(0, param1, var10, -5, var11);
+                    MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
                     ib.field_c = ib.field_c + 1;
                     KeyboardInput.field_l = (int)((0.5 + ((double)var10.field_j.field_g + var10.field_l.field_a)) * 24.0);
                     IntrusiveNode.field_e = (int)(24.0 * (0.5 + (var10.field_l.field_f + (double)var10.field_j.field_e)));
@@ -311,12 +311,12 @@ final class AgeValidator extends TextFieldValidator {
                 }
               }
             } else {
-              r.a(0, param1, var10, -5, var11);
+              MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
               ib.field_c = ib.field_c + 1;
               var12Lifetime2 = AlphaWidgetContainer.field_F[ib.field_c];
               var13Lifetime1 = var12Lifetime2;
               var13Lifetime1 = var12Lifetime2;
-              r.a(0, param1, var12Lifetime2, -5, var11);
+              MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var12Lifetime2, -5, var11);
               ib.field_c = ib.field_c + 1;
               if (InfestStationMissionScript.field_v == -1 ||
                 !(3 > InfestStationMissionScript.field_v)) {
@@ -327,7 +327,7 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           } else {
-            r.a(0, param1, var10, -5, var11);
+            MissionTrackAndProjectileSupport.initializePlayerProjectile(0, param1, var10, -5, var11);
             ib.field_c = ib.field_c + 1;
           }
           if (0 == param1 &&

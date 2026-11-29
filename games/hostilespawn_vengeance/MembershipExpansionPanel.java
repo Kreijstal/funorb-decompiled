@@ -38,9 +38,9 @@ final class MembershipExpansionPanel {
         int var4Lifetime1;
         var6 = HostileSpawn.field_I ? 1 : 0;
         this.field_s = this.field_s + 65536;
-        while (DualLinkDeque.a(65535, q.field_d, this.field_s) >= 65536) {
+        while (DualLinkDeque.a(65535, ActiveMissionAndAudioState.field_d, this.field_s) >= 65536) {
           this.field_v = this.field_v + 1;
-          this.field_s = this.field_s - q.field_d;
+          this.field_s = this.field_s - ActiveMissionAndAudioState.field_d;
         }
         var3 = param0;
         if (null != this.field_p) {
@@ -48,23 +48,23 @@ final class MembershipExpansionPanel {
         }
         if (var3 != -1) {
           boolean decompiledFrameRemainder0 = true;
-          if (this.field_f < q.field_h) {
+          if (this.field_f < ActiveMissionAndAudioState.field_h) {
             this.field_f = this.field_f + 1;
-            if (this.field_f > q.field_k && (null == this.field_p ||
+            if (this.field_f > ActiveMissionAndAudioState.field_k && (null == this.field_p ||
               null == this.field_p[this.field_b])) {
               this.field_f = this.field_f - 1;
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (this.field_f >= q.field_h &&
+              if (this.field_f >= ActiveMissionAndAudioState.field_h &&
                 null == this.field_p[(1 + this.field_b) % var3]) {
                 this.field_f = this.field_f - 1;
               }
             }
           }
-          if (q.field_h <= this.field_f) {
+          if (ActiveMissionAndAudioState.field_h <= this.field_f) {
             this.field_o = this.field_b;
-            this.field_f = this.field_f - q.field_h;
+            this.field_f = this.field_f - ActiveMissionAndAudioState.field_h;
             if (!this.field_j) {
               this.field_b = this.field_b - 1;
               if (this.field_b < 0) {
@@ -77,7 +77,7 @@ final class MembershipExpansionPanel {
               }
             }
           }
-          if (this.field_f > q.field_k) {
+          if (this.field_f > ActiveMissionAndAudioState.field_k) {
             this.field_j = true;
           }
         }
@@ -88,28 +88,28 @@ final class MembershipExpansionPanel {
             rc.field_b < 290) {
             if (HudTextAndScoreLookupSupport.field_a > 9 &&
               82 > HudTextAndScoreLookupSupport.field_a) {
-              this.field_f = q.field_h;
+              this.field_f = ActiveMissionAndAudioState.field_h;
               var4 = 1;
               this.field_j = false;
             }
             if (558 < HudTextAndScoreLookupSupport.field_a &&
               HudTextAndScoreLookupSupport.field_a < 631) {
               var4 = 1;
-              this.field_f = q.field_h;
+              this.field_f = ActiveMissionAndAudioState.field_h;
               this.field_j = true;
             }
           }
           if (var4 == 0 &&
-            q.field_k < this.field_f &&
+            ActiveMissionAndAudioState.field_k < this.field_f &&
             rc.field_b > 257 &&
             rc.field_b < 290) {
             if (j.field_c > 9 &&
               j.field_c < 82) {
-              this.field_f = q.field_k;
+              this.field_f = ActiveMissionAndAudioState.field_k;
             }
             if (j.field_c > 558 &&
               631 > j.field_c) {
-              this.field_f = q.field_k;
+              this.field_f = ActiveMissionAndAudioState.field_k;
             }
           }
         }
@@ -274,11 +274,11 @@ final class MembershipExpansionPanel {
         if (param0 != 9) {
           return;
         }
-        if (q.field_k > this.field_f) {
+        if (ActiveMissionAndAudioState.field_k > this.field_f) {
           var7 = this.field_p[this.field_o];
           var2Lifetime1 = var7;
           if (var2Lifetime1 != null) {
-            var3 = this.field_f * (var7.field_i + 60) / q.field_k;
+            var3 = this.field_f * (var7.field_i + 60) / ActiveMissionAndAudioState.field_k;
             var4 = var3 - 30;
             if (!this.field_j) {
               TextIdentifierCredentials.a(256 * (-var4 + var7.field_i) / 30, param0 + 108, var7, 9, var4 * -256 / 30, 58);
@@ -449,7 +449,7 @@ final class MembershipExpansionPanel {
     final void resetSlideshowAndSelection(byte param0, boolean param1) {
         this.field_s = 0;
         this.field_b = 0;
-        this.field_f = q.field_k;
+        this.field_f = ActiveMissionAndAudioState.field_k;
         this.field_v = 0;
         if (param0 > -37) {
           java.applet.Applet var4 = (java.applet.Applet) null;
@@ -536,18 +536,18 @@ final class MembershipExpansionPanel {
           jk.field_c.tryLoadGroupByName(-8088, "members_expansion_screen") &&
           jk.field_c.tryLoadGroupByName(-8088, "arialish12") &&
           jk.field_c.tryLoadGroupByName(-8088, "pump32") &&
-          cl.field_i != null &&
-          cl.field_i.ensureIndexLoaded(-15879) &&
-          cl.field_i.tryLoadGroupByName(-8088, "arialish12") &&
-          cl.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
+          PendingServerRequest.field_i != null &&
+          PendingServerRequest.field_i.ensureIndexLoaded(-15879) &&
+          PendingServerRequest.field_i.tryLoadGroupByName(-8088, "arialish12") &&
+          PendingServerRequest.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
           im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", jk.field_c);
           CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
-          AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
-          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(jk.field_c, 126, "", cl.field_i, "pump32");
+          AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", PendingServerRequest.field_i, 84, jk.field_c, "");
+          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(jk.field_c, 126, "", PendingServerRequest.field_i, "pump32");
           FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", jk.field_c, false);
           DropTargetWidgetContainer.field_D = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "button_text", jk.field_c, false);
           InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
-          cl.field_i = null;
+          PendingServerRequest.field_i = null;
           jk.field_c = null;
         }
         this.buildPanelTextSprites(param0 + 67);
@@ -615,9 +615,9 @@ final class MembershipExpansionPanel {
         int var0_int = 0;
         int[] var1 = null;
         int var2 = 0;
-        field_w = MusicPatch.a(false);
-        field_y = MusicPatch.a(false);
-        field_g = MusicPatch.a(false);
+        field_w = MusicPatch.newEightIntArray(false);
+        field_y = MusicPatch.newEightIntArray(false);
+        field_g = MusicPatch.newEightIntArray(false);
         for (var0_int = 18; var0_int < 42; var0_int++) {
           var1 = field_w;
           var2 = var0_int;

@@ -62,13 +62,13 @@ class AudioPresetFader {
         if (0.0 != this.field_l) {
           if (param1 == 8000) {
             this.field_m = 0;
-            this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
+            this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
             this.field_i = -this.field_l / (double)param0;
             return;
           }
           this.resetFade(97);
           this.field_m = 0;
-          this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
+          this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
           this.field_i = -this.field_l / (double)param0;
           return;
         }
@@ -77,13 +77,13 @@ class AudioPresetFader {
         }
         if (param1 == 8000) {
           this.field_m = 0;
-          this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
+          this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
           this.field_i = -this.field_l / (double)param0;
           return;
         }
         this.resetFade(97);
         this.field_m = 0;
-        this.field_n.a(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
+        this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(0, (byte) 55), param0, -1702);
         this.field_i = -this.field_l / (double)param0;
     }
 
@@ -96,7 +96,7 @@ class AudioPresetFader {
         this.field_i = 0.0;
     }
 
-    final static void a(byte param0) {
+    final static void resetTooltipState(byte param0) {
         GameMenuController.field_k = false;
         MissionMapEditor.field_q = -1;
         ClientAwtAndPacketSupport.field_d = null;
@@ -139,7 +139,7 @@ class AudioPresetFader {
           this.field_m = param0;
           var3 = (double)this.field_m - this.field_l;
           var5 = var3 < 0.0 ? this.field_o : this.field_j;
-          this.field_n.a(this.getChannelLevelPreset(this.field_m, (byte) 55), var5, -1702);
+          this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(this.field_m, (byte) 55), var5, -1702);
           this.field_i = var3 / (double)var5;
           return true;
         }
@@ -147,7 +147,7 @@ class AudioPresetFader {
         this.field_m = param0;
         var3Lifetime1 = (double)this.field_m - this.field_l;
         var5Lifetime1 = var3Lifetime1 < 0.0 ? this.field_o : this.field_j;
-        this.field_n.a(this.getChannelLevelPreset(this.field_m, (byte) 55), var5Lifetime1, -1702);
+        this.field_n.rampChannelVolumesOverMillis(this.getChannelLevelPreset(this.field_m, (byte) 55), var5Lifetime1, -1702);
         this.field_i = var3Lifetime1 / (double)var5Lifetime1;
         return true;
     }

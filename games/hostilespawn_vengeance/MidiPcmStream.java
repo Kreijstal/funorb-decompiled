@@ -69,7 +69,7 @@ class MidiPcmStream extends PcmStream {
         int var4;
         var4 = HostileSpawn.field_I ? 1 : 0;
         if (param1 != 116) {
-          MidiPcmStream.a(true);
+          MidiPcmStream.clearMidiStatics(true);
         }
         var3 = (MusicPatchNode) (this.field_B.field_t.beginForward(-4));
         while (var3 != null) {
@@ -636,7 +636,7 @@ class MidiPcmStream extends PcmStream {
         this.setDefaultProgram((byte) 22, param1, param2);
     }
 
-    final synchronized void c(int param0, int param1) {
+    final synchronized void setMidiTimeScale(int param0, int param1) {
         this.field_p = param0;
         if (param1 < 93) {
           this.field_J = false;
@@ -648,10 +648,10 @@ class MidiPcmStream extends PcmStream {
         int var3 = -10 / ((-1 - param0) / 40);
     }
 
-    public static void a(boolean param0) {
+    public static void clearMidiStatics(boolean param0) {
         field_A = null;
         if (param0) {
-          MidiPcmStream.b(false, -68);
+          MidiPcmStream.openAccountLoginForm(false, -68);
         }
         field_S = null;
     }
@@ -869,7 +869,7 @@ class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void b(boolean param0, int param1) {
+    final static void openAccountLoginForm(boolean param0, int param1) {
         RoutefindingAndMeshBuckets.openAccountLoginForm(param0, false, false);
         if (param1 != -23960) {
           field_r = -96;

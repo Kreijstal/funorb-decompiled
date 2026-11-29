@@ -31,7 +31,7 @@ final class hg {
         int var9Lifetime1;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var7_int = ja.alignLengthToEightBytes(7, param2);
+          var7_int = StartupResourceLoadTracker.alignLengthToEightBytes(7, param2);
           if (TextFieldValidator.field_k == null) {
             TextFieldValidator.field_k = new java.security.SecureRandom();
           }
@@ -41,14 +41,14 @@ final class hg {
           for (var9 = 0; 4 > var9; var9++) {
             var8[var9] = TextFieldValidator.field_k.nextInt();
           }
-          if (bb.field_f == null ||
-            !(bb.field_f.field_n.length >= var7_int)) {
-            bb.field_f = new PacketBuffer(var7_int);
+          if (MissionMusicAndPacketState.field_f == null ||
+            !(MissionMusicAndPacketState.field_f.field_n.length >= var7_int)) {
+            MissionMusicAndPacketState.field_f = new PacketBuffer(var7_int);
           }
-          bb.field_f.field_i = 0;
-          bb.field_f.writeBytes(param2, param0, true, param3);
-          bb.field_f.padWithZerosToPosition(var7_int, -122);
-          bb.field_f.encryptXtea(var13, (byte) 108);
+          MissionMusicAndPacketState.field_f.field_i = 0;
+          MissionMusicAndPacketState.field_f.writeBytes(param2, param0, true, param3);
+          MissionMusicAndPacketState.field_f.padWithZerosToPosition(var7_int, -122);
+          MissionMusicAndPacketState.field_f.encryptXtea(var13, (byte) 108);
           if (TickedSliderWidget.field_M == null ||
             !(TickedSliderWidget.field_M.field_n.length >= 100)) {
             TickedSliderWidget.field_M = new PacketBuffer(100);
@@ -67,7 +67,7 @@ final class hg {
           TickedSliderWidget.field_M.writeShort((byte) -119, param2);
           TickedSliderWidget.field_M.writeRsaBlock(param5, 0, param6);
           param4.writeBytes(TickedSliderWidget.field_M.field_i, TickedSliderWidget.field_M.field_n, true, 0);
-          param4.writeBytes(bb.field_f.field_i, bb.field_f.field_n, true, 0);
+          param4.writeBytes(MissionMusicAndPacketState.field_f.field_i, MissionMusicAndPacketState.field_f.field_n, true, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

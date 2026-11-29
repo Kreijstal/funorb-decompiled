@@ -34,8 +34,8 @@ class DualLinkNode extends IntrusiveNode {
           var9 = EncodedNameCredentials.field_h.get(13);
           return ResourceArchive.field_k[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ea.field_f[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
-        cl var10 = (cl) null;
-        DualLinkNode.a((cl) null, -84, 103);
+        PendingServerRequest var10 = (PendingServerRequest) null;
+        DualLinkNode.a((PendingServerRequest) null, -84, 103);
         var6Lifetime1 = EncodedNameCredentials.field_h.get(1);
         var7Lifetime1 = EncodedNameCredentials.field_h.get(11);
         var8Lifetime1 = EncodedNameCredentials.field_h.get(12);
@@ -47,7 +47,7 @@ class DualLinkNode extends IntrusiveNode {
         return param0 & param1;
     }
 
-    final static void a(cl param0, int param1, int param2) {
+    final static void a(PendingServerRequest param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = s.field_b;

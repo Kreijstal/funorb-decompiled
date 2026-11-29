@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class ActiveMissionAndAudioState {
     static int field_k;
     static int field_d;
     static int field_h;
@@ -72,12 +72,12 @@ final class q {
           field_b = null;
           return;
         }
-        q.c(-56);
+        ActiveMissionAndAudioState.getActiveAccountIdentifier(-56);
         field_i = null;
         field_b = null;
     }
 
-    final static String c(int param0) {
+    final static String getActiveAccountIdentifier(int param0) {
         if (param0 != -1) {
           return (String) null;
         }

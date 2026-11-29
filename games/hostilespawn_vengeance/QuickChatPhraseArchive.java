@@ -146,8 +146,8 @@ final class QuickChatPhraseArchive {
                               }
                             } else {
                               if (5 == var12) {
-                                if (null != q.field_g) {
-                                  q.field_g.onMissionPickupCollected(-56, var17);
+                                if (null != ActiveMissionAndAudioState.field_g) {
+                                  ActiveMissionAndAudioState.field_g.onMissionPickupCollected(-56, var17);
                                 }
                               } else {
                                 if (var12 != 6) {
@@ -157,12 +157,12 @@ final class QuickChatPhraseArchive {
                                         if (var12 != 10) {
                                           if (var12 == 3) {
                                             RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[23], 100, EncodedNameCredentials.field_i);
-                                            q.field_g.onMissionPickupCollected(127, var17);
+                                            ActiveMissionAndAudioState.field_g.onMissionPickupCollected(127, var17);
                                           } else {
                                             if (var12 == 11) {
                                               MedicalMissionScript.field_h = true;
                                               RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[21], 100, EncodedNameCredentials.field_i);
-                                              q.field_g.onMissionPickupCollected(112, var17);
+                                              ActiveMissionAndAudioState.field_g.onMissionPickupCollected(112, var17);
                                               var17.field_i = -1;
                                             }
                                           }

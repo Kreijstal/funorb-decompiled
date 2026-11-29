@@ -292,9 +292,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(byte param0, MusicTrack param1) {
+    final static void playTrackAtFullVolume(byte param0, MusicTrack param1) {
         try {
-          PasswordValidator.a(true, 256, param1);
+          PasswordValidator.playTrackAtVolume(true, 256, param1);
           if (param0 != -17) {
             DisplayNameSelectionPanel.k(-120);
           }

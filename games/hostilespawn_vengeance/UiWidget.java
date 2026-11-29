@@ -46,7 +46,7 @@ class UiWidget extends IntrusiveNode {
         var1 = ConfirmedEmailAvailabilityValidator.field_r[0] * TextInputField.field_X[0];
         if (param0 >= 36) {
           regionExit1: {
-            var17 = ja.field_e[0];
+            var17 = StartupResourceLoadTracker.field_e[0];
             if (EntityMovementAndScoreRequests.field_k[0]) {
               var16 = vh.field_a[0];
               var5_ref_int__ = new int[var1];
@@ -79,7 +79,7 @@ class UiWidget extends IntrusiveNode {
         } else {
           regionExit2: {
             field_k = 78;
-            var15 = ja.field_e[0];
+            var15 = StartupResourceLoadTracker.field_e[0];
             if (EntityMovementAndScoreRequests.field_k[0]) {
               var14 = vh.field_a[0];
               var5_ref_int__ = new int[var1];

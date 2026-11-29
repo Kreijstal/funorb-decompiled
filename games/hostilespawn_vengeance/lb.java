@@ -30,7 +30,7 @@ final class lb {
           }
           var2 = var14.readUnsignedByte(32270);
           if (0 == var2) {
-            var11 = MusicPatch.a(false);
+            var11 = MusicPatch.newEightIntArray(false);
             var3 = var11;
             var10 = var11;
             var4 = var10;
@@ -56,7 +56,7 @@ final class lb {
                 MenuWidget.closeGameConnection((byte) 66);
                 return;
               }
-              var15.field_j = MusicPatch.a(false);
+              var15.field_j = MusicPatch.newEightIntArray(false);
               var15.field_l = true;
               var15.unlink(param0 ^ 20777);
             } else {
@@ -222,7 +222,7 @@ final class lb {
                 EmailAvailabilityRequest.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {
-                rc.field_a = sj.field_c;
+                rc.field_a = AccountHandshakeAndMissionMusic.field_c;
                 ImageProducerRasterBuffer.field_k = var9Lifetime1;
                 PendingScoreSubmission.field_q = -1;
               }
@@ -245,7 +245,7 @@ final class lb {
               }
             }
           }
-          if (rc.field_a == sj.field_c &&
+          if (rc.field_a == AccountHandshakeAndMissionMusic.field_c &&
             ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
             if (255 == ImageProducerRasterBuffer.field_k) {
               var9_ref_String = AsyncUrlDownload.field_g.readNullableString((byte) 28);

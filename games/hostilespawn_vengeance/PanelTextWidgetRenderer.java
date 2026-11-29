@@ -61,12 +61,12 @@ class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
             if (0 <= var5) {
               var6 = ResizableModalDialog.a(111, true, ByteArrayPoolSupport.field_d[var3_int]);
               var7 = -(var6 >> 1) + wk.field_c;
-              var4 = var4 + cl.field_l;
+              var4 = var4 + PendingServerRequest.field_l;
               if (ArchiveProvider.a(-PendingScoreSubmission.field_l + var7, param2, var6 + (PendingScoreSubmission.field_l << 1), var4, 124, param1, (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (RasterAndMixerState.field_d + cl.field_l + (ProxyAuthenticationRequiredException.field_b << 1));
+              var4 = var4 + (RasterAndMixerState.field_d + PendingServerRequest.field_l + (ProxyAuthenticationRequiredException.field_b << 1));
             } else {
               var4 = var4 + MouseWheelInput.field_d;
             }

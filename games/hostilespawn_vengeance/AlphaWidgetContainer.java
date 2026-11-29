@@ -19,11 +19,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 0) {
           AlphaWidgetContainer.k(83);
           var2 = (MusicTrack) null;
-          DisplayNameSelectionPanel.a((byte) -17, (MusicTrack) null);
+          DisplayNameSelectionPanel.playTrackAtFullVolume((byte) -17, (MusicTrack) null);
           return;
         }
         var2Lifetime1 = (MusicTrack) null;
-        DisplayNameSelectionPanel.a((byte) -17, (MusicTrack) null);
+        DisplayNameSelectionPanel.playTrackAtFullVolume((byte) -17, (MusicTrack) null);
     }
 
     public AlphaWidgetContainer() {
@@ -182,10 +182,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void a(int param0, int param1) {
-        q.field_d = (param1 << 16) / 150;
-        q.field_k = param1 * 100 / 150;
+        ActiveMissionAndAudioState.field_d = (param1 << 16) / 150;
+        ActiveMissionAndAudioState.field_k = param1 * 100 / 150;
         if (param0 == 256) {
-          q.field_h = 400 * param1 / 150;
+          ActiveMissionAndAudioState.field_h = 400 * param1 / 150;
           return;
         }
     }

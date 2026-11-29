@@ -22,7 +22,7 @@ final class AudioChannelLevels {
           field_b = (RgbSprite) null;
           if (DirectByteStorage.field_k) {
             EmailFormatValidator.field_r = true;
-            MidiPcmStream.b(true, -23960);
+            MidiPcmStream.openAccountLoginForm(true, -23960);
             fa.field_c = 0;
             return;
           }
@@ -30,7 +30,7 @@ final class AudioChannelLevels {
         }
         if (DirectByteStorage.field_k) {
           EmailFormatValidator.field_r = true;
-          MidiPcmStream.b(true, -23960);
+          MidiPcmStream.openAccountLoginForm(true, -23960);
           fa.field_c = 0;
           return;
         }

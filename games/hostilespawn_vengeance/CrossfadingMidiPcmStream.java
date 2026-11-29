@@ -66,7 +66,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private final void configureSynthesizer(int param0, MidiPcmStream param1, byte param2, int param3) {
         try {
           param1.setChannelVolumeScale(param0, -1, (byte) -89);
-          param1.c(param3, param2 + 89);
+          param1.setMidiTimeScale(param3, param2 + 89);
           if (param2 != 38) {
             this.field_m = (int[]) null;
           }
@@ -75,7 +75,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectObjectiveWaypoint(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -135,7 +135,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               if (LabeledWidgetContainer.field_E.field_e != -1) {
                 return;
               }
-              CrossfadingMidiPcmStream.a(0, param1 ^ 0);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, param1 ^ 0);
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
               return;
             }
@@ -153,9 +153,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               if (LabeledWidgetContainer.field_E.field_e != -1) {
                 return;
               }
-              CrossfadingMidiPcmStream.a(0, param1 ^ 0);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, param1 ^ 0);
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
-              r.field_a = 0;
+              MissionTrackAndProjectileSupport.field_a = 0;
               return;
             }
             if (var6 == 5) {
@@ -225,7 +225,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             if (LabeledWidgetContainer.field_E.field_e != -1) {
               return;
             }
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[3], 100, ValidationStatusIcon.field_O);
             return;
           }
@@ -527,12 +527,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean canAdaptViewportSize(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 > -76) {
           return true;
         }
-        stackIn_6_0 = (ie.field_c != null) && (ie.field_c.canUseAdaptiveSize(28433));
+        stackIn_6_0 = (ViewportSizingState.field_c != null) && (ViewportSizingState.field_c.canUseAdaptiveSize(28433));
         return stackIn_6_0;
     }
 
@@ -620,7 +620,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         field_A = null;
     }
 
-    final boolean a(MusicTrack param0, int param1) {
+    final boolean hasTrackReference(MusicTrack param0, int param1) {
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

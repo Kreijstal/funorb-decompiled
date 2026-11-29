@@ -7,7 +7,7 @@ final class SpriteLoadingAndHighscoreSupport {
     static int[] field_c;
     static RgbSprite field_d;
 
-    final static void a(int param0, int param1, int param2, WorldObject param3) {
+    final static void drawFadingSpawnSpatter(int param0, int param1, int param2, WorldObject param3) {
         int var4_int = 0;
         try {
           var4_int = -(param3.field_e * 32) + 256;
@@ -61,7 +61,7 @@ final class SpriteLoadingAndHighscoreSupport {
             }
             if (param2) {
               var9 = (WorldObject) null;
-              SpriteLoadingAndHighscoreSupport.a(81, -66, -114, (WorldObject) null);
+              SpriteLoadingAndHighscoreSupport.drawFadingSpawnSpatter(81, -66, -114, (WorldObject) null);
             }
             stackIn_23_0 = -1;
             return stackIn_23_0;
@@ -159,7 +159,7 @@ final class SpriteLoadingAndHighscoreSupport {
         if (param0 != 32) {
           SpriteLoadingAndHighscoreSupport.clearStaticReferences((byte) 107);
         }
-        return sj.field_a.loadMasterIndex(-26720);
+        return AccountHandshakeAndMissionMusic.field_a.loadMasterIndex(-26720);
     }
 
     static {

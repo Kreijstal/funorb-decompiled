@@ -195,7 +195,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                   var19 < 5) {
                   var5.field_c = ProxySocketFactory.a((double)var10, (double)LabeledWidgetContainer.field_E.field_e, 16, (double)var11, (double)LabeledWidgetContainer.field_E.field_g);
                   LoginCredentials.a(81.5, 1, 37.0, true, 64);
-                  CrossfadingMidiPcmStream.a(0, 1);
+                  CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 }
                 regionExit1: {
                   var39Lifetime2.field_G = 0;
@@ -379,7 +379,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                       MissionScript.updateDoorState(var20, param0 ^ -120, var6, var39Lifetime2, true);
                                                     } else {
                                                       if (20 == var26) {
-                                                        sj.a(var44, var39Lifetime2, var4, var16, 0);
+                                                        AccountHandshakeAndMissionMusic.updateThreeTileDoor(var44, var39Lifetime2, var4, var16, 0);
                                                       } else {
                                                         if (21 == var26) {
                                                           if (var39Lifetime2.field_I > 0) {
@@ -393,7 +393,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                                                           }
                                                         } else {
                                                           if (var26 == 12) {
-                                                            ja.a(var39Lifetime2, (byte) 113, var15_ref_oc);
+                                                            StartupResourceLoadTracker.advanceTimedEnemySpawn(var39Lifetime2, (byte) 113, var15_ref_oc);
                                                           } else {
                                                             if (var26 == 13) {
                                                               var44[var16] = 2;
@@ -569,7 +569,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       var9[var15_ref_oc.getClampedTileIndex(param0 - 65)] = 4;
                     }
                   } else {
-                    if (r.field_a == 0 &&
+                    if (MissionTrackAndProjectileSupport.field_a == 0 &&
                       var39Lifetime2.field_F > 250) {
                       var44[var16] = 3;
                     }
@@ -580,7 +580,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (var12 == 0 &&
             3 == StatefulWidgetRenderer.field_t) {
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
           }
           for (var13Lifetime2 = 0; DualLinkNode.field_o > var13Lifetime2; var13Lifetime2++) {
             var43 = InvasionMissionScript.field_w[var13Lifetime2];
@@ -597,9 +597,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               if (StatefulWidgetRenderer.field_t == 10 &&
                 var43.field_j.hasSameCoordinates(LabeledWidgetContainer.field_E, -126) &&
                 var17Lifetime1 < 3) {
-                r.field_a = 1;
+                MissionTrackAndProjectileSupport.field_a = 1;
                 LoginCredentials.a(19.0, 0, 32.4, true, 0);
-                CrossfadingMidiPcmStream.a(0, 1);
+                CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
                 TriangleRasterizer.field_a = true;
               }
             } else {
@@ -696,17 +696,17 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               }
             }
             if (mg.field_c > 0) {
-              if (null == q.field_i) {
-                q.field_i = RawPcmStream.createForPlaybackRate(SpriteLoadingAndHighscoreSupport.field_b[25], 100, EncodedNameCredentials.field_i * mg.field_c / 400);
-                q.field_i.setLoopCount(-1);
-                RasterAndMixerState.field_c.addChildStream(q.field_i);
+              if (null == ActiveMissionAndAudioState.field_i) {
+                ActiveMissionAndAudioState.field_i = RawPcmStream.createForPlaybackRate(SpriteLoadingAndHighscoreSupport.field_b[25], 100, EncodedNameCredentials.field_i * mg.field_c / 400);
+                ActiveMissionAndAudioState.field_i.setLoopCount(-1);
+                RasterAndMixerState.field_c.addChildStream(ActiveMissionAndAudioState.field_i);
               } else {
-                q.field_i.setScaledVolume(EncodedNameCredentials.field_i * mg.field_c / 400);
+                ActiveMissionAndAudioState.field_i.setScaledVolume(EncodedNameCredentials.field_i * mg.field_c / 400);
               }
             } else {
-              if (null != q.field_i) {
-                RasterAndMixerState.field_c.removeChildStream(q.field_i);
-                q.field_i = null;
+              if (null != ActiveMissionAndAudioState.field_i) {
+                RasterAndMixerState.field_c.removeChildStream(ActiveMissionAndAudioState.field_i);
+                ActiveMissionAndAudioState.field_i = null;
               }
             }
             if (TickedSliderWidget.field_N > 0) {

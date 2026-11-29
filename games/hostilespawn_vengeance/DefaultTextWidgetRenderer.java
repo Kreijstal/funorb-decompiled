@@ -403,8 +403,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (ResizableModalDialog.field_S <= 0) {
           var2 = (StandardContentDialog.p(3)) ? 0 : 1;
         } else {
-          if (null != ie.field_c) {
-            ImageProducerRasterBuffer.field_q = ie.field_c.enterFullscreen(16776960);
+          if (null != ViewportSizingState.field_c) {
+            ImageProducerRasterBuffer.field_q = ViewportSizingState.field_c.enterFullscreen(16776960);
             PanelTextWidgetRenderer.notifyBrowserResize(2, 0);
           } else {
             ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, GamePacketDiagnostics.field_b, 0, 480, 0);
@@ -419,7 +419,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param1 <= 76) {
           return;
         }
-        if (null == ie.field_c &&
+        if (null == ViewportSizingState.field_c &&
           TextLineMetrics.field_e) {
           hh.a(5, var2, param0);
         }

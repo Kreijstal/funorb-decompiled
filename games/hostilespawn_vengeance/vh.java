@@ -144,7 +144,7 @@ final class vh {
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (FieldValidationStatus.field_c == 0) {
-              CrossfadingMidiPcmStream.a(0, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             }
             BufferedRandomAccessFile.a(3, param2);
           }

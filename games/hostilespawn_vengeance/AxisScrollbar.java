@@ -740,7 +740,7 @@ final class AxisScrollbar extends MenuWidget {
     }
 
     static {
-        field_Ob = MusicPatch.a(false);
+        field_Ob = MusicPatch.newEightIntArray(false);
         field_Hb = 0;
     }
 }

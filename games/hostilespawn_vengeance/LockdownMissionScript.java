@@ -391,7 +391,7 @@ final class LockdownMissionScript extends MissionScript {
         RgbSprite[] var1 = new RgbSprite[AsyncUrlDownload.field_c];
         for (var2 = 0; var2 < AsyncUrlDownload.field_c; var2++) {
           var3 = TextInputField.field_X[var2] * ConfirmedEmailAvailabilityValidator.field_r[var2];
-          var4 = ja.field_e[var2];
+          var4 = StartupResourceLoadTracker.field_e[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var4[var6], 255)];
@@ -458,7 +458,7 @@ final class LockdownMissionScript extends MissionScript {
           this.field_h[var10] = new ObjectiveWaypointIndicator(SocketArchiveNetworkClient.field_y[var10 + 1]);
           var10++;
         }
-        CrossfadingMidiPcmStream.a(10, param0 ^ 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(10, param0 ^ 1);
         LabeledWidgetContainer.field_E.setCoordinates(-1, 8360, -1);
         this.field_j = new MissionTextPrompt(GameMenuController.field_B, 0, 0, 200, false);
         this.field_j.field_l = 0;
@@ -595,7 +595,7 @@ final class LockdownMissionScript extends MissionScript {
               break regionExit1;
             }
             if (ClientLookupTables.field_d != WeightedObjectCache.field_i) {
-              CrossfadingMidiPcmStream.a(0, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
               LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
               this.field_k.field_d = -this.field_k.field_h + var3.field_g * 24 - 60;
               this.field_k.field_l = 24 * var3.field_e - 100;

@@ -1069,7 +1069,7 @@ class WorldEntity extends WorldObject {
               } else {
                 if (this.field_i == 131) {
                   this.field_H = PendingScoreSubmission.field_o;
-                  this.field_u = r.field_c;
+                  this.field_u = MissionTrackAndProjectileSupport.field_c;
                 } else {
                   if (this.field_i == 132) {
                     this.field_u = TileLightingAndSpriteDecoding.field_c;
@@ -1275,12 +1275,12 @@ class WorldEntity extends WorldObject {
           return stackIn_9_0;
         }
         if (this.field_i == 231) {
-          stackIn_16_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[RoutefindingAndMeshBuckets.field_c]);
+          stackIn_16_0 = (!ActiveMissionAndAudioState.field_g.suppressSpecialEntityUpdates((byte) 119)) && (PacketBuffer.field_p != null) && (this == PacketBuffer.field_p[RoutefindingAndMeshBuckets.field_c]);
           return stackIn_16_0;
         }
         if (this.field_i == 8 &&
           PacketBuffer.field_p != null) {
-          stackIn_23_0 = (!q.field_g.suppressSpecialEntityUpdates((byte) -117)) && (0 >= RoutefindingAndMeshBuckets.field_c);
+          stackIn_23_0 = (!ActiveMissionAndAudioState.field_g.suppressSpecialEntityUpdates((byte) -117)) && (0 >= RoutefindingAndMeshBuckets.field_c);
           return stackIn_23_0;
         }
         if (this.field_i >= 128 &&
@@ -1412,7 +1412,7 @@ class WorldEntity extends WorldObject {
               return;
             }
             StatefulWidgetRenderer.field_t = -1;
-            CrossfadingMidiPcmStream.a(2, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(2, 1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

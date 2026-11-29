@@ -67,7 +67,7 @@ final class m extends IntrusiveNode {
             PanelTextWidgetRenderer.field_u = param1;
             if (uj.field_k.field_q != null) {
               try {
-                q.field_b = new BufferedRandomAccessFile(uj.field_k.field_q, 64, 0);
+                ActiveMissionAndAudioState.field_b = new BufferedRandomAccessFile(uj.field_k.field_q, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;
@@ -104,7 +104,7 @@ final class m extends IntrusiveNode {
         if (!param0) {
           field_q = 69;
         }
-        return -bb.field_c + hn.correctedCurrentTimeMillis((byte) 80);
+        return -MissionMusicAndPacketState.field_c + hn.correctedCurrentTimeMillis((byte) 80);
     }
 
     private m() throws Throwable {

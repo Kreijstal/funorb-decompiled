@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class MissionMusicAndPacketState {
     static int field_d;
     static MusicTrack field_b;
     static RgbSprite field_a;
@@ -11,7 +11,7 @@ final class bb {
 
     final static String readIncomingPacketString(byte param0) {
         if (param0 != 99) {
-          bb.clearStaticReferences((byte) 82);
+          MissionMusicAndPacketState.clearStaticReferences((byte) 82);
           return AsyncUrlDownload.field_g.readString(32);
         }
         return AsyncUrlDownload.field_g.readString(32);

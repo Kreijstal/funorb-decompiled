@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sj {
+final class AccountHandshakeAndMissionMusic {
     static RgbSprite field_g;
     static int[] field_f;
     static int[] field_h;
@@ -36,7 +36,7 @@ final class sj {
         field_a = null;
     }
 
-    final static int a(boolean param0) {
+    final static int pollAccountSocketHandshake(boolean param0) {
         try {
           int stackIn_17_0 = 0;
           int stackIn_27_0 = 0;
@@ -118,7 +118,7 @@ final class sj {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void startMissionSoundtrack(boolean param0) {
         int var3 = 0;
         MusicTrack var1 = null;
         MusicTrack var2 = null;
@@ -130,23 +130,23 @@ final class sj {
         RuntimeException var1_ref = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var1 = cl.field_o;
-          var2 = bb.field_e;
+          var1 = PendingServerRequest.field_o;
+          var2 = MissionMusicAndPacketState.field_e;
           if (FieldValidationStatus.field_c == 1) {
             var2 = PcmOutputWorker.field_f;
             var1 = CipherPacketBuffer.field_u;
           }
           if (EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) 30)) {
-            var1 = bb.field_b;
+            var1 = MissionMusicAndPacketState.field_b;
           }
           StatefulWidgetRenderer.field_w.field_F.playTrack(param0, (byte) 123, var1);
           StatefulWidgetRenderer.field_w.field_C.playTrack(true, (byte) 123, ArchiveProvider.field_d);
           StatefulWidgetRenderer.field_w.field_B = var2;
           StatefulWidgetRenderer.field_w.field_n.playTrack(true, (byte) 12, var2);
-          if (null == q.field_g) {
+          if (null == ActiveMissionAndAudioState.field_g) {
             stackIn_9_0 = FullscreenFocusCanvas.field_a;
           } else {
-            stackIn_9_0 = q.field_g;
+            stackIn_9_0 = ActiveMissionAndAudioState.field_g;
           }
           ni.field_e = ((MissionScript) (Object) stackIn_9_0).isAlternateMusicRegion(TextHotspotBounds.field_m[0].field_j, false, (byte) 109);
           stackIn_11_0 = StatefulWidgetRenderer.field_w;
@@ -170,7 +170,7 @@ final class sj {
         }
     }
 
-    final static void a(int[] param0, WorldEntity param1, int param2, int param3, int param4) {
+    final static void updateThreeTileDoor(int[] param0, WorldEntity param1, int param2, int param3, int param4) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -180,7 +180,7 @@ final class sj {
         RuntimeException var5 = null;
         try {
           if (param4 != 0) {
-            sj.b(true);
+            AccountHandshakeAndMissionMusic.startMissionSoundtrack(true);
           }
           if (param1.field_I > 0 &&
             AccountSessionSnapshot.field_a.field_y[param3] == 82) {

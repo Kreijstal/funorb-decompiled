@@ -39,7 +39,7 @@ final class TileLightingAndMenuResources {
             var2_int = 0;
           }
           if (AccountSessionSnapshot.field_a.field_i[param1] < var2_int &&
-            r.field_a > 0) {
+            MissionTrackAndProjectileSupport.field_a > 0) {
             var2_int = AccountSessionSnapshot.field_a.field_i[param1];
           }
           if (25 < var2_int) {

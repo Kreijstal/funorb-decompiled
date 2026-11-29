@@ -90,7 +90,7 @@ final class MedicalMissionScript extends MissionScript {
         SocketArchiveNetworkClient.field_y[0] = new GridPoint(AccountSessionSnapshot.field_a.field_v[0], AccountSessionSnapshot.field_a.field_v[1]);
         SocketArchiveNetworkClient.field_y[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[2], AccountSessionSnapshot.field_a.field_v[3]);
         SocketArchiveNetworkClient.field_y[2] = new GridPoint(AccountSessionSnapshot.field_a.field_v[4], AccountSessionSnapshot.field_a.field_v[5]);
-        CrossfadingMidiPcmStream.a(6, 1);
+        CrossfadingMidiPcmStream.selectObjectiveWaypoint(6, 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
         vg.field_e = new MissionTextPrompt[4];
         vg.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (ti.field_f.field_e * 24 + 50), 24 * (-7 + ti.field_f.field_g) - 20, 200, false);
@@ -279,7 +279,7 @@ final class MedicalMissionScript extends MissionScript {
           var3 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
           if (2 > var3) {
             LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
-            CrossfadingMidiPcmStream.a(0, 1);
+            CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
             vg.field_e[2].field_a = 1;
           }
@@ -297,14 +297,14 @@ final class MedicalMissionScript extends MissionScript {
         }
         var3Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -82, SocketArchiveNetworkClient.field_y[0]);
         if (var3Lifetime1 < 2) {
-          CrossfadingMidiPcmStream.a(9, 1);
+          CrossfadingMidiPcmStream.selectObjectiveWaypoint(9, 1);
           vg.field_e[1].field_a = 1;
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[1]);
         }
         var3Lifetime2 = SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -105, SocketArchiveNetworkClient.field_y[1]);
         if (2 > var3Lifetime2) {
           LoginCredentials.a(0.5 + (double)SocketArchiveNetworkClient.field_y[1].field_e, 1, 1.0 + (double)SocketArchiveNetworkClient.field_y[1].field_g, true, 64);
-          CrossfadingMidiPcmStream.a(0, 1);
+          CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
           LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
           vg.field_e[2].field_a = 1;
         }

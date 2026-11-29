@@ -15,7 +15,7 @@ final class MusicPatch extends IntrusiveNode {
     PcmSample[] field_q;
     byte[] field_i;
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsNonAsciiAlphanumeric(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -53,14 +53,14 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static int[] a(boolean param0) {
+    final static int[] newEightIntArray(boolean param0) {
         if (param0) {
           return (int[]) null;
         }
         return new int[8];
     }
 
-    final static void a(WorldObject param0, byte param1) {
+    final static void advanceTimedWorldObject(WorldObject param0, byte param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -94,7 +94,7 @@ final class MusicPatch extends IntrusiveNode {
         field_h = null;
         field_p = null;
         if (param0 != 118) {
-          MusicPatch.a(false);
+          MusicPatch.newEightIntArray(false);
         }
     }
 

@@ -346,8 +346,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = var6.field_g;
           var9 = var6.getClampedTileIndex(-4);
           if ((15 & ReflectionCheckRequest.field_u) == 0) {
-            if (null != q.field_g) {
-              stackIn_63_0 = q.field_g;
+            if (null != ActiveMissionAndAudioState.field_g) {
+              stackIn_63_0 = ActiveMissionAndAudioState.field_g;
             } else {
               stackIn_63_0 = FullscreenFocusCanvas.field_a;
             }
@@ -391,7 +391,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             var13_int = var11_int + var12_int;
             if (var13_int < 10) {
-              CrossfadingMidiPcmStream.a(6, 1);
+              CrossfadingMidiPcmStream.selectObjectiveWaypoint(6, 1);
             }
           }
           var24 = AccountSessionSnapshot.field_a.field_e;
@@ -640,7 +640,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   if (om.field_b) {
                     stackIn_247_2 = PcmResampler.field_c;
                   } else {
-                    stackIn_247_2 = ja.field_h;
+                    stackIn_247_2 = StartupResourceLoadTracker.field_h;
                   }
                   boolean decompiledFrameRemainder1 = true;
                   stackIn_246_0[stackIn_246_1] = stackIn_247_2;
@@ -692,7 +692,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 ScoreLookupAndRoutefindingState.a(FieldValidationStatus.field_c, 0, MissionSelectionAndResourceAccess.field_c);
                 MenuWidget.field_D = 0;
                 StandardContentDialog.a((byte) 127, MissionSelectionAndResourceAccess.field_c + 1);
-                AccountNameAvailabilityValidator.b(false, (byte) -97);
+                AccountNameAvailabilityValidator.fadeForMissionMenuTransition(false, (byte) -97);
                 ClientLookupTables.field_h = new GameMenuController(11);
                 return;
               }
@@ -704,7 +704,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   MissionSelectionAndResourceAccess.field_c = 0;
                   FullscreenNoticeType.field_d = 50;
                   MenuWidget.field_D = 0;
-                  AccountNameAvailabilityValidator.b(true, (byte) -89);
+                  AccountNameAvailabilityValidator.fadeForMissionMenuTransition(true, (byte) -89);
                   ClientLookupTables.field_h = new GameMenuController(13);
                   ArchiveProvider.field_e = 0;
                   return;
@@ -716,13 +716,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   StandardContentDialog.a((byte) -100, 3);
                   ClientLookupTables.field_h = new GameMenuController(12);
                   ArchiveProvider.field_e = 0;
-                  AccountNameAvailabilityValidator.b(false, (byte) -114);
+                  AccountNameAvailabilityValidator.fadeForMissionMenuTransition(false, (byte) -114);
                   return;
                 }
                 FullscreenNoticeType.field_d = 50;
                 MenuWidget.field_D = 0;
                 MissionSelectionAndResourceAccess.field_c = 0;
-                AccountNameAvailabilityValidator.b(true, (byte) -93);
+                AccountNameAvailabilityValidator.fadeForMissionMenuTransition(true, (byte) -93);
                 ArchiveProvider.field_e = 0;
                 ClientLookupTables.field_h = new GameMenuController(13);
                 return;
@@ -731,14 +731,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 MenuWidget.field_D = 0;
                 hg.field_e = 0;
                 if (FullscreenStatusDialog.field_ab == 1) {
-                  ja.a((byte) -127, ProgressDialog.field_ab, true);
+                  StartupResourceLoadTracker.clearTrackReferencesAndPlay((byte) -127, ProgressDialog.field_ab, true);
                 }
                 stackIn_285_0 = BridgeMissionScript.field_o;
                 stackIn_285_1 = 10;
                 if (om.field_b) {
                   stackIn_286_2 = PcmResampler.field_c;
                 } else {
-                  stackIn_286_2 = ja.field_h;
+                  stackIn_286_2 = StartupResourceLoadTracker.field_h;
                 }
                 boolean decompiledFrameRemainder0 = true;
                 stackIn_285_0[stackIn_285_1] = stackIn_286_2;

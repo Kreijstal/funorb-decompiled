@@ -65,7 +65,7 @@ final class FieldValidationStatus {
         field_d = new long[32];
         field_a = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
         field_g = new FieldValidationStatus();
-        field_b = MusicPatch.a(false);
+        field_b = MusicPatch.newEightIntArray(false);
         field_e = new String[]{"Health pack", "Big health pack", "<unused>", "Explosive charge", "Lost key", "<unused>", "<unused>", "<unused>", "<unused>", "<unused>", "<unused>", "Security pass"};
         field_c = 0;
     }

@@ -1008,7 +1008,7 @@ final class GameMenuController {
         }
         boolean decompiledFrameCompleted1 = true;
         var15 = 48;
-        NameSuggestionsPanel.field_E = MusicPatch.a(false);
+        NameSuggestionsPanel.field_E = MusicPatch.newEightIntArray(false);
         ArrayBlockSupport.copyIntRange(MembershipExpansionPanel.field_y, 0, NameSuggestionsPanel.field_E, 0, NameSuggestionsPanel.field_E.length);
         if (var14 == 0) {
           var41 = NameSuggestionsPanel.field_E;
@@ -1234,7 +1234,7 @@ final class GameMenuController {
           var13 = (vh) null;
           GameMenuController.configureSessionOptionFrames(-52, (vh) null, -73, -122, 75, (vh) null);
         }
-        var3 = q.field_m[FieldValidationStatus.field_c];
+        var3 = ActiveMissionAndAudioState.field_m[FieldValidationStatus.field_c];
         var4 = var3;
         var4Lifetime1 = var3;
         this.drawAnimatedMenuHeading((byte) -36, var3.toUpperCase());
@@ -1532,7 +1532,7 @@ final class GameMenuController {
                   this.field_s = 0;
                   if (((1 == FullscreenStatusDialog.field_ab)) &&
                     ((this.field_d == 2))) {
-                    PasswordValidator.a(true, 256, vg.field_h);
+                    PasswordValidator.playTrackAtVolume(true, 256, vg.field_h);
                   }
                   break regionExit1;
                 }
@@ -1583,7 +1583,7 @@ final class GameMenuController {
                   if (om.field_b) {
                     stackIn_152_2 = PcmResampler.field_c;
                   } else {
-                    stackIn_152_2 = ja.field_h;
+                    stackIn_152_2 = StartupResourceLoadTracker.field_h;
                   }
                   stackIn_151_0[stackIn_151_1] = stackIn_152_2;
                   if (StandardContentDialog.p(3)) {
@@ -1606,7 +1606,7 @@ final class GameMenuController {
                   if (this.field_s != 10) {
                     break regionExit1;
                   }
-                  PasswordValidator.a(false, 256, ProgressDialog.field_ab);
+                  PasswordValidator.playTrackAtVolume(false, 256, ProgressDialog.field_ab);
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -1716,7 +1716,7 @@ final class GameMenuController {
                   if (1 != FullscreenStatusDialog.field_ab) {
                     break regionExit1;
                   }
-                  ja.a((byte) 103, vg.field_h, true);
+                  StartupResourceLoadTracker.clearTrackReferencesAndPlay((byte) 103, vg.field_h, true);
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -1870,7 +1870,7 @@ final class GameMenuController {
                 if ((decompiledFrameRemainder23) &&
                   (decompiledFrameRemainder21)) {
                   if (FullscreenStatusDialog.field_ab == 1) {
-                    PasswordValidator.a(true, 256, vg.field_h);
+                    PasswordValidator.playTrackAtVolume(true, 256, vg.field_h);
                   }
                   TrackedSoundNode.field_k = TrackedSoundNode.field_k + MidiPcmStream.field_r;
                   MidiPcmStream.field_r = 0;
@@ -2059,7 +2059,7 @@ final class GameMenuController {
             AccountNameAvailabilityValidator.field_s = 0;
             VolumeRampingMidiPcmStream.field_ab.a(0);
             LogoMeshMaterial.field_e = LogoMeshMaterial.field_e - DelayedPacket.field_l;
-            ja.field_d = ja.field_d + 1;
+            StartupResourceLoadTracker.field_d = StartupResourceLoadTracker.field_d + 1;
             MenuWidgetNode.field_s = 0;
             TrackedSoundNode.field_k = TrackedSoundNode.field_k + MidiPcmStream.field_r;
             MidiPcmStream.field_r = 0;
@@ -2103,7 +2103,7 @@ final class GameMenuController {
               if (FullscreenStatusDialog.field_ab != 1) {
                 break;
               }
-              PasswordValidator.a(true, 256, CachedArchiveSource.field_s);
+              PasswordValidator.playTrackAtVolume(true, 256, CachedArchiveSource.field_s);
               break;
             }
           }
@@ -2242,7 +2242,7 @@ final class GameMenuController {
                 var2_int = -AsyncUrlDownload.field_g.field_i + param1;
               }
               UiWidget.field_t.readFully(-1, AsyncUrlDownload.field_g.field_n, AsyncUrlDownload.field_g.field_i, var2_int);
-              bb.field_c = hn.correctedCurrentTimeMillis((byte) 80);
+              MissionMusicAndPacketState.field_c = hn.correctedCurrentTimeMillis((byte) 80);
               AsyncUrlDownload.field_g.field_i = AsyncUrlDownload.field_g.field_i + var2_int;
               if (AsyncUrlDownload.field_g.field_i < param1) {
                 return false;
@@ -3271,8 +3271,8 @@ final class GameMenuController {
               if (!this.field_K &&
                 MembershipExpansionPanel.field_c[var8] < j.field_c &&
                 MembershipExpansionPanel.field_c[var8] + PlanetsideMissionScript.field_e[var8] > j.field_c &&
-                CachedArchiveSource.field_m > sj.field_h[var8] &&
-                CachedArchiveSource.field_m < (sj.field_h[var8] + 30)) {
+                CachedArchiveSource.field_m > AccountHandshakeAndMissionMusic.field_h[var8] &&
+                CachedArchiveSource.field_m < (AccountHandshakeAndMissionMusic.field_h[var8] + 30)) {
                 this.field_u = true;
                 this.field_t = var8;
               }
@@ -3290,9 +3290,9 @@ final class GameMenuController {
             }
             if (var10 == 65793 &&
               this.field_j == 0) {
-              SoftwareRasterizer.fillRectangle(MembershipExpansionPanel.field_c[var8], sj.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, 16776960);
+              SoftwareRasterizer.fillRectangle(MembershipExpansionPanel.field_c[var8], AccountHandshakeAndMissionMusic.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, 16776960);
             }
-            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), MembershipExpansionPanel.field_c[var8], sj.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
+            wh.field_d.drawParagraphAlpha(var11_ref_String.toUpperCase(), MembershipExpansionPanel.field_c[var8], AccountHandshakeAndMissionMusic.field_h[var8], PlanetsideMissionScript.field_e[var8], 30, var10, -1, this.field_e, 1, 1, wh.field_d.field_u);
             var8++;
           }
         }
@@ -3470,7 +3470,7 @@ final class GameMenuController {
                       } else {
                         if (!this.field_K &&
                           var10 != 0 &&
-                          BridgeMissionScript.field_o[param0] == ja.field_h) {
+                          BridgeMissionScript.field_o[param0] == StartupResourceLoadTracker.field_h) {
                           if ((!(7 + (-AccountRegistrationPanel.field_L.field_y + var5) > CachedArchiveSource.field_m)) &&
                             (!(CachedArchiveSource.field_m >= (30 + (var5 - AccountRegistrationPanel.field_L.field_y) + 7)))) {
                             if (var13 == 0) {
@@ -3928,8 +3928,8 @@ final class GameMenuController {
           }
           if (MissionSelectionAndResourceAccess.field_c == 2) {
             var4 = HighscorePlayerNameEntry.field_a;
-            if (r.field_a != 1) {
-              var4 = ie.field_a;
+            if (MissionTrackAndProjectileSupport.field_a != 1) {
+              var4 = ViewportSizingState.field_a;
             }
           }
           if (MissionSelectionAndResourceAccess.field_c == 3) {
@@ -3937,7 +3937,7 @@ final class GameMenuController {
           }
           if (4 == MissionSelectionAndResourceAccess.field_c) {
             var4 = KeyboardInput.field_k;
-            if (r.field_a != 1) {
+            if (MissionTrackAndProjectileSupport.field_a != 1) {
               var4 = InteractiveWidget.field_B;
             }
           }
@@ -3959,7 +3959,7 @@ final class GameMenuController {
           }
           if (MissionSelectionAndResourceAccess.field_c == 8) {
             var4 = DefaultTextWidgetRenderer.field_c;
-            if (0 == r.field_a) {
+            if (0 == MissionTrackAndProjectileSupport.field_a) {
               var4 = ClientContextException.field_b;
             }
           }
@@ -3971,8 +3971,8 @@ final class GameMenuController {
             var4 = var5Lifetime4;
           }
         }
-        if (null != q.field_g) {
-          var5Lifetime1 = q.field_g.getMissionBriefingText(false);
+        if (null != ActiveMissionAndAudioState.field_g) {
+          var5Lifetime1 = ActiveMissionAndAudioState.field_g.getMissionBriefingText(false);
           if (var5Lifetime1 != null) {
             var4 = var5Lifetime1;
           }
@@ -4587,9 +4587,9 @@ final class GameMenuController {
             RasterAndMixerState.field_c.removeChildStream(HudTextAndScoreLookupSupport.field_b);
             HudTextAndScoreLookupSupport.field_b = null;
           }
-          if (null != q.field_i) {
-            RasterAndMixerState.field_c.removeChildStream(q.field_i);
-            q.field_i = null;
+          if (null != ActiveMissionAndAudioState.field_i) {
+            RasterAndMixerState.field_c.removeChildStream(ActiveMissionAndAudioState.field_i);
+            ActiveMissionAndAudioState.field_i = null;
           }
           if (null != MembershipExpansionPanel.field_l) {
             RasterAndMixerState.field_c.removeChildStream(MembershipExpansionPanel.field_l);
@@ -4787,7 +4787,7 @@ final class GameMenuController {
             field_D = (RgbSprite[][]) null;
           }
           StartupAudioAndSamplePlayback.field_c = param5;
-          cl.field_l = param3;
+          PendingServerRequest.field_l = param3;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "re.IB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
@@ -4902,7 +4902,7 @@ final class GameMenuController {
         stackIn_8_0 = BridgeMissionScript.field_o;
         stackIn_8_1 = 10;
         if (!om.field_b) {
-          stackIn_9_2 = ja.field_h;
+          stackIn_9_2 = StartupResourceLoadTracker.field_h;
         } else {
           stackIn_9_2 = PcmResampler.field_c;
         }
@@ -4917,7 +4917,7 @@ final class GameMenuController {
           if (var2 != 0) {
             stackIn_15_2 = NightmareMissionScript.field_e;
           } else {
-            stackIn_15_2 = r.field_d;
+            stackIn_15_2 = MissionTrackAndProjectileSupport.field_d;
           }
           stackIn_14_0[stackIn_14_1] = stackIn_15_2;
           BridgeMissionScript.field_o[0] = MissionStatisticsAndMenuDefaults.field_d;

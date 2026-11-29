@@ -54,8 +54,8 @@ final class TriangleRasterizer {
         }
     }
 
-    final static void b(int param0) {
-        cl var1 = (cl) (ne.field_q.beginForward(-64));
+    final static void readPendingRequestAcknowledgement(int param0) {
+        PendingServerRequest var1 = (PendingServerRequest) (ne.field_q.beginForward(-64));
         if (param0 != -4309) {
           field_a = false;
         }

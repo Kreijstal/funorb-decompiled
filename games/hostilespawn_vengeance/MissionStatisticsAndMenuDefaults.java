@@ -43,19 +43,19 @@ final class MissionStatisticsAndMenuDefaults {
 
     final static WidgetTheme getDefaultWidgetTheme(int param0) {
         if (param0 == 11) {
-          if (q.field_j == null) {
-            q.field_j = new WidgetTheme();
-            q.field_j.initializeDefaultStyles(PendingScoreSubmission.field_s, (byte) 99);
-            q.field_j.field_a = 2763306;
-            q.field_j.field_f = 7697781;
-            q.field_j.field_i = AlphaWidgetContainer.field_G;
-            q.field_j.field_l = 4;
-            q.field_j.field_g = 5;
-            q.field_j.field_o = 14;
-            q.field_j.field_p = 6;
-            q.field_j.field_r = 0;
+          if (ActiveMissionAndAudioState.field_j == null) {
+            ActiveMissionAndAudioState.field_j = new WidgetTheme();
+            ActiveMissionAndAudioState.field_j.initializeDefaultStyles(PendingScoreSubmission.field_s, (byte) 99);
+            ActiveMissionAndAudioState.field_j.field_a = 2763306;
+            ActiveMissionAndAudioState.field_j.field_f = 7697781;
+            ActiveMissionAndAudioState.field_j.field_i = AlphaWidgetContainer.field_G;
+            ActiveMissionAndAudioState.field_j.field_l = 4;
+            ActiveMissionAndAudioState.field_j.field_g = 5;
+            ActiveMissionAndAudioState.field_j.field_o = 14;
+            ActiveMissionAndAudioState.field_j.field_p = 6;
+            ActiveMissionAndAudioState.field_j.field_r = 0;
           }
-          return q.field_j;
+          return ActiveMissionAndAudioState.field_j;
         }
         return (WidgetTheme) null;
     }
