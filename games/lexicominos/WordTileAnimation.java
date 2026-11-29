@@ -7,7 +7,7 @@ final class WordTileAnimation extends IntrusiveNode {
     int field_n;
     private int field_p;
     private int field_k;
-    static aj field_m;
+    static QuickChatParameterType field_m;
     private int field_q;
     int field_i;
     private String field_l;
@@ -195,6 +195,6 @@ final class WordTileAnimation extends IntrusiveNode {
     static {
         field_r = -1;
         field_s = "This password is part of your Player Name, and would be easy to guess";
-        field_m = new aj(13, 0, 1, 0);
+        field_m = new QuickChatParameterType(13, 0, 1, 0);
     }
 }

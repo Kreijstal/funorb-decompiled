@@ -88,7 +88,7 @@ final class ArchiveLoadStep {
     }
 
     final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
-        pf.field_m = true;
+        AlternateBase37LoginCredentials.field_m = true;
         String var2 = "tuhstatbut";
         String var3 = "rvnadlm";
         long var4 = -1L;

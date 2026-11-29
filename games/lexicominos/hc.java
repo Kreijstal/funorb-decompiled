@@ -53,7 +53,7 @@ final class hc extends ui {
           var14 = param4.b(25545);
           var8 = param2.b(25545);
           if (null == DelegatingCanvas.field_b &&
-            !dg.a(false, true)) {
+            !ClientStateMarker.pollDirectSocketRequest(false, true)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -118,7 +118,7 @@ final class hc extends ui {
             hc.releaseDeclaredStaticReferences(-12);
           }
           if (AgeValidator.field_m == TextLayout.field_e &&
-            a.b(1, 10343)) {
+            EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
             var9Lifetime1 = ig.field_a.readUnsignedByte(true);
             ig.field_a.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -135,11 +135,11 @@ final class hc extends ui {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 != 99) {
-                a.field_c = -1;
+                EmailLoginCredentials.field_c = -1;
                 ArchiveSourceManager.field_d = var9Lifetime1;
                 AgeValidator.field_m = RichTextWidget.field_F;
               } else {
-                a.b(AsyncUrlDownload.b(param3 ^ -19296), 10343);
+                EmailLoginCredentials.pollIncomingBytes(AsyncUrlDownload.b(param3 ^ -19296), 10343);
                 wh.field_d = new Boolean(f.a(ig.field_a, 25444));
                 ig.field_a.position = 0;
               }
@@ -147,10 +147,10 @@ final class hc extends ui {
           }
           if (AgeValidator.field_m == GameMenuController.field_l) {
             var9Lifetime2 = 2;
-            if (a.b(var9Lifetime2, 10343)) {
+            if (EmailLoginCredentials.pollIncomingBytes(var9Lifetime2, 10343)) {
               var10Lifetime1 = ig.field_a.readUnsignedShort(-1698573656);
               ig.field_a.position = 0;
-              if (a.b(var10Lifetime1, 10343)) {
+              if (EmailLoginCredentials.pollIncomingBytes(var10Lifetime1, 10343)) {
                 var11 = WordBoard.field_S.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   WordBoard.field_S[var12] = ig.field_a.readPrefixedString(0);
@@ -265,7 +265,7 @@ final class hc extends ui {
         if (param0 != -1980) {
           field_eb = (ResourceArchive) null;
         }
-        return FloatingScoreLabel.field_o - me.field_v;
+        return FloatingScoreLabel.field_o - QuickChatPhrase.field_v;
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {

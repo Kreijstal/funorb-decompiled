@@ -6,7 +6,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     private int field_J;
     static String field_G;
     private InteractiveWidget[] field_H;
-    static vi field_D;
+    static PendingAchievementQuery field_D;
     private ProgressMessageDialog field_F;
     private String field_L;
     static int[] field_K;
@@ -38,7 +38,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         hc.field_fb = param4;
         sb.field_f = param3;
         if (param0 != -5094) {
-          field_D = (vi) null;
+          field_D = (PendingAchievementQuery) null;
         }
     }
 
@@ -122,7 +122,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (var7 == -1) {
               this.field_F.closeDialog(true);
             } else {
-              ni.a(82, this.field_B[var6_int]);
+              AccountTextSupport.setAccountDialogResult(82, this.field_B[var6_int]);
             }
             break;
           }

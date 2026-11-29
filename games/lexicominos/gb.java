@@ -39,11 +39,11 @@ final class gb {
         }
     }
 
-    final static aj a(int param0, int param1) {
+    final static QuickChatParameterType a(int param0, int param1) {
         int var3 = 0;
-        aj[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        aj[] var5;
+        QuickChatParameterType[] var5;
         var4 = Lexicominos.field_L ? 1 : 0;
         var5 = ah.a((byte) -55);
         var2 = var5;

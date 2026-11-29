@@ -118,7 +118,7 @@ final class MusicPatch extends IntrusiveNode {
     final static void c(int param0) {
         gb.field_d = false;
         DualLinkNode.field_k = false;
-        ni.a(param0 ^ -6357, -1);
+        AccountTextSupport.setAccountDialogResult(param0 ^ -6357, -1);
         MouseWheelInput.field_c = c.field_m;
         bk.field_c = c.field_m;
         if (param0 != -6399) {

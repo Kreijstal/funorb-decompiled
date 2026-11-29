@@ -37,7 +37,7 @@ final class nc extends IntrusiveNode {
             return stackIn_4_0;
           }
           if (param0 < var2_int) {
-            stackIn_7_0 = vi.field_l;
+            stackIn_7_0 = PendingAchievementQuery.field_l;
             return stackIn_7_0;
           }
           for (var3 = 0; var2_int > var3; var3++) {
@@ -45,12 +45,12 @@ final class nc extends IntrusiveNode {
             if (var4 == 45) {
               if (0 == var3 ||
                 var3 == -1 + var2_int) {
-                stackIn_16_0 = ll.field_a;
+                stackIn_16_0 = QuickChatPhraseLoader.field_a;
                 return stackIn_16_0;
               }
             } else {
               if (-1 == NetworkArchiveRequest.field_y.indexOf(var4)) {
-                stackIn_20_0 = ll.field_a;
+                stackIn_20_0 = QuickChatPhraseLoader.field_a;
                 return stackIn_20_0;
               }
             }

@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ej {
-    static bj field_a;
+    static LoginCredentialKind field_a;
     static RgbSprite[] field_b;
     static ResourceArchive field_d;
     static int[] field_c;
@@ -12,7 +12,7 @@ final class ej {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -4) {
-          field_a = (bj) null;
+          field_a = (LoginCredentialKind) null;
         }
         field_c = null;
         field_a = null;
@@ -228,7 +228,7 @@ final class ej {
     }
 
     static {
-        field_a = new bj(2);
+        field_a = new LoginCredentialKind(2);
         field_c = new int[8192];
     }
 }

@@ -5,7 +5,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     static int[] field_M;
     int field_L;
     int field_H;
-    static dg field_E;
+    static ClientStateMarker field_E;
     int field_I;
     int field_K;
     int field_G;
@@ -65,7 +65,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         if (param0 < -125) {
           return;
         }
-        field_E = (dg) null;
+        field_E = (ClientStateMarker) null;
     }
 
     private RadialSelectorWidget() throws Throwable {
@@ -124,6 +124,6 @@ final class RadialSelectorWidget extends InteractiveWidget {
 
     static {
         field_M = new int[12];
-        field_E = new dg();
+        field_E = new ClientStateMarker();
     }
 }

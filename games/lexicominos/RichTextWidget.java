@@ -9,7 +9,7 @@ class RichTextWidget extends InteractiveWidget {
     private IntrusiveDeque field_K;
     static MenuSelectionInput field_H;
     static String[] field_L;
-    static dg field_F;
+    static ClientStateMarker field_F;
 
     final void activateFromInput(int param0, int param1, int param2, int param3) {
         super.activateFromInput(param0, param1, param2, param3);
@@ -303,6 +303,6 @@ class RichTextWidget extends InteractiveWidget {
         field_E = new String[]{"Loading text", "Lade Text", "Chargement du texte", "Carregando textos", "Tekst laden", "Cargando texto"};
         field_H = new MenuSelectionInput(1);
         field_L = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
-        field_F = new dg();
+        field_F = new ClientStateMarker();
     }
 }

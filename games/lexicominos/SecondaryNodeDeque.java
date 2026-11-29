@@ -82,7 +82,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           while (true) {
             if (var2_int <= var3) {
-              stackIn_11_0 = ll.field_a;
+              stackIn_11_0 = QuickChatPhraseLoader.field_a;
               return stackIn_11_0;
             }
             var4 = param0.charAt(var3);

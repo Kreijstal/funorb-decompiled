@@ -27,24 +27,24 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static boolean d(int param0) {
-        if (a.field_c == -1) {
-          if (!a.b(1, 10343)) {
+        if (EmailLoginCredentials.field_c == -1) {
+          if (!EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
             return false;
           }
-          a.field_c = ig.field_a.readUnsignedByte(true);
+          EmailLoginCredentials.field_c = ig.field_a.readUnsignedByte(true);
           ig.field_a.position = 0;
         }
         if (param0 != 2) {
           return false;
         }
-        if (a.field_c == -2) {
-          if (!a.b(2, 10343)) {
+        if (EmailLoginCredentials.field_c == -2) {
+          if (!EmailLoginCredentials.pollIncomingBytes(2, 10343)) {
             return false;
           }
-          a.field_c = ig.field_a.readUnsignedShort(-1698573656);
+          EmailLoginCredentials.field_c = ig.field_a.readUnsignedShort(-1698573656);
           ig.field_a.position = 0;
         }
-        return a.b(a.field_c, 10343);
+        return EmailLoginCredentials.pollIncomingBytes(EmailLoginCredentials.field_c, 10343);
     }
 
     NetworkArchiveRequest() {

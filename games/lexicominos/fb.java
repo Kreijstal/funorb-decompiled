@@ -10,7 +10,7 @@ final class fb implements WidgetRenderer {
     private int field_r;
     private BitmapFont field_b;
     private int field_a;
-    static aj field_l;
+    static QuickChatParameterType field_l;
     private int field_s;
     static int field_g;
     private int field_d;
@@ -134,7 +134,7 @@ final class fb implements WidgetRenderer {
           f.field_h = new boolean[param2 * 2];
         }
         DisplayNameSelectionPanel.field_D = 2147483647;
-        pf.field_o = 0;
+        AlternateBase37LoginCredentials.field_o = 0;
         DropTargetWidgetContainer.field_G = -2147483648;
         rb.field_a = -2147483648;
         TextLayout.field_d = 2147483647;
@@ -168,7 +168,7 @@ final class fb implements WidgetRenderer {
         long var10 = 0L;
         long var12 = 0L;
         int var14 = 0;
-        field_l = new aj(14, 0, 4, 1);
+        field_l = new QuickChatParameterType(14, 0, 4, 1);
         field_f = new rb();
         field_o = new long[11];
         field_j = new long[8][256];

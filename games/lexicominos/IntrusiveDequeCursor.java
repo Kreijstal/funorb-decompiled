@@ -109,12 +109,12 @@ final class IntrusiveDequeCursor {
             return (AccountServiceResult) (stackIn_4_0);
           }
           if (c.field_o == MouseWheelInput.field_c &&
-            param1.equals(ef.field_b)) {
+            param1.equals(LoginCredentialsFactory.field_b)) {
             MouseWheelInput.field_c = c.field_m;
             stackIn_8_0 = WidgetStateStyle.field_k;
             return stackIn_8_0;
           }
-          ef.field_b = param1;
+          LoginCredentialsFactory.field_b = param1;
           WidgetStateStyle.field_k = null;
           MouseWheelInput.field_c = DualLinkNode.field_i;
           stackIn_10_0 = null;
@@ -180,7 +180,7 @@ final class IntrusiveDequeCursor {
     }
 
     final static void setTooltipAnchor(int param0, int param1, int param2) {
-        fk.field_e = param0;
+        Base37LoginCredentials.field_e = param0;
         int var3 = 21 % ((param1 - 14) / 53);
         ProxySocketConnector.field_e = param2;
     }

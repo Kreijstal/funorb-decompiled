@@ -54,16 +54,16 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException var2 = null;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          ByteStorage.a(param1, 0, true, -123, rb.field_a, DisplayNameSelectionPanel.field_D, pf.field_o);
+          ByteStorage.a(param1, 0, true, -123, rb.field_a, DisplayNameSelectionPanel.field_D, AlternateBase37LoginCredentials.field_o);
           if (param0 != 83) {
             return;
           }
-          for (var2_int = 0; var2_int < pf.field_o; var2_int++) {
+          for (var2_int = 0; var2_int < AlternateBase37LoginCredentials.field_o; var2_int++) {
             ff.field_a[var2_int + param1] = var2_int;
           }
-          ByteStorage.a(param1 + param1, param1, false, -93, DropTargetWidgetContainer.field_G, TextLayout.field_d, pf.field_o + param1);
-          if (param1 < pf.field_o) {
-            pf.field_o = param1;
+          ByteStorage.a(param1 + param1, param1, false, -93, DropTargetWidgetContainer.field_G, TextLayout.field_d, AlternateBase37LoginCredentials.field_o + param1);
+          if (param1 < AlternateBase37LoginCredentials.field_o) {
+            AlternateBase37LoginCredentials.field_o = param1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

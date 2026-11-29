@@ -4,7 +4,7 @@
 final class hi {
     static String field_a;
     static int[] field_c;
-    static ll field_d;
+    static QuickChatPhraseLoader field_d;
     static RgbSprite[] field_b;
 
     final static short[] a(BitPacketBuffer param0, byte param1, int param2, short[] param3) {
@@ -106,7 +106,7 @@ final class hi {
             }
           }
           for (var3 = 0; MouseWheelInput.field_g.length > var3; var3++) {
-            var4 = ni.field_a[var3];
+            var4 = AccountTextSupport.field_a[var3];
             if (var4 >= 0) {
               if (RichTextWidget.field_H.field_d == var4) {
                 var5 = MatchingFieldValidator.field_n;
@@ -199,7 +199,7 @@ final class hi {
     final static boolean a(int param0, char param1) {
         boolean stackIn_10_0 = false;
         if (param0 != 18670) {
-          field_d = (ll) null;
+          field_d = (QuickChatPhraseLoader) null;
         }
         stackIn_10_0 = ((!(param1 < 65) &&
           !(90 < param1)) ||

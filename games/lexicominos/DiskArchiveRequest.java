@@ -133,13 +133,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return 100;
     }
 
-    final static kb a(String param0, String param1, boolean param2, int param3) {
+    final static LoginCredentials a(String param0, String param1, boolean param2, int param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         int var7 = 0;
         CharSequence var8 = null;
-        kb stackIn_4_0 = null;
+        LoginCredentials stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -156,7 +156,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           } else {
             var6 = param1;
           }
-          stackIn_4_0 = ef.a(var4_long, -27981, (String) (var6), param2, param0);
+          stackIn_4_0 = LoginCredentialsFactory.createLoginCredentials(var4_long, -27981, (String) (var6), param2, param0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -31,7 +31,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         FallingLetterPiece.attachCanvasInputListeners(CachedArchiveSource.field_y, (byte) 76);
         BitPacketBuffer.field_m = param6;
         BoundedRandomAccessFile.field_d = param0;
-        ll.field_f = param1;
+        QuickChatPhraseLoader.field_f = param1;
         TileDropComponent.field_l = param3;
         ViewportSizingController.field_e = param5;
         this.initializePacketLengths(7);
@@ -259,7 +259,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           DisplayMode.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
           GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, TileDropComponent.field_l, 1);
-          ej.field_d = ValidatedTextField.a(true, (byte) -37, false, ll.field_f, 1);
+          ej.field_d = ValidatedTextField.a(true, (byte) -37, false, QuickChatPhraseLoader.field_f, 1);
           PacketBuffer.field_i = 2;
           gg.field_d = GzipDecompressor.field_a;
           BitPacketBuffer.field_p = DisplayMode.field_h;
@@ -271,7 +271,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               eh.field_d = null;
             } else {
               if (eh.field_d.tryLoadGroupByName("", 10762)) {
-                kb.loadSharedInterfaceText(-119, eh.field_d);
+                LoginCredentials.loadSharedInterfaceText(-119, eh.field_d);
                 eh.field_d = null;
                 SectorCacheStore.b(5);
               }
@@ -288,7 +288,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           SingleChildWidgetContainer.e(0);
           AccountCreationResultPanel.field_tb = false;
           pb.field_j = qk.field_a;
-          fk.a(MidiPcmStream.field_F, DisplayMode.field_h, (byte) 40, ej.field_d, GzipDecompressor.field_a);
+          Base37LoginCredentials.initializeAccountInterface(MidiPcmStream.field_F, DisplayMode.field_h, (byte) 40, ej.field_d, GzipDecompressor.field_a);
           if (AccountRequestState.field_e ||
             null != sc.field_c) {
             stackIn_102_0 = sc.field_c;
@@ -468,7 +468,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (MusicPatchPcmStream.field_o) {
           return -1;
         }
-        var2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, true, dg.a(false), this.field_A);
+        var2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, true, ClientStateMarker.getCurrentAccountIdentifier(false), this.field_A);
         if (param0 >= -85) {
           this.field_s = -83;
         }
@@ -544,7 +544,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5_int = SingleChildWidgetContainer.a(0, fk.a(85), qd.a(false));
+            var5_int = SingleChildWidgetContainer.a(0, Base37LoginCredentials.createPasswordLoginValue(85), qd.a(false));
             if (var5_int != -1) {
               AccountServiceResult.a(105, var5_int, MusicPatch.field_p, WordBoard.field_S);
               MusicPatch.field_p = null;
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = il.a(this.field_A, dg.a(false), IntHashTable.b(param1 ^ 1), TextLayout.b(25594), tf.a((byte) -101), 103, a.c(true));
+            var5_intLifetime1 = il.a(this.field_A, ClientStateMarker.getCurrentAccountIdentifier(false), IntHashTable.b(param1 ^ 1), TextLayout.b(25594), tf.a((byte) -101), 103, EmailLoginCredentials.getAccountAgeYears(true));
             if (var5_intLifetime1 != -1) {
               ByteStorage.a(var5_intLifetime1, -6258, MusicPatch.field_p, WordBoard.field_S);
               WordBoard.field_S = null;
@@ -570,7 +570,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               ArchiveRequest.e((byte) 86);
             }
             if (!param0) {
-              var5_intLifetime2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, false, dg.a(false), this.field_A);
+              var5_intLifetime2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, false, ClientStateMarker.getCurrentAccountIdentifier(false), this.field_A);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   sc.a(var5_intLifetime2, (byte) 58, MusicPatch.field_p);
@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               MidiPcmStream.d(0);
             } else {
               if (var2 == 3) {
-                me.e(false);
+                QuickChatPhrase.handleAchievementResponse(false);
               } else {
                 if (var2 != 4) {
                   if (var2 == 5) {
@@ -730,7 +730,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             TileDropComponent.appendUniqueChatMessage(var3, param0 + 6833);
                           }
                         } else {
-                          BufferedSocket.a((byte) -127, a.field_c, ig.field_a, jh.field_a);
+                          BufferedSocket.a((byte) -127, EmailLoginCredentials.field_c, ig.field_a, jh.field_a);
                         }
                       } else {
                         this.readSessionCookieUpdate(16);
@@ -756,10 +756,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var2 = ig.field_a.readUnsignedByte(true);
         int var3 = 0 != (var2 & 1) ? 1 : 0;
         if (param0 > 125) {
-          var4 = -1 + a.field_c;
+          var4 = -1 + EmailLoginCredentials.field_c;
           var5 = new byte[var4];
           ig.field_a.readCipheredBytes(var4, 0, 55, var5);
-          m.a(var3 != 0, true, ni.a((byte) -55, var5), RichTextLayout.c(-14047));
+          m.a(var3 != 0, true, AccountTextSupport.decodeCp1252Bytes((byte) -55, var5), RichTextLayout.c(-14047));
           return;
         }
     }

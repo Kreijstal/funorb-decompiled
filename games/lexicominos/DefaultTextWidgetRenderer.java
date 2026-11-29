@@ -50,7 +50,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           return v.field_t + " - " + GzipDecompressor.field_a.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
         }
         if (!ej.field_d.ensureIndexLoaded(-116)) {
-          return ef.field_c;
+          return LoginCredentialsFactory.field_c;
         }
         if (!ej.field_d.tryLoadAllGroups((byte) -114)) {
           return ProxyAuthenticationRequiredException.field_c + " - " + ej.field_d.getArchiveLoadPercent(false) + "%";

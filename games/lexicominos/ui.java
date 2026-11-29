@@ -121,7 +121,7 @@ class ui extends cf {
           if (param2 != -118) {
             return false;
           }
-          if (!ni.a((byte) 120, param1, param0)) {
+          if (!AccountTextSupport.containsNameOrReverseWithoutUnderscores((byte) 120, param1, param0)) {
             return true;
           }
           return false;
@@ -190,7 +190,7 @@ class ui extends cf {
 
     final static void d(int param0) {
         vg.a(113);
-        ni.a(param0 ^ -122, param0);
+        AccountTextSupport.setAccountDialogResult(param0 ^ -122, param0);
     }
 
     private final void a(byte param0, ui param1) {

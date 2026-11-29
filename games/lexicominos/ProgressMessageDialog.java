@@ -75,7 +75,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (param1 != 256) {
               stackIn_11_0 = var5;
               if (!this.field_ib) {
-                stackIn_12_1 = a.field_e;
+                stackIn_12_1 = EmailLoginCredentials.field_e;
               } else {
                 stackIn_12_1 = og.field_j;
               }
@@ -154,7 +154,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_ob) {
             pd.a("tochangedisplayname.ws", -109, RichTextLayout.c(-14047));
           } else {
-            ni.a(56, 3);
+            AccountTextSupport.setAccountDialogResult(56, 3);
             this.closeDialog(true);
           }
           if (param2 == 215535458) {

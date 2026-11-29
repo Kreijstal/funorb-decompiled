@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class fk extends kb {
+class Base37LoginCredentials extends LoginCredentials {
     static int field_e;
     static IntrusiveDeque field_i;
     private long field_g;
@@ -11,10 +11,10 @@ class fk extends kb {
     static int[] field_d;
     private String field_f;
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           if (param1 != 7895) {
-            this.a((byte) 17);
+            this.getCredentialKind((byte) 17);
           }
           param0.writeLong(this.field_g, (byte) 37);
           param0.writeBase38String(param1 - 7895, this.field_f);
@@ -33,7 +33,7 @@ class fk extends kb {
         field_j = null;
     }
 
-    bj a(byte param0) {
+    LoginCredentialKind getCredentialKind(byte param0) {
         if (param0 != 45) {
           field_j = (String) null;
           return ej.field_a;
@@ -41,13 +41,13 @@ class fk extends kb {
         return ej.field_a;
     }
 
-    final static void a(boolean param0, ResourceArchive param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeAccountInterface(boolean param0, ResourceArchive param1, byte param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           qa.field_c = AccountServiceResult.a((byte) -63, "");
           qa.field_c.a((byte) 121, false);
           RasterState.loadCommonInterfaceAssets(param1, param4, param3, (byte) 109);
           if (param2 != 40) {
-            fk.clearStaticReferences(false);
+            Base37LoginCredentials.clearStaticReferences(false);
           }
           InteractiveWidget.f(1);
           bk.field_c = c.field_m;
@@ -57,12 +57,12 @@ class fk extends kb {
         }
     }
 
-    final static gb a(int param0) {
+    final static gb createPasswordLoginValue(int param0) {
         int var1 = -90 % ((35 - param0) / 37);
         return new gb(TextLayout.b(25594), SoundCache.a(-2116060060));
     }
 
-    fk(long param0, String param1) {
+    Base37LoginCredentials(long param0, String param1) {
         try {
           this.field_f = param1;
           this.field_g = param0;

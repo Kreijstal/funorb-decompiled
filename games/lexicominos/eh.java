@@ -56,13 +56,13 @@ final class eh {
         field_d = null;
     }
 
-    final static void a(vb param0, int param1, byte param2) {
+    final static void a(PendingAchievementSubmission param0, int param1, byte param2) {
         if (param2 != -4) {
           return;
         }
         try {
           jl.field_a.addLast(param2 + 105, param0);
-          vi.writeRequestPacketWithChecksum(param1, param0, 1);
+          PendingAchievementQuery.writeRequestPacketWithChecksum(param1, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "eh.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

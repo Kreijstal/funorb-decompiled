@@ -201,7 +201,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   this.field_qb = true;
                   var4 = DualLinkHashTable.field_b;
                 } else {
-                  me.c((byte) -58);
+                  QuickChatPhrase.setCurrentAppletStartupMarker((byte) -58);
                   this.field_qb = true;
                   var4 = DualLinkHashTable.field_b;
                 }
@@ -229,7 +229,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(StripedProgressWidget.field_B, 11, 120);
                 var5.addActionButton(jd.field_d, 17, 125);
               } else {
-                var5.addActionButton(a.field_e, -1, 114);
+                var5.addActionButton(EmailLoginCredentials.field_e, -1, 114);
               }
             }
             if (param2.statusCode == 3) {
@@ -265,7 +265,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (jj.field_a != null) {
           jj.field_a.closeDialog(!param0 ? true : false);
         }
-        String var1 = ni.a(param0);
+        String var1 = AccountTextSupport.getDefaultLoginIdentifier(param0);
         PackedWordDictionary.field_b = new LoginPanel(var1, (String) null, true, false, false);
         CachedArchiveSource.field_A.showDialog(-14579, di.field_x);
         di.field_x.replaceContent(126, PackedWordDictionary.field_b);
@@ -301,7 +301,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-72);
               return;
             }
-            var5 = -var10.position + a.field_c;
+            var5 = -var10.position + EmailLoginCredentials.field_c;
             var12 = var4.field_h;
             var11 = var12;
             var6 = var11;

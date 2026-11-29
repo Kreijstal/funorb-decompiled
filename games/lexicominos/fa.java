@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fa {
-    static kb field_b;
+    static LoginCredentials field_b;
     static long field_a;
 
     public static void clearStaticReferences(int param0) {

@@ -23,7 +23,7 @@ final class sc {
             } else {
               param0 = 2;
               if (DualLinkNode.field_k) {
-                param2 = fk.field_j;
+                param2 = Base37LoginCredentials.field_j;
               } else {
                 param2 = DropTargetWidgetContainer.field_C;
               }

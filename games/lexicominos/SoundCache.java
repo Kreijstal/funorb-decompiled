@@ -75,11 +75,11 @@ final class SoundCache {
         }
         var1.captureRasterState(SoftwareRasterizer.field_b, SoftwareRasterizer.field_e, 0, SoftwareRasterizer.field_a, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g);
         if (param0 < -110) {
-          vb.field_m.addLast(103, var1);
+          PendingAchievementSubmission.field_m.addLast(103, var1);
           return;
         }
         SoundCache.a(112);
-        vb.field_m.addLast(103, var1);
+        PendingAchievementSubmission.field_m.addLast(103, var1);
     }
 
     final static boolean a(int param0) {

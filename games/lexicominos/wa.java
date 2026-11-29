@@ -40,8 +40,8 @@ final class wa extends IntrusiveNode {
           int var3 = 0;
           var3 = Lexicominos.field_L ? 1 : 0;
           try {
-            if (kb.field_b != null) {
-              kb.field_b.close(0);
+            if (LoginCredentials.field_b != null) {
+              LoginCredentials.field_b.close(0);
             }
             if (param0 > 0) {
               field_k = (String) null;

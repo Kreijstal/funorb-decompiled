@@ -167,7 +167,7 @@ final class VorbisFloor {
         var2 = this.field_a.length;
         System.arraycopy(this.field_a, 0, field_i, 0, var2);
         var3 = field_b[this.field_d - 1];
-        var4 = kb.bitLength(var3 - 1, 16);
+        var4 = LoginCredentials.bitLength(var3 - 1, 16);
         field_g[0] = VorbisSample.readBits(var4);
         field_g[1] = VorbisSample.readBits(var4);
         var5 = 2;

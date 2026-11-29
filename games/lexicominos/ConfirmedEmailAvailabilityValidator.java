@@ -28,12 +28,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(0, param1) == ni.field_b) {
+          if (this.field_o.getValidationStatus(0, param1) == AccountTextSupport.field_b) {
             stackIn_3_0 = this.field_o.getValidationMessage((byte) -126, param1);
             return stackIn_3_0;
           }
-          if (this.getValidationStatus(param0 ^ -126, param1) == ni.field_b) {
-            stackIn_6_0 = me.field_t;
+          if (this.getValidationStatus(param0 ^ -126, param1) == AccountTextSupport.field_b) {
+            stackIn_6_0 = QuickChatPhrase.field_t;
             return stackIn_6_0;
           }
           if (param0 != -126) {
@@ -96,8 +96,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param0, param1) == ni.field_b) {
-            stackIn_3_0 = ni.field_b;
+          if (this.field_o.getValidationStatus(param0, param1) == AccountTextSupport.field_b) {
+            stackIn_3_0 = AccountTextSupport.field_b;
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_n)) {
@@ -112,7 +112,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_l) {
             stackIn_12_0 = rh.field_p;
           } else {
-            stackIn_12_0 = ni.field_b;
+            stackIn_12_0 = AccountTextSupport.field_b;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -101,7 +101,7 @@ final class pd extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        RasterState var1 = (RasterState) (vb.field_m.removeLast(31334));
+        RasterState var1 = (RasterState) (PendingAchievementSubmission.field_m.removeLast(31334));
         if (var1 == null) {
           throw new IllegalStateException();
         }

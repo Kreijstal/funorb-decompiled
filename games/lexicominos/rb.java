@@ -4,7 +4,7 @@
 final class rb {
     static IntrusiveDeque field_b;
     static byte[][] field_c;
-    static dg field_d;
+    static ClientStateMarker field_d;
     static String field_e;
     static int field_a;
 
@@ -208,7 +208,7 @@ final class rb {
     static {
         field_c = new byte[250][];
         field_b = new IntrusiveDeque();
-        field_d = new dg();
+        field_d = new ClientStateMarker();
         field_e = "This password contains your email address, and would be easy to guess";
     }
 }

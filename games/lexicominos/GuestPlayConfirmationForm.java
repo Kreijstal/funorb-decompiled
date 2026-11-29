@@ -26,7 +26,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         int var5 = param2 + this.field_t;
         int var6 = this.field_o + param1;
-        ResizableModalDialog.field_Q.drawParagraph(vb.field_k, 20 + var5, var6 + 20, this.field_j - 40, -50 + this.field_v, 16777215, -1, 1, 0, ResizableModalDialog.field_Q.field_E);
+        ResizableModalDialog.field_Q.drawParagraph(PendingAchievementSubmission.field_k, 20 + var5, var6 + 20, this.field_j - 40, -50 + this.field_v, 16777215, -1, 1, 0, ResizableModalDialog.field_Q.field_E);
         super.drawWidget(param0, param1, param2, param3);
     }
 
@@ -71,7 +71,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(DebouncedFieldValidator.field_d, (WidgetEventListener) null);
         this.field_G = new InteractiveWidget(ProxySocketConnector.field_g, (WidgetEventListener) null);
-        this.field_C = new InteractiveWidget(a.field_f, (WidgetEventListener) null);
+        this.field_C = new InteractiveWidget(EmailLoginCredentials.field_f, (WidgetEventListener) null);
         v var1 = new v();
         this.field_E.field_i = (WidgetRenderer) ((Object) var1);
         this.field_G.field_i = (WidgetRenderer) ((Object) var1);

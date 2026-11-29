@@ -8,7 +8,7 @@ final class vh {
     final static void a(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        vb var4 = null;
+        PendingAchievementSubmission var4 = null;
         IntrusiveDeque stackIn_3_0 = null;
         boolean stackIn_4_1 = false;
         RuntimeException decompiledCaughtException = null;
@@ -17,10 +17,10 @@ final class vh {
         try {
           stackIn_3_0 = jl.field_a;
           stackIn_4_1 = !(param0);
-          var4 = (vb) (((IntrusiveDeque) (Object) stackIn_3_0).beginForward(stackIn_4_1));
+          var4 = (PendingAchievementSubmission) (((IntrusiveDeque) (Object) stackIn_3_0).beginForward(stackIn_4_1));
           while (var4 != null) {
-            vi.writeRequestPacketWithChecksum(param1, var4, 1);
-            var4 = (vb) (jl.field_a.nextForward(2));
+            PendingAchievementQuery.writeRequestPacketWithChecksum(param1, var4, 1);
+            var4 = (PendingAchievementSubmission) (jl.field_a.nextForward(2));
           }
           if (param0) {
             return;

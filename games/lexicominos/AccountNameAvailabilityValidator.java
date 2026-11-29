@@ -27,7 +27,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!bd.a(var4, 3)) {
-            stackIn_2_0 = ni.field_b;
+            stackIn_2_0 = AccountTextSupport.field_b;
             return stackIn_2_0;
           }
           if (!param1.equals(this.checkedName)) {
@@ -47,7 +47,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_15_0 = rh.field_p;
           } else {
-            stackIn_15_0 = ni.field_b;
+            stackIn_15_0 = AccountTextSupport.field_b;
           }
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

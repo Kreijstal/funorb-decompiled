@@ -34,7 +34,7 @@ final class MusicPatchEnvelope {
           }
           var4 = rf.field_c;
           while (MouseWheelInput.field_g.length > var3_int) {
-            var5 = ni.field_a[var3_int];
+            var5 = AccountTextSupport.field_a[var3_int];
             if (var5 >= 0) {
               var6 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var3_int], true, 0);
               var4 = var4 + DisplayMode.field_l;

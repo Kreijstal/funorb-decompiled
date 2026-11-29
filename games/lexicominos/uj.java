@@ -7,7 +7,7 @@ final class uj implements WidgetRenderer {
     static IndexedSprite[] field_a;
     private int field_b;
     static int[][] field_f;
-    static aj field_c;
+    static QuickChatParameterType field_c;
     private BitmapFont field_d;
     private int field_e;
 
@@ -194,6 +194,6 @@ final class uj implements WidgetRenderer {
     }
 
     static {
-        field_c = new aj(7, 0, 1, 1);
+        field_c = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

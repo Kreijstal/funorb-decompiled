@@ -91,7 +91,7 @@ final class pa {
               fieldTemp$1 = sc.field_b;
               sc.field_b = sc.field_b + 1;
               var5_ref.field_hb = fieldTemp$1;
-              fk.field_i.addLast(param0 + 86, var5_ref);
+              Base37LoginCredentials.field_i.addLast(param0 + 86, var5_ref);
             }
             var5_ref.field_R = var4_ref_String;
             return;
@@ -124,8 +124,8 @@ final class pa {
             }
             return;
           }
-          if (null == pf.field_n) {
-            pf.field_n = new DualLinkHashTable(128);
+          if (null == AlternateBase37LoginCredentials.field_n) {
+            AlternateBase37LoginCredentials.field_n = new DualLinkHashTable(128);
             ad.field_c = 0;
           }
           var3Lifetime1 = var1.readString(false);
@@ -138,12 +138,12 @@ final class pa {
           if (null == var6) {
             var6 = GameMenuController.findSecondaryContactByName((byte) 126, var5);
             if (var6 != null) {
-              pf.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+              AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             }
           }
           if (var6 == null) {
             var6 = new hc();
-            pf.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
+            AlternateBase37LoginCredentials.field_n.put(var6, (long)ProxyAuthenticationRequiredException.a((CharSequence) ((Object) var4_ref_StringLifetime1), (byte) -48).hashCode(), (byte) 64);
             fieldTemp$0 = ad.field_c;
             ad.field_c = ad.field_c + 1;
             var6.field_hb = fieldTemp$0;

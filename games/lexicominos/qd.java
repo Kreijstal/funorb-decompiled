@@ -13,23 +13,23 @@ final class qd {
     }
 
     final static gb a(boolean param0) {
-        String var1 = dg.a(param0);
+        String var1 = ClientStateMarker.getCurrentAccountIdentifier(param0);
         if (var1 != null &&
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new gb(dg.a(false), DualLinkNode.a((byte) 81));
+        return new gb(ClientStateMarker.getCurrentAccountIdentifier(false), DualLinkNode.a((byte) 81));
     }
 
-    final static vb a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
-        vb var8 = new vb(param5, param4, param7, param3, param2, param0);
+    final static PendingAchievementSubmission a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+        PendingAchievementSubmission var8 = new PendingAchievementSubmission(param5, param4, param7, param3, param2, param0);
         jl.field_a.addLast(param1 - 11680, var8);
         if (param1 == 11803) {
-          vi.writeRequestPacketWithChecksum(param6, var8, 1);
+          PendingAchievementQuery.writeRequestPacketWithChecksum(param6, var8, 1);
           return var8;
         }
         qd.a(false);
-        vi.writeRequestPacketWithChecksum(param6, var8, 1);
+        PendingAchievementQuery.writeRequestPacketWithChecksum(param6, var8, 1);
         return var8;
     }
 
@@ -45,17 +45,17 @@ final class qd {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        me var9 = null;
+        QuickChatPhrase var9 = null;
         var7 = Lexicominos.field_L ? 1 : 0;
         var8 = ig.field_a;
         var2 = var8;
         var3 = var8.readUnsignedByte(true);
         stackIn_3_0 = ((128 & var3) != param0);
         tf.field_a = stackIn_3_0;
-        kb.field_a = var3 & 127;
+        LoginCredentials.field_a = var3 & 127;
         EditableTextField.field_E = var8.readUnsignedByte(true);
         LabeledWidgetContainer.field_P = var8.readLong((byte) 8);
-        if (2 != kb.field_a) {
+        if (2 != LoginCredentials.field_a) {
           WhirlpoolHasher.field_c = 0;
           PcmOutputWorker.field_g = 0;
         } else {
@@ -70,11 +70,11 @@ final class qd {
         } else {
           GzipDecompressor.field_c = DefaultTextWidgetRenderer.field_k;
         }
-        if (1 == kb.field_a) {
+        if (1 == LoginCredentials.field_a) {
           var8.readUnsignedShort(-1698573656);
           var8.readString(false);
         } else {
-          if (kb.field_a == 4) {
+          if (LoginCredentials.field_a == 4) {
             var8.readUnsignedShort(-1698573656);
             var8.readString(false);
           }
@@ -86,8 +86,8 @@ final class qd {
         }
         var5 = var8.readUnsignedShort(-1698573656);
         try {
-          var9 = hi.field_d.a(param0 + 27467, var5);
-          oe.field_b = var9.c(-97);
+          var9 = hi.field_d.getPhrase(param0 + 27467, var5);
+          oe.field_b = var9.getPreviewText(-97);
           if (GzipDecompressor.field_c.equals(og.field_c)) {
             stackIn_22_0 = null;
           } else {

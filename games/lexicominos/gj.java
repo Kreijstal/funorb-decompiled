@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class gj extends rh {
-    static aj field_w;
+    static QuickChatParameterType field_w;
     static int field_t;
     private Object field_v;
     static int[] field_x;
@@ -55,6 +55,6 @@ final class gj extends rh {
         field_x = new int[128];
         field_s = new byte[50][];
         field_u = "Visit the Account Management section on the main site to view.";
-        field_w = new aj(0, 2, 2, 1);
+        field_w = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class gg {
-    static dg field_b;
+    static ClientStateMarker field_b;
     static ResourceArchive field_d;
     static RgbSprite[] field_a;
     static String field_c;
@@ -89,7 +89,7 @@ final class gg {
     }
 
     static {
-        field_b = new dg();
+        field_b = new ClientStateMarker();
         field_c = "Checking";
     }
 }

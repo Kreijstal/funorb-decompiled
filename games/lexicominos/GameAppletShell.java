@@ -3,7 +3,7 @@
  */
 public abstract class GameAppletShell extends java.applet.Applet implements Runnable, java.awt.event.FocusListener, java.awt.event.WindowListener {
     static String field_m;
-    static aj field_d;
+    static QuickChatParameterType field_d;
     boolean field_g;
     static String field_a;
     static RgbSprite[] field_o;
@@ -88,7 +88,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               bk.field_d = param3;
               TextHotspotBounds.field_m = param3;
               c.field_j = this;
-              ef.field_e = 0;
+              LoginCredentialsFactory.field_e = 0;
               AccountCreationResultPanel.field_sb = param2;
               MenuSelectionInput.field_j = param2;
               AccountRequestState.field_f = param0;
@@ -226,7 +226,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            vi.field_j = NanoFrameTimer.field_m;
+            PendingAchievementQuery.field_j = NanoFrameTimer.field_m;
           }
           this.updateClient(false);
           return;
@@ -414,12 +414,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           CachedArchiveSource.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == ProxyAuthenticationRequiredException.field_d);
           if (!decompiledSharedTail0) {
-            CachedArchiveSource.field_y.setLocation(ef.field_e, ga.field_c);
+            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ga.field_c);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = ProxyAuthenticationRequiredException.field_d.getInsets();
-            CachedArchiveSource.field_y.setLocation(ef.field_e + var3.left, var3.top + ga.field_c);
+            CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e + var3.left, var3.top + ga.field_c);
           }
           CachedArchiveSource.field_y.addFocusListener((java.awt.event.FocusListener) (this));
           CachedArchiveSource.field_y.requestFocus();
@@ -427,7 +427,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_b = (int[]) null;
           }
           NanoFrameTimer.field_m = true;
-          vi.field_j = true;
+          PendingAchievementQuery.field_j = true;
           SectorCacheStore.field_b = true;
           EditableTextField.field_O = false;
           TileFallConstraint.field_j = rf.correctedCurrentTimeMillis(0);
@@ -789,12 +789,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledSharedTail0 = (null != ProxyAuthenticationRequiredException.field_d &&
               DraggableWidgetContainer.field_G == null);
             if (!decompiledSharedTail0) {
-              CachedArchiveSource.field_y.setLocation(ef.field_e, ga.field_c);
+              CachedArchiveSource.field_y.setLocation(LoginCredentialsFactory.field_e, ga.field_c);
               decompiledSharedTail0 = (Lexicominos.field_L);
             }
             if (decompiledSharedTail0) {
               var6 = ProxyAuthenticationRequiredException.field_d.getInsets();
-              CachedArchiveSource.field_y.setLocation(var6.left + ef.field_e, var6.top + ga.field_c);
+              CachedArchiveSource.field_y.setLocation(var6.left + LoginCredentialsFactory.field_e, var6.top + ga.field_c);
             }
           }
           this.renderClientFrame(18380);
@@ -879,7 +879,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     static {
         field_m = "Unfortunately your configuration doesn't support fullscreen mode.";
-        field_d = new aj(15, 0, 1, 0);
+        field_d = new QuickChatParameterType(15, 0, 1, 0);
         field_j = 0;
         field_a = "Password is valid";
         field_b = new int[307200];

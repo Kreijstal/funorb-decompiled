@@ -90,7 +90,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param0 != -29115) {
           return;
         }
-        ni.a(-125, 4);
+        AccountTextSupport.setAccountDialogResult(-125, 4);
     }
 
     final void updatePointer(byte param0, UiWidget param1, int param2, int param3) {
@@ -197,7 +197,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           AwtRasterBuffer.field_f.drawAdditive(-var16.field_r + var5, -var16.field_x + var6, 256);
           return;
         }
-        if (ni.field_b == var8) {
+        if (AccountTextSupport.field_b == var8) {
           var14 = BufferedRandomAccessFile.field_b[2];
           var14.drawAdditive(var5 - (var14.field_p >> 1), var6 - (var14.field_u >> 1), 256);
           return;

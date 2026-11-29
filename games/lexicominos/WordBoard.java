@@ -235,9 +235,9 @@ final class WordBoard {
           }
           this.field_w[0][2] = (char)80;
           this.field_w[0][3] = (char)73;
-          this.field_w[1][2] = bj.field_a.charAt(2);
-          this.field_w[2][2] = bj.field_a.charAt(1);
-          this.field_g = new FallingLetterPiece(this, 6, new char[]{bj.field_a.charAt(0), (char)65, (char)72, (char)76});
+          this.field_w[1][2] = LoginCredentialKind.field_a.charAt(2);
+          this.field_w[2][2] = LoginCredentialKind.field_a.charAt(1);
+          this.field_g = new FallingLetterPiece(this, 6, new char[]{LoginCredentialKind.field_a.charAt(0), (char)65, (char)72, (char)76});
         } else {
           if (param1 == 1) {
             var29 = this.field_w;
@@ -890,7 +890,7 @@ final class WordBoard {
           return;
         }
         if (AccountRequestState.a((byte) -102)) {
-          rb.field_b.addLast(104, new vb(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
+          rb.field_b.addLast(104, new PendingAchievementSubmission(param2, param1, this.field_U, this.field_P, this.field_W, this.field_N));
         } else {
           qd.a(this.field_N, 11803, this.field_W, this.field_P, param1, param2, 4, this.field_U);
         }
@@ -932,7 +932,7 @@ final class WordBoard {
         int stackIn_20_0Lifetime1;
         int stackIn_20_1Lifetime1;
         var14 = Lexicominos.field_L ? 1 : 0;
-        a.a((byte) -123, this.field_y);
+        EmailLoginCredentials.sortIntegerNodeValues((byte) -123, this.field_y);
         PieceAxisMotion.reverseDequeOrder(false, this.field_y);
         var18 = new int[4];
         var3 = 0;
@@ -1330,7 +1330,7 @@ final class WordBoard {
             }
           }
           if (var4 == 0) {
-            ef.field_d[var10.field_h].drawQuarterSizeAveraged(265, var3Lifetime2);
+            LoginCredentialsFactory.field_d[var10.field_h].drawQuarterSizeAveraged(265, var3Lifetime2);
             KeyboardInputHandler.field_a.drawRightAligned(df.field_d[var10.field_h], 260, var3Lifetime2 + KeyboardInputHandler.field_a.field_E, 0, -1);
           }
         }
@@ -1535,7 +1535,7 @@ final class WordBoard {
             this.field_y = null;
           }
         } else {
-          if (vb.field_i >= 2) {
+          if (PendingAchievementSubmission.field_i >= 2) {
             if (this.field_X.length() > 234) {
               this.field_C = this.field_X.toString();
             }
@@ -1578,7 +1578,7 @@ final class WordBoard {
           this.field_R = 268870237 + param1.field_i;
           this.field_g = new FallingLetterPiece(this);
           this.field_Q = new FallingLetterPiece(this);
-          if (vb.field_i >= 2) {
+          if (PendingAchievementSubmission.field_i >= 2) {
             this.applyScriptedBoardSetup(true);
           }
           MouseWheelInput.field_a = 0;

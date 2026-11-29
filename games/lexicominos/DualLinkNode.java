@@ -172,44 +172,44 @@ class DualLinkNode extends IntrusiveNode {
         var2 = MusicPatchEnvelope.field_i;
         MusicPatchEnvelope.field_i = DelegatingCanvas.field_c;
         if (param1 == 51) {
-          kb.field_b.field_j = 2;
+          LoginCredentials.field_b.field_j = 2;
         } else {
           if (50 != param1) {
-            kb.field_b.field_j = 1;
+            LoginCredentials.field_b.field_j = 1;
             DelegatingCanvas.field_c = var2;
-            kb.field_b.field_p = kb.field_b.field_p + 1;
+            LoginCredentials.field_b.field_p = LoginCredentials.field_b.field_p + 1;
             if (param0 != -51) {
               field_o = (String) null;
             }
-            if (kb.field_b.field_p >= 2 &&
+            if (LoginCredentials.field_b.field_p >= 2 &&
               param1 == 51) {
               return 2;
             }
-            if (kb.field_b.field_p >= 2 &&
+            if (LoginCredentials.field_b.field_p >= 2 &&
               param1 == 50) {
               return 5;
             }
-            if (kb.field_b.field_p >= 4) {
+            if (LoginCredentials.field_b.field_p >= 4) {
               return 1;
             }
             return -1;
           }
-          kb.field_b.field_j = 5;
+          LoginCredentials.field_b.field_j = 5;
         }
         DelegatingCanvas.field_c = var2;
-        kb.field_b.field_p = kb.field_b.field_p + 1;
+        LoginCredentials.field_b.field_p = LoginCredentials.field_b.field_p + 1;
         if (param0 != -51) {
           field_o = (String) null;
         }
-        if (kb.field_b.field_p >= 2 &&
+        if (LoginCredentials.field_b.field_p >= 2 &&
           param1 == 51) {
           return 2;
         }
-        if (kb.field_b.field_p >= 2 &&
+        if (LoginCredentials.field_b.field_p >= 2 &&
           param1 == 50) {
           return 5;
         }
-        if (kb.field_b.field_p < 4) {
+        if (LoginCredentials.field_b.field_p < 4) {
           return -1;
         }
         return 1;

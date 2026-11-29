@@ -11,7 +11,7 @@ abstract class IndexedSpriteState {
     int field_g;
     int field_h;
     static Random field_a;
-    static aj field_d;
+    static QuickChatParameterType field_d;
 
     final static void a(byte param0, boolean param1) {
         jd.a(param1, false, 37);
@@ -21,7 +21,7 @@ abstract class IndexedSpriteState {
     public static void clearStaticReferences(byte param0) {
         field_d = null;
         if (param0 != 70) {
-          field_d = (aj) null;
+          field_d = (QuickChatParameterType) null;
           field_a = null;
           return;
         }
@@ -65,6 +65,6 @@ abstract class IndexedSpriteState {
 
     static {
         field_a = new Random();
-        field_d = new aj(1, 2, 2, 0);
+        field_d = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

@@ -8,9 +8,9 @@ final class DualLinkHashTable {
     static String[] field_f;
     private long field_j;
     private DualLinkNode field_g;
-    static aj field_c;
+    static QuickChatParameterType field_c;
     static String field_b;
-    static dg field_h;
+    static ClientStateMarker field_h;
     static String field_a;
 
     final void put(DualLinkNode param0, long param1, byte param2) {
@@ -85,7 +85,7 @@ final class DualLinkHashTable {
         int var13Lifetime1;
         var19 = Lexicominos.field_L ? 1 : 0;
         try {
-          var5_int = kb.bitLength((-param3 + param0) * 3, 16);
+          var5_int = LoginCredentials.bitLength((-param3 + param0) * 3, 16);
           var6 = param3 * 3;
           var7 = var5_int - 10;
           WordBoardDictionary.clearMeshDepthBuckets((byte) 102);
@@ -109,11 +109,11 @@ final class DualLinkHashTable {
             if (var19 == 0) {
               if (stackIn_12_0) {
                 var12 = ej.field_c[var9];
-                var13 = fk.field_d[var9];
+                var13 = Base37LoginCredentials.field_d[var9];
                 var14 = -var12 + ej.field_c[var10];
                 var15 = -var12 + ej.field_c[var11];
-                var16 = fk.field_d[var10] - var13;
-                var17 = fk.field_d[var11] - var13;
+                var16 = Base37LoginCredentials.field_d[var10] - var13;
+                var17 = Base37LoginCredentials.field_d[var11] - var13;
               }
               if (!stackIn_12_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
@@ -335,9 +335,9 @@ final class DualLinkHashTable {
     static {
         field_i = "Orb coins: <%0>";
         field_f = new String[]{"By rating", "By win percentage"};
-        field_c = new aj(11, 0, 1, 2);
+        field_c = new QuickChatParameterType(11, 0, 1, 2);
         field_b = "Unfortunately you are not eligible to create an account.";
-        field_h = new dg();
+        field_h = new ClientStateMarker();
         field_a = "Cancel";
     }
 }

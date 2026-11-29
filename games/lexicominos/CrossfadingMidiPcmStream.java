@@ -19,7 +19,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private boolean field_o;
     private int field_q;
     private boolean field_p;
-    static dg field_l;
+    static ClientStateMarker field_l;
     static int field_D;
     static CrossfadingMidiPcmStream field_n;
     static int[] field_C;
@@ -663,7 +663,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
 
     static {
         field_v = new java.util.zip.CRC32();
-        field_l = new dg();
+        field_l = new ClientStateMarker();
         field_C = new int[4];
     }
 }

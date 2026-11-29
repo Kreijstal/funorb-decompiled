@@ -62,8 +62,8 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (param0 < 5) {
           field_t = (DraggableWidgetContainer) null;
         }
-        kb.field_b.field_p = 0;
-        kb.field_b.field_j = 0;
+        LoginCredentials.field_b.field_p = 0;
+        LoginCredentials.field_b.field_j = 0;
     }
 
     abstract int getProgressPercent(byte param0);

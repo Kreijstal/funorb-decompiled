@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi extends IntrusiveNode {
+final class PendingAchievementQuery extends IntrusiveNode {
     int field_i;
     static boolean field_j;
     static tf field_l;
@@ -9,10 +9,10 @@ final class vi extends IntrusiveNode {
     int[] field_k;
 
     final static void setAccountDialogDismissedStatus(byte param0) {
-        ni.a(75, 17);
+        AccountTextSupport.setAccountDialogResult(75, 17);
         if (param0 < 62) {
-          vb var2 = (vb) null;
-          vi.writeRequestPacketWithChecksum(-73, (vb) null, 90);
+          PendingAchievementSubmission var2 = (PendingAchievementSubmission) null;
+          PendingAchievementQuery.writeRequestPacketWithChecksum(-73, (PendingAchievementSubmission) null, 90);
         }
     }
 
@@ -40,7 +40,7 @@ final class vi extends IntrusiveNode {
         return var1;
     }
 
-    final static void writeRequestPacketWithChecksum(int param0, vb param1, int param2) {
+    final static void writeRequestPacketWithChecksum(int param0, PendingAchievementSubmission param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -104,7 +104,7 @@ final class vi extends IntrusiveNode {
         }
     }
 
-    vi() {
+    PendingAchievementQuery() {
         this.field_h = false;
     }
 

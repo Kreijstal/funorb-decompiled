@@ -41,12 +41,12 @@ final class ah {
             return stackIn_4_0;
           }
           if (var2_int > 64) {
-            stackIn_8_0 = vi.field_l;
+            stackIn_8_0 = PendingAchievementQuery.field_l;
             return stackIn_8_0;
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(var2_int - 1) != 34) {
-              stackIn_14_0 = ll.field_a;
+              stackIn_14_0 = QuickChatPhraseLoader.field_a;
               return stackIn_14_0;
             }
             var3 = 0;
@@ -55,7 +55,7 @@ final class ah {
               if (var5 != 92) {
                 if (34 == var5 &&
                   var3 == 0) {
-                  stackIn_27_0 = ll.field_a;
+                  stackIn_27_0 = QuickChatPhraseLoader.field_a;
                   return stackIn_27_0;
                 }
                 var3 = 0;
@@ -83,13 +83,13 @@ final class ah {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_42_0 = ll.field_a;
+                stackIn_42_0 = QuickChatPhraseLoader.field_a;
                 return stackIn_42_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (ArchiveProvider.field_c.indexOf(var5Lifetime1) == -1) {
-                stackIn_47_0 = ll.field_a;
+                stackIn_47_0 = QuickChatPhraseLoader.field_a;
                 return stackIn_47_0;
               }
               var3Lifetime1 = 0;
@@ -139,11 +139,11 @@ final class ah {
         }
     }
 
-    final static aj[] a(byte param0) {
+    final static QuickChatParameterType[] a(byte param0) {
         if (param0 != -55) {
-          return (aj[]) null;
+          return (QuickChatParameterType[]) null;
         }
-        return new aj[]{gj.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, vb.field_l, NanoFrameTimer.field_d, uj.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, fb.field_l, GameAppletShell.field_d};
+        return new QuickChatParameterType[]{gj.field_w, IndexedSpriteState.field_d, NanoFrameTimer.field_n, PendingAchievementSubmission.field_l, NanoFrameTimer.field_d, uj.field_c, TextLineMetrics.field_b, ValidationStatusWidget.field_R, ByteStorage.field_b, DualLinkHashTable.field_c, UiWidget.field_n, WordTileAnimation.field_m, fb.field_l, GameAppletShell.field_d};
     }
 
     static {

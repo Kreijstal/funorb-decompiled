@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bj {
+final class LoginCredentialKind {
     int field_b;
     static String field_a;
 
@@ -16,7 +16,7 @@ final class bj {
         }
     }
 
-    bj(int param0) {
+    LoginCredentialKind(int param0) {
         this.field_b = param0;
     }
 

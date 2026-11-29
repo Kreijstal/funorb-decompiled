@@ -227,7 +227,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     ValidationStatusIcon.i(param2 ^ -215531225);
                   }
                 } else {
-                  vi.setAccountDialogDismissedStatus((byte) 115);
+                  PendingAchievementQuery.setAccountDialogDismissedStatus((byte) 115);
                 }
               }
             }
@@ -308,11 +308,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_D) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = a.field_f;
+              stackIn_18_3 = EmailLoginCredentials.field_f;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = a.field_e;
+              stackIn_18_3 = EmailLoginCredentials.field_e;
             }
             this.field_E = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_K) {
@@ -349,7 +349,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_o = this.field_o + (5 + var7.textHeight(this.field_F, this.field_j - 40, var7.field_E));
           }
           var8 = DequeWidgetContainer.field_y;
-          var9 = kb.readRememberedLoginMethod((byte) -31, RichTextLayout.c(-14047));
+          var9 = LoginCredentials.readRememberedLoginMethod((byte) -31, RichTextLayout.c(-14047));
           if (var9 == NameSuggestionsPanel.field_J) {
             var8 = fg.field_d;
           } else {

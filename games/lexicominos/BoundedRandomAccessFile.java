@@ -80,7 +80,7 @@ final class BoundedRandomAccessFile {
           return -34;
         }
         nh.field_a.pollArchiveSources(72);
-        if (kb.field_b.pollNetwork((byte) 80)) {
+        if (LoginCredentials.field_b.pollNetwork((byte) 80)) {
           return 0;
         }
         return EmailFormatValidator.e(0);

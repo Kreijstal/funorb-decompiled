@@ -74,9 +74,9 @@ final class ac {
           }
           if (param0) {
             var4++;
-            return ll.field_e[var4];
+            return QuickChatPhraseLoader.field_e[var4];
           }
-          return ll.field_e[var4];
+          return QuickChatPhraseLoader.field_e[var4];
         }
         var4Lifetime1 = 0;
         if (param2) {
@@ -86,10 +86,10 @@ final class ac {
           var4Lifetime1 += 2;
         }
         if (!param0) {
-          return ll.field_e[var4Lifetime1];
+          return QuickChatPhraseLoader.field_e[var4Lifetime1];
         }
         var4Lifetime1++;
-        return ll.field_e[var4Lifetime1];
+        return QuickChatPhraseLoader.field_e[var4Lifetime1];
     }
 
     static {

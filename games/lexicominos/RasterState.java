@@ -212,7 +212,7 @@ final class RasterState extends IntrusiveNode {
                     if (var38 == 0) {
                       if (0 <= var37 &&
                         MeshRasterState.field_f > var37) {
-                        vb.a(0, var25, var38, 0, var21, (byte) -95, param4, 0, var37 + var36Lifetime2, var29);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(0, var25, var38, 0, var21, (byte) -95, param4, 0, var37 + var36Lifetime2, var29);
                       }
                     } else {
                       var39 = (var22 - var21) / var38;
@@ -222,9 +222,9 @@ final class RasterState extends IntrusiveNode {
                         var38 = MeshRasterState.field_f - var37 - 1;
                       }
                       if (var37 < 0) {
-                        vb.a(var39, -(var40 * var37) + var25, var38 + var37, var41, var21 - var37 * var39, (byte) -95, param4, var40, var36Lifetime2, var29 - var41 * var37);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(var39, -(var40 * var37) + var25, var38 + var37, var41, var21 - var37 * var39, (byte) -95, param4, var40, var36Lifetime2, var29 - var41 * var37);
                       } else {
-                        vb.a(var39, var25, var38, var41, var21, (byte) -95, param4, var40, var36Lifetime2 + var37, var29);
+                        PendingAchievementSubmission.drawHalfBlendedRgbSpan(var39, var25, var38, var41, var21, (byte) -95, param4, var40, var36Lifetime2 + var37, var29);
                       }
                     }
                   }
@@ -304,14 +304,14 @@ final class RasterState extends IntrusiveNode {
                     var37Lifetime1 = MeshRasterState.field_f - var36Lifetime1 - 1;
                   }
                   if (var36Lifetime1 < 0) {
-                    vb.a(var38Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var36Lifetime1 + var37Lifetime1, var40Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, (byte) -95, param4, var39Lifetime1, var35Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(var38Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var36Lifetime1 + var37Lifetime1, var40Lifetime1, var21 - var36Lifetime1 * var38Lifetime1, (byte) -95, param4, var39Lifetime1, var35Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29);
                   } else {
-                    vb.a(var38Lifetime1, var25, var37Lifetime1, var40Lifetime1, var21, (byte) -95, param4, var39Lifetime1, var35Lifetime1 + var36Lifetime1, var29);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(var38Lifetime1, var25, var37Lifetime1, var40Lifetime1, var21, (byte) -95, param4, var39Lifetime1, var35Lifetime1 + var36Lifetime1, var29);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < MeshRasterState.field_f) {
-                    vb.a(0, var25, var37Lifetime1, 0, var21, (byte) -95, param4, 0, var36Lifetime1 + var35Lifetime1, var29);
+                    PendingAchievementSubmission.drawHalfBlendedRgbSpan(0, var25, var37Lifetime1, 0, var21, (byte) -95, param4, 0, var36Lifetime1 + var35Lifetime1, var29);
                   }
                 }
               }

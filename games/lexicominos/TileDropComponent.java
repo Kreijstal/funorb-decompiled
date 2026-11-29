@@ -268,7 +268,7 @@ final class TileDropComponent extends IntrusiveNode {
             return null;
           }
           var4_int = 19 / ((-51 - param1) / 53);
-          stackIn_4_0 = vi.buildDecodedRgbSpriteFrames(23793);
+          stackIn_4_0 = PendingAchievementQuery.buildDecodedRgbSpriteFrames(23793);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -24,9 +24,9 @@ final class sj extends IntrusiveNode {
         try {
           CachedArchiveSource.field_m = CachedArchiveSource.field_m + 1;
           if (~ProxySocketConnector.field_e == param0 &&
-            fk.field_e == -1) {
+            Base37LoginCredentials.field_e == -1) {
             ProxySocketConnector.field_e = bk.field_b;
-            fk.field_e = ResourceArchive.field_e;
+            Base37LoginCredentials.field_e = ResourceArchive.field_e;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
@@ -58,7 +58,7 @@ final class sj extends IntrusiveNode {
                 }
               }
             }
-            WordTileAnimation.field_r = fk.field_e;
+            WordTileAnimation.field_r = Base37LoginCredentials.field_e;
             if (param1 == null) {
               if (var2_int != 0) {
                 af.field_b = true;
@@ -72,11 +72,11 @@ final class sj extends IntrusiveNode {
             dj.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
             CachedArchiveSource.field_m = 0;
-            WordTileAnimation.field_r = fk.field_e;
+            WordTileAnimation.field_r = Base37LoginCredentials.field_e;
             WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
           nc.field_p = param1;
-          fk.field_e = -1;
+          Base37LoginCredentials.field_e = -1;
           if (af.field_b &&
             CachedArchiveSource.field_m == v.field_u) {
             af.field_b = false;

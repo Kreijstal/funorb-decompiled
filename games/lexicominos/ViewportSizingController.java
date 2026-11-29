@@ -46,10 +46,10 @@ final class ViewportSizingController {
           return;
         }
         if (AccountCreationResultPanel.field_sb < this.field_f) {
-          ef.field_e = (this.field_f - AccountCreationResultPanel.field_sb) / 2;
+          LoginCredentialsFactory.field_e = (this.field_f - AccountCreationResultPanel.field_sb) / 2;
         } else {
           if (this.field_f > 0) {
-            ef.field_e = 0;
+            LoginCredentialsFactory.field_e = 0;
           }
         }
         if (AccountCreationResultPanel.field_sb == this.field_s &&
@@ -83,7 +83,7 @@ final class ViewportSizingController {
           RuntimeException var2_ref2 = null;
           var7 = Lexicominos.field_L ? 1 : 0;
           try {
-            if (pf.field_m) {
+            if (AlternateBase37LoginCredentials.field_m) {
               return true;
             }
             try {
@@ -181,7 +181,7 @@ final class ViewportSizingController {
           this.field_g.resizeViewport(-26278, var2, var3);
         }
         if (this.field_f > 0) {
-          ef.field_e = (this.field_f - AccountCreationResultPanel.field_sb) / 2;
+          LoginCredentialsFactory.field_e = (this.field_f - AccountCreationResultPanel.field_sb) / 2;
         }
     }
 
@@ -410,7 +410,7 @@ final class ViewportSizingController {
           BitPacketBuffer.field_t = var17.readUnsignedShort(-1698573656);
           SingleChildWidgetContainer.field_x = new int[BitPacketBuffer.field_t];
           MidiPcmStream.field_o = new byte[BitPacketBuffer.field_t][];
-          me.field_w = new boolean[BitPacketBuffer.field_t];
+          QuickChatPhrase.field_w = new boolean[BitPacketBuffer.field_t];
           rg.field_c = new int[BitPacketBuffer.field_t];
           pb.field_h = new int[BitPacketBuffer.field_t];
           BufferedRandomAccessFile.field_f = new byte[BitPacketBuffer.field_t][];
@@ -498,7 +498,7 @@ final class ViewportSizingController {
                 }
               }
             }
-            me.field_w[var4Lifetime5] = var10 != 0;
+            QuickChatPhrase.field_w[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -35,9 +35,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
         if (param0 > -83) {
           return (String) null;
         }
-        if (0 < a.field_c) {
+        if (0 < EmailLoginCredentials.field_c) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < a.field_c; var2++) {
+          for (var2 = 0; var2 < EmailLoginCredentials.field_c; var2++) {
             var7 = var1 + ' ';
             var3 = 255 & ig.field_a.payload[var2];
             var4 = var3 >> 4;

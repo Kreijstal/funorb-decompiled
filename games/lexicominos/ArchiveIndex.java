@@ -63,7 +63,7 @@ final class ArchiveIndex {
             return stackIn_4_0;
           }
           if (var2_int > 255) {
-            stackIn_7_0 = vi.field_l;
+            stackIn_7_0 = PendingAchievementQuery.field_l;
             return stackIn_7_0;
           }
           if (param1 >= -69) {

@@ -529,7 +529,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.handleKey('ﾤ', -28, (UiWidget) null, (byte) 103);
           }
           var4 = var3.getValidationStatus((byte) 117);
-          if (var4 == ni.field_b) {
+          if (var4 == AccountTextSupport.field_b) {
             return false;
           }
           if (jj.field_e == var4) {

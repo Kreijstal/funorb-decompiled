@@ -12,11 +12,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_E;
     private String field_Q;
     private int field_H;
-    static bj field_L;
+    static LoginCredentialKind field_L;
     static String[] field_C;
     static int field_I;
     static RgbSprite field_O;
-    static bj field_M;
+    static LoginCredentialKind field_M;
 
     final String getTooltipText(int param0) {
         String var3 = null;
@@ -141,9 +141,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
 
     static {
         field_G = "THREE";
-        field_L = new bj(0);
+        field_L = new LoginCredentialKind(0);
         field_C = new String[]{null, "To store your progress, you<nbsp>must", "To store your score, you<nbsp>must", "To store your score and progress, you<nbsp>must", "To store your achievements, you<nbsp>must", "To store your achievements and progress, you<nbsp>must", "To store your achievements and score, you<nbsp>must", "To store your achievements, score and progress, you<nbsp>must"};
         field_O = new RgbSprite(311, 450);
-        field_M = new bj(3);
+        field_M = new LoginCredentialKind(3);
     }
 }

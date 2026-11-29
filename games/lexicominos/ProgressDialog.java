@@ -16,16 +16,16 @@ final class ProgressDialog extends ResizableModalDialog {
           return;
         }
         try {
-          ni.field_e = param1;
+          AccountTextSupport.field_e = param1;
           WordBoard.field_q = param6;
           DelegatingCanvas.field_c = param7;
           ArchiveLoadStep.field_g = param3;
           AsyncUrlDownload.field_e = param4;
           fl.field_d = param8;
           MusicPatchEnvelope.field_i = param0;
-          kb.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          LoginCredentials.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           AccountCreationResultPanel.field_pb = new DiskCacheWorker(param3);
-          nh.field_a = new ArchiveSourceManager(kb.field_b, AccountCreationResultPanel.field_pb);
+          nh.field_a = new ArchiveSourceManager(LoginCredentials.field_b, AccountCreationResultPanel.field_pb);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uk.M(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

@@ -29,7 +29,7 @@ final class lb {
             }
             var2 = 1;
           }
-          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(ef.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
+          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(LoginCredentialsFactory.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
           if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }
@@ -38,14 +38,14 @@ final class lb {
             RichTextWidget.field_H.field_d >= 0) {
             var3 = DefaultTextWidgetRenderer.field_g[RichTextWidget.field_H.field_d];
             if (2 == var3) {
-              aj.a((byte) 9);
+              QuickChatParameterType.resetMenuAndDialogState((byte) 9);
             } else if (var3 == 5) {
-              aj.a((byte) 9);
+              QuickChatParameterType.resetMenuAndDialogState((byte) 9);
             }
           } else {
             if (var2 != 0 &&
               2 != ResourceArchive.field_a) {
-              aj.a((byte) 9);
+              QuickChatParameterType.resetMenuAndDialogState((byte) 9);
             }
           }
           if (param0 != -30187) {

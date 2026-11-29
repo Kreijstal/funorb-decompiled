@@ -5,7 +5,7 @@ import java.util.*;
 
 abstract class rh extends DualLinkNode {
     int field_q;
-    static dg field_r;
+    static ClientStateMarker field_r;
     static sc field_p;
 
     public static void clearStaticReferences(int param0) {
@@ -128,7 +128,7 @@ abstract class rh extends DualLinkNode {
     }
 
     static {
-        field_r = new dg();
+        field_r = new ClientStateMarker();
         field_p = new sc();
     }
 }

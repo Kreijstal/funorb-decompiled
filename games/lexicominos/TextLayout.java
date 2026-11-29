@@ -3,7 +3,7 @@
  */
 abstract class TextLayout {
     TextLineMetrics[] field_c;
-    static dg field_e;
+    static ClientStateMarker field_e;
     static String[] field_b;
     static boolean field_a;
     static int field_d;
@@ -102,31 +102,31 @@ abstract class TextLayout {
           var9 = Lexicominos.field_L ? 1 : 0;
           try {
             if (null == DelegatingCanvas.field_b &&
-              !dg.a(param3, true)) {
+              !ClientStateMarker.pollDirectSocketRequest(param3, true)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
             if (AgeValidator.field_m == RadialSelectorWidget.field_E) {
               if (param3) {
-                fa.field_b = ef.a(MusicPatchEnvelope.field_f, param1 ^ 27988, (String) null, false, param0);
+                fa.field_b = LoginCredentialsFactory.createLoginCredentials(MusicPatchEnvelope.field_f, param1 ^ 27988, (String) null, false, param0);
               } else {
                 fa.field_b = DiskArchiveRequest.a(param0, param4, false, param1 ^ 118);
               }
               SpriteGeometry.field_q.position = 0;
               SpriteGeometry.field_q.writeByte(14, param1 + 24);
-              SpriteGeometry.field_q.writeByte(fa.field_b.a((byte) 45).field_b, -1);
+              SpriteGeometry.field_q.writeByte(fa.field_b.getCredentialKind((byte) 45).field_b, -1);
               WhirlpoolHasher.a(-1, -1);
               AgeValidator.field_m = rb.field_d;
             }
             if (AgeValidator.field_m == rb.field_d &&
-              a.b(1, 10343)) {
+              EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
               var6_int = ig.field_a.readUnsignedByte(true);
               ig.field_a.position = 0;
               if (var6_int == 0) {
                 AgeValidator.field_m = InteractiveWidget.field_z;
               } else {
                 ArchiveSourceManager.field_d = var6_int;
-                a.field_c = -1;
+                EmailLoginCredentials.field_c = -1;
                 AgeValidator.field_m = CrossfadingMidiPcmStream.field_l;
               }
             }
@@ -135,7 +135,7 @@ abstract class TextLayout {
               return stackIn_20_0;
             }
             if (InteractiveWidget.field_z == AgeValidator.field_m &&
-              a.b(8, 10343)) {
+              EmailLoginCredentials.pollIncomingBytes(8, 10343)) {
               LoginPanel.field_M = ig.field_a.readLong((byte) 49);
               ig.field_a.position = 0;
               DebouncedFieldValidator.a(param2, param3, fa.field_b, (byte) -82, param5);
@@ -143,7 +143,7 @@ abstract class TextLayout {
             }
             boolean decompiledFrameRemainder0 = true;
             if (AgeValidator.field_m == DualLinkHashTable.field_h &&
-              a.b(1, 10343)) {
+              EmailLoginCredentials.pollIncomingBytes(1, 10343)) {
               var6_intLifetime1 = ig.field_a.readUnsignedByte(true);
               ig.field_a.position = 0;
               ArchiveSourceManager.field_d = var6_intLifetime1;
@@ -151,7 +151,7 @@ abstract class TextLayout {
               if (0 != var6_intLifetime1 &&
                 var6_intLifetime1 != 1) {
                 if (8 != var6_intLifetime1) {
-                  a.field_c = -1;
+                  EmailLoginCredentials.field_c = -1;
                   AgeValidator.field_m = CrossfadingMidiPcmStream.field_l;
                   decompiledFrameRemainder0 = false;
                 }
@@ -163,14 +163,14 @@ abstract class TextLayout {
                 }
               }
               if (decompiledFrameRemainder0) {
-                a.field_c = -1;
+                EmailLoginCredentials.field_c = -1;
                 AgeValidator.field_m = CachedArchiveSource.field_q;
               }
             }
             if (AgeValidator.field_m == CachedArchiveSource.field_q &&
               NetworkArchiveRequest.d(param1 ^ -27)) {
               MusicPatchEnvelope.field_f = ig.field_a.readLong((byte) -110);
-              vb.field_i = ig.field_a.readUnsignedByte(true);
+              PendingAchievementSubmission.field_i = ig.field_a.readUnsignedByte(true);
               ig.field_a.readUnsignedByte(true);
               jd.field_c = ig.field_a.readUnsignedShort(param1 - 1698573631);
               var6 = ig.field_a.readNullableString((byte) -90);
@@ -190,9 +190,9 @@ abstract class TextLayout {
                 ig.field_a.readUnsignedByte(true);
                 ig.field_a.readUnsignedByte(true);
                 ig.field_a.readInt((byte) 19);
-                ef.field_f = ig.field_a.readUnsignedShort(-1698573656);
-                WhirlpoolHasher.field_d = new byte[ef.field_f];
-                for (var8 = 0; ef.field_f > var8; var8++) {
+                LoginCredentialsFactory.field_f = ig.field_a.readUnsignedShort(-1698573656);
+                WhirlpoolHasher.field_d = new byte[LoginCredentialsFactory.field_f];
+                for (var8 = 0; LoginCredentialsFactory.field_f > var8; var8++) {
                   WhirlpoolHasher.field_d[var8] = ig.field_a.readByte(true);
                 }
               }
@@ -201,10 +201,10 @@ abstract class TextLayout {
               MusicPatchNode.field_t = ProxyAuthenticationRequiredException.a(var11, (byte) -48);
               BufferedRandomAccessFile.field_l = ig.field_a.readUnsignedByte(true);
               AgeValidator.field_m = gg.field_b;
-              if (fa.field_b.a((byte) 45) == LabeledWidgetContainer.field_M) {
+              if (fa.field_b.getCredentialKind((byte) 45) == LabeledWidgetContainer.field_M) {
                 NameSuggestionsPanel.field_J.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
               } else {
-                if (fa.field_b.a((byte) 45) == ej.field_a) {
+                if (fa.field_b.getCredentialKind((byte) 45) == ej.field_a) {
                   GuestPlayConfirmationForm.field_B.rememberLoginMethod(RichTextLayout.c(-14047), 4096);
                 }
               }
@@ -428,7 +428,7 @@ abstract class TextLayout {
     }
 
     static {
-        field_e = new dg();
+        field_e = new ClientStateMarker();
         field_b = new String[]{"The dictionaries used by Lexicominos have been compiled with reference to multiple independent sources.", "Certain words, which may offend some players, have been omitted, as have all words shorter than 3 letters or longer than 8."};
         field_a = true;
     }

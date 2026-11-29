@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf extends fk {
+final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
     static int[] field_k;
     static String field_l;
     static boolean field_m;
@@ -10,7 +10,7 @@ final class pf extends fk {
 
     public static void clearDeclaredStaticReferences(boolean param0) {
         if (param0) {
-          pf.clearDeclaredStaticReferences(false);
+          AlternateBase37LoginCredentials.clearDeclaredStaticReferences(false);
           field_l = null;
           field_n = null;
           field_k = null;
@@ -21,13 +21,13 @@ final class pf extends fk {
         field_k = null;
     }
 
-    pf(long param0, String param1) {
+    AlternateBase37LoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final bj a(byte param0) {
+    final LoginCredentialKind getCredentialKind(byte param0) {
         if (param0 != 45) {
-          pf.clearDeclaredStaticReferences(true);
+          AlternateBase37LoginCredentials.clearDeclaredStaticReferences(true);
           return LabeledWidgetContainer.field_L;
         }
         return LabeledWidgetContainer.field_L;

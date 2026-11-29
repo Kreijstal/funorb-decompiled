@@ -52,7 +52,7 @@ final class ka {
           }
           if (il.field_c != -1) {
             var1_int = il.field_c;
-            ni.a(-126, -1);
+            AccountTextSupport.setAccountDialogResult(-126, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }

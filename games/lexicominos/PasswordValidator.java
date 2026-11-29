@@ -92,7 +92,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_29_0 = WordTileAnimation.field_s;
             return stackIn_29_0;
           }
-          if (!ni.a((byte) 120, var5, var7)) {
+          if (!AccountTextSupport.containsNameOrReverseWithoutUnderscores((byte) 120, var5, var7)) {
             stackIn_34_0 = IsaacRandom.field_a;
             return stackIn_34_0;
           }
@@ -178,17 +178,17 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_o.field_u.toLowerCase();
           var4 = param1.toLowerCase();
           if (param0 == var4.length()) {
-            stackIn_3_0 = ni.field_b;
+            stackIn_3_0 = AccountTextSupport.field_b;
             return stackIn_3_0;
           }
           if (!ui.a(var3, var4, (byte) -118)) {
-            stackIn_7_0 = ni.field_b;
+            stackIn_7_0 = AccountTextSupport.field_b;
             return stackIn_7_0;
           }
           if (!this.containsEmailComponent(param1, true)) {
             return rh.field_p;
           }
-          stackIn_11_0 = ni.field_b;
+          stackIn_11_0 = AccountTextSupport.field_b;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

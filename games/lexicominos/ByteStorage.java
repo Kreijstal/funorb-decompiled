@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ByteStorage {
-    static aj field_b;
+    static QuickChatParameterType field_b;
     static String[] field_a;
     static boolean field_c;
 
@@ -88,7 +88,7 @@ abstract class ByteStorage {
             return;
           }
           if (param3 > -73) {
-            field_b = (aj) null;
+            field_b = (QuickChatParameterType) null;
           }
           if (1 + param1 >= param6) {
             return;
@@ -211,7 +211,7 @@ abstract class ByteStorage {
         var9 = Lexicominos.field_L ? 1 : 0;
         try {
           if (param2 >= -79) {
-            field_b = (aj) null;
+            field_b = (QuickChatParameterType) null;
           }
           var6_int = -param1 + param0;
           for (var7 = 0; var6_int > var7; var7++) {
@@ -334,6 +334,6 @@ abstract class ByteStorage {
     }
 
     static {
-        field_b = new aj(10, 2, 2, 0);
+        field_b = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

@@ -531,7 +531,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               else {
                 if (stackIn_60_0 <= stackIn_60_1) {
                   ej.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  fk.field_d[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  Base37LoginCredentials.field_d[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;
                   }
@@ -575,7 +575,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var26Lifetime1Lifetime1 = param5.field_u[var23Lifetime2];
                   vg.field_c[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + (var12 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15) >> 16);
                   IntrusiveNode.field_b[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var16 * var25Lifetime1Lifetime1 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
-                  pf.field_k[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + var25Lifetime1Lifetime1 * var17 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
+                  AlternateBase37LoginCredentials.field_k[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 + var25Lifetime1Lifetime1 * var17 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param5.field_C[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_r[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_t[var23Lifetime2];

@@ -4,13 +4,13 @@
 final class TextLineMetrics {
     int[] field_a;
     int field_c;
-    static aj field_b;
+    static QuickChatParameterType field_b;
     int field_d;
 
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 != 88) {
-          field_b = (aj) null;
+          field_b = (QuickChatParameterType) null;
         }
     }
 
@@ -56,6 +56,6 @@ final class TextLineMetrics {
     }
 
     static {
-        field_b = new aj(8, 0, 4, 1);
+        field_b = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

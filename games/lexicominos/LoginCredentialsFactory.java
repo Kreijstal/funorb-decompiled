@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef {
+final class LoginCredentialsFactory {
     static int field_e;
     static String field_c;
     static int field_f;
@@ -9,17 +9,17 @@ final class ef {
     static String field_b;
     static int field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_c = null;
         if (param0 != 0) {
           CharSequence[] var2 = (CharSequence[]) null;
-          ef.a((CharSequence[]) null, 75);
+          LoginCredentialsFactory.joinText((CharSequence[]) null, 75);
         }
         field_d = null;
     }
 
-    final static String a(CharSequence[] param0, int param1) {
+    final static String joinText(CharSequence[] param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -46,12 +46,12 @@ final class ef {
         }
     }
 
-    final static kb a(long param0, int param1, String param2, boolean param3, String param4) {
+    final static LoginCredentials createLoginCredentials(long param0, int param1, String param2, boolean param3, String param4) {
         RuntimeException var6 = null;
-        pf stackIn_5_0 = null;
-        a stackIn_7_0 = null;
-        kb stackIn_10_0 = null;
-        fk stackIn_12_0 = null;
+        AlternateBase37LoginCredentials stackIn_5_0 = null;
+        EmailLoginCredentials stackIn_7_0 = null;
+        LoginCredentials stackIn_10_0 = null;
+        Base37LoginCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -61,18 +61,18 @@ final class ef {
         try {
           if (0L == param0 &&
             param2 != null) {
-            stackIn_7_0 = new a(param2, param4);
-            return (kb) ((Object) stackIn_7_0);
+            stackIn_7_0 = new EmailLoginCredentials(param2, param4);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param3) {
-            stackIn_5_0 = new pf(param0, param4);
-            return (kb) ((Object) stackIn_5_0);
+            stackIn_5_0 = new AlternateBase37LoginCredentials(param0, param4);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param1 == -27981) {
-            stackIn_12_0 = new fk(param0, param4);
-            return (kb) ((Object) stackIn_12_0);
+            stackIn_12_0 = new Base37LoginCredentials(param0, param4);
+            return (LoginCredentials) ((Object) stackIn_12_0);
           }
-          stackIn_10_0 = (kb) null;
+          stackIn_10_0 = (LoginCredentials) null;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class ef {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeResourceName(CharSequence param0, byte param1) {
         int var4 = 0;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

@@ -17,7 +17,7 @@ final class df {
     final int a(int param0) {
         if (!this.field_e && (2 != this.field_g ||
           this.field_c <= 0)) {
-          if (fk.field_h == this.field_f) {
+          if (Base37LoginCredentials.field_h == this.field_f) {
             return 1;
           }
           if (param0 != -1) {
@@ -56,7 +56,7 @@ final class df {
         for (var2 = 0; var2 < BitPacketBuffer.field_t; var2++) {
           var3 = pb.field_h[var2] * bd.field_m[var2];
           var20 = BufferedRandomAccessFile.field_f[var2];
-          if (!me.field_w[var2]) {
+          if (!QuickChatPhrase.field_w[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {
@@ -135,7 +135,7 @@ final class df {
     df(boolean param0) {
         this.field_c = EditableTextField.field_E;
         this.field_k = WhirlpoolHasher.field_c;
-        this.field_g = kb.field_a;
+        this.field_g = LoginCredentials.field_a;
         if (param0) {
           this.field_b = PackedWordDictionary.field_d;
         } else {

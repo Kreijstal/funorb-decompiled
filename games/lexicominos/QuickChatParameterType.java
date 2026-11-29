@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj {
+final class QuickChatParameterType {
     int field_b;
     int field_a;
 
-    final static void a(byte param0) {
+    final static void resetMenuAndDialogState(byte param0) {
         SpriteGeometry.field_t = null;
         ArchiveProvider.field_b = null;
         sc.field_e = false;
@@ -16,7 +16,7 @@ final class aj {
         ByteStorage.field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, BitmapFont param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, RgbSprite[] param12, RgbSprite[] param13, int param14, boolean param15, int param16, RgbSprite[] param17, int param18, int param19, int param20) {
+    final static void configureInterfaceThemeFromSprites(int param0, int param1, int param2, int param3, BitmapFont param4, int param5, int param6, int param7, int param8, BitmapFont param9, int param10, int param11, RgbSprite[] param12, RgbSprite[] param13, int param14, boolean param15, int param16, RgbSprite[] param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -75,7 +75,7 @@ final class aj {
         throw new IllegalStateException();
     }
 
-    final static PcmSample a(byte param0, PcmSample param1, PcmSample param2) {
+    final static PcmSample joinAndAmplifyPcmSamples(byte param0, PcmSample param1, PcmSample param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -128,7 +128,7 @@ final class aj {
         }
     }
 
-    aj(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_b = param3;
         this.field_a = param0;
     }

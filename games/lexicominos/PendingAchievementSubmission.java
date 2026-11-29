@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends IntrusiveNode {
+final class PendingAchievementSubmission extends IntrusiveNode {
     int field_h;
     int field_o;
     int field_q;
@@ -9,12 +9,12 @@ final class vb extends IntrusiveNode {
     int field_n;
     static IntrusiveDeque field_m;
     int field_p;
-    static aj field_l;
+    static QuickChatParameterType field_l;
     int field_j;
     static int field_i;
     static String field_k;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5, int[] param6, int param7, int param8, int param9) {
+    final static void drawHalfBlendedRgbSpan(int param0, int param1, int param2, int param3, int param4, byte param5, int[] param6, int param7, int param8, int param9) {
         int[] var10 = null;
         int var11 = 0;
         int var12 = 0;
@@ -75,7 +75,7 @@ final class vb extends IntrusiveNode {
         field_r = null;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedNameCharacter(byte param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -125,7 +125,7 @@ final class vb extends IntrusiveNode {
         }
     }
 
-    vb(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_p = param1;
         this.field_h = param4;
         this.field_n = param0;
@@ -136,7 +136,7 @@ final class vb extends IntrusiveNode {
 
     static {
         field_m = new IntrusiveDeque();
-        field_l = new aj(4, 1, 1, 1);
+        field_l = new QuickChatParameterType(4, 1, 1, 1);
         field_k = "Creating a Jagex account is simple and free. Your account will remember your progress, highscores and achievements in every game. You can also use it to play some of our multiplayer games - and Jagex's other games!<br><br><col=2164A2>Please note - if you have a RuneScape account, you can click 'Go Back' and use your existing account to log in!</col>";
     }
 }

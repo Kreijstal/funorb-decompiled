@@ -76,10 +76,10 @@ class id extends DefaultTextWidgetRenderer {
           if (ResourceArchive.field_a == 0) {
             var3_int = cg.a(CachedArchiveSource.field_r, pb.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
             var4 = 3 + var3_int;
-            ni.field_a = new int[var4];
+            AccountTextSupport.field_a = new int[var4];
             MouseWheelInput.field_g = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              ni.field_a[var5] = -1;
+              AccountTextSupport.field_a[var5] = -1;
             }
             DefaultTextWidgetRenderer.field_g = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
@@ -87,18 +87,18 @@ class id extends DefaultTextWidgetRenderer {
             }
             MouseWheelInput.field_g[var4 - 3] = "";
             MouseWheelInput.field_g[-2 + var4] = DropTargetWidgetContainer.field_E;
-            ni.field_a[-2 + var4] = 0;
+            AccountTextSupport.field_a[-2 + var4] = 0;
             DefaultTextWidgetRenderer.field_g[0] = 4;
             MouseWheelInput.field_g[var4 - 1] = NodeHashTableIterator.field_d;
-            ni.field_a[-1 + var4] = 1;
+            AccountTextSupport.field_a[-1 + var4] = 1;
             DefaultTextWidgetRenderer.field_g[1] = 5;
           } else if (ResourceArchive.field_a == 1) {
             var3_int = cg.a(CachedArchiveSource.field_r, pb.field_i, (byte) 91, EmailFormatValidator.field_m, DequeWidgetContainer.field_x);
             var4 = var3_int + 2;
-            ni.field_a = new int[var4];
+            AccountTextSupport.field_a = new int[var4];
             MouseWheelInput.field_g = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              ni.field_a[var5] = -1;
+              AccountTextSupport.field_a[var5] = -1;
             }
             DefaultTextWidgetRenderer.field_g = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
@@ -106,7 +106,7 @@ class id extends DefaultTextWidgetRenderer {
             }
             MouseWheelInput.field_g[-2 + var4] = "";
             MouseWheelInput.field_g[-1 + var4] = NodeHashTableIterator.field_d;
-            ni.field_a[-1 + var4] = 0;
+            AccountTextSupport.field_a[-1 + var4] = 0;
             DefaultTextWidgetRenderer.field_g[0] = 5;
           } else if (ResourceArchive.field_a != 2) {
             if (ResourceArchive.field_a == 3) {
@@ -116,10 +116,10 @@ class id extends DefaultTextWidgetRenderer {
                 var3_int = cg.a(CachedArchiveSource.field_r, pb.field_i, (byte) 91, lb.field_a, DequeWidgetContainer.field_x);
               }
               var4 = var3_int + 2;
-              ni.field_a = new int[var4];
+              AccountTextSupport.field_a = new int[var4];
               MouseWheelInput.field_g = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                ni.field_a[var5] = -1;
+                AccountTextSupport.field_a[var5] = -1;
               }
               DefaultTextWidgetRenderer.field_g = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
@@ -127,15 +127,15 @@ class id extends DefaultTextWidgetRenderer {
               }
               MouseWheelInput.field_g[-2 + var4] = "";
               MouseWheelInput.field_g[-1 + var4] = NodeHashTableIterator.field_d;
-              ni.field_a[var4 - 1] = 0;
+              AccountTextSupport.field_a[var4 - 1] = 0;
               DefaultTextWidgetRenderer.field_g[0] = 5;
             } else if (ResourceArchive.field_a == 4) {
               var3_int = cg.a(CachedArchiveSource.field_r, pb.field_i, (byte) 91, AccountRegistrationPanel.field_B, DequeWidgetContainer.field_x);
               var4 = var3_int + 2;
-              ni.field_a = new int[var4];
+              AccountTextSupport.field_a = new int[var4];
               MouseWheelInput.field_g = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                ni.field_a[var5] = -1;
+                AccountTextSupport.field_a[var5] = -1;
               }
               DefaultTextWidgetRenderer.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
@@ -143,7 +143,7 @@ class id extends DefaultTextWidgetRenderer {
               }
               MouseWheelInput.field_g[-2 + var4] = "";
               MouseWheelInput.field_g[var4 - 1] = NodeHashTableIterator.field_d;
-              ni.field_a[var4 - 1] = 0;
+              AccountTextSupport.field_a[var4 - 1] = 0;
               DefaultTextWidgetRenderer.field_g[0] = 5;
             } else {
               if (ResourceArchive.field_a != 5) {
@@ -151,10 +151,10 @@ class id extends DefaultTextWidgetRenderer {
               }
               var3_int = cg.a(CachedArchiveSource.field_r, pb.field_i, (byte) 91, StandardContentDialog.field_db, DequeWidgetContainer.field_x);
               var4 = 3 + var3_int;
-              ni.field_a = new int[var4];
+              AccountTextSupport.field_a = new int[var4];
               MouseWheelInput.field_g = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                ni.field_a[var5] = -1;
+                AccountTextSupport.field_a[var5] = -1;
               }
               DefaultTextWidgetRenderer.field_g = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
@@ -162,10 +162,10 @@ class id extends DefaultTextWidgetRenderer {
               }
               MouseWheelInput.field_g[-3 + var4] = "";
               MouseWheelInput.field_g[var4 - 2] = MidiPcmStream.field_p;
-              ni.field_a[-2 + var4] = 0;
+              AccountTextSupport.field_a[-2 + var4] = 0;
               DefaultTextWidgetRenderer.field_g[0] = 3;
               MouseWheelInput.field_g[var4 - 1] = NodeHashTableIterator.field_d;
-              ni.field_a[-1 + var4] = 1;
+              AccountTextSupport.field_a[-1 + var4] = 1;
               DefaultTextWidgetRenderer.field_g[1] = 5;
             }
           } else {
@@ -214,21 +214,21 @@ class id extends DefaultTextWidgetRenderer {
             }
             var6 = stackIn_32_0;
             var7 = var6 + 7 + var5;
-            ni.field_a = new int[var7];
+            AccountTextSupport.field_a = new int[var7];
             MouseWheelInput.field_g = new String[var7];
             for (var8 = 0; var7 > var8; var8++) {
-              ni.field_a[var8] = -1;
+              AccountTextSupport.field_a[var8] = -1;
             }
-            MouseWheelInput.field_g[1] = pf.field_l;
+            MouseWheelInput.field_g[1] = AlternateBase37LoginCredentials.field_l;
             MouseWheelInput.field_g[0] = WidgetStateStyle.field_c;
             DefaultTextWidgetRenderer.field_g = new int[2];
-            ni.field_a[1] = 0;
+            AccountTextSupport.field_a[1] = 0;
             DefaultTextWidgetRenderer.field_g[1] = 2;
             MouseWheelInput.field_g[5] = "";
             MouseWheelInput.field_g[3] = pa.field_c;
             DefaultTextWidgetRenderer.field_g[0] = 5;
             MouseWheelInput.field_g[4] = sb.field_b;
-            ni.field_a[3] = 1;
+            AccountTextSupport.field_a[3] = 1;
             MouseWheelInput.field_g[2] = ModalDialogHost.field_F;
             for (var8Lifetime3 = 0; var5 > var8Lifetime3; var8Lifetime3++) {
               stackIn_39_0 = MouseWheelInput.field_g;
@@ -241,7 +241,7 @@ class id extends DefaultTextWidgetRenderer {
               stackIn_39_0[stackIn_39_1] = stackIn_40_2;
             }
             MouseWheelInput.field_g[6 + var5] = null;
-            ni.field_a[6 + var5] = -2;
+            AccountTextSupport.field_a[6 + var5] = -2;
             for (var8Lifetime4 = 0; var6 > var8Lifetime4; var8Lifetime4++) {
               stackIn_45_0 = MouseWheelInput.field_g;
               stackIn_45_1 = var5 + (7 + var8Lifetime4);
@@ -259,7 +259,7 @@ class id extends DefaultTextWidgetRenderer {
           var4Lifetime1 = 114 / ((81 - param2) / 34);
           for (var5Lifetime1 = 0; var5Lifetime1 < MouseWheelInput.field_g.length; var5Lifetime1++) {
             stackIn_87_0 = MouseWheelInput.field_g[var5Lifetime1];
-            stackIn_88_1 = !(ni.field_a[var5Lifetime1] < 0);
+            stackIn_88_1 = !(AccountTextSupport.field_a[var5Lifetime1] < 0);
             var6Lifetime1 = FullscreenStatusDialog.a(stackIn_87_0, stackIn_88_1, 0);
             if (var6Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var6Lifetime1;
@@ -284,12 +284,12 @@ class id extends DefaultTextWidgetRenderer {
               }
             }
           }
-          me.field_v = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
+          QuickChatPhrase.field_v = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
           FloatingScoreLabel.field_o = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D + var3_intLifetime1;
           ByteArrayPoolSupport.field_b = (oh.field_b + DisplayMode.field_l << 1) * RichTextWidget.field_H.field_h;
           for (var5Lifetime2 = 0; var5Lifetime2 < MouseWheelInput.field_g.length; var5Lifetime2++) {
             stackIn_112_0 = ByteArrayPoolSupport.field_b;
-            if (ni.field_a[var5Lifetime2] < 0) {
+            if (AccountTextSupport.field_a[var5Lifetime2] < 0) {
               stackIn_113_1 = hc.field_fb;
             } else {
               stackIn_113_1 = fb.field_g;
@@ -301,7 +301,7 @@ class id extends DefaultTextWidgetRenderer {
           var5Lifetime3 = 0;
           var6Lifetime3 = rf.field_c;
           while (MouseWheelInput.field_g.length > var5Lifetime3) {
-            var7Lifetime1 = ni.field_a[var5Lifetime3];
+            var7Lifetime1 = AccountTextSupport.field_a[var5Lifetime3];
             if (var7Lifetime1 < 0) {
               var6Lifetime3 = var6Lifetime3 + hc.field_fb;
             } else {

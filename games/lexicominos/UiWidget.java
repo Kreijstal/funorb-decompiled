@@ -16,7 +16,7 @@ class UiWidget extends IntrusiveNode {
     int field_t;
     int field_l;
     TextLayout field_w;
-    static aj field_n;
+    static QuickChatParameterType field_n;
     int field_o;
     int field_p;
     static tf field_k;
@@ -532,7 +532,7 @@ class UiWidget extends IntrusiveNode {
               sj.a(0, this.getTooltipText(param3 - 2));
               return param1;
             }
-            if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, ef.field_a)) {
+            if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, LoginCredentialsFactory.field_a)) {
               param1 = false;
             } else {
             }
@@ -585,7 +585,7 @@ class UiWidget extends IntrusiveNode {
           sj.a(0, this.getTooltipText(param3 - 2));
           return param1;
         }
-        if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, ef.field_a)) {
+        if (this.pointerPressed(-4808, NetworkGameClient.field_z, this, ProxyAuthenticationRequiredException.field_a, param2, param0, LoginCredentialsFactory.field_a)) {
           param1 = false;
         } else {
           if (var5 != 0) {
@@ -689,7 +689,7 @@ class UiWidget extends IntrusiveNode {
 
     static {
         field_s = "Orb points: <%0>";
-        field_n = new aj(12, 0, 1, 0);
+        field_n = new QuickChatParameterType(12, 0, 1, 0);
         field_k = new tf();
     }
 }

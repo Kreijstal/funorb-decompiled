@@ -10,9 +10,9 @@ final class NanoFrameTimer extends FrameTimer {
     private int field_l;
     private long field_h;
     private long[] field_f;
-    static aj field_n;
+    static QuickChatParameterType field_n;
     private long field_i;
-    static aj field_d;
+    static QuickChatParameterType field_d;
     static String field_k;
 
     final void resetTiming(byte param0) {
@@ -241,8 +241,8 @@ final class NanoFrameTimer extends FrameTimer {
 
     static {
         field_m = true;
-        field_n = new aj(2, 4, 4, 0);
-        field_d = new aj(6, 0, 4, 2);
+        field_n = new QuickChatParameterType(2, 4, 4, 0);
+        field_d = new QuickChatParameterType(6, 0, 4, 2);
         field_k = "2 of 4";
     }
 }

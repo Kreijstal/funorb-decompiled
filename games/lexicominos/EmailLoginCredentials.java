@@ -3,23 +3,23 @@
  */
 import java.io.*;
 
-final class a extends kb {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_g;
     static String field_e;
     static String field_f;
     private String field_d;
     static int field_c;
 
-    public static void b(boolean param0) {
+    public static void clearEmailLoginSupportStrings(boolean param0) {
         field_e = null;
         field_f = null;
         if (!param0) {
           IntrusiveDeque var2 = (IntrusiveDeque) null;
-          a.a((byte) 42, (IntrusiveDeque) null);
+          EmailLoginCredentials.sortIntegerNodeValues((byte) 42, (IntrusiveDeque) null);
         }
     }
 
-    final static boolean b(int param0, int param1) {
+    final static boolean pollIncomingBytes(int param0, int param1) {
         try {
           if (!(param0 > ig.field_a.position)) {
             return true;
@@ -62,7 +62,7 @@ final class a extends kb {
         }
     }
 
-    final static String a(int param0) {
+    final static String getLoggedInDisplayName(int param0) {
         if (param0 != -1) {
           return (String) null;
         }
@@ -72,14 +72,14 @@ final class a extends kb {
         return og.field_c;
     }
 
-    final bj a(byte param0) {
+    final LoginCredentialKind getCredentialKind(byte param0) {
         if (param0 != 45) {
-          return (bj) null;
+          return (LoginCredentialKind) null;
         }
         return LabeledWidgetContainer.field_M;
     }
 
-    final static int c(boolean param0) {
+    final static int getAccountAgeYears(boolean param0) {
         if (!param0) {
           field_c = -69;
           return cg.field_l;
@@ -87,7 +87,7 @@ final class a extends kb {
         return cg.field_l;
     }
 
-    final static void a(byte param0, IntrusiveDeque param1) {
+    final static void sortIntegerNodeValues(byte param0, IntrusiveDeque param1) {
         int incrementValue$4 = 0;
         int incrementValue$3 = 0;
         int[] var2 = null;
@@ -108,7 +108,7 @@ final class a extends kb {
           var2 = var6;
           var3 = 0;
           if (param0 > -88) {
-            a.b(false);
+            EmailLoginCredentials.clearEmailLoginSupportStrings(false);
           }
           var4 = (bd) (param1.beginForward(true));
           while (var4 != null) {
@@ -141,7 +141,7 @@ final class a extends kb {
         }
     }
 
-    a(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_d = param0;
           this.field_g = param1;
@@ -150,7 +150,7 @@ final class a extends kb {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writePrefixedString((byte) -38, this.field_d);
           param0.writeBase38String(0, this.field_g);

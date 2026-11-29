@@ -11,7 +11,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     static double field_u;
     private ArchiveIndex field_z;
     private int field_j;
-    static dg field_q;
+    static ClientStateMarker field_q;
     private SectorCacheStore field_B;
     private DiskCacheWorker field_C;
     private ArchiveRequest field_t;
@@ -353,7 +353,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            field_q = (dg) null;
+            field_q = (ClientStateMarker) null;
           }
           var4 = param0.getFlatFile(param1, -117);
           var3 = var4;
@@ -661,7 +661,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     static {
         field_r = new String[16];
         field_u = 0.0;
-        field_q = new dg();
+        field_q = new ClientStateMarker();
         field_m = 0;
         field_s = "en-gb";
     }

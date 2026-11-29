@@ -291,11 +291,11 @@ final class WordBoardDictionary {
           this.field_e = stackIn_18_1;
           this.field_k = (String) (var5);
           var13 = (CharSequence) ((Object) ("flag_" + (String) (var5)));
-          this.field_h = df.a("", ef.a(var13, (byte) -14), param0, (byte) -92);
+          this.field_h = df.a("", LoginCredentialsFactory.normalizeResourceName(var13, (byte) -14), param0, (byte) -92);
           if (var6 == null) {
             stackIn_21_1 = KeyboardInputHandler.field_a;
           } else {
-            stackIn_21_1 = NamedFontLoader.loadBinaryBitmapFontByName(param1, 246, "", ef.a((CharSequence) (var6), (byte) -82), param0);
+            stackIn_21_1 = NamedFontLoader.loadBinaryBitmapFontByName(param1, 246, "", LoginCredentialsFactory.normalizeResourceName((CharSequence) (var6), (byte) -82), param0);
           }
           this.field_f = stackIn_21_1;
           var8 = -1;

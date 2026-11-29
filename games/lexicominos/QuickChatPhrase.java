@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private int[][] field_q;
     static int field_v;
     private int[] field_s;
@@ -11,7 +11,7 @@ final class me extends DualLinkNode {
     static String field_u;
     static boolean[] field_w;
 
-    private final void a(int param0, PacketBuffer param1, int param2) {
+    private final void decodePhraseField(int param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -22,7 +22,7 @@ final class me extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        aj var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -76,7 +76,7 @@ final class me extends DualLinkNode {
         }
     }
 
-    final static void e(boolean param0) {
+    final static void handleAchievementResponse(boolean param0) {
         int var7 = 0;
         BitPacketBuffer stackIn_3_0 = null;
         boolean stackIn_4_1 = false;
@@ -91,10 +91,10 @@ final class me extends DualLinkNode {
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        vb var12 = null;
-        vi var13 = null;
+        PendingAchievementSubmission var12 = null;
+        PendingAchievementQuery var13 = null;
         int[] var14 = null;
-        vi var15 = null;
+        PendingAchievementQuery var15 = null;
         int[] var16 = null;
         var8 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -114,7 +114,7 @@ final class me extends DualLinkNode {
             for (var7 = 0; var7 < var6; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 19);
             }
-            var15 = (vi) (DualLinkDeque.field_f.beginForward(true));
+            var15 = (PendingAchievementQuery) (DualLinkDeque.field_f.beginForward(true));
             if (var15 == null) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-49);
               return;
@@ -126,7 +126,7 @@ final class me extends DualLinkNode {
           } else {
             if (var2 != 1) {
               if (var2 == 2) {
-                var13 = (vi) (DualLinkDeque.field_f.beginForward(true));
+                var13 = (PendingAchievementQuery) (DualLinkDeque.field_f.beginForward(true));
                 if (var13 == null) {
                   ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-68);
                   return;
@@ -140,7 +140,7 @@ final class me extends DualLinkNode {
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-32);
               }
             } else {
-              var12 = (vb) (jl.field_a.beginForward(true));
+              var12 = (PendingAchievementSubmission) (jl.field_a.beginForward(true));
               if (var12 == null) {
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-125);
                 return;
@@ -159,7 +159,7 @@ final class me extends DualLinkNode {
         }
     }
 
-    me() {
+    QuickChatPhrase() {
     }
 
     public static void clearStaticReferences(int param0) {
@@ -171,7 +171,7 @@ final class me extends DualLinkNode {
         field_w = null;
     }
 
-    final String c(int param0) {
+    final String getPreviewText(int param0) {
         int var3 = 0;
         StringBuilder discarded$15 = null;
         StringBuilder discarded$16 = null;
@@ -192,7 +192,7 @@ final class me extends DualLinkNode {
         return var2.toString();
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -205,7 +205,7 @@ final class me extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(true);
             if (0 != var3_int) {
-              this.a(var3_int, param0, 10601);
+              this.decodePhraseField(var3_int, param0, 10601);
               continue;
             }
             break;
@@ -228,14 +228,14 @@ final class me extends DualLinkNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void setCurrentAppletStartupMarker(byte param0) {
         ArchiveLoadStep.setAppletStartupMarker((byte) 88, RichTextLayout.c(-14047));
         if (param0 >= -4) {
           field_w = (boolean[]) null;
         }
     }
 
-    final void d(byte param0) {
+    final void markExtendedPhraseLinks(byte param0) {
         int var2 = 0;
         int var3 = Lexicominos.field_L ? 1 : 0;
         if (null != this.field_r) {
@@ -244,7 +244,7 @@ final class me extends DualLinkNode {
           }
         }
         if (param0 > -66) {
-          me.c((byte) -21);
+          QuickChatPhrase.setCurrentAppletStartupMarker((byte) -21);
         }
     }
 

@@ -3,19 +3,19 @@
  */
 import java.io.*;
 
-final class dg {
-    final static String a(boolean param0) {
+final class ClientStateMarker {
+    final static String getCurrentAccountIdentifier(boolean param0) {
         if (param0) {
-          dg.a(false);
+          ClientStateMarker.getCurrentAccountIdentifier(false);
         }
         if (bk.field_c == DualLinkNode.field_i) {
           return ce.field_d;
         }
         if (MouseWheelInput.field_c == DualLinkNode.field_i) {
-          return ef.field_b;
+          return LoginCredentialsFactory.field_b;
         }
         if (!qa.field_c.b(12)) {
-          return ef.field_b;
+          return LoginCredentialsFactory.field_b;
         }
         return AwtRasterBuffer.field_d;
     }
@@ -28,7 +28,7 @@ final class dg {
         throw new IllegalStateException();
     }
 
-    final static boolean a(boolean param0, boolean param1) {
+    final static boolean pollDirectSocketRequest(boolean param0, boolean param1) {
         long dupTemp$2 = 0L;
         if (!param1) {
           return true;
@@ -49,7 +49,7 @@ final class dg {
         return true;
     }
 
-    final static void a(int param0) {
+    final static void prepareStartupLogoGlow(int param0) {
         int var3 = 0;
         int var4 = Lexicominos.field_L ? 1 : 0;
         RgbSprite var1 = new RgbSprite(540, 140);
@@ -75,7 +75,7 @@ final class dg {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isLiveConnectionPhase(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != -2) {
           return false;

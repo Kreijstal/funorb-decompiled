@@ -61,7 +61,7 @@ abstract class ArchiveNetworkClient {
           } else {
             jj.field_d = MouseInputHandler.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, mc.field_m, false);
           }
-          jj.field_d = ef.a(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gj.field_u)}, 0);
+          jj.field_d = LoginCredentialsFactory.joinText(new CharSequence[]{(CharSequence) ((Object) jj.field_d), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) gj.field_u)}, 0);
         }
         jj.field_a.closeDialog(true);
         vg.a(113);

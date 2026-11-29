@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ValidationStatusWidget extends RichTextWidget {
-    static aj field_R;
+    static QuickChatParameterType field_R;
     private FieldValidator field_N;
     static AccountServiceResult field_T;
     static int field_S;
@@ -166,7 +166,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (BufferedRandomAccessFile.field_q != var6Lifetime1) {
-          if (ni.field_b == var6Lifetime1) {
+          if (AccountTextSupport.field_b == var6Lifetime1) {
             var15 = BufferedRandomAccessFile.field_b[2];
             var15.drawAdditive(var9, var10 - (var15.field_u >> 1), 256);
             return;
@@ -205,7 +205,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     static {
         field_S = 0;
-        field_R = new aj(9, 0, 4, 1);
+        field_R = new QuickChatParameterType(9, 0, 4, 1);
         field_P = "Waiting for fonts";
     }
 }

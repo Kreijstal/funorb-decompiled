@@ -10,7 +10,7 @@ class InteractiveWidget extends UiWidget {
     static RgbSprite[] field_A;
     private boolean field_x;
     boolean field_C;
-    static dg field_z;
+    static ClientStateMarker field_z;
 
     boolean takeFocus(byte param0, UiWidget param1) {
         RuntimeException var3 = null;
@@ -349,6 +349,6 @@ class InteractiveWidget extends UiWidget {
     }
 
     static {
-        field_z = new dg();
+        field_z = new ClientStateMarker();
     }
 }

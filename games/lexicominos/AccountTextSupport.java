@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni {
+final class AccountTextSupport {
     static int field_e;
     static sc field_b;
     static int[] field_a;
     static String field_d;
     static String field_c;
 
-    final static String a(byte param0, byte[] param1) {
+    final static String decodeCp1252Bytes(byte param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -35,14 +35,14 @@ final class ni {
         }
     }
 
-    final static String a(boolean param0) {
+    final static String getDefaultLoginIdentifier(boolean param0) {
         String var1 = "";
         if (PackedWordDictionary.field_b != null) {
           var1 = PackedWordDictionary.field_b.getAccountIdentifier((byte) -74);
         }
         if (!param0) {
           if (var1.length() == 0) {
-            var1 = a.a(-1);
+            var1 = EmailLoginCredentials.getLoggedInDisplayName(-1);
           }
           if (var1.length() == 0) {
             var1 = ValidationStatusIcon.field_G;
@@ -50,9 +50,9 @@ final class ni {
           return var1;
         }
         String var2 = (String) null;
-        ni.a((byte) -127, (String) null, (String) null);
+        AccountTextSupport.containsNameOrReverseWithoutUnderscores((byte) -127, (String) null, (String) null);
         if (var1.length() == 0) {
-          var1 = a.a(-1);
+          var1 = EmailLoginCredentials.getLoggedInDisplayName(-1);
         }
         if (var1.length() == 0) {
           var1 = ValidationStatusIcon.field_G;
@@ -60,7 +60,7 @@ final class ni {
         return var1;
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         byte[] var4 = null;
         boolean stackIn_7_0 = false;
@@ -76,7 +76,7 @@ final class ni {
           var3 = DualLinkDeque.reverseString(param2, (byte) -79);
           if (param0 != 120) {
             var4 = (byte[]) null;
-            ni.a((byte) -19, (byte[]) null);
+            AccountTextSupport.decodeCp1252Bytes((byte) -19, (byte[]) null);
           }
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
@@ -110,7 +110,7 @@ final class ni {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setAccountDialogResult(int param0, int param1) {
         int var2 = 65 % ((param0 + 77) / 47);
         il.field_c = param1;
     }

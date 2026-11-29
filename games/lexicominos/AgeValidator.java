@@ -3,7 +3,7 @@
  */
 final class AgeValidator extends TextFieldValidator {
     static String field_o;
-    static dg field_m;
+    static ClientStateMarker field_m;
     static String field_l;
     static int field_n;
 
@@ -55,7 +55,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0 ^ -126, param1) == ni.field_b) {
+          if (this.getValidationStatus(param0 ^ -126, param1) == AccountTextSupport.field_b) {
             stackIn_2_0 = Bzip2State.field_d;
             return stackIn_2_0;
           }
@@ -95,11 +95,11 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            field_m = (dg) null;
+            field_m = (ClientStateMarker) null;
           }
           var4 = (CharSequence) ((Object) param1);
           if (!RichTextWidget.a(false, var4)) {
-            stackIn_4_0 = ni.field_b;
+            stackIn_4_0 = AccountTextSupport.field_b;
             return stackIn_4_0;
           }
           var5 = (CharSequence) ((Object) param1);
@@ -108,7 +108,7 @@ final class AgeValidator extends TextFieldValidator {
             130 >= var3_int) {
             return rh.field_p;
           }
-          stackIn_9_0 = ni.field_b;
+          stackIn_9_0 = AccountTextSupport.field_b;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

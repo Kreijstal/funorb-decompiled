@@ -132,7 +132,7 @@ final class BufferedSocket implements Runnable {
             DirectByteStorage.b((byte) 83, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
-            var8 = pf.field_o;
+            var8 = AlternateBase37LoginCredentials.field_o;
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
@@ -480,7 +480,7 @@ final class BufferedSocket implements Runnable {
           field_e = (String) null;
         }
         int var2 = PackedWordDictionary.getStartupProgressLabelWidth((byte) -6);
-        AccountRequestState.field_a.a(rf.field_c - id.field_v, (id.field_v << 1) + var2, var1 + (wh.field_f << 1), me.field_v - wh.field_f, -1160208572);
+        AccountRequestState.field_a.a(rf.field_c - id.field_v, (id.field_v << 1) + var2, var1 + (wh.field_f << 1), QuickChatPhrase.field_v - wh.field_f, -1160208572);
         hi.b(0);
     }
 

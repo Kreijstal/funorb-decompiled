@@ -51,7 +51,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_10_0 = rh.field_p;
             return stackIn_10_0;
           }
-          stackIn_8_0 = ni.field_b;
+          stackIn_8_0 = AccountTextSupport.field_b;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,7 +81,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          if (this.getValidationStatus(0, param1) != ni.field_b) {
+          if (this.getValidationStatus(0, param1) != AccountTextSupport.field_b) {
             stackIn_7_0 = DiskArchiveRequest.field_x;
             return stackIn_7_0;
           }
@@ -112,11 +112,11 @@ final class EmailFormatValidator extends TextFieldValidator {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (kb.field_b.field_p >= 4) {
-            if (kb.field_b.field_j == -1) {
+          if (LoginCredentials.field_b.field_p >= 4) {
+            if (LoginCredentials.field_b.field_j == -1) {
               return 3;
             }
-            if (kb.field_b.field_j != -2) {
+            if (LoginCredentials.field_b.field_j != -2) {
               return 1;
             }
             return 4;
@@ -138,7 +138,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             if (gj.field_t == 2) {
               ContentTransitionDialog.field_X = new BufferedSocket((java.net.Socket) (lj.field_b.result), ArchiveLoadStep.field_g);
               var2 = new PacketBuffer(13);
-              la.a((byte) -48, ni.field_e, var2, WordBoard.field_q, qd.field_b);
+              la.a((byte) -48, AccountTextSupport.field_e, var2, WordBoard.field_q, qd.field_b);
               var2.writeByte(15, ~param0);
               var2.writeInt(AsyncUrlDownload.field_e, -32287);
               ContentTransitionDialog.field_X.queueWrite(var2.payload, 13, 111, 0);
@@ -164,7 +164,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               stackIn_31_0 = -1;
               return stackIn_31_0;
             }
-            kb.field_b.attachSocket(Lexicominos.field_E, param0 - 110, ContentTransitionDialog.field_X);
+            LoginCredentials.field_b.attachSocket(Lexicominos.field_E, param0 - 110, ContentTransitionDialog.field_X);
             lj.field_b = null;
             ContentTransitionDialog.field_X = null;
             gj.field_t = 0;

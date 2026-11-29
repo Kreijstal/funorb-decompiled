@@ -10,7 +10,7 @@ final class GameMenuController {
     private int field_d;
     private int field_o;
     private int field_h;
-    static dg field_l;
+    static ClientStateMarker field_l;
     private int field_e;
     private Lexicominos field_k;
     private MenuSelectionInput field_c;
@@ -27,7 +27,7 @@ final class GameMenuController {
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
           if (2 == this.field_d &&
-            vb.field_i >= 2 &&
+            PendingAchievementSubmission.field_i >= 2 &&
             IsaacRandom.field_b >= 97 &&
             122 >= IsaacRandom.field_b) {
             if (IsaacRandom.field_b == 115 &&
@@ -278,8 +278,8 @@ final class GameMenuController {
             KeyboardInputHandler.field_a.drawCentred(ProgressMessageDialog.field_mb, 155, var8, 16711680, -1);
             this.drawBrightnessLimitedSprite(ArchiveIndex.field_u, 0, 91, var8);
           } else {
-            KeyboardInputHandler.field_a.drawCentred(ni.field_c, 155, var8, 0, -1);
-            this.drawBrightnessLimitedSprite(ef.field_d[this.field_e], 0, 91, var8);
+            KeyboardInputHandler.field_a.drawCentred(AccountTextSupport.field_c, 155, var8, 0, -1);
+            this.drawBrightnessLimitedSprite(LoginCredentialsFactory.field_d[this.field_e], 0, 91, var8);
           }
           var8 = var8 + (128 + KeyboardInputHandler.field_a.field_E);
           var9 = hc.field_ib[this.field_e];
@@ -498,7 +498,7 @@ final class GameMenuController {
                                                   }
                                                   if (this.field_c.isActivationRequested(0) &&
                                                     param1) {
-                                                    var4_int = this.findDifficultySelectorSegmentAt(false, ProxyAuthenticationRequiredException.field_a, ef.field_a, -89);
+                                                    var4_int = this.findDifficultySelectorSegmentAt(false, ProxyAuthenticationRequiredException.field_a, LoginCredentialsFactory.field_a, -89);
                                                     if (var4_int != -1) {
                                                       LabeledWidgetContainer.field_I = var4_int;
                                                     }
@@ -711,7 +711,7 @@ final class GameMenuController {
                   this.field_k.a((byte) -105, param1, -1, 2);
                 } else {
                   DraggableWidgetContainer.field_N = null;
-                  if (vb.field_i >= 2 &&
+                  if (PendingAchievementSubmission.field_i >= 2 &&
                     wa.field_j[82]) {
                     oe.field_a = 0;
                   }
@@ -883,7 +883,7 @@ final class GameMenuController {
                 var14 = DefaultTextWidgetRenderer.field_b[var11];
               }
               if (var12 != 0) {
-                ef.field_d[var11].drawQuarterSizeAveraged(var13, var14);
+                LoginCredentialsFactory.field_d[var11].drawQuarterSizeAveraged(var13, var14);
               } else {
                 ArchiveIndex.field_u.drawQuarterSizeAveraged(var13, var14);
               }
@@ -953,7 +953,7 @@ final class GameMenuController {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 14638) {
-            field_l = (dg) null;
+            field_l = (ClientStateMarker) null;
           }
           stackIn_3_0 = gg.field_a[0].field_x;
           return stackIn_3_0;
@@ -981,9 +981,9 @@ final class GameMenuController {
         var5 = Lexicominos.field_L ? 1 : 0;
         try {
           if (param0 < 63) {
-            field_l = (dg) null;
+            field_l = (ClientStateMarker) null;
           }
-          if (pf.field_n == null) {
+          if (AlternateBase37LoginCredentials.field_n == null) {
             return null;
           }
           if (null == param1) {
@@ -998,7 +998,7 @@ final class GameMenuController {
             stackIn_14_0 = null;
             return (hc) (stackIn_14_0);
           }
-          var3 = (hc) (pf.field_n.get((long)var2.hashCode(), true));
+          var3 = (hc) (AlternateBase37LoginCredentials.field_n.get((long)var2.hashCode(), true));
           while (true) {
             if (var3 == null) {
               return null;
@@ -1006,7 +1006,7 @@ final class GameMenuController {
             var7 = (CharSequence) ((Object) var3.field_R);
             var4 = ProxyAuthenticationRequiredException.a(var7, (byte) -48);
             if (!var4.equals(var2)) {
-              var3 = (hc) (pf.field_n.nextMatchingKey(-109));
+              var3 = (hc) (AlternateBase37LoginCredentials.field_n.nextMatchingKey(-109));
               continue;
             }
             break;
@@ -1467,7 +1467,7 @@ final class GameMenuController {
                 if (this.field_d == 6) {
                   var2_intLifetime1 = 50 + KeyboardInputHandler.field_a.field_E;
                   var3 = KeyboardInputHandler.field_a.field_G + (KeyboardInputHandler.field_a.field_t + 4);
-                  var2_intLifetime1 = var2_intLifetime1 + var3 * KeyboardInputHandler.field_a.drawParagraph(me.field_u, 40, -KeyboardInputHandler.field_a.field_E + var2_intLifetime1, 254, 1000, 0, -1, 1, 0, var3);
+                  var2_intLifetime1 = var2_intLifetime1 + var3 * KeyboardInputHandler.field_a.drawParagraph(QuickChatPhrase.field_u, 40, -KeyboardInputHandler.field_a.field_E + var2_intLifetime1, 254, 1000, 0, -1, 1, 0, var3);
                   stackIn_50_0 = var2_intLifetime1;
                   stackIn_50_1 = KeyboardInputHandler.field_a;
                   if (MouseWheelInput.field_a == 0) {
@@ -1669,7 +1669,7 @@ final class GameMenuController {
             TileDropComponent.field_n[this.field_d].draw(0, 0);
           }
           if (param0 != 48) {
-            field_l = (dg) null;
+            field_l = (ClientStateMarker) null;
           }
           boolean decompiledFrameRemainder0 = true;
           if (5 == this.field_d) {
@@ -1888,7 +1888,7 @@ final class GameMenuController {
             param2 = (2047 & var5_intLifetime1 >> 11) + 2 >> 2;
             param1 = 2 + (var5_intLifetime1 & 2047) >> 2;
             if (param3 > -26) {
-              field_l = (dg) null;
+              field_l = (ClientStateMarker) null;
             }
             for (var6 = 0; NetworkArchiveRequest.field_z.length > var6; var6++) {
               if (NetworkArchiveRequest.field_z[var6].field_s + var6 * 95 <= param2 &&
@@ -2007,7 +2007,7 @@ final class GameMenuController {
             }
             vg.field_d[14].field_g = this.field_d;
           }
-          this.field_c.updatePointerSelection(this.findMenuOptionAt(ef.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
+          this.field_c.updatePointerSelection(this.findMenuOptionAt(LoginCredentialsFactory.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
           if (param0 != -88) {
             var4 = (java.awt.Component) null;
             GameMenuController.attachKeyboardListeners((java.awt.Component) null, -97);
@@ -2017,7 +2017,7 @@ final class GameMenuController {
           }
           if (NetworkGameClient.field_z != 0) {
             this.field_j = ProxyAuthenticationRequiredException.field_a;
-            this.field_o = ef.field_a;
+            this.field_o = LoginCredentialsFactory.field_a;
           }
           if (null != this.field_m) {
             TextLayout.field_a = false;
@@ -2072,7 +2072,7 @@ final class GameMenuController {
     }
 
     static {
-        field_l = new dg();
+        field_l = new ClientStateMarker();
         field_f = "Waiting for languages";
         field_i = new FullscreenNoticeType();
     }

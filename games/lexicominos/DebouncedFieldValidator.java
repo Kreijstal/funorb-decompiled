@@ -96,7 +96,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return null;
     }
 
-    final static void a(boolean param0, boolean param1, kb param2, byte param3, int param4) {
+    final static void a(boolean param0, boolean param1, LoginCredentials param2, byte param3, int param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -117,7 +117,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           TileDropGraphBuilder.field_a.writeInt(DropTargetWidgetContainer.field_F[3], -32287);
           SpriteGeometry.a(93, TileDropGraphBuilder.field_a);
           TileDropGraphBuilder.field_a.writeShort(89, param4);
-          param2.a(TileDropGraphBuilder.field_a, 7895);
+          param2.writeCredentials(TileDropGraphBuilder.field_a, 7895);
           SpriteGeometry.field_q.position = 0;
           if (param1) {
             SpriteGeometry.field_q.writeByte(18, -1);
