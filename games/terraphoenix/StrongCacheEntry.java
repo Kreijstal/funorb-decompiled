@@ -9,7 +9,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_w;
     private Object field_t;
 
-    final static boolean canParseDecimalInt(CharSequence param0, int param1) {
+    final static boolean isValidDisplayName(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -18,7 +18,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 19) {
-            stackIn_4_0 = sa.isValidDisplayName(false, 0, param0);
+            stackIn_4_0 = HuffmanDecoder.isValidDisplayName(false, 0, param0);
             return stackIn_4_0;
           }
           return true;

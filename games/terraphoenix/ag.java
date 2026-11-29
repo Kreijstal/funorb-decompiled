@@ -15,7 +15,7 @@ final class ag {
 
     final static void openSavedAccountLogin(int param0) {
         if (param0 == 8468) {
-          PacketBuffer.g((byte) -124);
+          PacketBuffer.resetAccountWorkflow((byte) -124);
           ArchiveSourceManager.field_b = true;
           MeshMaterial.field_d = true;
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
@@ -23,7 +23,7 @@ final class ag {
           return;
         }
         ag.clearStaticReferences((byte) -118);
-        PacketBuffer.g((byte) -124);
+        PacketBuffer.resetAccountWorkflow((byte) -124);
         ArchiveSourceManager.field_b = true;
         MeshMaterial.field_d = true;
         AlphaWidgetContainer.field_I.closeAllDialogs(false);

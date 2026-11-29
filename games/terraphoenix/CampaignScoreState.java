@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge {
+final class CampaignScoreState {
     static int field_e;
     static String field_f;
     static oa field_a;

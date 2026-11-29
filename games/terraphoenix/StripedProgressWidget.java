@@ -164,7 +164,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String normalizeDisplayName(byte param0, CharSequence param1) {
         int var7 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;

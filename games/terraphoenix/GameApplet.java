@@ -246,7 +246,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (RasterBuffer.a((CharSequence) ((Object) var4), true) &&
+                      if (RasterBuffer.canParseDecimalInt((CharSequence) ((Object) var4), true) &&
                         !(10 <= ta.parseDecimalInt((CharSequence) ((Object) var4), 121))) {
                         this.showErrorPage("wrongjava", true);
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -407,7 +407,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_i = param1;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments((byte) -128, "loggedout", dg.a(false));
+              JavaScriptBridge.callWithoutArguments((byte) -128, "loggedout", dg.getHostApplet(false));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -553,15 +553,15 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var6 = null;
         try {
           var2_long = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
-          var4 = MouseWheelInput.field_d[o.field_b];
-          MouseWheelInput.field_d[o.field_b] = var2_long;
+          var4 = MouseWheelInput.field_d[AccountConnectionPhase.field_b];
+          MouseWheelInput.field_d[AccountConnectionPhase.field_b] = var2_long;
           if (var4 != 0L &&
             var2_long <= var4) {
           }
           if (param0 != 8028) {
             this.windowClosing((java.awt.event.WindowEvent) null);
           }
-          o.field_b = 1 + o.field_b & 31;
+          AccountConnectionPhase.field_b = 1 + AccountConnectionPhase.field_b & 31;
           var6 = this;
           synchronized (var6) {
             uk.field_c = ProxyAuthenticationRequiredException.field_d;
@@ -782,7 +782,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               LoginPanel.field_P = 0;
               ve.field_b = param3;
-              IndexedSpriteState.field_b = dg.a(false);
+              IndexedSpriteState.field_b = dg.getHostApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param0, true);
               DirectByteStorage.field_l = dupTemp$0;
               ModalDialogHost.field_K = dupTemp$0;

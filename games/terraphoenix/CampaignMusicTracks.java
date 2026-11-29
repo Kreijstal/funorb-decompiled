@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca {
+final class CampaignMusicTracks {
     static MusicTrack[] field_a;
     private static String field_z;
 

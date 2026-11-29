@@ -11,7 +11,7 @@ final class PcmResampler {
     static Sprite field_g;
     private int field_c;
 
-    final static int a(int param0) {
+    final static int pollAccountUiActions(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -84,7 +84,7 @@ final class PcmResampler {
         field_b = null;
     }
 
-    final static void a(java.applet.Applet param0, boolean param1, String param2, int param3) {
+    final static void openExternalUrl(java.applet.Applet param0, boolean param1, String param2, int param3) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -102,7 +102,7 @@ final class PcmResampler {
             try {
               param0.getAppletContext().showDocument(new java.net.URL(param2), "_blank");
               if (param3 != 0) {
-                PcmResampler.a(-14);
+                PcmResampler.pollAccountUiActions(-14);
               }
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -238,7 +238,7 @@ final class PcmResampler {
         if (param0 == param1) {
           return;
         }
-        var3 = ge.greatestCommonDivisor(-1, param1, param0);
+        var3 = CampaignScoreState.greatestCommonDivisor(-1, param1, param0);
         param1 = param1 / var3;
         param0 = param0 / var3;
         this.field_d = new int[param0][14];

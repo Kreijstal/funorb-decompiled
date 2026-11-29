@@ -22,11 +22,11 @@ final class ClientSharedState {
         int var2 = 48 % ((-54 - param1) / 46);
     }
 
-    final static int a(boolean param0, int param1, int param2, int param3) {
+    final static int pollClientAccountUi(boolean param0, int param1, int param2, int param3) {
         if (param3 <= 32) {
           return -113;
         }
-        return PcmResampler.a(1);
+        return PcmResampler.pollAccountUiActions(1);
     }
 
     final static boolean containsNameOrReverseIgnoringUnderscores(String param0, int param1, String param2) {

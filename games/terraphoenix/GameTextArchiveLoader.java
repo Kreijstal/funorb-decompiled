@@ -144,7 +144,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "thlevel");
                 if (var2 != null) {
-                  ab.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_c = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 127, "ndlev");
                 if (var2 != null) {
@@ -448,7 +448,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 119, "centreonunit");
                 if (var2 != null) {
-                  ab.field_f = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_f = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 99, "select");
                 if (var2 != null) {
@@ -556,7 +556,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 71, "damagecolon");
                 if (var2 != null) {
-                  ab.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 113, "damagetypehighexplosive");
                 if (var2 != null) {
@@ -1298,27 +1298,27 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 85, "instructions7,0");
                 if (null != var2) {
-                  o.field_a[0] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  AccountConnectionPhase.field_a[0] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 121, "instructions7,1");
                 if (null != var2) {
-                  o.field_a[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionPhase.field_a[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 115, "instructions7,2");
                 if (var2 != null) {
-                  o.field_a[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionPhase.field_a[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 120, "instructions7,3");
                 if (null != var2) {
-                  o.field_a[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionPhase.field_a[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 100, "instructions7,4");
                 if (var2 != null) {
-                  o.field_a[4] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  AccountConnectionPhase.field_a[4] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 76, "instructions7,5");
                 if (var2 != null) {
-                  o.field_a[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  AccountConnectionPhase.field_a[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 99, "instructions8,0");
                 if (null != var2) {
@@ -1486,11 +1486,11 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 111, "Vigilante");
                 if (null != var2) {
-                  ab.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 121, "Squiddy");
                 if (null != var2) {
-                  ab.field_j = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_j = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 123, "Grunt_with_armour");
                 if (null != var2) {
@@ -1550,7 +1550,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 95, "MODELNAME_RIFLE");
                 if (var2 != null) {
-                  sa.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HuffmanDecoder.field_a = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 89, "MODELNAME_SMG");
                 if (var2 != null) {
@@ -1570,7 +1570,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 125, "MODELNAME_EXPLAS");
                 if (null != var2) {
-                  ab.field_m = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  GameAssetState.field_m = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 113, "MODELNAME_LASGUN");
                 if (null != var2) {
@@ -1610,7 +1610,7 @@ final class GameTextArchiveLoader {
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 107, "MODELNAME_FUSRIF");
                 if (null != var2) {
-                  sa.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HuffmanDecoder.field_b = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.loadGameTextBytes((byte) 74, "MODELNAME_SHIELD");
                 if (null != var2) {

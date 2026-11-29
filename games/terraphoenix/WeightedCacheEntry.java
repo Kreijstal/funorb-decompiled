@@ -367,14 +367,14 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     }
 
     final static String formatCookieExpiryDate(long param0, int param1) {
-        ab.field_l.setTime(new Date(param0));
-        int var3 = ab.field_l.get(7);
-        int var4 = ab.field_l.get(5);
-        int var5 = ab.field_l.get(2);
-        int var6 = ab.field_l.get(1);
-        int var7 = ab.field_l.get(11);
-        int var8 = ab.field_l.get(12);
-        int var9 = ab.field_l.get(13);
+        GameAssetState.field_l.setTime(new Date(param0));
+        int var3 = GameAssetState.field_l.get(7);
+        int var4 = GameAssetState.field_l.get(5);
+        int var5 = GameAssetState.field_l.get(2);
+        int var6 = GameAssetState.field_l.get(1);
+        int var7 = GameAssetState.field_l.get(11);
+        int var8 = GameAssetState.field_l.get(12);
+        int var9 = GameAssetState.field_l.get(13);
         if (param1 != -1) {
           field_p = -67;
         }

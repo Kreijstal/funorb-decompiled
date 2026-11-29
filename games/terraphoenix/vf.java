@@ -3,7 +3,7 @@
  */
 final class vf {
     static String field_b;
-    static o field_c;
+    static AccountConnectionPhase field_c;
     static int field_a;
 
     final static boolean beginAccountCreation(AccountRegistrationPanel param0, String param1, boolean param2, int param3, boolean param4, String param5, String param6) {
@@ -152,6 +152,6 @@ final class vf {
 
     static {
         field_b = "Discard";
-        field_c = new o();
+        field_c = new AccountConnectionPhase();
     }
 }

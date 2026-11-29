@@ -101,7 +101,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
               return null;
             }
           }
-          stackIn_10_0 = ge.field_a;
+          stackIn_10_0 = CampaignScoreState.field_a;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

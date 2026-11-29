@@ -18,7 +18,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           field_Y = null;
           return;
         }
-        ValidatedTextField.p(-64);
+        ValidatedTextField.isClientNoticeVisible(-64);
         field_X = null;
         field_bb = null;
         field_Y = null;
@@ -70,7 +70,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (null != this.field_db) {
           this.field_db.recordInputChange((byte) 56);
           if (param0 <= 121) {
-            ValidatedTextField.p(109);
+            ValidatedTextField.isClientNoticeVisible(109);
             return;
           }
           return;
@@ -78,7 +78,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 > 121) {
           return;
         }
-        ValidatedTextField.p(109);
+        ValidatedTextField.isClientNoticeVisible(109);
     }
 
     public final FieldValidator getFieldValidator(int param0) {
@@ -88,7 +88,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return this.field_db;
     }
 
-    final static boolean p(int param0) {
+    final static boolean isClientNoticeVisible(int param0) {
         if (param0 <= 70) {
           ValidatedTextField.b(false);
           return dg.field_d;

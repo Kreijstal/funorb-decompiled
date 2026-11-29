@@ -296,7 +296,7 @@ final class RandomAccessCacheFile {
           var18 = var17;
           var18.position = -2 + param0.length;
           LoginMethodPreference.field_b = var18.readUnsignedShort(-25578);
-          ug.field_c = new byte[LoginMethodPreference.field_b][];
+          DebriefDiscardText.field_c = new byte[LoginMethodPreference.field_b][];
           MidiNoteMask.field_m = new int[LoginMethodPreference.field_b];
           DropTargetWidgetContainer.field_K = new int[LoginMethodPreference.field_b];
           ConfirmedEmailAvailabilityValidator.field_s = new int[LoginMethodPreference.field_b];
@@ -343,7 +343,7 @@ final class RandomAccessCacheFile {
             var22 = new byte[var7];
             var20 = var22;
             var9 = var20;
-            ug.field_c[var4Lifetime5] = var22;
+            DebriefDiscardText.field_c[var4Lifetime5] = var22;
             var10 = 0;
             var11 = var18.readUnsignedByte(-16384);
             stackIn_24_0 = 0;

@@ -38,8 +38,8 @@ final class AccountConnectionState {
             return stackIn_6_0;
           }
           for (var5 = 0; var3 > var5; var5++) {
-            if (!DiskArchiveRequest.a(param1, (byte) 98)) {
-              var6 = param1.readBits(false, ScoreSubmission.b(2, var5 - 1));
+            if (!DiskArchiveRequest.readBooleanBit(param1, (byte) 98)) {
+              var6 = param1.readBits(false, ScoreSubmission.signedBitLength(2, var5 - 1));
               var4[var5] = var4[var6];
             } else {
               var6_ref_dj = new MeshMaterial();
@@ -143,7 +143,7 @@ final class AccountConnectionState {
               var3 = (BitPacketBuffer) null;
               AccountConnectionState.readLogoMaterials(47, (BitPacketBuffer) null);
             }
-            JavaScriptBridge.callWithArguments(dg.a(false), "resizing", new Object[]{new Integer(param0)}, 10056);
+            JavaScriptBridge.callWithArguments(dg.getHostApplet(false), "resizing", new Object[]{new Integer(param0)}, 10056);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;

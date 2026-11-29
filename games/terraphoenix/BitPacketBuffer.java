@@ -44,7 +44,7 @@ final class BitPacketBuffer extends PacketBuffer {
     }
 
     final static void pumpClientUi(int param0, int param1) {
-        PcmResampler.a(1);
+        PcmResampler.pollAccountUiActions(1);
         if (param0 != 3795) {
           field_q = (String) null;
         }
@@ -109,7 +109,7 @@ final class BitPacketBuffer extends PacketBuffer {
             }
             var1[var2] = new Sprite(PasswordFieldStyle.field_A, MidiNoteMask.field_j, ConfirmedEmailAvailabilityValidator.field_s[var2], DropTargetWidgetContainer.field_K[var2], MidiNoteMask.field_m[var2], ArchiveRequest.field_p[var2], var22);
           } else {
-            var16 = ug.field_c[var2];
+            var16 = DebriefDiscardText.field_c[var2];
             var12 = var16;
             var9 = var12;
             var5 = var9;

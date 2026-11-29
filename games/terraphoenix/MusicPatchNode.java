@@ -137,7 +137,7 @@ final class MusicPatchNode extends IntrusiveNode {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + HighscoreQuery.field_r;
             if (var4 >= 0) {
               if (var4 == ai.field_i.field_h) {
-                stackIn_45_0 = sa.field_c;
+                stackIn_45_0 = HuffmanDecoder.field_c;
               } else {
                 stackIn_45_0 = ViewportSizingController.field_q;
               }

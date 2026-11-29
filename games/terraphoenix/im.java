@@ -61,7 +61,7 @@ final class im {
         field_a = null;
     }
 
-    final static String a(CharSequence param0, byte param1, boolean param2) {
+    final static String getDisplayNameCharacterError(CharSequence param0, byte param1, boolean param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -75,7 +75,7 @@ final class im {
         RuntimeException decompiledCaughtException = null;
         var5 = Terraphoenix.field_V;
         try {
-          var3 = AlphaWidgetContainer.a(param0, 121, param2);
+          var3 = AlphaWidgetContainer.getDisplayNameFormatError(param0, 121, param2);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;

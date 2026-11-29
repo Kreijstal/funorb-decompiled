@@ -37,7 +37,7 @@ final class EnemyUnitDefinition {
         var2 = param0;
         if (var2 == 0) {
           this.field_c[0] = 30;
-          this.field_d = ab.field_h;
+          this.field_d = GameAssetState.field_h;
           this.field_g[0] = 0;
           this.field_a[0] = 40;
           this.field_c[1] = 35;
@@ -50,7 +50,7 @@ final class EnemyUnitDefinition {
           this.field_e[1] = 45;
         } else {
           if (var2 == 1) {
-            this.field_d = ab.field_j;
+            this.field_d = GameAssetState.field_j;
             this.field_c[0] = 30;
             this.field_g[0] = 4;
             this.field_c[1] = 35;

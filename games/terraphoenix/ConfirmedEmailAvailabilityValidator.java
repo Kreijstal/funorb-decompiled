@@ -7,7 +7,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int[] field_s;
     static boolean field_o;
     private boolean field_u;
-    static o field_n;
+    static AccountConnectionPhase field_n;
     private MatchingFieldValidator field_r;
     static int field_p;
     private String field_t;
@@ -28,7 +28,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_t)) {
-            var3 = ResizableModalDialog.a(-110, param0);
+            var3 = ResizableModalDialog.getOrRefreshAccountTextValidation(-110, param0);
             if (!var3.hasValidationResponse(-72)) {
               stackIn_9_0 = EquipmentInstance.field_b;
               return stackIn_9_0;
@@ -92,7 +92,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(AchievementUpdateRequest param0, int param1, byte param2) {
+    final static void queuePendingAchievementUpdate(AchievementUpdateRequest param0, int param1, byte param2) {
         if (param2 <= 50) {
           return;
         }
@@ -104,7 +104,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, IntrusiveNode param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(int param0, IntrusiveNode param1, IntrusiveNode param2) {
         try {
           if (null != param2.next) {
             param2.unlink((byte) 12);
@@ -138,7 +138,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_s = null;
         if (param0 != 0) {
           AchievementUpdateRequest var2 = (AchievementUpdateRequest) null;
-          ConfirmedEmailAvailabilityValidator.a((AchievementUpdateRequest) null, -9, (byte) -50);
+          ConfirmedEmailAvailabilityValidator.queuePendingAchievementUpdate((AchievementUpdateRequest) null, -9, (byte) -50);
         }
     }
 
@@ -146,6 +146,6 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_q = 0;
         field_m = "Aimed Accuracy: ";
         field_o = false;
-        field_n = new o();
+        field_n = new AccountConnectionPhase();
     }
 }

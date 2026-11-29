@@ -16,7 +16,7 @@ final class lb {
         int var1 = -67 % ((-80 - param0) / 33);
     }
 
-    final static int a(CharSequence param0, int param1) {
+    final static int hashCp1252Text(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

@@ -105,7 +105,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1) {
+    final static boolean canParseDecimalInt(CharSequence param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -246,7 +246,7 @@ abstract class RasterBuffer {
           var16Lifetime1 = -param3 + var13;
           if (param0 != 99) {
             var24 = (CharSequence) null;
-            RasterBuffer.a((CharSequence) null, false);
+            RasterBuffer.canParseDecimalInt((CharSequence) null, false);
           }
           var18Lifetime1 = var16Lifetime1 * var16Lifetime1 + var14;
           var17Lifetime1 = var18Lifetime1 - var15Lifetime1;

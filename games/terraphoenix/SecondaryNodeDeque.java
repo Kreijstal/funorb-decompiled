@@ -6,7 +6,7 @@ import java.util.*;
 final class SecondaryNodeDeque implements Iterable {
     static String field_b;
     DualLinkNode sentinel;
-    static o field_f;
+    static AccountConnectionPhase field_f;
     static int field_e;
     static String field_d;
     static int[] field_c;
@@ -165,7 +165,7 @@ final class SecondaryNodeDeque implements Iterable {
 
     static {
         field_b = "This password is part of your Player Name, and would be easy to guess";
-        field_f = new o();
+        field_f = new AccountConnectionPhase();
         field_d = "Unfortunately your configuration doesn't support fullscreen mode.";
     }
 }

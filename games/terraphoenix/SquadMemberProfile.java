@@ -60,7 +60,7 @@ final class SquadMemberProfile {
             }
             if (1 == StripedProgressWidget.field_N) {
               if (bj.field_c.status == 2) {
-                stackIn_14_0 = o.recordArchiveConnectionFailure(-1, (byte) -112);
+                stackIn_14_0 = AccountConnectionPhase.recordArchiveConnectionFailure(-1, (byte) -112);
                 return stackIn_14_0;
               }
               if (bj.field_c.status == 1) {
@@ -81,13 +81,13 @@ final class SquadMemberProfile {
               if (BattleProjectile.field_l.available(0) > 0) {
                 var1_int = BattleProjectile.field_l.readByteOrEof(0);
                 if (var1_int != 0) {
-                  stackIn_30_0 = o.recordArchiveConnectionFailure(var1_int, (byte) -112);
+                  stackIn_30_0 = AccountConnectionPhase.recordArchiveConnectionFailure(var1_int, (byte) -112);
                   return stackIn_30_0;
                 }
                 StripedProgressWidget.field_N = StripedProgressWidget.field_N + 1;
               } else {
                 if (GzipDecompressor.field_b < BrowserCookieSupport.correctedCurrentTimeMillis(1000)) {
-                  stackIn_26_0 = o.recordArchiveConnectionFailure(-2, (byte) -127);
+                  stackIn_26_0 = AccountConnectionPhase.recordArchiveConnectionFailure(-2, (byte) -127);
                   return stackIn_26_0;
                 }
               }
@@ -108,7 +108,7 @@ final class SquadMemberProfile {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return o.recordArchiveConnectionFailure(-3, (byte) -119);
+            return AccountConnectionPhase.recordArchiveConnectionFailure(-3, (byte) -119);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -237,8 +237,8 @@ final class SquadMemberProfile {
         MissionResult.detachCanvasInputListeners(ClientSharedState.field_b, (byte) -91);
         ClientSharedState.field_b.disposeFullscreenFrame(DirectByteStorage.field_l, 4);
         ClientSharedState.field_b = null;
-        if (ab.field_b != null) {
-          ab.field_b.restoreWindowedSize(101);
+        if (GameAssetState.field_b != null) {
+          GameAssetState.field_b.restoreWindowedSize(101);
         }
         DisplayNameSelectionPanel.field_G.requestFocus();
     }

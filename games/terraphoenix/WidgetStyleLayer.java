@@ -12,7 +12,7 @@ final class WidgetStyleLayer {
     Sprite field_c;
     static int field_d;
     private boolean field_i;
-    static sa field_m;
+    static HuffmanDecoder field_m;
     private int field_n;
     static String field_j;
     private int field_g;
@@ -165,11 +165,11 @@ final class WidgetStyleLayer {
               var3 = var3 + context;
             }
             u.a(var3, 113);
-            var8 = FullscreenNoticeType.a(var3, 0, ":", "%3a");
-            var9 = FullscreenNoticeType.a(var8, 0, "@", "%40");
+            var8 = FullscreenNoticeType.replaceLiteralText(var3, 0, ":", "%3a");
+            var9 = FullscreenNoticeType.replaceLiteralText(var8, 0, "@", "%40");
             var4 = -44 % ((3 - obfuscationGuard) / 63);
-            var10 = FullscreenNoticeType.a(var9, 0, "&", "%26");
-            var11 = FullscreenNoticeType.a(var10, 0, "#", "%23");
+            var10 = FullscreenNoticeType.replaceLiteralText(var9, 0, "&", "%26");
+            var11 = FullscreenNoticeType.replaceLiteralText(var10, 0, "#", "%23");
             if (IndexedSpriteState.field_b == null) {
               return;
             }
@@ -178,10 +178,10 @@ final class WidgetStyleLayer {
             stackIn_13_2 = null;
             stackIn_13_3 = IndexedSpriteState.field_b.getCodeBase();
             stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(ve.field_b).append("&u=");
-            if (null != sa.field_f) {
+            if (null != HuffmanDecoder.field_f) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
-              stackIn_14_5 = sa.field_f;
+              stackIn_14_5 = HuffmanDecoder.field_f;
             } else {
               stackIn_14_1 = null;
               stackIn_14_2 = null;

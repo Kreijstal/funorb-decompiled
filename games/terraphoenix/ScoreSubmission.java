@@ -19,7 +19,7 @@ final class ScoreSubmission extends IntrusiveNode {
         return param0 ^ param1;
     }
 
-    final static int b(int param0, int param1) {
+    final static int signedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {
@@ -73,7 +73,7 @@ final class ScoreSubmission extends IntrusiveNode {
         return var2Lifetime1;
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void decodePackedRankingMetrics(int param0, PacketBuffer param1) {
         NumericNameCredentials.field_j = param1.readUnsignedShort(-25578) << 5;
         int var2_int = param1.readUnsignedByte(-16384);
         lb.field_d = var2_int << 18 & 1835008;

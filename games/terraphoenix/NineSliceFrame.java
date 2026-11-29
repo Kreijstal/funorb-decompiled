@@ -71,11 +71,11 @@ final class NineSliceFrame {
         }
         stackIn_11_0 = (var8.readUnsignedByte(-16384) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        ge.field_c = var8.readString(-1);
+        CampaignScoreState.field_c = var8.readString(-1);
         if (var4 != 0) {
           DiskCacheWorker.field_a = var8.readString(-1);
         } else {
-          DiskCacheWorker.field_a = ge.field_c;
+          DiskCacheWorker.field_a = CampaignScoreState.field_c;
         }
         if (im.field_c == 1) {
           var8.readUnsignedShort(-25578);

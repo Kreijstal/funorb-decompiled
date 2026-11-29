@@ -139,14 +139,14 @@ final class CampaignSaveQueue {
             }
             AgeValidator.allocateRankingRowBuffers(var4, var5, false);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              ScoreSubmission.a(-20936, var15);
+              ScoreSubmission.decodePackedRankingMetrics(-20936, var15);
               if (0 != var6_intLifetime1) {
                 BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               } else {
                 BattleMessage.appendRankingRow(var6_intLifetime1, -1, SingleChildWidgetContainer.field_D, NumericNameCredentials.field_j, ChatMessage.field_a, lb.field_d);
               }
             }
-            df.b(param0 + 0, var5);
+            df.sortAndLimitRankingRows(param0 + 0, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = pb.field_b;

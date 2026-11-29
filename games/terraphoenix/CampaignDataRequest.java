@@ -101,7 +101,7 @@ final class CampaignDataRequest extends IntrusiveNode {
           }
           if (param1.charAt(0) == 34) {
             if (param1.charAt(-1 + var2_int) != 34) {
-              stackIn_10_0 = ge.field_a;
+              stackIn_10_0 = CampaignScoreState.field_a;
               return stackIn_10_0;
             }
             var3 = 0;
@@ -113,7 +113,7 @@ final class CampaignDataRequest extends IntrusiveNode {
               } else {
                 if (34 == var5 &&
                   var3 == 0) {
-                  stackIn_24_0 = ge.field_a;
+                  stackIn_24_0 = CampaignScoreState.field_a;
                   return stackIn_24_0;
                 }
                 var3 = 0;
@@ -137,13 +137,13 @@ final class CampaignDataRequest extends IntrusiveNode {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_41_0 = ge.field_a;
+                stackIn_41_0 = CampaignScoreState.field_a;
                 return stackIn_41_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (nc.field_b.indexOf(var5Lifetime1) == -1) {
-                stackIn_45_0 = ge.field_a;
+                stackIn_45_0 = CampaignScoreState.field_a;
                 return stackIn_45_0;
               }
               var3Lifetime1 = 0;

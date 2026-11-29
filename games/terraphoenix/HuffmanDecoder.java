@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class HuffmanDecoder {
     static String field_b;
     static int field_d;
     private int[] field_e;
@@ -57,7 +57,7 @@ final class sa {
         try {
           var4 = (ClientScreenState) (MusicPatchPcmStream.field_l.beginBackward(9272));
           while (var4 != null) {
-            InteractiveWidget.a(var4, 0, param1);
+            InteractiveWidget.writeRankingRequest(var4, 0, param1);
             var4 = (ClientScreenState) (MusicPatchPcmStream.field_l.nextBackward((byte) -119));
           }
           if (param0 == -336) {
@@ -72,7 +72,7 @@ final class sa {
         }
     }
 
-    final int a(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -120,7 +120,7 @@ final class sa {
           var7_int = 0;
           if (param0 >= -20) {
             var12 = (java.awt.Color) null;
-            sa.drawStartupProgressBar(-76, (String) null, 76, (java.awt.Color) null, true);
+            HuffmanDecoder.drawStartupProgressBar(-76, (String) null, 76, (java.awt.Color) null, true);
           }
           param1 = param1 + param2;
           var8 = param3;
@@ -280,7 +280,7 @@ final class sa {
         }
     }
 
-    private sa() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

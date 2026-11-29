@@ -36,7 +36,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!RasterBuffer.a(var4, true)) {
+          if (!RasterBuffer.canParseDecimalInt(var4, true)) {
             stackIn_3_0 = FullscreenNoticeType.field_d;
             return stackIn_3_0;
           }
@@ -297,8 +297,8 @@ final class AgeValidator extends TextFieldValidator {
           if (null != DisplayNameSelectionPanel.field_G) {
             MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
           }
-          ab.clearMouseListenerReference((byte) -128);
-          ArchiveRequest.d((byte) 93);
+          GameAssetState.clearMouseListenerReference((byte) -128);
+          ArchiveRequest.releasePointerInputLock((byte) 93);
           KeyboardState.closeArchiveAndCacheServices(param0);
           if (EquipmentCatalog.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
@@ -313,8 +313,8 @@ final class AgeValidator extends TextFieldValidator {
         if (null != DisplayNameSelectionPanel.field_G) {
           MissionResult.detachCanvasInputListeners(DisplayNameSelectionPanel.field_G, (byte) 6);
         }
-        ab.clearMouseListenerReference((byte) -128);
-        ArchiveRequest.d((byte) 93);
+        GameAssetState.clearMouseListenerReference((byte) -128);
+        ArchiveRequest.releasePointerInputLock((byte) 93);
         KeyboardState.closeArchiveAndCacheServices(param0);
         if (!EquipmentCatalog.b(255)) {
           WidgetContainer.closeAccountConnection(-17464);

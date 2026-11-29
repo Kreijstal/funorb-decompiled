@@ -90,7 +90,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(byte param0) {
+    final static void acknowledgeServiceLookup(byte param0) {
         BitPacketBuffer var2 = null;
         ServiceLookupRequest var1 = (ServiceLookupRequest) (FrameTimer.field_d.beginBackward(9272));
         if (var1 == null) {

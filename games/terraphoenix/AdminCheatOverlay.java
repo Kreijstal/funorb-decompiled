@@ -31,7 +31,7 @@ final class AdminCheatOverlay {
               var3_int = param0;
             }
             var4 = new byte[var3_int];
-            param1.position = param1.position + WidgetStyleLayer.field_m.a(-112, var3_int, 0, param1.position, var4, param1.payload);
+            param1.position = param1.position + WidgetStyleLayer.field_m.decodeHuffmanBytes(-112, var3_int, 0, param1.position, var4, param1.payload);
             var5 = SecondaryNodeDeque.decodeCp1252String((byte) -114, var4, var3_int, 0);
             stackIn_6_0 = var5;
             return stackIn_6_0;
@@ -228,17 +228,17 @@ final class AdminCheatOverlay {
                         }
                       } else {
                         param2 = 80;
-                        FrameTimer.field_f.drawCentred(o.field_a[0], 320, 468, 13881286, -1);
+                        FrameTimer.field_f.drawCentred(AccountConnectionPhase.field_a[0], 320, 468, 13881286, -1);
                         param0 = 320;
                         param0 = 32;
                         param2 += 32;
                         LoginCredentials.field_d[0].draw(param0, param2 - 16);
-                        param2 = param2 + 13 * (sj.a(16777215, param1 ^ 20, param2, 608, 14, param0 + 48, o.field_a[1], 0) + 1);
+                        param2 = param2 + 13 * (sj.a(16777215, param1 ^ 20, param2, 608, 14, param0 + 48, AccountConnectionPhase.field_a[1], 0) + 1);
                         LoginCredentials.field_d[1].draw(param0, param2 - 16);
-                        param2 = param2 + (1 + sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[2], 0)) * 13;
-                        param2 = param2 + 13 * (sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[3], 0) + 1);
-                        param2 = param2 + (sj.a(16777215, 20, param2, 608, 14, param0 + 48, o.field_a[4], 0) + 1) * 13;
-                        param2 = param2 + (sj.a(16777215, 20, param2, 608, 14, 48 + param0, o.field_a[5], 0) + 1) * 13;
+                        param2 = param2 + (1 + sj.a(16777215, 20, param2, 608, 14, param0 + 48, AccountConnectionPhase.field_a[2], 0)) * 13;
+                        param2 = param2 + 13 * (sj.a(16777215, 20, param2, 608, 14, param0 + 48, AccountConnectionPhase.field_a[3], 0) + 1);
+                        param2 = param2 + (sj.a(16777215, 20, param2, 608, 14, param0 + 48, AccountConnectionPhase.field_a[4], 0) + 1) * 13;
+                        param2 = param2 + (sj.a(16777215, 20, param2, 608, 14, 48 + param0, AccountConnectionPhase.field_a[5], 0) + 1) * 13;
                       }
                     } else {
                       param2 = 80;

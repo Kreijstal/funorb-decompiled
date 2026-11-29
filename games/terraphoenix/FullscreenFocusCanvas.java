@@ -54,12 +54,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           if (null != ContentTransitionDialog.field_W) {
             return (java.awt.Container) ((Object) ContentTransitionDialog.field_W);
           }
-          return (java.awt.Container) ((Object) dg.a(false));
+          return (java.awt.Container) ((Object) dg.getHostApplet(false));
         }
         if (null != ContentTransitionDialog.field_W) {
           return (java.awt.Container) ((Object) ContentTransitionDialog.field_W);
         }
-        return (java.awt.Container) ((Object) dg.a(false));
+        return (java.awt.Container) ((Object) dg.getHostApplet(false));
     }
 
     public static void clearStaticReferences(int param0) {

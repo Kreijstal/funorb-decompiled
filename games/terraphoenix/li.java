@@ -30,7 +30,7 @@ final class li {
           if (var6 == null) {
             EditableTextField.field_S = 2;
           } else {
-            if (RasterBuffer.a((CharSequence) ((Object) var6), true)) {
+            if (RasterBuffer.canParseDecimalInt((CharSequence) ((Object) var6), true)) {
               EditableTextField.field_S = ta.parseDecimalInt((CharSequence) ((Object) var6), -121);
             } else {
               EditableTextField.field_S = 2;
@@ -126,7 +126,7 @@ final class li {
             var9 = (CharSequence) null;
             li.hasValidAccountNameStructure(true, (CharSequence) null, 20);
           }
-          var4 = StripedProgressWidget.a((byte) 6, param1);
+          var4 = StripedProgressWidget.normalizeDisplayName((byte) 6, param1);
           if (var4 != null &&
             var4.length() >= 1) {
             if (!TutorialController.isNameSeparator((byte) 120, var4.charAt(0)) &&

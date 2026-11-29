@@ -81,10 +81,10 @@ final class ea implements WidgetActionListener {
         if (param0 != -20512) {
           return false;
         }
-        if (ab.field_b == null) {
+        if (GameAssetState.field_b == null) {
           return false;
         }
-        if (!ab.field_b.canUseAdaptiveSize(7468)) {
+        if (!GameAssetState.field_b.canUseAdaptiveSize(7468)) {
           return false;
         }
         return true;

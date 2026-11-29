@@ -81,7 +81,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return (ContactListEntry) (stackIn_7_0);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = StripedProgressWidget.a(param0, var6);
+          var2 = StripedProgressWidget.normalizeDisplayName(param0, var6);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (ContactListEntry) (stackIn_10_0);
@@ -89,7 +89,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var3 = (ContactListEntry) (WidgetContainer.field_z.get(71, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Lb);
-            var4 = StripedProgressWidget.a((byte) 124, var7);
+            var4 = StripedProgressWidget.normalizeDisplayName((byte) 124, var7);
             if (var4.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;

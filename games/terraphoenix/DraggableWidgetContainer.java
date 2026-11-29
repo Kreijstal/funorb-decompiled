@@ -8,7 +8,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private int field_N;
     private boolean field_H;
     private boolean field_L;
-    static o field_J;
+    static AccountConnectionPhase field_J;
     private int field_A;
     private int field_M;
     static int field_I;
@@ -19,15 +19,15 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (!param0) {
           stackIn_11_0 = uk.field_b;
           if (param1 == 6) {
-            ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+            ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
           } else {
             if (param1 == 4) {
-              ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+              ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
             } else {
               if (param1 == 5) {
-                ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+                ((MidiPcmStream) (Object) stackIn_11_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
               } else {
-                ((MidiPcmStream) (Object) stackIn_11_0).playTrack(true, (byte) 127, ca.field_a[param1]);
+                ((MidiPcmStream) (Object) stackIn_11_0).playTrack(true, (byte) 127, CampaignMusicTracks.field_a[param1]);
               }
             }
           }
@@ -35,15 +35,15 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           field_I = -26;
           stackIn_3_0 = uk.field_b;
           if (param1 == 6) {
-            ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+            ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
           } else {
             if (param1 == 4) {
-              ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+              ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
             } else {
               if (param1 == 5) {
-                ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, ca.field_a[param1]);
+                ((MidiPcmStream) (Object) stackIn_3_0).playTrack(false, (byte) 127, CampaignMusicTracks.field_a[param1]);
               } else {
-                ((MidiPcmStream) (Object) stackIn_3_0).playTrack(true, (byte) 127, ca.field_a[param1]);
+                ((MidiPcmStream) (Object) stackIn_3_0).playTrack(true, (byte) 127, CampaignMusicTracks.field_a[param1]);
               }
             }
           }
@@ -203,7 +203,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     public static void clearStaticReferences(boolean param0) {
         field_J = null;
         if (!param0) {
-          field_J = (o) null;
+          field_J = (AccountConnectionPhase) null;
         }
     }
 
@@ -288,6 +288,6 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_J = new o();
+        field_J = new AccountConnectionPhase();
     }
 }

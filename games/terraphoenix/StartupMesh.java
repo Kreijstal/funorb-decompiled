@@ -274,7 +274,7 @@ final class StartupMesh {
             }
             var5_ref = dm.findPrimaryContactByName((byte) -85, var4_ref_String);
             var6_ref = var1.readString(-1);
-            var7_ref = StripedProgressWidget.a((byte) 106, (CharSequence) ((Object) var4_ref_String));
+            var7_ref = StripedProgressWidget.normalizeDisplayName((byte) 106, (CharSequence) ((Object) var4_ref_String));
             if (var7_ref == null) {
               var7_ref = var4_ref_String;
             }
@@ -337,12 +337,12 @@ final class StartupMesh {
           if (var6 == null) {
             var6 = ValidationStatusIcon.findSecondaryContactByName((byte) 104, var5);
             if (null != var6) {
-              WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) 92, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.normalizeDisplayName((byte) 92, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (var6 == null) {
             var6 = new ContactListEntry();
-            WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.a((byte) -121, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            WidgetContainer.field_z.put(false, var6, (long)StripedProgressWidget.normalizeDisplayName((byte) -121, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$0 = gj.field_a;
             gj.field_a = gj.field_a + 1;
             var6.field_Mb = fieldTemp$0;
@@ -374,7 +374,7 @@ final class StartupMesh {
               }
               stackIn_56_0 = 119;
             }
-            ConfirmedEmailAvailabilityValidator.a(stackIn_56_0, var7, var6);
+            ConfirmedEmailAvailabilityValidator.insertNodeBefore(stackIn_56_0, var7, var6);
             if (var8 == 0) {
               return;
             }

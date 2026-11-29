@@ -11,11 +11,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_J = 256;
     }
 
-    final static void i(byte param0) {
+    final static void showLoginFormWithPendingName(byte param0) {
         String var2 = (String) null;
         SecondaryNodeQueue.showLoginForm((byte) -93, (String) null, QuickChatPhraseRepository.field_a);
         if (param0 > -54) {
-          AlphaWidgetContainer.i((byte) 51);
+          AlphaWidgetContainer.showLoginFormWithPendingName((byte) 51);
         }
     }
 
@@ -27,7 +27,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         field_A = null;
     }
 
-    final static String a(CharSequence param0, int param1, boolean param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, int param1, boolean param2) {
         int var6 = 0;
         String stackIn_4_0 = null;
         String stackIn_7_0 = null;
@@ -59,7 +59,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = StripedProgressWidget.a((byte) -126, param0);
+            var4 = StripedProgressWidget.normalizeDisplayName((byte) -126, param0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!TutorialController.isNameSeparator((byte) 103, var4.charAt(0)) &&

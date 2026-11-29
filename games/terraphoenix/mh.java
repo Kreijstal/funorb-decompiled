@@ -3,12 +3,12 @@
  */
 final class mh {
     static BufferedRandomAccessFile field_b;
-    static o field_a;
+    static AccountConnectionPhase field_a;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 1) {
-          field_a = (o) null;
+          field_a = (AccountConnectionPhase) null;
         }
         field_b = null;
     }
@@ -57,9 +57,9 @@ final class mh {
         SquadMemberProfile.field_k.addFirst(new AchievementNotification(param1), -16611);
         if (!SocketArchiveNetworkClient.field_q) {
           if (!bk.isOfflineInterfaceActive(-25704)) {
-            RegistrationAgreementPane.queueAndSendAchievementUpdate(4, -ge.field_e + QuickChatPhraseRepository.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
+            RegistrationAgreementPane.queueAndSendAchievementUpdate(4, -CampaignScoreState.field_e + QuickChatPhraseRepository.field_c, EquipmentInstance.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
           } else {
-            u.field_c.addFirst(new AchievementUpdateRequest(param1, param2, -ge.field_e + QuickChatPhraseRepository.field_c, ArchiveIndex.field_e, EquipmentInstance.field_e, AsyncUrlDownload.field_a), -16611);
+            u.field_c.addFirst(new AchievementUpdateRequest(param1, param2, -CampaignScoreState.field_e + QuickChatPhraseRepository.field_c, ArchiveIndex.field_e, EquipmentInstance.field_e, AsyncUrlDownload.field_a), -16611);
           }
         }
     }

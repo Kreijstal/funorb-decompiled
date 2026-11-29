@@ -62,15 +62,15 @@ final class ResearchScreen {
                   param0 != 9 &&
                   param0 != 10) {
                   if (param0 != 1) {
-                    AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, 16 + param5, param1, -1);
+                    AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, 16 + param5, param1, -1);
                   } else {
-                    AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l * 10, this.field_i + 319, 16 + param5, param1, -1);
+                    AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[param0].field_l * 10, this.field_i + 319, 16 + param5, param1, -1);
                   }
                 } else {
-                  AccountRequestState.field_f.drawRightAligned(ab.field_e + 3 * EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, param5 + 16, param1, -1);
+                  AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + 3 * EquipmentCatalog.field_c[param0].field_l, 319 + this.field_i, param5 + 16, param1, -1);
                 }
               } else {
-                AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[param0].field_l + im.field_a, 319 + this.field_i, 16 + param5, param1, -1);
+                AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[param0].field_l + im.field_a, 319 + this.field_i, 16 + param5, param1, -1);
               }
               if (EquipmentCatalog.field_c[param0].field_o > 1) {
                 AccountRequestState.field_f.drawRightAligned(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[param0].field_o, 319 + this.field_i, 16 + (param5 + 14), param1, -1);
@@ -675,14 +675,14 @@ final class ResearchScreen {
                   if (4 != var6_int &&
                     var6_int != 15) {
                     if (var6_int == 1) {
-                      AccountRequestState.field_f.drawString(ab.field_e + 10 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                      AccountRequestState.field_f.drawString(GameAssetState.field_e + 10 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                     } else {
                       if (var6_int != 8 &&
                         var6_int != 9 &&
                         var6_int != 10) {
-                        AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                        AccountRequestState.field_f.drawString(GameAssetState.field_e + EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                       } else {
-                        AccountRequestState.field_f.drawString(ab.field_e + 3 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
+                        AccountRequestState.field_f.drawString(GameAssetState.field_e + 3 * EquipmentCatalog.field_c[var6_int].field_l, -this.field_i + 362, 332, 0, -1);
                       }
                     }
                     if (EquipmentCatalog.field_c[var6_int].field_o > 0) {
@@ -719,7 +719,7 @@ final class ResearchScreen {
                     AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, 362 - this.field_i, 377, 0, -1);
                     return;
                   }
-                  AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, 362 - this.field_i, 332, 0, -1);
+                  AccountRequestState.field_f.drawString(GameAssetState.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, 362 - this.field_i, 332, 0, -1);
                   var8 = EquipmentCatalog.field_c[var6_int].field_g[0];
                   if (var6_int == 8 ||
                     var6_int == 9) {
@@ -737,7 +737,7 @@ final class ResearchScreen {
                   AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
                   return;
                 }
-                AccountRequestState.field_f.drawString(ab.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, -this.field_i + 362, 332, 0, -1);
+                AccountRequestState.field_f.drawString(GameAssetState.field_e + EquipmentCatalog.field_c[var6_int].field_l + rl.field_a, -this.field_i + 362, 332, 0, -1);
                 AccountRequestState.field_f.drawString(IntHashTable.field_c + "15", 362 - this.field_i, 347, 0, -1);
                 AccountRequestState.field_f.drawString(ai.field_e + EquipmentCatalog.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
               }

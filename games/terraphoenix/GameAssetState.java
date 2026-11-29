@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ab {
+final class GameAssetState {
     static int[] field_g;
     static im field_d;
     static int field_i;
@@ -27,7 +27,7 @@ final class ab {
 
     final static String readGamePacketString(int param0) {
         if (param0 != -14700) {
-          ab.readGamePacketString(23);
+          GameAssetState.readGamePacketString(23);
           return LevelEditor.field_j.readString(-1);
         }
         return LevelEditor.field_j.readString(-1);

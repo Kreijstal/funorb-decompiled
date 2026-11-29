@@ -40,11 +40,11 @@ final class fm {
         }
     }
 
-    final static LoginMethodPreference[] a(boolean param0) {
+    final static LoginMethodPreference[] getLoginMethodPreferences(boolean param0) {
         if (!param0) {
           return new LoginMethodPreference[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
         }
-        fm.a(47);
+        fm.createAccountFormIdentifier(47);
         return new LoginMethodPreference[]{RasterBuffer.field_g, GameShell.field_u, MusicPatchEnvelope.field_j};
     }
 
@@ -56,7 +56,7 @@ final class fm {
         }
     }
 
-    final static AccountIdentifier a(int param0) {
+    final static AccountIdentifier createAccountFormIdentifier(int param0) {
         if (param0 != -32218) {
           return (AccountIdentifier) null;
         }

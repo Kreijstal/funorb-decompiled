@@ -63,12 +63,12 @@ final class RadialSelectorWidget extends InteractiveWidget {
     public static void a(int param0) {
         field_O = null;
         if (param0 >= -46) {
-          RadialSelectorWidget.g(-50);
+          RadialSelectorWidget.countVisibleClientPanes(-50);
         }
         field_L = null;
     }
 
-    final static int g(int param0) {
+    final static int countVisibleClientPanes(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;

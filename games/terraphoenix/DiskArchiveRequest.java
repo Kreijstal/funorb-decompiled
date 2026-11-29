@@ -9,7 +9,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_H;
     byte[] field_G;
 
-    final static boolean a(BitPacketBuffer param0, byte param1) {
+    final static boolean readBooleanBit(BitPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -73,7 +73,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         try {
           if (param0 != -32396) {
             var7 = (BitPacketBuffer) null;
-            DiskArchiveRequest.a((BitPacketBuffer) null, (byte) -48);
+            DiskArchiveRequest.readBooleanBit((BitPacketBuffer) null, (byte) -48);
           }
           var2_int = param1.length();
           var3 = new byte[var2_int];
@@ -193,7 +193,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     DiskArchiveRequest() {
     }
 
-    final static oa a(String param0, int param1) {
+    final static oa validateEmailDomain(String param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

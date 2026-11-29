@@ -12,7 +12,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static Sprite field_T;
     private FieldValidator field_X;
 
-    final static void i(int param0) {
+    final static void drawMembershipBenefitsPanel(int param0) {
         Sprite var1 = null;
         int var1_int = 0;
         int var2 = 0;

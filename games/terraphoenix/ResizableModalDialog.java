@@ -345,7 +345,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           param0.addMouseListener(ClientSharedState.mouseHandler);
           if (param1 != -24289) {
             String var3 = (String) null;
-            ResizableModalDialog.a(-4, (String) null);
+            ResizableModalDialog.getOrRefreshAccountTextValidation(-4, (String) null);
           }
           param0.addMouseMotionListener(ClientSharedState.mouseHandler);
           param0.addFocusListener(ClientSharedState.mouseHandler);
@@ -396,7 +396,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation((byte) -121);
     }
 
-    final static TextValidationResult a(int param0, String param1) {
+    final static TextValidationResult getOrRefreshAccountTextValidation(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         TextValidationResult stackIn_5_0 = null;
@@ -408,7 +408,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var2_int = -124 % ((param0 - 26) / 49);
           if (FrameTimer.field_a.hasValidationResponse(-71) &&
             !param1.equals(FrameTimer.field_a.getSubmittedText(-110))) {
-            FrameTimer.field_a = UiWidget.b(param1, 20);
+            FrameTimer.field_a = UiWidget.createAccountTextValidation(param1, 20);
           }
           stackIn_5_0 = FrameTimer.field_a;
           return stackIn_5_0;

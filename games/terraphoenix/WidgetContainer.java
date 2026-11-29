@@ -5,7 +5,7 @@ import java.util.*;
 
 class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     IntrusiveDeque field_C;
-    static o field_B;
+    static AccountConnectionPhase field_B;
     static String field_A;
     static SecondaryNodeHashTable field_z;
     static PcmStreamMixer field_E;
@@ -670,6 +670,6 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     static {
         field_A = "Creating a Jagex account is simple and free. Your account will remember your progress, highscores and achievements in every game. You can also use it to play some of our multiplayer games - and Jagex's other games!<br><br><col=2164A2>Please note - if you have a RuneScape account, you can click 'Go Back' and use your existing account to log in!</col>";
         field_D = "Login: ";
-        field_B = new o();
+        field_B = new AccountConnectionPhase();
     }
 }

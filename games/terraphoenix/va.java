@@ -3,7 +3,7 @@
  */
 final class va {
     static String field_a;
-    static o field_e;
+    static AccountConnectionPhase field_e;
     static int[] field_d;
     static String field_i;
     static String field_c;
@@ -32,9 +32,9 @@ final class va {
     final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 != 41108) {
           field_g = (String) null;
-          return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);
+          return ProxySocketConnector.isAppletStartupMarkerSet(dg.getHostApplet(false), -15);
         }
-        return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);
+        return ProxySocketConnector.isAppletStartupMarkerSet(dg.getHostApplet(false), -15);
     }
 
     final static Archive openGameAssetArchive(int param0, int param1) {
@@ -69,7 +69,7 @@ final class va {
         field_i = "Start the selected mission";
         field_h = "ACT IV, Domination";
         field_c = "Resume Game";
-        field_e = new o();
+        field_e = new AccountConnectionPhase();
         field_j = "Evacuate the mothership with the control module";
         field_b = "Right click to face this direction";
         field_f = "Back to mission selection";

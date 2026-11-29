@@ -447,7 +447,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var4 == kj.field_d) {
             return false;
           }
-          if (var4 != ab.field_d) {
+          if (var4 != GameAssetState.field_d) {
             return true;
           }
           return false;

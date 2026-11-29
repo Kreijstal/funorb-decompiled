@@ -30,7 +30,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           field_q = null;
           return;
         }
-        ArchiveRequest.d((byte) -6);
+        ArchiveRequest.releasePointerInputLock((byte) -6);
         field_w = null;
         field_u = null;
         field_B = null;
@@ -43,7 +43,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(int param0);
 
-    final static void d(byte param0) {
+    final static void releasePointerInputLock(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

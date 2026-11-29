@@ -53,7 +53,7 @@ class InteractiveWidget extends UiWidget {
         return this.field_H;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void writeAchievementProgressRequest(int param0, byte param1) {
         int var3 = 79 % ((param1 - 80) / 44);
         BitPacketBuffer var2 = TextFieldValidator.field_l;
         var2.writeCipheredByte(-17410, param0);
@@ -193,7 +193,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void a(ClientScreenState param0, int param1, int param2) {
+    final static void writeRankingRequest(ClientScreenState param0, int param1, int param2) {
         BitPacketBuffer var3 = TextFieldValidator.field_l;
         if (param1 != 0) {
           return;

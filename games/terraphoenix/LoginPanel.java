@@ -33,7 +33,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           ViewportSizingController.field_q = param1;
           BattleIndicator.field_j = param5;
           ChatMessage.field_b = param2;
-          sa.field_c = param0;
+          HuffmanDecoder.field_c = param0;
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "uh.S(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -168,7 +168,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (var7.textHeight(this.field_I, this.width - 40, var7.field_s) + 5);
           }
           var8 = WidgetContainer.field_D;
-          var9 = vk.readRememberedLoginMethod(false, dg.a(false));
+          var9 = vk.readRememberedLoginMethod(false, dg.getHostApplet(false));
           if (var9 == RasterBuffer.field_g) {
             var8 = ed.field_b;
           } else {
@@ -413,7 +413,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (ClientScreenState.isSavedLoginAvailable(true) ||
           !(this.field_N.text.length() <= 0) &&
           !(this.field_R.text.length() <= 0)) {
-          DisplayNameSelectionPanel.a(this.field_R.text, (byte) 75, this.field_N.text);
+          DisplayNameSelectionPanel.submitLoginFields(this.field_R.text, (byte) 75, this.field_N.text);
         }
     }
 

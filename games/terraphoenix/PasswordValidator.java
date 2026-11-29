@@ -377,7 +377,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (f.a(var5, -51)) {
+          if (f.isPasswordLengthInvalid(var5, -51)) {
             stackIn_5_0 = ModalDialog.field_M;
             return stackIn_5_0;
           }

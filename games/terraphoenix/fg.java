@@ -20,7 +20,7 @@ final class fg {
         field_c = null;
     }
 
-    final static int a(AccountIdentifier param0, int param1, AccountIdentifier param2) {
+    final static int pollAccountDetailsValidation(AccountIdentifier param0, int param1, AccountIdentifier param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;

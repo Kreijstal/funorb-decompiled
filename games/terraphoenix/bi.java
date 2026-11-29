@@ -37,7 +37,7 @@ final class bi {
             var4 = param1.substring(1 + var2_int);
             var5 = CampaignDataRequest.validateEmailLocalPart((byte) 42, var3);
             if (var5 == null) {
-              return DiskArchiveRequest.a(var4, 46);
+              return DiskArchiveRequest.validateEmailDomain(var4, 46);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;

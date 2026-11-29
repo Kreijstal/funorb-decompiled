@@ -157,7 +157,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             return stackIn_8_0;
           }
           if (va.field_e == mh.field_a) {
-            ge.field_d = null;
+            CampaignScoreState.field_d = null;
             TextFieldValidator.field_l.position = 0;
             if (param0 == null) {
               nc.field_c.position = 0;
@@ -200,7 +200,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(18, param5 ^ 21);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 2;
               var10 = TextFieldValidator.field_l.position;
-              var11_ref_String = LoginMethodPreference.readSavedAppletSettings(param5 ^ -120, dg.a(false));
+              var11_ref_String = LoginMethodPreference.readSavedAppletSettings(param5 ^ -120, dg.getHostApplet(false));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -221,7 +221,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               mh.field_a = SecondaryNodeDeque.field_f;
             } else {
               if (var9Lifetime1 == 248) {
-                ByteStorage.setAppletStartupMarker(dg.a(false), (byte) 95);
+                ByteStorage.setAppletStartupMarker(dg.getHostApplet(false), (byte) 95);
                 AsyncUrlDownload.field_d = kj.field_e;
                 WidgetContainer.closeAccountConnection(-17464);
                 RichTextWidget.field_Q = false;
@@ -234,7 +234,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 WeightedObjectCache.field_b = var9Lifetime1;
               } else {
                 FrameTimer.a(-111, ChatMessage.b((byte) 30));
-                ge.field_d = new Boolean(DraggableWidgetContainer.readBooleanByte(LevelEditor.field_j, 102));
+                CampaignScoreState.field_d = new Boolean(DraggableWidgetContainer.readBooleanByte(LevelEditor.field_j, 102));
                 LevelEditor.field_j.position = 0;
               }
             }
@@ -263,7 +263,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
               if (var9_ref_String != null) {
-                MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.a(false));
+                MissionResult.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.getHostApplet(false));
               }
             }
             WidgetContainer.closeAccountConnection(param5 ^ -17496);

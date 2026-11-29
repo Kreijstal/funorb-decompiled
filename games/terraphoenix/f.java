@@ -81,7 +81,7 @@ final class f implements WidgetActionListener {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isPasswordLengthInvalid(String param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;

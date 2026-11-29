@@ -27,7 +27,7 @@ final class sj {
 
     final static void showLoginDialog(boolean param0, byte param1, boolean param2, String param3) {
         try {
-          PacketBuffer.g((byte) -124);
+          PacketBuffer.resetAccountWorkflow((byte) -124);
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
           QuickChatPhrase.field_s = new LoginPanel(VerticalScrollbar.field_Hb, (String) null, ArchiveSourceManager.field_b, param2, param0);
           bj.field_f = new StandardContentDialog(AlphaWidgetContainer.field_I, QuickChatPhrase.field_s);
@@ -79,7 +79,7 @@ final class sj {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void showLoginDialogWithIntGuard(boolean param0, int param1, boolean param2, String param3) {
         try {
-          PacketBuffer.g((byte) -124);
+          PacketBuffer.resetAccountWorkflow((byte) -124);
           AlphaWidgetContainer.field_I.closeAllDialogs(false);
           QuickChatPhrase.field_s = new LoginPanel(VerticalScrollbar.field_Hb, (String) null, ArchiveSourceManager.field_b, param2, param0);
           bj.field_f = new StandardContentDialog(AlphaWidgetContainer.field_I, QuickChatPhrase.field_s);

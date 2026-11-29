@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class s {
-    static o field_c;
+    static AccountConnectionPhase field_c;
     static Sprite field_a;
     static Sprite field_b;
     private static String field_z;
@@ -16,7 +16,7 @@ final class s {
 
     static {
         field_z = "s.A(";
-        field_c = new o();
+        field_c = new AccountConnectionPhase();
         field_a = new Sprite(270, 70);
     }
 }

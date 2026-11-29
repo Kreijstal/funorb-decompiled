@@ -4,7 +4,7 @@
 final class HighscorePlayerEntry {
     static String field_c;
     String field_f;
-    static o field_b;
+    static AccountConnectionPhase field_b;
     static boolean field_h;
     String field_d;
     boolean field_a;
@@ -24,6 +24,6 @@ final class HighscorePlayerEntry {
     static {
         field_z = "ba.A(";
         field_c = "Continue";
-        field_b = new o();
+        field_b = new AccountConnectionPhase();
     }
 }

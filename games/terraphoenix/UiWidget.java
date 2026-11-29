@@ -23,7 +23,7 @@ class UiWidget extends IntrusiveNode {
     int x;
     String text;
 
-    final static TextValidationResult b(String param0, int param1) {
+    final static TextValidationResult createAccountTextValidation(String param0, int param1) {
         RuntimeException var2 = null;
         TextValidationResult stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -115,7 +115,7 @@ class UiWidget extends IntrusiveNode {
     String getTooltipText(int param0) {
         if (param0 < 70) {
           String var3 = (String) null;
-          UiWidget.b((String) null, 49);
+          UiWidget.createAccountTextValidation((String) null, 49);
           if (this.field_s) {
             return this.field_x;
           }
@@ -296,7 +296,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = EquipmentInstance.field_f;
+          GameAssetState.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -312,7 +312,7 @@ class UiWidget extends IntrusiveNode {
               if (var5 != 0) {
                 this.blur(-23);
                 if (EquipmentInstance.field_f == 0 &&
-                  0 != ab.field_k) {
+                  0 != GameAssetState.field_k) {
                   this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
                   var8 = SpriteState.field_w;
                   if (var8 != null) {
@@ -328,19 +328,19 @@ class UiWidget extends IntrusiveNode {
                     this.blur(-31);
                   }
                 }
-                ab.field_k = EquipmentInstance.field_f;
+                GameAssetState.field_k = EquipmentInstance.field_f;
                 RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
                 return param0;
               }
             }
           }
           if (EquipmentInstance.field_f != 0) {
-            ab.field_k = EquipmentInstance.field_f;
+            GameAssetState.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
-          if (0 == ab.field_k) {
-            ab.field_k = EquipmentInstance.field_f;
+          if (0 == GameAssetState.field_k) {
+            GameAssetState.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
@@ -357,7 +357,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = EquipmentInstance.field_f;
+          GameAssetState.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -374,12 +374,12 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (EquipmentInstance.field_f != 0) {
-            ab.field_k = EquipmentInstance.field_f;
+            GameAssetState.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
-          if (0 == ab.field_k) {
-            ab.field_k = EquipmentInstance.field_f;
+          if (0 == GameAssetState.field_k) {
+            GameAssetState.field_k = EquipmentInstance.field_f;
             RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
             return param0;
           }
@@ -395,7 +395,7 @@ class UiWidget extends IntrusiveNode {
             DiskArchiveRequest.field_I != 0) {
             this.blur(-31);
           }
-          ab.field_k = EquipmentInstance.field_f;
+          GameAssetState.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -406,12 +406,12 @@ class UiWidget extends IntrusiveNode {
           }
         }
         if (EquipmentInstance.field_f != 0) {
-          ab.field_k = EquipmentInstance.field_f;
+          GameAssetState.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
-        if (0 == ab.field_k) {
-          ab.field_k = EquipmentInstance.field_f;
+        if (0 == GameAssetState.field_k) {
+          GameAssetState.field_k = EquipmentInstance.field_f;
           RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
           return param0;
         }
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
           DiskArchiveRequest.field_I != 0) {
           this.blur(-31);
         }
-        ab.field_k = EquipmentInstance.field_f;
+        GameAssetState.field_k = EquipmentInstance.field_f;
         RandomAccessCacheFile.updateTooltipState((byte) 16, this.getTooltipText(105));
         return param0;
     }
@@ -678,7 +678,7 @@ class UiWidget extends IntrusiveNode {
         String var7;
         if (param2) {
           var7 = (String) null;
-          UiWidget.b((String) null, -102);
+          UiWidget.createAccountTextValidation((String) null, -102);
           if (param0 + this.x > param4) {
             return false;
           }

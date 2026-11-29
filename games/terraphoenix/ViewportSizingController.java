@@ -120,12 +120,12 @@ final class ViewportSizingController {
             if (var5 == 45) {
               if (var3 == 0 ||
                 -1 + var2_int == var3) {
-                stackIn_16_0 = ge.field_a;
+                stackIn_16_0 = CampaignScoreState.field_a;
                 return stackIn_16_0;
               }
             } else {
-              if (ge.field_f.indexOf(var5) == -1) {
-                stackIn_19_0 = ge.field_a;
+              if (CampaignScoreState.field_f.indexOf(var5) == -1) {
+                stackIn_19_0 = CampaignScoreState.field_a;
                 return stackIn_19_0;
               }
             }

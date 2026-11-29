@@ -12,7 +12,7 @@ final class dg {
         return param0 & param1;
     }
 
-    final static java.applet.Applet a(boolean param0) {
+    final static java.applet.Applet getHostApplet(boolean param0) {
         if (AgeValidator.field_r != null) {
           return AgeValidator.field_r;
         }
@@ -30,13 +30,13 @@ final class dg {
           field_c = null;
           return;
         }
-        dg.a(false);
+        dg.getHostApplet(false);
         field_e = (byte[][]) null;
         field_a = null;
         field_c = null;
     }
 
-    final static String a(boolean param0, boolean param1, byte param2, boolean param3) {
+    final static String getDiscardConfirmationText(boolean param0, boolean param1, byte param2, boolean param3) {
         int var4;
         int var4Lifetime1;
         if (param2 == -76) {
@@ -48,10 +48,10 @@ final class dg {
             var4 += 2;
           }
           if (!param3) {
-            return ug.field_a[var4];
+            return DebriefDiscardText.field_a[var4];
           }
           var4++;
-          return ug.field_a[var4];
+          return DebriefDiscardText.field_a[var4];
         }
         field_c = (im) null;
         var4Lifetime1 = 0;
@@ -62,13 +62,13 @@ final class dg {
           var4Lifetime1 += 2;
         }
         if (!param3) {
-          return ug.field_a[var4Lifetime1];
+          return DebriefDiscardText.field_a[var4Lifetime1];
         }
         var4Lifetime1++;
-        return ug.field_a[var4Lifetime1];
+        return DebriefDiscardText.field_a[var4Lifetime1];
     }
 
-    final static void a(int param0) {
+    final static void flushReadyReflectionReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;

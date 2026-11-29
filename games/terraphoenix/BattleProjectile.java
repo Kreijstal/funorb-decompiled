@@ -1200,8 +1200,8 @@ final class BattleProjectile {
           var5 = KeyboardState.loadNamedIndexedSpriteFrames(true, "commonui", "screen_options", param0);
           MissionResult.field_d = new IndexedSprite[4];
           BeveledTextFieldStyle.field_u = new IndexedSprite[4];
-          o.field_c = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{o.field_c, BeveledTextFieldStyle.field_u, MissionResult.field_d};
+          AccountConnectionPhase.field_c = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{AccountConnectionPhase.field_c, BeveledTextFieldStyle.field_u, MissionResult.field_d};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;

@@ -118,10 +118,10 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static AchievementProgressRequest a(int param0, byte param1) {
+    final static AchievementProgressRequest queueAchievementProgressRequest(int param0, byte param1) {
         AchievementProgressRequest var2 = new AchievementProgressRequest();
         FrameTimer.field_g.addFirst(var2, -16611);
-        InteractiveWidget.a(param0, (byte) 126);
+        InteractiveWidget.writeAchievementProgressRequest(param0, (byte) 126);
         int var3 = 116 % ((param1 + 59) / 35);
         return var2;
     }
@@ -162,7 +162,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String getDisplayNameValidationError(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         String stackIn_3_0 = null;
@@ -173,9 +173,9 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           if (param1 >= -11) {
             var3 = (CharSequence) null;
-            StatefulWidgetStyle.a((CharSequence) null, (byte) 93);
+            StatefulWidgetStyle.getDisplayNameValidationError((CharSequence) null, (byte) 93);
           }
-          stackIn_3_0 = im.a(param0, (byte) -14, false);
+          stackIn_3_0 = im.getDisplayNameCharacterError(param0, (byte) -14, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

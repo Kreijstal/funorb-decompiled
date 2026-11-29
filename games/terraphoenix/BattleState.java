@@ -310,7 +310,7 @@ final class BattleState {
     }
 
     final static void showFullscreenFocusNotice(byte param0) {
-        if (!ValidatedTextField.p(86)) {
+        if (!ValidatedTextField.isClientNoticeVisible(86)) {
           return;
         }
         try {
@@ -1209,7 +1209,7 @@ final class BattleState {
               (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 9)) {
               param0.field_Eb = new String[1];
-              param0.field_Eb[0] = ab.field_f;
+              param0.field_Eb[0] = GameAssetState.field_f;
               if (this.field_N == 1) {
                 MusicPatch.playIndexedSoundEffectWithIntGuard(18, 33);
                 ArmorDefinition.field_c = -(48 * this.field_q.field_E) + (this.field_q.field_F + this.field_q.field_H) * 16;
@@ -1435,8 +1435,8 @@ final class BattleState {
                 }
               }
             }
-            if (var3_int >= ge.field_b &&
-              var3_int < SecondaryNodeHashTable.field_i + ge.field_b &&
+            if (var3_int >= CampaignScoreState.field_b &&
+              var3_int < SecondaryNodeHashTable.field_i + CampaignScoreState.field_b &&
               var4 >= 9 &&
               var4 < 84 && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 10)) {
@@ -4852,9 +4852,9 @@ final class BattleState {
             AccountRequestState.field_f.drawCentred(SingleChildWidgetContainer.field_B, 320, 24 + (var9 / 2 + 240), 16777215, -1);
           }
           SecondaryNodeHashTable.field_i = 25;
-          ge.field_b = 610;
+          CampaignScoreState.field_b = 610;
           if (this.field_J) {
-            BufferedSocket.a(SecondaryNodeHashTable.field_i, (byte) 29, 390, ge.field_b, true, 89);
+            BufferedSocket.a(SecondaryNodeHashTable.field_i, (byte) 29, 390, CampaignScoreState.field_b, true, 89);
           }
           boolean decompiledFrameCompleted0 = true;
           if (!this.field_w ||

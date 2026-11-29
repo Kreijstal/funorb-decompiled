@@ -8,7 +8,7 @@ final class EquipmentCatalog {
     static IndexedSprite field_e;
     static boolean field_a;
     static String field_f;
-    static o field_g;
+    static AccountConnectionPhase field_g;
     static String field_d;
 
     final static boolean b(int param0) {
@@ -90,7 +90,7 @@ final class EquipmentCatalog {
           field_h[var0] = new HighscorePlayerEntry();
         }
         field_f = "Start the mission";
-        field_g = new o();
+        field_g = new AccountConnectionPhase();
         field_d = "Close minimap";
     }
 }

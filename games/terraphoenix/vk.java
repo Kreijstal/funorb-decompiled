@@ -58,7 +58,7 @@ final class vk {
             stackIn_4_0 = MusicPatchEnvelope.field_j;
             return stackIn_4_0;
           }
-          var3 = fm.a(param0);
+          var3 = fm.getLoginMethodPreferences(param0);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
             if (var5.matchesLoginMethod((byte) -126, var2)) {

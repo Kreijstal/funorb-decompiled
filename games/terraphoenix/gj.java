@@ -50,15 +50,15 @@ final class gj {
         int var6 = 0;
         String var7 = null;
         try {
-          ab.field_g[0] = LabeledWidgetContainer.field_H.nextInt();
-          ab.field_g[param2] = LabeledWidgetContainer.field_H.nextInt();
-          ab.field_g[3] = (int)kd.field_c;
+          GameAssetState.field_g[0] = LabeledWidgetContainer.field_H.nextInt();
+          GameAssetState.field_g[param2] = LabeledWidgetContainer.field_H.nextInt();
+          GameAssetState.field_g[3] = (int)kd.field_c;
           nc.field_c.position = 0;
-          ab.field_g[2] = (int)(kd.field_c >> 32);
-          nc.field_c.writeInt(ab.field_g[0], param2 ^ 8958);
-          nc.field_c.writeInt(ab.field_g[1], 8959);
-          nc.field_c.writeInt(ab.field_g[2], 8959);
-          nc.field_c.writeInt(ab.field_g[3], 8959);
+          GameAssetState.field_g[2] = (int)(kd.field_c >> 32);
+          nc.field_c.writeInt(GameAssetState.field_g[0], param2 ^ 8958);
+          nc.field_c.writeInt(GameAssetState.field_g[1], 8959);
+          nc.field_c.writeInt(GameAssetState.field_g[2], 8959);
+          nc.field_c.writeInt(GameAssetState.field_g[3], 8959);
           GameApplet.writeClientRandomSeed(9371, nc.field_c);
           nc.field_c.writeShort(-1564407352, param1);
           param3.writeCredentials((byte) -2, nc.field_c);
@@ -86,7 +86,7 @@ final class gj {
             var6 = var6 | 16;
           }
           TextFieldValidator.field_l.writeByte(var6, -112);
-          var7 = LoginMethodPreference.readSavedAppletSettings(-95, dg.a(false));
+          var7 = LoginMethodPreference.readSavedAppletSettings(-95, dg.getHostApplet(false));
           if (var7 == null) {
             var7 = "";
           }

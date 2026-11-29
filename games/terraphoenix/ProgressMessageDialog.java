@@ -107,7 +107,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 37 / ((-5 - param4) / 57);
           if (!this.field_jb) {
-            nl.openAppletRelativePage((byte) 8, "tochangedisplayname.ws", dg.a(false));
+            nl.openAppletRelativePage((byte) 8, "tochangedisplayname.ws", dg.getHostApplet(false));
             return;
           }
           NineSliceFrame.setAccountWorkflowState(3, (byte) 1);
@@ -238,7 +238,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
             return;
           }
-          AlphaWidgetContainer.i((byte) -124);
+          AlphaWidgetContainer.showLoginFormWithPendingName((byte) -124);
           if (param0 != -126) {
             this.field_jb = false;
             return;

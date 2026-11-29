@@ -447,15 +447,15 @@ final class SquadEquipmentScreen {
                       var6 != 9 &&
                       var6 != 10) {
                       if (1 == var6) {
-                        AccountRequestState.field_f.drawRightAligned(ab.field_e + 10 * EquipmentCatalog.field_c[var6].field_l, this.field_f + 319, 16 + var4, var7, -1);
+                        AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + 10 * EquipmentCatalog.field_c[var6].field_l, this.field_f + 319, 16 + var4, var7, -1);
                       } else {
-                        AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[var6].field_l, this.field_f + 319, 16 + var4, var7, -1);
+                        AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l, this.field_f + 319, 16 + var4, var7, -1);
                       }
                     } else {
-                      AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[var6].field_l * 3, 319 + this.field_f, 16 + var4, var7, -1);
+                      AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l * 3, 319 + this.field_f, 16 + var4, var7, -1);
                     }
                   } else {
-                    AccountRequestState.field_f.drawRightAligned(ab.field_e + EquipmentCatalog.field_c[var6].field_l + im.field_a, 319 + this.field_f, 16 + var4, var7, -1);
+                    AccountRequestState.field_f.drawRightAligned(GameAssetState.field_e + EquipmentCatalog.field_c[var6].field_l + im.field_a, 319 + this.field_f, 16 + var4, var7, -1);
                   }
                   if (EquipmentCatalog.field_c[var6].field_o > 1) {
                     AccountRequestState.field_f.drawRightAligned(StartupMeshRenderer.field_f + EquipmentCatalog.field_c[var6].field_o, 319 + this.field_f, 30 + var4, var7, -1);

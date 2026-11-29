@@ -3025,7 +3025,7 @@ final class LevelMap {
                               }
                               ((Sprite) (var16)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
-                              ug.field_b = -64 + var5;
+                              DebriefDiscardText.field_b = -64 + var5;
                               NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                               ((Sprite) (var16)).draw(-64 + var5, -124 + var6);
                             }
@@ -3168,7 +3168,7 @@ final class LevelMap {
                               }
                               ((Sprite) (var16Lifetime2)).drawSilhouette(0, 0, 0);
                               DequeCursor.field_f.setAsRasterTarget(0);
-                              ug.field_b = -64 + var5;
+                              DebriefDiscardText.field_b = -64 + var5;
                               NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                               ((Sprite) (var16Lifetime2)).draw(-64 + var5, -124 + var6);
                             }
@@ -3268,7 +3268,7 @@ final class LevelMap {
                             }
                             ((Sprite) (var16Lifetime1)).drawSilhouette(0, 0, 0);
                             DequeCursor.field_f.setAsRasterTarget(0);
-                            ug.field_b = -64 + var5;
+                            DebriefDiscardText.field_b = -64 + var5;
                             NumericNameCredentials.field_n = -(48 * AchievementUpdateRequest.field_p) + (-124 + var6);
                             ((Sprite) (var16Lifetime1)).draw(-64 + var5, -124 + var6);
                           }
@@ -3289,7 +3289,7 @@ final class LevelMap {
               continue scanLoop1;
             }
             if (null != u.field_a) {
-              u.field_a.draw(ug.field_b, NumericNameCredentials.field_n);
+              u.field_a.draw(DebriefDiscardText.field_b, NumericNameCredentials.field_n);
             }
             stackIn_189_0 = param0 ? 1 : 0;
             break;
@@ -3385,7 +3385,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(RadialSelectorWidget.field_L, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var10);
-            AccountRequestState.field_f.drawString(ab.field_c, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(GameAssetState.field_c, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             var7 += 6;
             AccountRequestState.field_f.drawString(mm.field_g, var6, var7, 16777215, -1);

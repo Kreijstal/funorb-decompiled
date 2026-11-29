@@ -90,7 +90,7 @@ final class qc {
           if (DisplayMode.isRepeatedCharacterString((byte) -77, param1)) {
             return false;
           }
-          if (f.a(param1, -113)) {
+          if (f.isPasswordLengthInvalid(param1, -113)) {
             return false;
           }
           if (param2.length() == 0) {

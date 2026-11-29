@@ -11,7 +11,7 @@ final class u {
     static String field_b;
 
     final static void a(String param0, int param1) {
-        System.out.println("Error: " + FullscreenNoticeType.a(param0, 0, "%0a", "\n"));
+        System.out.println("Error: " + FullscreenNoticeType.replaceLiteralText(param0, 0, "%0a", "\n"));
         if (param1 <= 106) {
           u.clearStaticReferences(11);
         }

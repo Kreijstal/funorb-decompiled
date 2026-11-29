@@ -27,10 +27,10 @@ final class GameLoginFlow {
         if (me.field_o <= 0) {
           var2 = (bk.isOfflineInterfaceActive(-25704)) ? 0 : 1;
         } else {
-          if (null == ab.field_b) {
+          if (null == GameAssetState.field_b) {
             ClientSharedState.field_b = MouseWheelInput.createFullscreenCanvas(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
-            ClientSharedState.field_b = ab.field_b.enterFullscreen(0);
+            ClientSharedState.field_b = GameAssetState.field_b.enterFullscreen(0);
             AccountConnectionState.notifyBrowserOfWindowResize(2, 12);
           }
           if (null != ClientSharedState.field_b) {
@@ -40,7 +40,7 @@ final class GameLoginFlow {
             var2 = 3;
           }
         }
-        if (ab.field_b == null &&
+        if (GameAssetState.field_b == null &&
           StatefulWidgetStyle.field_t) {
           ClientScreenState.configureClientNotice(param0 ^ 124, param1, var2);
         }
@@ -177,31 +177,31 @@ final class GameLoginFlow {
               }
               kj.field_f = LevelEditor.field_j.readString(-1);
               var11 = (CharSequence) ((Object) kj.field_f);
-              IntrusiveDeque.field_e = StripedProgressWidget.a((byte) 2, var11);
+              IntrusiveDeque.field_e = StripedProgressWidget.normalizeDisplayName((byte) 2, var11);
               MouseInputHandler.field_b = LevelEditor.field_j.readUnsignedByte(-16384);
               mh.field_a = EquipmentCatalog.field_g;
               if (NameSuggestionsPanel.field_K.getLoginMethod(0) != rj.field_a) {
                 if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == StatefulWidgetStyle.field_s) {
-                  GameShell.field_u.rememberLoginMethod(dg.a(false), (byte) 117);
+                  GameShell.field_u.rememberLoginMethod(dg.getHostApplet(false), (byte) 117);
                 }
               } else {
-                RasterBuffer.field_g.rememberLoginMethod(dg.a(false), (byte) 117);
+                RasterBuffer.field_g.rememberLoginMethod(dg.getHostApplet(false), (byte) 117);
               }
               RichTextWidget.field_Q = false;
               if (var6 != null) {
-                MissionResult.writeAppletSettingsCookie(var6, (byte) 3, dg.a(false));
+                MissionResult.writeAppletSettingsCookie(var6, (byte) 3, dg.getHostApplet(false));
               }
               if (0 >= me.field_o &&
                 !ProgressMessageDialog.field_gb) {
                 try {
-                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", dg.a(false));
+                  JavaScriptBridge.callWithoutArguments((byte) -128, "unzap", dg.getHostApplet(false));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(dg.a(false), "zap", new Object[]{FullscreenStatusDialog.decodeBase37DisplayName(SpriteState.field_y, param1 - 41780)}, 10056);
+                  JavaScriptBridge.callWithArguments(dg.getHostApplet(false), "zap", new Object[]{FullscreenStatusDialog.decodeBase37DisplayName(SpriteState.field_y, param1 - 41780)}, 10056);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -210,11 +210,11 @@ final class GameLoginFlow {
               if (me.field_o > 0) {
                 DelegatingCanvas.field_c = true;
               }
-              TextFieldValidator.field_l.setCipherSeed(ab.field_g, 16888);
+              TextFieldValidator.field_l.setCipherSeed(GameAssetState.field_g, 16888);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                ab.field_g[var8Lifetime1] = ab.field_g[var8Lifetime1] + 50;
+                GameAssetState.field_g[var8Lifetime1] = GameAssetState.field_g[var8Lifetime1] + 50;
               }
-              LevelEditor.field_j.setCipherSeed(ab.field_g, 16888);
+              LevelEditor.field_j.setCipherSeed(GameAssetState.field_g, 16888);
               stackIn_76_0 = WeightedObjectCache.field_b;
               return stackIn_76_0;
             }

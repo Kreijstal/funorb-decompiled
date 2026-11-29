@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class o {
+final class AccountConnectionPhase {
     static int field_b;
     static String[] field_a;
     static IndexedSprite[] field_c;
@@ -31,7 +31,7 @@ final class o {
             var4 = (ScoreSubmission) (AchievementNotification.field_p.nextBackward((byte) -119));
           }
           if (param1 >= -38) {
-            o.resendHighscoreSubmissionsAndQueries(48, (byte) 24);
+            AccountConnectionPhase.resendHighscoreSubmissionsAndQueries(48, (byte) 24);
           }
           var5 = (HighscoreQuery) (BattleUnit.field_Q.beginBackward(9272));
           while (var5 != null) {

@@ -905,7 +905,7 @@ final class MapTile {
               ((Sprite) (var9)).drawSilhouette(0, 0, 0);
               DequeCursor.field_f.setAsRasterTarget(0);
               NumericNameCredentials.field_n = var8 - 124;
-              ug.field_b = param0 - 64;
+              DebriefDiscardText.field_b = param0 - 64;
               ((Sprite) (var9)).draw(param0 - 64, -124 + var8);
             }
             stackIn_205_0 = param1;
@@ -1475,7 +1475,7 @@ final class MapTile {
             ((Sprite) (var9Lifetime1)).drawSilhouette(0, 0, 0);
             DequeCursor.field_f.setAsRasterTarget(param4 ^ 125);
             NumericNameCredentials.field_n = var8Lifetime1 - 124;
-            ug.field_b = -64 + param0;
+            DebriefDiscardText.field_b = -64 + param0;
             ((Sprite) (var9Lifetime1)).draw(param0 - 64, var8Lifetime1 - 124);
           }
           stackIn_521_0 = param1;

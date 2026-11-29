@@ -56,7 +56,7 @@ final class EquipmentDefinition {
         field_d = null;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, boolean param4, int param5, int param6) {
+    final static void sortRankingRowIndexes(int param0, byte param1, int param2, int param3, boolean param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_25_0 = 0;
@@ -112,8 +112,8 @@ final class EquipmentDefinition {
                 }
               }
             }
-            EquipmentDefinition.a(var8, (byte) -77, param2, var9, param4, param5, param6);
-            EquipmentDefinition.a(param0, (byte) -62, var10, param3, param4, var8, param6);
+            EquipmentDefinition.sortRankingRowIndexes(var8, (byte) -77, param2, var9, param4, param5, param6);
+            EquipmentDefinition.sortRankingRowIndexes(param0, (byte) -62, var10, param3, param4, var8, param6);
             return;
           }
           for (var7_intLifetime1 = -1 + param0; var7_intLifetime1 > param5; var7_intLifetime1--) {
@@ -233,7 +233,7 @@ final class EquipmentDefinition {
             this.field_a = 75;
           } else {
             if (var2 == 2) {
-              this.field_r = sa.field_a;
+              this.field_r = HuffmanDecoder.field_a;
               this.field_o = 30;
               this.field_l = 30;
               this.field_p = 2;
@@ -330,7 +330,7 @@ final class EquipmentDefinition {
                     } else {
                       if (6 == var2) {
                         this.field_p = 2;
-                        this.field_r = ab.field_m;
+                        this.field_r = GameAssetState.field_m;
                         this.field_g[0] = 90;
                         this.field_l = 45;
                         this.field_o = 0;
@@ -520,7 +520,7 @@ final class EquipmentDefinition {
                                             this.field_l = 90;
                                             this.field_o = 20;
                                             this.field_g[0] = 110;
-                                            this.field_r = sa.field_b;
+                                            this.field_r = HuffmanDecoder.field_b;
                                             this.field_g[1] = 90;
                                             this.field_b[0] = 40;
                                             this.field_g[2] = 20;

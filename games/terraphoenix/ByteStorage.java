@@ -16,7 +16,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void initializeArmorDefinitions(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

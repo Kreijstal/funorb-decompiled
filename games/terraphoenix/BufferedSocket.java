@@ -13,7 +13,7 @@ final class BufferedSocket implements Runnable {
     private int field_f;
     private byte[] field_m;
     private OutputStream field_c;
-    static o field_d;
+    static AccountConnectionPhase field_d;
     private AsyncRequest field_i;
     static int field_k;
     private int field_j;
@@ -351,6 +351,6 @@ final class BufferedSocket implements Runnable {
 
     static {
         field_k = -1;
-        field_d = new o();
+        field_d = new AccountConnectionPhase();
     }
 }

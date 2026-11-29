@@ -91,7 +91,7 @@ final class MessageKeys {
                 break;
               }
               var7_ref_String = param2.substring(var6_int + 2, var5);
-              if (!RasterBuffer.a((CharSequence) ((Object) var7_ref_String), true) &&
+              if (!RasterBuffer.canParseDecimalInt((CharSequence) ((Object) var7_ref_String), true) &&
                 var11 == 0) {
                 continue scanLoop1;
               }
@@ -136,7 +136,7 @@ final class MessageKeys {
                 break;
               }
               var9 = param2.substring(var8Lifetime1 + 2, var5Lifetime1);
-              if (!RasterBuffer.a((CharSequence) ((Object) var9), true) &&
+              if (!RasterBuffer.canParseDecimalInt((CharSequence) ((Object) var9), true) &&
                 var11 == 0) {
                 continue scanLoop3;
               }
@@ -3072,31 +3072,31 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,1", false);
                 if (var2 != null) {
-                  ug.field_a[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,2", false);
                 if (null != var2) {
-                  ug.field_a[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,3", false);
                 if (var2 != null) {
-                  ug.field_a[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,4", false);
                 if (null != var2) {
-                  ug.field_a[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,5", false);
                 if (null != var2) {
-                  ug.field_a[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,6", false);
                 if (null != var2) {
-                  ug.field_a[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin4,7", false);
                 if (null != var2) {
-                  ug.field_a[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  DebriefDiscardText.field_a[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.readLocalizedGameTextBytes("mustlogin_notloggedin", false);
                 if (null != var2) {

@@ -244,7 +244,7 @@ class PacketBuffer extends IntrusiveNode {
         return this.readUnsignedShort(-25578) - 32768;
     }
 
-    final static void g(byte param0) {
+    final static void resetAccountWorkflow(byte param0) {
         ArchiveSourceManager.field_b = false;
         DefaultTextWidgetRenderer.field_k = false;
         NineSliceFrame.setAccountWorkflowState(-1, (byte) 1);
@@ -658,7 +658,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$6] = (byte)(int)param0;
     }
 
-    final static void g(int param0) {
+    final static void advanceFinalStartupFrame(int param0) {
         if (-IntrusiveNode.field_e + 0 != LoginMethodPreference.field_f &&
           -IntrusiveNode.field_e + 250 == LoginMethodPreference.field_f) {
         }

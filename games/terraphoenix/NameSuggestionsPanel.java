@@ -28,7 +28,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
 
     final static void initializeAccountInterface(Archive param0, boolean param1, Archive param2, Archive param3, byte param4) {
         try {
-          FrameTimer.field_a = UiWidget.b("", 20);
+          FrameTimer.field_a = UiWidget.createAccountTextValidation("", 20);
           FrameTimer.field_a.recordValidationResponse(false, param4 + 87);
           if (param4 != -22) {
             java.awt.Canvas var6 = (java.awt.Canvas) null;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class DebouncedFieldValidator implements FieldValidator {
-    static o field_b;
+    static AccountConnectionPhase field_b;
     private long field_c;
     static String[] field_d;
     static int field_a;
@@ -79,7 +79,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             var7Lifetime1 = -320 + DisplayMode.field_j;
           }
           if (param0 != -2766) {
-            field_b = (o) null;
+            field_b = (AccountConnectionPhase) null;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + (var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1)));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
@@ -116,7 +116,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void applyAccountTextValidationResult(boolean param0, boolean param1) {
         if (!param0) {
           return;
         }
@@ -138,7 +138,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final im getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 117)) {
-          return ab.field_d;
+          return GameAssetState.field_d;
         }
         if (BrowserCookieSupport.correctedCurrentTimeMillis(1000) < (350L + this.field_c)) {
           return kj.field_d;
@@ -249,7 +249,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public static void clearTimingSupportStatics(int param0) {
         if (param0 != 8191) {
-          DebouncedFieldValidator.a(true, false);
+          DebouncedFieldValidator.applyAccountTextValidationResult(true, false);
         }
         field_b = null;
         field_d = null;
@@ -266,6 +266,6 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     static {
         field_d = new String[]{"Allen", "Anderson", "Badger", "Baxter", "Bragshawe", "Brandon", "Brown", "Cambell", "Carter", "Cartwright", "Corrall", "Churchill", "Clay", "Cougan", "Cullock", "Davis", "Davies", "de Rivaz", "de Coursey", "de Waal", "England", "Falcon", "Faulkner", "Fitzpatrick", "Foxton", "Fuller", "Gratham", "Hammonds", "Holland", "Hun", "Hyde", "Jackson", "Jones", "Kerensky", "Lancaster", "Langley", "Lamprell", "Lee", "Lewis", "Martin", "Martinez", "Mayor", "McDonald", "McIntyre", "Miller", "Morris", "Nabrinski", "O'Connor", "O'Reilly", "Parker", "Peterson", "Philips", "Piercy", "Pritchard", "Rapier", "Richards", "Richter", "Ritter", "Reader", "Roud", "Schaeffer", "Singh", "Small", "Smith", "Smoke", "Stark", "Steiner", "Stour", "Stukov", "Sung", "Sutton", "Symons", "Taylor", "Thompson", "Thomson", "Vielmont", "Ward", "Wayne", "York", "Xavier"};
-        field_b = new o();
+        field_b = new AccountConnectionPhase();
     }
 }

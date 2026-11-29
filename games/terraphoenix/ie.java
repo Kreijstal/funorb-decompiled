@@ -7,7 +7,7 @@ final class ie {
     static volatile int mouseX;
     static String field_a;
 
-    final static int a(byte param0, int param1, CharSequence param2) {
+    final static int parseIntInRadix(byte param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;
@@ -41,7 +41,7 @@ final class ie {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        ie.a((byte) -127, -18, (CharSequence) null);
+        ie.parseIntInRadix((byte) -127, -18, (CharSequence) null);
         field_b = null;
         field_a = null;
         field_c = null;

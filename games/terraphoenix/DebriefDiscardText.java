@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ug {
+final class DebriefDiscardText {
     static String[] field_a;
     static byte[][] field_c;
     static int field_b;
