@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wj {
+final class LevelProgressAndHelpState {
     static int[][] field_c;
     static IntrusiveDeque field_b;
     static int field_e;
@@ -65,7 +65,7 @@ final class wj {
             return;
           }
           if (1 != var2) {
-            WhirlpoolHasher.a("LR1: " + ck.a(-13299), (Throwable) null, (byte) -80);
+            WhirlpoolHasher.reportClientError("LR1: " + PacketDiagnostics.formatIncomingPacketDiagnostics(-13299), (Throwable) null, (byte) -80);
             GameSocketAndScoreSupport.closeGameSocket(param0 ^ -363);
             return;
           }

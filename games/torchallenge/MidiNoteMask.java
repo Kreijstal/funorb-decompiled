@@ -70,7 +70,7 @@ final class MidiNoteMask extends IntrusiveNode {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == MatchingFieldValidator.field_o) {
-            MatchingFieldValidator.field_o = vl.field_a.requestSocket(HighscoreQuery.field_x, FullscreenNoticeType.field_f, 431890200);
+            MatchingFieldValidator.field_o = OfflineSessionAndSaveSupport.field_a.requestSocket(HighscoreQuery.field_x, FullscreenNoticeType.field_f, 431890200);
           }
           if (MatchingFieldValidator.field_o.status == 0) {
             return false;
@@ -85,7 +85,7 @@ final class MidiNoteMask extends IntrusiveNode {
             AccountAndRankingSupport.field_c = pf.field_b;
           } else {
             try {
-              MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), vl.field_a);
+              MenuFontResources.field_a = new BufferedSocket((java.net.Socket) (MatchingFieldValidator.field_o.result), OfflineSessionAndSaveSupport.field_a);
               TooltipAndWidgetTheme.field_s.position = 0;
               var4 = ClientTimingAndPacketState.field_b;
               var5 = var4;
@@ -95,7 +95,7 @@ final class MidiNoteMask extends IntrusiveNode {
               AchievementPopupEntry.field_j = stackIn_11_0;
               RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
-              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
+              ClientClockAndInterfaceSupport.writeUpdateServerHandshake(TooltipAndWidgetTheme.field_s, 12, MarkedSliderRenderer.field_e, NetworkArchiveRequest.field_y, mh.field_a);
               ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

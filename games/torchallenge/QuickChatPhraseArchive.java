@@ -131,34 +131,34 @@ final class QuickChatPhraseArchive {
             !FullscreenFocusCanvas.field_j)) {
             if (DefaultTextWidgetRenderer.field_o == -1 &&
               var4 == 0 &&
-              ea.field_e >= 0 &&
+              TowerEntityAndLevelState.field_e >= 0 &&
               BufferedSocket.field_p != null &&
               SocketConnector.field_k > 0) {
-              if (0 == ea.field_e) {
+              if (0 == TowerEntityAndLevelState.field_e) {
                 var1_int = 0;
               } else {
-                if (ea.field_e == 1) {
+                if (TowerEntityAndLevelState.field_e == 1) {
                   var1_int = 1;
                 } else {
-                  if (ea.field_e == 2) {
+                  if (TowerEntityAndLevelState.field_e == 2) {
                     var1_int = 2;
                   } else {
-                    if (ea.field_e == 3) {
+                    if (TowerEntityAndLevelState.field_e == 3) {
                       var1_int = 3;
                     } else {
-                      if (ea.field_e == 4) {
+                      if (TowerEntityAndLevelState.field_e == 4) {
                         var1_int = 4;
                       } else {
-                        if (ea.field_e == 5) {
+                        if (TowerEntityAndLevelState.field_e == 5) {
                           var1_int = 5;
                         } else {
-                          if (ea.field_e == 6) {
+                          if (TowerEntityAndLevelState.field_e == 6) {
                             var1_int = 6;
                           } else {
-                            if (ea.field_e == 7) {
+                            if (TowerEntityAndLevelState.field_e == 7) {
                               var1_int = 6;
                             } else {
-                              if ((8 == ea.field_e)) {
+                              if ((8 == TowerEntityAndLevelState.field_e)) {
                                 var1_int = 6;
                               }
                             }
@@ -181,7 +181,7 @@ final class QuickChatPhraseArchive {
                 } else {
                   if (13 == DefaultTextWidgetRenderer.field_o &&
                     var3 == 5) {
-                    if (gh.field_x) {
+                    if (ReflectionCheckRequest.field_x) {
                       var1_int = 11;
                     } else {
                       var1_int = 10;

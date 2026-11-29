@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec {
+final class TourAndOverlayState {
     static int field_b;
     static BitmapFont field_c;
     static boolean field_e;
@@ -12,7 +12,7 @@ final class ec {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -1) {
-          ec.clearStaticReferences(-66);
+          TourAndOverlayState.clearStaticReferences(-66);
           field_c = null;
           return;
         }

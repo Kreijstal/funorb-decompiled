@@ -27,7 +27,7 @@ final class ah {
           WeightedCacheEntry.initializeAbsoluteSineTable((byte) -81);
         }
         if (CrossfadingMidiPcmStream.field_m == null) {
-          PacketBuffer.c(-7668);
+          PacketBuffer.initializeFixedPointCosineTable(-7668);
         }
         if (null == IsaacPacketBuffer.field_z) {
           StandardContentDialog.m(115);

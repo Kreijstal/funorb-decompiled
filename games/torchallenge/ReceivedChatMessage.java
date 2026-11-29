@@ -18,7 +18,7 @@ final class ReceivedChatMessage {
     static int[] field_l;
     int field_m;
 
-    public static void a(int param0) {
+    public static void clearChatAndSoundReferences(int param0) {
         field_f = null;
         field_g = null;
         field_l = null;
@@ -37,7 +37,7 @@ final class ReceivedChatMessage {
         return SoundEffectPlayback.buildBeveledNineSliceSprites(3, param2, 1, 1065, 1, param4, param3, param0, 1);
     }
 
-    final int a(byte param0) {
+    final int getChatVisibilityClass(byte param0) {
         if (!this.field_i && (this.field_b != 2 ||
           0 >= this.field_h)) {
           if (FrameTimer.field_h == this.field_e) {
@@ -49,7 +49,7 @@ final class ReceivedChatMessage {
           if (2 != oj.field_f) {
             return 0;
           }
-          if (AccountCreationResultPanel.a(-93, this.field_a)) {
+          if (AccountCreationResultPanel.hasContactWithName(-93, this.field_a)) {
             return 1;
           }
           return 0;

@@ -40,7 +40,7 @@ final class CheckboxRenderer implements WidgetRenderer {
             if (var1 == 1) {
               jh.field_a = ButtonSpriteRenderer.field_A;
             } else {
-              jh.field_a = ni.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, gh.field_r);
+              jh.field_a = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, ReflectionCheckRequest.field_r);
             }
             jh.field_a = AccountInputValue.joinAllText(119, new CharSequence[]{(CharSequence) ((Object) jh.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NanoFrameTimer.field_j)});
           }

@@ -11,9 +11,9 @@ final class RankingBufferAndRotationSupport {
           RankingBufferAndRotationSupport.buildRotationTransform(-62, -101, 108);
         }
         int var3 = ai.sampleFixedPointSine(true, param0);
-        int var4 = lc.lookupFixedPointCosine(-88, param0);
+        int var4 = DelayedGamePacket.lookupFixedPointCosine(-88, param0);
         int var5 = ai.sampleFixedPointSine(true, param2);
-        int var6 = lc.lookupFixedPointCosine(-116, param2);
+        int var6 = DelayedGamePacket.lookupFixedPointCosine(-116, param2);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -35,8 +35,8 @@ final class RankingBufferAndRotationSupport {
             !(BufferedCacheFile.field_p.length >= param2)) {
             BufferedCacheFile.field_p = new int[2 * param2];
           }
-          if (null != ea.field_a &&
-            ea.field_a.length >= param2) {
+          if (null != TowerEntityAndLevelState.field_a &&
+            TowerEntityAndLevelState.field_a.length >= param2) {
             if (TowerPassageAndCombatState.field_e == null) {
               TowerPassageAndCombatState.field_e = new int[param2 * 2];
               if (ProxyAuthenticationRequiredException.field_b == null ||
@@ -103,7 +103,7 @@ final class RankingBufferAndRotationSupport {
             GameProgressAndPlayerNameSupport.field_e = 2147483647;
             return;
           }
-          ea.field_a = new int[param2 * 2];
+          TowerEntityAndLevelState.field_a = new int[param2 * 2];
           if (TowerPassageAndCombatState.field_e == null ||
             !(param2 <= TowerPassageAndCombatState.field_e.length)) {
             TowerPassageAndCombatState.field_e = new int[param2 * 2];
@@ -132,8 +132,8 @@ final class RankingBufferAndRotationSupport {
               !(BufferedCacheFile.field_p.length >= param2)) {
               BufferedCacheFile.field_p = new int[2 * param2];
             }
-            if (null != ea.field_a &&
-              ea.field_a.length >= param2) {
+            if (null != TowerEntityAndLevelState.field_a &&
+              TowerEntityAndLevelState.field_a.length >= param2) {
               if (TowerPassageAndCombatState.field_e == null) {
                 TowerPassageAndCombatState.field_e = new int[param2 * 2];
                 if (ProxyAuthenticationRequiredException.field_b == null ||
@@ -200,7 +200,7 @@ final class RankingBufferAndRotationSupport {
               GameProgressAndPlayerNameSupport.field_e = 2147483647;
               return;
             }
-            ea.field_a = new int[param2 * 2];
+            TowerEntityAndLevelState.field_a = new int[param2 * 2];
             if (TowerPassageAndCombatState.field_e == null ||
               !(param2 <= TowerPassageAndCombatState.field_e.length)) {
               TowerPassageAndCombatState.field_e = new int[param2 * 2];
@@ -225,8 +225,8 @@ final class RankingBufferAndRotationSupport {
               !(BufferedCacheFile.field_p.length >= param2)) {
               BufferedCacheFile.field_p = new int[2 * param2];
             }
-            if (null != ea.field_a &&
-              ea.field_a.length >= param2) {
+            if (null != TowerEntityAndLevelState.field_a &&
+              TowerEntityAndLevelState.field_a.length >= param2) {
               if (TowerPassageAndCombatState.field_e == null) {
                 TowerPassageAndCombatState.field_e = new int[param2 * 2];
                 if (ProxyAuthenticationRequiredException.field_b == null ||
@@ -295,7 +295,7 @@ final class RankingBufferAndRotationSupport {
               GameProgressAndPlayerNameSupport.field_e = 2147483647;
               return;
             }
-            ea.field_a = new int[param2 * 2];
+            TowerEntityAndLevelState.field_a = new int[param2 * 2];
             if (TowerPassageAndCombatState.field_e == null ||
               !(param2 <= TowerPassageAndCombatState.field_e.length)) {
               TowerPassageAndCombatState.field_e = new int[param2 * 2];

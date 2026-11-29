@@ -56,7 +56,7 @@ final class ki {
             ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
-            stackIn_6_0 = ec.field_c.stringWidth(param2);
+            stackIn_6_0 = TourAndOverlayState.field_c.stringWidth(param2);
             return stackIn_6_0;
           }
           stackIn_4_0 = pf.field_c.stringWidth(param2);
@@ -99,7 +99,7 @@ final class ki {
             ki.submitSavedGameUpdate((SavedGameUpdate) null, -37, 108);
           }
           if (param1) {
-            stackIn_6_0 = ec.field_c.stringWidth(param2);
+            stackIn_6_0 = TourAndOverlayState.field_c.stringWidth(param2);
             return stackIn_6_0;
           }
           stackIn_4_0 = pf.field_c.stringWidth(param2);

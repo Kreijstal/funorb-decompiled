@@ -122,7 +122,7 @@ final class LevelDecoder {
             if (var7 == 1) {
               incrementValue$1 = var4_int;
               var4_int++;
-              fh.field_e = param1[incrementValue$1];
+              TowerAndBossState.field_e = param1[incrementValue$1];
             }
           }
           var7Lifetime1 = param1[var4_int++];
@@ -156,7 +156,7 @@ final class LevelDecoder {
               var9Lifetime1 = 256 + var9Lifetime1;
             }
             var14 = 0;
-            ea.field_g = new LevelEntity[(var8Lifetime1 << 8) + var9Lifetime1];
+            TowerEntityAndLevelState.field_g = new LevelEntity[(var8Lifetime1 << 8) + var9Lifetime1];
             if (ContentTransitionDialog.field_kb == null ||
               !(SpriteAndPanelRenderSupport.field_i.field_a < ContentTransitionDialog.field_kb[0].length)) {
               ContentTransitionDialog.field_kb = new int[64][][];
@@ -165,22 +165,22 @@ final class LevelDecoder {
                 ContentTransitionDialog.field_kb[var5Lifetime2] = array$5;
               }
             }
-            var15 = ea.field_e * 5;
+            var15 = TowerEntityAndLevelState.field_e * 5;
             var16 = null;
             DualLinkNode.field_m = 0;
-            for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < ea.field_g.length; var5Lifetime2Lifetime1++) {
+            for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < TowerEntityAndLevelState.field_g.length; var5Lifetime2Lifetime1++) {
               var10 = param1[var4_int++];
               var11 = param1[var4_int++];
               var12 = param1[var4_int++];
               var13 = param1[var4_int++];
-              ea.field_g[var5Lifetime2Lifetime1] = new LevelEntity(var11, var12, var10, var13);
+              TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1] = new LevelEntity(var11, var12, var10, var13);
               if (var10 == 28) {
-                cj.field_f = ea.field_g[var5Lifetime2Lifetime1];
+                cj.field_f = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
               }
               if (var10 == 19) {
                 incrementValue$10 = var4_int;
                 var4_int++;
-                ea.field_g[var5Lifetime2Lifetime1].field_hb = param1[incrementValue$10];
+                TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1].field_hb = param1[incrementValue$10];
               }
               if (var10 == 8 ||
                 var10 == 9 ||
@@ -193,23 +193,23 @@ final class LevelDecoder {
                 var13 != 2)) {
                 ByteStorage.field_f = ByteStorage.field_f + 1;
               }
-              ea.field_g[var5Lifetime2Lifetime1].field_y = var5Lifetime2Lifetime1;
-              kf.indexEnemyAtTile(ea.field_g[var5Lifetime2Lifetime1], var5Lifetime2Lifetime1, 8);
+              TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1].field_y = var5Lifetime2Lifetime1;
+              EnemyIndexAndChatSupport.indexEnemyAtTile(TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1], var5Lifetime2Lifetime1, 8);
               if (var10 == 0) {
-                BufferedSocket.field_p = ea.field_g[var5Lifetime2Lifetime1];
+                BufferedSocket.field_p = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
               }
-              if (15 == ea.field_g[var5Lifetime2Lifetime1].type) {
+              if (15 == TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1].type) {
                 MarkerSliderWidget.field_O[0][var14] = var12;
                 MarkerSliderWidget.field_O[1][var14] = var5Lifetime2Lifetime1;
-                ea.field_g[var5Lifetime2Lifetime1].variant = var15;
-                if (0 < (GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e] & 1 << -(var6 * ea.field_e) + var15)) {
-                  ea.field_g[var5Lifetime2Lifetime1].field_nb = true;
+                TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1].variant = var15;
+                if (0 < (GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e] & 1 << -(var6 * TowerEntityAndLevelState.field_e) + var15)) {
+                  TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1].field_nb = true;
                   if (var15 == AgeValidator.field_n) {
-                    var16 = ea.field_g[var5Lifetime2Lifetime1];
+                    var16 = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
                     AgeValidator.field_n = -1;
                   }
                 }
-                RasterStateAndInterfaceResources.field_e[var15 - ea.field_e * 5] = ea.field_g[var5Lifetime2Lifetime1];
+                RasterStateAndInterfaceResources.field_e[var15 - TowerEntityAndLevelState.field_e * 5] = TowerEntityAndLevelState.field_g[var5Lifetime2Lifetime1];
                 var14++;
                 var15++;
               }
@@ -225,7 +225,7 @@ final class LevelDecoder {
             ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
             MusicPatchPcmStream.hasHelpPostEntity(0);
             ContactEntry.field_lb = 0;
-            wj.field_a = 0;
+            LevelProgressAndHelpState.field_a = 0;
             TowerPassageAndCombatState.field_c = new int[DualLinkNode.field_m][4];
             for (var5Lifetime2Lifetime2 = 0; DualLinkNode.field_m > var5Lifetime2Lifetime2; var5Lifetime2Lifetime2++) {
               for (var17 = 0; var17 < 4; var17++) {

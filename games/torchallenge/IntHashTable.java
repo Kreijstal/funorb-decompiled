@@ -66,7 +66,7 @@ final class IntHashTable {
             return (AccountServiceResult) (stackIn_2_0);
           }
           if (param1 <= 90) {
-            IntHashTable.a(2);
+            IntHashTable.hasCurrentAppletStartupMarker(2);
           }
           if (hf.field_b == SavedGameUpdate.field_p &&
             param0.equals(AccountCreationResultPanel.field_zb)) {
@@ -93,7 +93,7 @@ final class IntHashTable {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasCurrentAppletStartupMarker(int param0) {
         if (param0 != 0) {
           return true;
         }

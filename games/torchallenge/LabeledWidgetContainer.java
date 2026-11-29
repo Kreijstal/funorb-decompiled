@@ -121,7 +121,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           PasswordValidator.field_o = AudioOutput.createOutput(param5, param4, 0, param3);
           StrongCacheEntry.field_B = AudioOutput.createOutput(param5, param4, 1, param2);
           GameKeyHandler.field_a = new PcmStreamMixer();
-          ea.field_f = param2 * 1000 / param1;
+          TowerEntityAndLevelState.field_f = param2 * 1000 / param1;
           StrongCacheEntry.field_B.setRootStream(GameKeyHandler.field_a);
           SectorCacheStore.field_a = param0;
           SectorCacheStore.field_a.setMasterVolume(nk.field_h, false);
@@ -162,14 +162,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          gh var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           byte[][] var21 = null;
           int var13Lifetime1;
           var14 = TorChallenge.field_F ? 1 : 0;
           try {
-            var18 = new gh();
+            var18 = new ReflectionCheckRequest();
             var18.field_p = param3.readUnsignedByte(-125);
             var18.field_l = param3.readInt(84);
             var18.field_s = new byte[var18.field_p][][];

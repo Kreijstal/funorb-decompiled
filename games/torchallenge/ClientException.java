@@ -55,9 +55,9 @@ final class ClientException extends RuntimeException {
             var6 = 100;
           }
           if (RandomAccessCacheFile.field_e >= var6) {
-            if (RandomAccessCacheFile.field_e > gh.field_n[ValidatedTextField.field_ib] - var6) {
+            if (RandomAccessCacheFile.field_e > ReflectionCheckRequest.field_n[ValidatedTextField.field_ib] - var6) {
               var4 = 1;
-              var5 = (-RandomAccessCacheFile.field_e + gh.field_n[ValidatedTextField.field_ib]) * 256 / var6;
+              var5 = (-RandomAccessCacheFile.field_e + ReflectionCheckRequest.field_n[ValidatedTextField.field_ib]) * 256 / var6;
             }
           } else {
             var4 = 1;
@@ -80,8 +80,8 @@ final class ClientException extends RuntimeException {
             field_g = (int[]) null;
           }
           for (var8 = 0; MidiNoteMask.field_l[var1_int] > var8; var8++) {
-            var2 = -cg.field_e[0] + (gh.field_k[var1_int][var8][0] << 4);
-            var3 = -cg.field_e[1] + (gh.field_k[var1_int][var8][1] + 59 << 4);
+            var2 = -cg.field_e[0] + (ReflectionCheckRequest.field_k[var1_int][var8][0] << 4);
+            var3 = -cg.field_e[1] + (ReflectionCheckRequest.field_k[var1_int][var8][1] + 59 << 4);
             AccountServiceResult.field_h[var1_int][var8].drawRotatedAbout(0, 0, var2, var3, 0, 4096);
           }
           SoftwareRasterizer.restoreClip(pf.field_g);
@@ -96,7 +96,7 @@ final class ClientException extends RuntimeException {
               var9Lifetime1 = ResizableModalDialog.field_X[1][ValidatedTextField.field_ib][var10][1];
               if (RandomAccessCacheFile.field_e >= var8Lifetime1Lifetime1 &&
                 var9Lifetime1 >= RandomAccessCacheFile.field_e) {
-                var7 = lc.a(var10, 1);
+                var7 = DelayedGamePacket.getStoryLayerOpacity(var10, 1);
                 if (0 > var7) {
                   ArchiveIndex.field_x.drawParagraph(AccountRegistrationPanel.field_bb[ValidatedTextField.field_ib][var10], 0, 420, 640, 60, 0, -1, 1, 1, 0);
                 } else {

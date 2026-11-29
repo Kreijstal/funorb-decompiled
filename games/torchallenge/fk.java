@@ -37,7 +37,7 @@ class fk extends DefaultTextWidgetRenderer {
         this(RasterBuffer.field_g, param0);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setPendingAccountDialogAction(boolean param0, int param1) {
         AlternateNumericLoginCredentials.field_i = param1;
         if (!param0) {
           field_v = (int[]) null;
@@ -113,7 +113,7 @@ class fk extends DefaultTextWidgetRenderer {
         var11Lifetime2 = var5;
         BufferedReader var6 = new BufferedReader((Reader) ((Object) new StringReader(var5)));
         if (param1 != -1) {
-          fk.a(false, -103);
+          fk.setPendingAccountDialogAction(false, -103);
         } else {
           var25 = var6.readLine();
           var11Lifetime3 = var25;

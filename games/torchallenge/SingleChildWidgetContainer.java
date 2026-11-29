@@ -319,9 +319,9 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             }
             var14 = param2 - (var11 >> 1);
             var15 = -(var13 >> 1) + param0;
-            var16 = ph.field_m[0].fullWidth;
-            var17 = ph.field_m[0].fullHeight;
-            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, ph.field_m);
+            var16 = MarkedSliderRenderer.field_m[0].fullWidth;
+            var17 = MarkedSliderRenderer.field_m[0].fullHeight;
+            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
             if (16 >= param1) {
               return;
             }
@@ -548,7 +548,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         this.field_A.drawWidget(param0 + this.field_i, param1 + this.field_m, false, param3);
     }
 
-    final static int a(AccountInputValue param0, AccountInputValue param1, byte param2) {
+    final static int pollAccountDetailsValidation(AccountInputValue param0, AccountInputValue param1, byte param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -661,9 +661,9 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
             }
             var14 = param2 - (var11 >> 1);
             var15 = -(var13 >> 1) + param0;
-            var16 = ph.field_m[0].fullWidth;
-            var17 = ph.field_m[0].fullHeight;
-            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, ph.field_m);
+            var16 = MarkedSliderRenderer.field_m[0].fullWidth;
+            var17 = MarkedSliderRenderer.field_m[0].fullHeight;
+            TowerAndPanelRenderSupport.a(240, var14 - var16 * 2, -(2 * var17) + var15, var13 + 4 * var17, true, var16 * 4 + var11, MarkedSliderRenderer.field_m);
             if (16 >= param1) {
               return;
             }

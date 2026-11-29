@@ -32,13 +32,13 @@ final class SecondaryNodeDeque implements Iterable {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void processGameDialogInput(boolean param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (AsyncUrlDownload.b(false)) {
+          if (AsyncUrlDownload.hasOpenGameDialog(false)) {
             TorChallenge.field_H.processPointerInput(SoundEffectPlayback.field_m, param0, AccountInputValue.field_b, true);
             TorChallenge.field_H.advanceDialogs(-86);
             while (DequeWidgetContainer.pollKeyboardEvent((byte) -124)) {
@@ -63,7 +63,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, int param2, int param3, Sprite[] param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -150,7 +150,7 @@ final class SecondaryNodeDeque implements Iterable {
         return null;
     }
 
-    final static java.awt.Container b(int param0) {
+    final static java.awt.Container getEmbeddedGameContainer(int param0) {
         if (AppletAndFullscreenState.field_b != null) {
           return (java.awt.Container) ((Object) AppletAndFullscreenState.field_b);
         }
@@ -158,7 +158,7 @@ final class SecondaryNodeDeque implements Iterable {
           return (java.awt.Container) ((Object) AppletAndFullscreenState.getActiveApplet(param0 + 12472));
         }
         Sprite[] var2 = (Sprite[]) null;
-        SecondaryNodeDeque.a(12, -9, 70, 32, (Sprite[]) null);
+        SecondaryNodeDeque.drawHorizontalThreeSlice(12, -9, 70, 32, (Sprite[]) null);
         return (java.awt.Container) ((Object) AppletAndFullscreenState.getActiveApplet(param0 + 12472));
     }
 

@@ -173,7 +173,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (param0 >= -57) {
             field_s = (Sprite[]) null;
           }
-          gh.showLoginProgressDialog((byte) -116, nk.field_c, param1);
+          ReflectionCheckRequest.showLoginProgressDialog((byte) -116, nk.field_c, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fl.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

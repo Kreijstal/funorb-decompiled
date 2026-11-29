@@ -40,27 +40,27 @@ final class AccountServiceResult {
         int var2_intLifetime1;
         var4 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (ea.field_g == null) {
-            ea.field_g = new LevelEntity[10];
+          if (TowerEntityAndLevelState.field_g == null) {
+            TowerEntityAndLevelState.field_g = new LevelEntity[10];
           }
           var2_int = param0;
-          while (ea.field_g.length > var2_int) {
-            if (ea.field_g[var2_int] != null) {
+          while (TowerEntityAndLevelState.field_g.length > var2_int) {
+            if (TowerEntityAndLevelState.field_g[var2_int] != null) {
               var2_int++;
               continue;
             }
-            ea.field_g[var2_int] = param1;
+            TowerEntityAndLevelState.field_g[var2_int] = param1;
             param1.field_y = var2_int;
             return;
           }
-          var3 = ea.field_g;
-          ea.field_g = new LevelEntity[var3.length + 10];
+          var3 = TowerEntityAndLevelState.field_g;
+          TowerEntityAndLevelState.field_g = new LevelEntity[var3.length + 10];
           for (var2_intLifetime1 = 0; var2_intLifetime1 < var3.length; var2_intLifetime1++) {
-            ea.field_g[var2_intLifetime1] = var3[var2_intLifetime1];
+            TowerEntityAndLevelState.field_g[var2_intLifetime1] = var3[var2_intLifetime1];
           }
-          ea.field_g[var2_intLifetime1] = param1;
+          TowerEntityAndLevelState.field_g[var2_intLifetime1] = param1;
           param1.field_y = var2_intLifetime1;
-          kf.indexEnemyAtTile(param1, var2_intLifetime1, 8);
+          EnemyIndexAndChatSupport.indexEnemyAtTile(param1, var2_intLifetime1, 8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -211,7 +211,7 @@ final class AccountServiceResult {
             var17 = var4_ref_vg;
             var17Lifetime2 = var4_ref_vg;
             var4_ref_vg.computeBoundsIfNeeded(-105);
-            RankingQuery.a(var3, false);
+            RankingQuery.updateLogoMeshTransform(var3, false);
             var5 = var4_ref_vg.field_p + var4_ref_vg.field_e >> 1;
             var6 = var4_ref_vg.field_K + var4_ref_vg.field_N >> 1;
             var7 = var4_ref_vg.field_B + var4_ref_vg.field_h >> 1;
@@ -232,10 +232,10 @@ final class AccountServiceResult {
           var6Lifetime1 = IndexedSpriteState.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = ai.sampleFixedPointSine(true, var6Lifetime1) >> 8;
-          var9Lifetime1 = lc.lookupFixedPointCosine(param0 ^ -73, var6Lifetime1) >> 8;
+          var9Lifetime1 = DelayedGamePacket.lookupFixedPointCosine(param0 ^ -73, var6Lifetime1) >> 8;
           if (-1 != ConfirmedEmailAvailabilityValidator.field_u &&
-            ph.field_d != -1) {
-            var8Lifetime1 = -ph.field_d + 240;
+            MarkedSliderRenderer.field_d != -1) {
+            var8Lifetime1 = -MarkedSliderRenderer.field_d + 240;
             var9Lifetime1 = -128;
             var7Lifetime1 = ConfirmedEmailAvailabilityValidator.field_u - 320;
           }
@@ -259,7 +259,7 @@ final class AccountServiceResult {
             }
             var21[var16] = -2147483648;
             var17Lifetime1 = InterfaceAndGamePacketState.field_a[var16];
-            RankingQuery.a(var16, false);
+            RankingQuery.updateLogoMeshTransform(var16, false);
             for (var18 = 0; var18 < 3; var18++) {
               PacketBuffer.field_n[var18] = PacketBuffer.field_n[var18] + OverlayLayoutState.field_d[var15][var18];
             }

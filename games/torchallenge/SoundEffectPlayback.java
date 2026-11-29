@@ -34,7 +34,7 @@ final class SoundEffectPlayback extends IntrusiveNode {
         return var3;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void buildCharacterPreviewGlowSprites(byte param0, int param1) {
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;

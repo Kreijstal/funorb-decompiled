@@ -138,7 +138,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         return var7.toString();
     }
 
-    final static void b(byte param0) {
+    final static void clampProgressToUnlockedLevels(byte param0) {
         int var6 = 0;
         int var9 = 0;
         RuntimeException decompiledCaughtException = null;

@@ -126,14 +126,14 @@ final class IterableNodeHashTable implements Iterable {
             IterableNodeHashTable.padSpriteToFourPixelAlignment((byte) -65, (Sprite) null);
           }
           var3_int = param0.field_ob - param2.field_ob;
-          if (param0.field_mb == me.field_d) {
+          if (param0.field_mb == LinkTextRenderer.field_d) {
             var3_int -= 200;
           } else {
             if (null == param0.field_mb) {
               var3_int += 200;
             }
           }
-          if (me.field_d != param2.field_mb) {
+          if (LinkTextRenderer.field_d != param2.field_mb) {
             if (null == param2.field_mb) {
               var3_int -= 200;
             }

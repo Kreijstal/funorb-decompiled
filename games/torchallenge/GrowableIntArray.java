@@ -141,12 +141,12 @@ final class GrowableIntArray {
               }
               var9 = stackIn_44_0;
               if (var9 != null) {
-                var9.drawNineSlice(IntrusiveDeque.field_f + (ai.field_a << 1), var1_int, -1, -ni.field_i + var8Lifetime1, (ni.field_i << 1) + var7Lifetime1);
+                var9.drawNineSlice(IntrusiveDeque.field_f + (ai.field_a << 1), var1_int, -1, -ArchiveLoadRequirement.field_i + var8Lifetime1, (ArchiveLoadRequirement.field_i << 1) + var7Lifetime1);
               }
               var1_int = var1_int + ai.field_a;
             }
             if (var4 >= 0) {
-              ec.field_c.drawString(var6, var8Lifetime1, StrongCacheEntry.field_A + var1_int, var5, -1);
+              TourAndOverlayState.field_c.drawString(var6, var8Lifetime1, StrongCacheEntry.field_A + var1_int, var5, -1);
               var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + RadialSelectorWidget.field_Y));
             } else {
               pf.field_c.drawString(var6, var8Lifetime1, var1_int + LoginMethodPreference.field_d, var5, -1);
@@ -191,7 +191,7 @@ final class GrowableIntArray {
           for (var3 = 0; var3 < 16; var3++) {
             var9 = TextHotspotBounds.field_p[var3];
             var1 = TextLayout.field_d[var3];
-            if (1 == kf.field_b &&
+            if (1 == EnemyIndexAndChatSupport.field_b &&
               SocketArchiveNetworkClient.field_t[var3] != null) {
               var1 = SocketArchiveNetworkClient.field_t[var3];
             }
@@ -207,7 +207,7 @@ final class GrowableIntArray {
           }
           var4 = ArchiveIndex.field_x.field_t + ArchiveIndex.field_x.field_K + 4;
           EmailFormatValidator.field_q[6] = var4 + ArchiveIndex.field_x.field_x + (200 + ArchiveIndex.field_x.field_K);
-          ea.field_d[6] = 33 + 2 * var4;
+          TowerEntityAndLevelState.field_d[6] = 33 + 2 * var4;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

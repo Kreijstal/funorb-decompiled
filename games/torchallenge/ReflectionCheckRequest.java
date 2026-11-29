@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gh extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     PlatformTask[] field_q;
     static String field_z;
     int[] field_o;
@@ -32,7 +32,7 @@ final class gh extends IntrusiveNode {
           field_v = null;
           return;
         }
-        gh.clearStaticReferences(-119);
+        ReflectionCheckRequest.clearStaticReferences(-119);
         field_y = null;
         field_i = null;
         field_v = null;
@@ -52,7 +52,7 @@ final class gh extends IntrusiveNode {
         }
     }
 
-    gh() {
+    ReflectionCheckRequest() {
     }
 
     static {

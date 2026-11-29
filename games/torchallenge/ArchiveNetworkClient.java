@@ -41,13 +41,13 @@ abstract class ArchiveNetworkClient {
           }
           if (!param3) {
             if (!param0) {
-              return rc.field_s[var4];
+              return ContactAndAchievementSupport.field_s[var4];
             }
             return (String) null;
           }
           var4++;
           if (!param0) {
-            return rc.field_s[var4];
+            return ContactAndAchievementSupport.field_s[var4];
           }
           return (String) null;
         }
@@ -57,12 +57,12 @@ abstract class ArchiveNetworkClient {
         if (param3) {
           var4++;
           if (!param0) {
-            return rc.field_s[var4];
+            return ContactAndAchievementSupport.field_s[var4];
           }
           return (String) null;
         }
         if (!param0) {
-          return rc.field_s[var4];
+          return ContactAndAchievementSupport.field_s[var4];
         }
         return (String) null;
     }
@@ -154,11 +154,11 @@ abstract class ArchiveNetworkClient {
         return this.getPriorityRequestCount((byte) 116) >= 20 ? true : false;
     }
 
-    final static String a(int param0, byte param1, int param2) {
+    final static String getHelpPostText(int param0, byte param1, int param2) {
         String[] var4 = null;
         String var3 = null;
         if (null == DualLinkNodeHashTable.field_h[param0][param2]) {
-          var4 = new String[]{wj.field_d, Integer.toString(param2)};
+          var4 = new String[]{LevelProgressAndHelpState.field_d, Integer.toString(param2)};
           var3 = AccountInputValue.joinAllText(122, (CharSequence[]) ((Object) var4));
         } else {
           var3 = DualLinkNodeHashTable.field_h[param0][param2];

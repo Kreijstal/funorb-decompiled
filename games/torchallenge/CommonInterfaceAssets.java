@@ -50,8 +50,8 @@ final class CommonInterfaceAssets {
           var5 = mh.loadNamedIndexedSpriteFrames(32, param3, "screen_options", "commonui");
           LoadingDialogAndSpriteEffects.field_d = new IndexedSprite[4];
           AsyncUrlDownload.field_o = new IndexedSprite[4];
-          lc.field_o = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{LoadingDialogAndSpriteEffects.field_d, AsyncUrlDownload.field_o, lc.field_o};
+          DelayedGamePacket.field_o = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{LoadingDialogAndSpriteEffects.field_d, AsyncUrlDownload.field_o, DelayedGamePacket.field_o};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

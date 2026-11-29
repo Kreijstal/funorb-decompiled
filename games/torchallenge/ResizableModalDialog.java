@@ -126,8 +126,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         FieldValidationStatus.field_a.drawTransparent(-90 + (this.field_p + param2), 10 + param1);
-        SecondaryNodeDeque.a(5 + param2, this.field_p - 10, param1 + 35, param0 ^ -30, SocketArchiveNetworkClient.field_s);
-        SecondaryNodeDeque.a(param2, this.field_p, -22 + param1 + this.field_l, param0 ^ -30, AccountInputValue.field_e);
+        SecondaryNodeDeque.drawHorizontalThreeSlice(5 + param2, this.field_p - 10, param1 + 35, param0 ^ -30, SocketArchiveNetworkClient.field_s);
+        SecondaryNodeDeque.drawHorizontalThreeSlice(param2, this.field_p, -22 + param1 + this.field_l, param0 ^ -30, AccountInputValue.field_e);
         var4Lifetime2 = this.field_l - 79;
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;
@@ -232,7 +232,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     final static void showLoginDialog(boolean param0, byte param1, boolean param2, String param3) {
-        LoginPanel.i(126);
+        LoginPanel.resetAccountFlow(126);
         LoginCredentials.field_b.closeAllDialogs(param1 + 8389929);
         if (param1 != -24) {
           return;
@@ -250,7 +250,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param0 != -105) {
           field_Z = 65;
         }
-        return lc.a(param0 ^ -106);
+        return DelayedGamePacket.scheduleReconnectAndCheckState(param0 ^ -106);
     }
 
     boolean advanceDialogAnimation(int param0) {
@@ -541,7 +541,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void showLoginDialogWithIntGuard(boolean param0, int param1, boolean param2, String param3) {
-        LoginPanel.i(126);
+        LoginPanel.resetAccountFlow(126);
         LoginCredentials.field_b.closeAllDialogs(param1 + 8389929);
         if (param1 != -24) {
           return;

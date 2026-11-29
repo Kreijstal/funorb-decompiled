@@ -21,7 +21,7 @@ final class ik {
             if (ArchiveIndex.field_h != null) {
               return;
             }
-            if (lc.field_j) {
+            if (DelayedGamePacket.field_j) {
               WidgetStyleLayer.openGameOverlayMenu(param1 ^ 27054, var2, param0);
             }
             return;
@@ -47,7 +47,7 @@ final class ik {
         if (ArchiveIndex.field_h != null) {
           return;
         }
-        if (lc.field_j) {
+        if (DelayedGamePacket.field_j) {
           WidgetStyleLayer.openGameOverlayMenu(param1 ^ 27054, var2, param0);
         }
     }
@@ -149,8 +149,8 @@ final class ik {
             }
             if (var4 == 0 &&
               FullscreenNoticeType.field_d > SavedGameUpdate.field_k &&
-              ph.field_d > var3 &&
-              ph.field_d < var3 + le.field_e.storedHeight) {
+              MarkedSliderRenderer.field_d > var3 &&
+              MarkedSliderRenderer.field_d < var3 + le.field_e.storedHeight) {
               if (-le.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
                 269 > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
@@ -162,7 +162,7 @@ final class ik {
             }
           }
           if (param1) {
-            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
             if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;
@@ -296,8 +296,8 @@ final class ik {
             }
             if (var4 == 0 &&
               FullscreenNoticeType.field_d > SavedGameUpdate.field_k &&
-              ph.field_d > var3 &&
-              ph.field_d < var3 + le.field_e.storedHeight) {
+              MarkedSliderRenderer.field_d > var3 &&
+              MarkedSliderRenderer.field_d < var3 + le.field_e.storedHeight) {
               if (-le.field_e.storedWidth + 269 < ConfirmedEmailAvailabilityValidator.field_u &&
                 269 > ConfirmedEmailAvailabilityValidator.field_u) {
                 FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
@@ -309,7 +309,7 @@ final class ik {
             }
           }
           if (param1) {
-            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
             if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;

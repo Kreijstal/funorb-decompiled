@@ -19,7 +19,7 @@ final class LevelProgressRequest extends IntrusiveNode {
           ai.field_a = param3;
           ArchiveIndex.field_f = param0;
           RadialSelectorWidget.field_Y = param5;
-          ni.field_i = param4;
+          ArchiveLoadRequirement.field_i = param4;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

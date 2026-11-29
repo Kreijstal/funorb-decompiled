@@ -113,7 +113,7 @@ final class CollectedSealAndAchievementState {
           }
           for (var4 = 0; var4 < 6; var4++) {
             var3Lifetime1 = GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][var4];
-            if (var4 == ea.field_e) {
+            if (var4 == TowerEntityAndLevelState.field_e) {
               var3Lifetime1 = var3Lifetime1 | vi.field_a;
             }
             for (var5 = 0; var1_int > var5; var5++) {

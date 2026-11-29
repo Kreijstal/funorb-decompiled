@@ -107,7 +107,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (param2 != 27715) {
             return;
           }
-          ea.field_a[PcmOutputWorker.field_c] = param5;
+          TowerEntityAndLevelState.field_a[PcmOutputWorker.field_c] = param5;
           TowerPassageAndCombatState.field_e[PcmOutputWorker.field_c] = param4;
           var6_int = param4 + (param0 + param5);
           if (var6_int == 0) {
@@ -253,38 +253,38 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             AmbientSoundController.field_b = false;
             var3 = 124 % ((param0 - 72) / 47);
             ProxyAuthenticationRequiredException.a((byte) 71);
-            if (!gh.field_x) {
-              if ((!gh.field_x) &&
-                ((1 + ea.field_e) % 2 == 0)) {
-                gh.field_x = true;
+            if (!ReflectionCheckRequest.field_x) {
+              if ((!ReflectionCheckRequest.field_x) &&
+                ((1 + TowerEntityAndLevelState.field_e) % 2 == 0)) {
+                ReflectionCheckRequest.field_x = true;
                 if (var6 != 0) {
-                  gh.field_x = false;
-                  ea.field_e = (-6 + ea.field_e + 1 << 1) - 1;
+                  ReflectionCheckRequest.field_x = false;
+                  TowerEntityAndLevelState.field_e = (-6 + TowerEntityAndLevelState.field_e + 1 << 1) - 1;
                   if (var1_int != 0 &&
-                    ea.field_e >= 1) {
+                    TowerEntityAndLevelState.field_e >= 1) {
                     PcmOutputWorker.a(var1_int != 0, (byte) -17);
                   }
                 }
               }
             } else {
-              gh.field_x = false;
-              ea.field_e = (-6 + ea.field_e + 1 << 1) - 1;
+              ReflectionCheckRequest.field_x = false;
+              TowerEntityAndLevelState.field_e = (-6 + TowerEntityAndLevelState.field_e + 1 << 1) - 1;
               if (var1_int != 0 &&
-                ea.field_e >= 1) {
+                TowerEntityAndLevelState.field_e >= 1) {
                 PcmOutputWorker.a(var1_int != 0, (byte) -17);
               }
             }
-            boolean decompiledSharedTail0 = !(!gh.field_x);
+            boolean decompiledSharedTail0 = !(!ReflectionCheckRequest.field_x);
             if (!decompiledSharedTail0) {
-              ea.field_e = ea.field_e + 1;
-              var4 = ea.field_e;
-              var5 = 32 + ea.field_e * 4;
+              TowerEntityAndLevelState.field_e = TowerEntityAndLevelState.field_e + 1;
+              var4 = TowerEntityAndLevelState.field_e;
+              var5 = 32 + TowerEntityAndLevelState.field_e * 4;
               SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5, var4);
               decompiledSharedTail0 = (var6 != 0);
             }
             if (decompiledSharedTail0) {
-              ea.field_e = 6 + (ea.field_e + 1 >> 1) - 1;
-              var4 = -1 + (-6 + (ea.field_e + 1) << 1);
+              TowerEntityAndLevelState.field_e = 6 + (TowerEntityAndLevelState.field_e + 1 >> 1) - 1;
+              var4 = -1 + (-6 + (TowerEntityAndLevelState.field_e + 1) << 1);
               var5 = 32;
               SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5, var4);
             }
@@ -292,7 +292,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               WeightedCacheEntry.initializeAbsoluteSineTable((byte) -77);
             }
             if (null == CrossfadingMidiPcmStream.field_m) {
-              PacketBuffer.c(-7668);
+              PacketBuffer.initializeFixedPointCosineTable(-7668);
             }
             if (null == IsaacPacketBuffer.field_z) {
               StandardContentDialog.m(96);
@@ -300,21 +300,21 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (ResourceArchive.field_j == null) {
               ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
             }
-            var2 = WeightedLruCache.field_c[ea.field_e];
-            if (null == WeightedLruCache.field_c[ea.field_e]) {
+            var2 = WeightedLruCache.field_c[TowerEntityAndLevelState.field_e];
+            if (null == WeightedLruCache.field_c[TowerEntityAndLevelState.field_e]) {
               try {
                 var4 = var2.length;
-                AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(cg.levelNames[ea.field_e]));
+                AccountNameAvailabilityValidator.a(var2, (byte) 108, var4, new File(cg.levelNames[TowerEntityAndLevelState.field_e]));
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var4_ref_Exception = (Exception) (Object) decompiledCaughtException;
                 System.out.println(var4_ref_Exception);
               }
-              WeightedLruCache.field_c[ea.field_e] = var2;
+              WeightedLruCache.field_c[TowerEntityAndLevelState.field_e] = var2;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (null != WeightedLruCache.field_c[ea.field_e]) {
-              if (gh.field_x) {
+            if (null != WeightedLruCache.field_c[TowerEntityAndLevelState.field_e]) {
+              if (ReflectionCheckRequest.field_x) {
                 LevelDecoder.a(true, var2, 24233, true);
                 decompiledFrameRemainder0 = (var6 != 0);
               }
@@ -324,17 +324,17 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               }
             }
             if (decompiledFrameRemainder0) {
-              if (!gh.field_x) {
-                var4 = ea.field_e;
-                var5Lifetime1 = 32 + ea.field_e * 4;
+              if (!ReflectionCheckRequest.field_x) {
+                var4 = TowerEntityAndLevelState.field_e;
+                var5Lifetime1 = 32 + TowerEntityAndLevelState.field_e * 4;
                 SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
                 if (var6 != 0) {
-                  var4 = (1 + (ea.field_e - 6) << 1) - 1;
+                  var4 = (1 + (TowerEntityAndLevelState.field_e - 6) << 1) - 1;
                   var5Lifetime1 = 32;
                   SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
                 }
               } else {
-                var4 = (1 + (ea.field_e - 6) << 1) - 1;
+                var4 = (1 + (TowerEntityAndLevelState.field_e - 6) << 1) - 1;
                 var5Lifetime1 = 32;
                 SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var5Lifetime1, var4);
               }
@@ -342,7 +342,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 WeightedCacheEntry.initializeAbsoluteSineTable((byte) -112);
               }
               if (null == CrossfadingMidiPcmStream.field_m) {
-                PacketBuffer.c(-7668);
+                PacketBuffer.initializeFixedPointCosineTable(-7668);
               }
               if (IsaacPacketBuffer.field_z == null) {
                 StandardContentDialog.m(106);
@@ -351,10 +351,10 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
               }
               ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
-              ea.field_g = null;
+              TowerEntityAndLevelState.field_g = null;
             }
             RichTextWidget.field_O = true;
-            if (gh.field_x) {
+            if (ReflectionCheckRequest.field_x) {
               GameApplet.field_o = 1;
               if (var6 == 0) {
                 return;

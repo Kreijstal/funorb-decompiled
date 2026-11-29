@@ -48,15 +48,15 @@ final class TextLineMetrics {
         int var1 = 0;
         int var2 = CommonInterfaceAssets.field_c;
         int var3 = param0 ? 1 : 0;
-        if (!gh.field_x) {
-          var1 = ea.field_e;
-          if ((ea.field_e + 1) % 2 == 0) {
+        if (!ReflectionCheckRequest.field_x) {
+          var1 = TowerEntityAndLevelState.field_e;
+          if ((TowerEntityAndLevelState.field_e + 1) % 2 == 0) {
             return;
           }
           var3 = 1;
         }
-        if (gh.field_x) {
-          var1 = -12 + 2 * ea.field_e + 2 - 1;
+        if (ReflectionCheckRequest.field_x) {
+          var1 = -12 + 2 * TowerEntityAndLevelState.field_e + 2 - 1;
           var3 = 1;
         }
         if (var3 != 0) {

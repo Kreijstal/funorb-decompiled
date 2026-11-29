@@ -29,18 +29,18 @@ final class AmbientSoundController {
               fk.field_u[var5] = fk.field_u[var5] - 1;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (0 >= fh.field_h[var5]) {
+            if (0 >= TowerAndBossState.field_h[var5]) {
               if (SpriteState.field_r[var5] != null &&
-                wh.field_d[var5]) {
+                TowerSoundAndEffectState.field_d[var5]) {
                 WeightedLruCache.removeChildAudioStream((byte) 15, SpriteState.field_r[var5]);
               }
-              wh.field_d[var5] = false;
+              TowerSoundAndEffectState.field_d[var5] = false;
             } else {
               var2 = CrossfadingMidiPcmStream.field_p[var5];
-              if (ea.field_g != null &&
+              if (TowerEntityAndLevelState.field_g != null &&
                 var2 >= 0 &&
-                ea.field_g.length > var2) {
-                var1_int = fh.field_h[var5];
+                TowerEntityAndLevelState.field_g.length > var2) {
+                var1_int = TowerAndBossState.field_h[var5];
                 if (SpriteState.field_r[var5] == null) {
                   if (var5 == 0) {
                     var4 = 11;
@@ -55,18 +55,18 @@ final class AmbientSoundController {
                     SpriteState.field_r[var5].setLoopCount(-1);
                     SpriteState.field_r[var5].setLoopBounds(0, var3.field_k.length);
                     IntrusiveNode.field_g[var5] = AsyncUrlDownload.registerSoundEffectStream(SpriteState.field_r[var5], 6222);
-                    wh.field_d[var5] = true;
+                    TowerSoundAndEffectState.field_d[var5] = true;
                     fk.field_u[var5] = 25;
                   }
                 }
                 if (decompiledFrameRemainder0) {
-                  if (!wh.field_d[var5]) {
+                  if (!TowerSoundAndEffectState.field_d[var5]) {
                     SpriteState.field_r[var5].setScaledVolume(var1_int);
                     IntrusiveNode.field_g[var5] = AsyncUrlDownload.registerSoundEffectStream(SpriteState.field_r[var5], 6222);
-                    wh.field_d[var5] = true;
+                    TowerSoundAndEffectState.field_d[var5] = true;
                     fk.field_u[var5] = 25;
                   }
-                  if (wh.field_d[var5] &&
+                  if (TowerSoundAndEffectState.field_d[var5] &&
                     fk.field_u[var5] == 0) {
                     SpriteState.field_r[var5].rampScaledVolume(25, var1_int);
                     fk.field_u[var5] = 25;

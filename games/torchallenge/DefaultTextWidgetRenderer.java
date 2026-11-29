@@ -509,7 +509,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param0 < 75) {
           return false;
         }
-        if (ea.isAsciiLetterOrDigit(param1, -121)) {
+        if (TowerEntityAndLevelState.isAsciiLetterOrDigit(param1, -121)) {
           return true;
         }
         if (45 != param1 &&

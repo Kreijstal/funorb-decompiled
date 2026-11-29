@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wh {
+final class TowerSoundAndEffectState {
     static boolean[] field_d;
     static Sprite[] field_f;
     static int field_e;
@@ -48,7 +48,7 @@ final class wh {
           }
           if (param0 != 68) {
             var6 = (CharSequence) null;
-            wh.hashCp1252Text((byte) -60, (CharSequence) null);
+            TowerSoundAndEffectState.hashCp1252Text((byte) -60, (CharSequence) null);
           }
           stackIn_7_0 = var3;
           return stackIn_7_0;

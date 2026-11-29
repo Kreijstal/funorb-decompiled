@@ -14,7 +14,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         }
     }
 
-    final static ContactEntry a(int param0, String param1) {
+    final static ContactEntry findContactByNormalizedName(int param0, String param1) {
         String var2 = null;
         ContactEntry var3 = null;
         String var4 = null;
@@ -106,8 +106,8 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
 
     final static void queueAccountPageAction(String param0, byte param1) {
         try {
-          kg.field_P = param0;
-          fk.a(true, 12);
+          WidgetStyleProperties.field_P = param0;
+          fk.setPendingAccountDialogAction(true, 12);
           int var2_int = -108 / ((param1 + 3) / 57);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ri.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

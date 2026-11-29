@@ -23,7 +23,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           if (param1 != 25) {
             var5 = (ReceivedChatMessage) null;
-            DisplayNameSelectionPanel.a(true, (ReceivedChatMessage) null);
+            DisplayNameSelectionPanel.appendBoundedChatHistory(true, (ReceivedChatMessage) null);
           }
           if (10 <= NameSuggestionsPanel.field_K) {
             if (!SavedGameUpdate.hasStartupIntroFinished(param1 ^ 43)) {
@@ -106,7 +106,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(boolean param0, ReceivedChatMessage param1) {
+    final static void appendBoundedChatHistory(boolean param0, ReceivedChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -133,18 +133,18 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           while (var2_intLifetime1 < PreviewAndSpriteDecodeState.field_f) {
             if (param1.field_b == AsyncUrlDownload.field_i[var2_intLifetime1].field_b) {
-              dupTemp$3 = AsyncUrlDownload.field_i[var2_intLifetime1].a((byte) -116);
+              dupTemp$3 = AsyncUrlDownload.field_i[var2_intLifetime1].getChatVisibilityClass((byte) -116);
               ShortValueRequest.field_j[dupTemp$3] = ShortValueRequest.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
           }
-          dupTemp$0 = param1.a((byte) -116);
+          dupTemp$0 = param1.getChatVisibilityClass((byte) -116);
           ShortValueRequest.field_j[dupTemp$0] = ShortValueRequest.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; PreviewAndSpriteDecodeState.field_f > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_b == AsyncUrlDownload.field_i[var3].field_b) {
-              var4 = AsyncUrlDownload.field_i[var3].a((byte) -116);
+              var4 = AsyncUrlDownload.field_i[var3].getChatVisibilityClass((byte) -116);
               if (ShortValueRequest.field_j[var4] > LevelProgressRequest.field_l) {
                 ShortValueRequest.field_j[var4] = ShortValueRequest.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -357,14 +357,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_P = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(GameApplet.field_f, 0, 0, 0, 0, 16777215, -1, 3, 0, RasterBuffer.field_g.field_x, -1, 2147483647, true);
-        UiComponent var2 = new UiComponent(kg.field_eb, var1, (WidgetEventListener) null);
+        UiComponent var2 = new UiComponent(WidgetStyleProperties.field_eb, var1, (WidgetEventListener) null);
         this.field_J = new InteractiveWidget(FrameTimer.field_g, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(FullscreenStatusDialog.field_fb, (WidgetEventListener) null);
         this.field_P.field_r = AgeValidator.field_o;
         this.field_P.setFieldValidator(-27997, new AccountNameAvailabilityValidator(this.field_P));
         this.field_J.field_F = false;
         this.field_J.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
-        this.field_K.field_q = (WidgetRenderer) ((Object) new me());
+        this.field_K.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
         this.field_P.field_q = (WidgetRenderer) ((Object) new fk(10000536));
         int var3 = 20;
         int var4 = 4;
@@ -497,7 +497,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2, LoginCredentials param3, boolean param4) {
+    final static void writeGameLoginHandshake(int param0, boolean param1, boolean param2, LoginCredentials param3, boolean param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -528,7 +528,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           TooltipAndWidgetTheme.field_s.position = TooltipAndWidgetTheme.field_s.position + 2;
           var5_int = TooltipAndWidgetTheme.field_s.position;
           TooltipAndWidgetTheme.field_s.writeInt(NumericLoginCredentials.field_c, false);
-          TooltipAndWidgetTheme.field_s.writeLong(true, wh.field_c);
+          TooltipAndWidgetTheme.field_s.writeLong(true, TowerSoundAndEffectState.field_c);
           var6 = 0;
           if (LoginPanel.field_S) {
             var6 = var6 | 1;
@@ -551,7 +551,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (le.field_c != null) {
             TooltipAndWidgetTheme.field_s.writePrefixedString((byte) 27, le.field_c);
           }
-          LoginAndClientSupport.writeEncryptedCredentialPayload(mb.field_a, (byte) -105, DelegatingCanvas.field_e, FrameTimer.field_f, TooltipAndWidgetTheme.field_s);
+          LoginAndClientSupport.writeEncryptedCredentialPayload(HealthIconAndSpriteBuffers.field_a, (byte) -105, DelegatingCanvas.field_e, FrameTimer.field_f, TooltipAndWidgetTheme.field_s);
           TooltipAndWidgetTheme.field_s.patchShortLength(-var5_int + TooltipAndWidgetTheme.field_s.position, (byte) -40);
           ConnectionAndVolumeSupport.flushOutgoingGamePackets(-1, -1);
           return;

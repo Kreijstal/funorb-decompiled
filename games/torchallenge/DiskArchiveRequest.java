@@ -50,7 +50,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static void showLoginWithRememberedAddress(boolean param0) {
         String var2 = (String) null;
-        DropTargetWidgetContainer.a((String) null, -105, GameKeyHandler.field_d);
+        DropTargetWidgetContainer.replaceLoginPanel((String) null, -105, GameKeyHandler.field_d);
         if (param0) {
           field_A = (int[][]) null;
         }

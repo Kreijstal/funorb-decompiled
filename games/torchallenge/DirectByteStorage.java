@@ -36,17 +36,17 @@ final class DirectByteStorage extends ByteStorage {
         int var15 = 0;
         var15 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (!gh.field_x) {
-            GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e] = TowerProjectionAndSpriteState.bitwiseOr(GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][ea.field_e], vi.field_a);
+          if (!ReflectionCheckRequest.field_x) {
+            GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e] = TowerProjectionAndSpriteState.bitwiseOr(GameProgressAndPlayerNameSupport.field_d[CommonInterfaceAssets.field_c][TowerEntityAndLevelState.field_e], vi.field_a);
           }
-          if (!gh.field_x &&
+          if (!ReflectionCheckRequest.field_x &&
             !param0) {
-            QuickChatFieldType.field_b[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(QuickChatFieldType.field_b[CommonInterfaceAssets.field_c], 1 << ea.field_e);
+            QuickChatFieldType.field_b[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(QuickChatFieldType.field_b[CommonInterfaceAssets.field_c], 1 << TowerEntityAndLevelState.field_e);
             TextLineMetrics.a(false);
           }
-          if (gh.field_x &&
+          if (ReflectionCheckRequest.field_x &&
             !param0) {
-            AmbientSoundController.field_c[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(AmbientSoundController.field_c[CommonInterfaceAssets.field_c], 1 << -6 + ea.field_e);
+            AmbientSoundController.field_c[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(AmbientSoundController.field_c[CommonInterfaceAssets.field_c], 1 << -6 + TowerEntityAndLevelState.field_e);
             TextLineMetrics.a(false);
           }
           var3_int = 28;
@@ -111,23 +111,23 @@ final class DirectByteStorage extends ByteStorage {
             var7 = var7 | (255 & var8) << var10 * 8 & var9;
           }
           var11 = 0;
-          var13 = ea.field_e - 6;
-          if (!gh.field_x) {
-            for (var14 = 0; TowerLevelSession.field_l[ea.field_e] > var14; var14++) {
-              var12 = GameProgressAndPlayerNameSupport.field_d[var4][ea.field_e];
-              if (TowerSceneRenderer.field_p[ea.field_e][var14] < 0) {
-                var12 = var12 >> -TowerSceneRenderer.field_p[ea.field_e][var14];
+          var13 = TowerEntityAndLevelState.field_e - 6;
+          if (!ReflectionCheckRequest.field_x) {
+            for (var14 = 0; TowerLevelSession.field_l[TowerEntityAndLevelState.field_e] > var14; var14++) {
+              var12 = GameProgressAndPlayerNameSupport.field_d[var4][TowerEntityAndLevelState.field_e];
+              if (TowerSceneRenderer.field_p[TowerEntityAndLevelState.field_e][var14] < 0) {
+                var12 = var12 >> -TowerSceneRenderer.field_p[TowerEntityAndLevelState.field_e][var14];
               } else {
-                var12 = var12 << TowerSceneRenderer.field_p[ea.field_e][var14];
+                var12 = var12 << TowerSceneRenderer.field_p[TowerEntityAndLevelState.field_e][var14];
               }
-              var12 = DiskArchiveRequest.field_A[ea.field_e][var14] & var12;
-              var10 = (0 != lc.field_p[ea.field_e][var14]) ? var7 : var6;
-              var10 = var10 & DiskArchiveRequest.field_A[ea.field_e][var14];
+              var12 = DiskArchiveRequest.field_A[TowerEntityAndLevelState.field_e][var14] & var12;
+              var10 = (0 != DelayedGamePacket.field_p[TowerEntityAndLevelState.field_e][var14]) ? var7 : var6;
+              var10 = var10 & DiskArchiveRequest.field_A[TowerEntityAndLevelState.field_e][var14];
               if ((var12 ^ var10) != 0) {
                 var11 = 1;
               }
               if (var11 != 0) {
-                var5 = var4 * 8 + 4 * lc.field_p[ea.field_e][var14];
+                var5 = var4 * 8 + 4 * DelayedGamePacket.field_p[TowerEntityAndLevelState.field_e][var14];
                 hf.field_d[var5 + 0] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 0], jh.bitwiseAnd(var12, 255));
                 hf.field_d[var5 + 1] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[var5 + 1], jh.bitwiseAnd(jh.bitwiseAnd(65280, var12) >> 8, 255));
                 hf.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[2 + var5], jh.bitwiseAnd(16741916, jh.bitwiseAnd(16711680, var12)) >> 16);
@@ -138,22 +138,22 @@ final class DirectByteStorage extends ByteStorage {
             if (!param0) {
               var11 = 0;
               var12 = QuickChatFieldType.field_b[var4];
-              if (DraggableWidgetContainer.field_U[ea.field_e] >= 0) {
-                var12 = var12 << DraggableWidgetContainer.field_U[ea.field_e];
+              if (DraggableWidgetContainer.field_U[TowerEntityAndLevelState.field_e] >= 0) {
+                var12 = var12 << DraggableWidgetContainer.field_U[TowerEntityAndLevelState.field_e];
               } else {
-                var12 = var12 >> -DraggableWidgetContainer.field_U[ea.field_e];
+                var12 = var12 >> -DraggableWidgetContainer.field_U[TowerEntityAndLevelState.field_e];
               }
-              var10 = (ModalDialog.field_N[ea.field_e] == 0) ? var6 : var7;
-              var12 = var12 & RandomAccessCacheFile.field_h[ea.field_e];
-              var10 = var10 & RandomAccessCacheFile.field_h[ea.field_e];
+              var10 = (ModalDialog.field_N[TowerEntityAndLevelState.field_e] == 0) ? var6 : var7;
+              var12 = var12 & RandomAccessCacheFile.field_h[TowerEntityAndLevelState.field_e];
+              var10 = var10 & RandomAccessCacheFile.field_h[TowerEntityAndLevelState.field_e];
               if (0 != (var12 ^ var10)) {
                 var11 = 1;
               }
-              if ((ea.field_e + 1) % 2 == 0) {
+              if ((TowerEntityAndLevelState.field_e + 1) % 2 == 0) {
                 var11 = 0;
               }
               if (var11 != 0) {
-                var5 = 8 * var4 + ModalDialog.field_N[ea.field_e] * 4;
+                var5 = 8 * var4 + ModalDialog.field_N[TowerEntityAndLevelState.field_e] * 4;
                 hf.field_d[0 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[0 + var5], jh.bitwiseAnd(var12, 255));
                 hf.field_d[1 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[1 + var5], jh.bitwiseAnd(255, jh.bitwiseAnd(65280, var12) >> 8));
                 hf.field_d[2 + var5] = (byte)TowerProjectionAndSpriteState.bitwiseOr((int) hf.field_d[2 + var5], jh.bitwiseAnd(jh.bitwiseAnd(16711680, var12), 16759179) >> 16);
@@ -162,7 +162,7 @@ final class DirectByteStorage extends ByteStorage {
               var11 = 0;
             }
           }
-          if (gh.field_x &&
+          if (ReflectionCheckRequest.field_x &&
             !param0) {
             var12 = AmbientSoundController.field_c[var4];
             var11 = 0;
@@ -189,7 +189,7 @@ final class DirectByteStorage extends ByteStorage {
           var11 = 0;
           var5 = 24;
           var6 = hf.field_d[var5] + ((hf.field_d[var5 + 1] << 8) + ((hf.field_d[var5 + 2] << 16) + (hf.field_d[3 + var5] << 24)));
-          if (!gh.field_x) {
+          if (!ReflectionCheckRequest.field_x) {
             var12 = GzipDecoder.field_c[var4];
             if (ProxyAuthenticationRequiredException.field_a[var4] < 0) {
               var12 = var12 >> -ProxyAuthenticationRequiredException.field_a[var4];
@@ -214,7 +214,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param2 &&
             !PasswordValidator.field_p &&
             !GameClientBase.isOfflineMode(-113)) {
-            wj.field_b.addLast(new SavedGameUpdate(hf.field_d), -50);
+            LevelProgressAndHelpState.field_b.addLast(new SavedGameUpdate(hf.field_d), -50);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

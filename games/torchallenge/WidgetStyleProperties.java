@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class kg extends rc {
+class WidgetStyleProperties extends ContactAndAchievementSupport {
     static String field_P;
     private int field_C;
     private int field_y;
@@ -44,7 +44,7 @@ class kg extends rc {
     private boolean field_W;
     static String field_cb;
 
-    kg(long param0, kg param1) {
+    WidgetStyleProperties(long param0, WidgetStyleProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
@@ -54,11 +54,11 @@ class kg extends rc {
         field_cb = null;
         field_eb = null;
         if (param0 != -8796) {
-          kg.clearStaticReferences(53);
+          WidgetStyleProperties.clearStaticReferences(53);
         }
     }
 
-    final static boolean a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         boolean stackIn_7_0 = false;
         if (param0 >= -86) {
           return true;
@@ -67,7 +67,7 @@ class kg extends rc {
         return stackIn_7_0;
     }
 
-    private final void a(byte param0, kg param1) {
+    private final void applyDefinedStyleProperties(byte param0, WidgetStyleProperties param1) {
         RuntimeException stackIn_92_0 = null;
         StringBuilder stackIn_92_1 = null;
         String stackIn_93_2 = null;
@@ -204,7 +204,7 @@ class kg extends rc {
         }
     }
 
-    private kg(long param0, kg param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetStyleProperties(long param0, WidgetStyleProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_y = -2147483648;
         this.field_x = -1;
         this.field_Z = -1;
@@ -220,7 +220,7 @@ class kg extends rc {
         this.field_ib = -2147483648;
         try {
           this.key = param0;
-          this.a((byte) 122, param1);
+          this.applyDefinedStyleProperties((byte) 122, param1);
           if (param6 != null) {
             this.field_T = param6;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactEntry extends kg {
+final class ContactEntry extends WidgetStyleProperties {
     static int field_lb;
     String field_mb;
     static int[][][] field_nb;
@@ -9,7 +9,7 @@ final class ContactEntry extends kg {
     int field_ob;
 
     ContactEntry() {
-        super(0L, (kg) null);
+        super(0L, (WidgetStyleProperties) null);
     }
 
     final static int getDistanceAttenuatedVolume(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {

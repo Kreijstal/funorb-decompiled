@@ -222,7 +222,7 @@ final class SoundCache {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              WhirlpoolHasher.a("MGR1: " + param3, (Throwable) null, (byte) -90);
+              WhirlpoolHasher.reportClientError("MGR1: " + param3, (Throwable) null, (byte) -90);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

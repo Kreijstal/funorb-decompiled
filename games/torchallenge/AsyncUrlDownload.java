@@ -62,7 +62,7 @@ final class AsyncUrlDownload implements Runnable {
           var2 = new SoundEffectPlayback(param0, param0);
           tj.field_e.addLast(var2, param1 - 6300);
           if (param1 != 6222) {
-            AsyncUrlDownload.b(false);
+            AsyncUrlDownload.hasOpenGameDialog(false);
           }
           GameKeyHandler.field_a.addSubstream(param0);
           stackIn_3_0 = var2;
@@ -198,9 +198,9 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean hasOpenGameDialog(boolean param0) {
         if (param0) {
-          AsyncUrlDownload.b(false);
+          AsyncUrlDownload.hasOpenGameDialog(false);
           if (TorChallenge.field_H == null) {
             return false;
           }
@@ -253,7 +253,7 @@ final class AsyncUrlDownload implements Runnable {
           field_o = null;
           return;
         }
-        AsyncUrlDownload.b(true);
+        AsyncUrlDownload.hasOpenGameDialog(true);
         field_e = (Sprite[][]) null;
         field_i = null;
         field_c = (String[][]) null;

@@ -225,7 +225,7 @@ final class MenuSelectionInput {
           cg.clearKeyboardListenerReference((byte) -102);
           LevelProgressRequest.clearMouseListenerReference(-119);
           IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
-          if (WhirlpoolHasher.a(20422)) {
+          if (WhirlpoolHasher.hasActiveGameConnection(20422)) {
             TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
             ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
           }
@@ -237,7 +237,7 @@ final class MenuSelectionInput {
         cg.clearKeyboardListenerReference((byte) -102);
         LevelProgressRequest.clearMouseListenerReference(-119);
         IsaacPacketBuffer.closeArchiveAndCacheServices((byte) 109);
-        if (WhirlpoolHasher.a(20422)) {
+        if (WhirlpoolHasher.hasActiveGameConnection(20422)) {
           TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, 1);
           ConnectionAndVolumeSupport.flushOutgoingGamePackets(0, -1);
         }
@@ -299,14 +299,14 @@ final class MenuSelectionInput {
         this.field_a = 0;
         if (ArchiveNetworkClient.field_n == 0) {
           if (this.field_i != 0 &&
-            0 != wh.field_e) {
+            0 != TowerSoundAndEffectState.field_e) {
             if (0 >= this.field_g) {
               this.field_g = ResizableModalDialog.field_W;
             }
             this.field_g = this.field_g - 1;
           }
           if (0 == ArchiveNetworkClient.field_n &&
-            wh.field_e == 0) {
+            TowerSoundAndEffectState.field_e == 0) {
             this.field_i = 0;
             if (param0 <= 1) {
               this.field_d = 76;
@@ -382,7 +382,7 @@ final class MenuSelectionInput {
         this.field_g = pl.field_a;
         if (this.field_i == 0) {
           if (0 == ArchiveNetworkClient.field_n &&
-            wh.field_e == 0) {
+            TowerSoundAndEffectState.field_e == 0) {
             this.field_i = 0;
             if (param0 <= 1) {
               this.field_d = 76;
@@ -432,14 +432,14 @@ final class MenuSelectionInput {
             return;
           }
         } else {
-          if (0 != wh.field_e) {
+          if (0 != TowerSoundAndEffectState.field_e) {
             if (0 >= this.field_g) {
               this.field_g = ResizableModalDialog.field_W;
             }
             this.field_g = this.field_g - 1;
           }
           if (0 == ArchiveNetworkClient.field_n &&
-            wh.field_e == 0) {
+            TowerSoundAndEffectState.field_e == 0) {
             this.field_i = 0;
             if (param0 <= 1) {
               this.field_d = 76;

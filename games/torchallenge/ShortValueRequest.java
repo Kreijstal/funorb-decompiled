@@ -539,7 +539,7 @@ final class ShortValueRequest extends IntrusiveNode {
         NodeHashTableIterator.field_a = false;
         FieldValidationStatus.field_g = param0;
         if (FieldValidationStatus.field_g == 0) {
-          gh.field_x = false;
+          ReflectionCheckRequest.field_x = false;
         }
         if (!param1) {
           ShortValueRequest.resetStaticState(false);
@@ -558,9 +558,9 @@ final class ShortValueRequest extends IntrusiveNode {
     final static int getInterfaceContentHeight(int param0) {
         if (param0 != 18) {
           field_i = 4;
-          return fh.field_c;
+          return TowerAndBossState.field_c;
         }
-        return fh.field_c;
+        return TowerAndBossState.field_c;
     }
 
     static {

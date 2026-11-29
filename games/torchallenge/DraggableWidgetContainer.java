@@ -37,7 +37,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_A)).field_F) &&
             this.field_z == 1) {
             var5_int = -this.field_P + ConfirmedEmailAvailabilityValidator.field_u - param1;
-            var6 = -this.field_F + ph.field_d - param3;
+            var6 = -this.field_F + MarkedSliderRenderer.field_d - param3;
             if (var5_int != this.field_m ||
               this.field_i != var6) {
               this.field_i = var6;

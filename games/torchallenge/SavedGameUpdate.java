@@ -11,7 +11,7 @@ final class SavedGameUpdate extends IntrusiveNode {
     byte[] field_i;
     static int field_n;
 
-    final static boolean a(int param0, int param1, int[] param2, int param3, LevelEntity param4) {
+    final static boolean overlapsIndexedEntity(int param0, int param1, int[] param2, int param3, LevelEntity param4) {
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -36,10 +36,10 @@ final class SavedGameUpdate extends IntrusiveNode {
           if (param2[param3] < 0) {
             return false;
           }
-          if (ea.field_g.length <= param2[param3]) {
+          if (TowerEntityAndLevelState.field_g.length <= param2[param3]) {
             return false;
           }
-          var14 = ea.field_g[param2[param3]];
+          var14 = TowerEntityAndLevelState.field_g[param2[param3]];
           var5 = var14;
           if (var5 != param4 &&
             var5 != null) {
@@ -89,7 +89,7 @@ final class SavedGameUpdate extends IntrusiveNode {
         field_p = null;
         if (param0 != 121) {
           LevelEntity var2 = (LevelEntity) null;
-          SavedGameUpdate.a(65, 6, (int[]) null, 124, (LevelEntity) null);
+          SavedGameUpdate.overlapsIndexedEntity(65, 6, (int[]) null, 124, (LevelEntity) null);
         }
     }
 

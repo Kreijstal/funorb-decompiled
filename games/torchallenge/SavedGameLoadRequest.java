@@ -40,7 +40,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
           var9 = new AccountCreationResultPanel(LoginCredentials.field_b, param4);
           var7 = var9;
           LoginCredentials.field_b.showDialog((byte) 125, (UiComponent) (var9));
-          if (IntHashTable.a(0)) {
+          if (IntHashTable.hasCurrentAppletStartupMarker(0)) {
             var9.showAccountCreationConnectionFailure((byte) 21);
             return true;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     static boolean field_r;
     static IndexedSprite[] field_o;
     byte[] field_q;
@@ -24,17 +24,17 @@ final class lc extends IntrusiveNode {
         return param1 < 2048 ? QuickChatFieldType.field_d[-param1 + 2048] : -QuickChatFieldType.field_d[-2048 + param1];
     }
 
-    final static boolean a(int param0) {
+    final static boolean scheduleReconnectAndCheckState(int param0) {
         FullscreenNoticeType.field_i = true;
         HighscoreSubmission.field_y = 15000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
         if (param0 != 1) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          lc.a(20, (PacketBuffer) null, -87, (byte[]) null, -9, (java.math.BigInteger) null, (java.math.BigInteger) null);
+          DelayedGamePacket.writeHybridEncryptedPayload(20, (PacketBuffer) null, -87, (byte[]) null, -9, (java.math.BigInteger) null, (java.math.BigInteger) null);
         }
         return WidgetStyleLayer.field_c == 11 ? true : false;
     }
 
-    final static void a(int param0, PacketBuffer param1, int param2, byte[] param3, int param4, java.math.BigInteger param5, java.math.BigInteger param6) {
+    final static void writeHybridEncryptedPayload(int param0, PacketBuffer param1, int param2, byte[] param3, int param4, java.math.BigInteger param5, java.math.BigInteger param6) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -123,7 +123,7 @@ final class lc extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int getStoryLayerOpacity(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -168,7 +168,7 @@ final class lc extends IntrusiveNode {
         field_o = null;
     }
 
-    lc(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_l = param0;
           this.field_q = param2;

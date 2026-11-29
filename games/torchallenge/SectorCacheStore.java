@@ -384,13 +384,13 @@ final class SectorCacheStore {
               for (var13 = 0; ContentTransitionDialog.field_kb[var15][param0.y].length > var13; var13++) {
                 if (var13 >= 0) {
                   var8 = var13;
-                  if (SavedGameUpdate.a(var2_int, -30917, ContentTransitionDialog.field_kb[var15][param0.y], var8, param0)) {
+                  if (SavedGameUpdate.overlapsIndexedEntity(var2_int, -30917, ContentTransitionDialog.field_kb[var15][param0.y], var8, param0)) {
                     if (var11 == 0) {
                       param0.field_Q = 8 * param0.field_Q / 10;
                       var11 = 1;
                     }
-                    if (ContentTransitionDialog.field_kb[var15][param0.y][var8] < ea.field_g.length) {
-                      var9 = ea.field_g[ContentTransitionDialog.field_kb[var15][param0.y][var8]];
+                    if (ContentTransitionDialog.field_kb[var15][param0.y][var8] < TowerEntityAndLevelState.field_g.length) {
+                      var9 = TowerEntityAndLevelState.field_g[ContentTransitionDialog.field_kb[var15][param0.y][var8]];
                       if (var9 != null) {
                         var9.field_Q = param0.field_Q;
                       }
@@ -519,7 +519,7 @@ final class SectorCacheStore {
           }
           if (1 != var2) {
             if (var2 != 2) {
-              WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
+              WhirlpoolHasher.reportClientError("A1: " + PacketDiagnostics.formatIncomingPacketDiagnostics(-13299), (Throwable) null, (byte) -74);
               GameSocketAndScoreSupport.closeGameSocket(-87);
             } else {
               var16_ref = (AchievementStateRequest) (HighscoreSubmission.field_q.first((byte) 125));

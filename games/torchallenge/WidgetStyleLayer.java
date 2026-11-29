@@ -234,7 +234,7 @@ final class WidgetStyleLayer {
               ProgressDialog.field_db[1] = 5;
             }
           } else {
-            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, MenuFontResources.field_b));
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -250,7 +250,7 @@ final class WidgetStyleLayer {
             ArrayBlockSupport.copyObjectRange(wf.field_e, 0, HighscoreSubmission.field_n, 0, var4);
             FrameTimer.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(wf.field_e, var4 + 1, FrameTimer.field_c, 0, -var4 + var3_int - 1);
-            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ni.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
+            var3_int = StatefulWidgetStyle.wrapBalancedText(~param0, pf.field_c, wf.field_e, AccountAndRankingSupport.field_b, ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, BufferedSocket.field_q));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(wf.field_e[var5])) {
@@ -351,18 +351,18 @@ final class WidgetStyleLayer {
             }
           }
           LevelEntity.field_R = AccountRegistrationPanel.field_ab - (var3_intLifetime1 >> 1);
-          fh.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + RadialSelectorWidget.field_Y << 1);
+          TowerAndBossState.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + RadialSelectorWidget.field_Y << 1);
           LoopingSoundAndInputSupport.field_a = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + AccountRegistrationPanel.field_ab);
           for (var4Lifetime2 = 0; MatchingFieldValidator.field_s.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_112_0 = fh.field_c;
+            stackIn_112_0 = TowerAndBossState.field_c;
             if (MusicPatchNode.field_s[var4Lifetime2] >= 0) {
               stackIn_113_1 = IntrusiveDeque.field_f;
             } else {
               stackIn_113_1 = OverlayLayoutState.field_e;
             }
-            fh.field_c = stackIn_112_0 + stackIn_113_1;
+            TowerAndBossState.field_c = stackIn_112_0 + stackIn_113_1;
           }
-          FrameTimer.field_e = -(fh.field_c >> 1) + DualLinkNodeDeque.field_c;
+          FrameTimer.field_e = -(TowerAndBossState.field_c >> 1) + DualLinkNodeDeque.field_c;
           ArchiveLoadProgress.field_h = new int[MatchingFieldValidator.field_s.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = FrameTimer.field_e;
@@ -375,9 +375,9 @@ final class WidgetStyleLayer {
               var5Lifetime3 = var5Lifetime3 + RadialSelectorWidget.field_Y;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + AccountRegistrationPanel.field_ab;
               ArchiveLoadProgress.field_h[var4Lifetime3] = new int[4];
-              ArchiveLoadProgress.field_h[var4Lifetime3][0] = var8Lifetime1 - ni.field_i;
+              ArchiveLoadProgress.field_h[var4Lifetime3][0] = var8Lifetime1 - ArchiveLoadRequirement.field_i;
               ArchiveLoadProgress.field_h[var4Lifetime3][1] = var5Lifetime3;
-              ArchiveLoadProgress.field_h[var4Lifetime3][2] = (ni.field_i << 1) + var7Lifetime2;
+              ArchiveLoadProgress.field_h[var4Lifetime3][2] = (ArchiveLoadRequirement.field_i << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (RadialSelectorWidget.field_Y + (ai.field_a << 1) + IntrusiveDeque.field_f);
               ArchiveLoadProgress.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (ai.field_a << 1);
             }
@@ -386,7 +386,7 @@ final class WidgetStyleLayer {
           if (2 == RandomAccessCacheFile.field_c) {
             DebouncedFieldValidator.field_c.initializeSelection((byte) -86, param2, -1, -1);
           } else {
-            DebouncedFieldValidator.field_c.initializeSelection((byte) 13, param2, 0, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
+            DebouncedFieldValidator.field_c.initializeSelection((byte) 13, param2, 0, IntrusiveNodeHashTable.a(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

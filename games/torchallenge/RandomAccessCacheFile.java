@@ -18,7 +18,7 @@ final class RandomAccessCacheFile {
           RandomAccessCacheFile.sleepIgnoringInterrupts(80, -112L);
         }
         String var2 = (String) null;
-        DropTargetWidgetContainer.a((String) null, -54, "");
+        DropTargetWidgetContainer.replaceLoginPanel((String) null, -54, "");
     }
 
     final long length(boolean param0) throws IOException {
@@ -145,7 +145,7 @@ final class RandomAccessCacheFile {
           if (!param0) {
             field_a = (String) null;
           }
-          gh.showLoginProgressDialog((byte) -116, nk.field_c, false);
+          ReflectionCheckRequest.showLoginProgressDialog((byte) -116, nk.field_c, false);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "nd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

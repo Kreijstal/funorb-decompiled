@@ -38,7 +38,7 @@ abstract class FrameTimer {
 
     abstract long getDelayMillis(int param0);
 
-    final static void a(byte param0) {
+    final static void decodeSavedGameProgress(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -208,7 +208,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(int param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_6_0 = null;
@@ -218,7 +218,7 @@ abstract class FrameTimer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -57) {
-            FrameTimer.a((byte) 92);
+            FrameTimer.decodeSavedGameProgress((byte) 92);
           }
           var2 = MouseInputHandler.decodeBase37DisplayName(116, TextLayout.encodeBase37AccountName(param1, -1));
           if (var2 == null) {

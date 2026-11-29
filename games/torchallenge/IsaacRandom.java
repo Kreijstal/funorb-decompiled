@@ -215,16 +215,16 @@ final class IsaacRandom {
             }
             var2_intLifetime1++;
           }
-          if (null == ea.field_g) {
+          if (null == TowerEntityAndLevelState.field_g) {
             return;
           }
-          for (var2_intLifetime2 = 0; var2_intLifetime2 < ea.field_g.length; var2_intLifetime2++) {
-            if (ea.field_g[var2_intLifetime2] != null &&
-              0 != ea.field_g[var2_intLifetime2].type) {
-              ea.field_g[var2_intLifetime2] = ea.field_g[var2_intLifetime2].tickLevelEntity((byte) 29, param1);
-              if (ea.field_g[var2_intLifetime2] != null &&
-                TriangleMesh.isTileIndexedEnemyType(ea.field_g[var2_intLifetime2].type, -1)) {
-                ea.field_g[var2_intLifetime2].updateEnemyAnimationFrame(0);
+          for (var2_intLifetime2 = 0; var2_intLifetime2 < TowerEntityAndLevelState.field_g.length; var2_intLifetime2++) {
+            if (TowerEntityAndLevelState.field_g[var2_intLifetime2] != null &&
+              0 != TowerEntityAndLevelState.field_g[var2_intLifetime2].type) {
+              TowerEntityAndLevelState.field_g[var2_intLifetime2] = TowerEntityAndLevelState.field_g[var2_intLifetime2].tickLevelEntity((byte) 29, param1);
+              if (TowerEntityAndLevelState.field_g[var2_intLifetime2] != null &&
+                TriangleMesh.isTileIndexedEnemyType(TowerEntityAndLevelState.field_g[var2_intLifetime2].type, -1)) {
+                TowerEntityAndLevelState.field_g[var2_intLifetime2].updateEnemyAnimationFrame(0);
               }
             }
           }
@@ -251,7 +251,7 @@ final class IsaacRandom {
             AchievementStateRequest.field_n = 25;
           }
           if (AsyncUrlDownload.field_f == 0) {
-            ec.field_e = false;
+            TourAndOverlayState.field_e = false;
           }
           if (AchievementStateRequest.field_n > 0) {
             AchievementStateRequest.field_n = AchievementStateRequest.field_n - 1;

@@ -59,11 +59,11 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static DefaultTextWidgetRenderer getDefaultTextRenderer(boolean param0) {
-        if (ni.field_d == null) {
-          ni.field_d = new DefaultTextWidgetRenderer(GameApplet.field_f, 20, 0, 0, 0, 11579568, -1, 0, 0, GameApplet.field_f.field_x, -1, 2147483647, true);
+        if (ArchiveLoadRequirement.field_d == null) {
+          ArchiveLoadRequirement.field_d = new DefaultTextWidgetRenderer(GameApplet.field_f, 20, 0, 0, 0, 11579568, -1, 0, 0, GameApplet.field_f.field_x, -1, 2147483647, true);
         }
         if (!param0) {
-          return ni.field_d;
+          return ArchiveLoadRequirement.field_d;
         }
         return (DefaultTextWidgetRenderer) null;
     }

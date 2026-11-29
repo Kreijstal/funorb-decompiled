@@ -135,7 +135,7 @@ final class ProgressDialog extends ResizableModalDialog {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              ProxySocketConnector.e(106) <= 30000L) {
+              ProxySocketConnector.getIncomingPacketIdleMillis(106) <= 30000L) {
               return false;
             }
             GameSocketAndScoreSupport.closeGameSocket(-111);

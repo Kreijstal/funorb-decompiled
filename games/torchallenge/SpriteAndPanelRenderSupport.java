@@ -65,7 +65,7 @@ final class SpriteAndPanelRenderSupport {
         }
         var11 = DebouncedFieldValidator.field_i;
         GzipDecoder.drawNineSlice(var11, var9, var8, (byte) 102, var7, var6);
-        var12 = ph.field_o[var5];
+        var12 = MarkedSliderRenderer.field_o[var5];
         var7Lifetime1 = SingleChildWidgetContainer.field_B[param0][7];
         var6Lifetime1 = SingleChildWidgetContainer.field_B[param0][6];
         var10 = -SingleChildWidgetContainer.field_B[param0][3] + var10 + var7Lifetime1;
@@ -161,31 +161,31 @@ final class SpriteAndPanelRenderSupport {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = param0.length - 2;
-          vl.field_b = var17.readUnsignedShort(false);
-          GameApplet.field_e = new int[vl.field_b];
-          PreviewAndSpriteDecodeState.field_c = new boolean[vl.field_b];
-          MatchingFieldValidator.field_t = new byte[vl.field_b][];
-          NineSliceFrame.field_a = new byte[vl.field_b][];
-          TextLayout.field_e = new int[vl.field_b];
-          MusicPatchPcmStream.field_r = new int[vl.field_b];
-          ImageProducerRasterBuffer.field_t = new int[vl.field_b];
-          var17.position = param0.length - 7 - 8 * vl.field_b;
+          OfflineSessionAndSaveSupport.field_b = var17.readUnsignedShort(false);
+          GameApplet.field_e = new int[OfflineSessionAndSaveSupport.field_b];
+          PreviewAndSpriteDecodeState.field_c = new boolean[OfflineSessionAndSaveSupport.field_b];
+          MatchingFieldValidator.field_t = new byte[OfflineSessionAndSaveSupport.field_b][];
+          NineSliceFrame.field_a = new byte[OfflineSessionAndSaveSupport.field_b][];
+          TextLayout.field_e = new int[OfflineSessionAndSaveSupport.field_b];
+          MusicPatchPcmStream.field_r = new int[OfflineSessionAndSaveSupport.field_b];
+          ImageProducerRasterBuffer.field_t = new int[OfflineSessionAndSaveSupport.field_b];
+          var17.position = param0.length - 7 - 8 * OfflineSessionAndSaveSupport.field_b;
           ij.field_B = var17.readUnsignedShort(false);
           le.field_g = var17.readUnsignedShort(false);
           var3 = 1 + (255 & var17.readUnsignedByte(-94));
-          for (var4 = 0; vl.field_b > var4; var4++) {
+          for (var4 = 0; OfflineSessionAndSaveSupport.field_b > var4; var4++) {
             GameApplet.field_e[var4] = var16.readUnsignedShort(false);
           }
-          for (var4Lifetime1 = param1; var4Lifetime1 < vl.field_b; var4Lifetime1++) {
+          for (var4Lifetime1 = param1; var4Lifetime1 < OfflineSessionAndSaveSupport.field_b; var4Lifetime1++) {
             ImageProducerRasterBuffer.field_t[var4Lifetime1] = var17.readUnsignedShort(false);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < vl.field_b; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < OfflineSessionAndSaveSupport.field_b; var4Lifetime2++) {
             MusicPatchPcmStream.field_r[var4Lifetime2] = var17.readUnsignedShort(false);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < vl.field_b; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < OfflineSessionAndSaveSupport.field_b; var4Lifetime3++) {
             TextLayout.field_e[var4Lifetime3] = var17.readUnsignedShort(false);
           }
-          var17.position = -(var3 * 3) + 3 + (-(8 * vl.field_b) + param0.length - 7);
+          var17.position = -(var3 * 3) + 3 + (-(8 * OfflineSessionAndSaveSupport.field_b) + param0.length - 7);
           WhirlpoolHasher.field_m = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             WhirlpoolHasher.field_m[var4Lifetime4] = var17.readUnsignedMedium(0);
@@ -194,7 +194,7 @@ final class SpriteAndPanelRenderSupport {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; var4Lifetime5 < vl.field_b; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; var4Lifetime5 < OfflineSessionAndSaveSupport.field_b; var4Lifetime5++) {
             var5 = MusicPatchPcmStream.field_r[var4Lifetime5];
             var6 = TextLayout.field_e[var4Lifetime5];
             var7 = var6 * var5;

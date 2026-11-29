@@ -342,9 +342,9 @@ final class MusicPatchPcmStream extends PcmStream {
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           var1_int = 0;
-          for (var2 = param0; var2 < ea.field_g.length; var2++) {
-            if (null != ea.field_g[var2] &&
-              ea.field_g[var2].type == 19) {
+          for (var2 = param0; var2 < TowerEntityAndLevelState.field_g.length; var2++) {
+            if (null != TowerEntityAndLevelState.field_g[var2] &&
+              TowerEntityAndLevelState.field_g[var2].type == 19) {
               var1_int++;
             }
           }

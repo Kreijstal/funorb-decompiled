@@ -148,7 +148,7 @@ final class RankingQuery extends IntrusiveNode {
               param1.readBits(12, param0 + 8311);
               var4[var5] = var6;
             } else {
-              var6_int = param1.readBits(AccountCreationResultPanel.b(var5 - 1, 0), 95);
+              var6_int = param1.readBits(AccountCreationResultPanel.getSignedBitWidth(var5 - 1, 0), 95);
               var4[var5] = var4[var6_int];
             }
           }
@@ -175,7 +175,7 @@ final class RankingQuery extends IntrusiveNode {
         field_j = null;
     }
 
-    final static int a(int param0, int param1, int param2, int param3, byte param4) {
+    final static int getWeightedSquaredDistanceToPlayer(int param0, int param1, int param2, int param3, byte param4) {
         int var5 = -BufferedSocket.field_p.x + param0;
         int var6 = param2 - BufferedSocket.field_p.y;
         if (var5 < 0) {
@@ -206,7 +206,7 @@ final class RankingQuery extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void updateLogoMeshTransform(int param0, boolean param1) {
         int var2;
         int var3;
         int var4;

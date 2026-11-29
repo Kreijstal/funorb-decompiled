@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph implements WidgetRenderer {
+final class MarkedSliderRenderer implements WidgetRenderer {
     private int field_n;
     private int field_c;
     static vk[] field_b;
@@ -81,7 +81,7 @@ final class ph implements WidgetRenderer {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 2) {
-          ph.clearStaticReferences(115);
+          MarkedSliderRenderer.clearStaticReferences(115);
         }
         field_b = null;
         field_h = null;
@@ -91,7 +91,7 @@ final class ph implements WidgetRenderer {
         field_f = null;
     }
 
-    ph(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkedSliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_n = param3;
           this.field_k = param5;

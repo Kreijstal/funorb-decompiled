@@ -71,11 +71,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (!param0) {
-          IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
+          IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), MarkedSliderRenderer.field_d, -6665);
           return this.field_r;
         }
         field_jb = (int[]) null;
-        IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
+        IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), MarkedSliderRenderer.field_d, -6665);
         return this.field_r;
     }
 

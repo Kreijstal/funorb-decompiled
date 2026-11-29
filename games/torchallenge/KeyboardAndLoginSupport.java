@@ -53,7 +53,7 @@ final class KeyboardAndLoginSupport {
             }
             if (var3_int != 0) {
               if (StatefulWidgetStyle.field_y) {
-                param2 = ni.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
+                param2 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{param2}, 0, GameApplet.field_a);
               }
               if (HighscoreQuery.field_C) {
                 param2 = StrongCacheEntry.field_z;

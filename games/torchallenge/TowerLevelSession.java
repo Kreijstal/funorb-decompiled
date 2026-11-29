@@ -34,8 +34,8 @@ final class TowerLevelSession {
         if (DefaultTextWidgetRenderer.field_o != 13 &&
           !cj.field_b) {
           if (!MenuAndAccountSupport.field_b) {
-            var2 = ea.field_e;
-            if (gh.field_x) {
+            var2 = TowerEntityAndLevelState.field_e;
+            if (ReflectionCheckRequest.field_x) {
               var2 = (var2 - 6) * 2 + 1;
             }
             SpriteAndPanelRenderSupport.field_i.rebuildTowerColumnProjection((byte) 119);
@@ -45,10 +45,10 @@ final class TowerLevelSession {
           if (ub.field_i) {
             SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
           }
-          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
           NodeHashTableIterator.field_j = null;
-          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
+          SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
           if (ub.field_i) {
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
           }
@@ -63,7 +63,7 @@ final class TowerLevelSession {
               RegistrationAgreementPane.a(GameApplet.field_o, true);
               RichTextWidget.field_O = false;
             }
-            if (!gh.field_x) {
+            if (!ReflectionCheckRequest.field_x) {
               if (ShortValueRequest.field_l <= 0) {
                 ByteStorage.a(0, 0, (byte) 90, true, 0);
               } else {
@@ -73,7 +73,7 @@ final class TowerLevelSession {
               ByteStorage.a(0, 0, (byte) 55, true, 1);
             }
             if (RichTextLayout.field_g >= 2) {
-              var8 = "FPS:" + oh.field_e;
+              var8 = "FPS:" + WhirlpoolAndBrowserSupport.field_e;
               ArchiveIndex.field_x.drawRightAligned(var8, 636, 80, 0, -1);
               var3 = Runtime.getRuntime().totalMemory();
               var5 = Runtime.getRuntime().freeMemory();
@@ -108,8 +108,8 @@ final class TowerLevelSession {
     final void queueRunScoreSubmission(byte param0) {
         if (ArchiveIndex.field_o > 0 &&
           !PasswordValidator.field_p &&
-          null == kf.field_a) {
-          kf.field_a = IntHashTable.submitHighscore(GameScreen.field_c, IsaacPacketBuffer.field_x, new int[]{ArchiveIndex.field_o}, (byte) 77, 31, LoginAndClientSupport.field_d, HighscoreQuery.field_z, 65504, 3);
+          null == EnemyIndexAndChatSupport.field_a) {
+          EnemyIndexAndChatSupport.field_a = IntHashTable.submitHighscore(GameScreen.field_c, IsaacPacketBuffer.field_x, new int[]{ArchiveIndex.field_o}, (byte) 77, 31, LoginAndClientSupport.field_d, HighscoreQuery.field_z, 65504, 3);
         }
         int var2 = 123 % ((param0 - 34) / 54);
     }
@@ -194,7 +194,7 @@ final class TowerLevelSession {
           AccountInputValue.field_h % 200 == 0 &&
           !(TooltipAndWidgetTheme.field_a <= 0) &&
           !GameKeyHandler.field_b) {
-          fh.field_d = 200;
+          TowerAndBossState.field_d = 200;
           TooltipAndWidgetTheme.field_a = TooltipAndWidgetTheme.field_a - 1;
         }
         if (ResourceArchive.field_b > 0) {
@@ -202,8 +202,8 @@ final class TowerLevelSession {
         }
         FullscreenFocusCanvas.field_c = FullscreenFocusCanvas.field_c + 1;
         SpriteDecodeAndPreviewSupport.field_d = SpriteDecodeAndPreviewSupport.field_d + 1;
-        if (0 < fh.field_d) {
-          fh.field_d = fh.field_d - 1;
+        if (0 < TowerAndBossState.field_d) {
+          TowerAndBossState.field_d = TowerAndBossState.field_d - 1;
         }
         if (CheckboxWidget.field_S % 32 == 0) {
           CheckboxWidget.field_S = 0;
@@ -221,7 +221,7 @@ final class TowerLevelSession {
               this.queueRunScoreSubmission((byte) -39);
             }
             DirectByteStorage.a(true, true, true);
-            rc.c((byte) -82);
+            ContactAndAchievementSupport.evaluateRunAchievements((byte) -82);
             RegistrationAgreementPane.stopAmbientSoundLoops(true);
             LoopingSoundAndInputSupport.stopPositionalSoundLoop(126);
             LoopingSoundAndInputSupport.stopTimedSoundLoop(-121);
@@ -269,8 +269,8 @@ final class TowerLevelSession {
             ModalDialog.field_J == 2) {
             ub.field_j = ub.field_j - 32;
             IsaacPacketBuffer.field_x = IsaacPacketBuffer.field_x + 128;
-            if (!rc.field_u) {
-              rc.field_u = true;
+            if (!ContactAndAchievementSupport.field_u) {
+              ContactAndAchievementSupport.field_u = true;
             }
             PasswordValidator.field_p = true;
           }
@@ -286,7 +286,7 @@ final class TowerLevelSession {
             IntrusiveDequeCursor.field_a = true;
           }
           PasswordValidator.field_p = true;
-          rc.field_u = false;
+          ContactAndAchievementSupport.field_u = false;
         }
         if (this.field_f &&
           IntrusiveDequeCursor.field_c[19] &&
@@ -347,7 +347,7 @@ final class TowerLevelSession {
           }
         }
         if (this.field_f &&
-          rc.field_u &&
+          ContactAndAchievementSupport.field_u &&
           IntrusiveDequeCursor.field_a) {
           IntrusiveDequeCursor.field_a = false;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 256;
@@ -355,7 +355,7 @@ final class TowerLevelSession {
           AmbientSoundController.field_b = true;
           PasswordValidator.field_p = true;
           SavedGameLoadRequest.field_n = true;
-          rc.field_u = false;
+          ContactAndAchievementSupport.field_u = false;
         }
         if (IntrusiveDequeCursor.field_c[99]) {
           BufferedSocket.field_p.field_n = true;
@@ -377,14 +377,14 @@ final class TowerLevelSession {
         }
         if (SavedGameLoadRequest.field_n &&
           AmbientSoundController.field_b) {
-          if (gh.field_x) {
+          if (ReflectionCheckRequest.field_x) {
             TowerEntityRenderState.field_f = true;
           } else {
             AmbientSoundController.field_b = false;
             SavedGameLoadRequest.field_n = false;
           }
           DirectByteStorage.a(false, true, true);
-          rc.c((byte) -82);
+          ContactAndAchievementSupport.evaluateRunAchievements((byte) -82);
           RegistrationAgreementPane.stopAmbientSoundLoops(true);
           LoopingSoundAndInputSupport.stopPositionalSoundLoop(126);
           LoopingSoundAndInputSupport.stopTimedSoundLoop(121);
@@ -432,8 +432,8 @@ final class TowerLevelSession {
           else {
             this.field_g = false;
           }
-          if (!gh.field_x) {
-            WhirlpoolHasher.field_n = PacketBuffer.field_r[ea.field_e];
+          if (!ReflectionCheckRequest.field_x) {
+            WhirlpoolHasher.field_n = PacketBuffer.field_r[TowerEntityAndLevelState.field_e];
             var3 = SpriteAndPanelRenderSupport.field_i.field_a * 64;
             var4 = var3 - BufferedSocket.field_p.field_z;
             if (WhirlpoolHasher.field_n > var4 &&
@@ -451,18 +451,18 @@ final class TowerLevelSession {
         stackIn_182_1 = (DebouncedFieldValidator.field_b) || (ij.field_z);
         hf.updateTooltipTransitionWithIntGuard(stackIn_180_0, stackIn_182_1, InteractiveWidget.field_I, GameProgressAndPlayerNameSupport.field_c, FieldValidationStatus.field_d, true);
         this.tickAchievementNotifications((byte) -71);
-        rc.c((byte) -82);
-        if (gh.field_x &&
+        ContactAndAchievementSupport.evaluateRunAchievements((byte) -82);
+        if (ReflectionCheckRequest.field_x &&
           TowerEntityRenderState.field_f) {
           TowerEntityRenderState.field_f = false;
           DirectByteStorage.a(false, true, true);
-          rc.c((byte) -82);
+          ContactAndAchievementSupport.evaluateRunAchievements((byte) -82);
           if (var2 != 0 &&
             !GameClientBase.isOfflineMode(-95)) {
             this.queueRunScoreSubmission((byte) 110);
           } else {
             if (!GameClientBase.isOfflineMode(-89) &&
-              ea.field_e == 8) {
+              TowerEntityAndLevelState.field_e == 8) {
               this.queueRunScoreSubmission((byte) -62);
             }
           }
@@ -564,7 +564,7 @@ final class TowerLevelSession {
           ViewportSizingController.field_b = 0;
           DualLinkNodeHashTable.field_f = 80;
           vc.field_e = true;
-          fh.field_b = 1;
+          TowerAndBossState.field_b = 1;
         }
         ViewportSizingController.field_b = ViewportSizingController.field_b + 1;
         EmailLoginCredentials.field_d = ViewportSizingController.field_b;
@@ -572,7 +572,7 @@ final class TowerLevelSession {
           PcmOutputWorker.activeScreenId = 10;
           DefaultTextWidgetRenderer.field_o = 10;
           EmailLoginCredentials.field_d = EmailLoginCredentials.field_d - (DualLinkNodeHashTable.field_f >> 1);
-          fh.field_b = -1;
+          TowerAndBossState.field_b = -1;
         }
         if (param0 != 335) {
           return;
@@ -583,7 +583,7 @@ final class TowerLevelSession {
           EmailLoginCredentials.field_d = 0;
           vc.field_e = false;
           DualLinkNodeHashTable.field_f = 0;
-          fh.field_b = 0;
+          TowerAndBossState.field_b = 0;
           return;
         }
     }
@@ -626,9 +626,9 @@ final class TowerLevelSession {
         MusicPatchEnvelope.field_d = 1;
         this.field_i = param0;
         IsaacPacketBuffer.field_x = 32;
-        gh.field_x = false;
+        ReflectionCheckRequest.field_x = false;
         GzipDecoder.field_d = 0;
-        ea.field_e = this.field_i;
+        TowerEntityAndLevelState.field_e = this.field_i;
         SocketConnector.field_k = 3;
         var4 = 5;
         for (var5 = 0; var5 < 6; var5++) {
@@ -638,18 +638,18 @@ final class TowerLevelSession {
             }
           }
         }
-        var5Lifetime1 = ea.field_e;
-        var6Lifetime1 = ea.field_e * 4 + 32;
-        if (gh.field_x) {
+        var5Lifetime1 = TowerEntityAndLevelState.field_e;
+        var6Lifetime1 = TowerEntityAndLevelState.field_e * 4 + 32;
+        if (ReflectionCheckRequest.field_x) {
           var6Lifetime1 = 32;
-          var5Lifetime1 = -1 + (ea.field_e - 5 << 1);
+          var5Lifetime1 = -1 + (TowerEntityAndLevelState.field_e - 5 << 1);
         }
         SpriteAndPanelRenderSupport.field_i = new TowerSceneRenderer(var6Lifetime1, var5Lifetime1);
         if (IntHashTable.field_a == null) {
           WeightedCacheEntry.initializeAbsoluteSineTable((byte) -79);
         }
         if (null == CrossfadingMidiPcmStream.field_m) {
-          PacketBuffer.c(-7668);
+          PacketBuffer.initializeFixedPointCosineTable(-7668);
         }
         if (null == IsaacPacketBuffer.field_z) {
           StandardContentDialog.m(104);
@@ -660,9 +660,9 @@ final class TowerLevelSession {
         AudioVolumeControls.field_a = this;
         vk.field_i = null;
         ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
-        if (WeightedLruCache.field_c[ea.field_e] != null &&
+        if (WeightedLruCache.field_c[TowerEntityAndLevelState.field_e] != null &&
           !ClientTimingAndPlayback.field_a) {
-          LevelDecoder.a(false, WeightedLruCache.field_c[ea.field_e], 24233, true);
+          LevelDecoder.a(false, WeightedLruCache.field_c[TowerEntityAndLevelState.field_e], 24233, true);
         }
         if (BufferedSocket.field_p != null) {
           DualLinkNodeHashTable.field_g = -32 + 64 * BufferedSocket.field_p.y + BufferedSocket.field_p.field_u * 64 / 256 - 240;

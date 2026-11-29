@@ -97,9 +97,9 @@ final class TowerProjectionAndSpriteState {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        lc var4_ref_lc = null;
+        DelayedGamePacket var4_ref_lc = null;
         int var4 = 0;
-        lc var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
@@ -112,7 +112,7 @@ final class TowerProjectionAndSpriteState {
           var2_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           if (IntrusiveDeque.field_b != 0 &&
             StandardContentDialog.field_tb < 0) {
-            var4_ref_lc = (lc) (SpriteAndPanelRenderSupport.field_a.first((byte) -5));
+            var4_ref_lc = (DelayedGamePacket) (SpriteAndPanelRenderSupport.field_a.first((byte) -5));
             if (var4_ref_lc != null &&
               var2_long > var4_ref_lc.field_l) {
               var4_ref_lc.unlink(true);
@@ -156,7 +156,7 @@ final class TowerProjectionAndSpriteState {
                 var4 = 0;
               }
             }
-            var5 = new lc((long)var4 + var2_long, StandardContentDialog.field_tb, new byte[PcmOutputWorker.field_i]);
+            var5 = new DelayedGamePacket((long)var4 + var2_long, StandardContentDialog.field_tb, new byte[PcmOutputWorker.field_i]);
             for (var6 = 0; var6 < PcmOutputWorker.field_i; var6++) {
               var5.field_q[var6] = ClientTimingAndPacketState.field_b.payload[var6];
             }

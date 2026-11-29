@@ -304,7 +304,7 @@ final class BufferedCacheFile {
         this.field_q = param0;
     }
 
-    final static int a(byte param0, int[] param1) {
+    final static int countSealBits(byte param0, int[] param1) {
         int var4 = 0;
         int var6 = 0;
         int var2_int = 0;

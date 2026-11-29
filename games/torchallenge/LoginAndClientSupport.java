@@ -10,7 +10,7 @@ final class LoginAndClientSupport {
 
     final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, byte param1, PacketBuffer param2, java.math.BigInteger param3, PacketBuffer param4) {
         try {
-          lc.a(0, param4, 0, param2.payload, param2.position, param3, param0);
+          DelayedGamePacket.writeHybridEncryptedPayload(0, param4, 0, param2.payload, param2.position, param3, param0);
           if (param1 != -105) {
             MusicTrack var6 = (MusicTrack) null;
             LoginAndClientSupport.transitionToMusicTrack(true, 15, (MusicTrack) null, true, -63);

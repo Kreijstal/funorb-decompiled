@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni {
+final class ArchiveLoadRequirement {
     String field_e;
     int field_c;
     String field_j;
@@ -350,11 +350,11 @@ final class ni {
         field_h = null;
         field_d = null;
         if (!param0) {
-          ni.clearStaticReferences(true);
+          ArchiveLoadRequirement.clearStaticReferences(true);
         }
     }
 
-    private ni() throws Throwable {
+    private ArchiveLoadRequirement() throws Throwable {
         throw new Error();
     }
 

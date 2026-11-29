@@ -117,7 +117,7 @@ final class pl {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void clearSessionAndReloadApplet(byte param0, java.applet.Applet param1) {
         try {
           IsaacPacketBuffer.writeAppletSessionCookie("", 8, param1);
           StripedProgressWidget.reloadAppletPage((byte) -126, param1);

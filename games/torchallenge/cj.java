@@ -27,7 +27,7 @@ final class cj {
             field_g = 35;
           }
           var4 = -1L;
-          oh.writeBrowserCookie(var4, var3, param1, var2, 0);
+          WhirlpoolAndBrowserSupport.writeBrowserCookie(var4, var3, param1, var2, 0);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "cj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -118,7 +118,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_z == 1) {
             if (this.field_q instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_q);
-              var6 = var7.findTextOffsetAtScreenPosition(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, (UiComponent) (this), (byte) -41, param3, param1);
+              var6 = var7.findTextOffsetAtScreenPosition(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, (UiComponent) (this), (byte) -41, param3, param1);
               if (var6 != -1) {
                 if (this.field_Y &&
                   var6 < this.field_S &&
@@ -269,7 +269,7 @@ class EditableTextField extends InteractiveWidget {
         if (!ResourceArchive.field_q) {
           throw new IllegalStateException();
         }
-        fh.field_g = true;
+        TowerAndBossState.field_g = true;
         BufferedSocket.a(true, (byte) -73);
         if (param0 > -51) {
           EditableTextField.createMouseWheelInput((byte) -1);
@@ -564,7 +564,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3, param4, param5, param6) &&
             this.field_q instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_q)).findTextOffsetAtScreenPosition(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, (UiComponent) (this), (byte) 72, param3, param4);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_q)).findTextOffsetAtScreenPosition(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, (UiComponent) (this), (byte) 72, param3, param4);
             if (var8_int != -1) {
               stackIn_5_1 = var8_int;
             } else {

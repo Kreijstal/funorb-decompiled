@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ck {
+final class PacketDiagnostics {
     static int[] field_c;
     static int[] field_a;
     static boolean field_b;
@@ -9,14 +9,14 @@ final class ck {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 255) {
-          ck.clearStaticReferences(97);
+          PacketDiagnostics.clearStaticReferences(97);
           field_c = null;
           return;
         }
         field_c = null;
     }
 
-    final static String a(int param0) {
+    final static String formatIncomingPacketDiagnostics(int param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -31,7 +31,7 @@ final class ck {
         var1 = var6;
         if (PcmOutputWorker.field_i <= 0) {
           if (param0 != -13299) {
-            ck.a(-82);
+            PacketDiagnostics.formatIncomingPacketDiagnostics(-82);
           }
           return var1;
         }
@@ -58,7 +58,7 @@ final class ck {
         if (param0 == -13299) {
           return var1Lifetime1;
         }
-        ck.a(-82);
+        PacketDiagnostics.formatIncomingPacketDiagnostics(-82);
         return var1Lifetime1;
     }
 

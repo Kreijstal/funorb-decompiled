@@ -108,7 +108,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_K[var6_int];
             if (var7 != -1) {
-              fk.a(!param4, this.field_K[var6_int]);
+              fk.setPendingAccountDialogAction(!param4, this.field_K[var6_int]);
             } else {
               this.field_J.closeDialog(77);
             }

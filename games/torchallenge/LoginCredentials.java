@@ -63,14 +63,14 @@ abstract class LoginCredentials {
         AsyncUrlDownload.field_c[1] = new String[]{SavedGameLoadRequest.field_i};
         AsyncUrlDownload.field_c[11] = new String[]{ResourceArchive.field_d};
         AsyncUrlDownload.field_c[17] = new String[]{ik.field_e};
-        AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, rc.field_q};
-        AsyncUrlDownload.field_c[31] = new String[]{gh.field_i, ShortValueRequest.field_n};
+        AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, ContactAndAchievementSupport.field_q};
+        AsyncUrlDownload.field_c[31] = new String[]{ReflectionCheckRequest.field_i, ShortValueRequest.field_n};
         AsyncUrlDownload.field_c[18] = new String[]{ClientClockAndInterfaceSupport.field_a};
         AsyncUrlDownload.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
         AsyncUrlDownload.field_c[36] = new String[]{MenuAndAccountSupport.field_a};
-        AsyncUrlDownload.field_c[29] = new String[]{me.field_a[1]};
-        AsyncUrlDownload.field_c[30] = new String[]{me.field_a[2]};
-        AsyncUrlDownload.field_c[28] = new String[]{me.field_a[0]};
+        AsyncUrlDownload.field_c[29] = new String[]{LinkTextRenderer.field_a[1]};
+        AsyncUrlDownload.field_c[30] = new String[]{LinkTextRenderer.field_a[2]};
+        AsyncUrlDownload.field_c[28] = new String[]{LinkTextRenderer.field_a[0]};
         AsyncUrlDownload.field_c[10] = new String[]{MidiNoteMask.field_j[2]};
         AsyncUrlDownload.field_c[9] = new String[]{MidiNoteMask.field_j[1]};
         AsyncUrlDownload.field_c[8] = new String[]{MidiNoteMask.field_j[0]};
@@ -86,7 +86,7 @@ abstract class LoginCredentials {
 
     final static String getQueuedAccountPagePath(int param0) {
         int var1 = -94 / ((46 - param0) / 33);
-        return kg.field_P;
+        return WidgetStyleProperties.field_P;
     }
 
     final static void advanceStartupIntroTick(int param0) {

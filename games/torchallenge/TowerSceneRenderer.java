@@ -73,7 +73,7 @@ final class TowerSceneRenderer {
         if (param0 != 1) {
           return -37;
         }
-        if (kf.field_b == 0) {
+        if (EnemyIndexAndChatSupport.field_b == 0) {
           if (!IntrusiveDeque.field_a.ensureIndexLoaded(param0 - 7958)) {
             return 20;
           }
@@ -340,7 +340,7 @@ final class TowerSceneRenderer {
                         if (param4 == 3 &&
                           param2) {
                           ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                          AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
+                          AlphaWidgetContainer.drawTowerPassageMarkers(var21, 5446, var12Lifetime1, var19, var20);
                         }
                       } else {
                         if (-16 > var18) {
@@ -372,14 +372,14 @@ final class TowerSceneRenderer {
                         if (param4 == 3 &&
                           param2) {
                           ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                          AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
+                          AlphaWidgetContainer.drawTowerPassageMarkers(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                         }
                         if (6 == param4 &&
                           param0) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                          var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
+                          var17 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
-                          var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
+                          var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 6 &&
@@ -392,7 +392,7 @@ final class TowerSceneRenderer {
                         if (param4 == 2 &&
                           param0) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                          var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
+                          var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (6 == param4) {
@@ -432,7 +432,7 @@ final class TowerSceneRenderer {
                       if (param4 == 3 &&
                         param2) {
                         ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                        AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
+                        AlphaWidgetContainer.drawTowerPassageMarkers(var21, 5446, var12Lifetime1, var19, var20);
                       }
                       while (true) {
                         var21++;
@@ -477,14 +477,14 @@ final class TowerSceneRenderer {
                         if (param4 == 3 &&
                           param2) {
                           ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                          AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
+                          AlphaWidgetContainer.drawTowerPassageMarkers(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                         }
                         if (6 == param4 &&
                           param0) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                          var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
+                          var17 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
-                          var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
+                          var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (param4 == 6 &&
@@ -497,7 +497,7 @@ final class TowerSceneRenderer {
                         if (param4 == 2 &&
                           param0) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                          var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
+                          var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
                           SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                         }
                         if (6 != param4) {
@@ -568,14 +568,14 @@ final class TowerSceneRenderer {
                     if (param4 == 3 &&
                       param2) {
                       ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                      AlphaWidgetContainer.b(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
+                      AlphaWidgetContainer.drawTowerPassageMarkers(var21, param1 ^ 5460, var12Lifetime1, var19, var20);
                     }
                     if (6 == param4 &&
                       param0) {
                       SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                      var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
+                      var17 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 0, 101, var20);
                       SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
-                      var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
+                      var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 1, 115, var20);
                       SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                     }
                     if (param4 == 6 &&
@@ -588,7 +588,7 @@ final class TowerSceneRenderer {
                     if (param4 == 2 &&
                       param0) {
                       SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                      var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
+                      var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21], param5, 2, 113, var20);
                       SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                     }
                     if (6 == param4) {
@@ -640,7 +640,7 @@ final class TowerSceneRenderer {
                         continue;
                       }
                       ValidationStatusIcon.drawTowerStripDoorways(var21, var12Lifetime1, var20, var19, param1 + 46);
-                      AlphaWidgetContainer.b(var21, 5446, var12Lifetime1, var19, var20);
+                      AlphaWidgetContainer.drawTowerPassageMarkers(var21, 5446, var12Lifetime1, var19, var20);
                     }
                   }
                 }
@@ -653,7 +653,7 @@ final class TowerSceneRenderer {
                       if (param4 == 3 &&
                         param2) {
                         ValidationStatusIcon.drawTowerStripDoorways(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
-                        AlphaWidgetContainer.b(var21Lifetime1, 5446, var12Lifetime1, var19, var20Lifetime2);
+                        AlphaWidgetContainer.drawTowerPassageMarkers(var21Lifetime1, 5446, var12Lifetime1, var19, var20Lifetime2);
                       }
                     } else {
                       if (-16 > var18) {
@@ -685,14 +685,14 @@ final class TowerSceneRenderer {
                       if (param4 == 3 &&
                         param2) {
                         ValidationStatusIcon.drawTowerStripDoorways(var21Lifetime1, var12Lifetime1, var20Lifetime2, var19, param1 + 46);
-                        AlphaWidgetContainer.b(var21Lifetime1, param1 ^ 5460, var12Lifetime1, var19, var20Lifetime2);
+                        AlphaWidgetContainer.drawTowerPassageMarkers(var21Lifetime1, param1 ^ 5460, var12Lifetime1, var19, var20Lifetime2);
                       }
                       if (6 == param4 &&
                         param0) {
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                        var17 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 0, 101, var20Lifetime2);
+                        var17 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 0, 101, var20Lifetime2);
                         SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
-                        var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 1, 115, var20Lifetime2);
+                        var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 1, 115, var20Lifetime2);
                         SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       }
                       if (param4 == 6 &&
@@ -705,7 +705,7 @@ final class TowerSceneRenderer {
                       if (param4 == 2 &&
                         param0) {
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
-                        var16 = AlphaWidgetContainer.a(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 2, 113, var20Lifetime2);
+                        var16 = AlphaWidgetContainer.drawVisibleEntitiesInTile(param6, ArchiveNetworkClient.field_a[var19][var21Lifetime1], param5, 2, 113, var20Lifetime2);
                         SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
                       }
                       if (6 == param4) {
@@ -759,15 +759,15 @@ final class TowerSceneRenderer {
             StandardContentDialog.field_qb.storedWidth = StandardContentDialog.field_qb.fullWidth;
             StandardContentDialog.field_qb.fullHeight = SoftwareRasterizer.height;
             StandardContentDialog.field_qb.storedHeight = StandardContentDialog.field_qb.fullHeight;
-            mb.field_c.fullWidth = SoftwareRasterizer.width;
+            HealthIconAndSpriteBuffers.field_c.fullWidth = SoftwareRasterizer.width;
             StandardContentDialog.field_qb.pixels = SoftwareRasterizer.pixels;
-            mb.field_c.fullHeight = SoftwareRasterizer.height;
-            mb.field_c.storedWidth = mb.field_c.fullWidth;
-            mb.field_c.pixels = SoftwareRasterizer.pixels;
-            mb.field_c.storedHeight = mb.field_c.fullHeight;
+            HealthIconAndSpriteBuffers.field_c.fullHeight = SoftwareRasterizer.height;
+            HealthIconAndSpriteBuffers.field_c.storedWidth = HealthIconAndSpriteBuffers.field_c.fullWidth;
+            HealthIconAndSpriteBuffers.field_c.pixels = SoftwareRasterizer.pixels;
+            HealthIconAndSpriteBuffers.field_c.storedHeight = HealthIconAndSpriteBuffers.field_c.fullHeight;
             SoftwareRasterizer.fillRectangle(0, var19Lifetime1 + 16, 640, 480 - (16 + var19Lifetime1), 1);
             for (var20Lifetime1 = 0; var18Lifetime1 > var20Lifetime1; var20Lifetime1++) {
-              Sprite.copyRegion(StandardContentDialog.field_qb, mb.field_c, 0, var19Lifetime1, 0, var19Lifetime1 + 16, 640, 16);
+              Sprite.copyRegion(StandardContentDialog.field_qb, HealthIconAndSpriteBuffers.field_c, 0, var19Lifetime1, 0, var19Lifetime1 + 16, 640, 16);
               var19Lifetime1 += 16;
             }
             return;
@@ -835,8 +835,8 @@ final class TowerSceneRenderer {
         int var12Lifetime1Lifetime1;
         var14 = TorChallenge.field_F ? 1 : 0;
         var2 = 0;
-        var9 = ea.field_e;
-        if (gh.field_x) {
+        var9 = TowerEntityAndLevelState.field_e;
+        if (ReflectionCheckRequest.field_x) {
           var9 = -1 + (-6 + (var9 + 1) << 1);
         }
         var13 = 0;
@@ -954,8 +954,8 @@ final class TowerSceneRenderer {
         }
         for (var3Lifetime1 = 0; 1 >= var3Lifetime1; var3Lifetime1++) {
           for (var4Lifetime1 = 0; 32 > var4Lifetime1; var4Lifetime1++) {
-            fh.field_a[var3Lifetime1][var4Lifetime1] = new Sprite(var4Lifetime1 + 1, TowerWallArtwork.field_a[var3Lifetime1].fullHeight);
-            fh.field_a[var3Lifetime1][var4Lifetime1].bindAsRenderTarget();
+            TowerAndBossState.field_a[var3Lifetime1][var4Lifetime1] = new Sprite(var4Lifetime1 + 1, TowerWallArtwork.field_a[var3Lifetime1].fullHeight);
+            TowerAndBossState.field_a[var3Lifetime1][var4Lifetime1].bindAsRenderTarget();
             SpriteRasterEffects.drawHorizontallyDownsampledSprite(TowerWallArtwork.field_a[param1 * 2 + var3Lifetime1], 0, 0, 1 + var4Lifetime1, 0);
           }
         }

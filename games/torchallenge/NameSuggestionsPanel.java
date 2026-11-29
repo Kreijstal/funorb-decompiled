@@ -19,7 +19,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        me var4 = null;
+        LinkTextRenderer var4 = null;
         int var6 = 0;
         String var7 = null;
         var6 = TorChallenge.field_F ? 1 : 0;
@@ -30,9 +30,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param1.length;
             this.field_M = new String[var3_int];
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_M[var4_int] = FrameTimer.a(TorChallenge.bitwiseXor(param0, 6625), (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
+              this.field_M[var4_int] = FrameTimer.formatCanonicalDisplayName(TorChallenge.bitwiseXor(param0, 6625), (CharSequence) ((Object) param1[var4_int])).replace(' ', ' ');
             }
-            var4 = new me(RasterBuffer.field_g, 0, 1);
+            var4 = new LinkTextRenderer(RasterBuffer.field_g, 0, 1);
             this.field_L = new InteractiveWidget[var3_int + 1];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_L[var5] = new InteractiveWidget(this.field_M[var5], (WidgetEventListener) (this));

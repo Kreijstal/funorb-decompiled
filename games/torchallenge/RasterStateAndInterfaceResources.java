@@ -53,7 +53,7 @@ final class RasterStateAndInterfaceResources {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (ea.isAsciiLetterOrDigit(param1, -124)) {
+          if (TowerEntityAndLevelState.isAsciiLetterOrDigit(param1, -124)) {
             return true;
           }
           var6 = SavedGameLoadRequest.field_r;

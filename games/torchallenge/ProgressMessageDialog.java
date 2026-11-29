@@ -101,7 +101,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             GameSocketAndScoreSupport.openAppletRelativePage("tochangedisplayname.ws", AppletAndFullscreenState.getActiveApplet(12476), (byte) 43);
             return;
           }
-          fk.a(true, 3);
+          fk.setPendingAccountDialogAction(true, 3);
           this.closeDialog(77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -156,7 +156,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (param2 == 5) {
             var6.addActionButton(11, 2083, KeyboardAndLoginSupport.field_c);
-            var6.addActionButton(17, 2083, ph.field_f);
+            var6.addActionButton(17, 2083, MarkedSliderRenderer.field_f);
           } else {
             if (param2 != 256) {
               stackIn_14_0 = var6;

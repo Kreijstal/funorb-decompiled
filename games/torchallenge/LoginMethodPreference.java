@@ -108,12 +108,12 @@ final class LoginMethodPreference {
           Object var11 = null;
           ObjectInputStream var12 = null;
           int var13 = 0;
-          gh var14 = null;
+          ReflectionCheckRequest var14 = null;
           Object var16 = null;
           Object var17 = null;
           Object var18 = null;
           java.lang.reflect.Field var18_ref = null;
-          gh var19 = null;
+          ReflectionCheckRequest var19 = null;
           java.lang.reflect.Field var20 = null;
           Object var21 = null;
           Object var23 = null;
@@ -130,7 +130,7 @@ final class LoginMethodPreference {
           var23 = null;
           var13 = TorChallenge.field_F ? 1 : 0;
           try {
-            var14 = (gh) (pf.field_d.first((byte) -79));
+            var14 = (ReflectionCheckRequest) (pf.field_d.first((byte) -79));
             var19 = var14;
             if (var19 == null) {
               return;
@@ -289,7 +289,7 @@ final class LoginMethodPreference {
 
     final void rememberLoginMethod(java.applet.Applet param0, boolean param1) {
         try {
-          oh.writeBrowserCookie(31536000L, this.field_e, param0, "jagex-last-login-method", 0);
+          WhirlpoolAndBrowserSupport.writeBrowserCookie(31536000L, this.field_e, param0, "jagex-last-login-method", 0);
           if (param1) {
             field_f = 78;
           }

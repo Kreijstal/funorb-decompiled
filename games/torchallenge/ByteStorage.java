@@ -179,7 +179,7 @@ abstract class ByteStorage {
         int var22Lifetime2Lifetime1;
         var28 = TorChallenge.field_F ? 1 : 0;
         try {
-          var5_int = gh.field_x ? 1 : 0;
+          var5_int = ReflectionCheckRequest.field_x ? 1 : 0;
           var6 = DefaultTextWidgetRenderer.field_o;
           var7 = PcmOutputWorker.activeScreenId;
           if (var5_int != 0) {
@@ -231,8 +231,8 @@ abstract class ByteStorage {
             param4 == 2)) {
             for (var20 = 0; var20 < 5; var20++) {
               if (0 < (1 << var20 & vi.field_a)) {
-                var19 = ea.field_g[mh.field_d[var20]];
-                if (!ProgressMessageDialog.field_pb[-(ea.field_e * 5) + var19.variant] &&
+                var19 = TowerEntityAndLevelState.field_g[mh.field_d[var20]];
+                if (!ProgressMessageDialog.field_pb[-(TowerEntityAndLevelState.field_e * 5) + var19.variant] &&
                   var15 == 0) {
                   var17 = var19.field_D;
                   var16 = var20;
@@ -311,16 +311,16 @@ abstract class ByteStorage {
               if (FullscreenFocusCanvas.field_b.length > var24) {
                 if (0 < var23 &&
                   var24 >= MenuAndAccountSupport.field_d) {
-                  mb.field_d[0].drawBlendedTowardColor(var10Lifetime1 + param0, param1 + var11Lifetime1, var23, 16777215);
+                  HealthIconAndSpriteBuffers.field_d[0].drawBlendedTowardColor(var10Lifetime1 + param0, param1 + var11Lifetime1, var23, 16777215);
                 } else {
-                  mb.field_d[0].drawTransparent(var10Lifetime1 + param0, var11Lifetime1 + param1);
+                  HealthIconAndSpriteBuffers.field_d[0].drawTransparent(var10Lifetime1 + param0, var11Lifetime1 + param1);
                 }
                 stackIn_82_0 = FullscreenFocusCanvas.field_b[var24];
                 stackIn_82_1 = var11Lifetime1 + param1;
-                stackIn_82_2 = mb.field_d[0].fullHeight;
+                stackIn_82_2 = HealthIconAndSpriteBuffers.field_d[0].fullHeight;
                 stackIn_82_3 = 4;
                 stackIn_83_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                AchievementSubmission.drawRadialGlowParticles(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, mb.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
+                AchievementSubmission.drawRadialGlowParticles(stackIn_82_0, stackIn_82_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, 4, -1012815519, HealthIconAndSpriteBuffers.field_d[0].fullWidth, param0 + var10Lifetime1, 2);
                 var10Lifetime1 = var10Lifetime1 + (1 + var12Lifetime1);
                 continue;
               }
@@ -328,37 +328,37 @@ abstract class ByteStorage {
             }
             for (var24Lifetime2 = var20Lifetime2Lifetime1; var21Lifetime3 > var24Lifetime2; var24Lifetime2++) {
               if (FullscreenFocusCanvas.field_b.length > var24Lifetime2) {
-                mb.field_d[2].drawTransparent(param0 + var10Lifetime1, param1 + var11Lifetime1);
+                HealthIconAndSpriteBuffers.field_d[2].drawTransparent(param0 + var10Lifetime1, param1 + var11Lifetime1);
                 var10Lifetime1 = var10Lifetime1 + (1 + var12Lifetime1);
                 continue;
               }
               break;
             }
             var24Lifetime3 = 5 - var22Lifetime3 % 5;
-            var13Lifetime4 = mb.field_d[0].fullHeight;
-            var12Lifetime1Lifetime1 = mb.field_d[0].fullWidth;
+            var13Lifetime4 = HealthIconAndSpriteBuffers.field_d[0].fullHeight;
+            var12Lifetime1Lifetime1 = HealthIconAndSpriteBuffers.field_d[0].fullWidth;
             if (var22Lifetime3 % 5 > 0) {
-              mb.field_d[0].drawDownscaledAreaAveraged(-var12Lifetime1Lifetime1 + (-10 + GameSocketAndScoreSupport.field_b[2] + (GameSocketAndScoreSupport.field_b[0] - (-param0 - var24Lifetime3))), var24Lifetime3 + (var11Lifetime1 + param1), -(2 * var24Lifetime3) + var12Lifetime1Lifetime1, -(var24Lifetime3 * 2) + var13Lifetime4);
+              HealthIconAndSpriteBuffers.field_d[0].drawDownscaledAreaAveraged(-var12Lifetime1Lifetime1 + (-10 + GameSocketAndScoreSupport.field_b[2] + (GameSocketAndScoreSupport.field_b[0] - (-param0 - var24Lifetime3))), var24Lifetime3 + (var11Lifetime1 + param1), -(2 * var24Lifetime3) + var12Lifetime1Lifetime1, -(var24Lifetime3 * 2) + var13Lifetime4);
             }
           }
           if (param4 == 2 &&
             ShortValueRequest.field_l > 0) {
-            var11Lifetime2 = IsaacRandom.field_i[1] + 4 - (ec.field_a[1].fullWidth >> 2);
+            var11Lifetime2 = IsaacRandom.field_i[1] + 4 - (TourAndOverlayState.field_a[1].fullWidth >> 2);
             var12Lifetime2 = IsaacRandom.field_i[2];
-            var10Lifetime2 = -(ec.field_a[1].fullWidth >> 2) + IsaacRandom.field_i[0] + 1;
+            var10Lifetime2 = -(TourAndOverlayState.field_a[1].fullWidth >> 2) + IsaacRandom.field_i[0] + 1;
             for (var20Lifetime3 = 0; 10 > var20Lifetime3; var20Lifetime3++) {
               if (NetworkArchiveRequest.field_B <= var20Lifetime3) {
-                ec.field_a[2].drawTransparent(var10Lifetime2, var11Lifetime2);
+                TourAndOverlayState.field_a[2].drawTransparent(var10Lifetime2, var11Lifetime2);
               } else {
-                ec.field_a[1].drawTransparent(var10Lifetime2, var11Lifetime2);
+                TourAndOverlayState.field_a[1].drawTransparent(var10Lifetime2, var11Lifetime2);
                 stackIn_101_0 = TowerProjectionAndSpriteState.field_f[var20Lifetime3];
-                stackIn_101_1 = (ec.field_a[1].fullWidth >> 2) + var11Lifetime2;
-                stackIn_101_2 = ec.field_a[1].fullHeight >> 1;
+                stackIn_101_1 = (TourAndOverlayState.field_a[1].fullWidth >> 2) + var11Lifetime2;
+                stackIn_101_2 = TourAndOverlayState.field_a[1].fullHeight >> 1;
                 stackIn_101_3 = 4;
                 stackIn_102_4 = (0 == SpriteDecodeAndPreviewSupport.field_d % 8);
-                AchievementSubmission.drawRadialGlowParticles(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, ec.field_a[1].fullWidth >> 1, var10Lifetime2 + (ec.field_a[1].fullWidth >> 2), 2);
+                AchievementSubmission.drawRadialGlowParticles(stackIn_101_0, stackIn_101_1, stackIn_101_2, stackIn_101_3, stackIn_102_4, 4, -1012815519, TourAndOverlayState.field_a[1].fullWidth >> 1, var10Lifetime2 + (TourAndOverlayState.field_a[1].fullWidth >> 2), 2);
               }
-              var10Lifetime2 = var10Lifetime2 + (ec.field_a[1].storedWidth + 1);
+              var10Lifetime2 = var10Lifetime2 + (TourAndOverlayState.field_a[1].storedWidth + 1);
             }
           }
           if (1 == param4) {
@@ -366,12 +366,12 @@ abstract class ByteStorage {
             var20Lifetime4 = 8;
             var10Lifetime3 = ArchiveSourceManager.field_a[0] + 7;
             if (null != cj.field_f) {
-              MenuSelectionInput.field_h[fh.field_e].drawTransparent(var10Lifetime3, var11Lifetime3);
+              MenuSelectionInput.field_h[TowerAndBossState.field_e].drawTransparent(var10Lifetime3, var11Lifetime3);
             }
-            var11Lifetime3Lifetime1 = ArchiveSourceManager.field_a[1] + (ArchiveSourceManager.field_a[3] - mb.field_d[1].fullHeight >> 1);
-            var10Lifetime3Lifetime1 = ArchiveSourceManager.field_a[0] - (-10 - MenuSelectionInput.field_h[fh.field_e].fullWidth);
+            var11Lifetime3Lifetime1 = ArchiveSourceManager.field_a[1] + (ArchiveSourceManager.field_a[3] - HealthIconAndSpriteBuffers.field_d[1].fullHeight >> 1);
+            var10Lifetime3Lifetime1 = ArchiveSourceManager.field_a[0] - (-10 - MenuSelectionInput.field_h[TowerAndBossState.field_e].fullWidth);
             var13Lifetime1 = ArchiveSourceManager.field_a[3];
-            var12Lifetime3 = -MenuSelectionInput.field_h[fh.field_e].fullWidth + (ArchiveSourceManager.field_a[2] - 20 - var20Lifetime4 + 1);
+            var12Lifetime3 = -MenuSelectionInput.field_h[TowerAndBossState.field_e].fullWidth + (ArchiveSourceManager.field_a[2] - 20 - var20Lifetime4 + 1);
             var21Lifetime1 = var12Lifetime3 / var20Lifetime4;
             var22Lifetime1 = (-(var21Lifetime1 * var20Lifetime4) + var12Lifetime3) / 2 + var10Lifetime3Lifetime1;
             var12Lifetime3Lifetime1 = var21Lifetime1 * var20Lifetime4;
@@ -389,13 +389,13 @@ abstract class ByteStorage {
             var26 = var22Lifetime1 + (var20Lifetime4 - 1 + var12Lifetime3Lifetime1) * var23Lifetime1 / var24Lifetime1;
             SoftwareRasterizer.intersectClip(var25, var11Lifetime3Lifetime1, var26, var11Lifetime3Lifetime1 + var13Lifetime1);
             for (var27 = 0; var27 < var20Lifetime4; var27++) {
-              mb.field_d[1].drawTransparent(var22Lifetime1, var11Lifetime3Lifetime1);
+              HealthIconAndSpriteBuffers.field_d[1].drawTransparent(var22Lifetime1, var11Lifetime3Lifetime1);
               stackIn_118_0 = FullscreenFocusCanvas.field_b[var27];
               stackIn_118_1 = var11Lifetime3Lifetime1;
-              stackIn_118_2 = mb.field_d[1].fullHeight;
+              stackIn_118_2 = HealthIconAndSpriteBuffers.field_d[1].fullHeight;
               stackIn_118_3 = 4;
               stackIn_119_4 = (SpriteDecodeAndPreviewSupport.field_d % 8 == 0);
-              AchievementSubmission.drawRadialGlowParticles(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, mb.field_d[1].fullWidth, var22Lifetime1, 2);
+              AchievementSubmission.drawRadialGlowParticles(stackIn_118_0, stackIn_118_1, stackIn_118_2, stackIn_118_3, stackIn_119_4, 4, -1012815519, HealthIconAndSpriteBuffers.field_d[1].fullWidth, var22Lifetime1, 2);
               var22Lifetime1 = var22Lifetime1 + (1 + var21Lifetime1);
             }
             var25Lifetime1 = var26;
@@ -405,7 +405,7 @@ abstract class ByteStorage {
             SoftwareRasterizer.intersectClip(var25Lifetime1, var11Lifetime3Lifetime1, var26Lifetime1, var13Lifetime1 + var11Lifetime3Lifetime1);
             var22Lifetime1Lifetime1 = var10Lifetime3Lifetime1 + 1;
             for (var27Lifetime1 = 0; var27Lifetime1 < var20Lifetime4; var27Lifetime1++) {
-              mb.field_d[2].drawTransparent(var22Lifetime1Lifetime1, var11Lifetime3Lifetime1);
+              HealthIconAndSpriteBuffers.field_d[2].drawTransparent(var22Lifetime1Lifetime1, var11Lifetime3Lifetime1);
               var22Lifetime1Lifetime1 = var22Lifetime1Lifetime1 + (var21Lifetime1 + 1);
             }
             SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);

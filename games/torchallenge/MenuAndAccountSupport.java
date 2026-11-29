@@ -82,9 +82,9 @@ final class MenuAndAccountSupport {
               IterableNodeHashTable.field_h.drawTransparentWithOpacity(param4, param3, var8_int);
               SoftwareRasterizer.restoreClip(ArchiveRequest.field_w);
             } else {
-              if (0 < fh.field_d) {
+              if (0 < TowerAndBossState.field_d) {
                 var17 = var18 / 4;
-                var17 = fh.field_d * var17 / 200;
+                var17 = TowerAndBossState.field_d * var17 / 200;
                 var18 = var17 + param1 * var18 / 4;
                 SoftwareRasterizer.setClip(param4, param3, var18 + param4, var19 + param3);
                 IterableNodeHashTable.field_h.drawTransparentWithOpacity(param4, param3, var8_int);

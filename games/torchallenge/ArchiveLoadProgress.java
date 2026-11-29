@@ -10,7 +10,7 @@ final class ArchiveLoadProgress {
     float field_d;
     static int[] field_a;
     private int field_b;
-    private ni[] field_e;
+    private ArchiveLoadRequirement[] field_e;
 
     final static String decodeCp1252String(int param0, int param1, byte[] param2, byte param3) {
         int var6 = 0;
@@ -80,7 +80,7 @@ final class ArchiveLoadProgress {
         field_a = null;
     }
 
-    private final void updateArchiveLoadingProgress(int param0, int param1, ni param2) {
+    private final void updateArchiveLoadingProgress(int param0, int param1, ArchiveLoadRequirement param2) {
         float var4_float = 0.0f;
         try {
           var4_float = (float)(this.field_b + param1) + (float)param0 / 100.0f;
@@ -97,7 +97,7 @@ final class ArchiveLoadProgress {
 
     final boolean pollArchiveRequirements(int param0) {
         int var3;
-        ni var4;
+        ArchiveLoadRequirement var4;
         var3 = TorChallenge.field_F ? 1 : 0;
         while (this.field_b < this.field_g) {
           var4 = this.field_e[this.field_b];

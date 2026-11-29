@@ -181,17 +181,17 @@ final class CheckboxWidget extends InteractiveWidget {
             var5 = var28.readUnsignedByte(-127);
             if (var5 != 0) {
               var6_int = var4_ref_ae.field_r;
-              ph.field_b[0].field_e = false;
+              MarkedSliderRenderer.field_b[0].field_e = false;
               var7 = var4_ref_ae.field_q;
-              ph.field_b[0].field_g = LevelDecoder.field_a;
-              ph.field_b[0].field_a = null;
+              MarkedSliderRenderer.field_b[0].field_g = LevelDecoder.field_a;
+              MarkedSliderRenderer.field_b[0].field_a = null;
               for (var8_int = 1; var5 > var8_int; var8_int++) {
-                ph.field_b[var8_int].field_g = var28.readString(false);
-                ph.field_b[var8_int].field_e = false;
+                MarkedSliderRenderer.field_b[var8_int].field_g = var28.readString(false);
+                MarkedSliderRenderer.field_b[var8_int].field_e = false;
                 if (var28.readUnsignedByte(-121) == 1) {
-                  ph.field_b[var8_int].field_a = var28.readString(false);
+                  MarkedSliderRenderer.field_b[var8_int].field_a = var28.readString(false);
                 } else {
-                  ph.field_b[var8_int].field_a = null;
+                  MarkedSliderRenderer.field_b[var8_int].field_a = null;
                 }
               }
               dupTemp$0 = new String[3][var6_int];
@@ -214,12 +214,12 @@ final class CheckboxWidget extends InteractiveWidget {
               if (0 < var18) {
                 for (var19 = 0; var19 < var18; var19++) {
                   var20 = var28.readUnsignedByte(-85);
-                  var21 = ph.field_b[var20].field_g;
+                  var21 = MarkedSliderRenderer.field_b[var20].field_g;
                   var22 = var28.readLong(-120);
                   var24 = var28.position;
                   if (var19 < var6_int) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = ph.field_b[var20].field_a;
+                    var9[0][var12] = MarkedSliderRenderer.field_b[var20].field_a;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var7 > var25; var25++) {
@@ -242,10 +242,10 @@ final class CheckboxWidget extends InteractiveWidget {
                     }
                   }
                   if (var6_int > var14 &&
-                    !ph.field_b[var20].field_e) {
-                    ph.field_b[var20].field_e = true;
+                    !MarkedSliderRenderer.field_b[var20].field_e) {
+                    MarkedSliderRenderer.field_b[var20].field_e = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = ph.field_b[var20].field_a;
+                    var9[2][var14] = MarkedSliderRenderer.field_b[var20].field_a;
                     var10[2][var14] = var22;
                     var14++;
                     var28.position = var24;
@@ -281,7 +281,7 @@ final class CheckboxWidget extends InteractiveWidget {
             var6.unlink(true);
             return;
           }
-          WhirlpoolHasher.a("HS1: " + ck.a(param0 - 13182), (Throwable) null, (byte) -92);
+          WhirlpoolHasher.reportClientError("HS1: " + PacketDiagnostics.formatIncomingPacketDiagnostics(param0 - 13182), (Throwable) null, (byte) -92);
           GameSocketAndScoreSupport.closeGameSocket(-89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

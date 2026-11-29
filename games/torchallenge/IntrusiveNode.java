@@ -31,7 +31,7 @@ class IntrusiveNode {
           NanoFrameTimer.field_m[param5] = param1;
           EmailFormatValidator.field_q[param5] = param4;
           int var7_int = -98 / ((9 - param3) / 48);
-          ea.field_d[param5] = param2;
+          TowerEntityAndLevelState.field_d[param5] = param2;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "da.SB(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }

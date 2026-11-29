@@ -172,7 +172,7 @@ final class hf implements WidgetRenderer {
         if (param0 >= -105) {
           return;
         }
-        fk.a(true, 4);
+        fk.setPendingAccountDialogAction(true, 4);
     }
 
     public final void paintWidget(UiComponent param0, int param1, int param2, byte param3, boolean param4) {

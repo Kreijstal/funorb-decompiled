@@ -87,7 +87,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var5Lifetime2 = oj.field_e[3];
         var3Lifetime2 = oj.field_e[1];
         var10 = new Sprite(1 + var4Lifetime2 / 2, var5Lifetime2);
-        QuickChatPhraseArchive.drawNineSliceIntoSprite(var10, ph.field_h, 0, var5Lifetime2, 0, var4Lifetime2 / 2 + 1, (byte) -55);
+        QuickChatPhraseArchive.drawNineSliceIntoSprite(var10, MarkedSliderRenderer.field_h, 0, var5Lifetime2, 0, var4Lifetime2 / 2 + 1, (byte) -55);
         DraggableWidgetContainer.field_N.bindAsRenderTarget();
         var10.drawTransparent(var2Lifetime2, var3Lifetime2);
         var10.drawFlippedHorizontal(var2Lifetime2 + var4Lifetime2 / 2 - 2, var3Lifetime2);
@@ -190,17 +190,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               var1_int < IntrusiveNode.field_g.length) {
               IntrusiveNode.field_g[var1_int] = null;
             }
-            if (wh.field_d != null &&
-              wh.field_d.length > var1_int) {
-              wh.field_d[var1_int] = false;
+            if (TowerSoundAndEffectState.field_d != null &&
+              TowerSoundAndEffectState.field_d.length > var1_int) {
+              TowerSoundAndEffectState.field_d[var1_int] = false;
             }
             if (fk.field_u != null &&
               var1_int < fk.field_u.length) {
               fk.field_u[var1_int] = 0;
             }
-            if (fh.field_h != null &&
-              fh.field_h.length > var1_int) {
-              fh.field_h[var1_int] = 0;
+            if (TowerAndBossState.field_h != null &&
+              TowerAndBossState.field_h.length > var1_int) {
+              TowerAndBossState.field_h[var1_int] = 0;
             }
           }
           return;
@@ -368,7 +368,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException var6 = null;
         try {
           if (this.field_K == param0) {
-            ProxyAuthenticationRequiredException.a(120);
+            ProxyAuthenticationRequiredException.submitRegistrationLogin(120);
             this.field_Q.closeDialog(77);
           }
           if (param4) {
@@ -408,13 +408,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_Q = param0;
           this.field_K = new InteractiveWidget(MenuAndAccountSupport.field_a, (WidgetEventListener) null);
           this.field_K.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
-          var7 = ni.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(109)}, 0, lc.field_m);
+          var7 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(109)}, 0, DelayedGamePacket.field_m);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(RasterBuffer.field_g, 0, 0, 0, 0, 16777215, -1, 3, 0, RasterBuffer.field_g.field_x, -1, 2147483647, true);
           this.field_N = new RichTextWidget(var7, var4);
           this.field_N.field_r = "";
-          this.field_N.setHotspotTooltip(0, false, gh.field_z);
-          this.field_N.setHotspotTooltip(1, false, gh.field_z);
+          this.field_N.setHotspotTooltip(0, false, ReflectionCheckRequest.field_z);
+          this.field_N.setHotspotTooltip(1, false, ReflectionCheckRequest.field_z);
           this.field_N.field_p = this.field_p - 40;
           this.field_N.field_k = (WidgetEventListener) (this);
           this.field_N.setTextBounds(var3, 2, -40 + this.field_p, 26);

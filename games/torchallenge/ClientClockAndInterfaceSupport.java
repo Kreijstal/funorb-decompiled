@@ -237,7 +237,7 @@ final class ClientClockAndInterfaceSupport {
     final static void configureOverlayFonts(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           int var4_int = -83 % ((param2 + 5) / 60);
-          ec.field_c = param1;
+          TourAndOverlayState.field_c = param1;
           pf.field_c = param0;
           AccountAndRankingSupport.field_b = param3;
           OverlayLayoutState.setOverlayCenter(SoftwareRasterizer.width / 2, SoftwareRasterizer.height / 2, (byte) -128);

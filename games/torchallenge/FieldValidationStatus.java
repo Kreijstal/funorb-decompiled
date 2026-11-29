@@ -285,23 +285,23 @@ final class FieldValidationStatus {
           try {
             ClientTimingAndPacketState.field_b = new IsaacPacketBuffer(param5);
             TooltipAndWidgetTheme.field_s = new IsaacPacketBuffer(param1);
-            vl.field_a = param13;
+            OfflineSessionAndSaveSupport.field_a = param13;
             LoginPanel.field_S = param2;
-            wh.field_c = param10;
+            TowerSoundAndEffectState.field_c = param10;
             FullscreenNoticeType.field_f = param8;
             IsaacRandom.field_e = param4;
             mh.field_a = param7;
             HighscoreQuery.field_x = param3;
             NumericLoginCredentials.field_c = param0;
             NetworkArchiveRequest.field_y = param12;
-            ph.field_e = param9;
+            MarkedSliderRenderer.field_e = param9;
             LoopingSoundAndInputSupport.field_h = param6;
             if (param11) {
               field_g = 2;
             }
-            if (null != vl.field_a.field_d) {
+            if (null != OfflineSessionAndSaveSupport.field_a.field_d) {
               try {
-                GameConnectionState.field_d = new BufferedCacheFile(vl.field_a.field_d, 64, 0);
+                GameConnectionState.field_d = new BufferedCacheFile(OfflineSessionAndSaveSupport.field_a.field_d, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

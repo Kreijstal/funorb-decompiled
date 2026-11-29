@@ -51,49 +51,49 @@ final class DualLinkNodeHashTable {
         if (param5 == 0) {
           if (param7 > param6) {
             if (param7 < param4) {
-              ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
+              ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
               return;
             }
             if (param6 < param4) {
-              ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
+              ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
               return;
             }
-            ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
+            ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
             return;
           }
           if (param6 < param4) {
-            ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
+            ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
             return;
           }
           if (param4 > param7) {
-            ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
+            ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
             return;
           }
-          ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
+          ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
           return;
         }
         pressX = 117;
         if (param7 > param6) {
           if (param7 < param4) {
-            ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
+            ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param6, (byte) -55, param4, param3, param0, param7, SoftwareRasterizer.pixels, param1, param2);
             return;
           }
           if (param6 < param4) {
-            ni.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
+            ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param6, (byte) -75, param7, param3, param2, param4, SoftwareRasterizer.pixels, param1, param0);
             return;
           }
-          ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
+          ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param4, (byte) -126, param7, param3, param1, param6, SoftwareRasterizer.pixels, param2, param0);
           return;
         }
         if (param6 < param4) {
-          ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
+          ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param7, (byte) 111, param4, param3, param1, param6, SoftwareRasterizer.pixels, param0, param2);
           return;
         }
         if (param4 > param7) {
-          ni.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
+          ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param7, (byte) 91, param6, param3, param2, param4, SoftwareRasterizer.pixels, param0, param1);
           return;
         }
-        ni.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
+        ArchiveLoadRequirement.rasterizeHalfBlendedFlatTriangle(param4, (byte) -83, param6, param3, param0, param7, SoftwareRasterizer.pixels, param2, param1);
     }
 
     final DualLinkNode findNextForKey(byte param0) {

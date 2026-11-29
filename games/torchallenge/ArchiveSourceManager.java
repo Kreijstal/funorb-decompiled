@@ -91,7 +91,7 @@ final class ArchiveSourceManager {
         field_e = null;
     }
 
-    final static ReceivedChatMessage a(boolean param0, boolean param1) {
+    final static ReceivedChatMessage decodeIncomingChatMessage(boolean param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -158,7 +158,7 @@ final class ArchiveSourceManager {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          WhirlpoolHasher.a("CC1", (Throwable) ((Object) var6), (byte) -80);
+          WhirlpoolHasher.reportClientError("CC1", (Throwable) ((Object) var6), (byte) -80);
           SavedGameLoadRequest.field_k = null;
           WhirlpoolHasher.field_q = null;
         }
@@ -188,7 +188,7 @@ final class ArchiveSourceManager {
         if (param0 < -94) {
           return;
         }
-        ArchiveSourceManager.a(true, false);
+        ArchiveSourceManager.decodeIncomingChatMessage(true, false);
     }
 
     final boolean loadMasterIndex(int param0) {

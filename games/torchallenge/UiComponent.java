@@ -45,17 +45,17 @@ class UiComponent extends IntrusiveNode {
           if (MarkerSliderWidget.field_X != 0) {
             if (var5 == 0) {
               if (ArchiveNetworkClient.field_n == 0) {
-                if (0 != wh.field_e) {
-                  OverlayLayoutState.field_f = wh.field_e;
+                if (0 != TowerSoundAndEffectState.field_e) {
+                  OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
                 if (OverlayLayoutState.field_f == 0) {
-                  OverlayLayoutState.field_f = wh.field_e;
+                  OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
-                this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+                this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
                 var8 = SocketConnector.field_b;
                 if (var8 != null) {
                   if (var8.field_k instanceof WidgetDropListener) {
@@ -68,24 +68,24 @@ class UiComponent extends IntrusiveNode {
                   ArchiveNetworkClient.field_n != 0) {
                   this.blur(6064);
                 }
-                OverlayLayoutState.field_f = wh.field_e;
+                OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (this.pointerPressed(AgeValidator.field_m, ik.field_a, -81, param2, param0, ArchiveNetworkClient.field_n, this)) {
                 param3 = false;
                 if (var7 == 0) {
-                  if (0 != wh.field_e) {
-                    OverlayLayoutState.field_f = wh.field_e;
+                  if (0 != TowerSoundAndEffectState.field_e) {
+                    OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                     WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
                   if (OverlayLayoutState.field_f == 0) {
-                    OverlayLayoutState.field_f = wh.field_e;
+                    OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                     WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                     return param3;
                   }
-                  this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+                  this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
                   var9 = SocketConnector.field_b;
                   if (var9 != null) {
                     if (var9.field_k instanceof WidgetDropListener) {
@@ -98,22 +98,22 @@ class UiComponent extends IntrusiveNode {
                     ArchiveNetworkClient.field_n != 0) {
                     this.blur(6064);
                   }
-                  OverlayLayoutState.field_f = wh.field_e;
+                  OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                   WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                   return param3;
                 }
               }
-              if (0 != wh.field_e) {
-                OverlayLayoutState.field_f = wh.field_e;
+              if (0 != TowerSoundAndEffectState.field_e) {
+                OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (OverlayLayoutState.field_f == 0) {
-                OverlayLayoutState.field_f = wh.field_e;
+                OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
-              this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+              this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
               var10 = SocketConnector.field_b;
               if (var10 != null) {
                 if (var10.field_k instanceof WidgetDropListener) {
@@ -126,24 +126,24 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            this.handleWheel(0, MarkerSliderWidget.field_X, param0, ConfirmedEmailAvailabilityValidator.field_u, this, ph.field_d, param2);
+            this.handleWheel(0, MarkerSliderWidget.field_X, param0, ConfirmedEmailAvailabilityValidator.field_u, this, MarkedSliderRenderer.field_d, param2);
           }
           if (ArchiveNetworkClient.field_n == 0) {
-            if (0 != wh.field_e) {
-              OverlayLayoutState.field_f = wh.field_e;
+            if (0 != TowerSoundAndEffectState.field_e) {
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             if (OverlayLayoutState.field_f == 0) {
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
             var11 = SocketConnector.field_b;
             if (var11 != null) {
               if (var11.field_k instanceof WidgetDropListener) {
@@ -156,24 +156,24 @@ class UiComponent extends IntrusiveNode {
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
             }
-            OverlayLayoutState.field_f = wh.field_e;
+            OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
             WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
           if (this.pointerPressed(AgeValidator.field_m, ik.field_a, -81, param2, param0, ArchiveNetworkClient.field_n, this)) {
             param3 = false;
             if (var7 == 0) {
-              if (0 != wh.field_e) {
-                OverlayLayoutState.field_f = wh.field_e;
+              if (0 != TowerSoundAndEffectState.field_e) {
+                OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
               if (OverlayLayoutState.field_f == 0) {
-                OverlayLayoutState.field_f = wh.field_e;
+                OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
                 WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
                 return param3;
               }
-              this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+              this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
               var12 = SocketConnector.field_b;
               if (var12 != null) {
                 if (var12.field_k instanceof WidgetDropListener) {
@@ -186,24 +186,24 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
           }
           if (var5 != 0) {
             this.blur(6064);
-            if (0 != wh.field_e) {
-              OverlayLayoutState.field_f = wh.field_e;
+            if (0 != TowerSoundAndEffectState.field_e) {
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
             if (OverlayLayoutState.field_f == 0) {
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
-            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
             var14 = SocketConnector.field_b;
             if (var14 != null) {
               if (var14.field_k instanceof WidgetDropListener) {
@@ -215,13 +215,13 @@ class UiComponent extends IntrusiveNode {
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
             }
-            OverlayLayoutState.field_f = wh.field_e;
+            OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
             WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
             return param3;
           }
-          if (0 == wh.field_e &&
+          if (0 == TowerSoundAndEffectState.field_e &&
             OverlayLayoutState.field_f != 0) {
-            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+            this.pointerReleased(param2, (byte) -77, this, param0, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
             var13 = SocketConnector.field_b;
             if (var13 != null) {
               if (var13.field_k instanceof WidgetDropListener) {
@@ -233,7 +233,7 @@ class UiComponent extends IntrusiveNode {
                 ArchiveNetworkClient.field_n != 0) {
                 this.blur(6064);
               }
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
@@ -241,13 +241,13 @@ class UiComponent extends IntrusiveNode {
               var5 != 0 &&
               ArchiveNetworkClient.field_n != 0) {
               this.blur(6064);
-              OverlayLayoutState.field_f = wh.field_e;
+              OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
               WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
               return param3;
             }
           }
         }
-        OverlayLayoutState.field_f = wh.field_e;
+        OverlayLayoutState.field_f = TowerSoundAndEffectState.field_e;
         WeightedLruCache.updateTooltipState((byte) -109, this.getTooltipText(param1));
         return param3;
     }
@@ -352,7 +352,7 @@ class UiComponent extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, param3, -29991, param1) ? 1 : 0;
+          var5_int = this.containsPointer(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, param3, -29991, param1) ? 1 : 0;
           if (var5_int != (this.field_w ? 1 : 0)) {
             stackIn_4_1 = (var5_int != 0);
             this.field_w = stackIn_4_1;

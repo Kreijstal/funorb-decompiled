@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class TowerAndBossState {
     static boolean field_g;
     static int field_b;
     static ResourceArchive field_f;
@@ -11,7 +11,7 @@ final class fh {
     static int field_c;
     static int[] field_h;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void startMenuTransition(int param0, int param1, int param2) {
         if (param1 != 7284) {
           return;
         }

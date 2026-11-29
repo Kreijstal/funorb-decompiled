@@ -5,7 +5,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static int field_G;
     static int field_F;
 
-    final static void a(String param0, int param1, String param2) {
+    final static void replaceLoginPanel(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -24,7 +24,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           var4 = (String) null;
-          DropTargetWidgetContainer.a((String) null, -113, (String) null);
+          DropTargetWidgetContainer.replaceLoginPanel((String) null, -113, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -168,7 +168,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
           }
           if (var8Lifetime1 != 0) {
-            SoundEffectPlayback.a((byte) -99, var6);
+            SoundEffectPlayback.buildCharacterPreviewGlowSprites((byte) -99, var6);
           }
           var3Lifetime1 = AchievementStateRequest.field_l[0];
           var13 = CommonInterfaceAssets.field_d[var3Lifetime1];

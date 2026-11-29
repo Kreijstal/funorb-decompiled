@@ -57,7 +57,7 @@ final class Bzip2State {
               ProgressMessageDialog.field_sb[var3] = var4;
             }
             if (ProgressMessageDialog.field_sb[var3] < 0) {
-              wh.playIndexedTowerSound(param2, param1, -112);
+              TowerSoundAndEffectState.playIndexedTowerSound(param2, param1, -112);
               ProgressMessageDialog.field_sb[var3] = var4;
             }
             return;
@@ -75,7 +75,7 @@ final class Bzip2State {
             ProgressMessageDialog.field_sb[var3Lifetime1] = var4Lifetime1;
           }
           if (ProgressMessageDialog.field_sb[var3Lifetime1] < 0) {
-            wh.playIndexedTowerSound(param2, param1, -112);
+            TowerSoundAndEffectState.playIndexedTowerSound(param2, param1, -112);
             ProgressMessageDialog.field_sb[var3Lifetime1] = var4Lifetime1;
           }
           return;

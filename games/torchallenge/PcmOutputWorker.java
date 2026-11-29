@@ -36,18 +36,18 @@ final class PcmOutputWorker implements Runnable {
           try {
             var6 = null;
             var7 = null;
-            if (null != rc.field_t.field_x) {
-              CollectedSealAndAchievementState.field_b = new BufferedCacheFile(rc.field_t.field_x, 5200, 0);
-              rc.field_t.field_x = null;
-              var6 = new SectorCacheStore(255, CollectedSealAndAchievementState.field_b, new BufferedCacheFile(rc.field_t.field_i, 12000, 0), 2097152);
+            if (null != ContactAndAchievementSupport.field_t.field_x) {
+              CollectedSealAndAchievementState.field_b = new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_x, 5200, 0);
+              ContactAndAchievementSupport.field_t.field_x = null;
+              var6 = new SectorCacheStore(255, CollectedSealAndAchievementState.field_b, new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_i, 12000, 0), 2097152);
             }
             if (CollectedSealAndAchievementState.field_b != null) {
               if (ij.field_y == null) {
-                ij.field_y = new BufferedCacheFile[rc.field_t.field_r.length];
+                ij.field_y = new BufferedCacheFile[ContactAndAchievementSupport.field_t.field_r.length];
               }
               if (ij.field_y[param0] == null) {
-                ij.field_y[param0] = new BufferedCacheFile(rc.field_t.field_r[param0], 12000, 0);
-                rc.field_t.field_r[param0] = null;
+                ij.field_y[param0] = new BufferedCacheFile(ContactAndAchievementSupport.field_t.field_r[param0], 12000, 0);
+                ContactAndAchievementSupport.field_t.field_r[param0] = null;
               }
               var7 = new SectorCacheStore(param0, CollectedSealAndAchievementState.field_b, ij.field_y[param0], 2097152);
             }
@@ -95,7 +95,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          WhirlpoolHasher.a((String) null, (Throwable) ((Object) exception), (byte) -123);
+          WhirlpoolHasher.reportClientError((String) null, (Throwable) ((Object) exception), (byte) -123);
         } finally {
           this.field_f = false;
         }

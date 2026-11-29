@@ -113,7 +113,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               }
             }
             if (decompiledFrameRemainder0) {
-              WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -85);
+              WhirlpoolHasher.reportClientError("A1: " + PacketDiagnostics.formatIncomingPacketDiagnostics(-13299), (Throwable) null, (byte) -85);
               GameSocketAndScoreSupport.closeGameSocket(-96);
             }
           }
@@ -156,10 +156,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var9 = var7;
             var1_int = ContactEntry.getDistanceAttenuatedVolume(-1, var9.x, var9.y, -1, 123, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
             var1_int = ArchiveRequest.field_r * var1_int / 256;
-            fh.field_h[1] = var1_int;
+            TowerAndBossState.field_h[1] = var1_int;
             CrossfadingMidiPcmStream.field_p[1] = var7.field_y;
           }
-          fh.field_h[0] = 0;
+          TowerAndBossState.field_h[0] = 0;
           for (var5 = 0; var5 < var3; var5++) {
             if (null != RasterStateAndInterfaceResources.field_e[var5] &&
               RasterStateAndInterfaceResources.field_e[var5].field_nb) {
@@ -167,8 +167,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var10 = var8;
               var1_intLifetime1 = ContactEntry.getDistanceAttenuatedVolume(-1, var10.x, var10.y, -1, -3, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
               var1_intLifetime1 = var1_intLifetime1 * ArchiveRequest.field_r / 256;
-              if (fh.field_h[0] <= var1_intLifetime1) {
-                fh.field_h[0] = var1_intLifetime1;
+              if (TowerAndBossState.field_h[0] <= var1_intLifetime1) {
+                TowerAndBossState.field_h[0] = var1_intLifetime1;
                 CrossfadingMidiPcmStream.field_p[0] = var8.field_y;
               }
             }

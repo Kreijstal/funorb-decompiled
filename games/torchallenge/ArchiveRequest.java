@@ -18,7 +18,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         EmailLoginCredentials.field_i = 0;
         FullscreenNoticeType.field_d = SavedGameUpdate.field_k;
         ByteStorage.field_c = new MenuSelectionInput(2);
-        ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
+        ByteStorage.field_c.initializeSelection((byte) -123, param1, -1, pf.a(MarkedSliderRenderer.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u));
     }
 
     final static void shadeTowerStripSprites(int param0, int param1, int[] param2, int param3, int[][] param4, int[][] param5, int param6) {
@@ -73,7 +73,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             }
             if (var7_intLifetime1 > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_intLifetime1, var8);
-              SpriteRasterEffects.drawOpaqueWithBrightness(fh.field_a[param0][var7_intLifetime1 - 1], var9);
+              SpriteRasterEffects.drawOpaqueWithBrightness(TowerAndBossState.field_a[param0][var7_intLifetime1 - 1], var9);
               SoftwareRasterizer.restoreClip(HighscoreQuery.field_y);
               SectorCacheStore.field_f.bindAsTarget(-106);
             }

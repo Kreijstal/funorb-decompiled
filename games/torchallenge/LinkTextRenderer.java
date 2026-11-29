@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me implements WidgetRenderer {
+final class LinkTextRenderer implements WidgetRenderer {
     static String[] field_a;
     static String field_d;
     static Sprite field_e;
@@ -25,7 +25,7 @@ final class me implements WidgetRenderer {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
           if (!param0) {
-            me.a(false);
+            LinkTextRenderer.a(false);
           }
           if (GameConnectionState.field_d != null) {
             try {
@@ -44,13 +44,13 @@ final class me implements WidgetRenderer {
         }
     }
 
-    public me() {
+    public LinkTextRenderer() {
         this.field_c = RasterBuffer.field_g;
         this.field_h = 1;
         this.field_f = 1;
     }
 
-    me(BitmapFont param0, int param1, int param2) {
+    LinkTextRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_h = param1;
           this.field_f = param2;

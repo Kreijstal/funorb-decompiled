@@ -82,7 +82,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         return stackIn_6_0;
     }
 
-    final static void a(int param0) {
+    final static void resetLevelSimulationState(int param0) {
         ArchiveSourceManager.field_g = 0;
         IntrusiveNodeHashTable.field_d = 0;
         CollectedSealAndAchievementState.field_d = false;
@@ -93,19 +93,19 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         TooltipAndWidgetTheme.field_a = 0;
         ah.field_i = false;
         InteractiveWidget.field_I = 0;
-        ni.field_b = false;
-        lc.field_r = false;
-        me.field_g = 0;
+        ArchiveLoadRequirement.field_b = false;
+        DelayedGamePacket.field_r = false;
+        LinkTextRenderer.field_g = 0;
         DualLinkNodeDeque.field_k = null;
         AsyncUrlDownload.field_j = 0;
         ResourceArchive.field_b = 0;
-        ec.field_b = -1;
+        TourAndOverlayState.field_b = -1;
         IsaacRandom.field_c = 0;
-        gh.field_m = false;
+        ReflectionCheckRequest.field_m = false;
         RichTextLayout.field_t = -1;
         LoopingSoundAndInputSupport.field_d = 0;
         ConfirmedEmailAvailabilityValidator.field_w = (int[][]) null;
-        fh.field_d = 0;
+        TowerAndBossState.field_d = 0;
         vi.field_a = 0;
         ContentTransitionDialog.field_jb = 0;
         ProxySocketConnector.field_o = 0;
@@ -125,7 +125,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         SocketConnector.field_f = false;
         GameProgressAndPlayerNameSupport.field_c = null;
         ClientTimingAndPacketState.field_d = (int[][]) null;
-        wj.field_a = 0;
+        LevelProgressAndHelpState.field_a = 0;
         SavedGameLoadRequest.field_n = false;
         DropTargetWidgetContainer.field_F = 0;
         DualLinkNodeDeque.field_e = false;
@@ -136,12 +136,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         LoginMethodPreference.field_f = 0;
         LogoMeshMaterial.field_d = 0;
         PreviewAndSpriteDecodeState.field_b = true;
-        kf.field_d = 0;
-        ea.field_h = null;
+        EnemyIndexAndChatSupport.field_d = 0;
+        TowerEntityAndLevelState.field_h = null;
         QuickChatPhraseArchive.field_c = 0;
         AchievementStateRequest.field_n = 0;
         GameKeyHandler.field_b = false;
-        wh.field_b = false;
+        TowerSoundAndEffectState.field_b = false;
         RegistrationAgreementPane.stopAmbientSoundLoops(true);
         LoopingSoundAndInputSupport.stopPositionalSoundLoop(123);
         LoopingSoundAndInputSupport.stopTimedSoundLoop(116);

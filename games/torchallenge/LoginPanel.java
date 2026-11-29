@@ -15,10 +15,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     static int field_N;
     private InteractiveWidget field_J;
 
-    final static void i(int param0) {
+    final static void resetAccountFlow(int param0) {
         SavedGameLoadRequest.field_m = false;
         ClientClockAndInterfaceSupport.field_e = false;
-        fk.a(true, -1);
+        fk.setPendingAccountDialogAction(true, -1);
         SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
         WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
         int var1 = -11 / ((83 - param0) / 37);
@@ -141,7 +141,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           } else {
             this.field_J = new InteractiveWidget(PointerAndTowerProjectionSupport.field_e, (WidgetEventListener) null);
-            this.field_R = new InteractiveWidget(ph.field_f, (WidgetEventListener) null);
+            this.field_R = new InteractiveWidget(MarkedSliderRenderer.field_f, (WidgetEventListener) null);
             this.field_T.field_F = false;
           }
           this.field_T.field_q = (WidgetRenderer) ((Object) new fk(10000536));
@@ -160,10 +160,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_P) {
             if (!this.field_K) {
-              this.field_R.field_q = (WidgetRenderer) ((Object) new me());
+              this.field_R.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
             } else {
               this.field_R.field_r = vk.field_c;
-              this.field_R.field_q = (WidgetRenderer) ((Object) new me());
+              this.field_R.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
             }
           } else {
             this.field_R.field_r = InteractiveWidget.field_J;
@@ -173,7 +173,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_U != null) {
             this.field_i = this.field_i + (5 + var7.textHeight(this.field_U, -40 + this.field_p, var7.field_x));
           }
-          var8 = ea.field_b;
+          var8 = TowerEntityAndLevelState.field_b;
           var9 = TextLayout.readRememberedLoginMethod(AppletAndFullscreenState.getActiveApplet(12476), 126);
           if (LoopingSoundAndInputSupport.field_e == var9) {
             var8 = TowerLevelSession.field_d;

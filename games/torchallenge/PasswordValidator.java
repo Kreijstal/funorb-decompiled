@@ -216,15 +216,15 @@ final class PasswordValidator extends TextFieldValidator {
             if (var1_int <= RandomAccessCacheFile.field_e) {
               continue;
             }
-            wj.field_e = var10;
+            LevelProgressAndHelpState.field_e = var10;
             break;
           }
-          var5Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][1];
+          var5Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][LevelProgressAndHelpState.field_e + 1][1];
           var9 = -var6 + var7;
-          var3Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e + 1][0];
-          var4Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e][1];
+          var3Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][LevelProgressAndHelpState.field_e + 1][0];
+          var4Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][LevelProgressAndHelpState.field_e][1];
           var8 = RandomAccessCacheFile.field_e - var6;
-          var2Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][wj.field_e][0];
+          var2Lifetime1 = ContactEntry.field_nb[ValidatedTextField.field_ib][LevelProgressAndHelpState.field_e][0];
           if (var9 != 0) {
             cg.field_e[1] = (var4Lifetime1 << 4) + ((var5Lifetime1 - var4Lifetime1) * var8 << 4) / var9;
             cg.field_e[0] = (var2Lifetime1 << 4) + ((-var2Lifetime1 + var3Lifetime1) * var8 << 4) / var9;
@@ -267,7 +267,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (AppletAndFullscreenState.hasInvalidPasswordLength((byte) 89, var5)) {
-            stackIn_6_0 = oh.field_c;
+            stackIn_6_0 = WhirlpoolAndBrowserSupport.field_c;
             return stackIn_6_0;
           }
           if (NameSuggestionsPanel.containsNonAsciiAlphanumeric((byte) -82, var5)) {
@@ -299,7 +299,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_28_0;
           }
           if (!DisplayMode.containsTextOrReverseIgnoringUnderscores(var5, 94, var6)) {
-            stackIn_33_0 = oh.field_c;
+            stackIn_33_0 = WhirlpoolAndBrowserSupport.field_c;
             return stackIn_33_0;
           }
           stackIn_31_0 = RankingAndTowerRenderState.field_f;

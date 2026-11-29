@@ -215,7 +215,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              WhirlpoolHasher.a((String) null, (Throwable) ((Object) var2_ref), (byte) -87);
+              WhirlpoolHasher.reportClientError((String) null, (Throwable) ((Object) var2_ref), (byte) -87);
               var7.field_v = false;
             }
           }

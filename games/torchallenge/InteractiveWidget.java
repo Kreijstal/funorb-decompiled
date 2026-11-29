@@ -109,12 +109,12 @@ class InteractiveWidget extends UiComponent {
         }
         try {
           if (this.field_z != 0 &&
-            this.field_z != wh.field_e) {
-            if (this.containsPointer(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, param3, -29991, param1) &&
-              wh.field_e == 0) {
-              this.activateFromInput(-param3 + ph.field_d, -13461, ConfirmedEmailAvailabilityValidator.field_u - param1, this.field_z);
+            this.field_z != TowerSoundAndEffectState.field_e) {
+            if (this.containsPointer(MarkedSliderRenderer.field_d, ConfirmedEmailAvailabilityValidator.field_u, param3, -29991, param1) &&
+              TowerSoundAndEffectState.field_e == 0) {
+              this.activateFromInput(-param3 + MarkedSliderRenderer.field_d, -13461, ConfirmedEmailAvailabilityValidator.field_u - param1, this.field_z);
             }
-            this.pointerReleased(param3, (byte) 119, param0, param1, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+            this.pointerReleased(param3, (byte) 119, param0, param1, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
           }
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ng.U(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

@@ -109,7 +109,7 @@ final class ArchiveAndInterfaceSupport {
 
     final static int getAudioBufferDurationMillis(int param0) {
         int var1 = 82 / ((-2 - param0) / 38);
-        return ea.field_f;
+        return TowerEntityAndLevelState.field_f;
     }
 
     public static void clearStaticReferences(int param0) {

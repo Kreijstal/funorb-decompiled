@@ -18,11 +18,11 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         int[] var5 = null;
         int var6 = 0;
         int var7 = TorChallenge.field_F ? 1 : 0;
-        Sprite[] var1 = new Sprite[vl.field_b];
+        Sprite[] var1 = new Sprite[OfflineSessionAndSaveSupport.field_b];
         if (param0 != 204) {
           field_u = (String[]) null;
         }
-        for (var2 = 0; var2 < vl.field_b; var2++) {
+        for (var2 = 0; var2 < OfflineSessionAndSaveSupport.field_b; var2++) {
           var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
           var10 = NineSliceFrame.field_a[var2];
           var11 = new int[var3];

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class WhirlpoolAndBrowserSupport {
     static long[][] field_b;
     static String field_a;
     static long[] field_f;
@@ -100,7 +100,7 @@ final class oh {
         var2 = var6;
         if (param0 < 122) {
           var5 = (String) null;
-          oh.writeBrowserCookie(-4L, (String) null, (java.applet.Applet) null, (String) null, 93);
+          WhirlpoolAndBrowserSupport.writeBrowserCookie(-4L, (String) null, (java.applet.Applet) null, (String) null, 93);
         }
         for (var3 = 0; var3 < var6.length; var3++) {
           if (var6[var3].field_i == param1) {

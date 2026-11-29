@@ -245,7 +245,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              WhirlpoolHasher.a((String) null, (Throwable) (var1), (byte) -128);
+              WhirlpoolHasher.reportClientError((String) null, (Throwable) (var1), (byte) -128);
               this.redirectToErrorPage((byte) -127, "crash");
             }
             this.shutdownApplet(0, true);
@@ -281,7 +281,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
-            oh.field_e = ((var6_int >> 1) + 32000) / var6_int;
+            WhirlpoolAndBrowserSupport.field_e = ((var6_int >> 1) + 32000) / var6_int;
           }
           fieldTemp$0 = TextLayout.field_c;
           TextLayout.field_c = TextLayout.field_c + 1;
@@ -564,7 +564,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8 = decompiledCaughtException;
-              WhirlpoolHasher.a((String) null, var8, (byte) -69);
+              WhirlpoolHasher.reportClientError((String) null, var8, (byte) -69);
               this.redirectToErrorPage((byte) -124, "crash");
             }
             return;

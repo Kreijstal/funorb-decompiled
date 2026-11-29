@@ -115,7 +115,7 @@ final class AchievementPopupEntry extends IntrusiveNode {
           }
           var44 = 0;
           var13Lifetime1 = var44;
-          while (var44 < ni.field_f) {
+          while (var44 < ArchiveLoadRequirement.field_f) {
             var14Lifetime1 = QuickChatFieldType.field_e[var44];
             var15Lifetime1 = param5.field_i[var14Lifetime1];
             var16 = param5.field_w[var14Lifetime1];

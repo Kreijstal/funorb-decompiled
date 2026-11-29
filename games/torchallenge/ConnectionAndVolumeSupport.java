@@ -86,15 +86,15 @@ final class ConnectionAndVolumeSupport {
               }
             }
           }
-          if (ea.field_g == null) {
+          if (TowerEntityAndLevelState.field_g == null) {
             return;
           }
           var14 = 0;
           var11Lifetime1 = var14;
-          while (var14 < ea.field_g.length) {
+          while (var14 < TowerEntityAndLevelState.field_g.length) {
             boolean decompiledFrameRemainder0 = true;
-            if (ea.field_g[var14] != null) {
-              var15 = ea.field_g[var14];
+            if (TowerEntityAndLevelState.field_g[var14] != null) {
+              var15 = TowerEntityAndLevelState.field_g[var14];
               if (var15.type != 0) {
                 if (param1[0][0] <= param1[0][1]) {
                   var8 = param1[0][1];

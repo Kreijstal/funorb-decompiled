@@ -37,8 +37,8 @@ final class SpriteDecodeAndPreviewSupport {
         byte[] var31;
         var8 = TorChallenge.field_F ? 1 : 0;
         if (param0) {
-          var1 = new Sprite[vl.field_b];
-          for (var2 = 0; vl.field_b > var2; var2++) {
+          var1 = new Sprite[OfflineSessionAndSaveSupport.field_b];
+          for (var2 = 0; OfflineSessionAndSaveSupport.field_b > var2; var2++) {
             var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
             var26 = NineSliceFrame.field_a[var2];
             if (!PreviewAndSpriteDecodeState.field_c[var2]) {
@@ -61,8 +61,8 @@ final class SpriteDecodeAndPreviewSupport {
           }
         } else {
           field_c = (boolean[][]) null;
-          var1 = new Sprite[vl.field_b];
-          for (var2 = 0; vl.field_b > var2; var2++) {
+          var1 = new Sprite[OfflineSessionAndSaveSupport.field_b];
+          for (var2 = 0; OfflineSessionAndSaveSupport.field_b > var2; var2++) {
             var3 = TextLayout.field_e[var2] * MusicPatchPcmStream.field_r[var2];
             var29 = NineSliceFrame.field_a[var2];
             if (!PreviewAndSpriteDecodeState.field_c[var2]) {
@@ -90,14 +90,14 @@ final class SpriteDecodeAndPreviewSupport {
 
     final static boolean isFirstReflectionCheckReady(int param0) {
         int var2 = 0;
-        gh var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        gh var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          var4 = (gh) (pf.field_d.first((byte) -66));
+          var4 = (ReflectionCheckRequest) (pf.field_d.first((byte) -66));
           var1 = var4;
           if (var1 == null) {
             return false;

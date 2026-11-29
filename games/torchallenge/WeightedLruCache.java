@@ -207,7 +207,7 @@ final class WeightedLruCache {
           if (DequeWidgetContainer.field_G == -1 &&
             LoopingSoundAndInputSupport.field_b == -1) {
             DequeWidgetContainer.field_G = ConfirmedEmailAvailabilityValidator.field_u;
-            LoopingSoundAndInputSupport.field_b = ph.field_d;
+            LoopingSoundAndInputSupport.field_b = MarkedSliderRenderer.field_d;
           }
           LevelResultSubmission.field_p = LevelResultSubmission.field_p + 1;
           if (param0 != -109) {

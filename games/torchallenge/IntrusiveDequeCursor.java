@@ -185,10 +185,10 @@ final class IntrusiveDequeCursor {
 
     final static QuickChatFieldType[] getShortValueTypes(byte param0) {
         if (param0 >= 86) {
-          return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+          return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
         }
         IntrusiveDequeCursor.getShortValueTypes((byte) 105);
-        return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, oh.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, kf.field_e, CachedArchiveSource.field_F, field_h};
+        return new QuickChatFieldType[]{ij.field_w, AccountRegistrationPanel.field_O, EmailFormatValidator.field_n, QuickChatPhrase.field_w, WhirlpoolAndBrowserSupport.field_d, CheckboxWidget.field_P, StripedProgressWidget.field_C, ReceivedChatMessage.field_g, le.field_f, SpriteLoader.field_d, SpriteLoader.field_a, EnemyIndexAndChatSupport.field_e, CachedArchiveSource.field_F, field_h};
     }
 
     IntrusiveDequeCursor(IntrusiveDeque param0) {

@@ -63,14 +63,14 @@ public final class TorChallenge extends GameClientBase {
         try {
           ValidationStatusIcon.loadGameInterfaceFonts(param0 + 101);
           SecondaryNodeDequeIterator.field_e = FullscreenFocusCanvas.loadBitmapFontByArchiveName(SingleChildWidgetContainer.field_C, PasswordValidator.field_q, "", "small_font", false);
-          ph.field_o = new Sprite[7];
-          ph.field_o[0] = ContactEntry.loadRgbSpriteByName("", "overlay_title", SingleChildWidgetContainer.field_C, TorChallenge.bitwiseXor(param0, 1));
-          ph.field_o[1] = ContactEntry.loadRgbSpriteByName("", "overlay_pause", SingleChildWidgetContainer.field_C, 0);
-          ph.field_o[2] = ContactEntry.loadRgbSpriteByName("", "overlay_highscores", SingleChildWidgetContainer.field_C, 0);
-          ph.field_o[3] = ContactEntry.loadRgbSpriteByName("", "overlay_instructions", SingleChildWidgetContainer.field_C, param0 - 1);
-          ph.field_o[4] = ContactEntry.loadRgbSpriteByName("", "overlay_achievements", SingleChildWidgetContainer.field_C, 0);
-          ph.field_o[5] = ContactEntry.loadRgbSpriteByName("", "overlay_characters", SingleChildWidgetContainer.field_C, 0);
-          ph.field_o[6] = ContactEntry.loadRgbSpriteByName("", "overlay_levels", SingleChildWidgetContainer.field_C, 0);
+          MarkedSliderRenderer.field_o = new Sprite[7];
+          MarkedSliderRenderer.field_o[0] = ContactEntry.loadRgbSpriteByName("", "overlay_title", SingleChildWidgetContainer.field_C, TorChallenge.bitwiseXor(param0, 1));
+          MarkedSliderRenderer.field_o[1] = ContactEntry.loadRgbSpriteByName("", "overlay_pause", SingleChildWidgetContainer.field_C, 0);
+          MarkedSliderRenderer.field_o[2] = ContactEntry.loadRgbSpriteByName("", "overlay_highscores", SingleChildWidgetContainer.field_C, 0);
+          MarkedSliderRenderer.field_o[3] = ContactEntry.loadRgbSpriteByName("", "overlay_instructions", SingleChildWidgetContainer.field_C, param0 - 1);
+          MarkedSliderRenderer.field_o[4] = ContactEntry.loadRgbSpriteByName("", "overlay_achievements", SingleChildWidgetContainer.field_C, 0);
+          MarkedSliderRenderer.field_o[5] = ContactEntry.loadRgbSpriteByName("", "overlay_characters", SingleChildWidgetContainer.field_C, 0);
+          MarkedSliderRenderer.field_o[6] = ContactEntry.loadRgbSpriteByName("", "overlay_levels", SingleChildWidgetContainer.field_C, 0);
           AlternateNumericLoginCredentials.field_j = ContactEntry.loadRgbSpriteByName("", "overlay_title_tile", SingleChildWidgetContainer.field_C, param0 ^ 1);
           DebouncedFieldValidator.field_i = ResizableModalDialog.loadTrimmedNineSliceFramesByName("frame", 26, "", SingleChildWidgetContainer.field_C);
           ValidationStatusWidget.field_cb = new Sprite[2][];
@@ -79,7 +79,7 @@ public final class TorChallenge extends GameClientBase {
           ValidationStatusWidget.field_cb[1] = SpriteLoader.loadSpriteFramesByName(-127, "char_select_frame_selected", "", SingleChildWidgetContainer.field_C);
           SpriteAndPanelRenderSupport.field_b = ResizableModalDialog.loadTrimmedNineSliceFramesByName("button_frame", 53, "", SingleChildWidgetContainer.field_C);
           DualLinkNodeHashTable.field_k = SpriteLoader.loadSpriteFramesByName(-127, "nav_frame", "", SingleChildWidgetContainer.field_C);
-          ph.field_m = SpriteLoader.loadSpriteFramesByName(param0 - 129, "text_frame", "", SingleChildWidgetContainer.field_C);
+          MarkedSliderRenderer.field_m = SpriteLoader.loadSpriteFramesByName(param0 - 129, "text_frame", "", SingleChildWidgetContainer.field_C);
           MenuFontResources.field_c = SpriteLoader.loadSpriteFramesByName(-127, "seal_list", "", SingleChildWidgetContainer.field_C);
           DisplayNameSelectionPanel.field_M = SpriteLoader.loadSpriteFramesByName(-127, "go_button", "", SingleChildWidgetContainer.field_C);
           AccountRegistrationPanel.field_J = ResizableModalDialog.loadTrimmedNineSliceFramesByName("instructions_frame", 35, "", SingleChildWidgetContainer.field_C);
@@ -95,21 +95,21 @@ public final class TorChallenge extends GameClientBase {
               ResourceArchive.field_o = SpriteLoader.loadSpriteFramesByName(-127, "interface_clouds", "", SingleChildWidgetContainer.field_C);
               AchievementSubmission.field_i = SpriteLoader.loadSpriteFramesByName(param0 ^ -127, "interface_border", "", SingleChildWidgetContainer.field_C);
               InteractiveWidget.field_L = SpriteLoader.loadSpriteFramesByName(param0 - 128, "interface_score_health", "", SingleChildWidgetContainer.field_C);
-              ph.field_h = SpriteLoader.loadSpriteFramesByName(-127, "interface_lives_remaining", "", SingleChildWidgetContainer.field_C);
+              MarkedSliderRenderer.field_h = SpriteLoader.loadSpriteFramesByName(-127, "interface_lives_remaining", "", SingleChildWidgetContainer.field_C);
               CachedArchiveSource.field_t = SpriteLoader.loadSpriteFramesByName(-128, "interface_lives_heads", "", SingleChildWidgetContainer.field_C);
-              rc.field_p = SpriteLoader.loadSpriteFramesByName(-127, "interface_bo_energy", "", SingleChildWidgetContainer.field_C);
-              ni.field_h = SpriteLoader.loadSpriteFramesByName(param0 - 128, "interface_sais_energy", "", SingleChildWidgetContainer.field_C);
+              ContactAndAchievementSupport.field_p = SpriteLoader.loadSpriteFramesByName(-127, "interface_bo_energy", "", SingleChildWidgetContainer.field_C);
+              ArchiveLoadRequirement.field_h = SpriteLoader.loadSpriteFramesByName(param0 - 128, "interface_sais_energy", "", SingleChildWidgetContainer.field_C);
               SpriteAndPanelRenderSupport.field_d = SpriteLoader.loadSpriteFramesByName(-128, "interface_glovepunch_energy", "", SingleChildWidgetContainer.field_C);
               wf.field_b = ContactEntry.loadRgbSpriteByName("", "interface_seals", SingleChildWidgetContainer.field_C, 0);
               MusicPatchNode.field_j = ContactEntry.loadRgbSpriteByName("", "interface_sealscollected", SingleChildWidgetContainer.field_C, param0 ^ 1);
-              mb.field_d = SpriteLoader.loadSpriteFramesByName(-128, "interface_health_icon", "", SingleChildWidgetContainer.field_C);
+              HealthIconAndSpriteBuffers.field_d = SpriteLoader.loadSpriteFramesByName(-128, "interface_health_icon", "", SingleChildWidgetContainer.field_C);
               MenuSelectionInput.field_h = SpriteLoader.loadSpriteFramesByName(param0 - 129, "boss_heads", "", SingleChildWidgetContainer.field_C);
               SectorCacheStore.field_f.bindAsTarget(-63);
               RasterStateAndInterfaceResources.field_f = new Sprite[3][2];
-              RasterStateAndInterfaceResources.field_f[0][0] = rc.field_p[0];
-              RasterStateAndInterfaceResources.field_f[0][1] = rc.field_p[1];
-              RasterStateAndInterfaceResources.field_f[1][0] = ni.field_h[0];
-              RasterStateAndInterfaceResources.field_f[1][1] = ni.field_h[1];
+              RasterStateAndInterfaceResources.field_f[0][0] = ContactAndAchievementSupport.field_p[0];
+              RasterStateAndInterfaceResources.field_f[0][1] = ContactAndAchievementSupport.field_p[1];
+              RasterStateAndInterfaceResources.field_f[1][0] = ArchiveLoadRequirement.field_h[0];
+              RasterStateAndInterfaceResources.field_f[1][1] = ArchiveLoadRequirement.field_h[1];
               RasterStateAndInterfaceResources.field_f[2][0] = SpriteAndPanelRenderSupport.field_d[0];
               RasterStateAndInterfaceResources.field_f[2][1] = SpriteAndPanelRenderSupport.field_d[1];
               ValidationStatusWidget.field_Y = ContactEntry.loadRgbSpriteByName("", "menu_slider", SingleChildWidgetContainer.field_C, 0);
@@ -193,9 +193,9 @@ public final class TorChallenge extends GameClientBase {
             Bzip2State.field_w[3] = ContactEntry.loadRgbSpriteByName("", "game_over_scene_damen", SingleChildWidgetContainer.field_C, 0);
             pf.field_a = new Sprite[5];
             pf.field_a[0] = null;
-            mb.field_b = InterfaceAndGamePacketState.field_c.copy();
+            HealthIconAndSpriteBuffers.field_b = InterfaceAndGamePacketState.field_c.copy();
             ClientClockAndInterfaceSupport.a(InterfaceAndGamePacketState.field_c, false, 15245826);
-            ClientClockAndInterfaceSupport.a(mb.field_b, false, 6831816);
+            ClientClockAndInterfaceSupport.a(HealthIconAndSpriteBuffers.field_b, false, 6831816);
             pf.field_a[1] = ContactEntry.loadRgbSpriteByName("", "game_win_1_henhui", SingleChildWidgetContainer.field_C, 0);
             pf.field_a[2] = ContactEntry.loadRgbSpriteByName("", "game_win_1_ziren", SingleChildWidgetContainer.field_C, 0);
             pf.field_a[3] = ContactEntry.loadRgbSpriteByName("", "game_win_1_damen", SingleChildWidgetContainer.field_C, 0);
@@ -209,8 +209,8 @@ public final class TorChallenge extends GameClientBase {
             if (var2_int <= var3_int) {
               ImageProducerRasterBuffer.field_m = SpriteLoader.loadSpriteFramesByName(param0 - 129, "rocket_trail", "", SingleChildWidgetContainer.field_C);
               PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 49, ImageProducerRasterBuffer.field_m);
-              wh.field_f = SpriteLoader.loadSpriteFramesByName(-127, "dust_cloud", "", SingleChildWidgetContainer.field_C);
-              PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 45, wh.field_f);
+              TowerSoundAndEffectState.field_f = SpriteLoader.loadSpriteFramesByName(-127, "dust_cloud", "", SingleChildWidgetContainer.field_C);
+              PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 45, TowerSoundAndEffectState.field_f);
               AudioVolumeControls.field_b = SpriteLoader.loadSpriteFramesByName(param0 - 128, "monk1", "", SingleChildWidgetContainer.field_C);
               PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 87, AudioVolumeControls.field_b);
               ArchiveIndex.field_a = SpriteLoader.loadSpriteFramesByName(param0 - 128, "monk2", "", SingleChildWidgetContainer.field_C);
@@ -425,8 +425,8 @@ public final class TorChallenge extends GameClientBase {
                     }
                   }
                   if (decompiledFrameRemainder1) {
-                    ec.field_a = SpriteLoader.loadSpriteFramesByName(param0 - 129, "tour_icon", "", SingleChildWidgetContainer.field_C);
-                    PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 21, ec.field_a);
+                    TourAndOverlayState.field_a = SpriteLoader.loadSpriteFramesByName(param0 - 129, "tour_icon", "", SingleChildWidgetContainer.field_C);
+                    PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 21, TourAndOverlayState.field_a);
                     IntHashTable.field_d = SpriteLoader.loadSpriteFramesByName(-127, "coins", "", SingleChildWidgetContainer.field_C);
                     PointerAndTowerProjectionSupport.trimSpriteTransparentBorders((byte) 103, IntHashTable.field_d);
                     MenuAndAccountSupport.field_f = SpriteLoader.loadSpriteFramesByName(-127, "tour_wall", "", SingleChildWidgetContainer.field_C);
@@ -483,7 +483,7 @@ public final class TorChallenge extends GameClientBase {
                           stackIn_208_0 = 0;
                           var8 = stackIn_208_0;
                           while (var8 < 2) {
-                            QuickChatPhraseArchive.field_d[var6_int][var7_int][var8] = new Sprite(MenuAndAccountSupport.field_f[ea.field_e * 6 + var8].storedWidth, MenuAndAccountSupport.field_f[var8 + 6 * ea.field_e].storedHeight);
+                            QuickChatPhraseArchive.field_d[var6_int][var7_int][var8] = new Sprite(MenuAndAccountSupport.field_f[TowerEntityAndLevelState.field_e * 6 + var8].storedWidth, MenuAndAccountSupport.field_f[var8 + 6 * TowerEntityAndLevelState.field_e].storedHeight);
                             var8++;
                           }
                           var7_int++;
@@ -607,7 +607,7 @@ public final class TorChallenge extends GameClientBase {
         try {
           var2 = MusicPatchEnvelope.getActiveCanvas(102);
           if (CheckboxWidget.shouldDrawStartupScreen((byte) 57)) {
-            DisplayNameSelectionPanel.drawStartupScreen(var2, param0 - 7783, ph.a((byte) -40));
+            DisplayNameSelectionPanel.drawStartupScreen(var2, param0 - 7783, MarkedSliderRenderer.a((byte) -40));
             return;
           }
           if (!SavedGameLoadRequest.field_o) {
@@ -708,7 +708,7 @@ public final class TorChallenge extends GameClientBase {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, var3);
             }
           }
-          if (lc.a(1)) {
+          if (DelayedGamePacket.scheduleReconnectAndCheckState(1)) {
             if (null == AppletAndFullscreenState.field_d) {
               stackIn_82_0 = GrowableIntArray.field_d;
             } else {
@@ -926,7 +926,7 @@ public final class TorChallenge extends GameClientBase {
           DelegatingCanvas.field_d = ProgressDialog.openCachedGameArchive(6, -1);
           SpriteLoader.field_f = ProgressDialog.openCachedGameArchive(7, -1);
           ButtonSpriteRenderer.field_y = ProgressDialog.openCachedGameArchive(8, -1);
-          fh.field_f = ProgressDialog.openCachedGameArchive(9, -1);
+          TowerAndBossState.field_f = ProgressDialog.openCachedGameArchive(9, -1);
           RegistrationAgreementPane.field_M = ProgressDialog.openCachedGameArchive(10, -1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "TorChallenge.D(" + param0 + ')');
@@ -983,7 +983,7 @@ public final class TorChallenge extends GameClientBase {
           if (decompiledFrameRemainder0) {
             if (jh.isSavedProgressReady((byte) 77)) {
               if (!vc.a(0)) {
-                if (!lc.a(1)) {
+                if (!DelayedGamePacket.scheduleReconnectAndCheckState(1)) {
                   this.advanceScreenTransition(0);
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
@@ -1013,7 +1013,7 @@ public final class TorChallenge extends GameClientBase {
                     default:
                       break;
                     case 4:
-                      fh.a(0, 7284, -2);
+                      TowerAndBossState.startMenuTransition(0, 7284, -2);
                       if (var4 == 0) {
                         break;
                       }
@@ -1080,7 +1080,7 @@ public final class TorChallenge extends GameClientBase {
                 break;
               }
               while (true) {
-                var3_ref_eh = (SavedGameUpdate) (wj.field_b.pollFirst((byte) -113));
+                var3_ref_eh = (SavedGameUpdate) (LevelProgressAndHelpState.field_b.pollFirst((byte) -113));
                 if (var3_ref_eh == null) {
                   break;
                 }
@@ -1107,7 +1107,7 @@ public final class TorChallenge extends GameClientBase {
           if (ConnectionAndVolumeSupport.shouldReconnectGameSocket(-26375)) {
             var3 = this.reconnectAndResendRequests((byte) 110);
             if (var3 == 2) {
-              ConfirmedEmailAvailabilityValidator.f(10);
+              ConfirmedEmailAvailabilityValidator.enterReconnectState(10);
             }
           }
           return;
@@ -1186,8 +1186,8 @@ public final class TorChallenge extends GameClientBase {
                   SpriteLoader.field_f.tryLoadAllGroups((byte) 79)) {
                   if (ButtonSpriteRenderer.field_y.ensureIndexLoaded(-7957) &&
                     ButtonSpriteRenderer.field_y.tryLoadAllGroups((byte) 79)) {
-                    if (fh.field_f.ensureIndexLoaded(-7957) &&
-                      fh.field_f.tryLoadAllGroups((byte) 79)) {
+                    if (TowerAndBossState.field_f.ensureIndexLoaded(-7957) &&
+                      TowerAndBossState.field_f.tryLoadAllGroups((byte) 79)) {
                       if (SingleChildWidgetContainer.field_C.ensureIndexLoaded(-7957) &&
                         SingleChildWidgetContainer.field_C.tryLoadAllGroups((byte) 79)) {
                         if (PasswordValidator.field_q.ensureIndexLoaded(-7957) &&
@@ -1324,7 +1324,7 @@ public final class TorChallenge extends GameClientBase {
                       mh.setLoadingProgress(DelegatingCanvas.formatNamedArchiveGroupLoadingStatus(256, TowerSceneRenderer.field_m, "", SingleChildWidgetContainer.field_C, DraggableWidgetContainer.field_K), (byte) -125, 50.0f);
                       return false;
                     }
-                    mh.setLoadingProgress(DelegatingCanvas.formatNamedArchiveGroupLoadingStatus(256, DebouncedFieldValidator.field_e, "", fh.field_f, RegistrationAgreementPane.field_L), (byte) -125, 40.0f);
+                    mh.setLoadingProgress(DelegatingCanvas.formatNamedArchiveGroupLoadingStatus(256, DebouncedFieldValidator.field_e, "", TowerAndBossState.field_f, RegistrationAgreementPane.field_L), (byte) -125, 40.0f);
                     return false;
                   }
                   mh.setLoadingProgress(ProxySocketConnector.formatArchiveGroupLoadingStatus(RegistrationAgreementPane.field_L, ButtonSpriteRenderer.field_y, 0, 89, DebouncedFieldValidator.field_e), (byte) -125, 30.0f);
@@ -1407,24 +1407,24 @@ public final class TorChallenge extends GameClientBase {
             ClientTimingAndPacketState.resetFrameTiming(102);
             return false;
           }
-          if (null != fh.field_f) {
+          if (null != TowerAndBossState.field_f) {
             mh.setLoadingProgress(RankingAndTowerRenderState.field_a, (byte) -125, 75.0f);
             this.drawFrame(7808);
-            DiskArchiveRequest.field_x[0] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_1");
-            DiskArchiveRequest.field_x[1] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_2");
-            DiskArchiveRequest.field_x[2] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_3");
-            DiskArchiveRequest.field_x[3] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_4");
-            DiskArchiveRequest.field_x[4] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_5");
-            DiskArchiveRequest.field_x[5] = MusicTrack.load(fh.field_f, "", "TOR_Lvl_6");
-            DiskArchiveRequest.field_x[6] = MusicTrack.load(fh.field_f, "", "TOR_Boss_Fight");
-            DiskArchiveRequest.field_x[7] = MusicTrack.load(fh.field_f, "", "TOR_Title");
-            DiskArchiveRequest.field_x[8] = MusicTrack.load(fh.field_f, "", "TOR_Menu");
-            DiskArchiveRequest.field_x[9] = MusicTrack.load(fh.field_f, "", "TOR_lvl_start_jingle");
-            DiskArchiveRequest.field_x[10] = MusicTrack.load(fh.field_f, "", "TOR_lvl_complete_jingle");
-            DiskArchiveRequest.field_x[11] = MusicTrack.load(fh.field_f, "", "TOR_boss_complete_jingle");
-            DiskArchiveRequest.field_x[12] = MusicTrack.load(fh.field_f, "", "TOR_game_over_jingle");
-            DiskArchiveRequest.field_x[13] = MusicTrack.load(fh.field_f, "", "TOR_Complete");
-            fh.field_f = null;
+            DiskArchiveRequest.field_x[0] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_1");
+            DiskArchiveRequest.field_x[1] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_2");
+            DiskArchiveRequest.field_x[2] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_3");
+            DiskArchiveRequest.field_x[3] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_4");
+            DiskArchiveRequest.field_x[4] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_5");
+            DiskArchiveRequest.field_x[5] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Lvl_6");
+            DiskArchiveRequest.field_x[6] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Boss_Fight");
+            DiskArchiveRequest.field_x[7] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Title");
+            DiskArchiveRequest.field_x[8] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Menu");
+            DiskArchiveRequest.field_x[9] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_lvl_start_jingle");
+            DiskArchiveRequest.field_x[10] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_lvl_complete_jingle");
+            DiskArchiveRequest.field_x[11] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_boss_complete_jingle");
+            DiskArchiveRequest.field_x[12] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_game_over_jingle");
+            DiskArchiveRequest.field_x[13] = MusicTrack.load(TowerAndBossState.field_f, "", "TOR_Complete");
+            TowerAndBossState.field_f = null;
             ClientTimingAndPacketState.resetFrameTiming(126);
             return false;
           }
@@ -1578,7 +1578,7 @@ public final class TorChallenge extends GameClientBase {
               return;
             }
             if (vc.a(0)) {
-              vl.a((byte) -88);
+              OfflineSessionAndSaveSupport.returnFromOfflinePlayToLogin((byte) -88);
               if (var3 != 0) {
                 EditableTextField.f((byte) -83);
               }
@@ -1620,7 +1620,7 @@ public final class TorChallenge extends GameClientBase {
               return;
             }
             if (DefaultTextWidgetRenderer.field_o == 2) {
-              rc.field_r = null;
+              ContactAndAchievementSupport.field_r = null;
             }
             if (DefaultTextWidgetRenderer.field_o == 1) {
               PreviewAndSpriteDecodeState.clearCharacterPreviewSprites(0);
@@ -1843,12 +1843,12 @@ public final class TorChallenge extends GameClientBase {
           IntrusiveDeque.resetStaticState(25840);
           ResourceArchive.clearStaticReferences(11446);
           ki.clearStaticReferences(64);
-          ea.clearStaticReferences((byte) -106);
+          TowerEntityAndLevelState.clearStaticReferences((byte) -106);
           LoopingSoundAndInputSupport.clearStaticReferences((byte) -55);
           LoginAndClientSupport.clearStaticReferences(-93);
           ClientTimingAndPacketState.clearStaticReferences(false);
           ArchiveAndInterfaceSupport.clearStaticReferences(123);
-          kf.resetStaticState((byte) -100);
+          EnemyIndexAndChatSupport.resetStaticState((byte) -100);
           GameClientBase.clearArchiveAndStatusResources(127);
           ClientException.clearStaticReferences(640);
           GameApplet.a((byte) -57);
@@ -1865,15 +1865,15 @@ public final class TorChallenge extends GameClientBase {
           nk.clearStaticReferences(250);
           PacketBuffer.clearStaticReferences(128);
           ClientTimingAndPlayback.clearStaticReferences((byte) -99);
-          mb.clearStaticReferences((byte) -116);
+          HealthIconAndSpriteBuffers.clearStaticReferences((byte) -116);
           ik.clearStaticReferences(true);
           LoadingDialogAndSpriteEffects.clearStaticReferences(0);
           ub.clearStaticReferences((byte) -52);
           AmbientSoundController.clearStaticReferences(0);
-          wj.clearStaticReferences(23801);
+          LevelProgressAndHelpState.clearStaticReferences(23801);
           pl.resetStaticState((byte) -74);
-          ReceivedChatMessage.a(-14471);
-          wh.resetStaticState(false);
+          ReceivedChatMessage.clearChatAndSoundReferences(-14471);
+          TowerSoundAndEffectState.resetStaticState(false);
           AudioVolumeControls.clearStaticReferences(-126);
           AppletAndFullscreenState.clearStaticReferences(10);
           FrameTimer.clearStaticReferences(118);
@@ -1901,10 +1901,10 @@ public final class TorChallenge extends GameClientBase {
           CrossfadingMidiPcmStream.b(false);
           a.clearStaticReferences((byte) 106);
           MenuSelectionInput.clearStaticReferences((byte) -82);
-          rc.b(true);
+          ContactAndAchievementSupport.clearContactAndAchievementReferences(true);
           NineSliceFrame.clearStaticReferences(38);
-          ec.clearStaticReferences(-1);
-          ck.clearStaticReferences(255);
+          TourAndOverlayState.clearStaticReferences(-1);
+          PacketDiagnostics.clearStaticReferences(255);
           LevelEntity.clearLevelEntityStatics(true);
           TowerSceneRenderer.clearStaticReferences((byte) 125);
           ArchiveIndex.clearStaticReferences((byte) 106);
@@ -1939,14 +1939,14 @@ public final class TorChallenge extends GameClientBase {
           SpriteState.clearStaticReferences(false);
           DualLinkNode.b((byte) 68);
           PolygonScanlineState.clearStaticReferences();
-          vl.clearStaticReferences(0);
+          OfflineSessionAndSaveSupport.clearStaticReferences(0);
           jh.a(-14282);
           ah.clearStaticReferences(44);
           am.clearStaticReferences(98);
           LoginCredentials.clearDeclaredStaticReferences(68);
           cg.clearStaticReferences((byte) -13);
           AccountAndRankingSupport.clearStaticReferences(0);
-          fh.resetStaticState((byte) -88);
+          TowerAndBossState.resetStaticState((byte) -88);
           IntHashTable.clearStaticReferences(1);
           ByteStorage.a(8727);
           RankingAndTowerRenderState.clearStaticReferences((byte) -48);
@@ -1976,17 +1976,17 @@ public final class TorChallenge extends GameClientBase {
           oj.clearStaticReferences(106);
           TowerAndPanelRenderSupport.clearStaticReferences(false);
           TowerWallArtwork.clearTowerWallArtworkStatics(-7604);
-          kg.clearStaticReferences(-8796);
+          WidgetStyleProperties.clearStaticReferences(-8796);
           DualLinkNodeHashTable.clearStaticReferences(2432);
           DelegatingCanvas.clearStaticReferences(false);
           vc.clearStaticReferences(false);
-          gh.clearStaticReferences(-16742);
+          ReflectionCheckRequest.clearStaticReferences(-16742);
           LevelDecoder.clearStaticReferences(3);
           GameSocketAndScoreSupport.clearStaticReferences(887316838);
           CheckboxRenderer.a(false);
           StatefulWidgetStyle.resetStaticState((byte) -79);
           RadialSelectorRenderer.clearStaticReferences(28215);
-          ph.clearStaticReferences(2);
+          MarkedSliderRenderer.clearStaticReferences(2);
           TextLayout.a(-27840);
           UiComponent.clearStaticReferences(107);
           InteractiveWidget.clearStaticReferences(true);
@@ -1996,7 +1996,7 @@ public final class TorChallenge extends GameClientBase {
           DequeWidgetContainer.resetStaticState(-10365);
           IntrusiveDequeCursor.clearDequeCursorStatics((byte) -40);
           pf.resetStaticState(0);
-          oh.clearStaticReferences(-4);
+          WhirlpoolAndBrowserSupport.clearStaticReferences(-4);
           QuickChatPhrase.clearStaticReferences(116);
           cj.resetStaticState(0);
           QuickChatPhraseArchive.a(false);
@@ -2051,14 +2051,14 @@ public final class TorChallenge extends GameClientBase {
           SoundEffectPlayback.b((byte) -83);
           ShortValueRequest.resetStaticState(true);
           ButtonSpriteRenderer.clearStaticReferences((byte) 110);
-          me.clearStaticReferences(-13978);
+          LinkTextRenderer.clearStaticReferences(-13978);
           fk.resetStaticState((byte) -88);
           ij.clearStaticReferences(42);
           hf.clearStaticReferences(19199);
           AlphaWidgetContainer.h(-1);
           ContactEntry.clearStaticReferences(false);
           RankingQuery.clearDeclaredStaticReferences((byte) 126);
-          ni.clearStaticReferences(true);
+          ArchiveLoadRequirement.clearStaticReferences(true);
           AchievementStateRequest.clearStaticReferences(4707);
           AchievementSubmission.clearDeclaredStaticReferences((byte) -60);
           LevelProgressRequest.clearStaticReferences(127);
@@ -2069,7 +2069,7 @@ public final class TorChallenge extends GameClientBase {
           AccountServiceResult.b(-124);
           EmailAvailabilityResult.clearStaticReferences(-44);
           GameConnectionState.clearStaticReferences(-113);
-          lc.clearDeclaredStaticReferences((byte) -75);
+          DelayedGamePacket.clearDeclaredStaticReferences((byte) -75);
           DialogMessagePane.clearDeclaredStaticReferences(15638);
           LoginMethodPreference.clearStaticReferences(false);
           NumericLoginCredentials.releaseDeclaredStaticReferences(-7345);

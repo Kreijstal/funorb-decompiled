@@ -9,7 +9,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int[] field_d;
     static int[] field_a;
 
-    final static void a(int param0) {
+    final static void submitRegistrationLogin(int param0) {
         SocketArchiveNetworkClient.setLoginCredentialsAndContinue(-128, true, GameKeyHandler.field_d, PacketBuffer.field_j);
         int var1 = 25 / ((param0 + 28) / 48);
         HighscoreQuery.field_C = true;
@@ -29,20 +29,20 @@ final class ProxyAuthenticationRequiredException extends IOException {
             mh.field_d[var1_int] = -1;
             ProgressMessageDialog.field_pb[var1_int] = false;
           }
-          gh.field_m = false;
+          ReflectionCheckRequest.field_m = false;
           TowerEntityRenderState.field_f = false;
           vi.field_a = 0;
           CollectedSealAndAchievementState.field_d = false;
           ContactEntry.field_lb = 0;
-          wj.field_a = 0;
-          GuestPlayConfirmationForm.a(param0 ^ 55);
+          LevelProgressAndHelpState.field_a = 0;
+          GuestPlayConfirmationForm.resetLevelSimulationState(param0 ^ 55);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "bj.B(" + param0 + ')');
         }
     }
 
     final static void a(boolean param0) {
-        fk.a(param0, 17);
+        fk.setPendingAccountDialogAction(param0, 17);
     }
 
     ProxyAuthenticationRequiredException(String param0) {

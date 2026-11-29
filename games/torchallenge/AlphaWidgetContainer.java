@@ -8,7 +8,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     public static void h(int param0) {
         if (param0 != -1) {
-          AlphaWidgetContainer.a(-17, -69, -84, 52, -66, 71);
+          AlphaWidgetContainer.drawVisibleEntitiesInTile(-17, -69, -84, 52, -66, 71);
         }
         field_F = null;
         field_G = null;
@@ -25,7 +25,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void b(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawTowerPassageMarkers(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_46_0 = 0;
         int stackIn_87_0 = 0;
         int stackIn_95_0 = 0;
@@ -242,7 +242,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         this.field_H = 256;
     }
 
-    final static LevelEntity a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static LevelEntity drawVisibleEntitiesInTile(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_26_0 = 0;
         int stackIn_34_0 = 0;
         int stackIn_43_0 = 0;
@@ -282,10 +282,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (TowerEntityRenderState.field_g[param1][param5][param3][1 + var12] < 0) {
             return null;
           }
-          if (ea.field_g.length <= TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]) {
+          if (TowerEntityAndLevelState.field_g.length <= TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]) {
             return null;
           }
-          var14 = ea.field_g[TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]];
+          var14 = TowerEntityAndLevelState.field_g[TowerEntityRenderState.field_g[param1][param5][param3][var12 + 1]];
           var6_ref = var14;
           if (var6_ref == null) {
             return null;

@@ -11,7 +11,7 @@ final class ProxySocketConnector extends SocketConnector {
     static BinaryBitmapFont field_p;
     static Sprite field_m;
 
-    final static long e(int param0) {
+    final static long getIncomingPacketIdleMillis(int param0) {
         if (param0 < 74) {
           field_m = (Sprite) null;
           return ClientTimingAndPlayback.correctedCurrentTimeMillis(256) - LoginAndClientSupport.field_e;
@@ -104,7 +104,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static ResourceArchive a(boolean param0, int param1, int param2, int param3, boolean param4) {
+    final static ResourceArchive openArchiveWithCacheOptions(boolean param0, int param1, int param2, int param3, boolean param4) {
         int var5 = 118 % ((-62 - param2) / 37);
         return PcmOutputWorker.createResourceArchiveWithDiskCache(param3, param4, param1, (byte) 92, false, param0);
     }

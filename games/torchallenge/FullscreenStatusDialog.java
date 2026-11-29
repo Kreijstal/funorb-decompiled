@@ -99,8 +99,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param1 != 0) {
             FullscreenStatusDialog.releaseDeclaredStaticReferences(19);
           }
-          var4 = ea.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
-          var5 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + ea.field_a[param3]);
+          var4 = TowerEntityAndLevelState.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
+          var5 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + TowerEntityAndLevelState.field_a[param3]);
           if (var4 < var5) {
             return true;
           }
@@ -122,8 +122,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           return false;
         }
         if (param1 == 0) {
-          var4Lifetime1 = ea.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
-          var5Lifetime1 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + ea.field_a[param3]);
+          var4Lifetime1 = TowerEntityAndLevelState.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
+          var5Lifetime1 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + TowerEntityAndLevelState.field_a[param3]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -133,8 +133,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           return !(param2 >= param3);
         }
         FullscreenStatusDialog.releaseDeclaredStaticReferences(19);
-        var4Lifetime2 = ea.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
-        var5Lifetime2 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + ea.field_a[param3]);
+        var4Lifetime2 = TowerEntityAndLevelState.field_a[param2] + (BufferedCacheFile.field_p[param2] + TowerPassageAndCombatState.field_e[param2]);
+        var5Lifetime2 = TowerPassageAndCombatState.field_e[param3] + (BufferedCacheFile.field_p[param3] + TowerEntityAndLevelState.field_a[param3]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }

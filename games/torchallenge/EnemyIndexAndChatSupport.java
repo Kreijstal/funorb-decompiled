@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class EnemyIndexAndChatSupport {
     static int field_b;
     static QuickChatFieldType field_e;
     static int field_c;
     static HighscoreSubmission field_a;
     static int field_d;
 
-    final static void a(int param0, ReceivedChatMessage param1) {
+    final static void handleIncomingChatMessage(int param0, ReceivedChatMessage param1) {
         int var2_int = 0;
         ReceivedChatMessage var3 = null;
         int var4 = TorChallenge.field_F ? 1 : 0;
@@ -32,7 +32,7 @@ final class kf {
           return;
         }
         try {
-          DisplayNameSelectionPanel.a(true, param1);
+          DisplayNameSelectionPanel.appendBoundedChatHistory(true, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kf.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

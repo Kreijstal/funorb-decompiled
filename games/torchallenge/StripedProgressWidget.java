@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiComponent {
         if (param0 != 1) {
           field_C = (QuickChatFieldType) null;
         }
-        fk.a(true, 4);
+        fk.setPendingAccountDialogAction(true, 4);
     }
 
     final static void reloadAppletPage(byte param0, java.applet.Applet param1) {

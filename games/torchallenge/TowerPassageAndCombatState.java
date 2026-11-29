@@ -16,9 +16,9 @@ final class TowerPassageAndCombatState {
         var1 = KeyboardAndLoginSupport.field_b;
         synchronized (var1) {
           DialogMessagePane.field_L = DialogMessagePane.field_L + 1;
-          wh.field_e = IndexedSpriteState.field_h;
+          TowerSoundAndEffectState.field_e = IndexedSpriteState.field_h;
           ConfirmedEmailAvailabilityValidator.field_u = ProxyAuthenticationRequiredException.mouseX;
-          ph.field_d = PointerAndTowerProjectionSupport.mouseY;
+          MarkedSliderRenderer.field_d = PointerAndTowerProjectionSupport.mouseY;
           StripedProgressWidget.field_P = ua.field_c;
           ua.field_c = false;
           ArchiveNetworkClient.field_n = SoundEffectPlayback.field_o;
@@ -57,24 +57,24 @@ final class TowerPassageAndCombatState {
         try {
           var4 = null;
           var5 = -1;
-          if (ea.field_g.length <= QuickChatPhrase.field_s) {
+          if (TowerEntityAndLevelState.field_g.length <= QuickChatPhrase.field_s) {
             QuickChatPhrase.field_s = -1;
           }
           if (QuickChatPhrase.field_s > 0) {
-            var4 = ea.field_g[QuickChatPhrase.field_s];
+            var4 = TowerEntityAndLevelState.field_g[QuickChatPhrase.field_s];
           }
           if (param2 <= 87) {
             field_f = (Sprite) null;
           }
           if (var4 != null) {
-            var5 = RankingQuery.a(((LevelEntity) (var4)).x, param3, ((LevelEntity) (var4)).y, param1, (byte) 79);
+            var5 = RankingQuery.getWeightedSquaredDistanceToPlayer(((LevelEntity) (var4)).x, param3, ((LevelEntity) (var4)).y, param1, (byte) 79);
           }
-          for (var7 = 0; ea.field_g.length > var7; var7++) {
-            if (null != ea.field_g[var7]) {
-              var10 = ea.field_g[var7];
+          for (var7 = 0; TowerEntityAndLevelState.field_g.length > var7; var7++) {
+            if (null != TowerEntityAndLevelState.field_g[var7]) {
+              var10 = TowerEntityAndLevelState.field_g[var7];
               var4 = var10;
               if (4 == var10.type) {
-                var6 = RankingQuery.a(var10.x, param3, var10.y, param1, (byte) 79);
+                var6 = RankingQuery.getWeightedSquaredDistanceToPlayer(var10.x, param3, var10.y, param1, (byte) 79);
                 if (var6 >= 0 &&
                   var5 > var6 &&
                   0 < var5) {
@@ -89,11 +89,11 @@ final class TowerPassageAndCombatState {
             return;
           }
           if (!CheckboxWidget.field_Q) {
-            if (ea.field_g.length <= QuickChatPhrase.field_s) {
+            if (TowerEntityAndLevelState.field_g.length <= QuickChatPhrase.field_s) {
               LoopingSoundAndInputSupport.stopPositionalSoundLoop(121);
               return;
             }
-            var9 = ea.field_g[QuickChatPhrase.field_s];
+            var9 = TowerEntityAndLevelState.field_g[QuickChatPhrase.field_s];
             var11 = var9;
             if (var11 != null &&
               var11.type == 4) {
@@ -106,11 +106,11 @@ final class TowerPassageAndCombatState {
           if (!CheckboxWidget.field_Q) {
             return;
           }
-          if (ea.field_g.length <= QuickChatPhrase.field_s) {
+          if (TowerEntityAndLevelState.field_g.length <= QuickChatPhrase.field_s) {
             LoopingSoundAndInputSupport.stopPositionalSoundLoop(123);
             return;
           }
-          var4 = ea.field_g[QuickChatPhrase.field_s];
+          var4 = TowerEntityAndLevelState.field_g[QuickChatPhrase.field_s];
           if (var4 != null &&
             ((LevelEntity) (var4)).type == 4) {
             AccountRegistrationPanel.repositionActiveSoundLoop(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);

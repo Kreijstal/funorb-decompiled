@@ -1,31 +1,31 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vl {
+final class OfflineSessionAndSaveSupport {
     static String field_c;
     static int field_b;
     static PlatformTaskDispatcher field_a;
     static boolean[][][] field_d;
 
-    final static void a(byte param0) {
+    final static void returnFromOfflinePlayToLogin(byte param0) {
         if (!ResourceArchive.field_q) {
           throw new IllegalStateException();
         }
         if (param0 != -88) {
           field_a = (PlatformTaskDispatcher) null;
         }
-        fh.field_g = true;
+        TowerAndBossState.field_g = true;
         BufferedSocket.a(false, (byte) -80);
         WidgetStyleLayer.field_c = 0;
     }
 
-    final static void b(byte param0) {
-        LoginPanel.i(126);
+    final static void beginReconnectLogin(byte param0) {
+        LoginPanel.resetAccountFlow(126);
         SavedGameLoadRequest.field_m = true;
         StatefulWidgetStyle.field_y = true;
         int var1 = 45 / ((-48 - param0) / 48);
         LoginCredentials.field_b.closeAllDialogs(8389905);
-        gh.showLoginProgressDialog((byte) -116, ub.field_g, false);
+        ReflectionCheckRequest.showLoginProgressDialog((byte) -116, ub.field_g, false);
     }
 
     final static void mergeSavedGameState(byte[] param0, int param1) {

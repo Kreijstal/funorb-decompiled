@@ -473,7 +473,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Q.field_r = AgeValidator.field_o;
         this.field_cb.field_r = SecondaryNodeDeque.field_c;
         this.field_P.field_r = GameScreen.field_d;
-        this.field_X.field_r = vl.field_c;
+        this.field_X.field_r = OfflineSessionAndSaveSupport.field_c;
         this.field_K.field_r = TowerEntityRenderState.field_c;
         this.field_S.field_r = SecondaryNodeDeque.field_d;
         this.field_W.field_r = AccountInputValue.field_c;
@@ -485,7 +485,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_S.setFieldValidator(-27997, new AgeValidator(this.field_S));
         this.field_Z.field_F = false;
         this.field_Z.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
-        this.field_V.field_q = (WidgetRenderer) ((Object) new me());
+        this.field_V.field_q = (WidgetRenderer) ((Object) new LinkTextRenderer());
         this.field_Q.field_q = (WidgetRenderer) ((Object) new fk(10000536));
         fk dupTemp$0 = new fk(10000536);
         this.field_P.field_q = (WidgetRenderer) ((Object) dupTemp$0);
@@ -495,7 +495,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ij dupTemp$1 = new ij(10000536);
         this.field_K.field_q = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_X.field_q = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = ni.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, EmailAvailabilityResult.field_g);
+        String var2 = ArchiveLoadRequirement.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-19224), this.getLinkCloseMarkup((byte) 125)}, 0, EmailAvailabilityResult.field_g);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) -110, var3, SocketConnector.field_j, 170, this.field_cb);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(20, 60, "", var3, this.field_P, 170, FullscreenFocusCanvas.field_f));
@@ -509,8 +509,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(RasterBuffer.field_g, 0, 0, 0, 0, 16777215, -1, 0, 0, RasterBuffer.field_g.field_x, -1, 2147483647, true);
         this.field_U = new RichTextWidget(var2, var5);
         this.field_U.field_r = "";
-        this.field_U.setHotspotTooltip(0, false, gh.field_z);
-        this.field_U.setHotspotTooltip(1, false, gh.field_z);
+        this.field_U.setHotspotTooltip(0, false, ReflectionCheckRequest.field_z);
+        this.field_U.setHotspotTooltip(1, false, ReflectionCheckRequest.field_z);
         this.field_U.field_k = (WidgetEventListener) (this);
         this.field_U.setTextBounds(var3, 2, this.field_p - 90, 46);
         var3 = var3 + (15 + this.field_U.field_l);

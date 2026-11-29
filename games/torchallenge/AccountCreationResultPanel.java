@@ -18,14 +18,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param4) {
             this.field_Bb = (AccountRegistrationPanel) null;
           }
-          ProxyAuthenticationRequiredException.a(30);
+          ProxyAuthenticationRequiredException.submitRegistrationLogin(30);
           this.closeDialog(77);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ta.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasContactWithName(int param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -34,7 +34,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < -42) {
-            stackIn_6_0 = (null != AlternateNumericLoginCredentials.a(0, param1));
+            stackIn_6_0 = (null != AlternateNumericLoginCredentials.findContactByNormalizedName(0, param1));
             return stackIn_6_0;
           }
           return true;
@@ -143,7 +143,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(-1, 2083, ModalDialog.field_R);
               } else {
                 var5.addActionButton(11, 2083, KeyboardAndLoginSupport.field_c);
-                var5.addActionButton(17, 2083, ph.field_f);
+                var5.addActionButton(17, 2083, MarkedSliderRenderer.field_f);
               }
             } else {
               var5.addListenerButton((byte) 46, (WidgetEventListener) (this), MenuAndAccountSupport.field_a);
@@ -178,7 +178,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static int b(int param0, int param1) {
+    final static int getSignedBitWidth(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {

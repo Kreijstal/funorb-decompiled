@@ -162,7 +162,7 @@ final class NodeHashTableIterator implements Iterator {
             null != param4.field_z) {
             AccountServiceResult.clearMeshPriorityBucketCounts(-13730);
           }
-          ni.field_f = 0;
+          ArchiveLoadRequirement.field_f = 0;
           var8 = 0;
           var9 = 101 % ((param0 + 60) / 54);
           boolean decompiledNaturalLoopExit0 = false;
@@ -222,7 +222,7 @@ final class NodeHashTableIterator implements Iterator {
                           dupTemp$0 = param4.field_z[var8];
                           GrowableIntArray.field_i[dupTemp$0] = GrowableIntArray.field_i[dupTemp$0] + 1;
                         }
-                        ni.field_f = ni.field_f + 1;
+                        ArchiveLoadRequirement.field_f = ArchiveLoadRequirement.field_f + 1;
                         break;
                       }
                     }

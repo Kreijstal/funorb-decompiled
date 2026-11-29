@@ -261,7 +261,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_f[var3Lifetime1] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1], oh.field_b[var4][jh.bitwiseAnd(255, (int)(this.field_h[jh.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
+              this.field_f[var3Lifetime1] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1], WhirlpoolAndBrowserSupport.field_b[var4][jh.bitwiseAnd(255, (int)(this.field_h[jh.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -269,14 +269,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_h[var3Lifetime1Lifetime1] = this.field_f[var3Lifetime1Lifetime1];
           }
-          this.field_h[0] = GameClientBase.bitwiseXor(this.field_h[0], oh.field_f[var2Lifetime2]);
+          this.field_h[0] = GameClientBase.bitwiseXor(this.field_h[0], WhirlpoolAndBrowserSupport.field_f[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_f[var3Lifetime1Lifetime2] = this.field_h[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_f[var3Lifetime1Lifetime2] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1Lifetime2], oh.field_b[var7][jh.bitwiseAnd(255, (int)(this.field_p[jh.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
+              this.field_f[var3Lifetime1Lifetime2] = GameClientBase.bitwiseXor(this.field_f[var3Lifetime1Lifetime2], WhirlpoolAndBrowserSupport.field_b[var7][jh.bitwiseAnd(255, (int)(this.field_p[jh.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -290,7 +290,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(String param0, Throwable param1, byte param2) {
+    final static void reportClientError(String param0, Throwable param1, byte param2) {
         try {
           PlatformTaskDispatcher stackIn_16_0;
           java.net.URL stackIn_16_1;
@@ -394,7 +394,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasActiveGameConnection(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 20422) {
           field_i = (String) null;

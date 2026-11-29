@@ -28,7 +28,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_S = null;
           if (this.field_w) {
             var5_int = -this.field_m + ConfirmedEmailAvailabilityValidator.field_u - param1;
-            var6 = -this.field_i + (ph.field_d - param3);
+            var6 = -this.field_i + (MarkedSliderRenderer.field_d - param3);
             this.field_S = this.findHotspotAt(var6, var5_int, 59);
           }
           return;
@@ -109,7 +109,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           try {
             if (FullscreenStatusDialog.field_jb == 0) {
-              ContentTransitionDialog.field_cb = rc.field_t.requestSocket(BufferedSocket.field_d, CheckboxRenderer.field_o, 431890200);
+              ContentTransitionDialog.field_cb = ContactAndAchievementSupport.field_t.requestSocket(BufferedSocket.field_d, CheckboxRenderer.field_o, 431890200);
               FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
             }
             if (FullscreenStatusDialog.field_jb == 1) {
@@ -122,7 +122,7 @@ class RichTextWidget extends InteractiveWidget {
               }
             }
             if (FullscreenStatusDialog.field_jb == 2) {
-              MarkerSliderWidget.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), rc.field_t);
+              MarkerSliderWidget.field_V = new BufferedSocket((java.net.Socket) (ContentTransitionDialog.field_cb.result), ContactAndAchievementSupport.field_t);
               var2 = new PacketBuffer(13);
               ClientClockAndInterfaceSupport.writeUpdateServerHandshake(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
               var2.writeByte(15, (byte) 122);

@@ -13,7 +13,7 @@ class PacketBuffer extends IntrusiveNode {
     static java.awt.Image field_i;
     static String field_l;
 
-    final static void c(int param0) {
+    final static void initializeFixedPointCosineTable(int param0) {
         int var9 = 0;
         double var1_double = 0.0;
         double var3 = 0.0;
@@ -239,7 +239,7 @@ class PacketBuffer extends IntrusiveNode {
               ProgressDialog.fillIncomingPacketBuffer((byte) 105, 8)) {
               QuickChatPhrase.field_u = ClientTimingAndPacketState.field_b.readLong(-125);
               ClientTimingAndPacketState.field_b.position = 0;
-              DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
+              DisplayNameSelectionPanel.writeGameLoginHandshake(param2, false, param1, TextLineMetrics.field_c, param0);
               AccountAndRankingSupport.field_c = ViewportSizingController.field_s;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -258,7 +258,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 else {
                   GameSocketAndScoreSupport.closeGameSocket(-86);
-                  ck.field_b = false;
+                  PacketDiagnostics.field_b = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
                 }
@@ -277,13 +277,13 @@ class PacketBuffer extends IntrusiveNode {
               var11 = ClientTimingAndPacketState.field_b.readOptionalString(-29648475);
               var7 = ClientTimingAndPacketState.field_b.readUnsignedByte(-107);
               if ((1 & var7) != 0) {
-                me.a(!param5);
+                LinkTextRenderer.a(!param5);
               }
               if (!param1) {
                 stackIn_49_0 = ((var7 & 8) != 0);
                 NumericLoginCredentials.field_e = stackIn_49_0;
                 stackIn_52_0 = ((4 & var7) != 0);
-                me.field_b = stackIn_52_0;
+                LinkTextRenderer.field_b = stackIn_52_0;
                 if (!NumericLoginCredentials.field_e) {
                 }
               }
@@ -309,12 +309,12 @@ class PacketBuffer extends IntrusiveNode {
                   UiComponent.field_x.rememberLoginMethod(AppletAndFullscreenState.getActiveApplet(12476), false);
                 }
               }
-              ck.field_b = false;
+              PacketDiagnostics.field_b = false;
               if (var11 != null) {
                 ClientClockAndInterfaceSupport.writeAppletSettingsCookie(110, AppletAndFullscreenState.getActiveApplet(12476), var11);
               }
               if (0 >= UiComponent.field_o &&
-                !me.field_b) {
+                !LinkTextRenderer.field_b) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", AppletAndFullscreenState.getActiveApplet(12476), 20511);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -344,8 +344,8 @@ class PacketBuffer extends IntrusiveNode {
               NodeHashTableIterator.readIncomingPacketPayloadIfReady((byte) 90)) {
               GameSocketAndScoreSupport.closeGameSocket(-92);
               if (7 == TowerPassageAndCombatState.field_g &&
-                !ck.field_b) {
-                ck.field_b = true;
+                !PacketDiagnostics.field_b) {
+                PacketDiagnostics.field_b = true;
                 stackIn_92_0 = -1;
                 return stackIn_92_0;
               }
@@ -353,25 +353,25 @@ class PacketBuffer extends IntrusiveNode {
                 TowerPassageAndCombatState.field_g = 3;
               }
               SecondaryNodeDequeIterator.field_c = ClientTimingAndPacketState.field_b.readString(false);
-              ck.field_b = false;
+              PacketDiagnostics.field_b = false;
               stackIn_90_0 = TowerPassageAndCombatState.field_g;
               return stackIn_90_0;
             }
             if (MenuFontResources.field_a == null) {
-              if (ck.field_b) {
-                if (ProxySocketConnector.e(92) > 30000L) {
+              if (PacketDiagnostics.field_b) {
+                if (ProxySocketConnector.getIncomingPacketIdleMillis(92) > 30000L) {
                   SecondaryNodeDequeIterator.field_c = AccountAndRankingSupport.field_d;
                 } else {
                   SecondaryNodeDequeIterator.field_c = FullscreenStatusDialog.field_ib;
                 }
-                ck.field_b = false;
+                PacketDiagnostics.field_b = false;
                 stackIn_101_0 = 3;
                 return stackIn_101_0;
               }
               var6_intLifetime2 = HighscoreQuery.field_x;
               HighscoreQuery.field_x = LoopingSoundAndInputSupport.field_h;
               LoopingSoundAndInputSupport.field_h = var6_intLifetime2;
-              ck.field_b = true;
+              PacketDiagnostics.field_b = true;
             }
             stackIn_103_0 = -1;
             return stackIn_103_0;

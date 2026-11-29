@@ -477,7 +477,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime56 = MouseInputHandler.readLocalizedTextResource(95, "seal");
           if (null != var2Lifetime56) {
-            gh.field_y = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime56);
+            ReflectionCheckRequest.field_y = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime56);
           }
           var2Lifetime57 = MouseInputHandler.readLocalizedTextResource(95, "basic_controls,0,0");
           if (var2Lifetime57 != null) {
@@ -501,11 +501,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime62 = MouseInputHandler.readLocalizedTextResource(95, "BACK");
           if (null != var2Lifetime62) {
-            rc.field_q = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime62);
+            ContactAndAchievementSupport.field_q = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime62);
           }
           var2Lifetime63 = MouseInputHandler.readLocalizedTextResource(95, "HELP_POSTS_ON");
           if (null != var2Lifetime63) {
-            gh.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime63);
+            ReflectionCheckRequest.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime63);
           }
           var2Lifetime64 = MouseInputHandler.readLocalizedTextResource(95, "HELP_POSTS_OFF");
           if (var2Lifetime64 != null) {
@@ -525,15 +525,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime68 = MouseInputHandler.readLocalizedTextResource(95, "MONK_NAMES,0");
           if (null != var2Lifetime68) {
-            me.field_a[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime68);
+            LinkTextRenderer.field_a[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime68);
           }
           var2Lifetime69 = MouseInputHandler.readLocalizedTextResource(95, "MONK_NAMES,1");
           if (null != var2Lifetime69) {
-            me.field_a[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime69);
+            LinkTextRenderer.field_a[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime69);
           }
           var2Lifetime70 = MouseInputHandler.readLocalizedTextResource(95, "MONK_NAMES,2");
           if (null != var2Lifetime70) {
-            me.field_a[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime70);
+            LinkTextRenderer.field_a[2] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime70);
           }
           var2Lifetime71 = MouseInputHandler.readLocalizedTextResource(95, "MASTER_MONK_NAMES,0");
           if (var2Lifetime71 != null) {
@@ -868,7 +868,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime153 = MouseInputHandler.readLocalizedTextResource(95, "HELP_TEXT_MISSING");
           if (null != var2Lifetime153) {
-            wj.field_d = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime153);
+            LevelProgressAndHelpState.field_d = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime153);
           }
           var2Lifetime154 = MouseInputHandler.readLocalizedTextResource(95, "LEVEL_EXIT_UNLOCKED");
           if (var2Lifetime154 != null) {
@@ -936,7 +936,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime170 = MouseInputHandler.readLocalizedTextResource(95, "OPTION_TEXT_MISSING_ERROR");
           if (null != var2Lifetime170) {
-            oh.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime170);
+            WhirlpoolAndBrowserSupport.field_a = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime170);
           }
           var2Lifetime171 = MouseInputHandler.readLocalizedTextResource(95, "PLAYER_CONTROL_INSTRUCTIONS,0,0");
           if (null != var2Lifetime171) {
@@ -1053,7 +1053,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             ConfirmedEmailAvailabilityValidator.excludesTextAndItsReverse((String) null, (byte) -57, (String) null);
           }
           if (this.getValidationStatus((byte) 24, param0) == SpriteLoader.field_c) {
-            stackIn_10_0 = kg.field_cb;
+            stackIn_10_0 = WidgetStyleProperties.field_cb;
             return stackIn_10_0;
           }
           stackIn_12_0 = BufferedCacheFile.field_c;
@@ -1072,13 +1072,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void f(int param0) {
+    final static void enterReconnectState(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (WidgetStyleLayer.field_c == param0 ||
             !LevelDecoder.a((byte) 91)) {
-            vl.b((byte) 91);
+            OfflineSessionAndSaveSupport.beginReconnectLogin((byte) 91);
             WidgetStyleLayer.field_c = 11;
           }
           AmbientSoundController.field_d = true;

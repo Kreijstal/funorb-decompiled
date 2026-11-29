@@ -93,8 +93,8 @@ final class ViewportSizingController {
         int var7;
         var5 = -42 % ((param3 - 70) / 47);
         if (!MenuAndAccountSupport.field_b) {
-          var7 = ea.field_e;
-          if (gh.field_x) {
+          var7 = TowerEntityAndLevelState.field_e;
+          if (ReflectionCheckRequest.field_x) {
             var7 = -12 + var7 * 2 + 1;
           }
           SpriteAndPanelRenderSupport.field_i.rebuildTowerColumnProjection((byte) 121);
@@ -107,10 +107,10 @@ final class ViewportSizingController {
           var6 = stackIn_9_0;
           ub.field_i = false;
         }
-        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 3, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
         NodeHashTableIterator.field_j = null;
-        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
-        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, ph.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 6, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
+        SpriteAndPanelRenderSupport.field_i.drawTowerScene(true, 18, true, (Sprite) null, 2, RichTextWidget.field_R, DualLinkNodeHashTable.field_g, ConfirmedEmailAvailabilityValidator.field_u, MarkedSliderRenderer.field_d);
         BufferedSocket.field_p.projectEntityBoundsToScreen(DualLinkNodeHashTable.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
         BufferedSocket.field_p.drawLevelEntity((byte) 79, RichTextWidget.field_R, DualLinkNodeHashTable.field_g);
         if (param1 != -1) {
