@@ -85,8 +85,8 @@ final class LevelEntity {
           this.field_c = false;
           this.field_s = false;
           if (this.type == 0 &&
-            cl.field_z) {
-            cl.field_z = false;
+            ButtonSpriteRenderer.field_z) {
+            ButtonSpriteRenderer.field_z = false;
             if (2 != CommonInterfaceAssets.field_c) {
               this.field_w = 96;
             }
@@ -304,7 +304,7 @@ final class LevelEntity {
           if (0 < hb.field_f) {
             hb.field_f = hb.field_f - 1;
           }
-          stackIn_25_0 = (ol.field_g.intersectsSolidTowerSurface(2, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_w, BufferedSocket.field_p.field_I, 1 - BufferedSocket.field_p.field_w + BufferedSocket.field_p.field_z)) ? 0 : 1;
+          stackIn_25_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_w, BufferedSocket.field_p.field_I, 1 - BufferedSocket.field_p.field_w + BufferedSocket.field_p.field_z)) ? 0 : 1;
           var2_int = stackIn_25_0;
           var3 = -1;
           var4 = -1;
@@ -314,7 +314,7 @@ final class LevelEntity {
           if (var3 >= 0) {
             var4 = ub.a(var3, 48, BufferedSocket.field_p.field_e, BufferedSocket.field_p.field_I);
           }
-          stackIn_35_0 = (ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
+          stackIn_35_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 - this.field_w + this.field_z)) ? 0 : 1;
           var5 = stackIn_35_0;
           var6 = -1;
           if (var5 == 0) {
@@ -387,7 +387,7 @@ final class LevelEntity {
               if (!this.isThirdBossAttackState(8) &&
                 this.field_ib) {
                 this.accelerateAndMoveHorizontally(false, this.field_C, true, true, true);
-                stackIn_113_0 = (ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z - this.field_w + 1)) ? 0 : 1;
+                stackIn_113_0 = (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z - this.field_w + 1)) ? 0 : 1;
                 var5 = stackIn_113_0;
                 if (var5 != 0) {
                   this.field_ib = false;
@@ -621,12 +621,12 @@ final class LevelEntity {
         int var10 = 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          if (sd.field_d > 0) {
-            sd.field_d = sd.field_d - 1;
+          if (LoopingSoundAndInputSupport.field_d > 0) {
+            LoopingSoundAndInputSupport.field_d = LoopingSoundAndInputSupport.field_d - 1;
             decompiledFrameRemainder0 = !(!TorChallenge.field_F);
           }
           if ((decompiledFrameRemainder0) &&
-            (0 >= sd.field_d)) {
+            (0 >= LoopingSoundAndInputSupport.field_d)) {
             stackIn_10_0 = null;
             return (LevelEntity) (stackIn_10_0);
           }
@@ -1205,7 +1205,7 @@ final class LevelEntity {
               }
               boolean decompiledFrameRemainder1 = true;
               if (2 == CommonInterfaceAssets.field_c &&
-                cl.field_z &&
+                ButtonSpriteRenderer.field_z &&
                 this.field_a != BufferedSocket.field_p.field_a && (this.type != 7 ||
                 this.variant != 2)) {
                 stackIn_67_0 = 1;
@@ -1317,7 +1317,7 @@ final class LevelEntity {
             this.enableEntityMovementCollision((byte) 54);
           }
           var3_int = this.field_h;
-          while (ol.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, -this.field_w + (this.field_u * 64 / 256 + 64 * this.y))) {
+          while (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, -this.field_w + (this.field_u * 64 / 256 + 64 * this.y))) {
             if (var4 != 0) {
               return;
             }
@@ -1340,7 +1340,7 @@ final class LevelEntity {
             if (var3_int > 0) {
               this.field_h = 0;
               if (this.type == 0) {
-                ve.field_a.field_h = var3_int;
+                AudioVolumeControls.field_a.field_h = var3_int;
               }
               if (!param1) {
                 boolean decompiledFrameRemainder0 = true;
@@ -1351,7 +1351,7 @@ final class LevelEntity {
                   } else {
                     if (28 != this.type) {
                       if (!(!TriangleMesh.isTileIndexedEnemyType(this.type, -1))) {
-                        AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
+                        AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
                       }
                       decompiledFrameRemainder0 = false;
                     }
@@ -1372,7 +1372,7 @@ final class LevelEntity {
               }
             }
             if (this.y >= 0 &&
-              this.y < ol.field_g.field_a) {
+              this.y < ClientTimingAndPlayback.field_g.field_a) {
               continue;
             }
             var3_int = -var3_int;
@@ -1636,7 +1636,7 @@ final class LevelEntity {
           var7.y = var7.field_z / 64;
           var7.x = var7.field_e / 32;
           AccountServiceResult.registerLevelEntity(0, var7);
-          sd.field_d = 350;
+          LoopingSoundAndInputSupport.field_d = 350;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1960,7 +1960,7 @@ final class LevelEntity {
             }
             var8 = var5;
             while (var6 > var8) {
-              stackOut_58_0 = ol.field_g.intersectsSolidTowerSurface(2, var7, this.field_w, this.field_I, var8 - this.field_w);
+              stackOut_58_0 = ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var7, this.field_w, this.field_I, var8 - this.field_w);
               stackIn_80_0 = stackOut_58_0 ? 1 : 0;
               stackIn_59_0 = stackOut_58_0;
               if (var9 != 0) {
@@ -1989,7 +1989,7 @@ final class LevelEntity {
             stackIn_80_0 = this.type;
           }
           if (stackIn_80_0 == 0 &&
-            this.y >= ol.field_g.field_a &&
+            this.y >= ClientTimingAndPlayback.field_g.field_a &&
             this.field_db <= 0) {
             NanoFrameTimer.field_l = true;
           }
@@ -2111,11 +2111,11 @@ final class LevelEntity {
             if (var4 == 0 &&
               var5 == 0) {
               if (this.field_fb &&
-                !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z + 1) &&
+                !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z + 1) &&
                 22 != this.type) {
                 this.field_L = 2;
                 if (!(!TriangleMesh.isTileIndexedEnemyType(this.type, param0 ^ -30))) {
-                  AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 5, BufferedSocket.field_p.x, 25, this.variant);
+                  AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 5, BufferedSocket.field_p.x, 25, this.variant);
                 }
               } else {
                 boolean decompiledFrameRemainder9 = true;
@@ -2198,13 +2198,13 @@ final class LevelEntity {
                   } else {
                     if (this.field_ab &&
                       this.field_L != 2 &&
-                      !ol.field_g.intersectsSolidTowerSurface(param0 - 27, this.field_e, this.field_w, this.field_I, -16 + (this.field_z - this.field_w))) {
+                      !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 - 27, this.field_e, this.field_w, this.field_I, -16 + (this.field_z - this.field_w))) {
                       this.field_h = -this.field_M;
                       this.field_L = 1;
                       if (this.type != 0) {
                         if (this.type != 28) {
                           if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
-                            AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 ^ -30, 3, BufferedSocket.field_p.x, 25, this.variant);
+                            AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 ^ -30, 3, BufferedSocket.field_p.x, 25, this.variant);
                           }
                         } else {
                           IndexedSpriteState.b(fh.field_e, 1, 0);
@@ -2285,7 +2285,7 @@ final class LevelEntity {
                   this.type == 0 &&
                   TowerAndPanelRenderSupport.field_a[CommonInterfaceAssets.field_c][pl.field_e[10]] &&
                   this.field_h > 0 &&
-                  !ol.field_g.intersectsSolidTowerSurface(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
+                  !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 ^ 31, this.field_e, (-this.field_w + 160) / 2, this.field_I, this.field_z)) {
                   this.field_kb = 0;
                   this.field_L = 10;
                   LogoMeshMaterial.field_d = 10;
@@ -2321,7 +2321,7 @@ final class LevelEntity {
               if (0 < this.field_h) {
                 this.field_L = 2;
                 if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
-                  AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 - 30, 5, BufferedSocket.field_p.x, 20, this.variant);
+                  AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 - 30, 5, BufferedSocket.field_p.x, 20, this.variant);
                 }
               }
               if (this.type != 0) {
@@ -2344,7 +2344,7 @@ final class LevelEntity {
                 LogoMeshMaterial.field_d = 10;
                 this.field_L = 10;
                 DropTargetWidgetContainer.field_F = 0;
-                if (cl.field_s[CommonInterfaceAssets.field_c] > this.field_D) {
+                if (ButtonSpriteRenderer.field_s[CommonInterfaceAssets.field_c] > this.field_D) {
                   this.field_h = this.field_h - 7;
                   this.field_Q = this.field_Q + 20 * this.field_a;
                 }
@@ -2422,10 +2422,10 @@ final class LevelEntity {
               }
               if ((decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder10 = (this.type == 0)) &&
-                (decompiledFrameRemainder10 = !(!ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + (-this.field_w + this.field_z))))) {
+                (decompiledFrameRemainder10 = !(!ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + (-this.field_w + this.field_z))))) {
                 if ((!this.field_ib) &&
                   (decompiledFrameRemainder10 = (this.field_ab))) {
-                  decompiledFrameRemainder10 = !(ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + (this.field_z - 16)));
+                  decompiledFrameRemainder10 = !(ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + (this.field_z - 16)));
                 }
                 if (decompiledFrameRemainder10) {
                   this.field_L = 0;
@@ -2442,7 +2442,7 @@ final class LevelEntity {
               this.field_D = this.field_D + 1;
               decompiledFrameRemainder10 = !(this.field_D <= 50);
               if (decompiledFrameRemainder10) {
-                hk.field_b = true;
+                AmbientSoundController.field_b = true;
                 decompiledFrameRemainder10 = (var5 != 0);
               }
             }
@@ -2548,7 +2548,7 @@ final class LevelEntity {
           if (kf.field_d == 0) {
             var5 = this.findContainingHorizontalLane((byte) 109, false);
             var6 = this.getPlayerArenaLaneCode((byte) -74);
-            var7 = StrongCacheEntry.a(-1, var6, var5, -1) ? 1 : 0;
+            var7 = StrongCacheEntry.matchesArenaLaneCode(-1, var6, var5, -1) ? 1 : 0;
             if (var3 == 0 &&
               var7 == 0) {
               return;
@@ -2922,11 +2922,11 @@ final class LevelEntity {
           stackIn_29_0 = (this.field_a <= 0) ? 0 : 1;
           var7 = stackIn_29_0;
           var8 = this.getPlayerArenaLaneCode((byte) -74);
-          var4Lifetime1 = StrongCacheEntry.a(-1, var8, var7, var6) ? 1 : 0;
+          var4Lifetime1 = StrongCacheEntry.matchesArenaLaneCode(-1, var8, var7, var6) ? 1 : 0;
           if (var4Lifetime1 != 0) {
             this.moveTowardLaneTopEdge((byte) 120, var6);
           }
-          if (IntrusiveDeque.a(var6, var7, var8, -22981)) {
+          if (IntrusiveDeque.isArenaLaneAboveRow(var6, var7, var8, -22981)) {
             stackIn_40_0 = !(AchievementStateRequest.field_j);
             AchievementStateRequest.field_j = stackIn_40_0;
             this.field_a = -this.field_a;
@@ -2979,7 +2979,7 @@ final class LevelEntity {
             !this.field_eb)) {
             if (this.field_L != 1) {
               if (this.field_L != 0 ||
-                !cl.field_z) {
+                !ButtonSpriteRenderer.field_z) {
                 if (this.field_L != 18) {
                   if (this.field_L != 19) {
                     if (this.field_L == 20) {
@@ -4850,11 +4850,11 @@ final class LevelEntity {
                             BufferedSocket.field_p.field_n &&
                             SavedGameLoadRequest.field_n &&
                             BufferedSocket.field_p.field_L == 0) {
-                            if (cl.field_z) {
+                            if (ButtonSpriteRenderer.field_z) {
                               if (2 != CommonInterfaceAssets.field_c) {
                                 BufferedSocket.field_p.field_w = 96;
                               }
-                              cl.field_z = false;
+                              ButtonSpriteRenderer.field_z = false;
                             }
                             BufferedSocket.field_p.field_L = 18;
                             BufferedSocket.field_p.field_D = 0;
@@ -5364,7 +5364,7 @@ final class LevelEntity {
         try {
           var2_int = 102 / ((-38 - param0) / 36);
           if (this.field_fb &&
-            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + this.field_z - this.field_w)) {
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, 1 + this.field_z - this.field_w)) {
             return true;
           }
           return false;
@@ -5452,7 +5452,7 @@ final class LevelEntity {
           var20 = this.field_w;
           if (0 != param5 ||
             this.field_L != 0 ||
-            !cl.field_z) {
+            !ButtonSpriteRenderer.field_z) {
             if (param5 != 28) {
               if (TriangleMesh.isTileIndexedEnemyType(param5, param6 ^ -2658)) {
                 var20 = HighscoreQuery.field_s[AccountRegistrationPanel.field_T[param5]];
@@ -5482,7 +5482,7 @@ final class LevelEntity {
           regionExit1: {
             if (param5 != 0 ||
               this.field_L != 0 ||
-              !cl.field_z) {
+              !ButtonSpriteRenderer.field_z) {
               if (param5 == 22 &&
                 this.field_q) {
                 var11Lifetime1 = -var20 + (64 * param3 - param0) + 64 * param7 / 256;
@@ -6494,11 +6494,11 @@ final class LevelEntity {
           if (var13 < 0) {
             var13 = 0;
           }
-          if (ol.field_g.field_a <= var11) {
-            var11 = -1 + ol.field_g.field_a;
+          if (ClientTimingAndPlayback.field_g.field_a <= var11) {
+            var11 = -1 + ClientTimingAndPlayback.field_g.field_a;
           }
-          if (var13 >= ol.field_g.field_a) {
-            var13 = -1 + ol.field_g.field_a;
+          if (var13 >= ClientTimingAndPlayback.field_g.field_a) {
+            var13 = -1 + ClientTimingAndPlayback.field_g.field_a;
           }
           if (param0 != 88) {
             this.field_j = true;
@@ -6519,8 +6519,8 @@ final class LevelEntity {
                       this.field_B = 0;
                       this.x = var15;
                       this.y = 1 + var16;
-                      if (this.y >= ol.field_g.field_a) {
-                        this.y = ol.field_g.field_a - 1;
+                      if (this.y >= ClientTimingAndPlayback.field_g.field_a) {
+                        this.y = ClientTimingAndPlayback.field_g.field_a - 1;
                       }
                       this.field_u = 0;
                     }
@@ -6560,8 +6560,8 @@ final class LevelEntity {
                       this.y = 1 + var16Lifetime1;
                       this.x = var15;
                       this.field_u = 0;
-                      if (this.y >= ol.field_g.field_a) {
-                        this.y = -1 + ol.field_g.field_a;
+                      if (this.y >= ClientTimingAndPlayback.field_g.field_a) {
+                        this.y = -1 + ClientTimingAndPlayback.field_g.field_a;
                       }
                     }
                     return true;
@@ -6648,7 +6648,7 @@ final class LevelEntity {
           var11 = stackIn_11_0;
           var12 = DefaultTextWidgetRenderer.field_l[AccountRegistrationPanel.field_T[this.type]] ? 1 : 0;
           if (this.type == 23) {
-            RandomAccessCacheFile.a(-996593372, param2, param3);
+            RandomAccessCacheFile.drawPulsingProjectileGlow(-996593372, param2, param3);
             return;
           }
           if (this.type == 24) {
@@ -6765,9 +6765,9 @@ final class LevelEntity {
                       }
                       if ((var11 == 0 ||
                         this.field_g == 4) &&
-                        (!ol.field_a ||
-                        ~this.x != ~ol.field_g.field_l ||
-                        ~ol.field_g.field_i != ~this.y)) {
+                        (!ClientTimingAndPlayback.field_a ||
+                        ~this.x != ~ClientTimingAndPlayback.field_g.field_l ||
+                        ~ClientTimingAndPlayback.field_g.field_i != ~this.y)) {
                         if (var9 == 0) {
                           if (this.type == 5 &&
                             this.field_D == 0) {
@@ -6864,9 +6864,9 @@ final class LevelEntity {
                         var15 != 0) {
                         var13Lifetime1 = (255 * var14 - 1275) / 5;
                       }
-                      if (ol.field_a &&
-                        this.x == ol.field_g.field_l &&
-                        ~ol.field_g.field_i == ~this.y) {
+                      if (ClientTimingAndPlayback.field_a &&
+                        this.x == ClientTimingAndPlayback.field_g.field_l &&
+                        ~ClientTimingAndPlayback.field_g.field_i == ~this.y) {
                         var13Lifetime1 = 1;
                       }
                       if (var13Lifetime1 <= 0) {
@@ -7124,7 +7124,7 @@ final class LevelEntity {
               var11 = ec.field_a[0];
             }
             if (this.type == 13 && (!(ShortValueRequest.field_l <= 0) ||
-              ol.field_a)) {
+              ClientTimingAndPlayback.field_a)) {
               var13 = 1;
               var6 += 16;
               var11 = ec.field_a[1];
@@ -7149,9 +7149,9 @@ final class LevelEntity {
               boolean decompiledFrameRemainder1 = true;
               SoftwareRasterizer.saveClip(ReceivedChatMessage.field_l);
               SoftwareRasterizer.intersectClip(var4_int, var6, var4_int + ((Sprite) (var11)).fullWidth, ((Sprite) (var11)).fullHeight + var6);
-              if (ol.field_a &&
-                ~this.x == ~ol.field_g.field_l &&
-                ~this.y == ~ol.field_g.field_i) {
+              if (ClientTimingAndPlayback.field_a &&
+                ~this.x == ~ClientTimingAndPlayback.field_g.field_l &&
+                ~this.y == ~ClientTimingAndPlayback.field_g.field_i) {
                 ((Sprite) (var11)).drawMask(var4_int, var6, 16711680);
                 decompiledFrameRemainder1 = (var19 != 0);
               }
@@ -7222,7 +7222,7 @@ final class LevelEntity {
                 }
               }
               if (this.type == 19 &&
-                ol.field_a) {
+                ClientTimingAndPlayback.field_a) {
                 ArchiveIndex.field_x.drawString("X:" + this.x + " Y:" + this.y, var4_int, var6, 0, -1);
               }
               SoftwareRasterizer.restoreClip(ReceivedChatMessage.field_l);
@@ -7268,7 +7268,7 @@ final class LevelEntity {
                     continue;
                   }
                 } else {
-                  decompiledFrameRemainder0 = !(!ol.field_a);
+                  decompiledFrameRemainder0 = !(!ClientTimingAndPlayback.field_a);
                   if (decompiledFrameRemainder0) {
                     stackIn_177_0 = var4_int;
                     stackIn_177_1 = var6;
@@ -7277,13 +7277,13 @@ final class LevelEntity {
                 if (decompiledFrameRemainder0) {
                   SoftwareRasterizer.drawRectangleOutline(stackIn_177_0, stackIn_177_1, -var4_int + var5, 128, 16777215);
                 }
-                if (!ol.field_a) {
+                if (!ClientTimingAndPlayback.field_a) {
                   break;
                 }
-                if (this.x != ol.field_g.field_l) {
+                if (this.x != ClientTimingAndPlayback.field_g.field_l) {
                   break;
                 }
-                if (ol.field_g.field_i != this.y) {
+                if (ClientTimingAndPlayback.field_g.field_i != this.y) {
                   break;
                 }
                 SoftwareRasterizer.fillRectangle(var4_int, var6, var5 - var4_int, 128, 16711680);
@@ -7291,7 +7291,7 @@ final class LevelEntity {
               }
             }
             if (this.type == 0 &&
-              !ol.field_a) {
+              !ClientTimingAndPlayback.field_a) {
               if (GameKeyHandler.field_b &&
                 BufferedSocket.field_p.field_L != 19 &&
                 20 != BufferedSocket.field_p.field_L &&
@@ -7307,7 +7307,7 @@ final class LevelEntity {
               }
             }
             if (0 != this.type ||
-              !ol.field_a) {
+              !ClientTimingAndPlayback.field_a) {
               if (this.type != 28) {
                 return;
               }
@@ -7343,8 +7343,8 @@ final class LevelEntity {
               var12Lifetime1 = -(var5 - var4_int);
               var6 -= 32;
               ((Sprite) (var11Lifetime1)).drawTransparent(var4_int + var12Lifetime1, var6);
-              if (~ol.field_g.field_l == ~this.x &&
-                ol.field_g.field_i == this.y) {
+              if (~ClientTimingAndPlayback.field_g.field_l == ~this.x &&
+                ClientTimingAndPlayback.field_g.field_i == this.y) {
                 ((Sprite) (var11Lifetime1)).drawMask(var12Lifetime1 + var4_int, var6, 16711680);
               }
             }
@@ -7362,7 +7362,7 @@ final class LevelEntity {
         RuntimeException var2 = null;
         try {
           if (this.x < 64 &&
-            ol.field_g.field_a > this.y) {
+            ClientTimingAndPlayback.field_g.field_a > this.y) {
             if (0 < (8 & SingleChildWidgetContainer.field_E[this.x][this.y])) {
               this.field_u = 192;
             }
@@ -7439,13 +7439,13 @@ final class LevelEntity {
           }
           var8Lifetime1 = CheckboxRenderer.field_g[fh.field_e][var3_int][this.field_kb] - 1;
           var9 = ByteStorage.field_a[fh.field_e][var3_int][this.field_kb] ? 1 : 0;
-          me.field_g = hk.field_a[fh.field_e][var3_int][this.field_kb][0];
+          me.field_g = AmbientSoundController.field_a[fh.field_e][var3_int][this.field_kb][0];
           stackIn_34_0 = (var8Lifetime1 > this.field_D) ? 0 : 1;
           var10 = stackIn_34_0;
-          var4Lifetime1 = hk.field_a[fh.field_e][var3_int][this.field_kb][1];
+          var4Lifetime1 = AmbientSoundController.field_a[fh.field_e][var3_int][this.field_kb][1];
           if (this.field_L != 10 ||
             0 > this.field_h ||
-            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z)) {
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, -this.field_w + this.field_z)) {
             if (!this.field_ib ||
               var9 == 0 ||
               var10 == 0 ||
@@ -7585,7 +7585,7 @@ final class LevelEntity {
             var2_int = this.moveHorizontallyWithCollision(stackIn_11_1, (byte) stackIn_14_2, stackIn_15_3) ? 1 : 0;
             if (var2_int != 0) {
               if (this.type == 6) {
-                AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
+                AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 4, BufferedSocket.field_p.x, 25, this.variant);
               }
               if (this.field_cb) {
                 return true;
@@ -7700,7 +7700,7 @@ final class LevelEntity {
           boolean decompiledSharedTail0 = (this.type != 3 ||
             !(this.field_k));
           if (!decompiledSharedTail0) {
-            AccountInputValue.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 7, BufferedSocket.field_p.x, 25, this.variant);
+            AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, -1, 7, BufferedSocket.field_p.x, 25, this.variant);
             decompiledSharedTail0 = (var3 != 0);
           }
           if ((decompiledSharedTail0) && (this.type == 4 &&
@@ -8013,7 +8013,7 @@ final class LevelEntity {
         var12 = TorChallenge.field_F ? 1 : 0;
         try {
           var2_int = AccountServiceResult.field_i[this.field_L][fh.field_e];
-          var3 = ie.field_b[fh.field_e][var2_int][this.field_kb];
+          var3 = RasterStateAndInterfaceResources.field_b[fh.field_e][var2_int][this.field_kb];
           var4 = ah.field_j[fh.field_e][var2_int][this.field_kb];
           var5 = k.field_c[fh.field_e][var2_int][this.field_kb];
           stackIn_5_0 = (0 >= var3) ? 0 : 1;
@@ -8178,7 +8178,7 @@ final class LevelEntity {
           var5.field_z = var3 + this.field_z - this.field_w;
           var6 = -125 / ((param0 + 30) / 46);
           var7 = 2048;
-          var8 = 64 * ol.field_g.field_a;
+          var8 = 64 * ClientTimingAndPlayback.field_g.field_a;
           if (var5.field_e >= var7) {
             var5.field_e = -var7 + var5.field_e;
           }
@@ -8345,9 +8345,9 @@ final class LevelEntity {
           boolean decompiledFrameRemainder0 = true;
           this.normalizeWrappedHorizontalTilePosition(-126);
           if (param2 &&
-            ol.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * this.field_B / 256, this.field_w, this.field_I, -this.field_w + this.y * 64 + this.field_u * 64 / 256) &&
+            ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * this.field_B / 256, this.field_w, this.field_I, -this.field_w + this.y * 64 + this.field_u * 64 / 256) &&
             ~var4_int != ~this.field_B &&
-            !ol.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, 64 * this.field_u / 256 + 64 * this.y - this.field_w - 16)) {
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, 32 * this.x + this.field_B * 32 / 256, this.field_w, this.field_I, 64 * this.field_u / 256 + 64 * this.y - this.field_w - 16)) {
             this.field_u = this.field_u - 64;
             decompiledFrameRemainder0 = !(this.field_u >= 0);
             if (decompiledFrameRemainder0) {
@@ -8355,16 +8355,16 @@ final class LevelEntity {
               this.y = this.y - 1;
               decompiledFrameRemainder0 = !(0 <= this.y);
               if (decompiledFrameRemainder0) {
-                this.y = this.y + ol.field_g.field_a;
+                this.y = this.y + ClientTimingAndPlayback.field_g.field_a;
                 decompiledFrameRemainder0 = (var7 != 0);
               }
             }
           }
           if ((decompiledFrameRemainder0) && (param2 &&
-            ol.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * (-(var5 * 256) + this.field_B) / 256, this.field_w, this.field_I, 16 + this.field_u * 64 / 256 + (this.y * 64 - this.field_w)) &&
-            !ol.field_g.intersectsSolidTowerSurface(2, this.field_B * 32 / 256 + this.x * 32, this.field_w, this.field_I, 16 + (this.y * 64 + (this.field_u * 64 / 256 - this.field_w))) &&
+            ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.x * 32 + 32 * (-(var5 * 256) + this.field_B) / 256, this.field_w, this.field_I, 16 + this.field_u * 64 / 256 + (this.y * 64 - this.field_w)) &&
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_B * 32 / 256 + this.x * 32, this.field_w, this.field_I, 16 + (this.y * 64 + (this.field_u * 64 / 256 - this.field_w))) &&
             ~this.field_B != ~var4_int &&
-            ol.field_g.intersectsSolidTowerSurface(param1 + 129, this.field_B * 32 / 256 + 32 * this.x, this.field_w, this.field_I, 32 + 64 * this.field_u / 256 + this.y * 64 - this.field_w))) {
+            ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param1 + 129, this.field_B * 32 / 256 + 32 * this.x, this.field_w, this.field_I, 32 + 64 * this.field_u / 256 + this.y * 64 - this.field_w))) {
             this.field_u = this.field_u + 64;
             if (this.field_u >= 256) {
               this.y = this.y + 1;
@@ -8376,7 +8376,7 @@ final class LevelEntity {
           }
           var6 = 0;
           scanLoop1: while (true) {
-            if (ol.field_g.intersectsSolidTowerSurface(2, 32 * this.field_B / 256 + 32 * this.x, this.field_w, this.field_I, 64 * this.field_u / 256 + (this.y * 64 - this.field_w))) {
+            if (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, 32 * this.field_B / 256 + 32 * this.x, this.field_w, this.field_I, 64 * this.field_u / 256 + (this.y * 64 - this.field_w))) {
               stackIn_65_0 = ~var4_int;
               if (var7 != 0) {
                 break scanLoop1;
@@ -8396,7 +8396,7 @@ final class LevelEntity {
             break;
           }
           if (stackIn_65_0 == 0) {
-            stackIn_71_0 = ol.field_g;
+            stackIn_71_0 = ClientTimingAndPlayback.field_g;
             stackIn_71_1 = 2;
             stackIn_71_2 = this.x * 32;
             stackIn_71_3 = -(32 * this.field_B / 256);
@@ -8474,11 +8474,11 @@ final class LevelEntity {
                 var7Lifetime1 += 64;
               }
               boolean decompiledFrameRemainder0 = true;
-              if (!ol.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6) ||
-                ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, -16 + var6)) {
-                if (!ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
-                  !ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6) &&
-                  ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 32 + var6)) {
+              if (!ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6) ||
+                ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, -16 + var6)) {
+                if (!ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
+                  !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6) &&
+                  ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 32 + var6)) {
                   var6 += 16;
                   var10 += 64;
                   if (!(var10 <= 256)) {
@@ -8487,14 +8487,14 @@ final class LevelEntity {
                   }
                   decompiledFrameRemainder0 = false;
                 } else {
-                  if (ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
-                    ol.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6 - 16)) {
+                  if (ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6) &&
+                    ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 + 27, var5Lifetime1, this.field_w, this.field_I, var6 - 16)) {
                     return false;
                   }
-                  decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6));
+                  decompiledFrameRemainder0 = !(ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6));
                   if ((decompiledFrameRemainder0) &&
-                    (decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6))) &&
-                    (decompiledFrameRemainder0 = !(ol.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6 + 32)))) {
+                    (decompiledFrameRemainder0 = !(ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, 16 + var6))) &&
+                    (decompiledFrameRemainder0 = !(ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, var5Lifetime1, this.field_w, this.field_I, var6 + 32)))) {
                     return false;
                   }
                 }
@@ -8989,7 +8989,7 @@ final class LevelEntity {
           }
           if (stackIn_131_0 <= stackIn_131_1 &&
             var2_int < 13) {
-            SoundCache.a(12604, var2_int);
+            SoundCache.playGameSoundEffect(12604, var2_int);
             return;
           }
           return;
@@ -9270,8 +9270,8 @@ final class LevelEntity {
           boolean decompiledFrameRemainder1 = true;
           if (this.field_L != 10 &&
             this.field_ib &&
-            !ol.field_g.intersectsSolidTowerSurface(param0 + 0, this.field_e, this.field_w, this.field_I, this.field_z) &&
-            !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 + 0, this.field_e, this.field_w, this.field_I, this.field_z) &&
+            !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
             this.field_kb = 0;
             this.field_L = 10;
             this.resetPlayerAttackSequence(9);
@@ -9279,7 +9279,7 @@ final class LevelEntity {
           }
           if (decompiledFrameRemainder1) {
             if (this.field_L != 10 &&
-              !ol.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z)) {
+              !ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(2, this.field_e, this.field_w, this.field_I, this.field_z)) {
               this.field_L = 2;
               this.field_kb = 0;
               this.resetPlayerAttackSequence(9);
@@ -9288,7 +9288,7 @@ final class LevelEntity {
             if (decompiledFrameRemainder1) {
               if (this.field_L == 10 &&
                 this.field_h >= 0 &&
-                ol.field_g.intersectsSolidTowerSurface(param0 ^ 0, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
+                ClientTimingAndPlayback.field_g.intersectsSolidTowerSurface(param0 ^ 0, this.field_e, (160 - this.field_w) / 2, this.field_I, this.field_z)) {
                 this.field_L = 2;
                 this.resetPlayerAttackSequence(param0 ^ 11);
                 decompiledFrameRemainder1 = (var15 != 0);
@@ -9412,7 +9412,7 @@ final class LevelEntity {
             this.field_L == 9 &&
             this.field_kb == -1 + ah.field_a[var2_int][var3]) {
             this.field_eb = true;
-            ve.field_a.field_h = 64;
+            AudioVolumeControls.field_a.field_h = 64;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -9717,7 +9717,7 @@ final class LevelEntity {
               param0.field_h = -8;
               param0.field_L = 2;
               if (TriangleMesh.isTileIndexedEnemyType(this.type, -1)) {
-                AccountInputValue.a(this.x, BufferedSocket.field_p.y, this.type, this, this.y, -1, 5, BufferedSocket.field_p.x, 20, this.variant);
+                AccountInputValue.playRateLimitedPositionalSound(this.x, BufferedSocket.field_p.y, this.type, this, this.y, -1, 5, BufferedSocket.field_p.x, 20, this.variant);
                 if (var12 != 0) {
                   this.field_D = 1;
                 }
@@ -10113,7 +10113,7 @@ final class LevelEntity {
             if (this.field_N) {
               return;
             }
-            if (cl.field_z) {
+            if (ButtonSpriteRenderer.field_z) {
               return;
             }
             if (0 != this.field_L) {
@@ -10122,7 +10122,7 @@ final class LevelEntity {
             if (2 != var2_int) {
               this.field_w = 32;
             }
-            cl.field_z = true;
+            ButtonSpriteRenderer.field_z = true;
             if (var4 == 0) {
               return;
             }
@@ -10315,8 +10315,8 @@ final class LevelEntity {
               !TowerSceneRenderer.field_q ||
               AchievementStateRequest.field_n != 0) {
               if (var6_int != 0) {
-                var12_intLifetime2 = ol.field_e[fh.field_e][0];
-                var13Lifetime2 = ol.field_e[fh.field_e][0];
+                var12_intLifetime2 = ClientTimingAndPlayback.field_e[fh.field_e][0];
+                var13Lifetime2 = ClientTimingAndPlayback.field_e[fh.field_e][0];
                 if (WidgetStyleLayer.field_b == null ||
                   ~var12_intLifetime2 != ~WidgetStyleLayer.field_b.fullWidth ||
                   ~var13Lifetime2 != ~WidgetStyleLayer.field_b.fullHeight) {
@@ -10355,7 +10355,7 @@ final class LevelEntity {
             } else {
               var15Lifetime2 = var15Lifetime2 + var13Lifetime3;
             }
-            RandomAccessCacheFile.a(-996593372, var15Lifetime2, param1 + var14Lifetime2);
+            RandomAccessCacheFile.drawPulsingProjectileGlow(-996593372, var15Lifetime2, param1 + var14Lifetime2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -188,14 +188,14 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (IndexedSpriteState.field_c > 200) {
           var5 = (-IndexedSpriteState.field_c + 250 << 8) / 50;
         }
-        FullscreenFocusCanvas.a(123, NanoFrameTimer.field_t);
+        FullscreenFocusCanvas.pushSpriteRasterTarget(123, NanoFrameTimer.field_t);
         TriangleRasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         AccountServiceResult.drawStartupLogoMeshes(3);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.width, SoftwareRasterizer.height, 0, -var5 + 256);
         }
-        ie.b((byte) -9);
+        RasterStateAndInterfaceResources.b((byte) -9);
         if (param2 < 40) {
           var9 = (ResourceArchive) null;
           ResizableModalDialog.loadTrimmedNineSliceFramesByName((String) null, 32, (String) null, (ResourceArchive) null);
@@ -417,7 +417,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     final static void prepareStartupLogoSequence(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
-          vk.field_h = param2 * ol.getConfiguredTickRate(-128) / 1000;
+          vk.field_h = param2 * ClientTimingAndPlayback.getConfiguredTickRate(-128) / 1000;
           GameApplet.decodeStartupLogoAudio(0, param3);
           TowerLevelSession.loadStartupLogoMeshesAndMaterials(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);

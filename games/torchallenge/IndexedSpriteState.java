@@ -163,13 +163,13 @@ abstract class IndexedSpriteState {
           var3 = ValidatedTextField.field_hb[param2];
           if (0 <= var3 &&
             var3 < 5) {
-            var4 = cl.field_u[var3];
-            if (kd.field_k[var3] > var4) {
-              kd.field_k[var3] = var4;
+            var4 = ButtonSpriteRenderer.field_u[var3];
+            if (SavedRasterState.field_k[var3] > var4) {
+              SavedRasterState.field_k[var3] = var4;
             }
-            if (kd.field_k[var3] < 0) {
-              mg.a(true, param2, param0);
-              kd.field_k[var3] = var4;
+            if (SavedRasterState.field_k[var3] < 0) {
+              AchievementAndSoundSupport.playCharacterSoundCue(true, param2, param0);
+              SavedRasterState.field_k[var3] = var4;
             }
             return;
           }

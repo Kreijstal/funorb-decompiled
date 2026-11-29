@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class LoopingSoundAndInputSupport {
     static String field_g;
     static hb field_e;
     static String field_f;
@@ -24,12 +24,12 @@ final class sd {
         field_e = null;
     }
 
-    final static void a(int param0) {
+    final static void stopPositionalSoundLoop(int param0) {
         CheckboxWidget.field_Q = false;
         QuickChatPhrase.field_s = -1;
         if (param0 <= 120) {
           java.awt.Component var2 = (java.awt.Component) null;
-          sd.detachKeyboardListeners((byte) -66, (java.awt.Component) null);
+          LoopingSoundAndInputSupport.detachKeyboardListeners((byte) -66, (java.awt.Component) null);
           if (null != ki.field_d) {
             WeightedLruCache.removeChildAudioStream((byte) 15, ki.field_d);
             ub.field_n = -1;
@@ -54,7 +54,7 @@ final class sd {
         IntrusiveDequeCursor.field_g = -1;
     }
 
-    final static void b(int param0) {
+    final static void stopTimedSoundLoop(int param0) {
         if (null != MusicPatchPcmStream.field_p) {
           WeightedLruCache.removeChildAudioStream((byte) 15, MusicPatchPcmStream.field_p);
         }
@@ -68,7 +68,7 @@ final class sd {
           param1.removeKeyListener(ClientClockAndInterfaceSupport.field_d);
           if (param0 != 69) {
             java.awt.Component var3 = (java.awt.Component) null;
-            sd.detachKeyboardListeners((byte) 28, (java.awt.Component) null);
+            LoopingSoundAndInputSupport.detachKeyboardListeners((byte) 28, (java.awt.Component) null);
           }
           param1.removeFocusListener(ClientClockAndInterfaceSupport.field_d);
           RichTextWidget.field_Q = -1;

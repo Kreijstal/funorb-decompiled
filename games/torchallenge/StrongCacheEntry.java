@@ -12,7 +12,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
 
     public static void e(byte param0) {
         if (param0 > -77) {
-          StrongCacheEntry.a(86, -45, 70, -5);
+          StrongCacheEntry.matchesArenaLaneCode(86, -45, 70, -5);
         }
         field_B = null;
         field_v = (Sprite[][]) null;
@@ -21,7 +21,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         field_w = null;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean matchesArenaLaneCode(int param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var6;
@@ -235,7 +235,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 18990) {
-            StrongCacheEntry.a(-67, -69, 50, -31);
+            StrongCacheEntry.matchesArenaLaneCode(-67, -69, 50, -31);
           }
           stackIn_3_0 = ArchiveLoadProgress.decodeCp1252String(param1.length, 0, param1, (byte) 8);
           return stackIn_3_0;

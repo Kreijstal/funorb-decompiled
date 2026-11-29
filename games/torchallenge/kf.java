@@ -80,7 +80,7 @@ final class kf {
             return stackIn_4_0;
           }
           if (param0.y >= 0 &&
-            param0.y < ol.field_g.field_a &&
+            param0.y < ClientTimingAndPlayback.field_g.field_a &&
             ContentTransitionDialog.field_kb[param0.x][param0.y] == null) {
             ContentTransitionDialog.field_kb[param0.x][param0.y] = new int[8];
             for (var3_int = 0; var3_int < 8; var3_int++) {
@@ -91,7 +91,7 @@ final class kf {
             return stackIn_13_0;
           }
           if (param0.y >= 0 &&
-            param0.y < ol.field_g.field_a &&
+            param0.y < ClientTimingAndPlayback.field_g.field_a &&
             ContentTransitionDialog.field_kb[param0.x][param0.y] != null) {
             var7 = 0;
             var3_intLifetime1 = var7;

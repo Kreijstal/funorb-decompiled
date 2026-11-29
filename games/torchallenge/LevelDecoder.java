@@ -36,11 +36,11 @@ final class LevelDecoder {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (~param0 == param1 &&
-          ol.field_h > 0) {
-          fieldTemp$3 = ol.field_h - 1;
-          ol.field_h = ol.field_h - 1;
+          ClientTimingAndPlayback.field_h > 0) {
+          fieldTemp$3 = ClientTimingAndPlayback.field_h - 1;
+          ClientTimingAndPlayback.field_h = ClientTimingAndPlayback.field_h - 1;
           var2_ref_byte__ = CachedArchiveSource.field_E[fieldTemp$3];
-          CachedArchiveSource.field_E[ol.field_h] = null;
+          CachedArchiveSource.field_E[ClientTimingAndPlayback.field_h] = null;
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&
@@ -209,7 +209,7 @@ final class LevelDecoder {
                     AgeValidator.field_n = -1;
                   }
                 }
-                ie.field_e[var15 - ea.field_e * 5] = ea.field_g[var5Lifetime2Lifetime1];
+                RasterStateAndInterfaceResources.field_e[var15 - ea.field_e * 5] = ea.field_g[var5Lifetime2Lifetime1];
                 var14++;
                 var15++;
               }
@@ -222,7 +222,7 @@ final class LevelDecoder {
               BufferedSocket.field_p.field_r = ((LevelEntity) (var16)).field_r;
               BufferedSocket.field_p.field_f = ((LevelEntity) (var16)).field_f;
             }
-            ol.field_g = SpriteAndPanelRenderSupport.field_i;
+            ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
             MusicPatchPcmStream.hasHelpPostEntity(0);
             ContactEntry.field_lb = 0;
             wj.field_a = 0;
@@ -262,7 +262,7 @@ final class LevelDecoder {
         IntrusiveNode.a(var16[1], var16[2], var16[6] + var16[8], 74, var16[3], param0, var6);
         GameApplet.screens[2] = new GameScreen(2, MenuAndAccountSupport.field_e);
         if (0 < UiComponent.field_o &&
-          ol.isPlatformFullscreenAvailable((byte) -119, ArchiveRequest.field_u)) {
+          ClientTimingAndPlayback.isPlatformFullscreenAvailable((byte) -119, ArchiveRequest.field_u)) {
           var17 = TextLayout.field_d[1];
           var8 = new int[]{1, 12, 13, 4, 31, 3, 7};
           IntrusiveNode.a(var17[1], var17[2], var17[6] + var17[8], 118, var17[3], 1, var8);

@@ -90,7 +90,7 @@ abstract class GameClientBase extends GameApplet {
           MarkerSliderWidget.field_X = AccountServiceResult.field_l.pollRotation((byte) 29);
         }
         if (hf.a(4)) {
-          var3 = ol.getConfiguredTickRate(-118) * 1200;
+          var3 = ClientTimingAndPlayback.getConfiguredTickRate(-118) * 1200;
           if (this.field_t ||
             !(MusicPatchPcmStream.getKeyboardIdleTicks(-35) <= var3) &&
             !(FullscreenNoticeType.b(-10365) <= var3)) {
@@ -100,7 +100,7 @@ abstract class GameClientBase extends GameApplet {
             KeyboardAndLoginSupport.handleGameLoginResult(-1, 2, wh.field_a);
             GameApplet.a(-13);
             EditableTextField.field_Z = true;
-            HighscoreSubmission.field_y = 15000L + ol.correctedCurrentTimeMillis(256);
+            HighscoreSubmission.field_y = 15000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           }
         }
         if (ah.field_b == -1 ||
@@ -116,7 +116,7 @@ abstract class GameClientBase extends GameApplet {
           }
           if (-1 != ah.field_b &&
             ah.field_b != 0) {
-            HighscoreSubmission.field_y = 15000L + ol.correctedCurrentTimeMillis(256);
+            HighscoreSubmission.field_y = 15000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           }
         }
         if (-1 != ah.field_b &&
@@ -166,7 +166,7 @@ abstract class GameClientBase extends GameApplet {
         if ((ah.field_b != -1 &&
           ah.field_b != 0 ||
           ConnectionAndVolumeSupport.shouldReconnectGameSocket(-26375)) &&
-          HighscoreSubmission.field_y <= ol.correctedCurrentTimeMillis(256)) {
+          HighscoreSubmission.field_y <= ClientTimingAndPlayback.correctedCurrentTimeMillis(256)) {
           EditableTextField.field_Z = false;
           if (ah.field_b != -1 &&
             ah.field_b != 0) {
@@ -176,7 +176,7 @@ abstract class GameClientBase extends GameApplet {
         }
         if (ah.field_b == 0 &&
           !ConnectionAndVolumeSupport.shouldReconnectGameSocket(-26375)) {
-          hk.field_d = false;
+          AmbientSoundController.field_d = false;
         }
         if (NameSuggestionsPanel.field_K == 0 &&
           ul.loadArchiveMasterIndex(-1)) {
@@ -250,7 +250,7 @@ abstract class GameClientBase extends GameApplet {
         if (NameSuggestionsPanel.field_K == 11) {
           if (ClientException.field_e != null && (!ClientException.field_e.ensureIndexLoaded(-7957) ||
             !ClientException.field_e.tryLoadAllGroups((byte) 79))) {
-            mh.setLoadingProgress(ValidationStatusIcon.a(ol.field_f, ClientException.field_e, sd.field_g, 256), (byte) -125, 0.0f);
+            mh.setLoadingProgress(ValidationStatusIcon.formatArchiveLoadingProgress(ClientTimingAndPlayback.field_f, ClientException.field_e, LoopingSoundAndInputSupport.field_g, 256), (byte) -125, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -473,7 +473,7 @@ abstract class GameClientBase extends GameApplet {
         KeyboardAndLoginSupport.handleGameLoginResult(-1, var2, SecondaryNodeDequeIterator.field_c);
         if (param0 == -7407) {
           EditableTextField.field_Z = true;
-          HighscoreSubmission.field_y = 15000L + ol.correctedCurrentTimeMillis(256);
+          HighscoreSubmission.field_y = 15000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           return var2;
         }
         return 79;

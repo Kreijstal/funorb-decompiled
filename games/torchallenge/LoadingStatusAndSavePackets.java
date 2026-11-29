@@ -18,9 +18,9 @@ final class LoadingStatusAndSavePackets {
         }
         if (null != FieldValidationStatus.field_f) {
           if (!FieldValidationStatus.field_f.ensureIndexLoaded(-7957)) {
-            return ol.field_f;
+            return ClientTimingAndPlayback.field_f;
           }
-          return sd.field_g;
+          return LoopingSoundAndInputSupport.field_g;
         }
         if (!IntrusiveDeque.field_a.ensureIndexLoaded(-7957)) {
           return DraggableWidgetContainer.field_K;

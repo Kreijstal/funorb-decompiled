@@ -85,7 +85,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         return ValidationStatusWidget.field_V;
     }
 
-    final static void f(int param0) {
+    final static void finishTimedSoundLoop(int param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (MusicPatchPcmStream.field_p != null) {
@@ -96,12 +96,12 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         PcmSample var1 = cj.field_h[10];
         if (param0 >= 122) {
           var2 = MusicPatchEnvelope.field_g[10];
-          ol.playSoundEffectAtRate(-118, var1, var2);
+          ClientTimingAndPlayback.playSoundEffectAtRate(-118, var1, var2);
           return;
         }
         field_j = (Sprite) null;
         var2Lifetime1 = MusicPatchEnvelope.field_g[10];
-        ol.playSoundEffectAtRate(-118, var1, var2Lifetime1);
+        ClientTimingAndPlayback.playSoundEffectAtRate(-118, var1, var2Lifetime1);
     }
 
     final static void queueAccountPageAction(String param0, byte param1) {

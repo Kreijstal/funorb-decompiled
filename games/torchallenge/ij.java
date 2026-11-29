@@ -20,7 +20,7 @@ final class ij extends fk {
           if (param1 != -6782) {
             ij.c((byte) -111);
           }
-          stackIn_3_0 = SectorCacheStore.a((byte) 123, param0.field_v.length(), '*');
+          stackIn_3_0 = SectorCacheStore.repeatCharacter((byte) 123, param0.field_v.length(), '*');
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -50,7 +50,7 @@ final class ij extends fk {
         }
         BufferedCacheFile.detachCanvasInputListeners((byte) 116, gi.field_d);
         if (param0 < -77) {
-          gi.field_d.a(ArchiveRequest.field_u, -69);
+          gi.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
           gi.field_d = null;
           if (ArchiveIndex.field_h != null) {
             ArchiveIndex.field_h.restoreWindowedSize(-1);
@@ -59,7 +59,7 @@ final class ij extends fk {
           return;
         }
         field_w = (k) null;
-        gi.field_d.a(ArchiveRequest.field_u, -69);
+        gi.field_d.exitFullscreen(ArchiveRequest.field_u, -69);
         gi.field_d = null;
         if (ArchiveIndex.field_h != null) {
           ArchiveIndex.field_h.restoreWindowedSize(-1);

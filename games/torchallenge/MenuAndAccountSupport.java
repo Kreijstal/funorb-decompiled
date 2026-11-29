@@ -30,7 +30,7 @@ final class MenuAndAccountSupport {
         if (param1 >= -101) {
           MenuAndAccountSupport.selectGameMenu(19, (byte) -122, true);
         }
-        hk.field_e = 0;
+        AmbientSoundController.field_e = 0;
         if (!(PcmOutputWorker.activeScreenId < 0)) {
           GameApplet.screens[PcmOutputWorker.activeScreenId].updateMenuSelectionFromInput(3, param2);
         }
@@ -66,13 +66,13 @@ final class MenuAndAccountSupport {
           var13 = 21;
           var14 = var13 / var12;
           var15 = 1;
-          ie.field_f[param2][1].drawTransparentWithOpacity(param4, param3, 160);
+          RasterStateAndInterfaceResources.field_f[param2][1].drawTransparentWithOpacity(param4, param3, 160);
           SoftwareRasterizer.saveClip(ArchiveRequest.field_w);
-          var18 = ie.field_f[param2][1].fullWidth;
+          var18 = RasterStateAndInterfaceResources.field_f[param2][1].fullWidth;
           if (param5 != 25) {
             field_e = (TorChallenge) null;
           }
-          var19 = ie.field_f[param2][1].fullHeight;
+          var19 = RasterStateAndInterfaceResources.field_f[param2][1].fullHeight;
           if (!param0) {
             if (ResourceArchive.field_b > 0) {
               var17 = var18 / 4;

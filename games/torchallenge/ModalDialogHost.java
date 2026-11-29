@@ -222,7 +222,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             ModalDialogHost.shadeTowerFaceTiles(-13, (int[][]) null, 101, (int[][][]) null, -87, 90);
           }
           AccountNameAvailabilityValidator.field_m = param3;
-          mg.field_d = param2;
+          AchievementAndSoundSupport.field_d = param2;
           ValidatedTextField.m(62);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "si.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

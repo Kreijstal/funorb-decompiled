@@ -171,7 +171,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void drawTinted(int param0, int param1, int param2, int param3) {
         int var11 = 0;
         int var11Lifetime1;
         int var11Lifetime2;

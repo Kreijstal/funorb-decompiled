@@ -38,7 +38,7 @@ final class CheckboxRenderer implements WidgetRenderer {
           var1 = DraggableWidgetContainer.field_H;
           if (0 < var1) {
             if (var1 == 1) {
-              jh.field_a = cl.field_A;
+              jh.field_a = ButtonSpriteRenderer.field_A;
             } else {
               jh.field_a = ni.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, 0, gh.field_r);
             }

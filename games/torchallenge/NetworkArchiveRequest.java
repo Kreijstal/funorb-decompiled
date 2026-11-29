@@ -133,7 +133,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         field_D = null;
     }
 
-    final static void g(int param0) {
+    final static void updateAmbientSoundSources(int param0) {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -161,9 +161,9 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           fh.field_h[0] = 0;
           for (var5 = 0; var5 < var3; var5++) {
-            if (null != ie.field_e[var5] &&
-              ie.field_e[var5].field_nb) {
-              var8 = ie.field_e[var5];
+            if (null != RasterStateAndInterfaceResources.field_e[var5] &&
+              RasterStateAndInterfaceResources.field_e[var5].field_nb) {
+              var8 = RasterStateAndInterfaceResources.field_e[var5];
               var10 = var8;
               var1_intLifetime1 = ContactEntry.getDistanceAttenuatedVolume(-1, var10.x, var10.y, -1, -3, BufferedSocket.field_p.y, -1, BufferedSocket.field_p.x);
               var1_intLifetime1 = var1_intLifetime1 * ArchiveRequest.field_r / 256;

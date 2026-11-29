@@ -123,7 +123,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_20_0;
               ArchiveProvider.field_e.fillStyledRectangleAlpha(4, var15 - var14, this.field_q, var13.field_e, param5.field_i + param1 - (-this.field_a - param5.field_j - var13.field_d), this.getUnalignedTextOriginX(param4, var14, param5, true), this.field_q >>> 24);
             }
-            ie.b((byte) -9);
+            RasterStateAndInterfaceResources.b((byte) -9);
           }
           if (param0 != 3) {
             this.field_a = 64;
@@ -381,7 +381,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             DefaultTextWidgetRenderer.pushIntersectedRasterClip(param2.field_l + param1 + param2.field_i, param2.field_m + param0, param2.field_i + param1, param2.field_p + (param2.field_m + param0), 1);
             ArchiveProvider.field_e.drawStyledLine(var10, var11, (byte) -106, var10, this.field_c, var12);
-            ie.b((byte) -9);
+            RasterStateAndInterfaceResources.b((byte) -9);
           }
           if (param4 <= 60) {
             this.field_k = -55;
@@ -722,7 +722,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_g.drawString(this.resolveDisplayText(param1, -6782), this.getUnalignedTextOriginX(param0, param4, param1, true), var11 + this.getUnalignedTextOriginY(-161, param1, param3, param2), param5, param7);
             }
           }
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

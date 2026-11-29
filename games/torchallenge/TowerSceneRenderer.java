@@ -405,7 +405,7 @@ final class TowerSceneRenderer {
                           }
                           if (ArchiveNetworkClient.field_a[var19][var21] == this.field_l &&
                             this.field_i == var20 &&
-                            ol.field_a) {
+                            ClientTimingAndPlayback.field_a) {
                             SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                             SoftwareRasterizer.restoreClip(vd.field_e);
                             SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
@@ -516,7 +516,7 @@ final class TowerSceneRenderer {
                         if (this.field_i != var20) {
                           continue;
                         }
-                        if (!ol.field_a) {
+                        if (!ClientTimingAndPlayback.field_a) {
                           continue;
                         }
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
@@ -601,7 +601,7 @@ final class TowerSceneRenderer {
                       }
                       if (ArchiveNetworkClient.field_a[var19][var21] == this.field_l &&
                         this.field_i == var20 &&
-                        ol.field_a) {
+                        ClientTimingAndPlayback.field_a) {
                         SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                         SoftwareRasterizer.restoreClip(vd.field_e);
                         SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21][0][0] + SocketConnector.field_l[var19][var21][0][1], 64, 16777215);
@@ -718,7 +718,7 @@ final class TowerSceneRenderer {
                         }
                         if (ArchiveNetworkClient.field_a[var19][var21Lifetime1] == this.field_l &&
                           this.field_i == var20Lifetime2 &&
-                          ol.field_a) {
+                          ClientTimingAndPlayback.field_a) {
                           SoftwareRasterizer.saveClip(HighscoreQuery.field_y);
                           SoftwareRasterizer.restoreClip(vd.field_e);
                           SoftwareRasterizer.drawRectangleOutline(SocketConnector.field_l[var19][var21Lifetime1][0][0], var12Lifetime1, -SocketConnector.field_l[var19][var21Lifetime1][0][0] + SocketConnector.field_l[var19][var21Lifetime1][0][1], 64, 16777215);
@@ -1100,7 +1100,7 @@ final class TowerSceneRenderer {
         this.field_n = new int[2][2];
         this.field_e = new int[64][2][2];
         this.field_a = param0;
-        ol.field_g = this;
+        ClientTimingAndPlayback.field_g = this;
         SingleChildWidgetContainer.field_E = new int[64][this.field_a];
         for (var3_int = 0; var3_int < 3; var3_int++) {
           for (var4 = 0; var4 <= 1; var4++) {

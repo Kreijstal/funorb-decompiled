@@ -13,7 +13,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static ResourceArchive field_g;
     static String field_f;
 
-    final static void a(int param0, Sprite param1) {
+    final static void pushSpriteRasterTarget(int param0, Sprite param1) {
         try {
           BufferedSocket.b((byte) -91);
           int var2_int = 53 % ((73 - param0) / 47);
@@ -23,7 +23,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, String param2, String param3, boolean param4) {
+    final static BinaryBitmapFont loadBitmapFontByArchiveName(ResourceArchive param0, ResourceArchive param1, String param2, String param3, boolean param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -42,7 +42,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           if (param4) {
             var7 = (String) null;
-            FullscreenFocusCanvas.a((ResourceArchive) null, (ResourceArchive) null, (String) null, (String) null, false);
+            FullscreenFocusCanvas.loadBitmapFontByArchiveName((ResourceArchive) null, (ResourceArchive) null, (String) null, (String) null, false);
           }
           var5_int = param0.getGroupIdByName(param2, -91);
           var6 = param0.getFileIdByName(var5_int, param3, (byte) 91);
@@ -118,7 +118,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final void a(PlatformTaskDispatcher param0, int param1) {
+    final void exitFullscreen(PlatformTaskDispatcher param0, int param1) {
         try {
           TextLayout.exitFullscreenAndDisposeFrame(param0, (byte) 49, this.field_d);
           if (param1 >= -47) {

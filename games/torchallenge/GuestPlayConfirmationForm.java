@@ -15,7 +15,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_M = new InteractiveWidget(RandomAccessCacheFile.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(DraggableWidgetContainer.field_Q, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(cj.field_k, (WidgetEventListener) null);
-        cl var1 = new cl();
+        ButtonSpriteRenderer var1 = new ButtonSpriteRenderer();
         this.field_M.field_q = (WidgetRenderer) ((Object) var1);
         this.field_P.field_q = (WidgetRenderer) ((Object) var1);
         this.field_L.field_q = (WidgetRenderer) ((Object) var1);
@@ -53,7 +53,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
             }
           } else {
-            RandomAccessCacheFile.b((byte) 116);
+            RandomAccessCacheFile.showBlankLoginForm((byte) 116);
           }
           if (param4) {
             field_K = -44;
@@ -86,7 +86,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         ArchiveSourceManager.field_g = 0;
         IntrusiveNodeHashTable.field_d = 0;
         jj.field_d = false;
-        cl.field_z = false;
+        ButtonSpriteRenderer.field_z = false;
         MidiNoteMask.field_m = false;
         NetworkArchiveRequest.field_B = 0;
         TowerSceneRenderer.field_q = false;
@@ -103,7 +103,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         IsaacRandom.field_c = 0;
         gh.field_m = false;
         RichTextLayout.field_t = -1;
-        sd.field_d = 0;
+        LoopingSoundAndInputSupport.field_d = 0;
         ConfirmedEmailAvailabilityValidator.field_w = (int[][]) null;
         fh.field_d = 0;
         vi.field_a = 0;
@@ -142,9 +142,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         AchievementStateRequest.field_n = 0;
         GameKeyHandler.field_b = false;
         wh.field_b = false;
-        RegistrationAgreementPane.d(true);
-        sd.a(123);
-        sd.b(116);
+        RegistrationAgreementPane.stopAmbientSoundLoops(true);
+        LoopingSoundAndInputSupport.stopPositionalSoundLoop(123);
+        LoopingSoundAndInputSupport.stopTimedSoundLoop(116);
     }
 
     final boolean handleKey(int param0, char param1, byte param2, UiComponent param3) {
@@ -188,7 +188,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite param5, int param6, int param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, int param3, int param4, Sprite param5, int param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_43_0 = null;

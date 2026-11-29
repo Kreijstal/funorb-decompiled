@@ -10,7 +10,7 @@ final class jh {
         return param0 & param1;
     }
 
-    final static boolean a(byte param0, PacketBuffer param1) {
+    final static boolean readBooleanByte(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -43,7 +43,7 @@ final class jh {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isSavedProgressReady(byte param0) {
         if (param0 < 30) {
           return false;
         }
@@ -73,7 +73,7 @@ final class jh {
         field_c = null;
         field_b = (boolean[][]) null;
         if (param0 != -14282) {
-          jh.a((byte) -122);
+          jh.isSavedProgressReady((byte) -122);
         }
     }
 

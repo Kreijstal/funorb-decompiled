@@ -55,7 +55,7 @@ final class TowerLevelSession {
           if (param0 != 48) {
             this.queueRunScoreSubmission((byte) -13);
           }
-          if (!ol.field_a) {
+          if (!ClientTimingAndPlayback.field_a) {
             BufferedSocket.field_p.projectEntityBoundsToScreen(this.field_e, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, 0, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.drawLevelEntity((byte) -126, RichTextWidget.field_R, this.field_e);
             WeightedCacheEntry.drawAttackHitPuffs(RichTextWidget.field_R, this.field_e, param0 ^ 119);
@@ -93,7 +93,7 @@ final class TowerLevelSession {
             stackIn_36_7 = (DebouncedFieldValidator.field_b) || (ij.field_z);
             SingleChildWidgetContainer.drawTooltipTransitionWithIntGuard(stackIn_34_0, stackIn_34_1, stackIn_34_2, stackIn_34_3, stackIn_34_4, stackIn_34_5, stackIn_34_6, stackIn_36_7);
           }
-          if (ol.field_a &&
+          if (ClientTimingAndPlayback.field_a &&
             BufferedSocket.field_p != null) {
             BufferedSocket.field_p.projectEntityBoundsToScreen(DualLinkNodeHashTable.field_g, RichTextWidget.field_R, BufferedSocket.field_p.field_B, BufferedSocket.field_p.y, BufferedSocket.field_p.x, BufferedSocket.field_p.type, 2657, BufferedSocket.field_p.field_u);
             BufferedSocket.field_p.updatePlayerAnimationFrame(false, false);
@@ -222,9 +222,9 @@ final class TowerLevelSession {
             }
             DirectByteStorage.a(true, true, true);
             rc.c((byte) -82);
-            RegistrationAgreementPane.d(true);
-            sd.a(126);
-            sd.b(-121);
+            RegistrationAgreementPane.stopAmbientSoundLoops(true);
+            LoopingSoundAndInputSupport.stopPositionalSoundLoop(126);
+            LoopingSoundAndInputSupport.stopTimedSoundLoop(-121);
             if (UiComponent.field_o <= 0) {
               ViewportSizingController.field_o = true;
             } else {
@@ -244,7 +244,7 @@ final class TowerLevelSession {
             IntrusiveDequeCursor.field_c[82] &&
             ModalDialog.field_J == 11) {
             SocketConnector.field_k = 3;
-            ol.field_a = true;
+            ClientTimingAndPlayback.field_a = true;
             LoginAndClientSupport.field_d = LoginAndClientSupport.field_d + 64;
             pi.field_a = pi.field_a + 128;
             PasswordValidator.field_p = true;
@@ -352,7 +352,7 @@ final class TowerLevelSession {
           IntrusiveDequeCursor.field_a = false;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 256;
           LoginAndClientSupport.field_d = LoginAndClientSupport.field_d + 128;
-          hk.field_b = true;
+          AmbientSoundController.field_b = true;
           PasswordValidator.field_p = true;
           SavedGameLoadRequest.field_n = true;
           rc.field_u = false;
@@ -376,18 +376,18 @@ final class TowerLevelSession {
           }
         }
         if (SavedGameLoadRequest.field_n &&
-          hk.field_b) {
+          AmbientSoundController.field_b) {
           if (gh.field_x) {
             bi.field_f = true;
           } else {
-            hk.field_b = false;
+            AmbientSoundController.field_b = false;
             SavedGameLoadRequest.field_n = false;
           }
           DirectByteStorage.a(false, true, true);
           rc.c((byte) -82);
-          RegistrationAgreementPane.d(true);
-          sd.a(126);
-          sd.b(121);
+          RegistrationAgreementPane.stopAmbientSoundLoops(true);
+          LoopingSoundAndInputSupport.stopPositionalSoundLoop(126);
+          LoopingSoundAndInputSupport.stopTimedSoundLoop(121);
           ShortValueRequest.a(5, true);
           return;
         }
@@ -466,9 +466,9 @@ final class TowerLevelSession {
               this.queueRunScoreSubmission((byte) -62);
             }
           }
-          RegistrationAgreementPane.d(true);
-          sd.a(124);
-          sd.b(120);
+          RegistrationAgreementPane.stopAmbientSoundLoops(true);
+          LoopingSoundAndInputSupport.stopPositionalSoundLoop(124);
+          LoopingSoundAndInputSupport.stopTimedSoundLoop(120);
           ShortValueRequest.a(5, true);
         }
         if (cj.field_b) {
@@ -657,11 +657,11 @@ final class TowerLevelSession {
         if (ResourceArchive.field_j == null) {
           ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
         }
-        ve.field_a = this;
+        AudioVolumeControls.field_a = this;
         vk.field_i = null;
-        ol.field_g = SpriteAndPanelRenderSupport.field_i;
+        ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
         if (WeightedLruCache.field_c[ea.field_e] != null &&
-          !ol.field_a) {
+          !ClientTimingAndPlayback.field_a) {
           LevelDecoder.a(false, WeightedLruCache.field_c[ea.field_e], 24233, true);
         }
         if (BufferedSocket.field_p != null) {
@@ -694,7 +694,7 @@ final class TowerLevelSession {
               pi.field_d[var7Lifetime2][var8] = 0;
             }
             k.field_b[var7Lifetime2] = 0;
-            hk.field_c[var7Lifetime2] = 0;
+            AmbientSoundController.field_c[var7Lifetime2] = 0;
           }
           if (hf.field_d != null) {
             for (var7Lifetime2Lifetime1 = 0; hf.field_d.length > var7Lifetime2Lifetime1; var7Lifetime2Lifetime1++) {

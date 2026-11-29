@@ -116,7 +116,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("ticketing_oneunread", false);
                 if (null != var2) {
-                  cl.field_A = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ButtonSpriteRenderer.field_A = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("ticketing_xunread", false);
                 if (var2 != null) {
@@ -1669,7 +1669,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_passwordvalid", false);
                 if (null != var2) {
-                  ol.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ClientTimingAndPlayback.field_i = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("create_emailvalid", false);
                 if (null != var2) {
@@ -1829,7 +1829,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("loading_soundeffects", false);
                 if (null != var2) {
-                  ie.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  RasterStateAndInterfaceResources.field_c = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("loading_music", false);
                 if (var2 != null) {
@@ -1909,7 +1909,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("music_colon", false);
                 if (null != var2) {
-                  sd.field_f = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
+                  LoopingSoundAndInputSupport.field_f = StrongCacheEntry.decodeCp1252Bytes(param0 ^ -17660, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("fullscreen", false);
                 if (null != var2) {
@@ -2031,7 +2031,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("endgame", false);
                 if (null != var2) {
-                  cl.field_w = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
+                  ButtonSpriteRenderer.field_w = StrongCacheEntry.decodeCp1252Bytes(18990, var2);
                 }
                 var2 = MusicPatchNode.readLocalizedGameTextBytes("endtutorial", false);
                 if (var2 != null) {

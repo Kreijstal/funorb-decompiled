@@ -27,39 +27,39 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (null == ConnectionAndVolumeSupport.field_a) {
           ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
-          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
+          FullscreenFocusCanvas.pushSpriteRasterTarget(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
         if (this.field_p > ConnectionAndVolumeSupport.field_a.storedWidth) {
           ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
-          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
+          FullscreenFocusCanvas.pushSpriteRasterTarget(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
         if (ConnectionAndVolumeSupport.field_a.storedHeight >= this.field_l) {
-          FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
+          FullscreenFocusCanvas.pushSpriteRasterTarget(-15, ConnectionAndVolumeSupport.field_a);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(103, 0, 0);
           super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
           return;
         }
         ConnectionAndVolumeSupport.field_a = new Sprite(this.field_p, this.field_l);
-        FullscreenFocusCanvas.a(-15, ConnectionAndVolumeSupport.field_a);
+        FullscreenFocusCanvas.pushSpriteRasterTarget(-15, ConnectionAndVolumeSupport.field_a);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(103, 0, 0);
         super.drawWidget(-param0 - this.field_i, -this.field_m - param1, param2, param3);
-        ie.b((byte) -9);
+        RasterStateAndInterfaceResources.b((byte) -9);
         ConnectionAndVolumeSupport.field_a.drawTransparentWithOpacity(param1 + this.field_m, this.field_i + param0, this.field_P);
     }
 

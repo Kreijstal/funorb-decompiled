@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol {
+final class ClientTimingAndPlayback {
     static String field_i;
     static int[][] field_e;
     static int field_d;
@@ -42,7 +42,7 @@ final class ol {
         try {
           if (param0 > -116) {
             var4 = (PcmSample) null;
-            ol.playSoundEffectAtRate(-70, (PcmSample) null, -27);
+            ClientTimingAndPlayback.playSoundEffectAtRate(-70, (PcmSample) null, -27);
           }
           stackIn_3_0 = AsyncUrlDownload.registerSoundEffectStream(RawPcmStream.createForPlaybackRate(param1, 100, param2), 6222);
           return stackIn_3_0;
@@ -81,7 +81,7 @@ final class ol {
               return false;
             }
             if (!param1) {
-              ol.clearStaticReferences((byte) -9);
+              ClientTimingAndPlayback.clearStaticReferences((byte) -9);
             }
             var2 = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789?&=,.%+-_#:/*";
             for (var3 = 0; var3 < param0.length(); var3++) {
@@ -119,7 +119,7 @@ final class ol {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -119) {
-            ol.getConfiguredTickRate(-70);
+            ClientTimingAndPlayback.getConfiguredTickRate(-70);
           }
           stackIn_3_0 = param1.isFullscreenAvailable((byte) -76);
           return stackIn_3_0;

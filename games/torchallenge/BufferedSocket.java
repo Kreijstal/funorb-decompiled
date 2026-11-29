@@ -89,9 +89,9 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void b(byte param0) {
-        kd var1 = (kd) (CheckboxRenderer.field_k.pollLast((byte) -119));
+        SavedRasterState var1 = (SavedRasterState) (CheckboxRenderer.field_k.pollLast((byte) -119));
         if (var1 == null) {
-          var1 = new kd();
+          var1 = new SavedRasterState();
         }
         var1.a(SoftwareRasterizer.width, SoftwareRasterizer.field_a, SoftwareRasterizer.pixels, SoftwareRasterizer.height, (byte) -8, SoftwareRasterizer.field_l, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k);
         ValidatedTextField.field_db.addLast(var1, -84);

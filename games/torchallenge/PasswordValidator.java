@@ -287,7 +287,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_21_0;
           }
           if (var6.length() <= 0) {
-            stackIn_35_0 = ol.field_i;
+            stackIn_35_0 = ClientTimingAndPlayback.field_i;
             return stackIn_35_0;
           }
           if (ConfirmedEmailAvailabilityValidator.excludesTextAndItsReverse(var6, (byte) 59, var5)) {

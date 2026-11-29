@@ -74,7 +74,7 @@ final class GrowableIntArray {
           var1_int = FrameTimer.field_e;
           var2 = 0;
           if (RandomAccessCacheFile.field_c == 2) {
-            var3_long = ol.correctedCurrentTimeMillis(256) - IterableNodeHashTable.field_e;
+            var3_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(256) - IterableNodeHashTable.field_e;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -245,7 +245,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, int param1, byte param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(ResourceArchive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         Object stackIn_4_0 = null;
@@ -257,7 +257,7 @@ final class GrowableIntArray {
         try {
           if (param2 != 6) {
             var5 = (ResourceArchive) null;
-            GrowableIntArray.a((ResourceArchive) null, -92, (byte) -64, 66);
+            GrowableIntArray.loadIndexedSpriteFramesById((ResourceArchive) null, -92, (byte) -64, 66);
           }
           if (SpriteLoader.decodeSpriteSheetFromArchive(160, param0, param1, param3)) {
             stackIn_6_0 = IndexedSpriteState.buildDecodedIndexedSpriteFrames(-125);
@@ -332,7 +332,7 @@ final class GrowableIntArray {
               MatchingFieldValidator.field_w = DropTargetWidgetContainer.createAccountSuggestionsResult(param3, -1);
               return;
             }
-            MatchingFieldValidator.field_w = mg.createAccountErrorResult((byte) 15, param1, param0);
+            MatchingFieldValidator.field_w = AchievementAndSoundSupport.createAccountErrorResult((byte) 15, param1, param0);
           } else {
             stackIn_6_0 = -115;
             stackIn_7_1 = !(GameConnectionState.field_f >= 13);

@@ -108,11 +108,11 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3Lifetime3 = ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][1];
           var2Lifetime3 = ValidatedTextField.field_eb[CommonInterfaceAssets.field_c][0];
           DraggableWidgetContainer.field_N.bindAsRenderTarget();
-          ie.field_f[CommonInterfaceAssets.field_c][0].drawTransparent(var2Lifetime3, var3Lifetime3);
-          IterableNodeHashTable.field_h = new Sprite(ie.field_f[CommonInterfaceAssets.field_c][1].fullWidth, ie.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
-          LoginAndClientSupport.field_a = new Sprite(ie.field_f[CommonInterfaceAssets.field_c][1].fullWidth, ie.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
+          RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][0].drawTransparent(var2Lifetime3, var3Lifetime3);
+          IterableNodeHashTable.field_h = new Sprite(RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][1].fullWidth, RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
+          LoginAndClientSupport.field_a = new Sprite(RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][1].fullWidth, RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][1].fullHeight);
           IterableNodeHashTable.field_h.bindAsRenderTarget();
-          ie.field_f[CommonInterfaceAssets.field_c][1].drawBlendedTowardColor(0, 0, 0, 47211);
+          RasterStateAndInterfaceResources.field_f[CommonInterfaceAssets.field_c][1].drawBlendedTowardColor(0, 0, 0, 47211);
         }
         if (param0 == 0 ||
           2 == param0) {
@@ -164,7 +164,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void d(boolean param0) {
+    final static void stopAmbientSoundLoops(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -308,7 +308,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var13 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param2 != 75) {
-            RegistrationAgreementPane.d(false);
+            RegistrationAgreementPane.stopAmbientSoundLoops(false);
           }
           if (param0 < param4) {
             var5_int = (param0 + param4) / 2;
@@ -407,7 +407,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_Q = param0;
           this.field_K = new InteractiveWidget(MenuAndAccountSupport.field_a, (WidgetEventListener) null);
-          this.field_K.field_q = (WidgetRenderer) ((Object) new cl());
+          this.field_K.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
           var7 = ni.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(109)}, 0, lc.field_m);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(RasterBuffer.field_g, 0, 0, 0, 0, 16777215, -1, 3, 0, RasterBuffer.field_g.field_x, -1, 2147483647, true);

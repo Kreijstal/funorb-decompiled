@@ -10,7 +10,7 @@ final class SoundCache {
     private IntrusiveNodeHashTable field_g;
     static int[][][] field_b;
 
-    final static void a(int param0, int param1) {
+    final static void playGameSoundEffect(int param0, int param1) {
         PcmSample var2 = null;
         int var3 = 0;
         PcmSample var2Lifetime1;
@@ -24,13 +24,13 @@ final class SoundCache {
         if (param0 == 12604) {
           var2 = cj.field_h[param1];
           var3 = MusicPatchEnvelope.field_g[param1];
-          ol.playSoundEffectAtRate(param0 - 12732, var2, var3);
+          ClientTimingAndPlayback.playSoundEffectAtRate(param0 - 12732, var2, var3);
           return;
         }
         field_c = (int[]) null;
         var2Lifetime1 = cj.field_h[param1];
         var3Lifetime1 = MusicPatchEnvelope.field_g[param1];
-        ol.playSoundEffectAtRate(param0 - 12732, var2Lifetime1, var3Lifetime1);
+        ClientTimingAndPlayback.playSoundEffectAtRate(param0 - 12732, var2Lifetime1, var3Lifetime1);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -155,7 +155,7 @@ final class SoundCache {
             return stackIn_3_0;
           }
           if (param0 != -1) {
-            SoundCache.a(-35, -112);
+            SoundCache.playGameSoundEffect(-35, -112);
           }
           if (this.field_d.getFileCapacity(param2, -77) != 1) {
             throw new RuntimeException();
@@ -192,7 +192,7 @@ final class SoundCache {
         }
         try {
           WhirlpoolHasher.field_o.offsetY = hf.field_a.storedHeight;
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "u.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -210,7 +210,7 @@ final class SoundCache {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_a.startsWith("win") &&
-              ol.openHttpUrlOnWindows(param3, true)) {
+              ClientTimingAndPlayback.openHttpUrlOnWindows(param3, true)) {
               return;
             }
             if (param2 >= -56) {

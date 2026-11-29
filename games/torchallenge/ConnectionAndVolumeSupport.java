@@ -78,7 +78,7 @@ final class ConnectionAndVolumeSupport {
             return;
           }
           for (var11 = 0; 64 > var11; var11++) {
-            for (var12 = 0; var12 < ol.field_g.field_a; var12++) {
+            for (var12 = 0; var12 < ClientTimingAndPlayback.field_g.field_a; var12++) {
               for (var9 = 0; var9 < 3; var9++) {
                 if (null != bi.field_g[var11][var12][var9]) {
                   bi.field_g[var11][var12][var9][var6] = 0;
@@ -142,13 +142,13 @@ final class ConnectionAndVolumeSupport {
                       var9Lifetime1 = (var4 == 0) ? 2 : 1;
                     }
                     if (0 <= var15.y &&
-                      var15.y < ol.field_g.field_a &&
+                      var15.y < ClientTimingAndPlayback.field_g.field_a &&
                       bi.field_g[var15.x][var15.y][var9Lifetime1] == null) {
                       bi.field_g[var15.x][var15.y][var9Lifetime1] = new int[9];
                       bi.field_g[var15.x][var15.y][var9Lifetime1][var6] = 0;
                     }
                     if (var15.y >= 0 &&
-                      var15.y < ol.field_g.field_a &&
+                      var15.y < ClientTimingAndPlayback.field_g.field_a &&
                       8 > bi.field_g[var15.x][var15.y][var9Lifetime1][var6]) {
                       dupTemp$0 = bi.field_g[var15.x][var15.y][var9Lifetime1];
                       dupTemp$0[var6] = dupTemp$0[var6] + 1;
@@ -196,13 +196,13 @@ final class ConnectionAndVolumeSupport {
           if (MenuFontResources.field_a != null && (param0 < 0 ||
             qc.field_d == AccountAndRankingSupport.field_c)) {
             if (param1 == ~TooltipAndWidgetTheme.field_s.position &&
-              ol.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
+              ClientTimingAndPlayback.correctedCurrentTimeMillis(param1 + 257) > (AccountNameAvailabilityValidator.field_q + 10000L)) {
               TooltipAndWidgetTheme.field_s.writeCipheredOpcode(25, param0);
             }
             if (0 < TooltipAndWidgetTheme.field_s.position) {
               try {
                 MenuFontResources.field_a.enqueueWrite(TooltipAndWidgetTheme.field_s.position, 0, (byte) 113, TooltipAndWidgetTheme.field_s.payload);
-                AccountNameAvailabilityValidator.field_q = ol.correctedCurrentTimeMillis(256);
+                AccountNameAvailabilityValidator.field_q = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

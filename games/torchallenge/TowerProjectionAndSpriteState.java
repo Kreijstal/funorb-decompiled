@@ -109,7 +109,7 @@ final class TowerProjectionAndSpriteState {
           if (param0 != 16) {
             TowerProjectionAndSpriteState.clearDecodedSpriteData(72);
           }
-          var2_long = ol.correctedCurrentTimeMillis(256);
+          var2_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           if (IntrusiveDeque.field_b != 0 &&
             StandardContentDialog.field_tb < 0) {
             var4_ref_lc = (lc) (SpriteAndPanelRenderSupport.field_a.first((byte) -5));

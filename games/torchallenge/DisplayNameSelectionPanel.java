@@ -190,7 +190,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               this.submitDisplayName(17945);
             }
           } else {
-            RandomAccessCacheFile.b((byte) 116);
+            RandomAccessCacheFile.showBlankLoginForm((byte) 116);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -363,7 +363,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_P.field_r = AgeValidator.field_o;
         this.field_P.setFieldValidator(-27997, new AccountNameAvailabilityValidator(this.field_P));
         this.field_J.field_F = false;
-        this.field_J.field_q = (WidgetRenderer) ((Object) new cl());
+        this.field_J.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
         this.field_K.field_q = (WidgetRenderer) ((Object) new me());
         this.field_P.field_q = (WidgetRenderer) ((Object) new fk(10000536));
         int var3 = 20;

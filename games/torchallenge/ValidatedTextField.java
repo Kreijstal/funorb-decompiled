@@ -36,7 +36,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     final static void n(int param0) {
-        ie.field_g = null;
+        RasterStateAndInterfaceResources.field_g = null;
         ul.field_n = -1;
         LevelResultSubmission.field_p = 0;
         DialogMessagePane.field_R = false;
@@ -56,8 +56,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             ResourceArchive var6 = (ResourceArchive) null;
             ValidatedTextField.a((ResourceArchive) null, (byte) 35, false, (ResourceArchive) null, (ResourceArchive) null);
           }
-          WidgetStyleLayer.field_a = mg.field_c;
-          SavedGameUpdate.field_p = mg.field_c;
+          WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
+          SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "rf.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -71,11 +71,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (!param0) {
-          IntrusiveDeque.a(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
+          IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
           return this.field_r;
         }
         field_jb = (int[]) null;
-        IntrusiveDeque.a(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
+        IntrusiveDeque.setTooltipAnchorPosition(this.field_p - (this.field_gb - ConfirmedEmailAvailabilityValidator.field_u), ph.field_d, -6665);
         return this.field_r;
     }
 
@@ -118,7 +118,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 == 62) {
           var1 = SocketArchiveNetworkClient.f(param0 - 62);
           var2 = ShortValueRequest.getInterfaceContentHeight(18);
-          gb.field_f.drawNineSlice(var2 + (mg.field_d << 1), FrameTimer.field_e - mg.field_d, -1, -AccountNameAvailabilityValidator.field_m + LevelEntity.field_R, var1 + (AccountNameAvailabilityValidator.field_m << 1));
+          gb.field_f.drawNineSlice(var2 + (AchievementAndSoundSupport.field_d << 1), FrameTimer.field_e - AchievementAndSoundSupport.field_d, -1, -AccountNameAvailabilityValidator.field_m + LevelEntity.field_R, var1 + (AccountNameAvailabilityValidator.field_m << 1));
           GrowableIntArray.a((byte) 118);
           return;
         }

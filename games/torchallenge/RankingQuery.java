@@ -137,7 +137,7 @@ final class RankingQuery extends IntrusiveNode {
           var3 = param1.readBits(12, param0 ^ 8171);
           var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (SocketArchiveNetworkClient.a(param1, (byte) 124)) {
+            if (SocketArchiveNetworkClient.readBooleanBit(param1, (byte) 124)) {
               var6 = new LogoMeshMaterial();
               param1.readBits(24, 122);
               param1.readBits(24, -77);

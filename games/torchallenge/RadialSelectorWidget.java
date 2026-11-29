@@ -29,7 +29,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (SectorCacheStore.field_a != null) {
             var4 = PasswordValidator.field_o;
             synchronized (var4) {
-              SectorCacheStore.field_a.a(param1 + 298, param3, -1);
+              SectorCacheStore.field_a.setMidiChannelVolumeScale(param1 + 298, param3, -1);
               if (SpriteState.field_t == param0) {
                 return;
               }
@@ -179,16 +179,16 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8, int param9) {
+    final static void startPositionalSoundLoop(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, boolean param8, int param9) {
         PcmSample var12 = null;
         int var10 = ContactEntry.getDistanceAttenuatedVolume(param4, param1, param2, param5, 120, param3, param7, param6);
         if (!param8) {
           field_T = (String) null;
         }
-        int var11 = ProxyAuthenticationRequiredException.a(param6, !param8 ? true : false, param3, param2, param1);
+        int var11 = ProxyAuthenticationRequiredException.computeTowerStereoPan(param6, !param8 ? true : false, param3, param2, param1);
         if (0 == var10 ||
           var11 < 0) {
-          sd.a(127);
+          LoopingSoundAndInputSupport.stopPositionalSoundLoop(127);
           return;
         }
         if (!CheckboxWidget.field_Q) {

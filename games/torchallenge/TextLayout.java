@@ -223,7 +223,7 @@ abstract class TextLayout {
         field_e = null;
         if (param0 != -27840) {
           MusicTrack var2 = (MusicTrack) null;
-          TextLayout.a(true, (byte) -97, (MusicTrack) null);
+          TextLayout.switchMusicTrackAtDefaultVolume(true, (byte) -97, (MusicTrack) null);
         }
     }
 
@@ -273,7 +273,7 @@ abstract class TextLayout {
         return 0;
     }
 
-    final static void a(boolean param0, byte param1, MusicTrack param2) {
+    final static void switchMusicTrackAtDefaultVolume(boolean param0, byte param1, MusicTrack param2) {
         try {
           if (param1 != -79) {
             field_e = (int[]) null;

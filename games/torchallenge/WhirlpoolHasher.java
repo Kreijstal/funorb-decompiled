@@ -107,7 +107,7 @@ final class WhirlpoolHasher {
         int var4 = TorChallenge.field_F ? 1 : 0;
         try {
           var1 = new Sprite(540, 140);
-          FullscreenFocusCanvas.a(-32, var1);
+          FullscreenFocusCanvas.pushSpriteRasterTarget(-32, var1);
           TriangleRasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           IndexedSpriteState.field_c = 0;
@@ -122,7 +122,7 @@ final class WhirlpoolHasher {
           if (param0 < 105) {
             field_q = (String) null;
           }
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "td.A(" + param0 + ')');
         }

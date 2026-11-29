@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk {
+final class AmbientSoundController {
     static int[][][][] field_a;
     static boolean field_b;
     static int[] field_c;
     static int field_e;
     static boolean field_d;
 
-    final static void a(int param0) {
+    final static void updateAmbientSoundLoops(int param0) {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -23,7 +23,7 @@ final class hk {
           if (ArchiveRequest.field_r == 0) {
             return;
           }
-          NetworkArchiveRequest.g(-56);
+          NetworkArchiveRequest.updateAmbientSoundSources(-56);
           for (var5 = 0; var5 < 2; var5++) {
             if (fk.field_u[var5] > 0) {
               fk.field_u[var5] = fk.field_u[var5] - 1;
@@ -76,7 +76,7 @@ final class hk {
             }
           }
           if (param0 <= 93) {
-            hk.a(-56);
+            AmbientSoundController.updateAmbientSoundLoops(-56);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

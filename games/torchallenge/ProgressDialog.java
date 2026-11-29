@@ -124,7 +124,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var2_int = param1 - ClientTimingAndPacketState.field_b.position;
             }
             MenuFontResources.field_a.readFully(-1, ClientTimingAndPacketState.field_b.position, var2_int, ClientTimingAndPacketState.field_b.payload);
-            LoginAndClientSupport.field_e = ol.correctedCurrentTimeMillis(256);
+            LoginAndClientSupport.field_e = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             ClientTimingAndPacketState.field_b.position = ClientTimingAndPacketState.field_b.position + var2_int;
             if (!(param1 <= ClientTimingAndPacketState.field_b.position)) {
               return false;

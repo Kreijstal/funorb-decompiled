@@ -85,23 +85,23 @@ final class StripedProgressWidget extends UiComponent {
           if (param1 != 13470) {
             this.field_F = -127;
           }
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           if (SoftwareRasterizer.field_a <= this.field_O.storedWidth + param0) {
-            FullscreenFocusCanvas.a(-86, this.field_E);
+            FullscreenFocusCanvas.pushSpriteRasterTarget(-86, this.field_E);
             param2.drawTransparent(-this.field_F, 0);
             param2.drawTransparent(-this.field_F + this.field_Q * 2, 0);
             this.field_N.drawMultiply(0, 0);
-            ie.b((byte) -9);
+            RasterStateAndInterfaceResources.b((byte) -9);
             this.field_E.drawTransparent(param0, param3);
           }
           if (SoftwareRasterizer.field_c >= -this.field_O.storedWidth + var5_int) {
-            FullscreenFocusCanvas.a(param1 - 13345, this.field_E);
+            FullscreenFocusCanvas.pushSpriteRasterTarget(param1 - 13345, this.field_E);
             for (var7 = this.field_F + (this.field_p - this.field_O.storedWidth); 2 * this.field_Q < var7; var7 = var7 - this.field_Q * 2) {
             }
             param2.drawTransparent(-var7, 0);
             param2.drawTransparent(2 * this.field_Q - var7, 0);
             this.field_O.drawMultiply(0, 0);
-            ie.b((byte) -9);
+            RasterStateAndInterfaceResources.b((byte) -9);
             this.field_E.drawTransparent(-this.field_O.storedWidth + var5_int, param3);
             return;
           }
@@ -128,7 +128,7 @@ final class StripedProgressWidget extends UiComponent {
         int var9 = TorChallenge.field_F ? 1 : 0;
         int var2 = this.field_l >> 1;
         Sprite var3 = new Sprite(var2, this.field_l);
-        FullscreenFocusCanvas.a(param0 + 120, var3);
+        FullscreenFocusCanvas.pushSpriteRasterTarget(param0 + 120, var3);
         if (param0 != 1) {
           this.field_O = (Sprite) null;
         }
@@ -143,7 +143,7 @@ final class StripedProgressWidget extends UiComponent {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        ie.b((byte) -9);
+        RasterStateAndInterfaceResources.b((byte) -9);
         return var3;
     }
 
@@ -282,7 +282,7 @@ final class StripedProgressWidget extends UiComponent {
         if (this.field_A < 65536) {
           DefaultTextWidgetRenderer.pushIntersectedRasterClip(var6 + this.field_l, var5 + (this.field_p * this.field_A >> 16), var6, var5 + this.field_p, 1);
           this.drawStripeTexture(var5, 13470, this.field_B[1], var6);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
         }
     }
 
@@ -311,7 +311,7 @@ final class StripedProgressWidget extends UiComponent {
           return (Sprite) null;
         }
         Sprite var14 = new Sprite(this.field_Q * 2, this.field_l);
-        FullscreenFocusCanvas.a(-126, var14);
+        FullscreenFocusCanvas.pushSpriteRasterTarget(-126, var14);
         int var5 = this.field_l >> 1;
         for (var6 = 0; this.field_l > var6; var6++) {
           var7 = (-1 + this.field_Q * 2) * (var6 >> 1) % (2 * this.field_Q);
@@ -328,7 +328,7 @@ final class StripedProgressWidget extends UiComponent {
           SoftwareRasterizer.drawHorizontalLine(var7 + this.field_Q, var6, this.field_Q, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_Q, var6, this.field_Q, var12Lifetime1);
         }
-        ie.b((byte) -9);
+        RasterStateAndInterfaceResources.b((byte) -9);
         return var14;
     }
 

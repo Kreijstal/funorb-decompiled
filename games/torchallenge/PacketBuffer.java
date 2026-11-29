@@ -303,7 +303,7 @@ class PacketBuffer extends IntrusiveNode {
               DraggableWidgetContainer.field_H = ClientTimingAndPacketState.field_b.readUnsignedByte(-89);
               AccountAndRankingSupport.field_c = qc.field_d;
               if (TextLineMetrics.field_c.getCredentialKind(true) == AccountCreationResultPanel.field_Db) {
-                sd.field_e.rememberLoginMethod(gi.b(12476), param5);
+                LoopingSoundAndInputSupport.field_e.rememberLoginMethod(gi.b(12476), param5);
               } else {
                 if (TextLineMetrics.field_c.getCredentialKind(true) == DisplayMode.field_g) {
                   UiComponent.field_x.rememberLoginMethod(gi.b(12476), false);
@@ -369,8 +369,8 @@ class PacketBuffer extends IntrusiveNode {
                 return stackIn_101_0;
               }
               var6_intLifetime2 = HighscoreQuery.field_x;
-              HighscoreQuery.field_x = sd.field_h;
-              sd.field_h = var6_intLifetime2;
+              HighscoreQuery.field_x = LoopingSoundAndInputSupport.field_h;
+              LoopingSoundAndInputSupport.field_h = var6_intLifetime2;
               ck.field_b = true;
             }
             stackIn_103_0 = -1;
@@ -410,14 +410,14 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static AccountServiceResult pollAccountCreationResult(boolean param0) {
-        if (mg.field_c == WidgetStyleLayer.field_a) {
+        if (AchievementAndSoundSupport.field_c == WidgetStyleLayer.field_a) {
           throw new IllegalStateException();
         }
         if (param0) {
           field_j = (String) null;
         }
         if (hf.field_b == WidgetStyleLayer.field_a) {
-          WidgetStyleLayer.field_a = mg.field_c;
+          WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
           return GameScreen.field_h;
         }
         return null;

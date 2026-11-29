@@ -74,16 +74,16 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           var13 = 4;
           for (var15 = 0; var15 < 8; var15++) {
             for (var16 = 0; var16 < 3; var16++) {
-              var11 = ol.field_c[var15][var16][4];
+              var11 = ClientTimingAndPlayback.field_c[var15][var16][4];
               if (var11 > 0 &&
                 24 > var11) {
                 var12 = (24 - var11) / var13;
                 if (var12 >= 0 &&
                   var12 < 6) {
-                  var4 = ol.field_c[var15][var16][2];
-                  var6 = ol.field_c[var15][var16][3];
-                  var5 = ol.field_c[var15][var16][1];
-                  var3_int = ol.field_c[var15][var16][0];
+                  var4 = ClientTimingAndPlayback.field_c[var15][var16][2];
+                  var6 = ClientTimingAndPlayback.field_c[var15][var16][3];
+                  var5 = ClientTimingAndPlayback.field_c[var15][var16][1];
+                  var3_int = ClientTimingAndPlayback.field_c[var15][var16][0];
                   var4 = -(256 * (var9 >> 1) / 32) + var4;
                   var3_int = var3_int + var4 / 256;
                   var4 = var4 % 256;

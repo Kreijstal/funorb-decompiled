@@ -13,7 +13,7 @@ final class RandomAccessCacheFile {
     private long field_f;
     static String field_a;
 
-    final static void b(byte param0) {
+    final static void showBlankLoginForm(byte param0) {
         if (param0 != 116) {
           RandomAccessCacheFile.sleepIgnoringInterrupts(80, -112L);
         }
@@ -168,7 +168,7 @@ final class RandomAccessCacheFile {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawPulsingProjectileGlow(int param0, int param1, int param2) {
         int var8 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -232,38 +232,38 @@ final class RandomAccessCacheFile {
           if (param1 != -25) {
             RandomAccessCacheFile.sleepIgnoringInterrupts(-79, 91L);
           }
-          var3 = SocketArchiveNetworkClient.a(param0, (byte) 117) ? 1 : 0;
-          var4 = SocketArchiveNetworkClient.a(param0, (byte) 116) ? 1 : 0;
+          var3 = SocketArchiveNetworkClient.readBooleanBit(param0, (byte) 117) ? 1 : 0;
+          var4 = SocketArchiveNetworkClient.readBooleanBit(param0, (byte) 116) ? 1 : 0;
           var5 = new TriangleMesh();
           var5.field_d = (short)param0.readBits(16, param1 + 144);
-          var5.field_g = DebouncedFieldValidator.a(param0, -119, var5.field_g, 16);
-          var5.field_t = DebouncedFieldValidator.a(param0, -103, var5.field_t, 16);
-          var5.field_q = DebouncedFieldValidator.a(param0, -101, var5.field_q, 16);
+          var5.field_g = DebouncedFieldValidator.readPackedShortArray(param0, -119, var5.field_g, 16);
+          var5.field_t = DebouncedFieldValidator.readPackedShortArray(param0, -103, var5.field_t, 16);
+          var5.field_q = DebouncedFieldValidator.readPackedShortArray(param0, -101, var5.field_q, 16);
           var5.field_x = (short)param0.readBits(16, -39);
-          var5.field_i = DebouncedFieldValidator.a(param0, -95, var5.field_i, 16);
-          var5.field_w = DebouncedFieldValidator.a(param0, param1 ^ 127, var5.field_w, 16);
-          var5.field_F = DebouncedFieldValidator.a(param0, -126, var5.field_F, 16);
+          var5.field_i = DebouncedFieldValidator.readPackedShortArray(param0, -95, var5.field_i, 16);
+          var5.field_w = DebouncedFieldValidator.readPackedShortArray(param0, param1 ^ 127, var5.field_w, 16);
+          var5.field_F = DebouncedFieldValidator.readPackedShortArray(param0, -126, var5.field_F, 16);
           if (var3 != 0) {
             var5.field_c = (short)param0.readBits(16, 117);
-            var5.field_L = DebouncedFieldValidator.a(param0, -118, var5.field_L, 16);
-            var5.field_r = DebouncedFieldValidator.a(param0, -122, var5.field_r, 16);
-            var5.field_D = DebouncedFieldValidator.a(param0, -121, var5.field_D, 16);
-            var5.field_f = DebouncedFieldValidator.a(param0, -97, var5.field_f, 16);
-            var5.field_k = DebouncedFieldValidator.a(param0, -100, var5.field_k, 16);
-            var5.field_G = DebouncedFieldValidator.a(param0, -104, var5.field_G, 16);
+            var5.field_L = DebouncedFieldValidator.readPackedShortArray(param0, -118, var5.field_L, 16);
+            var5.field_r = DebouncedFieldValidator.readPackedShortArray(param0, -122, var5.field_r, 16);
+            var5.field_D = DebouncedFieldValidator.readPackedShortArray(param0, -121, var5.field_D, 16);
+            var5.field_f = DebouncedFieldValidator.readPackedShortArray(param0, -97, var5.field_f, 16);
+            var5.field_k = DebouncedFieldValidator.readPackedShortArray(param0, -100, var5.field_k, 16);
+            var5.field_G = DebouncedFieldValidator.readPackedShortArray(param0, -104, var5.field_G, 16);
           }
           if (var4 != 0) {
             param0.readBits(16, -26);
-            var5.field_I = DebouncedFieldValidator.a(param0, -102, var5.field_I, 16);
-            var5.field_H = DebouncedFieldValidator.a(param0, param1 ^ 105, var5.field_H, 16);
-            var5.field_m = DebouncedFieldValidator.a(param0, -111, var5.field_m, 16);
-            var5.field_n = DebouncedFieldValidator.a(param0, -123, var5.field_n, 16);
-            var5.field_j = DebouncedFieldValidator.a(param0, -95, var5.field_j, 16);
+            var5.field_I = DebouncedFieldValidator.readPackedShortArray(param0, -102, var5.field_I, 16);
+            var5.field_H = DebouncedFieldValidator.readPackedShortArray(param0, param1 ^ 105, var5.field_H, 16);
+            var5.field_m = DebouncedFieldValidator.readPackedShortArray(param0, -111, var5.field_m, 16);
+            var5.field_n = DebouncedFieldValidator.readPackedShortArray(param0, -123, var5.field_n, 16);
+            var5.field_j = DebouncedFieldValidator.readPackedShortArray(param0, -95, var5.field_j, 16);
           }
-          if (SocketArchiveNetworkClient.a(param0, (byte) 121)) {
-            var5.field_M = DebouncedFieldValidator.a(param0, -92, var5.field_M, 16);
+          if (SocketArchiveNetworkClient.readBooleanBit(param0, (byte) 121)) {
+            var5.field_M = DebouncedFieldValidator.readPackedShortArray(param0, -92, var5.field_M, 16);
           }
-          if (SocketArchiveNetworkClient.a(param0, (byte) 107)) {
+          if (SocketArchiveNetworkClient.readBooleanBit(param0, (byte) 107)) {
             var5.field_z = hf.a(param1 + 24, var5.field_z, 16, param0);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_z.length; var7++) {

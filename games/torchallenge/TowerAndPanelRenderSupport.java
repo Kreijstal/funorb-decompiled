@@ -54,7 +54,7 @@ final class TowerAndPanelRenderSupport {
           }
           NumericLoginCredentials.field_f = false;
           ResourceArchive.field_n = null;
-          kd.field_m = null;
+          SavedRasterState.field_m = null;
           stackIn_29_0 = param0;
           ArchiveNetworkClient.field_q = stackIn_29_0;
           if (null != ResourceArchive.field_g) {

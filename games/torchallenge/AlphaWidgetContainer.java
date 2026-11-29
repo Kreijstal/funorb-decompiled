@@ -207,7 +207,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var29 = -1;
           var30 = 1;
           if (var5_int >= 3) {
-            if (ol.field_a) {
+            if (ClientTimingAndPlayback.field_a) {
               FullscreenNoticeType.a(var27, var30, var10, var7Lifetime1, var19 != 0, var18 != 0, var17 != 0, var26, var29, var28, true, var11);
               return;
             }
@@ -349,9 +349,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         Sprite var5 = new Sprite(this.field_A.field_p, this.field_A.field_l);
-        FullscreenFocusCanvas.a(-13, var5);
+        FullscreenFocusCanvas.pushSpriteRasterTarget(-13, var5);
         this.field_A.drawWidget(0, 0, param2, param3);
-        ie.b((byte) -9);
+        RasterStateAndInterfaceResources.b((byte) -9);
         var5.drawTransparentWithOpacity(param1 + this.field_m, param0 + this.field_i, this.field_H);
     }
 

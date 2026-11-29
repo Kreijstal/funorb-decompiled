@@ -118,7 +118,7 @@ final class IntrusiveDeque {
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
           if (param0) {
-            IntrusiveDeque.a(92, 123, -107);
+            IntrusiveDeque.setTooltipAnchorPosition(92, 123, -107);
           }
           if (IterableNodeHashTable.field_c != null &&
             IterableNodeHashTable.field_c.ensureIndexLoaded(-7957) &&
@@ -133,8 +133,8 @@ final class IntrusiveDeque {
             SocketConnector.field_h = ContactEntry.loadRgbSpriteByName("benefits", "menu_text", IterableNodeHashTable.field_c, 0);
             ub.field_e = ContactEntry.loadRgbSpriteByName("benefits", "button_frame", IterableNodeHashTable.field_c, 0);
             le.field_e = ContactEntry.loadRgbSpriteByName("benefits", "arrow", IterableNodeHashTable.field_c, 0);
-            ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "large_font", false));
-            StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.a(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "small_font", false));
+            ValidationStatusIcon.field_R = (BitmapFont) ((Object) FullscreenFocusCanvas.loadBitmapFontByArchiveName(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "large_font", false));
+            StripedProgressWidget.field_G = (BitmapFont) ((Object) FullscreenFocusCanvas.loadBitmapFontByArchiveName(IterableNodeHashTable.field_c, QuickChatPhraseArchive.field_a, "benefits", "small_font", false));
             var28 = SoftwareRasterizer.pixels;
             var2 = SoftwareRasterizer.width;
             var3 = SoftwareRasterizer.height;
@@ -142,7 +142,7 @@ final class IntrusiveDeque {
             var11 = new Sprite(4 + le.field_e.storedWidth, le.field_e.storedHeight + 4);
             var11.bindAsRenderTarget();
             le.field_e.drawTinted(2, 2, EmailAvailabilityResult.field_h);
-            GuestPlayConfirmationForm.a(var11.storedWidth, 0, 4, var11.storedHeight, 2, var11, 0, 1);
+            GuestPlayConfirmationForm.expandSpriteOutline(var11.storedWidth, 0, 4, var11.storedHeight, 2, var11, 0, 1);
             le.field_e = var11;
             ValidationStatusWidget.field_ab = le.field_e.copyMirroredHorizontally();
             var12 = new Sprite(195, 221);
@@ -154,13 +154,13 @@ final class IntrusiveDeque {
             StripedProgressWidget.field_G.drawCentred(ni.substituteIndexedPlaceholders(new String[]{LevelEntity.field_J}, 0, CachedArchiveSource.field_n), var6, 130, 16777215, -1);
             ValidationStatusIcon.field_R.drawCentred(ub.field_m, var6, 180, 16777215, -1);
             StripedProgressWidget.field_G.drawCentred(IntHashTable.field_b, var6, 200, 16777215, -1);
-            GuestPlayConfirmationForm.a(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
+            GuestPlayConfirmationForm.expandSpriteOutline(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
             me.field_e.bindAsRenderTarget();
             var12.drawTransparent(-me.field_e.offsetX + 18, -me.field_e.offsetY + 241);
             for (var7 = 0; hb.field_g.length > var7; var7++) {
               SecondaryNodeDeque.field_i[var7].bindAsRenderTarget();
               StripedProgressWidget.field_G.drawParagraph(hb.field_g[var7], 3, 3, SecondaryNodeDeque.field_i[var7].storedWidth - 6, SecondaryNodeDeque.field_i[var7].storedHeight - 6, EmailAvailabilityResult.field_h, -1, 1, 1, StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K);
-              GuestPlayConfirmationForm.a(SecondaryNodeDeque.field_i[var7].storedWidth, 0, 4, SecondaryNodeDeque.field_i[var7].storedHeight, 3, SecondaryNodeDeque.field_i[var7], 0, 1);
+              GuestPlayConfirmationForm.expandSpriteOutline(SecondaryNodeDeque.field_i[var7].storedWidth, 0, 4, SecondaryNodeDeque.field_i[var7].storedHeight, 3, SecondaryNodeDeque.field_i[var7], 0, 1);
             }
             hb.field_g = null;
             AccountRegistrationPanel.field_R = GzipDecoder.field_b.copy();
@@ -232,7 +232,7 @@ final class IntrusiveDeque {
             var9 = new Sprite(vk.field_d.fullWidth, vk.field_d.fullHeight);
             var9.bindAsRenderTarget();
             ValidationStatusIcon.field_R.drawParagraph(var14, ModalDialogHost.field_J, vk.field_k, IterableNodeHashTable.field_f, pi.field_b, 16777215, -1, 1, 1, ValidationStatusIcon.field_R.field_x + ValidationStatusIcon.field_R.field_K);
-            GuestPlayConfirmationForm.a(var9.fullWidth, 0, 4, var9.fullHeight, 3, var9, 0, 1);
+            GuestPlayConfirmationForm.expandSpriteOutline(var9.fullWidth, 0, 4, var9.fullHeight, 3, var9, 0, 1);
             vk.field_d.bindAsRenderTarget();
             var9.drawTransparent(0, 0);
             GameConnectionState.field_c = new Sprite(640, 480);
@@ -254,7 +254,7 @@ final class IntrusiveDeque {
             TextHotspotBounds.field_l = null;
             var16.bindAsRenderTarget();
             StripedProgressWidget.field_G.drawParagraph(var17, 3, 3, var16.storedWidth - 6, var16.storedHeight - 6, 16777215, -1, 0, 1, StripedProgressWidget.field_G.field_K + StripedProgressWidget.field_G.field_x);
-            GuestPlayConfirmationForm.a(var16.storedWidth, 0, 4, var16.storedHeight, 3, var16, 0, 1);
+            GuestPlayConfirmationForm.expandSpriteOutline(var16.storedWidth, 0, 4, var16.storedHeight, 3, var16, 0, 1);
             ResourceArchive.field_f.bindAsRenderTarget();
             var16.drawTransparent(199 - ResourceArchive.field_f.offsetX, 83 - ResourceArchive.field_f.offsetY);
             SoftwareRasterizer.setTarget(var30, var2Lifetime2, var3Lifetime2);
@@ -272,7 +272,7 @@ final class IntrusiveDeque {
             var7Lifetime2 = 20 + (var6Lifetime2 + ProxySocketConnector.field_m.fullWidth);
             ResourceArchive.field_f.bindAsRenderTarget();
             StripedProgressWidget.field_G.drawString(ImageProducerRasterBuffer.field_r, -ResourceArchive.field_f.offsetX + var7Lifetime2, StripedProgressWidget.field_G.field_x + (155 - ResourceArchive.field_f.offsetY + StripedProgressWidget.field_G.field_K), 16777215, -1);
-            GuestPlayConfirmationForm.a(var4, -ResourceArchive.field_f.offsetX + (var7Lifetime2 - 4), 4, 50, 3, ResourceArchive.field_f, -ResourceArchive.field_f.offsetY + 155, 1);
+            GuestPlayConfirmationForm.expandSpriteOutline(var4, -ResourceArchive.field_f.offsetX + (var7Lifetime2 - 4), 4, 50, 3, ResourceArchive.field_f, -ResourceArchive.field_f.offsetY + 155, 1);
             var8Lifetime1 = -((ProxySocketConnector.field_m.fullHeight - (3 + StripedProgressWidget.field_G.field_x + StripedProgressWidget.field_G.field_K)) / 2) + (-ResourceArchive.field_f.offsetY + 155);
             ProxySocketConnector.field_m.drawTransparent(var6Lifetime2 - ResourceArchive.field_f.offsetX, var8Lifetime1);
             SoftwareRasterizer.setTarget(var31, var2Lifetime3, var3Lifetime3);
@@ -417,7 +417,7 @@ final class IntrusiveDeque {
         return this.sentinel == this.sentinel.next ? true : false;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean isArenaLaneAboveRow(int param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var6;
@@ -469,8 +469,8 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static void a(int param0, int param1, int param2) {
-        sd.field_b = param1;
+    final static void setTooltipAnchorPosition(int param0, int param1, int param2) {
+        LoopingSoundAndInputSupport.field_b = param1;
         if (param2 != -6665) {
           field_d = (String[]) null;
         }

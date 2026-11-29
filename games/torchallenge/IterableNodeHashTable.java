@@ -209,7 +209,7 @@ final class IterableNodeHashTable implements Iterable {
         return (Iterator) ((Object) new NodeHashTableIterator(this));
     }
 
-    final static void a(byte param0) {
+    final static void startTimedSoundLoop(byte param0) {
         PcmSample var1 = cj.field_h[9];
         int var2 = MusicPatchEnvelope.field_g[9];
         var1.field_l = var1.field_k.length;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ie {
+final class RasterStateAndInterfaceResources {
     static IntrusiveDeque field_d;
     static int[][][] field_b;
     static LevelEntity[] field_e;
@@ -11,7 +11,7 @@ final class ie {
     static QuickChatPhraseArchive field_a;
 
     final static void b(byte param0) {
-        kd var1 = (kd) (ValidatedTextField.field_db.pollLast((byte) -112));
+        SavedRasterState var1 = (SavedRasterState) (ValidatedTextField.field_db.pollLast((byte) -112));
         if (var1 == null) {
           throw new IllegalStateException();
         }
@@ -32,12 +32,12 @@ final class ie {
         field_f = (Sprite[][]) null;
         field_c = null;
         if (param0 != 33) {
-          ie.a((byte) 0, 'K');
+          RasterStateAndInterfaceResources.isValidTypedCharacter((byte) 0, 'K');
         }
         field_d = null;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isValidTypedCharacter(byte param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -67,7 +67,7 @@ final class ie {
           var2Lifetime1 = AccountRequestState.field_a;
           var3Lifetime1 = 0;
           if (param0 != 82) {
-            ie.a((byte) 53, '￈');
+            RasterStateAndInterfaceResources.isValidTypedCharacter((byte) 53, '￈');
           }
           while (true) {
             if (var3Lifetime1 >= var2Lifetime1.length) {

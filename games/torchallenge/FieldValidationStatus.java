@@ -235,7 +235,7 @@ final class FieldValidationStatus {
                   var21Lifetime2 = param3.field_D[var18];
                   DialogMessagePane.field_S[var18] = var12 * var20 + (var19 * var9 + var15 * var21Lifetime2) >> 16;
                   ArchiveProvider.field_b[var18] = var16 * var21Lifetime2 + var10 * var19 + var13 * var20 >> 16;
-                  kd.field_o[var18] = var21Lifetime2 * var17 + var11 * var19 + var14 * var20 >> 16;
+                  SavedRasterState.field_o[var18] = var21Lifetime2 * var17 + var11 * var19 + var14 * var20 >> 16;
                   var18++;
                 }
               }
@@ -295,7 +295,7 @@ final class FieldValidationStatus {
             NumericLoginCredentials.field_c = param0;
             NetworkArchiveRequest.field_y = param12;
             ph.field_e = param9;
-            sd.field_h = param6;
+            LoopingSoundAndInputSupport.field_h = param6;
             if (param11) {
               field_g = 2;
             }

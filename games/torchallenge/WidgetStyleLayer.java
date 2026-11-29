@@ -319,7 +319,7 @@ final class WidgetStyleLayer {
               }
               stackIn_44_0[stackIn_44_1] = stackIn_47_2;
             }
-            IterableNodeHashTable.field_e = ol.correctedCurrentTimeMillis(256);
+            IterableNodeHashTable.field_e = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           }
           DebouncedFieldValidator.field_c.field_b = ProgressDialog.field_db.length;
           var3_intLifetime1 = 0;
@@ -352,7 +352,7 @@ final class WidgetStyleLayer {
           }
           LevelEntity.field_R = AccountRegistrationPanel.field_ab - (var3_intLifetime1 >> 1);
           fh.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + RadialSelectorWidget.field_Y << 1);
-          sd.field_a = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + AccountRegistrationPanel.field_ab);
+          LoopingSoundAndInputSupport.field_a = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + AccountRegistrationPanel.field_ab);
           for (var4Lifetime2 = 0; MatchingFieldValidator.field_s.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_112_0 = fh.field_c;
             if (MusicPatchNode.field_s[var4Lifetime2] >= 0) {

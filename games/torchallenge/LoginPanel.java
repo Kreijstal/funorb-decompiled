@@ -19,8 +19,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         SavedGameLoadRequest.field_m = false;
         ClientClockAndInterfaceSupport.field_e = false;
         fk.a(true, -1);
-        SavedGameUpdate.field_p = mg.field_c;
-        WidgetStyleLayer.field_a = mg.field_c;
+        SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
+        WidgetStyleLayer.field_a = AchievementAndSoundSupport.field_c;
         int var1 = -11 / ((83 - param0) / 37);
     }
 
@@ -46,7 +46,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var4 = (AchievementSubmission) (PcmOutputWorker.field_d.first((byte) 118));
           while (var4 != null) {
-            mg.writeAchievementSubmission(-127, var4, param0);
+            AchievementAndSoundSupport.writeAchievementSubmission(-127, var4, param0);
             var4 = (AchievementSubmission) (PcmOutputWorker.field_d.next(-270));
           }
           var2 = HighscoreSubmission.field_q.first((byte) -49);
@@ -101,7 +101,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        cl var6 = null;
+        ButtonSpriteRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -146,7 +146,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_T.field_q = (WidgetRenderer) ((Object) new fk(10000536));
           this.field_Q.field_q = (WidgetRenderer) ((Object) new ij(10000536));
-          var6 = new cl();
+          var6 = new ButtonSpriteRenderer();
           this.field_J.field_q = (WidgetRenderer) ((Object) var6);
           if (null != this.field_R) {
             this.field_R.field_q = (WidgetRenderer) ((Object) var6);
@@ -175,7 +175,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = ea.field_b;
           var9 = TextLayout.readRememberedLoginMethod(gi.b(12476), 126);
-          if (sd.field_e == var9) {
+          if (LoopingSoundAndInputSupport.field_e == var9) {
             var8 = TowerLevelSession.field_d;
           } else {
             if (var9 == UiComponent.field_x) {

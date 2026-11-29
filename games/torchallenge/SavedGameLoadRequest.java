@@ -30,7 +30,7 @@ final class SavedGameLoadRequest extends IntrusiveNode {
         String stackIn_24_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (mg.field_c != WidgetStyleLayer.field_a) {
+          if (AchievementAndSoundSupport.field_c != WidgetStyleLayer.field_a) {
             return false;
           }
           if (param3 != 193) {

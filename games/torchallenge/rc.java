@@ -107,7 +107,7 @@ class rc extends DualLinkNode {
           var22 = -1;
           var23 = 0;
           var24 = 0;
-          var25 = ol.field_c[var23][var24][4];
+          var25 = ClientTimingAndPlayback.field_c[var23][var24][4];
           var27 = 0;
           scanLoop1: while (true) {
             if (8 > var27) {
@@ -118,13 +118,13 @@ class rc extends DualLinkNode {
               }
               var28 = stackIn_33_0;
               while (3 > var28) {
-                stackIn_34_0 = ~ol.field_c[var27][var28][4];
+                stackIn_34_0 = ~ClientTimingAndPlayback.field_c[var27][var28][4];
                 stackIn_34_1 = -1;
                 if (stackIn_34_0 < stackIn_34_1) {
-                  if (var25 > ol.field_c[var27][var28][4]) {
+                  if (var25 > ClientTimingAndPlayback.field_c[var27][var28][4]) {
                     var24Lifetime1 = var28;
                     var23 = var27;
-                    var25 = ol.field_c[var27][var28][4];
+                    var25 = ClientTimingAndPlayback.field_c[var27][var28][4];
                   }
                   var26 = 0;
                 }
@@ -146,11 +146,11 @@ class rc extends DualLinkNode {
             var22 = var23;
           }
           var27Lifetime1 = 0;
-          ol.field_c[var22][var27Lifetime1][0] = var18;
-          ol.field_c[var22][var27Lifetime1][2] = var19;
-          ol.field_c[var22][var27Lifetime1][1] = var20;
-          ol.field_c[var22][var27Lifetime1][3] = var21;
-          ol.field_c[var22][var27Lifetime1][4] = 24;
+          ClientTimingAndPlayback.field_c[var22][var27Lifetime1][0] = var18;
+          ClientTimingAndPlayback.field_c[var22][var27Lifetime1][2] = var19;
+          ClientTimingAndPlayback.field_c[var22][var27Lifetime1][1] = var20;
+          ClientTimingAndPlayback.field_c[var22][var27Lifetime1][3] = var21;
+          ClientTimingAndPlayback.field_c[var22][var27Lifetime1][4] = 24;
           if (!param2) {
             rc.c((byte) 127);
           }
@@ -162,16 +162,16 @@ class rc extends DualLinkNode {
             var29 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 32);
             var30 = SoundEffectPlayback.nextGameRandomInt((byte) 57, 6);
             var17Lifetime1 = var29 + var32 - 16;
-            ol.field_c[var22][var27Lifetime2][4] = var30 + 24;
+            ClientTimingAndPlayback.field_c[var22][var27Lifetime2][4] = var30 + 24;
             var16Lifetime1 = -16 + var31 + var28Lifetime1;
             var18Lifetime1 = var16Lifetime1 / 32;
             var20Lifetime1 = var17Lifetime1 / 64;
             var19Lifetime1 = (var16Lifetime1 - 32 * var18Lifetime1) * 256 / 32;
-            ol.field_c[var22][var27Lifetime2][0] = var18Lifetime1;
+            ClientTimingAndPlayback.field_c[var22][var27Lifetime2][0] = var18Lifetime1;
             var21Lifetime1 = (var17Lifetime1 - 64 * var20Lifetime1) * 256 / 64;
-            ol.field_c[var22][var27Lifetime2][2] = var19Lifetime1;
-            ol.field_c[var22][var27Lifetime2][1] = var20Lifetime1;
-            ol.field_c[var22][var27Lifetime2][3] = var21Lifetime1;
+            ClientTimingAndPlayback.field_c[var22][var27Lifetime2][2] = var19Lifetime1;
+            ClientTimingAndPlayback.field_c[var22][var27Lifetime2][1] = var20Lifetime1;
+            ClientTimingAndPlayback.field_c[var22][var27Lifetime2][3] = var21Lifetime1;
             var27Lifetime2++;
             if (var33 == 0) {
               continue;
@@ -249,7 +249,7 @@ class rc extends DualLinkNode {
               fieldTemp$1 = MouseWheelInput.field_a;
               MouseWheelInput.field_a = MouseWheelInput.field_a + 1;
               var5_ref.field_ob = fieldTemp$1;
-              ie.field_d.addLast(var5_ref, -42);
+              RasterStateAndInterfaceResources.field_d.addLast(var5_ref, -42);
             }
             var5_ref.field_F = var4_ref_String;
             return;
@@ -450,7 +450,7 @@ class rc extends DualLinkNode {
           if (!LoginCredentials.isBitSet(8, var4, 116)) {
             var5Lifetime1 = 0;
             while (3 > var5Lifetime1) {
-              stackIn_96_0 = ~(1 << var5Lifetime1 & hk.field_c[CommonInterfaceAssets.field_c]);
+              stackIn_96_0 = ~(1 << var5Lifetime1 & AmbientSoundController.field_c[CommonInterfaceAssets.field_c]);
               stackIn_96_1 = -1;
               if (var7 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -476,7 +476,7 @@ class rc extends DualLinkNode {
             var5Lifetime2 = 0;
             while (true) {
               if (var5Lifetime2 < 3) {
-                stackIn_108_0 = ~(1 << var5Lifetime2 & hk.field_c[CommonInterfaceAssets.field_c]);
+                stackIn_108_0 = ~(1 << var5Lifetime2 & AmbientSoundController.field_c[CommonInterfaceAssets.field_c]);
                 stackIn_108_1 = -1;
                 if (var7 == 0) {
                   if (stackIn_108_0 < stackIn_108_1) {
@@ -501,7 +501,7 @@ class rc extends DualLinkNode {
             while (true) {
               if (var5Lifetime3 < 3) {
                 stackIn_122_0 = 0;
-                stackIn_122_1 = 1 << var5Lifetime3 & hk.field_c[CommonInterfaceAssets.field_c];
+                stackIn_122_1 = 1 << var5Lifetime3 & AmbientSoundController.field_c[CommonInterfaceAssets.field_c];
                 if (var7 == 0) {
                   if (stackIn_122_0 < stackIn_122_1) {
                     var2++;
@@ -533,7 +533,7 @@ class rc extends DualLinkNode {
                 if (var7 == 0) {
                   var6 = stackIn_143_0;
                   while (var6 < 3) {
-                    stackIn_133_0 = ~(hk.field_c[var5Lifetime4] & 1 << var6);
+                    stackIn_133_0 = ~(AmbientSoundController.field_c[var5Lifetime4] & 1 << var6);
                     stackIn_133_1 = -1;
                     if (stackIn_133_0 < stackIn_133_1) {
                       var2++;

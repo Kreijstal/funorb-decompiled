@@ -102,7 +102,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_p = null;
             if (param2 != 115) {
               var7 = (IsaacPacketBuffer) null;
-              SocketArchiveNetworkClient.a((IsaacPacketBuffer) null, (byte) 59);
+              SocketArchiveNetworkClient.readBooleanBit((IsaacPacketBuffer) null, (byte) 59);
             }
             while (true) {
               var4_ref = (NetworkArchiveRequest) (this.field_l.pollFirst(-1));
@@ -142,7 +142,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_g = 0;
-            this.field_j = ol.correctedCurrentTimeMillis(256);
+            this.field_j = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -234,7 +234,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static boolean a(IsaacPacketBuffer param0, byte param1) {
+    final static boolean readBooleanBit(IsaacPacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -289,7 +289,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = TorChallenge.field_F ? 1 : 0;
           if (this.field_u != null) {
-            var2_long = ol.correctedCurrentTimeMillis(256);
+            var2_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             var4 = (int)(var2_long - this.field_j);
             this.field_j = var2_long;
             if (var4 > 200) {
@@ -481,7 +481,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 != 0) {
           return -81;
         }
-        return sd.field_a - LevelEntity.field_R;
+        return LoopingSoundAndInputSupport.field_a - LevelEntity.field_R;
     }
 
     static {

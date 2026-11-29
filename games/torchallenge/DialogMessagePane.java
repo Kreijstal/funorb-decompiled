@@ -150,7 +150,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             this.onWidgetActivated((InteractiveWidget) null, 51, -46, 106, false);
           }
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_q = (WidgetRenderer) ((Object) new cl());
+          var4.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
           var5 = -2 + this.field_l;
           this.setBounds((byte) 112, 0, 34 + this.field_l, this.field_p, 0);
           var4.setBounds((byte) 127, 7, 30, -14 + this.field_p, var5);

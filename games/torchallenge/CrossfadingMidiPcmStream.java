@@ -44,12 +44,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     }
 
     private final void configureSynthesizer(int param0, int param1, MidiPcmStream param2, int param3) {
-        param2.a(-3262, param1, -1);
+        param2.setMidiChannelVolumeScale(-3262, param1, -1);
         if (param0 != 1553517424) {
           return;
         }
         try {
-          param2.b((byte) 44, param3);
+          param2.setMidiTimeScale((byte) 44, param3);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fj.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

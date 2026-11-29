@@ -289,7 +289,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         int var17 = 0;
         try {
           if (null == MenuFontResources.field_e) {
-            DebouncedFieldValidator.c(-112);
+            DebouncedFieldValidator.configureInlineKeySprites(-112);
           }
           var8 = param4;
           if (param6 != 127) {
@@ -631,7 +631,7 @@ abstract class SingleChildWidgetContainer extends UiComponent implements WidgetC
         int var17 = 0;
         try {
           if (null == MenuFontResources.field_e) {
-            DebouncedFieldValidator.c(-112);
+            DebouncedFieldValidator.configureInlineKeySprites(-112);
           }
           var8 = param4;
           if (param6 != 127) {

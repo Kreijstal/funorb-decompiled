@@ -48,7 +48,7 @@ final class oh {
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param0 >= (long)param4) {
-                var7Lifetime4 = var9 + "; Expires=" + WhirlpoolHasher.formatCookieExpiryDate(param0 * 1000L + ol.correctedCurrentTimeMillis(256), (byte) -8) + "; Max-Age=" + param0;
+                var7Lifetime4 = var9 + "; Expires=" + WhirlpoolHasher.formatCookieExpiryDate(param0 * 1000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256), (byte) -8) + "; Max-Age=" + param0;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }
@@ -89,14 +89,14 @@ final class oh {
         }
     }
 
-    final static k a(byte param0, int param1) {
+    final static k findShortValueTypeById(byte param0, int param1) {
         int var3 = 0;
         k[] var2;
         int var4;
         String var5;
         k[] var6;
         var4 = TorChallenge.field_F ? 1 : 0;
-        var6 = IntrusiveDequeCursor.a((byte) 104);
+        var6 = IntrusiveDequeCursor.getShortValueTypes((byte) 104);
         var2 = var6;
         if (param0 < 122) {
           var5 = (String) null;

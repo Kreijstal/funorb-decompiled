@@ -70,7 +70,7 @@ final class IntHashTable {
           }
           if (hf.field_b == SavedGameUpdate.field_p &&
             param0.equals(AccountCreationResultPanel.field_zb)) {
-            SavedGameUpdate.field_p = mg.field_c;
+            SavedGameUpdate.field_p = AchievementAndSoundSupport.field_c;
             stackIn_11_0 = MatchingFieldValidator.field_w;
             return stackIn_11_0;
           }
@@ -153,7 +153,7 @@ final class IntHashTable {
           return null;
         }
         if (!(GameConnectionState.field_a + AccountServiceResult.field_e <= LevelResultSubmission.field_p)) {
-          return ie.field_g;
+          return RasterStateAndInterfaceResources.field_g;
         }
         return null;
     }

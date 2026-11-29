@@ -181,8 +181,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (var4 > var1_int) {
                 var2Lifetime1 = 0;
                 var2Lifetime1 = var2Lifetime1 | 1 << var8Lifetime1;
-                if ((hk.field_c[var6] & var2Lifetime1) > 0) {
-                  hk.field_c[var6] = TorChallenge.bitwiseXor(var2Lifetime1, hk.field_c[var6]);
+                if ((AmbientSoundController.field_c[var6] & var2Lifetime1) > 0) {
+                  AmbientSoundController.field_c[var6] = TorChallenge.bitwiseXor(var2Lifetime1, AmbientSoundController.field_c[var6]);
                 }
               }
             }
@@ -237,7 +237,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             DialogMessagePane.field_L = 0;
             DualLinkNodeHashTable.pressX = param0.getX();
             FullscreenNoticeType.pressY = param0.getY();
-            ol.correctedCurrentTimeMillis(256);
+            ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               SoundEffectPlayback.field_o = 1;
               IndexedSpriteState.field_h = 1;

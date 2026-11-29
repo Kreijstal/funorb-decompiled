@@ -85,29 +85,29 @@ final class TowerPassageAndCombatState {
             }
           }
           if (QuickChatPhrase.field_s < 0) {
-            sd.a(126);
+            LoopingSoundAndInputSupport.stopPositionalSoundLoop(126);
             return;
           }
           if (!CheckboxWidget.field_Q) {
             if (ea.field_g.length <= QuickChatPhrase.field_s) {
-              sd.a(121);
+              LoopingSoundAndInputSupport.stopPositionalSoundLoop(121);
               return;
             }
             var9 = ea.field_g[QuickChatPhrase.field_s];
             var11 = var9;
             if (var11 != null &&
               var11.type == 4) {
-              RadialSelectorWidget.a(var11.field_y, var11.x, var11.y, param1, 1, var11.variant, param3, AccountRegistrationPanel.field_T[var9.type], true, param0);
+              RadialSelectorWidget.startPositionalSoundLoop(var11.field_y, var11.x, var11.y, param1, 1, var11.variant, param3, AccountRegistrationPanel.field_T[var9.type], true, param0);
               return;
             }
-            sd.a(122);
+            LoopingSoundAndInputSupport.stopPositionalSoundLoop(122);
             return;
           }
           if (!CheckboxWidget.field_Q) {
             return;
           }
           if (ea.field_g.length <= QuickChatPhrase.field_s) {
-            sd.a(123);
+            LoopingSoundAndInputSupport.stopPositionalSoundLoop(123);
             return;
           }
           var4 = ea.field_g[QuickChatPhrase.field_s];
@@ -115,11 +115,11 @@ final class TowerPassageAndCombatState {
             ((LevelEntity) (var4)).type == 4) {
             AccountRegistrationPanel.a(((LevelEntity) (var4)).x, AccountRegistrationPanel.field_T[((LevelEntity) (var4)).type], ((LevelEntity) (var4)).variant, 1, param0, ((LevelEntity) (var4)).field_y, ((LevelEntity) (var4)).y, param1, (byte) -72, param3);
             if (IntrusiveDequeCursor.field_g == 0) {
-              sd.a(121);
+              LoopingSoundAndInputSupport.stopPositionalSoundLoop(121);
             }
             return;
           }
-          sd.a(122);
+          LoopingSoundAndInputSupport.stopPositionalSoundLoop(122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

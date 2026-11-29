@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd extends IntrusiveNode {
+final class SavedRasterState extends IntrusiveNode {
     int field_s;
     static int field_r;
     static int[] field_o;
@@ -42,7 +42,7 @@ final class kd extends IntrusiveNode {
         }
     }
 
-    kd() {
+    SavedRasterState() {
     }
 
     static {

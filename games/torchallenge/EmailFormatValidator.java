@@ -155,7 +155,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param0.charAt(var6);
-            if (ie.a((byte) 82, (char) var7)) {
+            if (RasterStateAndInterfaceResources.isValidTypedCharacter((byte) 82, (char) var7)) {
               var8 = DraggableWidgetContainer.normalizeAccountNameCharacter((char) var7, (byte) -111);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
@@ -191,7 +191,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           return;
         }
         try {
-          LoadingDialogAndSpriteEffects.showLoadingProgressDialog(LoadingStatusAndSavePackets.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
+          LoadingDialogAndSpriteEffects.showLoadingProgressDialog(LoadingStatusAndSavePackets.field_b, 127, AmbientSoundController.field_d, LabeledWidgetContainer.field_G);
           IntrusiveDequeCursor.drawRasterToCanvas(0, 0, param1, param0 + 20895);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

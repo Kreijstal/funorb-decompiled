@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mg {
+final class AchievementAndSoundSupport {
     static AccountRequestState field_c;
     static int[] field_a;
     static int field_e;
@@ -10,7 +10,7 @@ final class mg {
 
     public static void a(byte param0) {
         if (param0 != 113) {
-          mg.a(false, 103, -66);
+          AchievementAndSoundSupport.playCharacterSoundCue(false, 103, -66);
           field_c = null;
           field_a = null;
           return;
@@ -56,7 +56,7 @@ final class mg {
         try {
           if (param0 < 12) {
             var4 = (AchievementSubmission) null;
-            mg.writeAchievementSubmission(34, (AchievementSubmission) null, -58);
+            AchievementAndSoundSupport.writeAchievementSubmission(34, (AchievementSubmission) null, -58);
           }
           var3 = new AccountServiceResult(false);
           var3.message = param1;
@@ -77,18 +77,18 @@ final class mg {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void playCharacterSoundCue(boolean param0, int param1, int param2) {
         int var4 = 0;
         PcmSample var3 = ReceivedChatMessage.field_c[param2][param1];
         int var4Lifetime1;
         if (param0) {
           var4 = ReceivedChatMessage.field_d[param1][param2];
-          ol.playSoundEffectAtRate(-123, var3, var4);
+          ClientTimingAndPlayback.playSoundEffectAtRate(-123, var3, var4);
           return;
         }
-        mg.a(true, -93, -2);
+        AchievementAndSoundSupport.playCharacterSoundCue(true, -93, -2);
         var4Lifetime1 = ReceivedChatMessage.field_d[param1][param2];
-        ol.playSoundEffectAtRate(-123, var3, var4Lifetime1);
+        ClientTimingAndPlayback.playSoundEffectAtRate(-123, var3, var4Lifetime1);
     }
 
     static {

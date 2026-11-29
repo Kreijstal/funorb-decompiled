@@ -59,7 +59,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static TooltipAndWidgetTheme b(int param0) {
+    final static TooltipAndWidgetTheme getDefaultWidgetTheme(int param0) {
         if (pf.field_f == null) {
           pf.field_f = new TooltipAndWidgetTheme();
           pf.field_f.buildDefaultWidgetStyles(RasterBuffer.field_g, -22373);

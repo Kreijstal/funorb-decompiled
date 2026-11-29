@@ -552,7 +552,7 @@ final class SectorCacheStore {
         return "" + this.field_b;
     }
 
-    final static String a(byte param0, int param1, char param2) {
+    final static String repeatCharacter(byte param0, int param1, char param2) {
         int var4 = 0;
         int var5 = TorChallenge.field_F ? 1 : 0;
         char[] var6 = new char[param1];

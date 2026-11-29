@@ -329,7 +329,7 @@ final class GzipDecoder {
     final static void initializeArchiveServices(int param0, String param1, int param2, int param3, int param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         rc.field_t = param8;
         ArchiveNetworkClient.field_r = param6;
-        mg.field_e = param3;
+        AchievementAndSoundSupport.field_e = param3;
         vk.field_j = param5;
         MusicPatchPcmStream.field_m = param2;
         CheckboxRenderer.field_o = param1;

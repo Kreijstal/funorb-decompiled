@@ -100,7 +100,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           if (param3 > TextHotspotBounds.field_q) {
             ResizableModalDialog.field_Z = param3;
           }
-          if (param3 < ol.field_d) {
+          if (param3 < ClientTimingAndPlayback.field_d) {
             pi.field_e = param3;
           }
           BufferedCacheFile.field_p[PcmOutputWorker.field_c] = param0;
@@ -250,7 +250,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             SavedGameLoadRequest.field_n = false;
             ContentTransitionDialog.field_kb = (int[][][]) null;
             vk.field_i = null;
-            hk.field_b = false;
+            AmbientSoundController.field_b = false;
             var3 = 124 % ((param0 - 72) / 47);
             ProxyAuthenticationRequiredException.a((byte) 71);
             if (!gh.field_x) {
@@ -350,7 +350,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               if (ResourceArchive.field_j == null) {
                 ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
               }
-              ol.field_g = SpriteAndPanelRenderSupport.field_i;
+              ClientTimingAndPlayback.field_g = SpriteAndPanelRenderSupport.field_i;
               ea.field_g = null;
             }
             RichTextWidget.field_O = true;

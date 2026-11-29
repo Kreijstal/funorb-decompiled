@@ -165,7 +165,7 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_t.drawWidgetAppearance(param1, param0, param2, this, (byte) 44);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

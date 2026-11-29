@@ -28,8 +28,8 @@ abstract class LoginCredentials {
         try {
           for (var1_int = 0; 8 > var1_int; var1_int++) {
             for (var2 = 0; var2 < 3; var2++) {
-              if (ol.field_c[var1_int][var2][4] > 0) {
-                dupTemp$1 = ol.field_c[var1_int][var2];
+              if (ClientTimingAndPlayback.field_c[var1_int][var2][4] > 0) {
+                dupTemp$1 = ClientTimingAndPlayback.field_c[var1_int][var2];
                 dupTemp$1[4] = dupTemp$1[4] - 1;
               }
             }
@@ -48,9 +48,9 @@ abstract class LoginCredentials {
     final static void a(int param0) {
         AsyncUrlDownload.field_c = new String[37][];
         AsyncUrlDownload.field_c[5] = new String[]{ImageProducerRasterBuffer.field_o};
-        AsyncUrlDownload.field_c[13] = new String[]{sd.field_f};
+        AsyncUrlDownload.field_c[13] = new String[]{LoopingSoundAndInputSupport.field_f};
         AsyncUrlDownload.field_c[14] = new String[]{LoginAndClientSupport.field_b};
-        AsyncUrlDownload.field_c[7] = new String[]{cl.field_w};
+        AsyncUrlDownload.field_c[7] = new String[]{ButtonSpriteRenderer.field_w};
         AsyncUrlDownload.field_c[15] = new String[]{AccountServiceResult.field_f};
         int var1 = 106 / ((31 - param0) / 53);
         AsyncUrlDownload.field_c[16] = new String[]{DualLinkNodeHashTable.field_b};

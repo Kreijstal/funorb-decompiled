@@ -145,7 +145,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           AccountRegistrationPanel.a(-29, 81, -13, -54, 74, -112, 103, -2, (byte) -114, 60);
         }
         int var10 = ContactEntry.getDistanceAttenuatedVolume(param3, param0, param6, param2, -65, param7, param1, param9);
-        int var11 = ProxyAuthenticationRequiredException.a(param9, false, param7, param6, param0);
+        int var11 = ProxyAuthenticationRequiredException.computeTowerStereoPan(param9, false, param7, param6, param0);
         if (var11 < 0) {
           var11 = 128;
         }
@@ -320,7 +320,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 != 1) {
           return (hb[]) null;
         }
-        return new hb[]{sd.field_e, UiComponent.field_x, ki.field_b};
+        return new hb[]{LoopingSoundAndInputSupport.field_e, UiComponent.field_x, ki.field_b};
     }
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -484,7 +484,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.setFieldValidator(-27997, new MatchingFieldValidator(this.field_K, this.field_X));
         this.field_S.setFieldValidator(-27997, new AgeValidator(this.field_S));
         this.field_Z.field_F = false;
-        this.field_Z.field_q = (WidgetRenderer) ((Object) new cl());
+        this.field_Z.field_q = (WidgetRenderer) ((Object) new ButtonSpriteRenderer());
         this.field_V.field_q = (WidgetRenderer) ((Object) new me());
         this.field_Q.field_q = (WidgetRenderer) ((Object) new fk(10000536));
         fk dupTemp$0 = new fk(10000536);

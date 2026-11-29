@@ -17,12 +17,12 @@ final class ah {
         int var2;
         SpriteAndPanelRenderSupport.field_i = null;
         var2 = 32 + 4 * param0;
-        kd.field_m = null;
+        SavedRasterState.field_m = null;
         if (param1 != -22081) {
           return;
         }
-        kd.field_m = new TowerSceneRenderer(var2, param0);
-        SpriteAndPanelRenderSupport.field_i = kd.field_m;
+        SavedRasterState.field_m = new TowerSceneRenderer(var2, param0);
+        SpriteAndPanelRenderSupport.field_i = SavedRasterState.field_m;
         if (IntHashTable.field_a == null) {
           WeightedCacheEntry.initializeAbsoluteSineTable((byte) -81);
         }
@@ -36,11 +36,11 @@ final class ah {
           ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 50);
         }
         if (null != WeightedLruCache.field_c[param0] &&
-          !ol.field_a) {
+          !ClientTimingAndPlayback.field_a) {
           LevelDecoder.a(false, WeightedLruCache.field_c[param0], param1 ^ -2282, false);
         }
-        kd.field_m.rebuildTowerColumnProjection((byte) 63);
-        kd.field_m.buildCroppedTowerSpriteCache(param1 + 22083, param0);
+        SavedRasterState.field_m.rebuildTowerColumnProjection((byte) 63);
+        SavedRasterState.field_m.buildCroppedTowerSpriteCache(param1 + 22083, param0);
     }
 
     final static boolean isEmailAvailabilityPending(byte param0) {

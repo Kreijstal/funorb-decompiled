@@ -23,10 +23,10 @@ final class EmailAvailabilityResult {
             var4 = (CharSequence) null;
             EmailAvailabilityResult.parseIntInRadix((byte) -81, false, -106, (CharSequence) null);
           }
-          var5 = (ShortValueRequest) (ve.field_c.first((byte) -72));
+          var5 = (ShortValueRequest) (AudioVolumeControls.field_c.first((byte) -72));
           while (var5 != null) {
             KeyboardAndLoginSupport.writeShortValueRequest(param0, 9082, var5);
-            var5 = (ShortValueRequest) (ve.field_c.next(-270));
+            var5 = (ShortValueRequest) (AudioVolumeControls.field_c.next(-270));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

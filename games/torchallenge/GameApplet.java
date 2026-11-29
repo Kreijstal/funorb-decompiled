@@ -60,7 +60,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           LabeledWidgetContainer.field_P = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) LabeledWidgetContainer.field_P));
-          LabeledWidgetContainer.field_P.setSize(sd.field_c, SocketArchiveNetworkClient.field_v);
+          LabeledWidgetContainer.field_P.setSize(LoopingSoundAndInputSupport.field_c, SocketArchiveNetworkClient.field_v);
           LabeledWidgetContainer.field_P.setVisible(true);
           if (var2 == gi.field_b) {
             var3 = gi.field_b.getInsets();
@@ -77,7 +77,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           GrowableIntArray.field_d = true;
           WeightedLruCache.field_f = true;
           LoadingStatusAndSavePackets.field_c = false;
-          CheckboxWidget.field_R = ol.correctedCurrentTimeMillis(256);
+          CheckboxWidget.field_R = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -213,13 +213,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 AccountServiceResult.recordMaximumHeapMegabytes((byte) 88);
                 this.recreateGameCanvas(-87);
-                SectorCacheStore.field_f = TooltipAndWidgetTheme.createComponentRasterBuffer(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, sd.field_c);
+                SectorCacheStore.field_f = TooltipAndWidgetTheme.createComponentRasterBuffer(SocketArchiveNetworkClient.field_v, (java.awt.Component) ((Object) LabeledWidgetContainer.field_P), -124, LoopingSoundAndInputSupport.field_c);
                 this.initializeGame(-117);
                 ClientClockAndInterfaceSupport.field_b = LoginAndClientSupport.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (vd.field_a != 0L) {
-                    stackIn_100_0 = compareLongs(~vd.field_a, ~ol.correctedCurrentTimeMillis(256));
+                    stackIn_100_0 = compareLongs(~vd.field_a, ~ClientTimingAndPlayback.correctedCurrentTimeMillis(256));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 >= 0)) {
@@ -271,7 +271,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var6_int = 0;
         java.awt.Insets var6 = null;
         try {
-          var2_long = ol.correctedCurrentTimeMillis(param0 + 30517);
+          var2_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(param0 + 30517);
           var4 = cj.field_l[nk.field_e];
           cj.field_l[nk.field_e] = var2_long;
           if (param0 != -30261) {
@@ -288,7 +288,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (fieldTemp$0 > 50) {
             WeightedLruCache.field_f = true;
             TextLayout.field_c = TextLayout.field_c - 50;
-            LabeledWidgetContainer.field_P.setSize(sd.field_c, SocketArchiveNetworkClient.field_v);
+            LabeledWidgetContainer.field_P.setSize(LoopingSoundAndInputSupport.field_c, SocketArchiveNetworkClient.field_v);
             LabeledWidgetContainer.field_P.setVisible(true);
             if (null != gi.field_b &&
               nk.field_d == null) {
@@ -322,10 +322,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             !StandardContentDialog.field_rb) {
             WeightedLruCache.field_f = true;
             if (ah.field_h &&
-              -CheckboxWidget.field_R + ol.correctedCurrentTimeMillis(256) > 1000L) {
+              -CheckboxWidget.field_R + ClientTimingAndPlayback.correctedCurrentTimeMillis(256) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
-                if (var2.width < kd.field_r) {
+                if (var2.width < SavedRasterState.field_r) {
                   return;
                 }
                 if (var2.height < LevelResultSubmission.field_i) {
@@ -542,8 +542,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               HighscoreQuery.field_k = param5;
               SocketArchiveNetworkClient.field_v = param0;
               LevelResultSubmission.field_i = param0;
-              sd.field_c = param3;
-              kd.field_r = param3;
+              LoopingSoundAndInputSupport.field_c = param3;
+              SavedRasterState.field_r = param3;
               var8_int = 111 / ((-79 - param2) / 46);
               GameKeyHandler.field_c = this;
               DefaultTextWidgetRenderer.field_d = 0;
@@ -595,7 +595,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var7 = null;
         try {
-          var2_long = ol.correctedCurrentTimeMillis(256);
+          var2_long = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           var4 = ij.field_A[field_j];
           ij.field_A[field_j] = var2_long;
           var6 = -48 % ((param0 - 82) / 42);
@@ -924,7 +924,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (this == GameKeyHandler.field_c &&
             !StandardContentDialog.field_rb) {
-            vd.field_a = ol.correctedCurrentTimeMillis(256) + 4000L;
+            vd.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256) + 4000L;
             return;
           }
           return;
@@ -941,7 +941,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (GameKeyHandler.field_c == this &&
             !StandardContentDialog.field_rb) {
-            vd.field_a = ol.correctedCurrentTimeMillis(256);
+            vd.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             LoadingDialogAndSpriteEffects.sleepMillis(79, 5000L);
             SoundCache.field_a = null;
             this.shutdownApplet(0, false);

@@ -126,10 +126,10 @@ class RichTextWidget extends InteractiveWidget {
               var2 = new PacketBuffer(13);
               ClientClockAndInterfaceSupport.writeUpdateServerHandshake(var2, 12, vk.field_j, MouseInputHandler.field_d, ArchiveNetworkClient.field_r);
               var2.writeByte(15, (byte) 122);
-              var2.writeInt(mg.field_e, false);
+              var2.writeInt(AchievementAndSoundSupport.field_e, false);
               MarkerSliderWidget.field_V.enqueueWrite(13, 0, (byte) 120, var2.payload);
               FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
-              EmailFormatValidator.field_m = 30000L + ol.correctedCurrentTimeMillis(256);
+              EmailFormatValidator.field_m = 30000L + ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
             }
             if (param0 != 35) {
               stackIn_22_0 = 21;
@@ -144,7 +144,7 @@ class RichTextWidget extends InteractiveWidget {
                 }
                 FullscreenStatusDialog.field_jb = FullscreenStatusDialog.field_jb + 1;
               } else {
-                if (EmailFormatValidator.field_m < ol.correctedCurrentTimeMillis(256)) {
+                if (EmailFormatValidator.field_m < ClientTimingAndPlayback.correctedCurrentTimeMillis(256)) {
                   stackIn_28_0 = WeightedLruCache.a(-2, true);
                   return stackIn_28_0;
                 }

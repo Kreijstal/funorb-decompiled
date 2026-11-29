@@ -85,7 +85,7 @@ final class ul extends IntrusiveNode {
           var65 = new int[param5.field_c];
           var63 = DialogMessagePane.field_S;
           var64 = ArchiveProvider.field_b;
-          var62 = kd.field_o;
+          var62 = SavedRasterState.field_o;
           for (var13 = 0; param5.field_c > var13; var13++) {
             var14 = var62[var13] * param6 + (param0 * var63[var13] + var64[var13] * param1) >> 8;
             if (var14 < 0) {
@@ -251,7 +251,7 @@ final class ul extends IntrusiveNode {
     }
 
     final static void c(int param0) {
-        ArchiveProvider.field_e = ByteStorage.b(param0 ^ 1259);
+        ArchiveProvider.field_e = ByteStorage.getDefaultWidgetTheme(param0 ^ 1259);
         LoginCredentials.field_b = new ModalDialogHost();
         if (param0 != -1247) {
           return;

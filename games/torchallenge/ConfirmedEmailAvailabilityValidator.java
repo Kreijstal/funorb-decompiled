@@ -405,31 +405,31 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime38 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,0");
           if (var2Lifetime38 != null) {
-            ol.field_b[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime38);
+            ClientTimingAndPlayback.field_b[0] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime38);
           }
           var2Lifetime39 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,1");
           if (var2Lifetime39 != null) {
-            ol.field_b[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime39);
+            ClientTimingAndPlayback.field_b[1] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime39);
           }
           var2Lifetime40 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,4");
           if (var2Lifetime40 != null) {
-            ol.field_b[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime40);
+            ClientTimingAndPlayback.field_b[4] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime40);
           }
           var2Lifetime41 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,6");
           if (var2Lifetime41 != null) {
-            ol.field_b[6] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime41);
+            ClientTimingAndPlayback.field_b[6] = StrongCacheEntry.decodeCp1252Bytes(param1 + 18990, var2Lifetime41);
           }
           var2Lifetime42 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,7");
           if (null != var2Lifetime42) {
-            ol.field_b[7] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime42);
+            ClientTimingAndPlayback.field_b[7] = StrongCacheEntry.decodeCp1252Bytes(TorChallenge.bitwiseXor(param1, 18990), var2Lifetime42);
           }
           var2Lifetime43 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,8");
           if (null != var2Lifetime43) {
-            ol.field_b[8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime43);
+            ClientTimingAndPlayback.field_b[8] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime43);
           }
           var2Lifetime44 = MouseInputHandler.readLocalizedTextResource(95, "instructions_pages,9");
           if (null != var2Lifetime44) {
-            ol.field_b[9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime44);
+            ClientTimingAndPlayback.field_b[9] = StrongCacheEntry.decodeCp1252Bytes(18990, var2Lifetime44);
           }
           var2Lifetime45 = MouseInputHandler.readLocalizedTextResource(95, "instructions_titles,0");
           if (var2Lifetime45 != null) {
@@ -1081,7 +1081,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             vl.b((byte) 91);
             WidgetStyleLayer.field_c = 11;
           }
-          hk.field_d = true;
+          AmbientSoundController.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

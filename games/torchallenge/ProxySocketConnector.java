@@ -14,9 +14,9 @@ final class ProxySocketConnector extends SocketConnector {
     final static long e(int param0) {
         if (param0 < 74) {
           field_m = (Sprite) null;
-          return ol.correctedCurrentTimeMillis(256) - LoginAndClientSupport.field_e;
+          return ClientTimingAndPlayback.correctedCurrentTimeMillis(256) - LoginAndClientSupport.field_e;
         }
-        return ol.correctedCurrentTimeMillis(256) - LoginAndClientSupport.field_e;
+        return ClientTimingAndPlayback.correctedCurrentTimeMillis(256) - LoginAndClientSupport.field_e;
     }
 
     private final java.net.Socket openSocketThroughProxy(java.net.Proxy param0, byte param1) throws IOException {
@@ -376,7 +376,7 @@ final class ProxySocketConnector extends SocketConnector {
             ProxySocketConnector.submitAchievement((AchievementSubmission) null, 123, false);
           }
           PcmOutputWorker.field_d.addLast(param0, -70);
-          mg.writeAchievementSubmission(-127, param0, param1);
+          AchievementAndSoundSupport.writeAchievementSubmission(-127, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "fc.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -17,9 +17,9 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static void a(int param0, int param1) {
         int var2 = -81 % ((param0 - 24) / 63);
-        mg.field_b = param1 >> 4 & 3;
-        if (!(2 >= mg.field_b)) {
-          mg.field_b = 2;
+        AchievementAndSoundSupport.field_b = param1 >> 4 & 3;
+        if (!(2 >= AchievementAndSoundSupport.field_b)) {
+          AchievementAndSoundSupport.field_b = 2;
         }
         BufferedSocket.field_j = param1 >> 2 & 3;
         ShortValueRequest.field_i = param1 & 3;
@@ -56,7 +56,7 @@ final class NanoFrameTimer extends FrameTimer {
     }
 
     final static void d(int param0) {
-        AccountInputValue.a(param0 ^ 120, (MusicTrack) null);
+        AccountInputValue.switchToMusicTrack(param0 ^ 120, (MusicTrack) null);
         if (param0 != 1) {
           field_k = (Boolean) null;
         }

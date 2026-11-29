@@ -16,7 +16,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           this.getValidationStatus(66);
         }
-        this.field_a = ol.correctedCurrentTimeMillis(256);
+        this.field_a = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -41,13 +41,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(6650)) {
           return null;
         }
-        if (ol.correctedCurrentTimeMillis(256) < 350L + this.field_a) {
+        if (ClientTimingAndPlayback.correctedCurrentTimeMillis(256) < 350L + this.field_a) {
           return null;
         }
         return this.evaluateValidationMessage(5);
     }
 
-    final static short[] a(IsaacPacketBuffer param0, int param1, short[] param2, int param3) {
+    final static short[] readPackedShortArray(IsaacPacketBuffer param0, int param1, short[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -109,7 +109,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    final static void c(int param0) {
+    final static void configureInlineKeySprites(int param0) {
         int var1_int = 0;
         int[] array$0 = null;
         int var2 = 0;
@@ -153,7 +153,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(6650)) {
           return mh.field_b;
         }
-        if (ol.correctedCurrentTimeMillis(256) < this.field_a + 350L) {
+        if (ClientTimingAndPlayback.correctedCurrentTimeMillis(256) < this.field_a + 350L) {
           return MarkerSliderWidget.field_S;
         }
         int var2 = -47 / ((param0 - 33) / 61);

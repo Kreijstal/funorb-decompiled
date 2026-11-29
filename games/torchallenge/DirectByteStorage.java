@@ -46,7 +46,7 @@ final class DirectByteStorage extends ByteStorage {
           }
           if (gh.field_x &&
             !param0) {
-            hk.field_c[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(hk.field_c[CommonInterfaceAssets.field_c], 1 << -6 + ea.field_e);
+            AmbientSoundController.field_c[CommonInterfaceAssets.field_c] = TowerProjectionAndSpriteState.bitwiseOr(AmbientSoundController.field_c[CommonInterfaceAssets.field_c], 1 << -6 + ea.field_e);
             TextLineMetrics.a(false);
           }
           var3_int = 28;
@@ -164,7 +164,7 @@ final class DirectByteStorage extends ByteStorage {
           }
           if (gh.field_x &&
             !param0) {
-            var12 = hk.field_c[var4];
+            var12 = AmbientSoundController.field_c[var4];
             var11 = 0;
             if (gb.field_c[var13] >= 0) {
               var12 = var12 << gb.field_c[var13];

@@ -32,7 +32,7 @@ final class CheckboxWidget extends InteractiveWidget {
         if (var8 == null) {
           return;
         }
-        ol.playSoundEffectAtRate(-120, var8, var9);
+        ClientTimingAndPlayback.playSoundEffectAtRate(-120, var8, var9);
     }
 
     final static void a(PacketBuffer param0, byte param1) {

@@ -78,7 +78,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param0) {
             field_k = (int[]) null;
           }
-          dupTemp$1 = ol.correctedCurrentTimeMillis(256);
+          dupTemp$1 = ClientTimingAndPlayback.correctedCurrentTimeMillis(256);
           AccountNameAvailabilityValidator.field_q = dupTemp$1;
           LoginAndClientSupport.field_e = dupTemp$1;
           if (MatchingFieldValidator.field_o.status != 1) {

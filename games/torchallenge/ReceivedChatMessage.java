@@ -23,7 +23,7 @@ final class ReceivedChatMessage {
         field_g = null;
         field_l = null;
         if (param0 != -14471) {
-          ReceivedChatMessage.a(-119, 98, (byte) 12);
+          ReceivedChatMessage.decreaseVolumeStep(-119, 98, (byte) 12);
         }
         field_o = (int[][]) null;
         field_d = (int[][]) null;
@@ -57,7 +57,7 @@ final class ReceivedChatMessage {
         return 2;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void decreaseVolumeStep(int param0, int param1, byte param2) {
         int var3;
         int var4;
         int var8;

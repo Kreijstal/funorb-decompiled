@@ -147,7 +147,7 @@ final class QuickChatPhrase extends DualLinkNode {
                 this.field_A = new int[var4_int][];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param1.readUnsignedShort(false);
-                  var7 = oh.a((byte) 123, var6);
+                  var7 = oh.findShortValueTypeById((byte) 123, var6);
                   if (var7 != null) {
                     this.field_t[var5] = var6;
                     array$0 = new int[var7.field_j];
@@ -188,7 +188,7 @@ final class QuickChatPhrase extends DualLinkNode {
         if (param0 <= 44) {
           return;
         }
-        ShortValueRequest var1 = (ShortValueRequest) (ve.field_c.first((byte) 116));
+        ShortValueRequest var1 = (ShortValueRequest) (AudioVolumeControls.field_c.first((byte) 116));
         if (var1 == null) {
           ob.closeGameSocket(-103);
           return;

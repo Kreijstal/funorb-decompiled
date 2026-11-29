@@ -205,9 +205,9 @@ final class WeightedLruCache {
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
           if (DequeWidgetContainer.field_G == -1 &&
-            sd.field_b == -1) {
+            LoopingSoundAndInputSupport.field_b == -1) {
             DequeWidgetContainer.field_G = ConfirmedEmailAvailabilityValidator.field_u;
-            sd.field_b = ph.field_d;
+            LoopingSoundAndInputSupport.field_b = ph.field_d;
           }
           LevelResultSubmission.field_p = LevelResultSubmission.field_p + 1;
           if (param0 != -109) {
@@ -215,9 +215,9 @@ final class WeightedLruCache {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 == null) {
-            decompiledFrameRemainder0 = (ie.field_g == null);
+            decompiledFrameRemainder0 = (RasterStateAndInterfaceResources.field_g == null);
           } else {
-            decompiledFrameRemainder0 = !(param1.equals(ie.field_g));
+            decompiledFrameRemainder0 = !(param1.equals(RasterStateAndInterfaceResources.field_g));
           }
           if (decompiledFrameRemainder0) {
             if (!DialogMessagePane.field_R) {
@@ -250,19 +250,19 @@ final class WeightedLruCache {
                 DialogMessagePane.field_R = true;
               }
             }
-            ul.field_n = sd.field_b;
+            ul.field_n = LoopingSoundAndInputSupport.field_b;
             bi.field_h = DequeWidgetContainer.field_G;
           }
           if (!DialogMessagePane.field_R &&
             GameConnectionState.field_a > LevelResultSubmission.field_p &&
             StripedProgressWidget.field_P) {
             bi.field_h = DequeWidgetContainer.field_G;
-            ul.field_n = sd.field_b;
+            ul.field_n = LoopingSoundAndInputSupport.field_b;
             LevelResultSubmission.field_p = 0;
           }
-          ie.field_g = param1;
+          RasterStateAndInterfaceResources.field_g = param1;
           DequeWidgetContainer.field_G = -1;
-          sd.field_b = -1;
+          LoopingSoundAndInputSupport.field_b = -1;
           if (DialogMessagePane.field_R) {
             if (LevelResultSubmission.field_p != gi.field_e) {
               return;

@@ -177,7 +177,7 @@ final class IsaacRandom {
         try {
           if (ShortValueRequest.field_l > 0) {
             if (MusicPatchPcmStream.field_p == null) {
-              IterableNodeHashTable.a((byte) -86);
+              IterableNodeHashTable.startTimedSoundLoop((byte) -86);
             }
             ShortValueRequest.field_l = ShortValueRequest.field_l - 1;
             if (0 == ShortValueRequest.field_l) {
@@ -193,7 +193,7 @@ final class IsaacRandom {
           }
           if (ShortValueRequest.field_l == 0 &&
             ok.field_a != null) {
-            AlternateNumericLoginCredentials.f(127);
+            AlternateNumericLoginCredentials.finishTimedSoundLoop(127);
           }
           if (hb.field_f > 0) {
             hb.field_f = hb.field_f - 1;
@@ -209,9 +209,9 @@ final class IsaacRandom {
           var2_intLifetime1 = 0;
           while (var2_intLifetime1 < 5) {
             stackIn_30_0 = 0;
-            stackIn_30_1 = kd.field_k[var2_intLifetime1];
+            stackIn_30_1 = SavedRasterState.field_k[var2_intLifetime1];
             if (stackIn_30_0 <= stackIn_30_1) {
-              kd.field_k[var2_intLifetime1] = kd.field_k[var2_intLifetime1] - 1;
+              SavedRasterState.field_k[var2_intLifetime1] = SavedRasterState.field_k[var2_intLifetime1] - 1;
             }
             var2_intLifetime1++;
           }
@@ -234,7 +234,7 @@ final class IsaacRandom {
             TowerPassageAndCombatState.updateNearestRocketeerActivity(25, BufferedSocket.field_p.y, (byte) 93, BufferedSocket.field_p.x);
           }
           LoginCredentials.tickTransientEffectTimers(true);
-          hk.a(126);
+          AmbientSoundController.updateAmbientSoundLoops(126);
           if (AsyncUrlDownload.field_f > 0) {
             AsyncUrlDownload.field_f = AsyncUrlDownload.field_f - 1;
           }

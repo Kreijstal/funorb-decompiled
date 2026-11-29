@@ -147,7 +147,7 @@ final class ArchiveSourceManager {
         }
         var5 = var9.readUnsignedShort(false);
         try {
-          var10 = ie.field_a.getPhraseDefinition(var5, (byte) -104);
+          var10 = RasterStateAndInterfaceResources.field_a.getPhraseDefinition(var5, (byte) -104);
           WhirlpoolHasher.field_q = var10.getPhrasePreviewText(true);
           if (SpriteLoader.field_b.equals(LevelDecoder.field_a)) {
             stackIn_24_0 = null;

@@ -70,7 +70,7 @@ final class MidiPcmStream extends PcmStream {
         try {
           if (param0 != 256) {
             var7 = (MidiPcmStream) null;
-            MidiPcmStream.a(-76, -111, (PlatformTaskDispatcher) null, true, (java.awt.Component) null, (MidiPcmStream) null);
+            MidiPcmStream.initializeMidiAudioOutput(-76, -111, (PlatformTaskDispatcher) null, true, (java.awt.Component) null, (MidiPcmStream) null);
           }
           var4_int = param2.field_k.field_k.length;
           if (param1 &&
@@ -151,7 +151,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void a(int param0, int param1, int param2) {
+    final synchronized void setMidiChannelVolumeScale(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = TorChallenge.field_F ? 1 : 0;
         if (0 <= param2) {
@@ -234,7 +234,7 @@ final class MidiPcmStream extends PcmStream {
             return;
           }
           if (param1 < 16) {
-            this.a(-60, -64, -102);
+            this.setMidiChannelVolumeScale(-60, -64, -102);
           }
           if (208 == var3) {
             var4Lifetime3Lifetime1 = param0 & 15;
@@ -365,7 +365,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(byte param0, int param1) {
+    final synchronized void setMidiTimeScale(byte param0, int param1) {
         int var3 = 103 / ((param0 + 9) / 38);
         this.field_s = param1;
     }
@@ -419,7 +419,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, PlatformTaskDispatcher param2, boolean param3, java.awt.Component param4, MidiPcmStream param5) {
+    final static void initializeMidiAudioOutput(int param0, int param1, PlatformTaskDispatcher param2, boolean param3, java.awt.Component param4, MidiPcmStream param5) {
         try {
           if (param1 != 16239) {
             java.awt.Component var7 = (java.awt.Component) null;
@@ -533,7 +533,7 @@ final class MidiPcmStream extends PcmStream {
     private final void setRetriggerRate(int param0, int param1, int param2) {
         this.field_G[param1] = param2;
         if (param0 != 11226) {
-          this.a(76, 50, -70);
+          this.setMidiChannelVolumeScale(76, 50, -70);
         }
         this.field_N[param1] = (int)(0.5 + Math.pow(2.0, 0.00054931640625 * (double)param2) * 2097152.0);
     }
@@ -1056,7 +1056,7 @@ final class MidiPcmStream extends PcmStream {
           }
           if (!param1) {
             var9 = (MidiPcmStream) null;
-            MidiPcmStream.a(-89, -61, (PlatformTaskDispatcher) null, false, (java.awt.Component) null, (MidiPcmStream) null);
+            MidiPcmStream.initializeMidiAudioOutput(-89, -61, (PlatformTaskDispatcher) null, false, (java.awt.Component) null, (MidiPcmStream) null);
           }
           var10 = param0.field_I;
           var11 = var10;
@@ -1253,10 +1253,10 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearMidiSharedResources(int param0) {
         if (param0 != 128) {
           MidiPcmStream var2 = (MidiPcmStream) null;
-          MidiPcmStream.a(116, 24, (PlatformTaskDispatcher) null, true, (java.awt.Component) null, (MidiPcmStream) null);
+          MidiPcmStream.initializeMidiAudioOutput(116, 24, (PlatformTaskDispatcher) null, true, (java.awt.Component) null, (MidiPcmStream) null);
         }
         field_O = null;
     }
@@ -1321,7 +1321,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_P = new MidiFileReader();
         this.field_I = new MusicPatchPcmStream(this);
         this.field_A = new IntrusiveNodeHashTable(128);
-        this.a(-3262, 256, -1);
+        this.setMidiChannelVolumeScale(-3262, 256, -1);
         this.resetPlaybackChannels(-1863960953, true);
     }
 

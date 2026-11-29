@@ -158,7 +158,7 @@ final class ViewportSizingController {
 
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         FullscreenFocusCanvas var2 = null;
-        this.field_y = sd.field_c;
+        this.field_y = LoopingSoundAndInputSupport.field_c;
         this.field_r = SocketArchiveNetworkClient.field_v;
         this.field_t.resizeViewport(this.field_A, -77, this.field_u);
         if (param0 < -74) {
@@ -201,7 +201,7 @@ final class ViewportSizingController {
               }
             }
             if (!(this.field_v > 0.0f)) {
-              if (var2 != sd.field_c) {
+              if (var2 != LoopingSoundAndInputSupport.field_c) {
                 this.field_t.resizeViewport(var3, -77, var2);
               } else {
                 if (SocketArchiveNetworkClient.field_v != var3) {
@@ -209,7 +209,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -221,7 +221,7 @@ final class ViewportSizingController {
                 var2 = var4;
               }
             }
-            if (var2 != sd.field_c) {
+            if (var2 != LoopingSoundAndInputSupport.field_c) {
               this.field_t.resizeViewport(var3, -77, var2);
             } else {
               if (SocketArchiveNetworkClient.field_v != var3) {
@@ -229,7 +229,7 @@ final class ViewportSizingController {
               }
             }
             if (this.field_i > 0) {
-              TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+              TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
             }
             return;
           }
@@ -243,7 +243,7 @@ final class ViewportSizingController {
         } else {
           if (this.field_e <= var2) {
             if (!(this.field_v > 0.0f)) {
-              if (var2 != sd.field_c) {
+              if (var2 != LoopingSoundAndInputSupport.field_c) {
                 this.field_t.resizeViewport(var3, -77, var2);
               } else {
                 if (SocketArchiveNetworkClient.field_v != var3) {
@@ -251,7 +251,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -261,7 +261,7 @@ final class ViewportSizingController {
             } else {
               if (var4Lifetime1 < var2) {
                 var2 = var4Lifetime1;
-                if (var2 != sd.field_c) {
+                if (var2 != LoopingSoundAndInputSupport.field_c) {
                   this.field_t.resizeViewport(var3, -77, var2);
                 } else {
                   if (SocketArchiveNetworkClient.field_v != var3) {
@@ -269,21 +269,21 @@ final class ViewportSizingController {
                   }
                 }
                 if (this.field_i > 0) {
-                  TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                  TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
                 }
                 return;
               }
             }
-            if (var2 != sd.field_c) {
+            if (var2 != LoopingSoundAndInputSupport.field_c) {
               this.field_t.resizeViewport(var3, -77, var2);
               if (this.field_i > 0) {
-                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
               }
               return;
             }
             if (SocketArchiveNetworkClient.field_v == var3) {
               if (this.field_i > 0) {
-                TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
               }
               return;
             }
@@ -291,7 +291,7 @@ final class ViewportSizingController {
             if (this.field_i <= 0) {
               return;
             }
-            TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+            TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
             return;
           }
           var2 = this.field_e;
@@ -304,10 +304,10 @@ final class ViewportSizingController {
           } else {
             if (var4Lifetime2 < var2) {
               var2 = var4Lifetime2;
-              if (var2 != sd.field_c) {
+              if (var2 != LoopingSoundAndInputSupport.field_c) {
                 this.field_t.resizeViewport(var3, -77, var2);
                 if (this.field_i > 0) {
-                  TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+                  TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
                 }
                 return;
               }
@@ -319,7 +319,7 @@ final class ViewportSizingController {
           }
         }
         if (decompiledFrameRemainder0) {
-          if (var2 != sd.field_c) {
+          if (var2 != LoopingSoundAndInputSupport.field_c) {
             this.field_t.resizeViewport(var3, -77, var2);
           } else {
             if (SocketArchiveNetworkClient.field_v != var3) {
@@ -330,7 +330,7 @@ final class ViewportSizingController {
         if (this.field_i <= 0) {
           return;
         }
-        TowerSceneRenderer.field_g = (-sd.field_c + this.field_i) / 2;
+        TowerSceneRenderer.field_g = (-LoopingSoundAndInputSupport.field_c + this.field_i) / 2;
     }
 
     private ViewportSizingController() throws Throwable {
@@ -361,8 +361,8 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_i > sd.field_c) {
-            TowerSceneRenderer.field_g = (this.field_i - sd.field_c) / 2;
+          if (this.field_i > LoopingSoundAndInputSupport.field_c) {
+            TowerSceneRenderer.field_g = (this.field_i - LoopingSoundAndInputSupport.field_c) / 2;
           } else {
             if (this.field_i > 0) {
               TowerSceneRenderer.field_g = 0;
@@ -387,9 +387,9 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_i > sd.field_c) {
-            TowerSceneRenderer.field_g = (this.field_i - sd.field_c) / 2;
-            if (sd.field_c == this.field_f &&
+          if (this.field_i > LoopingSoundAndInputSupport.field_c) {
+            TowerSceneRenderer.field_g = (this.field_i - LoopingSoundAndInputSupport.field_c) / 2;
+            if (LoopingSoundAndInputSupport.field_c == this.field_f &&
               this.field_n == SocketArchiveNetworkClient.field_v) {
               return;
             }
@@ -397,7 +397,7 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_i <= 0) {
-            if (sd.field_c == this.field_f &&
+            if (LoopingSoundAndInputSupport.field_c == this.field_f &&
               this.field_n == SocketArchiveNetworkClient.field_v) {
               return;
             }
@@ -406,7 +406,7 @@ final class ViewportSizingController {
           }
           TowerSceneRenderer.field_g = 0;
         }
-        if (sd.field_c != this.field_f) {
+        if (LoopingSoundAndInputSupport.field_c != this.field_f) {
           this.field_t.resizeViewport(this.field_n, -77, this.field_f);
         } else {
           if (this.field_n != SocketArchiveNetworkClient.field_v) {

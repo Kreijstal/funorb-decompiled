@@ -56,7 +56,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_d = null;
     }
 
-    final static int a(int param0, boolean param1, int param2, int param3, int param4) {
+    final static int computeTowerStereoPan(int param0, boolean param1, int param2, int param3, int param4) {
         int stackIn_3_0 = 0;
         int stackIn_17_0 = 0;
         int stackIn_20_0 = 0;

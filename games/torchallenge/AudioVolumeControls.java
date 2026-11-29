@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class AudioVolumeControls {
     static Sprite[] field_b;
     static TowerLevelSession field_a;
     static IntrusiveDeque field_c;
 
-    final static void a(int param0, int param1, int param2) {
+    final static void increaseVolumeStep(int param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -57,7 +57,7 @@ final class ve {
           ConnectionAndVolumeSupport.setMusicVolume(var5, -1);
           return;
         }
-        ve.a(34, 8, 89);
+        AudioVolumeControls.increaseVolumeStep(34, 8, 89);
         if (0 == param1) {
           var3Lifetime1 = ArchiveRequest.field_r;
           if (param2 * 7 >> 3 <= var3Lifetime1) {

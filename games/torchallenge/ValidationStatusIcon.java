@@ -120,7 +120,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void loadGameInterfaceFonts(int param0) {
         int var5 = 0;
         int[] array$1 = null;
         byte[] var1 = null;
@@ -196,7 +196,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return this.field_O.getValidationMessage((byte) -10);
     }
 
-    final static String a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static String formatArchiveLoadingProgress(String param0, ResourceArchive param1, String param2, int param3) {
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -281,14 +281,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (QuickChatPhrase.field_v != null &&
             var9 <= QuickChatPhrase.field_v.storedWidth &&
             var10 <= QuickChatPhrase.field_v.storedHeight) {
-            FullscreenFocusCanvas.a(-50, QuickChatPhrase.field_v);
+            FullscreenFocusCanvas.pushSpriteRasterTarget(-50, QuickChatPhrase.field_v);
             SoftwareRasterizer.clearRaster();
           } else {
             QuickChatPhrase.field_v = new Sprite(var9, var10);
-            FullscreenFocusCanvas.a(120, QuickChatPhrase.field_v);
+            FullscreenFocusCanvas.pushSpriteRasterTarget(120, QuickChatPhrase.field_v);
           }
           var12.drawRotatedAbout(112, 144, var12.fullWidth << 4, var12.fullHeight << 4, -this.field_S << 10, 4096);
-          ie.b((byte) -9);
+          RasterStateAndInterfaceResources.b((byte) -9);
           QuickChatPhrase.field_v.drawAdditiveWithIntensity(var5 - var12.fullWidth, var6 - var12.fullHeight, 256);
         }
     }

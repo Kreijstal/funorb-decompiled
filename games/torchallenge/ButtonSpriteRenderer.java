@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl extends DefaultTextWidgetRenderer {
+final class ButtonSpriteRenderer extends DefaultTextWidgetRenderer {
     private int field_x;
     static String field_A;
     static int[] field_u;
@@ -22,11 +22,11 @@ final class cl extends DefaultTextWidgetRenderer {
         field_u = null;
     }
 
-    public cl() {
+    public ButtonSpriteRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    final static void b(byte param0) {
+    final static void serviceAudioOutputs(byte param0) {
         int var1_int = 0;
         SoundEffectPlayback var2 = null;
         int var3 = 0;
@@ -108,7 +108,7 @@ final class cl extends DefaultTextWidgetRenderer {
           var7 = stackIn_14_0;
           DraggableWidgetContainer.a(var7, param3 ^ 96, param0.field_m + param2, (param0.field_l - this.field_t[0].fullHeight >> 1) + param0.field_i + param1, param0.field_p, this.field_t);
           if (param3 != 97) {
-            cl.clearStaticReferences((byte) 98);
+            ButtonSpriteRenderer.clearStaticReferences((byte) 98);
           }
           stackIn_19_0 = (!param4) ? 7105644 : 16777215;
           var8 = stackIn_19_0;
@@ -128,7 +128,7 @@ final class cl extends DefaultTextWidgetRenderer {
         }
     }
 
-    private cl(int param0, int param1, int param2) {
+    private ButtonSpriteRenderer(int param0, int param1, int param2) {
         this.field_t = HighscoreQuery.field_v;
         this.field_x = param1;
         this.field_B = param2;

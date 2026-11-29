@@ -37,7 +37,7 @@ final class AccountInputValue {
           var3.field_a = param2.field_a;
           if (param1 != -1) {
             var4 = (LevelEntity) null;
-            AccountInputValue.a(2, -104, 38, (LevelEntity) null, 16, -8, 43, -66, -92, -17);
+            AccountInputValue.playRateLimitedPositionalSound(2, -104, 38, (LevelEntity) null, 16, -8, 43, -66, -92, -17);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;
@@ -72,7 +72,7 @@ final class AccountInputValue {
         try {
           if (param0 < 110) {
             var3 = (MusicTrack) null;
-            AccountInputValue.a(-22, (MusicTrack) null);
+            AccountInputValue.switchToMusicTrack(-22, (MusicTrack) null);
           }
           stackIn_3_0 = AccountInputValue.joinTextRange(param1.length, 0, param1, 0);
           return stackIn_3_0;
@@ -90,9 +90,9 @@ final class AccountInputValue {
         }
     }
 
-    final static void a(int param0, MusicTrack param1) {
+    final static void switchToMusicTrack(int param0, MusicTrack param1) {
         try {
-          TextLayout.a(true, (byte) -79, param1);
+          TextLayout.switchMusicTrackAtDefaultVolume(true, (byte) -79, param1);
           if (param0 <= 44) {
             CharSequence[] var3 = (CharSequence[]) null;
             AccountInputValue.joinAllText(-28, (CharSequence[]) null);
@@ -102,7 +102,7 @@ final class AccountInputValue {
         }
     }
 
-    final static void a(int param0, int param1, int param2, LevelEntity param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void playRateLimitedPositionalSound(int param0, int param1, int param2, LevelEntity param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -210,7 +210,7 @@ final class AccountInputValue {
         field_g = null;
         if (param0 != -1) {
           LevelEntity var2 = (LevelEntity) null;
-          AccountInputValue.a(36, -77, 17, (LevelEntity) null, -32, 109, -70, -100, 87, -49);
+          AccountInputValue.playRateLimitedPositionalSound(36, -77, 17, (LevelEntity) null, -32, 109, -70, -100, 87, -49);
         }
         field_i = null;
         field_d = null;

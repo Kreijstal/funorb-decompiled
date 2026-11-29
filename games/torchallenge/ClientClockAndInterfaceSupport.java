@@ -114,7 +114,7 @@ final class ClientClockAndInterfaceSupport {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (param2.length() != 0) {
-                var5Lifetime6 = var7 + "; Expires=" + WhirlpoolHasher.formatCookieExpiryDate(ol.correctedCurrentTimeMillis(256) + 94608000000L, (byte) -8) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + WhirlpoolHasher.formatCookieExpiryDate(ClientTimingAndPlayback.correctedCurrentTimeMillis(256) + 94608000000L, (byte) -8) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -149,7 +149,7 @@ final class ClientClockAndInterfaceSupport {
         RuntimeException var2 = null;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          RankingAndTowerRenderState.sortRankingRowIndices(true, true, TextHotspotBounds.field_q, 0, ol.field_d, param1, PcmOutputWorker.field_c);
+          RankingAndTowerRenderState.sortRankingRowIndices(true, true, TextHotspotBounds.field_q, 0, ClientTimingAndPlayback.field_d, param1, PcmOutputWorker.field_c);
           var2_int = 0;
           if (param0 != -44) {
             ClientClockAndInterfaceSupport.initializeFixedPointReciprocals((byte) 99);
@@ -199,7 +199,7 @@ final class ClientClockAndInterfaceSupport {
               GameScreen.field_h = DropTargetWidgetContainer.createAccountSuggestionsResult(param2, param0 - 1);
               return;
             }
-            GameScreen.field_h = mg.createAccountErrorResult((byte) 81, param3, param1);
+            GameScreen.field_h = AchievementAndSoundSupport.createAccountErrorResult((byte) 81, param3, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
