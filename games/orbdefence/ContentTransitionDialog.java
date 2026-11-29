@@ -262,7 +262,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fg.detachKeyboardListeners((byte) 51, (java.awt.Component) ((Object) param0));
+          FramedTextPainter.detachKeyboardListeners((byte) 51, (java.awt.Component) ((Object) param0));
           if (param1 < 104) {
             field_N = (ResourceArchive) null;
           }

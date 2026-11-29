@@ -246,7 +246,7 @@ class PacketBuffer extends IntrusiveNode {
         synchronized (var1) {
           CheckboxWidget.field_G = DisplayMode.field_f;
           nl.field_d = nl.field_d + 1;
-          ua.field_a = bl.field_g;
+          ua.field_a = WidgetTheme.field_g;
           if (param0 >= -13) {
             PacketBuffer.a(-118, (byte) -31);
           }
@@ -257,7 +257,7 @@ class PacketBuffer extends IntrusiveNode {
           AccountCreationResultPanel.field_fb = vg.field_p;
           bg.field_c = id.field_b;
           SectorCacheStore.field_c = 0;
-          lg.field_a = sd.field_c;
+          lg.field_a = AccountInterfaceSupport.field_c;
         }
     }
 
@@ -324,7 +324,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
           var4 = (CharSequence) ((Object) param1);
-          this.position = this.position + ue.encodeCp1252Subsequence(param1.length(), var4, (byte) -86, 0, this.payload, this.position);
+          this.position = this.position + TickSliderWidget.encodeCp1252Subsequence(param1.length(), var4, (byte) -86, 0, this.payload, this.position);
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$1] = (byte) 0;
@@ -416,7 +416,7 @@ class PacketBuffer extends IntrusiveNode {
             throw new IllegalArgumentException("");
           }
           var4 = (CharSequence) ((Object) param0);
-          this.position = this.position + ue.encodeCp1252Subsequence(param0.length(), var4, (byte) -86, 0, this.payload, this.position);
+          this.position = this.position + TickSliderWidget.encodeCp1252Subsequence(param0.length(), var4, (byte) -86, 0, this.payload, this.position);
           fieldTemp$0 = this.position;
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte) 0;
@@ -655,14 +655,14 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 != -18951) {
           return 41;
         }
-        int var3 = sd.computeCrc32(param1, this.payload, this.position, 0);
+        int var3 = AccountInterfaceSupport.computeCrc32(param1, this.payload, this.position, 0);
         this.writeInt(var3, param0 + 18950);
         return var3;
     }
 
     final boolean verifyCrc32(int param0) {
         this.position = this.position - 4;
-        int var2 = sd.computeCrc32(0, this.payload, this.position, 0);
+        int var2 = AccountInterfaceSupport.computeCrc32(0, this.payload, this.position, 0);
         int var3 = this.readInt(0);
         if (var3 == var2) {
           return true;

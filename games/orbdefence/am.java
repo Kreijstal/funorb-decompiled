@@ -59,7 +59,7 @@ final class am {
     }
 
     final static String b(int param0) {
-        if (qc.field_g == PacketBuffer.field_m) {
+        if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
           return bh.field_e;
         }
         if (tg.field_c == PacketBuffer.field_m) {

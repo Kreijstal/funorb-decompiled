@@ -53,8 +53,8 @@ final class k {
 
     final static Boolean b(byte param0) {
         int var1 = 112 / ((50 - param0) / 52);
-        Boolean var2 = ci.field_h;
-        ci.field_h = null;
+        Boolean var2 = CrossCheckboxPainter.field_h;
+        CrossCheckboxPainter.field_h = null;
         return var2;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ci implements WidgetRenderer {
+final class CrossCheckboxPainter implements WidgetRenderer {
     static String field_p;
     private int field_g;
     private int field_c;
@@ -105,7 +105,7 @@ final class ci implements WidgetRenderer {
         return 113;
     }
 
-    ci(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CrossCheckboxPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_e = 1;
         this.field_l = 1;
         try {

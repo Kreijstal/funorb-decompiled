@@ -8,7 +8,7 @@ final class j {
     static int field_e;
     static String field_c;
 
-    final static void a(byte param0) {
+    final static void drawNoticeTextRows(byte param0) {
         int var3 = 0;
         int stackIn_21_0 = 0;
         String stackIn_27_0 = null;
@@ -31,7 +31,7 @@ final class j {
         int var8Lifetime1;
         var10 = OrbDefence.field_D ? 1 : 0;
         try {
-          var1_int = sd.field_h;
+          var1_int = AccountInterfaceSupport.field_h;
           if (param0 >= -8) {
             field_b = (ResourceArchive) null;
           }
@@ -48,7 +48,7 @@ final class j {
             if (0 > var4) {
               var5 = MusicPatchNode.field_C;
             } else {
-              if (ab.field_j.field_h == var4) {
+              if (CircularSliderPainter.field_j.field_h == var4) {
                 var5 = lf.field_e;
               } else {
                 var5 = mf.field_c;
@@ -94,7 +94,7 @@ final class j {
             var7Lifetime1 = hg.a(!(var4 < 0), var6, 0);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + fd.field_c;
             if (0 <= var4) {
-              if (var4 == ab.field_j.field_h) {
+              if (var4 == CircularSliderPainter.field_j.field_h) {
                 stackIn_46_0 = StrongCacheEntry.field_v;
               } else {
                 stackIn_46_0 = gj.field_g;
@@ -107,10 +107,10 @@ final class j {
               var1_int = var1_int + DualLinkDequeIterator.field_b;
             }
             if (var4 >= 0) {
-              ck.field_g.drawString(var6, var8Lifetime1, DiskCacheWorker.field_f + var1_int, var5, -1);
+              TickSliderPainter.field_g.drawString(var6, var8Lifetime1, DiskCacheWorker.field_f + var1_int, var5, -1);
               var1_int = var1_int + (DualLinkDequeIterator.field_b - (-FullscreenStatusDialog.field_N - DisplayNameSelectionPanel.field_D));
             } else {
-              jd.field_a.drawString(var6, var8Lifetime1, var1_int + fe.field_c, var5, -1);
+              jd.field_a.drawString(var6, var8Lifetime1, var1_int + GameReadinessSupport.field_c, var5, -1);
               var1_int = var1_int + d.field_j;
             }
           }
@@ -134,12 +134,12 @@ final class j {
         field_c = null;
     }
 
-    final static void a(float param0, String param1, byte param2) {
+    final static void setStartupProgressText(float param0, String param1, byte param2) {
         try {
           ByteArrayPoolSupport.field_b = param0;
           tl.field_e = param1;
           if (param2 < 104) {
-            j.a((byte) 124);
+            j.drawNoticeTextRows((byte) 124);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "j.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

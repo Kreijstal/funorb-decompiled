@@ -146,7 +146,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
     }
 
     final static String a(int param0) {
-        if (qc.field_g == PacketBuffer.field_m) {
+        if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
           return ModalDialogHost.field_G;
         }
         if (!RichTextLayout.field_u.a(false)) {

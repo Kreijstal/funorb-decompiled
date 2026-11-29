@@ -141,7 +141,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "ticketing_gotowebsite");
                 if (null != var2) {
-                  ci.field_p = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  CrossCheckboxPainter.field_p = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "ticketing_waitingformessages");
                 if (var2 != null) {
@@ -1071,7 +1071,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "toserverlist");
                 if (null != var2) {
-                  vk.field_y = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
+                  ThreeSliceButtonPainter.field_y = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "tocustomersupport");
                 if (var2 != null) {
@@ -2712,7 +2712,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_button_members");
                 if (null != var2) {
-                  p.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  GameSocketState.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "fs_unavailable");
                 if (var2 != null) {

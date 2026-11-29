@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class TextLineMetrics {
-    static bl field_h;
+    static WidgetTheme field_h;
     int[] field_g;
     int field_f;
     static ArchiveSourceManager field_b;
@@ -11,7 +11,7 @@ final class TextLineMetrics {
     static String field_d;
     int field_c;
 
-    final static void a(String param0, int param1, String param2) {
+    final static void replaceAccountContentWithLoginForm(String param0, int param1, String param2) {
         if (param1 != 0) {
           return;
         }
@@ -28,7 +28,7 @@ final class TextLineMetrics {
 
     final int getRightX(boolean param0) {
         if (param0) {
-          field_h = (bl) null;
+          field_h = (WidgetTheme) null;
           if (this.field_g != null) {
             return this.field_g.length == 0 ? 0 : this.field_g[this.field_g.length - 1];
           }
@@ -43,18 +43,18 @@ final class TextLineMetrics {
         return 0;
     }
 
-    public static void a(int param0) {
+    public static void clearWidgetStyleReferences(int param0) {
         field_h = null;
         field_b = null;
         field_e = null;
         field_d = null;
         if (param0 != -1) {
           String var2 = (String) null;
-          TextLineMetrics.a((String) null, (ResourceArchive) null, -31, (String) null, (String) null);
+          TextLineMetrics.formatArchiveGroupLoadingProgress((String) null, (ResourceArchive) null, -31, (String) null, (String) null);
         }
     }
 
-    final static long b(int param0) {
+    final static long getGameConnectionElapsedMillis(int param0) {
         if (param0 != -1) {
           return -60L;
         }
@@ -82,7 +82,7 @@ final class TextLineMetrics {
         return -1 + this.field_g.length;
     }
 
-    final static String a(String param0, ResourceArchive param1, int param2, String param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, ResourceArchive param1, int param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;

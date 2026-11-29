@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vk extends DefaultTextWidgetRenderer {
+final class ThreeSliceButtonPainter extends DefaultTextWidgetRenderer {
     static String field_y;
     private int field_x;
     private RgbSprite[] field_A;
@@ -32,7 +32,7 @@ final class vk extends DefaultTextWidgetRenderer {
         if (param0 != 0) {
           return;
         }
-        ab.field_h = new IntrusiveDeque();
+        CircularSliderPainter.field_h = new IntrusiveDeque();
     }
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
@@ -49,7 +49,7 @@ final class vk extends DefaultTextWidgetRenderer {
         int var8 = 0;
         try {
           if (param3 != -4394) {
-            vk.clearStaticReferences((byte) 66);
+            ThreeSliceButtonPainter.clearStaticReferences((byte) 66);
           }
           if (!param2.field_t) {
             stackIn_8_0 = (param2.isFocused(-81)) ? 1 : 0;
@@ -70,7 +70,7 @@ final class vk extends DefaultTextWidgetRenderer {
             }
           }
           var7 = stackIn_15_0;
-          rl.a(this.field_A, param2.field_m, 2, param0 + param2.field_n + (param2.field_r - this.field_A[0].field_t >> 1), var7, param1 + param2.field_s);
+          rl.drawTintedHorizontalThreeSlice(this.field_A, param2.field_m, 2, param0 + param2.field_n + (param2.field_r - this.field_A[0].field_t >> 1), var7, param1 + param2.field_s);
           stackIn_18_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_18_0;
           this.field_g.drawParagraph(param2.field_l, param2.field_s + param1, param2.field_n + param0 - 2, param2.field_m, param2.field_r, var8, -1, 1, 1, this.field_g.field_H);
@@ -130,12 +130,12 @@ final class vk extends DefaultTextWidgetRenderer {
         }
     }
 
-    public vk() {
+    public ThreeSliceButtonPainter() {
         this(2188450, 2591221, 9543);
     }
 
-    private vk(int param0, int param1, int param2) {
-        this.field_g = qc.field_b;
+    private ThreeSliceButtonPainter(int param0, int param1, int param2) {
+        this.field_g = ParagraphTextPainter.field_b;
         this.field_A = FullscreenFocusCanvas.field_b;
         this.field_u = param1;
         this.field_x = param0;

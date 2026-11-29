@@ -120,7 +120,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final qd getValidationStatus(int param0) {
         if (this.hasMissingInput(25296)) {
-          return fm.field_a;
+          return MembershipBenefitsScreen.field_a;
         }
         if ((350L + this.field_a) > ji.correctedCurrentTimeMillis(-84)) {
           return MenuSelectionInput.field_a;

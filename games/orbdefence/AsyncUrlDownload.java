@@ -60,7 +60,7 @@ final class AsyncUrlDownload implements Runnable {
         if (null != GameAppletShell.field_f) {
           ContentTransitionDialog.a(GameAppletShell.field_f, 106);
         }
-        fd.b(-82);
+        fd.clearSharedInputHandler(-82);
         IntrusiveDequeCursor.clearKeyboardInputReference(-100);
         IntHashTable.a(109);
         if (AsyncUrlDownload.a((byte) -36)) {
@@ -146,7 +146,7 @@ final class AsyncUrlDownload implements Runnable {
           }
           var2_int = 28 / ((param1 - 65) / 36);
           var3 = ji.correctedCurrentTimeMillis(125);
-          if (0 != hf.field_i &&
+          if (0 != TrackedSoundEffect.field_i &&
             vb.field_i < 0) {
             var5_ref_hc = (hc) (CrossfadingMidiPcmStream.field_q.beginForward((byte) 121));
             if (var5_ref_hc != null &&
@@ -157,10 +157,10 @@ final class AsyncUrlDownload implements Runnable {
               for (var6_int = 0; var6_int < GameAppletShell.field_c; var6_int++) {
                 NetworkArchiveRequest.field_t.payload[var6_int] = var5_ref_hc.field_m[var6_int];
               }
-              lh.field_c = fe.field_b;
-              fe.field_b = ce.field_d;
-              ce.field_d = ab.field_l;
-              ab.field_l = var5_ref_hc.field_g;
+              lh.field_c = GameReadinessSupport.field_b;
+              GameReadinessSupport.field_b = ce.field_d;
+              ce.field_d = CircularSliderPainter.field_l;
+              CircularSliderPainter.field_l = var5_ref_hc.field_g;
               return true;
             }
           }
@@ -177,15 +177,15 @@ final class AsyncUrlDownload implements Runnable {
             if (!ce.a(-106)) {
               return false;
             }
-            if (hf.field_i == 0) {
-              lh.field_c = fe.field_b;
-              fe.field_b = ce.field_d;
-              ce.field_d = ab.field_l;
-              ab.field_l = vb.field_i;
+            if (TrackedSoundEffect.field_i == 0) {
+              lh.field_c = GameReadinessSupport.field_b;
+              GameReadinessSupport.field_b = ce.field_d;
+              ce.field_d = CircularSliderPainter.field_l;
+              CircularSliderPainter.field_l = vb.field_i;
               vb.field_i = -1;
               return true;
             }
-            var5 = hf.field_i;
+            var5 = TrackedSoundEffect.field_i;
             if (SpriteGeometry.field_q != 0.0) {
               var5 = (int)((double)var5 + tl.field_f.nextGaussian() * SpriteGeometry.field_q);
               if (var5 < 0) {
@@ -235,7 +235,7 @@ final class AsyncUrlDownload implements Runnable {
         if (param0 != -36) {
           field_b = (qd) null;
         }
-        stackIn_6_0 = (p.field_d != null) && (ProgressMessageDialog.field_bb.a((byte) 74));
+        stackIn_6_0 = (GameSocketState.field_d != null) && (ProgressMessageDialog.field_bb.a((byte) 74));
         return stackIn_6_0;
     }
 

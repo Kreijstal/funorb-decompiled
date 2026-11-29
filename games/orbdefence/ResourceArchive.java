@@ -80,7 +80,7 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, int param1) {
         if (!this.field_g) {
-          this.field_a[param0] = fm.storeBytes(this.field_e.takeGroupData(-15861, param0), 3, false);
+          this.field_a[param0] = MembershipBenefitsScreen.storeBytes(this.field_e.takeGroupData(-15861, param0), 3, false);
         } else {
           this.field_a[param0] = this.field_e.takeGroupData(-15861, param0);
         }
@@ -676,7 +676,7 @@ final class ResourceArchive {
                 var18Lifetime2 = var17Lifetime3;
               }
               if (this.field_b == 0) {
-                var7[var18Lifetime2] = fm.storeBytes(var39[var17Lifetime3], 3, false);
+                var7[var18Lifetime2] = MembershipBenefitsScreen.storeBytes(var39[var17Lifetime3], 3, false);
               } else {
                 var7[var18Lifetime2] = var39[var17Lifetime3];
               }
@@ -690,7 +690,7 @@ final class ResourceArchive {
             if (this.field_b != 0) {
               var7[var11] = var43;
             } else {
-              var7[var11] = fm.storeBytes(var23, gi.bitwiseXor(param1, -894), false);
+              var7[var11] = MembershipBenefitsScreen.storeBytes(var23, gi.bitwiseXor(param1, -894), false);
             }
           }
           return true;

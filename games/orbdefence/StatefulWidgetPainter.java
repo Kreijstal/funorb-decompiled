@@ -20,7 +20,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
         if (!param0) {
           return (String) null;
         }
-        var6 = "(" + lh.field_c + " " + fe.field_b + " " + ce.field_d + ") " + ab.field_l;
+        var6 = "(" + lh.field_c + " " + GameReadinessSupport.field_b + " " + ce.field_d + ") " + CircularSliderPainter.field_l;
         var1 = var6;
         if (0 < GameAppletShell.field_c) {
           var1 = var6 + ":";
@@ -345,7 +345,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             }
           }
           this.field_w.drawWidgetAppearance(this, param0, param1, param2, param3 + 28577);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

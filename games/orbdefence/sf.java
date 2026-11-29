@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class sf extends ie {
+class sf extends AccountCreationSupport {
     private int field_w;
     private RgbSprite field_D;
     private int field_R;

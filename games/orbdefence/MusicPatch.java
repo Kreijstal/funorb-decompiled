@@ -11,10 +11,10 @@ final class MusicPatch extends IntrusiveNode {
     PcmSample[] field_g;
     short[] field_m;
 
-    final static hf a(RawPcmStream param0, int param1) {
-        hf var2 = null;
+    final static TrackedSoundEffect a(RawPcmStream param0, int param1) {
+        TrackedSoundEffect var2 = null;
         RuntimeException var2_ref = null;
-        hf stackIn_3_0 = null;
+        TrackedSoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -23,7 +23,7 @@ final class MusicPatch extends IntrusiveNode {
           if (param1 != -129) {
             MusicPatch.a((byte) -6, 55);
           }
-          var2 = new hf(param0, param0);
+          var2 = new TrackedSoundEffect(param0, param0);
           ba.field_b.addLast(-85, var2);
           vb.field_f.addChildStream(param0);
           stackIn_3_0 = var2;
@@ -101,10 +101,10 @@ final class MusicPatch extends IntrusiveNode {
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
           var2_int = 56 % ((15 - param0) / 44);
-          var3 = (ef) (sd.field_a.beginForward((byte) -13));
+          var3 = (ef) (AccountInterfaceSupport.field_a.beginForward((byte) -13));
           while (var3 != null) {
             ViewportSizingController.writeServiceRequestPacket(param1, var3, false);
-            var3 = (ef) (sd.field_a.nextForward(853));
+            var3 = (ef) (AccountInterfaceSupport.field_a.nextForward(853));
           }
           var2 = e.field_b.beginForward((byte) -101);
           while (var2 != null) {

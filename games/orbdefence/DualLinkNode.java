@@ -44,7 +44,7 @@ class DualLinkNode extends IntrusiveNode {
         RichTextWidget.field_O = 0;
         ValidationStatusWidget.field_S = param3;
         ProxyAuthenticationRequiredException.field_e = param0;
-        if (!ConfirmedEmailAvailabilityValidator.a((byte) 112, ValidationStatusWidget.field_S)) {
+        if (!ConfirmedEmailAvailabilityValidator.isMenuPageSelected((byte) 112, ValidationStatusWidget.field_S)) {
           if (param1 != 2) {
             field_j = -61;
             return;
@@ -63,7 +63,7 @@ class DualLinkNode extends IntrusiveNode {
           }
           return;
         }
-        vk.a(0, param2);
+        ThreeSliceButtonPainter.a(0, param2);
         if (param1 == 2) {
           return;
         }

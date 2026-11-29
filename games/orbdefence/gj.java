@@ -39,9 +39,9 @@ final class gj extends IntrusiveNode {
           RichTextLayout.field_u.a(false, (byte) -114);
           int var5_int = -57 / ((-43 - param1) / 60);
           BufferedRandomAccessFile.a(param2, (byte) 122, param4, param0);
-          sd.a(125);
+          AccountInterfaceSupport.initializeAccountInterface(125);
           tg.field_c = tl.field_h;
-          qc.field_g = tl.field_h;
+          ParagraphTextPainter.field_g = tl.field_h;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -49,7 +49,7 @@ final class gj extends IntrusiveNode {
 
     final static void a(int param0, MidiPcmStream param1, boolean param2, int param3, java.awt.Component param4, PlatformTaskDispatcher param5) {
         try {
-          fg.a(param0, param3, param0, param4, param5, true, param1, param2);
+          FramedTextPainter.initializeGameAudioOutputs(param0, param3, param0, param4, param5, true, param1, param2);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

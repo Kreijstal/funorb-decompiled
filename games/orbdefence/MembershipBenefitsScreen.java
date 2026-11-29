@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm {
+final class MembershipBenefitsScreen {
     static RgbSprite field_b;
     static String field_c;
     static qd field_a;
     static int[] field_d;
 
-    final static void a(int param0) {
+    final static void drawMembershipBenefitsScreen(int param0) {
         int stackIn_49_0 = 0;
         int stackIn_49_1 = 0;
         int stackIn_50_2 = 0;
@@ -70,10 +70,10 @@ final class fm {
             rl.field_a = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button", -53, "benefits");
             rh.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
             ArchiveIndex.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "menu_text", -109, "benefits");
-            bl.field_n = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button_frame", -76, "benefits");
+            WidgetTheme.field_n = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button_frame", -76, "benefits");
             field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "arrow", param0 - 201, "benefits");
-            MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("large_font", "benefits", -121, sf.field_q, WorldParticle.field_g));
-            MusicPatchEnvelope.field_a = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("small_font", "benefits", -114, sf.field_q, WorldParticle.field_g));
+            MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("large_font", "benefits", -121, sf.field_q, WorldParticle.field_g));
+            MusicPatchEnvelope.field_a = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName("small_font", "benefits", -114, sf.field_q, WorldParticle.field_g));
             var28 = SoftwareRasterizer.field_b;
             var2 = SoftwareRasterizer.field_f;
             var3 = SoftwareRasterizer.field_l;
@@ -104,14 +104,14 @@ final class fm {
             tb.field_c = null;
             AppletBrowserSupport.field_c = rh.field_b.copy();
             AppletBrowserSupport.field_c.bindAsRenderTarget();
-            ld.a(SoftwareRasterizer.field_f, 103, 64, 0, 0, 2 * SoftwareRasterizer.field_l / 3);
+            ld.recolorGreenDominantPixels(SoftwareRasterizer.field_f, 103, 64, 0, 0, 2 * SoftwareRasterizer.field_l / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(rh.field_e);
-            WeightedLruCache.field_d = (-bl.field_n.field_o + rl.field_a.field_o) / 2 + 231;
-            ua.field_c = (rl.field_a.field_k - bl.field_n.field_k) / 2 + 390;
-            ce.field_a = (rl.field_a.field_o - bl.field_n.field_o) / 2 + 434;
+            WeightedLruCache.field_d = (-WidgetTheme.field_n.field_o + rl.field_a.field_o) / 2 + 231;
+            ua.field_c = (rl.field_a.field_k - WidgetTheme.field_n.field_k) / 2 + 390;
+            ce.field_a = (rl.field_a.field_o - WidgetTheme.field_n.field_o) / 2 + 434;
             WorldParticle.field_g = null;
-            MatchingFieldValidator.field_q = 390 + (-bl.field_n.field_k + rl.field_a.field_k) / 2;
+            MatchingFieldValidator.field_q = 390 + (-WidgetTheme.field_n.field_k + rl.field_a.field_k) / 2;
           }
           if (null == hc.field_l) {
             return;
@@ -235,7 +235,7 @@ final class fm {
             field_b = (RgbSprite) null;
           }
           if (rl.field_a != null &&
-            bl.field_n != null) {
+            WidgetTheme.field_n != null) {
             rl.field_a.draw(231, 390);
             var1 = rh.field_b;
             if (ArchiveRequest.field_k.field_h == 0) {
@@ -249,7 +249,7 @@ final class fm {
             } else {
               stackIn_50_2 = 4;
             }
-            var2Lifetime4 = stackIn_49_0 + (fm.a(stackIn_49_1 << stackIn_50_2, 2047) * 40 >> 16);
+            var2Lifetime4 = stackIn_49_0 + (MembershipBenefitsScreen.lookupFixedPointSine(stackIn_49_1 << stackIn_50_2, 2047) * 40 >> 16);
             if (var2Lifetime4 > 0) {
               rl.field_a.drawAdditive(230, 389, var2Lifetime4);
               rl.field_a.drawAdditive(232, 389, var2Lifetime4);
@@ -266,11 +266,11 @@ final class fm {
             RasterBuffer.drawBenefitsButtonFrameWithIntGuard(stackIn_55_0, stackIn_55_1, stackIn_56_2, WeightedLruCache.field_d);
           }
           if (null != rl.field_a &&
-            bl.field_n != null) {
+            WidgetTheme.field_n != null) {
             rl.field_a.draw(434, 390);
             ArchiveIndex.field_e.draw(0, 0);
             if (ArchiveRequest.field_k.field_h == 1) {
-              ld.a(-4 + rl.field_a.field_o, param0 - 155, 64, 392, 436, 7 * rl.field_a.field_k / 12);
+              ld.recolorGreenDominantPixels(-4 + rl.field_a.field_o, param0 - 155, 64, 392, 436, 7 * rl.field_a.field_k / 12);
             }
             stackIn_64_0 = 8;
             stackIn_64_1 = MatchingFieldValidator.field_q;
@@ -283,7 +283,7 @@ final class fm {
             oh.field_a.draw(586, var1_int);
             if (DiskCacheWorker.field_d > var1_int &&
               DiskCacheWorker.field_d < field_b.field_k + var1_int) {
-              var2Lifetime5 = (40 * fm.a(GzipDecompressor.field_c << 4, 2047) >> 16) + 40;
+              var2Lifetime5 = (40 * MembershipBenefitsScreen.lookupFixedPointSine(GzipDecompressor.field_c << 4, 2047) >> 16) + 40;
               if (var2Lifetime5 > 0) {
                 if (269 - field_b.field_o < ua.field_a &&
                   269 > ua.field_a) {
@@ -362,7 +362,7 @@ final class fm {
         }
     }
 
-    final static void a(og param0, byte param1) {
+    final static void appendUniqueChatMessage(og param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         og var4 = null;
@@ -407,7 +407,7 @@ final class fm {
         }
     }
 
-    private final static int a(int param0, int param1) {
+    private final static int lookupFixedPointSine(int param0, int param1) {
         if (param1 != 2047) {
           field_d = (int[]) null;
         }
@@ -424,10 +424,10 @@ final class fm {
         field_b = null;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param4 < 85) {
-          fm.a(-62, -45);
+          MembershipBenefitsScreen.lookupFixedPointSine(-62, -45);
         }
         stackIn_8_0 = (param5 >= param2) && (param2 + param3 > param5) && (param0 <= param1) && (param1 < param6 + param0);
         return stackIn_8_0;

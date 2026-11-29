@@ -694,7 +694,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_K = -1;
         try {
           this.field_P = param2;
-          this.field_j = mb.field_a.field_q;
+          this.field_j = WidgetThemeState.field_a.field_q;
           this.setText(0, true, param0);
           this.field_G = true;
           this.field_Q = ji.correctedCurrentTimeMillis(-53);

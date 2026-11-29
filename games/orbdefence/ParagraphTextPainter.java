@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class qc implements WidgetRenderer {
+final class ParagraphTextPainter implements WidgetRenderer {
     private BitmapFont field_d;
     private int field_e;
     private int field_a;
@@ -59,7 +59,7 @@ final class qc implements WidgetRenderer {
           if (param3 == -4394) {
             return;
           }
-          qc.a(-104);
+          ParagraphTextPainter.a(-104);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -116,7 +116,7 @@ final class qc implements WidgetRenderer {
         }
     }
 
-    public qc() {
+    public ParagraphTextPainter() {
         this.field_e = 1;
         this.field_d = lm.field_f;
         this.field_a = 1;
@@ -131,11 +131,11 @@ final class qc implements WidgetRenderer {
           return;
         }
         String var2 = (String) null;
-        qc.reverseString((String) null, 64);
+        ParagraphTextPainter.reverseString((String) null, 64);
         field_f = null;
     }
 
-    qc(BitmapFont param0, int param1, int param2) {
+    ParagraphTextPainter(BitmapFont param0, int param1, int param2) {
         try {
           this.field_d = param0;
           this.field_a = param1;

@@ -559,7 +559,7 @@ final class DefenceRun {
           var3_ref_oj = (oj) (stackIn_421_0);
           do {
             if (var3_ref_oj == null) {
-              gd.field_c = 0;
+              DefaultWidgetThemeSupport.field_c = 0;
               break;
             }
             var3_ref_oj.a((byte) 44);
@@ -630,7 +630,7 @@ final class DefenceRun {
                   var4_ref_pdLifetime1 = (EnemyOrb) (this.field_r.nextForward(853));
                 }
               }
-              stackIn_476_0 = gd.field_c;
+              stackIn_476_0 = DefaultWidgetThemeSupport.field_c;
               stackIn_476_1 = 30;
             }
             break;
@@ -961,7 +961,7 @@ final class DefenceRun {
           fd.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -CrossfadingMidiPcmStream.field_j.field_k);
           fd.field_a.field_u = CrossfadingMidiPcmStream.field_j.field_k;
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

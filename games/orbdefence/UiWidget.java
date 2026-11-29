@@ -94,7 +94,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = ArchiveRequest.g(param0 ^ -16392);
         if (var5 != null) {
-          mb.field_a.a(sl.field_ab, uk.field_c, 0, var5);
+          WidgetThemeState.field_a.drawTooltip(sl.field_ab, uk.field_c, 0, var5);
         }
         if (param0 == 82) {
           return;
@@ -218,7 +218,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, mb.field_a.field_f, param1);
+        this(param0, WidgetThemeState.field_a.field_f, param1);
     }
 
     boolean isFocused(int param0) {
@@ -469,19 +469,19 @@ class UiWidget extends IntrusiveNode {
             this.blur(0);
           }
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (CheckboxWidget.field_K == 0) {
           if (gi.field_e == 0) {
             if (CheckboxWidget.field_G != 0) {
               ud.field_j = CheckboxWidget.field_G;
-              fg.a(101, this.getTooltipText(-8235));
+              FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
             if (ud.field_j == 0) {
               ud.field_j = CheckboxWidget.field_G;
-              fg.a(101, this.getTooltipText(-8235));
+              FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
             this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -498,7 +498,7 @@ class UiWidget extends IntrusiveNode {
               this.blur(0);
             }
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
@@ -510,12 +510,12 @@ class UiWidget extends IntrusiveNode {
                 param2 = false;
                 if (CheckboxWidget.field_G != 0) {
                   ud.field_j = CheckboxWidget.field_G;
-                  fg.a(101, this.getTooltipText(-8235));
+                  FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                   return param2;
                 }
                 if (ud.field_j == 0) {
                   ud.field_j = CheckboxWidget.field_G;
-                  fg.a(101, this.getTooltipText(-8235));
+                  FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                   return param2;
                 }
                 this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -530,19 +530,19 @@ class UiWidget extends IntrusiveNode {
                   this.blur(0);
                 }
                 ud.field_j = CheckboxWidget.field_G;
-                fg.a(101, this.getTooltipText(-8235));
+                FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
                 return param2;
               }
             }
           }
           if (CheckboxWidget.field_G != 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -559,7 +559,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(0);
           }
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (var5 != 0) {
@@ -582,7 +582,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
@@ -607,18 +607,18 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               ud.field_j = CheckboxWidget.field_G;
-              fg.a(101, this.getTooltipText(-8235));
+              FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
               return param2;
             }
           }
           if (CheckboxWidget.field_G != 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -635,18 +635,18 @@ class UiWidget extends IntrusiveNode {
             this.blur(0);
           }
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (gi.field_e == 0) {
           if (CheckboxWidget.field_G != 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           if (ud.field_j == 0) {
             ud.field_j = CheckboxWidget.field_G;
-            fg.a(101, this.getTooltipText(-8235));
+            FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
             return param2;
           }
           this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -663,7 +663,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(0);
           }
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (this.pointerPressed((byte) -120, this, gi.field_e, param3, bg.field_c, AccountCreationResultPanel.field_fb, param0)) {
@@ -672,12 +672,12 @@ class UiWidget extends IntrusiveNode {
         }
         if (CheckboxWidget.field_G != 0) {
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         if (ud.field_j == 0) {
           ud.field_j = CheckboxWidget.field_G;
-          fg.a(101, this.getTooltipText(-8235));
+          FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
           return param2;
         }
         this.pointerReleased(param0, ua.field_a, (byte) -98, this, param3, DiskCacheWorker.field_d);
@@ -694,7 +694,7 @@ class UiWidget extends IntrusiveNode {
           this.blur(0);
         }
         ud.field_j = CheckboxWidget.field_G;
-        fg.a(101, this.getTooltipText(-8235));
+        FramedTextPainter.updateTooltipState(101, this.getTooltipText(-8235));
         return param2;
     }
 

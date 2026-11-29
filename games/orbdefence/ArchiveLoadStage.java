@@ -68,7 +68,7 @@ final class ArchiveLoadStage {
                 SocketArchiveNetworkClient.a(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
               }
             }
-            fe.a(var5, true);
+            GameReadinessSupport.a(var5, true);
             var6 = new String[2][var5];
             var19 = new int[2][var5 * 4];
             var8 = MusicPatchEnvelope.field_d;

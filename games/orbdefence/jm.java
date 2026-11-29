@@ -10,13 +10,13 @@ final class jm {
         int var1 = WorldParticle.b((byte) -18);
         int var2 = dc.c(0);
         if (param0 == -1178583839) {
-          ui.field_b.a(-123, -df.field_d + ha.field_o, var2 + (CachedArchiveSource.field_z << 1), sd.field_h - CachedArchiveSource.field_z, (df.field_d << 1) + var1);
-          j.a((byte) -22);
+          ui.field_b.a(-123, -df.field_d + ha.field_o, var2 + (CachedArchiveSource.field_z << 1), AccountInterfaceSupport.field_h - CachedArchiveSource.field_z, (df.field_d << 1) + var1);
+          j.drawNoticeTextRows((byte) -22);
           return;
         }
         field_b = (RgbSprite) null;
-        ui.field_b.a(-123, -df.field_d + ha.field_o, var2 + (CachedArchiveSource.field_z << 1), sd.field_h - CachedArchiveSource.field_z, (df.field_d << 1) + var1);
-        j.a((byte) -22);
+        ui.field_b.a(-123, -df.field_d + ha.field_o, var2 + (CachedArchiveSource.field_z << 1), AccountInterfaceSupport.field_h - CachedArchiveSource.field_z, (df.field_d << 1) + var1);
+        j.drawNoticeTextRows((byte) -22);
     }
 
     public static void clearStaticReferences(int param0) {

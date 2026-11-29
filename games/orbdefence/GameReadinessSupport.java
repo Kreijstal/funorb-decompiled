@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fe {
+final class GameReadinessSupport {
     static int field_b;
     static int field_c;
     static char[] field_a;
 
-    final static boolean c(byte param0) {
+    final static boolean isGameViewReady(byte param0) {
         if (param0 > -115) {
           return false;
         }
@@ -19,7 +19,7 @@ final class fe {
         return false;
     }
 
-    final static void a(int param0, int param1, pf param2, pf param3, int param4, int param5) {
+    final static void configureNoticeFrameStyle(int param0, int param1, pf param2, pf param3, int param4, int param5) {
         try {
           gj.field_g = param3;
           DualLinkDequeIterator.field_b = param1;
@@ -27,14 +27,14 @@ final class fe {
           FullscreenStatusDialog.field_N = param0;
           StrongCacheEntry.field_v = param2;
           if (param5 > -36) {
-            fe.clearStaticReferences((byte) 54);
+            GameReadinessSupport.clearStaticReferences((byte) 54);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "fe.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    final static String b(byte param0) {
+    final static String getCurrentAccountIdentifier(byte param0) {
         String var1 = "";
         int var2 = 31 % ((-45 - param0) / 46);
         if (AccountCreationResultPanel.field_ib != null) {
@@ -49,10 +49,10 @@ final class fe {
         return var1;
     }
 
-    final static void a(boolean param0) {
+    final static void initializeMenuInteractionState(boolean param0) {
         TextHotspotBounds.field_f = new od();
         if (!param0) {
-          fe.a(false);
+          GameReadinessSupport.initializeMenuInteractionState(false);
         }
     }
 

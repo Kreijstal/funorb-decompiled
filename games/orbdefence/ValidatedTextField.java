@@ -19,7 +19,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void g(byte param0) {
+    final static void popRasterState(byte param0) {
         vh var1 = (vh) (GzipDecompressor.field_a.removeLast((byte) 38));
         if (param0 != -105) {
           return;
@@ -201,7 +201,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return true;
           }
           if (param0 != param1) {
-            var6 = fe.field_a;
+            var6 = GameReadinessSupport.field_a;
             var2 = var6;
             var3 = 0;
             while (var6.length > var3) {

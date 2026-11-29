@@ -6,53 +6,53 @@ final class ka {
         if (param0 != 24316) {
           return -37;
         }
-        if (bl.field_n == null) {
+        if (WidgetTheme.field_n == null) {
           return -1;
         }
         if (WeightedLruCache.field_d > param1) {
           if (ce.field_a > param1) {
             return -1;
           }
-          if (param1 >= bl.field_n.field_o + ce.field_a) {
+          if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
             return -1;
           }
           if (param2 < MatchingFieldValidator.field_q) {
             return -1;
           }
-          if (param2 >= MatchingFieldValidator.field_q + bl.field_n.field_k) {
+          if (param2 >= MatchingFieldValidator.field_q + WidgetTheme.field_n.field_k) {
             return -1;
           }
           return 1;
         }
-        if (param1 >= WeightedLruCache.field_d + bl.field_n.field_o) {
+        if (param1 >= WeightedLruCache.field_d + WidgetTheme.field_n.field_o) {
           if (ce.field_a > param1) {
             return -1;
           }
-          if (param1 >= bl.field_n.field_o + ce.field_a) {
+          if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
             return -1;
           }
           if (param2 < MatchingFieldValidator.field_q) {
             return -1;
           }
-          if (param2 >= MatchingFieldValidator.field_q + bl.field_n.field_k) {
+          if (param2 >= MatchingFieldValidator.field_q + WidgetTheme.field_n.field_k) {
             return -1;
           }
           return 1;
         }
         if (param2 >= ua.field_c &&
-          bl.field_n.field_k + ua.field_c > param2) {
+          WidgetTheme.field_n.field_k + ua.field_c > param2) {
           return 0;
         }
         if (ce.field_a > param1) {
           return -1;
         }
-        if (param1 >= bl.field_n.field_o + ce.field_a) {
+        if (param1 >= WidgetTheme.field_n.field_o + ce.field_a) {
           return -1;
         }
         if (param2 < MatchingFieldValidator.field_q) {
           return -1;
         }
-        if (param2 < MatchingFieldValidator.field_q + bl.field_n.field_k) {
+        if (param2 < MatchingFieldValidator.field_q + WidgetTheme.field_n.field_k) {
           return 1;
         }
         return -1;

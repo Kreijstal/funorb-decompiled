@@ -7,7 +7,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     static int[] field_O;
     static int field_N;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, BitmapFont param8, int param9, int param10, int param11, pf param12, int param13, int param14, pf param15, int param16, pf param17, int param18, int param19, int param20) {
+    final static void configureClientNoticeTheme(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, BitmapFont param8, int param9, int param10, int param11, pf param12, int param13, int param14, pf param15, int param16, pf param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -28,9 +28,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param16 >= -78) {
             return;
           }
-          fe.a(param2, param5, param12, param15, param20, -81);
+          GameReadinessSupport.configureNoticeFrameStyle(param2, param5, param12, param15, param20, -81);
           e.a(false, param4, param6, param17);
-          StagedArchiveLoader.a(0, param14, param19, param0);
+          StagedArchiveLoader.setNoticeTextColors(0, param14, param19, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -199,7 +199,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param0, param2);
-          var4.field_j = (WidgetRenderer) ((Object) new vk());
+          var4.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());
           var5 = this.field_r - param1;
           this.field_r = this.field_r + 38;
           var4.setBounds(15, var5, 30, (byte) -90, -14 + this.field_m - 16);

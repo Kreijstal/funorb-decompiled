@@ -32,10 +32,10 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void update(java.awt.Graphics param0) {
     }
 
-    final static hf a(int param0, PcmSample param1, int param2) {
+    final static TrackedSoundEffect a(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
-        hf stackIn_2_0 = null;
-        hf stackIn_4_0 = null;
+        TrackedSoundEffect stackIn_2_0 = null;
+        TrackedSoundEffect stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -45,7 +45,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             stackIn_4_0 = MusicPatch.a(RawPcmStream.createForPlaybackRate(param1, 100, param2), -129);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (hf) null;
+          stackIn_2_0 = (TrackedSoundEffect) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

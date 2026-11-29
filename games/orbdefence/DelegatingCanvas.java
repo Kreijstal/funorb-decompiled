@@ -121,16 +121,16 @@ final class DelegatingCanvas extends java.awt.Canvas {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < wi.field_c) {
-                        mb.a(var18, var17 + var16Lifetime2, param0, param7, true);
+                        WidgetThemeState.blendHalfRgbSpan(var18, var17 + var16Lifetime2, param0, param7, true);
                       }
                     } else {
                       if (wi.field_c <= var18 + var17) {
                         var18 = -1 + (-var17 + wi.field_c);
                       }
                       if (var17 >= 0) {
-                        mb.a(var18, var17 + var16Lifetime2, param0, param7, true);
+                        WidgetThemeState.blendHalfRgbSpan(var18, var17 + var16Lifetime2, param0, param7, true);
                       } else {
-                        mb.a(var18 + var17, var16Lifetime2, param0, param7, true);
+                        WidgetThemeState.blendHalfRgbSpan(var18 + var17, var16Lifetime2, param0, param7, true);
                       }
                     }
                   }
@@ -177,14 +177,14 @@ final class DelegatingCanvas extends java.awt.Canvas {
                     var17Lifetime1 = wi.field_c - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 < 0) {
-                    mb.a(var16Lifetime1 + var17Lifetime1, var15Lifetime1, param0, param7, true);
+                    WidgetThemeState.blendHalfRgbSpan(var16Lifetime1 + var17Lifetime1, var15Lifetime1, param0, param7, true);
                   } else {
-                    mb.a(var17Lifetime1, var15Lifetime1 + var16Lifetime1, param0, param7, true);
+                    WidgetThemeState.blendHalfRgbSpan(var17Lifetime1, var15Lifetime1 + var16Lifetime1, param0, param7, true);
                   }
                 } else {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < wi.field_c) {
-                    mb.a(var17Lifetime1, var16Lifetime1 + var15Lifetime1, param0, param7, true);
+                    WidgetThemeState.blendHalfRgbSpan(var17Lifetime1, var16Lifetime1 + var15Lifetime1, param0, param7, true);
                   }
                 }
               }

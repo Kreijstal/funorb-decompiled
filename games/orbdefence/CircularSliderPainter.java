@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab implements WidgetRenderer {
+final class CircularSliderPainter implements WidgetRenderer {
     private int field_m;
     private int field_d;
     private int field_b;
@@ -71,7 +71,7 @@ final class ab implements WidgetRenderer {
         field_h = null;
     }
 
-    final static void a(int param0) {
+    final static void snapshotKeyboardInput(int param0) {
         int var1_int = 0;
         Object var2 = null;
         int var3 = 0;
@@ -111,7 +111,7 @@ final class ab implements WidgetRenderer {
         }
     }
 
-    ab(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    CircularSliderPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_d = param5;
           this.field_c = param4;

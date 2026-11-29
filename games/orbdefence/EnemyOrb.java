@@ -136,9 +136,9 @@ final class EnemyOrb extends IntrusiveNode {
         var9 = wh.field_a[var8];
         var10 = 12 * var8;
         var11 = var10 + this.field_A / 2 % var9;
-        var5 = var5 - (-2 + ab.field_g[var10].field_k / 2 * var7 / 4096);
+        var5 = var5 - (-2 + CircularSliderPainter.field_g[var10].field_k / 2 * var7 / 4096);
         if (this.field_i > 0) {
-          var28 = ab.field_g[var11].copy();
+          var28 = CircularSliderPainter.field_g[var11].copy();
           var29 = var28;
           for (var13 = 0; var13 < var29.field_v.length; var13++) {
             var29.field_v[var13] = ((EditableTextField.bitwiseAnd(65280, var28.field_v[var13]) >> 8) + (EditableTextField.bitwiseAnd(16711680, var28.field_v[var13]) >> 16)) / 8 * 65793 + EditableTextField.bitwiseAnd(255, var28.field_v[var13]) / 2 * 257;
@@ -147,11 +147,11 @@ final class EnemyOrb extends IntrusiveNode {
         } else if (this.field_y == 9 &&
           this.field_E == 0) {
           if (!this.field_n) {
-            var12 = ab.field_g[var11].field_o * var7 >> 12;
-            var13 = var7 * ab.field_g[var11].field_k >> 12;
-            ab.field_g[var11].drawScaledAlpha(-(var12 >> 1) + var4, -(var13 >> 1) + var5, var12, var13, 100);
+            var12 = CircularSliderPainter.field_g[var11].field_o * var7 >> 12;
+            var13 = var7 * CircularSliderPainter.field_g[var11].field_k >> 12;
+            CircularSliderPainter.field_g[var11].drawScaledAlpha(-(var12 >> 1) + var4, -(var13 >> 1) + var5, var12, var13, 100);
           } else {
-            var30 = ab.field_g[var11];
+            var30 = CircularSliderPainter.field_g[var11];
             var13_ref_hj = new RgbSprite(var30.field_o, var30.field_k);
             var16 = 0;
             var22 = -(var13_ref_hj.field_o * var7 >> 13) + var4;
@@ -189,11 +189,11 @@ final class EnemyOrb extends IntrusiveNode {
             var13_ref_hj.drawRotated(var4, var5, 0, var7);
           }
         } else {
-          ab.field_g[var11].drawRotated(var4, var5, 0, var7);
+          CircularSliderPainter.field_g[var11].drawRotated(var4, var5, 0, var7);
         }
         if (this.field_f > 0) {
-          var12Lifetime1 = var7 * ab.field_g[var11].field_o >> 12;
-          var13Lifetime1 = ab.field_g[var11].field_k * var7 >> 12;
+          var12Lifetime1 = var7 * CircularSliderPainter.field_g[var11].field_o >> 12;
+          var13Lifetime1 = CircularSliderPainter.field_g[var11].field_k * var7 >> 12;
           var14Lifetime1 = this.field_s.field_i % 9000;
           var15Lifetime1 = var4 - (var12Lifetime1 >> 1) + (this.field_u * this.field_u + var14Lifetime1) % var12Lifetime1;
           var16Lifetime1 = -(var13Lifetime1 >> 1) + var5 + (this.field_z * this.field_u + var14Lifetime1) % var13Lifetime1;
@@ -301,7 +301,7 @@ final class EnemyOrb extends IntrusiveNode {
           if (this.field_f == 0) {
             FullscreenFocusCanvas.a(param0 ^ 11, IntrusiveNodeHashTable.field_a[57], (int)(this.field_v * 96.0));
           }
-          gd.field_c = gd.field_c + 1;
+          DefaultWidgetThemeSupport.field_c = DefaultWidgetThemeSupport.field_c + 1;
           this.field_f = 2;
           this.field_s.field_f.field_m[this.field_t] = true;
         }

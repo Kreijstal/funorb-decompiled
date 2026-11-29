@@ -236,7 +236,7 @@ final class SoundCache {
             field_e = (String[]) null;
           }
           QuickChatPhrase.field_p = true;
-          oj.field_q = new ProgressMessageDialog(bm.field_d, qc.field_b, param2, vh.field_j, DefaultTextWidgetRenderer.field_j);
+          oj.field_q = new ProgressMessageDialog(bm.field_d, ParagraphTextPainter.field_b, param2, vh.field_j, DefaultTextWidgetRenderer.field_j);
           bm.field_d.showDialog((byte) 74, (UiWidget) (oj.field_q));
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

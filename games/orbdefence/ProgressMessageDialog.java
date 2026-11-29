@@ -54,14 +54,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     final static String formatCookieExpiryDate(int param0, long param1) {
-        qc.field_c.setTime(new Date(param1));
-        int var3 = qc.field_c.get(7);
-        int var4 = qc.field_c.get(5);
-        int var5 = qc.field_c.get(2);
-        int var6 = qc.field_c.get(1);
-        int var7 = qc.field_c.get(11);
-        int var8 = qc.field_c.get(12);
-        int var9 = qc.field_c.get(13);
+        ParagraphTextPainter.field_c.setTime(new Date(param1));
+        int var3 = ParagraphTextPainter.field_c.get(7);
+        int var4 = ParagraphTextPainter.field_c.get(5);
+        int var5 = ParagraphTextPainter.field_c.get(2);
+        int var6 = ParagraphTextPainter.field_c.get(1);
+        int var7 = ParagraphTextPainter.field_c.get(11);
+        int var8 = ParagraphTextPainter.field_c.get(12);
+        int var9 = ParagraphTextPainter.field_c.get(13);
         if (param0 != -15591) {
           field_bb = (tl) null;
         }
@@ -89,7 +89,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           ViewportSizingController.showLoginPanel(121);
         } else {
           if (this.field_cb) {
-            AccountRegistrationPanel.d(false);
+            AccountRegistrationPanel.returnToLoginForm(false);
           }
         }
     }
@@ -200,7 +200,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               }
             }
           } else {
-            var7.addActionButton(vk.field_y, 7, -15858);
+            var7.addActionButton(ThreeSliceButtonPainter.field_y, 7, -15858);
           }
           this.replaceContent(false, var7);
           return;

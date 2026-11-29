@@ -197,7 +197,7 @@ final class MidiNoteMask extends IntrusiveNode {
             null != param2.field_t) {
             DialogMessagePane.l(102);
           }
-          fg.field_u = 0;
+          FramedTextPainter.field_u = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var8 < param2.field_u)))) {
@@ -256,7 +256,7 @@ final class MidiNoteMask extends IntrusiveNode {
                           dupTemp$0 = param2.field_t[var8];
                           ji.field_a[dupTemp$0] = ji.field_a[dupTemp$0] + 1;
                         }
-                        fg.field_u = fg.field_u + 1;
+                        FramedTextPainter.field_u = FramedTextPainter.field_u + 1;
                         break;
                       }
                     }

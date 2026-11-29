@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ie extends DualLinkNode {
-    final static boolean a(int param0, int param1, String param2, String param3, AccountRegistrationPanel param4, boolean param5, String param6) {
+class AccountCreationSupport extends DualLinkNode {
+    final static boolean beginAccountCreation(int param0, int param1, String param2, String param3, AccountRegistrationPanel param4, boolean param5, String param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_17_0 = null;
@@ -16,7 +16,7 @@ class ie extends DualLinkNode {
         String stackIn_27_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qc.field_g != tl.field_h) {
+          if (ParagraphTextPainter.field_g != tl.field_h) {
             return false;
           }
           var8 = new AccountCreationResultPanel(bm.field_d, param4);
@@ -32,9 +32,9 @@ class ie extends DualLinkNode {
           bh.field_e = param2;
           tl.field_g = null;
           CheckboxWidget.field_H = param6;
-          qc.field_g = PacketBuffer.field_m;
+          ParagraphTextPainter.field_g = PacketBuffer.field_m;
           ModalDialogHost.field_G = param3;
-          mb.field_c = param5;
+          WidgetThemeState.field_c = param5;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -68,7 +68,7 @@ class ie extends DualLinkNode {
         }
     }
 
-    ie() {
+    AccountCreationSupport() {
     }
 
     final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
@@ -106,7 +106,7 @@ class ie extends DualLinkNode {
           }
           if (param1 <= 16) {
             var3 = (String) null;
-            ie.a(-70, -101, (String) null, (String) null, (AccountRegistrationPanel) null, true, (String) null);
+            AccountCreationSupport.beginAccountCreation(-70, -101, (String) null, (String) null, (AccountRegistrationPanel) null, true, (String) null);
           }
           if (param0.equals("Z")) {
             stackIn_18_0 = Boolean.TYPE;

@@ -59,8 +59,8 @@ final class ValidationStatusWidget extends RichTextWidget {
           return 72;
         }
         int var2 = DequeWidgetContainer.field_z;
-        DequeWidgetContainer.field_z = hf.field_k;
-        hf.field_k = var2;
+        DequeWidgetContainer.field_z = TrackedSoundEffect.field_k;
+        TrackedSoundEffect.field_k = var2;
         kg.field_h.field_b = kg.field_h.field_b + 1;
         if (param1 == 51) {
           kg.field_h.field_n = 2;
@@ -157,14 +157,14 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_W &&
             var11 <= this.field_W.field_o &&
             this.field_W.field_k >= var12) {
-            de.bindSpriteRasterBuffer(-123, this.field_W);
+            CanvasRenderingSupport.bindSpriteRasterBuffer(-123, this.field_W);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_W = new RgbSprite(var11, var12);
-            de.bindSpriteRasterBuffer(param2 - 1048697, this.field_W);
+            CanvasRenderingSupport.bindSpriteRasterBuffer(param2 - 1048697, this.field_W);
           }
           var16.drawRotatedAboutBilinear(112, 144, var16.field_s << 4, var16.field_t << 4, -this.field_Q << 10, 4096);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           this.field_W.drawAdditive(-(var16.field_s >> 1) + var9, -var16.field_t + var10, 256);
         }
     }

@@ -267,7 +267,7 @@ final class WhirlpoolHasher {
             stackIn_59_2 = var8_ref;
             break;
           }
-          vk.insertAdjacentNodeWithIntGuard(stackIn_59_0, stackIn_59_1, stackIn_59_2);
+          ThreeSliceButtonPainter.insertAdjacentNodeWithIntGuard(stackIn_59_0, stackIn_59_1, stackIn_59_2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -475,8 +475,8 @@ final class WhirlpoolHasher {
           int var6_intLifetime3;
           var9 = OrbDefence.field_D ? 1 : 0;
           try {
-            if (null == p.field_d) {
-              var6_int = fg.a(param4, -66) ? 1 : 0;
+            if (null == GameSocketState.field_d) {
+              var6_int = FramedTextPainter.pollGameSocketConnection(param4, -66) ? 1 : 0;
               if (var6_int == 0) {
                 stackIn_8_0 = -1;
                 return stackIn_8_0;
@@ -488,7 +488,7 @@ final class WhirlpoolHasher {
               }
               if (param4 ||
                 var9 != 0) {
-                InteractiveWidget.field_A = DefenceRun.createLoginCredentials(false, p.field_c, (String) null, 17470, param5);
+                InteractiveWidget.field_A = DefenceRun.createLoginCredentials(false, GameSocketState.field_c, (String) null, 17470, param5);
               }
               uk.field_b.position = 0;
               uk.field_b.writeByte(14, -111);
@@ -504,9 +504,9 @@ final class WhirlpoolHasher {
               }
               if (0 != var6_intLifetime1 ||
                 var9 != 0) {
-                ab.field_l = var6_intLifetime1;
+                CircularSliderPainter.field_l = var6_intLifetime1;
                 GameAppletShell.field_c = -1;
-                ProgressMessageDialog.field_bb = hf.field_l;
+                ProgressMessageDialog.field_bb = TrackedSoundEffect.field_l;
               }
               NetworkArchiveRequest.field_t.position = 0;
             }
@@ -522,7 +522,7 @@ final class WhirlpoolHasher {
               var6_intLifetime2 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               NetworkArchiveRequest.field_t.position = 0;
               MatchingFieldValidator.field_r = null;
-              ab.field_l = var6_intLifetime2;
+              CircularSliderPainter.field_l = var6_intLifetime2;
               if (var6_intLifetime2 == 0 ||
                 var6_intLifetime2 == 1) {
                 ProgressMessageDialog.field_bb = lm.field_e;
@@ -531,7 +531,7 @@ final class WhirlpoolHasher {
               if (var6_intLifetime2 != 0 &&
                 var6_intLifetime2 != 1 || var9 != 0) {
                 if (var6_intLifetime2 != 8) {
-                  ProgressMessageDialog.field_bb = hf.field_l;
+                  ProgressMessageDialog.field_bb = TrackedSoundEffect.field_l;
                   GameAppletShell.field_c = -1;
                 }
                 if (var6_intLifetime2 == 8 ||
@@ -547,14 +547,14 @@ final class WhirlpoolHasher {
             }
             if (ProgressMessageDialog.field_bb == lm.field_e &&
               ce.a(-60)) {
-              p.field_c = NetworkArchiveRequest.field_t.readLong((byte) -89);
+              GameSocketState.field_c = NetworkArchiveRequest.field_t.readLong((byte) -89);
               AccountRequestState.field_d = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               tc.field_b = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
               var6 = NetworkArchiveRequest.field_t.readNullableString(-1);
               var7 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               if ((var7 & 1) != 0) {
-                gd.a((byte) 124);
+                DefaultWidgetThemeSupport.saveClientRandomSeed((byte) 124);
               }
               if (!param4) {
                 stackIn_74_0 = ((8 & var7) != 0);
@@ -587,7 +587,7 @@ final class WhirlpoolHasher {
                 BufferedSocket.field_j = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
                 ProgressMessageDialog.field_bb = Bzip2State.field_r;
               }
-              if (InteractiveWidget.field_A.getCredentialKind(10277) != ci.field_b) {
+              if (InteractiveWidget.field_A.getCredentialKind(10277) != CrossCheckboxPainter.field_b) {
                 if (InteractiveWidget.field_A.getCredentialKind(10277) == oj.field_j) {
                   vh.field_s.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
                   if (var9 != 0) {
@@ -621,7 +621,7 @@ final class WhirlpoolHasher {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, p.field_c)}, AsyncUrlDownload.b((byte) -120));
+                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, GameSocketState.field_c)}, AsyncUrlDownload.b((byte) -120));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -640,29 +640,29 @@ final class WhirlpoolHasher {
                 og.field_n[var8] = og.field_n[var8] + 50;
                 var8++;
               } while (var9 == 0);
-              stackIn_124_0 = ab.field_l;
+              stackIn_124_0 = CircularSliderPainter.field_l;
               return stackIn_124_0;
             }
-            if (hf.field_l == ProgressMessageDialog.field_bb &&
+            if (TrackedSoundEffect.field_l == ProgressMessageDialog.field_bb &&
               ce.a(-114)) {
               th.a(114);
-              if (7 == ab.field_l &&
+              if (7 == CircularSliderPainter.field_l &&
                 !FullscreenFocusCanvas.field_a) {
                 FullscreenFocusCanvas.field_a = true;
                 stackIn_136_0 = -1;
                 return stackIn_136_0;
               }
-              if (ab.field_l == 7) {
-                ab.field_l = 3;
+              if (CircularSliderPainter.field_l == 7) {
+                CircularSliderPainter.field_l = 3;
               }
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);
               FullscreenFocusCanvas.field_a = false;
-              stackIn_142_0 = ab.field_l;
+              stackIn_142_0 = CircularSliderPainter.field_l;
               return stackIn_142_0;
             }
-            if (null == p.field_d) {
+            if (null == GameSocketState.field_d) {
               if (FullscreenFocusCanvas.field_a) {
-                if (30000L < TextLineMetrics.b(-1)) {
+                if (30000L < TextLineMetrics.getGameConnectionElapsedMillis(-1)) {
                   ValidationStatusWidget.field_Y = ee.field_c;
                   if (var9 != 0) {
                     ValidationStatusWidget.field_Y = BufferedRandomAccessFile.field_j;

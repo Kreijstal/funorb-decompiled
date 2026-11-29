@@ -9,7 +9,7 @@ final class nc extends sf {
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         DiskCacheWorker.field_f = param1;
-        fe.field_c = param3;
+        GameReadinessSupport.field_c = param3;
         int var5 = 79 % ((52 - param0) / 57);
         DisplayNameSelectionPanel.field_D = param4;
         d.field_j = param2;
@@ -23,12 +23,12 @@ final class nc extends sf {
           hc.field_f = param1;
           lh.field_b = param7;
           InteractiveWidget.field_x = param0;
-          fm.field_c = param3;
+          MembershipBenefitsScreen.field_c = param3;
           if (param4 <= 87) {
             PlatformTaskDispatcher var10 = (PlatformTaskDispatcher) null;
             nc.a(13, 122, -103, (String) null, (byte) 38, 59, -112, (PlatformTaskDispatcher) null, -9);
           }
-          hf.field_k = param8;
+          TrackedSoundEffect.field_k = param8;
           kg.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ArchiveRequest.field_o = new DiskCacheWorker(param7);
           TextLineMetrics.field_b = new ArchiveSourceManager(kg.field_h, ArchiveRequest.field_o);

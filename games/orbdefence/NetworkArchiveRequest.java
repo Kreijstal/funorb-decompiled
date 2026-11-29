@@ -141,13 +141,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (200 < ji.field_b) {
           var5 = (250 - ji.field_b << 8) / 50;
         }
-        de.bindSpriteRasterBuffer(-121, kf.field_a);
+        CanvasRenderingSupport.bindSpriteRasterBuffer(-121, kf.field_a);
         wi.c();
         SoftwareRasterizer.clearRaster();
         RadialSelectorWidget.j(97);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 256 - var5);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           if (150 <= ji.field_b) {
             CrossfadingMidiPcmStream.field_j.drawWithOpacity(15 + var3, var4 + 10, var5);
           } else {
@@ -172,7 +172,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             }
           }
         } else {
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           if (150 <= ji.field_b) {
             CrossfadingMidiPcmStream.field_j.drawWithOpacity(15 + var3, var4 + 10, var5);
             var6 = ji.field_b - 125;

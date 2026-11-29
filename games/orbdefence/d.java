@@ -49,7 +49,7 @@ final class d extends IntrusiveNode {
           }
           try {
             if (MidiNoteMask.field_j == 0) {
-              HuffmanDecoder.field_a = lh.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, fm.field_c);
+              HuffmanDecoder.field_a = lh.field_b.requestDirectSocket(DequeWidgetContainer.field_z, 0, MembershipBenefitsScreen.field_c);
               MidiNoteMask.field_j = MidiNoteMask.field_j + 1;
             }
             if (MidiNoteMask.field_j == 1) {
@@ -116,8 +116,8 @@ final class d extends IntrusiveNode {
     }
 
     final static void c(byte param0) {
-        ck.field_j = new AccountRegistrationPanel();
-        kg.field_j.replaceContent(false, ck.field_j);
+        TickSliderPainter.field_j = new AccountRegistrationPanel();
+        kg.field_j.replaceContent(false, TickSliderPainter.field_j);
         if (param0 >= -65) {
           field_h = (String) null;
         }

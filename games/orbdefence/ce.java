@@ -9,37 +9,37 @@ final class ce {
     static int field_a;
 
     final static void a(int param0, byte param1) {
-        hf var2 = null;
+        TrackedSoundEffect var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        hf var2Lifetime1;
+        TrackedSoundEffect var2Lifetime1;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          ck.field_f = param0;
+          TickSliderPainter.field_f = param0;
           if (param1 >= -114) {
             return;
           }
-          var2 = (hf) (ba.field_b.beginForward((byte) 117));
+          var2 = (TrackedSoundEffect) (ba.field_b.beginForward((byte) 117));
           while (var2 != null) {
             if (!var2.field_f.isLinked(true)) {
               var2.unlink(57);
             } else {
-              var2.field_h.setVolume(128 + ck.field_f * var2.field_j >> 8);
+              var2.field_h.setVolume(128 + TickSliderPainter.field_f * var2.field_j >> 8);
             }
-            var2 = (hf) (ba.field_b.nextForward(853));
+            var2 = (TrackedSoundEffect) (ba.field_b.nextForward(853));
           }
           if (null != bg.field_a) {
-            var2Lifetime1 = (hf) (bg.field_a.beginForward((byte) 116));
+            var2Lifetime1 = (TrackedSoundEffect) (bg.field_a.beginForward((byte) 116));
             while (var2Lifetime1 != null) {
               stackIn_14_0 = var2Lifetime1.field_f.isLinked(true);
               if (stackIn_14_0) {
-                var2Lifetime1.field_h.setVolume(128 + var2Lifetime1.field_j * ck.field_f >> 8);
+                var2Lifetime1.field_h.setVolume(128 + var2Lifetime1.field_j * TickSliderPainter.field_f >> 8);
               } else {
                 var2Lifetime1.unlink(57);
               }
-              var2Lifetime1 = (hf) (bg.field_a.nextForward(853));
+              var2Lifetime1 = (TrackedSoundEffect) (bg.field_a.nextForward(853));
             }
             return;
           }

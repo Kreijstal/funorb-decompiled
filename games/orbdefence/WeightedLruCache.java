@@ -171,7 +171,7 @@ final class WeightedLruCache {
               FullscreenFocusCanvas.field_d[var5] = li.field_c[var5];
             }
             FullscreenFocusCanvas.field_d[-3 + var4] = "";
-            FullscreenFocusCanvas.field_d[-2 + var4] = p.field_f;
+            FullscreenFocusCanvas.field_d[-2 + var4] = GameSocketState.field_f;
             DraggableWidgetContainer.field_B[-2 + var4] = 0;
             FullscreenStatusDialog.field_O[0] = 4;
             FullscreenFocusCanvas.field_d[-1 + var4] = th.field_d;
@@ -341,7 +341,7 @@ final class WeightedLruCache {
             }
             am.field_a = ji.correctedCurrentTimeMillis(111);
           }
-          ab.field_j.field_i = FullscreenStatusDialog.field_O.length;
+          CircularSliderPainter.field_j.field_i = FullscreenStatusDialog.field_O.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < FullscreenFocusCanvas.field_d.length; var4Lifetime1++) {
             stackIn_93_0 = !(DraggableWidgetContainer.field_B[var4Lifetime1] < 0);
@@ -371,7 +371,7 @@ final class WeightedLruCache {
           }
           ha.field_o = -(var3_intLifetime1 >> 1) + fd.field_c;
           StrongCacheEntry.field_q = -(var3_intLifetime1 >> 1) + (fd.field_c + var3_intLifetime1);
-          AccountRegistrationPanel.field_C = (FullscreenStatusDialog.field_N + DualLinkDequeIterator.field_b << 1) * ab.field_j.field_i;
+          AccountRegistrationPanel.field_C = (FullscreenStatusDialog.field_N + DualLinkDequeIterator.field_b << 1) * CircularSliderPainter.field_j.field_i;
           for (var4Lifetime2 = 0; var4Lifetime2 < FullscreenFocusCanvas.field_d.length; var4Lifetime2++) {
             stackIn_116_0 = AccountRegistrationPanel.field_C;
             if (DraggableWidgetContainer.field_B[var4Lifetime2] >= 0) {
@@ -381,10 +381,10 @@ final class WeightedLruCache {
             }
             AccountRegistrationPanel.field_C = stackIn_116_0 + stackIn_117_1;
           }
-          sd.field_h = sf.field_T - (AccountRegistrationPanel.field_C >> 1);
+          AccountInterfaceSupport.field_h = sf.field_T - (AccountRegistrationPanel.field_C >> 1);
           qd.field_d = new int[FullscreenFocusCanvas.field_d.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = sd.field_h;
+          var5Lifetime3 = AccountInterfaceSupport.field_h;
           while (FullscreenFocusCanvas.field_d.length > var4Lifetime3) {
             var6Lifetime1 = DraggableWidgetContainer.field_B[var4Lifetime3];
             if (var6Lifetime1 < 0) {
@@ -403,9 +403,9 @@ final class WeightedLruCache {
             var4Lifetime3++;
           }
           if (kg.field_m == 2) {
-            ab.field_j.initializeSelection(-1, -1, 0, param2);
+            CircularSliderPainter.field_j.initializeSelection(-1, -1, 0, param2);
           } else {
-            ab.field_j.initializeSelection(0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
+            CircularSliderPainter.field_j.initializeSelection(0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

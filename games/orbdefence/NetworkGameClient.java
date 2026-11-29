@@ -18,13 +18,13 @@ abstract class NetworkGameClient extends GameAppletShell {
     private boolean field_t;
 
     private final void enableCommonPacketHandlers(int param0, boolean param1) {
-        vk.field_w[16] = true;
-        vk.field_w[7] = true;
-        vk.field_w[3] = true;
-        vk.field_w[param0] = true;
-        vk.field_w[8] = param1;
-        vk.field_w[0] = true;
-        vk.field_w[17] = true;
+        ThreeSliceButtonPainter.field_w[16] = true;
+        ThreeSliceButtonPainter.field_w[7] = true;
+        ThreeSliceButtonPainter.field_w[3] = true;
+        ThreeSliceButtonPainter.field_w[param0] = true;
+        ThreeSliceButtonPainter.field_w[8] = param1;
+        ThreeSliceButtonPainter.field_w[0] = true;
+        ThreeSliceButtonPainter.field_w[17] = true;
     }
 
     private final void readSessionCookieUpdate(int param0) {
@@ -37,7 +37,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != 3) {
           this.field_r = true;
         }
-        vk.field_w[2] = true;
+        ThreeSliceButtonPainter.field_w[2] = true;
     }
 
     final void initializeFramework(boolean param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
@@ -54,7 +54,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         DialogMessagePane.a(this.field_n, 5000, this.field_t, this.field_s, param0, param7, this.field_q, 5000, this.field_p, this.field_w, ArchiveRequest.field_m, wc.field_c, this.field_y, 49);
         nc.a(ArchiveRequest.field_m, this.field_y, param7, this.field_n, (byte) 93, this.field_q, this.field_s, wc.field_c, this.field_p);
         k.initializePunctuationKeyMappings(0);
-        mj.field_i = de.createMouseWheelInput((byte) -112);
+        mj.field_i = CanvasRenderingSupport.createMouseWheelInput((byte) -112);
         StagedArchiveLoader.attachCanvasInputListeners(GameAppletShell.field_f, 59);
         UiWidget.field_p = param3;
         BufferedSocket.field_e = param5;
@@ -113,7 +113,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             var11 = k.b((byte) 126);
             if (var11 != null) {
-              sd.a(var11.booleanValue(), 63);
+              AccountInterfaceSupport.completeAccountNameCheck(var11.booleanValue(), 63);
             }
           }
           if (var4 == 2) {
@@ -142,7 +142,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   BitPacketBuffer.showLobbyDialog(ValidationStatusWidget.field_Y, (byte) -115, var5_intLifetime2);
                   ValidationStatusWidget.field_Y = null;
                 } else {
-                  DisplayNameSelectionPanel.field_F = p.field_c;
+                  DisplayNameSelectionPanel.field_F = GameSocketState.field_c;
                   id.a(false);
                   d.field_k = false;
                   TextFieldValidator.field_k = 10;
@@ -225,7 +225,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void enablePacketFour(int param0) {
-        vk.field_w[4] = true;
+        ThreeSliceButtonPainter.field_w[4] = true;
         if (param0 != 18495) {
           this.field_z = false;
         }
@@ -235,16 +235,16 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 > -61) {
           this.field_y = 25;
         }
-        vk.field_w[1] = true;
+        ThreeSliceButtonPainter.field_w[1] = true;
     }
 
     final static void increaseSoundEffectsVolume(boolean param0) {
         int var1 = 0;
-        if (ck.field_f >= 224) {
+        if (TickSliderPainter.field_f >= 224) {
           ce.a(256, (byte) -118);
         } else {
-          var1 = ck.field_f % 32;
-          ce.a(-var1 + ck.field_f + 32, (byte) -127);
+          var1 = TickSliderPainter.field_f % 32;
+          ce.a(-var1 + TickSliderPainter.field_f + 32, (byte) -127);
         }
         if (!param0) {
           field_x = (int[]) null;
@@ -258,9 +258,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         og var3;
         int var4;
         var4 = OrbDefence.field_D ? 1 : 0;
-        var2 = ab.field_l;
+        var2 = CircularSliderPainter.field_l;
         if (var2 < 64 &&
-          vk.field_w[var2]) {
+          ThreeSliceButtonPainter.field_w[var2]) {
           if (param0 > -108) {
             discarded$0 = this.processAccountUiActions(false, 60, true);
           }
@@ -302,7 +302,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             }
                             stackIn_34_0 = (var2 == 12);
                             var3 = QuickChatPhrase.readIncomingChatMessage(stackIn_34_0, (byte) -53);
-                            fm.a(var3, (byte) 126);
+                            MembershipBenefitsScreen.appendUniqueChatMessage(var3, (byte) 126);
                           } else {
                             WeightedLruCache.readUpdatedDisplayName(-122);
                           }
@@ -406,26 +406,26 @@ abstract class NetworkGameClient extends GameAppletShell {
         var2 = this.attemptReconnect(-10125);
         if (var2 == 0 ||
           var2 == 1) {
-          if (vk.field_w[1]) {
+          if (ThreeSliceButtonPainter.field_w[1]) {
             ImageProducerRasterBuffer.a((byte) -34, 2);
           }
-          if (vk.field_w[2]) {
+          if (ThreeSliceButtonPainter.field_w[2]) {
             AccountServiceResult.a(3, 7287);
           }
-          if (vk.field_w[3]) {
+          if (ThreeSliceButtonPainter.field_w[3]) {
             am.a(4, 113);
           }
-          if (vk.field_w[4]) {
+          if (ThreeSliceButtonPainter.field_w[4]) {
             ql.a(5, (byte) 21);
           }
-          if (vk.field_w[5]) {
+          if (ThreeSliceButtonPainter.field_w[5]) {
             MusicPatch.a((byte) -74, 6);
           }
-          if (vk.field_w[6]) {
+          if (ThreeSliceButtonPainter.field_w[6]) {
             nh.a(param0 + 15961, 7);
           }
-          if (vk.field_w[8]) {
-            vk.a(0);
+          if (ThreeSliceButtonPainter.field_w[8]) {
+            ThreeSliceButtonPainter.a(0);
           }
         }
         return var2;
@@ -448,13 +448,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = OrbDefence.field_D ? 1 : 0;
         if (null != ne.field_b) {
           if (PacketBuffer.field_k == null) {
-            var6 = RegistrationAgreementPane.l(4);
+            var6 = RegistrationAgreementPane.getFrameOrAppletContainer(4);
             var4_ref_java_awt_Dimension = var6.getSize();
             ne.field_b.setRequestedSize(14592, var4_ref_java_awt_Dimension.height, var4_ref_java_awt_Dimension.width);
           }
           ne.field_b.updateViewport((byte) 112);
         }
-        ab.a(-128);
+        CircularSliderPainter.snapshotKeyboardInput(-128);
         PacketBuffer.d((byte) -107);
         if (!eg.c((byte) -126) &&
           11 != TextFieldValidator.field_k) {
@@ -463,7 +463,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (null != mj.field_i) {
           CheckboxWidget.field_K = mj.field_i.pollRotation(1);
         }
-        if (p.a(23236)) {
+        if (GameSocketState.isGameSocketLoggedIn(23236)) {
           var3 = 1200 * ok.a((byte) 84);
           if (this.field_r ||
             !(var3 >= DefenceRun.getTicksSinceKeyboardInput((byte) 8)) &&
@@ -603,11 +603,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (field_v) {
             SingleChildWidgetContainer.j(4);
           }
-          if (null == de.field_a) {
-            de.field_a = fb.c(false);
+          if (null == CanvasRenderingSupport.field_a) {
+            CanvasRenderingSupport.field_a = fb.c(false);
             HuffmanDecoder.field_d = RichTextWidget.j(2);
           }
-          hf.a(de.field_a, DebouncedFieldValidator.field_b, HuffmanDecoder.field_d, 1000);
+          TrackedSoundEffect.initializeStartupLogoAssets(CanvasRenderingSupport.field_a, DebouncedFieldValidator.field_b, HuffmanDecoder.field_d, 1000);
           og.field_g = null;
           DebouncedFieldValidator.field_b = null;
           am.field_b = null;
@@ -625,7 +625,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (vh.field_n == 11) {
           if (null != eg.field_x && (!eg.field_x.ensureIndexLoaded(-1) ||
             !eg.field_x.tryLoadAllGroups(7715))) {
-            j.a(0.0f, ql.a(eg.field_x, mi.field_e, de.field_b, (byte) 32), (byte) 105);
+            j.setStartupProgressText(0.0f, ql.a(eg.field_x, mi.field_e, CanvasRenderingSupport.field_b, (byte) 32), (byte) 105);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -640,10 +640,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         var3Lifetime2 = 81 % ((55 - param0) / 43);
         if (vh.field_n == 13) {
           var4 = 1;
-          if (sd.field_b != null) {
-            stackIn_135_0 = (!sd.field_b.pollArchiveStages(false)) ? 0 : 1;
+          if (AccountInterfaceSupport.field_b != null) {
+            stackIn_135_0 = (!AccountInterfaceSupport.field_b.pollArchiveStages(false)) ? 0 : 1;
             var4 = stackIn_135_0;
-            j.a(sd.field_b.field_h, sd.field_b.field_d, (byte) 106);
+            j.setStartupProgressText(AccountInterfaceSupport.field_b.field_h, AccountInterfaceSupport.field_b.field_d, (byte) 106);
           }
           if (var4 != 0) {
             vh.field_n = 20;
@@ -655,7 +655,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           this.e(99);
           StagedArchiveLoader.attachCanvasInputListeners(GameAppletShell.field_f, -123);
         }
-        if (vk.field_w[8]) {
+        if (ThreeSliceButtonPainter.field_w[8]) {
           od.a(192);
         }
     }
@@ -665,7 +665,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -2) {
           discarded$0 = this.attemptReconnect(122);
         }
-        vk.field_w[5] = true;
+        ThreeSliceButtonPainter.field_w[5] = true;
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, boolean param4) {
@@ -725,7 +725,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0) {
           this.field_y = 12;
         }
-        if (fe.c((byte) -123)) {
+        if (GameReadinessSupport.isGameViewReady((byte) -123)) {
           stackIn_11_1 = false;
           stackIn_11_2 = -1;
           if (PacketBuffer.field_k == null) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de {
+final class CanvasRenderingSupport {
     static String field_b;
     static PcmStreamMixer field_a;
     static String field_c;
@@ -18,7 +18,7 @@ final class de {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            de.createMouseWheelInput((byte) -108);
+            CanvasRenderingSupport.createMouseWheelInput((byte) -108);
           }
           if (LoginPanel.a(107, param1, param0, param3)) {
             stackIn_6_0 = ok.a(-3362, param4.getFile(param1, false, param3));
@@ -51,7 +51,7 @@ final class de {
           LabeledWidgetContainer.k(125);
           SoftwareRasterizer.setRasterBuffer(param1.field_v, param1.field_s, param1.field_t);
           if (param0 >= -120) {
-            de.clearStaticReferences(-128);
+            CanvasRenderingSupport.clearStaticReferences(-128);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "de.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

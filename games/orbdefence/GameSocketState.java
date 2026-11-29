@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class p {
+final class GameSocketState {
     static long field_a;
     static long field_c;
     static BufferedSocket field_d;
@@ -9,7 +9,7 @@ final class p {
     static String field_b;
     static String field_f;
 
-    final static RgbSprite[] a(int param0, String param1, ResourceArchive param2, String param3) {
+    final static RgbSprite[] loadBitmapSpriteFramesByName(int param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -288,7 +288,7 @@ final class p {
         return '_';
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameSocketLoggedIn(int param0) {
         if (param0 != 23236) {
           return true;
         }

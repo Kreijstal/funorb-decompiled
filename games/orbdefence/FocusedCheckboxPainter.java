@@ -19,7 +19,7 @@ final class FocusedCheckboxPainter implements WidgetRenderer {
           if (param3 != -4394) {
             FocusedCheckboxPainter.clearStaticReferences(-11);
           }
-          tl.a(param2.field_r, var7, var6_int, param2.field_m, 127);
+          tl.drawBeveledWidgetFrame(param2.field_r, var7, var6_int, param2.field_m, 127);
           var8 = wd.field_C[1];
           if (param2 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param2)).field_D) {
@@ -64,7 +64,7 @@ final class FocusedCheckboxPainter implements WidgetRenderer {
             return stackIn_3_0;
           }
           for (var4 = 0; param1.length() > var4; var4++) {
-            if (!vg.a(param1.charAt(var4), -22118)) {
+            if (!vg.isAllowedDisplayNameCharacter(param1.charAt(var4), -22118)) {
               stackIn_9_0 = NodeHashTableIterator.field_i;
               return stackIn_9_0;
             }

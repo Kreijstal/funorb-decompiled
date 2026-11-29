@@ -95,8 +95,8 @@ final class gi {
           if (param1 > -57) {
             field_f = (CrossfadingMidiPcmStream) null;
           }
-          if (ck.field_j != null) {
-            ck.field_j.field_M.setNameSuggestions(args, (byte) -34);
+          if (TickSliderPainter.field_j != null) {
+            TickSliderPainter.field_j.field_M.setNameSuggestions(args, (byte) -34);
           }
           if (ti.field_bb == null) {
             return;

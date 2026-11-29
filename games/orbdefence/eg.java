@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg extends fg {
+final class eg extends FramedTextPainter {
     static String[] field_w;
     static ResourceArchive field_x;
     static int field_v;
@@ -39,7 +39,7 @@ final class eg extends fg {
           if (vh.field_n < 20) {
             return true;
           }
-          if (!fe.c((byte) -121)) {
+          if (!GameReadinessSupport.isGameViewReady((byte) -121)) {
             return true;
           }
           if (0 >= BufferedSocket.field_j) {
@@ -53,7 +53,7 @@ final class eg extends fg {
         if (vh.field_n < 20) {
           return true;
         }
-        if (!fe.c((byte) -121)) {
+        if (!GameReadinessSupport.isGameViewReady((byte) -121)) {
           return true;
         }
         if (0 >= BufferedSocket.field_j) {
@@ -169,7 +169,7 @@ final class eg extends fg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 0) {
-            stackIn_4_0 = sd.computeCrc32(0, param0, param2, 0);
+            stackIn_4_0 = AccountInterfaceSupport.computeCrc32(0, param0, param2, 0);
             return stackIn_4_0;
           }
           stackIn_2_0 = -35;

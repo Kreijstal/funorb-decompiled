@@ -8,7 +8,7 @@ final class ld {
     static int[] field_b;
     static String field_e;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recolorGreenDominantPixels(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -71,7 +71,7 @@ final class ld {
 
     final static boolean a(byte param0) {
         if (param0 != 85) {
-          ld.a(8, -18, 124, -3, 46, 45);
+          ld.recolorGreenDominantPixels(8, -18, 124, -3, 46, 45);
         }
         return true;
     }

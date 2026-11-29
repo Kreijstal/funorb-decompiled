@@ -45,7 +45,7 @@ final class ViewportSizingController {
             oj.field_q.closeDialog(4210752);
           }
           int var2 = -45 / ((26 - param0) / 52);
-          var1 = fe.b((byte) -127);
+          var1 = GameReadinessSupport.getCurrentAccountIdentifier((byte) -127);
           AccountCreationResultPanel.field_ib = new LoginPanel(var1, (String) null, true, false, false);
           bm.field_d.showDialog((byte) 74, (UiWidget) (kg.field_j));
           kg.field_j.replaceContent(false, AccountCreationResultPanel.field_ib);
@@ -217,14 +217,14 @@ final class ViewportSizingController {
           var8 = param2.a(true);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == p.field_d &&
-            !fg.a(false, param6 ^ 23694)) {
+          if (null == GameSocketState.field_d &&
+            !FramedTextPainter.pollGameSocketConnection(false, param6 ^ 23694)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
           if (ModalDialogHost.field_E == ProgressMessageDialog.field_bb) {
             uk.field_b.position = 0;
-            ci.field_h = null;
+            CrossCheckboxPainter.field_h = null;
             if (param3 == null) {
               pg.field_c.position = 0;
               pg.field_c.writeInt(tl.field_f.nextInt(), -1);
@@ -299,10 +299,10 @@ final class ViewportSizingController {
               if (var9Lifetime1 != 99) {
                 GameAppletShell.field_c = -1;
                 ProgressMessageDialog.field_bb = DefenceGameView.field_w;
-                ab.field_l = var9Lifetime1;
+                CircularSliderPainter.field_l = var9Lifetime1;
               } else {
-                AccountRequestState.a(true, ue.b((byte) 123));
-                ci.field_h = new Boolean(IntHashTable.a(NetworkArchiveRequest.field_t, true));
+                AccountRequestState.a(true, TickSliderWidget.b((byte) 123));
+                CrossCheckboxPainter.field_h = new Boolean(IntHashTable.a(NetworkArchiveRequest.field_t, true));
                 NetworkArchiveRequest.field_t.position = 0;
               }
             }
@@ -326,7 +326,7 @@ final class ViewportSizingController {
           }
           if (ProgressMessageDialog.field_bb == DefenceGameView.field_w &&
             ce.a(-68)) {
-            if (ab.field_l == 255) {
+            if (CircularSliderPainter.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
                 Turret.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var9_ref_String);
@@ -336,12 +336,12 @@ final class ViewportSizingController {
             }
             th.a(126);
             FullscreenFocusCanvas.field_a = false;
-            stackIn_54_0 = ab.field_l;
+            stackIn_54_0 = CircularSliderPainter.field_l;
             return stackIn_54_0;
           }
-          if (null == p.field_d) {
+          if (null == GameSocketState.field_d) {
             if (FullscreenFocusCanvas.field_a) {
-              if (30000L < TextLineMetrics.b(-1)) {
+              if (30000L < TextLineMetrics.getGameConnectionElapsedMillis(-1)) {
                 ValidationStatusWidget.field_Y = ee.field_c;
               } else {
                 ValidationStatusWidget.field_Y = BufferedRandomAccessFile.field_j;

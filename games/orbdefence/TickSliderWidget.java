@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue extends InteractiveWidget {
+final class TickSliderWidget extends InteractiveWidget {
     private int field_K;
     int field_L;
     static ba field_G;
@@ -86,7 +86,7 @@ final class ue extends InteractiveWidget {
         field_H = null;
     }
 
-    final int j(int param0) {
+    final int getSliderRange(int param0) {
         if (param0 != 1) {
           return 9;
         }
@@ -241,18 +241,18 @@ final class ue extends InteractiveWidget {
         }
     }
 
-    final int a(byte param0) {
+    final int getTickCount(byte param0) {
         if (param0 > -71) {
           this.field_N = (GrowableIntArray) null;
         }
         return this.field_N.size(1);
     }
 
-    private ue() throws Throwable {
+    private TickSliderWidget() throws Throwable {
         throw new Error();
     }
 
-    final int a(int param0, int param1) {
+    final int getTickPosition(int param0, int param1) {
         if (param0 >= ~param1 &&
           this.field_N.size(1) > param1) {
           return this.field_N.get(true, param1);

@@ -962,11 +962,11 @@ final class MidiPcmStream extends PcmStream {
     }
 
     final static void c(boolean param0) {
-        hf var1 = null;
+        TrackedSoundEffect var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        hf var1Lifetime1;
+        TrackedSoundEffect var1Lifetime1;
         var2 = OrbDefence.field_D ? 1 : 0;
         try {
           NetworkArchiveRequest.field_w.serviceOutput();
@@ -974,20 +974,20 @@ final class MidiPcmStream extends PcmStream {
           kg.field_f = kg.field_f - 1;
           if (kg.field_f == 0) {
             kg.field_f = 200;
-            var1 = (hf) (ba.field_b.beginForward((byte) -28));
+            var1 = (TrackedSoundEffect) (ba.field_b.beginForward((byte) -28));
             while (var1 != null) {
               if (!var1.field_f.isLinked(true)) {
                 var1.unlink(57);
               }
-              var1 = (hf) (ba.field_b.nextForward(853));
+              var1 = (TrackedSoundEffect) (ba.field_b.nextForward(853));
             }
             if (bg.field_a != null) {
-              var1Lifetime1 = (hf) (bg.field_a.beginForward((byte) 126));
+              var1Lifetime1 = (TrackedSoundEffect) (bg.field_a.beginForward((byte) 126));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_f.isLinked(true)) {
                   var1Lifetime1.unlink(57);
                 }
-                var1Lifetime1 = (hf) (bg.field_a.nextForward(853));
+                var1Lifetime1 = (TrackedSoundEffect) (bg.field_a.nextForward(853));
               }
             }
           }

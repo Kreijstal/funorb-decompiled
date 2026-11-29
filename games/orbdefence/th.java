@@ -222,9 +222,9 @@ final class th {
     }
 
     final static void a(int param0) {
-        if (p.field_d != null) {
-          p.field_d.close(1);
-          p.field_d = null;
+        if (GameSocketState.field_d != null) {
+          GameSocketState.field_d.close(1);
+          GameSocketState.field_d = null;
         }
         if (param0 <= 101) {
           th.a(69);

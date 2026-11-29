@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-class fg extends DefaultTextWidgetRenderer {
+class FramedTextPainter extends DefaultTextWidgetRenderer {
     static int field_u;
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {
         try {
           if (param4) {
-            tl.a(param2.field_r, param2.field_n + param0, param2.field_s + param1, param2.field_m, param3 ^ 4459);
+            tl.drawBeveledWidgetFrame(param2.field_r, param2.field_n + param0, param2.field_s + param1, param2.field_m, param3 ^ 4459);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -17,7 +17,7 @@ class fg extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean pollGameSocketConnection(boolean param0, int param1) {
         try {
           long dupTemp$0 = 0L;
           int stackIn_13_0 = 0;
@@ -32,19 +32,19 @@ class fg extends DefaultTextWidgetRenderer {
             return false;
           }
           dupTemp$0 = ji.correctedCurrentTimeMillis(-85);
-          p.field_a = dupTemp$0;
+          GameSocketState.field_a = dupTemp$0;
           CheckboxWidget.field_L = dupTemp$0;
           if (IndexedSpriteState.field_f.status != 1) {
             ProgressMessageDialog.field_bb = MatchingFieldValidator.field_p;
           } else {
             try {
-              p.field_d = new BufferedSocket((java.net.Socket) (IndexedSpriteState.field_f.result), ef.field_i);
+              GameSocketState.field_d = new BufferedSocket((java.net.Socket) (IndexedSpriteState.field_f.result), ef.field_i);
               var4 = NetworkArchiveRequest.field_t;
               var5 = var4;
               uk.field_b.position = 0;
               stackIn_13_0 = (param0) ? -2 : -1;
               lh.field_c = stackIn_13_0;
-              fe.field_b = stackIn_13_0;
+              GameReadinessSupport.field_b = stackIn_13_0;
               ce.field_d = stackIn_13_0;
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
@@ -73,7 +73,7 @@ class fg extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, java.awt.Component param3, PlatformTaskDispatcher param4, boolean param5, MidiPcmStream param6, boolean param7) {
+    final static void initializeGameAudioOutputs(int param0, int param1, int param2, java.awt.Component param3, PlatformTaskDispatcher param4, boolean param5, MidiPcmStream param6, boolean param7) {
         try {
           AudioOutput.configureAudio(param2, param7, 10);
           NetworkArchiveRequest.field_w = AudioOutput.createOutput(param4, param3, 0, param0);
@@ -99,14 +99,14 @@ class fg extends DefaultTextWidgetRenderer {
           EmailFormatValidator.field_p = -1;
           if (param0 != 51) {
             MidiPcmStream var3 = (MidiPcmStream) null;
-            fg.a(127, -79, -7, (java.awt.Component) null, (PlatformTaskDispatcher) null, false, (MidiPcmStream) null, false);
+            FramedTextPainter.initializeGameAudioOutputs(127, -79, -7, (java.awt.Component) null, (PlatformTaskDispatcher) null, false, (MidiPcmStream) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "fg.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -117,7 +117,7 @@ class fg extends DefaultTextWidgetRenderer {
         int var3 = 0;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          sd.field_g = sd.field_g + 1;
+          AccountInterfaceSupport.field_g = AccountInterfaceSupport.field_g + 1;
           if (kf.field_e == -1 &&
             lm.field_a == -1) {
             kf.field_e = ua.field_a;
@@ -131,8 +131,8 @@ class fg extends DefaultTextWidgetRenderer {
           }
           if (decompiledFrameRemainder0) {
             if (!bm.field_e) {
-              if (sd.field_g >= MouseInputListener.field_b) {
-                stackIn_17_0 = (MouseInputListener.field_b + df.field_i > sd.field_g) ? 1 : 0;
+              if (AccountInterfaceSupport.field_g >= MouseInputListener.field_b) {
+                stackIn_17_0 = (MouseInputListener.field_b + df.field_i > AccountInterfaceSupport.field_g) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -141,15 +141,15 @@ class fg extends DefaultTextWidgetRenderer {
             }
             var2_int = stackIn_17_0;
             if (param1 == null) {
-              sd.field_g = 0;
+              AccountInterfaceSupport.field_g = 0;
             } else {
               if (bm.field_e) {
-                sd.field_g = MouseInputListener.field_b;
+                AccountInterfaceSupport.field_g = MouseInputListener.field_b;
               } else {
                 if (var2_int == 0) {
-                  sd.field_g = 0;
+                  AccountInterfaceSupport.field_g = 0;
                 } else {
-                  sd.field_g = MouseInputListener.field_b;
+                  AccountInterfaceSupport.field_g = MouseInputListener.field_b;
                 }
               }
             }
@@ -164,9 +164,9 @@ class fg extends DefaultTextWidgetRenderer {
             sl.field_ab = lm.field_a;
           }
           if (!bm.field_e &&
-            MouseInputListener.field_b > sd.field_g &&
+            MouseInputListener.field_b > AccountInterfaceSupport.field_g &&
             DefenceTileMap.field_d) {
-            sd.field_g = 0;
+            AccountInterfaceSupport.field_g = 0;
             sl.field_ab = lm.field_a;
             uk.field_c = kf.field_e;
           }
@@ -174,8 +174,8 @@ class fg extends DefaultTextWidgetRenderer {
           lm.field_a = -1;
           kf.field_e = -1;
           if (bm.field_e &&
-            ValidationStatusIcon.field_H == sd.field_g) {
-            sd.field_g = 0;
+            ValidationStatusIcon.field_H == AccountInterfaceSupport.field_g) {
+            AccountInterfaceSupport.field_g = 0;
             bm.field_e = false;
           }
           if (param0 > 53) {
@@ -204,7 +204,7 @@ class fg extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void b(byte param0) {
+    final static void compactFaceDepthBuckets(byte param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -230,11 +230,11 @@ class fg extends DefaultTextWidgetRenderer {
         }
     }
 
-    fg(int param0) {
+    FramedTextPainter(int param0) {
         this(lm.field_f, param0);
     }
 
-    fg(BitmapFont param0, int param1) {
+    FramedTextPainter(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_H, -1, 2147483647, false);
     }
 

@@ -59,7 +59,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final static void a(int param0, BitmapFont param1, BitmapFont param2, int param3) {
         EditableTextField.field_I = param3;
         jd.field_a = param1;
-        ck.field_g = param2;
+        TickSliderPainter.field_g = param2;
         ViewportSizingController.setDrawingCenter(SoftwareRasterizer.field_l / 2, SoftwareRasterizer.field_f / 2, param0 ^ 249);
         if (param0 != 0) {
           return;
@@ -262,7 +262,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var4 = OrbDefence.field_D ? 1 : 0;
         try {
           var1 = new RgbSprite(540, 140);
-          de.bindSpriteRasterBuffer(-128, var1);
+          CanvasRenderingSupport.bindSpriteRasterBuffer(-128, var1);
           wi.c();
           SoftwareRasterizer.clearRaster();
           ji.field_b = 0;
@@ -274,7 +274,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           DefaultTextWidgetRenderer.field_k.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ta.EA(" + param0 + ')');
         }
@@ -472,7 +472,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var60 = var44.field_t;
             li.a(0, 0, ji.field_a, -86, var60);
           } else {
-            fg.b((byte) 88);
+            FramedTextPainter.compactFaceDepthBuckets((byte) 88);
           }
           var54 = new int[param1.field_w];
           var49 = var54;
@@ -484,7 +484,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             return;
           }
           var61 = HuffmanDecoder.field_e;
-          var63 = ue.field_H;
+          var63 = TickSliderWidget.field_H;
           for (var13 = 0; var13 < param1.field_w; var13++) {
             var14 = param0 * var61[var13] + param6 * var62[var13] + var63[var13] * param3 >> 8;
             if (var14 < 0) {
@@ -512,7 +512,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var54[var13] = var14Lifetime2;
             var64[var13] = var15Lifetime2;
           }
-          for (var13Lifetime1 = 0; var13Lifetime1 < fg.field_u; var13Lifetime1++) {
+          for (var13Lifetime1 = 0; var13Lifetime1 < FramedTextPainter.field_u; var13Lifetime1++) {
             var14Lifetime1 = TextLayout.field_g[var13Lifetime1];
             var15Lifetime1 = param1.field_M[var14Lifetime1];
             var16 = param1.field_e[var14Lifetime1];

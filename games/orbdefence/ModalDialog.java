@@ -54,7 +54,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 != -16) {
           field_E = (String) null;
         }
-        TextLineMetrics.a((String) null, param0 + 16, "");
+        TextLineMetrics.replaceAccountContentWithLoginForm((String) null, param0 + 16, "");
     }
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
@@ -74,11 +74,11 @@ abstract class ModalDialog extends DequeWidgetContainer {
           !(WorldParticle.field_f.field_k >= this.field_r)) {
           WorldParticle.field_f = new RgbSprite(this.field_m, this.field_r);
         }
-        de.bindSpriteRasterBuffer(param2 ^ -1048454, WorldParticle.field_f);
+        CanvasRenderingSupport.bindSpriteRasterBuffer(param2 ^ -1048454, WorldParticle.field_f);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, -9111);
         super.drawWidget(-param0 - this.field_n, param1, param2, -this.field_s - param3);
-        ValidatedTextField.g((byte) -105);
+        ValidatedTextField.popRasterState((byte) -105);
         WorldParticle.field_f.drawWithOpacity(param3 + this.field_s, param0 + this.field_n, this.field_D);
     }
 
@@ -100,7 +100,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (!param0) {
           return true;
         }
-        stackIn_7_0 = (TextFieldValidator.field_k >= 10) && (!d.field_k) && (!p.a(23236));
+        stackIn_7_0 = (TextFieldValidator.field_k >= 10) && (!d.field_k) && (!GameSocketState.isGameSocketLoggedIn(23236));
         return stackIn_7_0;
     }
 

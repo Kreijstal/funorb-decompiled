@@ -134,7 +134,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         try {
           if (null != DefenceGameView.field_q) {
             nl.field_d = 0;
-            bl.field_g = -1;
+            WidgetTheme.field_g = -1;
             AlternateUsernameLoginCredentials.field_g = -1;
             GameAppletShell.field_m = true;
           }
@@ -156,9 +156,9 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static hf a(PcmSample param0, byte param1) {
+    final static TrackedSoundEffect a(PcmSample param0, byte param1) {
         RuntimeException var2 = null;
-        hf stackIn_3_0 = null;
+        TrackedSoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -223,7 +223,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         try {
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
-            bl.field_g = param0.getX();
+            WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }
@@ -264,13 +264,13 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
             }
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
-              sd.field_c = sd.field_c | 1;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c | 1;
             }
             if (0 != (8 & var2_int)) {
-              sd.field_c = sd.field_c | 2;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c | 2;
             }
             if (0 != (4 & var2_int)) {
-              sd.field_c = sd.field_c | 4;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c | 4;
             }
             GameAppletShell.field_m = true;
           }
@@ -306,13 +306,13 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
             GameAppletShell.field_m = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
-              sd.field_c = sd.field_c & -2;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c & -2;
             }
             if ((var2_int & 8) != 0) {
-              sd.field_c = sd.field_c & -3;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c & -3;
             }
             if ((4 & var2_int) != 0) {
-              sd.field_c = sd.field_c & -5;
+              AccountInterfaceSupport.field_c = AccountInterfaceSupport.field_c & -5;
             }
           }
           if (param0.isPopupTrigger()) {
@@ -342,7 +342,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         try {
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
-            bl.field_g = param0.getX();
+            WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }
@@ -365,7 +365,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         try {
           if (DefenceGameView.field_q != null) {
             nl.field_d = 0;
-            bl.field_g = param0.getX();
+            WidgetTheme.field_g = param0.getX();
             AlternateUsernameLoginCredentials.field_g = param0.getY();
             GameAppletShell.field_m = true;
           }

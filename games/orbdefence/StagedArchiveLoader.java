@@ -14,14 +14,14 @@ final class StagedArchiveLoader {
     static int field_c;
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (qc.field_g == tl.field_h) {
+        if (ParagraphTextPainter.field_g == tl.field_h) {
           throw new IllegalStateException();
         }
         if (param0 != -20) {
           return (AccountServiceResult) null;
         }
-        if (kf.field_d == qc.field_g) {
-          qc.field_g = tl.field_h;
+        if (kf.field_d == ParagraphTextPainter.field_g) {
+          ParagraphTextPainter.field_g = tl.field_h;
           return tl.field_g;
         }
         return null;
@@ -59,7 +59,7 @@ final class StagedArchiveLoader {
           if (var2 >= 160) {
             return (char)var2;
           }
-          var3 = fe.field_a[-128 + var2];
+          var3 = GameReadinessSupport.field_a[-128 + var2];
           if (var3 == 0) {
             var3 = 63;
           }
@@ -78,7 +78,7 @@ final class StagedArchiveLoader {
         if (var2Lifetime1 >= 160) {
           return (char)var2Lifetime1;
         }
-        var3Lifetime1 = fe.field_a[-128 + var2Lifetime1];
+        var3Lifetime1 = GameReadinessSupport.field_a[-128 + var2Lifetime1];
         if (var3Lifetime1 == 0) {
           var3Lifetime1 = 63;
         }
@@ -86,7 +86,7 @@ final class StagedArchiveLoader {
         return (char)var2Lifetime2;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setNoticeTextColors(int param0, int param1, int param2, int param3) {
         if (param0 == 0) {
           lf.field_e = param3;
           MusicPatchNode.field_C = param1;
@@ -108,7 +108,7 @@ final class StagedArchiveLoader {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 47 % ((param1 + 27) / 42);
-          hf.attachKeyboardListeners(false, (java.awt.Component) ((Object) param0));
+          TrackedSoundEffect.attachKeyboardListeners(false, (java.awt.Component) ((Object) param0));
           FullscreenStatusDialog.attachMouseListeners((byte) -56, (java.awt.Component) ((Object) param0));
           if (mj.field_i == null) {
             return;
@@ -188,7 +188,7 @@ final class StagedArchiveLoader {
         if (param0 != -1) {
           return false;
         }
-        if (mb.field_b != null) {
+        if (WidgetThemeState.field_b != null) {
           stackIn_7_0 = true;
         } else {
           if (NameSuggestionsPanel.field_B) {
@@ -212,9 +212,9 @@ final class StagedArchiveLoader {
         try {
           param2 = th.replaceCharacter(param2, 119, '_', "");
           if (param0 <= 113) {
-            StagedArchiveLoader.a(-42, 28, 113, 9);
+            StagedArchiveLoader.setNoticeTextColors(-42, 28, 113, 9);
           }
-          var3 = qc.reverseString(param2, 1);
+          var3 = ParagraphTextPainter.reverseString(param2, 1);
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

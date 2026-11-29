@@ -87,9 +87,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (this.field_A != 256) {
           var5 = new RgbSprite(this.field_y.field_m, this.field_y.field_r);
-          de.bindSpriteRasterBuffer(-128, var5);
+          CanvasRenderingSupport.bindSpriteRasterBuffer(-128, var5);
           this.field_y.drawWidget(0, param1, param2, 0);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           var5.drawWithOpacity(this.field_s + param3, param0 + this.field_n, this.field_A);
           return;
         }

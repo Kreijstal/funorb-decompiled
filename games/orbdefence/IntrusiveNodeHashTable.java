@@ -102,7 +102,7 @@ final class IntrusiveNodeHashTable {
     }
 
     final static void b(byte param0) {
-        StandardContentDialog.a(-1, ModalDialogHost.field_G, CheckboxWidget.field_H, true);
+        StandardContentDialog.showLoginProgressForCredentials(-1, ModalDialogHost.field_G, CheckboxWidget.field_H, true);
         DefaultTextWidgetRenderer.field_j = true;
         if (param0 == -57) {
           return;

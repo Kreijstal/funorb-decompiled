@@ -21,7 +21,7 @@ final class CheckboxWidget extends InteractiveWidget {
     private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_j = mb.field_a.field_e;
+          this.field_j = WidgetThemeState.field_a.field_e;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -44,9 +44,9 @@ final class CheckboxWidget extends InteractiveWidget {
     }
 
     private CheckboxWidget(String param0, WidgetEventListener param1) {
-        this(param0, mb.field_a.field_l, param1);
+        this(param0, WidgetThemeState.field_a.field_l, param1);
         try {
-          this.field_j = mb.field_a.field_e;
+          this.field_j = WidgetThemeState.field_a.field_e;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

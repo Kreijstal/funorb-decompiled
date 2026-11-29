@@ -25,7 +25,7 @@ final class rl {
         field_d = null;
     }
 
-    final static void a(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(RgbSprite[] param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;

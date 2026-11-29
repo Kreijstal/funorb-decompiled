@@ -133,27 +133,27 @@ abstract class RasterBuffer {
 
     final static void drawBenefitsButtonFrame(byte param0, int param1, boolean param2, int param3) {
         int var4 = 0;
-        bl.field_n.draw(param3, param1);
+        WidgetTheme.field_n.draw(param3, param1);
         if (param0 != 8) {
           ResourceArchive var5 = (ResourceArchive) null;
           RasterBuffer.a((ResourceArchive) null, 88);
         }
         if (param2) {
-          var4 = 2 * (GzipDecompressor.field_c % bl.field_n.field_o);
-          if (bl.field_n.field_o <= var4) {
-            var4 = -var4 + bl.field_n.field_o + bl.field_n.field_o;
+          var4 = 2 * (GzipDecompressor.field_c % WidgetTheme.field_n.field_o);
+          if (WidgetTheme.field_n.field_o <= var4) {
+            var4 = -var4 + WidgetTheme.field_n.field_o + WidgetTheme.field_n.field_o;
           }
           if (10 > var4) {
             var4 = 10;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          if (-40 + bl.field_n.field_o < var4) {
-            var4 = -40 + bl.field_n.field_o;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+          if (-40 + WidgetTheme.field_n.field_o < var4) {
+            var4 = -40 + WidgetTheme.field_n.field_o;
+            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }
@@ -200,27 +200,27 @@ abstract class RasterBuffer {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void drawBenefitsButtonFrameWithIntGuard(int param0, int param1, boolean param2, int param3) {
         int var4 = 0;
-        bl.field_n.draw(param3, param1);
+        WidgetTheme.field_n.draw(param3, param1);
         if (param0 != 8) {
           ResourceArchive var5 = (ResourceArchive) null;
           RasterBuffer.a((ResourceArchive) null, 88);
         }
         if (param2) {
-          var4 = 2 * (GzipDecompressor.field_c % bl.field_n.field_o);
-          if (bl.field_n.field_o <= var4) {
-            var4 = -var4 + bl.field_n.field_o + bl.field_n.field_o;
+          var4 = 2 * (GzipDecompressor.field_c % WidgetTheme.field_n.field_o);
+          if (WidgetTheme.field_n.field_o <= var4) {
+            var4 = -var4 + WidgetTheme.field_n.field_o + WidgetTheme.field_n.field_o;
           }
           if (10 > var4) {
             var4 = 10;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          if (-40 + bl.field_n.field_o < var4) {
-            var4 = -40 + bl.field_n.field_o;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+          if (-40 + WidgetTheme.field_n.field_o < var4) {
+            var4 = -40 + WidgetTheme.field_n.field_o;
+            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, bl.field_n);
+          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }

@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class DefaultWidgetThemeSupport {
     static RgbSprite[] field_b;
     static int field_c;
     static String field_a;
 
-    final static bl a(int param0) {
+    final static WidgetTheme getDefaultWidgetTheme(int param0) {
         if (param0 == 0) {
           if (TextLineMetrics.field_h == null) {
-            TextLineMetrics.field_h = new bl();
-            TextLineMetrics.field_h.a(lm.field_f, -2699);
+            TextLineMetrics.field_h = new WidgetTheme();
+            TextLineMetrics.field_h.initializeWidgetPainters(lm.field_f, -2699);
             TextLineMetrics.field_h.field_j = StandardContentDialog.field_bb;
             TextLineMetrics.field_h.field_r = 7697781;
             TextLineMetrics.field_h.field_d = 4;
@@ -24,8 +24,8 @@ final class gd {
         }
         field_a = (String) null;
         if (TextLineMetrics.field_h == null) {
-          TextLineMetrics.field_h = new bl();
-          TextLineMetrics.field_h.a(lm.field_f, -2699);
+          TextLineMetrics.field_h = new WidgetTheme();
+          TextLineMetrics.field_h.initializeWidgetPainters(lm.field_f, -2699);
           TextLineMetrics.field_h.field_j = StandardContentDialog.field_bb;
           TextLineMetrics.field_h.field_r = 7697781;
           TextLineMetrics.field_h.field_d = 4;
@@ -46,7 +46,7 @@ final class gd {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void saveClientRandomSeed(byte param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;

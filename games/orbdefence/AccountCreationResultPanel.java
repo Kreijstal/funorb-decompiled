@@ -102,7 +102,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param1 < 115) {
             return;
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), qc.field_b, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), ParagraphTextPainter.field_b, var4);
           if (param2.success) {
             if (param2.field_d) {
               this.replaceContent(false, new RegistrationAgreementPane(this));
@@ -125,7 +125,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(qf.field_k, 9, -15858);
               }
             } else {
-              var5.addActionButton(vk.field_y, 7, -15858);
+              var5.addActionButton(ThreeSliceButtonPainter.field_y, 7, -15858);
             }
           }
           this.replaceContent(false, var5);
@@ -145,7 +145,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, qc.field_b, bh.field_f, false, false);
+        super(param0, ParagraphTextPainter.field_b, bh.field_f, false, false);
         try {
           this.field_jb = param1;
         } catch (RuntimeException runtimeException) {

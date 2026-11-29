@@ -12,7 +12,7 @@ final class wl {
         }
     }
 
-    final static CoverageBitmapFont a(String param0, byte param1, String param2, ResourceArchive param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(String param0, byte param1, String param2, ResourceArchive param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -33,7 +33,7 @@ final class wl {
           if (param1 >= -86) {
             field_b = (String) null;
           }
-          stackIn_3_0 = de.loadBitmapFontFromArchives(param3, var5_int, true, var6, param4);
+          stackIn_3_0 = CanvasRenderingSupport.loadBitmapFontFromArchives(param3, var5_int, true, var6, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class wl {
         RuntimeException decompiledCaughtException = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          var4 = (ud) (ab.field_h.beginForward((byte) -35));
+          var4 = (ud) (CircularSliderPainter.field_h.beginForward((byte) -35));
           var1 = var4;
           if (var1 == null) {
             return false;

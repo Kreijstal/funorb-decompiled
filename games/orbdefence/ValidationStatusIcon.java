@@ -49,14 +49,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null != MidiPcmStream.field_N &&
             var9 <= MidiPcmStream.field_N.field_o &&
             MidiPcmStream.field_N.field_k >= var10) {
-            de.bindSpriteRasterBuffer(-128, MidiPcmStream.field_N);
+            CanvasRenderingSupport.bindSpriteRasterBuffer(-128, MidiPcmStream.field_N);
             SoftwareRasterizer.clearRaster();
           } else {
             MidiPcmStream.field_N = new RgbSprite(var9, var10);
-            de.bindSpriteRasterBuffer(param2 ^ -1048454, MidiPcmStream.field_N);
+            CanvasRenderingSupport.bindSpriteRasterBuffer(param2 ^ -1048454, MidiPcmStream.field_N);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_s << 4, var12.field_t << 4, -this.field_G << 10, 4096);
-          ValidatedTextField.g((byte) -105);
+          ValidatedTextField.popRasterState((byte) -105);
           MidiPcmStream.field_N.drawAdditive(-var12.field_s + var5, var6 - var12.field_t, 256);
         }
     }
@@ -99,7 +99,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           RgbSprite var2 = (RgbSprite) null;
           ValidationStatusIcon.a((byte) 68, 27, (RgbSprite) null, 15, -89, 88);
         }
-        return mb.field_c;
+        return WidgetThemeState.field_c;
     }
 
     final String getTooltipText(int param0) {

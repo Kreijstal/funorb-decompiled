@@ -41,7 +41,7 @@ final class fa {
         RuntimeException decompiledCaughtException = null;
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
-          qc.field_g = kf.field_d;
+          ParagraphTextPainter.field_g = kf.field_d;
           if (param0 > -103) {
             field_a = true;
           }

@@ -19,7 +19,7 @@ final class vg extends IntrusiveNode {
     static BufferedRandomAccessFile field_q;
     long field_h;
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, int param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }

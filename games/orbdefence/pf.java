@@ -296,14 +296,14 @@ final class pf {
           sl.field_ab = -1;
           ce.field_c = null;
           uk.field_c = -1;
-          sd.field_g = 0;
+          AccountInterfaceSupport.field_g = 0;
           return;
         }
         field_c = (String) null;
         sl.field_ab = -1;
         ce.field_c = null;
         uk.field_c = -1;
-        sd.field_g = 0;
+        AccountInterfaceSupport.field_g = 0;
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4) {

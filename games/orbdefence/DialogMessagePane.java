@@ -74,7 +74,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param0, param2);
-          var4.field_j = (WidgetRenderer) ((Object) new vk());
+          var4.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());
           var5 = -2 + this.field_r;
           this.setBounds(0, 0, this.field_r - param1, (byte) -90, this.field_m);
           var4.setBounds(7, var5, 30, (byte) -90, -14 + this.field_m);

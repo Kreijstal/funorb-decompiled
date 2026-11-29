@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class WidgetThemeState {
     static hg field_b;
     static boolean field_c;
-    static bl field_a;
+    static WidgetTheme field_a;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
@@ -12,7 +12,7 @@ final class mb {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, boolean param4) {
+    final static void blendHalfRgbSpan(int param0, int param1, int[] param2, int param3, boolean param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;

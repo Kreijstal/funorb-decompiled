@@ -21,9 +21,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final LoginCredentialKind getCredentialKind(int param0) {
         if (param0 != 10277) {
           this.field_a = (String) null;
-          return ci.field_b;
+          return CrossCheckboxPainter.field_b;
         }
-        return ci.field_b;
+        return CrossCheckboxPainter.field_b;
     }
 
     EmailLoginCredentials(String param0, String param1) {

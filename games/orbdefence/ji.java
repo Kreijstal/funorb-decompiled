@@ -10,12 +10,12 @@ final class ji {
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
         int var3 = 127 % ((43 - param0) / 60);
-        if (ck.field_e <= var1) {
-          ck.field_e = var1;
+        if (TickSliderPainter.field_e <= var1) {
+          TickSliderPainter.field_e = var1;
           return var1 + Bzip2State.field_F;
         }
-        Bzip2State.field_F = Bzip2State.field_F + (ck.field_e - var1);
-        ck.field_e = var1;
+        Bzip2State.field_F = Bzip2State.field_F + (TickSliderPainter.field_e - var1);
+        TickSliderPainter.field_e = var1;
         return var1 + Bzip2State.field_F;
     }
 

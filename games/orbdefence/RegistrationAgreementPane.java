@@ -88,7 +88,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_B = param0;
           this.field_G = new InteractiveWidget(ModalDialogHost.field_C, (WidgetEventListener) null);
-          this.field_G.field_j = (WidgetRenderer) ((Object) new vk());
+          this.field_G.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());
           var7 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{this.getAgreementLinkOpeningTag(67), this.getAgreementLinkClosingTag(-804)}, DefencePlayerState.field_a);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(lm.field_f, 0, 0, 0, 0, 16777215, -1, 3, 0, lm.field_f.field_H, -1, 2147483647, true);
@@ -112,7 +112,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static java.awt.Container l(int param0) {
+    final static java.awt.Container getFrameOrAppletContainer(int param0) {
         if (LabeledWidgetContainer.field_J != null) {
           return (java.awt.Container) ((Object) LabeledWidgetContainer.field_J);
         }

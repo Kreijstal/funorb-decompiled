@@ -12,7 +12,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_D = new InteractiveWidget(ResourceArchive.field_h, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(bi.field_b, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(BoundedRandomAccessFile.field_k, (WidgetEventListener) null);
-        vk var1 = new vk();
+        ThreeSliceButtonPainter var1 = new ThreeSliceButtonPainter();
         this.field_D.field_j = (WidgetRenderer) ((Object) var1);
         this.field_B.field_j = (WidgetRenderer) ((Object) var1);
         this.field_E.field_j = (WidgetRenderer) ((Object) var1);

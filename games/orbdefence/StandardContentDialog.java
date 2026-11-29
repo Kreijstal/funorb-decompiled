@@ -32,7 +32,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static void a(int param0, String param1, String param2, boolean param3) {
+    final static void showLoginProgressForCredentials(int param0, String param1, String param2, boolean param3) {
         try {
           vh.field_k = param1;
           wd.field_p = param2;
@@ -303,10 +303,10 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             if (var2 == 1) {
               var3 = var10.readInt(0);
-              var4_ref_ef = (ef) (sd.field_a.beginForward((byte) -113));
+              var4_ref_ef = (ef) (AccountInterfaceSupport.field_a.beginForward((byte) -113));
               while (var4_ref_ef != null) {
                 if (var4_ref_ef.field_f != var3) {
-                  var4_ref_ef = (ef) (sd.field_a.nextForward(853));
+                  var4_ref_ef = (ef) (AccountInterfaceSupport.field_a.nextForward(853));
                   continue;
                 }
                 break;

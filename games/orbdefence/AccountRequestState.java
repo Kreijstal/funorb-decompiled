@@ -77,19 +77,19 @@ final class AccountRequestState {
             if (NetworkArchiveRequest.field_t.position >= param1) {
               return true;
             }
-            if (null == p.field_d) {
+            if (null == GameSocketState.field_d) {
               return false;
             }
             try {
               if (!param0) {
                 field_a = (String) null;
               }
-              var2_int = p.field_d.availableBytes((byte) 101);
+              var2_int = GameSocketState.field_d.availableBytes((byte) 101);
               if (0 < var2_int) {
                 if (var2_int > -NetworkArchiveRequest.field_t.position + param1) {
                   var2_int = param1 - NetworkArchiveRequest.field_t.position;
                 }
-                p.field_d.readFully(NetworkArchiveRequest.field_t.position, var2_int, -24, NetworkArchiveRequest.field_t.payload);
+                GameSocketState.field_d.readFully(NetworkArchiveRequest.field_t.position, var2_int, -24, NetworkArchiveRequest.field_t.payload);
                 CheckboxWidget.field_L = ji.correctedCurrentTimeMillis(-19);
                 NetworkArchiveRequest.field_t.position = NetworkArchiveRequest.field_t.position + var2_int;
                 if (NetworkArchiveRequest.field_t.position < param1) {
@@ -99,7 +99,7 @@ final class AccountRequestState {
                 return true;
               }
               if (var2_int < 0 ||
-                !(TextLineMetrics.b(-1) <= 30000L)) {
+                !(TextLineMetrics.getGameConnectionElapsedMillis(-1) <= 30000L)) {
                 th.a(102);
               }
             } catch (java.io.IOException decompiledCaughtParameter0) {
@@ -330,7 +330,7 @@ final class AccountRequestState {
           }
           var2Lifetime3 = ViewportSizingController.loadGameTextBytes(1, "barrierneedsedge");
           if (null != var2Lifetime3) {
-            ue.field_J = ProxyAuthenticationRequiredException.a(var2Lifetime3, -12465);
+            TickSliderWidget.field_J = ProxyAuthenticationRequiredException.a(var2Lifetime3, -12465);
           }
           var2Lifetime4 = ViewportSizingController.loadGameTextBytes(1, "gamename");
           if (param1 < 23) {
@@ -349,7 +349,7 @@ final class AccountRequestState {
           }
           var2Lifetime7 = ViewportSizingController.loadGameTextBytes(1, "spacenextwave");
           if (var2Lifetime7 != null) {
-            p.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime7, -12465);
+            GameSocketState.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime7, -12465);
           }
           var2Lifetime8 = ViewportSizingController.loadGameTextBytes(1, "costtext");
           if (null != var2Lifetime8) {
@@ -365,7 +365,7 @@ final class AccountRequestState {
           }
           var2Lifetime11 = ViewportSizingController.loadGameTextBytes(1, "damtxt");
           if (null != var2Lifetime11) {
-            sd.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime11, -12465);
+            AccountInterfaceSupport.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime11, -12465);
           }
           var2Lifetime12 = ViewportSizingController.loadGameTextBytes(1, "rangetxt");
           if (var2Lifetime12 != null) {
@@ -525,7 +525,7 @@ final class AccountRequestState {
           }
           var2Lifetime51 = ViewportSizingController.loadGameTextBytes(1, "overtenthousand");
           if (var2Lifetime51 != null) {
-            ci.field_m = ProxyAuthenticationRequiredException.a(var2Lifetime51, -12465);
+            CrossCheckboxPainter.field_m = ProxyAuthenticationRequiredException.a(var2Lifetime51, -12465);
           }
           var2Lifetime52 = ViewportSizingController.loadGameTextBytes(1, "thousand");
           if (var2Lifetime52 != null) {
@@ -625,7 +625,7 @@ final class AccountRequestState {
           }
           var2Lifetime76 = ViewportSizingController.loadGameTextBytes(1, "blamboname");
           if (null != var2Lifetime76) {
-            gd.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime76, -12465);
+            DefaultWidgetThemeSupport.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime76, -12465);
           }
           var2Lifetime77 = ViewportSizingController.loadGameTextBytes(1, "bomboname");
           if (null != var2Lifetime77) {
@@ -725,7 +725,7 @@ final class AccountRequestState {
           }
           var2Lifetime101 = ViewportSizingController.loadGameTextBytes(1, "thousandseperator");
           if (var2Lifetime101 != null) {
-            ck.field_k = ProxyAuthenticationRequiredException.a(var2Lifetime101, -12465);
+            TickSliderPainter.field_k = ProxyAuthenticationRequiredException.a(var2Lifetime101, -12465);
           }
           var2Lifetime102 = ViewportSizingController.loadGameTextBytes(1, "cs5");
           if (var2Lifetime102 != null) {
@@ -733,7 +733,7 @@ final class AccountRequestState {
           }
           var2Lifetime103 = ViewportSizingController.loadGameTextBytes(1, "cs4");
           if (var2Lifetime103 != null) {
-            p.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime103, -12465);
+            GameSocketState.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime103, -12465);
           }
           var2Lifetime104 = ViewportSizingController.loadGameTextBytes(1, "bs5");
           if (var2Lifetime104 != null) {
@@ -765,7 +765,7 @@ final class AccountRequestState {
           }
           var2Lifetime111 = ViewportSizingController.loadGameTextBytes(1, "es4");
           if (var2Lifetime111 != null) {
-            de.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime111, -12465);
+            CanvasRenderingSupport.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime111, -12465);
           }
           var2Lifetime112 = ViewportSizingController.loadGameTextBytes(1, "fb5");
           if (null != var2Lifetime112) {

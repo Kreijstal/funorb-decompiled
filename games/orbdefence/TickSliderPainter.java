@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ck implements WidgetRenderer {
+final class TickSliderPainter implements WidgetRenderer {
     private int field_a;
     private int field_i;
     static String[] field_h;
@@ -30,15 +30,15 @@ final class ck implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        ue var12 = null;
+        TickSliderWidget var12 = null;
         var11 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (!(param2 instanceof ue)) {
+          if (!(param2 instanceof TickSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param2);
           }
-          var12 = (ue) (stackIn_4_0);
+          var12 = (TickSliderWidget) (stackIn_4_0);
           if (var12 != null) {
           }
           SoftwareRasterizer.fillRectangle(param2.field_s + param1, param2.field_n + param0, param2.field_m, param2.field_r, this.field_o);
@@ -49,8 +49,8 @@ final class ck implements WidgetRenderer {
           }
           var9 = param2.field_n + (param0 + var12.field_L);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_d);
-          for (var10 = -1 + var12.a((byte) -90); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var7 * var12.a(-1, var10) / var12.j(1), var9, this.field_b, this.field_a);
+          for (var10 = -1 + var12.getTickCount((byte) -90); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var7 * var12.getTickPosition(-1, var10) / var12.getSliderRange(1), var9, this.field_b, this.field_a);
           }
           if (null == this.field_m) {
             return;
@@ -87,7 +87,7 @@ final class ck implements WidgetRenderer {
         field_c = null;
     }
 
-    ck(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    TickSliderPainter(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_i = param2;
           this.field_o = param4;

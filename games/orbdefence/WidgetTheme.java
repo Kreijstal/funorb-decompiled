@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class WidgetTheme {
     static RgbSprite field_n;
     WidgetRenderer field_e;
     int field_k;
@@ -21,7 +21,7 @@ final class bl {
     WidgetRenderer field_l;
     WidgetRenderer field_q;
 
-    final void a(BitmapFont param0, int param1) {
+    final void initializeWidgetPainters(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var18 = null;
         StatefulWidgetPainter var4 = null;
         RgbSprite[] var5 = null;
@@ -30,8 +30,8 @@ final class bl {
         int var7_int = 0;
         StatefulWidgetPainter var6 = null;
         StatefulWidgetPainter var7 = null;
-        ab discarded$0 = null;
-        ck discarded$1 = null;
+        CircularSliderPainter discarded$0 = null;
+        TickSliderPainter discarded$1 = null;
         StatefulWidgetPainter var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -61,9 +61,9 @@ final class bl {
           this.field_d = 3;
           var4.field_d = 11711154;
           this.field_j = param0;
-          var4.createStateStyle(0, true).setTextColor((byte) 123, 15658734).setFrameSprites(vf.a(7829367, 10066329, 8947848, (byte) -106), 0);
-          var4.createStateStyle(1, true).setFrameSprites(vf.a(13421772, 10066329, 11184810, (byte) -118), 0);
-          var4.createStateStyle(3, true).setFrameSprites(vf.a(10066329, 7829367, 8947848, (byte) -90), 0).setContentHorizontalOffset(1, 0).setContentVerticalOffset(1, 2);
+          var4.createStateStyle(0, true).setTextColor((byte) 123, 15658734).setFrameSprites(vf.buildSolidWidgetFrame(7829367, 10066329, 8947848, (byte) -106), 0);
+          var4.createStateStyle(1, true).setFrameSprites(vf.buildSolidWidgetFrame(13421772, 10066329, 11184810, (byte) -118), 0);
+          var4.createStateStyle(3, true).setFrameSprites(vf.buildSolidWidgetFrame(10066329, 7829367, 8947848, (byte) -90), 0).setContentHorizontalOffset(1, 0).setContentVerticalOffset(1, 2);
           var5 = new RgbSprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -78,18 +78,18 @@ final class bl {
           var6.field_h = 0;
           var7 = new StatefulWidgetPainter(var4, true);
           var7.field_h = 0;
-          var7.setAllStateFrameSprites(124, bg.a(-84, 8947848));
-          var7.createStateStyle(1, true).setFrameSprites(bg.a(-126, 11184810), 0).setTextColor((byte) 113, 2236962);
-          this.field_e = (WidgetRenderer) ((Object) new ci(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          var7.setAllStateFrameSprites(124, bg.buildCenterOnlyFrame(-84, 8947848));
+          var7.createStateStyle(1, true).setFrameSprites(bg.buildCenterOnlyFrame(-126, 11184810), 0).setTextColor((byte) 113, 2236962);
+          this.field_e = (WidgetRenderer) ((Object) new CrossCheckboxPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           if (param1 != -2699) {
             String var16 = (String) null;
-            this.a(-85, (byte) 81, -88, (String) null);
+            this.drawWrappedTooltip(-85, (byte) 81, -88, (String) null);
           }
-          discarded$0 = new ab(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new ck(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$0 = new CircularSliderPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new TickSliderPainter(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetPainter();
           var18.copyStyleTo((byte) 81, var8);
-          var8.createStateStyle(0, true).setFrameSprites(vf.a(10066329, 7829367, 15658734, (byte) -94), 0).setTextColor((byte) 116, 1118481).setTextShadowColor(-1, param1 + 2701);
+          var8.createStateStyle(0, true).setFrameSprites(vf.buildSolidWidgetFrame(10066329, 7829367, 15658734, (byte) -94), 0).setTextColor((byte) 116, 1118481).setTextShadowColor(-1, param1 + 2701);
           var8.createStateStyle(4, true).setPaintBeforeApplying(true, (byte) -57).setFrameSprites(var5, 0);
           this.field_q = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
@@ -121,15 +121,15 @@ final class bl {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param0, param5, param4, param2, param3);
         if (param1) {
           String var8 = (String) null;
-          this.a(97, -24, 37, (String) null);
+          this.drawTooltip(97, -24, 37, (String) null);
         }
     }
 
-    private final void a(boolean param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(boolean param0, String param1, int param2, int param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -144,7 +144,7 @@ final class bl {
           var6 = this.field_j.field_B + this.field_j.field_E;
           var7 = param3;
           if (param0) {
-            bl.clearStaticReferences(21);
+            WidgetTheme.clearStaticReferences(21);
           }
           if (var5_int + (var7 + 6) > SoftwareRasterizer.field_f) {
             var7 = -var5_int + SoftwareRasterizer.field_f - 6;
@@ -171,7 +171,7 @@ final class bl {
         }
     }
 
-    final void a(int param0, int param1, int param2, String param3) {
+    final void drawTooltip(int param0, int param1, int param2, String param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -179,12 +179,12 @@ final class bl {
         RuntimeException var5 = null;
         try {
           if (!this.field_b) {
-            this.a(false, param3, param0, param1);
+            this.drawSingleLineTooltip(false, param3, param0, param1);
           } else {
-            this.a(param1, (byte) 84, param0, param3);
+            this.drawWrappedTooltip(param1, (byte) 84, param0, param3);
           }
           if (param2 != 0) {
-            bl.clearStaticReferences(-79);
+            WidgetTheme.clearStaticReferences(-79);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -208,7 +208,7 @@ final class bl {
         field_n = null;
     }
 
-    private final void a(int param0, byte param1, int param2, String param3) {
+    private final void drawWrappedTooltip(int param0, byte param1, int param2, String param3) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;
@@ -239,7 +239,7 @@ final class bl {
           var8 = SoftwareRasterizer.field_f >> 2;
           var9 = this.field_j.stringWidth(param3);
           if (param1 <= 63) {
-            this.a(-73, 11, -20, 9, -90, 41, -128);
+            this.fillWidgetRectangleAlpha(-73, 11, -20, 9, -90, 41, -128);
           }
           var10 = this.field_j.field_H + this.field_j.field_B;
           var11 = 1;
@@ -251,14 +251,14 @@ final class bl {
               var13 = var9 / var8;
               var12 = var8 + (var13 + var9 % var8 - 1) / var13 * 2;
             }
-            if (null == ck.field_h) {
-              ck.field_h = new String[16];
+            if (null == TickSliderPainter.field_h) {
+              TickSliderPainter.field_h = new String[16];
             }
-            var11Lifetime1 = this.field_j.wrapText(param3, new int[]{var12}, ck.field_h);
+            var11Lifetime1 = this.field_j.wrapText(param3, new int[]{var12}, TickSliderPainter.field_h);
             var10 = var10 + var7 * (var11Lifetime1 - 1);
             var9 = 0;
             for (var13Lifetime2 = 0; var13Lifetime2 < var11Lifetime1; var13Lifetime2++) {
-              var14 = this.field_j.stringWidth(ck.field_h[var13Lifetime2]);
+              var14 = this.field_j.stringWidth(TickSliderPainter.field_h[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }
@@ -290,7 +290,7 @@ final class bl {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeMenuOptionLabels(int param0) {
         if (null != MusicPatchPcmStream.field_n) {
           return;
         }
@@ -312,7 +312,7 @@ final class bl {
         MusicPatchPcmStream.field_n[24] = WeightedLruCache.field_g[5];
         MusicPatchPcmStream.field_n[9] = eg.field_w[1];
         if (param0 < 14) {
-          bl.clearStaticReferences(-55);
+          WidgetTheme.clearStaticReferences(-55);
         }
         MusicPatchPcmStream.field_n[20] = WeightedLruCache.field_g[1];
         MusicPatchPcmStream.field_n[23] = WeightedLruCache.field_g[4];
@@ -327,14 +327,14 @@ final class bl {
         MusicPatchPcmStream.field_n[25] = TextHotspotBounds.field_m;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param6 < 90) {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(param5, param3, param1, param2, param0, param4);
     }
 
-    public bl() {
+    public WidgetTheme() {
         this.field_b = true;
     }
 

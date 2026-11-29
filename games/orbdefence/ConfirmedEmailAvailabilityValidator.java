@@ -9,7 +9,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private MatchingFieldValidator field_o;
     static String field_p;
 
-    final static BinaryBitmapFont a(String param0, String param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontByName(String param0, String param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -63,14 +63,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void j(int param0) {
+    public static void clearNameValidationReferences(int param0) {
         field_q = null;
         if (param0 == -1) {
           field_p = null;
           field_n = null;
           return;
         }
-        ConfirmedEmailAvailabilityValidator.a((byte) 50, -105);
+        ConfirmedEmailAvailabilityValidator.isMenuPageSelected((byte) 50, -105);
         field_p = null;
         field_n = null;
     }
@@ -125,12 +125,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isMenuPageSelected(byte param0, int param1) {
         if (param0 > 71) {
           return param1 >= 0 ? true : false;
         }
         ResourceArchive var3 = (ResourceArchive) null;
-        ConfirmedEmailAvailabilityValidator.a((String) null, (String) null, -123, (ResourceArchive) null, (ResourceArchive) null);
+        ConfirmedEmailAvailabilityValidator.loadBinaryBitmapFontByName((String) null, (String) null, -123, (ResourceArchive) null, (ResourceArchive) null);
         return param1 >= 0 ? true : false;
     }
 

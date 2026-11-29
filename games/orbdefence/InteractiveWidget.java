@@ -277,14 +277,14 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, mb.field_a.field_l, param1);
+        this(param0, WidgetThemeState.field_a.field_l, param1);
     }
 
     protected InteractiveWidget() {
         this.field_B = true;
         this.field_z = false;
         this.field_F = true;
-        this.field_j = mb.field_a.field_c;
+        this.field_j = WidgetThemeState.field_a.field_c;
     }
 
     static {

@@ -108,7 +108,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        qc var4 = null;
+        ParagraphTextPainter var4 = null;
         int var6 = 0;
         var6 = OrbDefence.field_D ? 1 : 0;
         try {
@@ -120,7 +120,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_D[var4_int] = NanoFrameTimer.a((CharSequence) ((Object) param0[var4_int]), (byte) -119).replace(' ', ' ');
             }
-            var4 = new qc(lm.field_f, 0, 1);
+            var4 = new ParagraphTextPainter(lm.field_f, 0, 1);
             this.field_C = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));

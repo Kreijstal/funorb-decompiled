@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sd {
+final class AccountInterfaceSupport {
     static IntrusiveDeque field_a;
     static RgbSprite[] field_f;
     static int field_h;
@@ -20,7 +20,7 @@ final class sd {
           var4 += 2;
         }
         if (param3 != 30775) {
-          sd.a(false, false, false, -6);
+          AccountInterfaceSupport.a(false, false, false, -6);
         }
         if (param0) {
           var4++;
@@ -39,8 +39,8 @@ final class sd {
         field_d = null;
     }
 
-    final static void a(int param0) {
-        mb.field_a = gd.a(0);
+    final static void initializeAccountInterface(int param0) {
+        WidgetThemeState.field_a = DefaultWidgetThemeSupport.getDefaultWidgetTheme(0);
         bm.field_d = new ModalDialogHost();
         int var1 = 113 / ((param0 - 25) / 55);
         ArchiveRequest.a(-118, true, true);
@@ -84,10 +84,10 @@ final class sd {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void completeAccountNameCheck(boolean param0, int param1) {
         RichTextLayout.field_u.a(param0, (byte) -89);
         if (param1 <= 15) {
-          sd.resetStaticState((byte) 74);
+          AccountInterfaceSupport.resetStaticState((byte) 74);
         }
     }
 

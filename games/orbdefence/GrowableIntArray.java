@@ -15,7 +15,7 @@ final class GrowableIntArray {
         }
         if (null != lf.field_a) {
           if (!lf.field_a.ensureIndexLoaded(-1)) {
-            return de.field_b;
+            return CanvasRenderingSupport.field_b;
           }
           return mi.field_e;
         }
@@ -202,7 +202,7 @@ final class GrowableIntArray {
             if (var7 != 0) {
               if (128 <= var7 &&
                 var7 < 160) {
-                var8 = fe.field_a[var7 - 128];
+                var8 = GameReadinessSupport.field_a[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }
@@ -243,7 +243,7 @@ final class GrowableIntArray {
             return false;
           }
           for (var3_int = param1; var3_int < param2.length(); var3_int++) {
-            if (!vg.a(param2.charAt(var3_int), -22118)) {
+            if (!vg.isAllowedDisplayNameCharacter(param2.charAt(var3_int), -22118)) {
               return false;
             }
           }

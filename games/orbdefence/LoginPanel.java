@@ -244,7 +244,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        vk var6 = null;
+        ThreeSliceButtonPainter var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -287,9 +287,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_K = new InteractiveWidget(ResourceArchive.field_h, (WidgetEventListener) (this));
             }
           }
-          this.field_N.field_j = (WidgetRenderer) ((Object) new fg(10000536));
+          this.field_N.field_j = (WidgetRenderer) ((Object) new FramedTextPainter(10000536));
           this.field_C.field_j = (WidgetRenderer) ((Object) new eg(10000536));
-          var6 = new vk();
+          var6 = new ThreeSliceButtonPainter();
           this.field_I.field_j = (WidgetRenderer) ((Object) var6);
           if (this.field_A != null) {
             this.field_A.field_j = (WidgetRenderer) ((Object) var6);
@@ -304,9 +304,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (!this.field_M) {
             if (this.field_D) {
               this.field_A.field_i = og.field_j;
-              this.field_A.field_j = (WidgetRenderer) ((Object) new qc());
+              this.field_A.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
             } else {
-              this.field_A.field_j = (WidgetRenderer) ((Object) new qc());
+              this.field_A.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
             }
           } else {
             this.field_A.field_i = ql.field_d;
@@ -395,7 +395,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (DualLinkDeque.b(14388) ||
           !(this.field_N.field_l.length() <= 0) &&
           !(this.field_C.field_l.length() <= 0)) {
-          vf.a((byte) 108, this.field_C.field_l, this.field_N.field_l);
+          vf.submitLoginFormCredentials((byte) 108, this.field_C.field_l, this.field_N.field_l);
         }
         if (param0 < 27) {
           var3 = (UiWidget) null;

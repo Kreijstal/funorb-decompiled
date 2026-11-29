@@ -15,7 +15,7 @@ final class vf {
         field_a = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, byte param3) {
+    final static RgbSprite[] buildSolidWidgetFrame(int param0, int param1, int param2, byte param3) {
         if (param3 >= -44) {
           vf.clearStaticReferences(45);
         }
@@ -54,7 +54,7 @@ final class vf {
             var3 = (Exception) (Object) decompiledCaughtException;
           }
           if (param1 != 50) {
-            vf.a(9, -82, 8, (byte) 43);
+            vf.buildSolidWidgetFrame(9, -82, 8, (byte) 43);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -77,12 +77,12 @@ final class vf {
         }
     }
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void submitLoginFormCredentials(byte param0, String param1, String param2) {
         try {
           if (param0 <= 84) {
-            vf.a(-58, 69, -47, (byte) 17);
+            vf.buildSolidWidgetFrame(-58, 69, -47, (byte) 17);
           }
-          StandardContentDialog.a(-1, param2, param1, false);
+          StandardContentDialog.showLoginProgressForCredentials(-1, param2, param1, false);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vf.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -654,14 +654,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           var2_long = ji.correctedCurrentTimeMillis(124);
-          var4 = ArchiveProvider.field_b[ab.field_f];
-          ArchiveProvider.field_b[ab.field_f] = var2_long;
+          var4 = ArchiveProvider.field_b[CircularSliderPainter.field_f];
+          ArchiveProvider.field_b[CircularSliderPainter.field_f] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
             ud.field_f = (32000 + (var6_int >> 1)) / var6_int;
           }
-          ab.field_f = 31 & 1 + ab.field_f;
+          CircularSliderPainter.field_f = 31 & 1 + CircularSliderPainter.field_f;
           fieldTemp$1 = DualLinkDequeIterator.field_j;
           DualLinkDequeIterator.field_j = DualLinkDequeIterator.field_j + 1;
           if (50 < fieldTemp$1) {

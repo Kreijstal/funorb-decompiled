@@ -176,9 +176,9 @@ final class QuickChatPhrase extends DualLinkNode {
         var4 = stackIn_9_0;
         StagedArchiveLoader.field_f = var8.readString(2);
         if (var4 != 0) {
-          vk.field_v = var8.readString(2);
+          ThreeSliceButtonPainter.field_v = var8.readString(2);
         } else {
-          vk.field_v = StagedArchiveLoader.field_f;
+          ThreeSliceButtonPainter.field_v = StagedArchiveLoader.field_f;
         }
         if (param1 > -52) {
           return (og) null;
@@ -193,7 +193,7 @@ final class QuickChatPhrase extends DualLinkNode {
           try {
             var9 = FrameTimer.field_d.b(-11244, var5);
             vj.field_a = var9.getPhrasePreviewText(-50);
-            if (vk.field_v.equals(WeightedLruCache.field_h)) {
+            if (ThreeSliceButtonPainter.field_v.equals(WeightedLruCache.field_h)) {
               stackIn_24_0 = null;
             } else {
               stackIn_24_0 = var9.field_o;

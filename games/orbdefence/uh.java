@@ -41,7 +41,7 @@ final class uh {
     }
 
     final static String b(int param0) {
-        if (PacketBuffer.field_m == qc.field_g) {
+        if (PacketBuffer.field_m == ParagraphTextPainter.field_g) {
           return CheckboxWidget.field_H;
         }
         if (param0 != 4) {

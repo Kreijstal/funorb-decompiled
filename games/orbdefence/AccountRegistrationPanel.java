@@ -103,13 +103,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.setFieldValidator(new MatchingFieldValidator(this.field_J, this.field_D), 53);
         this.field_E.setFieldValidator(new AgeValidator(this.field_E), 33);
         this.field_K.field_F = false;
-        this.field_K.field_j = (WidgetRenderer) ((Object) new vk());
-        this.field_F.field_j = (WidgetRenderer) ((Object) new qc());
-        this.field_B.field_j = (WidgetRenderer) ((Object) new fg(10000536));
-        fg dupTemp$0 = new fg(10000536);
+        this.field_K.field_j = (WidgetRenderer) ((Object) new ThreeSliceButtonPainter());
+        this.field_F.field_j = (WidgetRenderer) ((Object) new ParagraphTextPainter());
+        this.field_B.field_j = (WidgetRenderer) ((Object) new FramedTextPainter(10000536));
+        FramedTextPainter dupTemp$0 = new FramedTextPainter(10000536);
         this.field_G.field_j = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_O.field_j = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_E.field_j = (WidgetRenderer) ((Object) new fg(10000536));
+        this.field_E.field_j = (WidgetRenderer) ((Object) new FramedTextPainter(10000536));
         this.field_P.field_j = (WidgetRenderer) ((Object) new FocusedCheckboxPainter());
         eg dupTemp$1 = new eg(10000536);
         this.field_J.field_j = (WidgetRenderer) ((Object) dupTemp$1);
@@ -307,10 +307,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (NumberFormatException numberFormatException) {
         }
         if (!param0) {
-          return ie.a(var2, -10031, this.field_B.field_l, this.field_O.field_l, this, this.field_P.field_D, this.field_D.field_l);
+          return AccountCreationSupport.beginAccountCreation(var2, -10031, this.field_B.field_l, this.field_O.field_l, this, this.field_P.field_D, this.field_D.field_l);
         }
         boolean discarded$0 = this.submitRegistration(false);
-        return ie.a(var2, -10031, this.field_B.field_l, this.field_O.field_l, this, this.field_P.field_D, this.field_D.field_l);
+        return AccountCreationSupport.beginAccountCreation(var2, -10031, this.field_B.field_l, this.field_O.field_l, this, this.field_P.field_D, this.field_D.field_l);
     }
 
     private final int addLabeledFieldWithDefaultValidationMessage(int param0, int param1, String param2, String param3, UiWidget param4, boolean param5) {
@@ -451,7 +451,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == MenuSelectionInput.field_a) {
             return false;
           }
-          if (fm.field_a != var4) {
+          if (MembershipBenefitsScreen.field_a != var4) {
             return true;
           }
           return false;
@@ -548,17 +548,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void d(boolean param0) {
+    final static void returnToLoginForm(boolean param0) {
         String var2 = null;
         String var2Lifetime1;
         if (!param0) {
           var2 = (String) null;
-          TextLineMetrics.a((String) null, 0, ModalDialogHost.field_G);
+          TextLineMetrics.replaceAccountContentWithLoginForm((String) null, 0, ModalDialogHost.field_G);
           return;
         }
         field_C = 44;
         var2Lifetime1 = (String) null;
-        TextLineMetrics.a((String) null, 0, ModalDialogHost.field_G);
+        TextLineMetrics.replaceAccountContentWithLoginForm((String) null, 0, ModalDialogHost.field_G);
     }
 
     static {

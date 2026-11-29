@@ -115,20 +115,20 @@ final class wd {
               bh.field_b = true;
             }
           }
-          if (null != fm.field_b) {
-            var3 = 357 - fm.field_b.field_t / 2;
+          if (null != MembershipBenefitsScreen.field_b) {
+            var3 = 357 - MembershipBenefitsScreen.field_b.field_t / 2;
             var4 = 0;
             if (gi.field_e != 0 &&
               bg.field_c > var3 &&
-              bg.field_c < fm.field_b.field_k + var3) {
-              if (269 - fm.field_b.field_o < AccountCreationResultPanel.field_fb &&
+              bg.field_c < MembershipBenefitsScreen.field_b.field_k + var3) {
+              if (269 - MembershipBenefitsScreen.field_b.field_o < AccountCreationResultPanel.field_fb &&
                 AccountCreationResultPanel.field_fb < 269) {
                 LabeledWidgetContainer.field_A = og.field_o;
                 bh.field_b = false;
                 var4 = 1;
               }
               if (AccountCreationResultPanel.field_fb > 586 &&
-                fm.field_b.field_o + 586 > AccountCreationResultPanel.field_fb) {
+                MembershipBenefitsScreen.field_b.field_o + 586 > AccountCreationResultPanel.field_fb) {
                 LabeledWidgetContainer.field_A = og.field_o;
                 bh.field_b = true;
                 var4 = 1;
@@ -137,13 +137,13 @@ final class wd {
             if (var4 == 0 &&
               LabeledWidgetContainer.field_A > og.field_b &&
               DiskCacheWorker.field_d > var3 &&
-              fm.field_b.field_k + var3 > DiskCacheWorker.field_d) {
-              if (ua.field_a > 269 - fm.field_b.field_o &&
+              MembershipBenefitsScreen.field_b.field_k + var3 > DiskCacheWorker.field_d) {
+              if (ua.field_a > 269 - MembershipBenefitsScreen.field_b.field_o &&
                 ua.field_a < 269) {
                 LabeledWidgetContainer.field_A = og.field_b;
               }
               if (ua.field_a > 586 &&
-                fm.field_b.field_o + 586 > ua.field_a) {
+                MembershipBenefitsScreen.field_b.field_o + 586 > ua.field_a) {
                 LabeledWidgetContainer.field_A = og.field_b;
               }
             }
