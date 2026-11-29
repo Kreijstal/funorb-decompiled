@@ -23,7 +23,7 @@ final class TextLineMetrics {
         return stackIn_7_0;
     }
 
-    final static void b(int param0) {
+    final static void playCoconutHitSound(int param0) {
         if (ClientNoticeAndMenuTransitions.field_a != null &&
           !ClientNoticeAndMenuTransitions.field_a.isSamplePositionOutOfRange()) {
           return;

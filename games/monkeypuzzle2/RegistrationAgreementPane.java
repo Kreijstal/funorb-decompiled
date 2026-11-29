@@ -224,7 +224,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, ModelMesh param5, int param6, int param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, int param4, ModelMesh param5, int param6, int param7) {
         int stackIn_14_0 = 0;
         int[] stackIn_16_0 = null;
         int stackIn_17_1 = 0;
@@ -408,7 +408,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var39 = (-16711934 & var30 * var35) >>> 8 | (16711726 & var30 * var36) >>> 8;
               var38 = var38 + var32 * 65793;
               var39 = var39 + 65793 * var33;
-              GrowableIntArray.a(var27, 255 & var38 >> 8, var25, 255 & var37 >> 8, (byte) 92, var23, var26, var39 & 255, var24, var22, 255 & var37, var39 >> 8 & 255, var38 >> 16, 255 & var38, var39 >> 16, var37 >> 16);
+              GrowableIntArray.drawHalfBlendedGouraudTriangle(var27, 255 & var38 >> 8, var25, 255 & var37 >> 8, (byte) 92, var23, var26, var39 & 255, var24, var22, 255 & var37, var39 >> 8 & 255, var38 >> 16, 255 & var38, var39 >> 16, var37 >> 16);
             }
             var44++;
           }
@@ -435,7 +435,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         field_B = null;
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {
+    final static void insertNodeAfter(IntrusiveNode param0, IntrusiveNode param1, int param2) {
         if (param1.next != null) {
           param1.unlink(-19822);
         }

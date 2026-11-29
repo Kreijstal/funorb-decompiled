@@ -69,7 +69,7 @@ final class SliderPainter implements WidgetRenderer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRasterSupportStatics(int param0) {
         field_e = (int[][]) null;
         field_b = null;
         if (param0 < -49) {
@@ -84,7 +84,7 @@ final class SliderPainter implements WidgetRenderer {
     final static void pushSpriteRasterTarget(int param0, Sprite param1) {
         try {
           if (param0 != -8497) {
-            SliderPainter.a(100);
+            SliderPainter.clearRasterSupportStatics(100);
           }
           RasterStateSupport.pushRasterState((byte) 109);
           SoftwareRasterizer.setRasterBuffer(param1.field_s, param1.field_m, param1.field_n);

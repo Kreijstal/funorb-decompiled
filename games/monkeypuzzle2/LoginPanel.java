@@ -30,7 +30,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void drawAccountProgressToCanvas(java.awt.Canvas param0, byte param1) {
         try {
           if (ProgressMarkerRequest.field_g == 11) {
             RasterBufferAndIntroSupport.clearStaticReferences(250);
@@ -91,7 +91,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearLoginFormStatics(byte param0) {
         field_K = null;
         if (param0 != 98) {
           PacketBuffer var2 = (PacketBuffer) null;
@@ -165,7 +165,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         super.drawWidget(param0, param1, param2, param3);
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final static void pushIntersectedRasterClip(int param0, boolean param1, int param2, int param3, int param4) {
         RasterStateSupport.pushRasterState((byte) 66);
         SoftwareRasterizer.intersectClip(param3, param4, param0, param2);
         if (!param1) {

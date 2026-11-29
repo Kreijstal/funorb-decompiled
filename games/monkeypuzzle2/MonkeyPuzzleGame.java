@@ -244,7 +244,7 @@ final class MonkeyPuzzleGame {
           if (param0 >= -36) {
             this.updateUpcomingPiecePreviews(34);
           }
-          IntHashTable.a(TextLayout.field_a, 112);
+          IntHashTable.playSceneMusicImmediately(TextLayout.field_a, 112);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
         }
@@ -835,7 +835,7 @@ final class MonkeyPuzzleGame {
             this.field_t = this.field_t + 1;
             if (this.field_d % 800 == 2 &&
               500 < this.field_t) {
-              DefaultTextWidgetRenderer.b(92);
+              DefaultTextWidgetRenderer.playRandomMonkeyAmbience(92);
             }
             this.updateGeckoMovement((byte) 56);
             if (0 == (15 & this.field_d) &&
@@ -946,7 +946,7 @@ final class MonkeyPuzzleGame {
                 if (((this.field_u == 6)) &&
                   (!(-90 + this.field_O - this.field_W <= 50))) {
                   this.field_u = 0;
-                  ResizableModalDialog.a(TextLayout.field_a, (byte) 115, 8, 1);
+                  ResizableModalDialog.switchSceneMusic(TextLayout.field_a, (byte) 115, 8, 1);
                 }
               }
             }
@@ -973,7 +973,7 @@ final class MonkeyPuzzleGame {
                     this.field_d = 0;
                   } else {
                     if (450 < this.field_d) {
-                      IntHashTable.a(TextLayout.field_a + 1, -28);
+                      IntHashTable.playSceneMusicImmediately(TextLayout.field_a + 1, -28);
                     }
                     this.field_d = this.field_d + 2;
                   }
@@ -1150,15 +1150,15 @@ final class MonkeyPuzzleGame {
                     AccountNameAvailabilityValidator.tickPuzzlePieces(8500);
                     this.updateGeckoMovement((byte) 56);
                     if (this.field_u != 2 &&
-                      ChatMessage.a(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
+                      ChatMessage.getNearestClimbPointDistanceSquared(1, -AwtRasterBuffer.field_a[0][0].field_n + (-13 + this.field_k), this.field_M - 100) < 100) {
                       this.field_u = 2;
                       AccountServiceResult.playSoundEffect((byte) -116, AchievementNoticeAndErrorSupport.field_h[19]);
                     }
-                    TextAccountCredentials.a(this.field_mb, this.field_s, (byte) -111);
+                    TextAccountCredentials.interpolateClimbPoint(this.field_mb, this.field_s, (byte) -111);
                     if (0 > LabeledWidgetContainer.field_D &&
                       this.field_u == 2) {
                       if (ClientNoticeAndLevelHeaderSupport.readLevelSceneIndex(IterableNodeHashTable.field_c, 1) == TextLayout.field_a) {
-                        IntHashTable.a(TextLayout.field_a, 119);
+                        IntHashTable.playSceneMusicImmediately(TextLayout.field_a, 119);
                         this.field_jb = 2;
                         this.field_d = 0;
                       } else {
@@ -1178,7 +1178,7 @@ final class MonkeyPuzzleGame {
                         if (1.0f < this.field_mb) {
                           this.field_mb = 0.0f;
                           this.field_s = this.field_s - 1;
-                          ResizableModalDialog.n(-48);
+                          ResizableModalDialog.playRandomClimbStepSound(-48);
                         }
                       }
                       this.field_d = this.field_d + 2;
@@ -1662,7 +1662,7 @@ final class MonkeyPuzzleGame {
               for (var9Lifetime2 = 0; var9Lifetime2 < 10; var9Lifetime2++) {
                 SoftwareRasterizer.addRadialGlow((var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) % 480 + 80 << 4, -90 + this.field_k + (int)(4.0f * ProxySocketConnector.sineRadians(true, (float)(var9Lifetime2 * GuestPlayConfirmationForm.field_D[var9Lifetime2] + this.field_d) * 0.10000000149011612f)) << 4, AppletAndLocalizedTextSupport.field_c[var9Lifetime2] << 4, RasterStateSnapshot.field_f[var9Lifetime2], ConnectionAndSpriteSupport.field_a);
               }
-              RasterAndAppletSupport.a(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
+              RasterAndAppletSupport.drawAdditiveLineGlow(78, -90 + this.field_k, 558, this.field_k - 90, 3, var8Lifetime3, var7_intLifetime3, this.field_fb);
             }
           }
           SoftwareRasterizer.setClip(0, 0, 640, 480);

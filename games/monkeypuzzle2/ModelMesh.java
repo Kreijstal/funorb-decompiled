@@ -316,7 +316,7 @@ final class ModelMesh {
         GameSocketAndFontSupport.field_c[45] = 26;
     }
 
-    public static void b(int param0) {
+    public static void clearMeshSupportStatics(int param0) {
         field_g = null;
         if (param0 != -21) {
           ModelMesh.initializePunctuationKeyMappings(40);

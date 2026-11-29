@@ -195,7 +195,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         }
     }
 
-    final static void a(int param0) {
+    final static void buildStartupLogoGlow(int param0) {
         int var3 = 0;
         Sprite var1 = null;
         Sprite var2 = null;

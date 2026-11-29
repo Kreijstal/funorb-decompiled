@@ -261,7 +261,7 @@ abstract class NetworkGameClient extends GameApplet {
           if (SliderPainter.field_a < 10) {
           } else {
             if (!RasterBufferAndIntroSupport.hasStartupIntroFinished(true)) {
-              StatefulStyledWidget.a((byte) 99);
+              StatefulStyledWidget.advanceStartupLogoTickIfGuarded((byte) 99);
             } else {
               if (ProgressMarkerRequest.field_g == 0) {
                 discarded$3 = this.processAccountUiActions(false, true, false);
@@ -378,7 +378,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (GameSocketAndFontSupport.isGameSessionConnected(false)) {
           var3 = 1200 * NineSliceFrame.getClientTickRate(0);
           if (this.field_q ||
-            !(var3 >= AsyncUrlDownload.b(125)) &&
+            !(var3 >= AsyncUrlDownload.getKeyboardIdleTicks(125)) &&
             !(var3 >= ModalDialog.a(1))) {
             this.field_q = false;
             PacketBuffer.closeGameSocket(-1);

@@ -9,7 +9,7 @@ abstract class LoginCredentials {
 
     abstract void writeCredentials(int param0, PacketBuffer param1);
 
-    final static void b(boolean param0) {
+    final static void playMonkeyHitSound(boolean param0) {
         if (null == ProgressMessageDialog.field_Z) {
           ProgressMessageDialog.field_Z = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[4], 100, 96);
           FieldValidationState.queueSoundSamplePlayback((byte) 60, ProgressMessageDialog.field_Z);

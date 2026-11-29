@@ -567,7 +567,7 @@ abstract class ModalDialog extends WidgetContainer {
               return;
             }
           }
-          RegistrationAgreementPane.a(var8, var7, -99);
+          RegistrationAgreementPane.insertNodeAfter(var8, var7, -99);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

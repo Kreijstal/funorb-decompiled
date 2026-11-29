@@ -19,32 +19,32 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedGouraudTriangle(int param0, int param1, int param2, int param3, byte param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param2 <= param5) {
           if (param5 < param0) {
-            ActiveSoundEffect.a(param3, param11, SoftwareRasterizer.field_i, param1, param0, param10, param7, param15, param6, param13, param8, param9, param2, param5, param14, param12, param4 ^ -972948596);
+            ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param3, param11, SoftwareRasterizer.field_i, param1, param0, param10, param7, param15, param6, param13, param8, param9, param2, param5, param14, param12, param4 ^ -972948596);
           } else {
             if (param0 > param2) {
-              ActiveSoundEffect.a(param11, param3, SoftwareRasterizer.field_i, param1, param5, param7, param10, param14, param9, param13, param8, param6, param2, param0, param15, param12, -972948528);
+              ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param11, param3, SoftwareRasterizer.field_i, param1, param5, param7, param10, param14, param9, param13, param8, param6, param2, param0, param15, param12, -972948528);
             } else {
-              ActiveSoundEffect.a(param1, param3, SoftwareRasterizer.field_i, param11, param5, param13, param10, param12, param9, param7, param6, param8, param0, param2, param15, param14, -972948528);
+              ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param1, param3, SoftwareRasterizer.field_i, param11, param5, param13, param10, param12, param9, param7, param6, param8, param0, param2, param15, param14, -972948528);
             }
           }
         } else {
           if (param2 < param0) {
-            ActiveSoundEffect.a(param1, param11, SoftwareRasterizer.field_i, param3, param0, param13, param7, param12, param6, param10, param9, param8, param5, param2, param14, param15, param4 - 972948620);
+            ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param1, param11, SoftwareRasterizer.field_i, param3, param0, param13, param7, param12, param6, param10, param9, param8, param5, param2, param14, param15, param4 - 972948620);
           } else {
             if (param0 > param5) {
-              ActiveSoundEffect.a(param11, param1, SoftwareRasterizer.field_i, param3, param2, param7, param13, param14, param8, param10, param9, param6, param5, param0, param12, param15, -972948528);
+              ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param11, param1, SoftwareRasterizer.field_i, param3, param2, param7, param13, param14, param8, param10, param9, param6, param5, param0, param12, param15, -972948528);
             } else {
-              ActiveSoundEffect.a(param3, param1, SoftwareRasterizer.field_i, param11, param2, param10, param13, param15, param8, param7, param6, param9, param0, param5, param12, param14, -972948528);
+              ActiveSoundEffect.rasterizeHalfBlendedGouraudTriangle(param3, param1, SoftwareRasterizer.field_i, param11, param2, param10, param13, param15, param8, param7, param6, param9, param0, param5, param12, param14, -972948528);
             }
           }
         }
         if (param4 != 92) {
-          GrowableIntArray.a(-117, 1, -102, -125, (byte) -77, -28, -81, -29, -117, 64, -77, -95, -125, -71, 10, -90);
+          GrowableIntArray.drawHalfBlendedGouraudTriangle(-117, 1, -102, -125, (byte) -77, -28, -81, -29, -117, 64, -77, -95, -125, -71, 10, -90);
         }
     }
 
@@ -61,7 +61,7 @@ final class GrowableIntArray {
         this.field_h[param2] = param1;
     }
 
-    public static void a(byte param0) {
+    public static void clearIntegerListSupportStatics(byte param0) {
         field_i = null;
         field_g = null;
         field_d = null;
@@ -94,7 +94,7 @@ final class GrowableIntArray {
 
     final int size(int param0) {
         if (param0 != -1) {
-          GrowableIntArray.a(-69, 61, -53, 117, (byte) -106, 42, -64, 124, -57, -110, 103, -105, 63, 4, -77, 36);
+          GrowableIntArray.drawHalfBlendedGouraudTriangle(-69, 61, -53, 117, (byte) -106, 42, -64, 124, -57, -110, 103, -105, 63, 4, -77, 36);
         }
         return this.field_c + 1;
     }

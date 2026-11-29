@@ -19,7 +19,7 @@ final class ClientNoticeAndLevelHeaderSupport {
         ClientNoticeAndLevelHeaderSupport.readLevelSceneIndex(42, -55);
     }
 
-    public static void a(int param0) {
+    public static void clearSharedReferences(int param0) {
         field_c = null;
         field_d = null;
         field_e = null;

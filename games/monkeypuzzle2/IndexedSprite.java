@@ -200,7 +200,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    private final static void a(int param0, byte[] param1, int param2, int param3, int param4, int[] param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12) {
+    private final static void blitIndexedAlphaWithSkipRuns(int param0, byte[] param1, int param2, int param3, int param4, int[] param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12) {
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
         int var13;
@@ -328,7 +328,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawAlphaWithSkipRuns(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;
@@ -369,7 +369,7 @@ final class IndexedSprite extends IndexedSpriteState {
           if (var6 <= 0) {
             return;
           }
-          IndexedSprite.a(0, this.field_n, var5, var4, 0, SoftwareRasterizer.field_i, this.field_m, var7, var8, var9, 0, var6, param2);
+          IndexedSprite.blitIndexedAlphaWithSkipRuns(0, this.field_n, var5, var4, 0, SoftwareRasterizer.field_i, this.field_m, var7, var8, var9, 0, var6, param2);
           return;
         }
     }

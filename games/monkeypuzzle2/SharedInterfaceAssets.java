@@ -31,7 +31,7 @@ final class SharedInterfaceAssets {
           StandardContentDialog.field_Z = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "commonui", param1, "frame_bottom");
           CanvasInputAndNoticeSupport.field_e = SceneDistortionAndSpriteSupport.loadRgbSpriteByName(param1, "jagex_logo_grey", 16711680, "commonui");
           DiscreteSliderWidget.field_C = GuestPlayConfirmationForm.loadRgbSpriteFramesByName(false, "commonui", param1, "button");
-          ActiveSoundEffect.field_i = MatchingFieldValidator.a("validation", param1, 0, "commonui");
+          ActiveSoundEffect.field_i = MatchingFieldValidator.loadNamedRgbSpriteFrames("validation", param1, 0, "commonui");
           ClientClockAndRandomSupport.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -103, param1, "arezzo12"));
           ButtonWidget.field_z = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -99, param1, "arezzo14"));
           IntrusiveDeque.field_c = (BitmapFont) ((Object) GameSocketAndFontSupport.loadCoverageBitmapFontByName("commonui", param0, -75, param1, "arezzo14bold"));

@@ -11,7 +11,7 @@ final class ActiveSoundEffect extends IntrusiveNode {
     static java.awt.Frame field_e;
     static Sprite[] field_i;
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedGouraudTriangle(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -147,14 +147,14 @@ final class ActiveSoundEffect extends IntrusiveNode {
                         var38 = -1 + MeshViewport.field_c - var37;
                       }
                       if (var37 < 0) {
-                        SecondaryNodeDequeIterator.a(var36Lifetime2, var38 + var37, var41, param2, var39, -23487, var29 - var41 * var37, var40, -(var40 * var37) + var25, -(var39 * var37) + var21);
+                        SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var36Lifetime2, var38 + var37, var41, param2, var39, -23487, var29 - var41 * var37, var40, -(var40 * var37) + var25, -(var39 * var37) + var21);
                       } else {
-                        SecondaryNodeDequeIterator.a(var37 + var36Lifetime2, var38, var41, param2, var39, -23487, var29, var40, var25, var21);
+                        SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var37 + var36Lifetime2, var38, var41, param2, var39, -23487, var29, var40, var25, var21);
                       }
                     } else {
                       if (0 <= var37 &&
                         var37 < MeshViewport.field_c) {
-                        SecondaryNodeDequeIterator.a(var37 + var36Lifetime2, var38, 0, param2, 0, -23487, var29, 0, var25, var21);
+                        SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var37 + var36Lifetime2, var38, 0, param2, 0, -23487, var29, 0, var25, var21);
                       }
                     }
                   }
@@ -298,7 +298,7 @@ final class ActiveSoundEffect extends IntrusiveNode {
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < MeshViewport.field_c) {
-                    SecondaryNodeDequeIterator.a(var35Lifetime1 + var36Lifetime1, var37Lifetime1, 0, param2, 0, -23487, var29, 0, var25, var21);
+                    SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var35Lifetime1 + var36Lifetime1, var37Lifetime1, 0, param2, 0, -23487, var29, 0, var25, var21);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -308,9 +308,9 @@ final class ActiveSoundEffect extends IntrusiveNode {
                     var37Lifetime1 = -1 + (MeshViewport.field_c - var36Lifetime1);
                   }
                   if (var36Lifetime1 < 0) {
-                    SecondaryNodeDequeIterator.a(var35Lifetime1, var37Lifetime1 + var36Lifetime1, var40Lifetime1, param2, var38Lifetime1, param16 ^ 972971921, var29 - var36Lifetime1 * var40Lifetime1, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1);
+                    SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var35Lifetime1, var37Lifetime1 + var36Lifetime1, var40Lifetime1, param2, var38Lifetime1, param16 ^ 972971921, var29 - var36Lifetime1 * var40Lifetime1, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1);
                   } else {
-                    SecondaryNodeDequeIterator.a(var35Lifetime1 + var36Lifetime1, var37Lifetime1, var40Lifetime1, param2, var38Lifetime1, -23487, var29, var39Lifetime1, var25, var21);
+                    SecondaryNodeDequeIterator.blendHalfRgbGradientSpan(var35Lifetime1 + var36Lifetime1, var37Lifetime1, var40Lifetime1, param2, var38Lifetime1, -23487, var29, var39Lifetime1, var25, var21);
                   }
                 }
               }

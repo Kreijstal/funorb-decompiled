@@ -9,7 +9,7 @@ final class RasterAndAppletSupport {
     private static long[] field_c;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
+    final static void drawAdditiveLineGlow(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
         int var16 = 0;
         int var8 = param2 - param0;
         int var9 = param3 - param1;
@@ -55,7 +55,7 @@ final class RasterAndAppletSupport {
         IntrusiveNodeHashTable.field_h = (var12 - param0) * var8;
         Bzip2State.field_u = (var12 - param0) * var9;
         StatefulStyledWidget.field_u = param7;
-        RasterAndAppletSupport.a(param0, param1, param4, param5, 0, 0, var10, SoftwareRasterizer.field_i, var13 * SoftwareRasterizer.field_h + var12, param6, var8, var9, var13 - var15, var12 - var14, SoftwareRasterizer.field_h - (var14 - var12));
+        RasterAndAppletSupport.rasterizeAdditiveLineGlow(param0, param1, param4, param5, 0, 0, var10, SoftwareRasterizer.field_i, var13 * SoftwareRasterizer.field_h + var12, param6, var8, var9, var13 - var15, var12 - var14, SoftwareRasterizer.field_h - (var14 - var12));
     }
 
     public static void clearStaticReferences(int param0) {
@@ -69,7 +69,7 @@ final class RasterAndAppletSupport {
         field_d = null;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14) {
+    private final static void rasterizeAdditiveLineGlow(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         int stackIn_16_0 = 0;
         int stackIn_19_0 = 0;
         int var15;
@@ -165,7 +165,7 @@ final class RasterAndAppletSupport {
         boolean stackIn_10_0 = false;
         if (param1) {
           var3 = (int[]) null;
-          RasterAndAppletSupport.a(64, -115, 108, 7, 0, -16, -44, (int[]) null);
+          RasterAndAppletSupport.drawAdditiveLineGlow(64, -115, 108, 7, 0, -16, -44, (int[]) null);
         }
         stackIn_10_0 = ((!(65 > param0) &&
           !(param0 > 90)) ||

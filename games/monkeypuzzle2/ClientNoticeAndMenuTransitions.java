@@ -52,8 +52,8 @@ final class ClientNoticeAndMenuTransitions {
             field_c = (int[]) null;
           }
           NoticeLayoutAndBrowserLinks.setNoticeCenter((byte) 33, param6, param13);
-          IntroAndAchievementSupport.a(param19, param8, param11, param18, -1, param20);
-          AsyncUrlDownload.a((byte) -39, param14, param1, param5);
+          IntroAndAchievementSupport.configureNoticeChoiceFrameStyles(param19, param8, param11, param18, -1, param20);
+          AsyncUrlDownload.configureNoticePanelFrame((byte) -39, param14, param1, param5);
           RankingAndMusicSupport.setNoticeTextColors(param7, param4, param2, -21734);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

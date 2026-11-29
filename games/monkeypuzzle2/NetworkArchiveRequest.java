@@ -15,7 +15,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         field_s = null;
     }
 
-    final static void b(byte param0) {
+    final static void playMonkeyFallSound(byte param0) {
         if (null == RasterRestoreAndSpriteSupport.field_d) {
           if (param0 != -19) {
             NetworkArchiveRequest.clearDeclaredStaticReferences(119);

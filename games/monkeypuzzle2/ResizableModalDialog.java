@@ -94,7 +94,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             var4 = param1.position;
             param1.writeInt(-803539344, var17.field_l);
             if (param0 > -79) {
-              ResizableModalDialog.a(116, (byte) 63, -58, 12);
+              ResizableModalDialog.switchSceneMusic(116, (byte) 63, -58, 12);
             }
             for (var5 = 0; var17.field_e > var5; var5++) {
               if (0 != var17.field_o[var5]) {
@@ -248,7 +248,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.field_H = this.field_p;
     }
 
-    final static void n(int param0) {
+    final static void playRandomClimbStepSound(int param0) {
         if (param0 >= -34) {
           return;
         }
@@ -312,7 +312,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             param3 = new short[var4_int];
           }
           if (param0) {
-            ResizableModalDialog.a(113, (byte) 53, 71, -3);
+            ResizableModalDialog.switchSceneMusic(113, (byte) 53, 71, -3);
           }
           var5 = param1.readBits(8, 4);
           var6 = (short)param1.readBits(8, 16);
@@ -347,7 +347,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void switchSceneMusic(int param0, byte param1, int param2, int param3) {
         PasswordFieldPainter.switchTrackerMusic(74, param2, param3, HighscoreAndArchiveState.field_g[param0]);
         if (param1 != 115) {
           field_M = 40;
@@ -356,7 +356,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     void finishResize(int param0) {
         if (param0 != -21) {
-          ResizableModalDialog.a(-27, (byte) -88, -52, -108);
+          ResizableModalDialog.switchSceneMusic(-27, (byte) -88, -52, -108);
         }
         if (this.field_K <= 0) {
           return;
@@ -490,9 +490,9 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.snapDialogAnimation(false);
     }
 
-    public static void o(int param0) {
+    public static void clearAccountDialogStatics(int param0) {
         if (param0 != -4110) {
-          ResizableModalDialog.n(73);
+          ResizableModalDialog.playRandomClimbStepSound(73);
         }
         field_F = null;
         field_E = null;

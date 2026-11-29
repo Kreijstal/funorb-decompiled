@@ -122,7 +122,7 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
             ArrayBlockSupport.copyObjectRange(this.field_s, 0, param1.field_s, 0, 6);
           }
           if (param0 < 100) {
-            StatefulStyledWidget.a((byte) -47);
+            StatefulStyledWidget.advanceStartupLogoTickIfGuarded((byte) -47);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -178,7 +178,7 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -1) {
-          StatefulStyledWidget.a((byte) -46);
+          StatefulStyledWidget.advanceStartupLogoTickIfGuarded((byte) -46);
         }
         field_u = null;
         field_t = null;
@@ -225,7 +225,7 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoTickIfGuarded(byte param0) {
         if (DiskCacheWorker.field_i != -CompressedChatTextSupport.field_b + 0 &&
           DiskCacheWorker.field_i == -CompressedChatTextSupport.field_b + 250) {
         }
@@ -266,7 +266,7 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var11 = (ButtonWidget) (stackIn_3_0);
-          LoginPanel.a(param1.field_r + param3 + param1.field_l, true, param1.field_p + param1.field_e + param2, param1.field_r + param3, param2 + param1.field_e);
+          LoginPanel.pushIntersectedRasterClip(param1.field_r + param3 + param1.field_l, true, param1.field_p + param1.field_e + param2, param1.field_r + param3, param2 + param1.field_e);
           if (var11 != null) {
             param0 = param0 & var11.field_w;
           }

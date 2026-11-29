@@ -169,7 +169,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_i.sentinel) {
-            RegistrationAgreementPane.a(param0, param1, -123);
+            RegistrationAgreementPane.insertNodeAfter(param0, param1, -123);
             this.field_j = ((PcmMixerListener) (this.field_i.sentinel.previous)).field_e;
             return;
           }
@@ -179,7 +179,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        RegistrationAgreementPane.a(param0, param1, -123);
+        RegistrationAgreementPane.insertNodeAfter(param0, param1, -123);
         this.field_j = ((PcmMixerListener) (this.field_i.sentinel.previous)).field_e;
         return;
     }

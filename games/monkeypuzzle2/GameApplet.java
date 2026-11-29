@@ -778,7 +778,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           StartupLogoAndLoginSupport.loadStartupLogoMeshesAndMaterials(param2, 2);
           DualLinkNodeDeque.loadStartupFinalFrameSlices(param1 ^ 11490, param2);
           MouseWheelInput.initializeLogoRasterization(true);
-          NameSuggestionsPanel.a(15);
+          NameSuggestionsPanel.buildStartupLogoGlow(15);
           DiskCacheWorker.field_i = -CompressedChatTextSupport.field_b + 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

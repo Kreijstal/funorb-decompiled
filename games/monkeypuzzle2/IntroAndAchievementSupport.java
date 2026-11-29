@@ -199,7 +199,7 @@ final class IntroAndAchievementSupport {
         }
     }
 
-    final static void a(NineSliceFrame param0, int param1, int param2, int param3, int param4, NineSliceFrame param5) {
+    final static void configureNoticeChoiceFrameStyles(NineSliceFrame param0, int param1, int param2, int param3, int param4, NineSliceFrame param5) {
         try {
           BeveledTextWidget.field_u = param5;
           RasterStateSupport.field_b = param3;

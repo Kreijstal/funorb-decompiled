@@ -335,7 +335,7 @@ class RichTextWidget extends ButtonWidget {
                     stackIn_31_1 = 1;
                   }
                   var28 = stackIn_30_0 | stackIn_31_1;
-                  EmailQueryAndPieceConnectionSupport.a(var32_ref_ki, (byte) -124, param1);
+                  EmailQueryAndPieceConnectionSupport.connectPuzzlePieces(var32_ref_ki, (byte) -124, param1);
                 }
               }
               var14++;

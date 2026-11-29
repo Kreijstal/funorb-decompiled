@@ -296,7 +296,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param2 != 118) {
             field_q = (Sprite[]) null;
           }
-          stackIn_3_0 = MatchingFieldValidator.a(var5, param1, var4_int, 1896);
+          stackIn_3_0 = MatchingFieldValidator.loadFirstIndexedSpriteById(var5, param1, var4_int, 1896);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

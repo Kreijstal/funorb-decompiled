@@ -49,7 +49,7 @@ final class ChatMessage {
         return 0;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getNearestClimbPointDistanceSquared(int param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -89,7 +89,7 @@ final class ChatMessage {
         if (param0 == -60) {
           return;
         }
-        ChatMessage.a(34, -93, -26);
+        ChatMessage.getNearestClimbPointDistanceSquared(34, -93, -26);
     }
 
     public static void clearStaticReferences(int param0) {

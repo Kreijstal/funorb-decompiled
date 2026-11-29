@@ -388,13 +388,13 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     }
                     var4.field_D = 10.0f;
                     if (var4.field_w != 0) {
-                      WidgetContainer.i(83);
+                      WidgetContainer.playCoconutFallSound(83);
                       decompiledFrameCompleted8 = false;
                       break;
                     }
                     var4.field_n = 1;
                     VineDistanceConstraint.field_o = VineDistanceConstraint.field_o - 1;
-                    NetworkArchiveRequest.b((byte) -19);
+                    NetworkArchiveRequest.playMonkeyFallSound((byte) -19);
                     decompiledFrameCompleted7 = false;
                     break;
                   }

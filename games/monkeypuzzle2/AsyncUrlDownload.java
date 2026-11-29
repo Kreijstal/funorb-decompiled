@@ -17,7 +17,7 @@ final class AsyncUrlDownload implements Runnable {
     static int field_a;
     private PlatformTask field_c;
 
-    final static void a(byte param0, NineSliceFrame param1, int param2, int param3) {
+    final static void configureNoticePanelFrame(byte param0, NineSliceFrame param1, int param2, int param3) {
         AccountNameAvailabilityValidator.field_u = param1;
         VineParticle.field_h = param2;
         if (param0 != -39) {
@@ -30,7 +30,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearAccountSupportStatics(byte param0) {
         field_d = null;
         if (param0 > 20) {
           field_i = null;
@@ -38,7 +38,7 @@ final class AsyncUrlDownload implements Runnable {
           return;
         }
         NineSliceFrame var2 = (NineSliceFrame) null;
-        AsyncUrlDownload.a((byte) -50, (NineSliceFrame) null, 114, 54);
+        AsyncUrlDownload.configureNoticePanelFrame((byte) -50, (NineSliceFrame) null, 114, 54);
         field_i = null;
         field_b = null;
     }
@@ -159,7 +159,7 @@ final class AsyncUrlDownload implements Runnable {
         this.field_c = null;
     }
 
-    final static int b(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         if (param0 < 120) {
           field_a = -111;
           return WeightedObjectCache.field_c;

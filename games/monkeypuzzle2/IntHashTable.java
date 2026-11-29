@@ -8,9 +8,9 @@ final class IntHashTable {
     static String field_d;
     static Sprite[] field_b;
 
-    final static void a(int param0, int param1) {
+    final static void playSceneMusicImmediately(int param0, int param1) {
         int var2 = -59 % ((param1 - 43) / 50);
-        ResizableModalDialog.a(param0, (byte) 115, 0, 0);
+        ResizableModalDialog.switchSceneMusic(param0, (byte) 115, 0, 0);
     }
 
     final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
@@ -38,7 +38,7 @@ final class IntHashTable {
             var4 = param1;
           }
           if (param0 >= -40) {
-            IntHashTable.a(73, -111);
+            IntHashTable.playSceneMusicImmediately(73, -111);
           }
           var5 = new WhirlpoolHasher();
           var5.reset((byte) 0);

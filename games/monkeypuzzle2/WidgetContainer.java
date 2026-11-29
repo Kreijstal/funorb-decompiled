@@ -136,7 +136,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void i(int param0) {
+    final static void playCoconutFallSound(int param0) {
         if (param0 < 81) {
           field_w = (int[]) null;
         }

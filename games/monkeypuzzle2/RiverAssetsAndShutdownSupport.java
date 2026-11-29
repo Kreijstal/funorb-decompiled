@@ -13,7 +13,7 @@ final class RiverAssetsAndShutdownSupport {
           ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
         }
         GameSocketAndFontSupport.clearSharedInputHandler(true);
-        MatchingFieldValidator.c(false);
+        MatchingFieldValidator.clearSharedMouseHandler(false);
         ArchiveShutdownAndResponseSupport.closeArchiveAndCacheServices(param0);
         if (!LoginDialogAndPreviewState.hasLoginOrGameSocket(param0 + 25951)) {
           PacketBuffer.closeGameSocket(-1);

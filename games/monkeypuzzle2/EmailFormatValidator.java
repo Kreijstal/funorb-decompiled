@@ -92,7 +92,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_p = null;
     }
 
-    final static void a(int param0, byte param1, Sprite param2) {
+    final static void drawBackgroundTileReveal(int param0, byte param1, Sprite param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;

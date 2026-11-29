@@ -149,12 +149,12 @@ abstract class ArchiveProvider {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearVectorSupportStatics(boolean param0) {
         try {
           field_b = null;
           field_a = null;
           if (!param0) {
-            ArchiveProvider.a(true);
+            ArchiveProvider.clearVectorSupportStatics(true);
           }
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "rf.J(" + param0 + ')');

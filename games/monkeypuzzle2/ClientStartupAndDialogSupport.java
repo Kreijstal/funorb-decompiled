@@ -173,7 +173,7 @@ final class ClientStartupAndDialogSupport {
               SpriteState.field_i[var18] = SpriteState.field_i[var18] + StartupLogoMeshCenters.field_a[var15][var18];
             }
             CacheValueEntry.projectMeshAndQueueFaces(SpriteState.field_i, false, SceneDistortionAndSpriteSupport.field_c, false, var17, (byte) -91, true);
-            RegistrationAgreementPane.a(var14, var9Lifetime1, 46, var13Lifetime1, var8Lifetime1, var17, var12Lifetime1, var7Lifetime1);
+            RegistrationAgreementPane.drawLitMeshFaces(var14, var9Lifetime1, 46, var13Lifetime1, var8Lifetime1, var17, var12Lifetime1, var7Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

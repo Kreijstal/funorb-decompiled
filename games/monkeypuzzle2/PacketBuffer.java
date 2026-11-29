@@ -419,7 +419,7 @@ class PacketBuffer extends IntrusiveNode {
               RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 76, 0, param0);
             } else {
               if (ProgressMarkerRequest.field_g != 0) {
-                LoginPanel.a(param0, (byte) -114);
+                LoginPanel.drawAccountProgressToCanvas(param0, (byte) -114);
               } else {
                 MouseWheelInput.drawAccountDialogBackdrop(192, false, param2);
                 RasterCanvasAndPointerSupport.drawRasterToCanvas(0, (byte) 15, 0, param0);

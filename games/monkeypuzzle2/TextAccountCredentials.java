@@ -128,7 +128,7 @@ final class TextAccountCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(float param0, int param1, byte param2) {
+    final static void interpolateClimbPoint(float param0, int param1, byte param2) {
         float[] var6 = null;
         float[] var5 = null;
         float[] var4 = null;

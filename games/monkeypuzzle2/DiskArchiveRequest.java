@@ -102,7 +102,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return new RememberedLoginMethod[]{ViewportSizingController.field_l, ArchiveRetryAndInputState.field_d, RasterStateSnapshot.field_k};
     }
 
-    public static void b(byte param0) {
+    public static void clearClientResourceStatics(byte param0) {
         if (param0 == 20) {
           field_v = null;
           field_s = null;

@@ -86,7 +86,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void b(int param0) {
+    final static void playRandomMonkeyAmbience(int param0) {
         int var1 = ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 31, 5);
         if (param0 > 21) {
           AccountServiceResult.playSoundEffect((byte) 108, AchievementNoticeAndErrorSupport.field_h[20 + var1]);
@@ -206,7 +206,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, -98);
             var11 = var18.getLineIndexForTextOffset(var9, -23);
-            LoginPanel.a(param1.field_l + (param3 + param1.field_r), true, param1.field_p + param5 + param1.field_e, param1.field_r + param3, param5 + param1.field_e);
+            LoginPanel.pushIntersectedRasterClip(param1.field_l + (param3 + param1.field_r), true, param1.field_p + param5 + param1.field_e, param1.field_r + param3, param5 + param1.field_e);
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_c[var12];
               if (var10 != var12) {
@@ -428,7 +428,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          LoginPanel.a(param3 + (param4.field_r + param4.field_l), true, param4.field_p + param1 + param4.field_e, param3 + param4.field_r, param4.field_e + param1);
+          LoginPanel.pushIntersectedRasterClip(param3 + (param4.field_r + param4.field_l), true, param4.field_p + param1 + param4.field_e, param3 + param4.field_r, param4.field_e + param1);
           if (param5 != -1) {
             var14 = (UiWidget) null;
             discarded$0 = this.getUnalignedTextOriginX((byte) 57, -109, (UiWidget) null, 41);
@@ -608,7 +608,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             stackIn_7_3 = var13.field_c[var7 + 1].field_a;
           }
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
-          LoginPanel.a(param0.field_r + (param1 + param0.field_l), true, param0.field_p + param0.field_e + param2, param0.field_r + param1, param0.field_e + param2);
+          LoginPanel.pushIntersectedRasterClip(param0.field_r + (param1 + param0.field_l), true, param0.field_p + param0.field_e + param2, param0.field_r + param1, param0.field_e + param2);
           GzipDecompressor.field_b.drawWidgetLine(13421772, this.field_k, var10, var11, var12, var10);
           RasterRestoreAndSpriteSupport.popRasterState(param4 ^ 653);
           return;
@@ -676,7 +676,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param4) {
-            DefaultTextWidgetRenderer.b(-109);
+            DefaultTextWidgetRenderer.playRandomMonkeyAmbience(-109);
           }
           this.getTextLayout(-1, param2);
           stackIn_3_0 = param2.field_q.getTextOffsetAt(param3 - this.getTextOriginX(param0, (byte) 121, param2), -this.getTextOriginY(param2, -92, param5) + param1, -115);

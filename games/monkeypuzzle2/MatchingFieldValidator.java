@@ -6,7 +6,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static QuickChatParameterType field_o;
     private EditableTextField field_n;
 
-    final static Sprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static Sprite[] loadNamedRgbSpriteFrames(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -21,7 +21,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 0) {
-            MatchingFieldValidator.c(false);
+            MatchingFieldValidator.clearSharedMouseHandler(false);
           }
           var4_int = param1.getGroupIdByName(param3, (byte) -105);
           var5 = param1.getFileIdByName(param0, var4_int, -28459);
@@ -62,7 +62,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_o = null;
     }
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         IndexedSprite stackIn_5_0 = null;
@@ -119,7 +119,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           if (param0 != 1) {
             var4 = (String) null;
-            MatchingFieldValidator.a((String) null, (ResourceArchive) null, 78, (String) null);
+            MatchingFieldValidator.loadNamedRgbSpriteFrames((String) null, (ResourceArchive) null, 78, (String) null);
           }
           if (this.field_n instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_n)).getFieldValidator(-105);
@@ -152,7 +152,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void clearSharedMouseHandler(boolean param0) {
         Object var1 = null;
         Throwable var2 = null;
         String var3 = null;
@@ -163,7 +163,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             return;
           }
           var3 = (String) null;
-          MatchingFieldValidator.a((String) null, (ResourceArchive) null, -96, (String) null);
+          MatchingFieldValidator.loadNamedRgbSpriteFrames((String) null, (ResourceArchive) null, -96, (String) null);
           return;
         }
         var1 = UiWidget.field_n;
@@ -172,7 +172,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
         if (param0) {
           var3Lifetime1 = (String) null;
-          MatchingFieldValidator.a((String) null, (ResourceArchive) null, -96, (String) null);
+          MatchingFieldValidator.loadNamedRgbSpriteFrames((String) null, (ResourceArchive) null, -96, (String) null);
         }
     }
 

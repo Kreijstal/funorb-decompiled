@@ -152,7 +152,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         field_I = null;
     }
 
-    final static void b(boolean param0) {
+    final static void playRandomSplashSound(boolean param0) {
         RuntimeException runtimeException = null;
         int var1_int = 0;
         int var2 = 0;

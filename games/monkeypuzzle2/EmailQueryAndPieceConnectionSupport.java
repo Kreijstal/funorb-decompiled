@@ -9,7 +9,7 @@ final class EmailQueryAndPieceConnectionSupport {
     static DiskCacheWorker field_c;
     static int[] field_a;
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createThinBorderNineSlice(int param0, int param1, int param2, int param3, int param4) {
         int var5 = -68 / ((-34 - param2) / 37);
         return ArchiveSourceManager.createBorderedNineSlice(param0, 3, param3, 1, param4, param1, 1, 1, true);
     }
@@ -44,7 +44,7 @@ final class EmailQueryAndPieceConnectionSupport {
         }
     }
 
-    final static void a(PuzzlePiece param0, byte param1, PuzzlePiece param2) {
+    final static void connectPuzzlePieces(PuzzlePiece param0, byte param1, PuzzlePiece param2) {
         int var3_int = 0;
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
@@ -107,7 +107,7 @@ final class EmailQueryAndPieceConnectionSupport {
             return;
           }
           if (param1 >= -88) {
-            EmailQueryAndPieceConnectionSupport.a(117, 85, 82, 12, -45);
+            EmailQueryAndPieceConnectionSupport.createThinBorderNineSlice(117, 85, 82, 12, -45);
           }
           if (2 != param0.field_w &&
             param0.field_w != 3) {
@@ -126,12 +126,12 @@ final class EmailQueryAndPieceConnectionSupport {
             }
             ArchiveProvider.field_a.addFirst(-8212, var3_ref);
             if (param0.field_w == 0) {
-              LoginCredentials.b(true);
+              LoginCredentials.playMonkeyHitSound(true);
             } else {
               if (param2.field_w == 0) {
-                LoginCredentials.b(true);
+                LoginCredentials.playMonkeyHitSound(true);
               } else {
-                TextLineMetrics.b(-127);
+                TextLineMetrics.playCoconutHitSound(-127);
               }
             }
             if (param0.field_l != param2.field_l) {
