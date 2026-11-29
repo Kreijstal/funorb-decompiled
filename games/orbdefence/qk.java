@@ -6,9 +6,9 @@ final class qk {
     static String field_b;
     static String field_c;
 
-    final static void a(String param0, byte param1) {
+    final static void submitRequestedDisplayName(String param0, byte param1) {
         try {
-          StandardContentDialog.a(param0, true);
+          StandardContentDialog.setRequestedDisplayName(param0, true);
           int var2_int = 12 % ((26 - param1) / 62);
           SoundCache.a(false, -536866817, ResourceArchive.field_d);
         } catch (RuntimeException runtimeException) {
@@ -25,7 +25,7 @@ final class qk {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openGameResourceArchive(int param0, int param1) {
         if (param1 == -32585) {
           return DelegatingCanvas.a(true, 5200, param0, 1, false, false);
         }

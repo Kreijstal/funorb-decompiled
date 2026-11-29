@@ -266,7 +266,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           wi.c();
           SoftwareRasterizer.clearRaster();
           ji.field_b = 0;
-          RadialSelectorWidget.j(92);
+          RadialSelectorWidget.drawStartupLogoMeshes(92);
           var2 = var1.copy();
           for (var3 = param0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -479,7 +479,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var41 = var49;
           var8 = var41;
           var64 = new int[param1.field_w];
-          var62 = ee.field_g;
+          var62 = AccountLookupText.field_g;
           if (param7 != 23) {
             return;
           }
@@ -517,19 +517,19 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var15Lifetime1 = param1.field_M[var14Lifetime1];
             var16 = param1.field_e[var14Lifetime1];
             var17 = param1.field_l[var14Lifetime1];
-            if (ee.field_g.length <= param1.field_q[var14Lifetime1]) {
+            if (AccountLookupText.field_g.length <= param1.field_q[var14Lifetime1]) {
               stackIn_27_0 = -1;
             } else {
               stackIn_27_0 = param1.field_q[var14Lifetime1];
             }
             var18 = stackIn_27_0;
-            if (param1.field_y[var14Lifetime1] >= ee.field_g.length) {
+            if (param1.field_y[var14Lifetime1] >= AccountLookupText.field_g.length) {
               stackIn_30_0 = -1;
             } else {
               stackIn_30_0 = param1.field_y[var14Lifetime1];
             }
             var19 = stackIn_30_0;
-            if (param1.field_i[var14Lifetime1] < ee.field_g.length) {
+            if (param1.field_i[var14Lifetime1] < AccountLookupText.field_g.length) {
               stackIn_33_0 = param1.field_i[var14Lifetime1];
             } else {
               stackIn_33_0 = -1;

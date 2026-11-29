@@ -31,11 +31,11 @@ final class DualLinkDequeIterator implements Iterator {
         return this.field_i != this.field_g.field_a;
     }
 
-    final static void a(int param0, qf param1, int param2) {
+    final static void writeLookupUpdateRequest(int param0, PendingLookupUpdate param1, int param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
-          var6 = uk.field_b;
+          var6 = GameOutputPacketState.field_b;
           var6.writeCipheredByte(param2, 112);
           var6.position = var6.position + 1;
           var4 = var6.position;
@@ -46,7 +46,7 @@ final class DualLinkDequeIterator implements Iterator {
           var6.writeInt(param1.field_l, param0 + 30328);
           if (param0 != -30329) {
             String var5 = (String) null;
-            DualLinkDequeIterator.a((String) null, -82);
+            DualLinkDequeIterator.queueAccountPageAction((String) null, -82);
           }
           var6.writeInt(param1.field_f, -1);
           var6.writeInt(param1.field_n, -1);
@@ -57,7 +57,7 @@ final class DualLinkDequeIterator implements Iterator {
         }
     }
 
-    final static void a(String param0, int param1) {
+    final static void queueAccountPageAction(String param0, int param1) {
         try {
           GrowableIntArray.field_a = param0;
           il.a(12, param1 ^ param1);

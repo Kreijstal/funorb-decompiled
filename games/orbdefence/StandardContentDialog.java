@@ -39,7 +39,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           SoundCache.a(param3, -536866817, ResourceArchive.field_d);
           if (param0 != -1) {
             String var5 = (String) null;
-            StandardContentDialog.a((String) null, false);
+            StandardContentDialog.setRequestedDisplayName((String) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "pc.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -262,7 +262,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void f(boolean param0) {
+    final static void handleBinarySubmissionResponse(boolean param0) {
         int stackIn_25_0 = 0;
         int stackIn_25_1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -274,7 +274,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         Object var5 = null;
         int var6 = 0;
         int[] var7 = null;
-        vb var9 = null;
+        PendingBinarySubmission var9 = null;
         BitPacketBuffer var10 = null;
         byte[] var14 = null;
         var6 = OrbDefence.field_D ? 1 : 0;
@@ -282,7 +282,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           var10 = NetworkArchiveRequest.field_t;
           var2 = var10.readUnsignedByte((byte) 90);
           if (var2 == 0) {
-            var9 = (vb) (e.field_b.beginForward((byte) -28));
+            var9 = (PendingBinarySubmission) (e.field_b.beginForward((byte) -28));
             if (var9 == null) {
               th.a(119);
               return;
@@ -335,7 +335,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void setRequestedDisplayName(String param0, boolean param1) {
         try {
           MatchingFieldValidator.field_r = param0;
           if (!param1) {

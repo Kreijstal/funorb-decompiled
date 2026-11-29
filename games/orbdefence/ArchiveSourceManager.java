@@ -66,7 +66,7 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = ee.whirlpoolDigest(-1, -var13.length + (var10.position - 5), 5, var10.payload);
+        var15 = AccountLookupText.whirlpoolDigest(-1, -var13.length + (var10.position - 5), 5, var10.payload);
         for (var7 = param0; var7 < 64; var7++) {
           if (var15[var7] != var5[var7 + 1]) {
             throw new RuntimeException();

@@ -12,7 +12,7 @@ final class nc extends sf {
         GameReadinessSupport.field_c = param3;
         int var5 = 79 % ((52 - param0) / 57);
         DisplayNameSelectionPanel.field_D = param4;
-        d.field_j = param2;
+        PendingRankingRequest.field_j = param2;
     }
 
     final static void a(int param0, int param1, int param2, String param3, byte param4, int param5, int param6, PlatformTaskDispatcher param7, int param8) {

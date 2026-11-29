@@ -11,7 +11,7 @@ final class am {
     static long field_a;
     static String field_f;
 
-    public static void a(byte param0) {
+    public static void clearClientResourceReferences(byte param0) {
         field_g = null;
         field_b = null;
         field_h = null;
@@ -21,15 +21,15 @@ final class am {
           field_d = null;
           return;
         }
-        am.b(-56);
+        am.getAccountServiceIdentifier(-56);
         field_f = null;
         field_c = null;
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void disposeAudioOutputs(int param0) {
         if (param0 != -4062) {
-          am.a(-120);
+          am.disposeAudioOutputs(-120);
           if (null == NetworkArchiveRequest.field_w) {
             if (null == ActiveDefenceRunState.field_b) {
               return;
@@ -58,7 +58,7 @@ final class am {
         ActiveDefenceRunState.field_b.dispose();
     }
 
-    final static String b(int param0) {
+    final static String getAccountServiceIdentifier(int param0) {
         if (ParagraphTextPainter.field_g == PacketBuffer.field_m) {
           return bh.field_e;
         }
@@ -72,24 +72,24 @@ final class am {
         return pg.field_a;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingAchievementRequests(int param0, int param1) {
         int var2_int = 0;
         IntrusiveNode var2 = null;
-        ha var3 = null;
+        AchievementSubmission var3 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
           var2_int = 6 % ((param1 - 15) / 33);
-          var3 = (ha) (PcmOutputWorker.field_d.beginForward((byte) -111));
+          var3 = (AchievementSubmission) (PcmOutputWorker.field_d.beginForward((byte) -111));
           while (var3 != null) {
-            tl.a(-128, var3, param0);
-            var3 = (ha) (PcmOutputWorker.field_d.nextForward(853));
+            tl.writeAchievementSubmission(-128, var3, param0);
+            var3 = (AchievementSubmission) (PcmOutputWorker.field_d.nextForward(853));
           }
           var2 = mj.field_m.beginForward((byte) -123);
           while (var2 != null) {
-            tg.a(-126, param0);
+            tg.writeAwardListRequest(-126, param0);
             var2 = mj.field_m.nextForward(853);
           }
           return;

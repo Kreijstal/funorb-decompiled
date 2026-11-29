@@ -51,7 +51,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return var14.toString();
         }
         java.applet.Applet var12 = (java.applet.Applet) null;
-        AlphaWidgetContainer.a((String) null, (byte) -111, (java.applet.Applet) null);
+        AlphaWidgetContainer.openAppletRelativePage((String) null, (byte) -111, (java.applet.Applet) null);
         var4Lifetime1 = param1;
         while (var4Lifetime1 != 0L) {
           var4Lifetime1 = var4Lifetime1 / 37L;
@@ -119,7 +119,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         field_B = null;
     }
 
-    final static void a(String param0, byte param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(String param0, byte param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -169,7 +169,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String l(int param0) {
+    final static String getCurrentDisplayName(int param0) {
         if (null == WeightedLruCache.field_h) {
           return "";
         }
@@ -177,7 +177,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return WeightedLruCache.field_h;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        AlphaWidgetContainer.a((String) null, (byte) 69, (java.applet.Applet) null);
+        AlphaWidgetContainer.openAppletRelativePage((String) null, (byte) 69, (java.applet.Applet) null);
         return WeightedLruCache.field_h;
     }
 

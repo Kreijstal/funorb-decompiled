@@ -14,7 +14,7 @@ final class ArchiveLoadStage {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        d var3 = null;
+        PendingRankingRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -40,10 +40,10 @@ final class ArchiveLoadStage {
           var13 = NetworkArchiveRequest.field_t;
           var15 = var13;
           var2 = var15.readUnsignedByte((byte) 90);
-          var3 = (d) (ProxySocketConnector.field_h.beginForward((byte) -66));
+          var3 = (PendingRankingRequest) (ProxySocketConnector.field_h.beginForward((byte) -66));
           while (var3 != null) {
             if (var3.field_f != var2) {
-              var3 = (d) (ProxySocketConnector.field_h.nextForward(853));
+              var3 = (PendingRankingRequest) (ProxySocketConnector.field_h.nextForward(853));
               continue;
             }
             break;
@@ -59,7 +59,7 @@ final class ArchiveLoadStage {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               qd.field_c[var6_int] = var13.readString(2);
             }
-            tl.a(var4, 12105912, var5);
+            tl.ensureRankingRowCapacity(var4, 12105912, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               AsyncUrlDownload.a((byte) -85, var15);
               if (var6_intLifetime1 != 0) {

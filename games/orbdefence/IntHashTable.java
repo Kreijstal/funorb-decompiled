@@ -17,9 +17,9 @@ final class IntHashTable {
             if (ArchiveRequest.field_o != null) {
               ArchiveRequest.field_o.shutdown(-31973);
             }
-            if (vg.field_q != null) {
+            if (HighscoreSubmission.field_q != null) {
               try {
-                vg.field_q.close((byte) -120);
+                HighscoreSubmission.field_q.close((byte) -120);
               } catch (IOException iOException) {
               }
             }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb extends IntrusiveNode {
+final class PendingIntegerLookup extends IntrusiveNode {
     static ba field_i;
     int field_h;
     int[] field_g;
@@ -15,21 +15,21 @@ final class fb extends IntrusiveNode {
         field_i = null;
     }
 
-    final static String c(int param0) {
+    final static String readIncomingPacketString(int param0) {
         if (param0 > -44) {
           field_i = (ba) null;
         }
         return NetworkArchiveRequest.field_t.readString(2);
     }
 
-    final static PcmStreamMixer c(boolean param0) {
+    final static PcmStreamMixer getStartupPcmMixer(boolean param0) {
         if (param0) {
           return (PcmStreamMixer) null;
         }
-        return vb.field_f;
+        return PendingBinarySubmission.field_f;
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
         try {
           int var6 = 0;
           int var12_int = 0;
@@ -176,11 +176,11 @@ final class fb extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadStartupLogoJingle(int param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         try {
           if (param0 != -2) {
-            fb.c(-98);
+            PendingIntegerLookup.readIncomingPacketString(-98);
           }
           VorbisSample.decodeSetup(param1.getFileByName("", 1, "headers.packvorbis"));
           var2 = VorbisSample.loadByName(param1, "jagex logo2.packvorbis", "");
@@ -190,19 +190,19 @@ final class fb extends IntrusiveNode {
         }
     }
 
-    final static ee b(byte param0) {
+    final static AccountLookupText createAccountServiceLookupText(byte param0) {
         if (param0 >= -9) {
           field_i = (ba) null;
         }
-        String var1 = am.b(114);
+        String var1 = am.getAccountServiceIdentifier(114);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new ee(am.b(-31), ui.a(true));
+        return new AccountLookupText(am.getAccountServiceIdentifier(-31), ui.a(true));
     }
 
-    private fb() throws Throwable {
+    private PendingIntegerLookup() throws Throwable {
         throw new Error();
     }
 

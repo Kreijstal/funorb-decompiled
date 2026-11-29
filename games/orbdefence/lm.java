@@ -69,7 +69,7 @@ final class lm {
                 CachedArchiveSource.field_y = param1;
                 var2 = CrossfadingMidiPcmStream.a(15136, "loginm3");
                 if (var2 != null) {
-                  ee.field_c = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_c = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "loginm2");
                 if (null != var2) {
@@ -1075,7 +1075,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "tocustomersupport");
                 if (var2 != null) {
-                  qf.field_k = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  PendingLookupUpdate.field_k = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "changedisplayname");
                 if (var2 != null) {
@@ -1662,7 +1662,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_alert_invalidemail");
                 if (var2 != null) {
-                  vg.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  HighscoreSubmission.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -1802,7 +1802,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "waitingfor_soundeffects");
                 if (null != var2) {
-                  vg.field_u = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  HighscoreSubmission.field_u = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "waitingfor_music");
                 if (null != var2) {
@@ -1850,7 +1850,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "loading_music");
                 if (null != var2) {
-                  ha.field_l = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AchievementSubmission.field_l = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "loading_instruments");
                 if (null != var2) {
@@ -1962,11 +1962,11 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "quit");
                 if (var2 != null) {
-                  qf.field_h = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  PendingLookupUpdate.field_h = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "login_createaccount");
                 if (null != var2) {
-                  ha.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AchievementSubmission.field_j = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "tohighscores");
                 if (null != var2) {
@@ -2020,7 +2020,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "resumegame");
                 if (null != var2) {
-                  vg.field_s = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  HighscoreSubmission.field_s = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "resumetutorial");
                 if (var2 != null) {
@@ -2938,31 +2938,31 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,1");
                 if (null != var2) {
-                  ee.field_d[1] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[1] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,2");
                 if (null != var2) {
-                  ee.field_d[2] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[2] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,3");
                 if (var2 != null) {
-                  ee.field_d[3] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[3] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 ^ 15188, "mustlogin4,4");
                 if (var2 != null) {
-                  ee.field_d[4] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[4] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,5");
                 if (null != var2) {
-                  ee.field_d[5] = ProxyAuthenticationRequiredException.a(var2, gi.bitwiseXor((int) param0, -12485));
+                  AccountLookupText.field_d[5] = ProxyAuthenticationRequiredException.a(var2, gi.bitwiseXor((int) param0, -12485));
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin4,6");
                 if (var2 != null) {
-                  ee.field_d[6] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[6] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "mustlogin4,7");
                 if (null != var2) {
-                  ee.field_d[7] = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  AccountLookupText.field_d[7] = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "mustlogin_notloggedin");
                 if (var2 != null) {
@@ -3087,7 +3087,7 @@ final class lm {
         decompiledBody.run();
     }
 
-    final static RgbSprite[] a(int param0) {
+    final static RgbSprite[] buildDecodedBitmapSprites(int param0) {
         RgbSprite[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -3137,15 +3137,15 @@ final class lm {
         }
     }
 
-    final static ee c(int param0) {
+    final static AccountLookupText createAccountNameLookupText(int param0) {
         RuntimeException var1 = null;
-        ee stackIn_4_0 = null;
+        AccountLookupText stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 32018) {
             field_e = (tl) null;
           }
-          stackIn_4_0 = new ee(KeyboardListener.a(-60), TextFieldValidator.h(2));
+          stackIn_4_0 = new AccountLookupText(KeyboardListener.a(-60), TextFieldValidator.h(2));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -3154,7 +3154,7 @@ final class lm {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearGameResourceReferences(int param0) {
         if (param0 != 5) {
           return;
         }

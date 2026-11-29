@@ -65,7 +65,7 @@ final class MembershipBenefitsScreen {
             null != sf.field_q &&
             sf.field_q.ensureIndexLoaded(param0 - 242) &&
             sf.field_q.tryLoadGroupByName((byte) -100, "benefits")) {
-            vg.field_i = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "headline", -114, "benefits");
+            HighscoreSubmission.field_i = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "headline", -114, "benefits");
             nl.field_e = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "blurbpane", -63, "benefits");
             rl.field_a = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "button", -53, "benefits");
             rh.field_b = LoginCredentialKind.loadFirstBitmapSpriteByName(WorldParticle.field_g, "signup_text", param0 - 143, "benefits");
@@ -123,12 +123,12 @@ final class MembershipBenefitsScreen {
             var3Lifetime1 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
             var14 = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{li.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
-            var5 = MidiPcmStream.field_m.maxLineWidth(var14, vg.field_l);
-            var6Lifetime1 = MidiPcmStream.field_m.textHeight(var14, vg.field_l, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
-            var7Lifetime1 = (vg.field_l - var5) / 2 + ok.field_f;
+            var5 = MidiPcmStream.field_m.maxLineWidth(var14, HighscoreSubmission.field_l);
+            var6Lifetime1 = MidiPcmStream.field_m.textHeight(var14, HighscoreSubmission.field_l, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
+            var7Lifetime1 = (HighscoreSubmission.field_l - var5) / 2 + ok.field_f;
             var5 += 6;
             var7Lifetime1 -= 3;
-            var8 = (qf.field_m - var6Lifetime1) / 2 + pa.field_d;
+            var8 = (PendingLookupUpdate.field_m - var6Lifetime1) / 2 + pa.field_d;
             var6Lifetime1 += 6;
             if (0 > var7Lifetime1) {
               var9_int = -var7Lifetime1;
@@ -170,7 +170,7 @@ final class MembershipBenefitsScreen {
             pf.field_b.normalizeCanvas();
             var9 = new RgbSprite(pf.field_b.field_s, pf.field_b.field_t);
             var9.bindAsRenderTarget();
-            MidiPcmStream.field_m.drawParagraph(var14, ok.field_f, pa.field_d, vg.field_l, qf.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
+            MidiPcmStream.field_m.drawParagraph(var14, ok.field_f, pa.field_d, HighscoreSubmission.field_l, PendingLookupUpdate.field_m, 16777215, -1, 1, 1, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             ProgressDialog.a(3, var9.field_t, var9, var9.field_s, 1, 0, (byte) 88, 0);
             pf.field_b.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -221,8 +221,8 @@ final class MembershipBenefitsScreen {
           SoftwareRasterizer.saveClip(rh.field_e);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, uh.field_a, ArchiveIndex.field_t);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, uh.field_a, ArchiveIndex.field_t);
-          if (vg.field_i != null) {
-            vg.field_i.draw(0, 0);
+          if (HighscoreSubmission.field_i != null) {
+            HighscoreSubmission.field_i.draw(0, 0);
           }
           if (nl.field_e != null) {
             nl.field_e.draw(0, 0);
@@ -391,7 +391,7 @@ final class MembershipBenefitsScreen {
           }
           if (param0.field_i != null) {
           }
-          IndexedSpriteState.a(param0, false);
+          IndexedSpriteState.appendBoundedChatHistory(param0, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

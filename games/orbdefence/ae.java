@@ -6,7 +6,7 @@ final class ae {
 
     final static void a(String param0, int param1) {
         if (param1 >= 68) {
-          System.out.println("Error: " + hg.a(param0, "\n", "%0a", (byte) -77));
+          System.out.println("Error: " + hg.replaceTextOccurrences(param0, "\n", "%0a", (byte) -77));
           return;
         }
     }

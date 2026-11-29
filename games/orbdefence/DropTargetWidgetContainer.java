@@ -5,7 +5,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static int field_C;
     static String field_B;
     static String field_E;
-    static vg field_A;
+    static HighscoreSubmission field_A;
 
     public static void releaseDeclaredStaticReferences(int param0) {
         field_B = null;

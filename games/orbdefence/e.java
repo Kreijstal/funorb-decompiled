@@ -89,7 +89,7 @@ final class e {
           if (param3 != 26052) {
             field_b = (IntrusiveDeque) null;
           }
-          if (LoginPanel.a(param3 - 26108, param0, param2, param1)) {
+          if (LoginPanel.decodeSpriteSheetFromArchive(param3 - 26108, param0, param2, param1)) {
             return RichTextLayout.b(true);
           }
           return null;

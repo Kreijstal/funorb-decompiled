@@ -64,7 +64,7 @@ final class AsyncUrlDownload implements Runnable {
         IntrusiveDequeCursor.clearKeyboardInputReference(-100);
         IntHashTable.a(109);
         if (AsyncUrlDownload.a((byte) -36)) {
-          uk.field_b.writeCipheredByte(1, -53);
+          GameOutputPacketState.field_b.writeCipheredByte(1, -53);
           bh.a(0, -1);
         }
         th.a(106);
@@ -147,7 +147,7 @@ final class AsyncUrlDownload implements Runnable {
           var2_int = 28 / ((param1 - 65) / 36);
           var3 = ji.correctedCurrentTimeMillis(125);
           if (0 != TrackedSoundEffect.field_i &&
-            vb.field_i < 0) {
+            PendingBinarySubmission.field_i < 0) {
             var5_ref_hc = (hc) (CrossfadingMidiPcmStream.field_q.beginForward((byte) 121));
             if (var5_ref_hc != null &&
               var5_ref_hc.field_h < var3) {
@@ -165,24 +165,24 @@ final class AsyncUrlDownload implements Runnable {
             }
           }
           while (true) {
-            if (vb.field_i < 0) {
+            if (PendingBinarySubmission.field_i < 0) {
               NetworkArchiveRequest.field_t.position = 0;
-              if (!AccountRequestState.a(true, 1)) {
+              if (!AccountRequestState.tryReadIncomingBytes(true, 1)) {
                 return false;
               }
-              vb.field_i = NetworkArchiveRequest.field_t.readCipheredByte(-75);
+              PendingBinarySubmission.field_i = NetworkArchiveRequest.field_t.readCipheredByte(-75);
               NetworkArchiveRequest.field_t.position = 0;
-              GameAppletShell.field_c = param0[vb.field_i];
+              GameAppletShell.field_c = param0[PendingBinarySubmission.field_i];
             }
-            if (!ce.a(-106)) {
+            if (!ce.hasCompleteIncomingPacket(-106)) {
               return false;
             }
             if (TrackedSoundEffect.field_i == 0) {
               lh.field_c = GameReadinessSupport.field_b;
               GameReadinessSupport.field_b = ce.field_d;
               ce.field_d = CircularSliderPainter.field_l;
-              CircularSliderPainter.field_l = vb.field_i;
-              vb.field_i = -1;
+              CircularSliderPainter.field_l = PendingBinarySubmission.field_i;
+              PendingBinarySubmission.field_i = -1;
               return true;
             }
             var5 = TrackedSoundEffect.field_i;
@@ -192,12 +192,12 @@ final class AsyncUrlDownload implements Runnable {
                 var5 = 0;
               }
             }
-            var6 = new hc(var3 + (long)var5, vb.field_i, new byte[GameAppletShell.field_c]);
+            var6 = new hc(var3 + (long)var5, PendingBinarySubmission.field_i, new byte[GameAppletShell.field_c]);
             for (var7 = 0; var7 < GameAppletShell.field_c; var7++) {
               var6.field_m[var7] = NetworkArchiveRequest.field_t.payload[var7];
             }
             CrossfadingMidiPcmStream.field_q.addLast(-97, var6);
-            vb.field_i = -1;
+            PendingBinarySubmission.field_i = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

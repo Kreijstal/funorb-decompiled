@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     static String field_u;
     int field_g;
     int field_r;
@@ -23,7 +23,7 @@ final class vg extends IntrusiveNode {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (nh.isAsciiLetterOrDigit(false, param0)) {
+        if (QuickChatPhraseLoader.isAsciiLetterOrDigit(false, param0)) {
           return true;
         }
         if (param1 != -22118) {
@@ -66,18 +66,18 @@ final class vg extends IntrusiveNode {
           field_i = null;
           return;
         }
-        vg.clearStaticReferences(true);
+        HighscoreSubmission.clearStaticReferences(true);
         field_s = null;
         field_i = null;
     }
 
-    vg(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighscoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_k = param1;
           this.field_r = param5;
-          fieldTemp$0 = uk.field_a;
-          uk.field_a = uk.field_a + 1;
+          fieldTemp$0 = GameOutputPacketState.field_a;
+          GameOutputPacketState.field_a = GameOutputPacketState.field_a + 1;
           this.field_t = fieldTemp$0 & 65535;
           this.field_g = param0;
           this.field_o = param6;

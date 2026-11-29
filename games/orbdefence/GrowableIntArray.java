@@ -107,7 +107,7 @@ final class GrowableIntArray {
         if (param3) {
           var4++;
         }
-        return ee.field_d[var4];
+        return AccountLookupText.field_d[var4];
     }
 
     final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, java.awt.Frame param1, int param2) {
@@ -243,7 +243,7 @@ final class GrowableIntArray {
             return false;
           }
           for (var3_int = param1; var3_int < param2.length(); var3_int++) {
-            if (!vg.isAllowedDisplayNameCharacter(param2.charAt(var3_int), -22118)) {
+            if (!HighscoreSubmission.isAllowedDisplayNameCharacter(param2.charAt(var3_int), -22118)) {
               return false;
             }
           }

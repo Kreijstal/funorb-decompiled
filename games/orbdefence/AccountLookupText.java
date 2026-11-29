@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ee {
+final class AccountLookupText {
     private boolean field_a;
     static java.util.zip.CRC32 field_f;
     static String[] field_d;
@@ -12,11 +12,11 @@ final class ee {
     static int[] field_g;
     static String field_c;
 
-    ee(String param0) {
+    AccountLookupText(String param0) {
         this(param0, false);
     }
 
-    final boolean b(int param0) {
+    final boolean shouldIncludeText(int param0) {
         if (param0 > -97) {
           field_g = (int[]) null;
           return this.field_a;
@@ -69,16 +69,16 @@ final class ee {
         }
     }
 
-    final static void a(int param0) {
+    final static void showOfflineNotice(int param0) {
         if (!rl.a((byte) 109)) {
           return;
         }
         WeightedLruCache.showClientNotice(true, param0, false);
     }
 
-    final String a(boolean param0) {
+    final String getLookupText(boolean param0) {
         if (!param0) {
-          this.a(true);
+          this.getLookupText(true);
           return this.field_e;
         }
         return this.field_e;
@@ -95,7 +95,7 @@ final class ee {
         field_c = null;
     }
 
-    ee(String param0, boolean param1) {
+    AccountLookupText(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

@@ -118,9 +118,9 @@ final class BufferedRandomAccessFile {
           DiskArchiveRequest.a(false, "commonui", param2, "dropdown");
           var5 = fl.a(-9945, param2, "commonui", "screen_options");
           ValidationStatusWidget.field_P = new IndexedSprite[4];
-          dc.field_h = new IndexedSprite[4];
+          SavedAchievementRequest.field_h = new IndexedSprite[4];
           TickSliderPainter.field_n = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{dc.field_h, ValidationStatusWidget.field_P, TickSliderPainter.field_n};
+          var6 = new IndexedSprite[][]{SavedAchievementRequest.field_h, ValidationStatusWidget.field_P, TickSliderPainter.field_n};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;

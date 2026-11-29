@@ -14,7 +14,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_s;
     static HuffmanDecoder field_k;
     static PalettedBitmapFont field_t;
-    static od field_f;
+    static MenuOrbAnimation field_f;
     static int[] field_j;
     static String field_i;
 
@@ -37,7 +37,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           field_j = null;
           return;
         }
-        field_f = (od) null;
+        field_f = (MenuOrbAnimation) null;
         field_j = null;
     }
 

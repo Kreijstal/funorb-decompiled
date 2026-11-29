@@ -11,7 +11,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void a(int param0, byte param1) {
+    final static void selectLocalizedStartupMessages(int param0, byte param1) {
         nc.field_Z = tb.field_b[param0];
         if (param1 <= -100) {
           CanvasRenderingSupport.field_b = ViewportSizingController.field_r[param0];
@@ -39,7 +39,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_6_0 = DebouncedFieldValidator.field_c;
             return stackIn_6_0;
           }
-          stackIn_4_0 = vg.field_j;
+          stackIn_4_0 = HighscoreSubmission.field_j;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -66,7 +66,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != uk.a(false, param0)) ? 0 : 1;
+          stackIn_3_0 = (null != GameOutputPacketState.validateEmailAddress(false, param0)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (var3_int == 0) {
             stackIn_5_0 = vh.field_h;
@@ -91,7 +91,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static ba a(int param0, int param1) {
+    final static ba findQuickChatParameterType(int param0, int param1) {
         ba[] var2;
         int var3;
         int var4;

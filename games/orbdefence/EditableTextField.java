@@ -275,7 +275,7 @@ class EditableTextField extends InteractiveWidget {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!LoginPanel.a(113, param4, param2, param3)) {
+          if (!LoginPanel.decodeSpriteSheetFromArchive(113, param4, param2, param3)) {
             return null;
           }
           if (param0 == -13449) {

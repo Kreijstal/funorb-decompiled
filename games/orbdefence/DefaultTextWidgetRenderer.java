@@ -625,9 +625,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           while (FullscreenFocusCanvas.field_d.length > var3_int) {
             var5 = DraggableWidgetContainer.field_B[var3_int];
             if (var5 < 0) {
-              var4 = var4 + d.field_j;
+              var4 = var4 + PendingRankingRequest.field_j;
             } else {
-              var6 = hg.a(true, FullscreenFocusCanvas.field_d[var3_int], 0);
+              var6 = hg.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var3_int], 0);
               var4 = var4 + FullscreenStatusDialog.field_N;
               var7 = fd.field_c - (var6 >> 1);
               if (MembershipBenefitsScreen.containsPointInRectangle(var4, param2, -mj.field_f + var7, (mj.field_f << 1) + var6, 102, param0, DisplayNameSelectionPanel.field_D + (DualLinkDequeIterator.field_b << 1))) {

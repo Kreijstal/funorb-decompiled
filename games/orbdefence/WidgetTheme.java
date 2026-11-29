@@ -296,8 +296,8 @@ final class WidgetTheme {
         }
         MusicPatchPcmStream.field_n = new String[27];
         MusicPatchPcmStream.field_n[3] = vh.field_i;
-        MusicPatchPcmStream.field_n[11] = qf.field_h;
-        MusicPatchPcmStream.field_n[15] = ha.field_j;
+        MusicPatchPcmStream.field_n[11] = PendingLookupUpdate.field_h;
+        MusicPatchPcmStream.field_n[15] = AchievementSubmission.field_j;
         MusicPatchPcmStream.field_n[6] = ArchiveProvider.field_a;
         MusicPatchPcmStream.field_n[14] = WeightedCacheEntry.field_l;
         MusicPatchPcmStream.field_n[16] = bm.field_c;
@@ -307,7 +307,7 @@ final class WidgetTheme {
         MusicPatchPcmStream.field_n[4] = MusicPatchEnvelope.field_i;
         MusicPatchPcmStream.field_n[7] = dk.field_b;
         MusicPatchPcmStream.field_n[2] = BoundedRandomAccessFile.field_f;
-        MusicPatchPcmStream.field_n[1] = vg.field_s;
+        MusicPatchPcmStream.field_n[1] = HighscoreSubmission.field_s;
         MusicPatchPcmStream.field_n[13] = BoundedRandomAccessFile.field_a;
         MusicPatchPcmStream.field_n[24] = WeightedLruCache.field_g[5];
         MusicPatchPcmStream.field_n[9] = eg.field_w[1];

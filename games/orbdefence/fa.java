@@ -7,13 +7,13 @@ final class fa {
     static boolean field_a;
     static String field_c;
 
-    final static void a(d param0, int param1, int param2) {
+    final static void a(PendingRankingRequest param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param2 < 14) {
             fa.clearStaticReferences(false);
           }
-          var3 = uk.field_b;
+          var3 = GameOutputPacketState.field_b;
           var3.writeCipheredByte(param1, -74);
           var3.writeByte(param0.field_f, -12);
           var3.writeByte(param0.field_i, -99);

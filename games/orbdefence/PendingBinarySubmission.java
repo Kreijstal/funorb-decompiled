@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends IntrusiveNode {
+final class PendingBinarySubmission extends IntrusiveNode {
     static IntrusiveDeque field_h;
     static int[] field_g;
     static PcmStreamMixer field_f;
@@ -12,11 +12,11 @@ final class vb extends IntrusiveNode {
         field_g = null;
         field_h = null;
         if (param0 != -26818) {
-          vb.clearDeclaredStaticReferences(-3);
+          PendingBinarySubmission.clearDeclaredStaticReferences(-3);
         }
     }
 
-    private vb() throws Throwable {
+    private PendingBinarySubmission() throws Throwable {
         throw new Error();
     }
 

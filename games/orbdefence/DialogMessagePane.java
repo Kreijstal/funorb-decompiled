@@ -167,7 +167,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           RuntimeException var15_ref = null;
           try {
             NetworkArchiveRequest.field_t = new BitPacketBuffer(param1);
-            uk.field_b = new BitPacketBuffer(param7);
+            GameOutputPacketState.field_b = new BitPacketBuffer(param7);
             gi.field_a = param12;
             j.field_e = param3;
             eg.field_v = param6;

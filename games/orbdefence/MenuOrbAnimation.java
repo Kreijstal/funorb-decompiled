@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od {
+final class MenuOrbAnimation {
     static nc field_f;
     private IsaacRandom field_l;
     private int[] field_i;
@@ -18,7 +18,7 @@ final class od {
     private int field_g;
     private int[] field_b;
 
-    private final void a(byte param0) {
+    private final void initializeOrbAnimation(byte param0) {
         int[] var2;
         int var3;
         int var4;
@@ -32,7 +32,7 @@ final class od {
         this.field_m = new int[200];
         this.field_e = 0;
         if (param0 > -58) {
-          od.b((byte) -52);
+          MenuOrbAnimation.clearMenuAnimationReferences((byte) -52);
         }
         var4 = SoftwareRasterizer.field_l;
         this.field_d = new int[200];
@@ -58,18 +58,18 @@ final class od {
         SoftwareRasterizer.resetClip();
     }
 
-    final void a(boolean param0) {
+    final void drawOrbAnimation(boolean param0) {
         if (this.field_e >= 25) {
-          this.a((byte) -124, 25);
+          this.drawOrbParticles((byte) -124, 25);
         } else {
-          this.a((byte) -119, 25 * TextHotspotBounds.field_f.field_e / 25);
+          this.drawOrbParticles((byte) -119, 25 * TextHotspotBounds.field_f.field_e / 25);
         }
         if (!param0) {
-          this.a((byte) -53, -57);
+          this.drawOrbParticles((byte) -53, -57);
         }
     }
 
-    final static void a(int param0) {
+    final static void queueReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -79,16 +79,16 @@ final class od {
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 192) {
-            od.b((byte) 41);
+            MenuOrbAnimation.clearMenuAnimationReferences((byte) 41);
           }
-          var1 = uk.field_b;
-          while (wl.a(-1)) {
+          var1 = GameOutputPacketState.field_b;
+          while (wl.isPendingReflectionCheckReady(-1)) {
             var1.writeCipheredByte(8, -44);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             dk.a((byte) 15, var1);
-            uk.field_b.backpatchByteLength((byte) 115, var1.position - var2);
+            GameOutputPacketState.field_b.backpatchByteLength((byte) 115, var1.position - var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -98,9 +98,9 @@ final class od {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearMenuAnimationReferences(byte param0) {
         if (param0 != -87) {
-          od.a(31);
+          MenuOrbAnimation.queueReflectionCheckReplies(31);
         }
         field_j = null;
         field_f = null;
@@ -108,7 +108,7 @@ final class od {
         field_h = null;
     }
 
-    private final void a(byte param0, int param1) {
+    private final void drawOrbParticles(byte param0, int param1) {
         int var10 = 0;
         int var3;
         int var4;
@@ -154,7 +154,7 @@ final class od {
         SoftwareRasterizer.addRadialGlowClippedSpans(this.field_g << 4, var3 << 4, 2 + var4 << 4 >> 1, 192, this.field_n);
     }
 
-    final void b(int param0) {
+    final void advanceOrbAnimation(int param0) {
         int var2;
         double var3;
         int var5;
@@ -192,8 +192,8 @@ final class od {
         return;
     }
 
-    od() {
-        this.a((byte) -116);
+    MenuOrbAnimation() {
+        this.initializeOrbAnimation((byte) -116);
     }
 
     static {

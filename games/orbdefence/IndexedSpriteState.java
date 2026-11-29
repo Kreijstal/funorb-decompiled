@@ -18,7 +18,7 @@ abstract class IndexedSpriteState {
         if (param0 != 0) {
           field_j = (int[]) null;
         }
-        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (gj.c(1024)) || (am.field_h != null) || (StagedArchiveLoader.a(-1));
+        stackIn_9_0 = (ArchiveSourceManager.field_j != null) || (HighscoreTable.c(1024)) || (am.field_h != null) || (StagedArchiveLoader.a(-1));
         return stackIn_9_0;
     }
 
@@ -43,7 +43,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(int param0, int param1, fb param2) {
+    final static void writeIntegerLookupQuery(int param0, int param1, PendingIntegerLookup param2) {
         BitPacketBuffer var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -51,7 +51,7 @@ abstract class IndexedSpriteState {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = uk.field_b;
+          var3 = GameOutputPacketState.field_b;
           var3.writeCipheredByte(param1, 126);
           var3.writeByte(2, -29);
           var3.writeByte(0, -63);
@@ -74,7 +74,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(og param0, boolean param1) {
+    final static void appendBoundedChatHistory(og param0, boolean param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -93,7 +93,7 @@ abstract class IndexedSpriteState {
         var5 = OrbDefence.field_D ? 1 : 0;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            od.field_j[var2_int] = 0;
+            MenuOrbAnimation.field_j[var2_int] = 0;
           }
           var2_intLifetime1 = 0;
           if (param1) {
@@ -102,19 +102,19 @@ abstract class IndexedSpriteState {
           while (BoundedRandomAccessFile.field_b > var2_intLifetime1) {
             if (param0.field_d == ViewportSizingController.field_d[var2_intLifetime1].field_d) {
               dupTemp$3 = ViewportSizingController.field_d[var2_intLifetime1].b((byte) -63);
-              od.field_j[dupTemp$3] = od.field_j[dupTemp$3] + 1;
+              MenuOrbAnimation.field_j[dupTemp$3] = MenuOrbAnimation.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
           }
           dupTemp$0 = param0.b((byte) -12);
-          od.field_j[dupTemp$0] = od.field_j[dupTemp$0] + 1;
+          MenuOrbAnimation.field_j[dupTemp$0] = MenuOrbAnimation.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; BoundedRandomAccessFile.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_d == ViewportSizingController.field_d[var3].field_d) {
               var4 = ViewportSizingController.field_d[var3].b((byte) -25);
-              if (df.field_b < od.field_j[var4]) {
-                od.field_j[var4] = od.field_j[var4] - 1;
+              if (df.field_b < MenuOrbAnimation.field_j[var4]) {
+                MenuOrbAnimation.field_j[var4] = MenuOrbAnimation.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }

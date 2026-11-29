@@ -107,16 +107,16 @@ final class CachedArchiveSource extends ArchiveProvider {
             try {
               if (var5 != null &&
                 2 < var18.length) {
-                ee.field_f.reset();
-                ee.field_f.update(var5, 0, var18.length - 2);
-                var6_int = (int)ee.field_f.getValue();
+                AccountLookupText.field_f.reset();
+                AccountLookupText.field_f.update(var5, 0, var18.length - 2);
+                var6_int = (int)AccountLookupText.field_f.getValue();
                 if (var6_int != this.field_i.field_r[param0]) {
                   throw new RuntimeException();
                 }
                 if (this.field_i.field_k != null &&
                   this.field_i.field_k[param0] != null) {
                   var27 = this.field_i.field_k[param0];
-                  var28 = ee.whirlpoolDigest(-1, var18.length - 2, 0, var18);
+                  var28 = AccountLookupText.whirlpoolDigest(-1, var18.length - 2, 0, var18);
                   for (var9 = 0; var9 < 64; var9++) {
                     if (~var27[var9] != ~var28[var9]) {
                       throw new RuntimeException();
@@ -158,16 +158,16 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              ee.field_f.reset();
-              ee.field_f.update(var5, 0, -2 + var18.length);
-              var6_int = (int)ee.field_f.getValue();
+              AccountLookupText.field_f.reset();
+              AccountLookupText.field_f.update(var5, 0, -2 + var18.length);
+              var6_int = (int)AccountLookupText.field_f.getValue();
               if (var6_int != this.field_i.field_r[param0]) {
                 throw new RuntimeException();
               }
               if (null != this.field_i.field_k &&
                 null != this.field_i.field_k[param0]) {
                 var29 = this.field_i.field_k[param0];
-                var30 = ee.whirlpoolDigest(-1, var18.length - 2, 0, var18);
+                var30 = AccountLookupText.whirlpoolDigest(-1, var18.length - 2, 0, var18);
                 var11 = 0;
                 var9 = var11;
                 while (64 > var11) {
@@ -383,7 +383,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           return;
         }
         try {
-          gj.field_f = null;
+          HighscoreTable.field_f = null;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ak.L(" + param0 + ')');
         }

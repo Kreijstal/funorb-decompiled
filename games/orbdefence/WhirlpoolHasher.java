@@ -163,14 +163,14 @@ final class WhirlpoolHasher {
             if (var4_int != 0) {
               var1.readString(2);
             }
-            var6 = tg.a(var5_ref_String, 256);
+            var6 = tg.findFriendByName(var5_ref_String, 256);
             var7 = var1.readString(2);
             var8 = ua.a(-74, (CharSequence) ((Object) var5_ref_String));
             if (var8 == null) {
               var8 = var5_ref_String;
             }
             if (var6 == null) {
-              var6 = tg.a(var7, 256);
+              var6 = tg.findFriendByName(var7, 256);
               if (null != var6) {
                 qb.field_a.a(-1, var6, (long)var8.hashCode());
               }
@@ -490,14 +490,14 @@ final class WhirlpoolHasher {
                 var9 != 0) {
                 InteractiveWidget.field_A = DefenceRun.createLoginCredentials(false, GameSocketState.field_c, (String) null, 17470, param5);
               }
-              uk.field_b.position = 0;
-              uk.field_b.writeByte(14, -111);
-              uk.field_b.writeByte(InteractiveWidget.field_A.getCredentialKind(10277).field_c, -53);
+              GameOutputPacketState.field_b.position = 0;
+              GameOutputPacketState.field_b.writeByte(14, -111);
+              GameOutputPacketState.field_b.writeByte(InteractiveWidget.field_A.getCredentialKind(10277).field_c, -53);
               bh.a(-1, -1);
-              ProgressMessageDialog.field_bb = nh.field_c;
+              ProgressMessageDialog.field_bb = QuickChatPhraseLoader.field_c;
             }
-            if (nh.field_c == ProgressMessageDialog.field_bb &&
-              AccountRequestState.a(true, 1)) {
+            if (QuickChatPhraseLoader.field_c == ProgressMessageDialog.field_bb &&
+              AccountRequestState.tryReadIncomingBytes(true, 1)) {
               var6_intLifetime1 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               if (0 == var6_intLifetime1) {
                 ProgressMessageDialog.field_bb = wh.field_c;
@@ -511,14 +511,14 @@ final class WhirlpoolHasher {
               NetworkArchiveRequest.field_t.position = 0;
             }
             if (wh.field_c == ProgressMessageDialog.field_bb &&
-              AccountRequestState.a(true, 8)) {
+              AccountRequestState.tryReadIncomingBytes(true, 8)) {
               tg.field_a = NetworkArchiveRequest.field_t.readLong((byte) -89);
               NetworkArchiveRequest.field_t.position = 0;
               lg.a(3, param1, InteractiveWidget.field_A, param4, param0);
               ProgressMessageDialog.field_bb = Bzip2State.field_m;
             }
             if (Bzip2State.field_m == ProgressMessageDialog.field_bb &&
-              AccountRequestState.a(true, 1)) {
+              AccountRequestState.tryReadIncomingBytes(true, 1)) {
               var6_intLifetime2 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               NetworkArchiveRequest.field_t.position = 0;
               MatchingFieldValidator.field_r = null;
@@ -546,7 +546,7 @@ final class WhirlpoolHasher {
               return stackIn_58_0;
             }
             if (ProgressMessageDialog.field_bb == lm.field_e &&
-              ce.a(-60)) {
+              ce.hasCompleteIncomingPacket(-60)) {
               GameSocketState.field_c = NetworkArchiveRequest.field_t.readLong((byte) -89);
               AccountRequestState.field_d = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
               NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
@@ -630,7 +630,7 @@ final class WhirlpoolHasher {
               if (tc.field_b > 0) {
                 DefaultTextWidgetRenderer.field_b = true;
               }
-              uk.field_b.setCipherSeed(og.field_n, 3777);
+              GameOutputPacketState.field_b.setCipherSeed(og.field_n, 3777);
               var8 = 0;
               do {
                 if (4 <= var8) {
@@ -644,7 +644,7 @@ final class WhirlpoolHasher {
               return stackIn_124_0;
             }
             if (TrackedSoundEffect.field_l == ProgressMessageDialog.field_bb &&
-              ce.a(-114)) {
+              ce.hasCompleteIncomingPacket(-114)) {
               th.a(114);
               if (7 == CircularSliderPainter.field_l &&
                 !FullscreenFocusCanvas.field_a) {
@@ -663,7 +663,7 @@ final class WhirlpoolHasher {
             if (null == GameSocketState.field_d) {
               if (FullscreenFocusCanvas.field_a) {
                 if (30000L < TextLineMetrics.getGameConnectionElapsedMillis(-1)) {
-                  ValidationStatusWidget.field_Y = ee.field_c;
+                  ValidationStatusWidget.field_Y = AccountLookupText.field_c;
                   if (var9 != 0) {
                     ValidationStatusWidget.field_Y = BufferedRandomAccessFile.field_j;
                   }

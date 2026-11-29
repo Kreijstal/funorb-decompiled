@@ -202,7 +202,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_81_0 > stackIn_81_1) {
                     break;
                   }
-                  d.field_g = true;
+                  PendingRankingRequest.field_g = true;
                   break;
                 }
               }
@@ -224,7 +224,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.e(53);
                 BufferedSocket.field_a = ProxyAuthenticationRequiredException.a(RichTextLayout.field_k, (java.awt.Component) ((Object) field_f), th.field_e, false);
                 this.initializeClient((byte) -69);
-                ArchiveNetworkClient.field_g = ql.a(65280);
+                ArchiveNetworkClient.field_g = ql.createFrameClock(65280);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (DefaultTextWidgetRenderer.field_o != 0L) {
@@ -533,8 +533,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = ji.correctedCurrentTimeMillis(-61);
-          var4 = qf.field_o[MidiNoteMask.field_i];
-          qf.field_o[MidiNoteMask.field_i] = var2_long;
+          var4 = PendingLookupUpdate.field_o[MidiNoteMask.field_i];
+          PendingLookupUpdate.field_o[MidiNoteMask.field_i] = var2_long;
           if ((long)param0 != var4 &&
             var2_long <= var4) {
           }
@@ -747,8 +747,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (this == aj.field_b &&
             !RichTextWidget.field_G) {
             EmailLoginCredentials.field_c = true;
-            if (d.field_g &&
-              ji.correctedCurrentTimeMillis(123) - dc.field_j > 1000L) {
+            if (PendingRankingRequest.field_g &&
+              ji.correctedCurrentTimeMillis(123) - SavedAchievementRequest.field_j > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < ProxySocketConnector.field_j) {
@@ -839,7 +839,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           EmailFormatValidator.field_o = true;
           EmailLoginCredentials.field_c = true;
           WhirlpoolHasher.field_a = false;
-          dc.field_j = ji.correctedCurrentTimeMillis(107);
+          SavedAchievementRequest.field_j = ji.correctedCurrentTimeMillis(107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

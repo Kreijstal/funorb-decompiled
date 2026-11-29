@@ -83,7 +83,7 @@ final class QuickChatPhrase extends DualLinkNode {
               this.field_l = new int[var4_int][];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param0.readUnsignedShort(98203176);
-                var7 = EmailFormatValidator.a(var6, -128);
+                var7 = EmailFormatValidator.findQuickChatParameterType(var6, -128);
                 if (var7 != null) {
                   this.field_k[var5] = var6;
                   array$0 = new int[var7.field_f];
@@ -191,7 +191,7 @@ final class QuickChatPhrase extends DualLinkNode {
         if (param0) {
           var5 = var8.readUnsignedShort(98203176);
           try {
-            var9 = FrameTimer.field_d.b(-11244, var5);
+            var9 = FrameTimer.field_d.getQuickChatPhrase(-11244, var5);
             vj.field_a = var9.getPhrasePreviewText(-50);
             if (ThreeSliceButtonPainter.field_v.equals(WeightedLruCache.field_h)) {
               stackIn_24_0 = null;

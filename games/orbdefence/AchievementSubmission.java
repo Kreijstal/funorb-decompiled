@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     int field_f;
     static String field_j;
     static boolean[] field_g;
@@ -24,7 +24,7 @@ final class ha extends IntrusiveNode {
         field_g = null;
     }
 
-    ha(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_h = param0;
         this.field_n = param3;
         this.field_m = param2;

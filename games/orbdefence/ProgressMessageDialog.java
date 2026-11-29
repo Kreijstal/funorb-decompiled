@@ -196,7 +196,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   var7.addListenerButton(LoginCredentialKind.field_d, -34, (WidgetEventListener) (this));
                 }
               } else {
-                var7.addActionButton(qf.field_k, 9, -15858);
+                var7.addActionButton(PendingLookupUpdate.field_k, 9, -15858);
               }
             }
           } else {
@@ -237,7 +237,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public void onWidgetActivated(byte param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (!this.field_eb) {
-            AlphaWidgetContainer.a("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.b((byte) -120));
+            AlphaWidgetContainer.openAppletRelativePage("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.b((byte) -120));
           } else {
             il.a(3, 0);
             this.closeDialog(4210752);

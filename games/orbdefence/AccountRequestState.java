@@ -9,7 +9,7 @@ final class AccountRequestState {
     static int field_d;
     static String[] field_b;
 
-    final static RgbSprite a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static RgbSprite loadFirstBitmapSpriteById(int param0, int param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -23,7 +23,7 @@ final class AccountRequestState {
             stackIn_2_0 = (RgbSprite) null;
             return stackIn_2_0;
           }
-          if (LoginPanel.a(-117, param0, param2, param1)) {
+          if (LoginPanel.decodeSpriteSheetFromArchive(-117, param0, param2, param1)) {
             stackIn_7_0 = GrowableIntArray.c(117);
             return stackIn_7_0;
           }
@@ -67,7 +67,7 @@ final class AccountRequestState {
         }
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean tryReadIncomingBytes(boolean param0, int param1) {
         try {
           int var2_int = 0;
           RuntimeException var2 = null;
@@ -120,7 +120,7 @@ final class AccountRequestState {
         }
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadLocalizedGameText(ResourceArchive param0, byte param1) {
         RuntimeException stackIn_664_0 = null;
         StringBuilder stackIn_664_1 = null;
         String stackIn_665_2 = null;
@@ -334,7 +334,7 @@ final class AccountRequestState {
           }
           var2Lifetime4 = ViewportSizingController.loadGameTextBytes(1, "gamename");
           if (param1 < 23) {
-            AccountRequestState.a(false, -87);
+            AccountRequestState.tryReadIncomingBytes(false, -87);
           }
           if (null != var2Lifetime4) {
             ui.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime4, -12465);
@@ -533,7 +533,7 @@ final class AccountRequestState {
           }
           var2Lifetime53 = ViewportSizingController.loadGameTextBytes(1, "energyname");
           if (null != var2Lifetime53) {
-            nh.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime53, -12465);
+            QuickChatPhraseLoader.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime53, -12465);
           }
           var2Lifetime54 = ViewportSizingController.loadGameTextBytes(1, "prepyourdef");
           if (var2Lifetime54 != null) {
@@ -549,7 +549,7 @@ final class AccountRequestState {
           }
           var2Lifetime57 = ViewportSizingController.loadGameTextBytes(1, "norbstr");
           if (null != var2Lifetime57) {
-            d.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime57, -12465);
+            PendingRankingRequest.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime57, -12465);
           }
           var2Lifetime58 = ViewportSizingController.loadGameTextBytes(1, "beamblastname");
           if (null != var2Lifetime58) {
@@ -605,7 +605,7 @@ final class AccountRequestState {
           }
           var2Lifetime71 = ViewportSizingController.loadGameTextBytes(1, "paniconame");
           if (var2Lifetime71 != null) {
-            od.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime71, -12465);
+            MenuOrbAnimation.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime71, -12465);
           }
           var2Lifetime72 = ViewportSizingController.loadGameTextBytes(1, "splittoname");
           if (null != var2Lifetime72) {
@@ -681,7 +681,7 @@ final class AccountRequestState {
           }
           var2Lifetime90 = ViewportSizingController.loadGameTextBytes(1, "wavetitle");
           if (null != var2Lifetime90) {
-            nh.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime90, -12465);
+            QuickChatPhraseLoader.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime90, -12465);
           }
           var2Lifetime91 = ViewportSizingController.loadGameTextBytes(1, "nametitle");
           if (null != var2Lifetime91) {
@@ -701,7 +701,7 @@ final class AccountRequestState {
           }
           var2Lifetime95 = ViewportSizingController.loadGameTextBytes(1, "thisishidden");
           if (var2Lifetime95 != null) {
-            od.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime95, -12465);
+            MenuOrbAnimation.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime95, -12465);
           }
           var2Lifetime96 = ViewportSizingController.loadGameTextBytes(1, "orbcoin");
           if (var2Lifetime96 != null) {
@@ -797,99 +797,99 @@ final class AccountRequestState {
           }
           var2Lifetime119 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,0");
           if (null != var2Lifetime119) {
-            gj.field_j[0] = ProxyAuthenticationRequiredException.a(var2Lifetime119, -12465);
+            HighscoreTable.field_j[0] = ProxyAuthenticationRequiredException.a(var2Lifetime119, -12465);
           }
           var2Lifetime120 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,1");
           if (var2Lifetime120 != null) {
-            gj.field_j[1] = ProxyAuthenticationRequiredException.a(var2Lifetime120, -12465);
+            HighscoreTable.field_j[1] = ProxyAuthenticationRequiredException.a(var2Lifetime120, -12465);
           }
           var2Lifetime121 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,2");
           if (var2Lifetime121 != null) {
-            gj.field_j[2] = ProxyAuthenticationRequiredException.a(var2Lifetime121, -12465);
+            HighscoreTable.field_j[2] = ProxyAuthenticationRequiredException.a(var2Lifetime121, -12465);
           }
           var2Lifetime122 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,3");
           if (var2Lifetime122 != null) {
-            gj.field_j[3] = ProxyAuthenticationRequiredException.a(var2Lifetime122, -12465);
+            HighscoreTable.field_j[3] = ProxyAuthenticationRequiredException.a(var2Lifetime122, -12465);
           }
           var2Lifetime123 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,4");
           if (null != var2Lifetime123) {
-            gj.field_j[4] = ProxyAuthenticationRequiredException.a(var2Lifetime123, -12465);
+            HighscoreTable.field_j[4] = ProxyAuthenticationRequiredException.a(var2Lifetime123, -12465);
           }
           var2Lifetime124 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,5");
           if (var2Lifetime124 != null) {
-            gj.field_j[5] = ProxyAuthenticationRequiredException.a(var2Lifetime124, -12465);
+            HighscoreTable.field_j[5] = ProxyAuthenticationRequiredException.a(var2Lifetime124, -12465);
           }
           var2Lifetime125 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,6");
           if (null != var2Lifetime125) {
-            gj.field_j[6] = ProxyAuthenticationRequiredException.a(var2Lifetime125, -12465);
+            HighscoreTable.field_j[6] = ProxyAuthenticationRequiredException.a(var2Lifetime125, -12465);
           }
           var2Lifetime126 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,7");
           if (var2Lifetime126 != null) {
-            gj.field_j[7] = ProxyAuthenticationRequiredException.a(var2Lifetime126, -12465);
+            HighscoreTable.field_j[7] = ProxyAuthenticationRequiredException.a(var2Lifetime126, -12465);
           }
           var2Lifetime127 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,8");
           if (var2Lifetime127 != null) {
-            gj.field_j[8] = ProxyAuthenticationRequiredException.a(var2Lifetime127, -12465);
+            HighscoreTable.field_j[8] = ProxyAuthenticationRequiredException.a(var2Lifetime127, -12465);
           }
           var2Lifetime128 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,9");
           if (var2Lifetime128 != null) {
-            gj.field_j[9] = ProxyAuthenticationRequiredException.a(var2Lifetime128, -12465);
+            HighscoreTable.field_j[9] = ProxyAuthenticationRequiredException.a(var2Lifetime128, -12465);
           }
           var2Lifetime129 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,10");
           if (var2Lifetime129 != null) {
-            gj.field_j[10] = ProxyAuthenticationRequiredException.a(var2Lifetime129, -12465);
+            HighscoreTable.field_j[10] = ProxyAuthenticationRequiredException.a(var2Lifetime129, -12465);
           }
           var2Lifetime130 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,11");
           if (var2Lifetime130 != null) {
-            gj.field_j[11] = ProxyAuthenticationRequiredException.a(var2Lifetime130, -12465);
+            HighscoreTable.field_j[11] = ProxyAuthenticationRequiredException.a(var2Lifetime130, -12465);
           }
           var2Lifetime131 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,12");
           if (null != var2Lifetime131) {
-            gj.field_j[12] = ProxyAuthenticationRequiredException.a(var2Lifetime131, -12465);
+            HighscoreTable.field_j[12] = ProxyAuthenticationRequiredException.a(var2Lifetime131, -12465);
           }
           var2Lifetime132 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,13");
           if (null != var2Lifetime132) {
-            gj.field_j[13] = ProxyAuthenticationRequiredException.a(var2Lifetime132, -12465);
+            HighscoreTable.field_j[13] = ProxyAuthenticationRequiredException.a(var2Lifetime132, -12465);
           }
           var2Lifetime133 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,14");
           if (null != var2Lifetime133) {
-            gj.field_j[14] = ProxyAuthenticationRequiredException.a(var2Lifetime133, -12465);
+            HighscoreTable.field_j[14] = ProxyAuthenticationRequiredException.a(var2Lifetime133, -12465);
           }
           var2Lifetime134 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,15");
           if (null != var2Lifetime134) {
-            gj.field_j[15] = ProxyAuthenticationRequiredException.a(var2Lifetime134, -12465);
+            HighscoreTable.field_j[15] = ProxyAuthenticationRequiredException.a(var2Lifetime134, -12465);
           }
           var2Lifetime135 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,16");
           if (var2Lifetime135 != null) {
-            gj.field_j[16] = ProxyAuthenticationRequiredException.a(var2Lifetime135, -12465);
+            HighscoreTable.field_j[16] = ProxyAuthenticationRequiredException.a(var2Lifetime135, -12465);
           }
           var2Lifetime136 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,17");
           if (null != var2Lifetime136) {
-            gj.field_j[17] = ProxyAuthenticationRequiredException.a(var2Lifetime136, -12465);
+            HighscoreTable.field_j[17] = ProxyAuthenticationRequiredException.a(var2Lifetime136, -12465);
           }
           var2Lifetime137 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,18");
           if (var2Lifetime137 != null) {
-            gj.field_j[18] = ProxyAuthenticationRequiredException.a(var2Lifetime137, -12465);
+            HighscoreTable.field_j[18] = ProxyAuthenticationRequiredException.a(var2Lifetime137, -12465);
           }
           var2Lifetime138 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,19");
           if (null != var2Lifetime138) {
-            gj.field_j[19] = ProxyAuthenticationRequiredException.a(var2Lifetime138, -12465);
+            HighscoreTable.field_j[19] = ProxyAuthenticationRequiredException.a(var2Lifetime138, -12465);
           }
           var2Lifetime139 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,20");
           if (var2Lifetime139 != null) {
-            gj.field_j[20] = ProxyAuthenticationRequiredException.a(var2Lifetime139, -12465);
+            HighscoreTable.field_j[20] = ProxyAuthenticationRequiredException.a(var2Lifetime139, -12465);
           }
           var2Lifetime140 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,21");
           if (var2Lifetime140 != null) {
-            gj.field_j[21] = ProxyAuthenticationRequiredException.a(var2Lifetime140, -12465);
+            HighscoreTable.field_j[21] = ProxyAuthenticationRequiredException.a(var2Lifetime140, -12465);
           }
           var2Lifetime141 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,22");
           if (var2Lifetime141 != null) {
-            gj.field_j[22] = ProxyAuthenticationRequiredException.a(var2Lifetime141, -12465);
+            HighscoreTable.field_j[22] = ProxyAuthenticationRequiredException.a(var2Lifetime141, -12465);
           }
           var2Lifetime142 = ViewportSizingController.loadGameTextBytes(1, "achievement_names,23");
           if (null != var2Lifetime142) {
-            gj.field_j[23] = ProxyAuthenticationRequiredException.a(var2Lifetime142, -12465);
+            HighscoreTable.field_j[23] = ProxyAuthenticationRequiredException.a(var2Lifetime142, -12465);
           }
           var2Lifetime143 = ViewportSizingController.loadGameTextBytes(1, "achievement_criteria,0");
           if (var2Lifetime143 != null) {

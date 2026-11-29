@@ -42,7 +42,7 @@ final class HuffmanDecoder {
           ConfirmedEmailAvailabilityValidator.field_n.advanceDialogs(117);
           var1_int = 17 % ((param0 - 53) / 47);
           while (WeightedCacheEntry.pollKeyboardEvent(32722)) {
-            ConfirmedEmailAvailabilityValidator.field_n.processKeyInput(od.field_k, true, RegistrationAgreementPane.field_K);
+            ConfirmedEmailAvailabilityValidator.field_n.processKeyInput(MenuOrbAnimation.field_k, true, RegistrationAgreementPane.field_K);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -64,7 +64,7 @@ final class FocusedCheckboxPainter implements WidgetRenderer {
             return stackIn_3_0;
           }
           for (var4 = 0; param1.length() > var4; var4++) {
-            if (!vg.isAllowedDisplayNameCharacter(param1.charAt(var4), -22118)) {
+            if (!HighscoreSubmission.isAllowedDisplayNameCharacter(param1.charAt(var4), -22118)) {
               stackIn_9_0 = NodeHashTableIterator.field_i;
               return stackIn_9_0;
             }

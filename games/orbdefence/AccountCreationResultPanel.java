@@ -122,7 +122,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (3 != param2.statusCode) {
               if (6 == param2.statusCode) {
-                var5.addActionButton(qf.field_k, 9, -15858);
+                var5.addActionButton(PendingLookupUpdate.field_k, 9, -15858);
               }
             } else {
               var5.addActionButton(ThreeSliceButtonPainter.field_y, 7, -15858);

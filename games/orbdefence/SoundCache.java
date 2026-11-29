@@ -24,7 +24,7 @@ final class SoundCache {
             ArchiveProvider.field_b[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            qf.field_o[var1_intLifetime1] = 0L;
+            PendingLookupUpdate.field_o[var1_intLifetime1] = 0L;
           }
           m.field_c = 0;
         } catch (RuntimeException runtimeException) {

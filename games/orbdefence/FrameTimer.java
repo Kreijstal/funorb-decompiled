@@ -4,7 +4,7 @@
 abstract class FrameTimer {
     static int field_c;
     static String field_b;
-    static nh field_d;
+    static QuickChatPhraseLoader field_d;
     static String field_a;
 
     final static byte[] readPackedByteArray(BitPacketBuffer param0, byte[] param1, int param2, int param3) {

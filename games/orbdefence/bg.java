@@ -9,7 +9,7 @@ final class bg {
 
     final static void a(int param0) {
         try {
-          d.b((byte) -102);
+          PendingRankingRequest.snapAccountDialogsToRest((byte) -102);
           if (param0 != -2027485778) {
             bg.a((byte) -85);
           }
@@ -230,7 +230,7 @@ final class bg {
                 var18 = 0;
                 while (!(var18 >= param1.field_w)) {
                   stackIn_68_0 = var18;
-                  stackIn_68_1 = ee.field_g.length;
+                  stackIn_68_1 = AccountLookupText.field_g.length;
                   if (var30 != 0) {
                     break scanLoop1;
                   }
@@ -240,7 +240,7 @@ final class bg {
                   var19 = param1.field_K[var18];
                   var20 = param1.field_H[var18];
                   var21Lifetime2 = param1.field_G[var18];
-                  ee.field_g[var18] = var12 * var20 + (var9 * var19 + var21Lifetime2 * var15) >> 16;
+                  AccountLookupText.field_g[var18] = var12 * var20 + (var9 * var19 + var21Lifetime2 * var15) >> 16;
                   HuffmanDecoder.field_e[var18] = var16 * var21Lifetime2 + (var13 * var20 + var19 * var10) >> 16;
                   TickSliderWidget.field_H[var18] = var19 * var11 + var14 * var20 + var21Lifetime2 * var17 >> 16;
                   var18++;

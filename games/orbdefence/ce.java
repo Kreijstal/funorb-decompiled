@@ -8,7 +8,7 @@ final class ce {
     static int field_d;
     static int field_a;
 
-    final static void a(int param0, byte param1) {
+    final static void setSoundEffectsVolume(int param0, byte param1) {
         TrackedSoundEffect var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;
@@ -60,24 +60,24 @@ final class ce {
         field_b = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasCompleteIncomingPacket(int param0) {
         int var1 = 105 / ((52 - param0) / 61);
         if (GameAppletShell.field_c == -1) {
-          if (!AccountRequestState.a(true, 1)) {
+          if (!AccountRequestState.tryReadIncomingBytes(true, 1)) {
             return false;
           }
           GameAppletShell.field_c = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
           NetworkArchiveRequest.field_t.position = 0;
         }
         if (GameAppletShell.field_c == -2) {
-          if (AccountRequestState.a(true, 2)) {
+          if (AccountRequestState.tryReadIncomingBytes(true, 2)) {
             GameAppletShell.field_c = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
             NetworkArchiveRequest.field_t.position = 0;
-            return AccountRequestState.a(true, GameAppletShell.field_c);
+            return AccountRequestState.tryReadIncomingBytes(true, GameAppletShell.field_c);
           }
           return false;
         }
-        return AccountRequestState.a(true, GameAppletShell.field_c);
+        return AccountRequestState.tryReadIncomingBytes(true, GameAppletShell.field_c);
     }
 
     static {

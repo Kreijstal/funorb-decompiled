@@ -25,7 +25,7 @@ final class MusicPatch extends IntrusiveNode {
           }
           var2 = new TrackedSoundEffect(param0, param0);
           ba.field_b.addLast(-85, var2);
-          vb.field_f.addChildStream(param0);
+          PendingBinarySubmission.field_f.addChildStream(param0);
           stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -119,7 +119,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static int a(ee param0, ee param1, int param2) {
+    final static int a(AccountLookupText param0, AccountLookupText param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

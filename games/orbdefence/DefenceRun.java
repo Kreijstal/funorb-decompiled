@@ -78,7 +78,7 @@ final class DefenceRun {
         try {
           this.field_k = true;
           if (param0) {
-            DefenceRun.queueAchievementSubmission(-16, (ha) null, (byte) 46);
+            DefenceRun.queueAchievementSubmission(-16, (AchievementSubmission) null, (byte) 46);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "f.O(" + param0 + ',' + param1 + ')');
@@ -195,7 +195,7 @@ final class DefenceRun {
                 DefenceRun.unlockAchievement(15, 240, (byte) -25);
               }
             }
-            nh.field_b = nh.field_b + this.field_e[0].field_f;
+            QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + this.field_e[0].field_f;
             dupTemp$0 = this.field_e[0];
             dupTemp$0.field_d = dupTemp$0.field_d + this.field_e[0].field_f;
             this.field_e[0].field_f = 0;
@@ -315,7 +315,7 @@ final class DefenceRun {
                 DefenceRun.unlockAchievement(23, 232, (byte) -25);
               }
               df.field_g = df.field_g + this.field_e[0].field_f * 2;
-              nh.field_b = nh.field_b + this.field_e[0].field_f;
+              QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + this.field_e[0].field_f;
               dupTemp$1 = this.field_e[0];
               dupTemp$1.field_d = dupTemp$1.field_d + this.field_e[0].field_f;
               this.field_e[0].field_f = 0;
@@ -766,7 +766,7 @@ final class DefenceRun {
           DefencePlayerState.field_g = DefencePlayerState.field_g | var3_int;
           oj.field_r.addLast(-74, new kg(param0));
           if (!DirectByteStorage.field_d) {
-            MouseWheelInput.field_b.addLast(-105, new ha(param0, param1, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b - ActiveDefenceRunState.field_c.field_e[0].field_d));
+            MouseWheelInput.field_b.addLast(-105, new AchievementSubmission(param0, param1, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b - ActiveDefenceRunState.field_c.field_e[0].field_d));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -999,8 +999,8 @@ final class DefenceRun {
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = eg.a(param0, 26678) ? 1 : 0;
-          var4 = eg.a(param0, param1 + 26662) ? 1 : 0;
+          var3 = eg.readBitFlag(param0, 26678) ? 1 : 0;
+          var4 = eg.readBitFlag(param0, param1 + 26662) ? 1 : 0;
           var5 = new wd();
           var5.field_c = (short)param0.readBits(16, param1 ^ 24);
           var5.field_R = IntrusiveNode.a(var5.field_R, 16, false, param0);
@@ -1027,10 +1027,10 @@ final class DefenceRun {
             var5.field_s = IntrusiveNode.a(var5.field_s, 16, false, param0);
             var5.field_a = IntrusiveNode.a(var5.field_a, 16, false, param0);
           }
-          if (eg.a(param0, 26678)) {
+          if (eg.readBitFlag(param0, 26678)) {
             var5.field_N = IntrusiveNode.a(var5.field_N, 16, false, param0);
           }
-          if (eg.a(param0, param1 ^ 26662)) {
+          if (eg.readBitFlag(param0, param1 ^ 26662)) {
             var5.field_t = FrameTimer.readPackedByteArray(param0, var5.field_t, 16, 20783);
             var6 = 0;
             var7 = 0;
@@ -1301,7 +1301,7 @@ final class DefenceRun {
         }
     }
 
-    final static void queueAchievementSubmission(int param0, ha param1, byte param2) {
+    final static void queueAchievementSubmission(int param0, AchievementSubmission param1, byte param2) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         RuntimeException stackIn_5_0 = null;
@@ -1310,7 +1310,7 @@ final class DefenceRun {
         RuntimeException decompiledCaughtException = null;
         try {
           PcmOutputWorker.field_d.addLast(-114, param1);
-          tl.a(-127, param1, param0);
+          tl.writeAchievementSubmission(-127, param1, param0);
           var3_int = 75 / ((param2 - 30) / 33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

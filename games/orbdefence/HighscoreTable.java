@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj extends IntrusiveNode {
+final class HighscoreTable extends IntrusiveNode {
     static java.awt.Image field_f;
     long[][] field_p;
     int field_o;
@@ -14,7 +14,7 @@ final class gj extends IntrusiveNode {
     int field_m;
     int[][] field_l;
 
-    public static void c(boolean param0) {
+    public static void clearHighscoreTableResources(boolean param0) {
         field_g = null;
         field_j = null;
         if (!param0) {
@@ -22,7 +22,7 @@ final class gj extends IntrusiveNode {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        gj.a((ResourceArchive) null, (byte) -123, (ResourceArchive) null, true, (ResourceArchive) null);
+        HighscoreTable.initializeAccountUiAssets((ResourceArchive) null, (byte) -123, (ResourceArchive) null, true, (ResourceArchive) null);
         field_f = null;
     }
 
@@ -30,12 +30,12 @@ final class gj extends IntrusiveNode {
         if (param0 != 1024) {
           return false;
         }
-        return null != od.field_f ? true : false;
+        return null != MenuOrbAnimation.field_f ? true : false;
     }
 
-    final static void a(ResourceArchive param0, byte param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
+    final static void initializeAccountUiAssets(ResourceArchive param0, byte param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
-          RichTextLayout.field_u = hg.a("", (byte) 113);
+          RichTextLayout.field_u = hg.createAccountNameValidationResult("", (byte) 113);
           RichTextLayout.field_u.a(false, (byte) -114);
           int var5_int = -57 / ((-43 - param1) / 60);
           BufferedRandomAccessFile.a(param2, (byte) 122, param4, param0);
@@ -47,7 +47,7 @@ final class gj extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, MidiPcmStream param1, boolean param2, int param3, java.awt.Component param4, PlatformTaskDispatcher param5) {
+    final static void initializeMidiAudioOutput(int param0, MidiPcmStream param1, boolean param2, int param3, java.awt.Component param4, PlatformTaskDispatcher param5) {
         try {
           FramedTextPainter.initializeGameAudioOutputs(param0, param3, param0, param4, param5, true, param1, param2);
         } catch (RuntimeException runtimeException) {
@@ -55,7 +55,7 @@ final class gj extends IntrusiveNode {
         }
     }
 
-    gj() {
+    HighscoreTable() {
     }
 
     static {

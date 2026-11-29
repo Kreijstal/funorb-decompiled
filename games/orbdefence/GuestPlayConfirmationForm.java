@@ -146,7 +146,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 SingleChildWidgetContainer.j(4);
               }
             } else {
-              d.c((byte) -126);
+              PendingRankingRequest.showAccountRegistrationForm((byte) -126);
             }
           }
           var6_int = -128 % ((param0 + 3) / 62);

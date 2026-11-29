@@ -91,13 +91,13 @@ final class j {
             if (-2 == var4) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = hg.a(!(var4 < 0), var6, 0);
+            var7Lifetime1 = hg.measureMenuTextWidth(!(var4 < 0), var6, 0);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + fd.field_c;
             if (0 <= var4) {
               if (var4 == CircularSliderPainter.field_j.field_h) {
                 stackIn_46_0 = StrongCacheEntry.field_v;
               } else {
-                stackIn_46_0 = gj.field_g;
+                stackIn_46_0 = HighscoreTable.field_g;
               }
               var9 = stackIn_46_0;
               var1_int = var1_int + FullscreenStatusDialog.field_N;
@@ -111,7 +111,7 @@ final class j {
               var1_int = var1_int + (DualLinkDequeIterator.field_b - (-FullscreenStatusDialog.field_N - DisplayNameSelectionPanel.field_D));
             } else {
               jd.field_a.drawString(var6, var8Lifetime1, var1_int + GameReadinessSupport.field_c, var5, -1);
-              var1_int = var1_int + d.field_j;
+              var1_int = var1_int + PendingRankingRequest.field_j;
             }
           }
           return;

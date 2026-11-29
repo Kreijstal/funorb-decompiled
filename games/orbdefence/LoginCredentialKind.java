@@ -53,7 +53,7 @@ final class LoginCredentialKind {
           var4_int = 122 % ((param2 + 6) / 44);
           var5 = param0.getGroupIdByName(param3, 0);
           var6 = param0.getFileIdByName(param1, 5187, var5);
-          stackIn_1_0 = AccountRequestState.a(var5, var6, param0, (byte) -127);
+          stackIn_1_0 = AccountRequestState.loadFirstBitmapSpriteById(var5, var6, param0, (byte) -127);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

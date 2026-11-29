@@ -100,7 +100,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (!param0) {
           return true;
         }
-        stackIn_7_0 = (TextFieldValidator.field_k >= 10) && (!d.field_k) && (!GameSocketState.isGameSocketLoggedIn(23236));
+        stackIn_7_0 = (TextFieldValidator.field_k >= 10) && (!PendingRankingRequest.field_k) && (!GameSocketState.isGameSocketLoggedIn(23236));
         return stackIn_7_0;
     }
 
@@ -149,7 +149,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               return stackIn_21_0;
             }
             var6 = var4[var5];
-            var7 = eg.b(0, var6);
+            var7 = eg.validateEmailDomainLabel(0, var6);
             if (var7 == null) {
               var5++;
               continue;

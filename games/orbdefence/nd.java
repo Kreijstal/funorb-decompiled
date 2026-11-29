@@ -55,7 +55,7 @@ final class nd {
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              NetworkArchiveRequest.a(320, false, 240);
+              NetworkArchiveRequest.drawStartupLogoFrame(320, false, 240);
               kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
             }
           }

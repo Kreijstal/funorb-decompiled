@@ -6,7 +6,7 @@ import java.util.*;
 abstract class SingleChildWidgetContainer extends UiWidget implements WidgetContainerMarker {
     UiWidget field_y;
     static String field_z;
-    static gj field_x;
+    static HighscoreTable field_x;
 
     void drawWidget(int param0, int param1, int param2, int param3) {
         if (param2 != 1048575) {
@@ -228,7 +228,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             this.appendChildDebugTree(param3, param2, -19956, param1);
           }
           if (param0 >= -23) {
-            field_x = (gj) null;
+            field_x = (HighscoreTable) null;
           }
           stackIn_5_0 = (StringBuilder) (param3);
           return stackIn_5_0;
@@ -261,7 +261,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 8740) {
-            field_x = (gj) null;
+            field_x = (HighscoreTable) null;
           }
           stackIn_7_0 = (this.field_y != null) && (!this.field_y.isFocused(-81)) && (this.field_y.takeFocus(-81, param1));
           return stackIn_7_0;
@@ -382,7 +382,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
 
     final boolean isFocused(int param0) {
         if (param0 != -81) {
-          field_x = (gj) null;
+          field_x = (HighscoreTable) null;
         }
         return this.getFocusedChild(false) != null ? true : false;
     }
@@ -414,8 +414,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (param2 != 45) {
             SingleChildWidgetContainer.clearStaticReferences((byte) -79);
           }
-          qf.field_m = param1;
-          vg.field_l = param6;
+          PendingLookupUpdate.field_m = param1;
+          HighscoreSubmission.field_l = param6;
           pf.field_b = param0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "kj.SA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
@@ -431,7 +431,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -81) {
-            field_x = (gj) null;
+            field_x = (HighscoreTable) null;
           }
           stackIn_6_0 = (this.field_y != null) && (this.field_y.takeFocus(param0 + 0, param1));
           return stackIn_6_0;

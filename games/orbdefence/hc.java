@@ -44,10 +44,10 @@ final class hc extends IntrusiveNode {
               param4 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (gj.field_f == null) {
-                gj.field_f = GameAppletShell.field_f.createImage(304, 34);
+              if (HighscoreTable.field_f == null) {
+                HighscoreTable.field_f = GameAppletShell.field_f.createImage(304, 34);
               }
-              var11 = gj.field_f.getGraphics();
+              var11 = HighscoreTable.field_f.getGraphics();
               var11.setColor(param4);
               var11.drawRect(0, 0, 303, 33);
               var11.fillRect(2, 2, 3 * param3, 30);
@@ -57,7 +57,7 @@ final class hc extends IntrusiveNode {
               var11.setFont(e.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param2, (-(6 * param2.length()) + 304) / 2, 22);
-              var10.drawImage(gj.field_f, RichTextLayout.field_k / 2 - 152, -18 + th.field_e / 2, (java.awt.image.ImageObserver) null);
+              var10.drawImage(HighscoreTable.field_f, RichTextLayout.field_k / 2 - 152, -18 + th.field_e / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;

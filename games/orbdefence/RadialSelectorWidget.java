@@ -9,7 +9,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_I;
     int field_H;
 
-    final static void j(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;

@@ -431,7 +431,7 @@ final class Turret extends IntrusiveNode {
             return;
           }
           if (null != this.field_p) {
-            nh.field_b = nh.field_b + param0;
+            QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + param0;
             this.field_p.field_d = this.field_p.field_d + param0;
           }
           param1.field_h = param1.field_h + param0;
@@ -484,7 +484,7 @@ final class Turret extends IntrusiveNode {
             boolean decompiledFrameCompleted1 = true;
             if (null != this.field_p) {
               this.field_p.field_d = this.field_p.field_d + MusicPatchNode.field_p[param1.field_y];
-              nh.field_b = nh.field_b + MusicPatchNode.field_p[param1.field_y];
+              QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + MusicPatchNode.field_p[param1.field_y];
               var5 = MusicPatchNode.field_p[param1.field_y];
               if (param1.field_n) {
                 var5 = var5 + MusicPatchNode.field_p[param1.field_y] * 99;

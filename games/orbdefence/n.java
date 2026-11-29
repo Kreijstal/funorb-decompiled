@@ -39,7 +39,7 @@ final class n {
     }
 
     final static void a(byte param0) {
-        if (!d.field_k) {
+        if (!PendingRankingRequest.field_k) {
           throw new IllegalStateException();
         }
         pa.field_b = true;
@@ -60,7 +60,7 @@ final class n {
 
     final static boolean b(byte param0) {
         int var1 = 111 / ((param0 + 18) / 48);
-        return d.field_k;
+        return PendingRankingRequest.field_k;
     }
 
     static {

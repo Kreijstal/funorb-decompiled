@@ -21,7 +21,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             field_l = (String) null;
           }
           RegistrationAgreementPane.field_K = NanoFrameTimer.field_g[ProxySocketConnector.field_g];
-          od.field_k = ByteStorage.field_b[ProxySocketConnector.field_g];
+          MenuOrbAnimation.field_k = ByteStorage.field_b[ProxySocketConnector.field_g];
           ProxySocketConnector.field_g = 1 + ProxySocketConnector.field_g & 127;
           stackIn_8_0 = true;
         }

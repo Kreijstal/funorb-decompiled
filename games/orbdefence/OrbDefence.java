@@ -12,7 +12,7 @@ public final class OrbDefence extends NetworkGameClient {
         boolean stackIn_6_2 = false;
         boolean stackIn_31_1 = false;
         int var2;
-        ha var3_ref_ha;
+        AchievementSubmission var3_ref_ha;
         int var3;
         int var4;
         int var2Lifetime1;
@@ -21,7 +21,7 @@ public final class OrbDefence extends NetworkGameClient {
         if (null != PacketBuffer.field_k &&
           PacketBuffer.field_k.field_e) {
           DefencePlayerState.exitFullscreen(true);
-          ee.a(4);
+          AccountLookupText.showOfflineNotice(4);
         }
         stackIn_5_1 = 123;
         stackIn_6_2 = (PacketBuffer.field_k != null);
@@ -30,9 +30,9 @@ public final class OrbDefence extends NetworkGameClient {
           this.openStartupResourceArchives((byte) -123);
           gi.field_b = false;
         }
-        if (eg.c((byte) -126)) {
+        if (eg.shouldShowStartupOrLogin((byte) -126)) {
           this.advanceAccountAndLoadingFlow(false);
-          if (eg.c((byte) -126)) {
+          if (eg.shouldShowStartupOrLogin((byte) -126)) {
             if (!GameReadinessSupport.isGameViewReady((byte) -117)) {
               return;
             }
@@ -103,7 +103,7 @@ public final class OrbDefence extends NetworkGameClient {
         var2Lifetime1 = -59 / ((54 - param0) / 39);
         if (!n.b((byte) -70)) {
           while (true) {
-            var3_ref_ha = (ha) (MouseWheelInput.field_b.removeFirst(0));
+            var3_ref_ha = (AchievementSubmission) (MouseWheelInput.field_b.removeFirst(0));
             if (var3_ref_ha == null) {
               break;
             }
@@ -158,17 +158,17 @@ public final class OrbDefence extends NetworkGameClient {
 
     private final void openStartupResourceArchives(byte param0) {
         if (eg.field_x != null) {
-          AccountRequestState.a(eg.field_x, (byte) 63);
+          AccountRequestState.loadLocalizedGameText(eg.field_x, (byte) 63);
           eg.field_x = null;
           SoundCache.resetFrameTiming(113);
         }
-        bh.field_d = qk.a(4, -32585);
-        EnemyOrb.field_r = qk.a(5, -32585);
-        DefenceTileMap.field_q = qk.a(6, -32585);
-        AccountCreationResultPanel.field_hb = qk.a(7, -32585);
+        bh.field_d = qk.openGameResourceArchive(4, -32585);
+        EnemyOrb.field_r = qk.openGameResourceArchive(5, -32585);
+        DefenceTileMap.field_q = qk.openGameResourceArchive(6, -32585);
+        AccountCreationResultPanel.field_hb = qk.openGameResourceArchive(7, -32585);
         int var2 = 13 / ((-73 - param0) / 49);
-        ContentTransitionDialog.field_N = qk.a(8, -32585);
-        lg.field_c = qk.a(9, -32585);
+        ContentTransitionDialog.field_N = qk.openGameResourceArchive(8, -32585);
+        lg.field_c = qk.openGameResourceArchive(9, -32585);
         MidiNoteMask.a(j.field_b, -29608, GameAppletShell.field_d);
     }
 
@@ -228,7 +228,7 @@ public final class OrbDefence extends NetworkGameClient {
           var18 = var17;
           var18.position = param0.length - 2;
           DialogMessagePane.field_K = var18.readUnsignedShort(98203176);
-          ha.field_g = new boolean[DialogMessagePane.field_K];
+          AchievementSubmission.field_g = new boolean[DialogMessagePane.field_K];
           jd.field_g = new int[DialogMessagePane.field_K];
           m.field_a = new int[DialogMessagePane.field_K];
           wh.field_b = new int[DialogMessagePane.field_K];
@@ -337,7 +337,7 @@ public final class OrbDefence extends NetworkGameClient {
                 }
               }
             }
-            ha.field_g[var5Lifetime5] = var11 != 0;
+            AchievementSubmission.field_g[var5Lifetime5] = var11 != 0;
             var5Lifetime5++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -358,7 +358,7 @@ public final class OrbDefence extends NetworkGameClient {
     }
 
     final void disposeClient(int param0) {
-        am.a(-4062);
+        am.disposeAudioOutputs(-4062);
         if (param0 != 176400) {
           field_E = (String) null;
         }
@@ -376,7 +376,7 @@ public final class OrbDefence extends NetworkGameClient {
         jm.clearStaticReferences(-1178583839);
         KeyboardListener.resetStaticState(118);
         rl.clearStaticReferences((byte) -126);
-        uk.clearStaticReferences(param0);
+        GameOutputPacketState.clearStaticReferences(param0);
         NetworkGameClient.clearStaticReferences(-97);
         ui.clearStaticReferences(-10013);
         GameAppletShell.b(13695);
@@ -423,10 +423,10 @@ public final class OrbDefence extends NetworkGameClient {
         MusicPatchPcmStream.clearDeclaredStaticReferences(79);
         AudioOutput.clearStaticReferences();
         CrossfadingMidiPcmStream.clearStaticReferences(true);
-        am.a((byte) 29);
+        am.clearClientResourceReferences((byte) 29);
         MenuSelectionInput.clearStaticReferences(true);
         pf.clearStaticReferences(param0);
-        lm.b(5);
+        lm.clearGameResourceReferences(5);
         aj.clearStaticReferences((byte) -94);
         fd.resetStaticState(-32311);
         id.clearStaticReferences((byte) -115);
@@ -444,7 +444,7 @@ public final class OrbDefence extends NetworkGameClient {
         AccountRegistrationPanel.clearStaticReferences(!param0 ? true : false);
         LoginPanel.l(-100);
         DisplayNameSelectionPanel.resetStaticState(!param0 ? true : false);
-        ee.clearStaticReferences((byte) 107);
+        AccountLookupText.clearStaticReferences((byte) 107);
         WidgetTheme.clearStaticReferences(13756);
         ne.clearStaticReferences(-1459);
         SynthesizerVoice.clearStaticReferences();
@@ -520,7 +520,7 @@ public final class OrbDefence extends NetworkGameClient {
         kf.clearStaticReferences(-17218);
         QuickChatPhrase.clearDeclaredStaticReferences(-12563);
         rh.clearStaticReferences((byte) 126);
-        nh.clearStaticReferences((byte) -59);
+        QuickChatPhraseLoader.clearStaticReferences((byte) -59);
         WeightedLruCache.clearStaticReferences(2867);
         dk.resetStaticState(0);
         HuffmanDecoder.clearStaticReferences(0);
@@ -531,7 +531,7 @@ public final class OrbDefence extends NetworkGameClient {
         ImageProducerRasterBuffer.b((byte) 68);
         DisplayMode.clearStaticReferences(-101);
         MidiNoteMask.c(12);
-        od.b((byte) -87);
+        MenuOrbAnimation.clearMenuAnimationReferences((byte) -87);
         ok.clearStaticReferences((byte) 104);
         cg.clearStaticReferences(0);
         uh.resetStaticState(-5);
@@ -572,8 +572,8 @@ public final class OrbDefence extends NetworkGameClient {
         ih.clearStaticReferences(-127);
         NodeHashTableIterator.clearStaticReferences(-1);
         DualLinkDequeIterator.resetStaticState(false);
-        gj.c(false);
-        vg.clearStaticReferences(false);
+        HighscoreTable.clearHighscoreTableResources(false);
+        HighscoreSubmission.clearStaticReferences(false);
         hb.clearStaticReferences(119);
         TrackedSoundEffect.clearStaticReferences(true);
         mj.a((byte) 86);
@@ -583,10 +583,10 @@ public final class OrbDefence extends NetworkGameClient {
         FocusedCheckboxPainter.clearStaticReferences(-8601);
         AlphaWidgetContainer.releaseDeclaredStaticReferences(37);
         ti.e(67);
-        d.clearStaticReferences((byte) -128);
+        PendingRankingRequest.clearStaticReferences((byte) -128);
         ArchiveLoadStage.clearStaticReferences(true);
-        dc.clearStaticReferences(!param0 ? true : false);
-        ha.clearStaticReferences((byte) 99);
+        SavedAchievementRequest.clearStaticReferences(!param0 ? true : false);
+        AchievementSubmission.clearStaticReferences((byte) 99);
         AccountRequestState.releaseStatics(8);
         AccountServiceResult.clearStaticReferences(-28342);
         mi.clearStaticReferences((byte) -67);
@@ -598,9 +598,9 @@ public final class OrbDefence extends NetworkGameClient {
         EmailLoginCredentials.resetStaticState(-93);
         FullscreenNoticeType.clearStaticReferences(100);
         vh.clearDeclaredStaticReferences(95);
-        fb.clearStaticReferences((byte) 125);
-        qf.clearDeclaredStaticReferences(32);
-        vb.clearDeclaredStaticReferences(-26818);
+        PendingIntegerLookup.clearStaticReferences((byte) 125);
+        PendingLookupUpdate.clearDeclaredStaticReferences(32);
+        PendingBinarySubmission.clearDeclaredStaticReferences(-26818);
         ef.clearStaticReferences(param0);
         WidgetStyleLayer.clearWidgetStyleTextReferences((byte) -105);
         TextLineMetrics.clearWidgetStyleReferences(-1);
@@ -629,7 +629,7 @@ public final class OrbDefence extends NetworkGameClient {
         java.awt.Canvas var7;
         var6 = field_D ? 1 : 0;
         var7 = tb.a((byte) 114);
-        if (eg.c((byte) -126)) {
+        if (eg.shouldShowStartupOrLogin((byte) -126)) {
           nd.a((byte) -54, var7, IntrusiveDequeCursor.isFullscreenOrFixedDisplay(false));
           return;
         }
@@ -721,9 +721,9 @@ public final class OrbDefence extends NetworkGameClient {
           SoftwareRasterizer.fillCircleAlpha(var4, 417, 55, 16777215, 192);
           SoftwareRasterizer.fillCircleAlpha(var4, 417, 54, 0, 255);
           RichTextLayout.field_o[var3.field_k].drawHalfSize(var4 - 32, 370);
-          RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var3.field_k], var4 - 1, 440 + RegistrationAgreementPane.field_I.field_H, 0, 0);
-          RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var3.field_k], var4, RegistrationAgreementPane.field_I.field_H + 439, 0, 0);
-          RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var3.field_k], var4, 440 + RegistrationAgreementPane.field_I.field_H, 15610879, -1);
+          RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var3.field_k], var4 - 1, 440 + RegistrationAgreementPane.field_I.field_H, 0, 0);
+          RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var3.field_k], var4, RegistrationAgreementPane.field_I.field_H + 439, 0, 0);
+          RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var3.field_k], var4, 440 + RegistrationAgreementPane.field_I.field_H, 15610879, -1);
         }
         kg.drawRasterToCanvas(0, (byte) -83, 0, var7);
         return;
@@ -734,7 +734,7 @@ public final class OrbDefence extends NetworkGameClient {
         int var3 = 112 / ((param0 + 4) / 39);
         MidiPcmStream var2 = new MidiPcmStream();
         var2.setChannelProgram(128, 9, (byte) 125);
-        gj.a(22050, var2, true, 1024, (java.awt.Component) ((Object) GameAppletShell.field_f), wc.field_c);
+        HighscoreTable.initializeMidiAudioOutput(22050, var2, true, 1024, (java.awt.Component) ((Object) GameAppletShell.field_f), wc.field_c);
         MusicPatchNode.field_C = 16777215;
         lf.field_e = 15632639;
         mf.field_c = 16777215;
@@ -851,16 +851,16 @@ public final class OrbDefence extends NetworkGameClient {
                         j.setStartupProgressText(45.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(SingleChildWidgetContainer.field_z, bh.field_d, param1 - 14513, AlphaWidgetContainer.field_B, ""), (byte) 120);
                         return false;
                       }
-                      j.setStartupProgressText(40.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(ha.field_l, lg.field_c, -14416, qd.field_a, ""), (byte) 112);
+                      j.setStartupProgressText(40.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(AchievementSubmission.field_l, lg.field_c, -14416, qd.field_a, ""), (byte) 112);
                       return false;
                     }
                     j.setStartupProgressText(30.0f, MidiNoteMask.a(ContentTransitionDialog.field_N, UsernameLoginCredentials.field_d, ld.field_c, 0, -93), (byte) 113);
                     return false;
                   }
-                  j.setStartupProgressText(20.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, AccountCreationResultPanel.field_hb, -14416, vg.field_u, ""), (byte) 111);
+                  j.setStartupProgressText(20.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, AccountCreationResultPanel.field_hb, -14416, HighscoreSubmission.field_u, ""), (byte) 111);
                   return false;
                 }
-                j.setStartupProgressText(10.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, DefenceTileMap.field_q, -14416, vg.field_u, ""), (byte) 114);
+                j.setStartupProgressText(10.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(hb.field_b, DefenceTileMap.field_q, -14416, HighscoreSubmission.field_u, ""), (byte) 114);
                 return false;
               }
               j.setStartupProgressText(5.0f, TextLineMetrics.formatArchiveGroupLoadingProgress(TextFieldValidator.field_e, GameAppletShell.field_d, -14416, ProxyAuthenticationRequiredException.field_a, "arial13"), (byte) 122);
@@ -893,31 +893,31 @@ public final class OrbDefence extends NetworkGameClient {
           return false;
         }
         if (lg.field_c != null) {
-          ee.field_b = new MusicTrack[15];
+          AccountLookupText.field_b = new MusicTrack[15];
           j.setStartupProgressText(75.0f, m.field_e, (byte) 125);
           this.renderClientFrame((byte) -116);
-          ee.field_b[0] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_construction");
-          ee.field_b[1] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_waves");
-          ee.field_b[2] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_boss");
-          ee.field_b[3] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_construction");
-          ee.field_b[4] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_waves");
-          ee.field_b[5] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_boss");
-          ee.field_b[6] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_construction");
-          ee.field_b[7] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_waves");
-          ee.field_b[8] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_boss");
-          ee.field_b[9] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_construction");
-          ee.field_b[10] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_waves");
-          ee.field_b[11] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_boss");
-          ee.field_b[12] = MusicTrack.load(lg.field_c, "", "Orb_defence_titlescreen_1");
-          ee.field_b[14] = MusicTrack.load(lg.field_c, "", "Orb_defence_gameover");
+          AccountLookupText.field_b[0] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_construction");
+          AccountLookupText.field_b[1] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_waves");
+          AccountLookupText.field_b[2] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_1_boss");
+          AccountLookupText.field_b[3] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_construction");
+          AccountLookupText.field_b[4] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_waves");
+          AccountLookupText.field_b[5] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_2_boss");
+          AccountLookupText.field_b[6] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_construction");
+          AccountLookupText.field_b[7] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_waves");
+          AccountLookupText.field_b[8] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_3_boss");
+          AccountLookupText.field_b[9] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_construction");
+          AccountLookupText.field_b[10] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_waves");
+          AccountLookupText.field_b[11] = MusicTrack.load(lg.field_c, "", "Orb_defence_level_4_boss");
+          AccountLookupText.field_b[12] = MusicTrack.load(lg.field_c, "", "Orb_defence_titlescreen_1");
+          AccountLookupText.field_b[14] = MusicTrack.load(lg.field_c, "", "Orb_defence_gameover");
           lg.field_c = null;
           SoundCache.resetFrameTiming(param1 - 71);
           return false;
         }
         if (ContentTransitionDialog.field_N != null) {
           for (var3 = 0; 15 > var3; var3++) {
-            if (null != ee.field_b[var3] &&
-              !MenuSelectionInput.field_c.prepareTrackSamples(ContentTransitionDialog.field_N, cj.field_b, (byte) 31, ee.field_b[var3], 176400)) {
+            if (null != AccountLookupText.field_b[var3] &&
+              !MenuSelectionInput.field_c.prepareTrackSamples(ContentTransitionDialog.field_N, cj.field_b, (byte) 31, AccountLookupText.field_b[var3], 176400)) {
               SoundCache.resetFrameTiming(param1 ^ 0);
               return false;
             }
@@ -952,7 +952,7 @@ public final class OrbDefence extends NetworkGameClient {
             kf.field_c = 0;
             TextHotspotBounds.setTargetFrameRate(false, 50);
             IntrusiveDequeCursor.setSlideshowTiming((byte) -62, 50);
-            TextFieldValidator.a(ee.field_b[12], param1 ^ 99, false, 1, true, 2);
+            TextFieldValidator.a(AccountLookupText.field_b[12], param1 ^ 99, false, 1, true, 2);
             WidgetTheme.field_p = 0;
           }
           if (param1 == 97) {

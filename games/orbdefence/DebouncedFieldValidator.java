@@ -7,7 +7,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static ResourceArchive field_b;
     private long field_a;
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeAsciiAccountIdentifier(CharSequence param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -65,7 +65,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract qd evaluateValidationStatus(byte param0);
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinCharSequences(CharSequence[] param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

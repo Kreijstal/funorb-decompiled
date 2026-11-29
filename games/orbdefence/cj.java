@@ -21,7 +21,7 @@ final class cj {
           }
           if (RichTextLayout.field_u.a(false) &&
             !param1.equals(RichTextLayout.field_u.a(-80))) {
-            RichTextLayout.field_u = hg.a(param1, (byte) 113);
+            RichTextLayout.field_u = hg.createAccountNameValidationResult(param1, (byte) 113);
           }
           stackIn_7_0 = RichTextLayout.field_u;
           return stackIn_7_0;

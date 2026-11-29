@@ -9,11 +9,11 @@ final class hg extends sf {
         field_ab = null;
         if (param0) {
           String var2 = (String) null;
-          hg.a((String) null, (String) null, (String) null, (byte) 69);
+          hg.replaceTextOccurrences((String) null, (String) null, (String) null, (byte) 69);
         }
     }
 
-    final static int a(boolean param0, String param1, int param2) {
+    final static int measureMenuTextWidth(boolean param0, String param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_4_0 = 0;
@@ -25,7 +25,7 @@ final class hg extends sf {
         try {
           if (param2 != 0) {
             var4 = (String) null;
-            hg.a((String) null, (byte) 106);
+            hg.createAccountNameValidationResult((String) null, (byte) 106);
           }
           if (!param0) {
             stackIn_6_0 = jd.field_a.stringWidth(param1);
@@ -47,7 +47,7 @@ final class hg extends sf {
         }
     }
 
-    final static mi a(String param0, byte param1) {
+    final static mi createAccountNameValidationResult(String param0, byte param1) {
         RuntimeException var2 = null;
         mi stackIn_2_0 = null;
         mi stackIn_4_0 = null;
@@ -76,7 +76,7 @@ final class hg extends sf {
         }
     }
 
-    final static String a(String param0, String param1, String param2, byte param3) {
+    final static String replaceTextOccurrences(String param0, String param1, String param2, byte param3) {
         String stackIn_7_0 = null;
         String stackIn_13_0 = null;
         int var4 = 0;

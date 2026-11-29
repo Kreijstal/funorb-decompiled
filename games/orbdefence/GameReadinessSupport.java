@@ -21,7 +21,7 @@ final class GameReadinessSupport {
 
     final static void configureNoticeFrameStyle(int param0, int param1, pf param2, pf param3, int param4, int param5) {
         try {
-          gj.field_g = param3;
+          HighscoreTable.field_g = param3;
           DualLinkDequeIterator.field_b = param1;
           mj.field_f = param4;
           FullscreenStatusDialog.field_N = param0;
@@ -41,7 +41,7 @@ final class GameReadinessSupport {
           var1 = AccountCreationResultPanel.field_ib.getAccountIdentifier((byte) 85);
         }
         if (var1.length() == 0) {
-          var1 = AlphaWidgetContainer.l(-112);
+          var1 = AlphaWidgetContainer.getCurrentDisplayName(-112);
         }
         if (var1.length() == 0) {
           var1 = DialogMessagePane.field_F;
@@ -50,7 +50,7 @@ final class GameReadinessSupport {
     }
 
     final static void initializeMenuInteractionState(boolean param0) {
-        TextHotspotBounds.field_f = new od();
+        TextHotspotBounds.field_f = new MenuOrbAnimation();
         if (!param0) {
           GameReadinessSupport.initializeMenuInteractionState(false);
         }

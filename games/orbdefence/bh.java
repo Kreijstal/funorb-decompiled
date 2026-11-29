@@ -17,24 +17,24 @@ final class bh {
           Throwable decompiledCaughtException = null;
           if (GameSocketState.field_d != null && (0 > param0 ||
             Bzip2State.field_r == ProgressMessageDialog.field_bb)) {
-            if (uk.field_b.position == 0 &&
+            if (GameOutputPacketState.field_b.position == 0 &&
               (10000L + GameSocketState.field_a) < ji.correctedCurrentTimeMillis(param1 ^ -123)) {
-              uk.field_b.writeCipheredByte(param0, 120);
+              GameOutputPacketState.field_b.writeCipheredByte(param0, 120);
             }
-            if (param1 > ~uk.field_b.position) {
+            if (param1 > ~GameOutputPacketState.field_b.position) {
               try {
-                GameSocketState.field_d.queueWrite((byte) 30, uk.field_b.payload, 0, uk.field_b.position);
+                GameSocketState.field_d.queueWrite((byte) 30, GameOutputPacketState.field_b.payload, 0, GameOutputPacketState.field_b.position);
                 GameSocketState.field_a = ji.correctedCurrentTimeMillis(-61);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 th.a(114);
               }
-              uk.field_b.position = 0;
+              GameOutputPacketState.field_b.position = 0;
             }
             return;
           }
-          uk.field_b.position = 0;
+          GameOutputPacketState.field_b.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -46,7 +46,7 @@ final class bh {
         TextLineMetrics.field_b.pollArchiveSources(0);
         int var1 = -118 / ((param0 - 30) / 59);
         if (!kg.field_h.pollNetwork(255)) {
-          return d.d((byte) -123);
+          return PendingRankingRequest.pollArchiveConnectionHandshake((byte) -123);
         }
         return 0;
     }

@@ -57,7 +57,7 @@ final class ViewportSizingController {
 
     final static byte[] loadGameTextBytes(int param0, String param1) {
         RuntimeException var2 = null;
-        ee var3 = null;
+        AccountLookupText var3 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -65,8 +65,8 @@ final class ViewportSizingController {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 1) {
-            var3 = (ee) null;
-            ViewportSizingController.pollLoginOrRegistration(91, -71, (ee) null, (String) null, (ee) null, true, -102);
+            var3 = (AccountLookupText) null;
+            ViewportSizingController.pollLoginOrRegistration(91, -71, (AccountLookupText) null, (String) null, (AccountLookupText) null, true, -102);
           }
           stackIn_3_0 = ProxySocketConnector.field_d.getFileByName(param1, 1, "");
           return stackIn_3_0;
@@ -88,7 +88,7 @@ final class ViewportSizingController {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = uk.field_b;
+          var5 = GameOutputPacketState.field_b;
           var5.writeCipheredByte(param0, -98);
           var5.position = var5.position + 1;
           var4 = var5.position;
@@ -166,7 +166,7 @@ final class ViewportSizingController {
         field_j = null;
     }
 
-    final static int pollLoginOrRegistration(int param0, int param1, ee param2, String param3, ee param4, boolean param5, int param6) {
+    final static int pollLoginOrRegistration(int param0, int param1, AccountLookupText param2, String param3, AccountLookupText param4, boolean param5, int param6) {
         int var12 = 0;
         int stackIn_8_0 = 0;
         PacketBuffer stackIn_20_0 = null;
@@ -208,13 +208,13 @@ final class ViewportSizingController {
         int var9Lifetime3;
         var13 = OrbDefence.field_D ? 1 : 0;
         try {
-          var14 = param4.a(true);
+          var14 = param4.getLookupText(true);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
           if (param6 != -23739) {
             field_d = (og[]) null;
           }
-          var8 = param2.a(true);
+          var8 = param2.getLookupText(true);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == GameSocketState.field_d &&
@@ -223,7 +223,7 @@ final class ViewportSizingController {
             return stackIn_8_0;
           }
           if (ModalDialogHost.field_E == ProgressMessageDialog.field_bb) {
-            uk.field_b.position = 0;
+            GameOutputPacketState.field_b.position = 0;
             CrossCheckboxPainter.field_h = null;
             if (param3 == null) {
               pg.field_c.position = 0;
@@ -231,7 +231,7 @@ final class ViewportSizingController {
               pg.field_c.writeInt(tl.field_f.nextInt(), -1);
               stackIn_20_0 = pg.field_c;
               stackIn_20_1 = false;
-              if (!param4.b(-125)) {
+              if (!param4.shouldIncludeText(-125)) {
                 stackIn_21_2 = "";
               } else {
                 stackIn_21_2 = var14;
@@ -239,17 +239,17 @@ final class ViewportSizingController {
               ((PacketBuffer) (Object) stackIn_20_0).writePrefixedString(stackIn_20_1, stackIn_21_2);
               stackIn_23_0 = pg.field_c;
               stackIn_23_1 = false;
-              if (!param2.b(-111)) {
+              if (!param2.shouldIncludeText(-111)) {
                 stackIn_24_2 = "";
               } else {
                 stackIn_24_2 = var8;
               }
               ((PacketBuffer) (Object) stackIn_23_0).writePrefixedString(stackIn_23_1, stackIn_24_2);
-              uk.field_b.writeByte(16, -15);
-              uk.field_b.position = uk.field_b.position + 1;
-              var9 = uk.field_b.position;
-              cg.a(uk.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
-              uk.field_b.backpatchByteLength((byte) 123, uk.field_b.position - var9);
+              GameOutputPacketState.field_b.writeByte(16, -15);
+              GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 1;
+              var9 = GameOutputPacketState.field_b.position;
+              cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+              GameOutputPacketState.field_b.backpatchByteLength((byte) 123, GameOutputPacketState.field_b.position - var9);
             } else {
               var9 = 0;
               if (param5) {
@@ -261,26 +261,26 @@ final class ViewportSizingController {
               pg.field_c.writePrefixedString(false, var14);
               pg.field_c.writePrefixedString(false, var8);
               var15 = (CharSequence) ((Object) param3);
-              pg.field_c.writePrefixedString(false, DebouncedFieldValidator.a(var15, 122));
+              pg.field_c.writePrefixedString(false, DebouncedFieldValidator.normalizeAsciiAccountIdentifier(var15, 122));
               pg.field_c.writeShort((byte) -60, param1);
               pg.field_c.writeByte(param0, -60);
               pg.field_c.writeByte(var9, param6 ^ 23799);
-              uk.field_b.writeByte(18, -126);
-              uk.field_b.position = uk.field_b.position + 2;
-              var10 = uk.field_b.position;
+              GameOutputPacketState.field_b.writeByte(18, -126);
+              GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
+              var10 = GameOutputPacketState.field_b.position;
               var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
-              uk.field_b.writeString(var11_ref_StringLifetime4, -6528);
-              cg.a(uk.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
-              uk.field_b.backpatchShortLength(-var10 + uk.field_b.position, -2);
+              GameOutputPacketState.field_b.writeString(var11_ref_StringLifetime4, -6528);
+              cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+              GameOutputPacketState.field_b.backpatchShortLength(-var10 + GameOutputPacketState.field_b.position, -2);
             }
             bh.a(-1, -1);
             ProgressMessageDialog.field_bb = FullscreenFocusCanvas.field_f;
           }
           if (ProgressMessageDialog.field_bb == FullscreenFocusCanvas.field_f &&
-            AccountRequestState.a(true, 1)) {
+            AccountRequestState.tryReadIncomingBytes(true, 1)) {
             var9Lifetime1 = NetworkArchiveRequest.field_t.readUnsignedByte((byte) 90);
             NetworkArchiveRequest.field_t.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -301,7 +301,7 @@ final class ViewportSizingController {
                 ProgressMessageDialog.field_bb = DefenceGameView.field_w;
                 CircularSliderPainter.field_l = var9Lifetime1;
               } else {
-                AccountRequestState.a(true, TickSliderWidget.b((byte) 123));
+                AccountRequestState.tryReadIncomingBytes(true, TickSliderWidget.b((byte) 123));
                 CrossCheckboxPainter.field_h = new Boolean(IntHashTable.a(NetworkArchiveRequest.field_t, true));
                 NetworkArchiveRequest.field_t.position = 0;
               }
@@ -309,10 +309,10 @@ final class ViewportSizingController {
           }
           if (ProgressMessageDialog.field_bb == fd.field_h) {
             var9Lifetime2 = 2;
-            if (AccountRequestState.a(true, var9Lifetime2)) {
+            if (AccountRequestState.tryReadIncomingBytes(true, var9Lifetime2)) {
               var10Lifetime1 = NetworkArchiveRequest.field_t.readUnsignedShort(98203176);
               NetworkArchiveRequest.field_t.position = 0;
-              if (AccountRequestState.a(true, var10Lifetime1)) {
+              if (AccountRequestState.tryReadIncomingBytes(true, var10Lifetime1)) {
                 var11 = SoundCache.field_e.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   SoundCache.field_e[var12] = NetworkArchiveRequest.field_t.readPrefixedString(gi.bitwiseXor(param6, -23760));
@@ -325,7 +325,7 @@ final class ViewportSizingController {
             }
           }
           if (ProgressMessageDialog.field_bb == DefenceGameView.field_w &&
-            ce.a(-68)) {
+            ce.hasCompleteIncomingPacket(-68)) {
             if (CircularSliderPainter.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
@@ -342,7 +342,7 @@ final class ViewportSizingController {
           if (null == GameSocketState.field_d) {
             if (FullscreenFocusCanvas.field_a) {
               if (30000L < TextLineMetrics.getGameConnectionElapsedMillis(-1)) {
-                ValidationStatusWidget.field_Y = ee.field_c;
+                ValidationStatusWidget.field_Y = AccountLookupText.field_c;
               } else {
                 ValidationStatusWidget.field_Y = BufferedRandomAccessFile.field_j;
               }

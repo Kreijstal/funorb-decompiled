@@ -254,7 +254,7 @@ class PacketBuffer extends IntrusiveNode {
           DefenceTileMap.field_d = GameAppletShell.field_m;
           GameAppletShell.field_m = false;
           gi.field_e = SectorCacheStore.field_c;
-          AccountCreationResultPanel.field_fb = vg.field_p;
+          AccountCreationResultPanel.field_fb = HighscoreSubmission.field_p;
           bg.field_c = id.field_b;
           SectorCacheStore.field_c = 0;
           lg.field_a = AccountInterfaceSupport.field_c;

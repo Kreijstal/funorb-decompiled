@@ -10900,17 +10900,17 @@
       "inputTreeSha256": "e3bfc367b5ea5a23b2e1c054741add7fe4ad7d766d2894095f8b176fff61de16",
       "sources": {
         "files": 311,
-        "sha256": "a4727134b613681d52012d169b41a5e5baf662ad1adf0999cd4e8c36839411ef"
+        "sha256": "b91941cdc4b9e3adc48e28db335098bc0e80841f11f610e6266ea7cc4b8e7bc7"
       },
       "dictionary": {
         "path": "decompilation/orbdefence-naming.json",
-        "sha256": "75643611fd7c17e75f8d5a81986eea268fb61d89b7bb7edaac0dc17bddbc2365"
+        "sha256": "6c470061f509673a1073468ef46a93a398ef60064c75cef024ff2c8b7109324d"
       },
       "readingGuide": {
         "path": "games/orbdefence/README.md",
-        "sha256": "1fe928f2fd60eee0d1e255b10df4bb4a1d46861587a6afc44e95d036f1721589"
+        "sha256": "59160973491132620e793eac181a745a301dbb7827367fd9f8724d762550c243"
       },
-      "rulesSha256": "64f967d5fda7e12e9728638589cd4c543eb5b0a9c6b4c95bb57a67d6b2751d7d",
+      "rulesSha256": "ed2921f6bea97b408b0bcd85d495367625d1d11efafffbcf7c305433e0a3cf1a",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12778,7 +12778,7 @@
         },
         "publishedSources": {
           "files": 311,
-          "sha256": "a4727134b613681d52012d169b41a5e5baf662ad1adf0999cd4e8c36839411ef"
+          "sha256": "b91941cdc4b9e3adc48e28db335098bc0e80841f11f610e6266ea7cc4b8e7bc7"
         }
       },
       "pixelate": {

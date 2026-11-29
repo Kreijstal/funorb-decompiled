@@ -8,7 +8,7 @@ final class wl {
     public static void b(int param0) {
         field_b = null;
         if (param0 != -25829) {
-          wl.a(8);
+          wl.isPendingReflectionCheckReady(8);
         }
     }
 
@@ -74,7 +74,7 @@ final class wl {
         try {
           fa.field_b = true;
           if (param1 < 42) {
-            wl.a(11);
+            wl.isPendingReflectionCheckReady(11);
           }
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
@@ -85,7 +85,7 @@ final class wl {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
         ud var1 = null;
         RuntimeException var1_ref = null;

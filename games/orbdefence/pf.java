@@ -17,7 +17,7 @@ final class pf {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!LoginPanel.a(80, param0, param3, param4)) {
+          if (!LoginPanel.decodeSpriteSheetFromArchive(80, param0, param3, param4)) {
             return null;
           }
           if (param1 != -6) {
@@ -295,14 +295,14 @@ final class pf {
         if (param0 >= 73) {
           sl.field_ab = -1;
           ce.field_c = null;
-          uk.field_c = -1;
+          GameOutputPacketState.field_c = -1;
           AccountInterfaceSupport.field_g = 0;
           return;
         }
         field_c = (String) null;
         sl.field_ab = -1;
         ce.field_c = null;
-        uk.field_c = -1;
+        GameOutputPacketState.field_c = -1;
         AccountInterfaceSupport.field_g = 0;
     }
 

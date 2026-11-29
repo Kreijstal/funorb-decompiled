@@ -21,20 +21,20 @@ final class AccountServiceResult {
     final static void a(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        vg var4 = null;
-        gj var5 = null;
+        HighscoreSubmission var4 = null;
+        HighscoreTable var5 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
-          var4 = (vg) (ValidationStatusWidget.field_X.beginForward((byte) -45));
+          var4 = (HighscoreSubmission) (ValidationStatusWidget.field_X.beginForward((byte) -45));
           while (var4 != null) {
             ProxyAuthenticationRequiredException.a(true, param0, var4);
-            var4 = (vg) (ValidationStatusWidget.field_X.nextForward(param1 ^ 7970));
+            var4 = (HighscoreSubmission) (ValidationStatusWidget.field_X.nextForward(param1 ^ 7970));
           }
-          var5 = (gj) (BufferedSocket.field_b.beginForward((byte) 123));
+          var5 = (HighscoreTable) (BufferedSocket.field_b.beginForward((byte) 123));
           while (var5 != null) {
             BitPacketBuffer.writeLeaderboardRequest(var5, param0, -49);
-            var5 = (gj) (BufferedSocket.field_b.nextForward(param1 ^ 7970));
+            var5 = (HighscoreTable) (BufferedSocket.field_b.nextForward(param1 ^ 7970));
           }
           if (param1 == 7287) {
             return;

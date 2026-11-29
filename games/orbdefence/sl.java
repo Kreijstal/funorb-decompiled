@@ -102,7 +102,7 @@ final class sl extends sf {
         while (var2 < DialogMessagePane.field_K) {
           var3 = wh.field_b[var2] * m.field_a[var2];
           var22 = fl.field_a[var2];
-          if (!ha.field_g[var2]) {
+          if (!AchievementSubmission.field_g[var2]) {
             var11 = new int[var3];
             var23 = var11;
             for (var6 = 0; var6 < var3; var6++) {

@@ -95,10 +95,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void a(boolean param0, int param1, vg param2) {
+    final static void a(boolean param0, int param1, HighscoreSubmission param2) {
         int var5 = 0;
         int var6 = OrbDefence.field_D ? 1 : 0;
-        BitPacketBuffer var7 = uk.field_b;
+        BitPacketBuffer var7 = GameOutputPacketState.field_b;
         BitPacketBuffer var8 = var7;
         var8.writeCipheredByte(param1, -41);
         var8.position = var8.position + 1;
@@ -203,7 +203,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static String a(byte[] param0, int param1) {
         RuntimeException var2 = null;
-        vg var3 = null;
+        HighscoreSubmission var3 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -211,8 +211,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -12465) {
-            var3 = (vg) null;
-            ProxyAuthenticationRequiredException.a(true, 92, (vg) null);
+            var3 = (HighscoreSubmission) null;
+            ProxyAuthenticationRequiredException.a(true, 92, (HighscoreSubmission) null);
           }
           stackIn_3_0 = GrowableIntArray.decodeCp1252String(param0.length, 0, 0, param0);
           return stackIn_3_0;

@@ -56,18 +56,18 @@ final class DefencePlayerState {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        ha var11 = null;
+        AchievementSubmission var11 = null;
         BitPacketBuffer var12 = null;
         int[] var13 = null;
-        dc var14 = null;
-        dc var15 = null;
+        SavedAchievementRequest var14 = null;
+        SavedAchievementRequest var15 = null;
         int[] var16 = null;
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
           var12 = NetworkArchiveRequest.field_t;
           var2 = var12.readUnsignedByte((byte) 90);
           if (var2 == 0) {
-            var10 = KeyboardListener.b(8);
+            var10 = KeyboardListener.createAwardResultArray(8);
             var16 = var10;
             var13 = var16;
             var3 = var13;
@@ -78,7 +78,7 @@ final class DefencePlayerState {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(0);
             }
-            var14 = (dc) (mj.field_m.beginForward((byte) 117));
+            var14 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 117));
             if (var14 == null) {
               th.a(124);
               return;
@@ -89,7 +89,7 @@ final class DefencePlayerState {
             var14.unlink(57);
           } else {
             if (var2 == 1) {
-              var11 = (ha) (PcmOutputWorker.field_d.beginForward((byte) 122));
+              var11 = (AchievementSubmission) (PcmOutputWorker.field_d.beginForward((byte) 122));
               if (var11 == null) {
                 th.a(103);
                 return;
@@ -100,12 +100,12 @@ final class DefencePlayerState {
                 MouseWheelInput.a((byte) -13, (Throwable) null, "A1: " + StatefulWidgetPainter.formatIncomingPacketDiagnostics(true));
                 th.a(107);
               } else {
-                var15 = (dc) (mj.field_m.beginForward((byte) 118));
+                var15 = (SavedAchievementRequest) (mj.field_m.beginForward((byte) 118));
                 if (var15 == null) {
                   th.a(121);
                   return;
                 }
-                var15.field_f = KeyboardListener.b(8);
+                var15.field_f = KeyboardListener.createAwardResultArray(8);
                 var15.field_g = true;
                 var15.field_i = var15.field_f[0];
                 var15.unlink(57);

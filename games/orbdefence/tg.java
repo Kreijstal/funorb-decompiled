@@ -7,7 +7,7 @@ final class tg {
     static int[] field_b;
     static AccountRequestState field_c;
 
-    final static ti a(String param0, int param1) {
+    final static ti findFriendByName(String param0, int param1) {
         String var2 = null;
         ti var3 = null;
         String var4 = null;
@@ -63,10 +63,10 @@ final class tg {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeAwardListRequest(int param0, int param1) {
         BitPacketBuffer var2 = null;
         if (param0 < -65) {
-          var2 = uk.field_b;
+          var2 = GameOutputPacketState.field_b;
           var2.writeCipheredByte(param1, 108);
           var2.writeByte(1, -92);
           var2.writeByte(2, -71);

@@ -30,7 +30,7 @@ final class ji {
     }
 
     final static void a(byte param0) {
-        if (!d.field_k) {
+        if (!PendingRankingRequest.field_k) {
           throw new IllegalStateException();
         }
         if (param0 > 7) {

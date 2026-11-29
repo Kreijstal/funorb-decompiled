@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class d extends IntrusiveNode {
+final class PendingRankingRequest extends IntrusiveNode {
     int field_i;
     static boolean field_g;
     static boolean field_k;
@@ -11,7 +11,7 @@ final class d extends IntrusiveNode {
     static int field_j;
     int field_f;
 
-    final static void b(byte param0) {
+    final static void snapAccountDialogsToRest(byte param0) {
         if (param0 <= -31) {
           if (bm.field_d != null) {
             bm.field_d.snapAndPruneDialogs(-113);
@@ -24,7 +24,7 @@ final class d extends IntrusiveNode {
         }
     }
 
-    final static int d(byte param0) {
+    final static int pollArchiveConnectionHandshake(byte param0) {
         try {
           int stackIn_17_0 = 0;
           int stackIn_26_0 = 0;
@@ -115,7 +115,7 @@ final class d extends IntrusiveNode {
         field_h = null;
     }
 
-    final static void c(byte param0) {
+    final static void showAccountRegistrationForm(byte param0) {
         TickSliderPainter.field_j = new AccountRegistrationPanel();
         kg.field_j.replaceContent(false, TickSliderPainter.field_j);
         if (param0 >= -65) {
@@ -123,7 +123,7 @@ final class d extends IntrusiveNode {
         }
     }
 
-    private d() throws Throwable {
+    private PendingRankingRequest() throws Throwable {
         throw new Error();
     }
 

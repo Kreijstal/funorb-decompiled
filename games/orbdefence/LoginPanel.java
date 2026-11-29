@@ -32,7 +32,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         field_F = null;
         if (param0 != -100) {
           ResourceArchive var2 = (ResourceArchive) null;
-          LoginPanel.a(2, 65, (ResourceArchive) null, 120);
+          LoginPanel.decodeSpriteSheetFromArchive(2, 65, (ResourceArchive) null, 120);
         }
     }
 
@@ -85,7 +85,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static boolean a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, ResourceArchive param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -167,7 +167,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.submitLogin(35);
           } else {
             if (this.field_K == param3) {
-              d.c((byte) -66);
+              PendingRankingRequest.showAccountRegistrationForm((byte) -66);
             } else {
               if (param3 != this.field_A) {
                 var6_int = -47 % ((-3 - param0) / 62);

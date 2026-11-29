@@ -18,21 +18,21 @@ abstract class RasterBuffer {
         SoftwareRasterizer.setRasterBuffer(this.field_d, this.field_e, this.field_f);
     }
 
-    final static gj a(int param0, int param1, int param2, int param3, byte param4) {
-        gj var5;
+    final static HighscoreTable a(int param0, int param1, int param2, int param3, byte param4) {
+        HighscoreTable var5;
         int var6;
         int var7;
-        gj var8;
-        gj var5Lifetime1;
+        HighscoreTable var8;
+        HighscoreTable var5Lifetime1;
         var7 = OrbDefence.field_D ? 1 : 0;
-        var5 = (gj) (BufferedSocket.field_b.beginForward((byte) -106));
+        var5 = (HighscoreTable) (BufferedSocket.field_b.beginForward((byte) -106));
         while (var5 != null) {
           if (var5.field_o == param2) {
             return var5;
           }
-          var5 = (gj) (BufferedSocket.field_b.nextForward(853));
+          var5 = (HighscoreTable) (BufferedSocket.field_b.nextForward(853));
         }
-        var8 = new gj();
+        var8 = new HighscoreTable();
         var5Lifetime1 = var8;
         var8.field_o = param2;
         var6 = 102 / ((41 - param4) / 45);
@@ -145,15 +145,15 @@ abstract class RasterBuffer {
           }
           if (10 > var4) {
             var4 = 10;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
           if (-40 + WidgetTheme.field_n.field_o < var4) {
             var4 = -40 + WidgetTheme.field_n.field_o;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+          hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }
@@ -172,8 +172,8 @@ abstract class RasterBuffer {
             var5 = (ResourceArchive) null;
             RasterBuffer.a((ResourceArchive) null, -76, (byte) -18, -119);
           }
-          if (LoginPanel.a(-128, param3, param0, param1)) {
-            stackIn_6_0 = lm.a(-127);
+          if (LoginPanel.decodeSpriteSheetFromArchive(-128, param3, param0, param1)) {
+            stackIn_6_0 = lm.buildDecodedBitmapSprites(-127);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -212,15 +212,15 @@ abstract class RasterBuffer {
           }
           if (10 > var4) {
             var4 = 10;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
           if (-40 + WidgetTheme.field_n.field_o < var4) {
             var4 = -40 + WidgetTheme.field_n.field_o;
-            hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+            hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
             return;
           }
-          hb.a(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
+          hb.drawClippedSpriteGlow(0, var4, 0, 80, param0 ^ -9, param3, 30, param1, WidgetTheme.field_n);
           return;
         }
     }

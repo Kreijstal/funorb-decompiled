@@ -19,7 +19,7 @@ final class ql {
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 256) {
-            ql.a(58, (byte) -83);
+            ql.resendPendingLookupRequests(58, (byte) -83);
           }
           var3_int = 1;
           while (param2 > 1) {
@@ -42,25 +42,25 @@ final class ql {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendPendingLookupRequests(int param0, byte param1) {
         int var2_int = 0;
-        fb var3 = null;
+        PendingIntegerLookup var3 = null;
         int var4 = 0;
-        qf var5 = null;
+        PendingLookupUpdate var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = OrbDefence.field_D ? 1 : 0;
         try {
-          var5 = (qf) (vb.field_h.beginForward((byte) 119));
+          var5 = (PendingLookupUpdate) (PendingBinarySubmission.field_h.beginForward((byte) 119));
           while (var5 != null) {
-            DualLinkDequeIterator.a(-30329, var5, param0);
-            var5 = (qf) (vb.field_h.nextForward(853));
+            DualLinkDequeIterator.writeLookupUpdateRequest(-30329, var5, param0);
+            var5 = (PendingLookupUpdate) (PendingBinarySubmission.field_h.nextForward(853));
           }
           var2_int = -104 / ((param1 + 19) / 32);
-          var3 = (fb) (PacketBuffer.field_l.beginForward((byte) 122));
+          var3 = (PendingIntegerLookup) (PacketBuffer.field_l.beginForward((byte) 122));
           while (var3 != null) {
-            IndexedSpriteState.a(-86, param0, var3);
-            var3 = (fb) (PacketBuffer.field_l.nextForward(853));
+            IndexedSpriteState.writeIntegerLookupQuery(-86, param0, var3);
+            var3 = (PendingIntegerLookup) (PacketBuffer.field_l.nextForward(853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -70,7 +70,7 @@ final class ql {
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, String param2, byte param3) {
+    final static String formatArchiveLoadingProgress(ResourceArchive param0, String param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_2_0 = null;
@@ -117,7 +117,7 @@ final class ql {
         }
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createFrameClock(int param0) {
         if (param0 != 65280) {
           return (FrameTimer) null;
         }

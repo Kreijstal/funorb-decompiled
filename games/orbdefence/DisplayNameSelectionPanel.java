@@ -27,7 +27,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (param0 > -39) {
           return;
         }
-        qk.a(this.field_C.field_l, (byte) 111);
+        qk.submitRequestedDisplayName(this.field_C.field_l, (byte) 111);
     }
 
     private final int addLabeledFieldWithValidationMessage(int param0, UiWidget param1, String param2, int param3, int param4, String param5, int param6) {

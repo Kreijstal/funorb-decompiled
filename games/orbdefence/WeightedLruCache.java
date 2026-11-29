@@ -345,7 +345,7 @@ final class WeightedLruCache {
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < FullscreenFocusCanvas.field_d.length; var4Lifetime1++) {
             stackIn_93_0 = !(DraggableWidgetContainer.field_B[var4Lifetime1] < 0);
-            var5Lifetime1 = hg.a(stackIn_93_0, FullscreenFocusCanvas.field_d[var4Lifetime1], 0);
+            var5Lifetime1 = hg.measureMenuTextWidth(stackIn_93_0, FullscreenFocusCanvas.field_d[var4Lifetime1], 0);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -355,7 +355,7 @@ final class WeightedLruCache {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = hg.a(false, var11, 0);
+              var7Lifetime1 = hg.measureMenuTextWidth(false, var11, 0);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -363,13 +363,13 @@ final class WeightedLruCache {
             var4_ref_String__Lifetime1 = AccountNameAvailabilityValidator.field_t;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = hg.a(false, var12, 0);
+              var7Lifetime1Lifetime1 = hg.measureMenuTextWidth(false, var12, 0);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
-          ha.field_o = -(var3_intLifetime1 >> 1) + fd.field_c;
+          AchievementSubmission.field_o = -(var3_intLifetime1 >> 1) + fd.field_c;
           StrongCacheEntry.field_q = -(var3_intLifetime1 >> 1) + (fd.field_c + var3_intLifetime1);
           AccountRegistrationPanel.field_C = (FullscreenStatusDialog.field_N + DualLinkDequeIterator.field_b << 1) * CircularSliderPainter.field_j.field_i;
           for (var4Lifetime2 = 0; var4Lifetime2 < FullscreenFocusCanvas.field_d.length; var4Lifetime2++) {
@@ -377,7 +377,7 @@ final class WeightedLruCache {
             if (DraggableWidgetContainer.field_B[var4Lifetime2] >= 0) {
               stackIn_117_1 = DisplayNameSelectionPanel.field_D;
             } else {
-              stackIn_117_1 = d.field_j;
+              stackIn_117_1 = PendingRankingRequest.field_j;
             }
             AccountRegistrationPanel.field_C = stackIn_116_0 + stackIn_117_1;
           }
@@ -388,9 +388,9 @@ final class WeightedLruCache {
           while (FullscreenFocusCanvas.field_d.length > var4Lifetime3) {
             var6Lifetime1 = DraggableWidgetContainer.field_B[var4Lifetime3];
             if (var6Lifetime1 < 0) {
-              var5Lifetime3 = var5Lifetime3 + d.field_j;
+              var5Lifetime3 = var5Lifetime3 + PendingRankingRequest.field_j;
             } else {
-              var7Lifetime2 = hg.a(true, FullscreenFocusCanvas.field_d[var4Lifetime3], 0);
+              var7Lifetime2 = hg.measureMenuTextWidth(true, FullscreenFocusCanvas.field_d[var4Lifetime3], 0);
               var8Lifetime1 = fd.field_c - (var7Lifetime2 >> 1);
               var5Lifetime3 = var5Lifetime3 + FullscreenStatusDialog.field_N;
               qd.field_d[var4Lifetime3] = new int[4];

@@ -52,17 +52,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.field_A = (RichTextWidget) null;
           }
           if (param1 == 0) {
-            DualLinkDequeIterator.a("terms.ws", 1);
+            DualLinkDequeIterator.queueAccountPageAction("terms.ws", 1);
             return;
           }
           if (param1 == 1) {
-            DualLinkDequeIterator.a("privacy.ws", param2 - 100);
+            DualLinkDequeIterator.queueAccountPageAction("privacy.ws", param2 - 100);
             return;
           }
           if (param1 != 2) {
             return;
           }
-          DualLinkDequeIterator.a("conduct.ws", param2 - 100);
+          DualLinkDequeIterator.queueAccountPageAction("conduct.ws", param2 - 100);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

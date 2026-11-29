@@ -185,7 +185,7 @@ final class KeyboardListener implements java.awt.event.KeyListener, java.awt.eve
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static int[] b(int param0) {
+    final static int[] createAwardResultArray(int param0) {
         if (param0 != 8) {
           KeyboardListener.a(122);
           return new int[8];

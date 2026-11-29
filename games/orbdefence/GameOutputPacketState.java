@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uk {
+final class GameOutputPacketState {
     static int field_c;
     static int field_a;
     static BitPacketBuffer field_b;
@@ -13,7 +13,7 @@ final class uk {
         field_b = null;
     }
 
-    final static e a(boolean param0, String param1) {
+    final static e validateEmailAddress(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -38,7 +38,7 @@ final class uk {
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
             if (param0) {
-              uk.a((byte) -20);
+              GameOutputPacketState.handleHighscoreResponsePacket((byte) -20);
             }
             var5 = MouseInputListener.a(var3, (byte) -127);
             if (var5 == null) {
@@ -64,7 +64,7 @@ final class uk {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleHighscoreResponsePacket(byte param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -79,11 +79,11 @@ final class uk {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        gj var4 = null;
+        HighscoreTable var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        vg var6_ref_vg = null;
+        HighscoreSubmission var6_ref_vg = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -115,10 +115,10 @@ final class uk {
           var2 = var27.readUnsignedByte((byte) 90);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(98203176);
-            var4 = (gj) (BufferedSocket.field_b.beginForward((byte) -126));
+            var4 = (HighscoreTable) (BufferedSocket.field_b.beginForward((byte) -126));
             while (var4 != null) {
               if (var4.field_o != var3) {
-                var4 = (gj) (BufferedSocket.field_b.nextForward(param0 + 785));
+                var4 = (HighscoreTable) (BufferedSocket.field_b.nextForward(param0 + 785));
                 continue;
               }
               break;
@@ -214,10 +214,10 @@ final class uk {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort(98203176);
             var4_long = var27.readLong((byte) -89);
-            var6_ref_vg = (vg) (ValidationStatusWidget.field_X.beginForward((byte) 124));
+            var6_ref_vg = (HighscoreSubmission) (ValidationStatusWidget.field_X.beginForward((byte) 124));
             while (var6_ref_vg != null) {
               if (~var3Lifetime1 != ~var6_ref_vg.field_t) {
-                var6_ref_vg = (vg) (ValidationStatusWidget.field_X.nextForward(853));
+                var6_ref_vg = (HighscoreSubmission) (ValidationStatusWidget.field_X.nextForward(853));
                 continue;
               }
               break;

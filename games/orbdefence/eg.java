@@ -6,7 +6,7 @@ final class eg extends FramedTextPainter {
     static ResourceArchive field_x;
     static int field_v;
 
-    final static boolean a(BitPacketBuffer param0, int param1) {
+    final static boolean readBitFlag(BitPacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -33,7 +33,7 @@ final class eg extends FramedTextPainter {
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean shouldShowStartupOrLogin(byte param0) {
         if (param0 != -126) {
           field_w = (String[]) null;
           if (vh.field_n < 20) {
@@ -75,7 +75,7 @@ final class eg extends FramedTextPainter {
         super(param0, param1);
     }
 
-    final static e b(int param0, String param1) {
+    final static e validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -141,7 +141,7 @@ final class eg extends FramedTextPainter {
         try {
           if (param0 != -95) {
             var4 = (BitPacketBuffer) null;
-            eg.a((BitPacketBuffer) null, -102);
+            eg.readBitFlag((BitPacketBuffer) null, -102);
           }
           stackIn_3_0 = IntrusiveDeque.a('*', param1.field_l.length(), 77);
           return stackIn_3_0;

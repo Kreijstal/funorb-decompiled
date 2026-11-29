@@ -41,14 +41,14 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
               GameSocketState.field_d = new BufferedSocket((java.net.Socket) (IndexedSpriteState.field_f.result), ef.field_i);
               var4 = NetworkArchiveRequest.field_t;
               var5 = var4;
-              uk.field_b.position = 0;
+              GameOutputPacketState.field_b.position = 0;
               stackIn_13_0 = (param0) ? -2 : -1;
               lh.field_c = stackIn_13_0;
               GameReadinessSupport.field_b = stackIn_13_0;
               ce.field_d = stackIn_13_0;
               ProgressMessageDialog.field_bb = ModalDialogHost.field_E;
               var5.position = 0;
-              nl.a(20994, gi.field_a, ti.field_eb, uk.field_b, dk.field_a);
+              nl.a(20994, gi.field_a, ti.field_eb, GameOutputPacketState.field_b, dk.field_a);
               bh.a(-1, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,9 +78,9 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
           AudioOutput.configureAudio(param2, param7, 10);
           NetworkArchiveRequest.field_w = AudioOutput.createOutput(param4, param3, 0, param0);
           ActiveDefenceRunState.field_b = AudioOutput.createOutput(param4, param3, 1, param1);
-          vb.field_f = new PcmStreamMixer();
+          PendingBinarySubmission.field_f = new PcmStreamMixer();
           LabeledWidgetContainer.field_H = param1 * 1000 / param2;
-          ActiveDefenceRunState.field_b.setRootStream(vb.field_f);
+          ActiveDefenceRunState.field_b.setRootStream(PendingBinarySubmission.field_f);
           MenuSelectionInput.field_c = param6;
           MenuSelectionInput.field_c.b(ImageProducerRasterBuffer.field_g, 106);
           if (!param5) {
@@ -153,7 +153,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
                 }
               }
             }
-            uk.field_c = kf.field_e;
+            GameOutputPacketState.field_c = kf.field_e;
             if (param1 == null) {
               if (var2_int != 0) {
                 bm.field_e = true;
@@ -168,7 +168,7 @@ class FramedTextPainter extends DefaultTextWidgetRenderer {
             DefenceTileMap.field_d) {
             AccountInterfaceSupport.field_g = 0;
             sl.field_ab = lm.field_a;
-            uk.field_c = kf.field_e;
+            GameOutputPacketState.field_c = kf.field_e;
           }
           ce.field_c = param1;
           lm.field_a = -1;

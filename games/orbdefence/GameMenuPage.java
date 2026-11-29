@@ -787,7 +787,7 @@ final class GameMenuPage {
             (decompiledFrameRemainder3)) {
             var5 = 12;
             if (~var5 != ~WidgetTheme.field_p) {
-              TextFieldValidator.a(ee.field_b[var5], 2, false, 1, true, 2);
+              TextFieldValidator.a(AccountLookupText.field_b[var5], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = var5;
             if (!this.field_f.isActivationRequested((byte) -1)) {
@@ -926,11 +926,11 @@ final class GameMenuPage {
             (decompiledFrameRemainder14) &&
             (decompiledFrameRemainder3)) {
             if (this.field_f.isHomePressed(-119)) {
-              ce.a(0, (byte) -127);
+              ce.setSoundEffectsVolume(0, (byte) -127);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.isEndPressed(false)) {
-              ce.a(256, (byte) -119);
+              ce.setSoundEffectsVolume(256, (byte) -119);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.isLeftPressed(106)) {
@@ -948,23 +948,23 @@ final class GameMenuPage {
             var7 = (-var6Lifetime3 + this.getOptionLeft(-29187, param0) + this.getOptionRight(-118, param0) >> 1) + (FrameTimer.field_c + 8);
             var8 = ua.field_a - var7 << 1;
             if (var8 <= 0) {
-              ce.a(0, (byte) -118);
+              ce.setSoundEffectsVolume(0, (byte) -118);
               if (var9 != 0) {
                 if (var8 >= 256) {
-                  ce.a(256, (byte) -127);
-                  ce.a(var8, (byte) -118);
+                  ce.setSoundEffectsVolume(256, (byte) -127);
+                  ce.setSoundEffectsVolume(var8, (byte) -118);
                 } else {
-                  ce.a(var8, (byte) -118);
+                  ce.setSoundEffectsVolume(var8, (byte) -118);
                 }
               }
             } else {
               if (var8 >= 256) {
-                ce.a(256, (byte) -127);
+                ce.setSoundEffectsVolume(256, (byte) -127);
                 if (var9 != 0) {
-                  ce.a(var8, (byte) -118);
+                  ce.setSoundEffectsVolume(var8, (byte) -118);
                 }
               } else {
-                ce.a(var8, (byte) -118);
+                ce.setSoundEffectsVolume(var8, (byte) -118);
               }
             }
             if (0 >= this.field_j) {
@@ -1053,7 +1053,7 @@ final class GameMenuPage {
             (decompiledFrameRemainder17) &&
             (decompiledFrameRemainder3)) {
             if (WidgetTheme.field_p != 12) {
-              TextFieldValidator.a(ee.field_b[12], 2, false, 1, true, 2);
+              TextFieldValidator.a(AccountLookupText.field_b[12], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = 12;
             if (!this.field_f.isActivationRequested((byte) -1)) {
@@ -1248,7 +1248,7 @@ final class GameMenuPage {
         int var10 = 0;
         BinaryBitmapFont var10_ref_sc = null;
         int var11_int = 0;
-        gj var11 = null;
+        HighscoreTable var11 = null;
         String[] var12 = null;
         int var14 = 0;
         int var15 = 0;
@@ -1410,7 +1410,7 @@ final class GameMenuPage {
               var9 = PcmOutputWorker.field_a;
               var12 = var11.field_i[TextLayout.field_e];
               var32 = var11.field_l[TextLayout.field_e];
-              var14 = ValidatedTextField.a(TextLayout.field_e, -1, DropTargetWidgetContainer.field_A, var11);
+              var14 = ValidatedTextField.findSubmittedHighscoreRow(TextLayout.field_e, -1, DropTargetWidgetContainer.field_A, var11);
               var10_ref_sc.stringWidth("10. ");
               var15 = jd.field_c.field_H + 140;
               var16 = 310;
@@ -1430,7 +1430,7 @@ final class GameMenuPage {
                 var22 = 16759807;
               }
               var10_ref_sc.drawString(bg.field_d, var18Lifetime1, var15, var22, -1);
-              var10_ref_sc.drawCentred(nh.field_e, var16 + (var19Lifetime1 - 320) / 4, var15, var22, -1);
+              var10_ref_sc.drawCentred(QuickChatPhraseLoader.field_e, var16 + (var19Lifetime1 - 320) / 4, var15, var22, -1);
               var10_ref_sc.drawRightAligned(NameSuggestionsPanel.field_F, var19Lifetime1, var15, var22, -1);
               var15 += 20;
               var2 = 0;
@@ -1690,7 +1690,7 @@ final class GameMenuPage {
                     var16 = 22;
                   }
                 }
-                jd.field_c.drawParagraph(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{gj.field_j[var16]}, wl.field_b), 340, 210, 160, 80, 16711680, -1, 1, 1, 18);
+                jd.field_c.drawParagraph(CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{HighscoreTable.field_j[var16]}, wl.field_b), 340, 210, 160, 80, 16711680, -1, 1, 1, 18);
               }
             }
           }
@@ -1816,14 +1816,14 @@ final class GameMenuPage {
         }
         if (this.field_a == 2 &&
           n.b((byte) 68)) {
-          return vb.field_g[this.field_a] + 100;
+          return PendingBinarySubmission.field_g[this.field_a] + 100;
         }
         if (this.field_a == 3) {
           return this.getOptionLeft(-29187, param1) + 200;
         }
         if (this.field_a != 4 &&
           this.field_a != 5) {
-          return vb.field_g[this.field_a];
+          return PendingBinarySubmission.field_g[this.field_a];
         }
         return 400 + this.getOptionLeft(-29187, param1);
     }
@@ -2422,7 +2422,7 @@ final class GameMenuPage {
           var3 = this.drawMenuBackdrop((byte) -12);
           var4 = IntrusiveDeque.field_a[this.field_a];
           var5 = wd.field_o[this.field_a] - 24;
-          var6 = vb.field_g[this.field_a] - IntrusiveDeque.field_a[this.field_a];
+          var6 = PendingBinarySubmission.field_g[this.field_a] - IntrusiveDeque.field_a[this.field_a];
           var7 = 48 + vh.field_q[this.field_a].length * IterableNodeHashTable.field_e[this.field_a] - 16;
           var2 = 0;
           var8 = StrongCacheEntry.field_o * 255 / 100;
@@ -2452,10 +2452,10 @@ final class GameMenuPage {
           (1 == this.field_a)) {
           var2Lifetime4 = this.drawMenuBackdrop((byte) -12);
           IntrusiveDeque.field_a[this.field_a] = IntrusiveDeque.field_a[0];
-          vb.field_g[this.field_a] = vb.field_g[0];
+          PendingBinarySubmission.field_g[this.field_a] = PendingBinarySubmission.field_g[0];
           var3Lifetime2 = IntrusiveDeque.field_a[this.field_a];
           var4Lifetime1 = wd.field_o[this.field_a] - 24;
-          var5Lifetime1 = -IntrusiveDeque.field_a[this.field_a] + vb.field_g[this.field_a];
+          var5Lifetime1 = -IntrusiveDeque.field_a[this.field_a] + PendingBinarySubmission.field_g[this.field_a];
           var6Lifetime1 = 48 + vh.field_q[this.field_a].length * IterableNodeHashTable.field_e[this.field_a];
           var7Lifetime1 = 0;
           var8Lifetime1 = StrongCacheEntry.field_o * 255 / 100;
@@ -2661,7 +2661,7 @@ final class GameMenuPage {
         }
         var20_int = 0;
         boolean decompiledNaturalLoopExit0 = false;
-        while (!(decompiledNaturalLoopExit0 = (!(var20_int < gj.field_j.length)))) {
+        while (!(decompiledNaturalLoopExit0 = (!(var20_int < HighscoreTable.field_j.length)))) {
           var21_ref = null;
           stackIn_61_0 = -1;
           stackIn_61_1 = ~(var16 & 1 << var20_int);
@@ -2825,16 +2825,16 @@ final class GameMenuPage {
         var14Lifetime2 += 10;
         if (var11[var17] &&
           (1 << var17 & var16) == 0) {
-          var20Lifetime1 = od.field_h;
+          var20Lifetime1 = MenuOrbAnimation.field_h;
         }
         RegistrationAgreementPane.field_I.drawParagraph(var20Lifetime1, -1 + var5Lifetime3 - var22Lifetime1 / 2, 8 + var14Lifetime2, var22Lifetime1, 480, 0, 0, 1, 0, RegistrationAgreementPane.field_I.field_H);
         RegistrationAgreementPane.field_I.drawParagraph(var20Lifetime1, var5Lifetime3 - var22Lifetime1 / 2, 8 + var14Lifetime2 - 1, var22Lifetime1, 480, 0, 0, 1, 0, RegistrationAgreementPane.field_I.field_H);
         RegistrationAgreementPane.field_I.drawParagraph(var20Lifetime1, var5Lifetime3 - var22Lifetime1 / 2, 8 + var14Lifetime2, var22Lifetime1, 480, 16777215, -1, 1, 0, RegistrationAgreementPane.field_I.field_H);
         var14Lifetime3 = 350;
         var5Lifetime4 = 320;
-        RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var17], var5Lifetime4 - 1, var14Lifetime3, 0, 0);
-        RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var17], var5Lifetime4, -1 + var14Lifetime3, 0, 0);
-        RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var17], var5Lifetime4, var14Lifetime3, 16777215, -1);
+        RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var17], var5Lifetime4 - 1, var14Lifetime3, 0, 0);
+        RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var17], var5Lifetime4, -1 + var14Lifetime3, 0, 0);
+        RegistrationAgreementPane.field_I.drawCentred(HighscoreTable.field_j[var17], var5Lifetime4, var14Lifetime3, 16777215, -1);
         var23Lifetime1 = 200;
         if (var21 != 0) {
           RichTextLayout.field_o[var17].draw(256, var23Lifetime1);

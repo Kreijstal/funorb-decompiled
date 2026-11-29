@@ -24,7 +24,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
         try {
           RgbSprite[] var17 = (RgbSprite[]) null;
           ok.a(param2, param9, param4, param13, param11, param6, param3, -1, 0, lf.field_e, MusicPatchNode.field_C, param7, param14, mf.field_c, 480, (RgbSprite[]) null, param12, 0, param1, param0, param8);
-          hb.a(param5, (byte) -128);
+          hb.enterFullscreenForNotice(param5, (byte) -128);
           if (param10 < 5) {
             ResourceArchive var16 = (ResourceArchive) null;
             TrackedSoundEffect.initializeStartupLogoAssets((PcmStreamMixer) null, (ResourceArchive) null, 124, 16);
@@ -37,7 +37,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
     final static void initializeStartupLogoAssets(PcmStreamMixer param0, ResourceArchive param1, int param2, int param3) {
         try {
           DualLinkDequeIterator.field_h = ok.a((byte) 84) * param2 / param3;
-          fb.a(-2, param1);
+          PendingIntegerLookup.loadStartupLogoJingle(-2, param1);
           RasterBuffer.a(param1, -237);
           DefenceRun.loadFinalFrameArtwork(param1, -17763);
           OrbDefence.initializeLogoRasterization(false);

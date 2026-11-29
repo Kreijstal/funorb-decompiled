@@ -28,16 +28,16 @@ final class lg {
           Turret.writeClientRandomSeed(pg.field_c, false);
           pg.field_c.writeShort((byte) -60, param1);
           param2.writeCredentialPayload(pg.field_c, 27557);
-          uk.field_b.position = 0;
+          GameOutputPacketState.field_b.position = 0;
           if (param3) {
-            uk.field_b.writeByte(18, -55);
+            GameOutputPacketState.field_b.writeByte(18, -55);
           } else {
-            uk.field_b.writeByte(16, -10);
+            GameOutputPacketState.field_b.writeByte(16, -10);
           }
-          uk.field_b.position = uk.field_b.position + 2;
-          var5_int = uk.field_b.position;
-          uk.field_b.writeInt(j.field_e, -1);
-          uk.field_b.writeLong(DisplayNameSelectionPanel.field_G, -16943);
+          GameOutputPacketState.field_b.position = GameOutputPacketState.field_b.position + 2;
+          var5_int = GameOutputPacketState.field_b.position;
+          GameOutputPacketState.field_b.writeInt(j.field_e, -1);
+          GameOutputPacketState.field_b.writeLong(DisplayNameSelectionPanel.field_G, -16943);
           var6 = 0;
           if (DefaultTextWidgetRenderer.field_b) {
             var6 = var6 | 1;
@@ -51,17 +51,17 @@ final class lg {
           if (MatchingFieldValidator.field_r != null) {
             var6 = var6 | 16;
           }
-          uk.field_b.writeByte(var6, -37);
+          GameOutputPacketState.field_b.writeByte(var6, -37);
           var7 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
           if (var7 == null) {
             var7 = "";
           }
-          uk.field_b.writeString(var7, -6528);
+          GameOutputPacketState.field_b.writeString(var7, -6528);
           if (null != MatchingFieldValidator.field_r) {
-            uk.field_b.writePrefixedString(false, MatchingFieldValidator.field_r);
+            GameOutputPacketState.field_b.writePrefixedString(false, MatchingFieldValidator.field_r);
           }
-          cg.a(uk.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
-          uk.field_b.backpatchShortLength(uk.field_b.position - var5_int, -2);
+          cg.a(GameOutputPacketState.field_b, StandardContentDialog.field_W, 0, nc.field_ab, pg.field_c);
+          GameOutputPacketState.field_b.backpatchShortLength(GameOutputPacketState.field_b.position - var5_int, -2);
           bh.a(-1, param0 - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,13 +78,13 @@ final class lg {
         }
     }
 
-    final static dc a(int param0, boolean param1) {
-        dc var2 = new dc();
+    final static SavedAchievementRequest a(int param0, boolean param1) {
+        SavedAchievementRequest var2 = new SavedAchievementRequest();
         mj.field_m.addLast(-125, var2);
         if (param1) {
-          return (dc) null;
+          return (SavedAchievementRequest) null;
         }
-        tg.a(-87, param0);
+        tg.writeAwardListRequest(-87, param0);
         return var2;
     }
 
@@ -95,7 +95,7 @@ final class lg {
     }
 
     final static void a(int param0, int param1) {
-        BitPacketBuffer var2 = uk.field_b;
+        BitPacketBuffer var2 = GameOutputPacketState.field_b;
         var2.writeCipheredByte(param0, -114);
         var2.writeByte(1, -55);
         var2.writeByte(0, -32);

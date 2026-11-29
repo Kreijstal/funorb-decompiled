@@ -5,7 +5,7 @@ final class oh {
     static e field_e;
     static int field_b;
     static RgbSprite field_a;
-    static dc field_c;
+    static SavedAchievementRequest field_c;
     static String field_d;
     private static String field_z;
 

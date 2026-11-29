@@ -41,7 +41,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (param0 < 112) {
           field_k = (MenuSelectionInput) null;
           if (!vj.a(97)) {
-            TextHotspotBounds.field_f.a(true);
+            TextHotspotBounds.field_f.drawOrbAnimation(true);
             return;
           }
           return;
@@ -49,7 +49,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         if (vj.a(97)) {
           return;
         }
-        TextHotspotBounds.field_f.a(true);
+        TextHotspotBounds.field_f.drawOrbAnimation(true);
     }
 
     public static void releaseDeclaredStaticReferences(byte param0) {

@@ -7,7 +7,7 @@ final class hb {
     String field_a;
     static String field_b;
 
-    final static void a(boolean param0, byte param1) {
+    final static void enterFullscreenForNotice(boolean param0, byte param1) {
         int var2;
         int var3;
         var3 = OrbDefence.field_D ? 1 : 0;
@@ -36,16 +36,16 @@ final class hb {
         }
     }
 
-    final static void b(int param0) {
+    final static void handleLookupServiceResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        fb var4 = null;
+        PendingIntegerLookup var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        qf var5_ref_qf = null;
+        PendingLookupUpdate var5_ref_qf = null;
         int[] var6 = null;
         int var8 = 0;
         BitPacketBuffer var9 = null;
@@ -60,7 +60,7 @@ final class hb {
           var2 = var9.readUnsignedByte((byte) 90);
           var3 = var9.readUnsignedByte((byte) 90);
           if (var2 == 0) {
-            var4 = (fb) (PacketBuffer.field_l.beginForward((byte) -41));
+            var4 = (PendingIntegerLookup) (PacketBuffer.field_l.beginForward((byte) -41));
             if (var4 == null) {
               th.a(113);
               return;
@@ -80,11 +80,11 @@ final class hb {
           }
           if (1 == var2) {
             var4_int = var9.readSignedSmart(true);
-            var5_ref_qf = (qf) (vb.field_h.beginForward((byte) -124));
+            var5_ref_qf = (PendingLookupUpdate) (PendingBinarySubmission.field_h.beginForward((byte) -124));
             while (var5_ref_qf != null) {
               if (var5_ref_qf.field_j != var3 ||
                 var4_int != var5_ref_qf.field_i) {
-                var5_ref_qf = (qf) (vb.field_h.nextForward(853));
+                var5_ref_qf = (PendingLookupUpdate) (PendingBinarySubmission.field_h.nextForward(853));
                 continue;
               }
               break;
@@ -106,7 +106,7 @@ final class hb {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, RgbSprite param8) {
+    final static void drawClippedSpriteGlow(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, RgbSprite param8) {
         int var9_int = 0;
         int var10 = 0;
         int var11 = 0;

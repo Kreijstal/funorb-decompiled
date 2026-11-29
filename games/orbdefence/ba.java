@@ -71,7 +71,7 @@ final class ba {
           SoftwareRasterizer.resetClip();
           RegistrationAgreementPane.field_I.drawRightAligned(WeightedLruCache.field_e, 85, 30, 16777215, -1);
           jd.field_c.drawRightAligned(HuffmanDecoder.field_g, 200, 40, 16777215, -1);
-          RegistrationAgreementPane.field_I.drawRightAligned(nh.field_a, 339, 30, 16777215, -1);
+          RegistrationAgreementPane.field_I.drawRightAligned(QuickChatPhraseLoader.field_a, 339, 30, 16777215, -1);
           SoftwareRasterizer.setClip(0, 0, 640, 2);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 480, 11184810, 4605510);
           BufferedSocket.field_a.setAsRasterTarget(-40);

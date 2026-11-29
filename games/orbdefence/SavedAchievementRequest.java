@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dc extends IntrusiveNode {
+final class SavedAchievementRequest extends IntrusiveNode {
     static volatile long field_j;
     boolean field_g;
     int[] field_f;
@@ -15,14 +15,14 @@ final class dc extends IntrusiveNode {
         field_h = null;
     }
 
-    final static int c(int param0) {
+    final static int getNoticeContentHeight(int param0) {
         if (param0 != 0) {
           return -44;
         }
         return AccountRegistrationPanel.field_C;
     }
 
-    final static void a(byte param0) {
+    final static void showAccountNameForm(byte param0) {
         int var1 = 114 % ((-46 - param0) / 61);
         if (null == oj.field_q) {
           ti.field_bb = new DisplayNameSelectionPanel();
@@ -34,7 +34,7 @@ final class dc extends IntrusiveNode {
         kg.field_j.replaceContent(false, ti.field_bb);
     }
 
-    dc() {
+    SavedAchievementRequest() {
         this.field_g = false;
     }
 

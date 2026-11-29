@@ -436,7 +436,7 @@ final class DefenceGameView {
         stackIn_140_0[9] = k.field_a;
         stackIn_140_0[10] = bi.field_a;
         stackIn_140_0[11] = bi.field_a;
-        stackIn_140_0[12] = od.field_a;
+        stackIn_140_0[12] = MenuOrbAnimation.field_a;
         var4_ref_String__ = stackIn_140_0;
         SoftwareRasterizer.setClip(177, 0, 462, 480);
         var5 = -79 + 79 * ActiveDefenceRunState.field_c.field_x;
@@ -955,7 +955,7 @@ final class DefenceGameView {
           }
           var15_ref = null;
           if (var3_int > 0) {
-            var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var3_int)}, d.field_h);
+            var15_ref_String = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(param0 - 415993729, new String[]{Integer.toString(var3_int)}, PendingRankingRequest.field_h);
             if (this.field_a != var14_int) {
               if (TextFieldValidator.field_m == 0) {
                 MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
@@ -1987,7 +1987,7 @@ final class DefenceGameView {
         }
         if (ActiveDefenceRunState.field_c.field_k) {
           if (this.field_o == 0) {
-            TextFieldValidator.a(ee.field_b[14], 2, false, 1, false, 2);
+            TextFieldValidator.a(AccountLookupText.field_b[14], 2, false, 1, false, 2);
             if (ActiveDefenceRunState.field_c.field_f.field_k > 0 &&
               ActiveDefenceRunState.field_c.field_x > 44) {
               ActiveDefenceRunState.field_c.field_x = ActiveDefenceRunState.field_c.field_f.field_k / 25 + 99;
@@ -2276,7 +2276,7 @@ final class DefenceGameView {
             this.field_c = 0;
           }
         }
-        nh.field_b = nh.field_b + 1;
+        QuickChatPhraseLoader.field_b = QuickChatPhraseLoader.field_b + 1;
         DropTargetWidgetContainer.field_C = DropTargetWidgetContainer.field_C + 1;
         if ((4 <= this.field_m ||
           0 == this.field_m) && (this.field_j &&
@@ -2367,7 +2367,7 @@ final class DefenceGameView {
           if (0 == var3Lifetime2) {
             var4Lifetime2 = this.getWaveMusicGroup((byte) -127);
             if (var4Lifetime2 != WidgetTheme.field_p) {
-              TextFieldValidator.a(ee.field_b[var4Lifetime2], 2, false, 1, true, 2);
+              TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = var4Lifetime2;
             if (var19 != 0) {
@@ -2376,7 +2376,7 @@ final class DefenceGameView {
                 var4Lifetime2++;
               }
               if (~var4Lifetime2 != ~WidgetTheme.field_p) {
-                TextFieldValidator.a(ee.field_b[var4Lifetime2], 2, false, 1, true, 2);
+                TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
               }
               WidgetTheme.field_p = var4Lifetime2;
             }
@@ -2386,7 +2386,7 @@ final class DefenceGameView {
               var4Lifetime2++;
             }
             if (~var4Lifetime2 != ~WidgetTheme.field_p) {
-              TextFieldValidator.a(ee.field_b[var4Lifetime2], 2, false, 1, true, 2);
+              TextFieldValidator.a(AccountLookupText.field_b[var4Lifetime2], 2, false, 1, true, 2);
             }
             WidgetTheme.field_p = var4Lifetime2;
           }
@@ -3021,22 +3021,22 @@ final class DefenceGameView {
           ActiveDefenceRunState.field_c.field_e[0].field_d > 0 &&
           !DirectByteStorage.field_d) {
           if (0 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(0, 65535, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(0, 65535, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
           }
           if (1 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(1, 65534, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{105 * ActiveDefenceRunState.field_c.field_e[0].field_d + ActiveDefenceRunState.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(1, 65534, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{105 * ActiveDefenceRunState.field_c.field_e[0].field_d + ActiveDefenceRunState.field_c.field_x});
           }
           if (this.field_b == 2) {
-            DropTargetWidgetContainer.field_A = new vg(2, 65533, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(2, 65533, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (this.field_b == 3) {
-            DropTargetWidgetContainer.field_A = new vg(3, 65532, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(3, 65532, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_x + ActiveDefenceRunState.field_c.field_e[0].field_d * 105});
           }
           if (this.field_b == 4) {
-            DropTargetWidgetContainer.field_A = new vg(4, 65531, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(4, 65531, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (5 == this.field_b) {
-            DropTargetWidgetContainer.field_A = new vg(5, 65530, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, nh.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
+            DropTargetWidgetContainer.field_A = new HighscoreSubmission(5, 65530, AccountNameAvailabilityValidator.field_r, DropTargetWidgetContainer.field_C, SocketArchiveNetworkClient.field_r, QuickChatPhraseLoader.field_b, new int[]{ActiveDefenceRunState.field_c.field_e[0].field_d * 105 + ActiveDefenceRunState.field_c.field_x});
           }
           if (!n.b((byte) 31)) {
             DiskCacheWorker.a(3, 10, DropTargetWidgetContainer.field_A);
@@ -3050,7 +3050,7 @@ final class DefenceGameView {
     final static void a(int param0, mj param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
-          var3 = uk.field_b;
+          var3 = GameOutputPacketState.field_b;
           var3.writeCipheredByte(param0, param2 ^ 108);
           if (param2 != 14) {
             field_r = (char[]) null;
@@ -3066,7 +3066,7 @@ final class DefenceGameView {
         int discarded$1 = 0;
         int var2;
         var2 = this.getWaveMusicGroup((byte) 111);
-        TextFieldValidator.a(ee.field_b[var2], 2, false, 1, true, 2);
+        TextFieldValidator.a(AccountLookupText.field_b[var2], 2, false, 1, true, 2);
         if (param0 > -80) {
           discarded$1 = this.getWaveMusicGroup((byte) -48);
         }
@@ -3112,7 +3112,7 @@ final class DefenceGameView {
               }
               break;
             }
-            bm.field_d.processKeyInput(od.field_k, true, RegistrationAgreementPane.field_K);
+            bm.field_d.processKeyInput(MenuOrbAnimation.field_k, true, RegistrationAgreementPane.field_K);
           } while (var2 == 0);
           if (param0 >= -93) {
             field_w = (tl) null;
@@ -3201,7 +3201,7 @@ final class DefenceGameView {
         DropTargetWidgetContainer.field_C = 0;
         ViewportSizingController.field_j = new int[]{2, 2, -1, -1, -1, -1, 0};
         SocketArchiveNetworkClient.field_r = 0;
-        nh.field_b = 0;
+        QuickChatPhraseLoader.field_b = 0;
         this.field_c = 0;
         df.field_g = 1000;
         ActiveDefenceRunState.field_c = new DefenceRun(param0);

@@ -29,7 +29,7 @@ final class kg extends IntrusiveNode {
           }
           vh.field_q[param5] = param4;
           IntrusiveDeque.field_a[param5] = param0;
-          vb.field_g[param5] = param1;
+          PendingBinarySubmission.field_g[param5] = param1;
           wd.field_o[param5] = param6;
           IterableNodeHashTable.field_e[param5] = param2;
         } catch (RuntimeException runtimeException) {
@@ -75,9 +75,9 @@ final class kg extends IntrusiveNode {
     }
 
     final static int a(String param0, String param1, int param2, int param3, String param4, int param5, boolean param6) {
-        ee var7 = null;
+        AccountLookupText var7 = null;
         RuntimeException var7_ref = null;
-        ee var8 = null;
+        AccountLookupText var8 = null;
         java.awt.Canvas var9 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -89,8 +89,8 @@ final class kg extends IntrusiveNode {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new ee(param0);
-          var8 = new ee(param4);
+          var7 = new AccountLookupText(param0);
+          var8 = new AccountLookupText(param4);
           if (param5 != 200) {
             var9 = (java.awt.Canvas) null;
             kg.drawRasterToCanvas(-118, (byte) 38, -74, (java.awt.Canvas) null);

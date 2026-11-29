@@ -24,7 +24,7 @@ final class tc {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (nh.isAsciiLetterOrDigit(false, param1)) {
+          if (QuickChatPhraseLoader.isAsciiLetterOrDigit(false, param1)) {
             return true;
           }
           var9 = ValidationStatusWidget.field_V;

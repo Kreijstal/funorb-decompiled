@@ -27,10 +27,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         field_t = null;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         boolean stackIn_25_0 = false;
         if (param0 != -91) {
-          NetworkArchiveRequest.a(7, true, -24);
+          NetworkArchiveRequest.drawStartupLogoFrame(7, true, -24);
           if (param1 >= 65 &&
             param1 <= 90) {
             return true;
@@ -59,7 +59,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return stackIn_25_0;
     }
 
-    final static int a(CharSequence param0, int param1, int param2) {
+    final static int parseSignedIntInRadix(CharSequence param0, int param1, int param2) {
         RuntimeException var3 = null;
         CharSequence var4 = null;
         int stackIn_3_0 = 0;
@@ -70,7 +70,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           if (param2 != -10) {
             var4 = (CharSequence) null;
-            NetworkArchiveRequest.a((CharSequence) null, -84, 37);
+            NetworkArchiveRequest.parseSignedIntInRadix((CharSequence) null, -84, 37);
           }
           stackIn_3_0 = IntHashTable.parseIntInRadix(true, param0, -126, param1);
           return stackIn_3_0;
@@ -91,7 +91,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final byte[] getData(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          NetworkArchiveRequest.a((CharSequence) null, 97, -111);
+          NetworkArchiveRequest.parseSignedIntInRadix((CharSequence) null, 97, -111);
           if (this.field_l) {
             throw new RuntimeException();
           }
@@ -119,7 +119,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return -78;
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void drawStartupLogoFrame(int param0, boolean param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -144,7 +144,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         CanvasRenderingSupport.bindSpriteRasterBuffer(-121, kf.field_a);
         wi.c();
         SoftwareRasterizer.clearRaster();
-        RadialSelectorWidget.j(97);
+        RadialSelectorWidget.drawStartupLogoMeshes(97);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 256 - var5);
           ValidatedTextField.popRasterState((byte) -105);

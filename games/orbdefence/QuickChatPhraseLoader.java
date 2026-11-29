@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh {
+final class QuickChatPhraseLoader {
     private WeightedLruCache field_f;
     private ResourceArchive field_g;
     static tl field_c;
@@ -91,7 +91,7 @@ final class nh {
         return stackIn_50_0;
     }
 
-    final QuickChatPhrase b(int param0, int param1) {
+    final QuickChatPhrase getQuickChatPhrase(int param0, int param1) {
         byte[] var4 = null;
         if (param0 != -11244) {
           return (QuickChatPhrase) null;
@@ -116,20 +116,20 @@ final class nh {
         return var3;
     }
 
-    final static void a(int param0, int param1) {
-        d var2 = null;
+    final static void resendPendingRankingRequests(int param0, int param1) {
+        PendingRankingRequest var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
           if (param0 != 15968) {
-            nh.clearStaticReferences((byte) 53);
+            QuickChatPhraseLoader.clearStaticReferences((byte) 53);
           }
-          var2 = (d) (ProxySocketConnector.field_h.beginForward((byte) -25));
+          var2 = (PendingRankingRequest) (ProxySocketConnector.field_h.beginForward((byte) -25));
           while (var2 != null) {
             fa.a(var2, param1, param0 ^ 15999);
-            var2 = (d) (ProxySocketConnector.field_h.nextForward(853));
+            var2 = (PendingRankingRequest) (ProxySocketConnector.field_h.nextForward(853));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -139,7 +139,7 @@ final class nh {
         }
     }
 
-    private nh() throws Throwable {
+    private QuickChatPhraseLoader() throws Throwable {
         throw new Error();
     }
 

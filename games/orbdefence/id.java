@@ -12,14 +12,14 @@ final class id {
           if (var1 == 0) {
             var1 = 32;
           }
-          ce.a(TickSliderPainter.field_f - var1, (byte) -122);
+          ce.setSoundEffectsVolume(TickSliderPainter.field_f - var1, (byte) -122);
           if (param0 < 64) {
             field_b = -78;
             return;
           }
           return;
         }
-        ce.a(0, (byte) -120);
+        ce.setSoundEffectsVolume(0, (byte) -120);
         if (param0 < 64) {
           field_b = -78;
           return;
@@ -49,7 +49,7 @@ final class id {
             } else {
               bm.field_a = CrossfadingMidiPcmStream.substituteIndexedPlaceholders(-415993727, new String[]{Integer.toString(var1)}, NetworkArchiveRequest.field_x);
             }
-            bm.field_a = DebouncedFieldValidator.a(new CharSequence[]{(CharSequence) ((Object) bm.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
+            bm.field_a = DebouncedFieldValidator.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) bm.field_a), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) CrossCheckboxPainter.field_p)}, (byte) -123);
           }
           oj.field_q.closeDialog(4210752);
           DualLinkNode.d(-1);

@@ -33,7 +33,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         MenuSelectionInput.field_f.addLast(-128, var1);
     }
 
-    final static int a(int param0, int param1, vg param2, gj param3) {
+    final static int findSubmittedHighscoreRow(int param0, int param1, HighscoreSubmission param2, HighscoreTable param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -260,8 +260,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     public static void q(int param0) {
         if (param0 <= 85) {
-          gj var2 = (gj) null;
-          ValidatedTextField.a(-84, -74, (vg) null, (gj) null);
+          HighscoreTable var2 = (HighscoreTable) null;
+          ValidatedTextField.findSubmittedHighscoreRow(-84, -74, (HighscoreSubmission) null, (HighscoreTable) null);
         }
         field_U = null;
         field_M = null;

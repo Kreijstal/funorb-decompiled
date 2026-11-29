@@ -265,13 +265,13 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1, vg param2) {
+    final static void a(int param0, int param1, HighscoreSubmission param2) {
         try {
           ValidationStatusWidget.field_X.addLast(-123, param2);
           ProxyAuthenticationRequiredException.a(true, param0, param2);
           if (param1 != 10) {
-            vg var4 = (vg) null;
-            DiskCacheWorker.a(-76, -35, (vg) null);
+            HighscoreSubmission var4 = (HighscoreSubmission) null;
+            DiskCacheWorker.a(-76, -35, (HighscoreSubmission) null);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "vl.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

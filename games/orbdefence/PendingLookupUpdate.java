@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qf extends IntrusiveNode {
+final class PendingLookupUpdate extends IntrusiveNode {
     int field_l;
     static long[] field_o;
     int field_n;
@@ -20,13 +20,13 @@ final class qf extends IntrusiveNode {
           field_k = null;
           return;
         }
-        qf.clearDeclaredStaticReferences(72);
+        PendingLookupUpdate.clearDeclaredStaticReferences(72);
         field_o = null;
         field_h = null;
         field_k = null;
     }
 
-    private qf() throws Throwable {
+    private PendingLookupUpdate() throws Throwable {
         throw new Error();
     }
 

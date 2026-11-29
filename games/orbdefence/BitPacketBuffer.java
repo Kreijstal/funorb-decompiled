@@ -93,13 +93,13 @@ final class BitPacketBuffer extends PacketBuffer {
         int var3 = -34 / ((21 - param1) / 58);
     }
 
-    final static void writeLeaderboardRequest(gj param0, int param1, int param2) {
+    final static void writeLeaderboardRequest(HighscoreTable param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param2 >= -37) {
             field_n = (String) null;
           }
-          var3 = uk.field_b;
+          var3 = GameOutputPacketState.field_b;
           var3.writeCipheredByte(param1, -116);
           var3.writeByte(5, -9);
           var3.writeByte(0, -30);
@@ -144,7 +144,7 @@ final class BitPacketBuffer extends PacketBuffer {
             var3_int = 1;
             if (param2 == 10) {
               var3_int = 0;
-              dc.a((byte) -108);
+              SavedAchievementRequest.showAccountNameForm((byte) -108);
             }
             if (var3_int != 0) {
               if (IntrusiveNode.field_b) {

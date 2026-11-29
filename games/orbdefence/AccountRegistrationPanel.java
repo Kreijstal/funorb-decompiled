@@ -521,13 +521,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (0 != param1) {
             if (1 != param1) {
               if (param1 == 2) {
-                DualLinkDequeIterator.a("conduct.ws", 1);
+                DualLinkDequeIterator.queueAccountPageAction("conduct.ws", 1);
               }
             } else {
-              DualLinkDequeIterator.a("privacy.ws", 1);
+              DualLinkDequeIterator.queueAccountPageAction("privacy.ws", 1);
             }
           } else {
-            DualLinkDequeIterator.a("terms.ws", 1);
+            DualLinkDequeIterator.queueAccountPageAction("terms.ws", 1);
           }
           if (param2 == 101) {
             return;

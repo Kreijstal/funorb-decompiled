@@ -50,10 +50,10 @@ abstract class MouseWheelInput {
               var3 = var3 + param2;
             }
             ae.a(var3, param0 ^ -111);
-            var7 = hg.a(var3, "%3a", ":", (byte) -36);
-            var8 = hg.a(var7, "%40", "@", (byte) -67);
-            var9 = hg.a(var8, "%26", "&", (byte) -61);
-            var10 = hg.a(var9, "%23", "#", (byte) -34);
+            var7 = hg.replaceTextOccurrences(var3, "%3a", ":", (byte) -36);
+            var8 = hg.replaceTextOccurrences(var7, "%40", "@", (byte) -67);
+            var9 = hg.replaceTextOccurrences(var8, "%26", "&", (byte) -61);
+            var10 = hg.replaceTextOccurrences(var9, "%23", "#", (byte) -34);
             if (null == cg.field_f) {
               return;
             }

@@ -13,11 +13,11 @@ final class tl {
     static int[] field_d;
     static int[] field_b;
 
-    final static void a(int param0, ha param1, int param2) {
+    final static void writeAchievementSubmission(int param0, AchievementSubmission param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = uk.field_b;
+          var5 = GameOutputPacketState.field_b;
           if (param0 > -121) {
             field_h = (AccountRequestState) null;
           }
@@ -38,7 +38,7 @@ final class tl {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, byte param3) {
+    final static int pollAccountDialogInput(int param0, int param1, boolean param2, byte param3) {
         int var4 = 14 % ((1 - param3) / 43);
         return DefenceGameView.pollAccountDialogInput((byte) -97);
     }
@@ -169,7 +169,7 @@ final class tl {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void ensureRankingRowCapacity(int param0, int param1, int param2) {
         if (param1 != 12105912) {
           field_b = (int[]) null;
         }
