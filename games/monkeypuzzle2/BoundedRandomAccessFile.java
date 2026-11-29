@@ -172,7 +172,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearNameAndFontSupportStatics(byte param0) {
         field_b = null;
         field_k = null;
         field_c = null;

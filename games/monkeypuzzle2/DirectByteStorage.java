@@ -6,7 +6,7 @@ final class DirectByteStorage extends ByteStorage {
     private java.nio.ByteBuffer buffer;
     static int field_e;
 
-    final static void e(int param0) {
+    final static void setFallbackPointerActionOnGuardMismatch(int param0) {
         if (param0 != -18753) {
           field_d = 4;
         }

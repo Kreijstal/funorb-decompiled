@@ -10876,17 +10876,17 @@
       "inputTreeSha256": "93725a16c404bfa404f75b5318d7a2eb01b9193f74e7452660d253489b58f680",
       "sources": {
         "files": 303,
-        "sha256": "c76670ec86c48ecc15fe423b8b78568b903fe658e01142463651bc914ab6b9b4"
+        "sha256": "1a39a34437168f4c3754630220ec8cc9f0b31f4f1f8e5683c8c549cad4280503"
       },
       "dictionary": {
         "path": "decompilation/monkeypuzzle2-naming.json",
-        "sha256": "165527c78f3f6ef0cb80f542e60a26a32e606af3e6fe351f027848ff9192818f"
+        "sha256": "e884dc0930218fef2675884c3b3b333edfa18a79487a2b1a12382119963af92c"
       },
       "readingGuide": {
         "path": "games/monkeypuzzle2/README.md",
         "sha256": "9e260ddbc0bd41877af1803b7d984244385dd958d76c24f52ab34c6c27e1e465"
       },
-      "rulesSha256": "d6c0751cb20b6fca9dce39c51da7e6a0d7594ff70c4f82f0ab1587596b8715e8",
+      "rulesSha256": "1ebf722575ab7fa73ff4d28782d89e1cc5065c26b839683535035bf7ae56a0f1",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12728,7 +12728,7 @@
         },
         "publishedSources": {
           "files": 303,
-          "sha256": "c76670ec86c48ecc15fe423b8b78568b903fe658e01142463651bc914ab6b9b4"
+          "sha256": "1a39a34437168f4c3754630220ec8cc9f0b31f4f1f8e5683c8c549cad4280503"
         }
       },
       "orbdefence": {

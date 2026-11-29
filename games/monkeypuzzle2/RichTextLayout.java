@@ -433,7 +433,7 @@ final class RichTextLayout extends TextLayout {
         field_n = null;
     }
 
-    final static void b(int param0, int param1, int param2) {
+    final static void prepareRankingResponseBuffers(int param0, int param1, int param2) {
         String var4;
         String var4Lifetime1;
         if (null == StartupLogoAndLoginSupport.field_b) {

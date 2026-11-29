@@ -123,7 +123,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearIdleDisconnectMessage(int param0) {
         field_b = null;
         if (param0 < 16) {
           IterableNodeHashTable.showAccountRegistrationForm(24);

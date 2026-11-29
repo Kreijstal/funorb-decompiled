@@ -180,7 +180,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoMeshRotation(int param0, int param1) {
         int var2;
         int var3;
         int var4;

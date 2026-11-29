@@ -120,7 +120,7 @@ final class ClientStartupAndDialogSupport {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_sj = WidgetContainer.field_x[var3];
             var4_ref_sj.computeBoundsIfNeeded(74);
-            AccountRegistrationPanel.a(var3, 82);
+            AccountRegistrationPanel.updateStartupLogoMeshRotation(var3, 82);
             var5 = var4_ref_sj.field_q + var4_ref_sj.field_G >> 1;
             var6 = var4_ref_sj.field_b + var4_ref_sj.field_j >> 1;
             var7 = var4_ref_sj.field_t + var4_ref_sj.field_x >> 1;
@@ -168,7 +168,7 @@ final class ClientStartupAndDialogSupport {
             }
             var21[var16] = -2147483648;
             var17 = WidgetContainer.field_x[var16];
-            AccountRegistrationPanel.a(var16, param0 + 255);
+            AccountRegistrationPanel.updateStartupLogoMeshRotation(var16, param0 + 255);
             for (var18 = 0; var18 < 3; var18++) {
               SpriteState.field_i[var18] = SpriteState.field_i[var18] + StartupLogoMeshCenters.field_a[var15][var18];
             }

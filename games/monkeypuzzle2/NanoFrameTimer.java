@@ -81,7 +81,7 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorModPositiveDivisor(int param0, int param1, int param2) {
         int var3 = 76 % ((param0 + 1) / 36);
         int var4 = param2 >> 31 & -1 + param1;
         return var4 + (param2 + (param2 >>> 31)) % param1;

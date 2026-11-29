@@ -365,7 +365,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         LoginCredentials.applyQueuedKeyboardChanges((byte) 93);
         CircularSelectorPainter.snapshotPointerInput(param0 - 99);
-        if (!TextFieldValidator.d(-106) &&
+        if (!TextFieldValidator.shouldDrawStartupFrame(-106) &&
           ProgressMarkerRequest.field_g != 11) {
           RememberedLoginMethod.pollClientDialogInput(110);
         }
@@ -384,7 +384,7 @@ abstract class NetworkGameClient extends GameApplet {
             PacketBuffer.closeGameSocket(-1);
             ConnectionAndSpriteSupport.enterConnectionLostState((byte) 108);
             ContentTransitionDialog.handleGameLoginResult((byte) -46, 2, IterableNodeHashTable.field_b);
-            ClientException.a(0);
+            ClientException.setFallbackRegistrationAgeOnGuardMismatch(0);
             DiscreteSliderWidget.field_J = true;
             ProgressMessageDialog.field_ab = 15000L + ClientClockAndRandomSupport.correctedCurrentTimeMillis(0);
           }
@@ -500,7 +500,7 @@ abstract class NetworkGameClient extends GameApplet {
           HighscoreSubmissionAndStartupSupport.areStartupUiAssetsReady(RadialSelectorWidget.field_B, DebouncedFieldValidator.field_a, WidgetStyleProperties.field_m, (byte) 104) &&
           SocketConnector.tryLoadAllArchiveGroups(WidgetStyleProperties.field_m, (byte) 39)) {
           LabeledCheckboxPainter.releaseStartupProgressGraphics(false);
-          StartupStatusAndSpriteResources.b(param0 ^ -25469);
+          StartupStatusAndSpriteResources.checkStartupResourceGuard(param0 ^ -25469);
           ConnectionAndSpriteSupport.field_c = false;
           TextLineMetrics.field_d = NoticeAndStartupArtwork.field_h;
           UnderlinedLinkPainter.initializeAccountInterface(RadialSelectorWidget.field_B, AchievementQueueAndSpriteState.field_c, DebouncedFieldValidator.field_a, param0 + 3249773, WidgetStyleProperties.field_m);
@@ -516,7 +516,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           if (null == TooltipAndWidgetTheme.field_e) {
             TooltipAndWidgetTheme.field_e = SecondaryNodeHashTable.getSharedPcmMixer(false);
-            SocketArchiveNetworkClient.field_p = DomainValidationAndNoticeSupport.a(param0 ^ -100);
+            SocketArchiveNetworkClient.field_p = DomainValidationAndNoticeSupport.getStartupLogoDelayMillis(param0 ^ -100);
           }
           GameApplet.loadStartupLogoResources(TooltipAndWidgetTheme.field_e, (byte) 111, WidgetStyleProperties.field_m, SocketArchiveNetworkClient.field_p);
           WidgetStyleProperties.field_m = null;
@@ -629,7 +629,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.field_x = -97;
         }
         ClientNoticeTextResources.field_h = this.field_o;
-        AccountCreationResultPanel.a(3860, ClientNoticeTextResources.field_h);
+        AccountCreationResultPanel.initializeLocalizedStartupLabels(3860, ClientNoticeTextResources.field_h);
         ModalDialogHost.configureClientNetwork(ClientNoticeTextResources.field_h, this.field_x, this.field_t, 5000, param0, this.field_p, this.field_u, this.field_w, param5, 5000, this.field_v, (byte) -111, this.field_r, TextAccountCredentials.field_k);
         WidgetStyleProperties.initializeArchiveServices(TextAccountCredentials.field_k, this.field_u, this.field_x, ClientNoticeTextResources.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
         ModelMesh.initializePunctuationKeyMappings(92);
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameApplet {
         EmailFormatValidator.field_q = param6;
         PasswordPolicySupport.field_c = param2;
         this.initializePacketLengths(param4 ^ 25184);
-        DistortionFalloffTables.b(75);
+        DistortionFalloffTables.checkClientStartupGuard(75);
     }
 
     final void dispatchCommonPacket(int param0) {
@@ -689,7 +689,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                RasterAndAppletSupport.a(62);
+                                RasterAndAppletSupport.handleSessionFlagClearPacket(62);
                                 return;
                               }
                               GameMenuPage.reportClientError("MGS1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -49), (byte) 120, (Throwable) null);

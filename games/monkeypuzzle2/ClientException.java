@@ -111,7 +111,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(int param0) {
+    final static void setFallbackRegistrationAgeOnGuardMismatch(int param0) {
         if (param0 != 0) {
           field_d = 21;
         }

@@ -174,7 +174,7 @@ final class RasterAndAppletSupport {
         return stackIn_10_0;
     }
 
-    final static void a(int param0) {
+    final static void handleSessionFlagClearPacket(int param0) {
         if (param0 <= 5) {
           RasterAndAppletSupport.isAsciiLetter('\026', false);
         }

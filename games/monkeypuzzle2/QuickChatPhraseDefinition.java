@@ -115,7 +115,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean tickTitleIntroUntilFinished(byte param0) {
         int stackIn_20_0 = 0;
         int stackIn_20_1 = 0;
         int stackIn_56_0 = 0;

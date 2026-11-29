@@ -159,14 +159,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return true;
     }
 
-    final static void a(int param0, int param1) {
+    final static void initializeLocalizedStartupLabels(int param0, int param1) {
         MonkeyPuzzle2.field_E = HighscoreSubmission.field_h[param1];
         if (param0 == 3860) {
           IntrusiveNode.field_b = AchievementNotificationEntry.field_f[param1];
           KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
           return;
         }
-        AccountCreationResultPanel.a(103, 94);
+        AccountCreationResultPanel.initializeLocalizedStartupLabels(103, 94);
         IntrusiveNode.field_b = AchievementNotificationEntry.field_f[param1];
         KeyboardInputHandler.field_a = EmailFormatValidator.field_o[param1];
     }
@@ -209,7 +209,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           do {
             var4 = param2.nextInt();
           } while (var4 >= var3_int);
-          stackIn_13_0 = NanoFrameTimer.a(-122, param1, var4);
+          stackIn_13_0 = NanoFrameTimer.floorModPositiveDivisor(-122, param1, var4);
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

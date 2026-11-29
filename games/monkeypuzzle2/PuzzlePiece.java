@@ -211,7 +211,7 @@ final class PuzzlePiece extends DualLinkNode {
           RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[1]);
           RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[2]);
           RasterAndAppletSupport.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[3]);
-          PasswordValidator.a(RasterAndAppletSupport.field_a, false);
+          PasswordValidator.appendCachedClientSeed(RasterAndAppletSupport.field_a, false);
           RasterAndAppletSupport.field_a.writeShort(param0, 80);
           if (!param2) {
             return;
@@ -249,7 +249,7 @@ final class PuzzlePiece extends DualLinkNode {
           if (PasswordValidator.field_o != null) {
             SectorCacheStore.field_c.writePrefixedString(PasswordValidator.field_o, -57);
           }
-          IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 92, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
+          IntroAndAchievementSupport.appendEncryptedAccountBuffer(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 92, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
           SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var5_int);
           SocketConnector.flushGamePackets((byte) -71, -1);
           return;

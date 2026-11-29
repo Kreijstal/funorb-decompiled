@@ -14,7 +14,7 @@ final class PreviousPageTextSupport {
         field_a = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameViewEnabled(int param0) {
         if (param0 != 12931) {
           field_b = 121;
           return true;

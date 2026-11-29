@@ -182,7 +182,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.writeByte(16, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 1;
               var9 = SectorCacheStore.field_c.position;
-              IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 113, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
+              IntroAndAchievementSupport.appendEncryptedAccountBuffer(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) 113, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
               SectorCacheStore.field_c.backpatchByteLength(SectorCacheStore.field_c.position - var9, (byte) -114);
             } else {
               var9 = 0;
@@ -207,7 +207,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var11_ref_StringLifetime4 = "";
               }
               SectorCacheStore.field_c.writeString(param2 + 69, var11_ref_StringLifetime4);
-              IntroAndAchievementSupport.a(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) -112, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
+              IntroAndAchievementSupport.appendEncryptedAccountBuffer(AccountNameEncodingAndStartupState.field_a, RadialSelectorWidget.field_F, (byte) -112, SectorCacheStore.field_c, RasterAndAppletSupport.field_a);
               SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var10);
             }
             SocketConnector.flushGamePackets((byte) -71, -1);
@@ -231,7 +231,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 return stackIn_34_0;
               }
               if (var9Lifetime1 == 99) {
-                MonkeyPuzzleGame.pollIncomingBytes(VineDistanceConstraint.a((byte) 57), true);
+                MonkeyPuzzleGame.pollIncomingBytes(VineDistanceConstraint.getEmailAvailabilityPayloadLength((byte) 57), true);
                 LoginCredentials.field_b = new Boolean(NetworkGameClient.readBooleanByte((byte) 122, MonkeyPuzzle2.field_D));
                 MonkeyPuzzle2.field_D.position = 0;
               } else {

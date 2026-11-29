@@ -20,7 +20,7 @@ final class PendingIntegerRecordWrite extends IntrusiveNode {
         return ClientClockAndRandomSupport.correctedCurrentTimeMillis(0) - HighscoreSubmission.field_k;
     }
 
-    public static void a(byte param0) {
+    public static void clearMusicAndLayoutReferences(byte param0) {
         field_h = null;
         field_i = null;
         if (param0 != -47) {
@@ -39,7 +39,7 @@ final class PendingIntegerRecordWrite extends IntrusiveNode {
           WhirlpoolHasher.field_a = param4;
           return;
         }
-        PendingIntegerRecordWrite.a((byte) 47);
+        PendingIntegerRecordWrite.clearMusicAndLayoutReferences((byte) 47);
         ResizableModalDialog.field_M = param1;
         GamePacketBuffer.field_n = param0;
         WhirlpoolHasher.field_a = param4;

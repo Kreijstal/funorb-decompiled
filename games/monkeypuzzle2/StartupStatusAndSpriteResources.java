@@ -6,9 +6,9 @@ final class StartupStatusAndSpriteResources {
     static Sprite[] field_a;
     static Sprite field_b;
 
-    final static void b(int param0) {
+    final static void checkStartupResourceGuard(int param0) {
         if (param0 != -25376) {
-          StartupStatusAndSpriteResources.b(-79);
+          StartupStatusAndSpriteResources.checkStartupResourceGuard(-79);
         }
     }
 

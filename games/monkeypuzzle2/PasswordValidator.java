@@ -208,7 +208,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(PacketBuffer param0, boolean param1) {
+    final static void appendCachedClientSeed(PacketBuffer param0, boolean param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;

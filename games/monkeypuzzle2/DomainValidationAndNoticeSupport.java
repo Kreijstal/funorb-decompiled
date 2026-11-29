@@ -104,7 +104,7 @@ final class DomainValidationAndNoticeSupport {
             }
           }
           if (param0 != -107) {
-            DomainValidationAndNoticeSupport.a(-67);
+            DomainValidationAndNoticeSupport.getStartupLogoDelayMillis(-67);
           }
           for (var3 = 0; BoundedRandomAccessFile.field_k.length > var3; var3++) {
             var4 = ArchiveIndexAndRegistrationSupport.field_a[var3];
@@ -196,7 +196,7 @@ final class DomainValidationAndNoticeSupport {
         field_a = null;
     }
 
-    final static int a(int param0) {
+    final static int getStartupLogoDelayMillis(int param0) {
         if (param0 != -1) {
           DomainValidationAndNoticeSupport.resetStaticState((byte) 95);
         }

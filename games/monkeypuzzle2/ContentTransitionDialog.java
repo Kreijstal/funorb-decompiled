@@ -426,7 +426,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             }
             var3_int = 1;
             if (param1 == 10) {
-              TextFieldValidator.d((byte) 35);
+              TextFieldValidator.showChooseDisplayNameForm((byte) 35);
               var3_int = 0;
             }
             if (var3_int != 0) {

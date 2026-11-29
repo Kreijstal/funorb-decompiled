@@ -158,7 +158,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           IndexedSpriteState.clearStaticReferences(-8765);
           ArchiveConnectionSupport.clearStaticReferences(false);
           TooltipStateSupport.resetStaticState(true);
-          BoundedRandomAccessFile.b((byte) -77);
+          BoundedRandomAccessFile.clearNameAndFontSupportStatics((byte) -77);
           DelegatingCanvas.clearStaticReferences(-101);
           ClientStartupAndDialogSupport.clearStaticReferences((byte) 123);
           IsaacRandom.clearStaticReferences(120);
@@ -200,7 +200,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           SliderPainter.clearRasterSupportStatics(-74);
           TextLayout.resetStaticState(-1);
           UiWidget.resetStaticState(0);
-          ButtonWidget.j(-64);
+          ButtonWidget.clearButtonStatics(-64);
           SingleChildWidgetContainer.clearStaticReferences((byte) 77);
           ResizableModalDialog.clearAccountDialogStatics(-4110);
           WidgetContainer.clearDeclaredStaticReferences(0);
@@ -240,7 +240,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ValidationStatusIcon.clearDeclaredStaticReferences(-9473);
           ValidationStatusWidget.clearDeclaredStaticReferences(-3114);
           CheckboxWidget.resetDeclaredStaticState(-27714);
-          TextFieldValidator.e((byte) -95);
+          TextFieldValidator.clearValidatorSupportStatics((byte) -95);
           VineAndMusicSupport.clearStaticReferences((byte) -45);
           RegistrationAgreementPane.clearStaticReferences(false);
           RadialSelectorWidget.clearAccountCreationStatics((byte) 62);
@@ -251,7 +251,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           GrowableIntArray.clearIntegerListSupportStatics((byte) -90);
           DropTargetWidgetContainer.clearStaticReferences(false);
           QuickChatParameterType.clearStaticReferences((byte) -88);
-          IterableNodeHashTable.b(24);
+          IterableNodeHashTable.clearIdleDisconnectMessage(24);
           SecondaryNodeDeque.clearStaticReferences((byte) 101);
           CacheValueEntry.clearCacheSupportReferences(116);
           ProxySocketConnector.clearStaticReferences((byte) -125);
@@ -284,8 +284,8 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           PendingGameProgressWrite.clearStaticReferences(false);
           FullscreenNoticeType.clearStaticReferences((byte) 0);
           RasterStateSnapshot.clearRasterSnapshotStatics(-51);
-          PendingIntegerRecordWrite.a((byte) -47);
-          BytePayloadReadRequest.a(true);
+          PendingIntegerRecordWrite.clearMusicAndLayoutReferences((byte) -47);
+          BytePayloadReadRequest.clearTitleMusicReference(true);
           BytePayloadRequest.clearDeclaredStaticReferences(8134);
           WidgetAppearanceState.clearStaticReferences((byte) -105);
           TextLineMetrics.clearStaticReferences(true);
@@ -334,7 +334,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
               return;
             }
           } else {
-            if (TextFieldValidator.d(109)) {
+            if (TextFieldValidator.shouldDrawStartupFrame(109)) {
               stackIn_14_0 = var5;
               stackIn_14_1 = 44;
               if (AwtRasterBuffer.field_f == null) {
@@ -439,9 +439,9 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             this.openGameplayResourceArchives((byte) -32);
             BoundedRandomAccessFile.field_d = false;
           }
-          if (TextFieldValidator.d(-26)) {
+          if (TextFieldValidator.shouldDrawStartupFrame(-26)) {
             this.updateLoginFlow(250);
-            if (TextFieldValidator.d(-76)) {
+            if (TextFieldValidator.shouldDrawStartupFrame(-76)) {
               if (ValidationStatusWidget.isGameViewReady(false)) {
                 discarded$0 = this.pollGameplayAssetLoading((byte) 36, false);
               }
@@ -459,7 +459,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                 stackIn_33_0 = (null != AwtRasterBuffer.field_f);
                 var2_int = PcmOutputWorker.pollAccountMenuActions(stackIn_33_0, -32323, (NetworkGameClient) (this));
                 if (var2_int == 2364824) {
-                  DirectByteStorage.e(-18753);
+                  DirectByteStorage.setFallbackPointerActionOnGuardMismatch(-18753);
                 } else {
                   if ((var2_int == 1 ||
                     var2_int == 2)) {
@@ -510,7 +510,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                   }
                   else {
                     if (DistortionFalloffTables.field_f) {
-                      stackIn_88_0 = !(QuickChatPhraseDefinition.a((byte) 124));
+                      stackIn_88_0 = !(QuickChatPhraseDefinition.tickTitleIntroUntilFinished((byte) 124));
                       DistortionFalloffTables.field_f = stackIn_88_0;
                       if (!DistortionFalloffTables.field_f) {
                         TextHotspotBounds.playTrackerMusicImmediately(50, BytePayloadReadRequest.field_e);
@@ -555,7 +555,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                         RichTextLayout.configureMenuActionIdsWithIntGuard(stackIn_60_0, stackIn_61_1);
                         ProxyAuthenticationRequiredException.field_d[1] = new GameMenuPage(1);
                         MouseInputHandler.field_b = ArchiveRetryAndInputState.field_c;
-                        BytePayloadReadRequest.a((byte) -101, MouseInputHandler.field_b);
+                        BytePayloadReadRequest.setMenuPageDefaultAction((byte) -101, MouseInputHandler.field_b);
                         if (ResourceArchive.isMessageDialogActive(false)) {
                           AlphaWidgetContainer.configureGameNoticeDisplay((byte) 122, false);
                         }

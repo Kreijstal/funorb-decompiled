@@ -18,7 +18,7 @@ final class VineDistanceConstraint extends IntrusiveNode {
         return param0 | param1;
     }
 
-    final static int a(byte param0) {
+    final static int getEmailAvailabilityPayloadLength(byte param0) {
         if (param0 != 57) {
           field_h = (boolean[]) null;
           return 1;

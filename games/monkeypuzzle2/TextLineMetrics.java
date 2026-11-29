@@ -62,7 +62,7 @@ final class TextLineMetrics {
         field_e = null;
     }
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, int param2, int param3, int param4, java.math.BigInteger param5, byte[] param6) {
+    final static void writeEncryptedAccountPayload(PacketBuffer param0, java.math.BigInteger param1, int param2, int param3, int param4, java.math.BigInteger param5, byte[] param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -117,7 +117,7 @@ final class TextLineMetrics {
           }
           if (param2 >= -76) {
             var11 = (byte[]) null;
-            TextLineMetrics.a((PacketBuffer) null, (java.math.BigInteger) null, 116, -40, -47, (java.math.BigInteger) null, (byte[]) null);
+            TextLineMetrics.writeEncryptedAccountPayload((PacketBuffer) null, (java.math.BigInteger) null, 116, -40, -47, (java.math.BigInteger) null, (byte[]) null);
           }
           MonkeyPuzzle2.field_A.writeShort(param4, 83);
           MonkeyPuzzle2.field_A.applyRsa((byte) -127, param1, param5);
@@ -185,7 +185,7 @@ final class TextLineMetrics {
     final static ResourceArchive openConfiguredResourceArchive(boolean param0, boolean param1, int param2, int param3, boolean param4) {
         if (param2 != 13271) {
           byte[] var6 = (byte[]) null;
-          TextLineMetrics.a((PacketBuffer) null, (java.math.BigInteger) null, -19, 70, -21, (java.math.BigInteger) null, (byte[]) null);
+          TextLineMetrics.writeEncryptedAccountPayload((PacketBuffer) null, (java.math.BigInteger) null, -19, 70, -21, (java.math.BigInteger) null, (byte[]) null);
         }
         return CheckboxWidget.openCachedResourceArchive(false, param3, param4, param1, !param0 ? 0 : 1, 50);
     }

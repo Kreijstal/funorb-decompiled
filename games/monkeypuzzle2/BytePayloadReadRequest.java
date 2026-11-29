@@ -39,7 +39,7 @@ final class BytePayloadReadRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setMenuPageDefaultAction(byte param0, int param1) {
         if (!(ProxyAuthenticationRequiredException.field_d.length > param1)) {
           return;
         }
@@ -54,10 +54,10 @@ final class BytePayloadReadRequest extends IntrusiveNode {
         ProxyAuthenticationRequiredException.field_d[param1].field_e = param1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearTitleMusicReference(boolean param0) {
         field_e = null;
         if (!param0) {
-          BytePayloadReadRequest.a((byte) -56, -98);
+          BytePayloadReadRequest.setMenuPageDefaultAction((byte) -56, -98);
         }
     }
 

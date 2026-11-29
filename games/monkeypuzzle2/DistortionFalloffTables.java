@@ -28,7 +28,7 @@ final class DistortionFalloffTables {
         field_b = null;
     }
 
-    final static void b(int param0) {
+    final static void checkClientStartupGuard(int param0) {
         int var1 = -105 / ((param0 + 17) / 58);
     }
 

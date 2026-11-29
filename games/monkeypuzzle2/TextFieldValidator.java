@@ -81,7 +81,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           var5.writeInt(-803539344, param1.field_g);
           var5.writeInt(-803539344, param1.field_k);
           if (param0 != 25533) {
-            TextFieldValidator.d(80);
+            TextFieldValidator.shouldDrawStartupFrame(80);
           }
           var5.writeInt(-803539344, param1.field_l);
           var5.writeInt(-803539344, param1.field_j);
@@ -92,7 +92,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static void d(byte param0) {
+    final static void showChooseDisplayNameForm(byte param0) {
         if (param0 == 35) {
           if (ShortValueWriteRequest.field_f != null) {
             ShortValueWriteRequest.field_f.closeDialog((byte) -75);
@@ -139,7 +139,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean shouldDrawStartupFrame(int param0) {
         int var1 = 96 / ((37 - param0) / 53);
         if (SliderPainter.field_a < 20) {
           return true;
@@ -150,7 +150,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (AlphaWidgetContainer.field_G <= 0) {
           return false;
         }
-        if (!PreviousPageTextSupport.a(12931)) {
+        if (!PreviousPageTextSupport.isGameViewEnabled(12931)) {
           return true;
         }
         return false;
@@ -183,7 +183,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearValidatorSupportStatics(byte param0) {
         field_l = null;
         if (param0 == -95) {
           field_j = null;
@@ -192,7 +192,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           field_i = null;
           return;
         }
-        TextFieldValidator.d(57);
+        TextFieldValidator.shouldDrawStartupFrame(57);
         field_j = null;
         field_k = null;
         field_h = null;

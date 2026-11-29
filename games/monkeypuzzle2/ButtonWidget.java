@@ -230,7 +230,7 @@ class ButtonWidget extends UiWidget {
         PacketBuffer.closeGameSocket(-1);
     }
 
-    public static void j(int param0) {
+    public static void clearButtonStatics(int param0) {
         field_v = null;
         field_z = null;
         field_y = null;
