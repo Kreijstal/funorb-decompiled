@@ -32,11 +32,11 @@ final class VoronoiTextureOperation extends TextureOperation {
         MenuScreenState.field_a[91] = 42;
         if (param0 > -45) {
           String var2 = (String) null;
-          VoronoiTextureOperation.a((ResourceArchive) null, (ResourceArchive) null, (String) null, (String) null, 100);
+          VoronoiTextureOperation.loadBitmapFontByName((ResourceArchive) null, (ResourceArchive) null, (String) null, (String) null, 100);
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, String param2, String param3, int param4) {
+    final static BinaryBitmapFont loadBitmapFontByName(ResourceArchive param0, ResourceArchive param1, String param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

@@ -11,7 +11,7 @@ abstract class RasterBuffer {
     int[] field_d;
     static int field_e;
 
-    public static void a(byte param0) {
+    public static void clearRasterBufferStatics(byte param0) {
         field_b = null;
         if (param0 >= 49) {
           field_f = null;

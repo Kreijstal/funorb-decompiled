@@ -12,7 +12,7 @@ final class NormalMapTextureOperation extends TextureOperation {
     private int field_v;
     static int[] field_y;
 
-    final static String a(int param0, byte param1) {
+    final static String formatRoundedUpMinutesAndSeconds(int param0, byte param1) {
         StringBuilder discarded$3 = null;
         int var6 = Torquing.field_u;
         if (param0 < 0) {

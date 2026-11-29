@@ -36,14 +36,14 @@ final class Model extends IntrusiveNode {
             var5.faceVertexA = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexA, var3Lifetime1);
             var5.faceVertexB = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexB, var3Lifetime1);
             var5.faceVertexC = ConstantMonochromeTextureOperation.copyIntPrefix(32681, var5.faceVertexC, var3Lifetime1);
-            var5.field_j = ProgressMessageDialog.a(-6058, var5.field_j, 0, var3Lifetime1);
+            var5.field_j = ProgressMessageDialog.copyNonuniformBytePrefix(-6058, var5.field_j, 0, var3Lifetime1);
             if (null != var5.field_D) {
               var5.field_D = LevelFileLoadState.copyBytePrefix(var3Lifetime1, (byte) 127, var5.field_D);
             }
             var5.field_m = PointerAndAccountState.copyShortPrefix(var3Lifetime1, var5.field_m, (byte) 60);
             var4 = model.field_q;
             if (null != var4.field_u) {
-              var4.field_u = ProgressMessageDialog.a(-6058, var4.field_u, 255, var3Lifetime1);
+              var4.field_u = ProgressMessageDialog.copyNonuniformBytePrefix(-6058, var4.field_u, 255, var3Lifetime1);
             }
           }
           if (null != var5.field_u &&
@@ -57,7 +57,7 @@ final class Model extends IntrusiveNode {
           if (obfuscationGuard < -55) {
             return;
           }
-          Model.a(-88);
+          Model.clearModelSharedReferences(-88);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ final class Model extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearModelSharedReferences(int param0) {
         if (param0 == 24997) {
           field_n = null;
           field_j = null;

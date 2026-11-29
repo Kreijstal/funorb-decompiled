@@ -39,10 +39,10 @@ abstract class SpriteState extends DualLinkNode {
         }
     }
 
-    final void b(int param0, int param1, int param2, int param3, int param4) {
+    final void drawRotated(int param0, int param1, int param2, int param3, int param4) {
         int var6 = this.field_w << 3;
         if (param1 != 1326547364) {
-          this.b(78, 62, -121, -50, -99);
+          this.drawRotated(78, 62, -121, -50, -99);
         }
         param4 = (15 & var6) + (param4 << 4);
         int var7 = this.field_u << 3;

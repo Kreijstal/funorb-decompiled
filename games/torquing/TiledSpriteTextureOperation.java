@@ -163,9 +163,9 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
               var2_int = (60 + var7.field_w) * RangeRemapTextureOperation.field_t / CachedTextureProvider.field_j;
               var3 = var2_int - 30;
               if (!FullscreenFocusCanvas.field_c) {
-                MaskBlendTextureOperation.a(256 * (var7.field_w - var3) / 30, 245, var7, 199, -256 * var3 / 30, (byte) -81);
+                MaskBlendTextureOperation.drawSpriteWithHorizontalAlphaGradient(256 * (var7.field_w - var3) / 30, 245, var7, 199, -256 * var3 / 30, (byte) -81);
               } else {
-                MaskBlendTextureOperation.a(-256 * var3 / 30, 245, var7, 199, (-var3 + var7.field_w) * 256 / 30, (byte) -122);
+                MaskBlendTextureOperation.drawSpriteWithHorizontalAlphaGradient(-256 * var3 / 30, 245, var7, 199, (-var3 + var7.field_w) * 256 / 30, (byte) -122);
               }
             }
           }

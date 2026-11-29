@@ -55,7 +55,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    public static void h(int param0) {
+    public static void clearDialogMessagePaneStatics(int param0) {
         field_E = null;
         if (param0 != -2) {
           DialogMessagePane.getAccountPassword(-42);

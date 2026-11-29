@@ -238,7 +238,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearByteArrayPoolSupportStatics(int param0) {
         field_b = null;
         field_a = (double[][]) null;
         if (param0 >= -23) {

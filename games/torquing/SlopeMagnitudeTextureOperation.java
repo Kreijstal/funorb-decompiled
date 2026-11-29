@@ -89,7 +89,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearSlopeMagnitudeStatics(byte param0) {
         field_t = null;
         if (param0 != 109) {
           SlopeMagnitudeTextureOperation.loadBenefitsScreenAssets(21);
@@ -164,8 +164,8 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             AccountRegistrationPanel.field_H = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "menu_text", 111);
             ThresholdTextureOperation.field_t = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "button_frame", 112);
             StandardContentDialog.field_db = ProgressMessageDialog.loadRgbSpriteByName(ContactLookupSupport.field_a, "benefits", "arrow", 110);
-            TrackerModule.field_O = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "large_font", 255));
-            DelayedPcmStream.field_o = (BitmapFont) ((Object) VoronoiTextureOperation.a(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "small_font", param0 + 256));
+            TrackerModule.field_O = (BitmapFont) ((Object) VoronoiTextureOperation.loadBitmapFontByName(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "large_font", 255));
+            DelayedPcmStream.field_o = (BitmapFont) ((Object) VoronoiTextureOperation.loadBitmapFontByName(ContactRosterEntry.field_mb, ContactLookupSupport.field_a, "benefits", "small_font", param0 + 256));
             var27 = SoftwareRasterizer.field_e;
             var2 = SoftwareRasterizer.field_j;
             var3 = SoftwareRasterizer.field_d;
@@ -196,7 +196,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             ScrollingCircleCluster.field_k = null;
             RandomAccessCacheFile.field_f = UnderlinedTextRenderer.field_e.copy();
             RandomAccessCacheFile.field_f.bindAsRenderTarget();
-            TextLineMetrics.a(SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_d / 3, 0, (byte) 16, 64, 0);
+            TextLineMetrics.tintGreenRasterPixelsAmber(SoftwareRasterizer.field_j, 2 * SoftwareRasterizer.field_d / 3, 0, (byte) 16, 64, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(HslAdjustTextureOperation.field_w);
             ContactLookupSupport.field_a = null;
@@ -363,7 +363,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             CrossedWaveMaskTextureOperation.field_s.draw(434, 390);
             AccountRegistrationPanel.field_H.draw(0, 0);
             if (WavePatternTextureOperation.field_s.field_g == 1) {
-              TextLineMetrics.a(-4 + CrossedWaveMaskTextureOperation.field_s.field_s, CrossedWaveMaskTextureOperation.field_s.field_t * 7 / 12, 436, (byte) 16, 64, 392);
+              TextLineMetrics.tintGreenRasterPixelsAmber(-4 + CrossedWaveMaskTextureOperation.field_s.field_s, CrossedWaveMaskTextureOperation.field_s.field_t * 7 / 12, 436, (byte) 16, 64, 392);
             }
             stackIn_66_0 = ScrollingCircleRenderer.field_a;
             stackIn_66_1 = MenuSelectionInput.field_j;

@@ -48,14 +48,14 @@ abstract class FullscreenOverlayInput {
             0 <= DottedFocusRenderer.field_g.field_g) {
             var3 = IndexedSpriteLayer.field_e[DottedFocusRenderer.field_g.field_g];
             if (var3 == 2) {
-              ClampTextureOperation.g((byte) -68);
+              ClampTextureOperation.clearMenuOverlayResources((byte) -68);
             } else if (var3 == 5) {
-              ClampTextureOperation.g((byte) -68);
+              ClampTextureOperation.clearMenuOverlayResources((byte) -68);
             }
           } else {
             if (var2 != 0 &&
               TileTextureOperation.field_x != 2) {
-              ClampTextureOperation.g((byte) -68);
+              ClampTextureOperation.clearMenuOverlayResources((byte) -68);
             }
           }
           if (0 == var3 &&

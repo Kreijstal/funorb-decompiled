@@ -56,7 +56,7 @@ class IntrusiveNode {
         return true;
     }
 
-    public static void b(byte param0) {
+    public static void clearIntrusiveNodeStatics(byte param0) {
         field_b = null;
         field_i = null;
         field_c = null;

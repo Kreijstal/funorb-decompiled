@@ -143,7 +143,7 @@ final class ProxySocketConnector extends SocketConnector {
         field_i = null;
     }
 
-    final static Sprite[] a(boolean param0, int param1) {
+    final static Sprite[] createSolidCenterNineSliceSprites(boolean param0, int param1) {
         if (!param0) {
           return (Sprite[]) null;
         }

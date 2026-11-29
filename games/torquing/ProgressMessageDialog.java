@@ -58,7 +58,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] copyNonuniformBytePrefix(int param0, byte[] param1, int param2, int param3) {
         int var6 = 0;
         byte dupTemp$0 = 0;
         Object stackIn_13_0 = null;
@@ -87,7 +87,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (param0 != -6058) {
             var8 = (byte[]) null;
-            ProgressMessageDialog.a(-121, (byte[]) null, -61, -87);
+            ProgressMessageDialog.copyNonuniformBytePrefix(-121, (byte[]) null, -61, -87);
           }
           if (var5 != 0) {
             stackIn_15_0 = var9;

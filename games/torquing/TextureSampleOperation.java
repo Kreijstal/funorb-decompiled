@@ -75,7 +75,7 @@ final class TextureSampleOperation extends TextureOperation {
         }
     }
 
-    final static void c(int param0) {
+    final static void clearStartupFontAndImageReferences(int param0) {
         if (param0 != -8431868) {
           TextureSampleOperation.b(-101, -66);
         }

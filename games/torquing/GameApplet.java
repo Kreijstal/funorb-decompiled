@@ -637,7 +637,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 RandomLineTextureOperation.recordMaximumHeapMegabytes(36);
                 this.a(false);
-                ClientRasterState.field_b = ArchiveIndex.a(0, MouseInputHandler.field_a, ProceduralTextureArchive.field_d, (java.awt.Component) ((Object) QuickChatParameterKind.field_d));
+                ClientRasterState.field_b = ArchiveIndex.createComponentRasterBuffer(0, MouseInputHandler.field_a, ProceduralTextureArchive.field_d, (java.awt.Component) ((Object) QuickChatParameterKind.field_d));
                 this.initializeGame(-593);
                 IsaacPacketBuffer.field_q = TrackerModule.createNanoFrameTimer(-24858);
                 do {

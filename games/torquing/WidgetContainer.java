@@ -474,7 +474,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           var8 = new IntrusiveDequeCursor(this.children);
           if (param6 <= 5) {
-            WidgetContainer.f((byte) 79);
+            WidgetContainer.clearWidgetContainerText((byte) 79);
           }
           var9 = (UiWidget) (var8.beginBackward((byte) 122));
           while (var9 != null) {
@@ -543,7 +543,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearWidgetContainerText(byte param0) {
         if (param0 != 2) {
           String var2 = (String) null;
           WidgetContainer.handleCountryListResponse((String) null, (byte) -33);

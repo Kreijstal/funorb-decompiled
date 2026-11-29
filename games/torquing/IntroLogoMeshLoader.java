@@ -24,7 +24,7 @@ final class IntroLogoMeshLoader {
           var11 = var9;
           var3 = var11.readUnsignedByte((byte) -101);
           var11.beginBitAccess((byte) -100);
-          FrameTimer.field_d = LoginPanel.a((byte) -59, var11);
+          FrameTimer.field_d = LoginPanel.decodeStartupLogoMaterials((byte) -59, var11);
           MenuSelectionInput.field_a = new VertexMesh[var3];
           MembershipTextResources.field_d = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {

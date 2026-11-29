@@ -121,7 +121,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearDirectionalLightingStatics(int param0) {
         field_u = null;
         if (param0 > -8) {
           DirectionalLightingTextureOperation.applyAccountIdentifierResponseFlag(-69, false);

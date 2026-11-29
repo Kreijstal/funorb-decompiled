@@ -41,7 +41,7 @@ abstract class ArchiveSource {
         return var1;
     }
 
-    public static void a(byte param0) {
+    public static void clearArchiveSourceSharedText(byte param0) {
         if (param0 < 1) {
           ArchiveSource.a(-64);
         }

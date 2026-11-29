@@ -995,7 +995,7 @@ final class LevelRun {
           }
           if (!TriangleShadowMask.field_k) {
             DiagonalTileMaskTextureOperation.field_w.drawWithOpacity(-DiagonalTileMaskTextureOperation.field_w.field_s + 640, 0, 162);
-            var3_ref_String = NormalMapTextureOperation.a(this.field_k, (byte) -119);
+            var3_ref_String = NormalMapTextureOperation.formatRoundedUpMinutesAndSeconds(this.field_k, (byte) -119);
             if (this.field_d != AccountTextFieldRenderer.field_q) {
               MeshVertexNormal.field_c.drawRightAligned(var3_ref_String, 628, 23, 16711680, -1);
               if (10000 > this.field_k &&

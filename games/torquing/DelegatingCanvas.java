@@ -7,7 +7,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static String field_d;
     static int[] field_a;
 
-    public static void a(int param0) {
+    public static void clearDelegatingCanvasStatics(int param0) {
         field_d = null;
         field_a = null;
         if (param0 == -137) {

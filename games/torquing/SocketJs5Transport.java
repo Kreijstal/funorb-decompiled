@@ -3576,7 +3576,7 @@ final class SocketJs5Transport extends Js5Transport {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearTransportSharedReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -3695,7 +3695,7 @@ final class SocketJs5Transport extends Js5Transport {
     public SocketJs5Transport() {
     }
 
-    final static short[] a(IsaacPacketBuffer param0, int param1, short[] param2, int param3) {
+    final static short[] readPackedShortArray(IsaacPacketBuffer param0, int param1, short[] param2, int param3) {
         Object stackIn_5_0 = null;
         short[] stackIn_26_0 = null;
         RuntimeException stackIn_30_0 = null;

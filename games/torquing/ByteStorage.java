@@ -7,7 +7,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static MenuLayer a(String param0, String param1, ResourceArchive param2, byte param3) {
+    final static MenuLayer loadIndexedSpriteLayerByName(String param0, String param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         MenuLayer stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

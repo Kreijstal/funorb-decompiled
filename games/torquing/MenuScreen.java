@@ -613,35 +613,35 @@ final class MenuScreen {
           var4 = IsaacPacketBuffer.readBooleanBit(param1, -44) ? 1 : 0;
           var5 = new VertexMesh();
           var5.vertexCount = (short)param1.readBits(16, param0 ^ -191);
-          var5.vertexX = SocketJs5Transport.a(param1, 0, var5.vertexX, 16);
-          var5.vertexY = SocketJs5Transport.a(param1, 0, var5.vertexY, 16);
-          var5.vertexZ = SocketJs5Transport.a(param1, 0, var5.vertexZ, 16);
+          var5.vertexX = SocketJs5Transport.readPackedShortArray(param1, 0, var5.vertexX, 16);
+          var5.vertexY = SocketJs5Transport.readPackedShortArray(param1, 0, var5.vertexY, 16);
+          var5.vertexZ = SocketJs5Transport.readPackedShortArray(param1, 0, var5.vertexZ, 16);
           var5.field_R = (short)param1.readBits(16, -85);
-          var5.field_G = SocketJs5Transport.a(param1, 0, var5.field_G, 16);
-          var5.field_r = SocketJs5Transport.a(param1, param0 ^ param0, var5.field_r, 16);
-          var5.field_I = SocketJs5Transport.a(param1, 0, var5.field_I, 16);
+          var5.field_G = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_G, 16);
+          var5.field_r = SocketJs5Transport.readPackedShortArray(param1, param0 ^ param0, var5.field_r, 16);
+          var5.field_I = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_I, 16);
           if (var3 != 0) {
             var5.field_C = (short)param1.readBits(16, -105);
-            var5.field_q = SocketJs5Transport.a(param1, 0, var5.field_q, 16);
-            var5.field_P = SocketJs5Transport.a(param1, 0, var5.field_P, 16);
-            var5.field_a = SocketJs5Transport.a(param1, param0 - 255, var5.field_a, 16);
-            var5.field_O = SocketJs5Transport.a(param1, param0 - 255, var5.field_O, 16);
-            var5.field_J = SocketJs5Transport.a(param1, 0, var5.field_J, 16);
-            var5.field_F = SocketJs5Transport.a(param1, 0, var5.field_F, 16);
+            var5.field_q = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_q, 16);
+            var5.field_P = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_P, 16);
+            var5.field_a = SocketJs5Transport.readPackedShortArray(param1, param0 - 255, var5.field_a, 16);
+            var5.field_O = SocketJs5Transport.readPackedShortArray(param1, param0 - 255, var5.field_O, 16);
+            var5.field_J = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_J, 16);
+            var5.field_F = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_F, 16);
           }
           if (var4 != 0) {
             param1.readBits(16, 72);
-            var5.field_t = SocketJs5Transport.a(param1, 0, var5.field_t, 16);
-            var5.field_s = SocketJs5Transport.a(param1, 0, var5.field_s, 16);
-            var5.field_z = SocketJs5Transport.a(param1, 0, var5.field_z, 16);
-            var5.field_E = SocketJs5Transport.a(param1, 0, var5.field_E, 16);
-            var5.field_b = SocketJs5Transport.a(param1, param0 ^ 255, var5.field_b, 16);
+            var5.field_t = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_t, 16);
+            var5.field_s = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_s, 16);
+            var5.field_z = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_z, 16);
+            var5.field_E = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_E, 16);
+            var5.field_b = SocketJs5Transport.readPackedShortArray(param1, param0 ^ 255, var5.field_b, 16);
           }
           if (IsaacPacketBuffer.readBooleanBit(param1, -76)) {
-            var5.field_c = SocketJs5Transport.a(param1, 0, var5.field_c, 16);
+            var5.field_c = SocketJs5Transport.readPackedShortArray(param1, 0, var5.field_c, 16);
           }
           if (IsaacPacketBuffer.readBooleanBit(param1, -95)) {
-            var5.field_i = LoginPanel.a(112, 16, var5.field_i, param1);
+            var5.field_i = LoginPanel.readPackedByteArray(112, 16, var5.field_i, param1);
             var6 = 0;
             var7 = 0;
             while (true) {
@@ -1505,7 +1505,7 @@ final class MenuScreen {
         int var24Lifetime1;
         var25 = Torquing.field_u;
         try {
-          ColorToGrayscaleTextureOperation.b(param2, 88);
+          ColorToGrayscaleTextureOperation.ensureCircleSpanCapacity(param2, 88);
           var7_int = 0;
           var8 = -param0 + param2;
           if (var8 < 0) {

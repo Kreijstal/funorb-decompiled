@@ -247,7 +247,7 @@ final class LevelObject extends LevelEntity {
                 stackIn_47_1 = 54;
                 stackIn_47_2 = null;
                 stackIn_47_3 = null;
-                stackIn_47_4 = NormalMapTextureOperation.a(this.field_k * 1000, (byte) 21);
+                stackIn_47_4 = NormalMapTextureOperation.formatRoundedUpMinutesAndSeconds(this.field_k * 1000, (byte) 21);
                 stackIn_47_5 = var7;
                 stackIn_47_6 = var8;
                 if (this.field_k >= 30) {

@@ -158,7 +158,7 @@ final class MaskBlendTextureOperation extends TextureOperation {
         }
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, int param4, byte param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, Sprite param2, int param3, int param4, byte param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_33_0 = null;
         StringBuilder stackIn_33_1 = null;

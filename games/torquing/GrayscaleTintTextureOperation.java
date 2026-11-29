@@ -175,7 +175,7 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
             this.field_s = param0.readUnsignedShort(7088);
           }
           if (param1 != 35) {
-            GrayscaleTintTextureOperation.a('ﾻ', -28);
+            GrayscaleTintTextureOperation.decodeMeshTextDigit('ﾻ', -28);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -192,7 +192,7 @@ final class GrayscaleTintTextureOperation extends TextureOperation {
         }
     }
 
-    final static int a(char param0, int param1) {
+    final static int decodeMeshTextDigit(char param0, int param1) {
         if (param1 != 97) {
           return -54;
         }

@@ -36,7 +36,7 @@ final class FixedPointTrigSupport {
         }
     }
 
-    final static double[] a(int param0, int param1, int param2, double[] param3, int param4, int param5, int param6, int param7, int param8, int param9, byte param10) {
+    final static double[] getScaledTriangleContact(int param0, int param1, int param2, double[] param3, int param4, int param5, int param6, int param7, int param8, int param9, byte param10) {
         int var11_int = 0;
         RuntimeException var11 = null;
         double[] stackIn_1_0 = null;

@@ -5,7 +5,7 @@ final class IndexedSpriteFactory {
     static String field_a;
     static int field_b;
 
-    public static void a(int param0) {
+    public static void clearPasswordHelpText(int param0) {
         if (param0 != 0) {
           IndexedSpriteFactory.a(93, (byte) 89);
           field_a = null;

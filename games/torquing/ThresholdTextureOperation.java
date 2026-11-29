@@ -91,7 +91,7 @@ final class ThresholdTextureOperation extends TextureOperation {
         return var8;
     }
 
-    public static void g(byte param0) {
+    public static void clearThresholdTextureStatics(byte param0) {
         field_v = null;
         field_w = null;
         field_t = null;

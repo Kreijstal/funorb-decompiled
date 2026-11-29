@@ -281,7 +281,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearLoginPanelStatics(byte param0) {
         field_J = null;
         field_E = null;
         field_M = null;
@@ -291,7 +291,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static byte[] a(int param0, int param1, byte[] param2, IsaacPacketBuffer param3) {
+    final static byte[] readPackedByteArray(int param0, int param1, byte[] param2, IsaacPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -375,7 +375,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         super.drawWidget(param0, (byte) -98, param2, param3);
     }
 
-    final static ContactImpulseSolver[] a(byte param0, IsaacPacketBuffer param1) {
+    final static ContactImpulseSolver[] decodeStartupLogoMaterials(byte param0, IsaacPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

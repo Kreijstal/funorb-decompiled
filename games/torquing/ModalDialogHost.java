@@ -74,7 +74,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return param2 < param1 ? param1 : param0 < param2 ? param0 : param2;
     }
 
-    public static void h(byte param0) {
+    public static void clearBenefitsPreviewSprites(byte param0) {
         field_H = null;
         if (param0 < 81) {
           ModalDialogHost.clampInt(3, -20, 23, 107);

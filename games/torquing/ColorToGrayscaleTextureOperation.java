@@ -96,7 +96,7 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
         return var3;
     }
 
-    final static void b(int param0, int param1) {
+    final static void ensureCircleSpanCapacity(int param0, int param1) {
         if (MouseWheelInput.field_a == null ||
           MouseWheelInput.field_a.length < param0) {
           MouseWheelInput.field_a = new int[param0];

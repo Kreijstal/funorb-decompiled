@@ -234,7 +234,7 @@ final class StripePatternTextureOperation extends TextureOperation {
         this.field_x = 10;
     }
 
-    public static void a(boolean param0) {
+    public static void clearStripePatternSharedFrames(boolean param0) {
         field_v = null;
         if (!param0) {
           StripePatternTextureOperation.getRegistrationEmailIdentifier(110);

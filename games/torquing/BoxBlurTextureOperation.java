@@ -176,7 +176,7 @@ final class BoxBlurTextureOperation extends TextureOperation {
         return var3;
     }
 
-    public static void b(int param0) {
+    public static void clearPreviousButtonLabel(int param0) {
         if (param0 != -445141584) {
           BoxBlurTextureOperation.drawHalfAlphaFlatTriangle(-70, 86, 23, -112, 121, 125, -7, -25);
         }

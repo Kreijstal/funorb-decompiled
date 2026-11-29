@@ -240,7 +240,7 @@ final class CombineTextureOperation extends TextureOperation {
         return new long[64];
     }
 
-    public static void g(byte param0) {
+    public static void clearTrackContactTypes(byte param0) {
         field_t = null;
         if (param0 >= -59) {
           CombineTextureOperation.acquireShadowMaskRows(115);
@@ -251,7 +251,7 @@ final class CombineTextureOperation extends TextureOperation {
         return param0 | param1;
     }
 
-    final static void a(boolean param0) {
+    final static void clearKeyboardHandlerReference(boolean param0) {
         byte[] var3 = null;
         Throwable decompiledCaughtException = null;
         Object var1 = null;
@@ -788,7 +788,7 @@ final class CombineTextureOperation extends TextureOperation {
           }
           var2 = new CoverageBitmapFont(param0, PacketBuffer.field_o, LabeledWidgetContainer.field_G, MenuScreenState.field_b, PasswordValidator.field_o, SelectiveColorScaleTextureOperation.field_y, SpriteAlphaBuffers.field_b);
           if (param1 != 7028) {
-            CombineTextureOperation.a(false);
+            CombineTextureOperation.clearKeyboardHandlerReference(false);
           }
           TileTextureOperation.clearDecodedSpriteData(param1 - 7028);
           stackIn_6_0 = var2;
@@ -826,7 +826,7 @@ final class CombineTextureOperation extends TextureOperation {
             }
           }
           if (param1 != 35) {
-            CombineTextureOperation.a(false);
+            CombineTextureOperation.clearKeyboardHandlerReference(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

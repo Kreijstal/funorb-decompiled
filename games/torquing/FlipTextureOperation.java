@@ -156,7 +156,7 @@ final class FlipTextureOperation extends TextureOperation {
         if (QuickChatParameterKind.field_d != null) {
           SpriteSheetDecoder.detachCanvasInputHandlers(-93, QuickChatParameterKind.field_d);
         }
-        CombineTextureOperation.a(true);
+        CombineTextureOperation.clearKeyboardHandlerReference(true);
         ShapeRasterState.clearPointerHandlerReference(param0 ^ 1);
         AccountValidationSupport.closeClientCacheResources(0);
         if (PolygonShadowCaster.hasLoginOrSessionSocket((byte) -34)) {

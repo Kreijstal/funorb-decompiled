@@ -89,7 +89,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    public static void a(int param0) {
+    public static void clearPointerHandlerStatics(int param0) {
         field_e = null;
         if (param0 == 18133) {
           field_c = null;

@@ -364,7 +364,7 @@ final class BufferedSocket implements Runnable {
             return stackIn_3_0;
           }
           if (param1 > -10) {
-            BufferedSocket.b(false);
+            BufferedSocket.getDefaultTextWidgetRenderer(false);
           }
           var8 = param0.requestDisplayModes(100);
           while (var8.status == 0) {
@@ -420,7 +420,7 @@ final class BufferedSocket implements Runnable {
         this(param0, param1, 5000);
     }
 
-    final static DefaultTextWidgetRenderer b(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(boolean param0) {
         if (!param0) {
           field_j = (int[]) null;
         }

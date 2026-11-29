@@ -19,7 +19,7 @@ class UiWidget extends IntrusiveNode {
     int field_v;
     int height;
 
-    public static void d(int param0) {
+    public static void clearWidgetSharedSprites(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -330,7 +330,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void c(int param0) {
+    final static void resetTooltipState(int param0) {
         try {
           FrameTimer.field_a = -1;
           int var1_int = -127 % ((param0 - 73) / 47);

@@ -35,7 +35,7 @@ final class ClampTextureOperation extends TextureOperation {
         return var3;
     }
 
-    final static void g(byte param0) {
+    final static void clearMenuOverlayResources(byte param0) {
         FullscreenStatusDialog.field_R = false;
         ArchiveSource.field_a = null;
         AccountDialogResources.field_c = null;
@@ -189,7 +189,7 @@ final class ClampTextureOperation extends TextureOperation {
           }
         }
         if (param3 != -95) {
-          ClampTextureOperation.g((byte) 86);
+          ClampTextureOperation.clearMenuOverlayResources((byte) 86);
         }
     }
 

@@ -161,10 +161,10 @@ final class Level {
                   if (0 < var21_int &&
                     -1 != this.field_o[-1 + var21_int][var22] &&
                     !this.field_h[var21_int - 1][var22]) {
-                    var67 = FixedPointTrigSupport.a(this.field_w, var22, 1 + var22, param1, this.field_w, var21_int, var22, var21_int, this.field_x[var21_int][var22], var21_int, (byte) 109);
+                    var67 = FixedPointTrigSupport.getScaledTriangleContact(this.field_w, var22, 1 + var22, param1, this.field_w, var21_int, var22, var21_int, this.field_x[var21_int][var22], var21_int, (byte) 109);
                     var49 = var67;
                     var23_ref_double__ = var49;
-                    var68 = FixedPointTrigSupport.a(this.field_x[var21_int][1 + var22], 1 + var22, var22, param1, this.field_x[var21_int][var22], var21_int, 1 + var22, var21_int, this.field_w, var21_int, (byte) -11);
+                    var68 = FixedPointTrigSupport.getScaledTriangleContact(this.field_x[var21_int][1 + var22], 1 + var22, var22, param1, this.field_x[var21_int][var22], var21_int, 1 + var22, var21_int, this.field_w, var21_int, (byte) -11);
                     var50 = var68;
                     var24_ref_double__ = var50;
                     var24_ref_double__[5] = param3;
@@ -182,10 +182,10 @@ final class Level {
                   if (var22 > 0 &&
                     this.field_o[var21_int][var22 - 1] != -1 &&
                     !this.field_h[var21_int][var22 - 1]) {
-                    var69 = FixedPointTrigSupport.a(this.field_w, var22, var22, param1, this.field_x[var21_int][var22], var21_int, var22, var21_int, this.field_w, 1 + var21_int, (byte) -92);
+                    var69 = FixedPointTrigSupport.getScaledTriangleContact(this.field_w, var22, var22, param1, this.field_x[var21_int][var22], var21_int, var22, var21_int, this.field_w, 1 + var21_int, (byte) -92);
                     var51 = var69;
                     var23_ref_double__Lifetime1 = var51;
-                    var70 = FixedPointTrigSupport.a(this.field_x[var21_int + 1][var22], var22, var22, param1, this.field_w, 1 + var21_int, var22, 1 + var21_int, this.field_x[var21_int][var22], var21_int, (byte) -24);
+                    var70 = FixedPointTrigSupport.getScaledTriangleContact(this.field_x[var21_int + 1][var22], var22, var22, param1, this.field_w, 1 + var21_int, var22, 1 + var21_int, this.field_x[var21_int][var22], var21_int, (byte) -24);
                     var52 = var70;
                     var24_ref_double__Lifetime1 = var52;
                     var24_ref_double__Lifetime1[5] = param3;
@@ -203,10 +203,10 @@ final class Level {
                   if (var21_int < this.field_r - 1 &&
                     -1 != this.field_o[1 + var21_int][var22] &&
                     !this.field_h[var21_int + 1][var22]) {
-                    var71 = FixedPointTrigSupport.a(this.field_w, var22 + 1, var22, param1, this.field_x[1 + var21_int][var22], var21_int + 1, var22, 1 + var21_int, this.field_w, var21_int + 1, (byte) 110);
+                    var71 = FixedPointTrigSupport.getScaledTriangleContact(this.field_w, var22 + 1, var22, param1, this.field_x[1 + var21_int][var22], var21_int + 1, var22, 1 + var21_int, this.field_w, var21_int + 1, (byte) 110);
                     var53 = var71;
                     var23_ref_double__Lifetime2 = var53;
-                    var72 = FixedPointTrigSupport.a(this.field_x[1 + var21_int][1 + var22], var22, 1 + var22, param1, this.field_w, 1 + var21_int, 1 + var22, 1 + var21_int, this.field_x[var21_int + 1][var22], var21_int + 1, (byte) 112);
+                    var72 = FixedPointTrigSupport.getScaledTriangleContact(this.field_x[1 + var21_int][1 + var22], var22, 1 + var22, param1, this.field_w, 1 + var21_int, 1 + var22, 1 + var21_int, this.field_x[var21_int + 1][var22], var21_int + 1, (byte) 112);
                     var54 = var72;
                     var24_ref_double__Lifetime2 = var54;
                     var24_ref_double__Lifetime2[5] = param3;
@@ -224,10 +224,10 @@ final class Level {
                   if (-1 + this.field_v > var22 &&
                     this.field_o[var21_int][1 + var22] != -1 &&
                     !this.field_h[var21_int][1 + var22]) {
-                    var73 = FixedPointTrigSupport.a(this.field_w, var22 + 1, 1 + var22, param1, this.field_w, var21_int + 1, 1 + var22, var21_int, this.field_x[var21_int][1 + var22], var21_int, (byte) 119);
+                    var73 = FixedPointTrigSupport.getScaledTriangleContact(this.field_w, var22 + 1, 1 + var22, param1, this.field_w, var21_int + 1, 1 + var22, var21_int, this.field_x[var21_int][1 + var22], var21_int, (byte) 119);
                     var55 = var73;
                     var23_ref_double__Lifetime3 = var55;
-                    var74 = FixedPointTrigSupport.a(this.field_x[1 + var21_int][1 + var22], var22 + 1, var22 + 1, param1, this.field_x[var21_int][1 + var22], var21_int, var22 + 1, 1 + var21_int, this.field_w, var21_int + 1, (byte) -98);
+                    var74 = FixedPointTrigSupport.getScaledTriangleContact(this.field_x[1 + var21_int][1 + var22], var22 + 1, var22 + 1, param1, this.field_x[var21_int][1 + var22], var21_int, var22 + 1, 1 + var21_int, this.field_w, var21_int + 1, (byte) -98);
                     var56 = var74;
                     var24_ref_double__Lifetime3 = var56;
                     var24_ref_double__Lifetime3[5] = param3;
@@ -527,10 +527,10 @@ final class Level {
         }
         incrementValue$6 = var2;
         var2++;
-        this.field_r = 1 + GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$6), 97);
+        this.field_r = 1 + GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$6), 97);
         incrementValue$7 = var2;
         var2++;
-        this.field_v = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$7), 97) + 1;
+        this.field_v = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$7), 97) + 1;
         this.field_o = new byte[this.field_r][this.field_v];
         this.field_h = new boolean[this.field_r][this.field_v];
         this.field_x = new int[1 + this.field_r][this.field_v + 1];
@@ -538,7 +538,7 @@ final class Level {
           for (var4 = 0; var4 < this.field_v; var4++) {
             incrementValue$40 = var2;
             var2++;
-            this.field_o[var3][var4] = (byte)GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$40), 97);
+            this.field_o[var3][var4] = (byte)GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$40), 97);
             if (this.field_o[var3][var4] == 63) {
               this.field_o[var3][var4] = (byte)-1;
             } else {
@@ -556,40 +556,40 @@ final class Level {
             var2++;
             incrementValue$39 = var2;
             var2++;
-            this.field_x[var3Lifetime1][var4Lifetime1] = -((GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$38), 97) << 6) + GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$39), 97));
+            this.field_x[var3Lifetime1][var4Lifetime1] = -((GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$38), 97) << 6) + GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$39), 97));
           }
         }
         incrementValue$8 = var2;
         var2++;
-        this.field_q = new LevelObject[GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$8), 97)];
+        this.field_q = new LevelObject[GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$8), 97)];
         for (var3Lifetime2 = 0; var3Lifetime2 < this.field_q.length; var3Lifetime2++) {
           incrementValue$29 = var2;
           var2++;
-          var4Lifetime2 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$29), 97);
+          var4Lifetime2 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$29), 97);
           incrementValue$30 = var2;
           var2++;
-          var5 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$30), 97);
+          var5 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$30), 97);
           incrementValue$31 = var2;
           var2++;
-          var6 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$31), 97);
+          var6 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$31), 97);
           incrementValue$32 = var2;
           var2++;
-          var7 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$32), 97);
+          var7 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$32), 97);
           incrementValue$33 = var2;
           var2++;
-          var8 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$33), 97);
+          var8 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$33), 97);
           incrementValue$34 = var2;
           var2++;
-          var9 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$34), 97);
+          var9 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$34), 97);
           incrementValue$35 = var2;
           var2++;
-          var10 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$35), 97);
+          var10 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$35), 97);
           incrementValue$36 = var2;
           var2++;
-          var11 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$36), 97);
+          var11 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$36), 97);
           incrementValue$37 = var2;
           var2++;
-          var12 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$37), 97);
+          var12 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$37), 97);
           var13 = (var6 >> 5) + (var5 << 1) + (var4Lifetime2 << 7);
           var14 = -((var8 >> 4) + (var7 << 2) + ((31 & var6) << 8));
           var15 = (var10 >> 3) + ((15 & var8) << 9) + (var9 << 3);
@@ -607,13 +607,13 @@ final class Level {
         var2++;
         incrementValue$10 = var2;
         var2++;
-        var3Lifetime3 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$9), 97) * 64 + GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$10), 97);
+        var3Lifetime3 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$9), 97) * 64 + GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$10), 97);
         if (var3Lifetime3 < 4095) {
           this.field_a = new IntrusiveDeque();
           for (var4Lifetime3 = 0; var4Lifetime3 < var3Lifetime3; var4Lifetime3++) {
             incrementValue$11 = var2;
             var2++;
-            var5Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$11), 97);
+            var5Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$11), 97);
             var23 = new int[var5Lifetime1];
             var20 = var23;
             var6_ref_int__ = var20;
@@ -626,25 +626,25 @@ final class Level {
             for (var9Lifetime1 = 0; var5Lifetime1 > var9Lifetime1; var9Lifetime1++) {
               incrementValue$12 = var2;
               var2++;
-              var10Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$12), 97);
+              var10Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$12), 97);
               incrementValue$13 = var2;
               var2++;
-              var11 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$13), 97);
+              var11 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$13), 97);
               incrementValue$14 = var2;
               var2++;
-              var12 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$14), 97);
+              var12 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$14), 97);
               incrementValue$15 = var2;
               var2++;
-              var13 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$15), 97);
+              var13 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$15), 97);
               incrementValue$16 = var2;
               var2++;
-              var14Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$16), 97);
+              var14Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$16), 97);
               incrementValue$17 = var2;
               var2++;
-              var15Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$17), 97);
+              var15Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$17), 97);
               incrementValue$18 = var2;
               var2++;
-              var16Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$18), 97);
+              var16Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$18), 97);
               var6_ref_int__[var9Lifetime1] = (var10Lifetime1 << 7) + ((var11 << 1) + (var12 >> 5));
               var7_ref_int__[var9Lifetime1] = -((FixedPointTrigSupport.bitwiseAnd(31, var12) << 8) + ((var13 << 2) + (var14Lifetime1 >> 4)));
               if (-8172 == var22[var9Lifetime1]) {
@@ -657,38 +657,38 @@ final class Level {
         }
         incrementValue$19 = var2;
         var2++;
-        this.field_j = 5000 * GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$19), 97);
+        this.field_j = 5000 * GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$19), 97);
         incrementValue$20 = var2;
         var2++;
-        var4Lifetime4 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$20), 97);
+        var4Lifetime4 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$20), 97);
         incrementValue$21 = var2;
         var2++;
-        var5Lifetime2 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$21), 97);
+        var5Lifetime2 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$21), 97);
         incrementValue$22 = var2;
         var2++;
-        var6Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$22), 97);
+        var6Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$22), 97);
         incrementValue$23 = var2;
         var2++;
-        var7Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$23), 97);
+        var7Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$23), 97);
         incrementValue$24 = var2;
         var2++;
-        var8Lifetime1 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$24), 97);
+        var8Lifetime1 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$24), 97);
         incrementValue$25 = var2;
         var2++;
-        var9Lifetime2 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$25), 97);
+        var9Lifetime2 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$25), 97);
         incrementValue$26 = var2;
         var2++;
-        var10Lifetime2 = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$26), 97);
+        var10Lifetime2 = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$26), 97);
         var11 = (var6Lifetime1 >> 5) + (var5Lifetime2 << 1) + (var4Lifetime4 << 7);
         var12 = -((var8Lifetime1 >> 4) + (var7Lifetime1 << 2) + (var6Lifetime1 << 8 & 7936));
         var13 = (var9Lifetime2 << 3) + (var8Lifetime1 << 9 & 7680) + (var10Lifetime2 >> 3);
         this.field_p = new double[]{(double)var11, (double)var12, (double)var13, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0};
         incrementValue$27 = var2;
         var2++;
-        this.field_f = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$27), 97);
+        this.field_f = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$27), 97);
         incrementValue$28 = var2;
         var2++;
-        this.field_b = GrayscaleTintTextureOperation.a(this.field_i.charAt(incrementValue$28), 97);
+        this.field_b = GrayscaleTintTextureOperation.decodeMeshTextDigit(this.field_i.charAt(incrementValue$28), 97);
         return false;
     }
 

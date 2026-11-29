@@ -56,7 +56,7 @@ final class AudioService implements Runnable {
         this.field_e = false;
     }
 
-    final static WidgetTheme a(byte param0) {
+    final static WidgetTheme getDefaultWidgetTheme(byte param0) {
         if (null == GrayscaleTintTextureOperation.field_v) {
           GrayscaleTintTextureOperation.field_v = new WidgetTheme();
           GrayscaleTintTextureOperation.field_v.initializeDefaultStyles(TranslucentSpriteLayer.field_e, (byte) -124);

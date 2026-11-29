@@ -114,7 +114,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearInclusivePriceLabel(int param0) {
         field_d = null;
         if (param0 != 2) {
           DiskCacheWorker.isAllowedDisplayNameCharacter(-15, 'y');

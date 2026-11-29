@@ -18,7 +18,7 @@ final class StripedProgressWidget extends UiWidget {
     private int field_z;
     private Sprite[] field_C;
 
-    public static void a(boolean param0) {
+    public static void clearProgressWidgetStatics(boolean param0) {
         if (param0) {
           StripedProgressWidget.getCurrentAccountIdentifier(-16);
         }

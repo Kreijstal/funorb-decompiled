@@ -41,7 +41,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
         return false;
     }
 
-    public static void b(int param0) {
+    public static void clearCrossedWaveMaskStatics(int param0) {
         field_z = null;
         if (param0 == 95) {
           field_x = null;
@@ -281,7 +281,7 @@ final class CrossedWaveMaskTextureOperation extends TextureOperation {
         try {
           param0 = StripedProgressWidget.replaceCharacter(param0, '_', "", 121);
           if (param1 != 4096) {
-            CrossedWaveMaskTextureOperation.b(37);
+            CrossedWaveMaskTextureOperation.clearCrossedWaveMaskStatics(37);
           }
           var3 = MenuSelectionInput.reverseString(param0, 31108);
           stackIn_7_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);

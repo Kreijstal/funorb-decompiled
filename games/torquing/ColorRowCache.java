@@ -170,7 +170,7 @@ final class ColorRowCache {
         this.field_a = null;
     }
 
-    public static void a(int param0) {
+    public static void clearColorRowCacheStatics(int param0) {
         field_e = null;
         if (param0 != 0) {
           ColorRowCache.setShapeClipBounds(33, -105, -127, 51, -91);

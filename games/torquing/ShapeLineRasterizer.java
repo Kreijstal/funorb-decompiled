@@ -15,11 +15,11 @@ final class ShapeLineRasterizer {
           return;
         }
         if (null == CacheEntry.field_r) {
-          UiWidget.c(-68);
+          UiWidget.resetTooltipState(-68);
           return;
         }
         CacheEntry.field_r.freezeNormalProgressAnimation((byte) 86);
-        UiWidget.c(-68);
+        UiWidget.resetTooltipState(-68);
     }
 
     final static void drawUnclippedShapeLine(int param0, int param1, int param2, byte param3, int param4, int param5) {

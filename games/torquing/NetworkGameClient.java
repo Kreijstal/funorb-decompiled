@@ -233,7 +233,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (HashNoiseTextureOperation.field_x == 3 &&
           SpriteSampleTextureOperation.areStartupUiAssetsReady((byte) 54, AppletHostSupport.field_a, DottedFocusRenderer.field_a, CrossGradientTextureOperation.field_v) &&
           ArchiveConnectionSupport.isArchiveFullyAvailable(true, DottedFocusRenderer.field_a)) {
-          TextureSampleOperation.c(-8431868);
+          TextureSampleOperation.clearStartupFontAndImageReferences(-8431868);
           ClientRasterState.buildDisconnectedGameHelpText(true);
           OutlinedBitmapFontFactory.field_b = MenuScreenState.field_e;
           RasterStateSupport.field_c = false;

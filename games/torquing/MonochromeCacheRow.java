@@ -18,7 +18,7 @@ final class MonochromeCacheRow extends IntrusiveNode {
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearMonochromeCacheRowStatics(int param0) {
         if (param0 != -22677) {
           Object var2 = (Object) null;
           MonochromeCacheRow.extractBytes(false, (Object) null, (byte) -121);

@@ -83,7 +83,7 @@ final class RandomAccessCacheFile {
         int var19Lifetime1Lifetime1;
         var23 = Torquing.field_u;
         try {
-          ColorToGrayscaleTextureOperation.b(param4, param0 ^ -15867);
+          ColorToGrayscaleTextureOperation.ensureCircleSpanCapacity(param4, param0 ^ -15867);
           var7_int = 0;
           var8 = -param5 + param4;
           if (param0 != -15788) {

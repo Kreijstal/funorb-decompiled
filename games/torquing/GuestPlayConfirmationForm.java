@@ -204,7 +204,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.addChild(this.field_B, -6938);
     }
 
-    public static void h(int param0) {
+    public static void clearGuestFormArchive(int param0) {
         if (param0 >= -11) {
           GuestPlayConfirmationForm.isSupportedCp1252KeyCharacter((byte) -83, 'K');
         }

@@ -52,7 +52,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         NormalMapTextureOperation.fillUnclippedEllipse(param5, -1817, param4, param1, param2, param3);
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedGzipDecompressor(boolean param0) {
         field_d = null;
         if (!param0) {
           SecondaryNodeDequeIterator.drawUnclippedThinRectangleOutline(-30, 57, -96, -102, false, -105);

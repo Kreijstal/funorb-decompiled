@@ -61,7 +61,7 @@ final class NineSliceSprite {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSoundLoadingLabel(boolean param0) {
         field_a = null;
         if (param0) {
           PacketBuffer var2 = (PacketBuffer) null;

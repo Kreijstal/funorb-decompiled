@@ -39,7 +39,7 @@ final class TextLineMetrics {
         return stackIn_7_0;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static void tintGreenRasterPixelsAmber(int param0, int param1, int param2, byte param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

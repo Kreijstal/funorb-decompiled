@@ -411,7 +411,7 @@ final class IntHashTable {
           var10 = param3[8] * var23 + (param3[7] * var22 + param3[6] * var21) >> -FrameTimingSupport.field_b + 16;
           var11 = param3[9] * var21 - (-(var22 * param3[10]) - var23 * param3[11]) >> 16;
           if (param1 != -77) {
-            IntHashTable.a(96);
+            IntHashTable.clearIntHashTableStatics(96);
           }
           var21 = TriangleRasterizer.field_g;
           var22 = TriangleRasterizer.field_b;
@@ -731,7 +731,7 @@ final class IntHashTable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearIntHashTableStatics(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

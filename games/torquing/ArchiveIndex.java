@@ -21,7 +21,7 @@ final class ArchiveIndex {
     private int field_f;
     int[][] field_m;
 
-    final static RasterBuffer a(int param0, int param1, int param2, java.awt.Component param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, int param1, int param2, java.awt.Component param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;

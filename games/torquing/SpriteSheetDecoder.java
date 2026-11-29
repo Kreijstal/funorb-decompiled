@@ -199,7 +199,7 @@ final class SpriteSheetDecoder {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSpriteSheetDecoderStatics(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 <= 52) {

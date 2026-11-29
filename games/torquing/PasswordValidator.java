@@ -7,7 +7,7 @@ final class PasswordValidator extends TextFieldValidator {
     static int[] field_o;
     private EditableTextField field_n;
 
-    public static void f(int param0) {
+    public static void clearPasswordValidatorStatics(int param0) {
         if (param0 > -73) {
           CharSequence var2 = (CharSequence) null;
           PasswordValidator.canParseIntInRadix(true, 89, (CharSequence) null, 107);

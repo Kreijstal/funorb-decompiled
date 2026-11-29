@@ -117,7 +117,7 @@ final class Bzip2State {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedSpriteAndLoopingSample(byte param0) {
         field_F = null;
         if (param0 != 44) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
