@@ -93,7 +93,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         if (param0 != 4) {
           field_t = true;
         }
-        if (!cn.b(true) &&
+        if (!RadialSelectorWidget.b(true) &&
           !InstrumentPatch.field_p) {
           if (fa.field_b == null) {
             fa.field_b = sc.a(false, 4);

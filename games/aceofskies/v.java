@@ -14,7 +14,7 @@ final class v {
           try {
             String var3 = "";
             if (param2 != null) {
-              var3 = ImageProducerCanvasImageBuffer.a(param2, (byte) -29);
+              var3 = ImageProducerCanvasImageBuffer.formatCompactExceptionTrace(param2, (byte) -29);
             }
             if (param0 != null) {
               if (param2 != null) {

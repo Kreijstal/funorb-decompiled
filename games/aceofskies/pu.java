@@ -22,12 +22,12 @@ final class pu {
           } else if (!uk.a((byte) -5)) {
             SoftwareRasterizer.clearFramebuffer();
             qa.a(240, (byte) -4, 320);
-            ArchiveIndex.a(0, false, param1, 0);
+            ArchiveIndex.drawRasterToCanvas(0, false, param1, 0);
           } else if (SoundCache.field_d != 0) {
             FullscreenFocusCanvas.a(param1, -12);
           } else {
             ul.a(param2, false, -7395);
-            ArchiveIndex.a(0, false, param1, 0);
+            ArchiveIndex.drawRasterToCanvas(0, false, param1, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

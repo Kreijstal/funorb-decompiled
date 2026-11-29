@@ -164,7 +164,7 @@ final class ql extends ud {
           field_p = (byte[][]) null;
         }
         if (0 >= qr.field_a) {
-          var2 = (!cn.b(true)) ? 1 : 0;
+          var2 = (!RadialSelectorWidget.b(true)) ? 1 : 0;
         } else {
           if (aj.field_s != null) {
             jf.field_a = aj.field_s.enterFullscreen((byte) -111);

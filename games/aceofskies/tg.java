@@ -12,7 +12,7 @@ final class tg {
           byte[] var5 = param0.getFileByName(param2, (byte) -71, param3);
           byte[] var4 = var5;
           if (param1 != 8191) {
-            tg.a(-91, 82);
+            tg.sampleFixedPointSine(-91, 82);
           }
           if (var5 == null) {
             return null;
@@ -45,7 +45,7 @@ final class tg {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointSine(int param0, int param1) {
         param0 = param0 & 8191;
         if (~param0 > param1) {
           return 2048 <= param0 ? lp.field_c[-param0 + 4096] : lp.field_c[param0];
@@ -55,7 +55,7 @@ final class tg {
 
     final static boolean a(int param0) {
         if (param0 >= -87) {
-          tg.a(120, -95);
+          tg.sampleFixedPointSine(120, -95);
           if (MidiNote.field_l == null) {
             return false;
           }

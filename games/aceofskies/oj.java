@@ -118,7 +118,7 @@ final class oj extends RenderEffect {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiDigit(char param0, byte param1) {
         int var2 = 72 / ((param1 + 82) / 34);
         boolean stackIn_4_0 = (param0 >= 48) && (param0 <= 57);
         return stackIn_4_0;
@@ -162,7 +162,7 @@ final class oj extends RenderEffect {
           int var3 = 0;
           if (var1_int &&
             pr.field_b.selectedIndex >= 0) {
-            var3 = rm.field_g[pr.field_b.selectedIndex];
+            var3 = DisplayMode.field_g[pr.field_b.selectedIndex];
             if (var3 == 2 ||
               5 == var3) {
               ld.a(param0 + 14178);

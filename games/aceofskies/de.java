@@ -13,7 +13,7 @@ final class de implements WidgetRenderer {
 
     public final void paintWidget(boolean param0, int param1, int param2, UiWidget param3, int param4) {
         try {
-          cn var14 = !(param3 instanceof cn) ? null : (cn) (param3);
+          RadialSelectorWidget var14 = !(param3 instanceof RadialSelectorWidget) ? null : (RadialSelectorWidget) (param3);
           SoftwareRasterizer.fillRectangle(param3.field_p + param2, param4 + param3.field_h, param3.field_q, param3.field_n, this.field_b);
           if (var14 != null) {
           }

@@ -44,7 +44,7 @@ final class JaggrabDownloader implements Runnable {
         this.field_h = null;
     }
 
-    final PacketBuffer a(boolean param0) {
+    final PacketBuffer getDownloadedResponse(boolean param0) {
         if (!param0) {
           return (PacketBuffer) null;
         }
@@ -54,7 +54,7 @@ final class JaggrabDownloader implements Runnable {
         return this.field_a;
     }
 
-    final synchronized boolean a(byte param0) {
+    final synchronized boolean pollDownloadCompletion(byte param0) {
         if (this.field_c >= 2) {
           return true;
         }

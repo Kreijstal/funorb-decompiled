@@ -69,7 +69,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 te.field_f = param1;
                 var2 = lr.a(4688, "loginm3");
                 if (null != var2) {
-                  rm.field_c = UiWidget.a(0, var2);
+                  DisplayMode.field_c = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "loginm2");
                 if (var2 != null) {

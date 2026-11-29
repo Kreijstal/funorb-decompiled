@@ -528,7 +528,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var2.startsWith("1.6.0_")) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_68_0 = oj.a(var2.charAt(var3), (byte) -2);
+                      stackIn_68_0 = oj.isAsciiDigit(var2.charAt(var3), (byte) -2);
                       if (var5) {
                         decompiledFrameCompleted0 = false;
                         break;

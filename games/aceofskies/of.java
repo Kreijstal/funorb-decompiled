@@ -24,12 +24,12 @@ final class of {
     }
 
     final static int[] a(int param0, int param1, int param2) {
-        int var3 = tg.a(param2, -4097);
+        int var3 = tg.sampleFixedPointSine(param2, -4097);
         if (param1 > -17) {
           of.a(111);
         }
         int var4 = u.a(-123, param2);
-        int var5 = tg.a(param0, -4097);
+        int var5 = tg.sampleFixedPointSine(param0, -4097);
         int var6 = u.a(-116, param0);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);

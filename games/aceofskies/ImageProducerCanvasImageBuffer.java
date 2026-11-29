@@ -167,7 +167,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         return this.field_k == param0;
     }
 
-    final static String a(Throwable param0, byte param1) throws IOException {
+    final static String formatCompactExceptionTrace(Throwable param0, byte param1) throws IOException {
         String var2;
         String var11Lifetime5Lifetime2;
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rm {
+final class DisplayMode {
     static String field_c;
     static int field_e;
     int field_f;

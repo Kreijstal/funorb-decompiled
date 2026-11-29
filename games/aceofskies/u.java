@@ -194,7 +194,7 @@ final class u extends RenderEffect {
             }
           }
           if (cd.field_a == ca.field_f &&
-            rm.a(0)) {
+            DisplayMode.a(0)) {
             if (qs.field_b == 255) {
               String var9_ref_String = IntKeyLookup.incomingPacket.readNullableString((byte) -109);
               if (var9_ref_String != null) {
@@ -213,7 +213,7 @@ final class u extends RenderEffect {
               if (ModalDialog.g(-1) <= 30000L) {
                 HardwareRenderSprite.field_m = jf.field_b;
               } else {
-                HardwareRenderSprite.field_m = rm.field_c;
+                HardwareRenderSprite.field_m = DisplayMode.field_c;
               }
               ld.field_d = false;
               int stackIn_63_0 = 249;

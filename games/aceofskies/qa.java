@@ -49,10 +49,10 @@ final class qa {
             String var6 = ne.field_g[var3];
             if (ol.field_c == 2 &&
               var2 == 1) {
-              if (SecondaryKeyHashTable.field_a.length >= cn.field_z.length) {
+              if (SecondaryKeyHashTable.field_a.length >= RadialSelectorWidget.field_z.length) {
                 stackIn_21_0 = SecondaryKeyHashTable.field_a.length;
               } else {
-                stackIn_21_0 = cn.field_z.length;
+                stackIn_21_0 = RadialSelectorWidget.field_z.length;
               }
               int var7 = stackIn_21_0;
               if (JaggrabDownloader.field_b.length < NetworkArchiveRequest.field_v.length) {

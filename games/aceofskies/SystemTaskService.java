@@ -155,14 +155,14 @@ final class SystemTaskService implements Runnable {
                         break;
                       case 5:
                         if (this.microsoftJvm) {
-                          var8.result = this.field_x.a(-116);
+                          var8.result = this.field_x.listDisplayModes(-116);
                         } else {
                           var8.result = Class.forName("AwtFullscreenController").getMethod("listmodes", new Class[]{}).invoke(this.field_m, new Object[]{});
                         }
                         break;
                       case 7:
                         if (this.microsoftJvm) {
-                          this.field_x.a((java.awt.Frame) (var8.objectArgument), -70);
+                          this.field_x.restoreWindowedDisplayMode((java.awt.Frame) (var8.objectArgument), -70);
                         } else {
                           Class.forName("AwtFullscreenController").getMethod("exit", new Class[]{}).invoke(this.field_m, new Object[]{});
                         }
@@ -240,7 +240,7 @@ final class SystemTaskService implements Runnable {
                         if (!this.microsoftJvm) {
                           Class.forName("AwtFullscreenController").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_m, new Object[]{var11, new Integer(var8.intArgument >>> 16), new Integer(var8.intArgument & 65535), new Integer(var8.secondaryIntArgument >> 16), new Integer(var8.secondaryIntArgument & 65535)});
                         } else {
-                          this.field_x.a(var8.intArgument >>> 16, 17, var11, 65535 & var8.intArgument, var8.secondaryIntArgument >> 16, 65535 & var8.secondaryIntArgument);
+                          this.field_x.enterExclusiveFullscreen(var8.intArgument >>> 16, 17, var11, 65535 & var8.intArgument, var8.secondaryIntArgument >> 16, 65535 & var8.secondaryIntArgument);
                         }
                         break;
                       case 3:

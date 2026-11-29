@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class cn extends InteractiveWidget {
+final class RadialSelectorWidget extends InteractiveWidget {
     int field_y;
     int field_w;
     static String[] field_z;
@@ -57,7 +57,7 @@ final class cn extends InteractiveWidget {
           return;
         }
         SystemTaskService var2 = (SystemTaskService) null;
-        cn.a((SystemTaskService) null, (byte) 13);
+        RadialSelectorWidget.a((SystemTaskService) null, (byte) 13);
     }
 
     final static byte[] a(File param0, int param1, boolean param2) {
@@ -68,7 +68,7 @@ final class cn extends InteractiveWidget {
             try {
               if (param2) {
                 SystemTaskService var4 = (SystemTaskService) null;
-                cn.a((SystemTaskService) null, (byte) -127);
+                RadialSelectorWidget.a((SystemTaskService) null, (byte) -127);
               }
               byte[] var5 = new byte[param1];
               byte[] var3 = var5;
@@ -102,13 +102,13 @@ final class cn extends InteractiveWidget {
 
     final static boolean b(boolean param0) {
         if (!param0) {
-          cn.a(95);
+          RadialSelectorWidget.a(95);
           return ks.field_b;
         }
         return ks.field_b;
     }
 
-    private cn() throws Throwable {
+    private RadialSelectorWidget() throws Throwable {
         throw new Error();
     }
 

@@ -12,7 +12,7 @@ final class NodeHashTableIterator implements Iterator {
     static String field_c;
     static long field_g;
 
-    final static Class a(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         String stackIn_35_2 = null;
         try {
           if (param1 != 1) {

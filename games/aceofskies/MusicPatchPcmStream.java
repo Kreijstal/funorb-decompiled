@@ -130,7 +130,7 @@ final class MusicPatchPcmStream extends PcmStream {
           var8.readNullTerminatedText(-17883);
         }
         if (!param0) {
-          DisplayNameSelectionPanel.field_x = ko.a(var8, 80, (byte) -114);
+          DisplayNameSelectionPanel.field_x = ko.readHuffmanCompressedText(var8, 80, (byte) -114);
           DirectByteStorage.field_e = null;
           return new s(param0);
         }
@@ -227,7 +227,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (var1 == 1) {
               uf.field_e = qk.field_f;
             } else {
-              uf.field_e = sn.a(field_n, 121, new String[]{Integer.toString(var1)});
+              uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
             uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ne.field_f)}, 3);
           }
@@ -246,7 +246,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (var1 == 1) {
               uf.field_e = qk.field_f;
             } else {
-              uf.field_e = sn.a(field_n, 121, new String[]{Integer.toString(var1)});
+              uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
             uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ne.field_f)}, 3);
           }

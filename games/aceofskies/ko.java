@@ -9,7 +9,7 @@ final class ko extends pm {
         super(param0, param1);
     }
 
-    final static String a(PacketBuffer param0, int param1, byte param2) {
+    final static String readHuffmanCompressedText(PacketBuffer param0, int param1, byte param2) {
         String stackIn_13_2 = null;
         Throwable decompiledCaughtException = null;
         try {
@@ -59,7 +59,7 @@ final class ko extends pm {
         brassFrameSprites = null;
         if (param0 != 0) {
           PacketBuffer var2 = (PacketBuffer) null;
-          ko.a((PacketBuffer) null, 0, (byte) -22);
+          ko.readHuffmanCompressedText((PacketBuffer) null, 0, (byte) -22);
         }
     }
 

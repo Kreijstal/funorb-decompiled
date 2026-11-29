@@ -74,14 +74,14 @@ final class MenuScreen {
 
     private final int getItemTop(int itemIndex, boolean obfuscationGuard) {
         if (this.screenId == 2 &&
-          !cn.b(true)) {
+          !RadialSelectorWidget.b(true)) {
           if (3 > itemIndex) {
             return -6 + bk.menuTop[this.screenId];
           }
           return -6 + (bk.menuTop[this.screenId] + ProgressMessageDialog.menuRowSpacing[this.screenId]);
         }
         if (2 == this.screenId &&
-          cn.b(true)) {
+          RadialSelectorWidget.b(true)) {
           return -6 + (ProgressMessageDialog.menuRowSpacing[this.screenId] * itemIndex + bk.menuTop[this.screenId]);
         }
         if (3 == this.screenId) {
@@ -229,7 +229,7 @@ final class MenuScreen {
         }
         regionExit1: {
           this.a(verticalOffset, (byte) -122, var11);
-          if (!cn.b(true)) {
+          if (!RadialSelectorWidget.b(true)) {
             if (null == ql.activeHighscoreQuery) {
               ql.activeHighscoreQuery = TextFieldValidator.requestHighscores((byte) 127, 3, 10, 1, cs.highscoreMode);
             }
@@ -317,7 +317,7 @@ final class MenuScreen {
         }
         int var13 = kn.bigFontMetrics.maxAscent + (verticalOffset + 140 + 100);
         PacketBuffer.gameFont.drawCenteredText(117, var5, -1, var13, 320, var12Lifetime1);
-        if (!cn.b(true)) {
+        if (!RadialSelectorWidget.b(true)) {
           stackIn_39_0 = BoundedRandomAccessFile.field_f;
         } else {
           stackIn_39_0 = bt.field_c;
@@ -655,11 +655,11 @@ final class MenuScreen {
           int discarded$1 = this.getItemHeight(false, -104);
         }
         if (this.screenId == 2 &&
-          !cn.b(true)) {
+          !RadialSelectorWidget.b(true)) {
           return dt.menuLeft[this.screenId] + 200 * (itemIndex % 3);
         }
         if (this.screenId == 2 &&
-          cn.b(true)) {
+          RadialSelectorWidget.b(true)) {
           return dt.menuLeft[this.screenId] - 100;
         }
         if (this.screenId == 3) {
@@ -1040,7 +1040,7 @@ final class MenuScreen {
           int var18Lifetime1 = verticalOffset + 264;
           PacketBuffer.gameFont.drawCenteredText(96, var5, -1, var18Lifetime1, 320, sl.field_q);
           PacketBuffer.gameFont.drawCenteredText(126, var5, -1, var18Lifetime1 + (kn.bigFontMetrics.maxAscent * 3 >> 1), 320, ViewportSizingController.field_g);
-          if (cn.b(true)) {
+          if (RadialSelectorWidget.b(true)) {
             PacketBuffer.gameFont.drawCenteredText(112, var5, -1, var18Lifetime1 + 6 * kn.bigFontMetrics.maxAscent, 320, bt.field_c);
           }
         } else {
@@ -1098,7 +1098,7 @@ final class MenuScreen {
             InstrumentEnvelope.unachievedSprite.drawBlended(256, var21Lifetime1, 0, var5, 1);
           }
           int var22 = 360 + verticalOffset;
-          if (cn.b(true) ||
+          if (RadialSelectorWidget.b(true) ||
             alternateView) {
             var22 -= 20;
           }
@@ -1195,7 +1195,7 @@ final class MenuScreen {
             var12[var13] = var12[var13] - 64;
           }
         }
-        int var13Lifetime1 = AlphaWidgetContainer.gameFontMetrics.wrapText(-102, SoftwareDepthBuffer.keySprites, var12, var10, sn.a(OpenGlShaderProgram.field_a[RichTextWidget.instructionPage], 120, new String[]{"          "}));
+        int var13Lifetime1 = AlphaWidgetContainer.gameFontMetrics.wrapText(-102, SoftwareDepthBuffer.keySprites, var12, var10, sn.substituteIndexedPlaceholders(OpenGlShaderProgram.field_a[RichTextWidget.instructionPage], 120, new String[]{"          "}));
         for (int var14 = 0; var14 < var13Lifetime1; var14++) {
           if (!var10[var14].startsWith("<b>")) {
             RendererBitmapFont stackIn_19_0 = PacketBuffer.gameFont;
@@ -1232,17 +1232,17 @@ final class MenuScreen {
             for (var5 = 0; var5 < var4; var5++) {
               rn.field_a[var5] = -1;
             }
-            rm.field_g = new int[2];
+            DisplayMode.field_g = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
               ne.field_g[var5] = st.field_b[var5];
             }
             ne.field_g[var4 - 3] = "";
             ne.field_g[-2 + var4] = rj.field_a;
             rn.field_a[-2 + var4] = 0;
-            rm.field_g[0] = 4;
+            DisplayMode.field_g[0] = 4;
             ne.field_g[-1 + var4] = ne.field_e;
             rn.field_a[-1 + var4] = 1;
-            rm.field_g[1] = 5;
+            DisplayMode.field_g[1] = 5;
           } else if (ol.field_c == 1) {
             var3_int = ff.a(qk.field_g, StandardContentDialog.field_V, st.field_b, -3, nh.field_c);
             var4 = 2 + var3_int;
@@ -1251,14 +1251,14 @@ final class MenuScreen {
             for (var5 = 0; var4 > var5; var5++) {
               rn.field_a[var5] = -1;
             }
-            rm.field_g = new int[1];
+            DisplayMode.field_g = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
               ne.field_g[var5] = st.field_b[var5];
             }
             ne.field_g[var4 - 2] = "";
             ne.field_g[-1 + var4] = ne.field_e;
             rn.field_a[var4 - 1] = 0;
-            rm.field_g[0] = 5;
+            DisplayMode.field_g[0] = 5;
           } else if (ol.field_c != 2) {
             if (ol.field_c == 3) {
               if (pt.field_b.privilegedTasksEnabled) {
@@ -1272,14 +1272,14 @@ final class MenuScreen {
               for (var5 = 0; var5 < var4; var5++) {
                 rn.field_a[var5] = -1;
               }
-              rm.field_g = new int[1];
+              DisplayMode.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 ne.field_g[var5] = st.field_b[var5];
               }
               ne.field_g[var4 - 2] = "";
               ne.field_g[var4 - 1] = ne.field_e;
               rn.field_a[var4 - 1] = 0;
-              rm.field_g[0] = 5;
+              DisplayMode.field_g[0] = 5;
             } else if (4 == ol.field_c) {
               var3_int = ff.a(qk.field_g, tt.field_b, st.field_b, -3, nh.field_c);
               var4 = 2 + var3_int;
@@ -1288,14 +1288,14 @@ final class MenuScreen {
               for (var5 = 0; var4 > var5; var5++) {
                 rn.field_a[var5] = -1;
               }
-              rm.field_g = new int[1];
+              DisplayMode.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 ne.field_g[var5] = st.field_b[var5];
               }
               ne.field_g[-2 + var4] = "";
               ne.field_g[-1 + var4] = ne.field_e;
               rn.field_a[var4 - 1] = 0;
-              rm.field_g[0] = 5;
+              DisplayMode.field_g[0] = 5;
             } else {
               if (ol.field_c != 5) {
                 throw new IllegalArgumentException();
@@ -1307,20 +1307,20 @@ final class MenuScreen {
               for (var5 = 0; var4 > var5; var5++) {
                 rn.field_a[var5] = -1;
               }
-              rm.field_g = new int[2];
+              DisplayMode.field_g = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
                 ne.field_g[var5] = st.field_b[var5];
               }
               ne.field_g[-3 + var4] = "";
               ne.field_g[var4 - 2] = lj.field_a;
               rn.field_a[var4 - 2] = 0;
-              rm.field_g[0] = 3;
+              DisplayMode.field_g[0] = 3;
               ne.field_g[var4 - 1] = ne.field_e;
               rn.field_a[var4 - 1] = 1;
-              rm.field_g[1] = 5;
+              DisplayMode.field_g[1] = 5;
             }
           } else {
-            var3_int = ff.a(qk.field_g, sn.a(ij.field_i, 123, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
+            var3_int = ff.a(qk.field_g, sn.substituteIndexedPlaceholders(ij.field_i, 123, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(st.field_b[var5])) {
@@ -1336,7 +1336,7 @@ final class MenuScreen {
             ArrayBlockSupport.copyObjectRange(st.field_b, 0, SecondaryKeyHashTable.field_a, 0, var4);
             JaggrabDownloader.field_b = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(st.field_b, 1 + var4, JaggrabDownloader.field_b, 0, -1 - var4 + var3_int);
-            var3_int = ff.a(qk.field_g, sn.a(InstrumentEnvelope.field_d, 105, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
+            var3_int = ff.a(qk.field_g, sn.substituteIndexedPlaceholders(InstrumentEnvelope.field_d, 105, new String[]{"<br><%0><br>"}), st.field_b, -3, nh.field_c);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(st.field_b[var5])) {
@@ -1348,14 +1348,14 @@ final class MenuScreen {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            cn.field_z = new String[var4];
-            ArrayBlockSupport.copyObjectRange(st.field_b, 0, cn.field_z, 0, var4);
+            RadialSelectorWidget.field_z = new String[var4];
+            ArrayBlockSupport.copyObjectRange(st.field_b, 0, RadialSelectorWidget.field_z, 0, var4);
             NetworkArchiveRequest.field_v = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(st.field_b, var4 + 1, NetworkArchiveRequest.field_v, 0, -1 + var3_int - var4);
-            if (SecondaryKeyHashTable.field_a.length >= cn.field_z.length) {
+            if (SecondaryKeyHashTable.field_a.length >= RadialSelectorWidget.field_z.length) {
               stackIn_65_0 = SecondaryKeyHashTable.field_a.length;
             } else {
-              stackIn_65_0 = cn.field_z.length;
+              stackIn_65_0 = RadialSelectorWidget.field_z.length;
             }
             var5 = stackIn_65_0;
             if (NetworkArchiveRequest.field_v.length <= JaggrabDownloader.field_b.length) {
@@ -1372,11 +1372,11 @@ final class MenuScreen {
             }
             ne.field_g[1] = du.field_n;
             ne.field_g[0] = MouseWheelInput.field_b;
-            rm.field_g = new int[2];
+            DisplayMode.field_g = new int[2];
             rn.field_a[1] = 0;
-            rm.field_g[1] = 2;
+            DisplayMode.field_g[1] = 2;
             ne.field_g[5] = "";
-            rm.field_g[0] = 5;
+            DisplayMode.field_g[0] = 5;
             rn.field_a[3] = 1;
             ne.field_g[2] = DiskCacheWorker.field_a;
             ne.field_g[4] = DebouncedFieldValidator.field_b;
@@ -1384,10 +1384,10 @@ final class MenuScreen {
             for (int var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               String[] stackIn_75_0 = ne.field_g;
               int stackIn_75_1 = 6 + var8Lifetime2;
-              if (-var5 + (cn.field_z.length + var8Lifetime2) < 0) {
+              if (-var5 + (RadialSelectorWidget.field_z.length + var8Lifetime2) < 0) {
                 stackIn_76_2 = "";
               } else {
-                stackIn_76_2 = cn.field_z[-var5 + (var8Lifetime2 + cn.field_z.length)];
+                stackIn_76_2 = RadialSelectorWidget.field_z[-var5 + (var8Lifetime2 + RadialSelectorWidget.field_z.length)];
               }
               stackIn_75_0[stackIn_75_1] = stackIn_76_2;
             }
@@ -1407,7 +1407,7 @@ final class MenuScreen {
             }
             PacketBuffer.field_e = kh.correctedCurrentTimeMillis(-115);
           }
-          pr.field_b.itemCount = rm.field_g.length;
+          pr.field_b.itemCount = DisplayMode.field_g.length;
           if (param0 != -119) {
             return;
           }
@@ -1528,7 +1528,7 @@ final class MenuScreen {
     private final void handleNavigationKey(int obfuscationGuard) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (this.screenId == 2 &&
-          !cn.b(true)) {
+          !RadialSelectorWidget.b(true)) {
           if (!kh.field_a &&
             ln.field_d < 2) {
             if (bk.lastKeyCode == 96) {
@@ -1639,11 +1639,11 @@ final class MenuScreen {
 
     private final int getItemRight(int obfuscationGuard, int itemIndex) {
         if (this.screenId == 2 &&
-          !cn.b(true)) {
+          !RadialSelectorWidget.b(true)) {
           return 180 + this.getItemLeft(itemIndex, 200);
         }
         if (this.screenId == 2 &&
-          cn.b(true)) {
+          RadialSelectorWidget.b(true)) {
           return 100 + ClientException.menuRight[this.screenId];
         }
         if (this.screenId == 3) {

@@ -1364,7 +1364,7 @@ final class FlightSession {
             int stackIn_15_3 = 65535;
             int stackIn_16_4 = (!this.arcadeMode) ? 0 : 1;
             SingleChildWidgetContainer.lastScoreSubmission = new ScoreSubmission(stackIn_13_2, stackIn_15_3 ^ stackIn_16_4, NetworkGameClient.field_x, RenderStateStack.field_h, se.field_b, GzipInflater.field_a, new int[]{100 * this.finalScore + this.finalAccuracyPercent});
-            if (!cn.b(true)) {
+            if (!RadialSelectorWidget.b(true)) {
               ClientException.queueScoreSubmission(SingleChildWidgetContainer.lastScoreSubmission, true, 3);
             }
           }
@@ -2851,7 +2851,7 @@ final class FlightSession {
             OpenGlTransparentWaterEffect.a(248, (byte) 111, 7);
           }
           boolean decompiledFrameRemainder0 = true;
-          if (!cn.b(true)) {
+          if (!RadialSelectorWidget.b(true)) {
             sg.flightSession.submitFinalScore(-8);
             ql.activeHighscoreQuery = null;
             int stackIn_19_0 = (!this.arcadeMode) ? 0 : 1;

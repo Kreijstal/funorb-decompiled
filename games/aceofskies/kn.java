@@ -14,8 +14,8 @@ final class kn {
             return null;
           }
           if (param3 == 0) {
-            rm[] var10 = RenderEffect.a(param0, 1175069442);
-            rm[] var6 = var10;
+            DisplayMode[] var10 = RenderEffect.enumerateDisplayModes(param0, 1175069442);
+            DisplayMode[] var6 = var10;
             if (var6 == null) {
               Object stackIn_8_0 = null;
               return (java.awt.Frame) (stackIn_8_0);

@@ -25,7 +25,7 @@ final class MicrosoftDisplayController implements com.ms.directX.IEnumModesCallb
         }
     }
 
-    final void a(int param0, int param1, java.awt.Frame param2, int param3, int param4, int param5) {
+    final void enterExclusiveFullscreen(int param0, int param1, java.awt.Frame param2, int param3, int param4, int param5) {
         param2.setVisible(true);
         com.ms.awt.WComponentPeer var7 = (com.ms.awt.WComponentPeer) null;
         int var8 = var7.getHwnd();
@@ -38,19 +38,19 @@ final class MicrosoftDisplayController implements com.ms.directX.IEnumModesCallb
         param2.requestFocus();
     }
 
-    final void a(java.awt.Frame param0, int param1) {
+    final void restoreWindowedDisplayMode(java.awt.Frame param0, int param1) {
         if (param1 <= -51) {
           this.field_c.restoreDisplayMode();
           this.field_c.setCooperativeLevel((java.awt.Component) ((Object) param0), 8);
           return;
         }
         java.awt.Frame var4 = (java.awt.Frame) null;
-        this.a(57, -53, (java.awt.Frame) null, -3, -105, -9);
+        this.enterExclusiveFullscreen(57, -53, (java.awt.Frame) null, -3, -105, -9);
         this.field_c.restoreDisplayMode();
         this.field_c.setCooperativeLevel((java.awt.Component) ((Object) param0), 8);
     }
 
-    final int[] a(int param0) {
+    final int[] listDisplayModes(int param0) {
         this.field_c.enumDisplayModes(0, (com.ms.directX.DDSurfaceDesc) null, (com.ms.com.IUnknown) null, (com.ms.directX.IEnumModesCallback) (this));
         field_a = new int[field_b];
         field_b = 0;

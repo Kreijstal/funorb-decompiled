@@ -175,7 +175,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
             if (ScorchMark.field_a == ca.field_f &&
-              rm.a(0)) {
+              DisplayMode.a(0)) {
               as.field_b = IntKeyLookup.incomingPacket.readLong((byte) -87);
               ln.field_d = IntKeyLookup.incomingPacket.readUnsignedByte(37);
               IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 103);
@@ -248,7 +248,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               field_x = (qr) null;
             }
             if (ca.field_f == aj.field_u &&
-              rm.a(0)) {
+              DisplayMode.a(0)) {
               te.b(true);
               if (qs.field_b == 7 &&
                 !ld.field_d) {
@@ -267,7 +267,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (null == MidiNote.field_l) {
               if (ld.field_d) {
                 if (30000L < ModalDialog.g(-1)) {
-                  HardwareRenderSprite.field_m = rm.field_c;
+                  HardwareRenderSprite.field_m = DisplayMode.field_c;
                 } else {
                   HardwareRenderSprite.field_m = jf.field_b;
                 }

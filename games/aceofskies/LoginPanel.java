@@ -393,7 +393,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_h = this.field_h + (5 + var7.measureWrappedHeight(this.field_y, this.field_q - 40, var7.maxAscent));
           }
           String var8 = ValidatedTextField.field_J;
-          gu var9 = IterableNodeHashTable.a(17123, EditableTextField.m(125));
+          gu var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.m(125));
           if (ViewportSizingController.field_k == var9) {
             var8 = hu.field_b;
           } else if (lp.field_f == var9) {

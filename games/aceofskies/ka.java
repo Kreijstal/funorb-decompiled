@@ -92,7 +92,7 @@ abstract class ka {
               IntKeyLookup.incomingPacket.position = 0;
               ArchiveRequest.field_s = param1[ec.field_g];
             }
-            if (!rm.a(0)) {
+            if (!DisplayMode.a(0)) {
               return false;
             }
             if (tj.field_m == 0) {

@@ -91,7 +91,7 @@ final class jf implements WidgetRenderer {
             !SoftwareDepthBuffer.field_d.equals(param0.getParameter("session"))) {
             var5 = SoftwareDepthBuffer.field_d;
           }
-          java.net.URL stackIn_7_0 = OpenGlShaderObject.a(param1, (String) (var3), (String) (var5), 122, -1);
+          java.net.URL stackIn_7_0 = OpenGlShaderObject.rewriteAppletUrlContext(param1, (String) (var3), (String) (var5), 122, -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

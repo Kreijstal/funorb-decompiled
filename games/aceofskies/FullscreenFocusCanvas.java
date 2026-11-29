@@ -11,7 +11,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             st.clearStaticReferences((byte) 87);
           }
           hr.a(NetworkGameClient.loadingPercent, 0, EmailValidationError.field_a, AccountRequestState.loadingMessage);
-          ArchiveIndex.a(0, false, param0, 0);
+          ArchiveIndex.drawRasterToCanvas(0, false, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

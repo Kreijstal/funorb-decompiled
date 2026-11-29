@@ -347,7 +347,7 @@ public final class AceOfSkies extends NetworkGameClient {
               return;
             }
           }
-          if (!cn.b(true)) {
+          if (!RadialSelectorWidget.b(true)) {
             fa.field_b = sc.a(false, 4);
             if (sg.flightSession != null) {
               sg.flightSession.submitFinalScore(-8);
@@ -560,7 +560,7 @@ public final class AceOfSkies extends NetworkGameClient {
           tg.clearStaticReferences((byte) 109);
           SocketConnector.clearStaticReferences(105);
           ImageProducerRasterBuffer.clearDeclaredStaticReferences((byte) -55);
-          rm.clearStaticReferences((byte) 127);
+          DisplayMode.clearStaticReferences((byte) 127);
           MidiNoteMask.a(false);
           WhirlpoolHasher.clearStaticReferences(true);
           InstrumentPatch.clearStaticReferences(0);
@@ -578,7 +578,7 @@ public final class AceOfSkies extends NetworkGameClient {
           TextFieldValidator.clearStaticReferences(14695);
           fk.a((byte) 28);
           RegistrationAgreementPane.clearStaticReferences((byte) 105);
-          cn.a(-96);
+          RadialSelectorWidget.a(-96);
           pf.clearStaticReferences(true);
           SoundFilter.clearStaticReferences();
           rj.clearStaticReferences(true);
@@ -1106,7 +1106,7 @@ public final class AceOfSkies extends NetworkGameClient {
               }
             }
           }
-          if (!cn.b(true)) {
+          if (!RadialSelectorWidget.b(true)) {
             do {
               AchievementSubmission var2 = (AchievementSubmission) (sb.field_c.removeFirst(121));
               if (null != var2) {

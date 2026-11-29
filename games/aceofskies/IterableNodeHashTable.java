@@ -73,7 +73,7 @@ final class IterableNodeHashTable implements Iterable {
         field_b = null;
     }
 
-    final static gu a(int param0, java.applet.Applet param1) {
+    final static gu readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String stackIn_19_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

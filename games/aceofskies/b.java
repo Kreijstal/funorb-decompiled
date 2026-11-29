@@ -47,7 +47,7 @@ final class b {
         if (InstrumentPatch.field_p) {
           stackIn_7_0 = true;
         } else {
-          if (cn.b(true)) {
+          if (RadialSelectorWidget.b(true)) {
             return true;
           }
           stackIn_7_0 = false;

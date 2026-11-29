@@ -11,7 +11,7 @@ final class WeightedObjectCache {
     static int field_e;
     private int field_c;
 
-    final static String a(int param0, CharSequence[] param1, int param2, int param3) {
+    final static String joinTextRange(int param0, CharSequence[] param1, int param2, int param3) {
         String stackIn_32_2 = null;
         int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

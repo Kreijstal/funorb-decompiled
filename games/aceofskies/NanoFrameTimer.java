@@ -13,7 +13,7 @@ final class NanoFrameTimer extends FrameTimer {
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
         try {
-          param1 = lm.a('_', param2 - 172, param1, "");
+          param1 = lm.replaceCharacter('_', param2 - 172, param1, "");
           String var3 = IntrusiveNodeHashTable.a(param0, 0);
           if (param2 != 52) {
             String var4 = (String) null;

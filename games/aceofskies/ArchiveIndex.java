@@ -242,7 +242,7 @@ final class ArchiveIndex {
         oi.a(param0, 20665);
     }
 
-    final static void a(int param0, boolean param1, java.awt.Canvas param2, int param3) {
+    final static void drawRasterToCanvas(int param0, boolean param1, java.awt.Canvas param2, int param3) {
         String stackIn_9_2 = null;
         Throwable decompiledCaughtException = null;
         try {

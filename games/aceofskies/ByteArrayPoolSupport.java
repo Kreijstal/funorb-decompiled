@@ -19,11 +19,11 @@ final class ByteArrayPoolSupport {
               return var2_ref_byte__;
             }
             if (param0 == 30000 &&
-              rm.field_e > 0) {
-              int fieldTemp$26 = rm.field_e - 1;
-              rm.field_e = rm.field_e - 1;
+              DisplayMode.field_e > 0) {
+              int fieldTemp$26 = DisplayMode.field_e - 1;
+              DisplayMode.field_e = DisplayMode.field_e - 1;
               var2_ref_byte__ = fb.field_d[fieldTemp$26];
-              fb.field_d[rm.field_e] = null;
+              fb.field_d[DisplayMode.field_e] = null;
               return var2_ref_byte__;
             }
             if (null == lm.field_c) {
@@ -51,11 +51,11 @@ final class ByteArrayPoolSupport {
               return var2_ref_byte__Lifetime5;
             }
             if (param0 == 30000 &&
-              rm.field_e > 0) {
-              int fieldTemp$21 = rm.field_e - 1;
-              rm.field_e = rm.field_e - 1;
+              DisplayMode.field_e > 0) {
+              int fieldTemp$21 = DisplayMode.field_e - 1;
+              DisplayMode.field_e = DisplayMode.field_e - 1;
               var2_ref_byte__Lifetime5 = fb.field_d[fieldTemp$21];
-              fb.field_d[rm.field_e] = null;
+              fb.field_d[DisplayMode.field_e] = null;
               return var2_ref_byte__Lifetime5;
             }
             if (null == lm.field_c) {
@@ -91,11 +91,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param0];
           }
-          if (rm.field_e > 0) {
-            int fieldTemp$20 = rm.field_e - 1;
-            rm.field_e = rm.field_e - 1;
+          if (DisplayMode.field_e > 0) {
+            int fieldTemp$20 = DisplayMode.field_e - 1;
+            DisplayMode.field_e = DisplayMode.field_e - 1;
             byte[] var2_ref_byte__Lifetime6 = fb.field_d[fieldTemp$20];
-            fb.field_d[rm.field_e] = null;
+            fb.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime6;
           }
           if (null == lm.field_c) {
@@ -132,11 +132,11 @@ final class ByteArrayPoolSupport {
             return var2_ref_byte__Lifetime2;
           }
           if (param0 == 30000 &&
-            rm.field_e > 0) {
-            int fieldTemp$12 = rm.field_e - 1;
-            rm.field_e = rm.field_e - 1;
+            DisplayMode.field_e > 0) {
+            int fieldTemp$12 = DisplayMode.field_e - 1;
+            DisplayMode.field_e = DisplayMode.field_e - 1;
             byte[] var2_ref_byte__Lifetime2Lifetime1 = fb.field_d[fieldTemp$12];
-            fb.field_d[rm.field_e] = null;
+            fb.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime2Lifetime1;
           }
           if (null == lm.field_c) {
@@ -164,11 +164,11 @@ final class ByteArrayPoolSupport {
             return var2_ref_byte__Lifetime3;
           }
           if (param0 == 30000 &&
-            rm.field_e > 0) {
-            int fieldTemp$7 = rm.field_e - 1;
-            rm.field_e = rm.field_e - 1;
+            DisplayMode.field_e > 0) {
+            int fieldTemp$7 = DisplayMode.field_e - 1;
+            DisplayMode.field_e = DisplayMode.field_e - 1;
             byte[] var2_ref_byte__Lifetime3Lifetime1 = fb.field_d[fieldTemp$7];
-            fb.field_d[rm.field_e] = null;
+            fb.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime3Lifetime1;
           }
           if (null == lm.field_c) {
@@ -204,11 +204,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param0];
         }
-        if (rm.field_e > 0) {
-          int fieldTemp$6 = rm.field_e - 1;
-          rm.field_e = rm.field_e - 1;
+        if (DisplayMode.field_e > 0) {
+          int fieldTemp$6 = DisplayMode.field_e - 1;
+          DisplayMode.field_e = DisplayMode.field_e - 1;
           byte[] var2_ref_byte__Lifetime4 = fb.field_d[fieldTemp$6];
-          fb.field_d[rm.field_e] = null;
+          fb.field_d[DisplayMode.field_e] = null;
           return var2_ref_byte__Lifetime4;
         }
         if (null == lm.field_c) {

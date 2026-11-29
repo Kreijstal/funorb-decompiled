@@ -51,7 +51,7 @@ final class tq extends fa {
           si.c(true);
           return;
         }
-        if (cn.a(pt.field_b, (byte) 75)) {
+        if (RadialSelectorWidget.a(pt.field_b, (byte) 75)) {
           za.registerMenuLayout(32, new int[]{1, 12, 13, 4, 3, 7}, 180, 170, 1, 470, (byte) 121);
           GlyphMask.menuScreens[1] = new MenuScreen(1);
           za.registerMenuLayout(32, new int[]{12, 13, 4, 5}, 180, 170, 7, 470, (byte) 87);

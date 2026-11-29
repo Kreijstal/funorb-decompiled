@@ -14,7 +14,7 @@ final class km {
         return 1;
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean openHttpUrlOnWindows(String param0, int param1) {
         String stackIn_23_2 = null;
         Throwable decompiledCaughtException = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -30,7 +30,7 @@ final class km {
             String var2 = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789?&=,.%+-_#:/*";
             if (param1 != 1) {
               String var5 = (String) null;
-              km.a((String) null, -68);
+              km.openHttpUrlOnWindows((String) null, -68);
             }
             int var3 = 0;
             while (true) {

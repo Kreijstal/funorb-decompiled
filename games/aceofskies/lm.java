@@ -19,7 +19,7 @@ final class lm {
         }
     }
 
-    final static String a(char param0, int param1, String param2, String param3) {
+    final static String replaceCharacter(char param0, int param1, String param2, String param3) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         int var12 = AceOfSkies.obfuscationControl ? 1 : 0;

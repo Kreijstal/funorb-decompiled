@@ -88,7 +88,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             }
             if (var4) {
               if (IntKeyLookup.field_a) {
-                param2 = sn.a(LabeledWidgetContainer.field_v, 107, new String[]{param2});
+                param2 = sn.substituteIndexedPlaceholders(LabeledWidgetContainer.field_v, 107, new String[]{param2});
               }
               if (ae.field_f) {
                 param2 = sl.field_n;

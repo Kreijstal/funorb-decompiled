@@ -10,7 +10,7 @@ final class OpenGlShaderObject {
     static ia field_g;
     static String field_b;
 
-    final static java.net.URL a(java.net.URL param0, String param1, String param2, int param3, int param4) {
+    final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, String param1, String param2, int param3, int param4) {
         try {
           String stackIn_41_2 = null;
           String stackIn_44_2 = null;

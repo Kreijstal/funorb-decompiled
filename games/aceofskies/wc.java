@@ -23,7 +23,7 @@ final class wc {
               wc.a((String) null, (java.applet.Applet) null, 36, true);
             }
             if (SystemTaskService.field_f.startsWith("win") &&
-              km.a(param0, param2 - 14300)) {
+              km.openHttpUrlOnWindows(param0, param2 - 14300)) {
               return;
             }
             try {

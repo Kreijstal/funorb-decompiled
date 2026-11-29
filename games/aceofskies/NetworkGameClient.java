@@ -109,8 +109,8 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (null == hb.field_a) {
                 hb.field_a = new JaggrabDownloader(pt.field_b, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (hb.field_a.a((byte) 118)) {
-                PacketBuffer var12 = hb.field_a.a(true);
+              if (hb.field_a.pollDownloadCompletion((byte) 118)) {
+                PacketBuffer var12 = hb.field_a.getDownloadedResponse(true);
                 if (var12 != null) {
                   String var7 = SocketArchiveNetworkClient.decodeCp1252String(65, var12.position, 0, var12.payload);
                   hp.a((byte) -121, var7);

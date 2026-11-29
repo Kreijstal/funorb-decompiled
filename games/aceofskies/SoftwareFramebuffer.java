@@ -135,7 +135,7 @@ final class SoftwareFramebuffer implements Framebuffer {
         String stackIn_9_2 = null;
         String stackIn_12_2 = null;
         try {
-          param0 = lm.a('_', -128, param0, "");
+          param0 = lm.replaceCharacter('_', -128, param0, "");
           String var3 = IntrusiveNodeHashTable.a(param0, 0);
           int var4 = -32 % ((param2 + 6) / 63);
           boolean stackIn_5_0 = (param1.indexOf(param0) != -1) || (-1 != param1.indexOf(var3));

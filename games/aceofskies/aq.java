@@ -44,14 +44,14 @@ final class aq {
         field_d = null;
     }
 
-    final static StringBuilder a(char param0, int param1, int param2, StringBuilder param3) {
+    final static StringBuilder resizeBuilderWithPadding(char param0, int param1, int param2, StringBuilder param3) {
         String stackIn_10_2 = null;
         try {
           int var4_int = param3.length();
           param3.setLength(param2);
           if (param1 != -2) {
             StringBuilder var6 = (StringBuilder) null;
-            aq.a('.', 9, -96, (StringBuilder) null);
+            aq.resizeBuilderWithPadding('.', 9, -96, (StringBuilder) null);
           }
           for (int var5 = var4_int; var5 < param2; var5++) {
             param3.setCharAt(var5, param0);

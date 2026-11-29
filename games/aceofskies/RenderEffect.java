@@ -46,12 +46,12 @@ abstract class RenderEffect {
 
     abstract void a(boolean param0, byte param1);
 
-    final static rm[] a(SystemTaskService param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(SystemTaskService param0, int param1) {
         String stackIn_22_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (!param0.isFullscreenAvailable((byte) 84)) {
-            rm[] stackIn_3_0 = new rm[]{};
+            DisplayMode[] stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           SystemTask var8 = param0.requestDisplayModes(param1 ^ 1175069693);
@@ -59,26 +59,26 @@ abstract class RenderEffect {
             IntrusiveNode.sleepMillis(10L, false);
           }
           if (param1 != 1175069442) {
-            rm[] stackIn_9_0 = (rm[]) null;
+            DisplayMode[] stackIn_9_0 = (DisplayMode[]) null;
             return stackIn_9_0;
           }
           if (var8.status == 2) {
-            rm[] stackIn_13_0 = new rm[]{};
+            DisplayMode[] stackIn_13_0 = new DisplayMode[]{};
             return stackIn_13_0;
           }
           int[] var10 = (int[]) (var8.result);
           int[] var9 = var10;
           int[] var3 = var9;
-          rm[] var4 = new rm[var10.length >> 2];
+          DisplayMode[] var4 = new DisplayMode[var10.length >> 2];
           for (int var5 = 0; var5 < var4.length; var5++) {
-            rm var6 = new rm();
+            DisplayMode var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_f = var3[var5 << 2];
             var6.field_b = var3[1 + (var5 << 2)];
             var6.field_d = var3[(var5 << 2) + 2];
             var6.field_a = var3[3 + (var5 << 2)];
           }
-          rm[] stackIn_18_0 = var4;
+          DisplayMode[] stackIn_18_0 = var4;
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

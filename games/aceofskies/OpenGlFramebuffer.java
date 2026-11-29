@@ -80,7 +80,7 @@ final class OpenGlFramebuffer implements up {
           int var5Lifetime1 = MouseWheelInput.field_e[11] >> 8;
           int var6Lifetime1 = it.field_c << 4;
           int var7Lifetime1 = 0;
-          int var8Lifetime1 = tg.a(var6Lifetime1, -4097) >> 8;
+          int var8Lifetime1 = tg.sampleFixedPointSine(var6Lifetime1, -4097) >> 8;
           int var9Lifetime1 = u.a(-108, var6Lifetime1) >> 8;
           if (ic.field_b != -1 &&
             -1 != cf.field_g) {
