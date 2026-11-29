@@ -182,7 +182,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.writeByte(16, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 1;
               var9 = SectorCacheStore.field_c.position;
-              e.a(sd.field_a, fj.field_F, (byte) 113, SectorCacheStore.field_c, uc.field_a);
+              IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) 113, SectorCacheStore.field_c, uc.field_a);
               SectorCacheStore.field_c.backpatchByteLength(SectorCacheStore.field_c.position - var9, (byte) -114);
             } else {
               var9 = 0;
@@ -207,7 +207,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var11_ref_StringLifetime4 = "";
               }
               SectorCacheStore.field_c.writeString(param2 + 69, var11_ref_StringLifetime4);
-              e.a(sd.field_a, fj.field_F, (byte) -112, SectorCacheStore.field_c, uc.field_a);
+              IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) -112, SectorCacheStore.field_c, uc.field_a);
               SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var10);
             }
             SocketConnector.flushGamePackets((byte) -71, -1);
@@ -235,7 +235,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 LoginCredentials.field_b = new Boolean(NetworkGameClient.a((byte) 122, MonkeyPuzzle2.field_D));
                 MonkeyPuzzle2.field_D.position = 0;
               } else {
-                TooltipAndWidgetTheme.field_h = ma.field_d;
+                TooltipAndWidgetTheme.field_h = SceneDistortionAndSpriteSupport.field_d;
                 TextAccountCredentials.field_f = -1;
                 wk.field_a = var9Lifetime1;
               }
@@ -258,14 +258,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
             }
           }
-          if (TooltipAndWidgetTheme.field_h == ma.field_d &&
+          if (TooltipAndWidgetTheme.field_h == SceneDistortionAndSpriteSupport.field_d &&
             VineDistanceConstraint.pollVariableLengthPacket(true)) {
             if (wk.field_a != 255) {
               ImageProducerRasterBuffer.field_n = MonkeyPuzzle2.field_D.readString(-1);
             } else {
               var9_ref_String = MonkeyPuzzle2.field_D.readNullableString(-1185292952);
               if (var9_ref_String != null) {
-                pe.writeAppletSettingsCookie(var9_ref_String, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
+                HuffmanDecoder.writeAppletSettingsCookie(var9_ref_String, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
               }
             }
             PacketBuffer.a(param2 ^ 0);

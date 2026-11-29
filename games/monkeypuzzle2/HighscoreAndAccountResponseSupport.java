@@ -164,7 +164,7 @@ final class HighscoreAndAccountResponseSupport {
             var6_ref_d.field_g = var4_long;
             var6_ref_d.unlink(-19822);
           } else {
-            GameMenuPage.reportClientError("HS1: " + IndexedSpriteState.a((byte) -105), (byte) 115, (Throwable) null);
+            GameMenuPage.reportClientError("HS1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -105), (byte) 115, (Throwable) null);
             PacketBuffer.a(-1);
           }
           if (param0 >= -62) {
@@ -196,7 +196,7 @@ final class HighscoreAndAccountResponseSupport {
           if (param1 < 95) {
             return;
           }
-          ed.field_c = AccountIdCredentials.field_i;
+          LogoMeshMaterial.field_c = AccountIdCredentials.field_i;
           if (255 == param2) {
             stackIn_11_0 = -89;
             stackIn_12_1 = !(ClientException.field_d >= 13);

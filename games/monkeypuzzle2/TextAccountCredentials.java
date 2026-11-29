@@ -148,28 +148,28 @@ final class TextAccountCredentials extends LoginCredentials {
           return;
         }
         if (param1 == 16) {
-          TextHotspotBounds.field_f = (int)pe.field_d[param1].field_e[0];
-          LabeledWidgetContainer.field_D = (int)pe.field_d[param1].field_e[1];
+          TextHotspotBounds.field_f = (int)HuffmanDecoder.field_d[param1].field_e[0];
+          LabeledWidgetContainer.field_D = (int)HuffmanDecoder.field_d[param1].field_e[1];
           return;
         }
         if (param2 == -111) {
-          var6 = ClientRasterAndVectorSupport.subtractVectors(pe.field_d[param1].field_e, 120, pe.field_d[param1 - 1].field_e);
+          var6 = ClientRasterAndVectorSupport.subtractVectors(HuffmanDecoder.field_d[param1].field_e, 120, HuffmanDecoder.field_d[param1 - 1].field_e);
           var5 = var6;
           var4 = var5;
           var3 = var4;
           DropTargetWidgetContainer.scaleVectorInPlace(param0, var6, 122);
-          TextFieldValidator.addVectorInPlace(var6, -92, pe.field_d[param1 - 1].field_e);
+          TextFieldValidator.addVectorInPlace(var6, -92, HuffmanDecoder.field_d[param1 - 1].field_e);
           TextHotspotBounds.field_f = (int)var6[0];
           LabeledWidgetContainer.field_D = (int)var6[1];
           return;
         }
         field_f = -35;
-        var6Lifetime1 = ClientRasterAndVectorSupport.subtractVectors(pe.field_d[param1].field_e, 120, pe.field_d[param1 - 1].field_e);
+        var6Lifetime1 = ClientRasterAndVectorSupport.subtractVectors(HuffmanDecoder.field_d[param1].field_e, 120, HuffmanDecoder.field_d[param1 - 1].field_e);
         var5Lifetime1 = var6Lifetime1;
         var4Lifetime1 = var5Lifetime1;
         var3Lifetime1 = var4Lifetime1;
         DropTargetWidgetContainer.scaleVectorInPlace(param0, var6Lifetime1, 122);
-        TextFieldValidator.addVectorInPlace(var6Lifetime1, -92, pe.field_d[param1 - 1].field_e);
+        TextFieldValidator.addVectorInPlace(var6Lifetime1, -92, HuffmanDecoder.field_d[param1 - 1].field_e);
         TextHotspotBounds.field_f = (int)var6Lifetime1[0];
         LabeledWidgetContainer.field_D = (int)var6Lifetime1[1];
     }

@@ -15,7 +15,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
           for (var1_int = param0; 1000 > var1_int; var1_int++) {
             var2 = new PuzzlePiece(-1, 0, var1_int);
             GameAssetsAndSpriteSupport.field_b.addFirst(-8212, var2);
-            e.field_a[var1_int] = var2;
+            IntroAndAchievementSupport.field_a[var1_int] = var2;
             AccountFormTextValue.field_b.addFirst(param0 ^ -8212, new PuzzlePieceConnection((PuzzlePiece) null, (PuzzlePiece) null, 32.0f));
           }
           SecondaryNodeDequeIterator.field_b.bindAsRenderTarget();
@@ -24,7 +24,7 @@ final class AchievementNotificationEntry extends IntrusiveNode {
           ek.field_b = 0;
           IterableNodeHashTable.field_e = 0;
           GameMenuAndGuestPlaySupport.field_d = false;
-          sc.field_c = 0;
+          ArchiveShutdownAndResponseSupport.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "he.C(" + param0 + ')');
         }

@@ -123,7 +123,7 @@ final class BytePayloadRequest extends IntrusiveNode {
           while (param0 != 0L) {
             var7 = param0;
             param0 = param0 / 37L;
-            var9 = sc.field_a[(int)(-(param0 * 37L) + var7)];
+            var9 = ArchiveShutdownAndResponseSupport.field_a[(int)(-(param0 * 37L) + var7)];
             if (var9 == 95) {
               var10 = -1 + var13.length();
               var9 = 160;
@@ -146,7 +146,7 @@ final class BytePayloadRequest extends IntrusiveNode {
         while (param0 != 0L) {
           var7Lifetime1 = param0;
           param0 = param0 / 37L;
-          var9Lifetime1 = sc.field_a[(int)(-(param0 * 37L) + var7Lifetime1)];
+          var9Lifetime1 = ArchiveShutdownAndResponseSupport.field_a[(int)(-(param0 * 37L) + var7Lifetime1)];
           if (var9Lifetime1 == 95) {
             var10Lifetime1 = -1 + var12.length();
             var9Lifetime1 = 160;

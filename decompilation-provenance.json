@@ -10876,17 +10876,17 @@
       "inputTreeSha256": "93725a16c404bfa404f75b5318d7a2eb01b9193f74e7452660d253489b58f680",
       "sources": {
         "files": 303,
-        "sha256": "fa96c5325ca4d16c59750fd56988e67ec8e88e15fc939d45d1ea78a371600c0f"
+        "sha256": "db394bdc7123b2401f21f97038b651c1c522827fca9427cc67b23b016efe6b49"
       },
       "dictionary": {
         "path": "decompilation/monkeypuzzle2-naming.json",
-        "sha256": "88f0714ed008085748549d899a6d492fdd6875b42dbff6483f747815d13d863a"
+        "sha256": "2dbbd9697877bee85fe449909261bdfd6faa2c5ed2d0e937a614c40c43cbe000"
       },
       "readingGuide": {
         "path": "games/monkeypuzzle2/README.md",
-        "sha256": "7caf7292a46b6c200d83c0aed5488feb5f33520dd2e691f39de0cb8c8358ad0f"
+        "sha256": "a57f67397434fbe52403fb5c4efdcf419d1bb49733703f5f96f9b410c0b6ac43"
       },
-      "rulesSha256": "2423a5e654e182beefbddac4be7bdad384a16e971c9e77c4ee8c076369bf26cb",
+      "rulesSha256": "7a7e4b601388bead179b355b42ea70ead5b494231881cac401525bfb5e2edb0c",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12728,7 +12728,7 @@
         },
         "publishedSources": {
           "files": 303,
-          "sha256": "fa96c5325ca4d16c59750fd56988e67ec8e88e15fc939d45d1ea78a371600c0f"
+          "sha256": "db394bdc7123b2401f21f97038b651c1c522827fca9427cc67b23b016efe6b49"
         }
       },
       "orbdefence": {

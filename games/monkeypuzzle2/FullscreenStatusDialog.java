@@ -23,12 +23,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var3 = null;
           if (param1 != DebouncedFieldValidator.field_g) {
             if (param1 != IntrusiveNodeHashTable.field_c) {
-              if (ma.field_b == param1) {
+              if (SceneDistortionAndSpriteSupport.field_b == param1) {
                 this.field_p = this.field_p + 30;
                 var3 = BeveledTextWidget.field_r;
               }
             } else {
-              var3 = pd.field_e;
+              var3 = ArchiveLoadingProgress.field_e;
               this.field_p = this.field_p + 10;
               if (da.a(352)) {
                 var3 = GameMenuPage.field_h;

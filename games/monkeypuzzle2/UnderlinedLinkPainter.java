@@ -99,7 +99,7 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
               var9 = param0.getParameter("cookieprefix");
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(-26159, "getcookies", param0));
-              var5 = ma.a(param1 + 213, ';', var4);
+              var5 = SceneDistortionAndSpriteSupport.splitOnCharacter(param1 + 213, ';', var4);
               for (var6 = 0; var5.length > var6; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -115,11 +115,11 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
             if (param1 != -89) {
               field_d = false;
             }
-            if (null == e.field_c) {
+            if (null == IntroAndAchievementSupport.field_c) {
               stackIn_19_0 = param0.getParameter("settings");
               return stackIn_19_0;
             }
-            stackIn_17_0 = e.field_c;
+            stackIn_17_0 = IntroAndAchievementSupport.field_c;
             return stackIn_17_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -149,7 +149,7 @@ final class UnderlinedLinkPainter implements WidgetRenderer {
           EmailQueryState.field_a.complete(16564, false);
           lh.loadCommonInterfaceAssets(param2, param0, param4, param3 - 3249767);
           GrowableIntArray.a(-2);
-          ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
+          LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
           BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "lc.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');

@@ -105,7 +105,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         try {
           var3 = this.field_G;
           if (param1 > -50) {
-            DisplayNameSelectionPanel.m(-107);
+            DisplayNameSelectionPanel.applyPieceGroupTransitions(-107);
           }
           var4 = param0;
           ((EditableTextField) ((Object) var3)).setText(false, -5905, var4);
@@ -152,7 +152,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
     }
 
-    final static void d(byte param0) {
+    final static void markMatchingPiecesForRelease(byte param0) {
         int var2 = 0;
         int var5 = 0;
         int stackIn_5_0 = 0;
@@ -253,7 +253,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.setBounds(var4 + (55 + var3), 13361, 0, 496, 0);
     }
 
-    final static void m(int param0) {
+    final static void applyPieceGroupTransitions(int param0) {
         int var13_int = 0;
         int stackIn_55_0 = 0;
         int stackIn_67_0 = 0;
@@ -300,7 +300,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           var1 = (PuzzlePiece) (hd.field_u.beginBackward((byte) -117));
           while (var1 != null) {
             if (var1.field_t == GameMenuAndGuestPlaySupport.field_a) {
-              var1.c((byte) -94);
+              var1.drawPieceCollisionMask((byte) -94);
               var1.field_D = 0.0f;
               var1.field_v = 0.0f;
               var1.unlink(-19822);
@@ -329,7 +329,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               boolean decompiledFrameCompleted7 = true;
               var4.unlink(-19822);
               var4.unlinkSecondary(7847);
-              var4.g(120);
+              var4.clearPieceCollisionMask(120);
               if (var4.field_t == hd.field_u) {
                 var1_int = 1;
                 if (!var4.field_A) {
@@ -678,32 +678,32 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
               IterableNodeHashTable.field_e = 0;
               ek.field_b = ek.field_b + 1;
               if (var3 >= 30) {
-                e.unlockAchievement(253, (byte) 40, 2);
+                IntroAndAchievementSupport.unlockAchievement(253, (byte) 40, 2);
               }
             } else {
               IterableNodeHashTable.field_e = IterableNodeHashTable.field_e + 1;
               ek.field_b = 0;
               if (var3 > 10) {
-                e.unlockAchievement(248, (byte) 40, 7);
+                IntroAndAchievementSupport.unlockAchievement(248, (byte) 40, 7);
               }
               if (15 < var3) {
-                e.unlockAchievement(247, (byte) 40, 8);
+                IntroAndAchievementSupport.unlockAchievement(247, (byte) 40, 8);
               }
               if (var3 > 20) {
-                e.unlockAchievement(246, (byte) 40, 9);
+                IntroAndAchievementSupport.unlockAchievement(246, (byte) 40, 9);
               }
             }
             if (4 <= IterableNodeHashTable.field_e) {
-              e.unlockAchievement(252, (byte) 40, 3);
+              IntroAndAchievementSupport.unlockAchievement(252, (byte) 40, 3);
             }
             if (IterableNodeHashTable.field_e >= 5) {
-              e.unlockAchievement(251, (byte) 40, 4);
+              IntroAndAchievementSupport.unlockAchievement(251, (byte) 40, 4);
             }
             if (IterableNodeHashTable.field_e >= 6) {
-              e.unlockAchievement(250, (byte) 40, 5);
+              IntroAndAchievementSupport.unlockAchievement(250, (byte) 40, 5);
             }
             if (ek.field_b >= 50) {
-              e.unlockAchievement(249, (byte) 40, 6);
+              IntroAndAchievementSupport.unlockAchievement(249, (byte) 40, 6);
             }
           }
           return;
@@ -863,7 +863,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public final void onNameSuggestionsRefreshRequested(int param0) {
         ((AccountNameAvailabilityValidator) (this.field_G.getFieldValidator(-125))).invalidateCheckedName((byte) -88);
         if (param0 != 200) {
-          DisplayNameSelectionPanel.m(63);
+          DisplayNameSelectionPanel.applyPieceGroupTransitions(63);
         }
     }
 

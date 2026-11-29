@@ -85,14 +85,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         var6 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param0 == 0) {
-            NodeHashTableIterator.a("terms.ws", false);
+            NodeHashTableIterator.queueAccountPageAction("terms.ws", false);
           } else {
             if (param0 != 1) {
               if (param0 == 2) {
-                NodeHashTableIterator.a("conduct.ws", false);
+                NodeHashTableIterator.queueAccountPageAction("conduct.ws", false);
               }
             } else {
-              NodeHashTableIterator.a("privacy.ws", false);
+              NodeHashTableIterator.queueAccountPageAction("privacy.ws", false);
             }
           }
           if (param1 != -21099) {
@@ -231,7 +231,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        ed stackIn_39_0 = null;
+        LogoMeshMaterial stackIn_39_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -248,7 +248,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        ed var21 = null;
+        LogoMeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -386,7 +386,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var32 = var30 & 65280;
               var33 = var28 * var32 >>> 8 & -117375232 | -2097217281 & var28 * var31 >>> 8;
               var33 = var33 + 65793 * var29;
-              ma.a(var26, var23, var25, var24, 4, var22, var27, (var33 & 16711422) >> 1);
+              SceneDistortionAndSpriteSupport.drawHalfBlendedTriangle(var26, var23, var25, var24, 4, var22, var27, (var33 & 16711422) >> 1);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

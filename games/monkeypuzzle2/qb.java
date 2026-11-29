@@ -16,7 +16,7 @@ final class qb {
         field_d = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setSoundEffectVolume(int param0, int param1) {
         hk var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;

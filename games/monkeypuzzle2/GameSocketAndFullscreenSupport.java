@@ -134,7 +134,7 @@ final class GameSocketAndFullscreenSupport {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = pd.a(0, param5, param3, param0, param2, param1);
+          var8 = ArchiveLoadingProgress.openFullscreenFrame(0, param5, param3, param0, param2, param1);
           var6 = var8;
           if (var8 == null) {
             stackIn_2_0 = null;

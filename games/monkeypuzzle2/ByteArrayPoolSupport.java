@@ -147,7 +147,7 @@ final class ByteArrayPoolSupport {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 0, 256 - var5);
         }
-        tj.b(653);
+        RasterRestoreAndSpriteSupport.popRasterState(653);
         if (DiskCacheWorker.field_i >= 150) {
           PuzzlePiece.field_H.drawWithOpacity(15 + var3, var4 + 10, var5);
         } else {

@@ -68,8 +68,8 @@ final class ChatMessage {
             return stackIn_3_0;
           }
           while (17 > var4) {
-            var5 = -param2 + (int)pe.field_d[var4].field_e[0];
-            var6 = (int)pe.field_d[var4].field_e[1] - param1;
+            var5 = -param2 + (int)HuffmanDecoder.field_d[var4].field_e[0];
+            var6 = (int)HuffmanDecoder.field_d[var4].field_e[1] - param1;
             if (var5 * var5 + var6 * var6 < var3_int) {
               var3_int = var6 * var6 + var5 * var5;
             }

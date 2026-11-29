@@ -25,7 +25,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var4_int = param1.getGroupIdByName(param3, (byte) -105);
           var5 = param1.getFileIdByName(param0, var4_int, -28459);
-          stackIn_3_0 = tj.a(var5, param1, var4_int, (byte) -126);
+          stackIn_3_0 = RasterRestoreAndSpriteSupport.loadRgbSpriteFramesById(var5, param1, var4_int, (byte) -126);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,7 +72,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!VineParticle.a(param2, param0, param1, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param2, param0, param1, -3)) {
             stackIn_2_0 = null;
             return (IndexedSprite) (stackIn_2_0);
           }

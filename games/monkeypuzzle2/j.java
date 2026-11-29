@@ -64,14 +64,14 @@ final class j {
             ModelMesh.field_f.field_a >= 0) {
             var3 = NetworkGameClient.field_B[ModelMesh.field_f.field_a];
             if (var3 == 2) {
-              tj.a((byte) -123);
+              RasterRestoreAndSpriteSupport.resetClientNoticeAssets((byte) -123);
             } else if (var3 == 5) {
-              tj.a((byte) -123);
+              RasterRestoreAndSpriteSupport.resetClientNoticeAssets((byte) -123);
             }
           } else {
             if (var2 != 0 &&
               SoundCache.field_b != 2) {
-              tj.a((byte) -96);
+              RasterRestoreAndSpriteSupport.resetClientNoticeAssets((byte) -96);
             }
           }
           if (var3 == 0 &&

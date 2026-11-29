@@ -176,8 +176,8 @@ final class CircularSelectorPainter implements WidgetRenderer {
           VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
           VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
           VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
-          lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[11]);
-          var2 = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[12]);
+          lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
+          var2 = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[12]);
           if (!(var2 <= lh.field_b)) {
             lh.field_b = var2;
           }
@@ -195,8 +195,8 @@ final class CircularSelectorPainter implements WidgetRenderer {
         VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 166, 474, 40 + var1, 8, new int[]{14, 5}, 370);
         VineAndMenuLayoutSupport.defineMenuPageLayout(30380, 166, 474, var1 + 40, 9, new int[]{14, 5}, 380);
         VineAndMenuLayoutSupport.defineMenuPageLayout(param0 + 30300, 180, 460, 40 + var1, 10, new int[]{5}, 370);
-        lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[11]);
-        var2Lifetime1 = BoundedRandomAccessFile.field_e.stringWidth(ma.field_a[12]);
+        lh.field_b = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[11]);
+        var2Lifetime1 = BoundedRandomAccessFile.field_e.stringWidth(SceneDistortionAndSpriteSupport.field_a[12]);
         if (!(var2Lifetime1 <= lh.field_b)) {
           lh.field_b = var2Lifetime1;
         }

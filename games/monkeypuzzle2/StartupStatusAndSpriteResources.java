@@ -27,7 +27,7 @@ final class StartupStatusAndSpriteResources {
           return vb.field_i;
         }
         if (!fj.field_B.tryLoadGroupByName(0, "commonui")) {
-          return ed.field_a + " - " + fj.field_B.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
+          return LogoMeshMaterial.field_a + " - " + fj.field_B.getGroupLoadPercentByName("commonui", (byte) -81) + "%";
         }
         if (!DebouncedFieldValidator.field_a.ensureIndexLoaded(102)) {
           return DiskCacheWorker.field_b;

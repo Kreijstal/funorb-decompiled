@@ -57,40 +57,40 @@ final class GameMenuAndGuestPlaySupport {
     }
 
     final static void initializeMenuLabels(int param0) {
-        ma.field_a = new String[20];
-        ma.field_a[10] = AccountIdCredentials.field_e;
-        ma.field_a[12] = DualLinkNodeDeque.field_f;
-        ma.field_a[2] = AccountRequestState.field_b;
-        ma.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
-        ma.field_a[4] = ValidationStatusIcon.field_F;
-        ma.field_a[13] = AccountNameAvailabilityValidator.field_t;
-        ma.field_a[11] = rk.field_a;
-        ma.field_a[5] = ClientNoticeAndLevelHeaderSupport.field_c;
-        ma.field_a[14] = NineSliceFrame.field_b;
-        ma.field_a[6] = ShortValueWriteRequest.field_n;
-        ma.field_a[15] = lh.field_a;
+        SceneDistortionAndSpriteSupport.field_a = new String[20];
+        SceneDistortionAndSpriteSupport.field_a[10] = AccountIdCredentials.field_e;
+        SceneDistortionAndSpriteSupport.field_a[12] = DualLinkNodeDeque.field_f;
+        SceneDistortionAndSpriteSupport.field_a[2] = AccountRequestState.field_b;
+        SceneDistortionAndSpriteSupport.field_a[0] = HighscoreSubmissionAndStartupSupport.field_b;
+        SceneDistortionAndSpriteSupport.field_a[4] = ValidationStatusIcon.field_F;
+        SceneDistortionAndSpriteSupport.field_a[13] = AccountNameAvailabilityValidator.field_t;
+        SceneDistortionAndSpriteSupport.field_a[11] = rk.field_a;
+        SceneDistortionAndSpriteSupport.field_a[5] = ClientNoticeAndLevelHeaderSupport.field_c;
+        SceneDistortionAndSpriteSupport.field_a[14] = NineSliceFrame.field_b;
+        SceneDistortionAndSpriteSupport.field_a[6] = ShortValueWriteRequest.field_n;
+        SceneDistortionAndSpriteSupport.field_a[15] = lh.field_a;
         if (param0 == -29387) {
-          ma.field_a[3] = DiscreteSliderWidget.field_E;
-          ma.field_a[1] = nc.field_a;
-          ma.field_a[8] = AccountRegistrationPanel.field_B[1];
-          ma.field_a[17] = wa.field_c;
-          ma.field_a[19] = PasswordPolicySupport.field_a;
-          ma.field_a[7] = AccountRegistrationPanel.field_B[0];
-          ma.field_a[18] = ej.field_a;
-          ma.field_a[16] = pe.field_c;
-          ma.field_a[9] = AccountRegistrationPanel.field_B[2];
+          SceneDistortionAndSpriteSupport.field_a[3] = DiscreteSliderWidget.field_E;
+          SceneDistortionAndSpriteSupport.field_a[1] = nc.field_a;
+          SceneDistortionAndSpriteSupport.field_a[8] = AccountRegistrationPanel.field_B[1];
+          SceneDistortionAndSpriteSupport.field_a[17] = wa.field_c;
+          SceneDistortionAndSpriteSupport.field_a[19] = PasswordPolicySupport.field_a;
+          SceneDistortionAndSpriteSupport.field_a[7] = AccountRegistrationPanel.field_B[0];
+          SceneDistortionAndSpriteSupport.field_a[18] = ej.field_a;
+          SceneDistortionAndSpriteSupport.field_a[16] = HuffmanDecoder.field_c;
+          SceneDistortionAndSpriteSupport.field_a[9] = AccountRegistrationPanel.field_B[2];
           return;
         }
         field_e = true;
-        ma.field_a[3] = DiscreteSliderWidget.field_E;
-        ma.field_a[1] = nc.field_a;
-        ma.field_a[8] = AccountRegistrationPanel.field_B[1];
-        ma.field_a[17] = wa.field_c;
-        ma.field_a[19] = PasswordPolicySupport.field_a;
-        ma.field_a[7] = AccountRegistrationPanel.field_B[0];
-        ma.field_a[18] = ej.field_a;
-        ma.field_a[16] = pe.field_c;
-        ma.field_a[9] = AccountRegistrationPanel.field_B[2];
+        SceneDistortionAndSpriteSupport.field_a[3] = DiscreteSliderWidget.field_E;
+        SceneDistortionAndSpriteSupport.field_a[1] = nc.field_a;
+        SceneDistortionAndSpriteSupport.field_a[8] = AccountRegistrationPanel.field_B[1];
+        SceneDistortionAndSpriteSupport.field_a[17] = wa.field_c;
+        SceneDistortionAndSpriteSupport.field_a[19] = PasswordPolicySupport.field_a;
+        SceneDistortionAndSpriteSupport.field_a[7] = AccountRegistrationPanel.field_B[0];
+        SceneDistortionAndSpriteSupport.field_a[18] = ej.field_a;
+        SceneDistortionAndSpriteSupport.field_a[16] = HuffmanDecoder.field_c;
+        SceneDistortionAndSpriteSupport.field_a[9] = AccountRegistrationPanel.field_B[2];
     }
 
     final static void queueGuestPlayAction(int param0) {

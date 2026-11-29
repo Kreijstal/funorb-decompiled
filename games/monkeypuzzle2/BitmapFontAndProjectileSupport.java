@@ -27,7 +27,7 @@ final class BitmapFontAndProjectileSupport {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!VineParticle.a(param3, param4, param0, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param3, param4, param0, -3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
@@ -66,7 +66,7 @@ final class BitmapFontAndProjectileSupport {
           BitmapFontAndProjectileSupport.clearStaticReferences(54);
           return;
         }
-        if (!RichTextWidget.b(true)) {
+        if (!RichTextWidget.canLaunchNextProjectile(true)) {
           if (param4 == -301) {
             return;
           }
@@ -81,9 +81,9 @@ final class BitmapFontAndProjectileSupport {
         var5.field_u = 0;
         var5.field_D = var6 * (float)param0;
         hd.field_u.addLast(var5, (byte) 13);
-        sc.field_c = sc.field_c + 1;
-        if (sc.field_c >= 300) {
-          e.unlockAchievement(255, (byte) 40, 0);
+        ArchiveShutdownAndResponseSupport.field_c = ArchiveShutdownAndResponseSupport.field_c + 1;
+        if (ArchiveShutdownAndResponseSupport.field_c >= 300) {
+          IntroAndAchievementSupport.unlockAchievement(255, (byte) 40, 0);
         }
         GameMenuAndGuestPlaySupport.field_d = false;
         if (param4 == -301) {

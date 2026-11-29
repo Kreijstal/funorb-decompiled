@@ -277,7 +277,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var9 = ei.readRememberedLoginMethod(WidgetStyleProperties.getActiveApplet(false), (byte) 125);
           if (var9 != ViewportSizingController.field_l) {
             if (ArchiveRetryAndInputState.field_d == var9) {
-              var8 = tj.field_e;
+              var8 = RasterRestoreAndSpriteSupport.field_e;
             }
           } else {
             var8 = HighscoreAndAccountResponseSupport.field_c;
@@ -368,7 +368,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (!this.field_F) {
                     GameMenuAndGuestPlaySupport.queueGuestPlayAction(15376);
                   } else {
-                    VineParticle.f(-1);
+                    VineParticle.showAccountCreationOptions(-1);
                   }
                 } else {
                   RasterStateSupport.queueQuitAppletAction(false);

@@ -45,16 +45,16 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           for (var1_int = 0; var1_int < 17; var1_int++) {
-            pe.field_d[var1_int] = new VineParticle(320.0f, (float)(-(var1_int * 2) + 0));
+            HuffmanDecoder.field_d[var1_int] = new VineParticle(320.0f, (float)(-(var1_int * 2) + 0));
           }
           var1_intLifetime1 = -117 % ((-69 - param0) / 44);
           for (var2 = 1; var2 < 17; var2++) {
-            AccountNameAvailabilityValidator.field_n[var2 - 1] = new VineDistanceConstraint(pe.field_d[-1 + var2], pe.field_d[var2], 30.0f);
+            AccountNameAvailabilityValidator.field_n[var2 - 1] = new VineDistanceConstraint(HuffmanDecoder.field_d[-1 + var2], HuffmanDecoder.field_d[var2], 30.0f);
           }
           var2Lifetime1 = 16;
           var3 = 1;
           while (var2Lifetime1 < 32) {
-            AccountNameAvailabilityValidator.field_n[var2Lifetime1] = new VineDistanceConstraint(pe.field_d[var3], 240.0f, (float)(var3 * 30), 2.0f);
+            AccountNameAvailabilityValidator.field_n[var2Lifetime1] = new VineDistanceConstraint(HuffmanDecoder.field_d[var3], 240.0f, (float)(var3 * 30), 2.0f);
             var3++;
             var2Lifetime1++;
           }
@@ -85,10 +85,10 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         try {
           var1_int = 37 % ((45 - param0) / 61);
           for (var2 = 1; var2 < 17; var2++) {
-            pe.field_d[var2].field_f[0] = 0.0f;
-            dupTemp$0 = pe.field_d[var2].field_f;
+            HuffmanDecoder.field_d[var2].field_f[0] = 0.0f;
+            dupTemp$0 = HuffmanDecoder.field_d[var2].field_f;
             dupTemp$0[1] = dupTemp$0[1] + 8.0f;
-            pe.field_d[var2].integratePosition(-85);
+            HuffmanDecoder.field_d[var2].integratePosition(-85);
           }
           for (var1_intLifetime1 = 0; 3 > var1_intLifetime1; var1_intLifetime1++) {
             stackIn_9_0 = ((1 & var1_intLifetime1) == 0) ? 15 : 0;
@@ -101,10 +101,10 @@ final class DelayedIncomingPacket extends IntrusiveNode {
               AccountNameAvailabilityValidator.field_n[var5].satisfyDistanceConstraint((byte) 122);
             }
           }
-          pe.field_d[0].field_e[1] = 0.0f;
-          pe.field_d[0].field_e[0] = 240.0f;
-          pe.field_d[0].field_i[0] = 240.0f;
-          pe.field_d[0].field_i[1] = 0.0f;
+          HuffmanDecoder.field_d[0].field_e[1] = 0.0f;
+          HuffmanDecoder.field_d[0].field_e[0] = 240.0f;
+          HuffmanDecoder.field_d[0].field_i[0] = 240.0f;
+          HuffmanDecoder.field_d[0].field_i[1] = 0.0f;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -135,7 +135,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
             field_f = (Sprite[][][]) null;
           }
           var4 = -1L;
-          VineParticle.a(var2, param1, var3, -26372, var4);
+          VineParticle.writeBrowserCookie(var2, param1, var3, -26372, var4);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

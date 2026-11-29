@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class IntroAndAchievementSupport {
     static String field_c;
     static int[] field_b;
     static PuzzlePiece[] field_a;
@@ -133,7 +133,7 @@ final class e {
         CheckboxWidget.field_C.addFirst(-8212, new PendingGameProgressWrite(param2, param0, IndexedSpriteState.field_g, CacheValueEntry.field_m, sd.field_e, EmailQueryAndPieceConnectionSupport.field_e));
     }
 
-    final static void b(byte param0) {
+    final static void drawAnimatedTitleScene(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

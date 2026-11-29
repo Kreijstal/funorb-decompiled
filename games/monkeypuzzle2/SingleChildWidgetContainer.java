@@ -505,7 +505,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               ArchiveIndexAndRegistrationSupport.field_a[-1 + var4] = 0;
               NetworkGameClient.field_B[0] = 5;
             } else if (SoundCache.field_b == 4) {
-              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, pd.field_e, true, AccountDialogAndFishSupport.field_b);
+              var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, ArchiveLoadingProgress.field_e, true, AccountDialogAndFishSupport.field_b);
               var4 = var3_int + 2;
               BoundedRandomAccessFile.field_k = new String[var4];
               ArchiveIndexAndRegistrationSupport.field_a = new int[var4];
@@ -544,7 +544,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               NetworkGameClient.field_B[1] = 5;
             }
           } else {
-            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, pd.field_h, true), true, AccountDialogAndFishSupport.field_b);
+            var3_int = TextLayout.wrapNoticeText(ClientNoticeTextResources.field_a, rk.field_h, NineSliceFrame.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ArchiveLoadingProgress.field_h, true), true, AccountDialogAndFishSupport.field_b);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(AccountDialogAndFishSupport.field_b[var5])) {
@@ -662,7 +662,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             }
           }
           EmailAvailabilityQuery.field_b = -(var3_intLifetime1 >> 1) + (EmailQueryAndPieceConnectionSupport.field_b + var3_intLifetime1);
-          sc.field_g = EmailQueryAndPieceConnectionSupport.field_b - (var3_intLifetime1 >> 1);
+          ArchiveShutdownAndResponseSupport.field_g = EmailQueryAndPieceConnectionSupport.field_b - (var3_intLifetime1 >> 1);
           ConfirmedEmailAvailabilityValidator.field_s = (SoundCache.field_a + RasterStateSupport.field_b << 1) * ModelMesh.field_f.field_i;
           if (param0 >= -92) {
             return;

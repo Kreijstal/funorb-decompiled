@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_D < 65536) {
           LoginPanel.a(var5 + this.field_l, true, this.field_p + var6, var5 + (this.field_D * this.field_l >> 16), var6);
           this.drawStripeTexture(-52, this.field_z[1], var5, var6);
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
         }
     }
 
@@ -108,7 +108,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 != 86) {
           this.field_x = -11;
         }
-        tj.b(param0 + 567);
+        RasterRestoreAndSpriteSupport.popRasterState(param0 + 567);
         return var14;
     }
 
@@ -138,13 +138,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = param2 - this.field_u; var5_int > var6; var6 = var6 + param1.field_k) {
             param1.draw(var6, param3);
           }
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           if (SoftwareRasterizer.field_a <= param2 + this.field_w.field_k) {
             SliderPainter.pushSpriteRasterTarget(-8497, this.field_B);
             param1.draw(-this.field_u, 0);
             param1.draw(this.field_v * 2 - this.field_u, 0);
             this.field_A.drawMultiply(0, 0);
-            tj.b(653);
+            RasterRestoreAndSpriteSupport.popRasterState(653);
             this.field_B.draw(param2, param3);
           }
           if (-this.field_w.field_k + var5_int <= SoftwareRasterizer.field_j) {
@@ -154,7 +154,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(2 * this.field_v - var7, 0);
             this.field_w.drawMultiply(0, 0);
-            tj.b(653);
+            RasterRestoreAndSpriteSupport.popRasterState(653);
             this.field_B.draw(-this.field_w.field_k + var5_int, param3);
             return;
           }
@@ -228,7 +228,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        tj.b(653);
+        RasterRestoreAndSpriteSupport.popRasterState(653);
         return var3;
     }
 

@@ -204,7 +204,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (StandardContentDialog.a((CharSequence) ((Object) var4), (byte) -116) &&
+                      if (StandardContentDialog.isDecimalInteger((CharSequence) ((Object) var4), (byte) -116) &&
                         !(AccountDialogAndFishSupport.parseDecimalInt(63, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) 123, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -277,7 +277,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    AccountRegistrationPanel.field_E = DomainValidationAndNoticeSupport.field_c.waitAndCountTicks(ed.field_d, -128);
+                    AccountRegistrationPanel.field_E = DomainValidationAndNoticeSupport.field_c.waitAndCountTicks(LogoMeshMaterial.field_d, -128);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
@@ -774,7 +774,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param1 != 111) {
             field_b = (String) null;
           }
-          ed.loadStartupLogoSound(param2, param1 ^ 31);
+          LogoMeshMaterial.loadStartupLogoSound(param2, param1 ^ 31);
           nc.a(param2, 2);
           DualLinkNodeDeque.loadStartupFinalFrameSlices(param1 ^ 11490, param2);
           MouseWheelInput.initializeLogoRasterization(true);

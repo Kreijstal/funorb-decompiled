@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sc {
+final class ArchiveShutdownAndResponseSupport {
     static char[] field_a;
     static int field_e;
     static String field_d;
@@ -13,7 +13,7 @@ final class sc {
     static int field_g;
     static DisplayNameSelectionPanel field_f;
 
-    final static void b(int param0) {
+    final static void closeArchiveAndCacheServices(int param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -38,7 +38,7 @@ final class sc {
               }
             }
             if (param0 != 0) {
-              sc.a(40);
+              ArchiveShutdownAndResponseSupport.clearStaticReferences(40);
             }
             if (null != TextHotspotBounds.field_o) {
               for (var1_int = 0; TextHotspotBounds.field_o.length > var1_int; var1_int++) {
@@ -66,7 +66,7 @@ final class sc {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleBytePayloadResponse(boolean param0) {
         int var2 = 0;
         uh var3_ref_uh = null;
         int var3 = 0;
@@ -103,7 +103,7 @@ final class sc {
               PacketBuffer.a(-1);
               return;
             }
-            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.a((byte) -21), (byte) 126, (Throwable) null);
+            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -21), (byte) 126, (Throwable) null);
             PacketBuffer.a(-1);
           } else {
             var3_ref_uh = (uh) (ButtonWidget.field_v.beginBackward((byte) -117));
@@ -133,12 +133,12 @@ final class sc {
         }
     }
 
-    final static int[] a(int param0, int param1, int param2) {
+    final static int[] createPitchYawTransform(int param0, int param1, int param2) {
         int var3 = RichTextLayout.sampleFixedPointSine((byte) 79, param2);
         int var5 = 37 % ((-85 - param0) / 36);
-        int var4 = FullscreenFocusCanvas.a((byte) 71, param2);
+        int var4 = FullscreenFocusCanvas.sampleFixedPointCosine((byte) 71, param2);
         int var6 = RichTextLayout.sampleFixedPointSine((byte) 79, param1);
-        int var7 = FullscreenFocusCanvas.a((byte) 71, param1);
+        int var7 = FullscreenFocusCanvas.sampleFixedPointCosine((byte) 71, param1);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var7 * (long)var3 >> 16);
         int var10 = (int)((long)var6 * (long)var4 >> 16);
@@ -146,7 +146,7 @@ final class sc {
         return new int[]{0, 0, 0, var7, 0, var6, var8, var4, -var9, -var10, var3, var11};
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_f = null;
         field_h = null;
@@ -154,7 +154,7 @@ final class sc {
         field_d = null;
         if (param0 != -21718) {
           byte[] var2 = (byte[]) null;
-          sc.decodeCp1252String((byte[]) null, -77, 2, 45);
+          ArchiveShutdownAndResponseSupport.decodeCp1252String((byte[]) null, -77, 2, 45);
         }
     }
 

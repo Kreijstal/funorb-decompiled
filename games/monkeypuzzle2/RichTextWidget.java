@@ -54,7 +54,7 @@ class RichTextWidget extends ButtonWidget {
         try {
           var2 = new AccountServiceResult(false);
           if (!param1) {
-            RichTextWidget.d((byte) -44);
+            RichTextWidget.clearPiecePhysicsStatics((byte) -44);
           }
           var2.suggestions = args;
           stackIn_3_0 = var2;
@@ -108,7 +108,7 @@ class RichTextWidget extends ButtonWidget {
 
     final void setBounds(int param0, int param1, int param2, int param3, int param4) {
         if (param1 != 13361) {
-          RichTextWidget.c((byte) -53);
+          RichTextWidget.initializeIntroPieces((byte) -53);
         }
         super.setBounds(param0, param1 + 0, param2, param3, param4);
         this.rebuildHotspotBounds(true);
@@ -183,11 +183,11 @@ class RichTextWidget extends ButtonWidget {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearPiecePhysicsStatics(byte param0) {
         field_E = (byte[][]) null;
         field_B = null;
         if (param0 != 117) {
-          RichTextWidget.b(true);
+          RichTextWidget.canLaunchNextProjectile(true);
         }
     }
 
@@ -327,7 +327,7 @@ class RichTextWidget extends ButtonWidget {
                     }
                   }
                 } else {
-                  var32_ref_ki = e.field_a[-1 + var31];
+                  var32_ref_ki = IntroAndAchievementSupport.field_a[-1 + var31];
                   stackIn_30_0 = var28;
                   if (var32_ref_ki.field_w != 3) {
                     stackIn_31_1 = 0;
@@ -470,7 +470,7 @@ class RichTextWidget extends ButtonWidget {
         }
     }
 
-    final static void c(byte param0) {
+    final static void initializeIntroPieces(byte param0) {
         int var1_int = 0;
         PuzzlePiece var2_ref_ki = null;
         int var4 = 0;
@@ -509,7 +509,7 @@ class RichTextWidget extends ButtonWidget {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean canLaunchNextProjectile(boolean param0) {
         PuzzlePiece var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;

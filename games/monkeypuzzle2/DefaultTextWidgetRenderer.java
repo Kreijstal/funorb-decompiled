@@ -227,7 +227,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_20_0;
               GzipDecompressor.field_b.fillWidgetRectangleAlpha(this.getUnalignedTextOriginX((byte) 113, param3, param1, var14), this.field_e, this.field_e >>> 24, var13.field_f, 101, -var14 + var15, var13.field_a + (param1.field_e + param5 + (this.field_n + param1.field_i)));
             }
-            tj.b(653);
+            RasterRestoreAndSpriteSupport.popRasterState(653);
           }
           if (param0 >= 81) {
             return;
@@ -468,7 +468,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_p.drawString(this.resolveDisplayText(param4, param5 - 774), this.getUnalignedTextOriginX((byte) 84, param3, param4, param2), var11 + this.getUnalignedTextOriginY(param1, param4, param7, false), param6, param0);
             }
           }
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -610,7 +610,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
           LoginPanel.a(param0.field_r + (param1 + param0.field_l), true, param0.field_p + param0.field_e + param2, param0.field_r + param1, param0.field_e + param2);
           GzipDecompressor.field_b.drawWidgetLine(13421772, this.field_k, var10, var11, var12, var10);
-          tj.b(param4 ^ 653);
+          RasterRestoreAndSpriteSupport.popRasterState(param4 ^ 653);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -306,7 +306,7 @@ abstract class CacheValueEntry extends DualLinkNode {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!VineParticle.a(param3, param0, param2, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param3, param0, param2, -3)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }

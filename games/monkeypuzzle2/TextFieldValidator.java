@@ -42,7 +42,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!VineParticle.a(param3, param1, param2, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param3, param1, param2, -3)) {
             return null;
           }
           if (param0 != 83) {
@@ -97,16 +97,16 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (ShortValueWriteRequest.field_f != null) {
             ShortValueWriteRequest.field_f.closeDialog((byte) -75);
           }
-          sc.field_f = new DisplayNameSelectionPanel();
-          StripedProgressWidget.field_C.replaceContent((byte) 36, sc.field_f);
+          ArchiveShutdownAndResponseSupport.field_f = new DisplayNameSelectionPanel();
+          StripedProgressWidget.field_C.replaceContent((byte) 36, ArchiveShutdownAndResponseSupport.field_f);
           return;
         }
         field_j = (ResourceArchive) null;
         if (ShortValueWriteRequest.field_f != null) {
           ShortValueWriteRequest.field_f.closeDialog((byte) -75);
         }
-        sc.field_f = new DisplayNameSelectionPanel();
-        StripedProgressWidget.field_C.replaceContent((byte) 36, sc.field_f);
+        ArchiveShutdownAndResponseSupport.field_f = new DisplayNameSelectionPanel();
+        StripedProgressWidget.field_C.replaceContent((byte) 36, ArchiveShutdownAndResponseSupport.field_f);
     }
 
     public final void onTextChanged(int param0, EditableTextField param1) {

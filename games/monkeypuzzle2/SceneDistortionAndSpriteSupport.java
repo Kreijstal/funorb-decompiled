@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma {
+final class SceneDistortionAndSpriteSupport {
     static int[] field_c;
     static FullscreenNoticeType field_b;
     static GameConnectionPhase field_d;
     static String[] field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         if (param4 != 4) {
-          ma.b(-106, -9, -49, -84, -66, 38, -48, -59, 40, 43, -59, -6, -28, -30);
+          SceneDistortionAndSpriteSupport.drawLowerDistortionScanline(-106, -9, -49, -84, -66, 38, -48, -59, 40, 43, -59, -6, -28, -30);
         }
         if (param1 >= param2) {
           if (param6 > param1) {
@@ -36,7 +36,7 @@ final class ma {
         }
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -56,10 +56,10 @@ final class ma {
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var11 = (CharSequence) ((Object) param2);
-          var3_int = VineParticle.a(false, var11, param1);
+          var3_int = VineParticle.countCharacterOccurrences(false, var11, param1);
           if (param0 < 120) {
             var10 = (Sprite) null;
-            ma.a((Sprite) null, -54, 47, -57, 64, -26);
+            SceneDistortionAndSpriteSupport.drawSpriteWithVerticalOpacityGradient((Sprite) null, -54, 47, -57, 64, -26);
           }
           var4 = new String[1 + var3_int];
           var5 = 0;
@@ -89,7 +89,7 @@ final class ma {
         }
     }
 
-    private final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawUpperDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -200,7 +200,7 @@ final class ma {
         }
         if (param1 <= 102) {
           Sprite var5 = (Sprite) null;
-          ma.a((Sprite) null, 33, -88, 56, 51, -105);
+          SceneDistortionAndSpriteSupport.drawSpriteWithVerticalOpacityGradient((Sprite) null, 33, -88, 56, 51, -105);
         }
         if (param3) {
           var4++;
@@ -208,7 +208,7 @@ final class ma {
         return MouseInputHandler.field_c[var4];
     }
 
-    final static Sprite a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static Sprite loadRgbSpriteByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -257,7 +257,7 @@ final class ma {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawRadialDistortion(int param0, int param1, int param2, int param3) {
         int var28 = 0;
         int var4 = param2 * param2;
         int var5 = param0 - param2 >> 4;
@@ -319,7 +319,7 @@ final class ma {
         int var26 = var11 + var17;
         int var27 = var20;
         for (var28 = var9; var28 < var10; var28++) {
-          ma.b(var28, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
+          SceneDistortionAndSpriteSupport.drawLowerDistortionScanline(var28, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
           var26 = var26 + var27;
           var27 = var27 + var22;
           var25 = var25 + ContentTransitionDialog.field_R;
@@ -331,11 +331,11 @@ final class ma {
           var27 = var27 - var22;
           var26 = var26 - var27;
           var25 = var25 - ContentTransitionDialog.field_R;
-          ma.a(var28Lifetime1, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
+          SceneDistortionAndSpriteSupport.drawUpperDistortionScanline(var28Lifetime1, var26, var14, var16, var23, var4, var24, var5, var6, var7, param3, var25, param0, param1);
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawSpriteWithVerticalOpacityGradient(Sprite param0, int param1, int param2, int param3, int param4, int param5) {
         int var9 = 0;
         int var6 = param5 - param4;
         int var7 = param2;
@@ -353,7 +353,7 @@ final class ma {
         SoftwareRasterizer.setClip(0, 0, 640, 480);
     }
 
-    private final static void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
+    private final static void drawLowerDistortionScanline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13) {
         int incrementValue$1 = 0;
         int var14;
         int var15;
@@ -454,7 +454,7 @@ final class ma {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void addVerticalGlowThroughMask(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var12 = 0;
         int var7;
         int var8;
@@ -518,7 +518,7 @@ final class ma {
         }
         if (param1 <= 102) {
           Sprite var5 = (Sprite) null;
-          ma.a((Sprite) null, 33, -88, 56, 51, -105);
+          SceneDistortionAndSpriteSupport.drawSpriteWithVerticalOpacityGradient((Sprite) null, 33, -88, 56, 51, -105);
         }
         if (param3) {
           var4++;

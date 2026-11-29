@@ -57,7 +57,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             try {
               var8 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(-26159, "getcookies", param1));
-              var4 = ma.a(126, ';', var3);
+              var4 = SceneDistortionAndSpriteSupport.splitOnCharacter(126, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -143,7 +143,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void j(int param0) {
+    final static void updateActivePuzzlePieces(int param0) {
         int var5 = 0;
         int var2_int = 0;
         int stackIn_21_0 = 0;
@@ -193,7 +193,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_21_0 = 0;
             }
             var3 = stackIn_21_0;
-            var2_ref.g(122);
+            var2_ref.clearPieceCollisionMask(122);
             if (var3 != 0 &&
               !var2_ref.field_j &&
               var2_ref.field_m > 0) {
@@ -231,7 +231,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             DropTargetWidgetContainer.clearStaticReferences(true);
           }
           while (var2_refLifetime1 != null) {
-            var2_refLifetime1.d((byte) 116);
+            var2_refLifetime1.drawPieceCollisionMaskWithEdges((byte) 116);
             var2_refLifetime1 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
           }
           var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.beginBackward((byte) -117));
@@ -252,27 +252,27 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_69_0 = (!RichTextWidget.testPieceAgainstCollisionMask(-32680, var2_refLifetime2, -80 + (var2_refLifetime2.field_G + (int)var2_refLifetime2.field_B), var2_refLifetime2.field_y + (int)var2_refLifetime2.field_q)) ? 0 : 1;
               var3Lifetime1 = stackIn_69_0;
               var2_refLifetime2.field_x = var2_refLifetime2.field_x | var3Lifetime1 != 0;
-              var2_refLifetime2.c((byte) -114);
+              var2_refLifetime2.drawPieceCollisionMask((byte) -114);
               var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_w != 3) {
-              var2_refLifetime2.c((byte) -114);
+              var2_refLifetime2.drawPieceCollisionMask((byte) -114);
               var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_n != 1) {
-              var2_refLifetime2.c((byte) -114);
+              var2_refLifetime2.drawPieceCollisionMask((byte) -114);
               var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
               continue;
             }
             if (var2_refLifetime2.field_C <= 4) {
-              var2_refLifetime2.c((byte) -114);
+              var2_refLifetime2.drawPieceCollisionMask((byte) -114);
               var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
               continue;
             }
             var2_refLifetime2.field_t = GameAssetsAndSpriteSupport.field_b;
-            var2_refLifetime2.c((byte) -114);
+            var2_refLifetime2.drawPieceCollisionMask((byte) -114);
             var2_refLifetime2 = (PuzzlePiece) (GameMenuAndGuestPlaySupport.field_a.nextBackward((byte) 63));
           }
           PendingGameProgressWrite.field_j = var1_int != 0;

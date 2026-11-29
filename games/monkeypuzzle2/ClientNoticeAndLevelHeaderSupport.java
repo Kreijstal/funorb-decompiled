@@ -11,7 +11,7 @@ final class ClientNoticeAndLevelHeaderSupport {
     final static void drawClientNoticeFrame(byte param0) {
         int var1 = ClientClockAndRandomSupport.getNoticeContentWidth(1);
         int var2 = SocketConnector.getNoticeContentHeight((byte) 113);
-        AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (SocialContactEntry.field_cb << 1), -SocialContactEntry.field_cb + sc.field_g, false, -VineParticle.field_h + ArchiveRequest.field_k, (VineParticle.field_h << 1) + var2);
+        AccountNameAvailabilityValidator.field_u.drawFrame(var1 + (SocialContactEntry.field_cb << 1), -SocialContactEntry.field_cb + ArchiveShutdownAndResponseSupport.field_g, false, -VineParticle.field_h + ArchiveRequest.field_k, (VineParticle.field_h << 1) + var2);
         DomainValidationAndNoticeSupport.drawClientNoticeRows((byte) -107);
         if (param0 == -123) {
           return;

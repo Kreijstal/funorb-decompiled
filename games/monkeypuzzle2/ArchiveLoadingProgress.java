@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd {
+final class ArchiveLoadingProgress {
     private rk[] field_d;
     private int field_a;
     String field_g;
@@ -12,7 +12,7 @@ final class pd {
     private int field_i;
     static String field_e;
 
-    final boolean a(int param0) {
+    final boolean pollRequiredArchives(int param0) {
         int var3;
         rk var4;
         var3 = MonkeyPuzzle2.field_F ? 1 : 0;
@@ -22,24 +22,24 @@ final class pd {
         while (this.field_a > this.field_c) {
           var4 = this.field_d[this.field_c];
           if (!var4.field_e.ensureIndexLoaded(-72)) {
-            this.a(1, 0, var4);
+            this.updateDisplayedLoadProgress(1, 0, var4);
             return false;
           }
           if (var4.field_c >= 0 &&
             !var4.field_e.tryLoadGroup(false, var4.field_c)) {
-            this.a(1, var4.field_e.getGroupLoadPercent(var4.field_c, 11619), var4);
+            this.updateDisplayedLoadProgress(1, var4.field_e.getGroupLoadPercent(var4.field_c, 11619), var4);
             return false;
           }
           if (var4.field_i != null &&
             !var4.field_e.tryLoadGroupByName(0, var4.field_i)) {
-            this.a(1, var4.field_e.getGroupLoadPercentByName(var4.field_i, (byte) -81), var4);
+            this.updateDisplayedLoadProgress(1, var4.field_e.getGroupLoadPercentByName(var4.field_i, (byte) -81), var4);
             return false;
           }
           if (var4.field_c < 0 &&
             var4.field_i == null &&
             null != var4.field_b &&
             !var4.field_e.tryLoadAllGroups(0)) {
-            this.a(1, var4.field_e.getArchiveLoadPercent(true), var4);
+            this.updateDisplayedLoadProgress(1, var4.field_e.getArchiveLoadPercent(true), var4);
             return false;
           }
           this.field_c = this.field_c + 1;
@@ -130,7 +130,7 @@ final class pd {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawTutorialHintPopup(boolean param0) {
         if (!qb.field_b) {
           return;
         }
@@ -147,7 +147,7 @@ final class pd {
         ValidationStatusIcon.field_E[DequeCursor.field_b].drawScaled(ImageProducerRasterBuffer.field_k[DequeCursor.field_b], -((var1 - AgeValidator.field_o[DequeCursor.field_b]) / 2) + DiskArchiveRequest.field_v[DequeCursor.field_b], PlayerStatsRequest.field_e[DequeCursor.field_b], var1);
     }
 
-    private final void a(int param0, int param1, rk param2) {
+    private final void updateDisplayedLoadProgress(int param0, int param1, rk param2) {
         float var4_float = 0.0f;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -184,11 +184,11 @@ final class pd {
         field_e = null;
     }
 
-    private pd() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 
-    final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_37_0 = null;
         java.awt.Frame stackIn_39_0 = null;

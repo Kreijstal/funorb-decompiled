@@ -153,7 +153,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
                 EmailAvailabilityQuery.queueTutorialHint(4, true);
               }
             }
-            var9_ref_ki.c((byte) -113);
+            var9_ref_ki.drawPieceCollisionMask((byte) -113);
             var6[var8] = (int)var9_ref_ki.field_B;
             var7[var8] = (int)var9_ref_ki.field_q;
             if (var9_ref_ki.field_w == 0) {
@@ -183,14 +183,14 @@ final class SocialContactEntry extends WidgetStyleProperties {
           var8Lifetime2 = 15;
           var9Lifetime1 = var23[0];
           var10Lifetime1 = var23[0];
-          pd.field_f = new int[32];
+          ArchiveLoadingProgress.field_f = new int[32];
           GameConnectionPhase.field_c = 0;
           SliderPainter.field_e = new int[32][4];
           var11Lifetime1 = var24[0];
           var12 = 0;
           for (var13 = 1; var13 < var5; var13++) {
             if (var8Lifetime2 < var23[var13] - var9Lifetime1) {
-              pd.field_f[var12] = (var9Lifetime1 + var10Lifetime1) / 2;
+              ArchiveLoadingProgress.field_f[var12] = (var9Lifetime1 + var10Lifetime1) / 2;
               var14 = var11Lifetime1 / StartupStatusAndSpriteResources.field_a[0].field_n + 1;
               array$1 = new int[var14];
               SliderPainter.field_e[var12] = array$1;
@@ -206,7 +206,7 @@ final class SocialContactEntry extends WidgetStyleProperties {
             }
             var10Lifetime1 = var23[var13];
           }
-          pd.field_f[var12] = (var10Lifetime1 + var9Lifetime1) / 2;
+          ArchiveLoadingProgress.field_f[var12] = (var10Lifetime1 + var9Lifetime1) / 2;
           var13Lifetime1 = var11Lifetime1 / StartupStatusAndSpriteResources.field_a[0].field_n + 1;
           array$0 = new int[var13Lifetime1];
           SliderPainter.field_e[var12] = array$0;

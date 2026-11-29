@@ -77,13 +77,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (param0 != 0) {
             if (param0 != 1) {
               if (2 == param0) {
-                NodeHashTableIterator.a("conduct.ws", false);
+                NodeHashTableIterator.queueAccountPageAction("conduct.ws", false);
               }
             } else {
-              NodeHashTableIterator.a("privacy.ws", false);
+              NodeHashTableIterator.queueAccountPageAction("privacy.ws", false);
             }
           } else {
-            NodeHashTableIterator.a("terms.ws", false);
+            NodeHashTableIterator.queueAccountPageAction("terms.ws", false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -249,7 +249,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             var4 = 1;
             var5 = 1;
           }
-          SpriteState.field_i = sc.a(-124, var2 * var5, var4 * var2);
+          SpriteState.field_i = ArchiveShutdownAndResponseSupport.createPitchYawTransform(-124, var2 * var5, var4 * var2);
           return;
         }
         if (var3 < 105) {
@@ -305,7 +305,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             var4Lifetime1 = 1;
             var5Lifetime1 = 1;
           }
-          SpriteState.field_i = sc.a(-124, var2 * var5Lifetime1, var4Lifetime1 * var2);
+          SpriteState.field_i = ArchiveShutdownAndResponseSupport.createPitchYawTransform(-124, var2 * var5Lifetime1, var4Lifetime1 * var2);
           return;
         }
         if (var3 >= 120) {
@@ -356,7 +356,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             var4Lifetime2 = 1;
             var5Lifetime2 = 1;
           }
-          SpriteState.field_i = sc.a(-124, var2 * var5Lifetime2, var4Lifetime2 * var2);
+          SpriteState.field_i = ArchiveShutdownAndResponseSupport.createPitchYawTransform(-124, var2 * var5Lifetime2, var4Lifetime2 * var2);
           return;
         }
         var3 = -var3 + 120;
@@ -408,7 +408,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var4Lifetime3 = 1;
           var5Lifetime3 = 1;
         }
-        SpriteState.field_i = sc.a(-124, var2Lifetime1 * var5Lifetime3, var4Lifetime3 * var2Lifetime1);
+        SpriteState.field_i = ArchiveShutdownAndResponseSupport.createPitchYawTransform(-124, var2Lifetime1 * var5Lifetime3, var4Lifetime3 * var2Lifetime1);
         return;
     }
 
@@ -610,7 +610,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
               discarded$1 = this.submitRegistration((byte) 104);
             }
           } else {
-            VineParticle.f(param3 ^ -8);
+            VineParticle.showAccountCreationOptions(param3 ^ -8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

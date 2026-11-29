@@ -61,7 +61,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_v.field_l, this.field_v.field_p);
         SliderPainter.pushSpriteRasterTarget(-8497, var6);
         this.field_v.drawWidget(param0, param1, 0, 0);
-        tj.b(param0 ^ 659);
+        RasterRestoreAndSpriteSupport.popRasterState(param0 ^ 659);
         var6.drawWithOpacity(param3 + this.field_r, param2 + this.field_e, this.field_F);
     }
 

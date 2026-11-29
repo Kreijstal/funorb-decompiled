@@ -10,7 +10,7 @@ final class VineParticle extends IntrusiveNode {
     static Sprite field_g;
     static ModalDialogHost field_j;
 
-    final static void a(int param0) {
+    final static void buildTutorialHintSprites(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -32,7 +32,7 @@ final class VineParticle extends IntrusiveNode {
             DiskArchiveRequest.field_v[var2] = 240 - AgeValidator.field_o[var2] / 2;
             ValidationStatusIcon.field_E[var2] = new Sprite(PlayerStatsRequest.field_e[var2], AgeValidator.field_o[var2]);
             ValidationStatusIcon.field_E[var2].bindAsRenderTarget();
-            GuestPlayConfirmationForm.a(0, PlayerStatsRequest.field_e[var2], (byte) -128, NodeHashTableIterator.field_e, 0, AgeValidator.field_o[var2]);
+            GuestPlayConfirmationForm.drawNineSliceFrame(0, PlayerStatsRequest.field_e[var2], (byte) -128, NodeHashTableIterator.field_e, 0, AgeValidator.field_o[var2]);
             BoundedRandomAccessFile.field_e.drawParagraph(AgeValidator.field_n[var2], 57, 15, PlayerStatsRequest.field_e[var2] - 72, AgeValidator.field_o[var2] - 30, 1, -1, 0, 0, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
             RichTextLayout.field_r.drawString(GuestPlayConfirmationForm.field_A, 57, AgeValidator.field_o[var2] - 15, 1, 6579300);
             var3 = var2;
@@ -81,7 +81,7 @@ final class VineParticle extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, ResourceArchive param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -125,7 +125,7 @@ final class VineParticle extends IntrusiveNode {
         try {
           if (param1 <= 113) {
             var3 = (CharSequence) null;
-            VineParticle.a(false, (CharSequence) null, 26);
+            VineParticle.getDisplayNameValidationError(false, (CharSequence) null, 26);
           }
           stackIn_3_0 = param0[1] * param0[1] + param0[0] * param0[0];
           return stackIn_3_0;
@@ -143,7 +143,7 @@ final class VineParticle extends IntrusiveNode {
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, String param2, int param3, long param4) {
+    final static void writeBrowserCookie(String param0, java.applet.Applet param1, String param2, int param3, long param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -183,7 +183,7 @@ final class VineParticle extends IntrusiveNode {
             }
             if (param3 != -26372) {
               var8 = (ResourceArchive) null;
-              VineParticle.a(-106, -61, (ResourceArchive) null, -79);
+              VineParticle.decodeSpriteSheetFromArchive(-106, -61, (ResourceArchive) null, -79);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -217,7 +217,7 @@ final class VineParticle extends IntrusiveNode {
         }
     }
 
-    final static void f(int param0) {
+    final static void showAccountCreationOptions(int param0) {
         StripedProgressWidget.field_C.replaceContent((byte) 73, new GuestPlayConfirmationForm());
         if (param0 != -1) {
           float[] var2 = (float[]) null;
@@ -236,7 +236,7 @@ final class VineParticle extends IntrusiveNode {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1, int param2) {
+    final static String getDisplayNameValidationError(boolean param0, CharSequence param1, int param2) {
         int var4 = 0;
         String var3 = null;
         RuntimeException var3_ref = null;
@@ -280,7 +280,7 @@ final class VineParticle extends IntrusiveNode {
         }
     }
 
-    final static int a(boolean param0, CharSequence param1, char param2) {
+    final static int countCharacterOccurrences(boolean param0, CharSequence param1, char param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

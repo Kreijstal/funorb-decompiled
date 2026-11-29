@@ -168,7 +168,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
             }
             var31.drawRotatedAboutBilinear(112, 144, var31.field_m << 4, var31.field_n << 4, -this.field_L << 10, 4096);
-            tj.b(param0 ^ 659);
+            RasterRestoreAndSpriteSupport.popRasterState(param0 ^ 659);
             this.field_I.drawAdditive(-(var31.field_m >> 1) + var9, var10 - var31.field_n, 256);
             return;
           }
@@ -193,7 +193,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               SliderPainter.pushSpriteRasterTarget(param0 ^ -8495, this.field_I);
             }
             var23.drawRotatedAboutBilinear(112, 144, var23.field_m << 4, var23.field_n << 4, -this.field_L << 10, 4096);
-            tj.b(param0 ^ 659);
+            RasterRestoreAndSpriteSupport.popRasterState(param0 ^ 659);
             this.field_I.drawAdditive(-(var23.field_m >> 1) + var9Lifetime2, var10Lifetime2 - var23.field_n, 256);
             return;
           }
@@ -232,7 +232,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var26.drawRotatedAboutBilinear(112, 144, var26.field_m << 4, var26.field_n << 4, -this.field_L << 10, 4096);
-          tj.b(param0 ^ 659);
+          RasterRestoreAndSpriteSupport.popRasterState(param0 ^ 659);
           this.field_I.drawAdditive(-(var26.field_m >> 1) + var9Lifetime2, var10Lifetime2 - var26.field_n, 256);
           return;
         }
@@ -287,7 +287,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var21.drawRotatedAboutBilinear(112, 144, var21.field_m << 4, var21.field_n << 4, -this.field_L << 10, 4096);
-        tj.b(param0 ^ 659);
+        RasterRestoreAndSpriteSupport.popRasterState(param0 ^ 659);
         this.field_I.drawAdditive(-(var21.field_m >> 1) + var9Lifetime1, var10Lifetime1 - var21.field_n, 256);
     }
 

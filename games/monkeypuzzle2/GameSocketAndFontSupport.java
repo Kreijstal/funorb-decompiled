@@ -26,7 +26,7 @@ final class GameSocketAndFontSupport {
           GameSocketAndFullscreenSupport.field_d = dupTemp$1;
           HighscoreSubmission.field_k = dupTemp$1;
           if (GameSocketAndFullscreenSupport.field_a.status != 1) {
-            TooltipAndWidgetTheme.field_h = ed.field_b;
+            TooltipAndWidgetTheme.field_h = LogoMeshMaterial.field_b;
           } else {
             try {
               IsaacRandom.field_g = new BufferedSocket((java.net.Socket) (GameSocketAndFullscreenSupport.field_a.result), IntrusiveDeque.field_g);
@@ -43,7 +43,7 @@ final class GameSocketAndFontSupport {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
-              TooltipAndWidgetTheme.field_h = ed.field_b;
+              TooltipAndWidgetTheme.field_h = LogoMeshMaterial.field_b;
               var2 = 82 / ((param0 + 53) / 63);
               GameSocketAndFullscreenSupport.field_a = null;
               return true;

@@ -136,7 +136,7 @@ final class DualLinkNodeDeque {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1 ^ -20969, "getcookies", param0));
-              var4 = ma.a(127, ';', var3);
+              var4 = SceneDistortionAndSpriteSupport.splitOnCharacter(127, ';', var3);
               var5 = 0;
               if (param1 != 14278) {
                 field_c = (boolean[]) null;
@@ -249,7 +249,7 @@ final class DualLinkNodeDeque {
           StartupStatusAndSpriteResources.field_b.bindAsRenderTarget();
           var2.drawOpaque(0, -PuzzlePiece.field_H.field_j);
           StartupStatusAndSpriteResources.field_b.field_q = PuzzlePiece.field_H.field_j;
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "dl.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

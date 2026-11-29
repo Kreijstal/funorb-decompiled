@@ -34,7 +34,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void paint(java.awt.Graphics param0) {
     }
 
-    final static int a(byte param0, int param1) {
+    final static int sampleFixedPointCosine(byte param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -43,32 +43,32 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (param0 == 71) {
           if (param1 >= 4096) {
             if (6144 > param1) {
-              stackIn_19_0 = -tj.field_b[6144 - param1];
+              stackIn_19_0 = -RasterRestoreAndSpriteSupport.field_b[6144 - param1];
             } else {
-              stackIn_19_0 = tj.field_b[-6144 + param1];
+              stackIn_19_0 = RasterRestoreAndSpriteSupport.field_b[-6144 + param1];
             }
             return stackIn_19_0;
           }
           if (2048 > param1) {
-            stackIn_15_0 = tj.field_b[2048 - param1];
+            stackIn_15_0 = RasterRestoreAndSpriteSupport.field_b[2048 - param1];
           } else {
-            stackIn_15_0 = -tj.field_b[param1 - 2048];
+            stackIn_15_0 = -RasterRestoreAndSpriteSupport.field_b[param1 - 2048];
           }
           return stackIn_15_0;
         }
-        FullscreenFocusCanvas.a((byte) -100, 80);
+        FullscreenFocusCanvas.sampleFixedPointCosine((byte) -100, 80);
         if (param1 >= 4096) {
           if (6144 > param1) {
-            stackIn_9_0 = -tj.field_b[6144 - param1];
+            stackIn_9_0 = -RasterRestoreAndSpriteSupport.field_b[6144 - param1];
           } else {
-            stackIn_9_0 = tj.field_b[-6144 + param1];
+            stackIn_9_0 = RasterRestoreAndSpriteSupport.field_b[-6144 + param1];
           }
           return stackIn_9_0;
         }
         if (2048 > param1) {
-          stackIn_5_0 = tj.field_b[2048 - param1];
+          stackIn_5_0 = RasterRestoreAndSpriteSupport.field_b[2048 - param1];
         } else {
-          stackIn_5_0 = -tj.field_b[param1 - 2048];
+          stackIn_5_0 = -RasterRestoreAndSpriteSupport.field_b[param1 - 2048];
         }
         return stackIn_5_0;
     }

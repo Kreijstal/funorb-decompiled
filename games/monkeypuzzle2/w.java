@@ -109,7 +109,7 @@ final class w {
             for (var8Lifetime1 = param3; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = ChatMessage.field_f[var8Lifetime1];
               var10Lifetime1 = ChatMessage.field_f[var8Lifetime1 + 1];
-              if (e.rankingEntryPrecedes(param4, var10Lifetime1, var9Lifetime1, (byte) 126)) {
+              if (IntroAndAchievementSupport.rankingEntryPrecedes(param4, var10Lifetime1, var9Lifetime1, (byte) 126)) {
                 ChatMessage.field_f[var8Lifetime1] = var10Lifetime1;
                 ChatMessage.field_f[var8Lifetime1 + 1] = var9Lifetime1;
               }

@@ -95,7 +95,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
             }
           } else {
-            this.field_n = ma.a(122, '<', param0.readString(-1));
+            this.field_n = SceneDistortionAndSpriteSupport.splitOnCharacter(122, '<', param0.readString(-1));
           }
           if (param1 != -305) {
             field_l = (Random) null;
@@ -302,7 +302,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             var3 = (CharSequence) null;
             QuickChatPhraseDefinition.a((byte) -13, (CharSequence) null);
           }
-          stackIn_3_0 = VineParticle.a(false, param1, 17212);
+          stackIn_3_0 = VineParticle.getDisplayNameValidationError(false, param1, 17212);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

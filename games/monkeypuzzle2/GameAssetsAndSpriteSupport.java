@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameAssetsAndSpriteSupport {
-    static ed[] field_c;
+    static LogoMeshMaterial[] field_c;
     static String field_d;
     static IntrusiveDeque field_b;
     static ResourceArchive field_a;
@@ -104,7 +104,7 @@ final class GameAssetsAndSpriteSupport {
           var7 = var20.field_D + var20.field_C + 52;
           AchievementNoticeAndErrorSupport.field_f[0].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, var6 - 6, -6 + var7, 16249775);
-          GuestPlayConfirmationForm.a(0, var6, (byte) -9, NodeHashTableIterator.field_e, 0, var7);
+          GuestPlayConfirmationForm.drawNineSliceFrame(0, var6, (byte) -9, NodeHashTableIterator.field_e, 0, var7);
           var8 = 0;
           if (param2) {
             for (var9 = 9; var9 >= 0; var9--) {
@@ -171,10 +171,10 @@ final class GameAssetsAndSpriteSupport {
           }
           AchievementNoticeAndErrorSupport.field_f[2].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, 172, 184, 16249775);
-          GuestPlayConfirmationForm.a(0, 178, (byte) 112, NodeHashTableIterator.field_e, 0, 190);
+          GuestPlayConfirmationForm.drawNineSliceFrame(0, 178, (byte) 112, NodeHashTableIterator.field_e, 0, 190);
           AchievementNoticeAndErrorSupport.field_f[1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(3, 3, 215, 184, 16249775);
-          GuestPlayConfirmationForm.a(0, 221, (byte) -119, NodeHashTableIterator.field_e, 0, 190);
+          GuestPlayConfirmationForm.drawNineSliceFrame(0, 221, (byte) -119, NodeHashTableIterator.field_e, 0, 190);
           if (DraggableWidgetContainer.field_F >= 0) {
             var5 = DraggableWidgetContainer.field_F;
           }

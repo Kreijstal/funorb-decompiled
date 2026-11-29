@@ -14,17 +14,17 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static ed[] decodeStartupLogoMaterials(int param0, GamePacketBuffer param1) {
+    final static LogoMeshMaterial[] decodeStartupLogoMaterials(int param0, GamePacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ed[] var4 = null;
+        LogoMeshMaterial[] var4 = null;
         int var6_int = 0;
-        ed var6 = null;
+        LogoMeshMaterial var6 = null;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        ed[] stackIn_11_0 = null;
+        LogoMeshMaterial[] stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -34,13 +34,13 @@ final class SecondaryNodeDeque implements Iterable {
           var2_int = param1.readBits(8, 8);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (ed[]) (stackIn_3_0);
+            return (LogoMeshMaterial[]) (stackIn_3_0);
           }
           var3 = param1.readBits(param0 - 4, param0);
-          var4 = new ed[var3];
+          var4 = new LogoMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (ValidationStatusWidget.readBooleanBit(100, param1)) {
-              var6 = new ed();
+              var6 = new LogoMeshMaterial();
               param1.readBits(8, 24);
               param1.readBits(8, 24);
               var6.field_e = param1.readBits(8, 24);

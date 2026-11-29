@@ -54,7 +54,7 @@ abstract class SocketConnector {
           if (var4 != 3) {
             return;
           }
-          tj.field_a.draw(0, 0);
+          RasterRestoreAndSpriteSupport.field_a.draw(0, 0);
           return;
         }
         DomainValidationAndNoticeSupport.field_a[1].drawOpaque(0, 0);

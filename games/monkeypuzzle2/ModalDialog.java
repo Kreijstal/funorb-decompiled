@@ -140,7 +140,7 @@ abstract class ModalDialog extends WidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(false, 0, 0);
           super.drawWidget(param0, param1, -param2 - this.field_e, -this.field_r - param3);
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           ValidationStatusWidget.field_M.drawWithOpacity(this.field_r + param3, param2 + this.field_e, this.field_D);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -271,7 +271,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime13 = PcmResampler.a((byte) 76, "levelComplete");
           if (null != var2Lifetime13) {
-            sc.field_d = TextLineMetrics.a(var2Lifetime13, (byte) -109);
+            ArchiveShutdownAndResponseSupport.field_d = TextLineMetrics.a(var2Lifetime13, (byte) -109);
           }
           var2Lifetime14 = PcmResampler.a((byte) 76, "speedBonus");
           if (var2Lifetime14 != null) {
@@ -291,7 +291,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           var2Lifetime18 = PcmResampler.a((byte) 76, "tipsColon");
           if (var2Lifetime18 != null) {
-            pe.field_c = TextLineMetrics.a(var2Lifetime18, (byte) -80);
+            HuffmanDecoder.field_c = TextLineMetrics.a(var2Lifetime18, (byte) -80);
           }
           var2Lifetime19 = PcmResampler.a((byte) 76, "achievement_names,0");
           if (var2Lifetime19 != null) {
@@ -504,7 +504,7 @@ abstract class ModalDialog extends WidgetContainer {
               return;
             }
             if (var3 != 4) {
-              GameMenuPage.reportClientError("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
+              GameMenuPage.reportClientError("F1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -109), (byte) 115, (Throwable) null);
               PacketBuffer.a(-1);
               return;
             }

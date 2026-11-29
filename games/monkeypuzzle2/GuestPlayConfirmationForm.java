@@ -10,7 +10,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     static Sprite field_H;
     static te field_I;
     static String field_A;
-    static pd field_C;
+    static ArchiveLoadingProgress field_C;
     static int[] field_D;
 
     final boolean handleKey(UiWidget param0, char param1, int param2, int param3) {
@@ -57,7 +57,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         if (param0 != -56) {
           return (String) null;
         }
-        if (ed.field_c == cf.field_b) {
+        if (LogoMeshMaterial.field_c == cf.field_b) {
           return QuickChatPhraseDefinition.field_p;
         }
         if (EmailQueryState.field_a.isComplete(param0 + 56)) {
@@ -184,7 +184,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static Sprite[] a(boolean param0, String param1, ResourceArchive param2, String param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(boolean param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -231,7 +231,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         }
     }
 
-    final static void a(int param0, int param1, byte param2, Sprite[] param3, int param4, int param5) {
+    final static void drawNineSliceFrame(int param0, int param1, byte param2, Sprite[] param3, int param4, int param5) {
         int var22 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;

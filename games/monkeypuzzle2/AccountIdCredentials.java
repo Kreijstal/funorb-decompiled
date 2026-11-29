@@ -23,7 +23,7 @@ class AccountIdCredentials extends LoginCredentials {
         try {
           var2_int = param0 * 16 / 50;
           for (var3 = 0; var3 < 300; var3++) {
-            if (var2_int > sc.field_h[var3]) {
+            if (var2_int > ArchiveShutdownAndResponseSupport.field_h[var3]) {
               var4 = var3 / 20;
               var5 = 32 * (var3 - var4 * 20);
               var4 = var4 * 32;

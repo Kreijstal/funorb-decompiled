@@ -27,7 +27,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static String a(byte param0) {
+    final static String formatIncomingPacketDiagnostic(byte param0) {
         String var1;
         int var2;
         int var3;

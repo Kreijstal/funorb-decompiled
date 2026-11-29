@@ -217,7 +217,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           }
           CachedArchiveSource.field_f.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           if (param0 != 15) {
             field_E = (String[]) null;
           }

@@ -59,7 +59,7 @@ final class ValidationStatusIcon extends ButtonWidget {
             SliderPainter.pushSpriteRasterTarget(-8497, CheckboxPainter.field_e);
           }
           var12.drawRotatedAboutBilinear(112, 144, var12.field_m << 4, var12.field_n << 4, -this.field_D << 10, 4096);
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           CheckboxPainter.field_e.drawAdditive(-var12.field_m + var5, -var12.field_n + var6, 256);
         }
     }

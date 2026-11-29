@@ -32,10 +32,10 @@ final class QuickChatPhraseArchive {
           if (!param1) {
             field_b = (GameConnectionPhase) null;
           }
-          if (sc.field_f == null) {
+          if (ArchiveShutdownAndResponseSupport.field_f == null) {
             return;
           }
-          sc.field_f.field_H.setNameSuggestions(args, 560186724);
+          ArchiveShutdownAndResponseSupport.field_f.field_H.setNameSuggestions(args, 560186724);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

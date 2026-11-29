@@ -16,20 +16,20 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static void b(byte param0) {
-        if (null == tj.field_d) {
+        if (null == RasterRestoreAndSpriteSupport.field_d) {
           if (param0 != -19) {
             NetworkArchiveRequest.clearDeclaredStaticReferences(119);
           }
-          tj.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
-          na.queueSoundSamplePlayback((byte) 85, tj.field_d);
+          RasterRestoreAndSpriteSupport.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
+          na.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
           return;
         }
-        if (tj.field_d.isSamplePositionOutOfRange()) {
+        if (RasterRestoreAndSpriteSupport.field_d.isSamplePositionOutOfRange()) {
           if (param0 != -19) {
             NetworkArchiveRequest.clearDeclaredStaticReferences(119);
           }
-          tj.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
-          na.queueSoundSamplePlayback((byte) 85, tj.field_d);
+          RasterRestoreAndSpriteSupport.field_d = PcmSampleStream.createForPlaybackRate(AchievementNoticeAndErrorSupport.field_h[7], 100, 96);
+          na.queueSoundSamplePlayback((byte) 85, RasterRestoreAndSpriteSupport.field_d);
           return;
         }
     }

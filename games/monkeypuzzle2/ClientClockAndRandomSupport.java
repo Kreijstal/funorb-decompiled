@@ -26,7 +26,7 @@ final class ClientClockAndRandomSupport {
         if (param0 != 1) {
           return -78;
         }
-        return -sc.field_g + EmailAvailabilityQuery.field_b;
+        return -ArchiveShutdownAndResponseSupport.field_g + EmailAvailabilityQuery.field_b;
     }
 
     final static int nextBoundedRandomInt(byte param0, int param1) {

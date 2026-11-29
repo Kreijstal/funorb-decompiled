@@ -77,7 +77,7 @@ final class ll {
                 }
                 var2 = te.a("login_gameupdated", -26);
                 if (null != var2) {
-                  sc.field_b = TextLineMetrics.a(var2, (byte) 89);
+                  ArchiveShutdownAndResponseSupport.field_b = TextLineMetrics.a(var2, (byte) 89);
                 }
                 var2 = te.a("create_unable", -118);
                 if (var2 != null) {
@@ -1482,7 +1482,7 @@ final class ll {
                 }
                 var2 = te.a("login_username", -46);
                 if (var2 != null) {
-                  tj.field_e = TextLineMetrics.a(var2, (byte) -99);
+                  RasterRestoreAndSpriteSupport.field_e = TextLineMetrics.a(var2, (byte) -99);
                 }
                 var2 = te.a("login_email", param0 - 108);
                 if (null != var2) {
@@ -1810,7 +1810,7 @@ final class ll {
                 }
                 var2 = te.a("loading_graphics", -55);
                 if (null != var2) {
-                  ed.field_a = TextLineMetrics.a(var2, (byte) -91);
+                  LogoMeshMaterial.field_a = TextLineMetrics.a(var2, (byte) -91);
                 }
                 var2 = te.a("loading_models", -78);
                 if (null != var2) {
@@ -2672,7 +2672,7 @@ final class ll {
                 }
                 var2 = te.a("fs_accept_countdown_sing", -128);
                 if (null != var2) {
-                  pd.field_h = TextLineMetrics.a(var2, (byte) -71);
+                  ArchiveLoadingProgress.field_h = TextLineMetrics.a(var2, (byte) -71);
                 }
                 var2 = te.a("fs_accept_countdown_pl", -62);
                 if (var2 != null) {
@@ -2700,7 +2700,7 @@ final class ll {
                 }
                 var2 = te.a("fs_focus", -51);
                 if (var2 != null) {
-                  pd.field_e = TextLineMetrics.a(var2, (byte) 108);
+                  ArchiveLoadingProgress.field_e = TextLineMetrics.a(var2, (byte) 108);
                 }
                 var2 = te.a("fs_focus_or_resolution", -66);
                 if (var2 != null) {

@@ -35,7 +35,7 @@ final class DomainValidationAndNoticeSupport {
             stackIn_8_0 = wk.field_f;
             return stackIn_8_0;
           }
-          var3 = ma.a(126, '.', param0);
+          var3 = SceneDistortionAndSpriteSupport.splitOnCharacter(126, '.', param0);
           if (var3.length < 2) {
             stackIn_11_0 = DiskArchiveRequest.field_s;
             return stackIn_11_0;

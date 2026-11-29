@@ -78,7 +78,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param0 != 20) {
           field_p = (String) null;
         }
-        return cf.field_b == ed.field_c ? true : false;
+        return cf.field_b == LogoMeshMaterial.field_c ? true : false;
     }
 
     EmailFormatValidator(EditableTextField param0) {
@@ -104,7 +104,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           var3_int = param0 * 16 / 50;
           for (var4 = 0; var4 < 300; var4++) {
-            if (!(var3_int <= sc.field_h[var4])) {
+            if (!(var3_int <= ArchiveShutdownAndResponseSupport.field_h[var4])) {
               var5 = var4 / 20;
               var6 = 32 * (var4 - var5 * 20);
               var5 = var5 * 32;

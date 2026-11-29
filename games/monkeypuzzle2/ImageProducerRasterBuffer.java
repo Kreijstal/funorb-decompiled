@@ -28,7 +28,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         return this.field_l == param0;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedNameCharacter(int param0, char param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -76,7 +76,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearSharedReferences(byte param0) {
         field_o = null;
         field_n = null;
         field_k = null;
@@ -120,7 +120,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static void b(boolean param0) {
+    final static void updateMovingPuzzlePieces(boolean param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         PuzzlePiece var1 = null;

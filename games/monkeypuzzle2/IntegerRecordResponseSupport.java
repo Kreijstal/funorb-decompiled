@@ -82,7 +82,7 @@ final class IntegerRecordResponseSupport {
             return;
           }
           if (1 != var2) {
-            GameMenuPage.reportClientError("LR1: " + IndexedSpriteState.a((byte) -128), (byte) 118, (Throwable) null);
+            GameMenuPage.reportClientError("LR1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -128), (byte) 118, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }

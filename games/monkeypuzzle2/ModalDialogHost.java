@@ -58,7 +58,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var5 = (ResourceArchive) null;
             ModalDialogHost.a(4, (ResourceArchive) null, 48, 57);
           }
-          if (!VineParticle.a(param3, param0, param1, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param3, param0, param1, -3)) {
             return null;
           }
           stackIn_6_0 = AlternateAccountIdCredentials.buildFirstDecodedRgbSprite(param2 - 17093);

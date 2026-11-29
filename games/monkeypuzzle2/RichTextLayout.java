@@ -67,16 +67,16 @@ final class RichTextLayout extends TextLayout {
         if (param0 == 79) {
           if (param1 >= 4096) {
             if (param1 < 6144) {
-              stackIn_19_0 = -tj.field_b[param1 - 4096];
+              stackIn_19_0 = -RasterRestoreAndSpriteSupport.field_b[param1 - 4096];
             } else {
-              stackIn_19_0 = -tj.field_b[-param1 + 8192];
+              stackIn_19_0 = -RasterRestoreAndSpriteSupport.field_b[-param1 + 8192];
             }
             return stackIn_19_0;
           }
           if (2048 <= param1) {
-            stackIn_15_0 = tj.field_b[-param1 + 4096];
+            stackIn_15_0 = RasterRestoreAndSpriteSupport.field_b[-param1 + 4096];
           } else {
-            stackIn_15_0 = tj.field_b[param1];
+            stackIn_15_0 = RasterRestoreAndSpriteSupport.field_b[param1];
           }
           return stackIn_15_0;
         }
@@ -84,16 +84,16 @@ final class RichTextLayout extends TextLayout {
         RichTextLayout.validateEmailAddress(-19, (String) null);
         if (param1 >= 4096) {
           if (param1 < 6144) {
-            stackIn_9_0 = -tj.field_b[param1 - 4096];
+            stackIn_9_0 = -RasterRestoreAndSpriteSupport.field_b[param1 - 4096];
           } else {
-            stackIn_9_0 = -tj.field_b[-param1 + 8192];
+            stackIn_9_0 = -RasterRestoreAndSpriteSupport.field_b[-param1 + 8192];
           }
           return stackIn_9_0;
         }
         if (2048 <= param1) {
-          stackIn_5_0 = tj.field_b[-param1 + 4096];
+          stackIn_5_0 = RasterRestoreAndSpriteSupport.field_b[-param1 + 4096];
         } else {
-          stackIn_5_0 = tj.field_b[param1];
+          stackIn_5_0 = RasterRestoreAndSpriteSupport.field_b[param1];
         }
         return stackIn_5_0;
     }

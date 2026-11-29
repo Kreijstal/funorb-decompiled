@@ -166,7 +166,7 @@ final class TextLineMetrics {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -122 % ((18 - param1) / 45);
-          stackIn_1_0 = sc.decodeCp1252String(param0, param0.length, 94, 0);
+          stackIn_1_0 = ArchiveShutdownAndResponseSupport.decodeCp1252String(param0, param0.length, 94, 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

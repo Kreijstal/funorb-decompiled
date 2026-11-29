@@ -39,7 +39,7 @@ final class ClientStartupAndDialogSupport {
             stackIn_10_0 = 3;
             return stackIn_10_0;
           }
-          if (cf.field_b == ed.field_c) {
+          if (cf.field_b == LogoMeshMaterial.field_c) {
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
@@ -112,7 +112,7 @@ final class ClientStartupAndDialogSupport {
         int var13Lifetime1;
         var19 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          ma.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          SceneDistortionAndSpriteSupport.field_c = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = WidgetContainer.field_x.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -124,21 +124,21 @@ final class ClientStartupAndDialogSupport {
             var5 = var4_ref_sj.field_q + var4_ref_sj.field_G >> 1;
             var6 = var4_ref_sj.field_b + var4_ref_sj.field_j >> 1;
             var7 = var4_ref_sj.field_t + var4_ref_sj.field_x >> 1;
-            var8 = ma.field_c[9] >> 2;
-            var9 = ma.field_c[10] >> 2;
-            var10_int = ma.field_c[11] >> 2;
+            var8 = SceneDistortionAndSpriteSupport.field_c[9] >> 2;
+            var9 = SceneDistortionAndSpriteSupport.field_c[10] >> 2;
+            var10_int = SceneDistortionAndSpriteSupport.field_c[11] >> 2;
             var11 = var9 * SpriteState.field_i[4] + (var8 * SpriteState.field_i[3] + SpriteState.field_i[5] * var10_int) >> 14;
             var12 = SpriteState.field_i[6] * var8 + (SpriteState.field_i[7] * var9 + var10_int * SpriteState.field_i[8]) >> 14;
             var13 = var10_int * SpriteState.field_i[11] + (SpriteState.field_i[9] * var8 + SpriteState.field_i[10] * var9) >> 14;
             var2[var3] = var7 * var13 + var11 * var5 + var12 * var6 >> 16;
           }
-          var3Lifetime1 = ma.field_c[9] >> 8;
-          var4 = ma.field_c[10] >> 8;
-          var5Lifetime1 = ma.field_c[11] >> 8;
+          var3Lifetime1 = SceneDistortionAndSpriteSupport.field_c[9] >> 8;
+          var4 = SceneDistortionAndSpriteSupport.field_c[10] >> 8;
+          var5Lifetime1 = SceneDistortionAndSpriteSupport.field_c[11] >> 8;
           var6Lifetime1 = DiskCacheWorker.field_i << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = RichTextLayout.sampleFixedPointSine((byte) 79, var6Lifetime1) >> 8;
-          var9Lifetime1 = FullscreenFocusCanvas.a((byte) 71, var6Lifetime1) >> 8;
+          var9Lifetime1 = FullscreenFocusCanvas.sampleFixedPointCosine((byte) 71, var6Lifetime1) >> 8;
           if (ei.field_a != -1 &&
             HighscoreAndAccountResponseSupport.field_a != -1) {
             var8Lifetime1 = 240 - HighscoreAndAccountResponseSupport.field_a;
@@ -172,7 +172,7 @@ final class ClientStartupAndDialogSupport {
             for (var18 = 0; var18 < 3; var18++) {
               SpriteState.field_i[var18] = SpriteState.field_i[var18] + nl.field_a[var15][var18];
             }
-            CacheValueEntry.projectMeshAndQueueFaces(SpriteState.field_i, false, ma.field_c, false, var17, (byte) -91, true);
+            CacheValueEntry.projectMeshAndQueueFaces(SpriteState.field_i, false, SceneDistortionAndSpriteSupport.field_c, false, var17, (byte) -91, true);
             RegistrationAgreementPane.a(var14, var9Lifetime1, 46, var13Lifetime1, var8Lifetime1, var17, var12Lifetime1, var7Lifetime1);
           }
           return;

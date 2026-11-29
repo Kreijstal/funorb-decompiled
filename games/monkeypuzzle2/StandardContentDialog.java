@@ -16,7 +16,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static boolean a(CharSequence param0, byte param1) {
+    final static boolean isDecimalInteger(CharSequence param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -26,7 +26,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 71 % ((-67 - param1) / 44);
-          stackIn_1_0 = pd.canParseIntInRadix(65, param0, 10, true);
+          stackIn_1_0 = ArchiveLoadingProgress.canParseIntInRadix(65, param0, 10, true);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,7 +54,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int hashCp1252Text(byte param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

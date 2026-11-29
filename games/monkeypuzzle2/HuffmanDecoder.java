@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe {
+final class HuffmanDecoder {
     static Sprite[] field_a;
     private int[] field_b;
     static VineParticle[] field_d;
     static String field_c;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 16711680) {
           field_a = null;
           field_c = null;
@@ -15,13 +15,13 @@ final class pe {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        pe.writeAppletSettingsCookie((String) null, (byte) -124, (java.applet.Applet) null);
+        HuffmanDecoder.writeAppletSettingsCookie((String) null, (byte) -124, (java.applet.Applet) null);
         field_a = null;
         field_c = null;
         field_d = null;
     }
 
-    private pe() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
@@ -46,7 +46,7 @@ final class pe {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            e.field_c = param0;
+            IntroAndAchievementSupport.field_c = param0;
             try {
               var6 = param2.getParameter("cookieprefix");
               var5 = var6;
@@ -102,14 +102,14 @@ final class pe {
         if (GameMenuAndGuestPlaySupport.field_e) {
           BoundedRandomAccessFile.field_e.drawRightAligned("Clearances With Monkeys: " + IterableNodeHashTable.field_e, 635, 30, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("Clearances WithOut Monkeys: " + ek.field_b, 635, 50, 16711680, 1);
-          BoundedRandomAccessFile.field_e.drawRightAligned("Nuts Fired: " + sc.field_c, 635, 70, 16711680, 1);
+          BoundedRandomAccessFile.field_e.drawRightAligned("Nuts Fired: " + ArchiveShutdownAndResponseSupport.field_c, 635, 70, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("Size of last detatched clump " + AchievementNoticeAndErrorSupport.field_c, 635, 90, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("FPS: " + FullscreenStatusDialog.field_T, 635, 110, 16711680, 1);
           BoundedRandomAccessFile.field_e.drawRightAligned("LPS: " + RasterStateSnapshot.field_g, 635, 130, 16711680, 1);
         }
     }
 
-    final int a(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
+    final int decodeHuffmanBytes(int param0, int param1, int param2, int param3, byte[] param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;

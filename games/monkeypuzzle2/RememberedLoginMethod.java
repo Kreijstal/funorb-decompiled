@@ -9,7 +9,7 @@ final class RememberedLoginMethod {
           if (param0) {
             this.field_a = (String) null;
           }
-          VineParticle.a("jagex-last-login-method", param1, this.field_a, -26372, 31536000L);
+          VineParticle.writeBrowserCookie("jagex-last-login-method", param1, this.field_a, -26372, 31536000L);
         } catch (RuntimeException runtimeException) {
           throw StrongCacheValueEntry.wrapClientException((Throwable) ((Object) runtimeException), "cd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -83,7 +83,7 @@ final class RememberedLoginMethod {
         LoginCredentialKind.field_a = false;
         ah.field_h = false;
         MouseInputHandler.queueAccountDialogAction(param0, true);
-        ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
+        LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
         BufferedRandomAccessFile.field_d = HighscoreSubmissionAndStartupSupport.field_a;
     }
 

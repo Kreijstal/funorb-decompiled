@@ -310,7 +310,7 @@ final class StatefulStyledWidget extends DefaultTextWidgetRenderer {
             }
           }
           this.field_q.drawWidgetAppearance(this, param1, (byte) -2, param2, param3);
-          tj.b(653);
+          RasterRestoreAndSpriteSupport.popRasterState(653);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

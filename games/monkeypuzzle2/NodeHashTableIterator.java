@@ -44,7 +44,7 @@ final class NodeHashTableIterator implements Iterator {
         return new AccountFormTextValue(GuestPlayConfirmationForm.d((byte) -56), EmailFormatValidator.f(20));
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void queueAccountPageAction(String param0, boolean param1) {
         try {
           DebouncedFieldValidator.field_b = param0;
           MouseInputHandler.queueAccountDialogAction(12, true);
@@ -115,16 +115,16 @@ final class NodeHashTableIterator implements Iterator {
         return var3;
     }
 
-    final static void a(int param0) {
+    final static void increaseSoundEffectVolume(int param0) {
         if (224 > DistortionFalloffTables.field_e) {
-          qb.a(param0 + 17332, DistortionFalloffTables.field_e + 32);
+          qb.setSoundEffectVolume(param0 + 17332, DistortionFalloffTables.field_e + 32);
           if (param0 != -17076) {
             NodeHashTableIterator.a((byte) -100);
             return;
           }
           return;
         }
-        qb.a(256, 256);
+        qb.setSoundEffectVolume(256, 256);
         if (param0 != -17076) {
           NodeHashTableIterator.a((byte) -100);
           return;

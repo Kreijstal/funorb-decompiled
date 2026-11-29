@@ -160,7 +160,7 @@ final class GameMenuPage {
               SoftwareRasterizer.drawVerticalLineAlpha(ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 25, 640), ClientClockAndRandomSupport.nextBoundedRandomInt((byte) -100, 100), ClientClockAndRandomSupport.nextBoundedRandomInt((byte) 19, 500), 9283525, 60);
               var3++;
             }
-            ma.a(ve.field_x[var2_int][0] << 4, ve.field_x[var2_int][1] << 4, 128, 40000);
+            SceneDistortionAndSpriteSupport.drawRadialDistortion(ve.field_x[var2_int][0] << 4, ve.field_x[var2_int][1] << 4, 128, 40000);
             var2_int++;
             continue scanLoop1;
           }
@@ -197,7 +197,7 @@ final class GameMenuPage {
           if (0 > var5) {
             var5 = 0;
           }
-          ma.a(var2, 320 - (var2.field_m >> 1), 0, var3Lifetime1, var4, var5);
+          SceneDistortionAndSpriteSupport.drawSpriteWithVerticalOpacityGradient(var2, 320 - (var2.field_m >> 1), 0, var3Lifetime1, var4, var5);
           if (var6 != 0) {
             var2.draw(-(var2.field_m >> 1) + 320, 0);
           }
@@ -220,7 +220,7 @@ final class GameMenuPage {
                 if (6 != this.field_g &&
                   this.field_g != 10) {
                   if (this.field_g == 7) {
-                    GuestPlayConfirmationForm.a(120, 400, (byte) -119, NodeHashTableIterator.field_e, 180, 185);
+                    GuestPlayConfirmationForm.drawNineSliceFrame(120, 400, (byte) -119, NodeHashTableIterator.field_e, 180, 185);
                     var3_ref_vk = BoundedRandomAccessFile.field_e;
                     var4Lifetime1 = var3_ref_vk.field_C + 200;
                     var5Lifetime1 = 4 + (var3_ref_vk.field_j + var3_ref_vk.field_D);
@@ -240,7 +240,7 @@ final class GameMenuPage {
                     stackIn_73_1 = (DebouncedFieldValidator.field_f.field_A != 0);
                     stackIn_75_2 = 122;
                     stackIn_76_3 = (FrameTimer.field_b != 0);
-                    ((BinaryBitmapFont) (Object) stackIn_72_0).drawCentred(ma.getDiscardResultsPromptSuffixWithIntGuard(stackIn_73_1, stackIn_75_2, stackIn_76_3, false), 320, 20 + (var5Lifetime1 * 4 + var4Lifetime1 + 40), 1, -1);
+                    ((BinaryBitmapFont) (Object) stackIn_72_0).drawCentred(SceneDistortionAndSpriteSupport.getDiscardResultsPromptSuffixWithIntGuard(stackIn_73_1, stackIn_75_2, stackIn_76_3, false), 320, 20 + (var5Lifetime1 * 4 + var4Lifetime1 + 40), 1, -1);
                     decompiledFrameRemainder0 = (var6 != 0);
                   }
                   if (decompiledFrameRemainder0) {
@@ -330,7 +330,7 @@ final class GameMenuPage {
         var3 = 380;
         var4 = 263;
         SoftwareRasterizer.fillRectangle(3, 3, var3 - 6, -6 + var4, 16249775);
-        GuestPlayConfirmationForm.a(0, var3, (byte) -124, NodeHashTableIterator.field_e, 0, var4);
+        GuestPlayConfirmationForm.drawNineSliceFrame(0, var3, (byte) -124, NodeHashTableIterator.field_e, 0, var4);
         var5 = BoundedRandomAccessFile.field_e;
         var6 = 0;
         var7_int = DiskArchiveRequest.field_r / 8;
@@ -446,7 +446,7 @@ final class GameMenuPage {
           var2 = 380;
           var3 = 275;
           SoftwareRasterizer.fillRectangle(3, 3, var2 - 6, var3 - 6, 16249775);
-          GuestPlayConfirmationForm.a(0, var2, (byte) -12, NodeHashTableIterator.field_e, 0, var3);
+          GuestPlayConfirmationForm.drawNineSliceFrame(0, var2, (byte) -12, NodeHashTableIterator.field_e, 0, var3);
           RichTextLayout.field_r.drawCentred(AccountRegistrationPanel.field_B[ef.field_b], var2 >> 1, 30, 9330743, -1);
           var4 = BoundedRandomAccessFile.field_e;
           var5 = FullscreenStatusDialog.field_S;
@@ -770,7 +770,7 @@ final class GameMenuPage {
         var4 = this.getOptionTop((byte) -128, param1);
         var5 = this.getOptionLeft(param1, (byte) 52);
         var6 = CacheValueEntry.field_j[this.field_g][param1];
-        var7 = ma.field_a[var6];
+        var7 = SceneDistortionAndSpriteSupport.field_a[var6];
         if (var7 == null) {
           var7 = "ERROR: missing text";
         }
@@ -804,7 +804,7 @@ final class GameMenuPage {
         stackIn_17_0 = (param2) ? 5683782 : 1;
         var9 = stackIn_17_0;
         if (this.field_g != 7) {
-          GuestPlayConfirmationForm.a(0, var8, (byte) -33, NodeHashTableIterator.field_e, 0, 40);
+          GuestPlayConfirmationForm.drawNineSliceFrame(0, var8, (byte) -33, NodeHashTableIterator.field_e, 0, 40);
         }
         var10 = RichTextLayout.field_r;
         if (var6 == 11 ||
@@ -849,7 +849,7 @@ final class GameMenuPage {
         int var2 = 380;
         int var3 = 275;
         SoftwareRasterizer.fillRectangle(3, 3, -6 + var2, -6 + var3, 16249775);
-        GuestPlayConfirmationForm.a(0, var2, (byte) 64, NodeHashTableIterator.field_e, 0, var3);
+        GuestPlayConfirmationForm.drawNineSliceFrame(0, var2, (byte) 64, NodeHashTableIterator.field_e, 0, var3);
         int var5 = 86 % ((53 - param0) / 61);
         int var4 = 90;
         RichTextLayout.field_r.drawParagraph(el.field_c, 20, var4, -40 + var2, 200, 9330743, -1, 1, 0, 0);
@@ -1110,34 +1110,34 @@ final class GameMenuPage {
             case 11:
               if (this.field_c.isHomePressed(102)) {
                 AccountServiceResult.a((byte) -37, AchievementNoticeAndErrorSupport.field_h[0]);
-                qb.a(256, 0);
+                qb.setSoundEffectVolume(256, 0);
               }
               if (this.field_c.isEndPressed(-29996)) {
                 AccountServiceResult.a((byte) 102, AchievementNoticeAndErrorSupport.field_h[0]);
-                qb.a(256, 256);
+                qb.setSoundEffectVolume(256, 256);
               }
               if (this.field_c.isPointerButtonHeld((byte) 10)) {
                 var5 = lh.field_b + 137;
                 var6 = (-var5 + (this.getOptionLeft(param0, (byte) 52) + this.getOptionRight(-6162, param0)) >> 1) - (-lh.field_b - 30);
                 var7 = ((-var6 + ei.field_a) * 256 + 4608) / 146;
                 if (var7 <= 0) {
-                  qb.a(256, 0);
+                  qb.setSoundEffectVolume(256, 0);
                   if (var8 != 0) {
                     if (var7 >= 256) {
-                      qb.a(256, 256);
-                      qb.a(256, var7);
+                      qb.setSoundEffectVolume(256, 256);
+                      qb.setSoundEffectVolume(256, var7);
                     } else {
-                      qb.a(256, var7);
+                      qb.setSoundEffectVolume(256, var7);
                     }
                   }
                 } else {
                   if (var7 >= 256) {
-                    qb.a(256, 256);
+                    qb.setSoundEffectVolume(256, 256);
                     if (var8 != 0) {
-                      qb.a(256, var7);
+                      qb.setSoundEffectVolume(256, var7);
                     }
                   } else {
-                    qb.a(256, var7);
+                    qb.setSoundEffectVolume(256, var7);
                   }
                 }
                 fieldTemp$0 = UiWidget.field_j + 1;
@@ -1149,13 +1149,13 @@ final class GameMenuPage {
               }
               if (this.field_c.isLeftPressed(0)) {
                 AccountServiceResult.a((byte) -126, AchievementNoticeAndErrorSupport.field_h[0]);
-                EmailQueryAndPieceConnectionSupport.b(-42);
+                EmailQueryAndPieceConnectionSupport.decreaseSoundEffectVolume(-42);
               }
               if (!this.field_c.isRightPressed(25149)) {
                 break;
               }
               AccountServiceResult.a((byte) -18, AchievementNoticeAndErrorSupport.field_h[0]);
-              NodeHashTableIterator.a(-17076);
+              NodeHashTableIterator.increaseSoundEffectVolume(-17076);
               if (var8 == 0) {
                 break;
               }
@@ -1560,7 +1560,7 @@ final class GameMenuPage {
           }
           var2 = 0;
           while (CacheValueEntry.field_j[param0].length > var2) {
-            this.field_f[var2] = new Sprite(tj.field_c[param0] - VineAndMusicSupport.field_a[param0], 40);
+            this.field_f[var2] = new Sprite(RasterRestoreAndSpriteSupport.field_c[param0] - VineAndMusicSupport.field_a[param0], 40);
             var2++;
             if (var3 != 0) {
               decompiledFrameCompleted1 = false;
@@ -1573,7 +1573,7 @@ final class GameMenuPage {
             var3 != 0) {
             var2Lifetime1 = 0;
             while (var2Lifetime1 < CacheValueEntry.field_j[param0].length) {
-              this.field_f[var2Lifetime1] = new Sprite((-VineAndMusicSupport.field_a[param0] + tj.field_c[param0] - 30) / 3, 40);
+              this.field_f[var2Lifetime1] = new Sprite((-VineAndMusicSupport.field_a[param0] + RasterRestoreAndSpriteSupport.field_c[param0] - 30) / 3, 40);
               var2Lifetime1++;
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -1597,7 +1597,7 @@ final class GameMenuPage {
         if (this.field_g != 2 && (3 != this.field_g &&
           this.field_g != 4 ||
           param1 < 2)) {
-          return tj.field_c[this.field_g];
+          return RasterRestoreAndSpriteSupport.field_c[this.field_g];
         }
         if (param0 != -6162) {
           this.updatePointerSelection(false, true);

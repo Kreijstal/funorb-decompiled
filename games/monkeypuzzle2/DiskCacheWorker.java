@@ -236,7 +236,7 @@ final class DiskCacheWorker implements Runnable {
         ek.field_b = 0;
         IterableNodeHashTable.field_e = 0;
         GameMenuAndGuestPlaySupport.field_d = false;
-        sc.field_c = 0;
+        ArchiveShutdownAndResponseSupport.field_c = 0;
     }
 
     final DiskArchiveRequest requestRead(int param0, SectorCacheStore param1, byte param2) {

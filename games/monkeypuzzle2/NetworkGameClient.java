@@ -436,7 +436,7 @@ abstract class NetworkGameClient extends GameApplet {
                     if (5 != TextHotspotBounds.field_m) {
                       ContentTransitionDialog.a((byte) -46, 256, ShortValueWriteRequest.field_h);
                     } else {
-                      ContentTransitionDialog.a((byte) -46, 5, sc.field_b);
+                      ContentTransitionDialog.a((byte) -46, 5, ArchiveShutdownAndResponseSupport.field_b);
                     }
                   } else {
                     ContentTransitionDialog.a((byte) -46, 256, AccountDialogAndFishSupport.field_a);
@@ -551,7 +551,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (13 == SliderPainter.field_a) {
           var3Lifetime2 = 1;
           if (GuestPlayConfirmationForm.field_C != null) {
-            stackIn_143_0 = (!GuestPlayConfirmationForm.field_C.a(28296)) ? 0 : 1;
+            stackIn_143_0 = (!GuestPlayConfirmationForm.field_C.pollRequiredArchives(28296)) ? 0 : 1;
             var3Lifetime2 = stackIn_143_0;
             ResourceArchive.setLoadingStatus(GuestPlayConfirmationForm.field_C.field_g, -24119, GuestPlayConfirmationForm.field_C.field_b);
           }
@@ -664,13 +664,13 @@ abstract class NetworkGameClient extends GameApplet {
               HighscoreAndAccountResponseSupport.handleHighscoreResponsePacket(-79);
             } else {
               if (var2 == 3) {
-                AccountNameAvailabilityValidator.c(true);
+                AccountNameAvailabilityValidator.handleIntegerRecordResponse(true);
               } else {
                 if (4 == var2) {
                   IntegerRecordResponseSupport.handleIntegerRecordResponse((byte) 8);
                 } else {
                   if (var2 == 5) {
-                    sc.a(false);
+                    ArchiveShutdownAndResponseSupport.handleBytePayloadResponse(false);
                   } else {
                     if (var2 != 6) {
                       if (var2 == 7) {
@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 uc.a(62);
                                 return;
                               }
-                              GameMenuPage.reportClientError("MGS1: " + IndexedSpriteState.a((byte) -49), (byte) 120, (Throwable) null);
+                              GameMenuPage.reportClientError("MGS1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -49), (byte) 120, (Throwable) null);
                               PacketBuffer.a(-1);
                               return;
                             }
@@ -718,7 +718,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        GameMenuPage.reportClientError("MGS2: " + IndexedSpriteState.a((byte) -38), (byte) 66, (Throwable) null);
+        GameMenuPage.reportClientError("MGS2: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -38), (byte) 66, (Throwable) null);
         PacketBuffer.a(param0 + 28709);
     }
 
@@ -879,11 +879,11 @@ abstract class NetworkGameClient extends GameApplet {
               if (ClientStartupAndDialogSupport.field_e.pollDownloadCompletion(90)) {
                 var12 = ClientStartupAndDialogSupport.field_e.getDownloadedResponse(18);
                 if (var12 != null) {
-                  var7 = sc.decodeCp1252String(var12.payload, var12.position, 78, 0);
-                  PuzzlePiece.a(-125, var7);
+                  var7 = ArchiveShutdownAndResponseSupport.decodeCp1252String(var12.payload, var12.position, 78, 0);
+                  PuzzlePiece.checkClientMessageGuard(-125, var7);
                 } else {
                   var9 = (String) null;
-                  PuzzlePiece.a(44, (String) null);
+                  PuzzlePiece.checkClientMessageGuard(44, (String) null);
                 }
                 ClientStartupAndDialogSupport.field_e = null;
               }
@@ -892,7 +892,7 @@ abstract class NetworkGameClient extends GameApplet {
               var5 = (Exception) (Object) decompiledCaughtException;
               GameMenuPage.reportClientError("S1", (byte) 67, (Throwable) ((Object) var5));
               var10 = (String) null;
-              PuzzlePiece.a(67, (String) null);
+              PuzzlePiece.checkClientMessageGuard(67, (String) null);
               ClientStartupAndDialogSupport.field_e = null;
             }
           }

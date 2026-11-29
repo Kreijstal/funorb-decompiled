@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj {
+final class RasterRestoreAndSpriteSupport {
     static Sprite field_a;
     static int[] field_c;
     static String field_e;
     static PcmSampleStream field_d;
     static int[] field_b;
 
-    final static void b(int param0) {
+    final static void popRasterState(int param0) {
         RasterStateSnapshot var1 = (RasterStateSnapshot) (DropTargetWidgetContainer.field_J.removeFirst((byte) -66));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -21,14 +21,14 @@ final class tj {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        tj.a(-96, (ResourceArchive) null, 126, (byte) 79);
+        RasterRestoreAndSpriteSupport.loadRgbSpriteFramesById(-96, (ResourceArchive) null, 126, (byte) 79);
         SoftwareRasterizer.setRasterBuffer(var1.field_l, var1.field_h, var1.field_m);
         SoftwareRasterizer.setClip(var1.field_j, var1.field_n, var1.field_e, var1.field_o);
         var1.field_l = null;
         HighscoreTableRequest.field_n.addFirst(-8212, var1);
     }
 
-    final static Sprite[] a(int param0, ResourceArchive param1, int param2, byte param3) {
+    final static Sprite[] loadRgbSpriteFramesById(int param0, ResourceArchive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_5_0 = null;
         Sprite[] stackIn_7_0 = null;
@@ -37,7 +37,7 @@ final class tj {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!VineParticle.a(param2, param0, param1, -3)) {
+          if (!VineParticle.decodeSpriteSheetFromArchive(param2, param0, param1, -3)) {
             return null;
           }
           if (param3 < -14) {
@@ -60,7 +60,7 @@ final class tj {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 >= 55) {
           field_b = null;
           field_a = null;
@@ -70,7 +70,7 @@ final class tj {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        tj.a(-25, (ResourceArchive) null, 77, (byte) 85);
+        RasterRestoreAndSpriteSupport.loadRgbSpriteFramesById(-25, (ResourceArchive) null, 77, (byte) 85);
         field_b = null;
         field_a = null;
         field_e = null;
@@ -78,7 +78,7 @@ final class tj {
         field_d = null;
     }
 
-    final static void a(byte param0) {
+    final static void resetClientNoticeAssets(byte param0) {
         SoundCache.field_e = null;
         DiskCacheWorker.field_c = null;
         DistortionFalloffTables.field_a = null;
@@ -86,7 +86,7 @@ final class tj {
         ArchiveIndex.field_g = false;
         if (param0 >= -2) {
           ResourceArchive var2 = (ResourceArchive) null;
-          tj.a(-36, (ResourceArchive) null, -94, (byte) 124);
+          RasterRestoreAndSpriteSupport.loadRgbSpriteFramesById(-36, (ResourceArchive) null, -94, (byte) 124);
         }
     }
 

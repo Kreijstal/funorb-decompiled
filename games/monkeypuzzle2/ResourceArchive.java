@@ -48,12 +48,12 @@ final class ResourceArchive {
             return true;
           }
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_a.field_b.findIndex(param1, StandardContentDialog.a((byte) -21, var6));
+          var4_int = this.field_a.field_b.findIndex(param1, StandardContentDialog.hashCp1252Text((byte) -21, var6));
           if (!this.validateGroupId((byte) 115, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_a.field_t[var4_int].findIndex(param1, StandardContentDialog.a((byte) 99, var7));
+          var5 = this.field_a.field_t[var4_int].findIndex(param1, StandardContentDialog.hashCp1252Text((byte) 99, var7));
           stackIn_10_0 = this.tryLoadFile(var4_int, var5, -119);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -176,7 +176,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.a((byte) 115, var4));
+          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.hashCp1252Text((byte) 115, var4));
           stackIn_6_0 = this.tryLoadGroup(false, var3_int);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -225,7 +225,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.a((byte) -14, var4));
+          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.hashCp1252Text((byte) -14, var4));
           if (this.validateGroupId((byte) 73, var3_int)) {
             return var3_int;
           }
@@ -297,7 +297,7 @@ final class ResourceArchive {
           var3_int = 20 % ((param1 + 58) / 43);
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4 = this.field_a.field_b.findIndex(true, StandardContentDialog.a((byte) 104, var5));
+          var4 = this.field_a.field_b.findIndex(true, StandardContentDialog.hashCp1252Text((byte) 104, var5));
           if (var4 >= 0) {
             return true;
           }
@@ -633,12 +633,12 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           var5 = 26 / ((-88 - param2) / 36);
           var7 = (CharSequence) ((Object) param1);
-          var4_int = this.field_a.field_b.findIndex(true, StandardContentDialog.a((byte) 125, var7));
+          var4_int = this.field_a.field_b.findIndex(true, StandardContentDialog.hashCp1252Text((byte) 125, var7));
           if (!this.validateGroupId((byte) 117, var4_int)) {
             return null;
           }
           var8 = (CharSequence) ((Object) param0);
-          var6 = this.field_a.field_t[var4_int].findIndex(true, StandardContentDialog.a((byte) -59, var8));
+          var6 = this.field_a.field_t[var4_int].findIndex(true, StandardContentDialog.hashCp1252Text((byte) -59, var8));
           stackIn_7_0 = this.getFile(255, var6, var4_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -748,7 +748,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_a.field_t[param1].findIndex(true, StandardContentDialog.a((byte) 3, var5));
+          var4_int = this.field_a.field_t[param1].findIndex(true, StandardContentDialog.hashCp1252Text((byte) 3, var5));
           if (param2 != -28459) {
             ((int[]) (((Object[]) (((Object[]) (this.field_h[1]))[14]))[2]))[0] = -43;
           }
@@ -865,7 +865,7 @@ final class ResourceArchive {
               MonkeyPuzzleGame.pollIncomingBytes(8, true)) {
               SessionAndAudioSupport.field_a = MonkeyPuzzle2.field_D.readLong(127);
               MonkeyPuzzle2.field_D.position = 0;
-              PuzzlePiece.a(param0, IntrusiveDeque.field_b, true, param3, param2);
+              PuzzlePiece.writeLoginPacket(param0, IntrusiveDeque.field_b, true, param3, param2);
               TooltipAndWidgetTheme.field_h = qk.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -937,7 +937,7 @@ final class ResourceArchive {
               }
               DequeCursor.field_e = false;
               if (var6 != null) {
-                pe.writeAppletSettingsCookie(var6, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
+                HuffmanDecoder.writeAppletSettingsCookie(var6, (byte) -108, WidgetStyleProperties.getActiveApplet(false));
               }
               if (CanvasInputAndNoticeSupport.field_c <= 0 &&
                 !fj.field_J) {
@@ -958,11 +958,11 @@ final class ResourceArchive {
               if (CanvasInputAndNoticeSupport.field_c > 0) {
                 mb.field_c = true;
               }
-              SectorCacheStore.field_c.initializeCipher(e.field_b, param1 ^ 650);
+              SectorCacheStore.field_c.initializeCipher(IntroAndAchievementSupport.field_b, param1 ^ 650);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                e.field_b[var8Lifetime1] = e.field_b[var8Lifetime1] + 50;
+                IntroAndAchievementSupport.field_b[var8Lifetime1] = IntroAndAchievementSupport.field_b[var8Lifetime1] + 50;
               }
-              MonkeyPuzzle2.field_D.initializeCipher(e.field_b, 0);
+              MonkeyPuzzle2.field_D.initializeCipher(IntroAndAchievementSupport.field_b, 0);
               stackIn_75_0 = wk.field_a;
               return stackIn_75_0;
             }
@@ -1050,7 +1050,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.a((byte) -117, var4));
+          var3_int = this.field_a.field_b.findIndex(true, StandardContentDialog.hashCp1252Text((byte) -117, var4));
           stackIn_7_0 = this.getGroupLoadPercent(var3_int, 11619);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

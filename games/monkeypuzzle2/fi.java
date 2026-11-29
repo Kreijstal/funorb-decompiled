@@ -14,7 +14,7 @@ final class fi {
         }
         GameSocketAndFontSupport.clearSharedInputHandler(true);
         MatchingFieldValidator.c(false);
-        sc.b(param0);
+        ArchiveShutdownAndResponseSupport.closeArchiveAndCacheServices(param0);
         if (!LoginDialogAndPreviewState.hasLoginOrGameSocket(param0 + 25951)) {
           PacketBuffer.a(-1);
           return;

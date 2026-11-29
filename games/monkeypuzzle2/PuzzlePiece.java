@@ -184,7 +184,7 @@ final class PuzzlePiece extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void checkClientMessageGuard(int param0, String param1) {
         try {
           int var2_int = 11 % ((-86 - param0) / 39);
         } catch (RuntimeException runtimeException) {
@@ -192,7 +192,7 @@ final class PuzzlePiece extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, LoginCredentials param1, boolean param2, boolean param3, boolean param4) {
+    final static void writeLoginPacket(int param0, LoginCredentials param1, boolean param2, boolean param3, boolean param4) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -202,15 +202,15 @@ final class PuzzlePiece extends DualLinkNode {
         int var6 = 0;
         String var7 = null;
         try {
-          e.field_b[0] = QuickChatPhraseDefinition.field_l.nextInt();
-          e.field_b[1] = QuickChatPhraseDefinition.field_l.nextInt();
-          e.field_b[3] = (int)SessionAndAudioSupport.field_a;
-          e.field_b[2] = (int)(SessionAndAudioSupport.field_a >> 32);
+          IntroAndAchievementSupport.field_b[0] = QuickChatPhraseDefinition.field_l.nextInt();
+          IntroAndAchievementSupport.field_b[1] = QuickChatPhraseDefinition.field_l.nextInt();
+          IntroAndAchievementSupport.field_b[3] = (int)SessionAndAudioSupport.field_a;
+          IntroAndAchievementSupport.field_b[2] = (int)(SessionAndAudioSupport.field_a >> 32);
           uc.field_a.position = 0;
-          uc.field_a.writeInt(-803539344, e.field_b[0]);
-          uc.field_a.writeInt(-803539344, e.field_b[1]);
-          uc.field_a.writeInt(-803539344, e.field_b[2]);
-          uc.field_a.writeInt(-803539344, e.field_b[3]);
+          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[0]);
+          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[1]);
+          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[2]);
+          uc.field_a.writeInt(-803539344, IntroAndAchievementSupport.field_b[3]);
           PasswordValidator.a(uc.field_a, false);
           uc.field_a.writeShort(param0, 80);
           if (!param2) {
@@ -249,7 +249,7 @@ final class PuzzlePiece extends DualLinkNode {
           if (PasswordValidator.field_o != null) {
             SectorCacheStore.field_c.writePrefixedString(PasswordValidator.field_o, -57);
           }
-          e.a(sd.field_a, fj.field_F, (byte) 92, SectorCacheStore.field_c, uc.field_a);
+          IntroAndAchievementSupport.a(sd.field_a, fj.field_F, (byte) 92, SectorCacheStore.field_c, uc.field_a);
           SectorCacheStore.field_c.backpatchShortLength(6903, SectorCacheStore.field_c.position - var5_int);
           SocketConnector.flushGamePackets((byte) -71, -1);
           return;
@@ -267,7 +267,7 @@ final class PuzzlePiece extends DualLinkNode {
         }
     }
 
-    final void d(byte param0) {
+    final void drawPieceCollisionMaskWithEdges(byte param0) {
         if (2 == this.field_w ||
           this.field_w == 3) {
           RichTextLayout.field_m.bindAsRenderTarget();
@@ -296,7 +296,7 @@ final class PuzzlePiece extends DualLinkNode {
           this.field_I.drawWithOpacity((int)((float)this.field_G + this.field_B), (int)(this.field_q + (float)this.field_y), 180);
         }
         if (param0 > -10) {
-          this.c((byte) 35);
+          this.drawPieceCollisionMask((byte) 35);
         }
     }
 
@@ -323,7 +323,7 @@ final class PuzzlePiece extends DualLinkNode {
         }
     }
 
-    final void c(byte param0) {
+    final void drawPieceCollisionMask(byte param0) {
         RichTextLayout.field_m.bindAsRenderTarget();
         if (param0 >= -83) {
           this.field_y = -51;
@@ -366,7 +366,7 @@ final class PuzzlePiece extends DualLinkNode {
         field_r = null;
     }
 
-    final void g(int param0) {
+    final void clearPieceCollisionMask(int param0) {
         int incrementValue$0 = 0;
         int var9 = 0;
         int var2;

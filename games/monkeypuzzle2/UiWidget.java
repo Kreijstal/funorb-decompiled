@@ -156,17 +156,17 @@ class UiWidget extends IntrusiveNode {
           if (param1 > -61) {
             field_f = (Sprite[]) null;
           }
-          if (ed.field_c == cf.field_b) {
+          if (LogoMeshMaterial.field_c == cf.field_b) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (AccountIdCredentials.field_i == ed.field_c &&
+          if (AccountIdCredentials.field_i == LogoMeshMaterial.field_c &&
             param0.equals(QuickChatPhraseDefinition.field_p)) {
-            ed.field_c = HighscoreSubmissionAndStartupSupport.field_a;
+            LogoMeshMaterial.field_c = HighscoreSubmissionAndStartupSupport.field_a;
             stackIn_11_0 = w.field_c;
             return stackIn_11_0;
           }
-          ed.field_c = cf.field_b;
+          LogoMeshMaterial.field_c = cf.field_b;
           QuickChatPhraseDefinition.field_p = param0;
           w.field_c = null;
           stackIn_9_0 = null;

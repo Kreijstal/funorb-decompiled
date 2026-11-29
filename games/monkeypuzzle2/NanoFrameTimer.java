@@ -149,9 +149,9 @@ final class NanoFrameTimer extends FrameTimer {
             stackIn_2_0 = (java.net.URL) null;
             return stackIn_2_0;
           }
-          if (e.field_c != null &&
-            !e.field_c.equals(param0.getParameter("settings"))) {
-            var3 = e.field_c;
+          if (IntroAndAchievementSupport.field_c != null &&
+            !IntroAndAchievementSupport.field_c.equals(param0.getParameter("settings"))) {
+            var3 = IntroAndAchievementSupport.field_c;
             var4 = var3;
             var4Lifetime2 = var3;
           }

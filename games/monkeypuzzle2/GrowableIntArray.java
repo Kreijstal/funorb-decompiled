@@ -127,7 +127,7 @@ final class GrowableIntArray {
         throw new Error();
     }
 
-    final static void c(int param0) {
+    final static void refillProjectileQueue(int param0) {
         int stackIn_30_0 = 0;
         int stackIn_33_1 = 0;
         int stackIn_35_0 = 0;

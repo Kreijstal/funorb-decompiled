@@ -11,18 +11,18 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_t;
     static volatile boolean field_o;
 
-    final static void f(int param0) {
+    final static void tickPuzzlePieces(int param0) {
         RasterBufferAndIntroSupport.field_a = UnderlinedLinkPainter.field_f;
         UnderlinedLinkPainter.field_f = false;
-        ImageProducerRasterBuffer.b(true);
-        DropTargetWidgetContainer.j(-118);
-        GrowableIntArray.c(106);
+        ImageProducerRasterBuffer.updateMovingPuzzlePieces(true);
+        DropTargetWidgetContainer.updateActivePuzzlePieces(-118);
+        GrowableIntArray.refillProjectileQueue(106);
         if (param0 == 8500) {
-          DisplayNameSelectionPanel.m(param0 - 8377);
+          DisplayNameSelectionPanel.applyPieceGroupTransitions(param0 - 8377);
           return;
         }
-        AccountNameAvailabilityValidator.c(true);
-        DisplayNameSelectionPanel.m(param0 - 8377);
+        AccountNameAvailabilityValidator.handleIntegerRecordResponse(true);
+        DisplayNameSelectionPanel.applyPieceGroupTransitions(param0 - 8377);
     }
 
     final na getValidationStatus(String param0, int param1) {
@@ -43,7 +43,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (param1 != 3917) {
-            AccountNameAvailabilityValidator.f(-23);
+            AccountNameAvailabilityValidator.tickPuzzlePieces(-23);
           }
           if (!param0.equals(this.checkedName)) {
             var3 = UiWidget.pollAccountNameCheck(param0, -84);
@@ -112,14 +112,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearValidatorStatics(int param0) {
         field_u = null;
         field_n = null;
         field_p = null;
         field_t = null;
         field_r = null;
         if (param0 != -17202) {
-          AccountNameAvailabilityValidator.c(true);
+          AccountNameAvailabilityValidator.handleIntegerRecordResponse(true);
         }
     }
 
@@ -187,7 +187,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void handleIntegerRecordResponse(boolean param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -247,7 +247,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (var2 != 2) {
-            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
+            GameMenuPage.reportClientError("A1: " + IndexedSpriteState.formatIncomingPacketDiagnostic((byte) -31), (byte) 101, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }

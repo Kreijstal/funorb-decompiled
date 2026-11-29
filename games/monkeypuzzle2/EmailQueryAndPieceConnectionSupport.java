@@ -4,7 +4,7 @@
 final class EmailQueryAndPieceConnectionSupport {
     static float[][] field_f;
     static int field_b;
-    static pe field_d;
+    static HuffmanDecoder field_d;
     static int field_e;
     static DiskCacheWorker field_c;
     static int[] field_a;
@@ -176,11 +176,11 @@ final class EmailQueryAndPieceConnectionSupport {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void decreaseSoundEffectVolume(int param0) {
         if (DistortionFalloffTables.field_e > 32) {
-          qb.a(256, -32 + DistortionFalloffTables.field_e);
+          qb.setSoundEffectVolume(256, -32 + DistortionFalloffTables.field_e);
         } else {
-          qb.a(256, 0);
+          qb.setSoundEffectVolume(256, 0);
         }
         int var1 = -54 / ((65 - param0) / 61);
     }

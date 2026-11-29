@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ed {
+final class LogoMeshMaterial {
     static AccountRequestState field_c;
     static String field_a;
     int field_e;
@@ -44,7 +44,7 @@ final class ed {
         try {
           VorbisSample.decodeSetup(param0.getFileByName("", "headers.packvorbis", 30));
           if (param1 < 44) {
-            ed.greatestCommonDivisor(-96, -76, 44);
+            LogoMeshMaterial.greatestCommonDivisor(-96, -76, 44);
           }
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
           var2.decodeAllToPcm();
