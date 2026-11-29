@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi {
+final class StartupArchiveAndPanelStyle {
     static String field_b;
     static boolean[] field_d;
     static String[] field_c;
@@ -25,7 +25,7 @@ final class bi {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void drawNoticePanelFrameAndContent(int param0) {
         int var2 = 0;
         int var1 = SectorCacheStore.a(5);
         if (param0 > 87) {

@@ -54,7 +54,7 @@ final class AccountActionButtonRenderer extends DefaultTextWidgetRenderer {
           var5 = 40;
           SoftwareRasterizer.fillRoundedRectangleAlpha(4, var2 - 4, 8 + var4 + 56, var5, 8, 1, 128);
           SoftwareRasterizer.drawRoundedRectangleOutline(4, -4 + var2, 8 + (56 + var4), var5, 8, 16777215);
-          me.field_c[var6.field_k].drawQuarterSizeAveraged(12, var2);
+          ContactRosterAndTextSupport.field_c[var6.field_k].drawQuarterSizeAveraged(12, var2);
           WeightedLruCache.field_j.drawString(CachedArchiveSource.field_m[var6.field_k], 56, WeightedLruCache.field_j.field_H / 2 + (var2 + 16), 16777215, 0);
         }
     }

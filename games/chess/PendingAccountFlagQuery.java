@@ -21,10 +21,10 @@ final class PendingAccountFlagQuery extends IntrusiveNode {
     final static void a(int param0) {
         if (param0 != 16777215) {
           field_k = 78;
-          me.field_a = null;
+          ContactRosterAndTextSupport.field_a = null;
           return;
         }
-        me.field_a = null;
+        ContactRosterAndTextSupport.field_a = null;
     }
 
     final static boolean beginAccountCreation(byte param0, boolean param1, String param2, AccountRegistrationPanel param3, String param4, int param5, String param6) {

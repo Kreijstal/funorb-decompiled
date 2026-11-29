@@ -92,7 +92,7 @@ final class AccountAndLobbyOverlaySupport {
         if (null != GzipInflater.field_h) {
           return true;
         }
-        if (!jj.b(7)) {
+        if (!jj.isQuickChatOverlayOpen(7)) {
           return false;
         }
         return true;

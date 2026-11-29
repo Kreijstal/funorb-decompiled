@@ -76,9 +76,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
         var3 = Chess.field_G;
         try {
           if (-1 == ChessAchievementSubmission.field_k &&
-            kj.field_c == -1) {
+            QuickChatCategoryCache.field_c == -1) {
             ChessAchievementSubmission.field_k = BufferedSocket.field_k;
-            kj.field_c = rf.field_b;
+            QuickChatCategoryCache.field_c = rf.field_b;
           }
           LobbyWidgetNode.field_u = LobbyWidgetNode.field_u + 1;
           if (!param1) {
@@ -93,8 +93,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           if (decompiledFrameRemainder0) {
             if (!ChessBoardState.field_e) {
-              if (LobbyWidgetNode.field_u >= be.field_f) {
-                stackIn_19_0 = (LobbyWidgetNode.field_u < sj.field_n + be.field_f) ? 1 : 0;
+              if (LobbyWidgetNode.field_u >= FrameAndChatAssets.field_f) {
+                stackIn_19_0 = (LobbyWidgetNode.field_u < sj.field_n + FrameAndChatAssets.field_f) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -106,16 +106,16 @@ final class StandardContentDialog extends ContentTransitionDialog {
               LobbyWidgetNode.field_u = 0;
             } else {
               if (ChessBoardState.field_e) {
-                LobbyWidgetNode.field_u = be.field_f;
+                LobbyWidgetNode.field_u = FrameAndChatAssets.field_f;
               } else {
                 if (var2_int != 0) {
-                  LobbyWidgetNode.field_u = be.field_f;
+                  LobbyWidgetNode.field_u = FrameAndChatAssets.field_f;
                 } else {
                   LobbyWidgetNode.field_u = 0;
                 }
               }
             }
-            ProgressMessageDialog.field_Db = kj.field_c;
+            ProgressMessageDialog.field_Db = QuickChatCategoryCache.field_c;
             if (param0 != null) {
               ChessBoardState.field_e = false;
             } else {
@@ -126,11 +126,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
           }
           if (!ChessBoardState.field_e &&
-            LobbyWidgetNode.field_u < be.field_f &&
+            LobbyWidgetNode.field_u < FrameAndChatAssets.field_f &&
             AlphaWidgetContainer.field_O) {
             ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
             LobbyWidgetNode.field_u = 0;
-            ProgressMessageDialog.field_Db = kj.field_c;
+            ProgressMessageDialog.field_Db = QuickChatCategoryCache.field_c;
           }
           BoundedRandomAccessFile.field_j = param0;
           if (ChessBoardState.field_e &&
@@ -138,7 +138,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ChessBoardState.field_e = false;
             LobbyWidgetNode.field_u = 0;
           }
-          kj.field_c = -1;
+          QuickChatCategoryCache.field_c = -1;
           ChessAchievementSubmission.field_k = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -168,7 +168,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
 
     final static void setTooltipAnchor(int param0, int param1, int param2) {
         ChessAchievementSubmission.field_k = param2;
-        kj.field_c = param1;
+        QuickChatCategoryCache.field_c = param1;
         if (param0 != 33) {
           String var4 = (String) null;
           StandardContentDialog.updateTooltipState((String) null, true);

@@ -26,14 +26,14 @@ final class WidgetAppearance {
         Object var21 = null;
         Object var22 = null;
         Object var23 = null;
-        if (me.field_a == null) {
+        if (ContactRosterAndTextSupport.field_a == null) {
           if (param1 != 3) {
             WidgetAppearance.encodeCp1252Character((byte) 43, '�');
             return;
           }
           return;
         }
-        int var3 = me.field_a.a(3, param0);
+        int var3 = ContactRosterAndTextSupport.field_a.pollContactNamePrompt(3, param0);
         if (var3 == 0) {
           if (param1 == 3) {
             return;
@@ -42,20 +42,20 @@ final class WidgetAppearance {
           return;
         }
         if (var3 == 2 &&
-          null != me.field_a.field_db) {
-          if (me.field_a.field_db.equals("")) {
+          null != ContactRosterAndTextSupport.field_a.field_db) {
+          if (ContactRosterAndTextSupport.field_a.field_db.equals("")) {
             MatchPointerControl.field_b = -1;
-            me.field_a = null;
+            ContactRosterAndTextSupport.field_a = null;
             if (param1 != 3) {
               WidgetAppearance.encodeCp1252Character((byte) 43, '�');
               return;
             }
             return;
           }
-          if (me.field_a.field_db.charAt(0) == 91) {
-            var4 = me.field_a.field_db;
+          if (ContactRosterAndTextSupport.field_a.field_db.charAt(0) == 91) {
+            var4 = ContactRosterAndTextSupport.field_a.field_db;
           } else {
-            var31 = (CharSequence) ((Object) me.field_a.field_db);
+            var31 = (CharSequence) ((Object) ContactRosterAndTextSupport.field_a.field_db);
             var4 = DualLinkDeque.normalizeDisplayName(var31, -2);
           }
           var5 = null;
@@ -75,7 +75,7 @@ final class WidgetAppearance {
             String var6 = (String) null;
             BufferedRandomAccessFile.addLocalChatMessage(var4, (String) null, 2, 0, (String) (var5), false);
             MatchPointerControl.field_b = -1;
-            me.field_a = null;
+            ContactRosterAndTextSupport.field_a = null;
             if (param1 != 3) {
               WidgetAppearance.encodeCp1252Character((byte) 43, '�');
               return;
@@ -84,7 +84,7 @@ final class WidgetAppearance {
           }
         }
         MatchPointerControl.field_b = -1;
-        me.field_a = null;
+        ContactRosterAndTextSupport.field_a = null;
         if (param1 != 3) {
           WidgetAppearance.encodeCp1252Character((byte) 43, '�');
           return;
@@ -568,7 +568,7 @@ final class WidgetAppearance {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = ao.loadSpriteFramesByName(param3, param1, param0 ^ 24985, param2);
+          var5 = HighscorePlayerEntry.loadSpriteFramesByName(param3, param1, param0 ^ 24985, param2);
           var4 = var5;
           if (param0 != 27176) {
             field_j = -12;

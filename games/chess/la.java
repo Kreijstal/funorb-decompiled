@@ -6,7 +6,7 @@ final class la {
     static LobbyWidget field_c;
     static String field_a;
 
-    final static int a(byte param0) {
+    final static int pollArchiveServices(byte param0) {
         int var1 = -116 % ((param0 - 50) / 52);
         FullscreenStatusDialog.field_fb.pollArchiveSources(32130);
         if (!IntHashTable.field_c.pollNetwork(-31259)) {
@@ -15,7 +15,7 @@ final class la {
         return 0;
     }
 
-    final static void b(int param0) {
+    final static void serviceAudioOutputs(int param0) {
         AccountNameCheck.field_d.serviceOutput();
         if (param0 != -49) {
           field_b = (String[][]) null;
@@ -77,7 +77,7 @@ final class la {
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;
         if (param0 != 0) {
-          la.a((byte) -24);
+          la.pollArchiveServices((byte) -24);
           if (param1 < 48) {
             if (param1 >= 65 &&
               param1 <= 90) {

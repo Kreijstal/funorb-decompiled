@@ -703,7 +703,7 @@ class PacketBuffer extends IntrusiveNode {
         try {
           var1_int = 0;
           while (true) {
-            var2 = ChessMatchStatsSubmission.field_u.a(var1_int, 0);
+            var2 = ChessMatchStatsSubmission.field_u.getQuickChatCategoryDefinition(var1_int, 0);
             if (!var2.field_w) {
               var1_int++;
               continue;

@@ -181,7 +181,7 @@ final class ChatAndFontSupport {
     }
 
     final static void closeQuickChatMenu(int param0) {
-        an.field_c = false;
+        MusicVolumeAndChatState.field_c = false;
         if (null != LobbyTextIconWidget.field_Fb) {
           LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-116);
           if (param0 != ChatAndSpriteState.field_g) {

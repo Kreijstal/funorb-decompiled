@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b {
+final class SpriteDecodeAndDisplaySupport {
     static String field_h;
     static volatile boolean field_f;
     static int[] field_c;
@@ -74,7 +74,7 @@ final class b {
                     var13_int = var19[var12];
                     if (var13_int != -1) {
                       if (var13_int < param3) {
-                        bi.field_d[var13_int] = true;
+                        StartupArchiveAndPanelStyle.field_d[var13_int] = true;
                       }
                     } else {
                       LobbyTabbedPanel.field_Gb = true;
@@ -164,7 +164,7 @@ final class b {
                   } else {
                     param5 = var11;
                   }
-                  b.a(param0, -56, param2, param3 + 1, param4, param5, param6, param7);
+                  SpriteDecodeAndDisplaySupport.a(param0, -56, param2, param3 + 1, param4, param5, param6, param7);
                   if (MatchPointerControl.field_g) {
                     return;
                   }
@@ -202,7 +202,7 @@ final class b {
                 }
               }
               if (var12 != 0) {
-                b.a(param0, -43, param2, param3 + 1, param4, param5, param6, param7);
+                SpriteDecodeAndDisplaySupport.a(param0, -43, param2, param3 + 1, param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
               if (MatchPointerControl.field_g) {
@@ -229,7 +229,7 @@ final class b {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void exitFullscreen(boolean param0) {
         if (null == StripedProgressWidget.field_R) {
           return;
         }
@@ -257,7 +257,7 @@ final class b {
         field_c = null;
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_31_0 = 0;
@@ -304,14 +304,14 @@ final class b {
           ViewportSizingController.field_y = new byte[SavedRasterState.field_n][];
           FullscreenAndMenuSupport.field_c = new boolean[SavedRasterState.field_n];
           ChatAndSpriteState.field_d = new byte[SavedRasterState.field_n][];
-          be.field_a = new int[SavedRasterState.field_n];
+          FrameAndChatAssets.field_a = new int[SavedRasterState.field_n];
           field_c = new int[SavedRasterState.field_n];
           var17.position = -(8 * SavedRasterState.field_n) - 7 + param1.length;
           ChessReplayButton.field_p = var17.readUnsignedShort(674914976);
           MouseWheelInput.field_a = var17.readUnsignedShort(674914976);
           var3 = (var17.readUnsignedByte(-127) & 255) + 1;
           for (var4 = 0; var4 < SavedRasterState.field_n; var4++) {
-            be.field_a[var4] = var16.readUnsignedShort(674914976);
+            FrameAndChatAssets.field_a[var4] = var16.readUnsignedShort(674914976);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < SavedRasterState.field_n; var4Lifetime1++) {
             FullscreenFocusCanvas.field_c[var4Lifetime1] = var17.readUnsignedShort(674914976);
@@ -408,7 +408,7 @@ final class b {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         boolean stackIn_10_0 = false;
         if (param1 != 104) {
           return true;

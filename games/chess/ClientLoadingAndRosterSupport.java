@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class ClientLoadingAndRosterSupport {
     static int field_a;
     static int[][] field_b;
 
@@ -12,7 +12,7 @@ final class il {
         field_b = (int[][]) null;
     }
 
-    final static void a(LobbyWidget param0, LobbyWidget param1, byte param2) {
+    final static void initializeSocialListContainers(LobbyWidget param0, LobbyWidget param1, byte param2) {
         try {
           if (param0.field_I == null) {
             param0.field_I = new IntrusiveDeque();
@@ -29,15 +29,15 @@ final class il {
           if (LobbyPlayerRow.field_Ib == null) {
             LobbyPlayerRow.field_Ib = new SecondaryNodeHashTable(64);
           }
-          me.field_e = param0.field_I;
-          cl.field_e = param1.field_I;
+          ContactRosterAndTextSupport.field_e = param0.field_I;
+          AudioAndLogoMaterialSupport.field_e = param1.field_I;
           ArchiveRequest.d((byte) -42);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "il.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, boolean param3, boolean param4, int param5) {
+    final static RgbSprite[] createGradientPanelSprites(int param0, int param1, int param2, boolean param3, boolean param4, int param5) {
         RgbSprite var13 = null;
         RgbSprite var14 = null;
         int[] var16 = SoftwareRasterizer.field_d;

@@ -159,7 +159,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           if (decompiledNaturalLoopExit0) {
             ContentTransitionDialog.field_jb = new LobbyWidget(0L, param7);
-            ContentTransitionDialog.field_jb.field_db = ka.field_b;
+            ContentTransitionDialog.field_jb.field_db = FramedTextWidgetRenderer.field_b;
             AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, ContentTransitionDialog.field_jb);
             stackIn_31_0 = TextLayout.a(21549) ? 1 : 0;
           }
@@ -362,15 +362,15 @@ final class CachedArchiveSource extends ArchiveProvider {
                 tb.field_f = GuestPlayConfirmationForm.field_P;
                 wg.field_B = var9;
                 if (var13 != 0) {
-                  GameConnectionStage.readIncomingBytes(50, lg.a((byte) -122));
-                  uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                  GameConnectionStage.readIncomingBytes(50, lg.getAccountReplyFlagLength((byte) -122));
+                  uc.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
                   GameConnectionStage.field_h.position = 0;
                   EmailSyntaxResult.field_b = new String[-100 + var9];
                   tb.field_f = AccountCheckboxRenderer.field_a;
                 }
               } else {
-                GameConnectionStage.readIncomingBytes(50, lg.a((byte) -122));
-                uc.field_b = new Boolean(fi.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
+                GameConnectionStage.readIncomingBytes(50, lg.getAccountReplyFlagLength((byte) -122));
+                uc.field_b = new Boolean(ContextMenuOverlayState.readBooleanByte(param5 + 68, GameConnectionStage.field_h));
                 GameConnectionStage.field_h.position = 0;
                 if (var13 != 0) {
                   EmailSyntaxResult.field_b = new String[-100 + var9];
@@ -405,7 +405,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
           }
           if (GuestPlayConfirmationForm.field_P == tb.field_f &&
-            jl.a(false)) {
+            AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
             boolean decompiledSharedTail0 = (wg.field_B == 255);
             if (!decompiledSharedTail0) {
               LoginBootstrapSupport.field_c = GameConnectionStage.field_h.readString(0);

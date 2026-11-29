@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hm {
+final class DefaultWidgetThemeSupport {
     static String field_f;
     static String field_d;
     static String field_a;
@@ -10,7 +10,7 @@ final class hm {
     static boolean field_g;
     static LobbyWidget[] field_c;
 
-    final static WidgetThemeAndTooltipStyle a(int param0) {
+    final static WidgetThemeAndTooltipStyle getDefaultWidgetTheme(int param0) {
         if (param0 <= -54) {
           if (SocketConnector.field_b == null) {
             SocketConnector.field_b = new WidgetThemeAndTooltipStyle();

@@ -186,7 +186,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                         DelegatingCanvas.field_f[var9] = (byte) 0;
                       }
                     } else {
-                      DelegatingCanvas.field_f[var7 / 8] = (byte)LoginCredentials.bitwiseXor((int) DelegatingCanvas.field_f[var7 / 8], 1 << ce.bitwiseAnd(var7, 7));
+                      DelegatingCanvas.field_f[var7 / 8] = (byte)LoginCredentials.bitwiseXor((int) DelegatingCanvas.field_f[var7 / 8], 1 << ChatContextAndLeaderboardSupport.bitwiseAnd(var7, 7));
                     }
                   }
                 } else {
@@ -310,13 +310,13 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 var9 >= 0) {
                 if (null != BitPacketBuffer.field_r &&
                   null != BitPacketBuffer.field_r[var7] &&
-                  (BitPacketBuffer.field_r[var7][var9] & ~cb.field_c) > 0) {
-                  var15 = ie.highestOneBit(BitPacketBuffer.field_r[var7][var9] & ~cb.field_c, (byte) -59);
+                  (BitPacketBuffer.field_r[var7][var9] & ~VertexNormalAccumulator.field_c) > 0) {
+                  var15 = ie.highestOneBit(BitPacketBuffer.field_r[var7][var9] & ~VertexNormalAccumulator.field_c, (byte) -59);
                   var14 = 1;
                 }
                 if (field_L != null &&
                   field_L[var7] != null &&
-                  0 >= cl.field_d &&
+                  0 >= AudioAndLogoMaterialSupport.field_d &&
                   field_L[var7][var9]) {
                   var10 = 1;
                 }
@@ -329,7 +329,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   }
                   if (var16 != 0 &&
                     !AlphaWidgetContainer.field_U &&
-                    0 >= cl.field_d) {
+                    0 >= AudioAndLogoMaterialSupport.field_d) {
                     var10 = 1;
                   }
                 }
@@ -347,16 +347,16 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   stackIn_192_0 = 0;
                 }
                 var13 = stackIn_192_0;
-                if (null != il.field_b &&
-                  null != il.field_b[var7]) {
-                  var16Lifetime2 = il.field_b[var7][var9];
+                if (null != ClientLoadingAndRosterSupport.field_b &&
+                  null != ClientLoadingAndRosterSupport.field_b[var7]) {
+                  var16Lifetime2 = ClientLoadingAndRosterSupport.field_b[var7][var9];
                   if (var16Lifetime2 > 0 &&
                     var16Lifetime2 > ChessMenuAndNotationSupport.field_b) {
                     var11 = 1;
                   }
                   if (var16Lifetime2 != 0 &&
                     !AlphaWidgetContainer.field_U &&
-                    0 >= cl.field_d) {
+                    0 >= AudioAndLogoMaterialSupport.field_d) {
                     var10 = 1;
                   }
                 }
@@ -389,14 +389,14 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 !ClientClockAndDisplaySupport.field_b)) {
                 LobbyTabbedPanel.field_Gb = false;
                 if (null == LobbyTabbedPanel.field_Jb) {
-                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  StartupArchiveAndPanelStyle.field_d = new boolean[LobbySessionSupport.field_e];
                   LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 MatchPointerControl.field_g = false;
                 for (var17_int = 0; var7 > var17_int; var17_int++) {
-                  bi.field_d[var17_int] = false;
+                  StartupArchiveAndPanelStyle.field_d[var17_int] = false;
                 }
-                b.a(var9, -78, 0, -1, var7, -1, param0, param1);
+                SpriteDecodeAndDisplaySupport.a(var9, -78, 0, -1, var7, -1, param0, param1);
                 if (sk.field_t >= 2 &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
@@ -417,16 +417,16 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 } else {
                   if (var9 == -1) {
                     for (var18 = var6Lifetime4; var18 < var30.length + var6Lifetime4 - 1; var18++) {
-                      SoundCache.field_d[var18 / 8] = (byte)ce.bitwiseAnd((int) SoundCache.field_d[var18 / 8], ~(1 << ce.bitwiseAnd(var18, 7)));
+                      SoundCache.field_d[var18 / 8] = (byte)ChatContextAndLeaderboardSupport.bitwiseAnd((int) SoundCache.field_d[var18 / 8], ~(1 << ChatContextAndLeaderboardSupport.bitwiseAnd(var18, 7)));
                     }
                   } else {
-                    SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)LoginCredentials.bitwiseXor((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], 1 << ce.bitwiseAnd(var9 + var6Lifetime4, 7));
+                    SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)LoginCredentials.bitwiseXor((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], 1 << ChatContextAndLeaderboardSupport.bitwiseAnd(var9 + var6Lifetime4, 7));
                   }
                 }
               }
               if (param1 &&
                 var16Lifetime1 != 0) {
-                SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)ce.bitwiseAnd((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], ~(1 << ce.bitwiseAnd(var6Lifetime4 + var9, 7)));
+                SoundCache.field_d[(var9 + var6Lifetime4) / 8] = (byte)ChatContextAndLeaderboardSupport.bitwiseAnd((int) SoundCache.field_d[(var9 + var6Lifetime4) / 8], ~(1 << ChatContextAndLeaderboardSupport.bitwiseAnd(var6Lifetime4 + var9, 7)));
               }
               if (var9 >= 0 &&
                 var17.field_Db) {
@@ -464,9 +464,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 } else {
                   if (var10 == 0) {
                     if (var11 != 0) {
-                      var22_int = il.field_b[var7][var9] - ChessMenuAndNotationSupport.field_b;
+                      var22_int = ClientLoadingAndRosterSupport.field_b[var7][var9] - ChessMenuAndNotationSupport.field_b;
                       if (var22_int == 1) {
-                        var21 = hm.field_a;
+                        var21 = DefaultWidgetThemeSupport.field_a;
                       } else {
                         var21 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyNoticeAndLoadingText.field_b, new String[]{Integer.toString(var22_int)}, (byte) -119);
                       }
@@ -515,7 +515,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   }
                   var23 = 0;
                   for (var24 = 0; var24 < var7; var24++) {
-                    if (bi.field_d[var24]) {
+                    if (StartupArchiveAndPanelStyle.field_d[var24]) {
                       var25_ref = "</col>" + MidiNoteMask.field_n[var24] + "<col=A00000>";
                       var22 = var25_ref;
                       var21 = var22;

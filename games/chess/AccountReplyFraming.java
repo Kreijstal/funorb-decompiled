@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl {
+final class AccountReplyFraming {
     static String field_a;
     static String field_b;
 
-    final static boolean a(boolean param0) {
+    final static boolean pollLengthPrefixedAccountReply(boolean param0) {
         if (param0) {
           return true;
         }
@@ -44,7 +44,7 @@ final class jl {
           var2_long = 0L;
           if (param1) {
             var8 = (CharSequence) null;
-            jl.encodeBase37AccountName((CharSequence) null, false);
+            AccountReplyFraming.encodeBase37AccountName((CharSequence) null, false);
           }
           var4 = param0.length();
           for (var5 = 0; var5 < var4; var5++) {
@@ -94,7 +94,7 @@ final class jl {
         field_b = null;
         field_a = null;
         if (param0 != -1699) {
-          jl.a(true);
+          AccountReplyFraming.pollLengthPrefixedAccountReply(true);
         }
     }
 

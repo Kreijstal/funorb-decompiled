@@ -113,7 +113,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         int var2Lifetime1;
         int var3Lifetime1;
         PcmOutputWorker.field_d = SoftwareRasterizer.field_h;
-        fn.field_c = SoftwareRasterizer.field_c;
+        LogoMaterialRecord.field_c = SoftwareRasterizer.field_c;
         DelayedGamePacket.layoutAccountOverlayPanels(90);
         LoginPanel.field_W.layoutLobbyTabContents(ByteArrayPoolSupport.field_d.field_M, 0, 0, -2 + (ByteArrayPoolSupport.field_d.field_pb - 40), true);
         SoundCache.field_h.setWidgetBounds(0, PendingProgressSubmission.field_q.field_M, -2147483648, SoundCache.field_g, 0);
@@ -199,10 +199,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         RuntimeException var1 = null;
         var2 = Chess.field_G;
         try {
-          if (!mk.b(110)) {
+          if (!FieldValidationResult.b(110)) {
             if (StripedProgressWidget.field_R != null &&
               StripedProgressWidget.field_R.focusLost) {
-              b.a(true);
+              SpriteDecodeAndDisplaySupport.exitFullscreen(true);
               DropTargetWidgetContainer.field_V.showDialog(new FullscreenStatusDialog(DropTargetWidgetContainer.field_V, NanoFrameTimer.field_k), (byte) -86);
             }
             return;

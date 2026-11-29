@@ -262,7 +262,7 @@ final class ViewportSizingController {
         if (null != StripedProgressWidget.field_R) {
           return;
         }
-        if (cl.field_d <= param0) {
+        if (AudioAndLogoMaterialSupport.field_d <= param0) {
           this.field_c = false;
         }
         if (this.field_c) {
@@ -305,7 +305,7 @@ final class ViewportSizingController {
         this.field_f.resizeViewport(this.field_x, this.field_w, (byte) -101);
         if (param0 == 101) {
           ArchiveLoadingTask.field_a = false;
-          var2 = fn.createFullscreenCanvas(0, this.field_x, 0, 66, this.field_w, MatchingFieldValidator.field_l);
+          var2 = LogoMaterialRecord.createFullscreenCanvas(0, this.field_x, 0, 66, this.field_w, MatchingFieldValidator.field_l);
           if (var2 == null) {
             this.restoreWindowedSize((byte) -104);
           }
@@ -370,7 +370,7 @@ final class ViewportSizingController {
               var4_ref_om.unlink(-2193);
               return;
             }
-            fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -124));
+            fg.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -124));
             ImageProducerRasterBuffer.closeLobbySocket(65280);
           }
           return;
@@ -387,7 +387,7 @@ final class ViewportSizingController {
           if (this.field_j > BirthDateChatEnableForm.field_K) {
             return false;
           }
-          if (0 < cl.field_d) {
+          if (0 < AudioAndLogoMaterialSupport.field_d) {
             return true;
           }
           return false;
@@ -395,7 +395,7 @@ final class ViewportSizingController {
         if (this.field_j > BirthDateChatEnableForm.field_K) {
           return false;
         }
-        if (0 < cl.field_d) {
+        if (0 < AudioAndLogoMaterialSupport.field_d) {
           return true;
         }
         return false;

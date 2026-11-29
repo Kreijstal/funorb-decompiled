@@ -27,11 +27,11 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     final void drawWidget(int param0, int param1, int param2, int param3) {
         super.drawWidget(param0, param1, -115, param3);
         if (param2 <= -80) {
-          ChatAndFontSupport.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
+          ChatAndFontSupport.field_a.drawString(NoticeStyleAndSpriteSupport.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
           return;
         }
         this.drawWidget(-61, -119, -11, -21);
-        ChatAndFontSupport.field_a.drawString(gi.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
+        ChatAndFontSupport.field_a.drawString(NoticeStyleAndSpriteSupport.field_b, this.field_u + (param3 + 4), ChatAndFontSupport.field_a.field_C + (this.field_r + (param0 + 4)), 16777215, -1);
     }
 
     final static void n(int param0) {

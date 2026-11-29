@@ -23,7 +23,7 @@ final class ib {
         field_c = null;
     }
 
-    final static EmailSyntaxResult a(String param0, boolean param1) {
+    final static EmailSyntaxResult rejectNumericEmailDomainLabel(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

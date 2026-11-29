@@ -280,7 +280,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = fn.parseDecimalInteger(var13, 0);
+                                  var10 = LogoMaterialRecord.parseDecimalInteger(var13, 0);
                                   var11_ref_hd = this.field_z[var10];
                                   if (this.field_J == null) {
                                     stackIn_27_0 = var11_ref_hd.field_i;
@@ -508,7 +508,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = fn.parseDecimalInteger(var18, 0);
+                                    var16_int = LogoMaterialRecord.parseDecimalInteger(var18, 0);
                                     var4 = var4 + this.field_z[var16_int].field_j;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -701,7 +701,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_x = fn.parseDecimalInteger(var4, 0);
+                field_x = LogoMaterialRecord.parseDecimalInteger(var4, 0);
               }
             } else {
               field_r = field_N;
@@ -796,7 +796,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = fn.parseDecimalInteger(var10, 0);
+                                  var9_int = LogoMaterialRecord.parseDecimalInteger(var10, 0);
                                   var4 = var4 + this.field_z[var9_int].field_j;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {

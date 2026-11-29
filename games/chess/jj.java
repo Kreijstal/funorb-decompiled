@@ -50,24 +50,24 @@ final class jj {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isQuickChatOverlayOpen(int param0) {
         if (param0 != 7) {
           field_c = (SoftwareModelMesh[]) null;
           if (ChessReplayButton.field_x == null) {
-            return an.field_c ? true : false;
+            return MusicVolumeAndChatState.field_c ? true : false;
           }
           return true;
         }
         if (ChessReplayButton.field_x != null) {
           return true;
         }
-        if (!an.field_c) {
+        if (!MusicVolumeAndChatState.field_c) {
           return false;
         }
         return true;
     }
 
-    final static boolean d(int param0) {
+    final static boolean canUseAdaptiveDisplaySize(int param0) {
         int var1 = -103 / ((75 - param0) / 42);
         if (ProgressDialog.field_gb == null) {
           return false;

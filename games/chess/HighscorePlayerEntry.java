@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ao {
+final class HighscorePlayerEntry {
     static IndexedSprite field_e;
     boolean field_g;
     static String field_f;
@@ -62,12 +62,12 @@ final class ao {
         }
     }
 
-    final static int a(int param0, boolean param1, int param2, int param3) {
+    final static int fitPopupWidth(int param0, boolean param1, int param2, int param3) {
         if (param2 + param0 <= SoftwareRasterizer.field_h) {
           return param2;
         }
         if (!param1) {
-          ao.clearStaticReferences(5);
+          HighscorePlayerEntry.clearStaticReferences(5);
           if (param2 - (-param3 + param0) >= 0) {
             return param2 - (-param3 + param0);
           }
@@ -79,8 +79,8 @@ final class ao {
         return SoftwareRasterizer.field_h - param0;
     }
 
-    final static void b(int param0) {
-        b.a(true);
+    final static void shutdownAppletClient(int param0) {
+        SpriteDecodeAndDisplaySupport.exitFullscreen(true);
         if (DirectByteStorage.field_h != null) {
           IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
         }

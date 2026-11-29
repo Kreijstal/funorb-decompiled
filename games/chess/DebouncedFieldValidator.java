@@ -26,7 +26,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 == -89) {
           var1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
           var2 = var1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
-          var3 = cb.field_a + var2 * (-cb.field_a + Chess.field_E) / var1;
+          var3 = VertexNormalAccumulator.field_a + var2 * (-VertexNormalAccumulator.field_a + Chess.field_E) / var1;
           AccountNameAvailabilityValidator.field_m.setWidgetBounds(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3);
           ClientDisplaySupport.layoutLobbyChatAndQuickChat(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, QuickChatPhraseCache.field_e);
           return;
@@ -34,7 +34,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_c = (String) null;
         var1Lifetime1 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         var2Lifetime1 = var1Lifetime1 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
-        var3Lifetime1 = cb.field_a + var2Lifetime1 * (-cb.field_a + Chess.field_E) / var1Lifetime1;
+        var3Lifetime1 = VertexNormalAccumulator.field_a + var2Lifetime1 * (-VertexNormalAccumulator.field_a + Chess.field_E) / var1Lifetime1;
         AccountNameAvailabilityValidator.field_m.setWidgetBounds(ReflectionCheckRequest.field_x, 640, -2147483648, 120, var3Lifetime1);
         ClientDisplaySupport.layoutLobbyChatAndQuickChat(5, 640, 0, 22478, BirthDateValidator.field_g, -24 + Chess.field_E, QuickChatPhraseCache.field_e);
     }
@@ -62,7 +62,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract mk evaluateValidationStatus(int param0);
+    abstract FieldValidationResult evaluateValidationStatus(int param0);
 
     final static void a(int param0, boolean param1) {
         if (param0 != -7093) {
@@ -116,7 +116,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return LobbyMenuAndLeaderboardState.field_a;
     }
 
-    public final mk getValidationStatus(int param0) {
+    public final FieldValidationResult getValidationStatus(int param0) {
         if (this.hasMissingInput(14496)) {
           return LobbyChatMenuState.field_d;
         }

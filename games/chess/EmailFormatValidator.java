@@ -124,7 +124,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var6 == null) {
             return false;
           }
-          b.a(122, var6);
+          SpriteDecodeAndDisplaySupport.decodeIndexedSpriteSheet(122, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -163,7 +163,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return true;
           }
           var2_long = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
-          if (0 != fh.field_d &&
+          if (0 != FaceNormal.field_d &&
             0 > CachedArchiveSource.field_p) {
             var4_ref_tf = (DelayedGamePacket) (SingleChildWidgetContainer.field_I.beginBackward(-18110));
             if (var4_ref_tf != null &&
@@ -205,10 +205,10 @@ final class EmailFormatValidator extends TextFieldValidator {
               GameConnectionStage.field_h.position = 0;
               StandardContentDialog.field_sb = param1[CachedArchiveSource.field_p];
             }
-            if (!jl.a(false)) {
+            if (!AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
               return false;
             }
-            if (fh.field_d == 0) {
+            if (FaceNormal.field_d == 0) {
               AlphaWidgetContainer.field_T = wc.field_u;
               wc.field_u = PendingLobbyRequest.field_o;
               PendingLobbyRequest.field_o = wg.field_B;
@@ -216,7 +216,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               CachedArchiveSource.field_p = -1;
               return true;
             }
-            var4 = fh.field_d;
+            var4 = FaceNormal.field_d;
             if (0.0 != MouseInputHandler.field_b) {
               var4 = (int)((double)var4 + EncodedNameLoginCredentials.field_d.nextGaussian() * MouseInputHandler.field_b);
               if (var4 < 0) {
@@ -245,12 +245,12 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         int stackIn_3_0 = 0;
-        mk stackIn_6_0 = null;
+        FieldValidationResult stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

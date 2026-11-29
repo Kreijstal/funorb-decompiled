@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ce {
+final class ChatContextAndLeaderboardSupport {
     static String field_c;
     static LobbyWidget field_d;
     static BitmapFont field_a;
@@ -80,7 +80,7 @@ final class ce {
             param0.field_c == LobbyScrollbar.field_Rb.getLobbyTableId((byte) -105)) {
             if (!NanoFrameTimer.field_o) {
               var9 = LobbyMenuAndLeaderboardState.field_d;
-              var10 = be.field_e;
+              var10 = FrameAndChatAssets.field_e;
               var9.field_b.addContextMenuItem((byte) -12, var10, 14);
             }
             var11 = LobbyMenuAndLeaderboardState.field_d;
@@ -94,7 +94,7 @@ final class ce {
           LobbyMenuAndLeaderboardState.field_d.addChatVisibilityMenuItems(54, param0);
           var13 = LobbyMenuAndLeaderboardState.field_d;
           if (param1 > -71) {
-            ce.clearStaticReferences(false);
+            ChatContextAndLeaderboardSupport.clearStaticReferences(false);
           }
           var3 = TextHotspotBounds.field_m;
           var4 = StartupProgressSupport.field_f;

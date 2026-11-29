@@ -309,9 +309,9 @@ final class ChessMatchSession {
         }
         var3 = stackIn_3_0;
         if (var3 != 0) {
-          cl.field_g.field_w = SoftwareRasterizer.field_h;
-          cl.field_g.field_t = SoftwareRasterizer.field_c;
-          cl.field_g.field_x = SoftwareRasterizer.field_d;
+          AudioAndLogoMaterialSupport.field_g.field_w = SoftwareRasterizer.field_h;
+          AudioAndLogoMaterialSupport.field_g.field_t = SoftwareRasterizer.field_c;
+          AudioAndLogoMaterialSupport.field_g.field_x = SoftwareRasterizer.field_d;
           ResourceArchive.field_c.bindAsRenderTarget();
         }
         SoftwareRasterizer.fillRoundedRectangleAlpha(4, 4, 108, 327, 11, 0, 64);
@@ -410,7 +410,7 @@ final class ChessMatchSession {
             var20 = -2 + rf.field_d.field_i;
             var22 = -2 + rf.field_d.field_k;
             var21 = rf.field_d.field_m.field_v + 4;
-            var23 = 4 + (b.field_b.field_k + b.field_b.field_m.field_u);
+            var23 = 4 + (SpriteDecodeAndDisplaySupport.field_b.field_k + SpriteDecodeAndDisplaySupport.field_b.field_m.field_u);
             var23 = var23 - (2 + var22);
             SoftwareRasterizer.fillRoundedRectangleAlpha(var20, var22, var21, var23, 3, 2105376, 128);
             SoftwareRasterizer.setClip(0, var19, 640, 480);
@@ -419,7 +419,7 @@ final class ChessMatchSession {
             EmailFormatValidator.field_n.drawSpriteButton(true);
             IndexedSpriteState.field_g.drawSpriteButton(true);
             rf.field_d.drawSpriteButton(true);
-            b.field_b.drawSpriteButton(true);
+            SpriteDecodeAndDisplaySupport.field_b.drawSpriteButton(true);
           }
           wc.field_s.drawButtonForPointerState((byte) 66);
           stackIn_59_0 = (this.field_b) ? 40 : 20;
@@ -490,7 +490,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRoundedRectangleAlpha(552, var17Lifetime1, 81, 42, 8, 65793, 128);
         jj.field_b.drawParagraph(ViewportSizingController.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, jj.field_b.field_C);
         if (var3 != 0) {
-          cl.field_g.bindAsRenderTarget();
+          AudioAndLogoMaterialSupport.field_g.bindAsRenderTarget();
           if (this.isMatchResultTransitionActive(param0 + 131)) {
             stackIn_91_0 = -(255 * this.field_d / 75) + 255;
           } else {
@@ -691,11 +691,11 @@ final class ChessMatchSession {
     }
 
     private final void queueMatchStatsSubmission(int param0) {
-        if (null == cb.field_e &&
+        if (null == VertexNormalAccumulator.field_e &&
           this.field_f > 0) {
-          cb.field_e = new ChessMatchStatsSubmission(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
+          VertexNormalAccumulator.field_e = new ChessMatchStatsSubmission(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
           if (!PcmOutputWorker.a(-3)) {
-            RegistrationAgreementPane.a(cb.field_e, -124, 3);
+            RegistrationAgreementPane.a(VertexNormalAccumulator.field_e, -124, 3);
           }
         }
         if (param0 <= 101) {
@@ -720,7 +720,7 @@ final class ChessMatchSession {
               if (DisplayNameSelectionPanel.field_O == 1) {
                 IntHashTable.field_b.field_q = ModalDialogHost.field_U;
               } else {
-                IntHashTable.field_b.field_q = be.field_c;
+                IntHashTable.field_b.field_q = FrameAndChatAssets.field_c;
               }
             } else {
               IntHashTable.field_b.field_q = MatchingFieldValidator.substituteIndexedPlaceholders(SectorCacheStore.field_d, new String[]{Integer.toString(DisplayNameSelectionPanel.field_O)}, (byte) -67);
@@ -782,7 +782,7 @@ final class ChessMatchSession {
           if (rf.field_d.field_d) {
             this.field_t.decreaseCameraTilt(91);
           }
-          if (b.field_b.field_d) {
+          if (SpriteDecodeAndDisplaySupport.field_b.field_d) {
             this.field_t.increaseCameraTilt(-4083);
           }
         }
@@ -1052,7 +1052,7 @@ final class ChessMatchSession {
           EmailFormatValidator.field_n.updateSpriteButtonInput(125);
           IndexedSpriteState.field_g.updateSpriteButtonInput(-108);
           rf.field_d.updateSpriteButtonInput(-88);
-          b.field_b.updateSpriteButtonInput(87);
+          SpriteDecodeAndDisplaySupport.field_b.updateSpriteButtonInput(87);
           wc.field_s.updateButtonClickState((byte) -95);
           this.processBoardOrbitControls((byte) -126);
           this.updateBoardOrbitFromPointerDrag(false);
@@ -1196,10 +1196,10 @@ final class ChessMatchSession {
           this.field_w = -1;
           wc.field_s = new RoundedTextButton(552, 10, 81, 24, vh.field_f);
           WhirlpoolHasher.applyMatchButtonStyle(wc.field_s, 0);
-          EmailFormatValidator.field_n = new SpriteStateButton(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
+          EmailFormatValidator.field_n = new SpriteStateButton(554, 62, ng.field_b, ContactRosterAndTextSupport.field_d, (RgbSprite) null, false, true);
           IndexedSpriteState.field_g = new SpriteStateButton(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
-          rf.field_d = new SpriteStateButton(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
-          b.field_b = new SpriteStateButton(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
+          rf.field_d = new SpriteStateButton(580, 37, FrameAndChatAssets.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
+          SpriteDecodeAndDisplaySupport.field_b = new SpriteStateButton(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
           ScrollableLobbyPanel.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], QuickChatPhraseDefinition.field_t, (RgbSprite) null);
           this.field_a = param3;
           this.field_C = param4;

@@ -174,7 +174,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_2_0;
           }
           if (param0 == 6) {
-            stackIn_5_0 = hk.field_L;
+            stackIn_5_0 = PasswordFieldRenderer.field_L;
             return stackIn_5_0;
           }
           if (param0 == 7) {
@@ -194,7 +194,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return stackIn_21_0;
           }
           if (param0 == 11) {
-            stackIn_25_0 = hk.field_N;
+            stackIn_25_0 = PasswordFieldRenderer.field_N;
             return stackIn_25_0;
           }
           if (param0 == 14) {

@@ -237,7 +237,7 @@ final class LobbyContactSupport {
               fieldTemp$0 = wc.field_v;
               wc.field_v = wc.field_v + 1;
               var6.field_Ib = fieldTemp$0;
-              cl.field_e.addFirst((IntrusiveNode) (var6), (byte) 127);
+              AudioAndLogoMaterialSupport.field_e.addFirst((IntrusiveNode) (var6), (byte) 127);
             }
             var6.field_Ob = var7;
             var6.field_Kb = var5;
@@ -258,7 +258,7 @@ final class LobbyContactSupport {
               return;
             }
             if (var2 != 4) {
-              fg.a((Throwable) null, (byte) -77, "F1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -128));
+              fg.reportClientError((Throwable) null, (byte) -77, "F1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -128));
               ImageProducerRasterBuffer.closeLobbySocket(65280);
               return;
             }
@@ -292,7 +292,7 @@ final class LobbyContactSupport {
             fieldTemp$1 = wg.field_w;
             wg.field_w = wg.field_w + 1;
             var6Lifetime1.field_Ib = fieldTemp$1;
-            me.field_e.addFirst((IntrusiveNode) (var6Lifetime1), (byte) 126);
+            ContactRosterAndTextSupport.field_e.addFirst((IntrusiveNode) (var6Lifetime1), (byte) 126);
           }
           if (null != var3Lifetime1) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -301,10 +301,10 @@ final class LobbyContactSupport {
           var6Lifetime1.field_Fb = var4_ref_StringLifetime1;
           var6Lifetime1.field_Ob = var5Lifetime1;
           var6Lifetime1.unlink(-2193);
-          var7_ref = (ContactListRow) (me.field_e.beginBackward(-18110));
+          var7_ref = (ContactListRow) (ContactRosterAndTextSupport.field_e.beginBackward(-18110));
           while (var7_ref != null) {
             if (LobbyScrollbar.contactSortsAfter((byte) -15, var6Lifetime1, var7_ref)) {
-              var7_ref = (ContactListRow) (me.field_e.nextBackward((byte) -105));
+              var7_ref = (ContactListRow) (ContactRosterAndTextSupport.field_e.nextBackward((byte) -105));
               if (var9 == 0) {
                 continue;
               }
@@ -312,7 +312,7 @@ final class LobbyContactSupport {
             break;
           }
           if (null == var7_ref) {
-            me.field_e.addFirst((IntrusiveNode) (var6Lifetime1), (byte) -102);
+            ContactRosterAndTextSupport.field_e.addFirst((IntrusiveNode) (var6Lifetime1), (byte) -102);
             if (var9 == 0) {
               return;
             }

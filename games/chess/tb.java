@@ -84,17 +84,17 @@ final class tb {
             WidgetThemeAndTooltipStyle.field_p = true;
           }
           if (0 != ImageProducerRasterBuffer.field_l.field_L && (AlphaWidgetContainer.field_U ||
-            !(0 >= cl.field_d) ||
+            !(0 >= AudioAndLogoMaterialSupport.field_d) ||
             !(sk.field_t < 2) &&
             ScrollableLobbyPane.field_Jb[12])) {
             ArchiveLoadingProgress.a(0, param0);
           }
           if (wj.field_g.field_L != 0) {
             if (1 == SocketConnector.field_d.length &&
-              mk.field_c != SocketConnector.field_d[0]) {
-              mk.field_c = SocketConnector.field_d[0];
+              FieldValidationResult.field_c != SocketConnector.field_d[0]) {
+              FieldValidationResult.field_c = SocketConnector.field_d[0];
             }
-            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, FieldValidationResult.field_c, 121);
           }
           if (MenuSelectionInput.field_i.field_L != 0) {
             ModalDialogHost.field_V = false;
@@ -119,7 +119,7 @@ final class tb {
           if (AlphaWidgetContainer.field_U) {
             ArchiveLoadingProgress.a(0, param0);
           } else {
-            if (0 < cl.field_d) {
+            if (0 < AudioAndLogoMaterialSupport.field_d) {
               ArchiveLoadingProgress.a(0, param0);
             } else {
               if (sk.field_t >= 2 &&
@@ -131,15 +131,15 @@ final class tb {
         }
         if (wj.field_g.field_L != 0) {
           if (1 == SocketConnector.field_d.length &&
-            mk.field_c != SocketConnector.field_d[0]) {
-            mk.field_c = SocketConnector.field_d[0];
-            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+            FieldValidationResult.field_c != SocketConnector.field_d[0]) {
+            FieldValidationResult.field_c = SocketConnector.field_d[0];
+            ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, FieldValidationResult.field_c, 121);
             if (MenuSelectionInput.field_i.field_L != 0) {
               ModalDialogHost.field_V = false;
             }
             return;
           }
-          ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, mk.field_c, 121);
+          ChessReplayButton.writeLobbySettingsPacket(0, QuickChatAndLobbyAssets.field_a, true, param0, FieldValidationResult.field_c, 121);
         }
         if (MenuSelectionInput.field_i.field_L == 0) {
           return;

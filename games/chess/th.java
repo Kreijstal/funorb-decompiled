@@ -27,7 +27,7 @@ final class th implements QuickChatPhraseCacheMarker {
     }
 
     final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], b.field_c[0], ChatAndSpriteState.field_d[0], AccountNameAvailabilityValidator.field_r);
+        IndexedSprite var1 = new IndexedSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, FrameAndChatAssets.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], SpriteDecodeAndDisplaySupport.field_c[0], ChatAndSpriteState.field_d[0], AccountNameAvailabilityValidator.field_r);
         ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;
     }

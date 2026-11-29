@@ -41,9 +41,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             AwtRasterBuffer.field_f[var1_int] = 0L;
           }
           for (var1_intLifetime1 = param0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            fi.field_d[var1_intLifetime1] = 0L;
+            ContextMenuOverlayState.field_d[var1_intLifetime1] = 0L;
           }
-          hk.field_M = 0;
+          PasswordFieldRenderer.field_M = 0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ob.P(" + param0 + ')');
         }

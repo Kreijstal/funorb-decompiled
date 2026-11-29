@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk extends wc {
+final class PasswordFieldRenderer extends wc {
     static String field_L;
     static String field_N;
     static int field_H;
@@ -10,7 +10,7 @@ final class hk extends wc {
     static String field_J;
     static int field_I;
 
-    hk(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(rb.field_b, param0);
     }
 
@@ -51,7 +51,7 @@ final class hk extends wc {
         field_K = (byte[][]) null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3) {
+    final static RgbSprite[] createBorderedFrameSprites(int param0, int param1, int param2, int param3) {
         if (param1 == 1) {
           return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
         }
@@ -59,7 +59,7 @@ final class hk extends wc {
         return LobbyAssetsAndRequests.a(param2, 121, param3, 1, param0);
     }
 
-    private hk(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

@@ -214,16 +214,16 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               if (decompiledFrameRemainder0) {
                 StandardContentDialog.field_sb = -1;
-                tb.field_f = gi.field_d;
+                tb.field_f = NoticeStyleAndSpriteSupport.field_d;
               }
             }
-            if (tb.field_f == gi.field_d &&
-              jl.a(false)) {
+            if (tb.field_f == NoticeStyleAndSpriteSupport.field_d &&
+              AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
               sj.field_i = GameConnectionStage.field_h.readLong((byte) 123);
-              gi.field_g = param2;
+              NoticeStyleAndSpriteSupport.field_g = param2;
               sk.field_t = GameConnectionStage.field_h.readUnsignedByte(-79);
               StandardContentDialog.field_rb = GameConnectionStage.field_h.readUnsignedByte(-113);
-              cl.field_d = GameConnectionStage.field_h.readUnsignedShort(674914976);
+              AudioAndLogoMaterialSupport.field_d = GameConnectionStage.field_h.readUnsignedShort(674914976);
               var7_ref_String = GameConnectionStage.field_h.readNullableString(true);
               var8 = GameConnectionStage.field_h.readUnsignedByte(-91);
               if ((1 & var8) != 0) {
@@ -268,7 +268,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (var7_ref_String != null) {
                 ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.getActiveApplet(81), -1, var7_ref_String);
               }
-              if (cl.field_d <= 0 &&
+              if (AudioAndLogoMaterialSupport.field_d <= 0 &&
                 !QuickChatCategoryDefinition.field_u) {
                 try {
                   JavaScriptBridge.callWithoutArguments(true, "unzap", ArrayWidgetContainer.getActiveApplet(81));
@@ -284,7 +284,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (cl.field_d > 0) {
+              if (AudioAndLogoMaterialSupport.field_d > 0) {
                 LobbyTableRow.field_Kb = true;
               }
               EditableTextField.field_U.setCipherSeed(AccountRegistrationPanel.field_S, (byte) -92);
@@ -296,7 +296,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               return stackIn_82_0;
             }
             if (MusicPatchNode.field_m == tb.field_f &&
-              jl.a(false)) {
+              AccountReplyFraming.pollLengthPrefixedAccountReply(false)) {
               ImageProducerRasterBuffer.closeLobbySocket(65280);
               if (wg.field_B == 7 &&
                 !DirectByteStorage.field_f) {

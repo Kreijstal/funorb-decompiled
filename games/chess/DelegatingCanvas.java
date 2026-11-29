@@ -28,7 +28,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             stackIn_4_0 = null;
             return (CoverageBitmapFont) (stackIn_4_0);
           }
-          var2 = new CoverageBitmapFont(param0, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, AccountNameAvailabilityValidator.field_r, ChatAndSpriteState.field_d);
+          var2 = new CoverageBitmapFont(param0, FrameAndChatAssets.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, SpriteDecodeAndDisplaySupport.field_c, AccountNameAvailabilityValidator.field_r, ChatAndSpriteState.field_d);
           ProgressDialog.clearDecodedSpriteWorkspace(param1 + 4210625);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -47,8 +47,8 @@ final class DelegatingCanvas extends java.awt.Canvas {
     }
 
     final static void a(byte param0, int param1, int param2, int param3, int param4) {
-        b.field_d = param4;
-        fd.field_n = param2;
+        SpriteDecodeAndDisplaySupport.field_d = param4;
+        HighscoreQuery.field_n = param2;
         StripedProgressWidget.field_S = param1;
         int var5 = -117 % ((param0 - 0) / 54);
         vh.field_c = param3;

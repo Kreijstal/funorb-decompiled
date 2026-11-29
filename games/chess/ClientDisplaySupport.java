@@ -37,12 +37,12 @@ final class ClientDisplaySupport {
         if (param1 < 106) {
           return;
         }
-        if (0 < cl.field_d) {
+        if (0 < AudioAndLogoMaterialSupport.field_d) {
           if (null != ProgressDialog.field_gb) {
             StripedProgressWidget.field_R = ProgressDialog.field_gb.enterFullscreen((byte) 101);
             QuickChatMenuSupport.notifyBrowserOfResize(2, (byte) -96);
           } else {
-            StripedProgressWidget.field_R = fn.createFullscreenCanvas(0, 480, 0, 21, 640, MatchingFieldValidator.field_l);
+            StripedProgressWidget.field_R = LogoMaterialRecord.createFullscreenCanvas(0, 480, 0, 21, 640, MatchingFieldValidator.field_l);
           }
           if (StripedProgressWidget.field_R != null) {
             LobbyRosterAndInterfaceSupport.attachCanvasInputListeners(13369344, StripedProgressWidget.field_R);

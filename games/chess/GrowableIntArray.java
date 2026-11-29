@@ -23,7 +23,7 @@ final class GrowableIntArray {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (0L != jl.encodeBase37AccountName(var3, false)) {
+            if (0L != AccountReplyFraming.encodeBase37AccountName(var3, false)) {
               if (param1 != -43) {
                 field_h = (String) null;
               }
@@ -168,7 +168,7 @@ final class GrowableIntArray {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_k == NodeHashTableIterator.field_i[var3].field_k) {
               var4 = NodeHashTableIterator.field_i[var3].b(2);
-              if (GzipInflater.field_f[var4] > fh.field_b) {
+              if (GzipInflater.field_f[var4] > FaceNormal.field_b) {
                 GzipInflater.field_f[var4] = GzipInflater.field_f[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }

@@ -15,11 +15,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (0 != var2_int &&
               var2_int != 65535 &&
               DisplayNameSelectionPanel.isSupportedCp1252KeyCharacter((char) var2_int, 0)) {
-              var3 = 127 & ce.field_e + 1;
+              var3 = 127 & ChatContextAndLeaderboardSupport.field_e + 1;
               if (EncodedNameLoginCredentials.field_h != var3) {
-                StartupProgressSupport.field_a[ce.field_e] = -1;
-                ArchiveSourceManager.field_a[ce.field_e] = (char)var2_int;
-                ce.field_e = var3;
+                StartupProgressSupport.field_a[ChatContextAndLeaderboardSupport.field_e] = -1;
+                ArchiveSourceManager.field_a[ChatContextAndLeaderboardSupport.field_e] = (char)var2_int;
+                ChatContextAndLeaderboardSupport.field_e = var3;
               }
             }
           }
@@ -105,11 +105,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & 1 + ce.field_e;
+              var3 = 127 & 1 + ChatContextAndLeaderboardSupport.field_e;
               if (var3 != EncodedNameLoginCredentials.field_h) {
-                StartupProgressSupport.field_a[ce.field_e] = var2_int;
-                ArchiveSourceManager.field_a[ce.field_e] = (char)0;
-                ce.field_e = var3;
+                StartupProgressSupport.field_a[ChatContextAndLeaderboardSupport.field_e] = var2_int;
+                ArchiveSourceManager.field_a[ChatContextAndLeaderboardSupport.field_e] = (char)0;
+                ChatContextAndLeaderboardSupport.field_e = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();
@@ -271,13 +271,13 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var6 = (ContactListRow) (var4.nextBackward((byte) -106));
           }
           if (fg.field_d.field_Hb.field_L != 0) {
-            me.field_a = new kd(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ToggleCheckboxWidget.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+            ContactRosterAndTextSupport.field_a = new ContactNamePrompt(fg.field_d.field_Hb.field_U, fg.field_d.field_Hb.field_wb, fg.field_d.field_Hb.field_M, fg.field_d.field_Hb.field_pb, ToggleCheckboxWidget.field_N, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
             MatchPointerControl.field_b = 2;
           }
           if (fg.field_d.field_Mb.field_L == 0) {
             return;
           }
-          me.field_a = new kd(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, LobbyAssetsAndRequests.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+          ContactRosterAndTextSupport.field_a = new ContactNamePrompt(fg.field_d.field_Mb.field_U, fg.field_d.field_Mb.field_wb, fg.field_d.field_Mb.field_M, fg.field_d.field_Mb.field_pb, LobbyAssetsAndRequests.field_b, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
           MatchPointerControl.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -350,7 +350,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var11 = new QuickChatMenu[var7];
           if (null != param4.field_q) {
             for (var12 = 0; var12 < param4.field_q.length; var12++) {
-              var13_ref_j = ChessMatchStatsSubmission.field_u.a(param4.field_q[var12], 0);
+              var13_ref_j = ChessMatchStatsSubmission.field_u.getQuickChatCategoryDefinition(param4.field_q[var12], 0);
               var8[var12] = var13_ref_j.field_x;
               var9[var12] = param4.field_r[var12];
               var11[var12] = KeyboardInputHandler.buildQuickChatCategoryMenu((byte) 88, param1, param2, param3, var13_ref_j);

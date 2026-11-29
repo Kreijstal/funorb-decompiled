@@ -45,8 +45,8 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param1 < 19) {
           field_T = (String) null;
         }
-        if (null != me.field_a) {
-          me.field_a.drawWidgetFromRoot(false, param0);
+        if (null != ContactRosterAndTextSupport.field_a) {
+          ContactRosterAndTextSupport.field_a.drawWidgetFromRoot(false, param0);
         }
     }
 

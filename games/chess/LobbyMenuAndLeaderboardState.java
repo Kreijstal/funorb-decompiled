@@ -147,7 +147,7 @@ final class LobbyMenuAndLeaderboardState {
             var13 = param2;
             var14 = param6;
             var15 = var17[var11] >> 1 & 8355711;
-            var10[var11] = (ce.bitwiseAnd(var14, 33503610) >> 17) + (ce.bitwiseAnd(var13, 33423475) >> 9) - (-(ce.bitwiseAnd(33423361, var12) >> 1) - var15);
+            var10[var11] = (ChatContextAndLeaderboardSupport.bitwiseAnd(var14, 33503610) >> 17) + (ChatContextAndLeaderboardSupport.bitwiseAnd(var13, 33423475) >> 9) - (-(ChatContextAndLeaderboardSupport.bitwiseAnd(33423361, var12) >> 1) - var15);
             param8 = param8 + param4;
             param7++;
             param6 = param6 + param0;

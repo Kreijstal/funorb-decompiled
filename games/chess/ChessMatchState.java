@@ -48,13 +48,13 @@ final class ChessMatchState {
         }
         RgbSprite[] var1 = new RgbSprite[SavedRasterState.field_n];
         for (var2 = 0; SavedRasterState.field_n > var2; var2++) {
-          var3 = b.field_c[var2] * ArchiveNetworkClient.field_b[var2];
+          var3 = SpriteDecodeAndDisplaySupport.field_c[var2] * ArchiveNetworkClient.field_b[var2];
           var4 = ChatAndSpriteState.field_d[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd(255, (int) var4[var6])];
+            var5[var6] = AccountNameAvailabilityValidator.field_r[ChatContextAndLeaderboardSupport.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var5);
+          var1[var2] = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, FrameAndChatAssets.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], SpriteDecodeAndDisplaySupport.field_c[var2], var5);
         }
         ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var1;
@@ -65,7 +65,7 @@ final class ChessMatchState {
         if (param0 <= 14) {
           return false;
         }
-        stackIn_6_0 = (me.field_a != null) && (me.field_a.k(-1));
+        stackIn_6_0 = (ContactRosterAndTextSupport.field_a != null) && (ContactRosterAndTextSupport.field_a.handleContactNameKey(-1));
         return stackIn_6_0;
     }
 

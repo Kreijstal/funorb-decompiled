@@ -45,8 +45,8 @@ final class AccountAndMenuSupport {
 
     final static void configureMenuFontMetrics(int param0, int param1, BitmapFont param2, BitmapFont param3) {
         try {
-          mk.field_a = param1;
-          ce.field_a = param3;
+          FieldValidationResult.field_a = param1;
+          ChatContextAndLeaderboardSupport.field_a = param3;
           AwtRasterBuffer.field_d = param2;
           if (param0 != 0) {
             BitmapFont var5 = (BitmapFont) null;
@@ -154,7 +154,7 @@ final class AccountAndMenuSupport {
               var7Lifetime1 = var9Lifetime1;
             }
           }
-          LobbyMenuAndPiecePreviewResources.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
+          LobbyMenuAndPiecePreviewResources.field_d = StatefulWidgetRenderer.field_u.field_f * (UiWidget.field_z + FaceNormal.field_e << 1);
           vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
           DelayedGamePacket.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
@@ -191,7 +191,7 @@ final class AccountAndMenuSupport {
           if (~StripedProgressWidget.field_Q == param0) {
             Bzip2State.b((byte) -72);
           }
-          StartupProgressSupport.drawStartupProgressFrame(param0 + 11831, ViewportSizingController.field_n, ka.field_o, NumericDateInputWidget.field_T);
+          StartupProgressSupport.drawStartupProgressFrame(param0 + 11831, ViewportSizingController.field_n, FramedTextWidgetRenderer.field_o, NumericDateInputWidget.field_T);
           MusicPatch.drawRasterToCanvas(0, (byte) 98, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

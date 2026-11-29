@@ -100,7 +100,7 @@ final class NineSlicePanelSprites {
             if (decompiledSharedTail0) {
               var2 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyPlayerRow.field_Fb, new String[]{FullscreenNoticeType.field_c}, (byte) -69);
             }
-            if (an.field_c) {
+            if (MusicVolumeAndChatState.field_c) {
               BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, (String) (var2), false);
               MusicPatch.a(-98);
             }
@@ -296,13 +296,13 @@ final class NineSlicePanelSprites {
                 var9 = stackIn_24_0;
                 var2 = var2 + UiWidget.field_z;
                 if (var9 != null) {
-                  var9.drawNineSlicePanelFrame(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (fh.field_e << 1) + LoginCredentialType.field_a, true, var2);
+                  var9.drawNineSlicePanelFrame(-FrameTimer.field_e + var8, var7 + (FrameTimer.field_e << 1), (FaceNormal.field_e << 1) + LoginCredentialType.field_a, true, var2);
                 }
-                var2 = var2 + fh.field_e;
+                var2 = var2 + FaceNormal.field_e;
               }
               if (var4 >= 0) {
                 MidiPcmStream.field_M.drawString(var6, var8, var2 + th.field_a, var5, -1);
-                var2 = var2 + (LoginCredentialType.field_a + (UiWidget.field_z + fh.field_e));
+                var2 = var2 + (LoginCredentialType.field_a + (UiWidget.field_z + FaceNormal.field_e));
               } else {
                 sj.field_d.drawString(var6, var8, var2 + DebouncedFieldValidator.field_f, var5, -1);
                 var2 = var2 + MusicPatchNode.field_r;

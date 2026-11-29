@@ -386,7 +386,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var2Lifetime70 = vh.readLocalizedGameTextBytes((byte) 57, "PLAYER");
           if (null != var2Lifetime70) {
-            ao.field_j = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime70);
+            HighscorePlayerEntry.field_j = DualLinkDeque.decodeCp1252Bytes(param0 ^ -29413, var2Lifetime70);
           }
           var2Lifetime71 = vh.readLocalizedGameTextBytes((byte) 73, "RATING");
           if (var2Lifetime71 != null) {
@@ -626,7 +626,7 @@ final class ChessTextAndInterfaceSupport {
         var7 = Chess.field_G;
         try {
           if (EncodedNameLoginCredentials.field_j.field_i != Chess.field_E) {
-            cb.field_a = cb.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
+            VertexNormalAccumulator.field_a = VertexNormalAccumulator.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
             Chess.field_E = EncodedNameLoginCredentials.field_j.field_i;
           }
           if (LoginCredentialType.field_b > CachedArchiveSource.field_F) {
@@ -673,11 +673,11 @@ final class ChessTextAndInterfaceSupport {
             stackIn_36_0 = ContentTransitionDialog.field_jb;
           }
           if (stackIn_36_0.field_L != 0) {
-            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
+            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, sj.field_k, (String) null, 0L);
           }
           var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {
-            ce.openChatMessageContextMenu(var4, -90);
+            ChatContextAndLeaderboardSupport.openChatMessageContextMenu(var4, -90);
           }
           var5_ref = NineSlicePanelSprites.b((byte) 93);
           if (var5_ref != null) {

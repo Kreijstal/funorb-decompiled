@@ -12,15 +12,15 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        mk stackIn_3_0 = null;
-        mk stackIn_8_0 = null;
-        mk stackIn_10_0 = null;
+        FieldValidationResult stackIn_3_0 = null;
+        FieldValidationResult stackIn_8_0 = null;
+        FieldValidationResult stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -33,7 +33,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_int = 28 % ((param0 + 49) / 62);
           var6 = (CharSequence) ((Object) param1);
-          var4 = fn.parseDecimalInteger(var6, 0);
+          var4 = LogoMaterialRecord.parseDecimalInteger(var6, 0);
           if (var4 > 0 &&
             var4 <= 130) {
             stackIn_10_0 = ProxyAuthenticationRequiredException.field_a;

@@ -9,7 +9,7 @@ final class ic {
     static String field_d;
     static DefaultTextWidgetRenderer field_e;
 
-    final static int a(int param0, int param1) {
+    final static int handleArchiveConnectionFailure(int param0, int param1) {
         int var4 = Chess.field_G;
         TextFieldValidator.field_k = 0;
         jj.field_a = null;

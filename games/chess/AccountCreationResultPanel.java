@@ -14,7 +14,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (10 > StripedProgressWidget.field_Q) {
           return false;
         }
-        if (il.field_a >= 13) {
+        if (ClientLoadingAndRosterSupport.field_a >= 13) {
           return true;
         }
         return false;
@@ -113,7 +113,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, GameConnectionStage.field_a, ka.field_e, false, false);
+        super(param0, GameConnectionStage.field_a, FramedTextWidgetRenderer.field_e, false, false);
         try {
           this.field_Ib = param1;
         } catch (RuntimeException runtimeException) {

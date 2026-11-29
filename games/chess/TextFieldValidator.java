@@ -108,7 +108,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract mk getValidationStatus(byte param0, String param1);
+    abstract FieldValidationResult getValidationStatus(byte param0, String param1);
 
     final static Object storeBytes(int param0, byte[] param1, boolean param2) {
         DirectByteStorage var3 = null;
@@ -159,9 +159,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static void g(int param0) {
         if (AlphaWidgetContainer.field_S < 70) {
-          an.a(AlphaWidgetContainer.field_S + 10, (byte) 105);
+          MusicVolumeAndChatState.setMusicVolume(AlphaWidgetContainer.field_S + 10, (byte) 105);
         } else {
-          an.a(80, (byte) 111);
+          MusicVolumeAndChatState.setMusicVolume(80, (byte) 111);
         }
         if (param0 != 1) {
           byte[] var2 = (byte[]) null;
@@ -205,7 +205,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final mk evaluateValidationStatus(int param0) {
+    final FieldValidationResult evaluateValidationStatus(int param0) {
         if (param0 != 4) {
           field_g = (String) null;
         }

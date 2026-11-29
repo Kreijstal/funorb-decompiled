@@ -267,7 +267,7 @@ final class LobbyRosterAndInterfaceSupport {
               } else {
                 decompiledFrameRemainder0 = (0 != ValidationStatusWidget.field_bb.field_Hb.field_L);
                 if (decompiledFrameRemainder0) {
-                  me.field_a = new kd(ValidationStatusWidget.field_bb.field_Hb.field_U, ValidationStatusWidget.field_bb.field_Hb.field_wb, ValidationStatusWidget.field_bb.field_Hb.field_M, ValidationStatusWidget.field_bb.field_Hb.field_pb, MatchingFieldValidator.field_r, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+                  ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Hb.field_U, ValidationStatusWidget.field_bb.field_Hb.field_wb, ValidationStatusWidget.field_bb.field_Hb.field_M, ValidationStatusWidget.field_bb.field_Hb.field_pb, MatchingFieldValidator.field_r, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
                 }
               }
               if (decompiledFrameRemainder0) {
@@ -276,7 +276,7 @@ final class LobbyRosterAndInterfaceSupport {
               if (ValidationStatusWidget.field_bb.field_Mb.field_L == 0) {
                 break;
               }
-              me.field_a = new kd(ValidationStatusWidget.field_bb.field_Mb.field_U, ValidationStatusWidget.field_bb.field_Mb.field_wb, ValidationStatusWidget.field_bb.field_Mb.field_M, ValidationStatusWidget.field_bb.field_Mb.field_pb, FullscreenFocusCanvas.field_i, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
+              ContactRosterAndTextSupport.field_a = new ContactNamePrompt(ValidationStatusWidget.field_bb.field_Mb.field_U, ValidationStatusWidget.field_bb.field_Mb.field_wb, ValidationStatusWidget.field_bb.field_Mb.field_M, ValidationStatusWidget.field_bb.field_Mb.field_pb, FullscreenFocusCanvas.field_i, od.field_V, EditableTextField.field_P, EditableTextField.field_P);
               MatchPointerControl.field_b = 1;
               break;
             }

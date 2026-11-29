@@ -63,7 +63,7 @@ final class LobbyChatMessage {
         this.field_i = oh.field_e;
         this.field_b = ArrayWidgetContainer.field_H;
         this.field_e = AccountAndContactSupport.field_a;
-        this.field_o = an.field_a;
+        this.field_o = MusicVolumeAndChatState.field_a;
         this.field_m = EmailSyntaxResult.field_e;
         this.field_c = EditableTextField.field_M;
         this.field_k = GameConnectionStage.field_b;
@@ -72,7 +72,7 @@ final class LobbyChatMessage {
         if (!param0) {
           this.field_l = null;
         } else {
-          this.field_l = mk.field_d;
+          this.field_l = FieldValidationResult.field_d;
         }
         this.field_d = ue.field_c;
         this.field_h = TextLineMetrics.field_a;

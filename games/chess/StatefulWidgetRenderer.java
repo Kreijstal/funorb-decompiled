@@ -114,7 +114,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_s.drawWidgetAppearance(param1, this, -79, param4, param2);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -176,7 +176,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
 
     final static void setStartupLoadingStatus(int param0, String param1, float param2) {
         try {
-          ka.field_o = param2;
+          FramedTextWidgetRenderer.field_o = param2;
           NumericDateInputWidget.field_T = param1;
           if (param0 != -20) {
             field_t = -89;
@@ -250,7 +250,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           IterableNodeHashTable.field_d = new NineSlicePanelSprites(param0);
           tn.field_m = param3;
           DisplayMode.field_d = param2;
-          bi.a(115);
+          StartupArchiveAndPanelStyle.drawNoticePanelFrameAndContent(115);
           if (param1 != -17) {
             field_t = -112;
           }

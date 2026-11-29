@@ -36,7 +36,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           if (!param0) {
             ReflectionCheckRequest.clearStaticReferences(true);
           }
-          rf.field_b = cb.field_b;
+          rf.field_b = VertexNormalAccumulator.field_b;
           AlphaWidgetContainer.field_O = ChatAndFontSupport.field_d;
           ChatAndFontSupport.field_d = false;
           th.field_d = IterableNodeHashTable.field_g;

@@ -102,7 +102,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           if (!param1) {
             field_m = (String) null;
           }
-          if (il.field_a < 10) {
+          if (ClientLoadingAndRosterSupport.field_a < 10) {
             var3_int = 0;
             if (od.field_W) {
               od.field_W = false;
@@ -111,7 +111,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             wc.drawStartupProgressBar(LobbyInterfaceSupport.field_e, var3_int != 0, BrowserLoginMethod.getStartupLoadingStatusText(false), AlphaWidgetContainer.getStartupResourceProgressPercent(120), false);
             return;
           }
-          if (!mk.b((byte) 109)) {
+          if (!FieldValidationResult.isStartupLogoAnimationFinished((byte) 109)) {
             SoftwareRasterizer.clearRaster();
             IntrusiveDeque.drawStartupLogoAnimation(240, (byte) -117, 320);
             MusicPatch.drawRasterToCanvas(0, (byte) 98, param0, 0);
@@ -148,8 +148,8 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 0 % ((-40 - param0) / 41);
-          if (null != gi.field_g) {
-            stackIn_6_0 = !(param1.toLowerCase().indexOf(gi.field_g.toLowerCase()) < 0);
+          if (null != NoticeStyleAndSpriteSupport.field_g) {
+            stackIn_6_0 = !(param1.toLowerCase().indexOf(NoticeStyleAndSpriteSupport.field_g.toLowerCase()) < 0);
             return stackIn_6_0;
           }
           return false;

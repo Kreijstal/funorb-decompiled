@@ -12,22 +12,22 @@ final class ClientClockAndDisplaySupport {
         long var1 = System.currentTimeMillis();
         PlatformTaskDispatcher var3Lifetime1;
         if (WeightedLruCache.field_a > var1) {
-          cl.field_b = cl.field_b + (-var1 + WeightedLruCache.field_a);
+          AudioAndLogoMaterialSupport.field_b = AudioAndLogoMaterialSupport.field_b + (-var1 + WeightedLruCache.field_a);
           WeightedLruCache.field_a = var1;
           if (param0 != 2) {
             var3 = (PlatformTaskDispatcher) null;
             ClientClockAndDisplaySupport.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
-            return var1 + cl.field_b;
+            return var1 + AudioAndLogoMaterialSupport.field_b;
           }
-          return var1 + cl.field_b;
+          return var1 + AudioAndLogoMaterialSupport.field_b;
         }
         WeightedLruCache.field_a = var1;
         if (param0 == 2) {
-          return var1 + cl.field_b;
+          return var1 + AudioAndLogoMaterialSupport.field_b;
         }
         var3Lifetime1 = (PlatformTaskDispatcher) null;
         ClientClockAndDisplaySupport.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
-        return var1 + cl.field_b;
+        return var1 + AudioAndLogoMaterialSupport.field_b;
     }
 
     public static void clearStaticReferences(byte param0) {

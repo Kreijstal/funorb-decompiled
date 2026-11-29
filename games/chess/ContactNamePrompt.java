@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kd extends LobbyWidget {
+final class ContactNamePrompt extends LobbyWidget {
     private LobbyWidget field_Fb;
     private StringBuilder field_Jb;
     private int field_Gb;
@@ -16,7 +16,7 @@ final class kd extends LobbyWidget {
         field_Eb = null;
     }
 
-    final int a(int param0, boolean param1) {
+    final int pollContactNamePrompt(int param0, boolean param1) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;
@@ -91,7 +91,7 @@ final class kd extends LobbyWidget {
         return 2;
     }
 
-    final boolean k(int param0) {
+    final boolean handleContactNameKey(int param0) {
         StringBuilder discarded$5 = null;
         StringBuilder discarded$7 = null;
         StringBuilder discarded$6 = null;
@@ -133,7 +133,7 @@ final class kd extends LobbyWidget {
             this.field_Jb.length() > 0) {
             discarded$5 = this.field_Jb.append((char) var2);
           }
-          if (b.a((char) var2, (byte) 104)) {
+          if (SpriteDecodeAndDisplaySupport.isAsciiLetter((char) var2, (byte) 104)) {
             discarded$7 = this.field_Jb.append((char) var2);
             if (84 == AccountRequestText.field_a) {
               if (0 >= this.field_Jb.length()) {
@@ -200,7 +200,7 @@ final class kd extends LobbyWidget {
           var2Lifetime1 = 95;
         }
         if (var2Lifetime1 != 95) {
-          if (b.a((char) var2Lifetime1, (byte) 104)) {
+          if (SpriteDecodeAndDisplaySupport.isAsciiLetter((char) var2Lifetime1, (byte) 104)) {
             discarded$3 = this.field_Jb.append((char) var2Lifetime1);
             if (84 != AccountRequestText.field_a) {
               if (13 == AccountRequestText.field_a) {
@@ -251,7 +251,7 @@ final class kd extends LobbyWidget {
         if (this.field_Jb.length() > 0) {
           discarded$0 = this.field_Jb.append((char) var2Lifetime1);
         }
-        if (b.a((char) var2Lifetime1, (byte) 104)) {
+        if (SpriteDecodeAndDisplaySupport.isAsciiLetter((char) var2Lifetime1, (byte) 104)) {
           discarded$1 = this.field_Jb.append((char) var2Lifetime1);
           if (84 == AccountRequestText.field_a) {
             if (0 >= this.field_Jb.length()) {
@@ -297,19 +297,19 @@ final class kd extends LobbyWidget {
         return true;
     }
 
-    final static void a(byte param0, HuffmanCodec param1) {
+    final static void setChatHuffmanCodec(byte param0, HuffmanCodec param1) {
         try {
           AccountAndMenuSupport.field_c = param1;
           if (param0 != -90) {
             HuffmanCodec var3 = (HuffmanCodec) null;
-            kd.a((byte) 123, (HuffmanCodec) null);
+            ContactNamePrompt.setChatHuffmanCodec((byte) 123, (HuffmanCodec) null);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "kd.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    kd(int param0, int param1, int param2, int param3, String param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7) {
+    ContactNamePrompt(int param0, int param1, int param2, int param3, String param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7) {
         super(0L, param5);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -341,7 +341,7 @@ final class kd extends LobbyWidget {
           this.field_Fb.setWidgetBounds(5, var9_int, -2147483648, SoundCache.field_g, 3 + SoundCache.field_g);
           var10 = 5 + var9_int + 5;
           var11 = 3 + SoundCache.field_g * 2 + 3;
-          var12 = ao.a(var10, true, param0, param2);
+          var12 = HighscorePlayerEntry.fitPopupWidth(var10, true, param0, param2);
           var13 = sg.a(param1, var11, param3, 0);
           this.setWidgetBounds(var12, var10, -2147483648, var11, var13);
           return;

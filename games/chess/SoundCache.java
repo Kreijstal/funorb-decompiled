@@ -109,10 +109,10 @@ final class SoundCache {
           }
           var3_int = 0;
           var4 = ChessMatchStatsSubmission.field_j;
-          while (var3_int < ka.field_g.length) {
-            var5 = cb.field_k[var3_int];
+          while (var3_int < FramedTextWidgetRenderer.field_g.length) {
+            var5 = VertexNormalAccumulator.field_k[var3_int];
             if (var5 >= 0) {
-              var6 = SingleChildWidgetContainer.measureSelectedFontTextWidth(true, false, ka.field_g[var3_int]);
+              var6 = SingleChildWidgetContainer.measureSelectedFontTextWidth(true, false, FramedTextWidgetRenderer.field_g[var3_int]);
               var4 = var4 + MouseWheelInput.field_b;
               var7 = SocketArchiveNetworkClient.field_C - (var6 >> 1);
               if (ContactListRow.isPointInsideRectangle(var4, -ChessBoardAndScoreSupport.field_d + var7, var6 + (ChessBoardAndScoreSupport.field_d << 1), param2, (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, param1 ^ 3, param0)) {
@@ -121,7 +121,7 @@ final class SoundCache {
               }
               var4 = var4 + (vh.field_c + (IntrusiveNodeHashTable.field_i << 1) + MouseWheelInput.field_b);
             } else {
-              var4 = var4 + fd.field_n;
+              var4 = var4 + HighscoreQuery.field_n;
             }
             var3_int++;
           }
@@ -212,7 +212,7 @@ final class SoundCache {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              fg.a((Throwable) null, (byte) -77, "MGR1: " + param0);
+              fg.reportClientError((Throwable) null, (byte) -77, "MGR1: " + param0);
             }
             var4_int = -128 / ((63 - param2) / 40);
             return;

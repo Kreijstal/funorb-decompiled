@@ -580,11 +580,11 @@ class LobbyWidget extends LobbyWidgetNode {
             var6 = null;
             var7 = null;
             if (null != AccountRegistrationPanel.field_N.field_a) {
-              kj.field_a = new BufferedRandomAccessFile(AccountRegistrationPanel.field_N.field_a, 5200, 0);
+              QuickChatCategoryCache.field_a = new BufferedRandomAccessFile(AccountRegistrationPanel.field_N.field_a, 5200, 0);
               AccountRegistrationPanel.field_N.field_a = null;
-              var6 = new SectorCacheStore(255, kj.field_a, new BufferedRandomAccessFile(AccountRegistrationPanel.field_N.field_n, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, QuickChatCategoryCache.field_a, new BufferedRandomAccessFile(AccountRegistrationPanel.field_N.field_n, 12000, 0), 2097152);
             }
-            if (null != kj.field_a) {
+            if (null != QuickChatCategoryCache.field_a) {
               if (ArchiveSourceManager.field_n == null) {
                 ArchiveSourceManager.field_n = new BufferedRandomAccessFile[AccountRegistrationPanel.field_N.field_r.length];
               }
@@ -592,7 +592,7 @@ class LobbyWidget extends LobbyWidgetNode {
                 ArchiveSourceManager.field_n[param1] = new BufferedRandomAccessFile(AccountRegistrationPanel.field_N.field_r[param1], 12000, 0);
                 AccountRegistrationPanel.field_N.field_r[param1] = null;
               }
-              var7 = new SectorCacheStore(param1, kj.field_a, ArchiveSourceManager.field_n[param1], 2097152);
+              var7 = new SectorCacheStore(param1, QuickChatCategoryCache.field_a, ArchiveSourceManager.field_n[param1], 2097152);
             }
             if (param0 != -17288) {
               field_J = (String) null;

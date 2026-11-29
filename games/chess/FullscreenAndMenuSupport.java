@@ -3,7 +3,7 @@
  */
 final class FullscreenAndMenuSupport {
     static int[] field_j;
-    static mk field_g;
+    static FieldValidationResult field_g;
     static String field_e;
     static String field_h;
     static String[][] field_f;
@@ -152,7 +152,7 @@ final class FullscreenAndMenuSupport {
     }
 
     static {
-        field_g = new mk();
+        field_g = new FieldValidationResult();
         field_h = "Private";
         field_a = false;
         field_e = "Hide private chat and appear offline to friends";

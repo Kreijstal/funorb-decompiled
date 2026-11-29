@@ -63,7 +63,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return stackIn_2_0;
           }
           var5 = param3.getFileIdByName(param0, 7, var4_int);
-          stackIn_4_0 = gi.a(var5, param1 - 4414, var4_int, param3);
+          stackIn_4_0 = NoticeStyleAndSpriteSupport.loadFirstIndexedSpriteById(var5, param1 - 4414, var4_int, param3);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        mk var8;
+        FieldValidationResult var8;
         int var9;
         int var10;
         int var11;
@@ -114,7 +114,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var10Lifetime2;
         int var9Lifetime3;
         int var10Lifetime3;
-        mk var8Lifetime1;
+        FieldValidationResult var8Lifetime1;
         var11 = Chess.field_G;
         if (param2 < -80) {
           super.drawWidget(param0, param1, -109, param3);
@@ -146,7 +146,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
             var16.drawRotatedAboutBilinear(112, 144, var16.field_v << 4, var16.field_u << 4, -this.field_N << 10, 4096);
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
             LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5 - var16.field_v, var6 - var16.field_u, 256);
             return;
           }
@@ -176,7 +176,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, LobbyRosterAndInterfaceSupport.field_a);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_v << 4, var15.field_u << 4, -this.field_N << 10, 4096);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5 - var15.field_v, var6 - var15.field_u, 256);
           return;
         }
@@ -210,7 +210,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var20.drawRotatedAboutBilinear(112, 144, var20.field_v << 4, var20.field_u << 4, -this.field_N << 10, 4096);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5Lifetime1 - var20.field_v, var6Lifetime1 - var20.field_u, 256);
           return;
         }
@@ -244,7 +244,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
         }
         var19.drawRotatedAboutBilinear(112, 144, var19.field_v << 4, var19.field_u << 4, -this.field_N << 10, 4096);
-        fd.restoreRasterTargetFromStack(28773);
+        HighscoreQuery.restoreRasterTargetFromStack(28773);
         LobbyRosterAndInterfaceSupport.field_a.drawAdditive(var5Lifetime1 - var19.field_v, var6Lifetime1 - var19.field_u, 256);
     }
 
@@ -268,7 +268,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             CacheEntry.field_u = param6;
             TextLayout.field_e = param3;
             NetworkGameClient.field_s = param13;
-            fn.field_b = param12;
+            LogoMaterialRecord.field_b = param12;
             LobbyContactSupport.field_d = param2;
             TextHotspotBounds.field_n = param1;
             DiskCacheWorker.field_a = param10;

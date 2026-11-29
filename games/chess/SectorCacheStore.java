@@ -213,7 +213,7 @@ final class SectorCacheStore {
               PendingLobbyRequest.field_o = param1 ? -2 : -1;
               var5.position = 0;
               tb.field_f = LobbyRosterAndInterfaceSupport.field_h;
-              LobbyContextMenuController.writeLobbyConnectionHandshake(fn.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);
+              LobbyContextMenuController.writeLobbyConnectionHandshake(LogoMaterialRecord.field_b, 11, CacheEntry.field_u, TextLayout.field_e, EditableTextField.field_U);
               vh.a(-1, (byte) -35);
             } catch (IOException iOException) {
               tb.field_f = gh.field_c;

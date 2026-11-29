@@ -3,7 +3,7 @@
  */
 abstract class MouseWheelInput {
     static int field_b;
-    static mk field_d;
+    static FieldValidationResult field_d;
     static IndexedSprite[] field_c;
     static int field_a;
     static String[] field_f;
@@ -321,7 +321,7 @@ abstract class MouseWheelInput {
     abstract void attach(byte param0, java.awt.Component param1);
 
     static {
-        field_d = new mk();
+        field_d = new FieldValidationResult();
         field_f = new String[]{"Total player time (minutes)"};
         field_e = "This password contains your email address, and would be easy to guess";
     }

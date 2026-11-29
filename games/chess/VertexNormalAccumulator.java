@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb {
+final class VertexNormalAccumulator {
     static volatile int field_b;
     int field_j;
     int field_i;
@@ -14,7 +14,7 @@ final class cb {
     static int field_f;
     int field_g;
 
-    final static void a(int param0, String param1, String param2) {
+    final static void beginLoginWithEnteredCredentials(int param0, String param1, String param2) {
         try {
           i.a(false, param2, -5136, param1);
           int var3_int = 59 % ((param0 - 43) / 38);
@@ -60,7 +60,7 @@ final class cb {
                 ScrollableLobbyPane.field_Jb[~var2] = false;
               }
             }
-            SpriteStateButton.field_y = ce.field_e;
+            SpriteStateButton.field_y = ChatContextAndLeaderboardSupport.field_e;
             if (param0 != 12) {
               field_k = (int[]) null;
             }

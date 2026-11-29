@@ -43,7 +43,7 @@ final class BoundedRandomAccessFile {
         ig.field_b = param3;
         UiWidget.field_z = param1;
         uc.field_g = param4;
-        fh.field_e = param2;
+        FaceNormal.field_e = param2;
         if (param5 != 4) {
           return;
         }

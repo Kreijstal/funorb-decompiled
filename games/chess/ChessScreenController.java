@@ -117,10 +117,10 @@ final class ChessScreenController {
         if (rn.field_b == 2 && (AccountNameAvailabilityValidator.i(23156) == null ||
           AccountNameAvailabilityValidator.i(23156).field_g &&
           MultiMarkerSliderWidget.field_T == 0)) {
-          if (null == b.field_a) {
-            b.field_a = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
+          if (null == SpriteDecodeAndDisplaySupport.field_a) {
+            SpriteDecodeAndDisplaySupport.field_a = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
           }
-          b.field_a.bindAsRenderTarget();
+          SpriteDecodeAndDisplaySupport.field_a.bindAsRenderTarget();
           TriangleRasterizer.useRasterClip();
           TriangleRasterizer.setProjectionCenter(370, 240 + PasswordLoginCredentials.getBoardVerticalOffset((byte) -63));
         }
@@ -274,11 +274,11 @@ final class ChessScreenController {
           break;
         }
         SoftwareRasterizer.setRasterBuffer(var14, var6, var7);
-        if (null != b.field_a &&
+        if (null != SpriteDecodeAndDisplaySupport.field_a &&
           2 == rn.field_b && (AccountNameAvailabilityValidator.i(23156) == null ||
           AccountNameAvailabilityValidator.i(23156).field_g &&
           MultiMarkerSliderWidget.field_T == 0)) {
-          b.field_a.drawWithOpacity(0, 0, var4 << 1);
+          SpriteDecodeAndDisplaySupport.field_a.drawWithOpacity(0, 0, var4 << 1);
         }
         if (MatchingFieldValidator.field_p != null) {
           AccountActionButtonRenderer.drawAchievementToast(16777215);
@@ -771,7 +771,7 @@ final class ChessScreenController {
           }
           var3 = var9.readUnsignedByte(param0 ^ 8372);
           var9.beginBitAccess(param0 ^ 18713);
-          ChessBoardAndScoreSupport.field_e = cl.a(param0 ^ 13190, var9);
+          ChessBoardAndScoreSupport.field_e = AudioAndLogoMaterialSupport.decodeLogoMaterials(param0 ^ 13190, var9);
           LobbyWidgetNode.field_v = new LogoMeshData[var3];
           ByteArrayPoolSupport.field_a = new int[var3][];
           var4 = 0;
@@ -1065,7 +1065,7 @@ final class ChessScreenController {
                               break regionExit2;
                             }
                           }
-                          LobbyRosterAndInterfaceSupport.configureInterfaceThemeFromSprites(0, WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H - 2), WeightedLruCache.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, an.field_d, 8, 2, WeightedLruCache.field_j, param0, 8, true);
+                          LobbyRosterAndInterfaceSupport.configureInterfaceThemeFromSprites(0, WeightedLruCache.field_j.field_t + (WeightedLruCache.field_j.field_H - 2), WeightedLruCache.field_j.field_H, gh.field_b, (byte) 113, 320, 240, gh.field_b, MusicVolumeAndChatState.field_d, 8, 2, WeightedLruCache.field_j, param0, 8, true);
                           if (var11 == 0) {
                             break regionExit2;
                           }
@@ -1284,28 +1284,28 @@ final class ChessScreenController {
                   (decompiledFrameRemainder1)) {
                   var5 = AlphaWidgetContainer.field_S;
                   if (this.field_e.isHomePressed((byte) 94)) {
-                    an.a(0, (byte) 81);
+                    MusicVolumeAndChatState.setMusicVolume(0, (byte) 81);
                   }
                   if (this.field_e.isEndPressed(true)) {
-                    an.a(80, (byte) 84);
+                    MusicVolumeAndChatState.setMusicVolume(80, (byte) 84);
                   }
                   if (this.field_e.isPointerHeld(false)) {
                     MusicPatchPcmStream.field_q.c((byte) 57);
                     if (!MusicPatchPcmStream.field_q.field_d) {
                       if (MusicPatchPcmStream.field_q.field_i > BufferedSocket.field_k) {
-                        an.a(0, (byte) 87);
+                        MusicVolumeAndChatState.setMusicVolume(0, (byte) 87);
                         if (var11 != 0) {
-                          an.a(80, (byte) 99);
-                          an.a(MusicPatchPcmStream.field_q.field_x, (byte) 95);
+                          MusicVolumeAndChatState.setMusicVolume(80, (byte) 99);
+                          MusicVolumeAndChatState.setMusicVolume(MusicPatchPcmStream.field_q.field_x, (byte) 95);
                         }
                       } else {
-                        an.a(80, (byte) 99);
+                        MusicVolumeAndChatState.setMusicVolume(80, (byte) 99);
                         if (var11 != 0) {
-                          an.a(MusicPatchPcmStream.field_q.field_x, (byte) 95);
+                          MusicVolumeAndChatState.setMusicVolume(MusicPatchPcmStream.field_q.field_x, (byte) 95);
                         }
                       }
                     } else {
-                      an.a(MusicPatchPcmStream.field_q.field_x, (byte) 95);
+                      MusicVolumeAndChatState.setMusicVolume(MusicPatchPcmStream.field_q.field_x, (byte) 95);
                     }
                   }
                   if (this.field_e.isLeftPressed(-97)) {
@@ -1371,7 +1371,7 @@ final class ChessScreenController {
                     CacheEntry.d((byte) -104);
                   }
                   if (this.field_e.isRightPressed(97)) {
-                    cl.a((byte) 27);
+                    AudioAndLogoMaterialSupport.increaseMasterVolume((byte) 27);
                   }
                   if (var5Lifetime1 != bc.field_b) {
                     QuickChatParameterType.field_b.field_x = bc.field_b;
@@ -1399,7 +1399,7 @@ final class ChessScreenController {
                     break regionExit2;
                   }
                   if (StripedProgressWidget.field_R != null) {
-                    b.a(true);
+                    SpriteDecodeAndDisplaySupport.exitFullscreen(true);
                     if (var11 == 0) {
                       break regionExit2;
                     }
@@ -1573,7 +1573,7 @@ final class ChessScreenController {
                     break regionExit2;
                   }
                   if (StripedProgressWidget.field_R != null) {
-                    b.a(true);
+                    SpriteDecodeAndDisplaySupport.exitFullscreen(true);
                   }
                   LobbyContextMenuController.openQuitPage(ArrayWidgetContainer.getActiveApplet(81), true);
                   if (var11 == 0) {
@@ -1741,7 +1741,7 @@ final class ChessScreenController {
           this.field_d = th.field_d;
         }
         if (!LobbyPlayerRow.field_bc &&
-          !fi.field_a) {
+          !ContextMenuOverlayState.field_a) {
           while (true) {
             if (MusicPatch.d(18954)) {
               this.processMenuKeyboardInput((byte) 101);
@@ -1778,7 +1778,7 @@ final class ChessScreenController {
           return;
         }
         if (this.field_c == 4) {
-          ce.field_b = null;
+          ChatContextAndLeaderboardSupport.field_b = null;
         }
     }
 
@@ -1919,7 +1919,7 @@ final class ChessScreenController {
                     }
                   }
                 } else {
-                  me.field_c[var13].drawQuarterSizeAveraged(6 + var10Lifetime1, var11);
+                  ContactRosterAndTextSupport.field_c[var13].drawQuarterSizeAveraged(6 + var10Lifetime1, var11);
                 }
                 if (decompiledFrameRemainder0) {
                   if (DualLinkDeque.field_a == var13) {
@@ -1953,11 +1953,11 @@ final class ChessScreenController {
             var14_int = stackIn_72_0;
             var15_ref = null;
             if (var14_int != 0) {
-              me.field_c[var13Lifetime1].draw(var10Lifetime1, var11);
+              ContactRosterAndTextSupport.field_c[var13Lifetime1].draw(var10Lifetime1, var11);
               var15_ref_String = LobbyRosterAndInterfaceSupport.field_d;
             } else {
               ArchiveIndex.field_n.draw(var10Lifetime1, var11);
-              var15_ref_String = hm.field_d;
+              var15_ref_String = DefaultWidgetThemeSupport.field_d;
             }
             var21.drawString(var15_ref_String, var10Lifetime1, ArchiveIndex.field_n.field_h + var11 + var21.field_q, 1, -1);
             var10Lifetime1 = var10Lifetime1 + (16 + ArchiveIndex.field_n.field_k + 20);
@@ -1965,11 +1965,11 @@ final class ChessScreenController {
             var19.drawParagraph(WidgetAppearance.field_a[var13Lifetime1], var10Lifetime1, var11, -var10Lifetime1 + (-10 + var16), 480, 1, -1, 0, 0, var21.field_C);
             var11 += 7;
             var21.drawString(LobbyScrollbar.field_Ob + DequeWidgetContainer.field_J[var13Lifetime1], var10Lifetime1, var11 + 4 * var21.field_q, 1, -1);
-            var11 = var11 + (-(ao.field_e.field_h / 4) + 128);
+            var11 = var11 + (-(HighscorePlayerEntry.field_e.field_h / 4) + 128);
             var21.drawString(SecondaryNodeDequeIterator.field_d, var10Lifetime1, var21.field_C + var11, 1, -1);
             var17 = 0;
             while (var17 < RichTextWidget.field_ab[var13Lifetime1]) {
-              ao.field_e.drawQuarterSizeAveraged(var17 * 5 + var21.stringWidth(SecondaryNodeDequeIterator.field_d) + (10 + var10Lifetime1), var11);
+              HighscorePlayerEntry.field_e.drawQuarterSizeAveraged(var17 * 5 + var21.stringWidth(SecondaryNodeDequeIterator.field_d) + (10 + var10Lifetime1), var11);
               var17++;
               if (var18 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -2120,28 +2120,28 @@ final class ChessScreenController {
           }
           var9Lifetime1 = stackIn_17_0;
           if (!PcmOutputWorker.a(-3)) {
-            if (ce.field_b == null) {
-              ce.field_b = FullscreenStatusDialog.getOrRequestLeaderboard(true, 7, 0, 10);
+            if (ChatContextAndLeaderboardSupport.field_b == null) {
+              ChatContextAndLeaderboardSupport.field_b = FullscreenStatusDialog.getOrRequestLeaderboard(true, 7, 0, 10);
             }
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted0 = true;
             var10_int = GameConnectionStage.field_e;
-            if (!ce.field_b.field_l) {
+            if (!ChatContextAndLeaderboardSupport.field_b.field_l) {
               var11_ref_String = ChessBoardAndScoreSupport.field_c;
               decompiledFrameRemainder0 = (var29 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (null == ce.field_b.field_t) {
+              if (null == ChatContextAndLeaderboardSupport.field_b.field_t) {
                 var11_ref_String = GuestPlayConfirmationForm.field_O;
                 decompiledFrameRemainder0 = (var29 != 0);
               }
               if (decompiledFrameRemainder0) {
                 var11_ref_String = ResourceArchive.field_h;
-                var12_ref_String__ = ce.field_b.field_t[var10_int];
-                var13 = ce.field_b.field_j[var10_int];
+                var12_ref_String__ = ChatContextAndLeaderboardSupport.field_b.field_t[var10_int];
+                var13 = ChatContextAndLeaderboardSupport.field_b.field_j[var10_int];
                 var14 = 140 + var31.field_C;
                 var15 = 1;
-                var31.drawString(ao.field_j, var8, var14, var15, -1);
+                var31.drawString(HighscorePlayerEntry.field_j, var8, var14, var15, -1);
                 var31.drawRightAligned(GameConnectionStage.field_f, -220 + var9Lifetime1, var14, var15, -1);
                 var31.drawRightAligned(ChessBoardRenderer.field_y, var9Lifetime1 - 150, var14, var15, -1);
                 var31.drawCentred(ModalDialogHost.field_O, -115 + var9Lifetime1, var14, var15, -1);
@@ -2208,10 +2208,10 @@ final class ChessScreenController {
                   var11_ref_String.length() == 0)) {
                   var17Lifetime1 = 13732679;
                   var31.drawString(LobbyWidget.field_J, var8, var14, var17Lifetime1, -1);
-                  var31.drawRightAligned(Integer.toString(ce.field_b.field_k), var9Lifetime1 - 220, var14, var17Lifetime1, -1);
-                  var18 = ce.field_b.field_m;
-                  var19 = ce.field_b.field_r;
-                  var20 = ce.field_b.field_p;
+                  var31.drawRightAligned(Integer.toString(ChatContextAndLeaderboardSupport.field_b.field_k), var9Lifetime1 - 220, var14, var17Lifetime1, -1);
+                  var18 = ChatContextAndLeaderboardSupport.field_b.field_m;
+                  var19 = ChatContextAndLeaderboardSupport.field_b.field_r;
+                  var20 = ChatContextAndLeaderboardSupport.field_b.field_p;
                   var21 = var20 + var18 + var19;
                   if (50 < var21) {
                     stackIn_46_0 = "50+";

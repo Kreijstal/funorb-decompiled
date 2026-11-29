@@ -50,10 +50,10 @@ final class ContactListRow extends LobbyWidget {
 
     final static boolean k(int param0) {
         if (param0 <= -50) {
-          return null != me.field_a ? true : false;
+          return null != ContactRosterAndTextSupport.field_a ? true : false;
         }
         ContactListRow.k(-78);
-        return null != me.field_a ? true : false;
+        return null != ContactRosterAndTextSupport.field_a ? true : false;
     }
 
     ContactListRow() {

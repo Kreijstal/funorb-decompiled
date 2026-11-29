@@ -259,7 +259,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
               var13.field_m = true;
               var13.unlink(-2193);
             } else {
-              fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -122));
+              fg.reportClientError((Throwable) null, (byte) -77, "A1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -122));
               ImageProducerRasterBuffer.closeLobbySocket(65280);
             }
           } else {

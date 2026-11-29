@@ -35,7 +35,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param4.stringWidth(param1);
           var8.field_i[param0] = -(var7 >> 1) + param2;
           var8.field_i[param1.length()] = param2 + (var7 >> 1);
-          me.a(param1, 0, var8, param4, (byte) 79);
+          ContactRosterAndTextSupport.computeCaretPositions(param1, 0, var8, param4, (byte) 79);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ah.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -130,7 +130,7 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_i[0] = param1;
           var8.field_i[param0.length()] = param2.stringWidth(param0) + param1;
-          me.a(param0, 0, var8, param2, (byte) 79);
+          ContactRosterAndTextSupport.computeCaretPositions(param0, 0, var8, param2, (byte) 79);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ah.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -156,7 +156,7 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_i[param0] = param2 - param4.stringWidth(param3);
           var9.field_i[param3.length()] = param2;
-          me.a(param3, 0, var9, param4, (byte) 79);
+          ContactRosterAndTextSupport.computeCaretPositions(param3, 0, var9, param4, (byte) 79);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ah.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -270,7 +270,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_1 = 0;
               }
-              me.a(stackIn_40_0, stackIn_41_1, var14, param7, (byte) 79);
+              ContactRosterAndTextSupport.computeCaretPositions(stackIn_40_0, stackIn_41_1, var14, param7, (byte) 79);
             }
             this.field_a[var12Lifetime1] = var14;
             var11 = var11 + param3;
@@ -309,7 +309,7 @@ final class RichTextLayout extends TextLayout {
         try {
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!b.a((char) var3, (byte) 104) &&
+            if (!SpriteDecodeAndDisplaySupport.isAsciiLetter((char) var3, (byte) 104) &&
               !QuickChatMenu.isAsciiDigit(param1 - 20, (char) var3)) {
               return true;
             }
@@ -346,11 +346,11 @@ final class RichTextLayout extends TextLayout {
           NumericDateInputWidget.a(param4, param2, param3, -1);
           if (LobbyMenuAndLeaderboardState.field_d != null &&
             LobbyMenuAndLeaderboardState.field_d.dispatchSelectedContextAction(param5, param2, param4, param1, -11)) {
-            fi.closeLobbyContextMenu(-393711775);
+            ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
             param2 = false;
           }
           WidgetAppearance.a(param2, 3, param4);
-          kj.a(param2, param6, 4239);
+          QuickChatCategoryCache.processReportPlayerPanel(param2, param6, 4239);
           param2 = false;
         }
         int var7 = -87 % ((49 - param0) / 52);

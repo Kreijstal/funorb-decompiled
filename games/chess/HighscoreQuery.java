@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fd extends IntrusiveNode {
+final class HighscoreQuery extends IntrusiveNode {
     int field_k;
     int field_m;
     int field_j;
@@ -14,7 +14,7 @@ final class fd extends IntrusiveNode {
         Object var1 = null;
         SavedRasterState var1_refLifetime1;
         if (param0 != 28773) {
-          fd.a(66, -74, -52L);
+          HighscoreQuery.a(66, -74, -52L);
           var1_ref = (SavedRasterState) (DisplayMode.field_a.removeFirst(56));
           if (var1_ref == null) {
             throw new IllegalStateException();
@@ -38,14 +38,14 @@ final class fd extends IntrusiveNode {
     final static void a(int param0, int param1, int param2, int param3) {
         if (param1 == 7) {
           NineSlicePanelSprites.field_f = param3;
-          kj.field_h = param0;
+          QuickChatCategoryCache.field_h = param0;
           LabeledWidgetContainer.field_V = param2;
           return;
         }
         ResourceArchive var5 = (ResourceArchive) null;
-        fd.loadLogoAudio((byte) 74, (ResourceArchive) null);
+        HighscoreQuery.loadLogoAudio((byte) 74, (ResourceArchive) null);
         NineSlicePanelSprites.field_f = param3;
-        kj.field_h = param0;
+        QuickChatCategoryCache.field_h = param0;
         LabeledWidgetContainer.field_V = param2;
     }
 
@@ -67,7 +67,7 @@ final class fd extends IntrusiveNode {
         }
     }
 
-    private fd() throws Throwable {
+    private HighscoreQuery() throws Throwable {
         throw new Error();
     }
 

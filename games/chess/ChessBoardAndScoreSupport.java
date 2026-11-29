@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ChessBoardAndScoreSupport {
-    static fn[] field_e;
+    static LogoMaterialRecord[] field_e;
     static int field_d;
     static MeshData field_a;
     static int field_b;

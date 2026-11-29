@@ -868,7 +868,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               var22 = stackIn_49_0;
               stackIn_52_0 = (GzipInflater.field_b[var15] != 4096) ? 1 : 0;
               var23 = stackIn_52_0;
-              cl.field_c[var22][var23][var19][var18].drawOpaque(var11Lifetime1, var12Lifetime1);
+              AudioAndLogoMaterialSupport.field_c[var22][var23][var19][var18].drawOpaque(var11Lifetime1, var12Lifetime1);
             } else {
               if (rn.field_b != 0) {
                 var26 = MouseInputHandler.field_d[var19][var18].copy();
@@ -1045,7 +1045,7 @@ final class ChessBoardRenderer extends ChessBoardState {
               stackIn_12_1 = var4 / 2;
               stackIn_12_2 = new StringBuilder().append(var8).append(" ");
               stackIn_12_3 = this.field_K;
-              stackIn_13_4 = (ce.bitwiseAnd(1, var4) == 0);
+              stackIn_13_4 = (ChatContextAndLeaderboardSupport.bitwiseAnd(1, var4) == 0);
               stackIn_12_0[stackIn_12_1] = ((StringBuilder) (Object) stackIn_12_2).append(((ChessBoardRenderer) (Object) stackIn_12_3).formatMoveNotation(stackIn_13_4, var7, var6, LoginCredentials.bitwiseXor(param1, -33), var5)).toString();
               this.field_K.applyMove((byte) 19, this.field_h[var4].field_e, this.field_h[var4].field_f, this.field_h[var4].field_d);
               stackIn_16_0 = ((1 & var4) != 0) ? 0 : 4096;

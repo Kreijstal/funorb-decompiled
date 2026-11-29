@@ -34,7 +34,7 @@ final class LeaderboardQuery extends IntrusiveNode {
           return;
         }
         try {
-          an.field_c = true;
+          MusicVolumeAndChatState.field_c = true;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "pg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

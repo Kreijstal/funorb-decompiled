@@ -73,7 +73,7 @@ final class LobbyContextMenu extends LobbyWidget {
         var13 = Chess.field_G;
         try {
           PcmOutputWorker.field_d = SoftwareRasterizer.field_h;
-          fn.field_c = SoftwareRasterizer.field_c;
+          LogoMaterialRecord.field_c = SoftwareRasterizer.field_c;
           if (param1) {
             stackIn_4_0 = AccountServiceResult.field_c;
           } else {
@@ -94,7 +94,7 @@ final class LobbyContextMenu extends LobbyWidget {
           RichTextWidget.field_S.setScrollablePanelBounds(2, -20 + (ChessScreenTransitionSupport.field_d.field_pb - SoundCache.field_g) - 2, 20 + (SoundCache.field_g + 2), -3, LobbyAssetsAndRequests.field_e, 0, ChessScreenTransitionSupport.field_d.field_M);
           LobbyAssetsAndRequests.field_d.setWidgetBounds(0, ModalDialogHost.field_T.field_M, -2147483648, 40, ModalDialogHost.field_T.field_pb - 40);
           LobbyAssetsAndRequests.field_f.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 30, 0);
-          ce.field_d.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, -2 + (-40 + BirthDateValidator.field_k.field_pb - 30), 30);
+          ChatContextAndLeaderboardSupport.field_d.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, -2 + (-40 + BirthDateValidator.field_k.field_pb - 30), 30);
           var2_int = 3 + LobbySessionSupport.field_e;
           if (SocketConnector.field_d.length < 2) {
             var2_int--;
@@ -102,15 +102,15 @@ final class LobbyContextMenu extends LobbyWidget {
           if (param1) {
             var2_int--;
           }
-          var3 = -2 + (-10 + (-5 + ce.field_d.field_pb) - 5 + (2 + (1 + var2_int) / 2)) / (var2_int + 1);
+          var3 = -2 + (-10 + (-5 + ChatContextAndLeaderboardSupport.field_d.field_pb) - 5 + (2 + (1 + var2_int) / 2)) / (var2_int + 1);
           if (var3 > 30) {
             var3 = 30;
           }
-          var4 = -5 + ce.field_d.field_pb + (-5 - var2_int * (var3 + 2));
+          var4 = -5 + ChatContextAndLeaderboardSupport.field_d.field_pb + (-5 - var2_int * (var3 + 2));
           if (var4 > 40) {
             var4 = 40;
           }
-          DisplayNameSelectionPanel.field_M.setWidgetBounds(5, -5 + ce.field_d.field_M - 5, -2147483648, var4, 5);
+          DisplayNameSelectionPanel.field_M.setWidgetBounds(5, -5 + ChatContextAndLeaderboardSupport.field_d.field_M - 5, -2147483648, var4, 5);
           var5 = 2 + (var4 + 5);
           for (var6 = 0; 4 + LobbySessionSupport.field_e > var6; var6++) {
             if ((var6 != 1 ||
@@ -118,8 +118,8 @@ final class LobbyContextMenu extends LobbyWidget {
               !(1 >= ChessMatchSession.field_q))) {
               if (!param1 &&
                 var6 == 3) {
-                var7 = hm.field_c[var6];
-                hm.field_c[var6].field_pb = 0;
+                var7 = DefaultWidgetThemeSupport.field_c[var6];
+                DefaultWidgetThemeSupport.field_c[var6].field_pb = 0;
                 var7.field_M = 0;
                 for (var8 = 0; var8 < RegistrationAgreementPane.field_P[var6].length; var8++) {
                   if (null != RegistrationAgreementPane.field_P[var6][var8]) {
@@ -130,9 +130,9 @@ final class LobbyContextMenu extends LobbyWidget {
                 }
               } else if (param1 &&
                 var6 == 0) {
-                var14 = hm.field_c[var6];
+                var14 = DefaultWidgetThemeSupport.field_c[var6];
                 var7 = var14;
-                hm.field_c[var6].field_pb = 0;
+                DefaultWidgetThemeSupport.field_c[var6].field_pb = 0;
                 var14.field_M = 0;
                 for (var8 = 0; RegistrationAgreementPane.field_P[var6].length > var8; var8++) {
                   stackIn_32_0 = null;
@@ -159,8 +159,8 @@ final class LobbyContextMenu extends LobbyWidget {
                 }
                 var7_int = stackIn_47_0;
                 if (var7_int != 0) {
-                  var8_ref_ci = hm.field_c[var6];
-                  hm.field_c[var6].field_pb = 0;
+                  var8_ref_ci = DefaultWidgetThemeSupport.field_c[var6];
+                  DefaultWidgetThemeSupport.field_c[var6].field_pb = 0;
                   var8_ref_ci.field_M = 0;
                   var15 = 0;
                   var9_int = var15;
@@ -173,7 +173,7 @@ final class LobbyContextMenu extends LobbyWidget {
                     var15++;
                   }
                 } else {
-                  hm.field_c[var6].setWidgetBounds(5, 103, -2147483648, var3, var5);
+                  DefaultWidgetThemeSupport.field_c[var6].setWidgetBounds(5, 103, -2147483648, var3, var5);
                   var8 = 110;
                   if (param1) {
                     RegistrationAgreementPane.field_P[var6][0].setBoundsAndLayoutContents(38, QuickChatPhraseCache.field_e, var3, var8, var5, (byte) -22, 2);
@@ -321,7 +321,7 @@ final class LobbyContextMenu extends LobbyWidget {
             }
             break;
           }
-          stackIn_11_0 = bi.field_b;
+          stackIn_11_0 = StartupArchiveAndPanelStyle.field_b;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -401,7 +401,7 @@ final class LobbyContextMenu extends LobbyWidget {
         }
         var6 = var6 + 2 * this.field_Ib;
         var7Lifetime1 = this.field_Eb - (-(this.field_Fb * this.field_Sb) - this.field_Eb);
-        var8Lifetime1 = ao.a(var6, param0, param1, param4);
+        var8Lifetime1 = HighscorePlayerEntry.fitPopupWidth(var6, param0, param1, param4);
         var9 = sg.a(param3, var7Lifetime1, param2, 0);
         this.setWidgetBounds(var8Lifetime1, var6, -2147483648, var7Lifetime1, var9);
         for (var10 = 0; this.field_Sb > var10; var10++) {

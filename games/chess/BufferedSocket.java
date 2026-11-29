@@ -153,7 +153,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            fg.a((Throwable) ((Object) var1_ref), (byte) -77, (String) null);
+            fg.reportClientError((Throwable) ((Object) var1_ref), (byte) -77, (String) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -240,10 +240,10 @@ final class BufferedSocket implements Runnable {
         int var13 = Chess.field_G;
         int var8Lifetime1;
         int var9Lifetime1;
-        IntrusiveDeque.field_d = ao.loadSpriteFramesByName(param3, "frame_top", 2993, "commonui");
-        LobbyNoticeAndLoadingText.field_e = ao.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
+        IntrusiveDeque.field_d = HighscorePlayerEntry.loadSpriteFramesByName(param3, "frame_top", 2993, "commonui");
+        LobbyNoticeAndLoadingText.field_e = HighscorePlayerEntry.loadSpriteFramesByName(param3, "frame_bottom", 2993, "commonui");
         ChatAndSpriteState.field_a = wk.a(param3, 1, "jagex_logo_grey", "commonui");
-        ContentTransitionDialog.field_db = ao.loadSpriteFramesByName(param3, "button", 2993, "commonui");
+        ContentTransitionDialog.field_db = HighscorePlayerEntry.loadSpriteFramesByName(param3, "button", 2993, "commonui");
         AccountNameAvailabilityValidator.field_p = AccountRegistrationPanel.loadSpriteFramesByName(param3, "validation", "commonui", (byte) -117);
         ChatAndFontSupport.field_a = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo12", param3, param1));
         rb.field_b = (BitmapFont) ((Object) ChatAndFontSupport.loadAlphaBitmapFontByName("commonui", 19131, "arezzo14", param3, param1));
@@ -291,7 +291,7 @@ final class BufferedSocket implements Runnable {
           var12 = new RgbSprite(var17.field_w - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           ContentTransitionDialog.field_db = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "hn.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -329,7 +329,7 @@ final class BufferedSocket implements Runnable {
     final static void b(int param0) {
         int var1 = -2 / ((-19 - param0) / 49);
         if (Chess.field_E != EncodedNameLoginCredentials.field_j.field_i) {
-          cb.field_a = cb.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
+          VertexNormalAccumulator.field_a = VertexNormalAccumulator.field_a + (-Chess.field_E + EncodedNameLoginCredentials.field_j.field_i);
           Chess.field_E = EncodedNameLoginCredentials.field_j.field_i;
         }
         if (CachedArchiveSource.field_F > 0) {

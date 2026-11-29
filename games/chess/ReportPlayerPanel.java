@@ -216,7 +216,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               discarded$1 = this.field_Pb.append(param11);
             }
             var16Lifetime2 = 0;
-            var17 = param6.field_xb.stringWidth(cl.field_h);
+            var17 = param6.field_xb.stringWidth(AudioAndLogoMaterialSupport.field_h);
             if (var16Lifetime2 < var17) {
               var16Lifetime2 = var17;
             }
@@ -251,7 +251,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             }
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
-            var18Lifetime3 = this.appendReportReasonHeading(cl.field_h, (byte) 108, param6, var18Lifetime3, var16Lifetime2, var28[0]);
+            var18Lifetime3 = this.appendReportReasonHeading(AudioAndLogoMaterialSupport.field_h, (byte) 108, param6, var18Lifetime3, var16Lifetime2, var28[0]);
             var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[6]);
             var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[9]);
             var18Lifetime3 = this.appendReportReasonButton(var28[0], var18Lifetime3, var16Lifetime2, (byte) -42, this.field_Jb[5]);
@@ -312,7 +312,7 @@ final class ReportPlayerPanel extends LobbyWidget {
             this.field_Eb.field_Ab = wh.a(-116, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
             var23 = var19 + 13 + 13;
             var24 = 24 + var22 + (var17Lifetime4 + 10);
-            var25 = ao.a(var23, true, param0, param2);
+            var25 = HighscorePlayerEntry.fitPopupWidth(var23, true, param0, param2);
             var26 = sg.a(param1, var24, param3, 0);
             this.setWidgetBounds(var25, var23, -2147483648, var24, var26);
             if (var27 == 0) {
@@ -332,7 +332,7 @@ final class ReportPlayerPanel extends LobbyWidget {
           this.field_Eb.field_Ab = wh.a(93, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
           var18Lifetime1 = 26 + var15_int;
           var19Lifetime1 = var16Lifetime1 + 34;
-          var20Lifetime1 = ao.a(var18Lifetime1, true, param0, param2);
+          var20Lifetime1 = HighscorePlayerEntry.fitPopupWidth(var18Lifetime1, true, param0, param2);
           var21Lifetime1 = sg.a(param1, var19Lifetime1, param3, 0);
           this.setWidgetBounds(var20Lifetime1, var18Lifetime1, -2147483648, var19Lifetime1, var21Lifetime1);
           return;
@@ -609,14 +609,14 @@ final class ReportPlayerPanel extends LobbyWidget {
                 uj.field_j.field_tb = false;
               }
               uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Ab;
-              if (cb.field_f > 0) {
-                boolean decompiledSharedTail2 = (1 != cb.field_f);
+              if (VertexNormalAccumulator.field_f > 0) {
+                boolean decompiledSharedTail2 = (1 != VertexNormalAccumulator.field_f);
                 if (!decompiledSharedTail2) {
                   var10_ref_String = SocketArchiveNetworkClient.field_A;
                   decompiledSharedTail2 = (var19 != 0);
                 }
                 if (decompiledSharedTail2) {
-                  var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(WidgetThemeAndTooltipStyle.field_b, new String[]{Integer.toString(cb.field_f)}, (byte) -119);
+                  var10_ref_String = MatchingFieldValidator.substituteIndexedPlaceholders(WidgetThemeAndTooltipStyle.field_b, new String[]{Integer.toString(VertexNormalAccumulator.field_f)}, (byte) -119);
                 }
                 uj.field_j.field_db = uj.field_j.field_db + "<br>" + var10_ref_String;
                 if ((16 & DelegatingCanvas.field_c) == 0 &&
@@ -633,7 +633,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               var10 = 2;
               if (null != IndexedSpriteState.field_n) {
                 if (null == LobbyTabbedPanel.field_Jb) {
-                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  StartupArchiveAndPanelStyle.field_d = new boolean[LobbySessionSupport.field_e];
                   LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 var11_int = 0;
@@ -642,7 +642,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                     var10 = 0;
                     break;
                   }
-                  bi.field_d[var11_int] = false;
+                  StartupArchiveAndPanelStyle.field_d[var11_int] = false;
                   var11_int++;
                 } while (var19 == 0);
                 scanLoop1: while (true) {
@@ -706,7 +706,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                             }
                             var15 += 2;
                           }
-                          bi.field_d[var14_int] = true;
+                          StartupArchiveAndPanelStyle.field_d[var14_int] = true;
                           break;
                         }
                         var12++;
@@ -735,7 +735,7 @@ final class ReportPlayerPanel extends LobbyWidget {
               if ((var10 >= 2) &&
                 (decompiledFrameRemainder0 = (null != NameSuggestionsPanel.field_L ||
                 uj.field_k != null ||
-                il.field_b != null ||
+                ClientLoadingAndRosterSupport.field_b != null ||
                 BitPacketBuffer.field_r != null))) {
                 var11_int = 0;
                 var12 = 0;
@@ -763,9 +763,9 @@ final class ReportPlayerPanel extends LobbyWidget {
                         var11_int = 1;
                       }
                     }
-                    if (il.field_b != null &&
-                      il.field_b[var16] != null) {
-                      var18_intLifetime1 = il.field_b[var16][var17_int];
+                    if (ClientLoadingAndRosterSupport.field_b != null &&
+                      ClientLoadingAndRosterSupport.field_b[var16] != null) {
+                      var18_intLifetime1 = ClientLoadingAndRosterSupport.field_b[var16][var17_int];
                       if (var18_intLifetime1 > var14_int) {
                         var14_int = var18_intLifetime1;
                       }
@@ -850,7 +850,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                     var13_intLifetime2 = 0;
                     decompiledFrameRemainder3 = !(var13_intLifetime2 >= LobbySessionSupport.field_e);
                     if (decompiledFrameRemainder3) {
-                      stackOut_141_0 = bi.field_d[var13_intLifetime2];
+                      stackOut_141_0 = StartupArchiveAndPanelStyle.field_d[var13_intLifetime2];
                       stackIn_165_0 = stackOut_141_0 ? 1 : 0;
                       stackIn_142_0 = stackOut_141_0;
                       decompiledFrameRemainder2 = false;
@@ -884,7 +884,7 @@ final class ReportPlayerPanel extends LobbyWidget {
                   var12 = 0;
                   var13_intLifetime1 = 0;
                   while (!(var13_intLifetime1 >= LobbySessionSupport.field_e)) {
-                    stackOut_158_0 = bi.field_d[var13_intLifetime1];
+                    stackOut_158_0 = StartupArchiveAndPanelStyle.field_d[var13_intLifetime1];
                     stackIn_165_0 = stackOut_158_0 ? 1 : 0;
                     stackIn_159_0 = stackOut_158_0;
                     if (var19 != 0) {

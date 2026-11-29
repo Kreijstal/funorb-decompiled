@@ -112,10 +112,10 @@ class wc extends DefaultTextWidgetRenderer {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, var7 + (304 - 6 * param2.length()) / 2, var8 + 22);
             }
-            if (gi.field_f != null) {
+            if (NoticeStyleAndSpriteSupport.field_f != null) {
               var9.setFont(QuickChatParameterAndSpriteSupport.field_f);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(gi.field_f, DisplayMode.field_c / 2 - 6 * gi.field_f.length() / 2, -26 + LogoMeshData.field_O / 2);
+              var9.drawString(NoticeStyleAndSpriteSupport.field_f, DisplayMode.field_c / 2 - 6 * NoticeStyleAndSpriteSupport.field_f.length() / 2, -26 + LogoMeshData.field_O / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -158,7 +158,7 @@ class wc extends DefaultTextWidgetRenderer {
         int var2 = 0;
         int var3 = 0;
         ChessMatchStatsSubmission var4 = null;
-        fd var4_ref = null;
+        HighscoreQuery var4_ref = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -189,10 +189,10 @@ class wc extends DefaultTextWidgetRenderer {
           var2 = var27.readUnsignedByte(param0 ^ 127);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(674914976);
-            var4_ref = (fd) (InteractiveWidget.field_L.beginBackward(-18110));
+            var4_ref = (HighscoreQuery) (InteractiveWidget.field_L.beginBackward(-18110));
             while (var4_ref != null) {
               if (var3 != var4_ref.field_j) {
-                var4_ref = (fd) (InteractiveWidget.field_L.nextBackward((byte) -93));
+                var4_ref = (HighscoreQuery) (InteractiveWidget.field_L.nextBackward((byte) -93));
                 continue;
               }
               break;
@@ -298,7 +298,7 @@ class wc extends DefaultTextWidgetRenderer {
               }
             }
             if (decompiledFrameRemainder0) {
-              fg.a((Throwable) null, (byte) -77, "HS1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
+              fg.reportClientError((Throwable) null, (byte) -77, "HS1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
               ImageProducerRasterBuffer.closeLobbySocket(param0 + 65325);
             }
           }

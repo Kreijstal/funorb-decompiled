@@ -16,7 +16,7 @@ final class LobbyContextMenuController {
 
     private final boolean openPlayerReportIfRequested(int param0, int param1, int param2) {
         if (17 == param1) {
-          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
+          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ToggleCheckboxWidget.field_P, PendingProgressSubmission.field_s, SectorCacheStore.field_b, EditableTextField.field_P, QuickChatCategoryCache.field_g, sj.field_k, this.field_i, this.field_j);
           return true;
         }
         if (param2 == 13563) {
@@ -309,7 +309,7 @@ final class LobbyContextMenuController {
             var6 = AccountAndContactSupport.isIgnoredPlayerName(this.field_i, -19554) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(jl.field_a, new String[]{var8}, (byte) -71), 4);
+              this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(AccountReplyFraming.field_a, new String[]{var8}, (byte) -71), 4);
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(LobbyInterfaceSupport.field_c, new String[]{var8}, (byte) -62), 6);
               if (param1 != null &&
                 param2 != 2 &&
@@ -566,7 +566,7 @@ final class LobbyContextMenuController {
           ue.a(this.field_j, 16581, param2);
         } else {
           if (param1 == 1) {
-            fd.a(param2, -125, this.field_j);
+            HighscoreQuery.a(param2, -125, this.field_j);
             return true;
           }
           if (param1 == 2) {

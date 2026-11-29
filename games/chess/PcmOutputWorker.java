@@ -107,7 +107,7 @@ final class PcmOutputWorker implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (Exception) (Object) decompiledCaughtException;
             var6 = (String) null;
-            fg.a((Throwable) ((Object) var1), (byte) -77, (String) null);
+            fg.reportClientError((Throwable) ((Object) var1), (byte) -77, (String) null);
             decompiledRegionSelector0 = 1;
           }
           if (decompiledRegionSelector0 == 0) {

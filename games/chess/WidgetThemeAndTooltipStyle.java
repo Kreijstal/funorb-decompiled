@@ -47,7 +47,7 @@ final class WidgetThemeAndTooltipStyle {
         int var7_int = 0;
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
-        ka discarded$0 = null;
+        FramedTextWidgetRenderer discarded$0 = null;
         sj discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
@@ -78,9 +78,9 @@ final class WidgetThemeAndTooltipStyle {
           this.field_l = 3;
           var4.field_i = 15658734;
           this.field_n = 3;
-          var4.createStateAppearance(117, 0).setTextColor(15658734, false).setFrameSprites((byte) 125, hk.a(8947848, 1, 7829367, 10066329));
-          var4.createStateAppearance(param1 - 7829289, 1).setFrameSprites((byte) 108, hk.a(11184810, param1 ^ 7829366, 13421772, 10066329));
-          var4.createStateAppearance(113, 3).setFrameSprites((byte) 126, hk.a(8947848, 1, 10066329, param1)).setHorizontalContentOffset(1, param1 ^ 7806832).setVerticalContentOffset((byte) -128, 1);
+          var4.createStateAppearance(117, 0).setTextColor(15658734, false).setFrameSprites((byte) 125, PasswordFieldRenderer.createBorderedFrameSprites(8947848, 1, 7829367, 10066329));
+          var4.createStateAppearance(param1 - 7829289, 1).setFrameSprites((byte) 108, PasswordFieldRenderer.createBorderedFrameSprites(11184810, param1 ^ 7829366, 13421772, 10066329));
+          var4.createStateAppearance(113, 3).setFrameSprites((byte) 126, PasswordFieldRenderer.createBorderedFrameSprites(8947848, 1, 10066329, param1)).setHorizontalContentOffset(1, param1 ^ 7806832).setVerticalContentOffset((byte) -128, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -89,7 +89,7 @@ final class WidgetThemeAndTooltipStyle {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStateAppearance(param1 - 7829249, 4).setBaseAppearancePassEnabled((byte) -84, true).setFrameSprites((byte) 108, var5);
-          var4.createStateAppearance(87, 5).setFrameSprites((byte) 115, be.a(65793, false, 0, 0, 0)).setBaseAppearancePassEnabled((byte) -107, true).setTextColor(-1, false);
+          var4.createStateAppearance(87, 5).setFrameSprites((byte) 115, FrameAndChatAssets.createColoredNineSliceFrame(65793, false, 0, 0, 0)).setBaseAppearancePassEnabled((byte) -107, true).setTextColor(-1, false);
           this.field_a = (WidgetRenderer) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_l = 0;
@@ -98,11 +98,11 @@ final class WidgetThemeAndTooltipStyle {
           var7.setFrameSpritesForAllStates((byte) -6, MidiNoteMask.a(-31056, 8947848));
           var7.createStateAppearance(81, 1).setFrameSprites((byte) 86, MidiNoteMask.a(-31056, 11184810)).setTextColor(2236962, false);
           this.field_k = (WidgetRenderer) ((Object) new CheckboxWidgetRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new ka(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new FramedTextWidgetRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new sj(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(var8, -1053);
-          var8.createStateAppearance(110, 0).setFrameSprites((byte) 84, hk.a(15658734, param1 ^ 7829366, 10066329, 7829367)).setTextColor(1118481, false).setTextShadowColor(-1, (byte) -82);
+          var8.createStateAppearance(110, 0).setFrameSprites((byte) 84, PasswordFieldRenderer.createBorderedFrameSprites(15658734, param1 ^ 7829366, 10066329, 7829367)).setTextColor(1118481, false).setTextShadowColor(-1, (byte) -82);
           var8.createStateAppearance(67, 4).setBaseAppearancePassEnabled((byte) -112, true).setFrameSprites((byte) 101, var5);
           this.field_o = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];

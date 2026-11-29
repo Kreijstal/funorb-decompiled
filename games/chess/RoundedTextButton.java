@@ -209,7 +209,7 @@ final class RoundedTextButton extends MatchPointerControl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -1) {
-            stackIn_4_0 = fh.a(param0, 5, false);
+            stackIn_4_0 = FaceNormal.hasValidDisplayNameCharacters(param0, 5, false);
             return stackIn_4_0;
           }
           return true;

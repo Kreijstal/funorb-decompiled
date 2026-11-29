@@ -126,7 +126,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, ChessMatchState.field_b, false);
                 var16 = (String) null;
                 var15 = (String) null;
-                BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, kd.field_Eb, false);
+                BufferedRandomAccessFile.addLocalChatMessage((String) null, (String) null, 2, 0, ContactNamePrompt.field_Eb, false);
               }
             }
           }

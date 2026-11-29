@@ -46,7 +46,7 @@ final class ie {
           }
           WidgetThemeAndTooltipStyle.field_u.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ie.C(" + param0 + ')');
         }

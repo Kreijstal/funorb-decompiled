@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fh {
+final class FaceNormal {
     static int field_e;
     int field_f;
     int field_c;
@@ -9,7 +9,7 @@ final class fh {
     static int field_d;
     int field_a;
 
-    final static boolean a(CharSequence param0, int param1, boolean param2) {
+    final static boolean hasValidDisplayNameCharacters(CharSequence param0, int param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -44,7 +44,7 @@ final class fh {
         }
     }
 
-    final static void a(byte param0, LobbyTableRow param1) {
+    final static void insertSortedLobbyTable(byte param0, LobbyTableRow param1) {
         LobbyTableRow var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -57,7 +57,7 @@ final class fh {
         try {
           if (param0 >= -113) {
             var4 = (LobbyTableRow) null;
-            fh.a((byte) -34, (LobbyTableRow) null);
+            FaceNormal.insertSortedLobbyTable((byte) -34, (LobbyTableRow) null);
           }
           param1.unlink(-2193);
           var2 = (LobbyTableRow) (BitPacketBuffer.field_t.beginBackward(-18110));

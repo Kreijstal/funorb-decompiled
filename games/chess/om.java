@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class om extends IntrusiveNode {
-    static ao[] field_m;
+    static HighscorePlayerEntry[] field_m;
     static boolean field_j;
     int field_k;
     static boolean field_l;
@@ -76,10 +76,10 @@ final class om extends IntrusiveNode {
 
     static {
         int var0 = 0;
-        field_m = new ao[255];
+        field_m = new HighscorePlayerEntry[255];
         field_j = false;
         for (var0 = 0; field_m.length > var0; var0++) {
-          field_m[var0] = new ao();
+          field_m[var0] = new HighscorePlayerEntry();
         }
         field_l = false;
     }

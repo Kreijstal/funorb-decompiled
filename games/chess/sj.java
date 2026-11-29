@@ -167,7 +167,7 @@ final class sj implements WidgetRenderer {
           var4 = EditableTextField.field_P.field_xb.lineCount(param0, 500);
           var5 = EditableTextField.field_P.field_xb.maxLineWidth(param0, 500) + 6;
           var6 = var4 * SoundCache.field_g + 2;
-          var7 = ao.a(var5, true, var2_int, 12);
+          var7 = HighscorePlayerEntry.fitPopupWidth(var5, true, var2_int, 12);
           var8 = sg.a(var3, var6, 20, 0);
           int var9 = -59 / ((param1 + 64) / 37);
           SoftwareRasterizer.drawRectangleOutline(var7, var8, var5, var6, 0);

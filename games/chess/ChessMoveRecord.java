@@ -83,7 +83,7 @@ final class ChessMoveRecord {
           var5 = 0;
           while (true) {
             if (var5 >= var4.length) {
-              stackIn_21_0 = ib.a(var3[var3.length - 1], false);
+              stackIn_21_0 = ib.rejectNumericEmailDomainLabel(var3[var3.length - 1], false);
               return stackIn_21_0;
             }
             var6 = var4[var5];

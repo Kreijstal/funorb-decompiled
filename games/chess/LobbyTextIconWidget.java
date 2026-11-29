@@ -130,19 +130,19 @@ final class LobbyTextIconWidget extends LobbyWidget {
     final static boolean handleActiveLobbyInput(int param0, int param1, int param2, int param3) {
         if (LobbyMenuAndLeaderboardState.field_d != null &&
           LobbyMenuAndLeaderboardState.field_d.shouldDismissContextMenu(4)) {
-          fi.closeLobbyContextMenu(-393711775);
+          ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
           return true;
         }
         if (GzipInflater.field_h != null &&
           GzipInflater.field_h.checkReportPanelDismissal((byte) 95)) {
           GzipInflater.field_h = null;
-          fi.closeLobbyContextMenu(-393711775);
+          ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
           return true;
         }
         if (ChessMatchState.handleActiveTextPromptKey((byte) 125)) {
           return true;
         }
-        if (fn.routeLobbyKeyboardInput(param0, 23012, param1, param3)) {
+        if (LogoMaterialRecord.routeLobbyKeyboardInput(param0, 23012, param1, param3)) {
           return true;
         }
         if (param2 <= 74) {

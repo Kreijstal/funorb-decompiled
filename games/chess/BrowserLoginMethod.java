@@ -64,9 +64,9 @@ final class BrowserLoginMethod {
             if (param0 != -91) {
               field_e = (String) null;
             }
-            if (kj.field_a != null) {
+            if (QuickChatCategoryCache.field_a != null) {
               try {
-                kj.field_a.close((byte) -87);
+                QuickChatCategoryCache.field_a.close((byte) -87);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var1 = (IOException) (Object) decompiledCaughtException;
@@ -103,7 +103,7 @@ final class BrowserLoginMethod {
     }
 
     final static String getStartupLoadingStatusText(boolean param0) {
-        if (il.field_a < 2) {
+        if (ClientLoadingAndRosterSupport.field_a < 2) {
           return SocketArchiveNetworkClient.field_z;
         }
         if (LobbySessionSupport.field_c != null) {
@@ -124,11 +124,11 @@ final class BrowserLoginMethod {
         if (!Chess.field_B.tryLoadGroupByName("commonui", 100)) {
           return MultiMarkerSliderWidget.field_P + " - " + Chess.field_B.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!bi.field_a.ensureIndexLoaded((byte) 120)) {
+        if (!StartupArchiveAndPanelStyle.field_a.ensureIndexLoaded((byte) 120)) {
           return LobbyChatMessage.field_a;
         }
-        if (!bi.field_a.tryLoadAllGroups((byte) -40)) {
-          return SocketConnector.field_g + " - " + bi.field_a.getArchiveLoadPercent((byte) -91) + "%";
+        if (!StartupArchiveAndPanelStyle.field_a.tryLoadAllGroups((byte) -40)) {
+          return SocketConnector.field_g + " - " + StartupArchiveAndPanelStyle.field_a.getArchiveLoadPercent((byte) -91) + "%";
         }
         if (!param0) {
           return ChessBoardAndScoreSupport.field_c;

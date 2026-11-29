@@ -43,7 +43,7 @@ final class LobbyTabLayout {
         try {
           var3 = new String[]{param0, ViewportSizingController.field_g, IsaacCipher.field_b};
           var4 = new LobbyWidget[]{param1, LoginMethodsAndMeshSupport.field_a, (LobbyWidget) ((Object) fg.field_d)};
-          this.field_a = new LobbyTabbedPanel(0L, ao.field_a, var3, IndexedSpriteState.field_b, var4, 0);
+          this.field_a = new LobbyTabbedPanel(0L, HighscorePlayerEntry.field_a, var3, IndexedSpriteState.field_b, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

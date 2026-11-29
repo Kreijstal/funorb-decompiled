@@ -72,7 +72,7 @@ final class QuickChatParameterType {
           ModalDialogHost.field_W = -1;
           ChessMenuAndNotationSupport.field_b = -1;
           SecondaryNodeDeque.field_g = 0;
-          cb.field_f = 0;
+          VertexNormalAccumulator.field_f = 0;
           if (param8.field_I == null) {
             param8.field_I = new IntrusiveDeque();
           }

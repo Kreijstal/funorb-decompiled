@@ -99,7 +99,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, byte param1, int param2) {
-        this.setBounds(DialogMessagePane.field_O - param2 >> 1, 34, param2, param0, hk.field_I - param0 >> 1);
+        this.setBounds(DialogMessagePane.field_O - param2 >> 1, 34, param2, param0, PasswordFieldRenderer.field_I - param0 >> 1);
         if (param1 < 70) {
           this.field_P = false;
         }
@@ -117,7 +117,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + hk.field_I >> 1, DialogMessagePane.field_O - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + PasswordFieldRenderer.field_I >> 1, DialogMessagePane.field_O - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_N = 0;
           this.field_P = false;
@@ -150,13 +150,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
             ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$4 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -167,13 +167,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
             ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$5 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -183,13 +183,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
             super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
             ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
             return;
           }
           discarded$7 = this.getTargetAlpha(125);
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
@@ -199,13 +199,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
         this.drawDialogBackground(-14239, 0, 0);
         if (param2 < -80) {
           super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
           return;
         }
         discarded$6 = this.getTargetAlpha(125);
         super.drawWidget(-param0 - this.field_r, param1, -105, -this.field_u - param3);
-        fd.restoreRasterTargetFromStack(28773);
+        HighscoreQuery.restoreRasterTargetFromStack(28773);
         ClientClockAndDisplaySupport.field_c.drawWithOpacity(param3 + this.field_u, this.field_r + param0, this.field_N);
         return;
     }

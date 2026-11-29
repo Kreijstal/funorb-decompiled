@@ -22,11 +22,11 @@ final class StartupProgressSupport {
           if (param0 != 11819) {
             StartupProgressSupport.clearStaticReferences(-62);
           }
-          if (null == mk.field_e) {
-            mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
-            LobbyOverlayState.field_e.showDialog(mk.field_e, (byte) -105);
+          if (null == FieldValidationResult.field_e) {
+            FieldValidationResult.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
+            LobbyOverlayState.field_e.showDialog(FieldValidationResult.field_e, (byte) -105);
           }
-          mk.field_e.setProgress(param3, param2, param1, param0 - 11945);
+          FieldValidationResult.field_e.setProgress(param3, param2, param1, param0 - 11945);
           SoftwareRasterizer.clearRaster();
           ChessBoardRenderer.drawChessOverlayLayers((byte) -31, true);
         } catch (RuntimeException runtimeException) {

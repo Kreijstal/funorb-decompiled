@@ -33,7 +33,7 @@ final class lg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 68) {
-            lg.a((byte) -92);
+            lg.getAccountReplyFlagLength((byte) -92);
           }
           stackIn_3_0 = ArchiveLoadingTask.canParseIntInRadix(true, param1, -17, 10);
           return stackIn_3_0;
@@ -51,7 +51,7 @@ final class lg {
         }
     }
 
-    final static int a(byte param0) {
+    final static int getAccountReplyFlagLength(byte param0) {
         if (param0 != -122) {
           field_f = 52;
           return 1;
@@ -59,7 +59,7 @@ final class lg {
         return 1;
     }
 
-    final static void a(int[] param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int[] param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -118,7 +118,7 @@ final class lg {
               return;
             }
             if (param1) {
-              lg.a((int[]) null, false, 99, -85, 76, 0, -23, 120, 25, 3, -33, 32, 68, 91, 124, 23, 71);
+              lg.rasterizeHalfBlendedRgbTriangle((int[]) null, false, 99, -85, 76, 0, -23, 120, 25, 3, -33, 32, 68, 91, 124, 23, 71);
             }
             var34 = -param3 + param6;
             if (param12 != param3) {

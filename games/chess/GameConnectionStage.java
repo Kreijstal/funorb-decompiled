@@ -19,7 +19,7 @@ final class GameConnectionStage {
         GzipInflater.field_f = new int[3];
         int var2 = -114 / ((param1 + 25) / 36);
         NodeHashTableIterator.field_i = new LobbyChatMessage[param0 * 15];
-        fh.field_b = param0;
+        FaceNormal.field_b = param0;
     }
 
     final boolean canCommunicate(byte param0) {
@@ -29,7 +29,7 @@ final class GameConnectionStage {
         if (MusicPatchEnvelope.field_j == this) {
           return true;
         }
-        if (this == gi.field_d) {
+        if (this == NoticeStyleAndSpriteSupport.field_d) {
           return true;
         }
         if (NodeHashTableIterator.field_e != this) {

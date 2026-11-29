@@ -41,8 +41,8 @@ final class ByteArrayPoolSupport {
           if (DelegatingCanvas.field_h > 0) {
             fieldTemp$1 = DelegatingCanvas.field_h - 1;
             DelegatingCanvas.field_h = DelegatingCanvas.field_h - 1;
-            var2 = hk.field_K[fieldTemp$1];
-            hk.field_K[DelegatingCanvas.field_h] = null;
+            var2 = PasswordFieldRenderer.field_K[fieldTemp$1];
+            PasswordFieldRenderer.field_K[DelegatingCanvas.field_h] = null;
             return var2;
           }
           if (5000 == param1 &&

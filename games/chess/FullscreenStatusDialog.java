@@ -52,8 +52,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             LobbyOverlayState.field_a = false;
           }
           if (param1) {
-            if (an.field_e > 0) {
-              an.field_e = an.field_e - 1;
+            if (MusicVolumeAndChatState.field_e > 0) {
+              MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e - 1;
               return;
             }
             if (AccountServiceResult.field_c > 0) {
@@ -67,8 +67,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             return;
           }
           if (LobbyScrollbar.field_Rb != null) {
-            if (an.field_e > 0) {
-              an.field_e = an.field_e - 1;
+            if (MusicVolumeAndChatState.field_e > 0) {
+              MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e - 1;
               return;
             }
             if (AccountServiceResult.field_c > 0) {
@@ -84,8 +84,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           } else {
             if (null != ib.field_d) {
-              if (an.field_e > 0) {
-                an.field_e = an.field_e - 1;
+              if (MusicVolumeAndChatState.field_e > 0) {
+                MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e - 1;
                 return;
               }
               if (0 < AccountRequestState.field_c) {
@@ -109,11 +109,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 AccountRequestState.field_c = AccountRequestState.field_c - 1;
                 return;
               }
-              if (LoginCredentialType.field_b > an.field_e) {
-                if (an.field_e == 0) {
+              if (LoginCredentialType.field_b > MusicVolumeAndChatState.field_e) {
+                if (MusicVolumeAndChatState.field_e == 0) {
                   EmailFormatValidator.b((byte) -126);
                 }
-                an.field_e = an.field_e + 1;
+                MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e + 1;
                 return;
               }
             }
@@ -257,13 +257,13 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var7 = null;
         try {
           var3 = null;
-          if (gi.field_a == param1) {
+          if (NoticeStyleAndSpriteSupport.field_a == param1) {
             var3 = Chess.field_D;
           } else {
             if (NanoFrameTimer.field_k == param1) {
               this.field_C = this.field_C + 10;
               var5 = NineSlicePanelSprites.field_c;
-              if (!jj.d(124)) {
+              if (!jj.canUseAdaptiveDisplaySize(124)) {
                 var6 = new UiWidget(var5, (WidgetEventListener) null);
                 var6.field_C = 80;
                 var6.field_y = this.field_y;

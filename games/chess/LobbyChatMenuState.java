@@ -4,7 +4,7 @@
 final class LobbyChatMenuState {
     static int field_c;
     static int field_i;
-    static mk field_d;
+    static FieldValidationResult field_d;
     static int field_e;
     static boolean field_b;
     static volatile int field_a;
@@ -155,7 +155,7 @@ final class LobbyChatMenuState {
     }
 
     static {
-        field_d = new mk();
+        field_d = new FieldValidationResult();
         field_b = true;
         field_a = 0;
         field_h = "Return to Main Menu";

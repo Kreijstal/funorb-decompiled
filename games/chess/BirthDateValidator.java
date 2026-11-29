@@ -44,32 +44,32 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
 
     final static void g(int param0) {
         LobbyOverlayState.field_e.closeAllDialogs(0);
-        if (mk.field_e == null) {
-          mk.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
-          LobbyOverlayState.field_e.showDialog(mk.field_e, (byte) -65);
+        if (FieldValidationResult.field_e == null) {
+          FieldValidationResult.field_e = new ProgressDialog(LobbyOverlayState.field_e, LobbyChatMenuState.field_g);
+          LobbyOverlayState.field_e.showDialog(FieldValidationResult.field_e, (byte) -65);
           if (param0 <= 119) {
             field_h = (String) null;
             return;
           }
           return;
         }
-        LobbyOverlayState.field_e.showDialog(mk.field_e, (byte) -65);
+        LobbyOverlayState.field_e.showDialog(FieldValidationResult.field_e, (byte) -65);
         if (param0 > 119) {
           return;
         }
         field_h = (String) null;
     }
 
-    final mk evaluateValidationStatus(int param0) {
+    final FieldValidationResult evaluateValidationStatus(int param0) {
         int var2_int = 0;
         NumberFormatException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         EditableTextField var6 = null;
-        mk stackIn_5_0 = null;
-        mk stackIn_8_0 = null;
-        mk stackIn_11_0 = null;
+        FieldValidationResult stackIn_5_0 = null;
+        FieldValidationResult stackIn_8_0 = null;
+        FieldValidationResult stackIn_11_0 = null;
         Throwable decompiledCaughtException = null;
         try {
           var2_int = this.field_j.getDay(false);

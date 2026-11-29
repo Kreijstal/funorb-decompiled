@@ -23,7 +23,7 @@ abstract class MatchPointerControl {
         }
     }
 
-    final static void a(int param0, int param1, fd param2) {
+    final static void a(int param0, int param1, HighscoreQuery param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = EditableTextField.field_U;
@@ -62,7 +62,7 @@ abstract class MatchPointerControl {
         int var3 = 0;
         int var4 = 0;
         int var2 = 101 / ((23 - param1) / 42);
-        cb.field_a = param0;
+        VertexNormalAccumulator.field_a = param0;
         if (CachedArchiveSource.field_F != LoginCredentialType.field_b) {
           var3 = LoginCredentialType.field_b * LoginCredentialType.field_b;
           var4 = var3 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;

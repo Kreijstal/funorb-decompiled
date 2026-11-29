@@ -45,7 +45,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(byte param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        mk var4 = null;
+        FieldValidationResult var4 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -291,7 +291,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var8 = 0;
           if (null != LobbyScrollbar.field_Rb && (null != NameSuggestionsPanel.field_L ||
             uj.field_k != null ||
-            null != il.field_b ||
+            null != ClientLoadingAndRosterSupport.field_b ||
             null != BitPacketBuffer.field_r)) {
             for (var9 = 0; var9 < LobbySessionSupport.field_e; var9++) {
               var10_int = LobbyScrollbar.field_Rb.field_sc[var9] & 255;
@@ -315,9 +315,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 null != BitPacketBuffer.field_r[var9]) {
                 var8 = var8 | BitPacketBuffer.field_r[var9][var10_int];
               }
-              if (null != il.field_b &&
-                il.field_b[var9] != null) {
-                var11_intLifetime1 = il.field_b[var9][var10_int];
+              if (null != ClientLoadingAndRosterSupport.field_b &&
+                ClientLoadingAndRosterSupport.field_b[var9] != null) {
+                var11_intLifetime1 = ClientLoadingAndRosterSupport.field_b[var9][var10_int];
                 if (var7 < var11_intLifetime1) {
                   var7 = var11_intLifetime1;
                 }
@@ -510,7 +510,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (0 == var12.field_Ub.field_L) {
                   CachedArchiveSource.openLobbyPlayerContextMenu(var12, StartupProgressSupport.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
                 } else {
-                  fd.a(param3, -109, var12.field_Yb);
+                  HighscoreQuery.a(param3, -109, var12.field_Yb);
                 }
               } else {
                 ue.a(var12.field_Yb, 16581, param3);
@@ -615,9 +615,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                       var29 = 1;
                     }
                   }
-                  if (null != il.field_b &&
-                    il.field_b[var27_int] != null) {
-                    var30_intLifetime1 = il.field_b[var27_int][var28];
+                  if (null != ClientLoadingAndRosterSupport.field_b &&
+                    ClientLoadingAndRosterSupport.field_b[var27_int] != null) {
+                    var30_intLifetime1 = ClientLoadingAndRosterSupport.field_b[var27_int][var28];
                     if (var30_intLifetime1 != 0 &&
                       !AlphaWidgetContainer.field_U &&
                       !var12.field_Hb) {
@@ -733,7 +733,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ChatAndFontSupport.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(ce.field_c, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(ChatContextAndLeaderboardSupport.field_c, var1, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(QuickChatParameterType.field_a, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(ue.field_b, (WidgetEventListener) null);
         this.field_L.field_j = KeyboardInputHandler.field_a;

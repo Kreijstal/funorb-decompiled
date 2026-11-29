@@ -33,7 +33,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               ModalDialogHost.field_R[36] = IntrusiveDeque.field_c;
               return;
             }
-            ModalDialogHost.field_R[36] = hk.field_J;
+            ModalDialogHost.field_R[36] = PasswordFieldRenderer.field_J;
             return;
           }
           if ((MatchingFieldValidator.field_p.field_B.field_c & 1 << MatchingFieldValidator.field_p.field_a) != 0) {
@@ -65,7 +65,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             ModalDialogHost.field_R[36] = IntrusiveDeque.field_c;
             return;
           }
-          ModalDialogHost.field_R[36] = hk.field_J;
+          ModalDialogHost.field_R[36] = PasswordFieldRenderer.field_J;
           return;
         }
         if ((MatchingFieldValidator.field_p.field_B.field_c & 1 << MatchingFieldValidator.field_p.field_a) != 0) {
@@ -134,13 +134,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         AccountNameCheck var4 = null;
-        mk stackIn_3_0 = null;
-        mk stackIn_8_0 = null;
-        mk stackIn_13_0 = null;
+        FieldValidationResult stackIn_3_0 = null;
+        FieldValidationResult stackIn_8_0 = null;
+        FieldValidationResult stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

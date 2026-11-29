@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me {
+final class ContactRosterAndTextSupport {
     static RgbSprite field_d;
-    static kd field_a;
+    static ContactNamePrompt field_a;
     static IntrusiveDeque field_e;
     static QuickChatParameterType field_b;
     static IndexedSprite[] field_c;
 
-    final static void a(String param0, int param1, TextLineMetrics param2, BitmapFont param3, byte param4) {
+    final static void computeCaretPositions(String param0, int param1, TextLineMetrics param2, BitmapFont param3, byte param4) {
         int var7 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -82,7 +82,7 @@ final class me {
         field_e = null;
         if (param0 != 18854) {
           BitmapFont var2 = (BitmapFont) null;
-          me.a((String) null, 27, (TextLineMetrics) null, (BitmapFont) null, (byte) 90);
+          ContactRosterAndTextSupport.computeCaretPositions((String) null, 27, (TextLineMetrics) null, (BitmapFont) null, (byte) 90);
         }
     }
 

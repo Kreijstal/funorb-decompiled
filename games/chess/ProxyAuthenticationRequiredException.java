@@ -5,7 +5,7 @@ import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
     static QuickChatPhraseCache field_b;
-    static mk field_a;
+    static FieldValidationResult field_a;
     static String field_c;
 
     public static void a(int param0) {
@@ -30,6 +30,6 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     static {
         field_c = "Asking for or providing contact information";
-        field_a = new mk();
+        field_a = new FieldValidationResult();
     }
 }

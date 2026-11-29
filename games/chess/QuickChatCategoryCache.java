@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kj {
+final class QuickChatCategoryCache {
     private ResourceArchive field_e;
     private WeightedLruCache field_d;
     private ResourceArchive field_b;
@@ -11,13 +11,13 @@ final class kj {
     static String field_f;
     static LobbyCheckbox field_g;
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void processReportPlayerPanel(boolean param0, int param1, int param2) {
         int var3 = 0;
         int var4 = 0;
         int var3Lifetime1;
         int var4Lifetime1;
         if (param2 != 4239) {
-          kj.clearStaticReferences((byte) -55);
+          QuickChatCategoryCache.clearStaticReferences((byte) -55);
           if (GzipInflater.field_h != null) {
             var3 = GzipInflater.field_h.pollReportReasonSelection(param0, (byte) -95);
             if (var3 == -2) {
@@ -28,7 +28,7 @@ final class kj {
               ng.a(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.getReportComment(true), 79);
             }
             GzipInflater.field_h = null;
-            fi.closeLobbyContextMenu(-393711775);
+            ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
           }
           return;
         }
@@ -42,11 +42,11 @@ final class kj {
             ng.a(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.getReportComment(true), 79);
           }
           GzipInflater.field_h = null;
-          fi.closeLobbyContextMenu(-393711775);
+          ContextMenuOverlayState.closeLobbyContextMenu(-393711775);
         }
     }
 
-    final QuickChatCategoryDefinition a(int param0, int param1) {
+    final QuickChatCategoryDefinition getQuickChatCategoryDefinition(int param0, int param1) {
         byte[] var4 = null;
         QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_d.get((byte) -77, (long)param0));
         if (param1 != 0) {
@@ -87,7 +87,7 @@ final class kj {
         field_a = null;
     }
 
-    kj(int param0, ResourceArchive param1, ResourceArchive param2) {
+    QuickChatCategoryCache(int param0, ResourceArchive param1, ResourceArchive param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

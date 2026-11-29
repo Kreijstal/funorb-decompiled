@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk {
+final class FieldValidationResult {
     static ProgressDialog field_e;
     static int field_c;
     static long field_b;
@@ -11,13 +11,13 @@ final class mk {
     final static boolean b(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 107) {
-          mk.clearStaticReferences((byte) -116);
+          FieldValidationResult.clearStaticReferences((byte) -116);
         }
         stackIn_6_0 = (null != DropTargetWidgetContainer.field_V) && (DropTargetWidgetContainer.field_V.getTopOpenDialog(-120) != null);
         return stackIn_6_0;
     }
 
-    final static Boolean a(int param0) {
+    final static Boolean takePendingAccountValidationResult(int param0) {
         if (param0 != -28850) {
           return (Boolean) null;
         }
@@ -26,7 +26,7 @@ final class mk {
         return var1;
     }
 
-    final static void a(int param0, int param1, boolean param2, byte param3, int param4, int param5, boolean param6) {
+    final static void updateLobbyGameRows(int param0, int param1, boolean param2, byte param3, int param4, int param5, boolean param6) {
         int var18_int = 0;
         int var22_int = 0;
         LobbyWidget dupTemp$0 = null;
@@ -324,7 +324,7 @@ final class mk {
                     if (var12.field_Mb == 2) {
                       var12.field_Rb.field_db = IsaacCipher.field_l;
                     } else {
-                      var12.field_Qb.field_db = fn.field_d;
+                      var12.field_Qb.field_db = LogoMaterialRecord.field_d;
                     }
                   }
                 }
@@ -395,7 +395,7 @@ final class mk {
                 var34_int = var34_int + (QuickChatPhraseCache.field_e + var51_ref.field_v);
               }
               if ((1 << SocketArchiveNetworkClient.field_t & var14Lifetime1) != 0) {
-                var52_ref = gi.field_c[-1 + var12.field_Mb];
+                var52_ref = NoticeStyleAndSpriteSupport.field_c[-1 + var12.field_Mb];
                 var12.field_Ib.field_jb = var52_ref;
                 var12.field_Ib.setWidgetBounds(var34_int, var52_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var52_ref.field_v + QuickChatPhraseCache.field_e);
@@ -586,7 +586,7 @@ final class mk {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isStartupLogoAnimationFinished(byte param0) {
         int var1 = -115 % ((param0 + 25) / 51);
         return LobbyActionAndBoardResources.field_a > 250 ? true : false;
     }

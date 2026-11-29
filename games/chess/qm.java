@@ -21,7 +21,7 @@ final class qm {
           ChessScreenTransitionSupport.field_c = new NineSlicePanelSprites(param0);
           LobbyInterfaceSupport.field_b = param2;
           IntrusiveNode.field_f = param3;
-          fi.a((byte) 6);
+          ContextMenuOverlayState.drawContextMenuFrame((byte) 6);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qm.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -441,7 +441,7 @@ final class qm {
         if (param0 < 70) {
           return;
         }
-        if (hm.field_g) {
+        if (DefaultWidgetThemeSupport.field_g) {
           return;
         }
         if (null == ModelResourceBase.field_d) {
@@ -451,9 +451,9 @@ final class qm {
           ChatAndSpriteState.field_b = ChatAndSpriteState.field_b & ~ModelResourceBase.field_d.field_j;
           wc.field_w = wc.field_w | ModelResourceBase.field_d.field_j;
           ModelResourceBase.field_d = null;
-          hm.field_g = true;
+          DefaultWidgetThemeSupport.field_g = true;
         }
-        if (hm.field_g) {
+        if (DefaultWidgetThemeSupport.field_g) {
           QuickChatMenuSupport.finishClientDialogTransitions(true);
           WhirlpoolHasher.configureMatchScreenMenus((byte) 102);
           if (6 == IntrusiveDeque.field_f &&

@@ -4,7 +4,7 @@
 final class ChessMatchStatsSubmission extends IntrusiveNode {
     static int field_j;
     static int[][] field_q;
-    static kj field_u;
+    static QuickChatCategoryCache field_u;
     static int[] field_y;
     static int[] field_k;
     int field_n;
@@ -267,7 +267,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
     }
 
     final static void initializeWidgetThemeAndDialogHost(byte param0) {
-        FullscreenFocusCanvas.field_a = hm.a(-64);
+        FullscreenFocusCanvas.field_a = DefaultWidgetThemeSupport.getDefaultWidgetTheme(-64);
         LobbyOverlayState.field_e = new ModalDialogHost();
         if (param0 >= -87) {
           return;
@@ -306,7 +306,7 @@ final class ChessMatchStatsSubmission extends IntrusiveNode {
           param0 = param0 | param0 >>> 16;
           return 1 + param0;
         }
-        field_u = (kj) null;
+        field_u = (QuickChatCategoryCache) null;
         param0 = param0 | param0 >>> 2;
         param0 = param0 | param0 >>> 4;
         param0 = param0 | param0 >>> 8;

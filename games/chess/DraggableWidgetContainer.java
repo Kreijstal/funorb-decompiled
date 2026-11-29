@@ -17,7 +17,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
 
     final static void drawQuickChatMenuOverlay(byte param0) {
         if (param0 == 100) {
-          if (an.field_c) {
+          if (MusicVolumeAndChatState.field_c) {
             SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -SoftwareRasterizer.field_i + SoftwareRasterizer.field_j, -SoftwareRasterizer.field_a + SoftwareRasterizer.field_b);
             ArchiveLoadingProgress.field_c.drawWidgetFromRoot(false, false);
           }

@@ -21,7 +21,7 @@ final class fg {
         field_d = null;
     }
 
-    final static void a(Throwable param0, byte param1, String param2) {
+    final static void reportClientError(Throwable param0, byte param1, String param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;
@@ -71,7 +71,7 @@ final class fg {
             if (null == TextLineMetrics.field_h) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = "" + gi.field_e;
+              stackIn_15_6 = "" + NoticeStyleAndSpriteSupport.field_e;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

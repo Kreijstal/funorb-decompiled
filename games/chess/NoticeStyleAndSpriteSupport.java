@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class NoticeStyleAndSpriteSupport {
     static String field_g;
     static String field_b;
     static long field_e;
@@ -10,7 +10,7 @@ final class gi {
     static RgbSprite[] field_c;
     static String field_f;
 
-    final static IndexedSprite a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -40,12 +40,12 @@ final class gi {
         }
     }
 
-    final static void a(int param0, NineSlicePanelSprites param1, int param2, boolean param3, NineSlicePanelSprites param4, int param5) {
+    final static void configureNoticeFrameStyle(int param0, NineSlicePanelSprites param1, int param2, boolean param3, NineSlicePanelSprites param4, int param5) {
         try {
           MouseWheelInput.field_b = param5;
           if (param3) {
             NineSlicePanelSprites var7 = (NineSlicePanelSprites) null;
-            gi.a(-26, (NineSlicePanelSprites) null, 18, false, (NineSlicePanelSprites) null, 96);
+            NoticeStyleAndSpriteSupport.configureNoticeFrameStyle(-26, (NineSlicePanelSprites) null, 18, false, (NineSlicePanelSprites) null, 96);
           }
           IntrusiveNodeHashTable.field_i = param2;
           ie.field_b = param4;
@@ -67,7 +67,7 @@ final class gi {
           return;
         }
         NineSlicePanelSprites var2 = (NineSlicePanelSprites) null;
-        gi.a(108, (NineSlicePanelSprites) null, -27, false, (NineSlicePanelSprites) null, -31);
+        NoticeStyleAndSpriteSupport.configureNoticeFrameStyle(108, (NineSlicePanelSprites) null, -27, false, (NineSlicePanelSprites) null, -31);
         field_g = null;
         field_a = null;
         field_c = null;

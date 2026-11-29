@@ -285,7 +285,7 @@ final class uj extends IntrusiveNode {
               var5_int = var11.length << 2;
             }
             for (var7 = 0; var5_int > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-80) << (ce.bitwiseAnd(3, var7) << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(-80) << (ChatContextAndLeaderboardSupport.bitwiseAnd(3, var7) << 8));
             }
             var4_ref_pa.unlink(param0 ^ 2146);
             return;
@@ -308,7 +308,7 @@ final class uj extends IntrusiveNode {
             var5.unlink(-2193);
             return;
           }
-          fg.a((Throwable) null, (byte) -77, "LR1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -127));
+          fg.reportClientError((Throwable) null, (byte) -77, "LR1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -127));
           ImageProducerRasterBuffer.closeLobbySocket(65280);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

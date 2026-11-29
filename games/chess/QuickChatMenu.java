@@ -75,18 +75,18 @@ final class QuickChatMenu extends LobbyWidget {
               var2 = 0;
             }
           }
-          for (var3 = 0; var3 < ka.field_g.length; var3++) {
-            var4 = cb.field_k[var3];
+          for (var3 = 0; var3 < FramedTextWidgetRenderer.field_g.length; var3++) {
+            var4 = VertexNormalAccumulator.field_k[var3];
             if (var4 >= 0) {
               if (AccountRegistrationPanel.field_R.field_h == var4) {
-                var5 = kj.field_h;
+                var5 = QuickChatCategoryCache.field_h;
               } else {
                 var5 = LabeledWidgetContainer.field_V;
               }
             } else {
               var5 = NineSlicePanelSprites.field_f;
             }
-            var6 = ka.field_g[var3];
+            var6 = FramedTextWidgetRenderer.field_g[var3];
             if (FrameTimer.field_f == 2 &&
               1 == var2) {
               if (ArchiveSourceManager.field_l.length > NodeHashTableIterator.field_a.length) {
@@ -139,11 +139,11 @@ final class QuickChatMenu extends LobbyWidget {
               var1_int = var1_int + IntrusiveNodeHashTable.field_i;
             }
             if (var4 >= 0) {
-              ce.field_a.drawString(var6, var8Lifetime1, var1_int + StripedProgressWidget.field_S, var5, -1);
+              ChatContextAndLeaderboardSupport.field_a.drawString(var6, var8Lifetime1, var1_int + StripedProgressWidget.field_S, var5, -1);
               var1_int = var1_int + (vh.field_c + IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b);
             } else {
-              AwtRasterBuffer.field_d.drawString(var6, var8Lifetime1, var1_int + b.field_d, var5, -1);
-              var1_int = var1_int + fd.field_n;
+              AwtRasterBuffer.field_d.drawString(var6, var8Lifetime1, var1_int + SpriteDecodeAndDisplaySupport.field_d, var5, -1);
+              var1_int = var1_int + HighscoreQuery.field_n;
             }
           }
           if (param0 <= 88) {
@@ -273,7 +273,7 @@ final class QuickChatMenu extends LobbyWidget {
     final static void setInterfaceCenter(int param0, int param1, int param2) {
         int var3 = -41 % ((param1 - 13) / 48);
         SocketArchiveNetworkClient.field_C = param0;
-        kd.field_Hb = param2;
+        ContactNamePrompt.field_Hb = param2;
     }
 
     final boolean hasActiveQuickChatSelection(int param0) {
@@ -494,7 +494,7 @@ final class QuickChatMenu extends LobbyWidget {
           param1 = false;
         }
         DefaultTextWidgetRenderer.a(-416228287, param1);
-        if (fn.field_a) {
+        if (LogoMaterialRecord.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(LobbySessionSupport.field_f.field_a.field_mb, LobbySessionSupport.field_f.field_a.field_V, LobbySessionSupport.field_f.field_a.field_M, LobbySessionSupport.field_f.field_a.field_pb);
           LobbySessionSupport.field_f.field_a.drawWidgetFromRoot(false, param1);
         }

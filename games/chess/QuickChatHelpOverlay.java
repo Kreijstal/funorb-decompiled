@@ -60,10 +60,10 @@ final class QuickChatHelpOverlay extends LobbyWidget {
           var9.field_fb = 1;
           var10 = 50;
           var11 = 0;
-          for (var12 = 0; var12 < be.field_b.length; var12++) {
+          for (var12 = 0; var12 < FrameAndChatAssets.field_b.length; var12++) {
             var13 = new LobbyWidget(0L, param3, vh.field_b[var12]);
-            var14 = new LobbyWidget(0L, param3, be.field_b[var12]);
-            var15 = param3.field_xb.stringWidth(be.field_b[var12]);
+            var14 = new LobbyWidget(0L, param3, FrameAndChatAssets.field_b[var12]);
+            var15 = param3.field_xb.stringWidth(FrameAndChatAssets.field_b[var12]);
             if (var15 > var11) {
               var11 = var15;
             }

@@ -103,7 +103,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_O = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_Y) {
-              this.field_L = new InteractiveWidget(fd.field_o, (WidgetEventListener) (this));
+              this.field_L = new InteractiveWidget(HighscoreQuery.field_o, (WidgetEventListener) (this));
             }
           } else {
             this.field_M = new InteractiveWidget(DefaultTextWidgetRenderer.field_f, (WidgetEventListener) null);
@@ -111,7 +111,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_N.field_H = false;
           }
           this.field_N.field_n = (WidgetRenderer) ((Object) new wc(10000536));
-          this.field_U.field_n = (WidgetRenderer) ((Object) new hk(10000536));
+          this.field_U.field_n = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
           var6 = new AccountActionButtonRenderer();
           this.field_M.field_n = (WidgetRenderer) ((Object) var6);
           if (null != this.field_O) {
@@ -132,7 +132,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_O.field_n = (WidgetRenderer) ((Object) new wj());
             }
           } else {
-            this.field_O.field_j = ao.field_i;
+            this.field_O.field_j = HighscorePlayerEntry.field_i;
           }
           this.field_r = 15;
           var7 = rb.field_b;
@@ -255,7 +255,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (PendingProgressSubmission.isAccountCreationPromptActive(124) ||
           !(this.field_N.field_v.length() <= 0) &&
           !(this.field_U.field_v.length() <= 0)) {
-          cb.a(82, this.field_U.field_v, this.field_N.field_v);
+          VertexNormalAccumulator.beginLoginWithEnteredCredentials(82, this.field_U.field_v, this.field_N.field_v);
         }
         var2 = 39 % ((-30 - param0) / 52);
     }
@@ -431,7 +431,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = 0;
           if (var1_int != 0 &&
             AccountRegistrationPanel.field_R.field_h >= 0) {
-            var3 = fi.field_c[AccountRegistrationPanel.field_R.field_h];
+            var3 = ContextMenuOverlayState.field_c[AccountRegistrationPanel.field_R.field_h];
             if (var3 == 2 ||
               var3 == 5) {
               AccountNameCheck.b(13);

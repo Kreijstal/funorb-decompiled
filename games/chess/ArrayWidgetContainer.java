@@ -377,7 +377,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           var2 = (PendingProgressSubmission) null;
           ArrayWidgetContainer.writeProgressSubmissionPacket((PendingProgressSubmission) null, (byte) 43, 62);
         }
-        stackIn_7_0 = (hm.field_g) || (PcmOutputWorker.a(param0 - 58));
+        stackIn_7_0 = (DefaultWidgetThemeSupport.field_g) || (PcmOutputWorker.a(param0 - 58));
         return stackIn_7_0;
     }
 

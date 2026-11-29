@@ -125,7 +125,7 @@ final class LobbyAssetsAndRequests {
 
     final static void selectLocalizedLoadingMessages(int param0, boolean param1) {
         SocketArchiveNetworkClient.field_z = ArchiveNetworkClient.field_n[param0];
-        ChessBoardState.field_a = bi.field_c[param0];
+        ChessBoardState.field_a = StartupArchiveAndPanelStyle.field_c[param0];
         if (param1) {
           return;
         }

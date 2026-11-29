@@ -48,11 +48,11 @@ final class AccountAndArchiveBootstrapSupport {
         if (LobbyOverlayState.field_e != null) {
           LobbyOverlayState.field_e.snapAndPruneDialogs(10907);
         }
-        if (null == mk.field_e) {
+        if (null == FieldValidationResult.field_e) {
           MenuSelectionInput.resetTooltipState(-103);
           return;
         }
-        mk.field_e.freezeNormalProgressAnimation(-30336);
+        FieldValidationResult.field_e.freezeNormalProgressAnimation(-30336);
         MenuSelectionInput.resetTooltipState(-103);
     }
 
@@ -73,7 +73,7 @@ final class AccountAndArchiveBootstrapSupport {
             stackIn_4_0 = null;
             return (BinaryBitmapFont) (stackIn_4_0);
           }
-          var2 = new BinaryBitmapFont(param1, be.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, b.field_c, ChatAndSpriteState.field_d);
+          var2 = new BinaryBitmapFont(param1, FrameAndChatAssets.field_a, FullscreenFocusCanvas.field_c, ArchiveNetworkClient.field_b, SpriteDecodeAndDisplaySupport.field_c, ChatAndSpriteState.field_d);
           ProgressDialog.clearDecodedSpriteWorkspace(4210752);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -140,7 +140,7 @@ final class AccountAndArchiveBootstrapSupport {
             }
             if (TextFieldValidator.field_k == 1) {
               if (LoginCredentials.field_b.status == 2) {
-                stackIn_14_0 = ic.a(125, -1);
+                stackIn_14_0 = ic.handleArchiveConnectionFailure(125, -1);
                 return stackIn_14_0;
               }
               if (LoginCredentials.field_b.status == 1) {
@@ -161,13 +161,13 @@ final class AccountAndArchiveBootstrapSupport {
               if (jj.field_a.availableBytes(0) > 0) {
                 var1_int = jj.field_a.readSingleByte((byte) -103);
                 if (0 != var1_int) {
-                  stackIn_26_0 = ic.a(118, var1_int);
+                  stackIn_26_0 = ic.handleArchiveConnectionFailure(118, var1_int);
                   return stackIn_26_0;
                 }
                 TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
               } else {
                 if (ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2) > ContactListRow.field_Pb) {
-                  stackIn_23_0 = ic.a(-92, -2);
+                  stackIn_23_0 = ic.handleArchiveConnectionFailure(-92, -2);
                   return stackIn_23_0;
                 }
               }
@@ -188,7 +188,7 @@ final class AccountAndArchiveBootstrapSupport {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return ic.a(-18, -3);
+            return ic.handleArchiveConnectionFailure(-18, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

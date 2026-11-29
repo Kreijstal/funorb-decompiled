@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class an {
+final class MusicVolumeAndChatState {
     static boolean field_c;
     static String field_d;
     static int field_e;
@@ -17,7 +17,7 @@ final class an {
         field_b = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setMusicVolume(int param0, byte param1) {
         tn var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -25,7 +25,7 @@ final class an {
         var3 = Chess.field_G;
         try {
           AlphaWidgetContainer.field_S = param0;
-          ka.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
+          FramedTextWidgetRenderer.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
           var2 = (tn) (AchievementNotification.field_n.beginBackward(-18110));
           while (var2 != null) {
             if (!var2.field_n.isLinked(20478)) {
@@ -38,7 +38,7 @@ final class an {
           if (param1 >= 80) {
             return;
           }
-          an.a(-1, (byte) 64);
+          MusicVolumeAndChatState.setMusicVolume(-1, (byte) 64);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

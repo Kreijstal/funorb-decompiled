@@ -68,102 +68,102 @@ final class IntHashTable {
           DraggableWidgetContainer.field_S = true;
           FrameTimer.field_f = param2;
           if (FrameTimer.field_f == 0) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = 3 + var3_int;
-            cb.field_k = new int[var4];
-            ka.field_g = new String[var4];
+            VertexNormalAccumulator.field_k = new int[var4];
+            FramedTextWidgetRenderer.field_g = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              cb.field_k[var5] = -1;
+              VertexNormalAccumulator.field_k[var5] = -1;
             }
-            fi.field_c = new int[2];
+            ContextMenuOverlayState.field_c = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
+              FramedTextWidgetRenderer.field_g[var5] = LoginBootstrapSupport.field_d[var5];
             }
-            ka.field_g[-3 + var4] = "";
-            ka.field_g[-2 + var4] = EncodedNameLoginCredentials.field_m;
-            cb.field_k[var4 - 2] = 0;
-            fi.field_c[0] = 4;
-            ka.field_g[var4 - 1] = sj.field_m;
-            cb.field_k[var4 - 1] = 1;
-            fi.field_c[1] = 5;
+            FramedTextWidgetRenderer.field_g[-3 + var4] = "";
+            FramedTextWidgetRenderer.field_g[-2 + var4] = EncodedNameLoginCredentials.field_m;
+            VertexNormalAccumulator.field_k[var4 - 2] = 0;
+            ContextMenuOverlayState.field_c[0] = 4;
+            FramedTextWidgetRenderer.field_g[var4 - 1] = sj.field_m;
+            VertexNormalAccumulator.field_k[var4 - 1] = 1;
+            ContextMenuOverlayState.field_c[1] = 5;
           } else if (FrameTimer.field_f == 1) {
-            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(AgeValidator.field_m, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = var3_int + 2;
-            cb.field_k = new int[var4];
-            ka.field_g = new String[var4];
+            VertexNormalAccumulator.field_k = new int[var4];
+            FramedTextWidgetRenderer.field_g = new String[var4];
             for (var5 = 0; var4 > var5; var5++) {
-              cb.field_k[var5] = -1;
+              VertexNormalAccumulator.field_k[var5] = -1;
             }
-            fi.field_c = new int[1];
+            ContextMenuOverlayState.field_c = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
+              FramedTextWidgetRenderer.field_g[var5] = LoginBootstrapSupport.field_d[var5];
             }
-            ka.field_g[-2 + var4] = "";
-            ka.field_g[var4 - 1] = sj.field_m;
-            cb.field_k[var4 - 1] = 0;
-            fi.field_c[0] = 5;
+            FramedTextWidgetRenderer.field_g[-2 + var4] = "";
+            FramedTextWidgetRenderer.field_g[var4 - 1] = sj.field_m;
+            VertexNormalAccumulator.field_k[var4 - 1] = 0;
+            ContextMenuOverlayState.field_c[0] = 5;
           } else if (FrameTimer.field_f != 2) {
             if (3 == FrameTimer.field_f) {
               if (MatchingFieldValidator.field_l.privilegedTasksEnabled) {
-                var3_int = TextFieldValidator.a(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+                var3_int = TextFieldValidator.a(DefaultTextWidgetRenderer.field_a, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               } else {
-                var3_int = TextFieldValidator.a(Chess.field_D, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+                var3_int = TextFieldValidator.a(Chess.field_D, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               }
               var4 = 2 + var3_int;
-              cb.field_k = new int[var4];
-              ka.field_g = new String[var4];
+              VertexNormalAccumulator.field_k = new int[var4];
+              FramedTextWidgetRenderer.field_g = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                cb.field_k[var5] = -1;
+                VertexNormalAccumulator.field_k[var5] = -1;
               }
-              fi.field_c = new int[1];
+              ContextMenuOverlayState.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
+                FramedTextWidgetRenderer.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
-              ka.field_g[var4 - 2] = "";
-              ka.field_g[-1 + var4] = sj.field_m;
-              cb.field_k[-1 + var4] = 0;
-              fi.field_c[0] = 5;
+              FramedTextWidgetRenderer.field_g[var4 - 2] = "";
+              FramedTextWidgetRenderer.field_g[-1 + var4] = sj.field_m;
+              VertexNormalAccumulator.field_k[-1 + var4] = 0;
+              ContextMenuOverlayState.field_c[0] = 5;
             } else if (FrameTimer.field_f == 4) {
-              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+              var3_int = TextFieldValidator.a(NineSlicePanelSprites.field_c, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               var4 = var3_int + 2;
-              cb.field_k = new int[var4];
-              ka.field_g = new String[var4];
+              VertexNormalAccumulator.field_k = new int[var4];
+              FramedTextWidgetRenderer.field_g = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                cb.field_k[var5] = -1;
+                VertexNormalAccumulator.field_k[var5] = -1;
               }
-              fi.field_c = new int[1];
+              ContextMenuOverlayState.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
+                FramedTextWidgetRenderer.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
-              ka.field_g[var4 - 2] = "";
-              ka.field_g[-1 + var4] = sj.field_m;
-              cb.field_k[var4 - 1] = 0;
-              fi.field_c[0] = 5;
+              FramedTextWidgetRenderer.field_g[var4 - 2] = "";
+              FramedTextWidgetRenderer.field_g[-1 + var4] = sj.field_m;
+              VertexNormalAccumulator.field_k[var4 - 1] = 0;
+              ContextMenuOverlayState.field_c[0] = 5;
             } else {
               if (FrameTimer.field_f != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = TextFieldValidator.a(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+              var3_int = TextFieldValidator.a(AccountCreationResultPanel.field_Gb, -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
               var4 = 3 + var3_int;
-              cb.field_k = new int[var4];
-              ka.field_g = new String[var4];
+              VertexNormalAccumulator.field_k = new int[var4];
+              FramedTextWidgetRenderer.field_g = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                cb.field_k[var5] = -1;
+                VertexNormalAccumulator.field_k[var5] = -1;
               }
-              fi.field_c = new int[2];
+              ContextMenuOverlayState.field_c = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                ka.field_g[var5] = LoginBootstrapSupport.field_d[var5];
+                FramedTextWidgetRenderer.field_g[var5] = LoginBootstrapSupport.field_d[var5];
               }
-              ka.field_g[var4 - 3] = "";
-              ka.field_g[-2 + var4] = AccountAndLobbyOverlaySupport.field_d;
-              cb.field_k[var4 - 2] = 0;
-              fi.field_c[0] = 3;
-              ka.field_g[-1 + var4] = sj.field_m;
-              cb.field_k[var4 - 1] = 1;
-              fi.field_c[1] = 5;
+              FramedTextWidgetRenderer.field_g[var4 - 3] = "";
+              FramedTextWidgetRenderer.field_g[-2 + var4] = AccountAndLobbyOverlaySupport.field_d;
+              VertexNormalAccumulator.field_k[var4 - 2] = 0;
+              ContextMenuOverlayState.field_c[0] = 3;
+              FramedTextWidgetRenderer.field_g[-1 + var4] = sj.field_m;
+              VertexNormalAccumulator.field_k[var4 - 1] = 1;
+              ContextMenuOverlayState.field_c[1] = 5;
             }
           } else {
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(i.field_a, new String[]{"<br><%0><br>"}, (byte) -110), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
@@ -180,7 +180,7 @@ final class IntHashTable {
             EmailFormatValidator.field_p = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(LoginBootstrapSupport.field_d, 1 + var4, EmailFormatValidator.field_p, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, mk.field_a);
+            var3_int = TextFieldValidator.a(MatchingFieldValidator.substituteIndexedPlaceholders(tb.field_e, new String[]{"<br><%0><br>"}, (byte) -105), -9224, AwtRasterBuffer.field_d, LoginBootstrapSupport.field_d, FieldValidationResult.field_a);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(LoginBootstrapSupport.field_d[var5])) {
                 continue;
@@ -208,24 +208,24 @@ final class IntHashTable {
             }
             var6 = stackIn_69_0;
             var7 = var5 + 7 + var6;
-            ka.field_g = new String[var7];
-            cb.field_k = new int[var7];
+            FramedTextWidgetRenderer.field_g = new String[var7];
+            VertexNormalAccumulator.field_k = new int[var7];
             for (var8 = 0; var7 > var8; var8++) {
-              cb.field_k[var8] = -1;
+              VertexNormalAccumulator.field_k[var8] = -1;
             }
-            ka.field_g[1] = rf.field_a;
-            fi.field_c = new int[2];
-            ka.field_g[0] = sj.field_a;
-            cb.field_k[1] = 0;
-            cb.field_k[3] = 1;
-            ka.field_g[2] = rd.field_b;
-            ka.field_g[4] = LobbyInterfaceSupport.field_a;
-            fi.field_c[1] = 2;
-            ka.field_g[3] = StartupProgressSupport.field_b;
-            fi.field_c[0] = 5;
-            ka.field_g[5] = "";
+            FramedTextWidgetRenderer.field_g[1] = rf.field_a;
+            ContextMenuOverlayState.field_c = new int[2];
+            FramedTextWidgetRenderer.field_g[0] = sj.field_a;
+            VertexNormalAccumulator.field_k[1] = 0;
+            VertexNormalAccumulator.field_k[3] = 1;
+            FramedTextWidgetRenderer.field_g[2] = rd.field_b;
+            FramedTextWidgetRenderer.field_g[4] = LobbyInterfaceSupport.field_a;
+            ContextMenuOverlayState.field_c[1] = 2;
+            FramedTextWidgetRenderer.field_g[3] = StartupProgressSupport.field_b;
+            ContextMenuOverlayState.field_c[0] = 5;
+            FramedTextWidgetRenderer.field_g[5] = "";
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              stackIn_76_0 = ka.field_g;
+              stackIn_76_0 = FramedTextWidgetRenderer.field_g;
               stackIn_76_1 = var8Lifetime2 + 6;
               if (0 > -var5 + ArchiveSourceManager.field_l.length + var8Lifetime2) {
                 stackIn_77_2 = "";
@@ -234,10 +234,10 @@ final class IntHashTable {
               }
               stackIn_76_0[stackIn_76_1] = stackIn_77_2;
             }
-            ka.field_g[var5 + 6] = null;
-            cb.field_k[6 + var5] = -2;
+            FramedTextWidgetRenderer.field_g[var5 + 6] = null;
+            VertexNormalAccumulator.field_k[6 + var5] = -2;
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
-              stackIn_81_0 = ka.field_g;
+              stackIn_81_0 = FramedTextWidgetRenderer.field_g;
               stackIn_81_1 = var8Lifetime3 + 7 + var5;
               stackIn_81_2 = ~LogoMeshData.field_m.length;
               stackIn_81_3 = ~var8Lifetime3;
@@ -250,14 +250,14 @@ final class IntHashTable {
             }
             BirthDateChatEnableForm.field_M = ClientClockAndDisplaySupport.correctedCurrentTimeMillis(2);
           }
-          AccountRegistrationPanel.field_R.field_f = fi.field_c.length;
+          AccountRegistrationPanel.field_R.field_f = ContextMenuOverlayState.field_c.length;
           if (param0) {
             return;
           }
           var3_intLifetime1 = 0;
-          for (var4Lifetime1 = 0; ka.field_g.length > var4Lifetime1; var4Lifetime1++) {
-            stackIn_93_0 = !(cb.field_k[var4Lifetime1] < 0);
-            var5Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(stackIn_93_0, false, ka.field_g[var4Lifetime1]);
+          for (var4Lifetime1 = 0; FramedTextWidgetRenderer.field_g.length > var4Lifetime1; var4Lifetime1++) {
+            stackIn_93_0 = !(VertexNormalAccumulator.field_k[var4Lifetime1] < 0);
+            var5Lifetime1 = SingleChildWidgetContainer.measureSelectedFontTextWidth(stackIn_93_0, false, FramedTextWidgetRenderer.field_g[var4Lifetime1]);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -284,33 +284,33 @@ final class IntHashTable {
           LobbyRosterAndInterfaceSupport.field_j = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + SocketArchiveNetworkClient.field_C);
           WidgetAppearance.field_j = SocketArchiveNetworkClient.field_C - (var3_intLifetime1 >> 1);
           FullscreenAndMenuSupport.field_i = (IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b << 1) * AccountRegistrationPanel.field_R.field_f;
-          for (var4Lifetime2 = 0; ka.field_g.length > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; FramedTextWidgetRenderer.field_g.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = FullscreenAndMenuSupport.field_i;
-            if (cb.field_k[var4Lifetime2] < 0) {
-              stackIn_117_1 = fd.field_n;
+            if (VertexNormalAccumulator.field_k[var4Lifetime2] < 0) {
+              stackIn_117_1 = HighscoreQuery.field_n;
             } else {
               stackIn_117_1 = vh.field_c;
             }
             FullscreenAndMenuSupport.field_i = stackIn_116_0 + stackIn_117_1;
           }
-          ChessMatchStatsSubmission.field_j = kd.field_Hb - (FullscreenAndMenuSupport.field_i >> 1);
-          cb.field_h = new int[ka.field_g.length][];
+          ChessMatchStatsSubmission.field_j = ContactNamePrompt.field_Hb - (FullscreenAndMenuSupport.field_i >> 1);
+          VertexNormalAccumulator.field_h = new int[FramedTextWidgetRenderer.field_g.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = ChessMatchStatsSubmission.field_j;
-          while (var4Lifetime3 < ka.field_g.length) {
-            var6Lifetime1 = cb.field_k[var4Lifetime3];
+          while (var4Lifetime3 < FramedTextWidgetRenderer.field_g.length) {
+            var6Lifetime1 = VertexNormalAccumulator.field_k[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = SingleChildWidgetContainer.measureSelectedFontTextWidth(true, param0, ka.field_g[var4Lifetime3]);
+              var7Lifetime2 = SingleChildWidgetContainer.measureSelectedFontTextWidth(true, param0, FramedTextWidgetRenderer.field_g[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + MouseWheelInput.field_b;
               var8Lifetime1 = SocketArchiveNetworkClient.field_C - (var7Lifetime2 >> 1);
-              cb.field_h[var4Lifetime3] = new int[4];
-              cb.field_h[var4Lifetime3][0] = -ChessBoardAndScoreSupport.field_d + var8Lifetime1;
-              cb.field_h[var4Lifetime3][1] = var5Lifetime3;
-              cb.field_h[var4Lifetime3][2] = (ChessBoardAndScoreSupport.field_d << 1) + var7Lifetime2;
+              VertexNormalAccumulator.field_h[var4Lifetime3] = new int[4];
+              VertexNormalAccumulator.field_h[var4Lifetime3][0] = -ChessBoardAndScoreSupport.field_d + var8Lifetime1;
+              VertexNormalAccumulator.field_h[var4Lifetime3][1] = var5Lifetime3;
+              VertexNormalAccumulator.field_h[var4Lifetime3][2] = (ChessBoardAndScoreSupport.field_d << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + ((IntrusiveNodeHashTable.field_i << 1) - (-MouseWheelInput.field_b - vh.field_c));
-              cb.field_h[var4Lifetime3][3] = vh.field_c + (IntrusiveNodeHashTable.field_i << 1);
+              VertexNormalAccumulator.field_h[var4Lifetime3][3] = vh.field_c + (IntrusiveNodeHashTable.field_i << 1);
             } else {
-              var5Lifetime3 = var5Lifetime3 + fd.field_n;
+              var5Lifetime3 = var5Lifetime3 + HighscoreQuery.field_n;
             }
             var4Lifetime3++;
           }

@@ -55,7 +55,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int stackIn_27_0 = 0;
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
-        fn stackIn_40_0 = null;
+        LogoMaterialRecord stackIn_40_0 = null;
         int stackIn_45_0 = 0;
         int stackIn_49_0 = 0;
         RuntimeException stackIn_54_0 = null;
@@ -72,7 +72,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        fn var21 = null;
+        LogoMaterialRecord var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -267,7 +267,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var7 = new RgbSprite(this.field_M.field_y, this.field_M.field_C);
           LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var7);
           this.field_M.drawWidget(0, param1, -110, 0);
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           var7.drawWithOpacity(this.field_u + param3, param0 + this.field_r, this.field_R);
           if (param2 > -80) {
             LogoMeshData var6 = (LogoMeshData) null;
@@ -282,7 +282,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != -1) {
           field_T = -61;
         }
-        if (0 < an.field_e &&
+        if (0 < MusicVolumeAndChatState.field_e &&
           ModalDialogHost.field_V) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, AccountNameAvailabilityValidator.field_m.field_wb);
           la.field_c.drawWidgetFromRoot(false, param1);
@@ -307,7 +307,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static int getStartupResourceProgressPercent(int param0) {
         LogoMeshData var2;
-        if (il.field_a < 2) {
+        if (ClientLoadingAndRosterSupport.field_a < 2) {
           return 0;
         }
         if (param0 < 90) {
@@ -327,10 +327,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           if (!Chess.field_B.tryLoadGroupByName("commonui", 100)) {
             return 60;
           }
-          if (!bi.field_a.ensureIndexLoaded((byte) 121)) {
+          if (!StartupArchiveAndPanelStyle.field_a.ensureIndexLoaded((byte) 121)) {
             return 70;
           }
-          if (!bi.field_a.tryLoadAllGroups((byte) -40)) {
+          if (!StartupArchiveAndPanelStyle.field_a.tryLoadAllGroups((byte) -40)) {
             return 80;
           }
           return 100;
@@ -358,10 +358,10 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (!Chess.field_B.tryLoadGroupByName("commonui", 100)) {
           return 80;
         }
-        if (!bi.field_a.ensureIndexLoaded((byte) 125)) {
+        if (!StartupArchiveAndPanelStyle.field_a.ensureIndexLoaded((byte) 125)) {
           return 82;
         }
-        if (!bi.field_a.tryLoadAllGroups((byte) -40)) {
+        if (!StartupArchiveAndPanelStyle.field_a.tryLoadAllGroups((byte) -40)) {
           return 86;
         }
         return 100;

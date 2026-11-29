@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl {
+final class AudioAndLogoMaterialSupport {
     static IntrusiveDeque field_e;
     static long field_b;
     static RgbSprite field_g;
@@ -17,11 +17,11 @@ final class cl {
           return;
         }
         BitPacketBuffer var3 = (BitPacketBuffer) null;
-        cl.a(-24, (BitPacketBuffer) null);
+        AudioAndLogoMaterialSupport.decodeLogoMaterials(-24, (BitPacketBuffer) null);
         LobbyMenuAndLeaderboardState.field_c.completeNameCheck(param1, -1730123902);
     }
 
-    final static void a(byte param0) {
+    final static void increaseMasterVolume(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (bc.field_b >= 70) {
@@ -43,15 +43,15 @@ final class cl {
           field_e = null;
           return;
         }
-        cl.clearStaticReferences(40);
+        AudioAndLogoMaterialSupport.clearStaticReferences(40);
         field_c = (RgbSprite[][][][]) null;
         field_e = null;
     }
 
-    final static fn[] a(int param0, BitPacketBuffer param1) {
+    final static LogoMaterialRecord[] decodeLogoMaterials(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         Object stackIn_5_0 = null;
-        fn[] stackIn_14_0 = null;
+        LogoMaterialRecord[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -59,9 +59,9 @@ final class cl {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        fn[] var4 = null;
+        LogoMaterialRecord[] var4 = null;
         int var6 = 0;
-        fn var6_ref_fn = null;
+        LogoMaterialRecord var6_ref_fn = null;
         int var7 = 0;
         var7 = Chess.field_G;
         try {
@@ -71,16 +71,16 @@ final class cl {
           var2_int = param1.readBits(-16, 8);
           if (var2_int > 0) {
             stackIn_5_0 = null;
-            return (fn[]) (stackIn_5_0);
+            return (LogoMaterialRecord[]) (stackIn_5_0);
           }
           var3 = param1.readBits(param0 + 5082, 12);
-          var4 = new fn[var3];
+          var4 = new LogoMaterialRecord[var3];
           for (var5 = 0; var3 > var5; var5++) {
             if (!LobbyPlayerRow.readBooleanBit(true, param1)) {
               var6 = param1.readBits(-63, DraggableWidgetContainer.a(-1 + var5, param0 ^ -4904));
               var4[var5] = var4[var6];
             } else {
-              var6_ref_fn = new fn();
+              var6_ref_fn = new LogoMaterialRecord();
               param1.readBits(param0 + 5096, 24);
               param1.readBits(-33, 24);
               var6_ref_fn.field_g = param1.readBits(-94, 24);

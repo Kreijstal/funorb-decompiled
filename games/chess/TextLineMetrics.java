@@ -67,7 +67,7 @@ final class TextLineMetrics {
     }
 
     final static void a(int param0) {
-        fi.closeLobbyContextMenu(param0 - 393711775);
+        ContextMenuOverlayState.closeLobbyContextMenu(param0 - 393711775);
         PendingAccountFlagQuery.a(param0 ^ 16777215);
         GzipInflater.field_h = null;
         ChatAndFontSupport.closeQuickChatMenu(param0);
@@ -123,7 +123,7 @@ final class TextLineMetrics {
           var8_ref_ld = NodeHashTableIterator.field_i[var7];
           var9 = 0;
           if (!LobbyChatMenuState.field_b &&
-            fh.field_b > var5) {
+            FaceNormal.field_b > var5) {
             var10_int = lg.getChatVisibilityPreference(param3 ^ -43, var8_ref_ld.field_k);
             if (var10_int <= var8_ref_ld.b(2) && (var8_ref_ld.field_d ||
               !AccountAndContactSupport.isIgnoredPlayerName(var8_ref_ld.field_i, -19554))) {

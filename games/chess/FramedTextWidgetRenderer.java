@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka implements WidgetRenderer {
+final class FramedTextWidgetRenderer implements WidgetRenderer {
     private int field_d;
     static String field_b;
     private int field_m;
@@ -83,9 +83,9 @@ final class ka implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingHighscoreRequests(byte param0, int param1) {
         int var3 = 0;
-        fd var4 = null;
+        HighscoreQuery var4 = null;
         ChessMatchStatsSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -99,10 +99,10 @@ final class ka implements WidgetRenderer {
             sj.writeHighscoreSubmissionPacket(0, param1, var5);
             var5 = (ChessMatchStatsSubmission) (MultiMarkerSliderWidget.field_O.nextBackward((byte) -112));
           }
-          var4 = (fd) (InteractiveWidget.field_L.beginBackward(-18110));
+          var4 = (HighscoreQuery) (InteractiveWidget.field_L.beginBackward(-18110));
           while (var4 != null) {
             MatchPointerControl.a(param1, -90, var4);
-            var4 = (fd) (InteractiveWidget.field_L.nextBackward((byte) -121));
+            var4 = (HighscoreQuery) (InteractiveWidget.field_L.nextBackward((byte) -121));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -129,7 +129,7 @@ final class ka implements WidgetRenderer {
         field_e = null;
     }
 
-    ka(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    FramedTextWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_i = param4;
           this.field_d = param3;

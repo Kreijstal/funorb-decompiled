@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class be {
+final class FrameAndChatAssets {
     static String field_e;
     static RgbSprite field_d;
     static String[] field_b;
@@ -10,7 +10,7 @@ final class be {
     static int[] field_a;
     static String field_c;
 
-    final static RgbSprite[] a(int param0, boolean param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createColoredNineSliceFrame(int param0, boolean param1, int param2, int param3, int param4) {
         if (param1) {
           return (RgbSprite[]) null;
         }

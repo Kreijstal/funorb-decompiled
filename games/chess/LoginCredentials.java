@@ -17,9 +17,9 @@ abstract class LoginCredentials {
           return;
         }
         if (AlphaWidgetContainer.field_S > 10) {
-          an.a(-10 + AlphaWidgetContainer.field_S, (byte) 120);
+          MusicVolumeAndChatState.setMusicVolume(-10 + AlphaWidgetContainer.field_S, (byte) 120);
         } else {
-          an.a(0, (byte) 96);
+          MusicVolumeAndChatState.setMusicVolume(0, (byte) 96);
         }
     }
 
@@ -48,7 +48,7 @@ abstract class LoginCredentials {
         try {
           var5_int = param1.getGroupIdByName(param4, param0 ^ param0);
           var6 = param1.getFileIdByName(param2, param0 + 7, var5_int);
-          stackIn_1_0 = ig.a(var6, param3, -122, var5_int, param1);
+          stackIn_1_0 = ig.loadBitmapFontById(var6, param3, -122, var5_int, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -108,17 +108,17 @@ abstract class LoginCredentials {
           ArchiveLoadingProgress.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           if (param1 == null) {
             var10 = (Throwable) null;
-            fg.a((Throwable) null, (byte) -77, "QC1");
+            fg.reportClientError((Throwable) null, (byte) -77, "QC1");
             return;
           }
           param1.field_f = 0;
           param1.field_k = false;
-          ChessMatchStatsSubmission.field_u = new kj(var3_int, param1, param1);
+          ChessMatchStatsSubmission.field_u = new QuickChatCategoryCache(var3_int, param1, param1);
           ProxyAuthenticationRequiredException.field_b = new QuickChatPhraseCache(var3_int, param1, param1, new th());
           var4 = PacketBuffer.a(param2 - 1529624);
           if (var4 == null) {
             var11 = (Throwable) null;
-            fg.a((Throwable) null, (byte) -77, "QC2");
+            fg.reportClientError((Throwable) null, (byte) -77, "QC2");
             return;
           }
           LobbyContextMenuController.setUnknownQuickChatPhrase(121, var4);

@@ -45,7 +45,7 @@ final class DirectByteStorage extends ByteStorage {
           ChessMoveRecord.field_c = new LobbyWidget(0L, EditableTextField.field_P);
           ChessMoveRecord.field_c.field_fb = param1;
           NineSlicePanelSprites.field_e = new LobbyWidget(0L, AccountSessionState.field_e, LobbyWidgetNode.field_s);
-          MusicPatch.field_t = new LobbyWidget(0L, DualLinkNode.field_j, hm.field_b);
+          MusicPatch.field_t = new LobbyWidget(0L, DualLinkNode.field_j, DefaultWidgetThemeSupport.field_b);
           SecondaryNodeHashTable.field_h = new LobbyWidget(0L, sj.field_k);
           LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 123, ChessMoveRecord.field_c);
           LoginMethodsAndMeshSupport.field_a.addChildWidget((byte) 124, NineSlicePanelSprites.field_e);

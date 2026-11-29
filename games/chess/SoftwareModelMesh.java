@@ -1251,13 +1251,13 @@ final class SoftwareModelMesh extends ModelMeshBase {
         int var10;
         int var11;
         int var12;
-        cb var13;
+        VertexNormalAccumulator var13;
         int var14;
         int var15;
         int var16;
         int[] var17;
-        fh var18;
-        fh var19;
+        FaceNormal var18;
+        FaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

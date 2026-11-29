@@ -297,7 +297,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_e.drawString(this.resolveDisplayText(-29558, param2), this.getUnalignedTextOriginX(param6, 2668, param3, param2), this.getUnalignedTextOriginY(117, param2, param7, param1) + var12, param5, param4);
             }
           }
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -336,7 +336,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           DefaultTextWidgetRenderer.a(60, false);
         }
         LobbyContextMenu.pushAndIntersectClip(SoftwareRasterizer.field_c, SoftwareRasterizer.field_h + 640 >> 1, 0, param0 ^ -416228335, -640 + SoftwareRasterizer.field_h >> 1);
-        if (an.field_e > 0) {
+        if (MusicVolumeAndChatState.field_e > 0) {
           if (null != ig.field_h) {
             ig.field_h.drawOpaque(ByteArrayPoolSupport.field_d.field_mb, 0);
           }
@@ -376,7 +376,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             ((LobbyWidget) (Object) stackIn_27_0).drawWidgetFromRoot(stackIn_27_1, stackIn_28_2);
           }
         }
-        fd.restoreRasterTargetFromStack(28773);
+        HighscoreQuery.restoreRasterTargetFromStack(28773);
     }
 
     public final int getPreferredWidth(byte param0, UiWidget param1) {
@@ -510,7 +510,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             LobbyContextMenu.pushAndIntersectClip(param4.field_C + param2 + param4.field_r, param4.field_y + param4.field_u + param0, param2 + param4.field_r, 80, param4.field_u + param0);
             FullscreenFocusCanvas.field_a.drawStyleLine(var10, this.field_i, var10, var11, var12, false);
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
           }
           if (param3 <= -66) {
             return;
@@ -534,13 +534,13 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     final static RgbSprite buildFirstDecodedSprite(int param0) {
         int var4_int = 0;
         int var5 = Chess.field_G;
-        int var1 = b.field_c[0] * ArchiveNetworkClient.field_b[0];
+        int var1 = SpriteDecodeAndDisplaySupport.field_c[0] * ArchiveNetworkClient.field_b[0];
         byte[] var2 = ChatAndSpriteState.field_d[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = AccountNameAvailabilityValidator.field_r[ce.bitwiseAnd((int) var2[var4_int], 255)];
+          var3[var4_int] = AccountNameAvailabilityValidator.field_r[ChatContextAndLeaderboardSupport.bitwiseAnd((int) var2[var4_int], 255)];
         }
-        RgbSprite var4 = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, be.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], b.field_c[0], var3);
+        RgbSprite var4 = new RgbSprite(ChessReplayButton.field_p, MouseWheelInput.field_a, FrameAndChatAssets.field_a[0], FullscreenFocusCanvas.field_c[param0], ArchiveNetworkClient.field_b[0], SpriteDecodeAndDisplaySupport.field_c[0], var3);
         ProgressDialog.clearDecodedSpriteWorkspace(4210752);
         return var4;
     }
@@ -750,7 +750,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_18_0;
               FullscreenFocusCanvas.field_a.fillRectangleWithOpacity(126, param0.field_k + this.field_m + (param0.field_r + param3) + var13.field_d, this.field_p, this.getUnalignedTextOriginX(var14, 2668, param1, param0), var15 - var14, var13.field_e, this.field_p >>> 24);
             }
-            fd.restoreRasterTargetFromStack(28773);
+            HighscoreQuery.restoreRasterTargetFromStack(28773);
           }
           var7_int = -16 % ((73 - param4) / 49);
           return;

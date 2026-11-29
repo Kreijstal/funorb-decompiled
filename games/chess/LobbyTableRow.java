@@ -49,7 +49,7 @@ final class LobbyTableRow extends LobbyWidget {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 2) {
-          return new QuickChatParameterType[]{LobbyNoticeAndLoadingText.field_c, ig.field_d, RichTextLayout.field_g, ka.field_j, an.field_b, ByteArrayPoolSupport.field_g, wg.field_r, me.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, StartupProgressSupport.field_g, StatefulWidgetRenderer.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
+          return new QuickChatParameterType[]{LobbyNoticeAndLoadingText.field_c, ig.field_d, RichTextLayout.field_g, FramedTextWidgetRenderer.field_j, MusicVolumeAndChatState.field_b, ByteArrayPoolSupport.field_g, wg.field_r, ContactRosterAndTextSupport.field_b, SocketArchiveNetworkClient.field_v, UiWidget.field_m, StartupProgressSupport.field_g, StatefulWidgetRenderer.field_v, ArchiveProvider.field_a, LoginCredentials.field_c};
         }
         return (QuickChatParameterType[]) null;
     }

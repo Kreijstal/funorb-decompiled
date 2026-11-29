@@ -117,7 +117,7 @@ final class AccountRequestText {
                 stackIn_37_1 = ResizableModalDialog.field_ab;
               }
               stackIn_36_0.field_db = ((String) (Object) stackIn_37_1).toUpperCase();
-              stackIn_39_0 = ao.field_b;
+              stackIn_39_0 = HighscorePlayerEntry.field_b;
               if (var8 != 0) {
                 stackIn_40_1 = BitPacketBuffer.field_u;
               } else {
@@ -125,22 +125,22 @@ final class AccountRequestText {
               }
               stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
               LobbyAssetsAndRequests.field_d.field_tb = true;
-              tn.field_j.field_db = jl.field_b;
+              tn.field_j.field_db = AccountReplyFraming.field_b;
               MatchPointerControl.field_g = true;
               if (IndexedSpriteState.field_n != null) {
                 LobbyTabbedPanel.field_Gb = false;
                 MatchPointerControl.field_g = false;
                 if (LobbyTabbedPanel.field_Jb == null) {
-                  bi.field_d = new boolean[LobbySessionSupport.field_e];
+                  StartupArchiveAndPanelStyle.field_d = new boolean[LobbySessionSupport.field_e];
                   LobbyTabbedPanel.field_Jb = new byte[LobbySessionSupport.field_e];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
                 while (LobbySessionSupport.field_e > var13) {
-                  bi.field_d[var13] = false;
+                  StartupArchiveAndPanelStyle.field_d[var13] = false;
                   var13++;
                 }
-                b.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, ib.field_d, true);
+                SpriteDecodeAndDisplaySupport.a(-1, -43, 0, -1, LobbySessionSupport.field_e, -1, ib.field_d, true);
                 if (!(2 > sk.field_t) &&
                   ScrollableLobbyPane.field_Jb[12]) {
                   MatchPointerControl.field_g = true;
@@ -158,7 +158,7 @@ final class AccountRequestText {
                     var9 = var11Lifetime1;
                   }
                   for (var10Lifetime1 = 0; var10Lifetime1 < LobbySessionSupport.field_e; var10Lifetime1++) {
-                    if (bi.field_d[var10Lifetime1]) {
+                    if (StartupArchiveAndPanelStyle.field_d[var10Lifetime1]) {
                       var11_ref = "<col=A00000>" + MidiNoteMask.field_n[var10Lifetime1] + "</col>";
                       var9 = var11_ref;
                       var9 = var11_ref;
@@ -173,12 +173,12 @@ final class AccountRequestText {
                 }
               }
             } else {
-              ao.field_b.field_db = MusicPatchNode.field_G;
+              HighscorePlayerEntry.field_b.field_db = MusicPatchNode.field_G;
               LobbyAssetsAndRequests.field_d.field_tb = false;
               if (var8 == 0) {
                 stackIn_25_0 = RoundedTextButton.field_t;
               } else {
-                stackIn_25_0 = b.field_g;
+                stackIn_25_0 = SpriteDecodeAndDisplaySupport.field_g;
               }
               var16 = stackIn_25_0;
               var9 = var16;

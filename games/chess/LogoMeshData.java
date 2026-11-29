@@ -114,7 +114,7 @@ final class LogoMeshData {
         int var11;
         var11 = Chess.field_G;
         if (!param2 && (SoftwareRasterizer.field_h != PcmOutputWorker.field_d ||
-          fn.field_c != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == EncodedNameLoginCredentials.field_j.field_i &&
+          LogoMaterialRecord.field_c != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == EncodedNameLoginCredentials.field_j.field_i &&
           SoftwareRasterizer.field_h == EncodedNameLoginCredentials.field_j.field_e)) {
           if (LobbyScrollbar.field_Rb != null) {
             LobbyContextMenu.layoutLobbyInterface(127, false);
@@ -135,7 +135,7 @@ final class LogoMeshData {
         if (param1 != 2) {
           field_m = (String[]) null;
         }
-        if (an.field_e > 0) {
+        if (MusicVolumeAndChatState.field_e > 0) {
           tb.a(param7, param2, param5, (byte) -120);
         }
         tn.field_j.field_fb = 1;
@@ -156,7 +156,7 @@ final class LogoMeshData {
           ArrayWidgetContainer.field_G.field_tb = true;
           DisplayNameSelectionPanel.a(21487, ib.field_c, param9, param7, param3);
         }
-        mk.a(param7, param4, param9, (byte) -68, param0, param3, param8);
+        FieldValidationResult.updateLobbyGameRows(param7, param4, param9, (byte) -68, param0, param3, param8);
         DisplayNameSelectionPanel.a(param1 + 21485, RichTextWidget.field_S, param9, param7, param3);
         DelegatingCanvas.field_c = DelegatingCanvas.field_c + 1;
     }

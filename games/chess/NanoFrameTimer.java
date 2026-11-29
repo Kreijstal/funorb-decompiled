@@ -190,7 +190,7 @@ final class NanoFrameTimer extends FrameTimer {
               var29 = LoginCredentialType.findLobbyPlayerById((byte) -92, var3_longLifetime1);
               if (var29 != null) {
                 if (var29.field_Qb) {
-                  cb.field_f = cb.field_f - 1;
+                  VertexNormalAccumulator.field_f = VertexNormalAccumulator.field_f - 1;
                   var29.field_Qb = false;
                 }
                 if (0 == var5) {
@@ -210,7 +210,7 @@ final class NanoFrameTimer extends FrameTimer {
                 var15.unlinkSecondary(-1);
                 var15 = (LobbyPlayerRow) (LobbyInterfaceSupport.field_d.nextBackward((byte) -122));
               }
-              cb.field_f = 0;
+              VertexNormalAccumulator.field_f = 0;
               return;
             }
             if (var2 == 8) {
@@ -221,7 +221,7 @@ final class NanoFrameTimer extends FrameTimer {
                 ClientContextException.field_f.put(true, var4_ref_ln, (long)var3);
               }
               MidiPcmStream.a(var1, var4_ref_ln, true, param0 ^ 101);
-              fh.a((byte) -119, var4_ref_ln);
+              FaceNormal.insertSortedLobbyTable((byte) -119, var4_ref_ln);
               return;
             }
             if (var2 == 9) {
@@ -267,7 +267,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var27_ref.field_jc = var4Lifetime1;
                   var27_ref.field_Hb = ig.field_g;
                 }
-                fh.a((byte) -127, var27_ref);
+                FaceNormal.insertSortedLobbyTable((byte) -127, var27_ref);
                 return;
               }
               if (var2 != 14 &&
@@ -334,7 +334,7 @@ final class NanoFrameTimer extends FrameTimer {
                     NetworkGameClient.field_t = ((PacketBuffer) ((Object) var1)).readLong((byte) 116);
                     return;
                   }
-                  fg.a((Throwable) null, (byte) -77, "L1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
+                  fg.reportClientError((Throwable) null, (byte) -77, "L1: " + DisplayMode.formatIncomingPacketDiagnostic((byte) -123));
                   ImageProducerRasterBuffer.closeLobbySocket(param0 ^ 65297);
                   return;
                 }
@@ -348,7 +348,7 @@ final class NanoFrameTimer extends FrameTimer {
                   var26.field_ac = false;
                 } else {
                   if (var26.field_Qb) {
-                    cb.field_f = cb.field_f - 1;
+                    VertexNormalAccumulator.field_f = VertexNormalAccumulator.field_f - 1;
                     var26.field_Qb = false;
                   }
                 }
@@ -365,7 +365,7 @@ final class NanoFrameTimer extends FrameTimer {
                 if (var2 != 14) {
                   if (!var22.field_Qb) {
                     var22.field_Qb = true;
-                    cb.field_f = cb.field_f + 1;
+                    VertexNormalAccumulator.field_f = VertexNormalAccumulator.field_f + 1;
                   }
                 } else {
                   var22.field_ac = true;
@@ -383,7 +383,7 @@ final class NanoFrameTimer extends FrameTimer {
               } else {
                 var14.field_dc = true;
               }
-              fh.a((byte) -124, var28);
+              FaceNormal.insertSortedLobbyTable((byte) -124, var28);
             }
             return;
           }
@@ -400,7 +400,7 @@ final class NanoFrameTimer extends FrameTimer {
               var3_ref_rLifetime1.field_ac = false;
               if (var3_ref_rLifetime1.field_Qb) {
                 var3_ref_rLifetime1.field_Qb = false;
-                cb.field_f = cb.field_f - 1;
+                VertexNormalAccumulator.field_f = VertexNormalAccumulator.field_f - 1;
               }
               SpriteStateButton.insertLobbyPlayerInOrder(var3_ref_rLifetime1, -98);
             }
@@ -494,7 +494,7 @@ final class NanoFrameTimer extends FrameTimer {
     final static void initializeStartupLogoResources(byte param0, PcmStreamMixer param1, int param2, ResourceArchive param3) {
         try {
           BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.d(-31137) / 1000;
-          fd.loadLogoAudio((byte) -103, param3);
+          HighscoreQuery.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
           LobbyTextIconWidget.initializeLogoShadingTable(false);

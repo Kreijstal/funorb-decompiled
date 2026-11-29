@@ -26,7 +26,7 @@ final class ArchiveIndex {
     final static void a(byte param0) {
         int var2;
         var2 = Chess.field_G;
-        if (an.field_e <= 0) {
+        if (MusicVolumeAndChatState.field_e <= 0) {
           if (AccountServiceResult.field_c > 0) {
             AccountServiceResult.field_c = AccountServiceResult.field_c - 1;
           } else {
@@ -35,9 +35,9 @@ final class ArchiveIndex {
             }
           }
         } else {
-          an.field_e = an.field_e - 1;
+          MusicVolumeAndChatState.field_e = MusicVolumeAndChatState.field_e - 1;
         }
-        if (an.field_e > 0) {
+        if (MusicVolumeAndChatState.field_e > 0) {
           DelayedGamePacket.layoutAccountOverlayPanels(90);
         }
         if (AccountServiceResult.field_c > 0) {

@@ -8,7 +8,7 @@ final class AsyncUrlDownload implements Runnable {
     private PlatformTask field_d;
     static int field_e;
     private PlatformTask field_f;
-    static mk field_b;
+    static FieldValidationResult field_b;
     private PlatformTask field_l;
     private PacketBuffer field_j;
     private DataInputStream field_c;
@@ -212,7 +212,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     static {
-        field_b = new mk();
+        field_b = new FieldValidationResult();
         field_k = new RgbSprite(0, 0);
     }
 

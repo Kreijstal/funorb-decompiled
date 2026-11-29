@@ -155,7 +155,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("error_js5connect_full", -100);
                 if (null != var2) {
-                  b.field_h = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  SpriteDecodeAndDisplaySupport.field_h = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("error_js5connect", -94);
                 if (null != var2) {
@@ -295,7 +295,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_game_is_full", -90);
                 if (null != var2) {
-                  hk.field_L = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  PasswordFieldRenderer.field_L = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_game_has_started", -94);
                 if (var2 != null) {
@@ -315,7 +315,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_request_withdrawn", -119);
                 if (var2 != null) {
-                  hk.field_N = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  PasswordFieldRenderer.field_N = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_all_players_have_left", -86);
                 if (var2 != null) {
@@ -347,7 +347,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_lobby_location", -89);
                 if (var2 != null) {
-                  hm.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  DefaultWidgetThemeSupport.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_gamelist_all_games", -122);
                 if (null != var2) {
@@ -383,7 +383,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_create_unrated", -117);
                 if (var2 != null) {
-                  cl.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  AudioAndLogoMaterialSupport.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_options", -119);
                 if (var2 != null) {
@@ -407,7 +407,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_options_ratedgametype", -105);
                 if (null != var2) {
-                  cl.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  AudioAndLogoMaterialSupport.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("yes", -95);
                 if (null != var2) {
@@ -415,7 +415,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("no", -105);
                 if (null != var2) {
-                  fd.field_l = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  HighscoreQuery.field_l = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_invite_players", -96);
                 if (var2 != null) {
@@ -427,7 +427,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("add_x_to_friends", -122);
                 if (null != var2) {
-                  jl.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  AccountReplyFraming.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("add_x_to_ignore", -102);
                 if (var2 != null) {
@@ -503,7 +503,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("unable_to_send_message_password_b", -82);
                 if (var2 != null) {
-                  kd.field_Eb = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  ContactNamePrompt.field_Eb = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mu_chat_lobby_show_all", -74);
                 if (var2 != null) {
@@ -583,7 +583,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("searching_for_opponents_plural", -125);
                 if (null != var2) {
-                  b.field_g = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  SpriteDecodeAndDisplaySupport.field_g = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("find_opponent_singular", -76);
                 if (var2 != null) {
@@ -603,7 +603,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("waiting_to_start_hint", -93);
                 if (null != var2) {
-                  jl.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  AccountReplyFraming.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("your_game", -114);
                 if (var2 != null) {
@@ -647,7 +647,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("message_game", -118);
                 if (null != var2) {
-                  be.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("message_team", -123);
                 if (var2 != null) {
@@ -691,7 +691,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("status_playing", -110);
                 if (var2 != null) {
-                  fn.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  LogoMaterialRecord.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("status_join", -128);
                 if (null != var2) {
@@ -783,7 +783,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("multiconst_open", -83);
                 if (var2 != null) {
-                  be.field_g = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_g = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("no_options_available", -93);
                 if (var2 != null) {
@@ -791,7 +791,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("reportabuse", -88);
                 if (null != var2) {
-                  ka.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FramedTextWidgetRenderer.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("presstabtochat", -119);
                 if (null != var2) {
@@ -807,7 +807,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("dob_enterforchat", -91);
                 if (null != var2) {
-                  gi.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  NoticeStyleAndSpriteSupport.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("tab_hidechattemporarily", -97);
                 if (var2 != null) {
@@ -871,7 +871,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("gameopt_1moreratedgame", -79);
                 if (var2 != null) {
-                  hm.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  DefaultWidgetThemeSupport.field_a = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("gameopt_moreratedgames", -89);
                 if (var2 != null) {
@@ -1023,7 +1023,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("rule_pillar_0", -101);
                 if (null != var2) {
-                  cl.field_h = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  AudioAndLogoMaterialSupport.field_h = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("rule_0_0", -97);
                 if (null != var2) {
@@ -1237,7 +1237,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("warning_ifyouquit", -122);
                 if (null != var2) {
-                  ao.field_i = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  HighscorePlayerEntry.field_i = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("warning_ifyouquitorleavepage", -117);
                 if (var2 != null) {
@@ -1397,7 +1397,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("creatingyouraccount", -128);
                 if (null != var2) {
-                  ka.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FramedTextWidgetRenderer.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_youmustaccept", -99);
                 if (var2 != null) {
@@ -1413,7 +1413,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("day", -80);
                 if (null != var2) {
-                  fn.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  LogoMaterialRecord.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("month", -118);
                 if (null != var2) {
@@ -1481,7 +1481,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_createanaccount", -84);
                 if (null != var2) {
-                  fd.field_o = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  HighscoreQuery.field_o = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_username", -78);
                 if (null != var2) {
@@ -1497,7 +1497,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_password_confirm", -118);
                 if (null != var2) {
-                  fn.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  LogoMaterialRecord.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_email", -98);
                 if (null != var2) {
@@ -1597,7 +1597,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("login_no_displayname", -90);
                 if (var2 != null) {
-                  ce.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  ChatContextAndLeaderboardSupport.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_username_tooltip", -91);
                 if (var2 != null) {
@@ -1681,7 +1681,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_alert_namechars", -126);
                 if (null != var2) {
-                  bi.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  StartupArchiveAndPanelStyle.field_b = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_alert_nameleadingspace", -122);
                 if (null != var2) {
@@ -1713,7 +1713,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_alert_passcontainsname_partial", -88);
                 if (var2 != null) {
-                  bi.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  StartupArchiveAndPanelStyle.field_e = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_alert_checkname", -90);
                 if (var2 != null) {
@@ -1745,7 +1745,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_passwordvalid", -100);
                 if (null != var2) {
-                  ao.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  HighscorePlayerEntry.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("create_emailvalid", -120);
                 if (var2 != null) {
@@ -1789,7 +1789,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("friendnotfound", -116);
                 if (null != var2) {
-                  kj.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  QuickChatCategoryCache.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("ignorelistfull", -118);
                 if (var2 != null) {
@@ -1833,7 +1833,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("text_lobby_pleaselogin_free", -77);
                 if (var2 != null) {
-                  an.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  MusicVolumeAndChatState.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("opengl", -74);
                 if (var2 != null) {
@@ -1984,7 +1984,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("sound_colon", -119);
                 if (null != var2) {
-                  ao.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  HighscorePlayerEntry.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("music_colon", -97);
                 if (var2 != null) {
@@ -2162,7 +2162,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("endgameresign", -101);
                 if (null != var2) {
-                  hm.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  DefaultWidgetThemeSupport.field_f = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("offerdraw", -92);
                 if (null != var2) {
@@ -2354,7 +2354,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("notyetachieved", -78);
                 if (null != var2) {
-                  hm.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  DefaultWidgetThemeSupport.field_d = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("achieved", -115);
                 if (null != var2) {
@@ -2430,7 +2430,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mp_offerrematch_unrated", -127);
                 if (null != var2) {
-                  hk.field_J = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  PasswordFieldRenderer.field_J = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mp_acceptrematch", -84);
                 if (var2 != null) {
@@ -2538,7 +2538,7 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mp_showchat_nounread", -85);
                 if (var2 != null) {
-                  be.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_c = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("mp_showchat_unread1", -111);
                 if (null != var2) {
@@ -2566,27 +2566,27 @@ abstract class FrameTimer {
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,0", -114);
                 if (var2 != null) {
-                  be.field_b[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[0] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,1", -84);
                 if (null != var2) {
-                  be.field_b[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[1] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,2", -119);
                 if (var2 != null) {
-                  be.field_b[2] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[2] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,3", -79);
                 if (null != var2) {
-                  be.field_b[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[3] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,4", -125);
                 if (var2 != null) {
-                  be.field_b[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[4] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_help,5", -106);
                 if (var2 != null) {
-                  be.field_b[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
+                  FrameAndChatAssets.field_b[5] = DualLinkDeque.decodeCp1252Bytes(-29410, var2);
                 }
                 var2 = ChessReplayButton.readNamedGameTextBytes("quickchat_shortcut_keys,0", -119);
                 if (null != var2) {

@@ -3,7 +3,7 @@
  */
 final class MeshData extends ModelResourceBase {
     private int[][] field_m;
-    cb[] field_A;
+    VertexNormalAccumulator[] field_A;
     private byte[] field_k;
     private byte[] field_E;
     short[] field_x;
@@ -20,7 +20,7 @@ final class MeshData extends ModelResourceBase {
     int field_q;
     int[] field_N;
     short[] field_J;
-    cb[] field_o;
+    VertexNormalAccumulator[] field_o;
     int field_R;
     short[] field_B;
     byte[] field_G;
@@ -39,7 +39,7 @@ final class MeshData extends ModelResourceBase {
     short[] field_n;
     short[] field_j;
     private int[] field_I;
-    fh[] field_p;
+    FaceNormal[] field_p;
 
     final void buildSkinGroups() {
         int[] array$2 = null;
@@ -511,7 +511,7 @@ final class MeshData extends ModelResourceBase {
     }
 
     final void calculateNormals() {
-        fh dupTemp$0 = null;
+        FaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -527,17 +527,17 @@ final class MeshData extends ModelResourceBase {
         int var13;
         int var14;
         int var15;
-        fh var16;
-        cb var17;
-        cb var18;
-        cb var19;
+        FaceNormal var16;
+        VertexNormalAccumulator var17;
+        VertexNormalAccumulator var18;
+        VertexNormalAccumulator var19;
         int var1Lifetime1;
         if (this.field_o != null) {
           return;
         }
-        this.field_o = new cb[this.field_q];
+        this.field_o = new VertexNormalAccumulator[this.field_q];
         for (var1 = 0; var1 < this.field_q; var1++) {
-          this.field_o[var1] = new cb();
+          this.field_o[var1] = new VertexNormalAccumulator();
         }
         var1Lifetime1 = 0;
         while (true) {
@@ -578,9 +578,9 @@ final class MeshData extends ModelResourceBase {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_p == null) {
-                    this.field_p = new fh[this.field_y];
+                    this.field_p = new FaceNormal[this.field_y];
                   }
-                  dupTemp$0 = new fh();
+                  dupTemp$0 = new FaceNormal();
                   this.field_p[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_f = var11;

@@ -287,7 +287,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           return;
         }
         QuickChatMenu.a(param0 ^ 13, param1);
-        fn.a((byte) -119, param1);
+        LogoMaterialRecord.a((byte) -119, param1);
     }
 
     private final boolean submitRegistration(int param0) {
@@ -344,7 +344,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        mk var5 = null;
+        FieldValidationResult var5 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -480,7 +480,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_Q.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_W.field_n = (WidgetRenderer) ((Object) new wc(10000536));
         this.field_P.field_n = (WidgetRenderer) ((Object) new AccountCheckboxRenderer());
-        hk dupTemp$1 = new hk(10000536);
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_Z.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = MatchingFieldValidator.substituteIndexedPlaceholders(la.field_a, new String[]{this.getLinkOpenMarkup(25), this.getLinkCloseMarkup((byte) 79)}, (byte) -120);
@@ -488,7 +488,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(true, wh.field_e, var3, 170, this.field_Q);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, IntrusiveDequeIterator.field_g, (byte) -71, 20, this.field_L, "", var3) + 5);
         var3 = var3 + this.addLabeledField(true, QuickChatMenu.field_Qb, var3, 170, this.field_U);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(fn.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LogoMaterialRecord.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, ChessSceneryCatalog.field_a, var3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_y - 90, 25, this.field_P, true, this.field_y - 120, 5, ChatAndFontSupport.field_a, 11579568, QuickChatParameterAndSpriteSupport.field_a);

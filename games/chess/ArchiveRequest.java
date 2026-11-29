@@ -101,12 +101,12 @@ abstract class ArchiveRequest extends DualLinkNode {
             ArchiveRequest.initializeChessMenuLabels(3);
           }
           if (var8 == null) {
-            stackIn_11_0 = MatchingFieldValidator.substituteIndexedPlaceholders(kj.field_f, new String[]{param2}, (byte) -114);
+            stackIn_11_0 = MatchingFieldValidator.substituteIndexedPlaceholders(QuickChatCategoryCache.field_f, new String[]{param2}, (byte) -114);
             return stackIn_11_0;
           }
-          me.field_e.beginBackwardFrom(var8, (byte) 123);
+          ContactRosterAndTextSupport.field_e.beginBackwardFrom(var8, (byte) 123);
           while (true) {
-            var7 = (ContactListRow) (me.field_e.nextBackward((byte) -110));
+            var7 = (ContactListRow) (ContactRosterAndTextSupport.field_e.nextBackward((byte) -110));
             if (var7 != null) {
               var7.field_Ib = var7.field_Ib - 1;
               continue;
@@ -150,8 +150,8 @@ abstract class ArchiveRequest extends DualLinkNode {
           ByteStorage.field_a = null;
           wc.field_v = 0;
           wg.field_w = 0;
-          me.field_e.clear(-31023);
-          cl.field_e.clear(-31023);
+          ContactRosterAndTextSupport.field_e.clear(-31023);
+          AudioAndLogoMaterialSupport.field_e.clear(-31023);
           var1 = DateInputWidget.field_M.first(false);
           while (var1 != null) {
             var1.unlinkSecondary(-1);
@@ -195,9 +195,9 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[18] = LobbyContextMenuController.field_h;
         ModalDialogHost.field_R[29] = LoginPanel.field_P;
         ModalDialogHost.field_R[22] = RichTextWidget.field_Z;
-        ModalDialogHost.field_R[8] = hm.field_f;
+        ModalDialogHost.field_R[8] = DefaultWidgetThemeSupport.field_f;
         ModalDialogHost.field_R[24] = DequeWidgetContainer.field_H;
-        ModalDialogHost.field_R[14] = ao.field_c;
+        ModalDialogHost.field_R[14] = HighscorePlayerEntry.field_c;
         ModalDialogHost.field_R[0] = ChessMenuAndNotationSupport.field_e;
         ModalDialogHost.field_R[11] = IntrusiveNodeHashTable.field_f;
         ModalDialogHost.field_R[23] = LoginPanel.field_P;

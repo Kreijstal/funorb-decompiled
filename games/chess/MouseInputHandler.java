@@ -22,7 +22,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != ContentTransitionDialog.field_cb) {
             LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = param0.getX();
-            cb.field_b = param0.getY();
+            VertexNormalAccumulator.field_b = param0.getY();
             ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -44,7 +44,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          var2 = DelayedGamePacket.decodeBase37DisplayName(37, jl.encodeBase37AccountName(param0, false));
+          var2 = DelayedGamePacket.decodeBase37DisplayName(37, AccountReplyFraming.encodeBase37AccountName(param0, false));
           if (var2 == null) {
             var2 = "";
           }
@@ -121,7 +121,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ContentTransitionDialog.field_cb != null) {
             LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = -1;
-            cb.field_b = -1;
+            VertexNormalAccumulator.field_b = -1;
             ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -224,7 +224,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (ContentTransitionDialog.field_cb != null) {
             LobbyChatMenuState.field_a = 0;
             IntrusiveNode.field_b = param0.getX();
-            cb.field_b = param0.getY();
+            VertexNormalAccumulator.field_b = param0.getY();
             ChatAndFontSupport.field_d = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -244,7 +244,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           LobbyChatMenuState.field_a = 0;
           IntrusiveNode.field_b = param0.getX();
-          cb.field_b = param0.getY();
+          VertexNormalAccumulator.field_b = param0.getY();
           ChatAndFontSupport.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

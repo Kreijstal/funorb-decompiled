@@ -31,9 +31,9 @@ final class LobbyTabbedPanel extends LobbyWidget {
           if (param6 > -21) {
             field_Mb = (SecondaryNodeHashTable) null;
           }
-          ka.field_a = param0;
-          ka.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
-          SavedRasterState.field_s.addChildStream(ka.field_a);
+          FramedTextWidgetRenderer.field_a = param0;
+          FramedTextWidgetRenderer.field_a.setMasterVolume(AlphaWidgetContainer.field_S * 64 / 80, (byte) -100);
+          SavedRasterState.field_s.addChildStream(FramedTextWidgetRenderer.field_a);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "d.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ')');
         }

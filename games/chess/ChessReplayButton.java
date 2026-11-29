@@ -19,7 +19,7 @@ final class ChessReplayButton extends MatchPointerControl {
     final void drawReplayButton(byte param0) {
         int var3;
         var3 = Chess.field_G;
-        if (this.field_v == bi.field_f) {
+        if (this.field_v == StartupArchiveAndPanelStyle.field_f) {
           this.field_r.draw(this.field_i, this.field_k);
         } else {
           if (this.field_v != DropTargetWidgetContainer.field_O) {
@@ -109,7 +109,7 @@ final class ChessReplayButton extends MatchPointerControl {
         byte[] var4Lifetime4;
         var3 = Chess.field_G;
         if (this.field_d) {
-          this.field_v = bi.field_f;
+          this.field_v = StartupArchiveAndPanelStyle.field_f;
           if (!this.field_y) {
             if (this.isReplayButtonPressActive(91)) {
               this.field_d = true;
@@ -161,7 +161,7 @@ final class ChessReplayButton extends MatchPointerControl {
           }
         } else {
           if (1 == wh.field_f) {
-            this.field_v = bi.field_f;
+            this.field_v = StartupArchiveAndPanelStyle.field_f;
             if (!this.field_y) {
               if (!this.isReplayButtonPressActive(91)) {
                 this.field_d = false;
@@ -235,7 +235,7 @@ final class ChessReplayButton extends MatchPointerControl {
           TextHotspotBounds.field_u.bindAsRenderTarget();
           var2.drawOpaque(0, -WeightedLruCache.field_i.field_t);
           TextHotspotBounds.field_u.field_r = WeightedLruCache.field_i.field_t;
-          fd.restoreRasterTargetFromStack(28773);
+          HighscoreQuery.restoreRasterTargetFromStack(28773);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cd.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

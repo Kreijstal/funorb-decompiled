@@ -74,7 +74,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 continue;
               }
               var5++;
-              var8 = fn.parseDecimalInteger((CharSequence) ((Object) var7_ref_String), 0);
+              var8 = LogoMaterialRecord.parseDecimalInteger((CharSequence) ((Object) var7_ref_String), 0);
               var4 = var4 + (var6_int - var5 + param1[var8].length());
               continue;
             }
@@ -110,7 +110,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               continue;
             }
             var5Lifetime1++;
-            var10 = fn.parseDecimalInteger((CharSequence) ((Object) var9), 0);
+            var10 = LogoMaterialRecord.parseDecimalInteger((CharSequence) ((Object) var9), 0);
             discarded$0 = var6.append(param0.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(param1[var10]);
@@ -220,12 +220,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         FieldValidator var3 = null;
         int var3_int = 0;
         RuntimeException var3_ref = null;
-        mk stackIn_5_0 = null;
-        mk stackIn_9_0 = null;
+        FieldValidationResult stackIn_5_0 = null;
+        FieldValidationResult stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

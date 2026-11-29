@@ -133,14 +133,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         AccountServiceResult var4 = null;
         CharSequence var5 = null;
-        mk stackIn_3_0 = null;
-        mk stackIn_10_0 = null;
-        mk stackIn_15_0 = null;
+        FieldValidationResult stackIn_3_0 = null;
+        FieldValidationResult stackIn_10_0 = null;
+        FieldValidationResult stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

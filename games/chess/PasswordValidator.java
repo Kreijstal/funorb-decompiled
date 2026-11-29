@@ -52,7 +52,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_20_0;
           }
           if (0 >= var6.length()) {
-            stackIn_23_0 = ao.field_f;
+            stackIn_23_0 = HighscorePlayerEntry.field_f;
             return stackIn_23_0;
           }
           if (GrowableIntArray.containsTextOrReverse(var6, var5, 0)) {
@@ -60,7 +60,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_27_0;
           }
           if (DequeWidgetContainer.a(var6, param1 ^ -9279, var5)) {
-            stackIn_30_0 = bi.field_e;
+            stackIn_30_0 = StartupArchiveAndPanelStyle.field_e;
             return stackIn_30_0;
           }
           if (!MatchingFieldValidator.a(var5, -125, var6)) {
@@ -145,15 +145,15 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final mk getValidationStatus(byte param0, String param1) {
+    final FieldValidationResult getValidationStatus(byte param0, String param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         int var5 = 0;
-        mk stackIn_3_0 = null;
-        mk stackIn_7_0 = null;
-        mk stackIn_10_0 = null;
-        mk stackIn_12_0 = null;
+        FieldValidationResult stackIn_3_0 = null;
+        FieldValidationResult stackIn_7_0 = null;
+        FieldValidationResult stackIn_10_0 = null;
+        FieldValidationResult stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -194,7 +194,7 @@ final class PasswordValidator extends TextFieldValidator {
         if (param0 != 30065) {
           return false;
         }
-        if (il.field_a < 20) {
+        if (ClientLoadingAndRosterSupport.field_a < 20) {
           return true;
         }
         if (!AccountCreationResultPanel.isAccountMenuAvailable(-101)) {

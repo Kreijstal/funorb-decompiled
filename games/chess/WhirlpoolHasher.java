@@ -64,7 +64,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_l[var3Lifetime1] = la.bitwiseXor(this.field_l[var3Lifetime1], od.field_O[var4][ce.bitwiseAnd(255, (int)(this.field_g[ce.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
+              this.field_l[var3Lifetime1] = la.bitwiseXor(this.field_l[var3Lifetime1], od.field_O[var4][ChatContextAndLeaderboardSupport.bitwiseAnd(255, (int)(this.field_g[ChatContextAndLeaderboardSupport.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -79,7 +79,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_l[var3Lifetime1Lifetime2] = la.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], od.field_O[var7][ce.bitwiseAnd((int)(this.field_h[ce.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_l[var3Lifetime1Lifetime2] = la.bitwiseXor(this.field_l[var3Lifetime1Lifetime2], od.field_O[var7][ChatContextAndLeaderboardSupport.bitwiseAnd((int)(this.field_h[ChatContextAndLeaderboardSupport.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -144,7 +144,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Chess.field_G;
         try {
-          this.field_j[this.field_b] = (byte)DisplayNameSelectionPanel.bitwiseOr((int) this.field_j[this.field_b], 128 >>> ce.bitwiseAnd(this.field_a, 7));
+          this.field_j[this.field_b] = (byte)DisplayNameSelectionPanel.bitwiseOr((int) this.field_j[this.field_b], 128 >>> ChatContextAndLeaderboardSupport.bitwiseAnd(this.field_a, 7));
           this.field_b = this.field_b + 1;
           if (param0 >= -82) {
             this.field_l = (long[]) null;
@@ -257,7 +257,7 @@ final class WhirlpoolHasher {
                 this.field_b = 0;
                 this.field_a = 0;
               }
-              this.field_j[this.field_b] = (byte)ce.bitwiseAnd(var8 << -var7 + 8, 255);
+              this.field_j[this.field_b] = (byte)ChatContextAndLeaderboardSupport.bitwiseAnd(var8 << -var7 + 8, 255);
               param2 = param2 - 8L;
               this.field_a = this.field_a + var7;
               var5_int++;
@@ -280,7 +280,7 @@ final class WhirlpoolHasher {
               this.field_b = 0;
               this.field_a = 0;
             }
-            this.field_j[this.field_b] = (byte)ce.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_j[this.field_b] = (byte)ChatContextAndLeaderboardSupport.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_a = this.field_a + (int)param2;
           } else {
             this.field_a = (int)((long)this.field_a + param2);

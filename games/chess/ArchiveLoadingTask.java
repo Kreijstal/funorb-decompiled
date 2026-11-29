@@ -138,7 +138,7 @@ final class ArchiveLoadingTask {
             return stackIn_14_0;
           }
           if (100 <= wg.field_w &&
-            cl.field_d <= 0) {
+            AudioAndLogoMaterialSupport.field_d <= 0) {
             stackIn_18_0 = WhirlpoolHasher.field_c;
             return stackIn_18_0;
           }

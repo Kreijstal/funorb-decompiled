@@ -6,7 +6,7 @@ interface FieldValidator {
 
     public abstract boolean hasMissingInput(int param0);
 
-    public abstract mk getValidationStatus(int param0);
+    public abstract FieldValidationResult getValidationStatus(int param0);
 
     public abstract String getValidationMessage(boolean param0);
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fn {
+final class LogoMaterialRecord {
     static String field_d;
     static boolean field_a;
     static int field_b;
@@ -19,7 +19,7 @@ final class fn {
           DraggableWidgetContainer.drawQuickChatMenuOverlay((byte) 100);
           return;
         }
-        fn.resetStaticState(108);
+        LogoMaterialRecord.resetStaticState(108);
         AlphaWidgetContainer.a(-1, param1);
         DraggableWidgetContainer.drawQuickChatMenuOverlay((byte) 100);
     }
@@ -38,7 +38,7 @@ final class fn {
         try {
           if (param3 <= 12) {
             var8 = (CharSequence) null;
-            fn.parseDecimalInteger((CharSequence) null, -47);
+            LogoMaterialRecord.parseDecimalInteger((CharSequence) null, -47);
           }
           var9 = FullscreenAndMenuSupport.openFullscreenFrame(param0, param4, param5, param2, 3160, param1);
           var6 = var9;
@@ -112,7 +112,7 @@ final class fn {
         if (LobbyChatMenuState.field_b) {
           return AccountRegistrationPanel.field_O.processKeyInput(LobbyTabbedPanel.field_Ib, 73, AccountRequestText.field_a);
         }
-        if (an.field_c) {
+        if (MusicVolumeAndChatState.field_c) {
           return vh.a(83, param3, param2);
         }
         if (LobbyScrollbar.a(-26057, param3, param2)) {

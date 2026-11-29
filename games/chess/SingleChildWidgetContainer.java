@@ -96,7 +96,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             stackIn_6_0 = AwtRasterBuffer.field_d.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = ce.field_a.stringWidth(param2);
+          stackIn_4_0 = ChatContextAndLeaderboardSupport.field_a.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
