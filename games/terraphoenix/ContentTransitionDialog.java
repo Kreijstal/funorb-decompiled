@@ -64,11 +64,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_ab = 0;
             return;
           }
-          if (this.field_fb == hl.field_b) {
+          if (this.field_fb == SecondaryNodeQueue.field_b) {
             return;
           }
           this.field_ab = 0;
-          this.field_fb = hl.field_b;
+          this.field_fb = SecondaryNodeQueue.field_b;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -85,7 +85,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(byte param0) {
-        if (hl.field_b == this.field_fb) {
+        if (SecondaryNodeQueue.field_b == this.field_fb) {
           return;
         }
         this.field_fb = dc.field_n;
@@ -150,7 +150,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return super.advanceDialogAnimation((byte) -121);
         }
-        if (hl.field_b == this.field_fb) {
+        if (SecondaryNodeQueue.field_b == this.field_fb) {
           fieldTemp$0 = this.field_ab + 1;
           this.field_ab = this.field_ab + 1;
           if (fieldTemp$0 != this.field_X) {

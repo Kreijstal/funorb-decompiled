@@ -171,7 +171,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_L[var5] = new InteractiveWidget(this.field_I[var5], (WidgetEventListener) (this));
               this.field_L[var5].listener = (WidgetActionListener) ((Object) var4);
-              this.field_L[var5].field_x = g.field_ab;
+              this.field_L[var5].field_x = WidgetNode.field_ab;
               this.field_L[var5].setBounds(16 * var5 + 20, (byte) 117, 80, 0, 15);
               this.addChild((byte) 95, this.field_L[var5]);
             }

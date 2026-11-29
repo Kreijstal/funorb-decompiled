@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hl {
+final class SecondaryNodeQueue {
     private DualLinkNode field_f;
     static boolean field_a;
     private DualLinkNode field_d;
@@ -9,22 +9,22 @@ final class hl {
     static String field_e;
     static int[] field_c;
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void showLoginForm(byte param0, String param1, String param2) {
         try {
           if (LoginCredentials.field_b != null) {
             LoginCredentials.field_b.closeDialog((byte) -126);
           }
-          mb.field_s = new LoginPanel(param2, param1, false, true, true);
+          QuickChatPhrase.field_s = new LoginPanel(param2, param1, false, true, true);
           if (param0 != -93) {
             field_e = (String) null;
           }
-          bj.field_f.replaceContent(mb.field_s, param0 + 12);
+          bj.field_f.replaceContent(QuickChatPhrase.field_s, param0 + 12);
         } catch (RuntimeException runtimeException) {
           throw WeightedObjectCache.wrapException((Throwable) ((Object) runtimeException), "hl.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final int a(boolean param0) {
+    final int size(boolean param0) {
         DualLinkNode var3 = null;
         int var4 = Terraphoenix.field_V;
         int var2 = 0;
@@ -49,7 +49,7 @@ final class hl {
     public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 <= 38) {
-          hl.clearStaticReferences(-70);
+          SecondaryNodeQueue.clearStaticReferences(-70);
           field_b = null;
           field_c = null;
           return;
@@ -58,7 +58,7 @@ final class hl {
         field_c = null;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode removeFirst(byte param0) {
         if (param0 > -28) {
           return (DualLinkNode) null;
         }
@@ -75,7 +75,7 @@ final class hl {
         return StrongCacheEntry.a(80, param3, param1, 1, param2);
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLast(int param0, DualLinkNode param1) {
         try {
           if (param1.secondaryPrevious != null) {
             param1.unlinkSecondary((byte) 13);
@@ -92,7 +92,7 @@ final class hl {
         }
     }
 
-    final static Sprite a(Archive param0, int param1, byte param2, int param3) {
+    final static Sprite loadFirstIndexedSpriteById(Archive param0, int param1, byte param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -119,13 +119,13 @@ final class hl {
         }
     }
 
-    public hl() {
+    public SecondaryNodeQueue() {
         this.field_f = new DualLinkNode();
         this.field_f.secondaryNext = this.field_f;
         this.field_f.secondaryPrevious = this.field_f;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = this.field_d;
         if (var2 == this.field_f) {
           this.field_d = null;
@@ -139,7 +139,7 @@ final class hl {
         return var2;
     }
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_f.secondaryNext;
         if (param0 != 8192) {
           field_a = false;

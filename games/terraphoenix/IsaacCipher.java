@@ -212,7 +212,7 @@ final class IsaacCipher {
     final static void a(int param0, Archive param1) {
         int var3 = 0;
         int var4 = 0;
-        ee var5 = null;
+        StartupMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -231,7 +231,7 @@ final class IsaacCipher {
           var3 = var10.readUnsignedByte(-16384);
           var10.beginBitAccess(-1694261224);
           WeightedObjectCache.field_l = ig.a(-25831, var10);
-          cm.field_b = new ee[var3];
+          cm.field_b = new StartupMesh[var3];
           DualLinkNode.field_j = new int[var3][];
           if (param0 != -28664) {
             return;
@@ -244,11 +244,11 @@ final class IsaacCipher {
           var4Lifetime1 = var9;
           while (var9 < var3) {
             var5 = cm.field_b[var9];
-            var5.a(true, 6, 6, 1, 6);
-            var5.c((byte) 41);
+            var5.scaleMeshVertices(true, 6, 6, 1, 6);
+            var5.ensureMeshBounds((byte) 41);
             var6 = new int[]{var5.field_K + var5.field_r >> 1, var5.field_a + var5.field_M >> 1, var5.field_t + var5.field_v >> 1};
             DualLinkNode.field_j[var9] = var6;
-            var5.a(true, -var6[2], -var6[0], -var6[1]);
+            var5.translateMeshVertices(true, -var6[2], -var6[0], -var6[1]);
             var9++;
           }
           return;

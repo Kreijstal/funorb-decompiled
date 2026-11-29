@@ -14,7 +14,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        ee var4_ref_ee = null;
+        StartupMesh var4_ref_ee = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -28,7 +28,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        ee var17 = null;
+        StartupMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
@@ -52,7 +52,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_ee = cm.field_b[var3];
-            var4_ref_ee.c((byte) 41);
+            var4_ref_ee.ensureMeshBounds((byte) 41);
             TutorialController.updateIntroMeshTransform(var3, -6);
             var5 = var4_ref_ee.field_r + var4_ref_ee.field_K >> 1;
             var6 = var4_ref_ee.field_M + var4_ref_ee.field_a >> 1;

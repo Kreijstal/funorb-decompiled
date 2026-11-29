@@ -337,7 +337,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              bd.reportClientError((Throwable) (var1), (String) null, -97);
+              WidgetStyleLayer.reportClientError((Throwable) (var1), (String) null, -97);
               this.showErrorPage("crash", true);
             }
             this.shutdownApplet(true, true);
@@ -799,7 +799,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              bd.reportClientError(var8_ref, (String) null, 108);
+              WidgetStyleLayer.reportClientError(var8_ref, (String) null, 108);
               this.showErrorPage("crash", true);
             }
             return;

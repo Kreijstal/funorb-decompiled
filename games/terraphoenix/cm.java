@@ -5,7 +5,7 @@ final class cm {
     static int field_d;
     int field_c;
     static String field_e;
-    static ee[] field_b;
+    static StartupMesh[] field_b;
     static String field_a;
 
     final static void a(byte param0) {

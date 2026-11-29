@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class g extends wa {
+class WidgetNode extends wa {
     private int field_U;
     Sprite[] field_eb;
     Sprite[] field_V;
@@ -64,11 +64,11 @@ class g extends wa {
     private boolean field_D;
     int field_N;
 
-    final void a(byte param0, boolean param1) {
+    final void drawWidgetTree(byte param0, boolean param1) {
         if (param0 != -36) {
           this.field_Bb = -103;
         }
-        this.a(SoftwareRasterizer.field_k, 0, false, true, SoftwareRasterizer.field_j, true, param1, false, 0, false, false);
+        this.renderWidgetAndChildren(SoftwareRasterizer.field_k, 0, false, true, SoftwareRasterizer.field_j, true, param1, false, 0, false, false);
     }
 
     public static void resetStaticState(int param0) {
@@ -80,7 +80,7 @@ class g extends wa {
         field_qb = null;
     }
 
-    private final void a(int param0, int param1, byte param2, int param3, boolean param4, int param5) {
+    private final void updateWidgetTree(int param0, int param1, byte param2, int param3, boolean param4, int param5) {
         boolean stackIn_35_1 = false;
         boolean stackIn_40_1 = false;
         int var7;
@@ -89,7 +89,7 @@ class g extends wa {
         int var10;
         int var11;
         int var12;
-        g var13;
+        WidgetNode var13;
         int var14;
         int var7Lifetime1;
         int var7Lifetime2;
@@ -161,10 +161,10 @@ class g extends wa {
         stackIn_40_1 = (this.field_D) && (this.field_N == EquipmentInstance.field_f) && (param4);
         this.field_Z = stackIn_40_1;
         if (null != this.field_L) {
-          var13 = (g) (this.field_L.beginForward((byte) 127));
+          var13 = (WidgetNode) (this.field_L.beginForward((byte) 127));
           while (var13 != null) {
-            var13.a(this.field_Bb, this.field_lb, (byte) -8, this.field_x, param4, this.field_vb);
-            var13 = (g) (this.field_L.nextForward(-115));
+            var13.updateWidgetTree(this.field_Bb, this.field_lb, (byte) -8, this.field_x, param4, this.field_vb);
+            var13 = (WidgetNode) (this.field_L.nextForward(-115));
           }
         }
         if (var12 != 0) {
@@ -197,7 +197,7 @@ class g extends wa {
         }
     }
 
-    final void a(g param0, int param1) {
+    final void addChildWidget(WidgetNode param0, int param1) {
         try {
           if (this.field_L == null) {
             this.field_L = new IntrusiveDeque();
@@ -211,20 +211,20 @@ class g extends wa {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void updateRootWidget(int param0, boolean param1) {
         BattleProjectile.field_w = !param1 ? true : false;
         mm.field_b = !param1 ? true : false;
-        this.a(0, SoftwareRasterizer.field_j, (byte) -8, SoftwareRasterizer.field_k, true, 0);
+        this.updateWidgetTree(0, SoftwareRasterizer.field_j, (byte) -8, SoftwareRasterizer.field_k, true, 0);
         if (param0 >= -7) {
           this.field_ob = (Sprite) null;
         }
     }
 
-    g(long param0, g param1) {
+    WidgetNode(long param0, WidgetNode param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private final void a(int param0, g param1) {
+    private final void inheritDefinedStyleProperties(int param0, WidgetNode param1) {
         boolean stackIn_84_1 = false;
         RuntimeException stackIn_105_0 = null;
         StringBuilder stackIn_105_1 = null;
@@ -233,7 +233,7 @@ class g extends wa {
         RuntimeException var3 = null;
         try {
           if (param0 != 0) {
-            this.a((byte) -44, false);
+            this.drawWidgetTree((byte) -44, false);
           }
           if (param1 != null) {
             if (param1.field_U >= 0) {
@@ -365,7 +365,7 @@ class g extends wa {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2, boolean param3, int param4, boolean param5, boolean param6, boolean param7, int param8, boolean param9, boolean param10) {
+    private final void renderWidgetAndChildren(int param0, int param1, boolean param2, boolean param3, int param4, boolean param5, boolean param6, boolean param7, int param8, boolean param9, boolean param10) {
         boolean stackIn_5_0 = false;
         int var12;
         int var13;
@@ -380,7 +380,7 @@ class g extends wa {
         int var22;
         int var23_int;
         String var23;
-        g var23_ref;
+        WidgetNode var23_ref;
         int var24;
         int var25;
         String var26;
@@ -402,7 +402,7 @@ class g extends wa {
           param7 = this.field_mb;
         }
         if (!param3) {
-          g.resetStaticState(120);
+          WidgetNode.resetStaticState(120);
         }
         var16 = this.field_X;
         var17 = this.field_ob;
@@ -539,16 +539,16 @@ class g extends wa {
           }
         }
         if (null != this.field_L) {
-          var23_ref = (g) (this.field_L.beginBackward(9272));
+          var23_ref = (WidgetNode) (this.field_L.beginBackward(9272));
           while (var23_ref != null) {
-            var23_ref.a(this.field_x, this.field_vb + var19, this.field_T, true, this.field_lb, param5, param6, param7, var20 + this.field_Bb, param9, param10);
-            var23_ref = (g) (this.field_L.nextBackward((byte) -119));
+            var23_ref.renderWidgetAndChildren(this.field_x, this.field_vb + var19, this.field_T, true, this.field_lb, param5, param6, param7, var20 + this.field_Bb, param9, param10);
+            var23_ref = (WidgetNode) (this.field_L.nextBackward((byte) -119));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var14, var15);
     }
 
-    private g(long param0, g param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetNode(long param0, WidgetNode param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_J = -2147483648;
         this.field_Cb = -2147483648;
         this.field_hb = -2147483648;
@@ -570,7 +570,7 @@ class g extends wa {
           this.field_ib = param3;
           this.field_R = param2;
           this.field_x = param4;
-          this.a(0, param1);
+          this.inheritDefinedStyleProperties(0, param1);
           if (param6 != null) {
             this.field_B = param6;
           }

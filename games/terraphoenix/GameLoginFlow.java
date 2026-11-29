@@ -41,7 +41,7 @@ final class GameLoginFlow {
           }
         }
         if (ab.field_b == null &&
-          hf.field_t) {
+          StatefulWidgetStyle.field_t) {
           ClientScreenState.configureClientNotice(param0 ^ 124, param1, var2);
         }
         if (param0 != 2) {
@@ -165,7 +165,7 @@ final class GameLoginFlow {
                 if (!fh.field_g) {
                 }
               }
-              if (hf.field_x) {
+              if (StatefulWidgetStyle.field_x) {
                 LevelEditor.field_j.readUnsignedByte(-16384);
                 LevelEditor.field_j.readUnsignedByte(-16384);
                 LevelEditor.field_j.readInt((byte) -107);
@@ -181,7 +181,7 @@ final class GameLoginFlow {
               MouseInputHandler.field_b = LevelEditor.field_j.readUnsignedByte(-16384);
               mh.field_a = od.field_g;
               if (NameSuggestionsPanel.field_K.getLoginMethod(0) != rj.field_a) {
-                if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == hf.field_s) {
+                if (NameSuggestionsPanel.field_K.getLoginMethod(param1 ^ 29398) == StatefulWidgetStyle.field_s) {
                   GameShell.field_u.rememberLoginMethod(dg.a(false), (byte) 117);
                 }
               } else {

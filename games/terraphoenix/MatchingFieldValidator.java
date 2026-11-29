@@ -25,7 +25,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var4 != null) {
               if (var4.getValidationStatus(-16323) == dg.field_c &&
                 !param0.equals(this.field_n.text)) {
-                stackIn_7_0 = hl.field_e;
+                stackIn_7_0 = SecondaryNodeQueue.field_e;
                 return stackIn_7_0;
               }
               stackIn_9_0 = var4.getValidationMessage((byte) 119);
@@ -35,7 +35,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_n.text)) {
             return null;
           }
-          stackIn_13_0 = hl.field_e;
+          stackIn_13_0 = SecondaryNodeQueue.field_e;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -129,7 +129,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var15_int = param12.field_p + param12.field_u;
           var16 = param12.field_u;
           var17 = 19 / ((-26 - param5) / 53);
-          mb.a(param3, param12, param4, 480, param9, param11, param2, (byte) 77, param13, param1, var16, var15_int, var15_int, param14, param10, param8, param12, param6, var16, param0, param7);
+          QuickChatPhrase.a(param3, param12, param4, 480, param9, param11, param2, (byte) 77, param13, param1, var16, var15_int, var15_int, param14, param10, param8, param12, param6, var16, param0, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

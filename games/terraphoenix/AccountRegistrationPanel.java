@@ -140,7 +140,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_H.listener = (WidgetActionListener) ((Object) dupTemp$1);
         String var2 = MessageKeys.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(46), this.getLinkCloseMarkup((byte) 9)}, -1, ArchiveNetworkClient.field_d);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(g.field_nb, this.field_S, 170, 16777215, var3);
+        var3 = var3 + this.addLabeledField(WidgetNode.field_nb, this.field_S, 170, 16777215, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(false, 20, "", this.field_I, AsyncUrlDownload.field_h, var3, 170));
         var3 = var3 + this.addLabeledField(InteractiveWidget.field_E, this.field_H, 170, 16777215, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(q.field_Kb, this.field_U, var3, EditableTextField.field_N, 170, 16777215));

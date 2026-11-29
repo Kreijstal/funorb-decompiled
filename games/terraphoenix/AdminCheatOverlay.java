@@ -31,7 +31,7 @@ final class AdminCheatOverlay {
               var3_int = param0;
             }
             var4 = new byte[var3_int];
-            param1.position = param1.position + bd.field_m.a(-112, var3_int, 0, param1.position, var4, param1.payload);
+            param1.position = param1.position + WidgetStyleLayer.field_m.a(-112, var3_int, 0, param1.position, var4, param1.payload);
             var5 = SecondaryNodeDeque.decodeCp1252String((byte) -114, var4, var3_int, 0);
             stackIn_6_0 = var5;
             return stackIn_6_0;
@@ -289,28 +289,28 @@ final class AdminCheatOverlay {
             } else {
               param0 = 320;
               param2 = 76;
-              FrameTimer.field_f.drawCentred(mb.field_p[0], 320, 468, 13881286, -1);
+              FrameTimer.field_f.drawCentred(QuickChatPhrase.field_p[0], 320, 468, 13881286, -1);
               pf.field_a[2].draw(0, 0);
               param0 += 64;
               param2 += 32;
               param2 -= 32;
               param2 += 48;
               AccountRequestState.field_f.drawString("1.", param0, -9 + param2, 16580223, 0);
-              sj.a(16777215, 20, param2, 616, 14, 16 + param0, mb.field_p[1], 0);
+              sj.a(16777215, 20, param2, 616, 14, 16 + param0, QuickChatPhrase.field_p[1], 0);
               param2 += 48;
               AccountRequestState.field_f.drawString("2.", param0, -9 + param2, 16580223, 0);
-              sj.a(16777215, 20, param2, 616, 14, param0 + 16, mb.field_p[2], 0);
+              sj.a(16777215, 20, param2, 616, 14, param0 + 16, QuickChatPhrase.field_p[2], 0);
               param2 += 48;
               AccountRequestState.field_f.drawString("3.", param0, param2 - 9, 16580223, 0);
-              sj.a(16777215, param1 + 20, param2, 616, 14, param0 + 16, mb.field_p[3], 0);
+              sj.a(16777215, param1 + 20, param2, 616, 14, param0 + 16, QuickChatPhrase.field_p[3], 0);
               param2 += 48;
               AccountRequestState.field_f.drawString("4.", param0, param2 - 9, 16580223, 0);
-              sj.a(16777215, 20, param2, 616, 14, param0 + 16, mb.field_p[4], 0);
+              sj.a(16777215, 20, param2, 616, 14, param0 + 16, QuickChatPhrase.field_p[4], 0);
               param2 += 48;
               AccountRequestState.field_f.drawString("5.", param0, param2 - 9, 16580223, 0);
-              sj.a(16777215, 20, param2, 616, 14, 16 + param0, mb.field_p[5], 0);
+              sj.a(16777215, 20, param2, 616, 14, 16 + param0, QuickChatPhrase.field_p[5], 0);
               param2 += 48;
-              sj.a(65280, param1 + 20, param2, 592, 14, 48, mb.field_p[6], 0);
+              sj.a(65280, param1 + 20, param2, 592, 14, 48, QuickChatPhrase.field_p[6], 0);
             }
           }
         }

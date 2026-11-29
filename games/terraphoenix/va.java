@@ -54,7 +54,7 @@ final class va {
         try {
           ConfirmedEmailAvailabilityValidator.field_p = param10;
           EmailFormatValidator.field_q = param0;
-          ee.field_h = param1;
+          StartupMesh.field_h = param1;
           fg.field_a = param5;
           TutorialController.field_h = param6;
           p.field_e = param3;

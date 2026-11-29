@@ -117,7 +117,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             if (!this.field_xb) {
               if (param0.statusCode == 5) {
-                var5.addActionButton(11, hf.field_u, (byte) -65);
+                var5.addActionButton(11, StatefulWidgetStyle.field_u, (byte) -65);
                 var5.addActionButton(17, ed.field_c, (byte) 54);
               } else {
                 var5.addActionButton(-1, gd.field_b, (byte) -120);

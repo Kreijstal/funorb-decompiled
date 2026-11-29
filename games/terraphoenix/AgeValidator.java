@@ -166,7 +166,7 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           }
-          bd.field_a = 2147483647;
+          WidgetStyleLayer.field_a = 2147483647;
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
           pb.field_b = 0;
@@ -196,7 +196,7 @@ final class AgeValidator extends TextFieldValidator {
             !(MapTile.field_y.length >= param0)) {
             MapTile.field_y = new boolean[param0 * 2];
           }
-          bd.field_a = 2147483647;
+          WidgetStyleLayer.field_a = 2147483647;
           StripedProgressWidget.field_L = 2147483647;
           ClientException.field_d = -2147483648;
           pb.field_b = 0;
@@ -235,7 +235,7 @@ final class AgeValidator extends TextFieldValidator {
             MapTile.field_y = new boolean[param0 * 2];
           }
         }
-        bd.field_a = 2147483647;
+        WidgetStyleLayer.field_a = 2147483647;
         StripedProgressWidget.field_L = 2147483647;
         ClientException.field_d = -2147483648;
         pb.field_b = 0;
@@ -333,23 +333,23 @@ final class AgeValidator extends TextFieldValidator {
           BitPacketBuffer var5 = null;
           int stackIn_12_0 = 0;
           Throwable decompiledCaughtException = null;
-          if (null == bd.field_k) {
-            bd.field_k = SoundCache.field_g.requestDirectSocket(MidiNoteMask.field_i, wa.field_t, (byte) 60);
+          if (null == WidgetStyleLayer.field_k) {
+            WidgetStyleLayer.field_k = SoundCache.field_g.requestDirectSocket(MidiNoteMask.field_i, wa.field_t, (byte) 60);
           }
           if (param1 <= 82) {
             AgeValidator.a(false);
           }
-          if (bd.field_k.status == 0) {
+          if (WidgetStyleLayer.field_k.status == 0) {
             return false;
           }
           dupTemp$1 = BrowserCookieSupport.correctedCurrentTimeMillis(1000);
           bl.field_h = dupTemp$1;
           dm.field_c = dupTemp$1;
-          if (1 != bd.field_k.status) {
+          if (1 != WidgetStyleLayer.field_k.status) {
             mh.field_a = ba.field_b;
           } else {
             try {
-              ig.field_e = new BufferedSocket((java.net.Socket) (bd.field_k.result), SoundCache.field_g);
+              ig.field_e = new BufferedSocket((java.net.Socket) (WidgetStyleLayer.field_k.result), SoundCache.field_g);
               TextFieldValidator.field_l.position = 0;
               var4 = LevelEditor.field_j;
               var5 = var4;
@@ -365,11 +365,11 @@ final class AgeValidator extends TextFieldValidator {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
               mh.field_a = ba.field_b;
-              bd.field_k = null;
+              WidgetStyleLayer.field_k = null;
               return true;
             }
           }
-          bd.field_k = null;
+          WidgetStyleLayer.field_k = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -47,7 +47,7 @@ final class pb {
           return DualLinkNode.field_l;
         }
         if (FrameTimer.field_a.a(param0 ^ 78)) {
-          return ol.field_Hb;
+          return VerticalScrollbar.field_Hb;
         }
         return DualLinkNode.field_l;
     }

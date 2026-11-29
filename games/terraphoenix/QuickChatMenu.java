@@ -332,7 +332,7 @@ final class QuickChatMenu {
         if (this.field_j != 0 &&
           EquipmentInstance.field_f != 0) {
           if (this.field_b <= 0) {
-            this.field_b = bd.field_d;
+            this.field_b = WidgetStyleLayer.field_d;
           }
           this.field_b = this.field_b - 1;
         }

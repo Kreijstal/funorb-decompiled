@@ -285,7 +285,7 @@ abstract class GameShell extends GameApplet {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              bd.reportClientError((Throwable) ((Object) var6), "S1", 82);
+              WidgetStyleLayer.reportClientError((Throwable) ((Object) var6), "S1", 82);
               var11 = (String) null;
               ProgressMessageDialog.a((String) null, 3);
               fm.field_b = null;
@@ -600,7 +600,7 @@ abstract class GameShell extends GameApplet {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                ee.a((byte) 127);
+                                StartupMesh.handleContactListPacket((byte) 127);
                                 return;
                               }
                               if (var2 == 17) {
@@ -611,7 +611,7 @@ abstract class GameShell extends GameApplet {
                                 AsyncUrlDownload.b(-80);
                                 return;
                               }
-                              bd.reportClientError((Throwable) null, "MGS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
+                              WidgetStyleLayer.reportClientError((Throwable) null, "MGS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -87);
                               WidgetContainer.g(-17464);
                               return;
                             }
@@ -641,7 +641,7 @@ abstract class GameShell extends GameApplet {
           }
           return;
         }
-        bd.reportClientError((Throwable) null, "MGS2: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -109);
+        WidgetStyleLayer.reportClientError((Throwable) null, "MGS2: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -109);
         WidgetContainer.g(-17464);
     }
 
@@ -709,7 +709,7 @@ abstract class GameShell extends GameApplet {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            bd.reportClientError((Throwable) ((Object) var6_ref), (String) null, 99);
+            WidgetStyleLayer.reportClientError((Throwable) ((Object) var6_ref), (String) null, 99);
             this.showErrorPage("crash", true);
           }
           return;

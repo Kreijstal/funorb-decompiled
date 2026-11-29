@@ -107,7 +107,7 @@ final class PcmResampler {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              bd.reportClientError((Throwable) null, "MGR1: " + param2, param3 ^ -114);
+              WidgetStyleLayer.reportClientError((Throwable) null, "MGR1: " + param2, param3 ^ -114);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

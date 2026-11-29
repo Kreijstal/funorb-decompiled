@@ -42,7 +42,7 @@ final class PcmPlayerPump implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (Exception) (Object) decompiledCaughtException;
             var6 = (String) null;
-            bd.reportClientError((Throwable) ((Object) var1), (String) null, 98);
+            WidgetStyleLayer.reportClientError((Throwable) ((Object) var1), (String) null, 98);
             decompiledRegionSelector0 = 1;
           }
           if (decompiledRegionSelector0 == 0) {

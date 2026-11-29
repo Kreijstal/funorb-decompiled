@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private int[] field_v;
     int[] field_r;
     private String[] field_t;
@@ -10,14 +10,14 @@ final class mb extends DualLinkNode {
     static String field_u;
     private int[][] field_q;
 
-    final static java.awt.Canvas d(int param0) {
+    final static java.awt.Canvas getActiveGameCanvas(int param0) {
         if (param0 <= 59) {
           field_u = (String) null;
         }
         return null == a.field_b ? DisplayNameSelectionPanel.field_G : (java.awt.Canvas) ((Object) a.field_b);
     }
 
-    final void c(int param0) {
+    final void markRelatedPhrasesAsGlobal(int param0) {
         int var2 = 0;
         int var3 = Terraphoenix.field_V;
         if (param0 >= -9) {
@@ -39,7 +39,7 @@ final class mb extends DualLinkNode {
         field_s = null;
     }
 
-    final static boolean b(int param0, int param1) {
+    final static boolean hasGameFeatureFlag(int param0, int param1) {
         if (param0 == -1) {
           return true;
         }
@@ -64,7 +64,7 @@ final class mb extends DualLinkNode {
         try {
           gj.a(new bm(param4), new bm(param13), 0, param3, param1, param11, param17, param12, param8, param20, param19, param9, param10, param5, new bm(param6), param18, param0, param16, param14, param2, param15);
           if (param7 != 77) {
-            mb.d(-5);
+            QuickChatPhrase.getActiveGameCanvas(-5);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -105,7 +105,7 @@ final class mb extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, boolean param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, boolean param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -118,7 +118,7 @@ final class mb extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(-16384);
             if (var3_int != 0) {
-              this.a(param0, (byte) 126, var3_int);
+              this.decodeQuickChatPhraseField(param0, (byte) 126, var3_int);
               continue;
             }
             break;
@@ -141,7 +141,7 @@ final class mb extends DualLinkNode {
         }
     }
 
-    final String a(boolean param0) {
+    final String getPhrasePreviewText(boolean param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -162,7 +162,7 @@ final class mb extends DualLinkNode {
         return var2.toString();
     }
 
-    private final void a(PacketBuffer param0, byte param1, int param2) {
+    private final void decodeQuickChatPhraseField(PacketBuffer param0, byte param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -210,7 +210,7 @@ final class mb extends DualLinkNode {
             this.field_t = nc.a(14352, param0.readString(-1), '<');
           }
           if (param1 <= 111) {
-            mb.b(13, 47);
+            QuickChatPhrase.hasGameFeatureFlag(13, 47);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -227,7 +227,7 @@ final class mb extends DualLinkNode {
         }
     }
 
-    mb() {
+    QuickChatPhrase() {
     }
 
     static {

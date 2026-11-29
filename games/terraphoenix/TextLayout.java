@@ -318,7 +318,7 @@ abstract class TextLayout {
 
     final static void a(int param0) {
         try {
-          hl.a((byte) -93, (String) null, "");
+          SecondaryNodeQueue.showLoginForm((byte) -93, (String) null, "");
           if (param0 != 1) {
             field_d = -10;
           }
@@ -394,7 +394,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0, boolean param1, ee param2, int param3, byte param4) {
+    final static void a(int param0, boolean param1, StartupMesh param2, int param3, byte param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_24_0 = 0;

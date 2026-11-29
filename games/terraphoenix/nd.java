@@ -27,7 +27,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    final static void a(ee param0, boolean param1, int[] param2, int param3, boolean param4, int[] param5, boolean param6) {
+    final static void a(StartupMesh param0, boolean param1, int[] param2, int param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         int stackIn_71_0 = 0;
@@ -186,7 +186,7 @@ final class nd extends IntrusiveNode {
                   var24Lifetime1Lifetime1 = param0.field_O[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param0.field_d[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param0.field_b[var23Lifetime2];
-                  hl.field_c[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + (var24Lifetime1Lifetime1 * var12 + var26Lifetime1Lifetime1 * var18) >> 16) + var9;
+                  SecondaryNodeQueue.field_c[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + (var24Lifetime1Lifetime1 * var12 + var26Lifetime1Lifetime1 * var18) >> 16) + var9;
                   ViewportSizingController.field_a[var23Lifetime2] = (var19 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var24Lifetime1Lifetime1 * var13) >> 16) + var10;
                   GzipDecompressor.field_a[var23Lifetime2] = (var26Lifetime1Lifetime1 * var20 + var24Lifetime1Lifetime1 * var14 + var25Lifetime1Lifetime1 * var17 >> 16) + var11;
                   var23Lifetime2++;
@@ -312,10 +312,10 @@ final class nd extends IntrusiveNode {
             LoginCredentials.field_b.closeDialog((byte) -126);
           }
           var1 = lk.c(-62);
-          mb.field_s = new LoginPanel(var1, (String) null, true, false, false);
+          QuickChatPhrase.field_s = new LoginPanel(var1, (String) null, true, false, false);
           var2 = -47 % ((-58 - param0) / 40);
           AlphaWidgetContainer.field_I.showDialog((UiWidget) (bj.field_f), (byte) -1);
-          bj.field_f.replaceContent(mb.field_s, -67);
+          bj.field_f.replaceContent(QuickChatPhrase.field_s, -67);
           bj.field_f.finishResize(-2065096856);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

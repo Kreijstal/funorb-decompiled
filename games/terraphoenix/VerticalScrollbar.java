@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol extends g {
+final class VerticalScrollbar extends WidgetNode {
     static String field_Lb;
-    private g field_Jb;
-    private g field_Fb;
-    private g field_Gb;
-    private g field_Ib;
+    private WidgetNode field_Jb;
+    private WidgetNode field_Fb;
+    private WidgetNode field_Gb;
+    private WidgetNode field_Ib;
     private int field_Db;
     static byte[][][] field_Kb;
-    private g field_Mb;
+    private WidgetNode field_Mb;
     static String field_Hb;
-    private g field_Eb;
+    private WidgetNode field_Eb;
 
     public static void discardDeclaredStaticReferences(int param0) {
         field_Hb = null;
@@ -25,17 +25,17 @@ final class ol extends g {
         field_Kb = (byte[][][]) null;
     }
 
-    final boolean f(int param0) {
+    final boolean isScrollbarThumbHeld(int param0) {
         if (param0 == -1) {
           return this.field_Ib.field_N != 0 ? true : false;
         }
-        this.field_Fb = (g) null;
+        this.field_Fb = (WidgetNode) null;
         return this.field_Ib.field_N != 0 ? true : false;
     }
 
-    final boolean e(byte param0) {
+    final boolean pollLineUp(byte param0) {
         if (param0 > -84) {
-          this.f((byte) 105);
+          this.pollPageDown((byte) 105);
           if (this.field_Gb.field_pb != 0) {
             this.field_Db = 20;
             return true;
@@ -69,13 +69,13 @@ final class ol extends g {
         return true;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void setScrollbarBoundsAndRange(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param4 == -689) {
           this.field_lb = param6;
           this.field_x = param2;
           this.field_ib = param0;
           this.field_R = param5;
-          this.a((byte) -94, param7, param1, param3);
+          this.layoutScrollbarTrack((byte) -94, param7, param1, param3);
           return;
         }
         field_Hb = (String) null;
@@ -83,10 +83,10 @@ final class ol extends g {
         this.field_x = param2;
         this.field_ib = param0;
         this.field_R = param5;
-        this.a((byte) -94, param7, param1, param3);
+        this.layoutScrollbarTrack((byte) -94, param7, param1, param3);
     }
 
-    final boolean f(byte param0) {
+    final boolean pollPageDown(byte param0) {
         if (0 != this.field_Mb.field_pb) {
           this.field_Db = 20;
           return true;
@@ -104,11 +104,11 @@ final class ol extends g {
         if (param0 < -119) {
           return false;
         }
-        this.a((byte) 23, 81, 34, -99);
+        this.layoutScrollbarTrack((byte) 23, 81, 34, -99);
         return false;
     }
 
-    ol(long param0, g param1, Sprite param2, Sprite param3, g param4, g param5) {
+    VerticalScrollbar(long param0, WidgetNode param1, Sprite param2, Sprite param3, WidgetNode param4, WidgetNode param5) {
         this(param0, param1, param1, param4, param5);
         try {
           this.field_Gb.field_ob = param2;
@@ -118,7 +118,7 @@ final class ol extends g {
         }
     }
 
-    private final int a(int param0, int param1, byte param2, boolean param3) {
+    private final int getScrollOffsetFromThumb(int param0, int param1, byte param2, boolean param3) {
         int var5;
         int var6;
         int var7;
@@ -148,12 +148,12 @@ final class ol extends g {
         if (param2 == -123) {
           return var5;
         }
-        this.a((byte) -11, -26, -77, -82);
+        this.layoutScrollbarTrack((byte) -11, -26, -77, -82);
         return var5;
     }
 
-    private ol(long param0, g param1, g param2, g param3, g param4) {
-        super(param0, (g) null);
+    private VerticalScrollbar(long param0, WidgetNode param1, WidgetNode param2, WidgetNode param3, WidgetNode param4) {
+        super(param0, (WidgetNode) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -165,26 +165,26 @@ final class ol extends g {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var7 = null;
-        g var9 = null;
-        g var10 = null;
+        WidgetNode var9 = null;
+        WidgetNode var10 = null;
         try {
-          this.field_Gb = new g(0L, param1);
-          this.field_Jb = new g(0L, param2);
-          this.a(this.field_Gb, -14951);
-          this.a(this.field_Jb, -14951);
-          this.field_Fb = new g(0L, (g) null);
-          this.a(this.field_Fb, -14951);
-          this.field_Eb = new g(0L, param3);
-          this.field_Mb = new g(0L, param3);
+          this.field_Gb = new WidgetNode(0L, param1);
+          this.field_Jb = new WidgetNode(0L, param2);
+          this.addChildWidget(this.field_Gb, -14951);
+          this.addChildWidget(this.field_Jb, -14951);
+          this.field_Fb = new WidgetNode(0L, (WidgetNode) null);
+          this.addChildWidget(this.field_Fb, -14951);
+          this.field_Eb = new WidgetNode(0L, param3);
+          this.field_Mb = new WidgetNode(0L, param3);
           var9 = this.field_Eb;
           var10 = var9;
           this.field_Mb.field_z = true;
           var10.field_z = true;
-          this.field_Fb.a(this.field_Eb, -14951);
-          this.field_Fb.a(this.field_Mb, -14951);
-          this.field_Ib = new g(0L, param4);
+          this.field_Fb.addChildWidget(this.field_Eb, -14951);
+          this.field_Fb.addChildWidget(this.field_Mb, -14951);
+          this.field_Ib = new WidgetNode(0L, param4);
           this.field_Ib.field_kb = true;
-          this.field_Fb.a(this.field_Ib, -14951);
+          this.field_Fb.addChildWidget(this.field_Ib, -14951);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -218,7 +218,7 @@ final class ol extends g {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean pollPageUp(int param0) {
         if (~this.field_Eb.field_pb != param0) {
           this.field_Db = 20;
           return true;
@@ -239,7 +239,7 @@ final class ol extends g {
         return false;
     }
 
-    final boolean d(byte param0) {
+    final boolean pollLineDown(byte param0) {
         if (this.field_Jb.field_pb != 0) {
           this.field_Db = 20;
           return true;
@@ -258,32 +258,32 @@ final class ol extends g {
         return true;
     }
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void layoutScrollbarTrack(byte param0, int param1, int param2, int param3) {
         int var6 = 0;
         int var5 = 0;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
-        g var15 = null;
-        g var16 = null;
-        g var17 = null;
-        g var18 = null;
-        g var19 = null;
-        g var20 = null;
+        WidgetNode var15 = null;
+        WidgetNode var16 = null;
+        WidgetNode var17 = null;
+        WidgetNode var18 = null;
+        WidgetNode var19 = null;
+        WidgetNode var20 = null;
         int var14 = 0;
-        g var15Lifetime1;
-        g var15Lifetime2;
-        g var16Lifetime1;
-        g var16Lifetime2;
-        g var17Lifetime1;
-        g var17Lifetime2;
-        g var18Lifetime1;
-        g var18Lifetime2;
-        g var19Lifetime1;
-        g var19Lifetime2;
-        g var20Lifetime1;
-        g var20Lifetime2;
+        WidgetNode var15Lifetime1;
+        WidgetNode var15Lifetime2;
+        WidgetNode var16Lifetime1;
+        WidgetNode var16Lifetime2;
+        WidgetNode var17Lifetime1;
+        WidgetNode var17Lifetime2;
+        WidgetNode var18Lifetime1;
+        WidgetNode var18Lifetime2;
+        WidgetNode var19Lifetime1;
+        WidgetNode var19Lifetime2;
+        WidgetNode var20Lifetime1;
+        WidgetNode var20Lifetime2;
         int var9Lifetime1;
         int var9Lifetime2;
         int var10Lifetime1;
@@ -439,9 +439,9 @@ final class ol extends g {
         var20Lifetime2.field_R = 0;
     }
 
-    final int a(int param0, int param1, int param2) {
+    final int getDraggedScrollOffset(int param0, int param1, int param2) {
         int var4 = 43 % ((-30 - param0) / 61);
-        return this.a(param2, param1, (byte) -123, false);
+        return this.getScrollOffsetFromThumb(param2, param1, (byte) -123, false);
     }
 
     static {

@@ -20,7 +20,7 @@ final class lm {
         field_e = null;
     }
 
-    final static void a(ee param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void a(StartupMesh param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_16_0 = 0;
         int[] stackIn_18_0 = null;
         int stackIn_19_1 = 0;
@@ -66,7 +66,7 @@ final class lm {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        ee var45 = null;
+        StartupMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;

@@ -420,9 +420,9 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static ee a(int param0, BitPacketBuffer param1) {
+    final static StartupMesh a(int param0, BitPacketBuffer param1) {
         int var7 = 0;
-        ee stackIn_24_0 = null;
+        StartupMesh stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -431,7 +431,7 @@ final class GrowableIntArray {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        ee var5 = null;
+        StartupMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = Terraphoenix.field_V;
@@ -445,7 +445,7 @@ final class GrowableIntArray {
           }
           var3 = DiskArchiveRequest.a(param1, (byte) 98) ? 1 : 0;
           var4 = DiskArchiveRequest.a(param1, (byte) 98) ? 1 : 0;
-          var5 = new ee();
+          var5 = new StartupMesh();
           var5.field_m = (short)param1.readBits(false, 16);
           var5.field_D = dc.a(-25076, var5.field_D, 16, param1);
           var5.field_B = dc.a(param0 ^ -19153, var5.field_B, 16, param1);

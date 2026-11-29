@@ -10,9 +10,9 @@ final class oe {
     private Archive field_g;
     private WeightedObjectCache field_f;
 
-    final mb a(boolean param0, int param1) {
+    final QuickChatPhrase a(boolean param0, int param1) {
         byte[] var4 = null;
-        mb var3 = (mb) (this.field_f.getCachedValue((long)param1, -24469));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_f.getCachedValue((long)param1, -24469));
         if (var3 != null) {
           return var3;
         }
@@ -21,14 +21,14 @@ final class oe {
         } else {
           var4 = this.field_e.getFile(1, 19, 32767 & param1);
         }
-        mb var5 = new mb();
+        QuickChatPhrase var5 = new QuickChatPhrase();
         if (var4 != null) {
-          var5.a(new PacketBuffer(var4), param0);
+          var5.decodeQuickChatPhrase(new PacketBuffer(var4), param0);
         }
         if (!param0) {
           field_a = (String) null;
           if (32768 <= param1) {
-            var5.c(-12);
+            var5.markRelatedPhrasesAsGlobal(-12);
             this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
             return var5;
           }
@@ -39,7 +39,7 @@ final class oe {
           this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
           return var5;
         }
-        var5.c(-12);
+        var5.markRelatedPhrasesAsGlobal(-12);
         this.field_f.putUnitWeightValue((byte) -3, var5, (long)param1);
         return var5;
     }

@@ -65,7 +65,7 @@ final class kj implements WidgetActionListener {
             if (var1 != 1) {
               PcmResampler.field_e = MessageKeys.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
             } else {
-              PcmResampler.field_e = ol.field_Lb;
+              PcmResampler.field_e = VerticalScrollbar.field_Lb;
             }
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }
@@ -84,7 +84,7 @@ final class kj implements WidgetActionListener {
             if (var1 != 1) {
               PcmResampler.field_e = MessageKeys.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, -1, ProgressDialog.field_X);
             } else {
-              PcmResampler.field_e = ol.field_Lb;
+              PcmResampler.field_e = VerticalScrollbar.field_Lb;
             }
             PcmResampler.field_e = bj.a(new CharSequence[]{(CharSequence) ((Object) PcmResampler.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) mm.field_h)}, (byte) -103);
           }

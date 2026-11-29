@@ -101,22 +101,22 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&
-          g.field_cb > 0) {
-          fieldTemp$7 = g.field_cb - 1;
-          g.field_cb = g.field_cb - 1;
+          WidgetNode.field_cb > 0) {
+          fieldTemp$7 = WidgetNode.field_cb - 1;
+          WidgetNode.field_cb = WidgetNode.field_cb - 1;
           var2_ref_byte__Lifetime2 = dg.field_e[fieldTemp$7];
-          dg.field_e[g.field_cb] = null;
+          dg.field_e[WidgetNode.field_cb] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (null != ol.field_Kb) {
+        if (null != VerticalScrollbar.field_Kb) {
           for (var2 = 0; SecondaryNodeDeque.field_c.length > var2; var2++) {
             if (param1 == SecondaryNodeDeque.field_c[var2] &&
               ba.field_g[var2] > 0) {
               dupTemp$8 = ba.field_g[var2] - 1;
-              arrayValue$9 = ol.field_Kb[var2];
+              arrayValue$9 = VerticalScrollbar.field_Kb[var2];
               ba.field_g[var2] = dupTemp$8;
               var3 = arrayValue$9[dupTemp$8];
-              ol.field_Kb[var2][ba.field_g[var2]] = null;
+              VerticalScrollbar.field_Kb[var2][ba.field_g[var2]] = null;
               return var3;
             }
           }

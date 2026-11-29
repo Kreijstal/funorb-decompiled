@@ -4,7 +4,7 @@
 final class DiskCacheWorker implements Runnable {
     static String field_a;
     static String field_g;
-    private hl field_c;
+    private SecondaryNodeQueue field_c;
     static Sprite field_e;
     private boolean field_f;
     int field_b;
@@ -12,7 +12,7 @@ final class DiskCacheWorker implements Runnable {
 
     private final void enqueue(int param0, DiskArchiveRequest param1) {
         synchronized (this.field_c) {
-          this.field_c.a(11152, param1);
+          this.field_c.addLast(11152, param1);
           this.field_b = this.field_b + 1;
           this.field_c.notifyAll();
           if (param0 != 28366) {
@@ -48,7 +48,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_H = 1;
           var5 = this.field_c;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_c.c(param2 ^ 8194));
+            var6 = (DiskArchiveRequest) (this.field_c.beginForward(param2 ^ 8194));
             while (var6 != null) {
               if (var6.secondaryKey == (long)param1 &&
                 param0 == var6.field_F &&
@@ -58,7 +58,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_9_0 = var4;
                 return stackIn_9_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_c.a(6273));
+              var6 = (DiskArchiveRequest) (this.field_c.nextForward(6273));
             }
           }
           if (param2 != 2) {
@@ -131,7 +131,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_f) {
             var2 = this.field_c;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_c.a((byte) -115));
+              var7 = (DiskArchiveRequest) (this.field_c.removeFirst((byte) -115));
               if (var7 != null) {
                 this.field_b = this.field_b - 1;
                 decompiledRegionSelector0 = 1;
@@ -170,7 +170,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              bd.reportClientError((Throwable) ((Object) var2_ref), (String) null, 96);
+              WidgetStyleLayer.reportClientError((Throwable) ((Object) var2_ref), (String) null, 96);
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {
@@ -190,7 +190,7 @@ final class DiskCacheWorker implements Runnable {
           this.field_f = true;
           synchronized (this.field_c) {
             if (param0 > -39) {
-              this.field_c = (hl) null;
+              this.field_c = (SecondaryNodeQueue) null;
             }
             this.field_c.notifyAll();
           }
@@ -274,7 +274,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         AsyncRequest var2 = null;
-        this.field_c = new hl();
+        this.field_c = new SecondaryNodeQueue();
         this.field_f = false;
         this.field_b = 0;
         try {

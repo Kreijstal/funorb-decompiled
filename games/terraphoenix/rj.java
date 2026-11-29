@@ -177,7 +177,7 @@ final class rj {
             var5_ref_vi.unlink((byte) 12);
             return;
           }
-          bd.reportClientError((Throwable) null, "LR1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 67);
+          WidgetStyleLayer.reportClientError((Throwable) null, "LR1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 67);
           WidgetContainer.g(-17464);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

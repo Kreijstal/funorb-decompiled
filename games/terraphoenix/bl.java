@@ -668,19 +668,19 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 72, "armourdescriptions,0");
                 if (null != var2) {
-                  bd.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetStyleLayer.field_f[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 76, "armourdescriptions,1");
                 if (null != var2) {
-                  bd.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetStyleLayer.field_f[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 74, "armourdescriptions,2");
                 if (var2 != null) {
-                  bd.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  WidgetStyleLayer.field_f[2] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 121, "armourdescriptions,3");
                 if (null != var2) {
-                  bd.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
+                  WidgetStyleLayer.field_f[3] = BrowserCookieSupport.decodeCp1252Bytes(sl.bitwiseXor((int) param0, 96), var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 82, "armourresearchdescriptions,0");
                 if (var2 != null) {
@@ -1134,31 +1134,31 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 94, "instructions2,0");
                 if (var2 != null) {
-                  mb.field_p[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 122, "instructions2,1");
                 if (null != var2) {
-                  mb.field_p[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 116, "instructions2,2");
                 if (var2 != null) {
-                  mb.field_p[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 100, "instructions2,3");
                 if (null != var2) {
-                  mb.field_p[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 125, "instructions2,4");
                 if (var2 != null) {
-                  mb.field_p[4] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
+                  QuickChatPhrase.field_p[4] = BrowserCookieSupport.decodeCp1252Bytes(param0 - 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 96, "instructions2,5");
                 if (var2 != null) {
-                  mb.field_p[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 82, "instructions2,6");
                 if (null != var2) {
-                  mb.field_p[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_p[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 92, "instructions3,0");
                 if (var2 != null) {
@@ -1462,11 +1462,11 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 102, "_2500pts");
                 if (null != var2) {
-                  mb.field_u = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  QuickChatPhrase.field_u = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 110, "_3000pts");
                 if (var2 != null) {
-                  ee.field_N = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
+                  StartupMesh.field_N = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 118, "_5000pts");
                 if (null != var2) {
@@ -2204,7 +2204,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 88, "openhelp");
                 if (null != var2) {
-                  ee.field_z = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  StartupMesh.field_z = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 87, "openoptions");
                 if (var2 != null) {

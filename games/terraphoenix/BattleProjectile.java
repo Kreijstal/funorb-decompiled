@@ -1013,7 +1013,7 @@ final class BattleProjectile {
             var7_ref_fb.unlink((byte) 12);
             return;
           }
-          bd.reportClientError((Throwable) null, "HS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -60);
+          WidgetStyleLayer.reportClientError((Throwable) null, "HS1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), -60);
           WidgetContainer.g(-17464);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

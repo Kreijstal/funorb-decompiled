@@ -110,7 +110,7 @@ final class ji extends IntrusiveNode {
             nd.field_i = param13;
             DelegatingCanvas.field_c = param1;
             MidiNoteMask.field_i = param2;
-            hf.field_x = param3;
+            StatefulWidgetStyle.field_x = param3;
             BattleProjectile.field_v = param11;
             ArmorSelection.field_a = param6;
             pg.field_f = param0;

@@ -49,7 +49,7 @@ final class bm {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        mb var9 = null;
+        QuickChatPhrase var9 = null;
         var7 = Terraphoenix.field_V;
         var8 = LevelEditor.field_j;
         var2 = var8;
@@ -94,7 +94,7 @@ final class bm {
         var5 = var8.readUnsignedShort(-25578);
         try {
           var9 = fl.field_c.a(true, var5);
-          ea.field_n = var9.a(false);
+          ea.field_n = var9.getPhrasePreviewText(false);
           if (!DiskCacheWorker.field_a.equals(kj.field_f)) {
             stackIn_24_0 = var9.field_r;
           } else {
@@ -104,7 +104,7 @@ final class bm {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          bd.reportClientError((Throwable) ((Object) var6), "CC1", -77);
+          WidgetStyleLayer.reportClientError((Throwable) ((Object) var6), "CC1", -77);
           AdminCheatOverlay.field_e = null;
           ea.field_n = null;
           return new dc(param0);

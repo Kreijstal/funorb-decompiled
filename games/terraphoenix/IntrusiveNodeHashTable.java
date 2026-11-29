@@ -64,7 +64,7 @@ final class IntrusiveNodeHashTable {
         try {
           var4_int = param2.getGroupIdByName(param3, param1);
           var5 = param2.getFileIdByName(-117, var4_int, param0);
-          stackIn_1_0 = hl.a(param2, var5, (byte) -90, var4_int);
+          stackIn_1_0 = SecondaryNodeQueue.loadFirstIndexedSpriteById(param2, var5, (byte) -90, var4_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

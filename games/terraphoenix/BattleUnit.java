@@ -1908,7 +1908,7 @@ final class BattleUnit {
           if (this.field_h &&
             this.field_C == 1 &&
             !this.field_k &&
-            !g.field_tb) {
+            !WidgetNode.field_tb) {
             var3 = -lg.field_c + (240 + this.field_i * 16 - (-(16 * this.field_gb) + 48 * this.field_R));
             var2 = 32 * this.field_i - sj.field_b + 320 - 32 * this.field_gb;
             var5 = var2 - 320;
@@ -1923,7 +1923,7 @@ final class BattleUnit {
           }
           if (!this.field_k &&
             1 == this.field_C &&
-            !g.field_tb) {
+            !WidgetNode.field_tb) {
             var3 = 240 - lg.field_c;
             var2 = 320 - sj.field_b;
             var3 = var3 - this.field_R * 48;
@@ -2048,12 +2048,12 @@ final class BattleUnit {
             }
           }
           if (!this.field_k &&
-            !g.field_tb) {
+            !WidgetNode.field_tb) {
             return;
           }
           if (this.field_Z == null &&
             this.field_k &&
-            !g.field_tb) {
+            !WidgetNode.field_tb) {
             this.field_gb = this.field_H;
             this.field_h = true;
             this.field_R = this.field_E;

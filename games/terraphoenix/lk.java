@@ -37,8 +37,8 @@ final class lk {
         String var1Lifetime1;
         if (param0 <= -30) {
           var1 = "";
-          if (mb.field_s != null) {
-            var1 = mb.field_s.getAccountIdentifier(false);
+          if (QuickChatPhrase.field_s != null) {
+            var1 = QuickChatPhrase.field_s.getAccountIdentifier(false);
           }
           if (var1.length() == 0) {
             var1 = EditableTextField.g((byte) 123);
@@ -50,8 +50,8 @@ final class lk {
         }
         lk.b(-99);
         var1Lifetime1 = "";
-        if (mb.field_s != null) {
-          var1Lifetime1 = mb.field_s.getAccountIdentifier(false);
+        if (QuickChatPhrase.field_s != null) {
+          var1Lifetime1 = QuickChatPhrase.field_s.getAccountIdentifier(false);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = EditableTextField.g((byte) 123);

@@ -612,7 +612,7 @@ final class LevelMap {
                   IntrusiveNode.field_c = -1;
                   lg.field_c = var4 * 16 + var5 * 16;
                 }
-                hl.field_a = true;
+                SecondaryNodeQueue.field_a = true;
               }
               var2_int -= 2;
               var3++;
@@ -1818,7 +1818,7 @@ final class LevelMap {
             }
             var3++;
           }
-          stackIn_78_0Lifetime1 = mb.b(0, param0 + 187) ? 1 : 0;
+          stackIn_78_0Lifetime1 = QuickChatPhrase.hasGameFeatureFlag(0, param0 + 187) ? 1 : 0;
           if (stackIn_78_0Lifetime1 != 0) {
             var3 = 0;
             while (true) {
@@ -3926,7 +3926,7 @@ final class LevelMap {
               this.field_a = 3;
               var2_int = 4;
               var5 = 1;
-              if (!mb.b(0, 77)) {
+              if (!QuickChatPhrase.hasGameFeatureFlag(0, 77)) {
                 break regionExit1;
               }
               this.field_a = 2;

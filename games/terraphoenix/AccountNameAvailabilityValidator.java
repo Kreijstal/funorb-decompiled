@@ -81,7 +81,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = -100 % ((26 - param1) / 56);
           var6 = (CharSequence) ((Object) param0);
-          var4 = hf.a(var6, (byte) -97);
+          var4 = StatefulWidgetStyle.a(var6, (byte) -97);
           if (var4 != null) {
             stackIn_2_0 = var4;
             return stackIn_2_0;

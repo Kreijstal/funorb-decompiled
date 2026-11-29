@@ -269,7 +269,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("ticketing_oneunread", false);
                 if (null != var2) {
-                  ol.field_Lb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  VerticalScrollbar.field_Lb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("ticketing_xunread", false);
                 if (var2 != null) {
@@ -1201,7 +1201,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("reloadgame", false);
                 if (null != var2) {
-                  hf.field_u = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  StatefulWidgetStyle.field_u = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("toserverlist", false);
                 if (var2 != null) {
@@ -1578,7 +1578,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_email", false);
                 if (var2 != null) {
-                  g.field_nb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetNode.field_nb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_email_confirm", false);
                 if (null != var2) {
@@ -1622,7 +1622,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_select_alternative", false);
                 if (null != var2) {
-                  g.field_ab = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetNode.field_ab = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_optin_news", false);
                 if (var2 != null) {
@@ -1818,7 +1818,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_alert_mismatch", false);
                 if (null != var2) {
-                  hl.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  SecondaryNodeQueue.field_e = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("create_passwordvalid", false);
                 if (null != var2) {
@@ -2110,7 +2110,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("returntomainmenu", false);
                 if (var2 != null) {
-                  g.field_qb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetNode.field_qb = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("returntopausemenu", false);
                 if (null != var2) {
@@ -2428,7 +2428,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("notyetachieved", false);
                 if (var2 != null) {
-                  hf.field_z = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  StatefulWidgetStyle.field_z = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("achieved", false);
                 if (null != var2) {
@@ -2900,7 +2900,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("mb_achievement_count_2", false);
                 if (var2 != null) {
-                  bd.field_j = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  WidgetStyleLayer.field_j = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("mb_exclusive_1", false);
                 if (null != var2) {

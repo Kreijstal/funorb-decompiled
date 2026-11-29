@@ -99,7 +99,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
             ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{df.field_L}, -1, SquadMemberProfile.field_a), var6, 60, 16777215, -1);
             Archive.field_i.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
-            ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, bd.field_j), var6, 130, 16777215, -1);
+            ClientScreenState.field_m.drawCentred(MessageKeys.substituteIndexedPlaceholders(new String[]{EmailFormatValidator.field_o}, param0 - 28419, WidgetStyleLayer.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
             ClientScreenState.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
             wa.a(var12, 0, var12.field_t, param0 - 28307, 1, 0, 3, var12.field_r);
@@ -135,7 +135,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var5 = Archive.field_i.maxLineWidth(var14, nl.field_a);
             var6Lifetime1 = Archive.field_i.textHeight(var14, nl.field_a, Archive.field_i.field_s + Archive.field_i.field_p);
             var7Lifetime1 = lm.field_b + (nl.field_a - var5) / 2;
-            var8 = (fg.field_a - var6Lifetime1) / 2 + ee.field_h;
+            var8 = (fg.field_a - var6Lifetime1) / 2 + StartupMesh.field_h;
             var7Lifetime1 -= 3;
             var5 += 6;
             if (var7Lifetime1 < 0) {
@@ -160,7 +160,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
-              ee.field_h = ee.field_h + var9_intLifetime2;
+              StartupMesh.field_h = StartupMesh.field_h + var9_intLifetime2;
               p.field_e.field_u = p.field_e.field_u + var9_intLifetime2 * 2;
               TutorialController.field_h = TutorialController.field_h - var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + var9_intLifetime2 * 2;
@@ -171,7 +171,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var9_intLifetime3 = -p.field_e.field_u + (var6Lifetime1 + var8);
               var8 = var8 + var9_intLifetime3;
               p.field_e.field_u = p.field_e.field_u + var9_intLifetime3 * 2;
-              ee.field_h = ee.field_h + var9_intLifetime3;
+              StartupMesh.field_h = StartupMesh.field_h + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               p.field_e.field_v = p.field_e.field_v + var9_intLifetime3;
               TutorialController.field_h = TutorialController.field_h - var9_intLifetime3;
@@ -179,7 +179,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             p.field_e.normalizeCanvas();
             var9 = new Sprite(p.field_e.field_q, p.field_e.field_u);
             var9.bindAsRenderTarget();
-            Archive.field_i.drawParagraph(var14, lm.field_b, ee.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
+            Archive.field_i.drawParagraph(var14, lm.field_b, StartupMesh.field_h, nl.field_a, fg.field_a, 16777215, -1, 1, 1, Archive.field_i.field_p + Archive.field_i.field_s);
             wa.a(var9, 0, var9.field_u, -86, 1, 0, 3, var9.field_q);
             p.field_e.bindAsRenderTarget();
             var9.draw(0, 0);

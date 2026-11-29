@@ -76,7 +76,7 @@ final class gj {
           if (DelegatingCanvas.field_c) {
             var6 = var6 | 1;
           }
-          if (hf.field_x) {
+          if (StatefulWidgetStyle.field_x) {
             var6 = var6 | 4;
           }
           if (param4) {

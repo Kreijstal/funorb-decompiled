@@ -111,7 +111,7 @@ class NumericNameCredentials extends LoginCredentials {
           GameShell var3 = (GameShell) null;
           NumericNameCredentials.pollAccountMenuActions((GameShell) null, 1, true);
         }
-        return hf.field_s;
+        return StatefulWidgetStyle.field_s;
     }
 
     final void writeCredentials(byte param0, PacketBuffer param1) {

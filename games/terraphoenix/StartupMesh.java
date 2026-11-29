@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee {
+final class StartupMesh {
     short[] field_L;
     short[] field_F;
     int[] field_c;
@@ -46,7 +46,7 @@ final class ee {
     static String field_N;
     short[] field_E;
 
-    final void c(byte param0) {
+    final void ensureMeshBounds(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -117,12 +117,12 @@ final class ee {
         }
     }
 
-    private final void a(int param0) {
+    private final void invalidateMeshBounds(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
           if (param0 >= -100) {
-            ee.b((byte) -122);
+            StartupMesh.clearStartupMeshStatics((byte) -122);
           }
           this.field_H = false;
           return;
@@ -133,7 +133,7 @@ final class ee {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4) {
+    final void scaleMeshVertices(boolean param0, int param1, int param2, int param3, int param4) {
         int var6_int = 0;
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -141,7 +141,7 @@ final class ee {
         var7 = Terraphoenix.field_V;
         try {
           if (!param0) {
-            this.a(-69);
+            this.invalidateMeshBounds(-69);
           }
           var6_int = 0;
           while (var6_int < this.field_m) {
@@ -153,7 +153,7 @@ final class ee {
               return;
             }
           }
-          this.a(-112);
+          this.invalidateMeshBounds(-112);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -162,7 +162,7 @@ final class ee {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void translateMeshVertices(boolean param0, int param1, int param2, int param3) {
         RuntimeException runtimeException = null;
         int var5_int = 0;
         int var6 = 0;
@@ -182,7 +182,7 @@ final class ee {
           if (!param0) {
             this.field_H = true;
           }
-          this.a(-107);
+          this.invalidateMeshBounds(-107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -191,7 +191,7 @@ final class ee {
         }
     }
 
-    final static void a(byte param0, Archive param1) {
+    final static void decodeStartupLogoAudio(byte param0, Archive param1) {
         RuntimeException runtimeException = null;
         VorbisDecoder var2 = null;
         RuntimeException stackIn_7_0 = null;
@@ -220,7 +220,7 @@ final class ee {
         }
     }
 
-    public static void b(byte param0) {
+    public static void clearStartupMeshStatics(byte param0) {
         try {
           field_G = null;
           field_N = null;
@@ -233,7 +233,7 @@ final class ee {
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleContactListPacket(byte param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_12_0 = 0;
@@ -312,7 +312,7 @@ final class ee {
               return;
             }
             if (var2 != 4) {
-              bd.reportClientError((Throwable) null, "F1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 111);
+              WidgetStyleLayer.reportClientError((Throwable) null, "F1: " + BattleUnit.formatInboundPacketDiagnostic(-15465), 111);
               WidgetContainer.g(-17464);
               return;
             }
@@ -389,7 +389,7 @@ final class ee {
         }
     }
 
-    ee() {
+    StartupMesh() {
         this.field_H = false;
         this.field_I = (byte) 0;
     }

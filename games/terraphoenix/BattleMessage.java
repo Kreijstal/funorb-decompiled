@@ -17,7 +17,7 @@ final class BattleMessage {
         pf.field_b[pb.field_b] = pb.field_b;
         a.field_c[pb.field_b] = param4;
         if (!(param4 >= StripedProgressWidget.field_L)) {
-          bd.field_a = param4;
+          WidgetStyleLayer.field_a = param4;
         }
         if (!(param4 <= ok.field_j)) {
           ClientException.field_d = param4;
@@ -28,8 +28,8 @@ final class BattleMessage {
         int var6 = param5 + param3 + param2;
         int var7 = param1 == ~var6 ? 0 : 1000 * param3 / var6;
         ContentTransitionDialog.field_bb[pb.field_b] = var7;
-        if (var7 < bd.field_a) {
-          bd.field_a = var7;
+        if (var7 < WidgetStyleLayer.field_a) {
+          WidgetStyleLayer.field_a = var7;
           pb.field_b = pb.field_b + 1;
           if (var7 > ClientException.field_d) {
             ClientException.field_d = var7;

@@ -1516,8 +1516,8 @@ final class BattleState {
           }
           if (param1 == 32 &&
             mm.field_e >= 2) {
-            stackIn_55_0 = !(g.field_tb);
-            g.field_tb = stackIn_55_0;
+            stackIn_55_0 = !(WidgetNode.field_tb);
+            WidgetNode.field_tb = stackIn_55_0;
           }
           if (param1 == 39 &&
             !ConfirmedEmailAvailabilityValidator.field_o) {
@@ -1745,7 +1745,7 @@ final class BattleState {
           if (decompiledFrameCompleted0) {
             if (this.field_J &&
               param1 == 42 &&
-              !g.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
+              !WidgetNode.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
               this.clearBattleTargetingState((byte) -3);
               eg.field_p = eg.field_p - 1;
@@ -1758,7 +1758,7 @@ final class BattleState {
             }
             if (this.field_J &&
               43 == param1 &&
-              !g.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
+              !WidgetNode.field_tb && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 12)) {
               this.clearBattleTargetingState((byte) -3);
               if (this.field_B == 12) {
@@ -3439,7 +3439,7 @@ final class BattleState {
               param1.field_M = param1.field_M + 1;
               param1.field_Fb = param1.field_Fb + 1;
               qc.field_c = qc.field_c + 1;
-              if (mb.b(0, -64)) {
+              if (QuickChatPhrase.hasGameFeatureFlag(0, -64)) {
                 mh.a((byte) 120, 16, 239);
               }
             }
@@ -3912,7 +3912,7 @@ final class BattleState {
             WhirlpoolHasher.field_l = eg.field_p;
           }
           var4 = 0;
-          stackIn_22_0 = (hl.field_a) ? 0 : 1;
+          stackIn_22_0 = (SecondaryNodeQueue.field_a) ? 0 : 1;
           var5 = stackIn_22_0;
           if (!(MouseWheelInput.field_b < 365) ||
             !(39 < MouseWheelInput.field_b)) {
@@ -4572,7 +4572,7 @@ final class BattleState {
               }
             }
             if (((decompiledFrameCompleted5) && (decompiledFrameCompleted3) && (decompiledFrameCompleted2)) &&
-              (decompiledFrameRemainder2 = !(!g.field_tb)) &&
+              (decompiledFrameRemainder2 = !(!WidgetNode.field_tb)) &&
               (decompiledFrameRemainder2 = !(mm.field_e < 2))) {
               FrameTimer.field_f.drawString("QA MODE", 10, 70, 16711823, 0);
               stackIn_573_0 = this.map.getTileAtLayer(-111, vf.field_a, eg.field_p, IntrusiveNode.field_c);
@@ -5686,7 +5686,7 @@ final class BattleState {
                 }
                 case 5: {
                     try {
-                        hl.field_a = false;
+                        SecondaryNodeQueue.field_a = false;
                         if (!this.field_u) {
                             /* Inlined CFG state: 8. */
                             {
@@ -12471,7 +12471,7 @@ final class BattleState {
               }
             }
             this.field_i = 2;
-            if (mb.b(0, 109)) {
+            if (QuickChatPhrase.hasGameFeatureFlag(0, 109)) {
               var7 = 88;
               var6 = 0;
               var2_int = 0;

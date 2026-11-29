@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q extends g {
+final class q extends WidgetNode {
     int field_Mb;
     static String field_Nb;
     String field_Lb;
@@ -16,7 +16,7 @@ final class q extends g {
     static String field_Ob;
 
     q() {
-        super(0L, (g) null);
+        super(0L, (WidgetNode) null);
     }
 
     final static Class resolveTypeDescriptor(int param0, String param1) throws ClassNotFoundException {

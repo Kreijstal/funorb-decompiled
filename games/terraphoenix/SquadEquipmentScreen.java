@@ -106,7 +106,7 @@ final class SquadEquipmentScreen {
         if (pe.field_a == SectorCacheStore.field_d) {
           return FrameTimer.field_a.b(-121);
         }
-        return ol.field_Hb;
+        return VerticalScrollbar.field_Hb;
     }
 
     private final SquadEquipmentScreen advanceEquipmentScreenExit(byte param0) {
