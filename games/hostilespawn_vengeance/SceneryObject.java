@@ -28,7 +28,7 @@ final class SceneryObject extends WorldEntity {
             return stackIn_2_0;
           }
           var5 = param3.getFileIdByName(var4_int, param2, -1);
-          stackIn_4_0 = ByteArrayPoolSupport.a((byte) 119, param3, var4_int, var5);
+          stackIn_4_0 = ByteArrayPoolSupport.loadFirstIndexedSprite((byte) 119, param3, var4_int, var5);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -108,12 +108,12 @@ final class SceneryObject extends WorldEntity {
         }
     }
 
-    final static ResourceArchive b(int param0, int param1) {
+    final static ResourceArchive openGameplayResourceArchive(int param0, int param1) {
         if (param0 == 1) {
-          return WhirlpoolHasher.a(false, true, param1, 1, false, 84);
+          return WhirlpoolHasher.openCachedResourceArchive(false, true, param1, 1, false, 84);
         }
         field_P = (RgbSprite) null;
-        return WhirlpoolHasher.a(false, true, param1, 1, false, 84);
+        return WhirlpoolHasher.openCachedResourceArchive(false, true, param1, 1, false, 84);
     }
 
     static {

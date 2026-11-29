@@ -8,7 +8,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static int field_M;
     static GridPoint field_E;
     private String field_B;
-    static uj field_L;
+    static PendingByteArrayRead field_L;
     static int field_H;
     private BitmapFont field_N;
     private int field_I;
@@ -145,7 +145,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                     StartupAudioAndSamplePlayback.playSoundEffect(7, MeshFaceBucketsAndSoundEffects.field_c, 55, true);
                     break regionExit1;
                   case 4:
-                    if (1 != uj.field_l) {
+                    if (1 != PendingByteArrayRead.field_l) {
                       break regionExit1;
                     }
                     RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[22], (int)(20.0 * Math.random() - 10.0) + 100, EncodedNameCredentials.field_i);
@@ -159,19 +159,19 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                         var2_int != 12 &&
                         var2_int != 20) {
                         if (((21 == var2_int)) &&
-                          ((uj.field_l == 1)) &&
+                          ((PendingByteArrayRead.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 107)))) {
                           RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[14], 100, EncodedNameCredentials.field_i / 3);
                         }
                       } else {
-                        if (((uj.field_l == 1)) &&
+                        if (((PendingByteArrayRead.field_l == 1)) &&
                           (!(!ArchiveNetworkClient.d((byte) 102)))) {
                           RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
                         }
                       }
                       break regionExit1;
                     }
-                    if (1 != uj.field_l) {
+                    if (1 != PendingByteArrayRead.field_l) {
                       break regionExit1;
                     }
                     if (!ArchiveNetworkClient.d((byte) 61)) {

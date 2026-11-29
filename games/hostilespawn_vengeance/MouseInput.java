@@ -340,7 +340,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static void a(int param0, int param1, hm param2) {
+    final static void a(int param0, int param1, PendingAchievementScoreLookup param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {

@@ -10,7 +10,7 @@ abstract class SocketFactory {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static void a(boolean param0) {
+    final static void showDisplayNameSelection(boolean param0) {
         if (AccountServiceResult.field_d != null) {
           AccountServiceResult.field_d.closeDialog((byte) -42);
         }

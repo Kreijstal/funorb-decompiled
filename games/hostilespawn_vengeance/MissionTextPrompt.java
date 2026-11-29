@@ -203,8 +203,8 @@ final class MissionTextPrompt {
     }
 
     final boolean drawIfVisible(byte param0) {
-        int var2 = -uj.field_p.field_e + this.field_l;
-        int var3 = this.field_d - uj.field_p.field_g;
+        int var2 = -PendingByteArrayRead.field_p.field_e + this.field_l;
+        int var3 = this.field_d - PendingByteArrayRead.field_p.field_g;
         if (param0 > -48) {
           this.drawIfCurrentPrompt(65);
         }

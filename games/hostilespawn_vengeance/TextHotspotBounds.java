@@ -102,7 +102,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                     try {
                         AccountValidationError.field_a = 0;
                         ib.field_c = 0;
-                        rc.field_e = 0;
+                        HuffmanDecoder.field_e = 0;
                         DualLinkNode.field_o = 0;
                         ProxySocketFactory.field_j = 1;
                         var14 = new WorldEntity[32];

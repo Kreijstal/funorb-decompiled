@@ -13,7 +13,7 @@ final class ByteArrayPoolSupport {
     static int field_h;
     static String field_f;
 
-    final static IndexedSprite a(byte param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSprite(byte param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -24,7 +24,7 @@ final class ByteArrayPoolSupport {
             ByteArrayPoolSupport.acquireByteArray(true, -93);
           }
           if (MissionSelectionAndResourceAccess.decodeSpriteSheetFromArchive(2884, param1, param2, param3)) {
-            return IntHashTable.b(0);
+            return IntHashTable.buildFirstDecodedIndexedSprite(0);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

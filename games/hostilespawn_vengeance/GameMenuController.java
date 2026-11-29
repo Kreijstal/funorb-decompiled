@@ -320,7 +320,7 @@ final class GameMenuController {
           EncodedNameCredentials.field_i = EncodedNameCredentials.field_i - 8;
           if (0 >= EncodedNameCredentials.field_i) {
             EncodedNameCredentials.field_i = 0;
-            if (1 == uj.field_l) {
+            if (1 == PendingByteArrayRead.field_l) {
               this.activateMenuSelection((byte) 76);
             }
           }
@@ -1241,7 +1241,7 @@ final class GameMenuController {
         if (StandardContentDialog.p(3)) {
           wh.field_d.drawParagraph(VolumeRampingMidiPcmStream.field_X.toUpperCase(), 64, 200, 512, 100, 16776960, -1, 1, 0, wh.field_d.field_y + wh.field_d.field_F);
           ValidationStatusWidget.field_Z.drawParagraph(LogoMeshMaterial.field_a.toUpperCase(), 64, 345, 512, 1000, 16776960, -1, 1, 0, wh.field_d.field_F + wh.field_d.field_y);
-          hm.a(576, ModalDialog.field_J, false, 30, 353, 32);
+          PendingAchievementScoreLookup.a(576, ModalDialog.field_J, false, 30, 353, 32);
           return;
         }
         var4_ref = null;
@@ -1589,7 +1589,7 @@ final class GameMenuController {
                   if (StandardContentDialog.p(3)) {
                     stackIn_156_0 = (MidiPcmStream.field_r != 0);
                     stackIn_159_1 = !(DelayedPacket.field_q.isEmpty(-20049));
-                    if (ResizableModalDialog.a(stackIn_156_0, stackIn_159_1, false, IntHashTable.a((byte) -51)) != null) {
+                    if (ResizableModalDialog.a(stackIn_156_0, stackIn_159_1, false, IntHashTable.hasRecordedAchievements((byte) -51)) != null) {
                       this.field_s = 9;
                     }
                   }
@@ -1822,7 +1822,7 @@ final class GameMenuController {
                   if (ImageProducerRasterBuffer.field_q != null) {
                     TickedSliderWidget.closeSecondaryCanvas((byte) -119);
                   }
-                  StartupLogoAndProgressDisplay.openQuitPage(76, BufferedRandomAccessFile.c(-1));
+                  StartupLogoAndProgressDisplay.openQuitPage(76, BufferedRandomAccessFile.getActiveApplet(-1));
                   if (var7 == 0) {
                     break regionExit1;
                   }
@@ -1986,7 +1986,7 @@ final class GameMenuController {
                   ib.a(FieldValidationStatus.field_c, MidiPcmStream.field_r, MissionSelectionAndResourceAccess.field_c, 109);
                   MenuWidgetNode.field_s = 0;
                 }
-                IntHashTable.a((byte) -21);
+                IntHashTable.hasRecordedAchievements((byte) -21);
                 StandardContentDialog.a((byte) -117, MissionSelectionAndResourceAccess.field_c);
                 decompiledFrameRemainder0 = (var7 != 0);
               }
@@ -2718,7 +2718,7 @@ final class GameMenuController {
           var5Lifetime3 = var5Lifetime3 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(MidiPcmStream.field_r)}, 99, QuickChatPhraseDefinition.field_s);
         }
         if (50 <= ArchiveSourceManager.field_i) {
-          var6_ref_String = ArchiveSourceManager.d(24);
+          var6_ref_String = ArchiveSourceManager.getCurrentRankTitle(24);
           var5Lifetime3 = var6_ref_String;
           var5Lifetime3 = var6_ref_String;
           if (var6_ref_String != null) {
@@ -2737,10 +2737,10 @@ final class GameMenuController {
 
     private final void drawCampaignSelectionScreen(int param0) {
         int var2 = -113 % ((71 - param0) / 52);
-        hm.a(8, ModalDialog.field_J, false, 330, 76, 316);
-        hm.a(576, ModalDialog.field_J, false, 47, 32, 32);
+        PendingAchievementScoreLookup.a(8, ModalDialog.field_J, false, 330, 76, 316);
+        PendingAchievementScoreLookup.a(576, ModalDialog.field_J, false, 47, 32, 32);
         this.drawAnimatedMenuHeading((byte) -29, il.field_e);
-        hm.a(576, ModalDialog.field_J, false, 46, 362, 32);
+        PendingAchievementScoreLookup.a(576, ModalDialog.field_J, false, 46, 362, 32);
         this.drawAnimatedMenuSprite((byte) 50, 39, hn.field_e, 80);
         this.drawAnimatedMenuSprite((byte) 50, 325, HudTextAndScoreLookupSupport.field_c, 80);
     }
@@ -2992,7 +2992,7 @@ final class GameMenuController {
         var3 = this.drawInstructionRow((RgbSprite) null, PackedByteArrayReader.field_c, var3, (String) null, (byte) 80, HighscoreRequestAndHudAssets.field_b);
         var3 = this.drawInstructionSectionHeading(RichTextLayout.field_k, param0 ^ 58, var3);
         var3 = this.drawInstructionRow((RgbSprite) null, MidiPcmStream.field_A, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 0));
-        var3 = this.drawInstructionRow((RgbSprite) null, uj.field_q, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 1));
+        var3 = this.drawInstructionRow((RgbSprite) null, PendingByteArrayRead.field_q, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 1));
         var3 = this.drawInstructionRow((RgbSprite) null, TickedSliderRenderer.field_f, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 2));
         var3 = this.drawInstructionRow((RgbSprite) null, StartupAudioAndSamplePlayback.field_b, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 3));
         var3 = this.drawInstructionRow((RgbSprite) null, ContactListEntry.field_Hb, var3, (String) null, (byte) 80, this.composeWeaponInstructionSprite((byte) -44, 4));
@@ -3267,7 +3267,7 @@ final class GameMenuController {
               break;
             }
             if (stackIn_310_0 == stackIn_310_1 &&
-              !jk.a(-23322)) {
+              !AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
               if (!this.field_K &&
                 MembershipExpansionPanel.field_c[var8] < j.field_c &&
                 MembershipExpansionPanel.field_c[var8] + PlanetsideMissionScript.field_e[var8] > j.field_c &&
@@ -3454,7 +3454,7 @@ final class GameMenuController {
                   var10 = stackIn_217_0;
                 }
                 if (~param0 == ~this.field_d &&
-                  !jk.a(-23322)) {
+                  !AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
                   regionExit1: {
                     if (2 != param0) {
                       if (var11 == 0) {
@@ -3688,7 +3688,7 @@ final class GameMenuController {
           var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 84, TormentMissionScript.field_j);
         }
         if (ArchiveSourceManager.field_i >= 50) {
-          var11 = ArchiveSourceManager.d(24);
+          var11 = ArchiveSourceManager.getCurrentRankTitle(24);
           var6_ref_String = var11;
           if (var6_ref_String != null) {
             var5Lifetime2 = var5Lifetime2 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{var11}, 95, UiWidget.field_j);
@@ -3697,16 +3697,16 @@ final class GameMenuController {
         if (param1 == 9) {
           stackIn_15_0 = (MidiPcmStream.field_r != 0);
           stackIn_18_1 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-          if (ResizableModalDialog.a(stackIn_15_0, stackIn_18_1, false, IntHashTable.a((byte) -117)) != null) {
+          if (ResizableModalDialog.a(stackIn_15_0, stackIn_18_1, false, IntHashTable.hasRecordedAchievements((byte) -117)) != null) {
             stackIn_21_0 = new String[]{AudioPresetFader.field_d.toLowerCase()};
             stackIn_21_1 = 74;
             stackIn_21_2 = new StringBuilder();
             stackIn_22_3 = (MidiPcmStream.field_r == 0) ? false : true;
             stackIn_25_4 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-            stackIn_27_2 = ((StringBuilder) (Object) stackIn_21_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_22_3, stackIn_25_4, false, IntHashTable.a((byte) 121)), -51, '#')[0]).append(" ");
+            stackIn_27_2 = ((StringBuilder) (Object) stackIn_21_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_22_3, stackIn_25_4, false, IntHashTable.hasRecordedAchievements((byte) 121)), -51, '#')[0]).append(" ");
             stackIn_28_3 = (0 == MidiPcmStream.field_r) ? false : true;
             stackIn_31_4 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-            var14 = vg.substituteIndexedPlaceholders(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, IntHashTable.a((byte) 122)), -119, '#')[1]).toString());
+            var14 = vg.substituteIndexedPlaceholders(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, IntHashTable.hasRecordedAchievements((byte) 122)), -119, '#')[1]).toString());
             ValidationStatusWidget.field_Z.drawParagraph(var14.toUpperCase(), 70, 165, 500, -8 + (-164 + param2), 16711680, -1, 1, 2, 12);
           }
         }
@@ -3741,7 +3741,7 @@ final class GameMenuController {
             }
             DialogMessagePane.b(PositionalAmbientSoundLoop.field_p, (byte) -99);
             if (var3 != 0) {
-              if (uj.field_l == 0) {
+              if (PendingByteArrayRead.field_l == 0) {
                 this.activateMenuSelection((byte) 110);
               }
               EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
@@ -3752,7 +3752,7 @@ final class GameMenuController {
             }
           }
         } else {
-          if (uj.field_l == 0) {
+          if (PendingByteArrayRead.field_l == 0) {
             this.activateMenuSelection((byte) 110);
           }
           EncodedNameCredentials.field_i = EncodedNameCredentials.field_i + 8;
@@ -4128,7 +4128,7 @@ final class GameMenuController {
               var23 = vg.substituteIndexedPlaceholders(new String[]{"<col=ffffff>" + MidiPcmStream.field_r + "</col>"}, 67, TormentMissionScript.field_j.toUpperCase());
               var10 += 36;
               AccountRegistrationPanel.field_L.drawCentred(var23, var9, var10, var13, -1);
-              var11 = ArchiveSourceManager.d(24);
+              var11 = ArchiveSourceManager.getCurrentRankTitle(24);
               var10 += 36;
             }
             if (var11 != null) {
@@ -4760,7 +4760,7 @@ final class GameMenuController {
         if (param0 == 1 &&
           this.field_f > -1 &&
           this.field_u) {
-          if (uj.field_l == 1) {
+          if (PendingByteArrayRead.field_l == 1) {
             RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[4], 100, EncodedNameCredentials.field_i);
           }
           this.applyMenuAction((byte) 111, true);
@@ -4952,7 +4952,7 @@ final class GameMenuController {
         vf.k(-8255);
         TileLightingAndMenuResources.requestInitialMissionScores(5);
         if (9 == this.field_d) {
-          if (IntHashTable.a((byte) -95)) {
+          if (IntHashTable.hasRecordedAchievements((byte) -95)) {
           }
           if (this.field_d == 9) {
             this.field_d = 10;
@@ -5121,7 +5121,7 @@ final class GameMenuController {
         if (!param0) {
           this.field_p = 256;
           this.field_d = 4;
-          if (IntHashTable.a((byte) -85)) {
+          if (IntHashTable.hasRecordedAchievements((byte) -85)) {
             this.field_d = 6;
             if (HostileSpawn.field_I) {
               if (1 == hg.field_e) {

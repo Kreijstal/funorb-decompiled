@@ -140,7 +140,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             MenuWidget.field_D = 9000;
             this.field_h = 500;
             TickedSliderWidget.field_N = MenuWidget.field_D;
-            ti.a(235, (byte) 86, 20);
+            LinkTextWidgetRenderer.unlockAchievement(235, (byte) 86, 20);
             this.field_s = false;
             if (TextLineMetrics.field_h &&
               this.field_j != null &&
@@ -194,7 +194,7 @@ final class HostileRevenantMissionScript extends MissionScript {
             AccountSessionSnapshot.field_a.field_c[var4Lifetime3 + 1] = 0;
             AccountSessionSnapshot.field_a.field_c[var4Lifetime3 - AccountSessionSnapshot.field_a.field_d] = 0;
             AccountSessionSnapshot.field_a.field_c[-AccountSessionSnapshot.field_a.field_d + var4Lifetime3 + 1] = 0;
-            if (uj.field_l == 1 &&
+            if (PendingByteArrayRead.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 86)) {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
@@ -221,8 +221,8 @@ final class HostileRevenantMissionScript extends MissionScript {
           var3.field_e >= this.field_r.field_e - 7 &&
           this.field_r.field_e + 4 > var3.field_e) {
           var4Lifetime4 = 24 * (this.field_r.field_g - 5);
-          if (uj.field_p.field_g < var4Lifetime4) {
-            uj.field_p.field_g = var4Lifetime4;
+          if (PendingByteArrayRead.field_p.field_g < var4Lifetime4) {
+            PendingByteArrayRead.field_p.field_g = var4Lifetime4;
           }
           if (!MusicPatchPcmStream.field_l &&
             var3.field_g <= 5 + this.field_r.field_g) {
@@ -278,15 +278,15 @@ final class HostileRevenantMissionScript extends MissionScript {
           if (var3.field_g < this.field_q.field_g + 7 &&
             this.field_q.field_e + 10 > var3.field_e) {
             var4Lifetime5 = -640 + 24 * (this.field_q.field_e + 10);
-            if (uj.field_p.field_e > var4Lifetime5) {
-              uj.field_p.field_e = var4Lifetime5;
+            if (PendingByteArrayRead.field_p.field_e > var4Lifetime5) {
+              PendingByteArrayRead.field_p.field_e = var4Lifetime5;
             }
           }
           var4Lifetime5Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(this.field_q, (byte) -127, var3);
           if (var4Lifetime5Lifetime1 < 3) {
             ReflectionCheckRequest.field_k = true;
             mf.a(false, 3);
-            ti.a(225, (byte) -110, 30);
+            LinkTextWidgetRenderer.unlockAchievement(225, (byte) -110, 30);
           }
         }
         if (0 < this.field_h) {
@@ -296,7 +296,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           om.field_b &&
           this.field_j != null &&
           AccountSessionSnapshot.field_a.field_g[var3.getClampedTileIndex(-4)] == 2) {
-          ti.a(this.field_j.field_g, (byte) -111, this.field_j.field_e);
+          LinkTextWidgetRenderer.unlockAchievement(this.field_j.field_g, (byte) -111, this.field_j.field_e);
           this.field_j = null;
           this.field_u.field_a = 1;
         }
@@ -305,8 +305,8 @@ final class HostileRevenantMissionScript extends MissionScript {
     final void drawMissionPrompts(byte param0) {
         if (17 == StatefulWidgetRenderer.field_t &&
           0 < this.field_h) {
-          this.field_m.field_d = -this.field_m.field_h + (480 + uj.field_p.field_g - 50);
-          this.field_m.field_l = (-this.field_m.field_m + 640) / 2 + uj.field_p.field_e;
+          this.field_m.field_d = -this.field_m.field_h + (480 + PendingByteArrayRead.field_p.field_g - 50);
+          this.field_m.field_l = (-this.field_m.field_m + 640) / 2 + PendingByteArrayRead.field_p.field_e;
           this.field_m.drawIfVisible((byte) -76);
         }
         if (this.field_u.field_a == 1) {
@@ -411,9 +411,9 @@ final class HostileRevenantMissionScript extends MissionScript {
           return;
         }
         if (!om.field_b) {
-          ti.a(224, (byte) 40, 31);
+          LinkTextWidgetRenderer.unlockAchievement(224, (byte) 40, 31);
         } else {
-          ti.a(214, (byte) -114, 41);
+          LinkTextWidgetRenderer.unlockAchievement(214, (byte) -114, 41);
         }
     }
 

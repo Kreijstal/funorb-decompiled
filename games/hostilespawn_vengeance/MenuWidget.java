@@ -154,10 +154,10 @@ class MenuWidget extends MenuWidgetNode {
           LogoMesh.field_o != 0 &&
           SoftwareRasterizer.field_b <= HudTextAndScoreLookupSupport.field_a &&
           SoftwareRasterizer.field_l > HudTextAndScoreLookupSupport.field_a &&
-          SoftwareRasterizer.field_j <= rc.field_b &&
-          rc.field_b < SoftwareRasterizer.field_a) {
+          SoftwareRasterizer.field_j <= HuffmanDecoder.field_b &&
+          HuffmanDecoder.field_b < SoftwareRasterizer.field_a) {
           var12 = 1;
-          this.field_E = -this.field_mb + rc.field_b;
+          this.field_E = -this.field_mb + HuffmanDecoder.field_b;
           this.field_wb = HudTextAndScoreLookupSupport.field_a - this.field_K;
           this.field_W = LogoMesh.field_o;
           this.field_Q = LogoMesh.field_o;
@@ -319,9 +319,9 @@ class MenuWidget extends MenuWidgetNode {
         var22 = var20 + this.field_J;
         var23 = var21 + this.field_ob;
         if (!this.field_B) {
-          hm.a(this.field_qb, var17, false, this.field_sb, this.field_mb, this.field_K);
+          PendingAchievementScoreLookup.a(this.field_qb, var17, false, this.field_sb, this.field_mb, this.field_K);
         } else {
-          hm.a(param5, var17, false, param10, param1, param7);
+          PendingAchievementScoreLookup.a(param5, var17, false, param10, param1, param7);
         }
         if (var18 != null) {
           var24_int = var22 + this.field_K;

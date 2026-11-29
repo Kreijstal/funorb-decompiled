@@ -160,7 +160,7 @@ final class RoutefindingAndMeshBuckets {
                 }
                 case 11: {
                     try {
-                        if (rc.field_e <= var8_int) {
+                        if (HuffmanDecoder.field_e <= var8_int) {
                             statePc = 23;
                             continue scanLoop1;
                         } else {
@@ -906,7 +906,7 @@ final class RoutefindingAndMeshBuckets {
                 }
                 case 85: {
                     try {
-                        if (~var21 <= ~rc.field_e) {
+                        if (~var21 <= ~HuffmanDecoder.field_e) {
                             statePc = 157;
                             continue scanLoop1;
                         } else {
@@ -1851,7 +1851,7 @@ final class RoutefindingAndMeshBuckets {
                 }
                 case 224: {
                     try {
-                        if (~var21 <= ~rc.field_e) {
+                        if (~var21 <= ~HuffmanDecoder.field_e) {
                             statePc = 240;
                             continue scanLoop1;
                         } else {

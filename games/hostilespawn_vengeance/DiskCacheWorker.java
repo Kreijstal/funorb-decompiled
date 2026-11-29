@@ -253,7 +253,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasSecondaryContact(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

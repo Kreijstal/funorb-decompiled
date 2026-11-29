@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hm extends IntrusiveNode {
+final class PendingAchievementScoreLookup extends IntrusiveNode {
     int field_m;
     int field_p;
     static RgbSprite field_l;
@@ -154,7 +154,7 @@ final class hm extends IntrusiveNode {
               SoftwareRasterizer.restoreClip(DraggableWidgetContainer.field_M);
             }
             if (param2) {
-              hm.clearStaticReferences(79);
+              PendingAchievementScoreLookup.clearStaticReferences(79);
             }
             if (null != param1[5] &&
               param1[5].field_r != 0) {
@@ -193,7 +193,7 @@ final class hm extends IntrusiveNode {
         }
     }
 
-    hm(int param0, int param1, int param2, int param3, int param4, int param5) {
+    PendingAchievementScoreLookup(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_j = param5;
         this.field_k = param3;
         this.field_p = param1;
@@ -209,7 +209,7 @@ final class hm extends IntrusiveNode {
           param2.writeShort((byte) -110, param0);
           if (param4 != 4122) {
             RgbSprite[] var6 = (RgbSprite[]) null;
-            hm.a(84, (RgbSprite[]) null, false, 109, 3, -79);
+            PendingAchievementScoreLookup.a(84, (RgbSprite[]) null, false, 109, 3, -79);
           }
           param2.writeShort((byte) -128, param1);
           param2.writeByte(122, param3);

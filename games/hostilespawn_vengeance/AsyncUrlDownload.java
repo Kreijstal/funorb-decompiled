@@ -280,7 +280,7 @@ final class AsyncUrlDownload implements Runnable {
               param1.field_e = 1;
               param1.field_l.offsetAlongHeading(15, (byte) 94, param1.field_c);
             }
-            for (var6 = 1; rc.field_e > var6; var6++) {
+            for (var6 = 1; HuffmanDecoder.field_e > var6; var6++) {
               var7 = 0;
               var8 = 0;
               var9 = GameMenuController.field_n[var6];
@@ -342,11 +342,11 @@ final class AsyncUrlDownload implements Runnable {
                     dupTemp$0 = ValidationStatusWidget.field_U[3] + 1;
                     ValidationStatusWidget.field_U[3] = dupTemp$0;
                     if (dupTemp$0 == 30) {
-                      ti.a(247, (byte) 67, 8);
+                      LinkTextWidgetRenderer.unlockAchievement(247, (byte) 67, 8);
                     }
                     var5++;
                     if (var5 == 5) {
-                      ti.a(245, (byte) -6, 10);
+                      LinkTextWidgetRenderer.unlockAchievement(245, (byte) -6, 10);
                     }
                   }
                   AlphaWidgetContainer.field_F[-1 + ib.field_c].field_i = 3;

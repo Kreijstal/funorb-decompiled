@@ -21,7 +21,7 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
             field_p = (RgbSprite) null;
           }
           var1 = s.field_b;
-          while (QuickChatPhraseArchive.a(24501)) {
+          while (QuickChatPhraseArchive.isReflectionResponseReady(24501)) {
             var1.writeCipheredByte(19319, 8);
             fieldTemp$0 = var1.field_i + 1;
             var1.field_i = var1.field_i + 1;

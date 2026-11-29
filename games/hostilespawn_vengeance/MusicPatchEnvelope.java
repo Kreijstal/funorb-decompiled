@@ -53,7 +53,7 @@ final class MusicPatchEnvelope {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ti.field_c.bindAsRenderTarget();
+          LinkTextWidgetRenderer.field_c.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           RasterAndMixerState.popRasterState(false);
         } catch (RuntimeException runtimeException) {
@@ -169,15 +169,15 @@ final class MusicPatchEnvelope {
           var4 = mf.a(false, param2);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!IntHashTable.a((byte) -109, var4.charAt(0)) &&
-              !IntHashTable.a((byte) -109, var4.charAt(-1 + var4.length()))) {
+            if (!IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(0)) &&
+              !IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(-1 + var4.length()))) {
               var5 = 0;
               if (param1 != 12864) {
                 field_f = (RgbSprite) null;
               }
               for (var6 = 0; param2.length() > var6; var6++) {
                 var7 = param2.charAt(var6);
-                if (!IntHashTable.a((byte) -109, (char) var7)) {
+                if (!IntHashTable.isAccountNameSeparator((byte) -109, (char) var7)) {
                   var5 = 0;
                 } else {
                   var5++;

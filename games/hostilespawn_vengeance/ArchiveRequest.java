@@ -87,13 +87,13 @@ abstract class ArchiveRequest extends DualLinkNode {
         this.field_v = true;
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void setMembershipUiArchives(ResourceArchive param0, int param1, ResourceArchive param2) {
         PendingServerRequest.field_i = param2;
         if (param1 < 27) {
           return;
         }
         try {
-          jk.field_c = param0;
+          AccountNameAndMenuSupport.field_c = param0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ae.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

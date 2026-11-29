@@ -72,14 +72,14 @@ final class StartupLogoAndProgressDisplay {
             var6 < 50) {
             if (20 <= var6) {
               if (var6 < 30) {
-                ti.field_c.drawAdditive(var3, var4, 256);
+                LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, 256);
               } else {
                 var7 = (-(256 * var6) + 12800) / 20;
-                ti.field_c.drawAdditive(var3, var4, var7);
+                LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7);
               }
             } else {
               var7 = var6 * 256 / 20;
-              ti.field_c.drawAdditive(var3, var4, var7);
+              LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7);
             }
           }
           if (param0 != 11) {
@@ -104,14 +104,14 @@ final class StartupLogoAndProgressDisplay {
             var6Lifetime1 < 50) {
             if (20 <= var6Lifetime1) {
               if (var6Lifetime1 < 30) {
-                ti.field_c.drawAdditive(var3, var4, 256);
+                LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, 256);
               } else {
                 var7Lifetime1 = (-(256 * var6Lifetime1) + 12800) / 20;
-                ti.field_c.drawAdditive(var3, var4, var7Lifetime1);
+                LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7Lifetime1);
               }
             } else {
               var7Lifetime1 = var6Lifetime1 * 256 / 20;
-              ti.field_c.drawAdditive(var3, var4, var7Lifetime1);
+              LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7Lifetime1);
             }
           }
           if (param0 != 11) {
@@ -146,13 +146,13 @@ final class StartupLogoAndProgressDisplay {
         if (var6Lifetime2 < 50) {
           if (20 > var6Lifetime2) {
             var7Lifetime3 = var6Lifetime2 * 256 / 20;
-            ti.field_c.drawAdditive(var3, var4, var7Lifetime3);
+            LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7Lifetime3);
           } else {
             if (var6Lifetime2 < 30) {
-              ti.field_c.drawAdditive(var3, var4, 256);
+              LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, 256);
             } else {
               var7Lifetime3 = (-(256 * var6Lifetime2) + 12800) / 20;
-              ti.field_c.drawAdditive(var3, var4, var7Lifetime3);
+              LinkTextWidgetRenderer.field_c.drawAdditive(var3, var4, var7Lifetime3);
             }
           }
         }
@@ -243,7 +243,7 @@ final class StartupLogoAndProgressDisplay {
               if (param0 < 60) {
                 return;
               }
-              param1.getAppletContext().showDocument(ByteStorage.a(param1, true, var2), "_top");
+              param1.getAppletContext().showDocument(ByteStorage.addUpdatedSessionParameters(param1, true, var2), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

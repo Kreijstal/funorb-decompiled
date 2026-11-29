@@ -54,7 +54,7 @@ final class TickedSliderWidget extends InteractiveWidget {
             return stackIn_3_0;
           }
           if (param0 == null) {
-            stackIn_6_0 = hm.field_n;
+            stackIn_6_0 = PendingAchievementScoreLookup.field_n;
             return stackIn_6_0;
           }
           var3_int = param0.length();
@@ -63,12 +63,12 @@ final class TickedSliderWidget extends InteractiveWidget {
             var4 = mf.a(false, param0);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!IntHashTable.a((byte) -109, var4.charAt(0)) &&
-                !IntHashTable.a((byte) -109, var4.charAt(-1 + var4.length()))) {
+              if (!IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(0)) &&
+                !IntHashTable.isAccountNameSeparator((byte) -109, var4.charAt(-1 + var4.length()))) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (!IntHashTable.a((byte) -109, (char) var7)) {
+                  if (!IntHashTable.isAccountNameSeparator((byte) -109, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -88,10 +88,10 @@ final class TickedSliderWidget extends InteractiveWidget {
               stackIn_21_0 = DualLinkDeque.field_g;
               return stackIn_21_0;
             }
-            stackIn_16_0 = hm.field_n;
+            stackIn_16_0 = PendingAchievementScoreLookup.field_n;
             return stackIn_16_0;
           }
-          stackIn_11_0 = hm.field_n;
+          stackIn_11_0 = PendingAchievementScoreLookup.field_n;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

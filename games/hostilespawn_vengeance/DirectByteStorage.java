@@ -15,7 +15,7 @@ final class DirectByteStorage extends ByteStorage {
     static boolean field_i;
     static java.awt.Frame field_n;
 
-    final static String a(String param0, ResourceArchive param1, String param2, byte param3) {
+    final static String formatArchiveLoadProgress(String param0, ResourceArchive param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_3_0 = null;
@@ -75,7 +75,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void b(int param0) {
+    final static void closeArchiveServicesAndCacheFiles(int param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -100,7 +100,7 @@ final class DirectByteStorage extends ByteStorage {
               }
             }
             if (param0 <= 15) {
-              DirectByteStorage.b(-30);
+              DirectByteStorage.closeArchiveServicesAndCacheFiles(-30);
             }
             if (null != NodeHashTableIterator.field_a) {
               for (var1_int = 0; NodeHashTableIterator.field_a.length > var1_int; var1_int++) {
@@ -131,10 +131,10 @@ final class DirectByteStorage extends ByteStorage {
     final static void c(int param0) {
         if (param0 >= -70) {
           field_l = (String) null;
-          RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
+          RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.getActiveApplet(-1), 0);
           return;
         }
-        RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
+        RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.getActiveApplet(-1), 0);
     }
 
     final byte[] getBytes(byte param0) {
@@ -149,7 +149,7 @@ final class DirectByteStorage extends ByteStorage {
         return (byte[]) null;
     }
 
-    public static void c(byte param0) {
+    public static void clearDirectByteStorageStatics(byte param0) {
         field_n = null;
         if (param0 >= 42) {
           field_f = null;

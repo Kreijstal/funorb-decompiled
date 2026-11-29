@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti implements WidgetRenderer {
+final class LinkTextWidgetRenderer implements WidgetRenderer {
     private int field_g;
     static GridPoint field_f;
     static String field_d;
@@ -13,7 +13,7 @@ final class ti implements WidgetRenderer {
     static RgbSprite field_j;
     static AccountRequestState field_b;
 
-    public static void a(int param0) {
+    public static void clearLinkRendererStatics(int param0) {
         field_b = null;
         field_f = null;
         field_d = null;
@@ -24,25 +24,25 @@ final class ti implements WidgetRenderer {
           field_i = null;
           return;
         }
-        ti.a((byte) -81);
+        LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -81);
         field_a = null;
         field_i = null;
     }
 
-    public ti() {
+    public LinkTextWidgetRenderer() {
         this.field_e = 1;
         this.field_g = 1;
         this.field_h = PendingScoreSubmission.field_s;
     }
 
-    final static int a(byte param0) {
+    final static int getFullscreenOverlayHeight(byte param0) {
         if (param0 != -1) {
           return -63;
         }
         return ArchiveIndex.field_m;
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void unlockAchievement(int param0, byte param1, int param2) {
         if (0 > param2) {
           return;
         }
@@ -69,7 +69,7 @@ final class ti implements WidgetRenderer {
           ArchiveSourceManager.field_j = wk.a(4, -2178);
           return;
         }
-        IntrusiveDeque.field_c.addLast(new hm(param2, param0, ActiveMissionAndAudioState.field_n, FrameTimer.field_b, NanoFrameTimer.field_m, fa.field_a), 89);
+        IntrusiveDeque.field_c.addLast(new PendingAchievementScoreLookup(param2, param0, ActiveMissionAndAudioState.field_n, FrameTimer.field_b, NanoFrameTimer.field_m, fa.field_a), 89);
     }
 
     public final void paintWidget(int param0, int param1, int param2, UiWidget param3, boolean param4) {
@@ -134,7 +134,7 @@ final class ti implements WidgetRenderer {
         }
     }
 
-    ti(BitmapFont param0, int param1, int param2) {
+    LinkTextWidgetRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_h = param0;
           this.field_e = param1;
@@ -150,7 +150,7 @@ final class ti implements WidgetRenderer {
           MouseWheelInput stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 > -50) {
-            ti.a(109);
+            LinkTextWidgetRenderer.clearLinkRendererStatics(109);
           }
           try {
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());

@@ -51,7 +51,7 @@ final class m extends IntrusiveNode {
             AsyncUrlDownload.field_g = new CipherPacketBuffer(param7);
             s.field_b = new CipherPacketBuffer(param4);
             GzipDecompressor.field_b = param8;
-            uj.field_k = param2;
+            PendingByteArrayRead.field_k = param2;
             PacketBuffer.field_l = param9;
             StartupLogoMeshRenderer.field_d = param10;
             if (param11 >= -22) {
@@ -65,9 +65,9 @@ final class m extends IntrusiveNode {
             ea.field_c = param6;
             ArchiveIndex.field_g = param13;
             PanelTextWidgetRenderer.field_u = param1;
-            if (uj.field_k.field_q != null) {
+            if (PendingByteArrayRead.field_k.field_q != null) {
               try {
-                ActiveMissionAndAudioState.field_b = new BufferedRandomAccessFile(uj.field_k.field_q, 64, 0);
+                ActiveMissionAndAudioState.field_b = new BufferedRandomAccessFile(PendingByteArrayRead.field_k.field_q, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

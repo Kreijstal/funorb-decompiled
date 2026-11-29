@@ -117,7 +117,7 @@ class MissionScript {
           if (param0 != 8036) {
             field_c = 24;
           }
-          ve.field_a = 0;
+          LeaderboardRankingState.field_a = 0;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ql.FA(" + param0 + ')');
         }
@@ -274,7 +274,7 @@ class MissionScript {
             stackIn_64_1 = 1;
           }
           stackIn_63_0.field_h = stackIn_64_1;
-          if (uj.field_l == 1) {
+          if (PendingByteArrayRead.field_l == 1) {
             stackIn_68_0 = (var6 != 0) ? 0 : 1;
             if (var5_int != 0) {
               stackIn_71_1 = 0;

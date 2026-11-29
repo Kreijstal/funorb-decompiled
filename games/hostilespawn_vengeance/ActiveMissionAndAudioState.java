@@ -22,7 +22,7 @@ final class ActiveMissionAndAudioState {
         int var2 = HostileSpawn.field_I ? 1 : 0;
         TrackedSoundNode var1Lifetime1;
         try {
-          uj.field_m.serviceOutput();
+          PendingByteArrayRead.field_m.serviceOutput();
           if (param0 != 14470) {
             field_l = (String) null;
           }
@@ -81,7 +81,7 @@ final class ActiveMissionAndAudioState {
         if (param0 != -1) {
           return (String) null;
         }
-        if (DropTargetWidgetContainer.field_I == ti.field_b) {
+        if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return DialogMessagePane.field_G;
         }
         return SingleChildWidgetContainer.field_y;

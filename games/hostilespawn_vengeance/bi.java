@@ -31,7 +31,7 @@ final class bi {
           if (param1 != -457) {
             bi.clearStaticReferences(false);
           }
-          while (rc.field_e > var4_int) {
+          while (HuffmanDecoder.field_e > var4_int) {
             var8 = GameMenuController.field_n[var4_int];
             var5 = (int)(24.0 * ((double)(-1 + var8.field_j.field_e) + var8.field_l.field_f)) - param3;
             var6 = -param0 + (int)(24.0 * (var8.field_l.field_a + (double)var8.field_j.field_g));

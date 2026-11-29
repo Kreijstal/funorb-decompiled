@@ -154,7 +154,7 @@ final class CursorNodeHashTable {
             }
             var15 = null;
             var16 = (-var13 + var8) * (-var13 + var8) + (-var11 + var6) * (var6 - var11);
-            for (var30 = 0; var30 < rc.field_e; var30++) {
+            for (var30 = 0; var30 < HuffmanDecoder.field_e; var30++) {
               var31 = GameMenuController.field_n[var30];
               var15 = var31;
               var15 = var31;
@@ -247,7 +247,7 @@ final class CursorNodeHashTable {
               if ((((WorldEntity) (var15)).field_i == 5 ||
                 ((WorldEntity) (var15)).b(6) ||
                 ((WorldEntity) (var15)).field_i == 22) &&
-                1 == uj.field_l) {
+                1 == PendingByteArrayRead.field_l) {
                 RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
               }
             }
@@ -300,7 +300,7 @@ final class CursorNodeHashTable {
     }
 
     final static String a(byte param0) {
-        if (DropTargetWidgetContainer.field_I == ti.field_b) {
+        if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return VerticalScrollbar.field_Sb;
         }
         if (!KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -59)) {
@@ -310,7 +310,7 @@ final class CursorNodeHashTable {
           WorldObject var2 = (WorldObject) null;
           CursorNodeHashTable.a((int[]) null, -43, (byte) 16, (WorldObject) null);
         }
-        if (ki.field_f == ti.field_b) {
+        if (ki.field_f == LinkTextWidgetRenderer.field_b) {
           return KerrusDebriefAndSceneryResources.field_a.getEmailAddress((byte) -34);
         }
         return rf.field_e;

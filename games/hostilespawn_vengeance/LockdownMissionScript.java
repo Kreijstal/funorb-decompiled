@@ -133,7 +133,7 @@ final class LockdownMissionScript extends MissionScript {
               }
               var20 = null;
               var21 = (-var18 + var11) * (-var18 + var11) + (var9 - var16) * (-var16 + var9);
-              for (var35 = 1; var35 < rc.field_e; var35++) {
+              for (var35 = 1; var35 < HuffmanDecoder.field_e; var35++) {
                 boolean decompiledFrameRemainder1 = true;
                 var56 = GameMenuController.field_n[var35];
                 var20 = var56;
@@ -295,7 +295,7 @@ final class LockdownMissionScript extends MissionScript {
                     dupTemp$1 = ValidationStatusWidget.field_U[0] + 1;
                     ValidationStatusWidget.field_U[0] = dupTemp$1;
                     if (dupTemp$1 == 30) {
-                      ti.a(250, (byte) -123, 5);
+                      LinkTextWidgetRenderer.unlockAchievement(250, (byte) -123, 5);
                     }
                   } else {
                     ValidationStatusWidget.field_U[5] = ValidationStatusWidget.field_U[5] + 1;
@@ -309,7 +309,7 @@ final class LockdownMissionScript extends MissionScript {
                 ((WorldEntity) (var20)).field_i != 22) {
                 break;
               }
-              if (uj.field_l != 1) {
+              if (PendingByteArrayRead.field_l != 1) {
                 break;
               }
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[11], 100, EncodedNameCredentials.field_i);
@@ -401,7 +401,7 @@ final class LockdownMissionScript extends MissionScript {
         if (param0 != 14) {
           field_d = true;
         }
-        uj.d(param0 + 101);
+        PendingByteArrayRead.clearSpriteDecodeStaging(param0 + 101);
         return var1;
     }
 
@@ -433,7 +433,7 @@ final class LockdownMissionScript extends MissionScript {
             var6 = 0;
             while (var6 < var5.length) {
               var7 = var5[var6];
-              if (ByteStorage.a(TextHotspotBounds.field_m[var4].field_j, var7, -28835) > 1) {
+              if (ByteStorage.chebyshevDistance(TextHotspotBounds.field_m[var4].field_j, var7, -28835) > 1) {
                 var6++;
                 continue;
               }
@@ -756,7 +756,7 @@ final class LockdownMissionScript extends MissionScript {
 
     final void onMissionEnded(int param0) {
         if (!MedicalMissionScript.field_h) {
-          ti.a(233, (byte) -120, 22);
+          LinkTextWidgetRenderer.unlockAchievement(233, (byte) -120, 22);
         }
         if (param0 != 0) {
           this.initializeMission(-21);

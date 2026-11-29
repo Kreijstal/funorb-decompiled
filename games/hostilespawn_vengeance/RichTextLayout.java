@@ -333,7 +333,7 @@ final class RichTextLayout extends TextLayout {
             RichTextLayout.c(-64, 48);
           }
           if (null != UiWidget.field_t && (0 > param0 ||
-            MouseInput.field_d == rc.field_a)) {
+            MouseInput.field_d == HuffmanDecoder.field_a)) {
             if (s.field_b.field_i == 0 &&
               10000L + GamePacketDiagnostics.field_h < hn.correctedCurrentTimeMillis((byte) 80)) {
               s.field_b.writeCipheredByte(param1 + 41689, param0);

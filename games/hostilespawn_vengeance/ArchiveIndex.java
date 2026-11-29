@@ -34,7 +34,7 @@ final class ArchiveIndex {
         PositionalAmbientSoundLoop.field_l = param1;
     }
 
-    final static void a(java.applet.Applet param0, String param1, byte param2, boolean param3) {
+    final static void openExternalUrl(java.applet.Applet param0, String param1, byte param2, boolean param3) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -305,7 +305,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static BinaryBitmapFont a(String param0, ResourceArchive param1, int param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadNamedCoverageFont(String param0, ResourceArchive param1, int param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

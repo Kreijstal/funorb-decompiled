@@ -41,7 +41,7 @@ final class GzipDecompressor {
               throw new RuntimeException("");
             }
             if (param0 < 82) {
-              GzipDecompressor.a(62);
+              GzipDecompressor.releaseStartupProgressGraphics(62);
             }
             if (null == this.field_g) {
               this.field_g = new java.util.zip.Inflater(true);
@@ -71,7 +71,7 @@ final class GzipDecompressor {
     private GzipDecompressor(int param0, int param1, int param2) {
     }
 
-    final static void a(int param0) {
+    final static void releaseStartupProgressGraphics(int param0) {
         MissionMusicFader.field_y = null;
         vh.field_d = null;
         if (param0 != 1) {

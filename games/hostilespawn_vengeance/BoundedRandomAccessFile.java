@@ -151,7 +151,7 @@ final class BoundedRandomAccessFile {
               var10 = (String) null;
               BoundedRandomAccessFile.a(true, 46, false, -119, (String) null, (String) null);
             }
-            if (rc.field_a == TileLightingAndMenuResources.field_c) {
+            if (HuffmanDecoder.field_a == TileLightingAndMenuResources.field_c) {
               if (!param0) {
                 AchievementNotification.field_i = AccountRegistrationPanel.createCredentialsFromIdentifier(false, param5, 113, param4);
               } else {
@@ -162,29 +162,29 @@ final class BoundedRandomAccessFile {
               s.field_b.writeByte(94, 14);
               s.field_b.writeByte(89, AchievementNotification.field_i.getCredentialKind(false).field_a);
               RichTextLayout.d(-1, -22370);
-              rc.field_a = MouseInput.field_h;
+              HuffmanDecoder.field_a = MouseInput.field_h;
             }
-            if (rc.field_a == MouseInput.field_h &&
+            if (HuffmanDecoder.field_a == MouseInput.field_h &&
               GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
               var6_int = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               if (var6_int != 0) {
                 PendingScoreSubmission.field_q = -1;
                 ImageProducerRasterBuffer.field_k = var6_int;
-                rc.field_a = bi.field_a;
+                HuffmanDecoder.field_a = bi.field_a;
               } else {
-                rc.field_a = StartupLogoAndProgressDisplay.field_e;
+                HuffmanDecoder.field_a = StartupLogoAndProgressDisplay.field_e;
               }
               AsyncUrlDownload.field_g.field_i = 0;
             }
-            if (StartupLogoAndProgressDisplay.field_e == rc.field_a &&
+            if (StartupLogoAndProgressDisplay.field_e == HuffmanDecoder.field_a &&
               GameMenuController.readPendingGameSocketBytes((byte) 33, 8)) {
               NetworkGameClient.field_y = AsyncUrlDownload.field_g.readLong(10818);
               AsyncUrlDownload.field_g.field_i = 0;
               AccountSessionSnapshot.writeGameLoginPacket(AchievementNotification.field_i, (byte) -73, param1, param0, param2);
-              rc.field_a = ArchiveNetworkClient.field_q;
+              HuffmanDecoder.field_a = ArchiveNetworkClient.field_q;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ArchiveNetworkClient.field_q == rc.field_a &&
+            if (ArchiveNetworkClient.field_q == HuffmanDecoder.field_a &&
               GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
               var6_intLifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               ImageProducerRasterBuffer.field_k = var6_intLifetime1;
@@ -194,7 +194,7 @@ final class BoundedRandomAccessFile {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   PendingScoreSubmission.field_q = -1;
-                  rc.field_a = bi.field_a;
+                  HuffmanDecoder.field_a = bi.field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -205,11 +205,11 @@ final class BoundedRandomAccessFile {
                 }
               }
               if (decompiledFrameRemainder0) {
-                rc.field_a = ValidationStatusIcon.field_N;
+                HuffmanDecoder.field_a = ValidationStatusIcon.field_N;
                 PendingScoreSubmission.field_q = -1;
               }
             }
-            if (rc.field_a == ValidationStatusIcon.field_N &&
+            if (HuffmanDecoder.field_a == ValidationStatusIcon.field_N &&
               ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               ib.field_d = AsyncUrlDownload.field_g.readLong(10818);
               MatchingFieldValidator.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
@@ -242,29 +242,29 @@ final class BoundedRandomAccessFile {
               var13 = (CharSequence) ((Object) PositionalAmbientSoundLoop.field_r);
               GameAppletShell.field_c = mf.a(false, var13);
               LoginCredentials.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
-              rc.field_a = MouseInput.field_d;
+              HuffmanDecoder.field_a = MouseInput.field_d;
               if (AchievementNotification.field_i.getCredentialKind(false) == ArchiveProvider.field_a) {
-                AccountConnectionPhase.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
+                AccountConnectionPhase.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.getActiveApplet(-1));
               } else {
                 if (AchievementNotification.field_i.getCredentialKind(false) == AccountSessionSnapshot.field_l) {
-                  wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.c(-1));
+                  wh.field_c.rememberLoginMethod((byte) -109, BufferedRandomAccessFile.getActiveApplet(-1));
                 }
               }
               AlphaWidgetContainer.field_C = false;
               if (var12 != null) {
-                ResourceArchive.writeSettingsCookie((byte) 62, BufferedRandomAccessFile.c(-1), var12);
+                ResourceArchive.writeSettingsCookie((byte) 62, BufferedRandomAccessFile.getActiveApplet(-1), var12);
               }
               if (0 >= ResizableModalDialog.field_S &&
                 !AccountCreationResultPanel.field_ub) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", BufferedRandomAccessFile.c(-1), -124);
+                  JavaScriptBridge.callWithoutArguments("unzap", BufferedRandomAccessFile.getActiveApplet(-1), -124);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.c(-1), new Object[]{TextLineMetrics.decodeBase37DisplayName(ib.field_d, (byte) 100)}, "zap", -13730);
+                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.getActiveApplet(-1), new Object[]{TextLineMetrics.decodeBase37DisplayName(ib.field_d, (byte) 100)}, "zap", -13730);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -281,7 +281,7 @@ final class BoundedRandomAccessFile {
               stackIn_79_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_79_0;
             }
-            if (bi.field_a == rc.field_a &&
+            if (bi.field_a == HuffmanDecoder.field_a &&
               ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
               MenuWidget.closeGameConnection((byte) 83);
               if (ImageProducerRasterBuffer.field_k == 7 &&

@@ -186,7 +186,7 @@ final class WidgetStyleLayer {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          hm.a(param3.field_s, this.field_c, false, param3.field_x, param3.field_m + param4, param2 + param3.field_v);
+          PendingAchievementScoreLookup.a(param3.field_s, this.field_c, false, param3.field_x, param3.field_m + param4, param2 + param3.field_v);
           if (null != this.field_a) {
             var6_int = this.field_h + (param2 + param3.field_v);
             if (param0.field_k == 1) {

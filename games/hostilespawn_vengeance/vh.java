@@ -122,7 +122,7 @@ final class vh {
               param2.field_p = 0;
               param2.field_z = 0;
               param2.field_w = 4;
-              if (1 == uj.field_l) {
+              if (1 == PendingByteArrayRead.field_l) {
                 StartupAudioAndSamplePlayback.playSoundEffect(5, MeshFaceBucketsAndSoundEffects.field_c, 35, true);
               }
             }
@@ -170,7 +170,7 @@ final class vh {
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4) {
-        hm.a(param0, this.field_b, false, param2, param1, param3);
+        PendingAchievementScoreLookup.a(param0, this.field_b, false, param2, param1, param3);
         if (param4 != 5) {
           field_d = (java.awt.Font) null;
         }
@@ -218,15 +218,15 @@ final class vh {
         int var2_int = 0;
         IntrusiveNode var3 = null;
         int var4 = 0;
-        hm var5 = null;
+        PendingAchievementScoreLookup var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = (hm) (SocketArchiveNetworkClient.field_x.beginForward(-77));
+          var5 = (PendingAchievementScoreLookup) (SocketArchiveNetworkClient.field_x.beginForward(-77));
           while (var5 != null) {
             MouseInput.a(param1, 2, var5);
-            var5 = (hm) (SocketArchiveNetworkClient.field_x.nextForward(12684));
+            var5 = (PendingAchievementScoreLookup) (SocketArchiveNetworkClient.field_x.nextForward(12684));
           }
           var2_int = 109 / ((param0 + 73) / 52);
           var3 = DelayedPacket.field_h.beginForward(-79);

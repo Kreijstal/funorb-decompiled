@@ -46,7 +46,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return new s(SpriteGeometry.d(750938499), ia.b(32674));
     }
 
-    final static int a(int param0) {
+    final static int getRegistrationAge(int param0) {
         if (param0 > -90) {
           field_e = (String) null;
           return ia.field_h;

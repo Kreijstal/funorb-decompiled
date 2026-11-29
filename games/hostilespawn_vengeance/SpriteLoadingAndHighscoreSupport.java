@@ -95,7 +95,7 @@ final class SpriteLoadingAndHighscoreSupport {
         if (param0 != -31) {
           field_b = (PcmSample[]) null;
         }
-        return (java.awt.Container) ((Object) BufferedRandomAccessFile.c(-1));
+        return (java.awt.Container) ((Object) BufferedRandomAccessFile.getActiveApplet(-1));
     }
 
     final static RgbSprite loadNamedRgbSprite(String param0, String param1, ResourceArchive param2, boolean param3) {

@@ -45,7 +45,7 @@ final class StartupProgressAndMeshMaterials {
         if (param1 >= 0) {
           StartupProgressAndMeshMaterials.isMarkedTileNearPlayer(124, -103, 11, -7);
         }
-        return -24.0 + (24.0 * param0 - (double)uj.field_p.field_e);
+        return -24.0 + (24.0 * param0 - (double)PendingByteArrayRead.field_p.field_e);
     }
 
     public static void clearStaticReferences(byte param0) {

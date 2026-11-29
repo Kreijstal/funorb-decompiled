@@ -44,20 +44,20 @@ class MenuWidgetNode extends DualLinkNode {
         int var1Lifetime1;
         if (EncodedNameCredentials.field_m == null) {
           var1 = -33 % ((param0 + 22) / 61);
-          ModalDialog.field_P = SceneryObject.b(1, 1);
-          InteractiveWidget.field_F = SceneryObject.b(1, 2);
-          ArchiveNetworkClient.field_h = SceneryObject.b(1, 7);
-          StartupAudioAndSamplePlayback.field_a = SceneryObject.b(1, 3);
-          DequeWidgetContainer.field_C = SceneryObject.b(1, 4);
-          IsaacGenerator.field_h = SceneryObject.b(1, 5);
-          bi.field_h = SceneryObject.b(1, 6);
-          MissionMusicFader.field_t = SceneryObject.b(1, 12);
-          RegistrationAgreementPane.field_J = SceneryObject.b(1, 8);
+          ModalDialog.field_P = SceneryObject.openGameplayResourceArchive(1, 1);
+          InteractiveWidget.field_F = SceneryObject.openGameplayResourceArchive(1, 2);
+          ArchiveNetworkClient.field_h = SceneryObject.openGameplayResourceArchive(1, 7);
+          StartupAudioAndSamplePlayback.field_a = SceneryObject.openGameplayResourceArchive(1, 3);
+          DequeWidgetContainer.field_C = SceneryObject.openGameplayResourceArchive(1, 4);
+          IsaacGenerator.field_h = SceneryObject.openGameplayResourceArchive(1, 5);
+          bi.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
+          MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
+          RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
           if (nl.field_c == 0) {
             AsyncUrlDownload.a((byte) 118);
           }
           if (ResizableModalDialog.field_S <= 0) {
-            ArchiveRequest.a(wd.field_a, 110, ResourceArchive.field_a);
+            ArchiveRequest.setMembershipUiArchives(wd.field_a, 110, ResourceArchive.field_a);
           }
           return;
         }
@@ -65,20 +65,20 @@ class MenuWidgetNode extends DualLinkNode {
         EncodedNameCredentials.field_m = null;
         MissionScript.resetGameTiming(8036);
         var1Lifetime1 = -33 % ((param0 + 22) / 61);
-        ModalDialog.field_P = SceneryObject.b(1, 1);
-        InteractiveWidget.field_F = SceneryObject.b(1, 2);
-        ArchiveNetworkClient.field_h = SceneryObject.b(1, 7);
-        StartupAudioAndSamplePlayback.field_a = SceneryObject.b(1, 3);
-        DequeWidgetContainer.field_C = SceneryObject.b(1, 4);
-        IsaacGenerator.field_h = SceneryObject.b(1, 5);
-        bi.field_h = SceneryObject.b(1, 6);
-        MissionMusicFader.field_t = SceneryObject.b(1, 12);
-        RegistrationAgreementPane.field_J = SceneryObject.b(1, 8);
+        ModalDialog.field_P = SceneryObject.openGameplayResourceArchive(1, 1);
+        InteractiveWidget.field_F = SceneryObject.openGameplayResourceArchive(1, 2);
+        ArchiveNetworkClient.field_h = SceneryObject.openGameplayResourceArchive(1, 7);
+        StartupAudioAndSamplePlayback.field_a = SceneryObject.openGameplayResourceArchive(1, 3);
+        DequeWidgetContainer.field_C = SceneryObject.openGameplayResourceArchive(1, 4);
+        IsaacGenerator.field_h = SceneryObject.openGameplayResourceArchive(1, 5);
+        bi.field_h = SceneryObject.openGameplayResourceArchive(1, 6);
+        MissionMusicFader.field_t = SceneryObject.openGameplayResourceArchive(1, 12);
+        RegistrationAgreementPane.field_J = SceneryObject.openGameplayResourceArchive(1, 8);
         if (nl.field_c == 0) {
           AsyncUrlDownload.a((byte) 118);
         }
         if (ResizableModalDialog.field_S <= 0) {
-          ArchiveRequest.a(wd.field_a, 110, ResourceArchive.field_a);
+          ArchiveRequest.setMembershipUiArchives(wd.field_a, 110, ResourceArchive.field_a);
         }
     }
 

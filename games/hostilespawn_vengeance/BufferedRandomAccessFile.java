@@ -276,8 +276,8 @@ final class BufferedRandomAccessFile {
           if (!param0) {
             field_n = (String) null;
           }
-          var12 = uj.field_p.field_e + 32;
-          var13 = uj.field_p.field_g + 12;
+          var12 = PendingByteArrayRead.field_p.field_e + 32;
+          var13 = PendingByteArrayRead.field_p.field_g + 12;
           var14 = -var12 + IntrusiveNode.field_e;
           var15 = KeyboardInput.field_l - var13;
           var4_int = var14 << 2;
@@ -315,7 +315,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static java.applet.Applet c(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (param0 != -1) {
           field_n = (String) null;
         }

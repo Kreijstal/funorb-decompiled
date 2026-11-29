@@ -67,15 +67,15 @@ final class CheckboxWidgetRenderer implements WidgetRenderer {
     }
 
     final static boolean queuePendingSoundSample(byte param0) {
-        if (rc.field_c == null) {
+        if (HuffmanDecoder.field_c == null) {
           return false;
         }
         if (param0 != 119) {
           PacketBuffer var2 = (PacketBuffer) null;
           CheckboxWidgetRenderer.writeClientRandomSeed(74, (PacketBuffer) null);
         }
-        RasterAndMixerState.field_c.removeChildStream(rc.field_c);
-        rc.field_c = null;
+        RasterAndMixerState.field_c.removeChildStream(HuffmanDecoder.field_c);
+        HuffmanDecoder.field_c = null;
         return true;
     }
 

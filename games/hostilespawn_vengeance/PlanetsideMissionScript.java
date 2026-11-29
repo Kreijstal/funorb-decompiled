@@ -85,7 +85,7 @@ final class PlanetsideMissionScript extends MissionScript {
 
     final void onMissionEnded(int param0) {
         if (!om.field_a) {
-          ti.a(226, (byte) 95, 29);
+          LinkTextWidgetRenderer.unlockAchievement(226, (byte) 95, 29);
         }
         if (param0 != 0) {
           this.updateMission(-102);
@@ -114,7 +114,7 @@ final class PlanetsideMissionScript extends MissionScript {
             }
             var4 = new byte[var3_int];
             var5 = 85 % ((71 - param1) / 43);
-            param2.field_i = param2.field_i + VerticalScrollbar.field_Tb.a(0, param2.field_n, param2.field_i, 17112, var3_int, var4);
+            param2.field_i = param2.field_i + VerticalScrollbar.field_Tb.decode(0, param2.field_n, param2.field_i, 17112, var3_int, var4);
             var6 = PasswordValidator.decodeCp1252String(var4, 0, (byte) -120, var3_int);
             stackIn_4_0 = var6;
             return stackIn_4_0;

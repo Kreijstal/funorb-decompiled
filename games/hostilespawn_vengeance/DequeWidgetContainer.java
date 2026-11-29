@@ -236,7 +236,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           boolean decompiledFrameCompleted0 = true;
           if (param0.field_e == 2) {
             var2_int = 0;
-            while (!(rc.field_e <= var2_int)) {
+            while (!(HuffmanDecoder.field_e <= var2_int)) {
               var3 = 0;
               var4 = 0;
               var5 = GameMenuController.field_n[var2_int];
@@ -272,7 +272,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                     dupTemp$0 = ValidationStatusWidget.field_U[4] + 1;
                     ValidationStatusWidget.field_U[4] = dupTemp$0;
                     if (dupTemp$0 == 30) {
-                      ti.a(246, (byte) -12, 9);
+                      LinkTextWidgetRenderer.unlockAchievement(246, (byte) -12, 9);
                     }
                   }
                 }

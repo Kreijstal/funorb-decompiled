@@ -265,12 +265,12 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static uj a(int param0, int param1) {
+    final static PendingByteArrayRead a(int param0, int param1) {
         if (param1 != 5) {
           field_K = (String) null;
         }
-        uj var2 = new uj();
-        ve.field_b.addLast(var2, 109);
+        PendingByteArrayRead var2 = new PendingByteArrayRead();
+        LeaderboardRankingState.field_b.addLast(var2, 109);
         ProgressDialog.a((byte) 51, param0);
         return var2;
     }

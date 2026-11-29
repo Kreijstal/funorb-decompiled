@@ -14,7 +14,7 @@ final class s {
     final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, CrossfadingMidiPcmStream param4, java.awt.Component param5, boolean param6, int param7) {
         try {
           AudioOutput.configureAudio(param3, param6, 10);
-          uj.field_m = AudioOutput.createOutput(param1, param5, 0, param0);
+          PendingByteArrayRead.field_m = AudioOutput.createOutput(param1, param5, 0, param0);
           ClientAwtAndPacketSupport.field_e = AudioOutput.createOutput(param1, param5, 1, param2);
           oa.field_b = new PcmStreamMixer();
           MusicPatchNode.field_v = param2;
@@ -25,7 +25,7 @@ final class s {
             s.a(-53, (PlatformTaskDispatcher) null, 23, -48, (CrossfadingMidiPcmStream) null, (java.awt.Component) null, false, -17);
           }
           StatefulWidgetRenderer.field_w.setVolume(PackedByteArrayReader.field_b, true);
-          uj.field_m.setRootStream(StatefulWidgetRenderer.field_w);
+          PendingByteArrayRead.field_m.setRootStream(StatefulWidgetRenderer.field_w);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "s.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');
         }

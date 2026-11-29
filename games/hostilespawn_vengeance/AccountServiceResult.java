@@ -88,7 +88,7 @@ final class AccountServiceResult {
 
     final static void a(int param0, WorldEntity param1) {
         try {
-          if (uj.field_l == 1 &&
+          if (PendingByteArrayRead.field_l == 1 &&
             ArchiveNetworkClient.d((byte) 90)) {
             RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i / 2);
           }

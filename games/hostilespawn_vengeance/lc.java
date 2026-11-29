@@ -40,7 +40,7 @@ final class lc {
             param0.field_I = 1;
             param0.field_i = 126;
             param0.field_u = ia.field_l[129];
-            if (uj.field_l == 1 &&
+            if (PendingByteArrayRead.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 115)) {
               RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[17], 100, EncodedNameCredentials.field_i);
             }
@@ -66,7 +66,7 @@ final class lc {
                     AccountNameAvailabilityValidator.field_o = false;
                     if (FieldValidationStatus.field_c == 1 &&
                       MissionSelectionAndResourceAccess.field_c == 3) {
-                      ti.a(231, (byte) -113, 24);
+                      LinkTextWidgetRenderer.unlockAchievement(231, (byte) -113, 24);
                     }
                     TextHotspotBounds.field_m[var4].switchToDeathSprite((byte) -99);
                   }

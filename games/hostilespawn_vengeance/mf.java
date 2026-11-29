@@ -40,27 +40,27 @@ final class mf {
                   || var2_int == 9
                   ) ? var2_int : -1) {
                   case 4:
-                    ti.a(244, (byte) -115, 11);
+                    LinkTextWidgetRenderer.unlockAchievement(244, (byte) -115, 11);
                     if (var3 == 0) {
                       break regionExit1;
                     }
                   case 5:
-                    ti.a(243, (byte) 22, 12);
+                    LinkTextWidgetRenderer.unlockAchievement(243, (byte) 22, 12);
                     if (var3 == 0) {
                       break regionExit1;
                     }
                   case 6:
-                    ti.a(242, (byte) 126, 13);
+                    LinkTextWidgetRenderer.unlockAchievement(242, (byte) 126, 13);
                     if (var3 == 0) {
                       break regionExit1;
                     }
                   case 7:
-                    ti.a(241, (byte) -120, 14);
+                    LinkTextWidgetRenderer.unlockAchievement(241, (byte) -120, 14);
                     if (var3 == 0) {
                       break regionExit1;
                     }
                   case 8:
-                    ti.a(240, (byte) 17, 15);
+                    LinkTextWidgetRenderer.unlockAchievement(240, (byte) 17, 15);
                     if (var3 == 0) {
                       break regionExit1;
                     }
@@ -69,7 +69,7 @@ final class mf {
                   default:
                     break regionExit1;
                 }
-                ti.a(239, (byte) -122, 16);
+                LinkTextWidgetRenderer.unlockAchievement(239, (byte) -122, 16);
               }
             }
             if (FieldValidationStatus.field_c == 1 &&
@@ -104,7 +104,7 @@ final class mf {
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1) &&
                 (decompiledFrameRemainder0)) {
-                ti.a(222, (byte) -117, 33);
+                LinkTextWidgetRenderer.unlockAchievement(222, (byte) -117, 33);
                 if (var3 == 0) {
                   return;
                 }
@@ -115,7 +115,7 @@ final class mf {
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
-                ti.a(221, (byte) -118, 34);
+                LinkTextWidgetRenderer.unlockAchievement(221, (byte) -118, 34);
                 if (var3 == 0) {
                   return;
                 }
@@ -125,7 +125,7 @@ final class mf {
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2)) {
-                ti.a(220, (byte) -120, 35);
+                LinkTextWidgetRenderer.unlockAchievement(220, (byte) -120, 35);
                 if (var3 == 0) {
                   return;
                 }
@@ -134,7 +134,7 @@ final class mf {
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3)) {
-                ti.a(219, (byte) 92, 36);
+                LinkTextWidgetRenderer.unlockAchievement(219, (byte) 92, 36);
                 if (var3 == 0) {
                   return;
                 }
@@ -142,25 +142,25 @@ final class mf {
               if ((decompiledFrameRemainder6) &&
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4)) {
-                ti.a(218, (byte) 27, 37);
+                LinkTextWidgetRenderer.unlockAchievement(218, (byte) 27, 37);
                 if (var3 == 0) {
                   return;
                 }
               }
               if ((decompiledFrameRemainder6) &&
                 (decompiledFrameRemainder5)) {
-                ti.a(217, (byte) -122, 38);
+                LinkTextWidgetRenderer.unlockAchievement(217, (byte) -122, 38);
                 if (var3 == 0) {
                   return;
                 }
               }
               if (decompiledFrameRemainder6) {
-                ti.a(216, (byte) -120, 39);
+                LinkTextWidgetRenderer.unlockAchievement(216, (byte) -120, 39);
                 if (var3 == 0) {
                   return;
                 }
               }
-              ti.a(215, (byte) -110, 40);
+              LinkTextWidgetRenderer.unlockAchievement(215, (byte) -110, 40);
             }
           }
           return;
@@ -240,12 +240,12 @@ final class mf {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var3 > var2_int) {
-              stackOut_6_0 = IntHashTable.a((byte) -109, param1.charAt(var2_int));
+              stackOut_6_0 = IntHashTable.isAccountNameSeparator((byte) -109, param1.charAt(var2_int));
               stackIn_14_0 = stackOut_6_0 ? 1 : 0;
               stackIn_7_0 = stackOut_6_0;
               if (var9 != 0) {
                 if (stackIn_14_0 > ~var3) {
-                  stackOut_15_0 = IntHashTable.a((byte) -109, param1.charAt(var3 - 1));
+                  stackOut_15_0 = IntHashTable.isAccountNameSeparator((byte) -109, param1.charAt(var3 - 1));
                   stackIn_25_0 = stackOut_15_0 ? 1 : 0;
                   stackIn_16_0 = stackOut_15_0;
                   break scanLoop1;
@@ -265,7 +265,7 @@ final class mf {
                 if (stackIn_14_0Lifetime1 <= ~var3) {
                   break;
                 }
-                stackOut_15_0Lifetime1 = IntHashTable.a((byte) -109, param1.charAt(var3 - 1));
+                stackOut_15_0Lifetime1 = IntHashTable.isAccountNameSeparator((byte) -109, param1.charAt(var3 - 1));
                 stackIn_25_0 = stackOut_15_0Lifetime1 ? 1 : 0;
                 stackIn_16_0Lifetime1 = stackOut_15_0Lifetime1;
                 if (var9 != 0) {
@@ -288,7 +288,7 @@ final class mf {
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (var3 <= var6))) {
               var7 = param1.charAt(var6);
-              stackOut_33_0 = ArchiveSourceManager.a((char) var7, true);
+              stackOut_33_0 = ArchiveSourceManager.isAllowedAccountNameCharacter((char) var7, true);
               stackIn_42_0 = stackOut_33_0 ? 1 : 0;
               stackIn_34_0 = stackOut_33_0;
               if (var9 == 0) {

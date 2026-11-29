@@ -190,7 +190,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_9_0 = 3;
             return stackIn_9_0;
           }
-          if (ti.field_b == ki.field_f) {
+          if (LinkTextWidgetRenderer.field_b == ki.field_f) {
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
@@ -198,7 +198,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
-          if (ti.field_b != DropTargetWidgetContainer.field_I) {
+          if (LinkTextWidgetRenderer.field_b != DropTargetWidgetContainer.field_I) {
             stackIn_21_0 = -1;
             return stackIn_21_0;
           }

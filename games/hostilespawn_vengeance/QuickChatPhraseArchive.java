@@ -118,7 +118,7 @@ final class QuickChatPhraseArchive {
                       }
                     }
                   }
-                  if (uj.field_l == 1 &&
+                  if (PendingByteArrayRead.field_l == 1 &&
                     var12 == 0 &&
                     TextInputField.field_V[var13 + 15] != null) {
                     RasterAndMixerState.field_c.playSample(TextInputField.field_V[15 + var13], 100, EncodedNameCredentials.field_i);
@@ -127,7 +127,7 @@ final class QuickChatPhraseArchive {
                   if (var17.field_i == 1) {
                     var17.field_i = -1;
                     VolumeRampingMidiPcmStream.field_ib[var15.field_h] = VolumeRampingMidiPcmStream.field_ib[var15.field_h] + RegistrationAgreementPane.field_F[var15.field_h];
-                    if (uj.field_l == 1) {
+                    if (PendingByteArrayRead.field_l == 1) {
                       RasterAndMixerState.field_c.playSample(TextInputField.field_V[40], 100, EncodedNameCredentials.field_i);
                     }
                   } else {
@@ -256,7 +256,7 @@ final class QuickChatPhraseArchive {
         throw new Error();
     }
 
-    final static boolean a(int param0) {
+    final static boolean isReflectionResponseReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;

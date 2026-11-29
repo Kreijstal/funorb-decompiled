@@ -19,11 +19,11 @@ final class ArchiveSourceManager {
     static int field_a;
     static String field_e;
 
-    public static void b(int param0) {
+    public static void clearArchiveSourceManagerStatics(int param0) {
         field_c = null;
         if (param0 >= -51) {
           String var2 = (String) null;
-          ArchiveSourceManager.a(true, (String) null, (ResourceArchive) null, (String) null);
+          ArchiveSourceManager.loadNamedIndexedSprites(true, (String) null, (ResourceArchive) null, (String) null);
         }
         field_m = null;
         field_g = null;
@@ -59,7 +59,7 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static IndexedSprite[] a(boolean param0, String param1, ResourceArchive param2, String param3) {
+    final static IndexedSprite[] loadNamedIndexedSprites(boolean param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -362,7 +362,7 @@ final class ArchiveSourceManager {
             }
           }
           if (!param0) {
-            ArchiveSourceManager.a('ￂ', true);
+            ArchiveSourceManager.isAllowedAccountNameCharacter('ￂ', true);
           }
           var29[var3] = 3;
           return;
@@ -486,14 +486,14 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static String d(int param0) {
+    final static String getCurrentRankTitle(int param0) {
         if (param0 != 24) {
-          ArchiveSourceManager.a('ﾊ', false);
+          ArchiveSourceManager.isAllowedAccountNameCharacter('ﾊ', false);
         }
         return bi.field_c[IntrusiveDequeCursor.getPlayerRankIndex(-97)];
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAllowedAccountNameCharacter(char param0, boolean param1) {
         char[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

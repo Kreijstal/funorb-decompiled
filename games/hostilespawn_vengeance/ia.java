@@ -19,7 +19,7 @@ final class ia {
         if (param0 != 32674) {
           field_k = (String) null;
         }
-        return ti.field_b == ki.field_f ? true : false;
+        return LinkTextWidgetRenderer.field_b == ki.field_f ? true : false;
     }
 
     final boolean a(int param0, int param1, int param2) {
@@ -154,7 +154,7 @@ final class ia {
           param0.field_e = param0.field_e + 2;
           var6Lifetime1 = param0.field_j.field_e;
           var7Lifetime1 = param0.field_j.field_g;
-          for (var8 = 0; var8 < rc.field_e; var8++) {
+          for (var8 = 0; var8 < HuffmanDecoder.field_e; var8++) {
             var9 = GameMenuController.field_n[var8];
             stackIn_30_0 = (var9.field_I <= 0) ? 0 : 1;
             var10 = stackIn_30_0;
@@ -182,7 +182,7 @@ final class ia {
                 dupTemp$0 = ValidationStatusWidget.field_U[2] + 1;
                 ValidationStatusWidget.field_U[2] = dupTemp$0;
                 if (dupTemp$0 == 30) {
-                  ti.a(248, (byte) 43, 7);
+                  LinkTextWidgetRenderer.unlockAchievement(248, (byte) 43, 7);
                 }
               }
             }

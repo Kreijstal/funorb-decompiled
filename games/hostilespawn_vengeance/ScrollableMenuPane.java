@@ -71,7 +71,7 @@ final class ScrollableMenuPane extends MenuWidget {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var2 = new BinaryBitmapFont(param1, field_Jb, LabeledWidgetContainer.field_O, TextInputField.field_X, ConfirmedEmailAvailabilityValidator.field_r, StartupResourceLoadTracker.field_e);
-          uj.d(-63);
+          PendingByteArrayRead.clearSpriteDecodeStaging(-63);
           if (param0 != -5427) {
             var3 = (String) null;
             ScrollableMenuPane.loadNamedColorBitmapFont((ResourceArchive) null, 13, (String) null, (ResourceArchive) null, (String) null);

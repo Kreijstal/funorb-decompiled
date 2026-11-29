@@ -323,8 +323,8 @@ abstract class FrameTimer {
             if (VolumeRampingMidiPcmStream.field_Q[var1_intLifetime2]) {
               if ((5 & ProxySocketFactory.field_m) == 0 &&
                 j.field_c >= -7 + var5Lifetime1 &&
-                j.field_c < ti.field_j.field_z + var5Lifetime1 + 9 &&
-                CachedArchiveSource.field_m < ti.field_j.field_A + var6Lifetime1) {
+                j.field_c < LinkTextWidgetRenderer.field_j.field_z + var5Lifetime1 + 9 &&
+                CachedArchiveSource.field_m < LinkTextWidgetRenderer.field_j.field_A + var6Lifetime1) {
                 PendingIntegerArrayRequest.field_h = var1_intLifetime2;
               }
               var7Lifetime1 = 0;
@@ -333,8 +333,8 @@ abstract class FrameTimer {
                 var7Lifetime1 = stackIn_63_0;
                 stackIn_65_0 = var5Lifetime1 + 2;
                 stackIn_65_1 = var6Lifetime1 + 2;
-                stackIn_65_2 = -7 + ti.field_j.field_z;
-                stackIn_65_3 = ti.field_j.field_A - 6;
+                stackIn_65_2 = -7 + LinkTextWidgetRenderer.field_j.field_z;
+                stackIn_65_3 = LinkTextWidgetRenderer.field_j.field_A - 6;
                 if (var7Lifetime1 != 0) {
                   stackIn_66_4 = 16776960;
                 } else {
@@ -342,7 +342,7 @@ abstract class FrameTimer {
                 }
                 SoftwareRasterizer.fillRectangle(stackIn_65_0, stackIn_65_1, stackIn_65_2, stackIn_65_3, stackIn_66_4);
               }
-              ti.field_j.draw(var5Lifetime1, var6Lifetime1);
+              LinkTextWidgetRenderer.field_j.draw(var5Lifetime1, var6Lifetime1);
               if (var1_intLifetime2 > 0 &&
                 VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var1_intLifetime2]] <= 0) {
                 var8 = 0;

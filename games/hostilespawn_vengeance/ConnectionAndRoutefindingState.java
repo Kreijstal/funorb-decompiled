@@ -12,7 +12,7 @@ final class ConnectionAndRoutefindingState {
           if (UiWidget.field_t == null) {
             return false;
           }
-          if (MouseInput.field_d == rc.field_a) {
+          if (MouseInput.field_d == HuffmanDecoder.field_a) {
             return true;
           }
           return false;
@@ -20,7 +20,7 @@ final class ConnectionAndRoutefindingState {
         if (UiWidget.field_t == null) {
           return false;
         }
-        if (MouseInput.field_d == rc.field_a) {
+        if (MouseInput.field_d == HuffmanDecoder.field_a) {
           return true;
         }
         return false;

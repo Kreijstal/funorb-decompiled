@@ -20,7 +20,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var5 = (PendingServerRequest) (ne.field_q.beginForward(-101));
           while (var5 != null) {
-            DualLinkNode.a(var5, param0, 10);
+            DualLinkNode.writeServerRequest(var5, param0, 10);
             var5 = (PendingServerRequest) (ne.field_q.nextForward(12684));
           }
           if (param1 >= -82) {
@@ -35,7 +35,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(int param0, int param1, hm param2) {
+    final static void a(int param0, int param1, PendingAchievementScoreLookup param2) {
         try {
           SocketArchiveNetworkClient.field_x.addLast(param2, 98);
           int var3_int = -116 / ((param0 - 59) / 53);
@@ -259,7 +259,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          if (uj.field_l == 1) {
+          if (PendingByteArrayRead.field_l == 1) {
             if (param4 > 1) {
               param2 = param2 + (int)(Math.random() * (double)param4);
             }

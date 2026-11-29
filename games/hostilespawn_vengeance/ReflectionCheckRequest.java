@@ -47,7 +47,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           cg.field_e = param4;
           VerticalScrollbar.field_Sb = param6;
           DialogMessagePane.field_G = param3;
-          DropTargetWidgetContainer.field_I = ti.field_b;
+          DropTargetWidgetContainer.field_I = LinkTextWidgetRenderer.field_b;
           ValidationStatusIcon.field_H = null;
           EncodedNameCredentials.field_o = param2;
           ia.field_h = param1;
@@ -170,7 +170,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             var15 = param1.field_l.field_a + (double)param1.field_j.field_g;
             var17 = null;
             var18 = (-var13 + var7) * (-var13 + var7) + (var9 - var15) * (var9 - var15);
-            for (var32 = 1; rc.field_e > var32; var32++) {
+            for (var32 = 1; HuffmanDecoder.field_e > var32; var32++) {
               var33_ref_oj = GameMenuController.field_n[var32];
               var17 = var33_ref_oj;
               var17 = var33_ref_oj;
@@ -276,7 +276,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
                   dupTemp$0 = ValidationStatusWidget.field_U[1] + 1;
                   ValidationStatusWidget.field_U[1] = dupTemp$0;
                   if (dupTemp$0 == 30) {
-                    ti.a(249, (byte) 10, 6);
+                    LinkTextWidgetRenderer.unlockAchievement(249, (byte) 10, 6);
                   }
                 }
               }

@@ -252,7 +252,7 @@ final class BreachMissionScript extends MissionScript {
 
     final void onMissionEnded(int param0) {
         if (!wk.field_h) {
-          ti.a(232, (byte) -123, 23);
+          LinkTextWidgetRenderer.unlockAchievement(232, (byte) -123, 23);
         }
         if (param0 != 0) {
           String var3 = (String) null;

@@ -407,9 +407,9 @@ final class MissionMapEditor {
           !(PasswordValidator.field_s.length >= param1 + param0)) {
           PasswordValidator.field_s = new int[2 * (param0 + param1)];
         }
-        if (null == ve.field_c ||
-          !(param0 <= ve.field_c.length)) {
-          ve.field_c = new boolean[2 * param0];
+        if (null == LeaderboardRankingState.field_c ||
+          !(param0 <= LeaderboardRankingState.field_c.length)) {
+          LeaderboardRankingState.field_c = new boolean[2 * param0];
         }
         ReflectionCheckPacketReader.field_f = 2147483647;
         rf.field_c = -2147483648;
@@ -817,7 +817,7 @@ final class MissionMapEditor {
               var7 = var12;
               try {
                 var8_int = 60000;
-                NetworkGameClient.readFilePrefix((byte) -115, var7, new File(ArchiveProvider.a(param0 + 9362, this.field_v)), var8_int);
+                NetworkGameClient.readFilePrefix((byte) -115, var7, new File(ArchiveProvider.getMapEditorFileName(param0 + 9362, this.field_v)), var8_int);
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var8 = (Exception) (Object) decompiledCaughtException;
@@ -834,7 +834,7 @@ final class MissionMapEditor {
             var6_array = var10;
             GridPoint.field_h[0][this.field_v] = var15;
             try {
-              VerticalScrollbar.writeBytesToFile(var6_array, 15445, var15.length, new File(ArchiveProvider.a(9394, this.field_v)));
+              VerticalScrollbar.writeBytesToFile(var6_array, 15445, var15.length, new File(ArchiveProvider.getMapEditorFileName(9394, this.field_v)));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var7_ref = (Exception) (Object) decompiledCaughtException;

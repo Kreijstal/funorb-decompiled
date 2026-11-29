@@ -179,7 +179,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, boolean param4, int param5) {
+    final static ResourceArchive openCachedResourceArchive(boolean param0, boolean param1, int param2, int param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;

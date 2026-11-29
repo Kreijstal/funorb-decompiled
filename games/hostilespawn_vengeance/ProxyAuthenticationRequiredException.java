@@ -145,7 +145,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                       var18 += 3;
                     } else {
                       if (var21 != 192) {
-                        for (var21 = 0; var21 < rc.field_e; var21++) {
+                        for (var21 = 0; var21 < HuffmanDecoder.field_e; var21++) {
                           var25 = GameMenuController.field_n[var21];
                           if ((0 == var25.field_i ||
                             var25.field_b &&
@@ -177,7 +177,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 }
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted0)) {
-                  for (var21Lifetime4 = 0; var21Lifetime4 < rc.field_e; var21Lifetime4++) {
+                  for (var21Lifetime4 = 0; var21Lifetime4 < HuffmanDecoder.field_e; var21Lifetime4++) {
                     var26 = GameMenuController.field_n[var21Lifetime4];
                     if ((0 == var26.field_i ||
                       var26.field_b &&
@@ -261,7 +261,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(6, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c + 192.0);
                 AlphaWidgetContainer.field_F[ib.field_c].field_l.offsetAlongHeading(60, (byte) 94, AlphaWidgetContainer.field_F[ib.field_c].field_c);
                 ib.field_c = ib.field_c + 1;
-                if (uj.field_l != 1) {
+                if (PendingByteArrayRead.field_l != 1) {
                   return;
                 }
                 var13_int = (int)(((double)(-param3.field_e) + (param8 + (double)param10) - param7.field_l.field_f) * 24.0);
@@ -278,7 +278,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             } else {
               if (param7.field_e % 5 == 0) {
                 param7.field_e = 10;
-                if (uj.field_l == 1) {
+                if (PendingByteArrayRead.field_l == 1) {
                   var13_int = (int)(24.0 * ((double)(-param3.field_e) + (param8 + (double)param10) - param7.field_l.field_f));
                   var14 = (int)((-param7.field_l.field_a + ((double)(-param3.field_g) + (param5 + (double)param9))) * 24.0);
                   var16 = 256 - (int)Math.sqrt((double)(var14 * var14 + var13_int * var13_int));
@@ -405,7 +405,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           ProgressDialog.field_eb = (BitmapFont) ((Object) ScrollableMenuPane.loadNamedColorBitmapFont(param3, 9, "arezzo14bold", param1, "commonui"));
           var17 = new RgbSprite(param2.getFileByName("", "button.gif", param0 ^ 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           SceneryObject.loadNamedIndexedSprite("commonui", 0, "dropdown", param3);
-          var5 = ArchiveSourceManager.a(true, "commonui", param3, "screen_options");
+          var5 = ArchiveSourceManager.loadNamedIndexedSprites(true, "commonui", param3, "screen_options");
           DisplayMode.field_h = new IndexedSprite[4];
           nl.field_e = new IndexedSprite[4];
           BridgeMissionScript.field_n = new IndexedSprite[4];

@@ -17,10 +17,10 @@ abstract class SpriteGeometry extends DualLinkNode {
     static RgbSprite field_q;
 
     final static String d(int param0) {
-        if (DropTargetWidgetContainer.field_I == ti.field_b) {
+        if (DropTargetWidgetContainer.field_I == LinkTextWidgetRenderer.field_b) {
           return cg.field_e;
         }
-        if (ti.field_b == ki.field_f) {
+        if (LinkTextWidgetRenderer.field_b == ki.field_f) {
           return EncodedNameCredentials.field_g;
         }
         if (param0 != 750938499) {

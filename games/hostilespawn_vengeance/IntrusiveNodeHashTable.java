@@ -48,7 +48,7 @@ final class IntrusiveNodeHashTable implements Iterable {
             boolean decompiledFrameRemainder0 = true;
             if (DraggableWidgetContainer.field_J[var3].field_f == param0.field_f) {
               var4 = DraggableWidgetContainer.field_J[var3].getRetentionPriority(false);
-              if (ra.field_i[var4] > uj.field_n) {
+              if (ra.field_i[var4] > PendingByteArrayRead.field_n) {
                 ra.field_i[var4] = ra.field_i[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }

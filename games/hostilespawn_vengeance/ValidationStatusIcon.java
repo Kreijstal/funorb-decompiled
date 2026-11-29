@@ -471,7 +471,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   }
                 }
                 if (var19Lifetime1 != 0 &&
-                  uj.field_l == 1) {
+                  PendingByteArrayRead.field_l == 1) {
                   stackIn_133_0 = RasterAndMixerState.field_c;
                   stackIn_133_1 = NetworkArchiveRequest.field_A;
                   if (var18Lifetime1 != 0) {
@@ -513,7 +513,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                     }
                   }
                 }
-                if (uj.field_l == 1 &&
+                if (PendingByteArrayRead.field_l == 1 &&
                   ArchiveNetworkClient.d((byte) 116)) {
                   RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[var14Lifetime1Lifetime1], 100, EncodedNameCredentials.field_i * (128 - MenuWidget.field_D / 4) / 128);
                 }
@@ -537,7 +537,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             stackIn_162_0Lifetime1 = ~MenuWidget.field_D;
             if (stackIn_162_0Lifetime1 == -2) {
-              if (uj.field_l == 1 &&
+              if (PendingByteArrayRead.field_l == 1 &&
                 ArchiveNetworkClient.d((byte) 57)) {
                 RasterAndMixerState.field_c.playSample(NetworkArchiveRequest.field_A[8], 100, EncodedNameCredentials.field_i);
               }
@@ -545,7 +545,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           if (MenuWidget.field_D == 1 &&
-            1 == uj.field_l &&
+            1 == PendingByteArrayRead.field_l &&
             ArchiveNetworkClient.d((byte) 102)) {
             RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 100, EncodedNameCredentials.field_i * 3 / 2);
           }
@@ -606,7 +606,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var17Lifetime2 = 0;
               if ((j.field_c != -1 ||
                 CachedArchiveSource.field_m != -1 ||
-                rc.field_e == 0) && var17Lifetime2 == 0) {
+                HuffmanDecoder.field_e == 0) && var17Lifetime2 == 0) {
                 MidiNoteMask.updateWorldAndCamera(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);
               }
             } else {
@@ -665,7 +665,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                       stackIn_255_1Lifetime1Lifetime1 = null;
                       stackIn_254_3 = true;
                     }
-                    if (ResizableModalDialog.a(stackIn_251_2, stackIn_254_3, false, IntHashTable.a((byte) -54)) != null) {
+                    if (ResizableModalDialog.a(stackIn_251_2, stackIn_254_3, false, IntHashTable.hasRecordedAchievements((byte) -54)) != null) {
                       stackIn_257_0 = null;
                       stackIn_257_1 = null;
                       stackIn_257_2 = 9;
@@ -765,7 +765,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   }
                   stackIn_295_0Lifetime1Lifetime2 = null;
                   stackIn_295_1Lifetime1Lifetime2 = null;
-                  if (ResizableModalDialog.a(stackIn_290_2, stackIn_293_3, false, IntHashTable.a((byte) 124)) != null) {
+                  if (ResizableModalDialog.a(stackIn_290_2, stackIn_293_3, false, IntHashTable.hasRecordedAchievements((byte) 124)) != null) {
                     stackIn_296_0 = null;
                     stackIn_296_1 = null;
                     stackIn_296_2 = 9;

@@ -234,7 +234,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         if (param1) {
           var4++;
         }
-        return ti.field_a[var4];
+        return LinkTextWidgetRenderer.field_a[var4];
     }
 
     final static int a(int param0, boolean param1, String param2) {

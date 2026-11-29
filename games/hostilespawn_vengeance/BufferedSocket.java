@@ -80,7 +80,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void c(byte param0) {
-        if (!jk.a(-23322)) {
+        if (!AccountNameAndMenuSupport.isOptionMenuOpen(-23322)) {
           return;
         }
         hh.a(5, 4, false);
@@ -164,7 +164,7 @@ final class BufferedSocket implements Runnable {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(ByteStorage.a(param0, true, var2), "_top");
+              param0.getAppletContext().showDocument(ByteStorage.addUpdatedSessionParameters(param0, true, var2), "_top");
               if (param1 != 200) {
                 BufferedSocket.clearStaticReferences(-26);
               }

@@ -163,7 +163,7 @@ final class LogoMesh {
           return;
         }
         im.field_e.closeAllDialogs((byte) 32);
-        TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -37, uj.field_h);
+        TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -37, PendingByteArrayRead.field_h);
     }
 
     public static void clearStaticReferences(boolean param0) {

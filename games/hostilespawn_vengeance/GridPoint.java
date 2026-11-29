@@ -128,7 +128,7 @@ final class GridPoint {
               fieldTemp$0 = DequeWidgetContainer.field_A;
               DequeWidgetContainer.field_A = DequeWidgetContainer.field_A + 1;
               var5.field_Gb = fieldTemp$0;
-              uj.field_o.addLast(var5, 121);
+              PendingByteArrayRead.field_o.addLast(var5, 121);
             }
             var5.field_Ib = var4_ref_String;
             return;
@@ -160,7 +160,7 @@ final class GridPoint {
           }
           if (null == SecondaryNodeDequeIterator.field_g) {
             SecondaryNodeDequeIterator.field_g = new DualLinkNodeHashTable(128);
-            rc.field_d = 0;
+            HuffmanDecoder.field_d = 0;
           }
           var3Lifetime1 = var1.readString(32);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -178,8 +178,8 @@ final class GridPoint {
           if (null == var6_ref) {
             var6_ref = new ContactListEntry();
             SecondaryNodeDequeIterator.field_g.put((long)mf.a(false, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6_ref, 320);
-            fieldTemp$1 = rc.field_d;
-            rc.field_d = rc.field_d + 1;
+            fieldTemp$1 = HuffmanDecoder.field_d;
+            HuffmanDecoder.field_d = HuffmanDecoder.field_d + 1;
             var6_ref.field_Gb = fieldTemp$1;
             WidgetStyleLayer.field_d.addLast(var6_ref, 103);
           }

@@ -177,7 +177,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param2 == 1) {
             var12 = 0;
             var4_int = var12;
-            while (rc.field_e > var12) {
+            while (HuffmanDecoder.field_e > var12) {
               boolean decompiledFrameRemainder0 = true;
               var14 = GameMenuController.field_n[var12];
               if (var14.field_i == 22) {

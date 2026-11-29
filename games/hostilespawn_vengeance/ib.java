@@ -1216,7 +1216,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV5_reachconsole", (byte) -120);
                 if (var2 != null) {
-                  jk.field_a = PcmResampler.decodeCp1252Bytes(122, var2);
+                  AccountNameAndMenuSupport.field_a = PcmResampler.decodeCp1252Bytes(122, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("oV5_reachlift", (byte) -125);
                 if (var2 != null) {
@@ -1376,7 +1376,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_autogun", (byte) -127);
                 if (null != var2) {
-                  uj.field_q = PcmResampler.decodeCp1252Bytes(124, var2);
+                  PendingByteArrayRead.field_q = PcmResampler.decodeCp1252Bytes(124, var2);
                 }
                 var2 = AccountRegistrationPanel.getRootArchiveFileByName("desc_pistol", (byte) -125);
                 if (var2 != null) {

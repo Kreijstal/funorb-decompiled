@@ -3,12 +3,12 @@
  */
 import java.util.*;
 
-final class jk {
+final class AccountNameAndMenuSupport {
     static Random field_b;
     static String field_a;
     static ResourceArchive field_c;
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String normalizeAccountNameForRequest(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -31,7 +31,7 @@ final class jk {
           }
           if (param0 != 104) {
             var7 = (CharSequence) null;
-            jk.a((byte) 61, (CharSequence) null);
+            AccountNameAndMenuSupport.normalizeAccountNameForRequest((byte) 61, (CharSequence) null);
           }
           var9 = new char[var2_int];
           var8 = var9;
@@ -66,9 +66,9 @@ final class jk {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isOptionMenuOpen(int param0) {
         if (param0 != -23322) {
-          jk.clearStaticReferences(-58);
+          AccountNameAndMenuSupport.clearStaticReferences(-58);
           return TextInputField.field_U;
         }
         return TextInputField.field_U;
@@ -77,7 +77,7 @@ final class jk {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 > -43) {
-          jk.clearStaticReferences(66);
+          AccountNameAndMenuSupport.clearStaticReferences(66);
           field_a = null;
           field_c = null;
           return;

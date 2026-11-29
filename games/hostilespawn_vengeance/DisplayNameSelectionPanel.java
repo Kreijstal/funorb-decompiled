@@ -177,10 +177,10 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 SectorCacheStore.field_e = 100;
                 AccountNameAvailabilityValidator.field_s = AccountNameAvailabilityValidator.field_s + 1;
                 if (AccountNameAvailabilityValidator.field_s == 10) {
-                  ti.a(252, (byte) -110, 3);
+                  LinkTextWidgetRenderer.unlockAchievement(252, (byte) -110, 3);
                 }
                 if (AccountNameAvailabilityValidator.field_s == 17) {
-                  ti.a(251, (byte) -126, 4);
+                  LinkTextWidgetRenderer.unlockAchievement(251, (byte) -126, 4);
                 }
                 RasterAndMixerState.field_c.playSample(SpriteLoadingAndHighscoreSupport.field_b[18], 100, EncodedNameCredentials.field_i);
               }
@@ -314,7 +314,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_G.setInputHandler(new AccountNameAvailabilityValidator(this.field_G), (byte) -105);
         this.field_E.field_D = false;
         this.field_E.field_h = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
-        this.field_H.field_h = (WidgetRenderer) ((Object) new ti());
+        this.field_H.field_h = (WidgetRenderer) ((Object) new LinkTextWidgetRenderer());
         this.field_G.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
         int var3 = 20;
         int var4 = 4;

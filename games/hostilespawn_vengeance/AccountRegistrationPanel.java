@@ -303,7 +303,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_F.setInputHandler(new AgeValidator(this.field_F), (byte) -91);
         this.field_S.field_D = false;
         this.field_S.field_h = (WidgetRenderer) ((Object) new ThemedButtonRenderer());
-        this.field_R.field_h = (WidgetRenderer) ((Object) new ti());
+        this.field_R.field_h = (WidgetRenderer) ((Object) new LinkTextWidgetRenderer());
         this.field_P.field_h = (WidgetRenderer) ((Object) new PanelTextWidgetRenderer(10000536));
         PanelTextWidgetRenderer dupTemp$0 = new PanelTextWidgetRenderer(10000536);
         this.field_N.field_h = (WidgetRenderer) ((Object) dupTemp$0);
@@ -321,7 +321,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(MissionMusicFader.field_w, 170, var3, this.field_U, 20, SectorCacheStore.field_h));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(vg.field_f, 170, var3, this.field_P, 20, PcmOutputWorker.field_a) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_F, 120, ModalDialogHost.field_E, var3, 170);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_s - 90, 25, this.field_G, true, this.field_s - 120, 5, AlphaWidgetContainer.field_G, 11579568, hm.field_o);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.field_s - 90, 25, this.field_G, true, this.field_s - 120, 5, AlphaWidgetContainer.field_G, 11579568, PendingAchievementScoreLookup.field_o);
         this.addChild(51448, var4);
         var3 = var3 + var4.field_x;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(PendingScoreSubmission.field_s, 0, 0, 0, 0, 16777215, -1, 0, 0, PendingScoreSubmission.field_s.field_y, -1, 2147483647, true);

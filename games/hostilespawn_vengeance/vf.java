@@ -88,8 +88,8 @@ final class vf extends InteractiveWidget {
         int[] var22 = null;
         var18 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var10 = uj.field_p.field_e;
-          var11 = uj.field_p.field_g;
+          var10 = PendingByteArrayRead.field_p.field_e;
+          var11 = PendingByteArrayRead.field_p.field_g;
           var12 = -101 % ((-33 - param3) / 43);
           var22 = AccountSessionSnapshot.field_a.field_o;
           for (var14 = param4; param5 >= var14; var14++) {

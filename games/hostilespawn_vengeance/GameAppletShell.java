@@ -211,7 +211,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             IntHashTable.field_e = param0;
             LogoMesh.field_o = StartupLogoAndProgressDisplay.field_d;
             HudTextAndScoreLookupSupport.field_a = rf.field_o;
-            rc.field_b = LockdownMissionScript.field_l;
+            HuffmanDecoder.field_b = LockdownMissionScript.field_l;
             StartupLogoAndProgressDisplay.field_d = 0;
             ProxySocketFactory.field_m = cg.field_d;
           }
@@ -312,7 +312,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ByteArrayPoolSupport.field_h = param1;
               WidgetStyleLayer.field_m = param1;
               MissionMusicAndPacketState.field_d = 0;
-              HostileSpawn.field_B = BufferedRandomAccessFile.c(-1);
+              HostileSpawn.field_B = BufferedRandomAccessFile.getActiveApplet(-1);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param5, param4, true);
               GamePacketDiagnostics.field_b = dupTemp$0;
               WeightedCacheEntry.field_t = dupTemp$0;
@@ -794,12 +794,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    ve.field_a = InvasionMissionScript.field_v.waitAndCountTicks(AudioPresetFader.field_a, 107);
+                    LeaderboardRankingState.field_a = InvasionMissionScript.field_v.waitAndCountTicks(AudioPresetFader.field_a, 107);
                     stackIn_102_0 = 0;
                   }
                   var3 = stackIn_102_0;
                   do {
-                    if (!(var3 < ve.field_a)) {
+                    if (!(var3 < LeaderboardRankingState.field_a)) {
                       this.renderAppletFrame(-114);
                       ClientAwtAndPacketSupport.postAwtWakeupEvent(GamePacketDiagnostics.field_b, 1001, field_h);
                       break;
@@ -879,7 +879,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (param0 != 3904) {
                 this.init();
               }
-              JavaScriptBridge.callWithoutArguments("loggedout", BufferedRandomAccessFile.c(param0 ^ -3905), -126);
+              JavaScriptBridge.callWithoutArguments("loggedout", BufferedRandomAccessFile.getActiveApplet(param0 ^ -3905), -126);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;

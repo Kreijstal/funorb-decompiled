@@ -19,7 +19,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (null == UiWidget.field_t) {
             return false;
           }
-          if (rc.field_a.isEstablishedAccountPhase(true)) {
+          if (HuffmanDecoder.field_a.isEstablishedAccountPhase(true)) {
             return true;
           }
           return false;
@@ -27,7 +27,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (null == UiWidget.field_t) {
           return false;
         }
-        if (rc.field_a.isEstablishedAccountPhase(true)) {
+        if (HuffmanDecoder.field_a.isEstablishedAccountPhase(true)) {
           return true;
         }
         return false;

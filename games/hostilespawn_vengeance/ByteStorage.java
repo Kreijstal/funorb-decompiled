@@ -51,8 +51,8 @@ abstract class ByteStorage {
         int[] var15 = null;
         var13 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = uj.field_p.field_e + 24;
-          var5 = uj.field_p.field_g;
+          var4 = PendingByteArrayRead.field_p.field_e + 24;
+          var5 = PendingByteArrayRead.field_p.field_g;
           var15 = new int[12];
           var14 = var15;
           var6 = var14;
@@ -240,7 +240,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static java.net.URL a(java.applet.Applet param0, boolean param1, java.net.URL param2) {
+    final static java.net.URL addUpdatedSessionParameters(java.applet.Applet param0, boolean param1, java.net.URL param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;
@@ -290,14 +290,14 @@ abstract class ByteStorage {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1, boolean param2, boolean param3, int param4) {
+    final static ResourceArchive openStartupResourceArchive(int param0, int param1, boolean param2, boolean param3, int param4) {
         if (param0 <= 66) {
           return (ResourceArchive) null;
         }
-        return WhirlpoolHasher.a(false, param2, param1, param4, param3, -31);
+        return WhirlpoolHasher.openCachedResourceArchive(false, param2, param1, param4, param3, -31);
     }
 
-    final static int a(GridPoint param0, GridPoint param1, int param2) {
+    final static int chebyshevDistance(GridPoint param0, GridPoint param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

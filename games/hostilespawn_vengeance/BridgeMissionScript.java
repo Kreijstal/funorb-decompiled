@@ -21,7 +21,7 @@ final class BridgeMissionScript extends MissionScript {
           this.getMissionBriefingText(false);
         }
         if (9 == StatefulWidgetRenderer.field_t) {
-          return jk.field_a;
+          return AccountNameAndMenuSupport.field_a;
         }
         return MusicPatchPcmStream.field_m;
     }
@@ -193,8 +193,8 @@ final class BridgeMissionScript extends MissionScript {
               ProxySocketFactory.field_j = ProxySocketFactory.field_j + 1;
             }
             if (ModalDialog.field_L == 0) {
-              var1_int = -uj.field_p.field_e + 888;
-              var2Lifetime1Lifetime1 = -uj.field_p.field_g + 800 - 32 + 452;
+              var1_int = -PendingByteArrayRead.field_p.field_e + 888;
+              var2Lifetime1Lifetime1 = -PendingByteArrayRead.field_p.field_g + 800 - 32 + 452;
               var3 = 320;
               var1_int -= 64;
               var4 = 102;
@@ -371,8 +371,8 @@ final class BridgeMissionScript extends MissionScript {
               }
             }
             if (1 == ModalDialog.field_L) {
-              var1_intLifetime2 = -32 + (-uj.field_p.field_e + 576 + 321);
-              var2Lifetime1Lifetime2 = 425 - uj.field_p.field_g + 710;
+              var1_intLifetime2 = -32 + (-PendingByteArrayRead.field_p.field_e + 576 + 321);
+              var2Lifetime1Lifetime2 = 425 - PendingByteArrayRead.field_p.field_g + 710;
               var3Lifetime1 = 256;
               var4Lifetime1 = 70;
               var5 = 14;
@@ -501,7 +501,7 @@ final class BridgeMissionScript extends MissionScript {
           }
         }
         if (var2 != 0) {
-          ti.a(230, (byte) -111, 25);
+          LinkTextWidgetRenderer.unlockAchievement(230, (byte) -111, 25);
         }
     }
 
@@ -625,7 +625,7 @@ final class BridgeMissionScript extends MissionScript {
           if (StatefulWidgetRenderer.field_t == 9 &&
             this.field_g &&
             ClientLookupTables.field_d != WeightedObjectCache.field_i) {
-            ti.a(236, (byte) 103, 19);
+            LinkTextWidgetRenderer.unlockAchievement(236, (byte) 103, 19);
             CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, this.field_f);
             this.field_d.field_l = -1;

@@ -161,8 +161,8 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           if (param1 != -10454) {
             field_w = (CrossfadingMidiPcmStream) null;
           }
-          var12 = uj.field_p.field_e + 36;
-          var13 = 12 + uj.field_p.field_g;
+          var12 = PendingByteArrayRead.field_p.field_e + 36;
+          var13 = 12 + PendingByteArrayRead.field_p.field_g;
           var14 = -var12 + IntrusiveNode.field_e;
           var4_int = var14 << 2;
           var15 = -var13 + KeyboardInput.field_l;

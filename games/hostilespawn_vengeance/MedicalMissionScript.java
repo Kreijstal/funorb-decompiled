@@ -93,7 +93,7 @@ final class MedicalMissionScript extends MissionScript {
         CrossfadingMidiPcmStream.selectObjectiveWaypoint(6, 1);
         LabeledWidgetContainer.field_E.copyCoordinatesFrom((byte) 46, SocketArchiveNetworkClient.field_y[0]);
         vg.field_e = new MissionTextPrompt[4];
-        vg.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (ti.field_f.field_e * 24 + 50), 24 * (-7 + ti.field_f.field_g) - 20, 200, false);
+        vg.field_e[0] = new MissionTextPrompt(MusicPatchNode.field_s, -120 + (LinkTextWidgetRenderer.field_f.field_e * 24 + 50), 24 * (-7 + LinkTextWidgetRenderer.field_f.field_g) - 20, 200, false);
         vg.field_e[1] = new MissionTextPrompt(ProxySocketFactory.field_g, 24 * SocketArchiveNetworkClient.field_y[0].field_e - 140, SocketArchiveNetworkClient.field_y[0].field_g * 24, 200, false);
         vg.field_e[2] = new MissionTextPrompt(im.field_d, 24 + (24 * SocketArchiveNetworkClient.field_y[1].field_e - 100), -90 + SocketArchiveNetworkClient.field_y[1].field_g * 24, 200, false);
         vg.field_e[3] = new MissionTextPrompt(SocketArchiveNetworkClient.field_z, SocketArchiveNetworkClient.field_y[2].field_e * 24 + 24 + 40, 40 + 24 * SocketArchiveNetworkClient.field_y[2].field_g, 200, false);
@@ -256,10 +256,10 @@ final class MedicalMissionScript extends MissionScript {
     final void onMissionEnded(int param0) {
         if (param0 != 0) {
           field_f = (int[]) null;
-          ti.a(234, (byte) 73, 21);
+          LinkTextWidgetRenderer.unlockAchievement(234, (byte) 73, 21);
           return;
         }
-        ti.a(234, (byte) 73, 21);
+        LinkTextWidgetRenderer.unlockAchievement(234, (byte) 73, 21);
     }
 
     final void updateMission(int param0) {

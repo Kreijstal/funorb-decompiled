@@ -85,7 +85,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
         if (param0 != 24) {
           return 0.5905378176354061;
         }
-        return param1 * 24.0 - (double)uj.field_p.field_g;
+        return param1 * 24.0 - (double)PendingByteArrayRead.field_p.field_g;
     }
 
     public static void clearTextInputFieldGlobals(int param0) {

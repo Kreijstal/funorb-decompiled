@@ -14,7 +14,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(byte param0, int param1);
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param4 <= 47) {
           field_b = (String) null;
           if (param5 < param0) {
@@ -77,7 +77,7 @@ abstract class ArchiveProvider {
         return DropTargetWidgetContainer.a(3, 105, 1, param0, 1, param4, param3, 1, param1);
     }
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean hasNonzeroBits(int[] param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -107,7 +107,7 @@ abstract class ArchiveProvider {
         }
     }
 
-    final static String a(int param0, int param1) {
+    final static String getMapEditorFileName(int param0, int param1) {
         if (param1 == 9) {
           return "levelf1.dat";
         }

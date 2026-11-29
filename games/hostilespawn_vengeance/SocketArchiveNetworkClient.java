@@ -398,12 +398,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var8Lifetime1;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = 24 + uj.field_p.field_e;
-          var6 = uj.field_p.field_g;
+          var5 = 24 + PendingByteArrayRead.field_p.field_e;
+          var6 = PendingByteArrayRead.field_p.field_g;
           if (param0 != -15587) {
             return;
           }
-          for (var2_int = 0; rc.field_e > var2_int; var2_int++) {
+          for (var2_int = 0; HuffmanDecoder.field_e > var2_int; var2_int++) {
             boolean decompiledFrameRemainder0 = true;
             var7 = GameMenuController.field_n[var2_int];
             var3 = -var5 + (int)(24.0 * ((double)var7.field_j.field_e + var7.field_l.field_f));

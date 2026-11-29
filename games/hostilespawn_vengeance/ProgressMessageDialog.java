@@ -51,7 +51,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 60 / ((-63 - param4) / 52);
           if (!this.field_mb) {
-            StandardContentDialog.a(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.c(-1));
+            StandardContentDialog.a(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.getActiveApplet(-1));
             return;
           }
           RadialSelectorWidget.a((byte) 62, 3);

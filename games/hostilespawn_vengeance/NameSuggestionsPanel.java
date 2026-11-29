@@ -69,7 +69,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ti var4 = null;
+        LinkTextWidgetRenderer var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -83,9 +83,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             this.field_H = new String[var3_int];
             var5 = -72 % ((61 - param1) / 62);
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_H[var4_int] = uj.a((CharSequence) ((Object) param0[var4_int]), 18719).replace(' ', ' ');
+              this.field_H[var4_int] = PendingByteArrayRead.a((CharSequence) ((Object) param0[var4_int]), 18719).replace(' ', ' ');
             }
-            var4 = new ti(PendingScoreSubmission.field_s, 0, 1);
+            var4 = new LinkTextWidgetRenderer(PendingScoreSubmission.field_s, 0, 1);
             this.field_M = new InteractiveWidget[1 + var3_int];
             var7 = 0;
             var5Lifetime1 = var7;

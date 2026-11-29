@@ -110,7 +110,7 @@ class UiWidget extends IntrusiveNode {
             var3 = new RgbSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], var9);
           }
         }
-        uj.d(121);
+        PendingByteArrayRead.clearSpriteDecodeStaging(121);
         return (RgbSprite) (var3);
     }
 
@@ -193,7 +193,7 @@ class UiWidget extends IntrusiveNode {
           UiWidget.d((byte) 54);
           return param2;
         }
-        if (this.pointerPressed(HudTextAndScoreLookupSupport.field_a, param3, param0, rc.field_b, (byte) 110, this, LogoMesh.field_o)) {
+        if (this.pointerPressed(HudTextAndScoreLookupSupport.field_a, param3, param0, HuffmanDecoder.field_b, (byte) 110, this, LogoMesh.field_o)) {
           param2 = false;
           if (var7 == 0) {
             if (EditableTextField.field_L != 0) {

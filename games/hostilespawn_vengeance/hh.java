@@ -204,7 +204,7 @@ final class hh {
             FullscreenNoticeType.field_b[1] = 0;
             FullscreenFocusCanvas.field_k = new int[2];
             ByteArrayPoolSupport.field_d[0] = ArchiveSourceManager.field_e;
-            ByteArrayPoolSupport.field_d[2] = ve.field_d;
+            ByteArrayPoolSupport.field_d[2] = LeaderboardRankingState.field_d;
             FullscreenFocusCanvas.field_k[0] = 5;
             FullscreenFocusCanvas.field_k[1] = 2;
             ByteArrayPoolSupport.field_d[4] = BreachMissionScript.field_f;
@@ -530,7 +530,7 @@ final class hh {
             ib.field_c = ib.field_c + 1;
             LogoMeshMaterial.spawnRadialEffects(-1, param1.field_j, true, 32, param1.field_l, 35);
             param1.field_i = -1;
-            if (uj.field_l == 1) {
+            if (PendingByteArrayRead.field_l == 1) {
               if (!ArchiveNetworkClient.d((byte) 116)) {
                 return;
               }

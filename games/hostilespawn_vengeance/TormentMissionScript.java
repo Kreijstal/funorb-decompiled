@@ -42,7 +42,7 @@ final class TormentMissionScript extends MissionScript {
               var5Lifetime2 = var5Lifetime2 + var3.substring(var4);
             }
             var6 = new java.net.URL(param1.getCodeBase(), var5Lifetime2);
-            param1.getAppletContext().showDocument(ByteStorage.a(param1, true, var6), "_self");
+            param1.getAppletContext().showDocument(ByteStorage.addUpdatedSessionParameters(param1, true, var6), "_self");
           } catch (Exception exception) {
             exception.printStackTrace();
           }
@@ -116,7 +116,7 @@ final class TormentMissionScript extends MissionScript {
           break;
         }
         if (var2 == 0) {
-          ti.a(227, (byte) 113, 28);
+          LinkTextWidgetRenderer.unlockAchievement(227, (byte) 113, 28);
         }
         return;
     }

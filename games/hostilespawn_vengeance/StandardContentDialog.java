@@ -166,17 +166,17 @@ final class StandardContentDialog extends ContentTransitionDialog {
           for (var3Lifetime1 = 0; var3Lifetime1 < 3000; var3Lifetime1++) {
             InvasionMissionScript.field_w[var3Lifetime1] = null;
           }
-          ti.field_f.setCoordinates(-1, 8360, -1);
+          LinkTextWidgetRenderer.field_f.setCoordinates(-1, 8360, -1);
           AccountSessionSnapshot.field_a = null;
           AccountSessionSnapshot.field_a = new MissionMap(GridPoint.field_h[FieldValidationStatus.field_c][MissionSelectionAndResourceAccess.field_c]);
           TextHotspotBounds.a(AccountSessionSnapshot.field_a, true);
-          if (0 > ti.field_f.field_e) {
+          if (0 > LinkTextWidgetRenderer.field_f.field_e) {
             System.err.println("Map failed to set player position.");
-            ti.field_f.setCoordinates(100, 8360, 100);
+            LinkTextWidgetRenderer.field_f.setCoordinates(100, 8360, 100);
           }
-          ti.field_f.field_g = ti.field_f.field_g + 1;
-          ti.field_f.field_e = ti.field_f.field_e + 1;
-          TextHotspotBounds.field_m[0] = new WorldEntity(ti.field_f, 0, MissionSelectionAndResourceAccess.field_c);
+          LinkTextWidgetRenderer.field_f.field_g = LinkTextWidgetRenderer.field_f.field_g + 1;
+          LinkTextWidgetRenderer.field_f.field_e = LinkTextWidgetRenderer.field_f.field_e + 1;
+          TextHotspotBounds.field_m[0] = new WorldEntity(LinkTextWidgetRenderer.field_f, 0, MissionSelectionAndResourceAccess.field_c);
           ki.field_c = null;
           ki.field_c = new RgbSprite(AccountSessionSnapshot.field_a.field_a, AccountSessionSnapshot.field_a.field_d);
           ki.field_c.bindAsRenderTarget();
@@ -280,8 +280,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
               CrossfadingMidiPcmStream.selectObjectiveWaypoint(0, 1);
             }
           }
-          uj.field_p.field_g = (int)(24.0 * (TextHotspotBounds.field_m[0].field_l.field_a + (double)TextHotspotBounds.field_m[0].field_j.field_g) - 240.0);
-          uj.field_p.field_e = (int)(-320.0 + (TextHotspotBounds.field_m[0].field_l.field_f + (double)TextHotspotBounds.field_m[0].field_j.field_e) * 24.0);
+          PendingByteArrayRead.field_p.field_g = (int)(24.0 * (TextHotspotBounds.field_m[0].field_l.field_a + (double)TextHotspotBounds.field_m[0].field_j.field_g) - 240.0);
+          PendingByteArrayRead.field_p.field_e = (int)(-320.0 + (TextHotspotBounds.field_m[0].field_l.field_f + (double)TextHotspotBounds.field_m[0].field_j.field_e) * 24.0);
           if (null != DirectByteStorage.field_g) {
             for (var6Lifetime2 = 0; var6Lifetime2 < DirectByteStorage.field_g.length; var6Lifetime2++) {
               DirectByteStorage.field_g[var6Lifetime2].stopLoop(18421);
@@ -427,8 +427,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           try {
             var3 = new java.net.URL(param2.getCodeBase(), param1);
-            var3 = ByteStorage.a(param2, true, var3);
-            ArchiveIndex.a(param2, var3.toString(), (byte) -97, true);
+            var3 = ByteStorage.addUpdatedSessionParameters(param2, true, var3);
+            ArchiveIndex.openExternalUrl(param2, var3.toString(), (byte) -97, true);
           } catch (Exception exception) {
             exception.printStackTrace();
           }

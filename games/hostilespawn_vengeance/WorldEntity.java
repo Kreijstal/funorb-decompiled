@@ -93,7 +93,7 @@ class WorldEntity extends WorldObject {
 
     final int getScreenY(int param0) {
         int var2 = 84 % ((67 - param0) / 51);
-        return (int)(((double)this.field_j.field_g + this.field_l.field_a) * 24.0 - (double)uj.field_p.field_g);
+        return (int)(((double)this.field_j.field_g + this.field_l.field_a) * 24.0 - (double)PendingByteArrayRead.field_p.field_g);
     }
 
     final boolean canTriggerProximityDoor(byte param0) {
@@ -1219,7 +1219,7 @@ class WorldEntity extends WorldObject {
         if (param0 <= 106) {
           this.field_s = false;
         }
-        return (int)(24.0 * ((double)this.field_j.field_e + this.field_l.field_f) - (double)(uj.field_p.field_e + 24));
+        return (int)(24.0 * ((double)this.field_j.field_e + this.field_l.field_f) - (double)(PendingByteArrayRead.field_p.field_e + 24));
     }
 
     final boolean[] moveWithBlockingTileSearch(MissionMap param0, int param1, int param2) {
@@ -1372,7 +1372,7 @@ class WorldEntity extends WorldObject {
           this.canTakeDamageFrom(-93, -36);
         }
         if (this.field_i == 27) {
-          ti.a(1337, (byte) -120, 32);
+          LinkTextWidgetRenderer.unlockAchievement(1337, (byte) -120, 32);
         }
     }
 

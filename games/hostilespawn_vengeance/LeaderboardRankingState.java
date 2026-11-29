@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class LeaderboardRankingState {
     static IntrusiveDeque field_b;
     static int field_a;
     static boolean[] field_c;

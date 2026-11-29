@@ -16,7 +16,7 @@ class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
             field_v = (String) null;
           }
           try {
-            JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.c(param1 - 1), new Object[]{new Integer(param0)}, "resizing", -13730);
+            JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.getActiveApplet(param1 - 1), new Object[]{new Integer(param0)}, "resizing", -13730);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -62,7 +62,7 @@ class PanelTextWidgetRenderer extends DefaultTextWidgetRenderer {
               var6 = ResizableModalDialog.a(111, true, ByteArrayPoolSupport.field_d[var3_int]);
               var7 = -(var6 >> 1) + wk.field_c;
               var4 = var4 + PendingServerRequest.field_l;
-              if (ArchiveProvider.a(-PendingScoreSubmission.field_l + var7, param2, var6 + (PendingScoreSubmission.field_l << 1), var4, 124, param1, (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d)) {
+              if (ArchiveProvider.containsPointInRectangle(-PendingScoreSubmission.field_l + var7, param2, var6 + (PendingScoreSubmission.field_l << 1), var4, 124, param1, (ProxyAuthenticationRequiredException.field_b << 1) + RasterAndMixerState.field_d)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

@@ -418,7 +418,7 @@ final class TriangleRasterizer {
           }
           SpriteGeometry.c((byte) -118);
           WeightedCacheEntry.d((byte) 114);
-          DirectByteStorage.b(51);
+          DirectByteStorage.closeArchiveServicesAndCacheFiles(51);
           if (DebouncedFieldValidator.c((byte) -29)) {
             s.field_b.writeCipheredByte(19319, 1);
             RichTextLayout.d(0, -22370);

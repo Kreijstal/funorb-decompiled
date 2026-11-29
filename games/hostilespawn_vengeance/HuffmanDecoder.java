@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc {
+final class HuffmanDecoder {
     static int field_d;
     private int[] field_f;
     static int field_e;
@@ -17,11 +17,11 @@ final class rc {
         field_c = null;
     }
 
-    private rc() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final int a(int param0, byte[] param1, int param2, int param3, int param4, byte[] param5) {
+    final int decode(int param0, byte[] param1, int param2, int param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -229,12 +229,12 @@ final class rc {
         }
     }
 
-    final static void b(int param0) {
+    final static void readDataRequestResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        uj var3_ref_uj = null;
+        PendingByteArrayRead var3_ref_uj = null;
         m var4 = null;
         int var4_int = 0;
         Object var5 = null;
@@ -266,7 +266,7 @@ final class rc {
               MenuWidget.closeGameConnection((byte) 117);
             }
           } else {
-            var3_ref_uj = (uj) (ve.field_b.beginForward(param0 ^ -65));
+            var3_ref_uj = (PendingByteArrayRead) (LeaderboardRankingState.field_b.beginForward(param0 ^ -65));
             if (var3_ref_uj == null) {
               MenuWidget.closeGameConnection((byte) 51);
               return;

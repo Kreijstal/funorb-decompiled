@@ -46,7 +46,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_9_0;
           }
           if (AxisScrollbar.hasUniformCharacters(17032, var6)) {
-            stackIn_13_0 = uj.field_i;
+            stackIn_13_0 = PendingByteArrayRead.field_i;
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(121, param1)) {

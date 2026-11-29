@@ -7,7 +7,7 @@ final class VerticalScrollbar extends MenuWidget {
     static long field_Rb;
     private MenuWidget field_Fb;
     private MenuWidget field_Gb;
-    static rc field_Tb;
+    static HuffmanDecoder field_Tb;
     private MenuWidget field_Qb;
     static String field_Sb;
     static int field_Lb;
@@ -89,7 +89,7 @@ final class VerticalScrollbar extends MenuWidget {
     final static Boolean k(int param0) {
         Boolean var1 = EmailAvailabilityRequest.field_h;
         if (param0 != -11401) {
-          field_Tb = (rc) null;
+          field_Tb = (HuffmanDecoder) null;
           EmailAvailabilityRequest.field_h = null;
           return var1;
         }
@@ -112,7 +112,7 @@ final class VerticalScrollbar extends MenuWidget {
         if (param0 == -24467) {
           return this.field_Mb.field_W != 0 ? true : false;
         }
-        field_Tb = (rc) null;
+        field_Tb = (HuffmanDecoder) null;
         return this.field_Mb.field_W != 0 ? true : false;
     }
 

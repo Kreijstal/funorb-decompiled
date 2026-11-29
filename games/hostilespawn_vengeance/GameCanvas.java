@@ -66,7 +66,7 @@ final class GameCanvas extends java.awt.Canvas {
                   param3.normalizeGridCoordinates(8573);
                   break;
                 }
-                for (var5Lifetime1 = 1; var5Lifetime1 < rc.field_e; var5Lifetime1++) {
+                for (var5Lifetime1 = 1; var5Lifetime1 < HuffmanDecoder.field_e; var5Lifetime1++) {
                   var6 = 0;
                   var7 = 0;
                   var8 = GameMenuController.field_n[var5Lifetime1];
@@ -162,7 +162,7 @@ final class GameCanvas extends java.awt.Canvas {
                           dupTemp$0 = ValidationStatusWidget.field_U[2] + 1;
                           ValidationStatusWidget.field_U[2] = dupTemp$0;
                           if (30 == dupTemp$0) {
-                            ti.a(248, (byte) -120, 7);
+                            LinkTextWidgetRenderer.unlockAchievement(248, (byte) -120, 7);
                           }
                         }
                       }
@@ -178,7 +178,7 @@ final class GameCanvas extends java.awt.Canvas {
             break;
           }
           if (param3.field_e > 4) {
-            if (uj.field_l == 1 &&
+            if (PendingByteArrayRead.field_l == 1 &&
               ArchiveNetworkClient.d((byte) 81)) {
               RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[0], 50, EncodedNameCredentials.field_i);
             }

@@ -294,8 +294,8 @@ final class SoundCache {
           }
           var1_int = AccountSessionSnapshot.field_a.field_d;
           var2 = AccountSessionSnapshot.field_a.field_n;
-          var3 = uj.field_p.field_e;
-          var4 = uj.field_p.field_g;
+          var3 = PendingByteArrayRead.field_p.field_e;
+          var4 = PendingByteArrayRead.field_p.field_g;
           if (1 == AccountSessionSnapshot.field_a.field_m) {
             SoftwareRasterizer.clearRaster();
           } else {
@@ -352,15 +352,15 @@ final class SoundCache {
                       } else {
                         if (MissionSelectionAndResourceAccess.field_c == 9) {
                           mf.a(false, 3);
-                          ti.a(253, (byte) -122, 2);
+                          LinkTextWidgetRenderer.unlockAchievement(253, (byte) -122, 2);
                         } else {
                           if (2 == MissionSelectionAndResourceAccess.field_c) {
                             mf.a(false, 2);
-                            ti.a(255, (byte) -112, 0);
+                            LinkTextWidgetRenderer.unlockAchievement(255, (byte) -112, 0);
                           } else {
                             mf.a(false, 2);
                             if (6 == MissionSelectionAndResourceAccess.field_c) {
-                              ti.a(254, (byte) -10, 1);
+                              LinkTextWidgetRenderer.unlockAchievement(254, (byte) -10, 1);
                             }
                           }
                         }

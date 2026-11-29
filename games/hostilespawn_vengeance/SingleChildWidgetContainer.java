@@ -83,7 +83,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         if (param0 != -1) {
           field_z = -85;
         }
-        return TextIdentifierCredentials.isAppletStartupMarkerSet(BufferedRandomAccessFile.c(-1), 10295);
+        return TextIdentifierCredentials.isAppletStartupMarkerSet(BufferedRandomAccessFile.getActiveApplet(-1), 10295);
     }
 
     final boolean isFocused(int param0) {

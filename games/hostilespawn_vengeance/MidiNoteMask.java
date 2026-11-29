@@ -51,7 +51,7 @@ final class MidiNoteMask extends IntrusiveNode {
         int var18Lifetime1;
         var23 = HostileSpawn.field_I ? 1 : 0;
         try {
-          rc.field_e = 0;
+          HuffmanDecoder.field_e = 0;
           ReflectionCheckRequest.field_u = ReflectionCheckRequest.field_u + 1;
           ArchiveSourceManager.field_i = ArchiveSourceManager.field_i + 1;
           for (var14_int = 0; ProxySocketFactory.field_j > var14_int; var14_int++) {
@@ -67,8 +67,8 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             if (var17 <= 53 && (var15_ref_oj.field_i == 30 ||
               40 >= var18)) {
-              GameMenuController.field_n[rc.field_e] = var15_ref_oj;
-              rc.field_e = rc.field_e + 1;
+              GameMenuController.field_n[HuffmanDecoder.field_e] = var15_ref_oj;
+              HuffmanDecoder.field_e = HuffmanDecoder.field_e + 1;
             }
           }
           RoutefindingAndMeshBuckets.updateMissionRoutefinding(2);
@@ -78,16 +78,16 @@ final class MidiNoteMask extends IntrusiveNode {
           }
           var14_intLifetime1 = var14_intLifetime1 + (int)((double)(-320 + j.field_c) * 0.5);
           var15 = (int)(((double)param6 + param8) * 24.0 - 240.0);
-          uj.field_p.field_e = (9 * uj.field_p.field_e + var14_intLifetime1) / 10;
+          PendingByteArrayRead.field_p.field_e = (9 * PendingByteArrayRead.field_p.field_e + var14_intLifetime1) / 10;
           var15 = var15 + (int)(0.5 * (double)(CachedArchiveSource.field_m - 240));
-          uj.field_p.field_g = (var15 + uj.field_p.field_g * 9) / 10;
+          PendingByteArrayRead.field_p.field_g = (var15 + PendingByteArrayRead.field_p.field_g * 9) / 10;
           if (0 < TickedSliderWidget.field_N) {
             TickedSliderWidget.field_N = TickedSliderWidget.field_N - 1;
-            uj.field_p.field_e = uj.field_p.field_e + (int)((-0.5 + Math.random()) * 8.0);
-            uj.field_p.field_g = uj.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
+            PendingByteArrayRead.field_p.field_e = PendingByteArrayRead.field_p.field_e + (int)((-0.5 + Math.random()) * 8.0);
+            PendingByteArrayRead.field_p.field_g = PendingByteArrayRead.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
           }
           if (FullscreenNoticeType.field_c == 0) {
-            EmailAvailabilityRequest.field_d.setCoordinates((j.field_c + uj.field_p.field_e) / 24, 8360, (uj.field_p.field_g + CachedArchiveSource.field_m) / 24);
+            EmailAvailabilityRequest.field_d.setCoordinates((j.field_c + PendingByteArrayRead.field_p.field_e) / 24, 8360, (PendingByteArrayRead.field_p.field_g + CachedArchiveSource.field_m) / 24);
           }
           var16 = param6 - 25;
           var17Lifetime1 = 25 + param6;

@@ -34,7 +34,7 @@ final class StartupCanvasAndEntityShadows {
         int var3 = 0;
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
-          for (var4 = 0; var4 < rc.field_e; var4++) {
+          for (var4 = 0; var4 < HuffmanDecoder.field_e; var4++) {
             var5 = GameMenuController.field_n[var4];
             if (var5.field_i != 4 &&
               24 != var5.field_i) {

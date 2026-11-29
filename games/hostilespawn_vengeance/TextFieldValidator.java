@@ -50,8 +50,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           if (param0) {
             return;
           }
-          var4 = uj.field_p.field_e + 24;
-          var5 = uj.field_p.field_g;
+          var4 = PendingByteArrayRead.field_p.field_e + 24;
+          var5 = PendingByteArrayRead.field_p.field_g;
           for (var1_int = 0; var1_int < ib.field_c; var1_int++) {
             var6 = AlphaWidgetContainer.field_F[var1_int];
             var3 = -var5 + (int)(((double)var6.field_j.field_g + var6.field_l.field_a) * 24.0);

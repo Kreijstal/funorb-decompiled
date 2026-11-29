@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uj extends IntrusiveNode {
+final class PendingByteArrayRead extends IntrusiveNode {
     static PlatformTaskDispatcher field_k;
     boolean field_j;
     static int field_l;
@@ -30,7 +30,7 @@ final class uj extends IntrusiveNode {
         field_p = null;
     }
 
-    final static void d(int param0) {
+    final static void clearSpriteDecodeStaging(int param0) {
         int var1 = 31 % ((param0 - 46) / 46);
         WhirlpoolHasher.field_d = null;
         TextInputField.field_X = null;
@@ -40,7 +40,7 @@ final class uj extends IntrusiveNode {
         ScrollableMenuPane.field_Jb = null;
     }
 
-    uj() {
+    PendingByteArrayRead() {
     }
 
     final static int e(int param0) {
@@ -63,7 +63,7 @@ final class uj extends IntrusiveNode {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(ByteStorage.a(param0, true, var2), "_top");
+              param0.getAppletContext().showDocument(ByteStorage.addUpdatedSessionParameters(param0, true, var2), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref2 = (Exception) (Object) decompiledCaughtException;
@@ -72,7 +72,7 @@ final class uj extends IntrusiveNode {
             if (param1 == 41) {
               return;
             }
-            uj.clearStaticReferences(-75);
+            PendingByteArrayRead.clearStaticReferences(-75);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -103,7 +103,7 @@ final class uj extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 18719) {
-            uj.clearStaticReferences(33);
+            PendingByteArrayRead.clearStaticReferences(33);
           }
           var2 = TextLineMetrics.decodeBase37DisplayName(l.encodeBase37AccountName(param0, (byte) 114), (byte) 100);
           if (var2 == null) {

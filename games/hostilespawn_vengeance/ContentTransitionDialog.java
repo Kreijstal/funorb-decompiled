@@ -86,7 +86,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           int stackIn_11_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == oa.field_l) {
-            oa.field_l = uj.field_k.requestDirectSocket(StartupLogoMeshRenderer.field_d, 101, DualLinkNodeHashTable.field_c);
+            oa.field_l = PendingByteArrayRead.field_k.requestDirectSocket(StartupLogoMeshRenderer.field_d, 101, DualLinkNodeHashTable.field_c);
           }
           if (param1 < 87) {
             return true;
@@ -98,29 +98,29 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           GamePacketDiagnostics.field_h = dupTemp$1;
           MissionMusicAndPacketState.field_c = dupTemp$1;
           if (oa.field_l.status != 1) {
-            rc.field_a = ArchiveSourceManager.field_c;
+            HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
           } else {
             try {
-              UiWidget.field_t = new BufferedSocket((java.net.Socket) (oa.field_l.result), uj.field_k);
+              UiWidget.field_t = new BufferedSocket((java.net.Socket) (oa.field_l.result), PendingByteArrayRead.field_k);
               s.field_b.field_i = 0;
               var2 = AsyncUrlDownload.field_g;
               stackIn_11_0 = (param0) ? -2 : -1;
               DebouncedFieldValidator.field_f = stackIn_11_0;
               ArchiveRequest.field_u = stackIn_11_0;
               ne.field_o = stackIn_11_0;
-              rc.field_a = TileLightingAndMenuResources.field_c;
+              HuffmanDecoder.field_a = TileLightingAndMenuResources.field_c;
               var2.field_i = 0;
-              hm.a(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, ea.field_c, 4122);
+              PendingAchievementScoreLookup.a(SubtilePosition.field_c, MissionSelectionAndResourceAccess.field_b, s.field_b, ea.field_c, 4122);
               RichTextLayout.d(-1, -22370);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (IOException) (Object) decompiledCaughtException;
-              rc.field_a = ArchiveSourceManager.field_c;
+              HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
               if (!HostileSpawn.field_I) {
                 oa.field_l = null;
                 return true;
               }
-              rc.field_a = ArchiveSourceManager.field_c;
+              HuffmanDecoder.field_a = ArchiveSourceManager.field_c;
               oa.field_l = null;
               return true;
             }

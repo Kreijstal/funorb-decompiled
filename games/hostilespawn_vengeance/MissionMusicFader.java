@@ -33,7 +33,7 @@ final class MissionMusicFader extends AudioPresetFader {
         for (var2 = 0; AsyncUrlDownload.field_c > var2; var2++) {
           var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], StartupResourceLoadTracker.field_e[var2], WhirlpoolHasher.field_d);
         }
-        uj.d(113);
+        PendingByteArrayRead.clearSpriteDecodeStaging(113);
         return var1;
     }
 
@@ -89,7 +89,7 @@ final class MissionMusicFader extends AudioPresetFader {
             ib.field_c = ib.field_c + 1;
           }
           if ((7 & TickCounterAndSoundEffects.field_c) == 0 &&
-            uj.field_l == 1) {
+            PendingByteArrayRead.field_l == 1) {
             var9_int = (int)(24.0 * (-param4.field_l.field_f + ((double)(-param1.field_e) + ((double)param2 + param3))));
             var10 = (int)(((double)(-param1.field_g) + (param0 + (double)param6) - param4.field_l.field_a) * 24.0);
             var14 = (int)Math.sqrt((double)(var10 * var10 + var9_int * var9_int));

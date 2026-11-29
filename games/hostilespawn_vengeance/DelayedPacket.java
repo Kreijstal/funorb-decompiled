@@ -240,7 +240,7 @@ final class DelayedPacket extends IntrusiveNode {
                                   Math.abs(param11) <= 48 &&
                                   Math.abs(param15) <= 48) {
                                   MouseInput.a(1, 45);
-                                  if (uj.field_l == 1 &&
+                                  if (PendingByteArrayRead.field_l == 1 &&
                                     0 >= param9.field_e) {
                                     param9.field_e = 30;
                                     var22 = param9.field_i;
@@ -287,7 +287,7 @@ final class DelayedPacket extends IntrusiveNode {
                                 Math.abs(param11) <= 48 &&
                                 48 >= Math.abs(param15)) {
                                 MouseInput.a(3, 126);
-                                if (1 == uj.field_l &&
+                                if (1 == PendingByteArrayRead.field_l &&
                                   param9.field_e <= 0) {
                                 }
                                 if (param9.field_e > 0) {
@@ -916,8 +916,8 @@ final class DelayedPacket extends IntrusiveNode {
             stackIn_5_5 = -50 + 2 * FullscreenNoticeType.field_d;
           }
           SoftwareRasterizer.fillRectangleAlpha(stackIn_4_0, stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_4_4, -(stackIn_5_5 * 5) + 250);
-          var1 = -72 + TextHotspotBounds.field_m[0].field_j.field_e * 24 - uj.field_p.field_e;
-          var2 = -48 + 24 * TextHotspotBounds.field_m[0].field_j.field_g - uj.field_p.field_g;
+          var1 = -72 + TextHotspotBounds.field_m[0].field_j.field_e * 24 - PendingByteArrayRead.field_p.field_e;
+          var2 = -48 + 24 * TextHotspotBounds.field_m[0].field_j.field_g - PendingByteArrayRead.field_p.field_g;
           if (MusicPatchPcmStream.field_n != null) {
             var3 = 0;
             var4 = 1;

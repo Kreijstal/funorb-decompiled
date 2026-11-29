@@ -34,8 +34,8 @@ final class AccountSessionSnapshot {
         int var6 = 0;
         String var7 = null;
         try {
-          MissionMusicFader.field_s[0] = jk.field_b.nextInt();
-          MissionMusicFader.field_s[1] = jk.field_b.nextInt();
+          MissionMusicFader.field_s[0] = AccountNameAndMenuSupport.field_b.nextInt();
+          MissionMusicFader.field_s[1] = AccountNameAndMenuSupport.field_b.nextInt();
           MissionMusicFader.field_s[3] = (int)NetworkGameClient.field_y;
           MissionMusicFader.field_s[2] = (int)(NetworkGameClient.field_y >> 32);
           NightmareMissionScript.field_s.field_i = 0;
@@ -73,7 +73,7 @@ final class AccountSessionSnapshot {
             var6 = var6 | 16;
           }
           s.field_b.writeByte(param1 + 185, var6);
-          var7 = PendingScoreLookup.readSavedAppletSettings(-110, BufferedRandomAccessFile.c(-1));
+          var7 = PendingScoreLookup.readSavedAppletSettings(-110, BufferedRandomAccessFile.getActiveApplet(-1));
           if (var7 == null) {
             var7 = "";
           }
@@ -334,7 +334,7 @@ final class AccountSessionSnapshot {
             AccountSessionSnapshot.clearStaticReferences(-93);
           }
           if (DebouncedFieldValidator.field_b == 2 &&
-            DiskCacheWorker.a(this.field_r, (byte) 111)) {
+            DiskCacheWorker.hasSecondaryContact(this.field_r, (byte) 111)) {
             return 1;
           }
           return 0;

@@ -28,12 +28,12 @@ final class WeightedObjectCache {
           }
           this.field_f = this.field_f - param1;
           while (this.field_f < 0) {
-            var9 = (WeightedCacheEntry) (this.field_d.a(true));
+            var9 = (WeightedCacheEntry) (this.field_d.removeFirstSecondary(true));
             this.removeEntry(var9, (byte) -111);
           }
           var6 = new StrongReferenceCacheEntry(param2, param1);
           this.field_e.put((byte) 91, param3, var6);
-          this.field_d.a(24, var6);
+          this.field_d.addLastSecondary(24, var6);
           ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "dn.G(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -180,12 +180,12 @@ final class WeightedObjectCache {
           return null;
         }
         if (!var8.isSoftReference(param0 ^ 10999)) {
-          this.field_d.a(24, var8);
+          this.field_d.addLastSecondary(24, var8);
           var8.field_h = 0L;
         } else {
           var6 = new StrongReferenceCacheEntry(var5, var8.field_s);
           this.field_e.put((byte) 108, var8.field_c, var6);
-          this.field_d.a(param0 ^ 24, var6);
+          this.field_d.addLastSecondary(param0 ^ 24, var6);
           ((WeightedCacheEntry) ((Object) var6)).field_h = 0L;
           var8.unlink(115);
           var8.unlinkSecondary(-1);

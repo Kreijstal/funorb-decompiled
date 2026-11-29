@@ -21,8 +21,8 @@ final class wh {
     }
 
     final static void b(int param0) {
-        int var1 = NetworkArchiveRequest.e(0);
-        int var2 = ti.a((byte) -1);
+        int var1 = NetworkArchiveRequest.getFullscreenOverlayWidth(0);
+        int var2 = LinkTextWidgetRenderer.getFullscreenOverlayHeight((byte) -1);
         ne.field_j.a(var1 + (QuickChatPhraseArchive.field_a << 1), s.field_g - QuickChatPhraseArchive.field_g, var2 + (QuickChatPhraseArchive.field_g << 1), hg.field_f - QuickChatPhraseArchive.field_a, 5);
         DiskArchiveRequest.d((byte) -93);
         if (param0 <= 99) {

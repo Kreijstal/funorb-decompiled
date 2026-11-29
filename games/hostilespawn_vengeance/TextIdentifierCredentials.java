@@ -26,14 +26,14 @@ final class TextIdentifierCredentials extends LoginCredentials {
               if (!MatchingFieldValidator.field_o) {
                 param1 = PendingScoreLookup.field_m;
               } else {
-                param1 = ti.field_i;
+                param1 = LinkTextWidgetRenderer.field_i;
               }
               param0 = 2;
               ib.field_e.setAccountAndClearPassword(rf.field_e, 10000536);
             }
             if (10 == param0) {
               var3_int = 0;
-              SocketFactory.a(true);
+              SocketFactory.showDisplayNameSelection(true);
             }
             if (var3_int != 0) {
               if (DraggableWidgetContainer.field_K) {
@@ -119,8 +119,8 @@ final class TextIdentifierCredentials extends LoginCredentials {
         if (param0 != 19659) {
           return;
         }
-        if (uj.field_m != null) {
-          uj.field_m.dispose();
+        if (PendingByteArrayRead.field_m != null) {
+          PendingByteArrayRead.field_m.dispose();
           if (ClientAwtAndPacketSupport.field_e != null) {
             ClientAwtAndPacketSupport.field_e.dispose();
             return;
@@ -287,10 +287,10 @@ final class TextIdentifierCredentials extends LoginCredentials {
 
     final static s b(boolean param0) {
         if (!param0) {
-          return new s(CursorNodeHashTable.a((byte) 93), hm.c(8));
+          return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.c(8));
         }
         field_h = (RgbSprite) null;
-        return new s(CursorNodeHashTable.a((byte) 93), hm.c(8));
+        return new s(CursorNodeHashTable.a((byte) 93), PendingAchievementScoreLookup.c(8));
     }
 
     public static void clearStaticReferences(byte param0) {

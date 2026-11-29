@@ -26,7 +26,7 @@ class InteractiveWidget extends UiWidget {
           if (param1 > -76) {
             field_z = (String) null;
           }
-          if (ti.field_b == ki.field_f) {
+          if (LinkTextWidgetRenderer.field_b == ki.field_f) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
@@ -37,7 +37,7 @@ class InteractiveWidget extends UiWidget {
             return stackIn_11_0;
           }
           nl.field_a = null;
-          ki.field_f = ti.field_b;
+          ki.field_f = LinkTextWidgetRenderer.field_b;
           EncodedNameCredentials.field_g = param0;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);

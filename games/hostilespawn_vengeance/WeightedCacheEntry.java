@@ -40,7 +40,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             }
             var2 = 1;
           }
-          NameSuggestionsPanel.field_F.updatePointerSelection((byte) -102, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, j.field_c, CachedArchiveSource.field_m), PanelTextWidgetRenderer.findSessionOptionAtPoint(2, HudTextAndScoreLookupSupport.field_a, rc.field_b));
+          NameSuggestionsPanel.field_F.updatePointerSelection((byte) -102, PanelTextWidgetRenderer.findSessionOptionAtPoint(2, j.field_c, CachedArchiveSource.field_m), PanelTextWidgetRenderer.findSessionOptionAtPoint(2, HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b));
           if (NameSuggestionsPanel.field_F.isActivationRequested(0)) {
             var1_int = 1;
           }
@@ -168,7 +168,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             var11 = param3.field_l.field_a + (double)param3.field_j.field_g;
             var13 = null;
             param3.field_i = -1;
-            for (var26 = 0; var26 < rc.field_e; var26++) {
+            for (var26 = 0; var26 < HuffmanDecoder.field_e; var26++) {
               var27 = GameMenuController.field_n[var26];
               var43 = var27;
               var43Lifetime1 = var27;
@@ -264,7 +264,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                       dupTemp$0 = ValidationStatusWidget.field_U[2] + 1;
                       ValidationStatusWidget.field_U[2] = dupTemp$0;
                       if (dupTemp$0 == 30) {
-                        ti.a(248, (byte) -18, 7);
+                        LinkTextWidgetRenderer.unlockAchievement(248, (byte) -18, 7);
                       }
                     }
                   }

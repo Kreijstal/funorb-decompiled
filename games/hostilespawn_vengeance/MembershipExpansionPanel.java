@@ -38,7 +38,7 @@ final class MembershipExpansionPanel {
         int var4Lifetime1;
         var6 = HostileSpawn.field_I ? 1 : 0;
         this.field_s = this.field_s + 65536;
-        while (DualLinkDeque.a(65535, ActiveMissionAndAudioState.field_d, this.field_s) >= 65536) {
+        while (DualLinkDeque.multiplyFixed16(65535, ActiveMissionAndAudioState.field_d, this.field_s) >= 65536) {
           this.field_v = this.field_v + 1;
           this.field_s = this.field_s - ActiveMissionAndAudioState.field_d;
         }
@@ -84,8 +84,8 @@ final class MembershipExpansionPanel {
         if (CursorNodeHashTable.field_b != null) {
           var4 = 0;
           if (LogoMesh.field_o != 0 &&
-            257 < rc.field_b &&
-            rc.field_b < 290) {
+            257 < HuffmanDecoder.field_b &&
+            HuffmanDecoder.field_b < 290) {
             if (HudTextAndScoreLookupSupport.field_a > 9 &&
               82 > HudTextAndScoreLookupSupport.field_a) {
               this.field_f = ActiveMissionAndAudioState.field_h;
@@ -101,8 +101,8 @@ final class MembershipExpansionPanel {
           }
           if (var4 == 0 &&
             ActiveMissionAndAudioState.field_k < this.field_f &&
-            rc.field_b > 257 &&
-            rc.field_b < 290) {
+            HuffmanDecoder.field_b > 257 &&
+            HuffmanDecoder.field_b < 290) {
             if (j.field_c > 9 &&
               j.field_c < 82) {
               this.field_f = ActiveMissionAndAudioState.field_k;
@@ -116,7 +116,7 @@ final class MembershipExpansionPanel {
         if (!param1) {
           return 0;
         }
-        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(HudTextAndScoreLookupSupport.field_a, rc.field_b, -1300));
+        this.field_u.updatePointerSelection((byte) -127, this.findButtonAtPoint(j.field_c, CachedArchiveSource.field_m, -1300), this.findButtonAtPoint(HudTextAndScoreLookupSupport.field_a, HuffmanDecoder.field_b, -1300));
         var4Lifetime1 = 0;
         if (this.field_u.isActivationRequested(0)) {
           if (0 == this.field_u.field_f) {
@@ -213,7 +213,7 @@ final class MembershipExpansionPanel {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = ByteStorage.a(param1, true, var4).getFile();
+              var3 = ByteStorage.addUpdatedSessionParameters(param1, true, var4).getFile();
               JavaScriptBridge.callWithArguments(param1, new Object[]{"home", var3 + "home.ws"}, "updatelinks", -13730);
               JavaScriptBridge.callWithArguments(param1, new Object[]{"gamelist", var3 + "togamelist.ws"}, "updatelinks", param0 ^ -28622);
               JavaScriptBridge.callWithArguments(param1, new Object[]{"serverlist", var3 + "toserverlist.ws"}, "updatelinks", -13730);
@@ -375,7 +375,7 @@ final class MembershipExpansionPanel {
             BitmapFont var3 = (BitmapFont) null;
             this.drawVerticalGradientText(-82, (int[]) null, -17, (String) null, -50, 44, (BitmapFont) null, 100);
           }
-          HostileSpawn.openSubscriptionPage(BufferedRandomAccessFile.c(param0 ^ 35), -53);
+          HostileSpawn.openSubscriptionPage(BufferedRandomAccessFile.getActiveApplet(param0 ^ 35), -53);
         } catch (Exception exception) {
           exception.printStackTrace();
         }
@@ -531,24 +531,24 @@ final class MembershipExpansionPanel {
           var2Lifetime1++;
         }
         this.drawSlideshow(9);
-        if (null != jk.field_c &&
-          jk.field_c.ensureIndexLoaded(-15879) &&
-          jk.field_c.tryLoadGroupByName(-8088, "members_expansion_screen") &&
-          jk.field_c.tryLoadGroupByName(-8088, "arialish12") &&
-          jk.field_c.tryLoadGroupByName(-8088, "pump32") &&
+        if (null != AccountNameAndMenuSupport.field_c &&
+          AccountNameAndMenuSupport.field_c.ensureIndexLoaded(-15879) &&
+          AccountNameAndMenuSupport.field_c.tryLoadGroupByName(-8088, "members_expansion_screen") &&
+          AccountNameAndMenuSupport.field_c.tryLoadGroupByName(-8088, "arialish12") &&
+          AccountNameAndMenuSupport.field_c.tryLoadGroupByName(-8088, "pump32") &&
           PendingServerRequest.field_i != null &&
           PendingServerRequest.field_i.ensureIndexLoaded(-15879) &&
           PendingServerRequest.field_i.tryLoadGroupByName(-8088, "arialish12") &&
           PendingServerRequest.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
-          im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", jk.field_c);
-          CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
-          AudioChannelLevels.field_e = ArchiveIndex.a("arialish12", PendingServerRequest.field_i, 84, jk.field_c, "");
-          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(jk.field_c, 126, "", PendingServerRequest.field_i, "pump32");
-          FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", jk.field_c, false);
-          DropTargetWidgetContainer.field_D = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "button_text", jk.field_c, false);
-          InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(jk.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
+          im.field_g = SceneryObject.loadNamedIndexedSprite("members_expansion_screen", param0 + 67, "frame", AccountNameAndMenuSupport.field_c);
+          CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", AccountNameAndMenuSupport.field_c);
+          AudioChannelLevels.field_e = ArchiveIndex.loadNamedCoverageFont("arialish12", PendingServerRequest.field_i, 84, AccountNameAndMenuSupport.field_c, "");
+          ra.field_e = ScrollableMenuPane.loadNamedColorBitmapFont(AccountNameAndMenuSupport.field_c, 126, "", PendingServerRequest.field_i, "pump32");
+          FullscreenFocusCanvas.field_j = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "benefit_orbs", AccountNameAndMenuSupport.field_c, false);
+          DropTargetWidgetContainer.field_D = SpriteLoadingAndHighscoreSupport.loadNamedRgbSprite("members_expansion_screen", "button_text", AccountNameAndMenuSupport.field_c, false);
+          InvasionMissionScript.field_h = DelayedPacket.loadNamedRgbSprites(AccountNameAndMenuSupport.field_c, param0 ^ -49, "members_expansion_screen", "button_highlights");
           PendingServerRequest.field_i = null;
-          jk.field_c = null;
+          AccountNameAndMenuSupport.field_c = null;
         }
         this.buildPanelTextSprites(param0 + 67);
         if (im.field_g == null) {

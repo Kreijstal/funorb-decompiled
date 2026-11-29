@@ -18,7 +18,7 @@ final class lb {
         int var8 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        hm var12 = null;
+        PendingAchievementScoreLookup var12 = null;
         PendingIntegerArrayRequest var13 = null;
         CipherPacketBuffer var14 = null;
         PendingIntegerArrayRequest var15 = null;
@@ -64,7 +64,7 @@ final class lb {
               MenuWidget.closeGameConnection((byte) 78);
             }
           } else {
-            var12 = (hm) (SocketArchiveNetworkClient.field_x.beginForward(-117));
+            var12 = (PendingAchievementScoreLookup) (SocketArchiveNetworkClient.field_x.beginForward(-117));
             if (var12 == null) {
               MenuWidget.closeGameConnection((byte) 81);
               return;
@@ -143,7 +143,7 @@ final class lb {
             stackIn_9_0 = -1;
             return stackIn_9_0;
           }
-          if (TileLightingAndMenuResources.field_c == rc.field_a) {
+          if (TileLightingAndMenuResources.field_c == HuffmanDecoder.field_a) {
             EmailAvailabilityRequest.field_h = null;
             s.field_b.field_i = 0;
             if (param5 != null) {
@@ -152,19 +152,19 @@ final class lb {
               if (param3) {
                 var9 = var9 | 1;
               }
-              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
               NightmareMissionScript.field_s.writeCircumfixedString(110, var14);
               NightmareMissionScript.field_s.writeCircumfixedString(110, var8);
               var15 = (CharSequence) ((Object) param5);
-              NightmareMissionScript.field_s.writeCircumfixedString(83, jk.a((byte) 104, var15));
+              NightmareMissionScript.field_s.writeCircumfixedString(83, AccountNameAndMenuSupport.normalizeAccountNameForRequest((byte) 104, var15));
               NightmareMissionScript.field_s.writeShort((byte) -121, param0);
               NightmareMissionScript.field_s.writeByte(81, param6);
               NightmareMissionScript.field_s.writeByte(88, var9);
               s.field_b.writeByte(94, 18);
               s.field_b.field_i = s.field_b.field_i + 2;
               var10 = s.field_b.field_i;
-              var11_ref_StringLifetime3 = PendingScoreLookup.readSavedAppletSettings(-120, BufferedRandomAccessFile.c(-1));
+              var11_ref_StringLifetime3 = PendingScoreLookup.readSavedAppletSettings(-120, BufferedRandomAccessFile.getActiveApplet(-1));
               if (var11_ref_StringLifetime3 == null) {
                 var11_ref_StringLifetime3 = "";
               }
@@ -173,8 +173,8 @@ final class lb {
               s.field_b.patchShortLength(true, s.field_b.field_i - var10);
             } else {
               NightmareMissionScript.field_s.field_i = 0;
-              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
-              NightmareMissionScript.field_s.writeInt(jk.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
+              NightmareMissionScript.field_s.writeInt(AccountNameAndMenuSupport.field_b.nextInt(), 25251);
               stackIn_14_0 = NightmareMissionScript.field_s;
               stackIn_14_1 = 124;
               if (param2.a((byte) -80)) {
@@ -198,19 +198,19 @@ final class lb {
               s.field_b.patchByteLength(-var9 + s.field_b.field_i, -19720);
             }
             RichTextLayout.d(-1, -22370);
-            rc.field_a = GameMenuController.field_r;
+            HuffmanDecoder.field_a = GameMenuController.field_r;
           }
-          if (GameMenuController.field_r == rc.field_a &&
+          if (GameMenuController.field_r == HuffmanDecoder.field_a &&
             GameMenuController.readPendingGameSocketBytes((byte) 33, 1)) {
             var9Lifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
             AsyncUrlDownload.field_g.field_i = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               ea.field_a = new String[var9Lifetime1 - 100];
-              rc.field_a = StartupProgressAndMeshMaterials.field_b;
+              HuffmanDecoder.field_a = StartupProgressAndMeshMaterials.field_b;
             } else {
               if (var9Lifetime1 == 248) {
-                RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
+                RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.getActiveApplet(-1), 0);
                 km.field_x = ArchiveSourceManager.field_g;
                 MenuWidget.closeGameConnection((byte) 119);
                 AlphaWidgetContainer.field_C = false;
@@ -222,13 +222,13 @@ final class lb {
                 EmailAvailabilityRequest.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {
-                rc.field_a = AccountHandshakeAndMissionMusic.field_c;
+                HuffmanDecoder.field_a = AccountHandshakeAndMissionMusic.field_c;
                 ImageProducerRasterBuffer.field_k = var9Lifetime1;
                 PendingScoreSubmission.field_q = -1;
               }
             }
           }
-          if (rc.field_a == StartupProgressAndMeshMaterials.field_b) {
+          if (HuffmanDecoder.field_a == StartupProgressAndMeshMaterials.field_b) {
             var9Lifetime2 = 2;
             if (GameMenuController.readPendingGameSocketBytes((byte) 33, var9Lifetime2)) {
               var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);
@@ -245,12 +245,12 @@ final class lb {
               }
             }
           }
-          if (rc.field_a == AccountHandshakeAndMissionMusic.field_c &&
+          if (HuffmanDecoder.field_a == AccountHandshakeAndMissionMusic.field_c &&
             ClientAwtAndPacketSupport.readPendingGamePacketPayload(13372)) {
             if (255 == ImageProducerRasterBuffer.field_k) {
               var9_ref_String = AsyncUrlDownload.field_g.readNullableString((byte) 28);
               if (var9_ref_String != null) {
-                ResourceArchive.writeSettingsCookie((byte) 98, BufferedRandomAccessFile.c(-1), var9_ref_String);
+                ResourceArchive.writeSettingsCookie((byte) 98, BufferedRandomAccessFile.getActiveApplet(-1), var9_ref_String);
               }
             } else {
               km.field_x = AsyncUrlDownload.field_g.readString(32);

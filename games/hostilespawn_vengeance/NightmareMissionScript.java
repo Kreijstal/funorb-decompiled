@@ -52,7 +52,7 @@ final class NightmareMissionScript extends MissionScript {
           break;
         }
         if (var2 == 0) {
-          ti.a(229, (byte) -118, 26);
+          LinkTextWidgetRenderer.unlockAchievement(229, (byte) -118, 26);
         }
         return;
     }

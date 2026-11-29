@@ -130,7 +130,7 @@ final class InvasionMissionScript extends MissionScript {
 
     final void onMissionEnded(int param0) {
         if (!this.field_l) {
-          ti.a(228, (byte) 38, 27);
+          LinkTextWidgetRenderer.unlockAchievement(228, (byte) 38, 27);
         }
         if (param0 != 0) {
           field_h = (RgbSprite[]) null;

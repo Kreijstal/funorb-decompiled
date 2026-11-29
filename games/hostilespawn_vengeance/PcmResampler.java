@@ -140,13 +140,13 @@ final class PcmResampler {
         int var12Lifetime1Lifetime1;
         var18 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var5 = 24 + uj.field_p.field_e;
-          var6 = uj.field_p.field_g;
+          var5 = 24 + PendingByteArrayRead.field_p.field_e;
+          var6 = PendingByteArrayRead.field_p.field_g;
           var7 = 0;
           if (param1 != 3) {
             return;
           }
-          for (var2_int = 0; rc.field_e > var2_int; var2_int++) {
+          for (var2_int = 0; HuffmanDecoder.field_e > var2_int; var2_int++) {
             var8 = GameMenuController.field_n[var2_int];
             var9 = var8.field_j.getClampedTileIndex(-4);
             var3 = -var5 + (int)((var8.field_l.field_f + (double)var8.field_j.field_e) * 24.0);

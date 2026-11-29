@@ -15,7 +15,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           throw new RuntimeException();
         }
         if (param0 != 127) {
-          NetworkArchiveRequest.e(46);
+          NetworkArchiveRequest.getFullscreenOverlayWidth(46);
         }
         return this.field_C.field_n;
     }
@@ -34,7 +34,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           try {
             if (param0 != 26) {
-              NetworkArchiveRequest.e(77);
+              NetworkArchiveRequest.getFullscreenOverlayWidth(77);
             }
             if (!PlatformTaskDispatcher.field_c.startsWith("win")) {
               return false;
@@ -80,7 +80,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         field_A = null;
     }
 
-    final static int e(int param0) {
+    final static int getFullscreenOverlayWidth(int param0) {
         if (param0 != 0) {
           String var2 = (String) null;
           NetworkArchiveRequest.openHttpUrlOnWindows(-49, (String) null);

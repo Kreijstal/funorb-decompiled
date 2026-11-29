@@ -56,7 +56,7 @@ final class TileLightingAndSpriteDecoding {
         if (param0 != 26627) {
           TileLightingAndSpriteDecoding.roundUpPowerOfTwo(-20, 98);
         }
-        uj.d(param0 ^ -26740);
+        PendingByteArrayRead.clearSpriteDecodeStaging(param0 ^ -26740);
         return var1;
     }
 
@@ -110,12 +110,12 @@ final class TileLightingAndSpriteDecoding {
         int var25Lifetime1Lifetime8;
         var30 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var10 = uj.field_p.field_e;
+          var10 = PendingByteArrayRead.field_p.field_e;
           if (param1 <= 13) {
             var31 = (String) null;
             TileLightingAndSpriteDecoding.showLoginDialog(true, (byte) -106, (String) null);
           }
-          var11 = uj.field_p.field_g;
+          var11 = PendingByteArrayRead.field_p.field_g;
           var35 = AccountSessionSnapshot.field_a.field_y;
           var33 = var35;
           var12 = var33;

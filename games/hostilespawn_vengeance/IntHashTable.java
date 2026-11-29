@@ -8,12 +8,12 @@ final class IntHashTable {
     private int[] field_b;
     static RgbSprite field_a;
 
-    final static boolean a(byte param0) {
+    final static boolean hasRecordedAchievements(byte param0) {
         int var1 = -58 % ((param0 - 55) / 62);
-        return ArchiveProvider.a(FieldValidationStatus.field_b, 0);
+        return ArchiveProvider.hasNonzeroBits(FieldValidationStatus.field_b, 0);
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAccountNameSeparator(byte param0, char param1) {
         boolean stackIn_9_0 = false;
         if (param0 != -109) {
           field_e = true;
@@ -22,9 +22,9 @@ final class IntHashTable {
         return stackIn_9_0;
     }
 
-    final static IndexedSprite b(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = new IndexedSprite(ra.field_a, GameCanvas.field_e, ScrollableMenuPane.field_Jb[0], LabeledWidgetContainer.field_O[0], TextInputField.field_X[0], ConfirmedEmailAvailabilityValidator.field_r[0], StartupResourceLoadTracker.field_e[param0], WhirlpoolHasher.field_d);
-        uj.d(param0 ^ -43);
+        PendingByteArrayRead.clearSpriteDecodeStaging(param0 ^ -43);
         return var1;
     }
 
@@ -61,7 +61,7 @@ final class IntHashTable {
         var12 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (param0 != 1) {
-            IntHashTable.a((byte) -86);
+            IntHashTable.hasRecordedAchievements((byte) -86);
           }
           var14 = AsyncUrlDownload.field_g;
           var2 = var14.readUnsignedByte(32270);
@@ -93,7 +93,7 @@ final class IntHashTable {
                 TextLineMetrics.a(var6_intLifetime1, s.field_e, 80, AwtRasterBuffer.field_g, AlphaWidgetContainer.field_J, ByteArrayPoolSupport.field_a);
               }
             }
-            ve.prepareLeaderboardRankingRows((byte) -125, var5);
+            LeaderboardRankingState.prepareLeaderboardRankingRows((byte) -125, var5);
             var6 = new String[2][var5];
             var18 = new int[2][var5 * 4];
             var8 = SingleChildWidgetContainer.field_z;

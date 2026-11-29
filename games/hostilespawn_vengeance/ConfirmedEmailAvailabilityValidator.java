@@ -502,8 +502,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       }
                     } else {
                       var26 = var39Lifetime2.field_j.field_g * 24;
-                      if (uj.field_p.field_g - 24 <= var26 &&
-                        var26 < 480 + uj.field_p.field_g) {
+                      if (PendingByteArrayRead.field_p.field_g - 24 <= var26 &&
+                        var26 < 480 + PendingByteArrayRead.field_p.field_g) {
                         AlphaWidgetContainer.field_F[ib.field_c].field_c = 256.0 * Math.random();
                         AlphaWidgetContainer.field_F[ib.field_c].field_j.copyCoordinatesFrom((byte) 46, var39Lifetime2.field_j);
                         AlphaWidgetContainer.field_F[ib.field_c].field_l.copyFrom(var39Lifetime2.field_l, -28860);
@@ -1189,7 +1189,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               } else {
                 if (cg.field_b == 15 &&
                   param2.field_p == 1 &&
-                  uj.field_l == 1) {
+                  PendingByteArrayRead.field_l == 1) {
                   RasterAndMixerState.field_c.playSample(TickCounterAndSoundEffects.field_a[12], 100, EncodedNameCredentials.field_i);
                 }
               }
@@ -1353,7 +1353,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             VolumeRampingMidiPcmStream.field_ib[BreachMissionScript.field_r[var6Lifetime3]] <= 0) {
             var6Lifetime3 = -1;
           }
-          if (null != rc.field_c &&
+          if (null != HuffmanDecoder.field_c &&
             var6Lifetime3 != 3) {
             CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);
             RasterAndMixerState.field_c.playSample(TextInputField.field_V[36], 100, EncodedNameCredentials.field_i);

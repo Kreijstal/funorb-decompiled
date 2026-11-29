@@ -199,7 +199,7 @@ final class AgeValidator extends TextFieldValidator {
             LabeledWidgetContainer.field_M = ScrollableMenuPane.field_Fb[0];
             WeightedObjectCache.field_j = WeightedObjectCache.field_j + 1;
           }
-          if (uj.field_l == 1) {
+          if (PendingByteArrayRead.field_l == 1) {
             var5_int = 100;
             var6 = EncodedNameCredentials.field_i;
             var7 = param1;
@@ -215,10 +215,10 @@ final class AgeValidator extends TextFieldValidator {
                 } else {
                   if (var7 == 3) {
                     if (var3 != 0 &&
-                      null == rc.field_c) {
-                      rc.field_c = RawPcmStream.createForPlaybackRate(TextInputField.field_V[35], var5_int, var6);
-                      rc.field_c.setLoopCount(120);
-                      RasterAndMixerState.field_c.addChildStream(rc.field_c);
+                      null == HuffmanDecoder.field_c) {
+                      HuffmanDecoder.field_c = RawPcmStream.createForPlaybackRate(TextInputField.field_V[35], var5_int, var6);
+                      HuffmanDecoder.field_c.setLoopCount(120);
+                      RasterAndMixerState.field_c.addChildStream(HuffmanDecoder.field_c);
                     }
                     if (var4 != 0) {
                       CheckboxWidgetRenderer.queuePendingSoundSample((byte) 119);

@@ -79,7 +79,7 @@ final class DualLinkDeque implements Iterable {
               var15 = 0;
               var30 = 1;
               var16 = var30;
-              while (var30 < rc.field_e) {
+              while (var30 < HuffmanDecoder.field_e) {
                 var17 = 0;
                 var18 = 0;
                 var19 = GameMenuController.field_n[var30];
@@ -138,11 +138,11 @@ final class DualLinkDeque implements Iterable {
                       dupTemp$0 = ValidationStatusWidget.field_U[4] + 1;
                       ValidationStatusWidget.field_U[4] = dupTemp$0;
                       if (30 == dupTemp$0) {
-                        ti.a(246, (byte) -30, 9);
+                        LinkTextWidgetRenderer.unlockAchievement(246, (byte) -30, 9);
                       }
                     }
                     LabeledWidgetContainer.a(var19, -29966);
-                    if (1 == uj.field_l) {
+                    if (1 == PendingByteArrayRead.field_l) {
                       var17Lifetime2 = (int)(24.0 * (-var11 + param5));
                       var18Lifetime1 = (int)(24.0 * (-var13 + param0));
                       var27 = -(int)Math.sqrt((double)(var17Lifetime2 * var17Lifetime2 + var18Lifetime1 * var18Lifetime1)) + 256;
@@ -166,7 +166,7 @@ final class DualLinkDeque implements Iterable {
             param2.field_i = 11;
             param2.field_e = 5;
             var9_int = 4;
-            if (uj.field_l == 1) {
+            if (PendingByteArrayRead.field_l == 1) {
               var15Lifetime1 = (int)((-var11 + param5) * 24.0);
               var16Lifetime1 = (int)((-var13 + param0) * 24.0);
               var17Lifetime1 = -(int)Math.sqrt((double)(var15Lifetime1 * var15Lifetime1 + var16Lifetime1 * var16Lifetime1)) + 256;
@@ -215,14 +215,14 @@ final class DualLinkDeque implements Iterable {
         field_h = null;
     }
 
-    final void a(int param0, DualLinkNode param1) {
+    final void addLastSecondary(int param0, DualLinkNode param1) {
         try {
           if (param1.field_i != null) {
             param1.unlinkSecondary(-1);
           }
           if (param0 != 24) {
             DualLinkNode var4 = (DualLinkNode) null;
-            this.a(-75, (DualLinkNode) null);
+            this.addLastSecondary(-75, (DualLinkNode) null);
           }
           param1.field_i = this.field_a.field_i;
           param1.field_j = this.field_a;
@@ -233,7 +233,7 @@ final class DualLinkDeque implements Iterable {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int multiplyFixed16(int param0, int param1, int param2) {
         int var3 = param2 >> 16;
         int var4 = param2 & 65535;
         int var5 = param1 >> 16;
@@ -358,7 +358,7 @@ final class DualLinkDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode removeFirstSecondary(boolean param0) {
         DualLinkNode var2 = this.field_a.field_j;
         if (var2 == this.field_a) {
           return null;

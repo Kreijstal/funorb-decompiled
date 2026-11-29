@@ -62,10 +62,10 @@ final class PendingScoreSubmission extends IntrusiveNode {
             var4 = (String) null;
             PendingScoreSubmission.a((byte) 125, (String) null, (ResourceArchive) null, (String) null);
           }
-          var2 = ve.field_b.beginForward(-68);
+          var2 = LeaderboardRankingState.field_b.beginForward(-68);
           while (var2 != null) {
             ProgressDialog.a((byte) 51, param0);
-            var2 = ve.field_b.nextForward(param1 ^ 52851);
+            var2 = LeaderboardRankingState.field_b.nextForward(param1 ^ 52851);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

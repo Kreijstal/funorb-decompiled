@@ -28,7 +28,7 @@ final class wd {
         int var7 = 0;
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
-          if (MouseInput.field_d != rc.field_a) {
+          if (MouseInput.field_d != HuffmanDecoder.field_a) {
             return false;
           }
           var2_long = hn.correctedCurrentTimeMillis((byte) 80);
@@ -76,7 +76,7 @@ final class wd {
             }
             var4 = bl.field_b;
             if (RasterAndKeyboardOperations.field_a != 0.0) {
-              var4 = (int)((double)var4 + jk.field_b.nextGaussian() * RasterAndKeyboardOperations.field_a);
+              var4 = (int)((double)var4 + AccountNameAndMenuSupport.field_b.nextGaussian() * RasterAndKeyboardOperations.field_a);
               if (0 > var4) {
                 var4 = 0;
               }

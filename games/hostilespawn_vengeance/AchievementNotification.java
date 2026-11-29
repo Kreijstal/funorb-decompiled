@@ -32,7 +32,7 @@ final class AchievementNotification extends IntrusiveNode {
           VolumeRampingMidiPcmStream.field_U[var4] = 0;
         }
         VolumeRampingMidiPcmStream.field_U[param1] = param2;
-        if (uj.field_l == 1 &&
+        if (PendingByteArrayRead.field_l == 1 &&
           null != TextInputField.field_V[15 + param2]) {
           RasterAndMixerState.field_c.playSample(TextInputField.field_V[param2 + 15], 100, EncodedNameCredentials.field_i);
         }
