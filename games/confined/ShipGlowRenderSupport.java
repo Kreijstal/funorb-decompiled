@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rf {
+final class ShipGlowRenderSupport {
     static AccountConnectionPhase field_c;
     static double[] field_a;
     static String field_b;
 
-    public static void a(byte param0) {
+    public static void clearShipGlowStatics(byte param0) {
         field_c = null;
         field_b = null;
         field_a = null;
         if (param0 < 11) {
           double[] var2 = (double[]) null;
-          rf.a((PrimaryNodeDeque) null, -0.7974835177805552, (DynamicLight) null, (PlayerShip) null, (double[]) null, false);
+          ShipGlowRenderSupport.queueShipSecondaryGlow((PrimaryNodeDeque) null, -0.7974835177805552, (DynamicLight) null, (PlayerShip) null, (double[]) null, false);
         }
     }
 
@@ -20,7 +20,7 @@ final class rf {
         throw new IllegalStateException();
     }
 
-    final static void a(PrimaryNodeDeque param0, double param1, DynamicLight param2, PlayerShip param3, double[] param4, boolean param5) {
+    final static void queueShipSecondaryGlow(PrimaryNodeDeque param0, double param1, DynamicLight param2, PlayerShip param3, double[] param4, boolean param5) {
         double var7_double = 0.0;
         double var9 = 0.0;
         double var11 = 0.0;
@@ -29,7 +29,7 @@ final class rf {
           var7_double = param3.field_E + param4[9] * param3.field_C;
           if (param5) {
             double[] var15 = (double[]) null;
-            rf.a((PrimaryNodeDeque) null, 0.5304627650530377, (DynamicLight) null, (PlayerShip) null, (double[]) null, false);
+            ShipGlowRenderSupport.queueShipSecondaryGlow((PrimaryNodeDeque) null, 0.5304627650530377, (DynamicLight) null, (PlayerShip) null, (double[]) null, false);
           }
           var9 = param3.field_C * param4[10] + param3.field_t;
           var11 = param3.field_C * param4[11] + param3.field_D;

@@ -125,7 +125,7 @@ final class TunnelMesh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 13684) {
-            stackIn_4_0 = MouseWheelInput.isValidNumericText(false, param0, false);
+            stackIn_4_0 = MouseWheelInput.isValidAccountNameText(false, param0, false);
             return stackIn_4_0;
           }
           return true;
@@ -221,7 +221,7 @@ final class TunnelMesh {
           var17 = var16;
           var17.position = -2 + param1.length;
           BossShip.field_hc = var17.readUnsignedShort((byte) 25);
-          rj.field_f = new byte[BossShip.field_hc][];
+          AccountReconnectAndClientResources.field_f = new byte[BossShip.field_hc][];
           EndgameTunnelEffect.field_i = new byte[BossShip.field_hc][];
           DualLinkNode.field_p = new int[BossShip.field_hc];
           SkeletalAnimationRig.field_r = new int[BossShip.field_hc];
@@ -229,7 +229,7 @@ final class TunnelMesh {
           InteractiveWidget.field_I = new int[BossShip.field_hc];
           ProjectedSpriteSupport.field_e = new boolean[BossShip.field_hc];
           var17.position = -(8 * BossShip.field_hc) + param1.length - 7;
-          kb.field_a = var17.readUnsignedShort((byte) 25);
+          IndexedSpriteLoader.field_a = var17.readUnsignedShort((byte) 25);
           LoginCredentials.field_e = var17.readUnsignedShort((byte) 25);
           var3 = 1 + (255 & var17.readUnsignedByte(32));
           for (var4 = 0; BossShip.field_hc > var4; var4++) {
@@ -263,7 +263,7 @@ final class TunnelMesh {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            rj.field_f[var4Lifetime5] = var20;
+            AccountReconnectAndClientResources.field_f[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
@@ -453,11 +453,11 @@ final class TunnelMesh {
         if (param0 > -36) {
           field_l = (String[]) null;
         }
-        if (ml.field_a == ModalDialog.field_Q) {
+        if (PendingAccountFormState.field_a == ModalDialog.field_Q) {
           throw new IllegalStateException();
         }
         if (ModalDialog.field_Q == CheckboxRenderer.field_a) {
-          ModalDialog.field_Q = ml.field_a;
+          ModalDialog.field_Q = PendingAccountFormState.field_a;
           return NineSliceFrame.field_d;
         }
         return null;
@@ -783,7 +783,7 @@ final class TunnelMesh {
         RuntimeException var4 = null;
         var25 = Confined.field_J ? 1 : 0;
         try {
-          stackIn_3_0 = rc.field_b;
+          stackIn_3_0 = SliderRenderer.field_b;
           if (param0 >= this.field_t) {
             stackIn_4_1 = this.field_q;
           } else {

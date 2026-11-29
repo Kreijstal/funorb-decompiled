@@ -10,9 +10,9 @@ abstract class SocketConnector {
     static PcmSample field_a;
     int field_c;
 
-    final static PcmStreamMixer a(int param0) {
+    final static PcmStreamMixer getStartupAudioService(int param0) {
         if (param0 != 21146) {
-          SocketConnector.a(124);
+          SocketConnector.getStartupAudioService(124);
           return CipherPacketBuffer.field_r;
         }
         return CipherPacketBuffer.field_r;

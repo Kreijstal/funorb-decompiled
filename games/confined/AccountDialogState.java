@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ki {
+final class AccountDialogState {
     static ProgressMessageDialog field_c;
     static PlatformTaskDispatcher field_d;
     static PcmSample field_a;
@@ -16,7 +16,7 @@ final class ki {
           field_c = null;
           return;
         }
-        ki.clearStaticReferences(false);
+        AccountDialogState.clearStaticReferences(false);
         field_a = null;
         field_d = null;
         field_b = null;

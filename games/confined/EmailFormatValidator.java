@@ -50,7 +50,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus((byte) -126, param0) == AccountFormAndClientSupport.field_e) {
-            stackIn_2_0 = ml.field_c;
+            stackIn_2_0 = PendingAccountFormState.field_c;
             return stackIn_2_0;
           }
           if (param1) {

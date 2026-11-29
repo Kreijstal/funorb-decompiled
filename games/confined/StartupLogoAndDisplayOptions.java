@@ -48,21 +48,21 @@ final class StartupLogoAndDisplayOptions {
             var3 = ClusterMine.field_ab[SkeletalAnimationRig.field_q.field_i];
             if (2 == var3 ||
               var3 == 5) {
-              FrameTimer.b(15229);
+              FrameTimer.clearOverlayMenuText(15229);
             }
           } else {
             if (var2 != 0 &&
               2 != FaceNormal.field_a) {
-              FrameTimer.b(15229);
+              FrameTimer.clearOverlayMenuText(15229);
             }
           }
           if (var3 == 0 &&
             2 == FaceNormal.field_a) {
-            var4 = ri.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
+            var4 = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              NanoFrameTimer.a(5, true, (byte) -98);
+              NanoFrameTimer.openGameOverlayMenu(5, true, (byte) -98);
             }
           }
           stackIn_26_0 = var3;

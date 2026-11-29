@@ -16,7 +16,7 @@ final class BasicMine extends DampedProjectile {
           return;
         }
         try {
-          this.drawLitEntityModel(ri.field_c, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
+          this.drawLitEntityModel(ClientTimeAndListSupport.field_c, this.field_S, param4, (byte) 64, param1, param0, param3, 128);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "af.QA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -25,7 +25,7 @@ final class BasicMine extends DampedProjectile {
     BasicMine(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
-          kj.a(EnemyFighter.field_Hb, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(EnemyFighter.field_Hb, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "af.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

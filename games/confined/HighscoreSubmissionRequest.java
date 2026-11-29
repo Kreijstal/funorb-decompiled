@@ -101,9 +101,9 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
 
     final static void beginLoginWithCredentials(boolean param0, String param1, int param2, String param3) {
         try {
-          kj.field_c = param3;
+          AudioAndDisplayResourceSupport.field_c = param3;
           LightningArc.field_gb = param1;
-          r.a((byte) 101, param0, ContentTransitionDialog.field_kb);
+          AccountAndHighscoreSubmission.showAccountRequestProgressDialog((byte) 101, param0, ContentTransitionDialog.field_kb);
           if (param2 != 14451) {
             field_w = (String[]) null;
           }

@@ -169,9 +169,9 @@ final class GameMenuDialog {
         for (var4 = var2; var4 < var3; var4++) {
           var5 = 9805732;
           if (this.field_p.field_i != var4) {
-            dn.a(this.field_h[var4].field_f, 0 + this.field_h[var4].field_j, this.field_h[var4].field_b, AcceleratingProjectile.field_T, 208, -7992, this.field_h[var4].field_i);
+            DialogFrameAndHudResources.drawNineSliceFrame(this.field_h[var4].field_f, 0 + this.field_h[var4].field_j, this.field_h[var4].field_b, AcceleratingProjectile.field_T, 208, -7992, this.field_h[var4].field_i);
           } else {
-            dn.a(this.field_h[var4].field_f, 0 + this.field_h[var4].field_j, this.field_h[var4].field_b, lh.field_c, 208, param0 ^ -7992, this.field_h[var4].field_i);
+            DialogFrameAndHudResources.drawNineSliceFrame(this.field_h[var4].field_f, 0 + this.field_h[var4].field_j, this.field_h[var4].field_b, RaisedMenuButtonResources.field_c, 208, param0 ^ -7992, this.field_h[var4].field_i);
             var5 = 16777215;
           }
           var6 = this.field_h[var4];
@@ -279,7 +279,7 @@ final class GameMenuDialog {
           }
           var2 = this.field_d;
         }
-        var3 = DiskCacheWorker.a(WingPod.field_W, var2, 113, TunnelMesh.field_J);
+        var3 = DiskCacheWorker.findSubmittedHighscoreRow(WingPod.field_W, var2, 113, TunnelMesh.field_J);
         WidgetAppearance.field_a.drawString(IntrusiveNodeHashTable.field_b, 125, 29 + this.field_c, 4243584, -1);
         WidgetAppearance.field_a.drawRightAligned(ArchiveProvider.field_d, 400, 29 + this.field_c, 4243584, -1);
         WidgetAppearance.field_a.drawRightAligned(QuickChatParameterType.field_d, 545, this.field_c + 29, 4243584, -1);
@@ -869,9 +869,9 @@ final class GameMenuDialog {
           var7 = 9805732;
           if (var2 == this.field_p.field_i) {
             var7 = 16777215;
-            dn.a(var3.field_f, 0 + var3.field_j, var5, lh.field_c, 208, param0 - 8028, var6);
+            DialogFrameAndHudResources.drawNineSliceFrame(var3.field_f, 0 + var3.field_j, var5, RaisedMenuButtonResources.field_c, 208, param0 - 8028, var6);
           } else {
-            dn.a(var3.field_f, var3.field_j + 0, var5, AcceleratingProjectile.field_T, 208, -7992, var6);
+            DialogFrameAndHudResources.drawNineSliceFrame(var3.field_f, var3.field_j + 0, var5, AcceleratingProjectile.field_T, 208, -7992, var6);
           }
           if (7 != var3.field_d &&
             var3.field_d != 8 &&
@@ -949,7 +949,7 @@ final class GameMenuDialog {
             }
           } else {
             var8 = WidgetAppearance.field_a.stringWidth(AwtRasterBuffer.field_h);
-            var9 = WidgetAppearance.field_a.stringWidth(mg.field_d);
+            var9 = WidgetAppearance.field_a.stringWidth(ArchiveNameHashAndStartupState.field_d);
             if (var8 < var9) {
               var8 = var9;
             }
@@ -1066,7 +1066,7 @@ final class GameMenuDialog {
         WidgetAppearance.field_a.drawCentred(p.field_b, 320, 120, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(AccountFormAndClientSupport.getProgressStoragePrompt(this.field_t, this.field_n, 0, this.field_i), 320, 140, 4243584, -1);
         WidgetAppearance.field_a.drawCentred(ConfirmedEmailAvailabilityValidator.getDiscardProgressPrompt(this.field_n, this.field_i, 2, this.field_t), 320, 240, 4243584, -1);
-        WidgetAppearance.field_a.drawCentred(AcceleratingProjectile.a(this.field_i, this.field_n, -125, this.field_t), 320, 300, param0, -1);
+        WidgetAppearance.field_a.drawCentred(AcceleratingProjectile.getDiscardResultsSuffix(this.field_i, this.field_n, -125, this.field_t), 320, 300, param0, -1);
     }
 
     final void calculateDialogBounds(int param0) {
@@ -1148,7 +1148,7 @@ final class GameMenuDialog {
         if (var3 == 1 &&
           this.field_p.isActivationRequested((byte) 55)) {
           this.playActivationSound((byte) -125);
-          WingPod.a((byte) -6, param1);
+          WingPod.resetRunAndStageState((byte) -6, param1);
           return true;
         }
         if (2 == var3 &&
@@ -1186,7 +1186,7 @@ final class GameMenuDialog {
           boolean decompiledFrameRemainder0 = true;
           if (this.field_p.isPointerHeld((byte) -79)) {
             var4 = WidgetAppearance.field_a.stringWidth(AwtRasterBuffer.field_h);
-            var5 = WidgetAppearance.field_a.stringWidth(mg.field_d);
+            var5 = WidgetAppearance.field_a.stringWidth(ArchiveNameHashAndStartupState.field_d);
             if (var4 < var5) {
               var4 = var5;
             }
@@ -1254,7 +1254,7 @@ final class GameMenuDialog {
               this.playActivationSound((byte) -128);
             }
             var4Lifetime1 = WidgetAppearance.field_a.stringWidth(AwtRasterBuffer.field_h);
-            var5Lifetime1 = WidgetAppearance.field_a.stringWidth(mg.field_d);
+            var5Lifetime1 = WidgetAppearance.field_a.stringWidth(ArchiveNameHashAndStartupState.field_d);
             if (var5Lifetime1 > var4Lifetime1) {
               var4Lifetime1 = var5Lifetime1;
             }
@@ -1309,7 +1309,7 @@ final class GameMenuDialog {
               this.playActivationSound((byte) -122);
             }
             var4Lifetime2 = WidgetAppearance.field_a.stringWidth(AwtRasterBuffer.field_h);
-            var5Lifetime2 = WidgetAppearance.field_a.stringWidth(mg.field_d);
+            var5Lifetime2 = WidgetAppearance.field_a.stringWidth(ArchiveNameHashAndStartupState.field_d);
             if (var5Lifetime2 > var4Lifetime2) {
               var4Lifetime2 = var5Lifetime2;
             }
@@ -1329,41 +1329,41 @@ final class GameMenuDialog {
             }
             if (var8Lifetime2 != SoundCache.field_l) {
               SoundCache.field_l = var8Lifetime2;
-              IntrusiveNodeHashTableIterator.b((byte) -106);
+              IntrusiveNodeHashTableIterator.applyDisplayBrightness((byte) -106);
             }
           }
           if (this.field_p.isHomePressed(0)) {
             if (SoundCache.field_l != 0) {
               SoundCache.field_l = 0;
-              IntrusiveNodeHashTableIterator.b((byte) -123);
+              IntrusiveNodeHashTableIterator.applyDisplayBrightness((byte) -123);
             }
             this.playActivationSound((byte) -127);
           }
           if (this.field_p.isEndPressed((byte) -120)) {
             if (SoundCache.field_l != 128) {
               SoundCache.field_l = 128;
-              IntrusiveNodeHashTableIterator.b((byte) -125);
+              IntrusiveNodeHashTableIterator.applyDisplayBrightness((byte) -125);
             }
             this.playActivationSound((byte) -122);
           }
           if (this.field_p.isLeftPressed((byte) 105)) {
             if (SoundCache.field_l > 0) {
               SoundCache.field_l = -16 & SoundCache.field_l - 1;
-              IntrusiveNodeHashTableIterator.b((byte) -117);
+              IntrusiveNodeHashTableIterator.applyDisplayBrightness((byte) -117);
             }
             this.playActivationSound((byte) -127);
           }
           if (this.field_p.isRightPressed(124)) {
             if (SoundCache.field_l < 128) {
               SoundCache.field_l = -16 & 16 + SoundCache.field_l;
-              IntrusiveNodeHashTableIterator.b((byte) -127);
+              IntrusiveNodeHashTableIterator.applyDisplayBrightness((byte) -127);
             }
             this.playActivationSound((byte) -121);
           }
         }
         if (var3 == 10 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          if (null != dn.field_d) {
+          if (null != DialogFrameAndHudResources.field_d) {
             StatefulWidgetStyle.exitFullscreenCanvas(param0 + 4);
           } else {
             CachedArchiveSource.switchToFullscreenOrPopup(param1, 480);
@@ -1407,7 +1407,7 @@ final class GameMenuDialog {
           return false;
         }
         this.playActivationSound((byte) -123);
-        PacketBuffer.c(false);
+        PacketBuffer.resetOverlayAndHideMenu(false);
         return true;
     }
 
@@ -1428,7 +1428,7 @@ final class GameMenuDialog {
         }
         if (17 == var3 &&
           this.field_p.isActivationRequested((byte) 55)) {
-          IntrusiveNode.d((byte) -61);
+          IntrusiveNode.resetOverlayAndPendingRunResults((byte) -61);
           ByteStorage.field_e = false;
           FullscreenStatusDialog.openActiveOptionsMenu(-54, param1);
           this.playActivationSound((byte) -121);

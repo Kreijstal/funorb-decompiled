@@ -4,7 +4,7 @@
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_hb;
     static String field_kb;
-    private rf field_ib;
+    private ShipGlowRenderSupport field_ib;
     private int field_ob;
     private int field_mb;
     private AlphaWidgetContainer field_lb;

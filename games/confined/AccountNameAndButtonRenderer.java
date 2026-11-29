@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je extends DefaultTextWidgetRenderer {
+final class AccountNameAndButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_y;
     private int field_w;
     static String field_v;
@@ -15,7 +15,7 @@ final class je extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(int param0, boolean param1, CharSequence param2) {
+    final static boolean hasValidAccountNameStructure(int param0, boolean param1, CharSequence param2) {
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
         StringBuilder stackIn_37_1 = null;
@@ -93,7 +93,7 @@ final class je extends DefaultTextWidgetRenderer {
         try {
           if (param0 > -97) {
             var9 = (CharSequence) null;
-            je.a(126, true, (CharSequence) null);
+            AccountNameAndButtonRenderer.hasValidAccountNameStructure(126, true, (CharSequence) null);
           }
           if (!param3.field_w) {
             stackIn_8_0 = (param3.isFocused((byte) -18)) ? 1 : 0;
@@ -133,11 +133,11 @@ final class je extends DefaultTextWidgetRenderer {
         }
     }
 
-    public je() {
+    public AccountNameAndButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    private je(int param0, int param1, int param2) {
+    private AccountNameAndButtonRenderer(int param0, int param1, int param2) {
         this.field_w = param2;
         this.field_x = param1;
         this.field_u = LoginCredentials.field_d;

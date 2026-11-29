@@ -151,7 +151,7 @@ final class ClusterMissileShell extends AcceleratingProjectile {
     }
 
     final void handleDestruction(int param0) {
-        ExplosionEffect var2 = this.spawnExplosionEffect((byte) -126, kj.field_b, 1.5);
+        ExplosionEffect var2 = this.spawnExplosionEffect((byte) -126, AudioAndDisplayResourceSupport.field_b, 1.5);
         if (param0 != 26402) {
           ClusterMissileShell.clearDeclaredStaticReferences(42);
         }

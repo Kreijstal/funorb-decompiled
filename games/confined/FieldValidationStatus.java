@@ -13,8 +13,8 @@ final class FieldValidationStatus {
           AccountFormAndClientSupport.field_a.completeAvailabilityCheck(false, param1 + 64187);
           IntrusiveNode.loadCommonInterfaceAssets(param0, param1 ^ 122, param4, param3);
           QuickChatPhraseArchive.initializeAccountDialogs((byte) -81);
-          RichTextWidget.field_S = ml.field_a;
-          ModalDialog.field_Q = ml.field_a;
+          RichTextWidget.field_S = PendingAccountFormState.field_a;
+          ModalDialog.field_Q = PendingAccountFormState.field_a;
           if (param1 != 0) {
             field_d = (RgbSprite[]) null;
           }

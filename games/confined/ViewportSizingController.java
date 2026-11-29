@@ -79,7 +79,7 @@ final class ViewportSizingController {
 
     final void updateViewport(byte param0) {
         int fieldTemp$0 = 0;
-        if (dn.field_d != null) {
+        if (DialogFrameAndHudResources.field_d != null) {
           return;
         }
         if (SkeletalAnimationFrameSet.field_x <= 0) {
@@ -168,7 +168,7 @@ final class ViewportSizingController {
         if (param0 != 20742) {
           this.field_a = 67;
         }
-        GameCanvas var2 = EnemyShip.createFullscreenCanvas(2401, ki.field_d, this.field_a, 0, 0, this.field_k);
+        GameCanvas var2 = EnemyShip.createFullscreenCanvas(2401, AccountDialogState.field_d, this.field_a, 0, 0, this.field_k);
         if (var2 == null) {
           this.restoreWindowedSize((byte) -105);
         }

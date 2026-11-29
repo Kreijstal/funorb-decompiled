@@ -137,13 +137,13 @@ final class BossShip extends EnemyShip {
           var9 = new MeshData(BytePayloadWriteRequest.field_n[this.field_Zb], false, true, true, true);
           var10 = var9;
           if ((1 << this.field_Zb & 7) != 0) {
-            var10.applyAnimationFrame(li.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
-            var10.applyAnimationFrame(li.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
+            var10.applyAnimationFrame(DialWidgetRenderer.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
+            var10.applyAnimationFrame(DialWidgetRenderer.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
           } else {
             if (this.field_Xb != 0) {
-              var10.applyAnimationFrame(li.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
+              var10.applyAnimationFrame(DialWidgetRenderer.field_m, EntityMotionSnapshot.field_n[this.field_Zb][this.field_Xb]);
             } else {
-              var9.applyAnimationFrame(li.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
+              var9.applyAnimationFrame(DialWidgetRenderer.field_m, MovingTunnelEntity.field_H[this.field_Zb][this.field_Qb]);
             }
           }
           if (param2 > -5) {
@@ -390,7 +390,7 @@ final class BossShip extends EnemyShip {
               var9 = Math.random() * 6.283185307179586;
               var11 = Math.sin(var9) * var7;
               var13_double = Math.cos(var9) * var7;
-              ri.a((IntrusiveNode) (this), 0, new ExplosionEffect(this.field_A, this.field_E + var11, var13_double + this.field_t, this.field_D + var5, 0.5, (PcmSample) null));
+              ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new ExplosionEffect(this.field_A, this.field_E + var11, var13_double + this.field_t, this.field_D + var5, 0.5, (PcmSample) null));
             }
             this.tickEnemyShipMotion((byte) -24, param1);
             return;
@@ -400,7 +400,7 @@ final class BossShip extends EnemyShip {
           var16 = new ShockwaveBlast((TunnelEntity) (this), 2.0, 0.2, 0.0003, AccountConnectionState.field_e[this.field_Zb]);
           var16.field_M.field_w = this.field_C * 2.0;
           var16.field_M.field_m = 192;
-          ri.a((IntrusiveNode) (this), param0 - 11878, var16);
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), param0 - 11878, var16);
           this.field_z = true;
           this.field_A.addScore((byte) 50, 5000);
           this.field_A.field_J.field_j = true;
@@ -540,7 +540,7 @@ final class BossShip extends EnemyShip {
                   break;
                 }
                 var8.randomizeTunnelMotionFromPosition((byte) 126, var9_int);
-                ri.a((IntrusiveNode) (this), 0, var8);
+                ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, var8);
                 this.field_A.field_o = this.field_A.field_o + 1;
                 this.field_Sb = 40;
               } else {

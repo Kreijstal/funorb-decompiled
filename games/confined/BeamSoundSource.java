@@ -32,7 +32,7 @@ final class BeamSoundSource extends SpatialSoundSource {
           }
           var4_int = param0.getGroupIdByName(-26, param3);
           var5 = param0.getFileIdByName(var4_int, param1, -94);
-          stackIn_3_0 = HomingProjectile.a(param0, var4_int, (byte) -127, var5);
+          stackIn_3_0 = HomingProjectile.loadRgbSpriteFramesById(param0, var4_int, (byte) -127, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,7 +79,7 @@ final class BeamSoundSource extends SpatialSoundSource {
         Throwable decompiledCaughtException = null;
         var1_ref = EntityMotionSnapshot.field_p;
         synchronized (var1_ref) {
-          if (BitLengthAndHudAssets.field_b == lh.field_b) {
+          if (BitLengthAndHudAssets.field_b == RaisedMenuButtonResources.field_b) {
             return false;
           }
           SpatialSoundSource.field_r = AccountRegistrationPanel.field_P[BitLengthAndHudAssets.field_b];
@@ -93,7 +93,7 @@ final class BeamSoundSource extends SpatialSoundSource {
         return stackIn_7_0;
     }
 
-    public static void h(int param0) {
+    public static void clearSpriteLoaderStatics(int param0) {
         if (param0 != 3981) {
           String var2 = (String) null;
           BeamSoundSource.loadNamedRgbSpriteFrames((ResourceArchive) null, (String) null, -1, (String) null);

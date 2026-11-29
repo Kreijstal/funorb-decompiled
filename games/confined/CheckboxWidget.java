@@ -28,8 +28,8 @@ final class CheckboxWidget extends InteractiveWidget {
     }
 
     final static void advanceStartupLogoTick(int param0) {
-        if (param0 - mg.field_g != GuestPlayConfirmationForm.field_H &&
-          GuestPlayConfirmationForm.field_H != 250 - mg.field_g) {
+        if (param0 - ArchiveNameHashAndStartupState.field_g != GuestPlayConfirmationForm.field_H &&
+          GuestPlayConfirmationForm.field_H != 250 - ArchiveNameHashAndStartupState.field_g) {
         }
         GuestPlayConfirmationForm.field_H = GuestPlayConfirmationForm.field_H + 1;
     }

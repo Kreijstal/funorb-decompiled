@@ -708,7 +708,7 @@ abstract class ProjectedBeam extends DualLinkNode {
                 }
                 break;
               }
-              ri.a((IntrusiveNode) (var7), 0, var23_ref);
+              ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (var7), 0, var23_ref);
               var7 = var23_ref;
             } else {
               while (var6 != null) {
@@ -723,7 +723,7 @@ abstract class ProjectedBeam extends DualLinkNode {
               } else {
                 stackIn_23_0 = param0.sentinel;
               }
-              ri.a((IntrusiveNode) (stackIn_23_0), 0, var23_ref);
+              ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (stackIn_23_0), 0, var23_ref);
             }
             var12 = var12 + var20;
           }
@@ -747,7 +747,7 @@ abstract class ProjectedBeam extends DualLinkNode {
               }
               break;
             }
-            ri.a((IntrusiveNode) (var7), 0, var24_ref);
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (var7), 0, var24_ref);
             var7 = var24_ref;
             return;
           }
@@ -763,7 +763,7 @@ abstract class ProjectedBeam extends DualLinkNode {
           } else {
             stackIn_40_0 = param0.sentinel;
           }
-          ri.a((IntrusiveNode) (stackIn_40_0), 0, var24_ref);
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (stackIn_40_0), 0, var24_ref);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

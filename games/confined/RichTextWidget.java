@@ -238,7 +238,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void f(int param0) {
+    final static void drawOverlayMenuText(int param0) {
         int var3 = 0;
         int stackIn_17_0 = 0;
         int stackIn_20_0 = 0;
@@ -267,7 +267,7 @@ class RichTextWidget extends InteractiveWidget {
           var1_int = uh.field_c;
           var2 = 0;
           if (2 == FaceNormal.field_a) {
-            var3_long = ri.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
+            var3_long = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3) - DequeWidgetContainer.field_M;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -327,7 +327,7 @@ class RichTextWidget extends InteractiveWidget {
             var7Lifetime1 = PowerUpPickup.measureMenuTextWidth(stackIn_38_0, stackIn_38_1, stackIn_39_2);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + StandardContentDialog.field_vb;
             if (var4 >= 0) {
-              var1_int = var1_int + kb.field_b;
+              var1_int = var1_int + IndexedSpriteLoader.field_b;
               if (var4 != SkeletalAnimationRig.field_q.field_i) {
                 stackIn_43_0 = AccountTextFieldRenderer.field_v;
               } else {
@@ -343,8 +343,8 @@ class RichTextWidget extends InteractiveWidget {
               rn.field_e.drawString(var6, var8Lifetime1, ProgressMessageDialog.field_Ab + var1_int, var5, -1);
               var1_int = var1_int + ChargeCannonProjectile.field_bb;
             } else {
-              dn.field_f.drawString(var6, var8Lifetime1, var1_int + BeamSoundSource.field_z, var5, -1);
-              var1_int = var1_int + (SocketConnector.field_d + kb.field_b + BasicMine.field_Z);
+              DialogFrameAndHudResources.field_f.drawString(var6, var8Lifetime1, var1_int + BeamSoundSource.field_z, var5, -1);
+              var1_int = var1_int + (SocketConnector.field_d + IndexedSpriteLoader.field_b + BasicMine.field_Z);
             }
           }
           return;

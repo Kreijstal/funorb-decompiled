@@ -34,7 +34,7 @@ final class QuickChatParameterType {
             while (var4 != null) {
               if (var4.field_I > var3.field_I) {
                 var5 = 0;
-                ri.a(var4, 0, var3);
+                ClientTimeAndListSupport.insertNodeBefore(var4, 0, var3);
               } else {
                 var3 = var4;
               }
@@ -48,7 +48,7 @@ final class QuickChatParameterType {
             var3Lifetime1 = (ProjectedBeam) (param0.nextForward(2123));
             while (var3Lifetime1 != null) {
               if (var4Lifetime1.field_I > var3Lifetime1.field_I) {
-                ri.a(var4Lifetime1, 0, var3Lifetime1);
+                ClientTimeAndListSupport.insertNodeBefore(var4Lifetime1, 0, var3Lifetime1);
                 var5 = 0;
               } else {
                 var4Lifetime1 = var3Lifetime1;

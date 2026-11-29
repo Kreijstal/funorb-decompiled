@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kb {
+final class IndexedSpriteLoader {
     static int field_a;
     static int field_b;
 
-    final static IndexedSprite a(ResourceArchive param0, byte param1, int param2) {
+    final static IndexedSprite loadFirstIndexedSpriteById(ResourceArchive param0, byte param1, int param2) {
         RuntimeException var3 = null;
         Object stackIn_2_0 = null;
         IndexedSprite stackIn_5_0 = null;

@@ -32,7 +32,7 @@ final class AccountNameDecodingSupport {
         int var3 = 0;
         long var4 = param0;
         if (param1 <= 59) {
-          AccountNameDecodingSupport.a(98);
+          AccountNameDecodingSupport.getStartupLogoDelayMillis(98);
           while (var4 != 0L) {
             var4 = var4 / 37L;
             var3++;
@@ -85,7 +85,7 @@ final class AccountNameDecodingSupport {
         field_e = null;
     }
 
-    final static int a(int param0) {
+    final static int getStartupLogoDelayMillis(int param0) {
         if (param0 <= 38) {
           field_a = (String) null;
           return StrongCacheEntry.field_A;

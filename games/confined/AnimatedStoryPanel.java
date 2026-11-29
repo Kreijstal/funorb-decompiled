@@ -102,7 +102,7 @@ final class AnimatedStoryPanel {
                       if (decompiledFrameRemainder0) {
                         if (param1 != 8) {
                           if (param1 == 9) {
-                            var10 = SkeletalAnimationRig.splitOnCharacter(0, '#', mg.field_h);
+                            var10 = SkeletalAnimationRig.splitOnCharacter(0, '#', ArchiveNameHashAndStartupState.field_h);
                             this.layoutTimedTextColumn(20, EmailLoginCredentials.field_i, 162, (String) null, (String) null, 0, -90);
                             this.layoutTimedTextColumn(65, var10[1], 242, var10[2], var10[0], 1, -91);
                             this.configureStoryIllustration(396, 550, this.field_f, 0, 170);
@@ -110,7 +110,7 @@ final class AnimatedStoryPanel {
                           }
                           if (decompiledFrameRemainder0) {
                             if (param1 == 10) {
-                              var11 = SkeletalAnimationRig.splitOnCharacter(0, '#', li.field_e);
+                              var11 = SkeletalAnimationRig.splitOnCharacter(0, '#', DialWidgetRenderer.field_e);
                               this.layoutTimedTextColumn(20, var11[1], 300, var11[2], var11[0], 0, -90);
                               this.layoutTimedTextColumn(160, var11[4], 340, var11[5], var11[3], 1, -94);
                               this.configureStoryIllustration(384, 500, new RgbSprite(24, 88), 0, 308);
@@ -120,7 +120,7 @@ final class AnimatedStoryPanel {
                               if (param1 == 11) {
                                 var12 = SkeletalAnimationRig.splitOnCharacter(0, '#', RememberedLoginMethod.field_b);
                                 this.layoutTimedTextColumn(60, var12[1], 416, var12[2], var12[0], 0, -113);
-                                this.layoutTimedTextColumn(20, mh.field_a, 496, (String) null, (String) null, 1, -111);
+                                this.layoutTimedTextColumn(20, BrowserRedirectPacketReader.field_a, 496, (String) null, (String) null, 1, -111);
                                 this.configureStoryIllustration(396, 500, new RgbSprite(64, 64), 0, 424);
                                 decompiledFrameRemainder0 = (var5 != 0);
                               }
@@ -158,7 +158,7 @@ final class AnimatedStoryPanel {
                                           }
                                           if ((decompiledFrameRemainder0) &&
                                             (decompiledFrameRemainder0 = (param1 == 103))) {
-                                            var17 = li.field_f;
+                                            var17 = DialWidgetRenderer.field_f;
                                             var4 = -TunnelCamera.field_I.stringWidth(var17) + 640 >> 1;
                                             this.layoutTimedTextColumn(0, (String) null, 0, (String) null, (String) null, 0, -115);
                                             this.layoutTimedTextColumn(0, var17, var4, (String) null, (String) null, 1, -123);
@@ -945,7 +945,7 @@ final class AnimatedStoryPanel {
                     var9_int = 176 - var9_int;
                   }
                   SoftwareRasterizer.field_b = var9_int;
-                  dn.field_c[1].draw(0, 0);
+                  DialogFrameAndHudResources.field_c[1].draw(0, 0);
                   decompiledFrameRemainder1 = (var35 != 0);
                 }
               }
@@ -956,14 +956,14 @@ final class AnimatedStoryPanel {
                   var9_intLifetime2 = -var9_intLifetime2 + 176;
                 }
                 SoftwareRasterizer.field_b = var9_intLifetime2;
-                dn.field_c[0].draw(0, 0);
+                DialogFrameAndHudResources.field_c[0].draw(0, 0);
                 if (240 <= this.field_a) {
                   var9_intLifetime3 = (2 * this.field_a - 392) % 176;
                   if (var9_intLifetime3 > 88) {
                     var9_intLifetime3 = -var9_intLifetime3 + 176;
                   }
                   SoftwareRasterizer.field_b = var9_intLifetime3;
-                  dn.field_c[2].draw(32, 0);
+                  DialogFrameAndHudResources.field_c[2].draw(32, 0);
                 }
                 decompiledFrameRemainder1 = (var35 != 0);
               }

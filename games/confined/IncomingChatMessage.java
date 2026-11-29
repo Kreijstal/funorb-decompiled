@@ -16,7 +16,7 @@ final class IncomingChatMessage {
     static int field_e;
     private int field_k;
 
-    final int a(int param0) {
+    final int getChatVisibilityClass(int param0) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -103,7 +103,7 @@ final class IncomingChatMessage {
         }
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void blendHalfOpacityGradientSpan(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int[] var17 = null;
         int[] var10 = null;
         int var11 = 0;

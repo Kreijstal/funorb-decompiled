@@ -18,7 +18,7 @@ final class ProxySocketConnector extends SocketConnector {
         field_i = null;
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAllowedBasicAccountNameCharacter(int param0, char param1) {
         if (param0 == -96) {
           if (Character.isISOControl(param1)) {
             return false;
@@ -89,7 +89,7 @@ final class ProxySocketConnector extends SocketConnector {
           var7 = new BufferedReader((Reader) ((Object) new InputStreamReader(var14.getInputStream())));
           if (param3 != 0) {
             var13 = (PcmStreamMixer) null;
-            ProxySocketConnector.a((byte) -66, (ResourceArchive) null, (PcmStreamMixer) null, -29);
+            ProxySocketConnector.initializeStartupLogoResources((byte) -66, (ResourceArchive) null, (PcmStreamMixer) null, -29);
           }
           boolean decompiledFrameRemainder0 = true;
           var15 = var7.readLine();
@@ -218,7 +218,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
           var4 = ((java.net.ProxySelector) (Object) stackIn_12_0).select(new java.net.URI(((StringBuilder) (Object) stackIn_12_3).append(stackIn_13_4).append("://").append(this.field_b).toString()));
           if (param0 != -22176) {
-            ProxySocketConnector.a(false);
+            ProxySocketConnector.flushReflectionCheckReplies(false);
           }
         } catch (java.net.URISyntaxException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -254,7 +254,7 @@ final class ProxySocketConnector extends SocketConnector {
         return this.openDirectSocket(param0 ^ 30609);
     }
 
-    final static FrameTimer e(int param0) {
+    final static FrameTimer createNanoTimeFrameTimer(int param0) {
         if (param0 != 1) {
           field_g = (double[]) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -290,7 +290,7 @@ final class ProxySocketConnector extends SocketConnector {
             return stackIn_3_0;
           }
           if (param0 != -4) {
-            ProxySocketConnector.a(true, (byte) 97);
+            ProxySocketConnector.createOptionsMenu(true, (byte) 97);
           }
           var3 = param1.address();
           if (!((Object) var3 instanceof java.net.InetSocketAddress)) {
@@ -346,7 +346,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static GameMenuDialog a(boolean param0, byte param1) {
+    final static GameMenuDialog createOptionsMenu(boolean param0, byte param1) {
         int var5;
         int var6;
         int var7;
@@ -402,7 +402,7 @@ final class ProxySocketConnector extends SocketConnector {
             }
           }
           var17 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
-          var18 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
+          var18 = new GameMenuOption(8, ArchiveNameHashAndStartupState.field_d, WidgetAppearance.field_a);
           var19 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
           var6 = var17.field_f;
           if (var6 < var18.field_f) {
@@ -426,10 +426,10 @@ final class ProxySocketConnector extends SocketConnector {
             var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, WidgetAppearance.field_a));
           }
           if (param1 != 55) {
-            ProxySocketConnector.a(38, '%');
+            ProxySocketConnector.isAllowedBasicAccountNameCharacter(38, '%');
           }
           if (!param0) {
-            var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+            var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
             var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
             var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
           } else {
@@ -442,7 +442,7 @@ final class ProxySocketConnector extends SocketConnector {
             var12.addOption((byte) -53, new GameMenuOption(3, FaceNormal.field_e, WidgetAppearance.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, WidgetAppearance.field_a));
             var31 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
-            var32 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
+            var32 = new GameMenuOption(8, ArchiveNameHashAndStartupState.field_d, WidgetAppearance.field_a);
             var33 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
             var6 = var31.field_f;
             if (var6 < var32.field_f) {
@@ -466,9 +466,9 @@ final class ProxySocketConnector extends SocketConnector {
               var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, WidgetAppearance.field_a));
             }
             if (param1 != 55) {
-              ProxySocketConnector.a(38, '%');
+              ProxySocketConnector.isAllowedBasicAccountNameCharacter(38, '%');
               if (!param0) {
-                var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                 var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                 var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
               } else {
@@ -478,7 +478,7 @@ final class ProxySocketConnector extends SocketConnector {
               if (param0) {
                 var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
               } else {
-                var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                 var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                 var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
               }
@@ -486,7 +486,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             if (StartupLogoAndDisplayOptions.field_a) {
               var20 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
-              var21 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
+              var21 = new GameMenuOption(8, ArchiveNameHashAndStartupState.field_d, WidgetAppearance.field_a);
               var22 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
               var6 = var20.field_f;
               if (var6 < var21.field_f) {
@@ -510,9 +510,9 @@ final class ProxySocketConnector extends SocketConnector {
                 var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, WidgetAppearance.field_a));
               }
               if (param1 != 55) {
-                ProxySocketConnector.a(38, '%');
+                ProxySocketConnector.isAllowedBasicAccountNameCharacter(38, '%');
                 if (!param0) {
-                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                   var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 } else {
@@ -522,7 +522,7 @@ final class ProxySocketConnector extends SocketConnector {
                 if (param0) {
                   var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                 } else {
-                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                   var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 }
@@ -541,7 +541,7 @@ final class ProxySocketConnector extends SocketConnector {
                 var12.addOption((byte) -70, var26);
                 var12.addOption((byte) -87, var27);
                 var28 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
-                var29 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
+                var29 = new GameMenuOption(8, ArchiveNameHashAndStartupState.field_d, WidgetAppearance.field_a);
                 var30 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
                 var6 = var28.field_f;
                 if (var6 < var29.field_f) {
@@ -565,18 +565,18 @@ final class ProxySocketConnector extends SocketConnector {
                   var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, WidgetAppearance.field_a));
                 }
                 if (param1 != 55) {
-                  ProxySocketConnector.a(38, '%');
+                  ProxySocketConnector.isAllowedBasicAccountNameCharacter(38, '%');
                 }
                 if (param0) {
                   var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                 } else {
-                  var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                  var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                   var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                   var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                 }
               } else {
                 var23 = new GameMenuOption(7, AwtRasterBuffer.field_h, WidgetAppearance.field_a);
-                var24 = new GameMenuOption(8, mg.field_d, WidgetAppearance.field_a);
+                var24 = new GameMenuOption(8, ArchiveNameHashAndStartupState.field_d, WidgetAppearance.field_a);
                 var25 = new GameMenuOption(9, TunnelEntity.field_u, WidgetAppearance.field_a);
                 var6 = var23.field_f;
                 if (var6 < var24.field_f) {
@@ -600,9 +600,9 @@ final class ProxySocketConnector extends SocketConnector {
                   var12.addOption((byte) -61, new GameMenuOption(10, TextHotspotBounds.field_v, WidgetAppearance.field_a));
                 }
                 if (param1 != 55) {
-                  ProxySocketConnector.a(38, '%');
+                  ProxySocketConnector.isAllowedBasicAccountNameCharacter(38, '%');
                   if (!param0) {
-                    var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                    var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                     var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                     var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                   } else {
@@ -612,7 +612,7 @@ final class ProxySocketConnector extends SocketConnector {
                   if (param0) {
                     var12.addOption((byte) -59, new GameMenuOption(15, GameSession.field_e, WidgetAppearance.field_a));
                   } else {
-                    var12.addOption((byte) -119, new GameMenuOption(11, li.field_n, WidgetAppearance.field_a));
+                    var12.addOption((byte) -119, new GameMenuOption(11, DialWidgetRenderer.field_n, WidgetAppearance.field_a));
                     var12.addOption((byte) -114, new GameMenuOption(12, AccountNameAndChatSupport.field_b, WidgetAppearance.field_a));
                     var12.addOption((byte) -78, new GameMenuOption(13, LoginPanel.field_Q, WidgetAppearance.field_a));
                   }
@@ -628,7 +628,7 @@ final class ProxySocketConnector extends SocketConnector {
         return var12;
     }
 
-    final static void a(boolean param0) {
+    final static void flushReflectionCheckReplies(boolean param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -657,9 +657,9 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
-        mg.field_g = KeyboardInput.getConfiguredTickRate(12398) * param3 / 1000;
-        SpriteGeometry.a(param1, true);
+    final static void initializeStartupLogoResources(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
+        ArchiveNameHashAndStartupState.field_g = KeyboardInput.getConfiguredTickRate(12398) * param3 / 1000;
+        SpriteGeometry.loadStartupLogoAudio(param1, true);
         if (param0 <= 115) {
           return;
         }
@@ -668,7 +668,7 @@ final class ProxySocketConnector extends SocketConnector {
           MovingTunnelEntity.loadStartupFinalFrameSlices(param1, (byte) 70);
           SecondaryNodeHashTable.initializeLogoGammaTable(126);
           AccountAndLogoSupport.buildStartupLogoGlowSprite((byte) -85);
-          GuestPlayConfirmationForm.field_H = 0 - mg.field_g;
+          GuestPlayConfirmationForm.field_H = 0 - ArchiveNameHashAndStartupState.field_g;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "og.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

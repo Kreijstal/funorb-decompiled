@@ -11,7 +11,7 @@ final class IntrusiveNodeHashTableIterator implements Iterator {
     private int field_b;
     private IntrusiveNodeHashTable field_a;
 
-    final static void b(byte param0) {
+    final static void applyDisplayBrightness(byte param0) {
         TriangleRasterizer.setRandomizedGamma(ProgressAndSpriteArchiveSupport.a(true));
         if (param0 >= -104) {
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -125);

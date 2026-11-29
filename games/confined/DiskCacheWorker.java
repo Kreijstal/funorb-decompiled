@@ -72,7 +72,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static byte[] a(byte[] param0, byte param1, CipherPacketBuffer param2, int param3) {
+    final static byte[] readDeltaEncodedByteArray(byte[] param0, byte param1, CipherPacketBuffer param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -283,7 +283,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static int a(int param0, HighscoresRequest param1, int param2, HighscoreSubmissionRequest param3) {
+    final static int findSubmittedHighscoreRow(int param0, HighscoresRequest param1, int param2, HighscoreSubmissionRequest param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;
@@ -351,7 +351,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasInitialAccountSetupCompleted(boolean param0) {
         boolean stackIn_6_0 = false;
         boolean stackIn_9_0 = false;
         if (param0) {

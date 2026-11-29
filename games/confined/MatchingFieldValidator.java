@@ -68,7 +68,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (!param1) {
-            MatchingFieldValidator.e(71);
+            MatchingFieldValidator.clearInputAndSubmissionStatics(71);
           }
           if (param0.equals(this.field_l.field_B)) {
             return null;
@@ -151,11 +151,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           var1 = EntityMotionSnapshot.field_p;
           synchronized (var1) {
-            BitLengthAndHudAssets.field_b = lh.field_b;
+            BitLengthAndHudAssets.field_b = RaisedMenuButtonResources.field_b;
             KeyboardIdleAndMenuResources.field_d = KeyboardIdleAndMenuResources.field_d + 1;
             if (0 > MenuHitAndAudioSupport.field_a) {
               for (var2 = 0; var2 < 112; var2++) {
-                mc.field_e[var2] = false;
+                RankingAndClientResources.field_e[var2] = false;
               }
               MenuHitAndAudioSupport.field_a = ResourceArchive.field_g;
             } else {
@@ -163,16 +163,16 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 var2 = CanvasRasterBufferFactory.field_f[ResourceArchive.field_g];
                 ResourceArchive.field_g = 1 + ResourceArchive.field_g & 127;
                 if (0 <= var2) {
-                  mc.field_e[var2] = true;
+                  RankingAndClientResources.field_e[var2] = true;
                   continue;
                 }
-                mc.field_e[~var2] = false;
+                RankingAndClientResources.field_e[~var2] = false;
               }
             }
             if (param0 != -84) {
               field_i = (PcmSample) null;
             }
-            lh.field_b = ModalDialog.field_W;
+            RaisedMenuButtonResources.field_b = ModalDialog.field_W;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -182,7 +182,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearInputAndSubmissionStatics(int param0) {
         field_h = null;
         field_j = null;
         field_i = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn {
+final class DialogFrameAndHudResources {
     static GameCanvas field_d;
     static RgbSprite[] field_c;
     static StandardContentDialog field_b;
@@ -19,7 +19,7 @@ final class dn {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6) {
         int var22 = 0;
         int stackIn_12_0 = 0;
         int stackIn_15_0 = 0;
@@ -90,7 +90,7 @@ final class dn {
             var15 = param2 + var9;
             if (param5 != -7992) {
               var24 = (RgbSprite[]) null;
-              dn.a(100, 4, -112, (RgbSprite[]) null, 66, 93, 126);
+              DialogFrameAndHudResources.drawNineSliceFrame(100, 4, -112, (RgbSprite[]) null, 66, 93, 126);
             }
             var16 = var12 - var10;
             var17 = var13;

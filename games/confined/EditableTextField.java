@@ -40,7 +40,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_n = KeyboardInput.field_d.field_u;
           this.setText(true, false, param0);
           this.field_X = true;
-          this.field_Y = ri.correctedCurrentTimeMillis(-3);
+          this.field_Y = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ul.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -52,7 +52,7 @@ class EditableTextField extends InteractiveWidget {
         if (param0 != -12521) {
           discarded$0 = this.getSelectedText(47);
         }
-        if (!mc.field_e[81]) {
+        if (!RankingAndClientResources.field_e[81]) {
           this.field_R = this.field_Q;
         }
     }
@@ -179,7 +179,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_Q != this.field_R) {
               var5.paintSelection(param3, (UiWidget) (this), 0, this.field_R, param0, this.field_Q);
             }
-            var6 = ri.correctedCurrentTimeMillis(-3);
+            var6 = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
             if (500L > (var6 - this.field_Y) % 1000L) {
               var5.paintCaret(param3, (UiWidget) (this), param0, -71, this.field_Q);
             }
@@ -221,7 +221,7 @@ class EditableTextField extends InteractiveWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_Y = ri.correctedCurrentTimeMillis(-3);
+          this.field_Y = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
           if (param3 == 60) {
             return false;
           }
@@ -279,17 +279,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText((byte) 122);
                     return true;
                   }
-                  if (mc.field_e[82] &&
+                  if (RankingAndClientResources.field_e[82] &&
                     65 == param2) {
                     this.cutSelection((byte) -89);
                     return true;
                   }
-                  if (mc.field_e[82] &&
+                  if (RankingAndClientResources.field_e[82] &&
                     66 == param2) {
                     this.copySelection((byte) 71);
                     return true;
                   }
-                  if (mc.field_e[82] &&
+                  if (RankingAndClientResources.field_e[82] &&
                     param2 == 67) {
                     this.pasteClipboardText(83);
                     return true;
@@ -297,7 +297,7 @@ class EditableTextField extends InteractiveWidget {
                 } else {
                   if (this.field_Q < this.field_B.length()) {
                     stackIn_33_1 = -12521;
-                    if (!mc.field_e[82]) {
+                    if (!RankingAndClientResources.field_e[82]) {
                       stackIn_34_2 = this.field_Q + 1;
                     } else {
                       stackIn_34_2 = this.findNextWordBoundary(0);
@@ -309,7 +309,7 @@ class EditableTextField extends InteractiveWidget {
               } else {
                 if (this.field_Q > 0) {
                   stackIn_25_1 = -12521;
-                  if (mc.field_e[82]) {
+                  if (RankingAndClientResources.field_e[82]) {
                     stackIn_26_2 = this.findPreviousWordBoundary(-9674);
                   } else {
                     stackIn_26_2 = -1 + this.field_Q;
@@ -372,7 +372,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_6_2 = 0;
           }
           this.moveCaret(stackIn_5_1, stackIn_6_2);
-          var8_long = ri.correctedCurrentTimeMillis(-3);
+          var8_long = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
           stackIn_9_1 = !(-this.field_T + var8_long >= 250L);
           this.field_Z = stackIn_9_1;
           if (this.field_Z) {
@@ -464,7 +464,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_Q = var6;
               }
             }
-            this.field_Y = ri.correctedCurrentTimeMillis(-3);
+            this.field_Y = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

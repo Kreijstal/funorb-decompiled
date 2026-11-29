@@ -23,18 +23,18 @@ final class ArchiveLoadStep {
         RuntimeException decompiledCaughtException = null;
         var3 = Confined.field_J ? 1 : 0;
         try {
-          PcmOutputWorker.sortRankingRowRange(0, KeyboardIdleAndMenuResources.field_f, AgeValidator.field_j, mc.field_c, (byte) 92, param0, true);
+          PcmOutputWorker.sortRankingRowRange(0, KeyboardIdleAndMenuResources.field_f, AgeValidator.field_j, RankingAndClientResources.field_c, (byte) 92, param0, true);
           if (param1 != 117) {
             ArchiveLoadStep.a(-119);
           }
-          for (var2_int = 0; mc.field_c > var2_int; var2_int++) {
+          for (var2_int = 0; RankingAndClientResources.field_c > var2_int; var2_int++) {
             ContentTransitionDialog.field_rb[param0 + var2_int] = var2_int;
           }
-          PcmOutputWorker.sortRankingRowRange(param0, ResourceArchive.field_f, ExplosionEffect.field_P, mc.field_c + param0, (byte) 92, param0 + param0, false);
-          if (mc.field_c <= param0) {
+          PcmOutputWorker.sortRankingRowRange(param0, ResourceArchive.field_f, ExplosionEffect.field_P, RankingAndClientResources.field_c + param0, (byte) 92, param0 + param0, false);
+          if (RankingAndClientResources.field_c <= param0) {
             return;
           }
-          mc.field_c = param0;
+          RankingAndClientResources.field_c = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

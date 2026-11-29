@@ -48,7 +48,7 @@ final class CursorNodeHashTable {
           ClientException.resetAccountDialogStack((byte) 126);
           IntrusiveNode.field_e = 11;
         } else {
-          if (!ArchiveSourceManager.c((byte) -126)) {
+          if (!ArchiveSourceManager.allowsStartupToContinue((byte) -126)) {
             ClientException.resetAccountDialogStack((byte) 126);
             IntrusiveNode.field_e = 11;
           }

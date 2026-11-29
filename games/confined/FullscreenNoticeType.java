@@ -17,7 +17,7 @@ final class FullscreenNoticeType {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!mc.decodeSpriteSheetFromArchive(param2, param0, param1, (byte) 119)) {
+          if (!RankingAndClientResources.decodeSpriteSheetFromArchive(param2, param0, param1, (byte) 119)) {
             stackIn_2_0 = null;
             return (RgbSprite) (stackIn_2_0);
           }

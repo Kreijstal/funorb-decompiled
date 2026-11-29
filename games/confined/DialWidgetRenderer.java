@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li implements WidgetRenderer {
+final class DialWidgetRenderer implements WidgetRenderer {
     static String field_e;
     private int field_c;
     static boolean field_l;
@@ -90,13 +90,13 @@ final class li implements WidgetRenderer {
           field_n = null;
           return;
         }
-        li.clearStaticReferences(117);
+        DialWidgetRenderer.clearStaticReferences(117);
         field_k = null;
         field_m = null;
         field_n = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, int param1, String param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -146,7 +146,7 @@ final class li implements WidgetRenderer {
         }
     }
 
-    li(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    DialWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_h = param6;
           this.field_i = param0;

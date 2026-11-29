@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qm extends AccountTextFieldRenderer {
+final class PasswordFieldRenderer extends AccountTextFieldRenderer {
     static boolean[] field_C;
     static java.awt.Image field_z;
     static String field_A;
@@ -16,7 +16,7 @@ final class qm extends AccountTextFieldRenderer {
         field_A = null;
     }
 
-    qm(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(HomingMissile.field_cb, param0);
     }
 
@@ -29,7 +29,7 @@ final class qm extends AccountTextFieldRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -2) {
-            qm.clearStaticReferences(67);
+            PasswordFieldRenderer.clearStaticReferences(67);
           }
           stackIn_3_0 = TextAndHitTestSupport.repeatCharacter('*', param0.field_B.length(), (byte) -118);
           return stackIn_3_0;
@@ -47,7 +47,7 @@ final class qm extends AccountTextFieldRenderer {
         }
     }
 
-    private qm(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

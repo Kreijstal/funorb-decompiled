@@ -382,7 +382,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         boolean decompiledFrameRemainder0 = true;
         if (ArchiveIndex.field_c >= 20 &&
           ProjectedBeam.isAccountAndArchiveStartupReady(-14) && (!(DynamicLight.field_q > 0) ||
-          ArchiveSourceManager.c((byte) -77))) {
+          ArchiveSourceManager.allowsStartupToContinue((byte) -77))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
         }
@@ -503,7 +503,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var7 != 80) {
             return false;
           }
-          if (!mc.field_e[81]) {
+          if (!RankingAndClientResources.field_e[81]) {
             stackIn_15_0 = this.focusNextChild(17731, param0);
           } else {
             stackIn_15_0 = this.focusPreviousChild(param0, 32);

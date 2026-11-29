@@ -110,9 +110,9 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
         if (!CachedArchiveSource.a(true)) {
           var10.addOption((byte) -83, new GameMenuOption(18, IntArrayReadRequest.field_s, WidgetAppearance.field_a));
           var10.addOption((byte) -84, new GameMenuOption(18, ProxyAuthenticationRequiredException.field_a, WidgetAppearance.field_a));
-          var8.addOption((byte) -103, new GameMenuOption(19, dn.field_e[0], WidgetAppearance.field_a));
-          var8.addOption((byte) -90, new GameMenuOption(19, dn.field_e[1], WidgetAppearance.field_a));
-          var8.addOption((byte) -123, new GameMenuOption(19, dn.field_e[2], WidgetAppearance.field_a));
+          var8.addOption((byte) -103, new GameMenuOption(19, DialogFrameAndHudResources.field_e[0], WidgetAppearance.field_a));
+          var8.addOption((byte) -90, new GameMenuOption(19, DialogFrameAndHudResources.field_e[1], WidgetAppearance.field_a));
+          var8.addOption((byte) -123, new GameMenuOption(19, DialogFrameAndHudResources.field_e[2], WidgetAppearance.field_a));
           var8.field_h[1].field_f = 200;
           var9 = var8.field_h[0];
           GameMenuOption var4 = var9;
@@ -255,15 +255,15 @@ final class StatefulWidgetStyle extends DefaultTextWidgetRenderer {
     }
 
     final static void exitFullscreenCanvas(int param0) {
-        if (dn.field_d == null) {
+        if (DialogFrameAndHudResources.field_d == null) {
           return;
         }
         if (param0 != 4) {
           StatefulWidgetStyle.clearStaticReferences(89);
         }
-        CheckboxWidget.detachCanvasInputListeners(dn.field_d, param0 + 65);
-        dn.field_d.exitFullscreen(-94, ki.field_d);
-        dn.field_d = null;
+        CheckboxWidget.detachCanvasInputListeners(DialogFrameAndHudResources.field_d, param0 + 65);
+        DialogFrameAndHudResources.field_d.exitFullscreen(-94, AccountDialogState.field_d);
+        DialogFrameAndHudResources.field_d = null;
         if (null != BytePayloadWriteRequest.field_m) {
           BytePayloadWriteRequest.field_m.restoreWindowedSize((byte) -127);
         }

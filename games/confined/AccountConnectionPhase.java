@@ -106,11 +106,11 @@ final class AccountConnectionPhase {
 
     final static void printClientError(int param0, String param1) {
         if (param0 == 0) {
-          System.out.println("Error: " + RegistrationAgreementPane.a("%0a", "\n", 22232, param1));
+          System.out.println("Error: " + RegistrationAgreementPane.replaceAllTextOccurrences("%0a", "\n", 22232, param1));
           return;
         }
         field_d = (String) null;
-        System.out.println("Error: " + RegistrationAgreementPane.a("%0a", "\n", 22232, param1));
+        System.out.println("Error: " + RegistrationAgreementPane.replaceAllTextOccurrences("%0a", "\n", 22232, param1));
     }
 
     static {

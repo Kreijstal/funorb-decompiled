@@ -161,7 +161,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(96, 190, ui.field_a, 124, PlayerEnergyBolt.field_db);
             ta.a(99, 130, ui.field_a, 148, EntityShieldEffects.field_k);
             ta.a(100, 154, ui.field_a, 148, UiTheme.field_r);
-            ta.a(116, 178, ui.field_a, 148, r.field_b);
+            ta.a(116, 178, ui.field_a, 148, AccountAndHighscoreSubmission.field_b);
             ta.a(114, 202, ui.field_a, 148, AwtRasterBuffer.field_g);
             ta.a(115, 400, DraggableWidgetContainer.field_J, 172, LoginPacketMethod.field_a);
             MatchingFieldValidator.field_j.draw(448, 148);
@@ -207,7 +207,7 @@ class UiWidget extends IntrusiveNode {
             ta.a(102, 318, ui.field_a, 174, PlayerEnergyBolt.field_db);
             ta.a(106, 258, ui.field_a, 198, EntityShieldEffects.field_k);
             ta.a(98, 282, ui.field_a, 198, UiTheme.field_r);
-            ta.a(117, 306, ui.field_a, 198, r.field_b);
+            ta.a(117, 306, ui.field_a, 198, AccountAndHighscoreSubmission.field_b);
             ta.a(100, 330, ui.field_a, 198, AwtRasterBuffer.field_g);
             ta.a(106, 528, DraggableWidgetContainer.field_J, 222, LoginPacketMethod.field_a);
             CachedArchiveSource.a(7370619, 170, (byte) 55, 294, 294, 154);
@@ -247,7 +247,7 @@ class UiWidget extends IntrusiveNode {
             var2_intLifetime2 = 0;
             while (true) {
               if (var2_intLifetime2 < 3) {
-                dn.field_c[var2_intLifetime2].drawOpaque(var2_intLifetime2 * 32 + 100, 96);
+                DialogFrameAndHudResources.field_c[var2_intLifetime2].drawOpaque(var2_intLifetime2 * 32 + 100, 96);
                 var2_intLifetime2++;
                 if (var7 == 0) {
                   continue;
@@ -262,7 +262,7 @@ class UiWidget extends IntrusiveNode {
                 CachedArchiveSource.a(11038741, 204, (byte) 52, 212, 144, 204);
                 CachedArchiveSource.a(11038741, 204, (byte) 87, 212, 212, 170);
                 CachedArchiveSource.a(11038741, 170, (byte) 104, 218, 212, 170);
-                WidgetAppearance.field_a.drawParagraph(rj.field_d, 226, 160, 334, 60, 4243584, -1, 0, 0, 20);
+                WidgetAppearance.field_a.drawParagraph(AccountReconnectAndClientResources.field_d, 226, 160, 334, 60, 4243584, -1, 0, 0, 20);
                 SoftwareRasterizer.setClip(90, 0, 640, 254);
                 IntrusiveDeque.field_c.draw(-470, 224);
                 SoftwareRasterizer.setClip(110, 254, 640, 288);
@@ -298,7 +298,7 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 11, 76);
             UiTheme.drawPowerUpIcon(false, 194, 6, 96);
             UiTheme.drawPowerUpIcon(false, 259, 13, 76);
-            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{EntityShieldEffects.field_k}, ShipGlowRenderSupport.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{PlayerEnergyBolt.field_db}, TunnelStarfield.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
@@ -313,7 +313,7 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 64, 12, 76);
             UiTheme.drawPowerUpIcon(false, 129, 5, 96);
             UiTheme.drawPowerUpIcon(false, 194, 17, 76);
-            QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
+            QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ClientTimeAndListSupport.field_c);
             WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, ClusterMissileShell.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{UiTheme.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(EnemyFighter.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
@@ -327,7 +327,7 @@ class UiWidget extends IntrusiveNode {
             UiTheme.drawPowerUpIcon(false, 129, 8, 76);
             UiTheme.drawPowerUpIcon(false, 194, 16, 96);
             QuickChatPhraseDefinition.drawRotatingModelPreview(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
-            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
+            WidgetAppearance.field_a.drawParagraph(CheckboxRenderer.substituteIndexedPlaceholders(new String[]{AccountAndHighscoreSubmission.field_b}, PasswordFieldRenderer.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);
             WidgetAppearance.field_a.drawParagraph(GameAppletShell.field_g, 132, 253, 412, 60, 4243584, -1, 3, 1, 20);

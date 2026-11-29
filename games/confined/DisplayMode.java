@@ -38,7 +38,7 @@ final class DisplayMode {
             IndexedSpriteState.field_k = param6;
             InteractiveWidget.field_M = param12;
             OverlayStateSupport.field_b = param11;
-            mc.field_a = param9;
+            RankingAndClientResources.field_a = param9;
             ChargeCannonProjectile.field_db = param0;
             BasicMine.field_ab = param1;
             WeightedCacheEntry.field_s = param10;

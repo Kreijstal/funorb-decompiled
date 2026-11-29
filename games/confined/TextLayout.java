@@ -5,7 +5,7 @@ abstract class TextLayout {
     TextLineMetrics[] field_c;
     static PcmSample[] field_h;
     static int[] field_i;
-    static rf field_a;
+    static ShipGlowRenderSupport field_a;
     static String field_e;
     static int[] field_d;
     static int field_f;
@@ -276,7 +276,7 @@ abstract class TextLayout {
     static {
         field_h = new PcmSample[4];
         field_i = new int[8192];
-        field_a = new rf();
+        field_a = new ShipGlowRenderSupport();
         field_e = "Charge#cannon#This weapon is difficult to control,#since it takes time to charge and#will fire as soon as it is ready.";
         field_f = 0;
         field_d = new int[10];

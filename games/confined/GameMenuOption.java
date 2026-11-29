@@ -84,7 +84,7 @@ final class GameMenuOption {
     }
 
     final static void releaseLoadingBarResources(int param0) {
-        qm.field_z = null;
+        PasswordFieldRenderer.field_z = null;
         if (param0 != -4487) {
           return;
         }

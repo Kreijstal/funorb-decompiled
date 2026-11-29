@@ -78,7 +78,7 @@ final class IsaacRandom {
             while (var3 != null) {
               if (var3.field_p + var3.field_n < var2.field_n + var2.field_p) {
                 var4 = 0;
-                ri.a(var3, 0, var2);
+                ClientTimeAndListSupport.insertNodeBefore(var3, 0, var2);
               } else {
                 var2 = var3;
               }
@@ -93,7 +93,7 @@ final class IsaacRandom {
             while (var2Lifetime1 != null) {
               if (var2Lifetime1.field_n + var2Lifetime1.field_p > var3Lifetime1.field_n + var3Lifetime1.field_p) {
                 var4Lifetime1 = 0;
-                ri.a(var3Lifetime1, 0, var2Lifetime1);
+                ClientTimeAndListSupport.insertNodeBefore(var3Lifetime1, 0, var2Lifetime1);
               } else {
                 var3Lifetime1 = var2Lifetime1;
               }
@@ -411,7 +411,7 @@ final class IsaacRandom {
               if (!(var3.field_p - var3.field_n < -var2.field_n + var2.field_p)) {
                 var2 = var3;
               } else {
-                ri.a(var3, 0, var2);
+                ClientTimeAndListSupport.insertNodeBefore(var3, 0, var2);
                 var4 = 0;
               }
               var3 = (DynamicLight) (param0.nextBackward((byte) -96));
@@ -427,7 +427,7 @@ final class IsaacRandom {
                 var3Lifetime1 = var2Lifetime1;
               } else {
                 var4 = 0;
-                ri.a(var3Lifetime1, 0, var2Lifetime1);
+                ClientTimeAndListSupport.insertNodeBefore(var3Lifetime1, 0, var2Lifetime1);
               }
               var2Lifetime1 = (DynamicLight) (param0.nextForward(2123));
             }
@@ -478,8 +478,8 @@ final class IsaacRandom {
           if (param0 != -7212) {
             field_f = false;
           }
-          if (null != ki.field_b) {
-            ki.field_b.field_O.setNameSuggestions((byte) -127, param1);
+          if (null != AccountDialogState.field_b) {
+            AccountDialogState.field_b.field_O.setNameSuggestions((byte) -127, param1);
           }
           if (null != CipherPacketBuffer.field_u) {
             CipherPacketBuffer.field_u.field_H.setNameSuggestions((byte) -127, param1);

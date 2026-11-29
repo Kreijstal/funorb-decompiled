@@ -26,13 +26,13 @@ final class MenuHitAndAudioSupport {
               var4 = var4 + ChargeCannonProjectile.field_bb;
             } else {
               var6 = PowerUpPickup.measureMenuTextWidth(param0 ^ -3, ByteArrayPoolSupport.field_c[var3_int], true);
-              var4 = var4 + kb.field_b;
+              var4 = var4 + IndexedSpriteLoader.field_b;
               var7 = StandardContentDialog.field_vb - (var6 >> 1);
               if (TextAndHitTestSupport.isPointInsideRectangle(param1, var4, (GameEffectAndFrameSupport.field_g << 1) + var6, param2, true, -GameEffectAndFrameSupport.field_g + var7, (SocketConnector.field_d << 1) + BasicMine.field_Z)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
-              var4 = var4 + (kb.field_b + (SocketConnector.field_d << 1) + BasicMine.field_Z);
+              var4 = var4 + (IndexedSpriteLoader.field_b + (SocketConnector.field_d << 1) + BasicMine.field_Z);
             }
             var3_int++;
           }

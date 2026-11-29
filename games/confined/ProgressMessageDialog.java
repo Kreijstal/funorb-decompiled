@@ -235,7 +235,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_yb) {
-            li.a(EmailLoginCredentials.getActiveApplet(false), 109, "tochangedisplayname.ws");
+            DialWidgetRenderer.openAppletRelativePage(EmailLoginCredentials.getActiveApplet(false), 109, "tochangedisplayname.ws");
             return;
           }
           DefaultTextWidgetRenderer.setPendingAccountAction((byte) -119, 3);

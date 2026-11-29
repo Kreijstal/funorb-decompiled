@@ -302,13 +302,13 @@ final class QuickChatPhraseArchive {
         RgbSprite var4 = null;
         int var5 = Confined.field_J ? 1 : 0;
         int var1 = TextLineMetrics.field_f[0] * InteractiveWidget.field_I[0];
-        byte[] var2 = rj.field_f[0];
+        byte[] var2 = AccountReconnectAndClientResources.field_f[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
           var3[var4_int] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var2[var4_int])];
         }
         if (param0 == 255) {
-          var4 = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
+          var4 = new RgbSprite(IndexedSpriteLoader.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
           StageDirector.clearIndexedSpriteDecodeBuffers(false);
           return var4;
         }

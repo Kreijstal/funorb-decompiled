@@ -107,14 +107,14 @@ final class EntityShieldEffects {
           var20 = new SpatialSoundSource(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
           var20.field_w = 2.0 * this.field_n.field_C;
           var4.field_J = var20;
-          ri.a(this.field_n, param1 ^ -39, var4);
+          ClientTimeAndListSupport.insertNodeBefore(this.field_n, param1 ^ -39, var4);
           return;
         }
         this.spawnShieldParticles(false, (byte) 87);
         SpatialSoundSource var19 = new SpatialSoundSource(var4, this.field_f ? TextHotspotBounds.field_o : AchievementUnlockEvent.field_q, 0);
         var19.field_w = 2.0 * this.field_n.field_C;
         var4.field_J = var19;
-        ri.a(this.field_n, param1 ^ -39, var4);
+        ClientTimeAndListSupport.insertNodeBefore(this.field_n, param1 ^ -39, var4);
     }
 
     final void drawShieldOverlay(int param0) {

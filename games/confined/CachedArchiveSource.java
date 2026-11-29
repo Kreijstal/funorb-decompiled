@@ -45,11 +45,11 @@ final class CachedArchiveSource extends ArchiveProvider {
           return;
         }
         try {
-          if (null != ki.field_c) {
-            ki.field_c.closeDialog(10);
+          if (null != AccountDialogState.field_c) {
+            AccountDialogState.field_c.closeDialog(10);
           }
           IntRecordWriteRequest.field_p = new LoginPanel(param1, param2, false, true, true);
-          dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
+          DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "tj.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -483,7 +483,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
         var2Lifetime1 = -50 / ((-13 - param0) / 63);
         if (this.field_w &&
-          this.field_t <= ri.correctedCurrentTimeMillis(-3)) {
+          this.field_t <= ClientTimeAndListSupport.correctedCurrentTimeMillis(-3)) {
           var3_ref = (ArchiveRequest) (this.field_i.first(true));
           while (var3_ref != null) {
             if (!var3_ref.field_v) {
@@ -498,7 +498,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var3_ref = (ArchiveRequest) (this.field_i.next(70));
           }
-          this.field_t = ri.correctedCurrentTimeMillis(-3) + 1000L;
+          this.field_t = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3) + 1000L;
         }
     }
 
@@ -513,21 +513,21 @@ final class CachedArchiveSource extends ArchiveProvider {
           var2 = (!CachedArchiveSource.a(true)) ? 1 : 0;
         } else {
           if (null == BytePayloadWriteRequest.field_m) {
-            dn.field_d = EnemyShip.createFullscreenCanvas(2401, ki.field_d, 640, 0, 0, 480);
+            DialogFrameAndHudResources.field_d = EnemyShip.createFullscreenCanvas(2401, AccountDialogState.field_d, 640, 0, 0, 480);
           } else {
-            dn.field_d = BytePayloadWriteRequest.field_m.enterFullscreen(20742);
+            DialogFrameAndHudResources.field_d = BytePayloadWriteRequest.field_m.enterFullscreen(20742);
             QuickChatPhraseArchive.notifyBrowserOfResize(2, false);
           }
-          if (dn.field_d == null) {
+          if (DialogFrameAndHudResources.field_d == null) {
             var2 = 3;
           } else {
-            OverlayStateSupport.attachCanvasInputListeners(dn.field_d, (byte) -79);
+            OverlayStateSupport.attachCanvasInputListeners(DialogFrameAndHudResources.field_d, (byte) -79);
             var2 = 2;
           }
         }
         if (null == BytePayloadWriteRequest.field_m &&
           WidgetStyleProperties.field_gb) {
-          NanoFrameTimer.a(var2, param0, (byte) -107);
+          NanoFrameTimer.openGameOverlayMenu(var2, param0, (byte) -107);
         }
     }
 

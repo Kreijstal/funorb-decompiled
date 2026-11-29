@@ -124,7 +124,7 @@ final class DialogFrameAndTextSupport {
 
     final static void configureDialogFontsAndAnchor(BitmapFont param0, int param1, BitmapFont param2, int param3) {
         try {
-          dn.field_f = param2;
+          DialogFrameAndHudResources.field_f = param2;
           CanvasHostSupport.field_a = param1;
           rn.field_e = param0;
           RasterStateSnapshot.setAccountDialogCenter(SoftwareRasterizer.field_g / 2, (byte) -12, SoftwareRasterizer.field_l / param3);

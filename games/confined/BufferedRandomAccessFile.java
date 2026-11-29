@@ -140,7 +140,7 @@ final class BufferedRandomAccessFile {
         if (0L <= param1) {
           if (param0 != 123) {
             CharSequence[] var5 = (CharSequence[]) null;
-            BufferedRandomAccessFile.a(-121, (CharSequence[]) null);
+            BufferedRandomAccessFile.joinAllText(-121, (CharSequence[]) null);
           }
           this.field_c = param1;
           return;
@@ -148,7 +148,7 @@ final class BufferedRandomAccessFile {
         throw new IOException();
     }
 
-    final static String a(int param0, CharSequence[] param1) {
+    final static String joinAllText(int param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         CharSequence[] var3 = null;
         String stackIn_3_0 = null;
@@ -159,7 +159,7 @@ final class BufferedRandomAccessFile {
         try {
           if (param0 != 11739) {
             var3 = (CharSequence[]) null;
-            BufferedRandomAccessFile.a(-18, (CharSequence[]) null);
+            BufferedRandomAccessFile.joinAllText(-18, (CharSequence[]) null);
           }
           stackIn_3_0 = IsaacRandom.joinTextRange(param1, -2, 0, param1.length);
           return stackIn_3_0;
@@ -180,7 +180,7 @@ final class BufferedRandomAccessFile {
     final long length(byte param0) {
         if (param0 < 95) {
           CharSequence[] var3 = (CharSequence[]) null;
-          BufferedRandomAccessFile.a(-91, (CharSequence[]) null);
+          BufferedRandomAccessFile.joinAllText(-91, (CharSequence[]) null);
         }
         return this.field_m;
     }

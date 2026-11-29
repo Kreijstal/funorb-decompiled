@@ -7,7 +7,7 @@ final class AccountNameAndChatSupport {
     static String field_a;
     static String field_b;
 
-    final static boolean a(int param0) {
+    final static boolean permitsLoginFormSubmission(int param0) {
         if (param0 != -13613) {
           field_d = (GameMenuDialog) null;
         }
@@ -111,18 +111,18 @@ final class AccountNameAndChatSupport {
           }
           for (var2_intLifetime1 = 0; SolidFrameFactory.field_a > var2_intLifetime1; var2_intLifetime1++) {
             if (~param0.field_a == ~ParticleCloud.field_R[var2_intLifetime1].field_a) {
-              dupTemp$3 = ParticleCloud.field_R[var2_intLifetime1].a(-79);
+              dupTemp$3 = ParticleCloud.field_R[var2_intLifetime1].getChatVisibilityClass(-79);
               ProgressDialog.field_lb[dupTemp$3] = ProgressDialog.field_lb[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(80);
+          dupTemp$0 = param0.getChatVisibilityClass(80);
           ProgressDialog.field_lb[dupTemp$0] = ProgressDialog.field_lb[dupTemp$0] + 1;
           var3 = -16 / ((4 - param1) / 48);
           var2_intLifetime2 = 0;
           for (var4 = 0; var4 < SolidFrameFactory.field_a; var4++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == ParticleCloud.field_R[var4].field_a) {
-              var5 = ParticleCloud.field_R[var4].a(-97);
+              var5 = ParticleCloud.field_R[var4].getChatVisibilityClass(-97);
               if (um.field_b < ProgressDialog.field_lb[var5]) {
                 ProgressDialog.field_lb[var5] = ProgressDialog.field_lb[var5] - 1;
                 decompiledFrameRemainder0 = false;

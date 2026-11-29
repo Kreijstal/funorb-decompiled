@@ -52,9 +52,9 @@ final class SecondaryNodeDequeIterator implements Iterator {
               var12 = var14;
               var7 = var12;
               if (var4 != 1) {
-                var8 = mc.field_d;
+                var8 = RankingAndClientResources.field_d;
                 synchronized (var8) {
-                  mc.field_d.decompress(false, var14, var10);
+                  RankingAndClientResources.field_d.decompress(false, var14, var10);
                 }
               } else {
                 Bzip2Decompressor.decompress(var14, var6, param1, var5, 9);
@@ -107,7 +107,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         var6 = Confined.field_J ? 1 : 0;
         try {
-          var2 = ml.getCookieValue("jagex-last-login-method", (byte) 79, param0);
+          var2 = PendingAccountFormState.getCookieValue("jagex-last-login-method", (byte) 79, param0);
           if (var2 == null) {
             stackIn_3_0 = ArchiveProvider.field_f;
             return stackIn_3_0;

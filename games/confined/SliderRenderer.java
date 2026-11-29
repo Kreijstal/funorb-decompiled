@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc implements WidgetRenderer {
+final class SliderRenderer implements WidgetRenderer {
     private int field_f;
     static int field_i;
     private int field_e;
@@ -13,12 +13,12 @@ final class rc implements WidgetRenderer {
     private int field_c;
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearSliderRendererStatics(int param0) {
         try {
           field_a = null;
           field_b = null;
           if (param0 != -29955) {
-            rc.a(108);
+            SliderRenderer.clearSliderRendererStatics(108);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rc.A(" + param0 + ')');
@@ -30,7 +30,7 @@ final class rc implements WidgetRenderer {
         RuntimeException var1 = null;
         try {
           if (param0 != -22889) {
-            rc.a(-14);
+            SliderRenderer.clearSliderRendererStatics(-14);
           }
           ConfirmedEmailAvailabilityValidator.field_m = QuickChatParameterType.field_c.readString(true);
           ProjectedBeam.field_J = AccountNameAndChatSupport.normalizeAccountName(0, (CharSequence) ((Object) ConfirmedEmailAvailabilityValidator.field_m));
@@ -248,7 +248,7 @@ final class rc implements WidgetRenderer {
         }
     }
 
-    rc(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

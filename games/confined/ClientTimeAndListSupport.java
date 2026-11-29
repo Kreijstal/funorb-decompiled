@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri {
+final class ClientTimeAndListSupport {
     static MeshData field_c;
     static PcmSample field_b;
     static String[] field_a;
@@ -25,7 +25,7 @@ final class ri {
         return AccountAndLogoSupport.field_d + var1;
     }
 
-    final static void a(IntrusiveNode param0, int param1, IntrusiveNode param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, int param1, IntrusiveNode param2) {
         try {
           if (null != param2.field_a) {
             param2.unlink(true);
@@ -33,7 +33,7 @@ final class ri {
           param2.field_a = param0.field_a;
           param2.field_h = param0;
           if (param1 != 0) {
-            ri.correctedCurrentTimeMillis(-89);
+            ClientTimeAndListSupport.correctedCurrentTimeMillis(-89);
           }
           param2.field_a.field_h = param2;
           param2.field_h.field_a = param2;
@@ -42,7 +42,7 @@ final class ri {
         }
     }
 
-    final static void b(int param0) {
+    final static void shutdownClientServices(int param0) {
         StatefulWidgetStyle.exitFullscreenCanvas(4);
         if (AccountFormAndClientSupport.field_b != null) {
           CheckboxWidget.detachCanvasInputListeners(AccountFormAndClientSupport.field_b, -122);
@@ -60,7 +60,7 @@ final class ri {
         ProjectedBeam.closeAccountConnection(115);
     }
 
-    final static int a(String[] args, int param1, String param2, BitmapFont param3, int param4) {
+    final static int wrapTextToBalancedLines(String[] args, int param1, String param2, BitmapFont param3, int param4) {
         int var10 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

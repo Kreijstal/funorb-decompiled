@@ -105,7 +105,7 @@ final class RockObstacle extends MovingTunnelEntity {
             var9.field_K = Math.sin(var14) * var12;
             var9.field_G = Math.cos(var14) * var12;
             var9.field_L = var10 * 0.04;
-            ri.a((IntrusiveNode) (this), param0 - 26402, var9);
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), param0 - 26402, var9);
             if (this.field_S < 0.0) {
               GameSession.field_I = false;
               this.field_S = -var9.applyDamage(14170, true, -this.field_S);

@@ -319,7 +319,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (80 != var6) {
             return false;
           }
-          if (!mc.field_e[81]) {
+          if (!RankingAndClientResources.field_e[81]) {
             stackIn_10_0 = this.focusNextChild(param0, (byte) -42);
           } else {
             stackIn_10_0 = this.focusPreviousChild(param0, -7244);

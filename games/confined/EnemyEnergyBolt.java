@@ -182,7 +182,7 @@ final class EnemyEnergyBolt extends HomingProjectile {
           }
           this.field_L = var24 + var18 / var37;
           this.field_K = var14 / var37 + var20;
-          kj.a(ProgressPromptAndTextSupport.field_e, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(ProgressPromptAndTextSupport.field_e, 96, param1);
           new SpatialSoundSource((TunnelEntity) (this), ProjectileRay.field_fb).field_w = 0.1;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "vm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');

@@ -15,26 +15,26 @@ final class ShockwaveBlast extends ExplosionEffect {
           if (param1 != 17) {
             return false;
           }
-          if (null == mg.field_a) {
-            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(WeightedCacheEntry.field_s, -90, BasicMine.field_ab);
+          if (null == ArchiveNameHashAndStartupState.field_a) {
+            ArchiveNameHashAndStartupState.field_a = IndexedSpriteState.field_k.requestDirectSocket(WeightedCacheEntry.field_s, -90, BasicMine.field_ab);
           }
-          if (mg.field_a.status == 0) {
+          if (ArchiveNameHashAndStartupState.field_a.status == 0) {
             return false;
           }
-          long dupTemp$0 = ri.correctedCurrentTimeMillis(param1 - 20);
+          long dupTemp$0 = ClientTimeAndListSupport.correctedCurrentTimeMillis(param1 - 20);
           DiskCacheWorker.field_a = dupTemp$0;
           SoundCache.field_b = dupTemp$0;
-          if (mg.field_a.status != 1) {
+          if (ArchiveNameHashAndStartupState.field_a.status != 1) {
             AccountConnectionState.field_d = NetworkGameClient.field_q;
           } else {
             try {
-              ParticleCloud.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), IndexedSpriteState.field_k);
+              ParticleCloud.field_G = new BufferedSocket((java.net.Socket) (ArchiveNameHashAndStartupState.field_a.result), IndexedSpriteState.field_k);
               var4 = QuickChatParameterType.field_c;
               var5 = var4;
               CursorNodeHashTable.field_a.position = 0;
               ProxyAuthenticationRequiredException.field_c = !param0 ? -1 : -2;
               AsyncUrlDownload.field_c = !param0 ? -1 : -2;
-              qm.field_y = !param0 ? -1 : -2;
+              PasswordFieldRenderer.field_y = !param0 ? -1 : -2;
               AccountConnectionState.field_d = LoginPacketMethod.field_g;
               var5.position = 0;
               StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
@@ -43,7 +43,7 @@ final class ShockwaveBlast extends ExplosionEffect {
               AccountConnectionState.field_d = NetworkGameClient.field_q;
             }
           }
-          mg.field_a = null;
+          ArchiveNameHashAndStartupState.field_a = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -87,10 +87,10 @@ final class ShockwaveBlast extends ExplosionEffect {
               var3 = var3 + param0;
             }
             AccountConnectionPhase.printClientError(0, var3);
-            var8 = RegistrationAgreementPane.a(":", "%3a", 22232, var3);
-            var9 = RegistrationAgreementPane.a("@", "%40", 22232, var8);
-            var10 = RegistrationAgreementPane.a("&", "%26", 22232, var9);
-            var11 = RegistrationAgreementPane.a("#", "%23", 22232, var10);
+            var8 = RegistrationAgreementPane.replaceAllTextOccurrences(":", "%3a", 22232, var3);
+            var9 = RegistrationAgreementPane.replaceAllTextOccurrences("@", "%40", 22232, var8);
+            var10 = RegistrationAgreementPane.replaceAllTextOccurrences("&", "%26", 22232, var9);
+            var11 = RegistrationAgreementPane.replaceAllTextOccurrences("#", "%23", 22232, var10);
             if (!param1) {
               var7 = (PlatformTaskDispatcher) null;
               ShockwaveBlast.postAwtWakeupEvent((Object) null, 13, (PlatformTaskDispatcher) null);
@@ -288,7 +288,7 @@ final class ShockwaveBlast extends ExplosionEffect {
         }
     }
 
-    public static void m(int param0) {
+    public static void clearTunnelEntityStatics(int param0) {
         field_H = null;
         if (param0 != 1072) {
           Throwable var2 = (Throwable) null;

@@ -69,7 +69,7 @@ final class StartupAssetAndAccountSupport {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 83 % ((param3 + 25) / 50);
-          if (mc.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
+          if (RankingAndClientResources.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
             return FullscreenStatusDialog.buildFirstDecodedIndexedSprite(85);
           }
           return null;

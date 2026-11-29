@@ -89,12 +89,12 @@ final class AccountNameAndFrameSupport {
           if (RichTextWidget.field_S == ValidatedTextField.field_fb) {
             return AccountFormAndClientSupport.field_a.getEmailAddress(81);
           }
-          return kj.field_c;
+          return AudioAndDisplayResourceSupport.field_c;
         }
         if (RichTextWidget.field_S == ValidatedTextField.field_fb) {
           return AccountFormAndClientSupport.field_a.getEmailAddress(81);
         }
-        return kj.field_c;
+        return AudioAndDisplayResourceSupport.field_c;
     }
 
     static {

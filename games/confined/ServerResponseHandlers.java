@@ -410,12 +410,12 @@ final class ServerResponseHandlers {
         if (param0 < 6) {
           ServerResponseHandlers.clearStaticReferences((byte) 101);
         }
-        String var1 = mc.getAccountServiceIdentifier(16);
+        String var1 = RankingAndClientResources.getAccountServiceIdentifier(16);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountTextValue(mc.getAccountServiceIdentifier(16), HomingProjectile.l(50));
+        return new AccountTextValue(RankingAndClientResources.getAccountServiceIdentifier(16), HomingProjectile.hasAccountNameCheckSucceeded(50));
     }
 
     final static void handleProgressRecordResponse(byte param0) {

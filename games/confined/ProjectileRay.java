@@ -165,7 +165,7 @@ final class ProjectileRay extends ProjectedBeam {
         super(param0, param1, param2);
     }
 
-    final boolean b(boolean param0, int param1, int param2) {
+    final boolean clipBeamAtNearSectionEdge(boolean param0, int param1, int param2) {
         TunnelMesh var13 = this.field_T.field_A.field_x;
         TunnelMesh var14 = var13;
         double var5 = var13.field_r[param2];
@@ -267,7 +267,7 @@ final class ProjectileRay extends ProjectedBeam {
         this.field_X = param5;
     }
 
-    final boolean a(int param0, byte param1, boolean param2) {
+    final boolean clipBeamAtFarSectionEdge(int param0, byte param1, boolean param2) {
         int var5 = 14 % ((param1 - 63) / 56);
         TunnelMesh var14 = this.field_T.field_A.field_x;
         TunnelMesh var15 = var14;

@@ -71,7 +71,7 @@ final class ClientHudAndSessionSupport {
 
     final static void requestGameModeChange(int param0, byte param1, boolean param2) {
         FieldValidationStatus.field_a = param0;
-        li.field_l = param2 ? true : false;
+        DialWidgetRenderer.field_l = param2 ? true : false;
         if (param1 < 84) {
           field_a = (PlatformTask) null;
         }

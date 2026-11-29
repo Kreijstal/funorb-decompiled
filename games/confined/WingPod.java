@@ -97,7 +97,7 @@ final class WingPod extends MovingTunnelEntity {
         return this.field_Z.getPositionAndVelocity(param0 + 16774207);
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void resetRunAndStageState(byte param0, boolean param1) {
         OverlayStateSupport.resetOverlayState(false);
         TunnelMesh.field_J = null;
         if (param0 != -6) {
@@ -143,7 +143,7 @@ final class WingPod extends MovingTunnelEntity {
         this.field_Z = new EntityMotionSnapshot((MovingTunnelEntity) (this));
         this.field_U = 0;
         this.field_T = new double[3];
-        this.field_X = new LightningArc((TunnelEntity) (this), ki.field_a);
+        this.field_X = new LightningArc((TunnelEntity) (this), AccountDialogState.field_a);
         try {
           this.field_Q = new ProjectileRay((TunnelEntity) (this), (PcmSample) null, 0);
           this.field_L = param1.field_L;
@@ -180,7 +180,7 @@ final class WingPod extends MovingTunnelEntity {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AchievementUnlockEvent.field_p, rj.field_f);
+          var2 = new CoverageBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AchievementUnlockEvent.field_p, AccountReconnectAndClientResources.field_f);
           StageDirector.clearIndexedSpriteDecodeBuffers(param0);
           if (param0) {
             var3 = (byte[]) null;
@@ -219,7 +219,7 @@ final class WingPod extends MovingTunnelEntity {
           field_R = (TrackerPlayback) null;
         }
         if (IntrusiveNode.field_f) {
-          ki.field_c.showConnectionFailure((byte) 92);
+          AccountDialogState.field_c.showConnectionFailure((byte) 92);
         } else {
           var1 = DynamicLight.field_q;
           if (var1 > 0) {
@@ -228,9 +228,9 @@ final class WingPod extends MovingTunnelEntity {
             } else {
               GameAudioAndConnectionNotice.field_b = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, GameCanvas.field_g, param0 + 32751);
             }
-            GameAudioAndConnectionNotice.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) GameAudioAndConnectionNotice.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
+            GameAudioAndConnectionNotice.field_b = BufferedRandomAccessFile.joinAllText(11739, new CharSequence[]{(CharSequence) ((Object) GameAudioAndConnectionNotice.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ScaledSpriteFrameFactory.field_a)});
           }
-          ki.field_c.closeDialog(10);
+          AccountDialogState.field_c.closeDialog(10);
           AccountTextValue.showProgressNotice(param0 + 31574);
         }
     }

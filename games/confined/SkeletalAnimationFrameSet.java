@@ -162,12 +162,12 @@ final class SkeletalAnimationFrameSet extends DualLinkNode {
           if (HighscoresRequest.field_v.field_h <= 0) {
           } else {
             if (!ProjectedSpriteSupport.field_c) {
-              TunnelMesh.field_J = new HighscoreSubmissionRequest(0, 65535, HighscoresRequest.field_v.field_B.field_yb + GameMenuOption.field_h, HighscoresRequest.field_v.field_J.field_o + ArchiveIndex.field_g, -HighscoresRequest.field_v.field_h + ArchiveLoadingStateAndAssets.field_a, rc.field_i, new int[]{-1 + (HighscoresRequest.field_v.field_J.field_o + HighscoresRequest.field_v.field_h * 25)});
+              TunnelMesh.field_J = new HighscoreSubmissionRequest(0, 65535, HighscoresRequest.field_v.field_B.field_yb + GameMenuOption.field_h, HighscoresRequest.field_v.field_J.field_o + ArchiveIndex.field_g, -HighscoresRequest.field_v.field_h + ArchiveLoadingStateAndAssets.field_a, SliderRenderer.field_i, new int[]{-1 + (HighscoresRequest.field_v.field_J.field_o + HighscoresRequest.field_v.field_h * 25)});
             } else {
-              TunnelMesh.field_J = new HighscoreSubmissionRequest(1, 65534, GameMenuOption.field_h + HighscoresRequest.field_v.field_B.field_yb, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, -HighscoresRequest.field_v.field_h + ArchiveLoadingStateAndAssets.field_a, rc.field_i, new int[]{HighscoresRequest.field_v.field_J.field_o + (HighscoresRequest.field_v.field_h * 25 - 1)});
+              TunnelMesh.field_J = new HighscoreSubmissionRequest(1, 65534, GameMenuOption.field_h + HighscoresRequest.field_v.field_B.field_yb, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, -HighscoresRequest.field_v.field_h + ArchiveLoadingStateAndAssets.field_a, SliderRenderer.field_i, new int[]{HighscoresRequest.field_v.field_J.field_o + (HighscoresRequest.field_v.field_h * 25 - 1)});
             }
             if (!CachedArchiveSource.a(true)) {
-              r.a(TunnelMesh.field_J, -1, 3);
+              AccountAndHighscoreSubmission.queueHighscoreSubmission(TunnelMesh.field_J, -1, 3);
             }
             InteractiveWidget.field_K = true;
           }

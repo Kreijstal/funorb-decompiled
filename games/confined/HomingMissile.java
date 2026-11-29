@@ -13,7 +13,7 @@ final class HomingMissile extends AcceleratingProjectile {
         try {
           this.field_eb = (TunnelEntity) ((Object) param0.field_B);
           this.field_eb.addMissileTargetLock(17086);
-          kj.a(EditableTextField.field_P, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(EditableTextField.field_P, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -119,7 +119,7 @@ final class HomingMissile extends AcceleratingProjectile {
           if (null != this.field_eb) {
             this.field_eb.addMissileTargetLock(17086);
           }
-          kj.a(EditableTextField.field_P, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(EditableTextField.field_P, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -143,7 +143,7 @@ final class HomingMissile extends AcceleratingProjectile {
         if (param0 != -29) {
           return;
         }
-        NanoFrameTimer.a(4, false, (byte) -101);
+        NanoFrameTimer.openGameOverlayMenu(4, false, (byte) -101);
     }
 
     final void drawInTunnel(PrimaryNodeDeque param0, double param1, int param2, TunnelCamera param3, DynamicLight param4) {

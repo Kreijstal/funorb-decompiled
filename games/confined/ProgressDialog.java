@@ -12,7 +12,7 @@ final class ProgressDialog extends ResizableModalDialog {
     static int[] field_lb;
     private StripedProgressWidget field_kb;
 
-    public static void h(byte param0) {
+    public static void clearChatCountsAndSharedText(byte param0) {
         field_lb = null;
         if (param0 >= -64) {
           ProgressDialog.createAccountSuccessResultWithIntGuard(-108, true);
@@ -120,7 +120,7 @@ final class ProgressDialog extends ResizableModalDialog {
                 ProjectedBeam.closeAccountConnection(125);
                 return false;
               }
-              if (LabeledWidgetContainer.h(118) <= 30000L) {
+              if (LabeledWidgetContainer.getAccountRequestElapsedMillis(118) <= 30000L) {
                 return false;
               }
               ProjectedBeam.closeAccountConnection(125);
@@ -130,7 +130,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var3_int = param0 - QuickChatParameterType.field_c.position;
             }
             ParticleCloud.field_G.readFully(QuickChatParameterType.field_c.payload, -77, var3_int, QuickChatParameterType.field_c.position);
-            SoundCache.field_b = ri.correctedCurrentTimeMillis(-3);
+            SoundCache.field_b = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
             QuickChatParameterType.field_c.position = QuickChatParameterType.field_c.position + var3_int;
             if (param0 > QuickChatParameterType.field_c.position) {
               return false;

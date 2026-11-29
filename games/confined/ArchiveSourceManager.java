@@ -13,7 +13,7 @@ final class ArchiveSourceManager {
     static int field_d;
     static String field_g;
 
-    final static RgbSprite[] a(int param0) {
+    final static RgbSprite[] buildDecodedRgbSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -22,16 +22,16 @@ final class ArchiveSourceManager {
         int var7 = Confined.field_J ? 1 : 0;
         RgbSprite[] var1 = new RgbSprite[BossShip.field_hc];
         if (param0 > -65) {
-          ArchiveSourceManager.a(-63);
+          ArchiveSourceManager.buildDecodedRgbSpriteFrames(-63);
         }
         for (var2 = 0; BossShip.field_hc > var2; var2++) {
           var3 = TextLineMetrics.field_f[var2] * InteractiveWidget.field_I[var2];
-          var4 = rj.field_f[var2];
+          var4 = AccountReconnectAndClientResources.field_f[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var5);
+          var1[var2] = new RgbSprite(IndexedSpriteLoader.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var5);
         }
         StageDirector.clearIndexedSpriteDecodeBuffers(false);
         return var1;
@@ -183,7 +183,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean allowsStartupToContinue(byte param0) {
         if (param0 >= -53) {
           field_b = (PcmSample[]) null;
           return true;

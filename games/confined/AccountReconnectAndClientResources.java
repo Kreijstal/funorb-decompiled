@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj {
+final class AccountReconnectAndClientResources {
     static String[] field_c;
     static int field_a;
     static byte[][] field_f;
@@ -17,14 +17,14 @@ final class rj {
         int var1 = -67 / ((param0 - 30) / 49);
     }
 
-    final static boolean b(int param0) {
+    final static boolean shouldReconnectAccount(int param0) {
         if (param0 != 28404) {
-          rj.clearStaticReferences(58);
+          AccountReconnectAndClientResources.clearStaticReferences(58);
           if (IntrusiveNode.field_e < 10) {
             return false;
           }
           if (!WhirlpoolHasher.field_j) {
-            return !ProxyAuthenticationRequiredException.a(param0 ^ -28329) ? true : false;
+            return !ProxyAuthenticationRequiredException.isLoggedInConnectionActive(param0 ^ -28329) ? true : false;
           }
           return false;
         }
@@ -32,7 +32,7 @@ final class rj {
           return false;
         }
         if (!WhirlpoolHasher.field_j) {
-          return !ProxyAuthenticationRequiredException.a(param0 ^ -28329) ? true : false;
+          return !ProxyAuthenticationRequiredException.isLoggedInConnectionActive(param0 ^ -28329) ? true : false;
         }
         return false;
     }

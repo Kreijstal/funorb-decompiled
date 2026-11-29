@@ -100,7 +100,7 @@ final class GameSession {
                   }
                   break;
                 }
-                if (var4.b(var7 != 0, param0 ^ -30, var5)) {
+                if (var4.clipBeamAtNearSectionEdge(var7 != 0, param0 ^ -30, var5)) {
                   var7 = 1;
                 }
                 var5++;
@@ -343,7 +343,7 @@ final class GameSession {
             if (!(var3.field_X > var2.field_X)) {
               var2 = var3;
             } else {
-              ri.a(var3, param0 - 134217727, var2);
+              ClientTimeAndListSupport.insertNodeBefore(var3, param0 - 134217727, var2);
               var4 = 0;
             }
             var3 = (ProjectileRay) (this.field_b.nextBackward((byte) -95));
@@ -356,7 +356,7 @@ final class GameSession {
           var2Lifetime1 = (ProjectileRay) (this.field_b.nextForward(2123));
           while (var2Lifetime1 != null) {
             if (var3Lifetime1.field_X > var2Lifetime1.field_X) {
-              ri.a(var3Lifetime1, param0 - 134217727, var2Lifetime1);
+              ClientTimeAndListSupport.insertNodeBefore(var3Lifetime1, param0 - 134217727, var2Lifetime1);
               var4 = 0;
             } else {
               var3Lifetime1 = var2Lifetime1;
@@ -759,7 +759,7 @@ final class GameSession {
           var4 = 1;
           while (var3 != null) {
             if (var3.field_D > var2.field_D) {
-              ri.a(var3, 0, var2);
+              ClientTimeAndListSupport.insertNodeBefore(var3, 0, var2);
               var4 = 0;
             } else {
               var2 = var3;
@@ -774,7 +774,7 @@ final class GameSession {
           var4Lifetime1 = 1;
           while (var2Lifetime1 != null) {
             if (var2Lifetime1.field_D < var3Lifetime1.field_D) {
-              ri.a(var3Lifetime1, 0, var2Lifetime1);
+              ClientTimeAndListSupport.insertNodeBefore(var3Lifetime1, 0, var2Lifetime1);
               var4Lifetime1 = 0;
             } else {
               var3Lifetime1 = var2Lifetime1;
@@ -806,7 +806,7 @@ final class GameSession {
           var4 = 1;
           while (var3 != null) {
             if (var3.field_C + var3.field_D > var2.field_C + var2.field_D) {
-              ri.a(var3, 0, var2);
+              ClientTimeAndListSupport.insertNodeBefore(var3, 0, var2);
               var4 = 0;
             } else {
               var2 = var3;
@@ -822,7 +822,7 @@ final class GameSession {
           while (var2Lifetime1 != null) {
             if (var2Lifetime1.field_D + var2Lifetime1.field_C < var3Lifetime1.field_D + var3Lifetime1.field_C) {
               var4 = 0;
-              ri.a(var3Lifetime1, 0, var2Lifetime1);
+              ClientTimeAndListSupport.insertNodeBefore(var3Lifetime1, 0, var2Lifetime1);
             } else {
               var3Lifetime1 = var2Lifetime1;
             }
@@ -927,7 +927,7 @@ final class GameSession {
           while (var4 != null) {
             if (var4.field_D - var4.field_C > var3.field_D - var3.field_C) {
               var5 = 0;
-              ri.a(var4, 0, var3);
+              ClientTimeAndListSupport.insertNodeBefore(var4, 0, var3);
             } else {
               var3 = var4;
             }
@@ -940,7 +940,7 @@ final class GameSession {
             while (var3Lifetime2 != null) {
               if (var3Lifetime2.field_D - var3Lifetime2.field_C < var4Lifetime1.field_D - var4Lifetime1.field_C) {
                 var5 = 0;
-                ri.a(var4Lifetime1, 0, var3Lifetime2);
+                ClientTimeAndListSupport.insertNodeBefore(var4Lifetime1, 0, var3Lifetime2);
               } else {
                 var4Lifetime1 = var3Lifetime2;
               }
@@ -990,7 +990,7 @@ final class GameSession {
           var10 = 1;
           while (var9 != null) {
             if (var9.field_E * var2 + var4 * var9.field_t + var9.field_D * var6 > var6 * var8.field_D + (var4 * var8.field_t + var8.field_E * var2)) {
-              ri.a(var9, 0, var8);
+              ClientTimeAndListSupport.insertNodeBefore(var9, 0, var8);
               var10 = 0;
             } else {
               var8 = var9;
@@ -1008,7 +1008,7 @@ final class GameSession {
               var9Lifetime1 = var8Lifetime1;
             } else {
               var10Lifetime1 = 0;
-              ri.a(var9Lifetime1, param0 ^ 938, var8Lifetime1);
+              ClientTimeAndListSupport.insertNodeBefore(var9Lifetime1, param0 ^ 938, var8Lifetime1);
             }
             var8Lifetime1 = (TunnelEntity) (this.field_g.nextForward(2123));
           }
@@ -1471,7 +1471,7 @@ final class GameSession {
                   }
                   break;
                 }
-                if (var3.a(var4, (byte) -47, var6 != 0)) {
+                if (var3.clipBeamAtFarSectionEdge(var4, (byte) -47, var6 != 0)) {
                   var6 = 1;
                 }
                 var4--;
@@ -1534,7 +1534,7 @@ final class GameSession {
         this.field_J.configureCurrentStage(12631, false);
         GameMenuOption.field_h = 40;
         ArchiveIndex.field_g = 120;
-        rc.field_i = 1;
+        SliderRenderer.field_i = 1;
         ArchiveLoadingStateAndAssets.field_a = 256;
     }
 

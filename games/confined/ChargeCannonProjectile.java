@@ -72,7 +72,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
         double var7_double = 0.0;
         this.field_eb = 0;
         this.field_kb = new DynamicLight((TunnelEntity) (this));
-        this.field_cb = new LightningArc[]{new LightningArc((TunnelEntity) (this), ki.field_a), new LightningArc((TunnelEntity) (this), ki.field_a), new LightningArc((TunnelEntity) (this), ki.field_a)};
+        this.field_cb = new LightningArc[]{new LightningArc((TunnelEntity) (this), AccountDialogState.field_a), new LightningArc((TunnelEntity) (this), AccountDialogState.field_a), new LightningArc((TunnelEntity) (this), AccountDialogState.field_a)};
         try {
           this.field_G = param1.field_G + param2[10] * 0.4;
           this.field_K = 0.4 * param2[9] + param1.field_K;
@@ -169,7 +169,7 @@ final class ChargeCannonProjectile extends HomingProjectile {
     final void handleDestruction(int param0) {
         ShockwaveBlast var2 = new ShockwaveBlast((TunnelEntity) (this), 6.0, 0.3, 0.0003, GameEffectAndFrameSupport.field_a);
         var2.field_M.field_w = this.field_C / 0.4 * 4.0;
-        ri.a((IntrusiveNode) (this), 0, var2);
+        ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, var2);
         if (param0 != 26402) {
           this.field_cb = (LightningArc[]) null;
         }

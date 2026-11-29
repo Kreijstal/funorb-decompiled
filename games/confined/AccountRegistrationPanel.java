@@ -221,8 +221,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void g(byte param0) {
-        dn.field_b.replaceContent((UiWidget) (new GuestPlayConfirmationForm()), (byte) -72);
+    final static void showAccountCreationFollowup(byte param0) {
+        DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (new GuestPlayConfirmationForm()), (byte) -72);
         if (param0 > -7) {
           field_ab = (String) null;
         }
@@ -254,7 +254,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_X.setFieldValidator(-18312, new MatchingFieldValidator(this.field_X, this.field_H));
         this.field_V.setFieldValidator(-18312, new AgeValidator(this.field_V));
         this.field_S.field_L = false;
-        this.field_S.field_n = (WidgetRenderer) ((Object) new je());
+        this.field_S.field_n = (WidgetRenderer) ((Object) new AccountNameAndButtonRenderer());
         this.field_Y.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
         this.field_R.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         AccountTextFieldRenderer dupTemp$0 = new AccountTextFieldRenderer(10000536);
@@ -262,7 +262,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_U.field_n = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_V.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         this.field_bb.field_n = (WidgetRenderer) ((Object) new BeveledCheckboxRenderer());
-        qm dupTemp$1 = new qm(10000536);
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_X.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_H.field_n = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(false), this.getLinkCloseMarkup((byte) -110)}, ui.field_e, 1177);
@@ -271,7 +271,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_W, 170, var3, UiWidget.field_A, "", 20, 20) + 5);
         var3 = var3 + this.addLabeledField(this.field_H, TextLayout.field_b, 170, var3, 120);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(CipherPacketBuffer.field_t, ProgressDialog.field_hb, 150, 170, var3, this.field_X));
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(rc.field_a, EmailValidationError.field_d, 150, 170, var3, this.field_R));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(SliderRenderer.field_a, EmailValidationError.field_d, 150, 170, var3, this.field_R));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, var3, MenuSelectionInput.field_j, (byte) 59, this.field_V);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_F, 25, this.field_bb, true, -120 + this.field_F, 5, CheckboxWidget.field_Q, 11579568, WeightedObjectCache.field_j);
         this.addChild(var4, 10);
@@ -482,7 +482,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             discarded$2 = this.getLinkCloseMarkup((byte) 75);
           }
           if (this.field_Y == param3) {
-            AccountRegistrationPanel.g((byte) -107);
+            AccountRegistrationPanel.showAccountCreationFollowup((byte) -107);
             return;
           }
           if (this.field_S != param3) {
@@ -519,19 +519,19 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    public static void j(int param0) {
+    public static void clearAccountCreationStatics(int param0) {
         field_ab = null;
         field_L = null;
         field_P = null;
         field_cb = null;
         if (param0 != -14508) {
-          AccountRegistrationPanel.g((byte) -49);
+          AccountRegistrationPanel.showAccountCreationFollowup((byte) -49);
         }
     }
 
     private final String getLinkCloseMarkup(byte param0) {
         if (param0 >= -8) {
-          AccountRegistrationPanel.g((byte) -50);
+          AccountRegistrationPanel.showAccountCreationFollowup((byte) -50);
           return "</col></u>";
         }
         return "</col></u>";

@@ -100,7 +100,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, byte param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_4_0 = null;
         RgbSprite[] stackIn_6_0 = null;
@@ -112,8 +112,8 @@ abstract class HomingProjectile extends MovingTunnelEntity {
           if (param2 > -122) {
             field_S = (String) null;
           }
-          if (mc.decodeSpriteSheetFromArchive(param3, param1, param0, (byte) 119)) {
-            stackIn_6_0 = ArchiveSourceManager.a(-122);
+          if (RankingAndClientResources.decodeSpriteSheetFromArchive(param3, param1, param0, (byte) 119)) {
+            stackIn_6_0 = ArchiveSourceManager.buildDecodedRgbSpriteFrames(-122);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -137,7 +137,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
           param1.onHomingProjectileContact(param0 + 23056, this);
           if (param0 != -23154) {
             ResourceArchive var4 = (ResourceArchive) null;
-            HomingProjectile.a((ResourceArchive) null, -38, (byte) -52, 80);
+            HomingProjectile.loadRgbSpriteFramesById((ResourceArchive) null, -38, (byte) -52, 80);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "hf.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -155,12 +155,12 @@ abstract class HomingProjectile extends MovingTunnelEntity {
         }
     }
 
-    final static boolean l(int param0) {
+    final static boolean hasAccountNameCheckSucceeded(int param0) {
         if (param0 == 50) {
           return RichTextWidget.field_S == ValidatedTextField.field_fb ? true : false;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        HomingProjectile.a((ResourceArchive) null, -32, (byte) 16, -69);
+        HomingProjectile.loadRgbSpriteFramesById((ResourceArchive) null, -32, (byte) 16, -69);
         return RichTextWidget.field_S == ValidatedTextField.field_fb ? true : false;
     }
 

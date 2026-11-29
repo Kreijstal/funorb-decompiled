@@ -212,7 +212,7 @@ final class NineSliceAndAchievementSupport {
         }
         StrongCacheEntry.field_B = StrongCacheEntry.field_B | 1 << param2;
         HighscoresRequest.field_v.field_u.addLast((IntrusiveNode) (new AchievementUnlockEvent(param2)), (byte) -110);
-        DebouncedFieldValidator.field_c.addLast((IntrusiveNode) (new ProgressSubmissionRequest(param2, param1, HighscoresRequest.field_v.field_B.field_yb + GameMenuOption.field_h, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, ArchiveLoadingStateAndAssets.field_a - HighscoresRequest.field_v.field_h, rc.field_i)), (byte) 73);
+        DebouncedFieldValidator.field_c.addLast((IntrusiveNode) (new ProgressSubmissionRequest(param2, param1, HighscoresRequest.field_v.field_B.field_yb + GameMenuOption.field_h, ArchiveIndex.field_g + HighscoresRequest.field_v.field_J.field_o, ArchiveLoadingStateAndAssets.field_a - HighscoresRequest.field_v.field_h, SliderRenderer.field_i)), (byte) 73);
     }
 
     static {

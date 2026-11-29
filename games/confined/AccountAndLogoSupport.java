@@ -21,8 +21,8 @@ final class AccountAndLogoSupport {
           return;
         }
         DefaultTextWidgetRenderer.setPendingAccountAction((byte) -117, -1);
-        RichTextWidget.field_S = ml.field_a;
-        ModalDialog.field_Q = ml.field_a;
+        RichTextWidget.field_S = PendingAccountFormState.field_a;
+        ModalDialog.field_Q = PendingAccountFormState.field_a;
     }
 
     final static boolean matchesLocalDisplayName(String param0, int param1) {

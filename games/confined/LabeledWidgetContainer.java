@@ -40,11 +40,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         this.field_P.drawParagraph(this.field_Q, var5 - (-var7 - this.field_U), var6 + this.field_U, -this.field_U + this.field_J, -(this.field_U * 2) + this.field_z, this.field_K, -1, this.field_L ? 0 : 2, 1, this.field_P.field_C);
     }
 
-    final static void j(int param0) {
+    final static void beginLoginWithStoredAccount(int param0) {
         HighscoreSubmissionRequest.beginLoginWithCredentials(true, UiTheme.field_n, 14451, EnemyFighter.field_Jb);
         DiskCacheWorker.field_f = true;
         if (param0 < 23) {
-          LabeledWidgetContainer.j(106);
+          LabeledWidgetContainer.beginLoginWithStoredAccount(106);
         }
     }
 
@@ -122,11 +122,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var1 = -101 % ((param0 + 31) / 34);
     }
 
-    final static long h(int param0) {
+    final static long getAccountRequestElapsedMillis(int param0) {
         if (param0 <= 110) {
-          LabeledWidgetContainer.j(13);
+          LabeledWidgetContainer.beginLoginWithStoredAccount(13);
         }
-        return -SoundCache.field_b + ri.correctedCurrentTimeMillis(-3);
+        return -SoundCache.field_b + ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
     }
 
     static {

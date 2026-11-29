@@ -18,7 +18,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != -65) {
           this.field_U = (InteractiveWidget) null;
         }
-        if (AccountNameAndChatSupport.a(param0 ^ 13676) ||
+        if (AccountNameAndChatSupport.permitsLoginFormSubmission(param0 ^ 13676) ||
           !(this.field_T.field_B.length() <= 0) &&
           !(this.field_X.field_B.length() <= 0)) {
           StartupLogoMesh.submitLoginFields(this.field_T.field_B, (byte) 38, this.field_X.field_B);
@@ -44,7 +44,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_L) {
                     um.a((byte) -126);
                   } else {
-                    AccountRegistrationPanel.g((byte) -120);
+                    AccountRegistrationPanel.showAccountCreationFollowup((byte) -120);
                   }
                 } else {
                   ArchiveLoadStep.a(-20683);
@@ -224,7 +224,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        je var6 = null;
+        AccountNameAndButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -268,8 +268,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_T.field_L = false;
           }
           this.field_T.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
-          this.field_X.field_n = (WidgetRenderer) ((Object) new qm(10000536));
-          var6 = new je();
+          this.field_X.field_n = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
+          var6 = new AccountNameAndButtonRenderer();
           this.field_V.field_n = (WidgetRenderer) ((Object) var6);
           if (this.field_U != null) {
             this.field_U.field_n = (WidgetRenderer) ((Object) var6);

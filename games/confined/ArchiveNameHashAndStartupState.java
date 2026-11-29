@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mg {
+final class ArchiveNameHashAndStartupState {
     static String field_c;
     static volatile int field_e;
     static int field_g;
@@ -11,7 +11,7 @@ final class mg {
     static PlatformTask field_a;
     static String field_d;
 
-    final static int a(CharSequence param0, byte param1) {
+    final static int hashCp1252Text(CharSequence param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

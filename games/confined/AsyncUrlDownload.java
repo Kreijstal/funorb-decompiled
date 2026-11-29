@@ -268,7 +268,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void setHudNotificationText(byte param0, String param1) {
         if (param0 < 10) {
           return;
         }

@@ -81,7 +81,7 @@ final class SecondaryNodeHashTable {
           }
           AccountTextFieldRenderer.field_v = param0;
           SliderWidget.field_T = param2;
-          kb.field_b = param5;
+          IndexedSpriteLoader.field_b = param5;
           GameEffectAndFrameSupport.field_g = param4;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "pb.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');

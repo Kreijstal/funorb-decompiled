@@ -58,7 +58,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static String a(String param0, String param1, int param2, String param3) {
+    final static String replaceAllTextOccurrences(String param0, String param1, int param2, String param3) {
         String stackIn_7_0 = null;
         String stackIn_13_0 = null;
         int var4 = 0;
@@ -82,7 +82,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           return stackIn_7_0;
         }
-        RegistrationAgreementPane.j(-6);
+        RegistrationAgreementPane.drawOverlayMenu(-6);
         var4Lifetime1 = param3.indexOf(param0);
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (-1 == var4Lifetime1))) {
@@ -229,7 +229,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_Q == param3) {
-            LabeledWidgetContainer.j(29);
+            LabeledWidgetContainer.beginLoginWithStoredAccount(29);
             this.field_O.closeDialog(10);
           }
           if (param0 > 68) {
@@ -261,7 +261,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_O = param0;
           this.field_Q = new InteractiveWidget(NuclearMissile.field_fb, (WidgetEventListener) null);
-          this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
+          this.field_Q.field_n = (WidgetRenderer) ((Object) new AccountNameAndButtonRenderer());
           var7 = CheckboxRenderer.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(-99), this.getAgreementLinkClosingTag(99)}, ArchiveSourceManager.field_g, 1177);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(HomingMissile.field_cb, 0, 0, 0, 0, 16777215, -1, 3, 0, HomingMissile.field_cb.field_C, -1, 2147483647, true);
@@ -285,13 +285,13 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static void j(int param0) {
+    final static void drawOverlayMenu(int param0) {
         int var2 = 0;
         int var1 = GameSession.getDialogContentWidth(24860);
         if (param0 == -1101556575) {
           var2 = IntrusiveNodeHashTable.a(true);
           TunnelStarfield.field_d.drawFrame(-ll.field_a + uh.field_c, StandardContentDialog.field_sb - LoginFactoryAndRuntimeSupport.field_n, (byte) 103, (ll.field_a << 1) + var2, var1 + (LoginFactoryAndRuntimeSupport.field_n << 1));
-          RichTextWidget.f(0);
+          RichTextWidget.drawOverlayMenuText(0);
           return;
         }
     }

@@ -82,12 +82,12 @@ final class PacketAndAccountNameSupport {
             if (0 <= param0) {
               decompiledFrameRemainder0 = (SecondaryNodeDeque.field_f == AccountConnectionState.field_d);
               if ((decompiledFrameRemainder0) && (0 == CursorNodeHashTable.field_a.position &&
-                (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3))) {
+                (DiskCacheWorker.field_a + 10000L) < ClientTimeAndListSupport.correctedCurrentTimeMillis(-3))) {
                 CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
               }
             } else {
               if (0 == CursorNodeHashTable.field_a.position &&
-                (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3)) {
+                (DiskCacheWorker.field_a + 10000L) < ClientTimeAndListSupport.correctedCurrentTimeMillis(-3)) {
                 CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
               }
             }
@@ -95,7 +95,7 @@ final class PacketAndAccountNameSupport {
               if (CursorNodeHashTable.field_a.position > 0) {
                 try {
                   ParticleCloud.field_G.queueWrite(CursorNodeHashTable.field_a.position, false, CursorNodeHashTable.field_a.payload, 0);
-                  DiskCacheWorker.field_a = ri.correctedCurrentTimeMillis(-3);
+                  DiskCacheWorker.field_a = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
@@ -223,7 +223,7 @@ final class PacketAndAccountNameSupport {
             if (var4 >= param1.length()) {
               return null;
             }
-            if (ProxySocketConnector.a(-96, param1.charAt(var4))) {
+            if (ProxySocketConnector.isAllowedBasicAccountNameCharacter(-96, param1.charAt(var4))) {
               var4++;
               continue;
             }

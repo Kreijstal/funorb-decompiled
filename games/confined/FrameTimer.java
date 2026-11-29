@@ -15,7 +15,7 @@ abstract class FrameTimer {
 
     abstract void resetTiming(byte param0);
 
-    final static BinaryBitmapFont a(int param0, byte[] param1) {
+    final static BinaryBitmapFont buildDecodedBinaryBitmapFont(int param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -34,7 +34,7 @@ abstract class FrameTimer {
             stackIn_5_0 = (BinaryBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new BinaryBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, rj.field_f);
+          var2 = new BinaryBitmapFont(param1, DualLinkNode.field_p, SkeletalAnimationRig.field_r, InteractiveWidget.field_I, TextLineMetrics.field_f, AccountReconnectAndClientResources.field_f);
           StageDirector.clearIndexedSpriteDecodeBuffers(false);
           stackIn_7_0 = var2;
           return stackIn_7_0;
@@ -52,7 +52,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void appendCachedClientSeed(PacketBuffer param0, int param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -150,7 +150,7 @@ abstract class FrameTimer {
         return this.advanceTicks(-25, param1);
     }
 
-    final static void b(int param0) {
+    final static void clearOverlayMenuText(int param0) {
         ArchiveProvider.field_e = null;
         UiWidget.field_s = null;
         if (param0 != 15229) {

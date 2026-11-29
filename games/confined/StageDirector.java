@@ -60,7 +60,7 @@ final class StageDirector {
         if (param0) {
           return;
         }
-        rj.field_f = (byte[][]) null;
+        AccountReconnectAndClientResources.field_f = (byte[][]) null;
         DualLinkNode.field_p = null;
         SkeletalAnimationRig.field_r = null;
         AchievementUnlockEvent.field_p = null;
@@ -843,7 +843,7 @@ final class StageDirector {
           }
           var4_int = param3.getGroupIdByName(-118, param0);
           var5 = param3.getFileIdByName(var4_int, param2, -107);
-          stackIn_4_0 = kj.a(param3, var4_int, var5, false);
+          stackIn_4_0 = AudioAndDisplayResourceSupport.loadIndexedSpriteFramesById(param3, var4_int, var5, false);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

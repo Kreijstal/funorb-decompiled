@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_k = null;
     }
 
-    final static void a(double param0, int param1, double[] param2, double param3, TunnelCamera param4, PlayerShip param5, int param6) {
+    final static void drawShipForwardGlow(double param0, int param1, double[] param2, double param3, TunnelCamera param4, PlayerShip param5, int param6) {
         double var9_double = 0.0;
         double var11 = 0.0;
         double var13 = 0.0;
@@ -92,7 +92,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         this.checkedName = null;
         if (param0 != 639775169) {
           PlayerShip var3 = (PlayerShip) null;
-          AccountNameAvailabilityValidator.a(0.5264573121586292, 97, (double[]) null, -2.3170663679572066, (TunnelCamera) null, (PlayerShip) null, -93);
+          AccountNameAvailabilityValidator.drawShipForwardGlow(0.5264573121586292, 97, (double[]) null, -2.3170663679572066, (TunnelCamera) null, (PlayerShip) null, -93);
         }
     }
 
@@ -111,7 +111,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           if (param0 > -44) {
             var4 = (PlayerShip) null;
-            AccountNameAvailabilityValidator.a(0.033002690553074567, -88, (double[]) null, 1.6640993038654757, (TunnelCamera) null, (PlayerShip) null, -56);
+            AccountNameAvailabilityValidator.drawShipForwardGlow(0.033002690553074567, -88, (double[]) null, 1.6640993038654757, (TunnelCamera) null, (PlayerShip) null, -56);
           }
           var5 = (CharSequence) ((Object) param1);
           if (!TunnelMesh.isValidPlayerName(var5, 13684)) {

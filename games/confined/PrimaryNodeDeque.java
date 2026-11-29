@@ -78,7 +78,7 @@ final class PrimaryNodeDeque {
         return this.sentinel.field_h == this.sentinel ? true : false;
     }
 
-    final static void a(String param0, int param1, byte param2, int param3, int param4, int param5) {
+    final static void drawLabeledHudCount(String param0, int param1, byte param2, int param3, int param4, int param5) {
         try {
           TextHotspotBounds.field_t[param4].draw(param1, param3);
           WidgetAppearance.field_a.drawString(param0, 2 + param1, 14 + param3, 16777215, -1);

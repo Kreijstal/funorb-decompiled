@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh {
+final class BrowserRedirectPacketReader {
     static String field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -11,7 +11,7 @@ final class mh {
         field_a = null;
     }
 
-    final static String a(boolean param0) {
+    final static String readBrowserRedirectTarget(boolean param0) {
         if (!param0) {
           field_a = (String) null;
           return QuickChatParameterType.field_c.readString(true);

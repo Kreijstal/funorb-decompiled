@@ -9,7 +9,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != EntityMotionSnapshot.field_a) {
             ExplosionEffect.field_L = 0;
-            r.field_a = -1;
+            AccountAndHighscoreSubmission.field_a = -1;
             EnemyFighter.field_Nb = -1;
             ConcussionMissile.field_cb = true;
           }
@@ -40,13 +40,13 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ConcussionMissile.field_cb = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
-              mg.field_e = mg.field_e & -2;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e & -2;
             }
             if ((var2_int & 8) != 0) {
-              mg.field_e = mg.field_e & -3;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e & -3;
             }
             if (0 != (4 & var2_int)) {
-              mg.field_e = mg.field_e & -5;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e & -5;
             }
           }
           if (!param0.isPopupTrigger()) {
@@ -72,7 +72,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != EntityMotionSnapshot.field_a) {
             ExplosionEffect.field_L = 0;
-            r.field_a = param0.getX();
+            AccountAndHighscoreSubmission.field_a = param0.getX();
             EnemyFighter.field_Nb = param0.getY();
             ConcussionMissile.field_cb = true;
           }
@@ -85,7 +85,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != EntityMotionSnapshot.field_a) {
             ExplosionEffect.field_L = 0;
-            r.field_a = param0.getX();
+            AccountAndHighscoreSubmission.field_a = param0.getX();
             EnemyFighter.field_Nb = param0.getY();
             ConcussionMissile.field_cb = true;
           }
@@ -116,7 +116,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ExplosionEffect.field_L = 0;
             EmailValidationError.field_a = param0.getX();
             ByteStorage.field_f = param0.getY();
-            ri.correctedCurrentTimeMillis(-3);
+            ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ModalDialogHost.field_K = 1;
               BytePayloadReadRequest.field_n = 1;
@@ -126,13 +126,13 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             }
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
-              mg.field_e = mg.field_e | 1;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e | 1;
             }
             if ((var2_int & 8) != 0) {
-              mg.field_e = mg.field_e | 2;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e | 2;
             }
             if (0 != (4 & var2_int)) {
-              mg.field_e = mg.field_e | 4;
+              ArchiveNameHashAndStartupState.field_e = ArchiveNameHashAndStartupState.field_e | 4;
             }
             ConcussionMissile.field_cb = true;
           }
@@ -179,7 +179,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             return;
           }
           ExplosionEffect.field_L = 0;
-          r.field_a = param0.getX();
+          AccountAndHighscoreSubmission.field_a = param0.getX();
           EnemyFighter.field_Nb = param0.getY();
           ConcussionMissile.field_cb = true;
           return;
@@ -203,14 +203,14 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (!IntrusiveNode.field_f) {
           throw new IllegalStateException();
         }
-        if (ki.field_c != null) {
-          ki.field_c.closeDialog(10);
+        if (AccountDialogState.field_c != null) {
+          AccountDialogState.field_c.closeDialog(10);
           var1 = BufferedSocket.d(85);
           IntRecordWriteRequest.field_p = new LoginPanel(var1, (String) null, true, false, false);
           if (param0 == 2) {
-            TunnelCamera.field_Z.showDialog(dn.field_b, 0);
-            dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
-            dn.field_b.finishResize(118);
+            TunnelCamera.field_Z.showDialog(DialogFrameAndHudResources.field_b, 0);
+            DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
+            DialogFrameAndHudResources.field_b.finishResize(118);
             return;
           }
           return;
@@ -218,9 +218,9 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         var1Lifetime1 = BufferedSocket.d(85);
         IntRecordWriteRequest.field_p = new LoginPanel(var1Lifetime1, (String) null, true, false, false);
         if (param0 == 2) {
-          TunnelCamera.field_Z.showDialog(dn.field_b, 0);
-          dn.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
-          dn.field_b.finishResize(118);
+          TunnelCamera.field_Z.showDialog(DialogFrameAndHudResources.field_b, 0);
+          DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (IntRecordWriteRequest.field_p), (byte) -72);
+          DialogFrameAndHudResources.field_b.finishResize(118);
           return;
         }
     }

@@ -605,7 +605,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           if (this.field_Bb == 0) {
             this.field_Bb = this.field_wb;
             this.field_nb.captureEntityMotion(118);
-            ri.a((IntrusiveNode) (this), 0, this.createEnergyBolt((byte) 59));
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, this.createEnergyBolt((byte) 59));
           }
         }
         if (0 < this.field_sb) {
@@ -613,7 +613,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
           if (this.field_W == 0) {
             this.field_W = this.field_sb;
             this.field_nb.captureEntityMotion(118);
-            ri.a((IntrusiveNode) (this), param0 - 11878, this.createMissile((byte) 96));
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), param0 - 11878, this.createMissile((byte) 96));
           }
         }
         if (this.field_jb <= 0) {
@@ -626,7 +626,7 @@ abstract class EnemyShip extends MovingTunnelEntity {
             } else {
               stackIn_35_2 = new ClusterMine(this.field_A, (MovingTunnelEntity) (this), this.field_Eb);
             }
-            ri.a((IntrusiveNode) (this), stackIn_34_1, (IntrusiveNode) (stackIn_35_2));
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), stackIn_34_1, (IntrusiveNode) (stackIn_35_2));
             this.field_nb.captureEntityMotion(param0 ^ 11792);
           }
         } else {

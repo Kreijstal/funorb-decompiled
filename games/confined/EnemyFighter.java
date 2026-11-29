@@ -296,7 +296,7 @@ final class EnemyFighter extends EnemyShip {
             this.field_Sb == 4)) {
             var8 = new double[12];
             this.field_Eb.writeRotationMatrix((byte) 110, var8);
-            this.transformLocalPointToWorld(false, var8, 0, mc.field_b);
+            this.transformLocalPointToWorld(false, var8, 0, RankingAndClientResources.field_b);
             this.field_ib.field_o = RasterStateSnapshot.field_o;
             this.field_ib.field_t = rn.field_c;
             this.field_ib.field_p = ProgressMessageDialog.field_sb;
@@ -569,7 +569,7 @@ final class EnemyFighter extends EnemyShip {
         stackIn_2_2 = param1;
         stackIn_2_3 = param2;
         stackIn_2_4 = param3;
-        stackIn_2_5 = rf.field_a[param5];
+        stackIn_2_5 = ShipGlowRenderSupport.field_a[param5];
         stackIn_2_6 = GuestPlayConfirmationForm.field_R[param5];
         stackIn_2_7 = param5;
         stackIn_2_8 = param6;
@@ -818,7 +818,7 @@ final class EnemyFighter extends EnemyShip {
               var3 = stackIn_17_0;
             }
             if (var3 != 0) {
-              ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
+              ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
               this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));
@@ -900,7 +900,7 @@ final class EnemyFighter extends EnemyShip {
               var3Lifetime1 = stackIn_76_0;
             }
             if (var3Lifetime1 != 0) {
-              ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
+              ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
             }
             if (!this.field_Rb) {
               this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));
@@ -947,7 +947,7 @@ final class EnemyFighter extends EnemyShip {
           var3Lifetime2 = stackIn_107_0;
         }
         if (var3Lifetime2 != 0) {
-          ri.a((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new PowerUpPickup(this.field_A, this));
         }
         if (!this.field_Rb) {
           this.field_A.addScore((byte) 50, LoginPacketMethod.calculateEnemyFighterScoreValue(107, this));

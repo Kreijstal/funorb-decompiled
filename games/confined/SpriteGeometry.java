@@ -10,7 +10,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_s;
     static PcmSample field_y;
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupLogoAudio(ResourceArchive param0, boolean param1) {
         VorbisSample var2 = null;
         RuntimeException var2_ref = null;
         RuntimeException stackIn_5_0 = null;

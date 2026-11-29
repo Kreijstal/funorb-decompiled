@@ -31,7 +31,7 @@ abstract class ArchiveNetworkClient {
         return this.field_o.size(true) + this.field_j.size(true);
     }
 
-    public static void b(byte param0) {
+    public static void clearArchiveTransportStatics(byte param0) {
         if (param0 != -88) {
           ArchiveNetworkClient.drawStartupLogoFrame(97, -16, 45);
           field_b = null;

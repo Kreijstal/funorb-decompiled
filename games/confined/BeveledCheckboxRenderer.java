@@ -38,10 +38,10 @@ final class BeveledCheckboxRenderer implements WidgetRenderer {
             var6 = (ResourceArchive) null;
             BeveledCheckboxRenderer.loadBitmapFontFromArchives(-84, -90, (ResourceArchive) null, -34, (ResourceArchive) null);
           }
-          if (!mc.decodeSpriteSheetFromArchive(param0, param1, param4, (byte) 119)) {
+          if (!RankingAndClientResources.decodeSpriteSheetFromArchive(param0, param1, param4, (byte) 119)) {
             return null;
           }
-          stackIn_6_0 = FrameTimer.a(2563, param2.getFile((byte) -2, param1, param0));
+          stackIn_6_0 = FrameTimer.buildDecodedBinaryBitmapFont(2563, param2.getFile((byte) -2, param1, param0));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

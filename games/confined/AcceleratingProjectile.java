@@ -303,7 +303,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getDiscardResultsSuffix(boolean param0, boolean param1, int param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;
@@ -366,7 +366,7 @@ abstract class AcceleratingProjectile extends MovingTunnelEntity {
         if (param0 != 20253) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, li.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, AnimationLoadingAndConnectionState.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
+        return new QuickChatParameterType[]{ConfirmedEmailAvailabilityValidator.field_l, rn.field_a, DisplayMode.field_e, PrimaryNodeDeque.field_f, DialWidgetRenderer.field_k, Bzip2State.field_o, LabeledWidgetContainer.field_N, AnimationLoadingAndConnectionState.field_a, SkeletalAnimationRig.field_s, ProxySocketConnector.field_i, KeyboardInput.field_g, FullscreenStatusDialog.field_lb, IntrusiveNode.field_g, ModalDialog.field_R};
     }
 
     final boolean isAlliedWithPlayer(int param0) {

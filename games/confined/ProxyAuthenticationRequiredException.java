@@ -8,7 +8,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int field_c;
     static int field_b;
 
-    final static boolean a(int param0) {
+    final static boolean isLoggedInConnectionActive(int param0) {
         int var1 = 64 % ((param0 + 52) / 39);
         if (null == ParticleCloud.field_G) {
           return false;

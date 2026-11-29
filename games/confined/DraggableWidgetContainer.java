@@ -225,7 +225,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         this.field_K = this.field_m;
     }
 
-    final static boolean a(byte param0, PacketBuffer param1) {
+    final static boolean readBooleanByte(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

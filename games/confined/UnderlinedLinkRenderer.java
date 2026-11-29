@@ -82,7 +82,7 @@ final class UnderlinedLinkRenderer implements WidgetRenderer {
         }
     }
 
-    final static int a(int param0) {
+    final static int getAccountCreationAge(int param0) {
         if (param0 != -1) {
           int[] var2 = (int[]) null;
           UnderlinedLinkRenderer.sortPairedIntArraysDescending((byte) 1, -31, (int[]) null, 56, (int[]) null);

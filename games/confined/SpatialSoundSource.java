@@ -236,13 +236,13 @@ class SpatialSoundSource extends IntrusiveNode {
     final static void showLoginDialog(boolean param0, String param1, byte param2, boolean param3) {
         AccountAndLogoSupport.resetAccountDialogState((byte) -110);
         TunnelCamera.field_Z.closeAllDialogs((byte) 105);
-        IntRecordWriteRequest.field_p = new LoginPanel(kj.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
-        dn.field_b = new StandardContentDialog(TunnelCamera.field_Z, IntRecordWriteRequest.field_p);
+        IntRecordWriteRequest.field_p = new LoginPanel(AudioAndDisplayResourceSupport.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
+        DialogFrameAndHudResources.field_b = new StandardContentDialog(TunnelCamera.field_Z, IntRecordWriteRequest.field_p);
         if (param2 >= -110) {
           return;
         }
         try {
-          TunnelCamera.field_Z.showDialog(dn.field_b, 0);
+          TunnelCamera.field_Z.showDialog(DialogFrameAndHudResources.field_b, 0);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gk.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -381,13 +381,13 @@ class SpatialSoundSource extends IntrusiveNode {
     final static void showLoginDialogWithIntGuard(boolean param0, String param1, int param2, boolean param3) {
         AccountAndLogoSupport.resetAccountDialogState((byte) -110);
         TunnelCamera.field_Z.closeAllDialogs((byte) 105);
-        IntRecordWriteRequest.field_p = new LoginPanel(kj.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
-        dn.field_b = new StandardContentDialog(TunnelCamera.field_Z, IntRecordWriteRequest.field_p);
+        IntRecordWriteRequest.field_p = new LoginPanel(AudioAndDisplayResourceSupport.field_c, (String) null, IntrusiveNode.field_f, param0, param3);
+        DialogFrameAndHudResources.field_b = new StandardContentDialog(TunnelCamera.field_Z, IntRecordWriteRequest.field_p);
         if (param2 >= -110) {
           return;
         }
         try {
-          TunnelCamera.field_Z.showDialog(dn.field_b, 0);
+          TunnelCamera.field_Z.showDialog(DialogFrameAndHudResources.field_b, 0);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "gk.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

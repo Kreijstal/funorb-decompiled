@@ -32,7 +32,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != -5744) {
             field_p = (int[]) null;
           }
-          if (mc.decodeSpriteSheetFromArchive(param2, param1, param3, (byte) 119)) {
+          if (RankingAndClientResources.decodeSpriteSheetFromArchive(param2, param1, param3, (byte) 119)) {
             return LoginPacketMethod.buildDecodedRgbOrArgbSpriteFrames((byte) -9);
           }
           return null;
@@ -51,9 +51,9 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     final static void showAccountCreationForm(byte param0) {
-        ki.field_b = new AccountRegistrationPanel();
+        AccountDialogState.field_b = new AccountRegistrationPanel();
         int var1 = 18 % ((param0 + 84) / 36);
-        dn.field_b.replaceContent((UiWidget) (ki.field_b), (byte) -72);
+        DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (AccountDialogState.field_b), (byte) -72);
     }
 
     final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, IndexedSprite param1, int param2) {
@@ -98,7 +98,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearGlyphAndAccountStatics(int param0) {
         if (param0 == 9898) {
           field_p = null;
           field_m = null;

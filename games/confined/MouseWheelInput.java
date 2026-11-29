@@ -252,7 +252,7 @@ abstract class MouseWheelInput {
             stackIn_68_1 = var7_int;
             break;
           }
-          rc.bucketVisibleFacesByDepthWithIntGuard(stackIn_68_0, stackIn_68_1, param4, var8, param6);
+          SliderRenderer.bucketVisibleFacesByDepthWithIntGuard(stackIn_68_0, stackIn_68_1, param4, var8, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -284,7 +284,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, int param1);
 
-    final static boolean isValidNumericText(boolean param0, CharSequence param1, boolean param2) {
+    final static boolean isValidAccountNameText(boolean param0, CharSequence param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         boolean stackIn_17_0 = false;
@@ -295,13 +295,13 @@ abstract class MouseWheelInput {
         RuntimeException var3 = null;
         var4 = Confined.field_J ? 1 : 0;
         try {
-          if (!je.a(0, param0, param1)) {
+          if (!AccountNameAndButtonRenderer.hasValidAccountNameStructure(0, param0, param1)) {
             return false;
           }
           var3_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var3_int < param1.length())))) {
-            stackIn_17_0 = ProxySocketConnector.a(-96, param1.charAt(var3_int));
+            stackIn_17_0 = ProxySocketConnector.isAllowedBasicAccountNameCharacter(-96, param1.charAt(var3_int));
             if (var4 == 0) {
               if (!stackIn_17_0) {
                 return false;

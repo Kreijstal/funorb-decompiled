@@ -141,11 +141,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param0];
           }
-          if (rj.field_a > 0) {
-            fieldTemp$21 = rj.field_a - 1;
-            rj.field_a = rj.field_a - 1;
+          if (AccountReconnectAndClientResources.field_a > 0) {
+            fieldTemp$21 = AccountReconnectAndClientResources.field_a - 1;
+            AccountReconnectAndClientResources.field_a = AccountReconnectAndClientResources.field_a - 1;
             var2_ref_byte__Lifetime5 = IntrusiveNode.field_c[fieldTemp$21];
-            IntrusiveNode.field_c[rj.field_a] = null;
+            IntrusiveNode.field_c[AccountReconnectAndClientResources.field_a] = null;
             return var2_ref_byte__Lifetime5;
           }
           if (param1 < -98) {
@@ -199,11 +199,11 @@ final class ByteArrayPoolSupport {
           return new byte[param0];
         }
         if (param0 == 5000) {
-          if (rj.field_a > 0) {
-            fieldTemp$20 = rj.field_a - 1;
-            rj.field_a = rj.field_a - 1;
+          if (AccountReconnectAndClientResources.field_a > 0) {
+            fieldTemp$20 = AccountReconnectAndClientResources.field_a - 1;
+            AccountReconnectAndClientResources.field_a = AccountReconnectAndClientResources.field_a - 1;
             var2_ref_byte__Lifetime1 = IntrusiveNode.field_c[fieldTemp$20];
-            IntrusiveNode.field_c[rj.field_a] = null;
+            IntrusiveNode.field_c[AccountReconnectAndClientResources.field_a] = null;
             return var2_ref_byte__Lifetime1;
           }
           if (param1 >= -98) {

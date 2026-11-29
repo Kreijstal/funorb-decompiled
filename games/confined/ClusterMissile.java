@@ -105,7 +105,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         super(param0, param1, 0.4, 0.02, 64.0, EndgameTunnelEffect.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
-          kj.a(BytePayloadReadRequest.field_o, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -173,7 +173,7 @@ final class ClusterMissile extends AcceleratingProjectile {
         super(param0, param1, 0.4, 0.02, 16.0, param2, param3, param4, param5, EndgameTunnelEffect.field_h);
         this.field_bb = new DynamicLight((TunnelEntity) (this));
         try {
-          kj.a(BytePayloadReadRequest.field_o, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(BytePayloadReadRequest.field_o, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -253,9 +253,9 @@ final class ClusterMissile extends AcceleratingProjectile {
         int var2 = 0;
         int var3 = Confined.field_J ? 1 : 0;
         ArchiveTimeoutAndEffectSupport.setEffectExtent(this.spawnExplosionEffect((byte) 108, StripedProgressWidget.field_J, 1.5), 4);
-        this.collectNearestTargets(mg.field_b, false);
+        this.collectNearestTargets(ArchiveNameHashAndStartupState.field_b, false);
         for (var2 = 0; var2 < 5; var2++) {
-          ri.a((IntrusiveNode) (this), param0 - 26402, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_ab, mg.field_b[var2]));
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), param0 - 26402, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_ab, ArchiveNameHashAndStartupState.field_b[var2]));
         }
         if (param0 != 26402) {
           PrimaryNodeDeque var4 = (PrimaryNodeDeque) null;

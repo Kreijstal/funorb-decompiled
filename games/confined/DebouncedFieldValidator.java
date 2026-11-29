@@ -20,7 +20,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return NuclearMissile.field_bb;
         }
-        if (!((this.field_a + 350L) <= ri.correctedCurrentTimeMillis(-3))) {
+        if (!((this.field_a + 350L) <= ClientTimeAndListSupport.correctedCurrentTimeMillis(-3))) {
           return MenuHitAndAudioSupport.field_b;
         }
         if (param0 != -3621) {
@@ -36,7 +36,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return null;
         }
-        if (ri.correctedCurrentTimeMillis(-3) < (350L + this.field_a)) {
+        if (ClientTimeAndListSupport.correctedCurrentTimeMillis(-3) < (350L + this.field_a)) {
           return null;
         }
         return this.evaluateValidationMessage((byte) 126);
@@ -112,7 +112,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 > -46) {
           this.field_a = -58L;
         }
-        this.field_a = ri.correctedCurrentTimeMillis(-3);
+        this.field_a = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
     }
 
     abstract FieldValidationStatus evaluateValidationStatus(boolean param0);

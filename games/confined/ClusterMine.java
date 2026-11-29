@@ -49,14 +49,14 @@ final class ClusterMine extends DampedProjectile {
           this.spawnExplosionEffect((byte) 112, NineSliceFrame.field_a, 1.5);
           this.collectNearestTargets(AccountNameAvailabilityValidator.field_k, false);
           for (var2 = 0; var2 < 5; var2++) {
-            ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
+            ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2]));
           }
           return;
         }
         this.spawnExplosionEffect((byte) 112, NineSliceFrame.field_a, 1.5);
         this.collectNearestTargets(AccountNameAvailabilityValidator.field_k, false);
         for (var2Lifetime1 = 0; var2Lifetime1 < 5; var2Lifetime1++) {
-          ri.a((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, new ClusterMissileShell(this.field_A, (MovingTunnelEntity) (this), this.field_S, AccountNameAvailabilityValidator.field_k[var2Lifetime1]));
         }
     }
 
@@ -77,7 +77,7 @@ final class ClusterMine extends DampedProjectile {
     ClusterMine(GameSession param0, MovingTunnelEntity param1, Quaternion param2) {
         super(param0, param1, param2, 0.2, 0.03, 16.0);
         try {
-          kj.a(NuclearMissile.field_eb, 96, param1);
+          AudioAndDisplayResourceSupport.playEntitySoundEffect(NuclearMissile.field_eb, 96, param1);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "uc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

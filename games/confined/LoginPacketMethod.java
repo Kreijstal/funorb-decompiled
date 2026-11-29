@@ -38,14 +38,14 @@ final class LoginPacketMethod {
         var3 = 76 / ((param0 + 87) / 32);
         for (var2 = 0; var2 < BossShip.field_hc; var2++) {
           var4 = InteractiveWidget.field_I[var2] * TextLineMetrics.field_f[var2];
-          var22 = rj.field_f[var2];
+          var22 = AccountReconnectAndClientResources.field_f[var2];
           if (!ProjectedSpriteSupport.field_e[var2]) {
             var11 = new int[var4];
             var23 = var11;
             for (var7 = 0; var7 < var4; var7++) {
               var11[var7] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var22[var7])];
             }
-            var1[var2] = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var23);
+            var1[var2] = new RgbSprite(IndexedSpriteLoader.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var23);
           } else {
             var16 = EndgameTunnelEffect.field_i[var2];
             var12 = var16;
@@ -57,7 +57,7 @@ final class LoginPacketMethod {
             for (var8 = 0; var4 > var8; var8++) {
               var7_ref_int__[var8] = DialogFrameAndTextSupport.bitwiseOr(EmailValidationError.bitwiseAnd((int) var16[var8], 255) << 24, AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd((int) var22[var8], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var18));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(IndexedSpriteLoader.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], SkeletalAnimationRig.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var18));
           }
         }
         StageDirector.clearIndexedSpriteDecodeBuffers(false);

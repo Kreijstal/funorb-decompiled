@@ -106,7 +106,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException var6 = null;
         try {
           if (this.field_P == param3) {
-            IntrusiveNode.b((byte) 32);
+            IntrusiveNode.clearLoginScreenName((byte) 32);
           } else {
             if (param3 == this.field_Q) {
               this.submitDisplayName(95);
@@ -141,7 +141,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_O.field_C = DebouncedFieldValidator.field_b;
         this.field_O.setFieldValidator(-18312, new AccountNameAvailabilityValidator(this.field_O));
         this.field_Q.field_L = false;
-        this.field_Q.field_n = (WidgetRenderer) ((Object) new je());
+        this.field_Q.field_n = (WidgetRenderer) ((Object) new AccountNameAndButtonRenderer());
         this.field_P.field_n = (WidgetRenderer) ((Object) new UnderlinedLinkRenderer());
         this.field_O.field_n = (WidgetRenderer) ((Object) new AccountTextFieldRenderer(10000536));
         int var3 = 20;
@@ -150,7 +150,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(-125, 270, var3, 50, 20);
         this.addChild(var2, 10);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_O, 170, rc.field_a, 3, EmailValidationError.field_d, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_O, 170, SliderRenderer.field_a, 3, EmailValidationError.field_d, var3));
         this.field_Q.setBounds(-117, var5, var3, 40, 496 - var5 >> 1);
         this.field_P.setBounds(-128, 60, var3 + 15, 40, 3 + var4);
         this.field_P.field_t = (WidgetEventListener) (this);
@@ -186,7 +186,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param0 >= -14) {
             field_L = (int[][]) null;
           }
-          r.a((byte) 93, false, ContentTransitionDialog.field_kb);
+          AccountAndHighscoreSubmission.showAccountRequestProgressDialog((byte) 93, false, ContentTransitionDialog.field_kb);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "bf.GA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

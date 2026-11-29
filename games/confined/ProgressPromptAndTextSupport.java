@@ -82,7 +82,7 @@ final class ProgressPromptAndTextSupport {
         if (var7Lifetime3 > var6) {
           var6 = var7Lifetime3;
         }
-        var7Lifetime4 = WidgetAppearance.field_a.stringWidth(AcceleratingProjectile.a(param0, param3, -108, param2));
+        var7Lifetime4 = WidgetAppearance.field_a.stringWidth(AcceleratingProjectile.getDiscardResultsSuffix(param0, param3, -108, param2));
         if (var6 < var7Lifetime4) {
           var6 = var7Lifetime4;
         }
@@ -226,14 +226,14 @@ final class ProgressPromptAndTextSupport {
                         var38 = -1 - var37 + TriangleRasterizer.field_e;
                       }
                       if (0 > var37) {
-                        IncomingChatMessage.a(var36Lifetime2, param1, 104, var21 - var39 * var37, -(var37 * var40) + var25, var29 - var41 * var37, var41, var39, var38 + var37, var40);
+                        IncomingChatMessage.blendHalfOpacityGradientSpan(var36Lifetime2, param1, 104, var21 - var39 * var37, -(var37 * var40) + var25, var29 - var41 * var37, var41, var39, var38 + var37, var40);
                       } else {
-                        IncomingChatMessage.a(var36Lifetime2 + var37, param1, -112, var21, var25, var29, var41, var39, var38, var40);
+                        IncomingChatMessage.blendHalfOpacityGradientSpan(var36Lifetime2 + var37, param1, -112, var21, var25, var29, var41, var39, var38, var40);
                       }
                     } else {
                       if (var37 >= 0 &&
                         var37 < TriangleRasterizer.field_e) {
-                        IncomingChatMessage.a(var37 + var36Lifetime2, param1, 67, var21, var25, var29, 0, 0, var38, 0);
+                        IncomingChatMessage.blendHalfOpacityGradientSpan(var37 + var36Lifetime2, param1, 67, var21, var25, var29, 0, 0, var38, 0);
                       }
                     }
                   }
@@ -385,14 +385,14 @@ final class ProgressPromptAndTextSupport {
                     var37Lifetime1 = -1 + (-var36Lifetime1 + TriangleRasterizer.field_e);
                   }
                   if (var36Lifetime1 >= 0) {
-                    IncomingChatMessage.a(var35Lifetime1 + var36Lifetime1, param1, 57, var21, var25, var29, var40Lifetime1, var38Lifetime1, var37Lifetime1, var39Lifetime1);
+                    IncomingChatMessage.blendHalfOpacityGradientSpan(var35Lifetime1 + var36Lifetime1, param1, 57, var21, var25, var29, var40Lifetime1, var38Lifetime1, var37Lifetime1, var39Lifetime1);
                   } else {
-                    IncomingChatMessage.a(var35Lifetime1, param1, 82, var21 - var38Lifetime1 * var36Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var40Lifetime1, var38Lifetime1, var37Lifetime1 + var36Lifetime1, var39Lifetime1);
+                    IncomingChatMessage.blendHalfOpacityGradientSpan(var35Lifetime1, param1, 82, var21 - var38Lifetime1 * var36Lifetime1, var25 - var36Lifetime1 * var39Lifetime1, -(var40Lifetime1 * var36Lifetime1) + var29, var40Lifetime1, var38Lifetime1, var37Lifetime1 + var36Lifetime1, var39Lifetime1);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < TriangleRasterizer.field_e) {
-                    IncomingChatMessage.a(var36Lifetime1 + var35Lifetime1, param1, 73, var21, var25, var29, 0, 0, var37Lifetime1, 0);
+                    IncomingChatMessage.blendHalfOpacityGradientSpan(var36Lifetime1 + var35Lifetime1, param1, 73, var21, var25, var29, 0, 0, var37Lifetime1, 0);
                   }
                 }
               }

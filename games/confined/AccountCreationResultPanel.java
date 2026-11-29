@@ -98,7 +98,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          LabeledWidgetContainer.j(31);
+          LabeledWidgetContainer.beginLoginWithStoredAccount(31);
           this.closeDialog(10);
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

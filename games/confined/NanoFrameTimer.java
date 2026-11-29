@@ -77,7 +77,7 @@ final class NanoFrameTimer extends FrameTimer {
         field_k = null;
     }
 
-    final static void a(int param0, boolean param1, byte param2) {
+    final static void openGameOverlayMenu(int param0, boolean param1, byte param2) {
         int stackIn_58_0 = 0;
         int stackIn_61_0 = 0;
         String[] stackIn_68_0 = null;
@@ -125,7 +125,7 @@ final class NanoFrameTimer extends FrameTimer {
           FaceNormal.field_a = param0;
           AccountServiceResult.field_h = true;
           if (FaceNormal.field_a == 0) {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 69, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 69, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = 3 + var3_int;
             ByteArrayPoolSupport.field_c = new String[var4];
             LabeledWidgetContainer.field_T = new int[var4];
@@ -144,7 +144,7 @@ final class NanoFrameTimer extends FrameTimer {
             LabeledWidgetContainer.field_T[var4 - 1] = 1;
             ClusterMine.field_ab[1] = 5;
           } else if (FaceNormal.field_a == 1) {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 21, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 21, AccountNameDecodingSupport.field_c, rn.field_e, CanvasHostSupport.field_a);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_T = new int[var4];
             ByteArrayPoolSupport.field_c = new String[var4];
@@ -161,10 +161,10 @@ final class NanoFrameTimer extends FrameTimer {
             ClusterMine.field_ab[0] = 5;
           } else if (FaceNormal.field_a != 2) {
             if (3 == FaceNormal.field_a) {
-              if (ki.field_d.privilegedTasksEnabled) {
-                var3_int = ri.a(PlayerEnergyBolt.field_cb, 106, ImageProducerRasterBuffer.field_n, rn.field_e, CanvasHostSupport.field_a);
+              if (AccountDialogState.field_d.privilegedTasksEnabled) {
+                var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 106, ImageProducerRasterBuffer.field_n, rn.field_e, CanvasHostSupport.field_a);
               } else {
-                var3_int = ri.a(PlayerEnergyBolt.field_cb, -113, IntrusiveNodeHashTable.field_d, rn.field_e, CanvasHostSupport.field_a);
+                var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, -113, IntrusiveNodeHashTable.field_d, rn.field_e, CanvasHostSupport.field_a);
               }
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
@@ -181,7 +181,7 @@ final class NanoFrameTimer extends FrameTimer {
               LabeledWidgetContainer.field_T[var4 - 1] = 0;
               ClusterMine.field_ab[0] = 5;
             } else if (FaceNormal.field_a == 4) {
-              var3_int = ri.a(PlayerEnergyBolt.field_cb, 118, ProgressSubmissionRequest.field_s, rn.field_e, CanvasHostSupport.field_a);
+              var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 118, ProgressSubmissionRequest.field_s, rn.field_e, CanvasHostSupport.field_a);
               var4 = 2 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
               ByteArrayPoolSupport.field_c = new String[var4];
@@ -200,7 +200,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (FaceNormal.field_a != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ri.a(PlayerEnergyBolt.field_cb, -120, StageDirector.field_A, rn.field_e, CanvasHostSupport.field_a);
+              var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, -120, StageDirector.field_A, rn.field_e, CanvasHostSupport.field_a);
               var4 = 3 + var3_int;
               LabeledWidgetContainer.field_T = new int[var4];
               ByteArrayPoolSupport.field_c = new String[var4];
@@ -220,7 +220,7 @@ final class NanoFrameTimer extends FrameTimer {
               ClusterMine.field_ab[1] = 5;
             }
           } else {
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 58, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 58, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
@@ -236,7 +236,7 @@ final class NanoFrameTimer extends FrameTimer {
             ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 0, PacketAndLoadingSupport.field_d, 0, var4);
             EntityMotionSnapshot.field_d = new String[-var4 + var3_int - 1];
             ArrayBlockSupport.copyObjectRange(PlayerEnergyBolt.field_cb, 1 + var4, EntityMotionSnapshot.field_d, 0, -1 - var4 + var3_int);
-            var3_int = ri.a(PlayerEnergyBolt.field_cb, 112, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, kj.field_d, 1177), rn.field_e, CanvasHostSupport.field_a);
+            var3_int = ClientTimeAndListSupport.wrapTextToBalancedLines(PlayerEnergyBolt.field_cb, 112, CheckboxRenderer.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, AudioAndDisplayResourceSupport.field_d, 1177), rn.field_e, CanvasHostSupport.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(PlayerEnergyBolt.field_cb[var5])) {
@@ -303,7 +303,7 @@ final class NanoFrameTimer extends FrameTimer {
               }
               stackIn_74_0[stackIn_74_1] = stackIn_75_2;
             }
-            DequeWidgetContainer.field_M = ri.correctedCurrentTimeMillis(-3);
+            DequeWidgetContainer.field_M = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
           }
           SkeletalAnimationRig.field_q.field_k = ClusterMine.field_ab.length;
           var3_intLifetime1 = 0;
@@ -339,7 +339,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param2 >= -94) {
             return;
           }
-          InputAndContactSupport.field_b = SkeletalAnimationRig.field_q.field_k * (SocketConnector.field_d + kb.field_b << 1);
+          InputAndContactSupport.field_b = SkeletalAnimationRig.field_q.field_k * (SocketConnector.field_d + IndexedSpriteLoader.field_b << 1);
           StandardContentDialog.field_sb = -(var3_intLifetime1 >> 1) + StandardContentDialog.field_vb;
           for (var4Lifetime2 = 0; var4Lifetime2 < ByteArrayPoolSupport.field_c.length; var4Lifetime2++) {
             stackIn_113_0 = InputAndContactSupport.field_b;
@@ -360,13 +360,13 @@ final class NanoFrameTimer extends FrameTimer {
               var5Lifetime3 = var5Lifetime3 + ChargeCannonProjectile.field_bb;
             } else {
               var7Lifetime2 = PowerUpPickup.measureMenuTextWidth(-3, ByteArrayPoolSupport.field_c[var4Lifetime3], true);
-              var5Lifetime3 = var5Lifetime3 + kb.field_b;
+              var5Lifetime3 = var5Lifetime3 + IndexedSpriteLoader.field_b;
               var8Lifetime1 = StandardContentDialog.field_vb - (var7Lifetime2 >> 1);
               CachedArchiveSource.field_l[var4Lifetime3] = new int[4];
               CachedArchiveSource.field_l[var4Lifetime3][0] = var8Lifetime1 - GameEffectAndFrameSupport.field_g;
               CachedArchiveSource.field_l[var4Lifetime3][1] = var5Lifetime3;
               CachedArchiveSource.field_l[var4Lifetime3][2] = (GameEffectAndFrameSupport.field_g << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + (BasicMine.field_Z + kb.field_b + (SocketConnector.field_d << 1));
+              var5Lifetime3 = var5Lifetime3 + (BasicMine.field_Z + IndexedSpriteLoader.field_b + (SocketConnector.field_d << 1));
               CachedArchiveSource.field_l[var4Lifetime3][3] = (SocketConnector.field_d << 1) + BasicMine.field_Z;
             }
             var4Lifetime3++;

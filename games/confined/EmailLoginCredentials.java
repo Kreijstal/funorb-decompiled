@@ -39,7 +39,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         if (param0) {
           field_i = (String) null;
         }
-        return (java.applet.Applet) ((Object) rj.field_e);
+        return (java.applet.Applet) ((Object) AccountReconnectAndClientResources.field_e);
     }
 
     final LoginPacketMethod getLoginMethod(byte param0) {

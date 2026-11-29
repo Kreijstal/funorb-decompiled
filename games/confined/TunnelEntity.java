@@ -48,7 +48,7 @@ abstract class TunnelEntity extends DualLinkNode {
         try {
           var6 = 14 / ((-15 - param0) / 53);
           var5 = new ExplosionEffect(this, param2, param1);
-          ri.a((IntrusiveNode) (this), 0, var5);
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, var5);
           this.field_z = true;
           stackIn_1_0 = var5;
           return stackIn_1_0;
@@ -851,7 +851,7 @@ abstract class TunnelEntity extends DualLinkNode {
             discarded$1 = this.buildLitEntityModel((PrimaryNodeDeque) null, (DynamicLight) null, (TunnelCamera) null, (MeshData) null, (double[]) null, -98, -0.5432285346715034);
           }
           var9 = new ShockwaveBlast(this, param2, param4, param3, param1);
-          ri.a((IntrusiveNode) (this), 0, var9);
+          ClientTimeAndListSupport.insertNodeBefore((IntrusiveNode) (this), 0, var9);
           this.field_z = true;
           stackIn_3_0 = var9;
           return (ExplosionEffect) ((Object) stackIn_3_0);

@@ -277,14 +277,14 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void showDisplayNameForm(boolean param0) {
-        if (ki.field_c != null) {
-          ki.field_c.closeDialog(10);
+        if (AccountDialogState.field_c != null) {
+          AccountDialogState.field_c.closeDialog(10);
         }
         if (param0) {
           return;
         }
         CipherPacketBuffer.field_u = new DisplayNameSelectionPanel();
-        dn.field_b.replaceContent((UiWidget) (CipherPacketBuffer.field_u), (byte) -72);
+        DialogFrameAndHudResources.field_b.replaceContent((UiWidget) (CipherPacketBuffer.field_u), (byte) -72);
     }
 
     final void drawWidget(int param0, int param1, byte param2, int param3) {

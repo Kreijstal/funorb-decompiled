@@ -272,7 +272,7 @@ final class ContactEntry extends WidgetStyleProperties {
         ExplosionEffect.field_P = -2147483648;
         KeyboardIdleAndMenuResources.field_f = 2147483647;
         ResourceArchive.field_f = 2147483647;
-        mc.field_c = 0;
+        RankingAndClientResources.field_c = 0;
     }
 
     ContactEntry() {

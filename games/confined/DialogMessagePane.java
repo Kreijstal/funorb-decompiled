@@ -30,7 +30,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             return stackIn_2_0;
           }
           var4 = new InteractiveWidget(param0, param1);
-          var4.field_n = (WidgetRenderer) ((Object) new je());
+          var4.field_n = (WidgetRenderer) ((Object) new AccountNameAndButtonRenderer());
           var5 = this.field_z - 2;
           this.setBounds(-114, this.field_F, 0, this.field_z + 34, 0);
           var4.setBounds(-121, -14 + this.field_F, var5, 30, 7);

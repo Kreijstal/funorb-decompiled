@@ -83,7 +83,7 @@ final class UiTheme {
             return stackIn_13_0;
           }
           if (DiskArchiveRequest.readBooleanBit(119, param1)) {
-            var5.field_P = DiskCacheWorker.a(var5.field_P, (byte) -126, param1, 16);
+            var5.field_P = DiskCacheWorker.readDeltaEncodedByteArray(var5.field_P, (byte) -126, param1, 16);
             var6 = 0;
             for (var7 = 0; var5.field_P.length > var7; var7++) {
               if ((var5.field_P[var7] & 255) > var6) {
@@ -121,8 +121,8 @@ final class UiTheme {
         int var7_int = 0;
         StatefulWidgetStyle var6 = null;
         StatefulWidgetStyle var7 = null;
-        li discarded$0 = null;
-        rc discarded$1 = null;
+        DialWidgetRenderer discarded$0 = null;
+        SliderRenderer discarded$1 = null;
         StatefulWidgetStyle var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -172,8 +172,8 @@ final class UiTheme {
           var7.setSharedFrameSprites((byte) -86, ArchiveNetworkClient.createCenterOnlyNineSlice(8947848, (byte) 99));
           var7.createStateAppearance(1, -93).setFrameSprites(-1, ArchiveNetworkClient.createCenterOnlyNineSlice(11184810, (byte) 86)).setTextColor(1918, 2236962);
           this.field_j = (WidgetRenderer) ((Object) new CheckboxRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new li(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new rc(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$0 = new DialWidgetRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new SliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetStyle();
           var17.copyStyleTo(false, var8);
           var8.createStateAppearance(0, -69).setFrameSprites(-1, SolidFrameFactory.createSolidOnePixelFrame(!param0 ? true : false, 15658734, 10066329, 7829367)).setTextColor(1918, 1118481).setTextShadowColor(-1, 97);

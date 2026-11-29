@@ -38,7 +38,7 @@ abstract class ByteStorage {
         String stackIn_24_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ml.field_a != ModalDialog.field_Q) {
+          if (PendingAccountFormState.field_a != ModalDialog.field_Q) {
             return false;
           }
           if (param0 != 30692) {
@@ -46,7 +46,7 @@ abstract class ByteStorage {
           }
           var8 = new AccountCreationResultPanel(TunnelCamera.field_Z, param3);
           TunnelCamera.field_Z.showDialog(var8, 0);
-          if (TextFieldValidator.c(109)) {
+          if (TextFieldValidator.isAppletStartupMarkerSet(109)) {
             var8.showAccountCreationConnectionFailure(param0 - 30583);
             return true;
           }

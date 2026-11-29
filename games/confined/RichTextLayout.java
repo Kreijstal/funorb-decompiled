@@ -8,7 +8,7 @@ final class RichTextLayout extends TextLayout {
     private boolean field_q;
     private BitmapFont field_l;
     private int field_p;
-    static rf field_s;
+    static ShipGlowRenderSupport field_s;
     static int field_t;
     static int field_k;
     private String field_u;
@@ -120,7 +120,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearAppletStyleReference(byte param0) {
         try {
           field_s = null;
           int var1_int = -18 / ((param0 - 5) / 58);
@@ -338,7 +338,7 @@ final class RichTextLayout extends TextLayout {
           }
           if (RichTextWidget.field_S == CheckboxRenderer.field_a &&
             param0.equals(MovingTunnelEntity.field_F)) {
-            RichTextWidget.field_S = ml.field_a;
+            RichTextWidget.field_S = PendingAccountFormState.field_a;
             stackIn_13_0 = IntrusiveDeque.field_e;
             return stackIn_13_0;
           }
@@ -662,7 +662,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime10 = ChargeCannonProjectile.readLocalizedGameTextBytes("keyname_energyweapon3", (byte) 101);
           if (null != var2Lifetime10) {
-            r.field_b = EmailValidationError.a(0, var2Lifetime10);
+            AccountAndHighscoreSubmission.field_b = EmailValidationError.a(0, var2Lifetime10);
           }
           var2Lifetime11 = ChargeCannonProjectile.readLocalizedGameTextBytes("keyname_energyweapon4", (byte) 55);
           if (var2Lifetime11 != null) {
@@ -941,11 +941,11 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime79 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro10_SpreadFireDescription", (byte) 127);
           if (null != var2Lifetime79) {
-            mg.field_h = EmailValidationError.a(0, var2Lifetime79);
+            ArchiveNameHashAndStartupState.field_h = EmailValidationError.a(0, var2Lifetime79);
           }
           var2Lifetime80 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro11_ReadyEnergyMeter", (byte) 104);
           if (var2Lifetime80 != null) {
-            li.field_e = EmailValidationError.a(0, var2Lifetime80);
+            DialWidgetRenderer.field_e = EmailValidationError.a(0, var2Lifetime80);
           }
           var2Lifetime81 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro12_MissileDescription", (byte) 97);
           if (var2Lifetime81 != null) {
@@ -953,7 +953,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime82 = ChargeCannonProjectile.readLocalizedGameTextBytes("missile", (byte) 39);
           if (null != var2Lifetime82) {
-            mh.field_a = EmailValidationError.a(0, var2Lifetime82);
+            BrowserRedirectPacketReader.field_a = EmailValidationError.a(0, var2Lifetime82);
           }
           var2Lifetime83 = ChargeCannonProjectile.readLocalizedGameTextBytes("intro13_ChargeCannon1", (byte) 78);
           if (var2Lifetime83 != null) {
@@ -985,7 +985,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime90 = ChargeCannonProjectile.readLocalizedGameTextBytes("ending4_ThankYouForPlaying", (byte) 54);
           if (var2Lifetime90 != null) {
-            li.field_f = EmailValidationError.a(0, var2Lifetime90);
+            DialWidgetRenderer.field_f = EmailValidationError.a(0, var2Lifetime90);
           }
           var2Lifetime91 = ChargeCannonProjectile.readLocalizedGameTextBytes("tryTheArrowKeys", (byte) 107);
           if (var2Lifetime91 != null) {
@@ -1061,7 +1061,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime109 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ReadyEnergyMeter", (byte) 88);
           if (var2Lifetime109 != null) {
-            rj.field_d = EmailValidationError.a(0, var2Lifetime109);
+            AccountReconnectAndClientResources.field_d = EmailValidationError.a(0, var2Lifetime109);
           }
           var2Lifetime110 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_LivesIndicator", (byte) 31);
           if (var2Lifetime110 != null) {
@@ -1089,7 +1089,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime116 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_ChargeCannon", (byte) 123);
           if (var2Lifetime116 != null) {
-            rf.field_b = EmailValidationError.a(0, var2Lifetime116);
+            ShipGlowRenderSupport.field_b = EmailValidationError.a(0, var2Lifetime116);
           }
           var2Lifetime117 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_HomingMissiles", (byte) 76);
           if (var2Lifetime117 != null) {
@@ -1121,7 +1121,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime124 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_Lasers", (byte) 65);
           if (var2Lifetime124 != null) {
-            qm.field_A = EmailValidationError.a(0, var2Lifetime124);
+            PasswordFieldRenderer.field_A = EmailValidationError.a(0, var2Lifetime124);
           }
           var2Lifetime125 = ChargeCannonProjectile.readLocalizedGameTextBytes("instructions_PowerShots", (byte) 40);
           if (var2Lifetime125 != null) {
@@ -1253,7 +1253,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime157 = ChargeCannonProjectile.readLocalizedGameTextBytes("lasers", (byte) 95);
           if (null != var2Lifetime157) {
-            mg.field_c = EmailValidationError.a(0, var2Lifetime157);
+            ArchiveNameHashAndStartupState.field_c = EmailValidationError.a(0, var2Lifetime157);
           }
           var2Lifetime158 = ChargeCannonProjectile.readLocalizedGameTextBytes("howToFireLasers", (byte) 66);
           if (null != var2Lifetime158) {
@@ -1305,7 +1305,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime170 = ChargeCannonProjectile.readLocalizedGameTextBytes("youAlreadyHaveFiveWingPods", (byte) 36);
           if (var2Lifetime170 != null) {
-            dn.field_a = EmailValidationError.a(0, var2Lifetime170);
+            DialogFrameAndHudResources.field_a = EmailValidationError.a(0, var2Lifetime170);
           }
           var2Lifetime171 = ChargeCannonProjectile.readLocalizedGameTextBytes("powerShots", (byte) 76);
           if (var2Lifetime171 != null) {
@@ -1435,7 +1435,7 @@ final class RichTextLayout extends TextLayout {
     }
 
     static {
-        field_s = new rf();
+        field_s = new ShipGlowRenderSupport();
         field_t = -1;
     }
 }

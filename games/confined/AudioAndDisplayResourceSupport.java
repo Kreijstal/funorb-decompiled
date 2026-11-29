@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kj {
+final class AudioAndDisplayResourceSupport {
     static volatile long field_a;
     static String field_d;
     static PcmSample field_b;
@@ -18,7 +18,7 @@ final class kj {
         field_d = null;
     }
 
-    final static void a(PcmSample param0, int param1, TunnelEntity param2) {
+    final static void playEntitySoundEffect(PcmSample param0, int param1, TunnelEntity param2) {
         try {
           Quaternion.playSpatialOneShot(param1, param1 - 96, param0, false, param2);
         } catch (RuntimeException runtimeException) {
@@ -26,7 +26,7 @@ final class kj {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean canUseAdaptiveDisplaySize(byte param0) {
         if (param0 != -14) {
           return true;
         }
@@ -39,7 +39,7 @@ final class kj {
         return false;
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, int param1, int param2, boolean param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(ResourceArchive param0, int param1, int param2, boolean param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -47,9 +47,9 @@ final class kj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3) {
-            kj.clearStaticReferences(13);
+            AudioAndDisplayResourceSupport.clearStaticReferences(13);
           }
-          if (mc.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
+          if (RankingAndClientResources.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
             return Confined.createDecodedIndexedSprites((byte) 118);
           }
           return null;

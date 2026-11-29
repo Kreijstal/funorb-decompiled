@@ -19,7 +19,7 @@ class IntrusiveNode {
         return param0 | param1;
     }
 
-    final static void d(byte param0) {
+    final static void resetOverlayAndPendingRunResults(byte param0) {
         InteractiveWidget.field_K = false;
         if (param0 != -61) {
           return;
@@ -61,10 +61,10 @@ class IntrusiveNode {
           var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) AccountFormAndClientSupport.field_b));
           TunnelEntity.loadNamedIndexedSprite(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
-          qm.field_B = new IndexedSprite[4];
+          PasswordFieldRenderer.field_B = new IndexedSprite[4];
           FrameTimer.field_d = new IndexedSprite[4];
           TextAndHitTestSupport.field_b = new IndexedSprite[4];
-          var7 = new IndexedSprite[][]{TextAndHitTestSupport.field_b, qm.field_B, FrameTimer.field_d};
+          var7 = new IndexedSprite[][]{TextAndHitTestSupport.field_b, PasswordFieldRenderer.field_B, FrameTimer.field_d};
           var19 = new int[4][];
           var17 = var19;
           var8 = var17;
@@ -104,13 +104,13 @@ class IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLinkedNodeStatics(int param0) {
         field_b = null;
         field_k = null;
         field_g = null;
         field_c = (byte[][]) null;
         if (param0 != 14) {
-          IntrusiveNode.b((byte) -93);
+          IntrusiveNode.clearLoginScreenName((byte) -93);
         }
         field_l = null;
     }
@@ -128,7 +128,7 @@ class IntrusiveNode {
         this.field_h = null;
     }
 
-    final static void b(byte param0) {
+    final static void clearLoginScreenName(byte param0) {
         String var2 = (String) null;
         CachedArchiveSource.a(-1, "", (String) null);
         int var1 = -49 / ((82 - param0) / 34);

@@ -55,7 +55,7 @@ final class Texture extends IntrusiveNode {
         var4Lifetime1 = param1 * param1;
         this.field_t = new int[var4Lifetime1];
         for (var5 = 0; var5 < this.field_p.length; var5++) {
-          var6 = kb.a(param2, (byte) 69, this.field_p[var5]);
+          var6 = IndexedSpriteLoader.loadFirstIndexedSpriteById(param2, (byte) 69, this.field_p[var5]);
           var6.normalizeCanvas();
           var17 = var6.field_n;
           var15 = var17;

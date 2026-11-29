@@ -243,18 +243,18 @@ final class HuffmanDecoder {
         }
         try {
           GameEffectAndFrameSupport.field_c = false;
-          if (ki.field_c != null &&
-            ki.field_c.field_H) {
+          if (AccountDialogState.field_c != null &&
+            AccountDialogState.field_c.field_H) {
             var3_int = 1;
             if (param0 != 8) {
             } else {
               if (IntrusiveNode.field_f) {
                 param2 = KeyboardInput.field_e;
               } else {
-                param2 = ml.field_b;
+                param2 = PendingAccountFormState.field_b;
               }
               param0 = 2;
-              IntRecordWriteRequest.field_p.setAccountAndClearPassword(0, kj.field_c);
+              IntRecordWriteRequest.field_p.setAccountAndClearPassword(0, AudioAndDisplayResourceSupport.field_c);
             }
             if (param0 == 10) {
               StripedProgressWidget.showDisplayNameForm(false);
@@ -267,7 +267,7 @@ final class HuffmanDecoder {
               if (DiskCacheWorker.field_f) {
                 param2 = GameCanvas.field_c;
               }
-              ki.field_c.showResult(param2, param0, false);
+              AccountDialogState.field_c.showResult(param2, param0, false);
             }
             if (param0 != 256) {
               if (10 == param0) {

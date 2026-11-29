@@ -160,7 +160,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(param0, (byte) 124)) {
-            stackIn_17_0 = mg.field_f;
+            stackIn_17_0 = ArchiveNameHashAndStartupState.field_f;
             return stackIn_17_0;
           }
           if (var6.length() <= 0) {

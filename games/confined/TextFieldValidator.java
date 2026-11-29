@@ -36,7 +36,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    final static boolean c(int param0) {
+    final static boolean isAppletStartupMarkerSet(int param0) {
         if (param0 < 101) {
           return true;
         }
@@ -80,9 +80,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void d(int param0) {
+    public static void clearClientRequestStatics(int param0) {
         if (param0 <= 66) {
-          TextFieldValidator.c(95);
+          TextFieldValidator.isAppletStartupMarkerSet(95);
           field_f = null;
           field_g = null;
           return;

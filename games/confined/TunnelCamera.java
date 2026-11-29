@@ -201,10 +201,10 @@ final class TunnelCamera extends TunnelEntity {
               if (param4) {
                 return;
               }
-              if (null == qm.field_z) {
-                qm.field_z = AccountFormAndClientSupport.field_b.createImage(304, 34);
+              if (null == PasswordFieldRenderer.field_z) {
+                PasswordFieldRenderer.field_z = AccountFormAndClientSupport.field_b.createImage(304, 34);
               }
-              var10 = qm.field_z.getGraphics();
+              var10 = PasswordFieldRenderer.field_z.getGraphics();
               var10.setColor(param3);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param2, 30);
@@ -214,7 +214,7 @@ final class TunnelCamera extends TunnelEntity {
               var10.setFont(IntrusiveNodeHashTable.field_f);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(param0.length() * 6) + 304) / 2, 22);
-              var9.drawImage(qm.field_z, ChargeCannonProjectile.field_ab / 2 - 152, -18 + AccountAndLogoSupport.field_b / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(PasswordFieldRenderer.field_z, ChargeCannonProjectile.field_ab / 2 - 152, -18 + AccountAndLogoSupport.field_b / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
@@ -414,16 +414,16 @@ final class TunnelCamera extends TunnelEntity {
           var5_int = 0;
           var6 = 0;
           if (Quaternion.field_e == null) {
-            if (mc.field_e[96]) {
+            if (RankingAndClientResources.field_e[96]) {
               var5_int--;
             }
-            if (mc.field_e[97]) {
+            if (RankingAndClientResources.field_e[97]) {
               var5_int++;
             }
-            if (mc.field_e[98]) {
+            if (RankingAndClientResources.field_e[98]) {
               var6--;
             }
-            if (mc.field_e[99]) {
+            if (RankingAndClientResources.field_e[99]) {
               var6++;
             }
           }

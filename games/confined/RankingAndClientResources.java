@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class RankingAndClientResources {
     static long field_a;
     static int field_c;
     static GzipDecompressor field_d;
@@ -25,7 +25,7 @@ final class mc {
           }
           if (param3 != 119) {
             var5 = (ResourceArchive) null;
-            mc.decodeSpriteSheetFromArchive(68, 108, (ResourceArchive) null, (byte) -5);
+            RankingAndClientResources.decodeSpriteSheetFromArchive(68, 108, (ResourceArchive) null, (byte) -5);
           }
           TunnelMesh.decodeIndexedSpriteGroup(false, var6);
           return true;
@@ -54,7 +54,7 @@ final class mc {
           return MovingTunnelEntity.field_F;
         }
         if (param0 == 16) {
-          return kj.field_c;
+          return AudioAndDisplayResourceSupport.field_c;
         }
         return (String) null;
     }

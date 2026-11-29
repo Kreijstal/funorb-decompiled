@@ -220,7 +220,7 @@ class PacketBuffer extends IntrusiveNode {
             stackIn_57_2 = var6;
             break;
           }
-          ri.a(stackIn_57_0, stackIn_57_1, stackIn_57_2);
+          ClientTimeAndListSupport.insertNodeBefore(stackIn_57_0, stackIn_57_1, stackIn_57_2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1030,7 +1030,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void resetOverlayAndHideMenu(boolean param0) {
         try {
           OverlayStateSupport.resetOverlayState(param0);
           vl.field_b = true;
@@ -1204,7 +1204,7 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException var3 = null;
         try {
           if (param0 != 25859) {
-            PacketBuffer.c(false);
+            PacketBuffer.resetOverlayAndHideMenu(false);
           }
           this.payload[this.position + (-param1 - 1)] = (byte)param1;
           return;

@@ -29,7 +29,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
             }
           } else {
-            IntrusiveNode.b((byte) 120);
+            IntrusiveNode.clearLoginScreenName((byte) 120);
           }
           if (param0 >= 68) {
             return;
@@ -92,7 +92,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_O = new InteractiveWidget(AccountConnectionPhase.field_c, (WidgetEventListener) null);
         this.field_P = new InteractiveWidget(HighscoresRequest.field_m, (WidgetEventListener) null);
         this.field_Q = new InteractiveWidget(ResizableModalDialog.field_cb, (WidgetEventListener) null);
-        je var1 = new je();
+        AccountNameAndButtonRenderer var1 = new AccountNameAndButtonRenderer();
         this.field_O.field_n = (WidgetRenderer) ((Object) var1);
         this.field_P.field_n = (WidgetRenderer) ((Object) var1);
         this.field_Q.field_n = (WidgetRenderer) ((Object) var1);

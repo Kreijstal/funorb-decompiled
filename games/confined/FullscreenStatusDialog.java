@@ -40,8 +40,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             return;
           }
           if (!LightningArc.hasVisibleSystemDialog((byte) 6)) {
-            if (null != dn.field_d &&
-              dn.field_d.field_f) {
+            if (null != DialogFrameAndHudResources.field_d &&
+              DialogFrameAndHudResources.field_d.field_f) {
               StatefulWidgetStyle.exitFullscreenCanvas(4);
               DelegatingCanvas.field_b.showDialog(new FullscreenStatusDialog(DelegatingCanvas.field_b, GrowableIntArray.field_f), param0 - 15102);
             }
@@ -87,7 +87,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (GrowableIntArray.field_f == param1) {
               var3 = ProgressSubmissionRequest.field_s;
               this.field_z = this.field_z + 10;
-              if (kj.a((byte) -14)) {
+              if (AudioAndDisplayResourceSupport.canUseAdaptiveDisplaySize((byte) -14)) {
                 var3 = AccountCreationResultPanel.field_Cb;
                 this.field_z = this.field_z + 20;
               }
@@ -144,7 +144,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param0);
-          var4.field_n = (WidgetRenderer) ((Object) new je());
+          var4.field_n = (WidgetRenderer) ((Object) new AccountNameAndButtonRenderer());
           if (param2 != -27167) {
             var6 = (String) null;
             discarded$1 = this.createCloseButton((WidgetEventListener) null, (String) null, 101);
@@ -186,7 +186,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     }
 
     final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
-        IndexedSprite var1 = new IndexedSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], AchievementUnlockEvent.field_p);
+        IndexedSprite var1 = new IndexedSprite(IndexedSpriteLoader.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], SkeletalAnimationRig.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], AccountReconnectAndClientResources.field_f[0], AchievementUnlockEvent.field_p);
         StageDirector.clearIndexedSpriteDecodeBuffers(false);
         if (param0 >= 20) {
           return var1;

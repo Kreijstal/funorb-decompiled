@@ -124,7 +124,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_q.sentinel) {
-            ri.a(param0, 0, param1);
+            ClientTimeAndListSupport.insertNodeBefore(param0, 0, param1);
             this.field_t = ((PcmMixerListener) (this.field_q.sentinel.field_h)).field_m;
             return;
           }
@@ -134,7 +134,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        ri.a(param0, 0, param1);
+        ClientTimeAndListSupport.insertNodeBefore(param0, 0, param1);
         this.field_t = ((PcmMixerListener) (this.field_q.sentinel.field_h)).field_m;
         return;
     }

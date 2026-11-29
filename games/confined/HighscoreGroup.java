@@ -12,7 +12,7 @@ final class HighscoreGroup {
     static String[] field_d;
     static int[] field_c;
 
-    public static void a(int param0) {
+    public static void clearChatSupportStatics(int param0) {
         if (param0 == 11) {
           field_d = null;
           field_c = null;

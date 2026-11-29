@@ -143,7 +143,7 @@ final class ClientException extends RuntimeException {
           GameEffectAndFrameSupport.field_c = true;
           IntrusiveNode.field_f = true;
           TunnelCamera.field_Z.closeAllDialogs((byte) 109);
-          r.a((byte) 97, false, BossShip.field_jc);
+          AccountAndHighscoreSubmission.showAccountRequestProgressDialog((byte) 97, false, BossShip.field_jc);
           return;
         }
         String var2 = (String) null;
@@ -151,7 +151,7 @@ final class ClientException extends RuntimeException {
         GameEffectAndFrameSupport.field_c = true;
         IntrusiveNode.field_f = true;
         TunnelCamera.field_Z.closeAllDialogs((byte) 109);
-        r.a((byte) 97, false, BossShip.field_jc);
+        AccountAndHighscoreSubmission.showAccountRequestProgressDialog((byte) 97, false, BossShip.field_jc);
     }
 
     final static java.net.URL rewriteAppletUrlContext(int param0, String param1, java.net.URL param2, String param3, int param4) {

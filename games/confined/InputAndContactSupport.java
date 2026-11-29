@@ -12,7 +12,7 @@ final class InputAndContactSupport {
         synchronized (var1) {
           ExplosionEffect.field_L = ExplosionEffect.field_L + 1;
           Confined.field_I = BytePayloadReadRequest.field_n;
-          IndexedSpriteState.field_l = r.field_a;
+          IndexedSpriteState.field_l = AccountAndHighscoreSubmission.field_a;
           RadialSelectorWidget.field_R = EnemyFighter.field_Nb;
           GameSession.field_D = ConcussionMissile.field_cb;
           ConcussionMissile.field_cb = param0;
@@ -20,7 +20,7 @@ final class InputAndContactSupport {
           ChargeCannonProjectile.field_hb = EmailValidationError.field_a;
           SoundCache.field_a = ByteStorage.field_f;
           ModalDialogHost.field_K = 0;
-          CheckboxRenderer.field_f = mg.field_e;
+          CheckboxRenderer.field_f = ArchiveNameHashAndStartupState.field_e;
         }
     }
 

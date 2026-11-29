@@ -162,7 +162,7 @@ final class BytePayloadReadRequest extends IntrusiveNode {
           if (SecondaryNodeDeque.field_f != AccountConnectionState.field_d) {
             return false;
           }
-          var2_long = ri.correctedCurrentTimeMillis(-3);
+          var2_long = ClientTimeAndListSupport.correctedCurrentTimeMillis(-3);
           if (ArchiveProvider.field_b != 0 &&
             GuestPlayConfirmationForm.field_S < 0) {
             var4_ref_hc = (DelayedServerPacket) (StatefulWidgetStyle.field_w.beginForward(-121));
@@ -175,8 +175,8 @@ final class BytePayloadReadRequest extends IntrusiveNode {
                 QuickChatParameterType.field_c.payload[var5_int] = var4_ref_hc.field_q[var5_int];
               }
               ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
-              AsyncUrlDownload.field_c = qm.field_y;
-              qm.field_y = Confined.field_F;
+              AsyncUrlDownload.field_c = PasswordFieldRenderer.field_y;
+              PasswordFieldRenderer.field_y = Confined.field_F;
               Confined.field_F = var4_ref_hc.field_o;
               return true;
             }
@@ -210,8 +210,8 @@ final class BytePayloadReadRequest extends IntrusiveNode {
             }
             if (ArchiveProvider.field_b == 0) {
               ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
-              AsyncUrlDownload.field_c = qm.field_y;
-              qm.field_y = Confined.field_F;
+              AsyncUrlDownload.field_c = PasswordFieldRenderer.field_y;
+              PasswordFieldRenderer.field_y = Confined.field_F;
               Confined.field_F = GuestPlayConfirmationForm.field_S;
               GuestPlayConfirmationForm.field_S = -1;
               return true;

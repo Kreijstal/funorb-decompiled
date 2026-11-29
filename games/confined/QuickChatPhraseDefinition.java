@@ -188,7 +188,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static int c(int param0) {
+    final static int getAccountResponseHeaderSize(int param0) {
         if (param0 != -30316) {
           field_u = (int[]) null;
           return 1;

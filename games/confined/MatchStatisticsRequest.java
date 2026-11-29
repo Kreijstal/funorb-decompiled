@@ -65,7 +65,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
             ArchiveLoadStep.sortMatchStatisticRows(var5, (byte) 117);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
-            var8 = mc.field_c;
+            var8 = RankingAndClientResources.field_c;
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
@@ -124,7 +124,7 @@ final class MatchStatisticsRequest extends IntrusiveNode {
         if (param0 <= 79) {
           MatchStatisticsRequest.clearMatchStatisticsStatics(true);
         }
-        return null == dn.field_d ? CanvasRasterBufferFactory.field_e : true;
+        return null == DialogFrameAndHudResources.field_d ? CanvasRasterBufferFactory.field_e : true;
     }
 
     final static int pollAccountDialogAction(boolean param0, byte param1, int param2, int param3) {

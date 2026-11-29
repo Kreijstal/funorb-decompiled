@@ -15,7 +15,7 @@ final class DynamicLight extends IntrusiveNode {
     double field_n;
     double field_x;
 
-    final static int a(boolean param0, boolean param1, String param2, int param3, String param4, byte param5) {
+    final static int pollLoginExchange(boolean param0, boolean param1, String param2, int param3, String param4, byte param5) {
         try {
           int stackIn_6_0 = 0;
           int stackIn_34_0 = 0;
@@ -203,7 +203,7 @@ final class DynamicLight extends IntrusiveNode {
             }
             if (ParticleCloud.field_G == null) {
               if (SkeletalAnimationFrameSet.field_y) {
-                if (30000L < LabeledWidgetContainer.h(124)) {
+                if (30000L < LabeledWidgetContainer.getAccountRequestElapsedMillis(124)) {
                   PasswordValidator.field_k = HomingProjectile.field_S;
                 } else {
                   PasswordValidator.field_k = ExplosionEffect.field_G;
