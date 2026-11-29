@@ -116,51 +116,51 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         fn.field_c = SoftwareRasterizer.field_c;
         tf.a(90);
         LoginPanel.field_W.a(ByteArrayPoolSupport.field_d.field_M, 0, 0, -2 + (ByteArrayPoolSupport.field_d.field_pb - 40), true);
-        SoundCache.field_h.a(0, dc.field_q.field_M, -2147483648, SoundCache.field_g, 0);
+        SoundCache.field_h.setWidgetBounds(0, dc.field_q.field_M, -2147483648, SoundCache.field_g, 0);
         if (param0 <= -124) {
           var1 = SoundCache.field_g + 2;
-          ArrayWidgetContainer.field_G.a(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1 : 0), bo.field_c ? var1 : 0);
+          ArrayWidgetContainer.field_G.setWidgetBounds(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1 : 0), bo.field_c ? var1 : 0);
           dj.g(2);
-          LobbyTableRow.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
-          he.field_Hb.a(0, rb.field_c.field_M, -2147483648, 30, 0);
-          oh.field_a.a(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
-          ue.field_d.a(5, 68, -2147483648, 30, 5);
-          in.field_b.a(75, 78, -2147483648, 30, 5);
-          ca.field_g.a(155, 48, -2147483648, 30, 5);
-          NanoFrameTimer.field_l.a(205, 48, -2147483648, 30, 5);
+          LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
+          he.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
+          oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
+          ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
+          in.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
+          ca.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
+          NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
           var2 = !bo.field_c ? 200 : 250;
-          lg.field_c.a(5 + var2, -var2 + 363, -2147483648, 30, 5);
-          vk.field_i.a(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-          LobbyWidget.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+          lg.field_c.setWidgetBounds(5 + var2, -var2 + 363, -2147483648, 30, 5);
+          vk.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
+          LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
           var3 = (2 + rb.field_c.field_M) / 2;
-          ImageProducerRasterBuffer.field_l.a(0, -2 + var3, -2147483648, 40, rb.field_c.field_pb - 40);
+          ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3, -2147483648, 40, rb.field_c.field_pb - 40);
           if (!bo.field_c) {
             var3 = 0;
           }
-          wj.field_g.a(var3, -var3 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
+          wj.field_g.setWidgetBounds(var3, -var3 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
           return;
         }
         field_M = (LobbyWidget) null;
         var1Lifetime1 = SoundCache.field_g + 2;
-        ArrayWidgetContainer.field_G.a(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1Lifetime1 : 0), bo.field_c ? var1Lifetime1 : 0);
+        ArrayWidgetContainer.field_G.setWidgetBounds(0, dc.field_q.field_M, -2147483648, dc.field_q.field_pb - (bo.field_c ? var1Lifetime1 : 0), bo.field_c ? var1Lifetime1 : 0);
         dj.g(2);
-        LobbyTableRow.field_cc.a(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
-        he.field_Hb.a(0, rb.field_c.field_M, -2147483648, 30, 0);
-        oh.field_a.a(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
-        ue.field_d.a(5, 68, -2147483648, 30, 5);
-        in.field_b.a(75, 78, -2147483648, 30, 5);
-        ca.field_g.a(155, 48, -2147483648, 30, 5);
-        NanoFrameTimer.field_l.a(205, 48, -2147483648, 30, 5);
+        LobbyTableRow.field_cc.setWidgetBounds(0, ByteArrayPoolSupport.field_d.field_M, -2147483648, 40, ByteArrayPoolSupport.field_d.field_pb - 40);
+        he.field_Hb.setWidgetBounds(0, rb.field_c.field_M, -2147483648, 30, 0);
+        oh.field_a.setWidgetBounds(0, rb.field_c.field_M, -2147483648, -42 + rb.field_c.field_pb - 30, 30);
+        ue.field_d.setWidgetBounds(5, 68, -2147483648, 30, 5);
+        in.field_b.setWidgetBounds(75, 78, -2147483648, 30, 5);
+        ca.field_g.setWidgetBounds(155, 48, -2147483648, 30, 5);
+        NanoFrameTimer.field_l.setWidgetBounds(205, 48, -2147483648, 30, 5);
         var2Lifetime1 = !bo.field_c ? 200 : 250;
-        lg.field_c.a(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
-        vk.field_i.a(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
-        LobbyWidget.field_zb.a(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
+        lg.field_c.setWidgetBounds(5 + var2Lifetime1, -var2Lifetime1 + 363, -2147483648, 30, 5);
+        vk.field_i.setWidgetBounds(370, -5 + rb.field_c.field_M - 370, -2147483648, 30, 5);
+        LobbyWidget.field_zb.setScrollablePanelBounds(2, -5 + (oh.field_a.field_pb - 37), 37, -3, sc.field_e, 5, -5 + (-5 + oh.field_a.field_M));
         var3Lifetime1 = (2 + rb.field_c.field_M) / 2;
-        ImageProducerRasterBuffer.field_l.a(0, -2 + var3Lifetime1, -2147483648, 40, rb.field_c.field_pb - 40);
+        ImageProducerRasterBuffer.field_l.setWidgetBounds(0, -2 + var3Lifetime1, -2147483648, 40, rb.field_c.field_pb - 40);
         if (!bo.field_c) {
           var3Lifetime1 = 0;
         }
-        wj.field_g.a(var3Lifetime1, -var3Lifetime1 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
+        wj.field_g.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + rb.field_c.field_M, -2147483648, 40, rb.field_c.field_pb - 40);
     }
 
     final void addActionButton(int param0, int param1, String param2) {

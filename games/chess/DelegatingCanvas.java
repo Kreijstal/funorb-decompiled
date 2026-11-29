@@ -100,7 +100,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           if (RichTextLayout.a(param2, (byte) -29)) {
             return false;
           }
-          if (pd.a(param2, (byte) 94)) {
+          if (LobbyScrollbar.hasUniformCharacters(param2, (byte) 94)) {
             return false;
           }
           if (param0 < 8) {

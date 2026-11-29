@@ -282,7 +282,7 @@ final class LobbyInterfaceSupport {
           jf.field_f.field_Bb = wk.a(param0, 1, "downbutton_mouseover", "lobby");
           jf.field_f.field_hb = wk.a(param0, 1, "downbutton_mouseheld", "lobby");
           jf.field_f.field_nb = wk.a(param0, 1, "downbutton_disabled", "lobby");
-          Bzip2State.field_o = new pd(0L, wk.field_f, jf.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
+          Bzip2State.field_o = new LobbyScrollbar(0L, wk.field_f, jf.field_f, ContentTransitionDialog.field_ob, DateInputWidget.field_K);
           SecondaryNodeDeque.field_b = new ok(0L, (LobbyWidget) null, FrameTimer.field_b, Bzip2State.field_o, pa.field_m, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -430,24 +430,24 @@ final class LobbyInterfaceSupport {
         if (!an.field_c) {
           return;
         }
-        rh.field_c.a(param0, (byte) 88);
-        int var4 = tl.field_Fb.m(-90) ? 1 : 0;
+        rh.field_c.updateRootWidgetInput(param0, (byte) 88);
+        int var4 = LobbyTextIconWidget.field_Fb.hasActiveQuickChatSelection(-90) ? 1 : 0;
         if (th.field_d != 0 &&
           var4 == 0) {
           MusicPatch.a(-88);
           param0 = false;
         }
         if (param0) {
-          tl.field_Fb.a((byte) -44, param3, param2);
+          LobbyTextIconWidget.field_Fb.processQuickChatPointerSelection((byte) -44, param3, param2);
         }
         if (var4 != 0) {
-          rh.field_c.a(param0, (byte) 88);
+          rh.field_c.updateRootWidgetInput(param0, (byte) 88);
         }
         if (param1 <= 1) {
           int[] var6 = (int[]) null;
           LobbyInterfaceSupport.loadLobbyInterfaceSprites((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
         }
-        int var5 = tl.field_Fb.l(49) + tl.field_Fb.field_U;
+        int var5 = LobbyTextIconWidget.field_Fb.getExpandedMenuWidth(49) + LobbyTextIconWidget.field_Fb.field_U;
         if (var5 > 640) {
           hf.field_g = hf.field_g + 5;
         } else {

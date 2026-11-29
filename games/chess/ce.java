@@ -63,7 +63,7 @@ final class ce {
           DirectByteStorage.createPlayerActionContextWithIntGuard(stackIn_2_0, stackIn_2_1, stackIn_2_2, (ScrollableLobbyPanel) (stackIn_2_3), stackIn_2_4, stackIn_2_5, (int[]) (stackIn_2_6), stackIn_3_7, param0.field_i);
           if (0 == param0.field_k &&
             !StandardContentDialog.j((byte) 78) &&
-            null == pd.field_Rb &&
+            null == LobbyScrollbar.field_Rb &&
             null == ib.field_d) {
             if (!NanoFrameTimer.field_o) {
               var5 = pi.field_d;
@@ -76,8 +76,8 @@ final class ce {
           }
           if (param0.field_k == 1 &&
             !StandardContentDialog.j((byte) 78) &&
-            pd.field_Rb != null &&
-            param0.field_c == pd.field_Rb.g((byte) -105)) {
+            LobbyScrollbar.field_Rb != null &&
+            param0.field_c == LobbyScrollbar.field_Rb.g((byte) -105)) {
             if (!NanoFrameTimer.field_o) {
               var9 = pi.field_d;
               var10 = be.field_e;
@@ -87,10 +87,10 @@ final class ce {
             var12 = uj.field_m;
             var11.field_b.addContextMenuItem((byte) -12, var12, 20);
           }
-          pi.field_d.b((byte) -121);
-          pi.field_d.a(0, false);
-          pi.field_d.a(17, param0.field_l, param0.field_k);
-          pi.field_d.d(-35);
+          pi.field_d.addInvitationAndTableActions((byte) -121);
+          pi.field_d.addPlayerTableActions(0, false);
+          pi.field_d.addContactAndChatActions(17, param0.field_l, param0.field_k);
+          pi.field_d.addReportPlayerAction(-35);
           pi.field_d.addChatVisibilityMenuItems(54, param0);
           var13 = pi.field_d;
           if (param1 > -71) {
@@ -98,7 +98,7 @@ final class ce {
           }
           var3 = TextHotspotBounds.field_m;
           var4 = ag.field_f;
-          var13.field_b.a(true, var3, 0, var4, 0);
+          var13.field_b.layoutContextMenu(true, var3, 0, var4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

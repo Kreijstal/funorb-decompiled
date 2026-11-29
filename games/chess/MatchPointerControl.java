@@ -68,7 +68,7 @@ abstract class MatchPointerControl {
           var4 = var3 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
           param0 = param0 + var4 * (Chess.field_E - param0) / var3;
         }
-        AccountNameAvailabilityValidator.field_m.a(ReflectionCheckRequest.field_x, 640, -2147483648, 120, param0);
+        AccountNameAvailabilityValidator.field_m.setWidgetBounds(ReflectionCheckRequest.field_x, 640, -2147483648, 120, param0);
         ga.a(5, 640, 0, 22478, BirthDateValidator.field_g, Chess.field_E - 24, qc.field_e);
     }
 

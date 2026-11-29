@@ -19,23 +19,23 @@ final class vh {
           return true;
         }
         if (102 == vg.field_a) {
-          tl.field_Fb.n(-70);
+          LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-70);
           return true;
         }
         if (param0 < 1) {
           vh.a(-29, -66, -74);
-          if (null == tl.field_Fb) {
+          if (null == LobbyTextIconWidget.field_Fb) {
             return false;
           }
-          if (tl.field_Fb.b((byte) -63, param2, param1)) {
+          if (LobbyTextIconWidget.field_Fb.handleQuickChatKeyboardShortcut((byte) -63, param2, param1)) {
             return true;
           }
           return false;
         }
-        if (null == tl.field_Fb) {
+        if (null == LobbyTextIconWidget.field_Fb) {
           return false;
         }
-        if (tl.field_Fb.b((byte) -63, param2, param1)) {
+        if (LobbyTextIconWidget.field_Fb.handleQuickChatKeyboardShortcut((byte) -63, param2, param1)) {
           return true;
         }
         return false;

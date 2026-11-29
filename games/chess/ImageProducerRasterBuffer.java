@@ -103,10 +103,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         int var3 = -54 % ((param0 - 63) / 36);
         int var4 = var2.position;
         var2.writeByte(5, (byte) -79);
-        var2.writeByte(pd.field_Rb.field_hc, (byte) 66);
-        int var5 = (pd.field_Rb.field_Mb << 6) + pd.field_Rb.field_ic;
+        var2.writeByte(LobbyScrollbar.field_Rb.field_hc, (byte) 66);
+        int var5 = (LobbyScrollbar.field_Rb.field_Mb << 6) + LobbyScrollbar.field_Rb.field_ic;
         var2.writeByte(var5, (byte) -62);
-        var2.writeBytes(pd.field_Rb.field_sc, (byte) -45, 0, pd.field_Rb.field_sc.length);
+        var2.writeBytes(LobbyScrollbar.field_Rb.field_sc, (byte) -45, 0, LobbyScrollbar.field_Rb.field_sc.length);
         var2.backpatchByteLength(var2.position - var4, -1);
     }
 

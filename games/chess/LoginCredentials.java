@@ -121,7 +121,7 @@ abstract class LoginCredentials {
             fg.a((Throwable) null, (byte) -77, "QC2");
             return;
           }
-          LobbyContextMenuController.a(121, var4);
+          LobbyContextMenuController.setUnknownQuickChatPhrase(121, var4);
           var12 = (BitmapFont) null;
           AwtRasterBuffer.field_g = AccountServiceResult.a(1513239, 65793, 2245737, 65793, 0, 5138823, (BitmapFont) null, 4020342, 65793, (byte) 116, param2, 8947848, 1127256);
           wk.field_c = AccountServiceResult.a(0, 0, 0, 0, 16764006, 0, param0, 0, 0, (byte) -95, 0, 0, 0);

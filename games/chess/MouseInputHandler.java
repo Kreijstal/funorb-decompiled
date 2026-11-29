@@ -140,7 +140,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != ContentTransitionDialog.field_cb) {
             qf.field_a = 0;
             TextLayout.field_b = param0.getX();
-            pd.field_Eb = param0.getY();
+            LobbyScrollbar.field_Eb = param0.getY();
             ud.correctedCurrentTimeMillis(2);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               IterableNodeHashTable.field_g = 2;

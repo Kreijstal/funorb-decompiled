@@ -132,7 +132,7 @@ final class mk {
         try {
           stackIn_3_0 = LobbyWidget.field_zb;
           stackIn_4_1 = (LobbyWidget.field_zb == ud.field_d);
-          var7_int = ((ScrollableLobbyPanel) (Object) stackIn_3_0).a(stackIn_4_1, param2, 2, param5 * (SoundCache.field_g + 2) * 4, 2 * (SoundCache.field_g + 2), 0) ? 1 : 0;
+          var7_int = ((ScrollableLobbyPanel) (Object) stackIn_3_0).updateScrollablePanel(stackIn_4_1, param2, 2, param5 * (SoundCache.field_g + 2) * 4, 2 * (SoundCache.field_g + 2), 0) ? 1 : 0;
           var8 = LobbyWidget.field_zb.field_Kb.field_I;
           var9 = ud.correctedCurrentTimeMillis(2);
           if (param3 >= -63) {
@@ -229,7 +229,7 @@ final class mk {
               var12.addChildWidget((byte) 127, var12.field_Lb);
               var12.field_Sb = new LobbyWidget(0L, EditableTextField.field_P);
               var12.addChildWidget((byte) 123, var12.field_Sb);
-              var12.h(0);
+              var12.hideDescendantAppearances(0);
               var12.field_Rb = new LobbyWidget(0L, BrowserLoginMethod.field_b);
               var13 = 1;
               var12.addChildWidget((byte) 124, var12.field_Rb);
@@ -343,37 +343,37 @@ final class mk {
                 }
               }
               if (null != var12.field_Rb.field_db) {
-                var12.field_Rb.a(0, 68, -2147483648, SoundCache.field_g, var31);
+                var12.field_Rb.setWidgetBounds(0, 68, -2147483648, SoundCache.field_g, var31);
               } else {
-                var12.field_Qb.a(0, 68, -2147483648, SoundCache.field_g, var31);
+                var12.field_Qb.setWidgetBounds(0, 68, -2147483648, SoundCache.field_g, var31);
               }
               var12.field_uc.field_db = BitmapFont.truncateWithEllipsis(var12.field_uc.field_xb, var32, 78);
-              var12.field_uc.a(70, 78, -2147483648, SoundCache.field_g, var31);
+              var12.field_uc.setWidgetBounds(70, 78, -2147483648, SoundCache.field_g, var31);
               if (var12.field_uc.field_F &&
                 !var12.field_uc.field_db.equals(var32)) {
-                pc.field_Mb = var32;
+                ReportPlayerPanel.field_Mb = var32;
               }
               var12.field_Zb.field_db = Integer.toString(var12.field_Xb);
               if (!var12.field_ac) {
                 var12.field_Zb.field_fb = 1;
-                var12.field_Zb.a(150, 48, -2147483648, SoundCache.field_g, var31);
+                var12.field_Zb.setWidgetBounds(150, 48, -2147483648, SoundCache.field_g, var31);
               } else {
                 var12.field_Zb.field_fb = 2;
                 var12.field_nc.field_db = "/" + var12.field_hc;
                 var33_int = (-var12.field_nc.field_xb.stringWidth("/") + 348) / 2;
-                var12.field_Zb.a(150, var33_int - 150, -2147483648, SoundCache.field_g, var31);
-                var12.field_nc.a(var33_int, -var33_int + 198, -2147483648, SoundCache.field_g, var31);
+                var12.field_Zb.setWidgetBounds(150, var33_int - 150, -2147483648, SoundCache.field_g, var31);
+                var12.field_nc.setWidgetBounds(var33_int, -var33_int + 198, -2147483648, SoundCache.field_g, var31);
               }
               var12.field_tc.field_db = Integer.toString(var12.field_Ub);
-              var12.field_tc.a(200, 48, -2147483648, SoundCache.field_g, var31);
+              var12.field_tc.setWidgetBounds(200, 48, -2147483648, SoundCache.field_g, var31);
               stackIn_72_0 = (bo.field_c) ? 250 : 200;
               var33_intLifetime1 = stackIn_72_0;
-              var12.field_fc.a(var33_intLifetime1, -var33_intLifetime1 + 365 - 2, -2147483648, SoundCache.field_g, var31);
+              var12.field_fc.setWidgetBounds(var33_intLifetime1, -var33_intLifetime1 + 365 - 2, -2147483648, SoundCache.field_g, var31);
               var34_int = qc.field_e;
               if ((var14Lifetime1 & 1 << BufferedSocket.field_p) != 0) {
                 var50_ref = sh.field_b[var12.field_ic];
                 var12.field_kc.field_jb = var50_ref;
-                var12.field_kc.a(var34_int, var50_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
+                var12.field_kc.setWidgetBounds(var34_int, var50_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var50_ref.field_v + qc.field_e);
               }
               if ((var14Lifetime1 & 1 << IntrusiveDequeIterator.field_f) != 0) {
@@ -391,13 +391,13 @@ final class mk {
                 }
                 var51_ref = stackIn_83_0[stackIn_84_1];
                 var12.field_Eb.field_jb = var51_ref;
-                var12.field_Eb.a(var34_int, var51_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
+                var12.field_Eb.setWidgetBounds(var34_int, var51_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (qc.field_e + var51_ref.field_v);
               }
               if ((1 << SocketArchiveNetworkClient.field_t & var14Lifetime1) != 0) {
                 var52_ref = gi.field_c[-1 + var12.field_Mb];
                 var12.field_Ib.field_jb = var52_ref;
-                var12.field_Ib.a(var34_int, var52_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
+                var12.field_Ib.setWidgetBounds(var34_int, var52_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var52_ref.field_v + qc.field_e);
               }
               if ((var14Lifetime1 & 1 << IsaacCipher.field_d) != 0) {
@@ -409,7 +409,7 @@ final class mk {
                 }
                 var53_ref = stackIn_89_0[stackIn_92_1];
                 var12.field_Wb.field_jb = var53_ref;
-                var12.field_Wb.a(var34_int, var53_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
+                var12.field_Wb.setWidgetBounds(var34_int, var53_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var53_ref.field_v + qc.field_e);
               }
               if (null != ClientContextException.field_b) {
@@ -419,7 +419,7 @@ final class mk {
                     var42 = ClientContextException.field_b[var36Lifetime1][255 & var12.field_sc[var36Lifetime1]];
                     var54 = var42;
                     var12.field_Ob[var36Lifetime1].field_jb = var42;
-                    var12.field_Ob[var36Lifetime1].a(var34_int, var54.field_v, -2147483648, var12.field_fc.field_pb, 0);
+                    var12.field_Ob[var36Lifetime1].setWidgetBounds(var34_int, var54.field_v, -2147483648, var12.field_fc.field_pb, 0);
                     var34_int = var34_int + (var54.field_v + qc.field_e);
                   }
                 }
@@ -451,7 +451,7 @@ final class mk {
                   var12.field_gc.field_db = var39 + ":" + var38_int / 10 + var38_int % 10;
                 }
               }
-              var12.field_gc.a(365, -365 + var12.field_M, -2147483648, SoundCache.field_g, var31);
+              var12.field_gc.setWidgetBounds(365, -365 + var12.field_M, -2147483648, SoundCache.field_g, var31);
               var31 = var31 + SoundCache.field_g;
               if (var12.field_ec != null) {
                 var31 += 2;
@@ -465,17 +465,17 @@ final class mk {
                 var38 = var37.toString();
                 var12.field_Nb.field_db = var38;
                 var39Lifetime1 = var12.field_Nb.field_xb.lineCount(var38, var12.field_M - 2 * var12.field_Nb.field_z);
-                var12.field_Nb.a(0, var12.field_M, -2147483648, var39Lifetime1 * SoundCache.field_g, var31);
+                var12.field_Nb.setWidgetBounds(0, var12.field_M, -2147483648, var39Lifetime1 * SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g * var39Lifetime1;
               }
               if (var12.field_dc) {
                 var12.field_mc.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(FullscreenFocusCanvas.field_j, new String[]{var32}, (byte) -53);
-                var12.field_mc.a(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
+                var12.field_mc.setWidgetBounds(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g;
               }
               if (var12.field_Tb) {
                 var12.field_Lb.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(w.field_Hb, new String[]{var32}, (byte) -105);
-                var12.field_Lb.a(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
+                var12.field_Lb.setWidgetBounds(BirthDateValidator.field_g, -(2 * BirthDateValidator.field_g) + var12.field_M, -2147483648, SoundCache.field_g, var31);
                 var31 = var31 + SoundCache.field_g;
               }
             }
@@ -484,7 +484,7 @@ final class mk {
               var34_intLifetime1 = var12.field_Sb.field_xb.lineCount(var33, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Sb.field_db = var33;
               var12.field_Sb.field_eb = var12.field_Hb * 256 / ig.field_g;
-              var12.field_Sb.a(BirthDateValidator.field_g, -(BirthDateValidator.field_g * 2) + var12.field_M, -2147483648, var34_intLifetime1 * SoundCache.field_g, var31);
+              var12.field_Sb.setWidgetBounds(BirthDateValidator.field_g, -(BirthDateValidator.field_g * 2) + var12.field_M, -2147483648, var34_intLifetime1 * SoundCache.field_g, var31);
               var31 = var31 + SoundCache.field_g * var34_intLifetime1;
             }
             if (var7_int == 0) {
@@ -505,9 +505,9 @@ final class mk {
                   }
                 }
                 if (var35 == null) {
-                  pc.field_Mb = MidiNoteMask.field_n[var34_intLifetime2];
+                  ReportPlayerPanel.field_Mb = MidiNoteMask.field_n[var34_intLifetime2];
                 } else {
-                  pc.field_Mb = MidiNoteMask.field_n[var34_intLifetime2] + " - " + (String) (var35);
+                  ReportPlayerPanel.field_Mb = MidiNoteMask.field_n[var34_intLifetime2] + " - " + (String) (var35);
                 }
               }
             }
@@ -517,7 +517,7 @@ final class mk {
               } else {
                 var34 = gf.field_a[var12.field_ic];
               }
-              pc.field_Mb = ChessBoardRenderer.field_R + " - " + var34;
+              ReportPlayerPanel.field_Mb = ChessBoardRenderer.field_R + " - " + var34;
             }
             if (var12.field_Wb.field_F) {
               if (!var12.field_lc) {
@@ -525,7 +525,7 @@ final class mk {
               } else {
                 stackIn_157_0 = n.field_h;
               }
-              pc.field_Mb = stackIn_157_0;
+              ReportPlayerPanel.field_Mb = stackIn_157_0;
             }
             if (var12.field_Eb.field_F) {
               if (!var12.field_Pb &&
@@ -538,7 +538,7 @@ final class mk {
               } else {
                 stackIn_165_0 = SecondaryNodeHashTable.field_l;
               }
-              pc.field_Mb = stackIn_165_0;
+              ReportPlayerPanel.field_Mb = stackIn_165_0;
             }
             if (var12.field_Ib.field_F) {
               if (2 == var12.field_Mb) {
@@ -546,7 +546,7 @@ final class mk {
               } else {
                 stackIn_170_0 = pe.field_b;
               }
-              pc.field_Mb = stackIn_170_0;
+              ReportPlayerPanel.field_Mb = stackIn_170_0;
             }
             boolean decompiledFrameRemainder0 = true;
             if (var12.field_L != 0) {

@@ -29,7 +29,7 @@ final class ki extends InteractiveWidget {
         if (MatchingFieldValidator.field_p != null) {
           MatchingFieldValidator.field_p.drawChessMatchFrame(param0 ^ 16777215, param1);
         }
-        if (pd.field_Lb == null) {
+        if (LobbyScrollbar.field_Lb == null) {
           if (param0 == 0) {
             if (SocketConnector.field_e &&
               DequeWidgetContainer.field_D) {
@@ -48,7 +48,7 @@ final class ki extends InteractiveWidget {
           }
           return;
         }
-        pd.field_Lb.drawChessMatchFrame(16777215, param1);
+        LobbyScrollbar.field_Lb.drawChessMatchFrame(16777215, param1);
         if (param0 == 0) {
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {

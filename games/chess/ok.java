@@ -14,7 +14,7 @@ final class ok extends LobbyWidget {
     static String field_Nb;
     ScrollableLobbyPanel field_Kb;
 
-    ok(long param0, LobbyWidget param1, LobbyWidget param2, pd param3, LobbyWidget param4, String param5, String param6) {
+    ok(long param0, LobbyWidget param1, LobbyWidget param2, LobbyScrollbar param3, LobbyWidget param4, String param5, String param6) {
         super(param0, param1);
         try {
           this.field_Fb = new LobbyWidget(0L, (LobbyWidget) null);
@@ -65,7 +65,7 @@ final class ok extends LobbyWidget {
     final void a(int param0, int param1, int param2, int param3) {
         int var5 = (param1 + this.field_M) / 2;
         int var6 = -param0 + this.field_pb;
-        this.field_Kb.a(param1, -param1 + var6, 0, -3, param2, param3, this.field_M);
+        this.field_Kb.setScrollablePanelBounds(param1, -param1 + var6, 0, -3, param2, param3, this.field_M);
         this.field_Hb.field_M = -param1 + var5;
         this.field_Hb.field_mb = 0;
         this.field_Hb.field_pb = param0;

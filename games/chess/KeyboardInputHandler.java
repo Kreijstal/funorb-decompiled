@@ -193,7 +193,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           stackIn_5_0 = fg.field_d.field_Kb;
           stackIn_6_1 = (fg.field_d.field_Kb == ud.field_d);
-          var3_int = ((ScrollableLobbyPanel) (Object) stackIn_5_0).a(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
+          var3_int = ((ScrollableLobbyPanel) (Object) stackIn_5_0).updateScrollablePanel(stackIn_6_1, param1, 2, param2 * (6 + 3 * SoundCache.field_g), 2 + SoundCache.field_g, param0 ^ 68) ? 1 : 0;
           var4 = fg.field_d.field_Fb.field_I;
           if (2 != LobbyChatMessage.field_g &&
             LobbyChatMessage.field_g != 1) {
@@ -214,17 +214,17 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var6.field_Eb = new LobbyWidget(0L, hg.field_f);
               var6.addChildWidget((byte) 126, var6.field_Eb);
               var7 = 1;
-              var6.h(0);
+              var6.hideDescendantAppearances(0);
             }
             var6.field_M = fg.field_d.field_Fb.field_M;
-            var6.field_Mb.a(0, var6.field_M, -2147483648, SoundCache.field_g, 0);
+            var6.field_Mb.setWidgetBounds(0, var6.field_M, -2147483648, SoundCache.field_g, 0);
             var8 = 0;
             if (null != var6.field_Ob &&
               !var6.field_Ob.equals("")) {
               var6.field_Eb.field_jb = wk.field_g;
               var6.field_Eb.field_O = 16737894;
               var8 = 1;
-              var6.field_Eb.a(0, 3 + wk.field_g.field_v, -2147483648, SoundCache.field_g, 0);
+              var6.field_Eb.setWidgetBounds(0, 3 + wk.field_g.field_v, -2147483648, SoundCache.field_g, 0);
             }
             var9 = 0;
             var10 = var6.field_M;
@@ -241,7 +241,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             stackIn_22_0.field_db = stackIn_23_1;
             stackIn_26_0 = (var6.field_Mb.field_db.equals(var6.field_Fb)) ? 0 : 1;
             var11 = stackIn_26_0;
-            var6.field_Mb.a(var9, var10, -2147483648, SoundCache.field_g, 0);
+            var6.field_Mb.setWidgetBounds(var9, var10, -2147483648, SoundCache.field_g, 0);
             if (var3_int == 0) {
               var6.field_N = -var6.field_pb + SoundCache.field_g;
             }
@@ -250,11 +250,11 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (null != var6.field_Eb &&
               var6.field_Eb.field_F) {
-              pc.field_Mb = var6.field_Ob;
+              ReportPlayerPanel.field_Mb = var6.field_Ob;
             } else {
               if (var6.field_Mb.field_F &&
                 var11 != 0) {
-                pc.field_Mb = var6.field_Fb;
+                ReportPlayerPanel.field_Mb = var6.field_Fb;
               }
             }
             var5 = var6;
@@ -266,7 +266,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var17 = pi.field_d;
               var13 = TextHotspotBounds.field_m;
               var14 = ag.field_f;
-              var17.field_b.a(true, var13, 0, var14, 0);
+              var17.field_b.layoutContextMenu(true, var13, 0, var14, 0);
             }
             var6 = (ContactListRow) (var4.nextBackward((byte) -106));
           }
@@ -287,12 +287,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static di a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, j param4) {
+    final static QuickChatMenu a(byte param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, j param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
-        di stackIn_26_0 = null;
-        di stackIn_28_0 = null;
+        QuickChatMenu stackIn_26_0 = null;
+        QuickChatMenu stackIn_28_0 = null;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -310,7 +310,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         String[] var8 = null;
         char[] var9 = null;
         int[] var10 = null;
-        di[] var11 = null;
+        QuickChatMenu[] var11 = null;
         int var12 = 0;
         j var13_ref_j = null;
         int var13 = 0;
@@ -347,7 +347,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var20 = new int[var7];
           var18 = var20;
           var10 = var18;
-          var11 = new di[var7];
+          var11 = new QuickChatMenu[var7];
           if (null != param4.field_q) {
             for (var12 = 0; var12 < param4.field_q.length; var12++) {
               var13_ref_j = ChessMatchStatsSubmission.field_u.a(param4.field_q[var12], 0);
@@ -378,10 +378,10 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
           }
           if (param0 == 88) {
-            stackIn_28_0 = new di(0L, param2, param1, param3, var11, var20, var8, var21);
+            stackIn_28_0 = new QuickChatMenu(0L, param2, param1, param3, var11, var20, var8, var21);
             return stackIn_28_0;
           }
-          stackIn_26_0 = (di) null;
+          stackIn_26_0 = (QuickChatMenu) null;
           return stackIn_26_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -31,7 +31,7 @@ final class bi {
         if (param0 > 87) {
           var2 = rb.a(0);
           IterableNodeHashTable.field_d.drawNineSlicePanelFrame(WidgetAppearance.field_j - tn.field_m, (tn.field_m << 1) + var1, var2 + (DisplayMode.field_d << 1), true, -DisplayMode.field_d + ChessMatchStatsSubmission.field_j);
-          di.f((byte) 118);
+          QuickChatMenu.f((byte) 118);
           return;
         }
     }

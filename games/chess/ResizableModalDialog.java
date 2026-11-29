@@ -46,7 +46,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           field_T = (String) null;
         }
         if (null != me.field_a) {
-          me.field_a.a(false, param0);
+          me.field_a.drawWidgetFromRoot(false, param0);
         }
     }
 

@@ -12,7 +12,7 @@ final class b {
     static ta field_b;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, LobbyTableRow param6, boolean param7) {
-        tl[][] stackIn_32_0 = null;
+        LobbyTextIconWidget[][] stackIn_32_0 = null;
         int stackIn_33_1 = 0;
         int stackIn_52_0 = 0;
         int stackIn_53_1 = 0;
@@ -22,7 +22,7 @@ final class b {
         StringBuilder stackIn_100_1 = null;
         String stackIn_101_2 = null;
         RuntimeException decompiledCaughtException = null;
-        tl[] var8 = null;
+        LobbyTextIconWidget[] var8 = null;
         int var8_int = 0;
         RuntimeException var8_ref = null;
         int var9 = 0;
@@ -30,13 +30,13 @@ final class b {
         int[] var10_ref_int__ = null;
         int var11 = 0;
         int var12 = 0;
-        tl var13 = null;
+        LobbyTextIconWidget var13 = null;
         int var13_int = 0;
         int var14 = 0;
         int var15 = 0;
-        tl[] var16 = null;
+        LobbyTextIconWidget[] var16 = null;
         int[] var17 = null;
-        tl[] var18 = null;
+        LobbyTextIconWidget[] var18 = null;
         int[] var19 = null;
         int var10Lifetime1;
         int var13_intLifetime1;
@@ -194,9 +194,9 @@ final class b {
                   var12 = stackIn_77_0;
                 } else {
                   if (param3 == -1) {
-                    stackIn_68_0 = (pd.field_Rb.field_hc != SocketConnector.field_d[var11]) ? 0 : 1;
+                    stackIn_68_0 = (LobbyScrollbar.field_Rb.field_hc != SocketConnector.field_d[var11]) ? 0 : 1;
                   } else {
-                    stackIn_68_0 = (var11 != (pd.field_Rb.field_sc[param3] & 255)) ? 0 : 1;
+                    stackIn_68_0 = (var11 != (LobbyScrollbar.field_Rb.field_sc[param3] & 255)) ? 0 : 1;
                   }
                   var12 = stackIn_68_0;
                 }

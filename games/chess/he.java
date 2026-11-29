@@ -29,7 +29,7 @@ final class he extends LobbyWidget {
     }
 
     final void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
-        this.a(param1, param4, -2147483648, param0, param5);
+        this.setWidgetBounds(param1, param4, -2147483648, param0, param5);
         int var7 = 7 / ((param2 - 94) / 32);
         this.a(param3, (byte) -3);
     }
@@ -37,15 +37,15 @@ final class he extends LobbyWidget {
     private final void a(int param0, byte param1) {
         int var3 = 0;
         int var3Lifetime1;
-        this.field_Ib.a(0, this.field_Ib.e((byte) -101), -2147483648, this.field_pb, 0);
+        this.field_Ib.setWidgetBounds(0, this.field_Ib.measureUnconstrainedWidth((byte) -101), -2147483648, this.field_pb, 0);
         if (param1 == -3) {
           var3 = this.field_Ib.field_M + param0;
-          this.field_Kb.a(var3, -var3 + this.field_M, param1 - 2147483645, this.field_pb, 0);
+          this.field_Kb.setWidgetBounds(var3, -var3 + this.field_M, param1 - 2147483645, this.field_pb, 0);
           return;
         }
         this.a((byte) 94, -58);
         var3Lifetime1 = this.field_Ib.field_M + param0;
-        this.field_Kb.a(var3Lifetime1, -var3Lifetime1 + this.field_M, param1 - 2147483645, this.field_pb, 0);
+        this.field_Kb.setWidgetBounds(var3Lifetime1, -var3Lifetime1 + this.field_M, param1 - 2147483645, this.field_pb, 0);
     }
 
     final static void attachMouseListeners(int param0, java.awt.Component param1) {
@@ -77,11 +77,11 @@ final class he extends LobbyWidget {
 
     final int a(byte param0, int param1) {
         if (param0 >= 101) {
-          return param1 + (this.field_Ib.e((byte) 118) + this.field_Kb.e((byte) 76));
+          return param1 + (this.field_Ib.measureUnconstrainedWidth((byte) 118) + this.field_Kb.measureUnconstrainedWidth((byte) 76));
         }
         java.awt.Component var4 = (java.awt.Component) null;
         he.attachMouseListeners(-34, (java.awt.Component) null);
-        return param1 + (this.field_Ib.e((byte) 118) + this.field_Kb.e((byte) 76));
+        return param1 + (this.field_Ib.measureUnconstrainedWidth((byte) 118) + this.field_Kb.measureUnconstrainedWidth((byte) 76));
     }
 
     he(long param0, RgbSprite param1, RgbSprite param2, int param3, LobbyWidget param4, String param5) {
@@ -103,7 +103,7 @@ final class he extends LobbyWidget {
           this.field_Kb.field_db = param3;
           this.addChildWidget((byte) 123, this.field_Ib);
           this.addChildWidget((byte) 124, this.field_Kb);
-          this.h(0);
+          this.hideDescendantAppearances(0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "he.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

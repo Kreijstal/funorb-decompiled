@@ -52,7 +52,7 @@ final class hg {
           qa.field_e = param9.length;
           DelegatingCanvas.field_f = new byte[(IntHashTable.field_g + 7) / 8];
           ud.field_b = false;
-          pd.field_Rb = null;
+          LobbyScrollbar.field_Rb = null;
           ib.field_d = null;
           var10_int = 0;
           for (var11 = 0; wk.field_e.length > var11; var11++) {
@@ -82,8 +82,8 @@ final class hg {
           if (param4.field_I == null) {
             param4.field_I = new IntrusiveDeque();
           }
-          pd.field_Sb = param4.field_I;
-          pd.field_Sb.clear(-31023);
+          LobbyScrollbar.field_Sb = param4.field_I;
+          LobbyScrollbar.field_Sb.clear(-31023);
           CacheEntry.field_v = new SecondaryNodeHashTable(param3);
           BoundedRandomAccessFile.field_e = 0L;
           ig.field_g = param7;

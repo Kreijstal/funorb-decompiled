@@ -130,14 +130,14 @@ final class NineSlicePanelSprites {
             if (var6 != 2 ||
               var10 != 0) {
               if (var6 == 0) {
-                if (pd.field_Rb == null &&
+                if (LobbyScrollbar.field_Rb == null &&
                   dn.field_b) {
                   var4 = "[" + DirectByteStorage.field_c + "] ";
                 }
-                if (pd.field_Rb != null) {
+                if (LobbyScrollbar.field_Rb != null) {
                   if (!IntrusiveDequeIterator.field_d ||
                     DraggableWidgetContainer.field_P == null) {
-                    var4 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{pd.field_Rb.field_Gb}, (byte) -112) + "] ";
+                    var4 = "[" + MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -112) + "] ";
                     if (var10 != 0) {
                       var4 = "[" + DraggableWidgetContainer.field_P + "] ";
                     }
@@ -263,7 +263,7 @@ final class NineSlicePanelSprites {
           var1_int = -vh.field_g + tf.field_o;
           vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
           tf.field_o = var1_int + vh.field_g;
-          id.field_c = -(bd.field_d >> 1) + pd.field_Fb;
+          id.field_c = -(bd.field_d >> 1) + LobbyScrollbar.field_Fb;
           var2 = id.field_c;
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;

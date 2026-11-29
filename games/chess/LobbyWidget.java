@@ -65,7 +65,7 @@ class LobbyWidget extends LobbyWidgetNode {
     static String field_x;
     private int field_H;
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void layoutScrollableChildRows(int param0, int param1, boolean param2, int param3) {
         LobbyWidget var10_ref_ci = null;
         int var9 = 0;
         int var11 = Chess.field_G;
@@ -253,7 +253,7 @@ class LobbyWidget extends LobbyWidgetNode {
         this(param0, param1, 0, 0, 0, 0, param2);
     }
 
-    private final void a(boolean param0, int param1, boolean param2, boolean param3, int param4, boolean param5, byte param6, boolean param7, int param8, boolean param9, int param10) {
+    private final void drawLobbyWidgetTree(boolean param0, int param1, boolean param2, boolean param3, int param4, boolean param5, byte param6, boolean param7, int param8, boolean param9, int param10) {
         boolean stackIn_7_0 = false;
         int var12;
         int var13;
@@ -429,14 +429,14 @@ class LobbyWidget extends LobbyWidgetNode {
         if (this.field_I != null) {
           var23_ref = (LobbyWidget) (this.field_I.beginBackward(-18110));
           while (var23_ref != null) {
-            var23_ref.a(param0, var20 + this.field_wb, this.field_ob, param3, this.field_M, param5, (byte) 76, param7, this.field_pb, param9, this.field_U + var19);
+            var23_ref.drawLobbyWidgetTree(param0, var20 + this.field_wb, this.field_ob, param3, this.field_M, param5, (byte) 76, param7, this.field_pb, param9, this.field_U + var19);
             var23_ref = (LobbyWidget) (this.field_I.nextBackward((byte) -110));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var14, var15);
     }
 
-    final int a(int param0, int param1) {
+    final int measureContentWidth(int param0, int param1) {
         LobbyWidget var4 = null;
         int var5 = 0;
         int var4_int = 0;
@@ -472,7 +472,7 @@ class LobbyWidget extends LobbyWidgetNode {
         return var3;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void setWidgetBounds(int param0, int param1, int param2, int param3, int param4) {
         this.field_M = param1;
         this.field_E = 0;
         this.field_vb = 0;
@@ -481,7 +481,7 @@ class LobbyWidget extends LobbyWidgetNode {
         this.field_Cb = 0;
         this.field_V = param4;
         if (param2 != -2147483648) {
-          this.a(false, true);
+          this.drawWidgetFromRoot(false, true);
         }
         this.field_N = 0;
     }
@@ -525,9 +525,9 @@ class LobbyWidget extends LobbyWidgetNode {
         }
     }
 
-    final int e(byte param0) {
+    final int measureUnconstrainedWidth(byte param0) {
         int var2 = 78 / ((-7 - param0) / 37);
-        return this.a(2147483647, -66);
+        return this.measureContentWidth(2147483647, -66);
     }
 
     final static boolean g(int param0) {
@@ -615,27 +615,27 @@ class LobbyWidget extends LobbyWidgetNode {
         }
     }
 
-    final void h(int param0) {
+    final void hideDescendantAppearances(int param0) {
         LobbyWidget var4 = null;
         int var3 = Chess.field_G;
         if (param0 != 0) {
-          this.a(true, -11, false, true, -127, false, (byte) -40, true, -4, true, 43);
+          this.drawLobbyWidgetTree(true, -11, false, true, -127, false, (byte) -40, true, -4, true, 43);
         }
         if (this.field_I != null) {
           var4 = (LobbyWidget) (this.field_I.beginForward(28937));
           while (var4 != null) {
             var4.field_W = true;
-            var4.h(0);
+            var4.hideDescendantAppearances(0);
             var4 = (LobbyWidget) (this.field_I.nextForward(true));
           }
         }
     }
 
-    final void a(boolean param0, boolean param1) {
-        this.a(param1, 0, false, false, SoftwareRasterizer.field_h, false, (byte) 125, param0, SoftwareRasterizer.field_c, true, 0);
+    final void drawWidgetFromRoot(boolean param0, boolean param1) {
+        this.drawLobbyWidgetTree(param1, 0, false, false, SoftwareRasterizer.field_h, false, (byte) 125, param0, SoftwareRasterizer.field_c, true, 0);
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+    private final void updateWidgetTree(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         boolean stackIn_32_1 = false;
         boolean stackIn_40_1 = false;
         int var7;
@@ -718,7 +718,7 @@ class LobbyWidget extends LobbyWidgetNode {
         if (this.field_I != null) {
           var13 = (LobbyWidget) (this.field_I.beginForward(28937));
           while (var13 != null) {
-            var13.a(this.field_U, param1, this.field_M, this.field_wb, this.field_pb, 127);
+            var13.updateWidgetTree(this.field_U, param1, this.field_M, this.field_wb, this.field_pb, 127);
             var13 = (LobbyWidget) (this.field_I.nextForward(true));
           }
         }
@@ -788,7 +788,7 @@ class LobbyWidget extends LobbyWidgetNode {
         }
     }
 
-    final static void j(int param0) {
+    final static void openDefaultLoginPanel(int param0) {
         if (param0 > -36) {
           return;
         }
@@ -796,20 +796,20 @@ class LobbyWidget extends LobbyWidgetNode {
         LobbyChatMessage.a(MatchingFieldValidator.field_o, (String) null, 0);
     }
 
-    final static boolean f(int param0) {
+    final static boolean isLocalLobbyTableHost(int param0) {
         if (param0 > -10) {
           return false;
         }
-        return pd.field_Rb.field_Fb == NetworkGameClient.field_t ? true : false;
+        return LobbyScrollbar.field_Rb.field_Fb == NetworkGameClient.field_t ? true : false;
     }
 
-    final void a(boolean param0, byte param1) {
+    final void updateRootWidgetInput(boolean param0, byte param1) {
         SectorCacheStore.field_e = !param0 ? true : false;
         if (param1 != 88) {
           this.field_I = (IntrusiveDeque) null;
         }
         fg.field_b = !param0 ? true : false;
-        this.a(0, true, SoftwareRasterizer.field_h, 0, SoftwareRasterizer.field_c, 122);
+        this.updateWidgetTree(0, true, SoftwareRasterizer.field_h, 0, SoftwareRasterizer.field_c, 122);
     }
 
     protected LobbyWidget() {
@@ -840,7 +840,7 @@ class LobbyWidget extends LobbyWidgetNode {
         RuntimeException var5 = null;
         try {
           if (!param0) {
-            this.e((byte) -117);
+            this.measureUnconstrainedWidth((byte) -117);
           }
           if (param1 == null) {
             param3.field_vb = 0;

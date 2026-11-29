@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends LobbyWidget {
+final class LobbyScrollbar extends LobbyWidget {
     static String field_Ob;
     private LobbyWidget field_Kb;
     static String field_Jb;
@@ -19,7 +19,7 @@ final class pd extends LobbyWidget {
     private LobbyWidget field_Mb;
     private LobbyWidget field_Gb;
 
-    final static boolean a(byte param0, ContactListRow param1, ContactListRow param2) {
+    final static boolean contactSortsAfter(byte param0, ContactListRow param1, ContactListRow param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -70,7 +70,7 @@ final class pd extends LobbyWidget {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasUniformCharacters(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -85,7 +85,7 @@ final class pd extends LobbyWidget {
           var2_int = param0.charAt(0);
           if (param1 < 81) {
             var5 = (String) null;
-            pd.a((String) null, (byte) -8);
+            LobbyScrollbar.hasUniformCharacters((String) null, (byte) -8);
           }
           var3 = 1;
           while (true) {
@@ -126,7 +126,7 @@ final class pd extends LobbyWidget {
           }
           dc.a(ArrayWidgetContainer.field_F, param0 + param0, false, (byte) -118, eb.field_y, AccountRequestState.field_b + param0, param0);
           if (param1 >= -102) {
-            pd.a(-89, -57, 110);
+            LobbyScrollbar.a(-89, -57, 110);
           }
           if (AccountRequestState.field_b > param0) {
             AccountRequestState.field_b = param0;
@@ -139,12 +139,12 @@ final class pd extends LobbyWidget {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
+    final void layoutScrollbar(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, int param7) {
         this.field_M = param7;
         this.field_V = param5;
         this.field_mb = param4;
         this.field_pb = param0;
-        this.a(true, param3, param2, param1);
+        this.layoutScrollThumb(true, param3, param2, param1);
         if (param6 > -32) {
           field_Lb = (ChessMatchSession) null;
         }
@@ -201,7 +201,7 @@ final class pd extends LobbyWidget {
         field_Rb = null;
     }
 
-    final boolean o(int param0) {
+    final boolean shouldPageScrollUp(int param0) {
         if (param0 != 25708) {
           return true;
         }
@@ -222,18 +222,18 @@ final class pd extends LobbyWidget {
         return false;
     }
 
-    final boolean m(int param0) {
+    final boolean isScrollThumbHeld(int param0) {
         if (param0 != 2) {
-          this.m(12);
+          this.isScrollThumbHeld(12);
         }
         return this.field_Qb.field_kb != 0 ? true : false;
     }
 
-    pd(long param0, pd param1) {
+    LobbyScrollbar(long param0, LobbyScrollbar param1) {
         this(param0, param1.field_Hb, param1.field_Ib, param1.field_Kb, param1.field_Qb);
     }
 
-    final boolean l(int param0) {
+    final boolean shouldPageScrollDown(int param0) {
         if (this.field_Mb.field_L != 0) {
           this.field_Pb = 20;
           return true;
@@ -252,7 +252,7 @@ final class pd extends LobbyWidget {
         return false;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void layoutScrollThumb(boolean param0, int param1, int param2, int param3) {
         LobbyWidget stackIn_14_0 = null;
         LobbyWidget stackIn_14_1 = null;
         LobbyWidget stackIn_14_2 = null;
@@ -338,7 +338,7 @@ final class pd extends LobbyWidget {
         var19.field_mb = 0;
     }
 
-    final boolean k(int param0) {
+    final boolean shouldStepScrollUp(int param0) {
         if (param0 != 3384) {
           return true;
         }
@@ -359,7 +359,7 @@ final class pd extends LobbyWidget {
         return false;
     }
 
-    pd(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4) {
+    LobbyScrollbar(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyWidget param4) {
         super(param0, (LobbyWidget) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -425,7 +425,7 @@ final class pd extends LobbyWidget {
         }
     }
 
-    final int b(int param0, int param1, boolean param2, int param3) {
+    final int getScrollOffsetFromThumb(int param0, int param1, boolean param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -438,7 +438,7 @@ final class pd extends LobbyWidget {
           var5 = (var8 * var7 + var6 / 2) / var6;
         }
         if (param0 != -1) {
-          this.m(52);
+          this.isScrollThumbHeld(52);
         }
         if (param2) {
           if (var5 < 0) {
@@ -458,7 +458,7 @@ final class pd extends LobbyWidget {
         return var5;
     }
 
-    final boolean f(byte param0) {
+    final boolean shouldStepScrollDown(byte param0) {
         if (0 != this.field_Ib.field_L) {
           this.field_Pb = 20;
           return true;

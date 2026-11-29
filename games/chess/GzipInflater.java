@@ -10,7 +10,7 @@ final class GzipInflater {
     static RgbSprite[][] field_e;
     static int[] field_f;
     private java.util.zip.Inflater field_a;
-    static pc field_h;
+    static ReportPlayerPanel field_h;
     static SoftwareModelMesh[] field_c;
 
     final static void b(int param0, int param1) {

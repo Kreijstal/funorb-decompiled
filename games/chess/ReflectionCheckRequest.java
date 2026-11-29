@@ -41,7 +41,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           rc.field_d = false;
           th.field_d = IterableNodeHashTable.field_g;
           TextHotspotBounds.field_m = TextLayout.field_b;
-          ag.field_f = pd.field_Eb;
+          ag.field_f = LobbyScrollbar.field_Eb;
           IterableNodeHashTable.field_g = 0;
         }
     }
@@ -56,7 +56,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     }
 
     final static boolean a(int[] param0, long param1, int param2, String param3, byte param4) {
-        di var6 = null;
+        QuickChatMenu var6 = null;
         RuntimeException var6_ref = null;
         String var7 = null;
         CharSequence var8 = null;

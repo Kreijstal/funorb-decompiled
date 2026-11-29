@@ -286,7 +286,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 != -23) {
           return;
         }
-        di.a(param0 ^ 13, param1);
+        QuickChatMenu.a(param0 ^ 13, param1);
         fn.a((byte) -119, param1);
     }
 
@@ -487,7 +487,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var3 = 20;
         var3 = var3 + this.addLabeledField(true, wh.field_e, var3, 170, this.field_Q);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, IntrusiveDequeIterator.field_g, (byte) -71, 20, this.field_L, "", var3) + 5);
-        var3 = var3 + this.addLabeledField(true, di.field_Qb, var3, 170, this.field_U);
+        var3 = var3 + this.addLabeledField(true, QuickChatMenu.field_Qb, var3, 170, this.field_U);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(fn.field_e, 170, AccountNameAvailabilityValidator.field_q, this.field_Z, 170, var3) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(GameConnectionStage.field_c, 170, ng.field_d, this.field_T, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_W, 170, 115, fc.field_a, var3);

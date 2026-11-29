@@ -303,7 +303,7 @@ final class am {
           var6Lifetime1.unlink(-2193);
           var7_ref = (ContactListRow) (me.field_e.beginBackward(-18110));
           while (var7_ref != null) {
-            if (pd.a((byte) -15, var6Lifetime1, var7_ref)) {
+            if (LobbyScrollbar.contactSortsAfter((byte) -15, var6Lifetime1, var7_ref)) {
               var7_ref = (ContactListRow) (me.field_e.nextBackward((byte) -105));
               if (var9 == 0) {
                 continue;

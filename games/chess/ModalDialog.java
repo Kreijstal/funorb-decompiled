@@ -145,7 +145,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (null == ud.field_c) {
           ud.field_c = new RgbSprite(this.field_y, this.field_C);
-          tl.a((byte) -67, ud.field_c);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
@@ -162,7 +162,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (this.field_y > ud.field_c.field_w) {
           ud.field_c = new RgbSprite(this.field_y, this.field_C);
-          tl.a((byte) -67, ud.field_c);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
@@ -178,7 +178,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         if (this.field_C <= ud.field_c.field_t) {
-          tl.a((byte) -67, ud.field_c);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(-14239, 0, 0);
           if (param2 < -80) {
@@ -194,7 +194,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         ud.field_c = new RgbSprite(this.field_y, this.field_C);
-        tl.a((byte) -67, ud.field_c);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ud.field_c);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(-14239, 0, 0);
         if (param2 < -80) {

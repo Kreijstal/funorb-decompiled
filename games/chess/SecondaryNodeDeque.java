@@ -209,7 +209,7 @@ final class SecondaryNodeDeque implements Iterable {
     }
 
     final static void a(int param0, boolean param1) {
-        AccountNameAvailabilityValidator.field_m.a(false, param1);
+        AccountNameAvailabilityValidator.field_m.drawWidgetFromRoot(false, param1);
         BirthDateChatEnableForm var2 = AccountRegistrationPanel.field_O;
         if (param0 == 16384) {
           if (var2 != null) {

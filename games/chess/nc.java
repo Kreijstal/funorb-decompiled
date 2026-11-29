@@ -169,12 +169,12 @@ final class nc extends InteractiveWidget {
           if (param0 != 20579) {
             nc.j(-85);
           }
-          var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.beginBackward(-18110));
+          var1Lifetime1 = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.beginBackward(-18110));
           while (var1Lifetime1 != null) {
             if (var1Lifetime1.field_Sb > 0) {
               var1Lifetime1.field_Sb = var1Lifetime1.field_Sb - 1;
               if (0 != var1Lifetime1.field_Sb) {
-                var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -125));
+                var1Lifetime1 = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.nextBackward((byte) -125));
                 continue;
               }
               var1Lifetime1.field_Mb = 0;
@@ -182,7 +182,7 @@ final class nc extends InteractiveWidget {
                 var1Lifetime1.unlink(-2193);
               }
             }
-            var1Lifetime1 = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -125));
+            var1Lifetime1 = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.nextBackward((byte) -125));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

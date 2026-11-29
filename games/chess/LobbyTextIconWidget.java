@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tl extends LobbyWidget {
-    static di field_Fb;
+final class LobbyTextIconWidget extends LobbyWidget {
+    static QuickChatMenu field_Fb;
     static PlatformTask field_Gb;
     private LobbyWidget field_Jb;
     static String field_Eb;
     static String field_Ib;
     LobbyWidget field_Hb;
 
-    private final void a(int param0, int param1, int param2) {
+    private final void layoutIconAndText(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
         var4 = -param1;
         var5 = -param1;
         if (null != this.field_Jb) {
-          var4 = this.field_Jb.e((byte) -57);
+          var4 = this.field_Jb.measureUnconstrainedWidth((byte) -57);
         }
         if (null != this.field_Hb) {
-          var5 = this.field_Hb.a(-param2 - var4 + (this.field_M - param2) - param1, -84);
+          var5 = this.field_Hb.measureContentWidth(-param2 - var4 + (this.field_M - param2) - param1, -84);
         }
         var6 = param2 + (var5 + param2 + var4) + param1;
         if (var6 > this.field_M) {
@@ -27,7 +27,7 @@ final class tl extends LobbyWidget {
           var6 = this.field_M;
         }
         if (param0 >= -122) {
-          tl.a(-96, 21, -127, -74);
+          LobbyTextIconWidget.a(-96, 21, -127, -74);
         }
         if (this.field_fb == 1) {
           param2 = param2 + (this.field_M - var6) / 2;
@@ -36,11 +36,11 @@ final class tl extends LobbyWidget {
           param2 = param2 + (-var6 + this.field_M);
         }
         if (this.field_Jb != null) {
-          this.field_Jb.a(param2, var4, -2147483648, this.field_pb, 0);
+          this.field_Jb.setWidgetBounds(param2, var4, -2147483648, this.field_pb, 0);
           this.field_Jb.field_cb = this.field_cb;
         }
         if (null != this.field_Hb) {
-          this.field_Hb.a(param2 - (-var4 - param1), var5, -2147483648, this.field_pb, 0);
+          this.field_Hb.setWidgetBounds(param2 - (-var4 - param1), var5, -2147483648, this.field_pb, 0);
           if (this.field_Jb != null) {
             this.field_Hb.field_fb = 0;
           } else {
@@ -50,12 +50,12 @@ final class tl extends LobbyWidget {
         }
     }
 
-    final static void a(byte param0, RgbSprite param1) {
+    final static void pushSpriteRasterTarget(byte param0, RgbSprite param1) {
         try {
           LobbyPlayerRow.pushRasterTarget(param0 ^ -2968);
           if (param0 != -67) {
             ChessAchievementSubmission var3 = (ChessAchievementSubmission) null;
-            tl.a((ChessAchievementSubmission) null, -55, (byte) 64);
+            LobbyTextIconWidget.a((ChessAchievementSubmission) null, -55, (byte) 64);
           }
           SoftwareRasterizer.setRasterBuffer(param1.field_x, param1.field_v, param1.field_u);
         } catch (RuntimeException runtimeException) {
@@ -63,11 +63,11 @@ final class tl extends LobbyWidget {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
-        this.a(param3, param0, param5 ^ 2147483626, param2, param4);
-        this.a(param5 ^ 107, param1, param6);
+    final void setBoundsAndLayoutContents(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
+        this.setWidgetBounds(param3, param0, param5 ^ 2147483626, param2, param4);
+        this.layoutIconAndText(param5 ^ 107, param1, param6);
         if (param5 != -22) {
-          tl.a(-18, 42, 89, 18);
+          LobbyTextIconWidget.a(-18, 42, 89, 18);
         }
     }
 
@@ -82,7 +82,7 @@ final class tl extends LobbyWidget {
         var4 = Chess.field_G;
         try {
           TriangleRasterizer.useRasterClip();
-          pd.field_Tb = 11;
+          LobbyScrollbar.field_Tb = 11;
           gf.field_b = new int[260];
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
@@ -95,7 +95,7 @@ final class tl extends LobbyWidget {
             var5++;
           }
           if (param0) {
-            field_Fb = (di) null;
+            field_Fb = (QuickChatMenu) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -129,14 +129,14 @@ final class tl extends LobbyWidget {
 
     final static boolean a(int param0, int param1, int param2, int param3) {
         if (pi.field_d != null &&
-          pi.field_d.b(4)) {
-          fi.a(-393711775);
+          pi.field_d.shouldDismissContextMenu(4)) {
+          fi.closeLobbyContextMenu(-393711775);
           return true;
         }
         if (GzipInflater.field_h != null &&
           GzipInflater.field_h.f((byte) 95)) {
           GzipInflater.field_h = null;
-          fi.a(-393711775);
+          fi.closeLobbyContextMenu(-393711775);
           return true;
         }
         if (ChessMatchState.handleActiveTextPromptKey((byte) 125)) {
@@ -152,25 +152,25 @@ final class tl extends LobbyWidget {
         return false;
     }
 
-    final int a(int param0, int param1, boolean param2) {
+    final int measureCombinedContentWidth(int param0, int param1, boolean param2) {
         int var4 = -param0;
         if (this.field_Jb != null) {
-          var4 = this.field_Jb.e((byte) 120);
+          var4 = this.field_Jb.measureUnconstrainedWidth((byte) 120);
         }
         int var5 = -param0;
         if (!param2) {
           field_Ib = (String) null;
         }
         if (null != this.field_Hb) {
-          var5 = this.field_Hb.e((byte) 73);
+          var5 = this.field_Hb.measureUnconstrainedWidth((byte) 73);
         }
         return param1 + (var4 - (-param0 - (var5 + param1)));
     }
 
-    final static void k(int param0) {
+    final static void expireQueuedAchievementNotice(int param0) {
         int fieldTemp$0 = 0;
         if (param0 != 31553) {
-          tl.a(-57, -23, 14, -33);
+          LobbyTextIconWidget.a(-57, -23, 14, -33);
         }
         if (IndexedSpriteState.field_l.beginBackward(-18110) != null) {
           fieldTemp$0 = InteractiveWidget.field_K + 1;
@@ -182,7 +182,7 @@ final class tl extends LobbyWidget {
         }
     }
 
-    tl(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, RgbSprite param4, String param5) {
+    LobbyTextIconWidget(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, RgbSprite param4, String param5) {
         super(param0, param1);
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -206,9 +206,9 @@ final class tl extends LobbyWidget {
           if (param5 != null) {
             this.field_Hb = new LobbyWidget(0L, param3, param5);
             this.addChildWidget((byte) 123, this.field_Hb);
-            this.h(0);
+            this.hideDescendantAppearances(0);
           } else {
-            this.h(0);
+            this.hideDescendantAppearances(0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

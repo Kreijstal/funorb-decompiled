@@ -67,7 +67,7 @@ final class TextLineMetrics {
     }
 
     final static void a(int param0) {
-        fi.a(param0 - 393711775);
+        fi.closeLobbyContextMenu(param0 - 393711775);
         bk.a(param0 ^ 16777215);
         GzipInflater.field_h = null;
         rc.b(param0);
@@ -156,7 +156,7 @@ final class TextLineMetrics {
           var9_ref_ld = NodeHashTableIterator.field_i[var8];
           if (var9_ref_ld.field_f != null) {
             ChessAchievementSubmission.field_j.field_Kb.addChildWidget((byte) 124, var9_ref_ld.field_f);
-            var9_ref_ld.field_f.a(param0, var9_ref_ld.field_f.e((byte) 89), param3 + 2147483640, param2, var7Lifetime1);
+            var9_ref_ld.field_f.setWidgetBounds(param0, var9_ref_ld.field_f.measureUnconstrainedWidth((byte) 89), param3 + 2147483640, param2, var7Lifetime1);
             var7Lifetime1 = var7Lifetime1 + param2;
             if (var9_ref_ld.field_f.field_L != 0) {
               var4 = var9_ref_ld;

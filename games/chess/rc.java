@@ -182,8 +182,8 @@ final class rc {
 
     final static void b(int param0) {
         an.field_c = false;
-        if (null != tl.field_Fb) {
-          tl.field_Fb.n(-116);
+        if (null != LobbyTextIconWidget.field_Fb) {
+          LobbyTextIconWidget.field_Fb.closeQuickChatSubmenu(-116);
           if (param0 != vk.field_g) {
             GrowableIntArray.a(0);
             hf.field_g = 0;

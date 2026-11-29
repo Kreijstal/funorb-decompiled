@@ -56,11 +56,11 @@ final class d extends LobbyWidget {
           this.field_Eb[var4].field_M = -var5 + var6;
           this.field_Eb[var4].field_pb = param2;
         }
-        this.field_Fb.a(0, this.field_M, param0 ^ -2147483648, this.field_pb - param2, param2);
+        this.field_Fb.setWidgetBounds(0, this.field_M, param0 ^ -2147483648, this.field_pb - param2, param2);
         var8 = 0;
         var4Lifetime1 = var8;
         while (var8 < this.field_Kb.length) {
-          this.field_Kb[var8].a(param1, -(2 * param1) + this.field_Fb.field_M, -2147483648, -(param1 * 2) + this.field_Fb.field_pb, param1);
+          this.field_Kb[var8].setWidgetBounds(param1, -(2 * param1) + this.field_Fb.field_M, -2147483648, -(param1 * 2) + this.field_Fb.field_pb, param1);
           if (var8 != this.field_Hb) {
             dupTemp$0 = this.field_Kb[var8];
             dupTemp$0.field_mb = dupTemp$0.field_mb + 10000;

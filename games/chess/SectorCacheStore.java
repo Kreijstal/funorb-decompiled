@@ -188,10 +188,10 @@ final class SectorCacheStore {
         try {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
-          if (null == tl.field_Gb) {
-            tl.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(am.field_d, false, IntHashTable.field_a);
+          if (null == LobbyTextIconWidget.field_Gb) {
+            LobbyTextIconWidget.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(am.field_d, false, IntHashTable.field_a);
           }
-          if (0 == tl.field_Gb.status) {
+          if (0 == LobbyTextIconWidget.field_Gb.status) {
             return false;
           }
           if (param0 != 68) {
@@ -200,11 +200,11 @@ final class SectorCacheStore {
           long dupTemp$0 = ud.correctedCurrentTimeMillis(param0 ^ 70);
           ta.field_t = dupTemp$0;
           GrowableIntArray.field_d = dupTemp$0;
-          if (tl.field_Gb.status != 1) {
+          if (LobbyTextIconWidget.field_Gb.status != 1) {
             tb.field_f = gh.field_c;
           } else {
             try {
-              ArchiveIndex.field_a = new BufferedSocket((java.net.Socket) (tl.field_Gb.result), TextHotspotBounds.field_n);
+              ArchiveIndex.field_a = new BufferedSocket((java.net.Socket) (LobbyTextIconWidget.field_Gb.result), TextHotspotBounds.field_n);
               EditableTextField.field_U.position = 0;
               var4 = GameConnectionStage.field_h;
               var5 = var4;
@@ -219,7 +219,7 @@ final class SectorCacheStore {
               tb.field_f = gh.field_c;
             }
           }
-          tl.field_Gb = null;
+          LobbyTextIconWidget.field_Gb = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

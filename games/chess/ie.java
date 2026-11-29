@@ -34,11 +34,11 @@ final class ie {
         int var4 = Chess.field_G;
         try {
           var1 = new RgbSprite(param0, 140);
-          tl.a((byte) -67, var1);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           sl.field_a = 0;
-          di.k(9);
+          QuickChatMenu.k(9);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -148,14 +148,14 @@ final class ie {
         ContactListRow var3 = ca.a(param0, param2, -128);
         LobbyContextMenuController var4_ref_dhLifetime1;
         if (var3 != null) {
-          pi.field_d.a(0, false);
+          pi.field_d.addPlayerTableActions(0, false);
           var4_ref_dh = pi.field_d;
           var5_ref_String = AchievementNotification.field_m;
           var4_ref_dh.field_b.addContextMenuItem((byte) -12, var5_ref_String, 5);
           var4_ref_dhLifetime1 = pi.field_d;
           var5 = TextHotspotBounds.field_m;
           var6 = ag.field_f;
-          var4_ref_dhLifetime1.field_b.a(true, var5, 0, var6, 0);
+          var4_ref_dhLifetime1.field_b.layoutContextMenu(true, var5, 0, var6, 0);
         }
         int var4 = 89 / ((param1 + 25) / 46);
         KeyboardInputHandler.a((byte) 68, param0, param2);

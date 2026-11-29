@@ -10,7 +10,7 @@ final class AccountRequestState {
         if (param2 >= -7) {
           AccountRequestState.a(22, 55, (byte) 8);
         }
-        pd.field_Fb = param0;
+        LobbyScrollbar.field_Fb = param0;
         MenuSelectionInput.field_k = param1;
     }
 

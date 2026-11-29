@@ -71,7 +71,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          LobbyContextMenu.b(param4.field_C + (param4.field_r + param2), param4.field_y + (param1 + param4.field_u), param4.field_r + param2, 80, param4.field_u + param1);
+          LobbyContextMenu.pushAndIntersectClip(param4.field_C + (param4.field_r + param2), param4.field_y + (param1 + param4.field_u), param4.field_r + param2, 80, param4.field_u + param1);
           if (var10 != null) {
             param3 = param3 & var10.field_H;
           }
@@ -274,10 +274,10 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           var4 = AgeValidator.field_o.field_xb.textHeight(param1, 272, AgeValidator.field_o.field_K);
           var5 = -(var4 / 2) + 7 + (var3 / 2 - 110);
-          la.field_c.a((-320 + var2_int) / 2, 320, -2147483648, -(var5 * 2) + var3 - 120, var5);
+          la.field_c.setWidgetBounds((-320 + var2_int) / 2, 320, -2147483648, -(var5 * 2) + var3 - 120, var5);
           la.field_c.field_Ab = wh.a(-82, la.field_c.field_pb, 3, 11579568, 8421504, 2105376);
-          AgeValidator.field_o.a(24, -24 + la.field_c.field_M - 24, -2147483648, -20 + la.field_c.field_pb - 24, 16);
-          MenuSelectionInput.field_i.a(120, 80, -2147483648, 24, la.field_c.field_pb - 44);
+          AgeValidator.field_o.setWidgetBounds(24, -24 + la.field_c.field_M - 24, -2147483648, -20 + la.field_c.field_pb - 24, 16);
+          MenuSelectionInput.field_i.setWidgetBounds(120, 80, -2147483648, 24, la.field_c.field_pb - 44);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

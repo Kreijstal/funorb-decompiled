@@ -13,7 +13,7 @@ final class w extends LobbyWidget {
           w.clearDeclaredStaticReferences(100);
         }
         boolean decompiledFrameRemainder0 = true;
-        this.a(true, (byte) 88);
+        this.updateRootWidgetInput(true, (byte) 88);
         if ((th.field_d == 0 ||
           this.field_L != 0) && this.field_Eb.field_L == 0) {
           stackIn_9_0 = false;
@@ -67,18 +67,18 @@ final class w extends LobbyWidget {
             if (var15 > var11) {
               var11 = var15;
             }
-            var13.a(20, 65, -2147483648, 15, var10);
-            var14.a(90, 640, -2147483648, 15, var10);
+            var13.setWidgetBounds(20, 65, -2147483648, 15, var10);
+            var14.setWidgetBounds(90, 640, -2147483648, 15, var10);
             var8.addChildWidget((byte) 123, var13);
             var8.addChildWidget((byte) 123, var14);
             var10 += 30;
           }
-          var17.a(0, 90 + (20 + var11), -2147483648, 24, 0);
+          var17.setWidgetBounds(0, 90 + (20 + var11), -2147483648, 24, 0);
           var10 += 15;
-          this.a(100, var17.field_M, -2147483648, var10 + var17.field_pb, 100);
-          this.field_Eb.a(-20 + var17.field_M, 15, -2147483648, 15, 5);
-          var8.a(0, this.field_M, -2147483648, this.field_pb - var17.field_pb, var17.field_pb);
-          var9.a(0, this.field_M, -2147483648, 15, 20);
+          this.setWidgetBounds(100, var17.field_M, -2147483648, var10 + var17.field_pb, 100);
+          this.field_Eb.setWidgetBounds(-20 + var17.field_M, 15, -2147483648, 15, 5);
+          var8.setWidgetBounds(0, this.field_M, -2147483648, this.field_pb - var17.field_pb, var17.field_pb);
+          var9.setWidgetBounds(0, this.field_M, -2147483648, 15, 20);
           var8.field_Ab = wh.a(-104, var8.field_pb, 3, 11579568, 8421504, 2105376);
           var17.addChildWidget((byte) 124, this.field_Eb);
           var8.addChildWidget((byte) 126, var9);

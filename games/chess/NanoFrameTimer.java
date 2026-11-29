@@ -282,7 +282,7 @@ final class NanoFrameTimer extends FrameTimer {
                     if (var7 == null) {
                       var7 = new LobbyPlayerRow(var24, var25, var3_longLifetime2);
                       CacheEntry.field_v.put(true, var7, var3_longLifetime2);
-                      pd.field_Rb.field_Xb = pd.field_Rb.field_Xb + 1;
+                      LobbyScrollbar.field_Rb.field_Xb = LobbyScrollbar.field_Rb.field_Xb + 1;
                     }
                     var7.field_Pb = ((PacketBuffer) ((Object) var1)).readUnsignedShort(param0 ^ 674914993);
                     var8 = ((PacketBuffer) ((Object) var1)).readVarInt((byte) -59);
@@ -292,7 +292,7 @@ final class NanoFrameTimer extends FrameTimer {
                     stackIn_80_0.field_Hb = stackIn_81_1;
                     var7.field_Vb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 - 142);
                     var7.field_Wb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-106);
-                    pd.field_Sb.addFirst((IntrusiveNode) (var7), (byte) 109);
+                    LobbyScrollbar.field_Sb.addFirst((IntrusiveNode) (var7), (byte) 109);
                     return;
                   }
                   if (var2 == 19) {
@@ -309,11 +309,11 @@ final class NanoFrameTimer extends FrameTimer {
                       var23.unlink(param0 ^ -2178);
                     }
                     var23.unlinkSecondary(-1);
-                    pd.field_Rb.field_Xb = pd.field_Rb.field_Xb - 1;
+                    LobbyScrollbar.field_Rb.field_Xb = LobbyScrollbar.field_Rb.field_Xb - 1;
                     return;
                   }
                   if (var2 == 20) {
-                    MidiPcmStream.a(var1, pd.field_Rb, false, param0 ^ 127);
+                    MidiPcmStream.a(var1, LobbyScrollbar.field_Rb, false, param0 ^ 127);
                     return;
                   }
                   if (var2 == 21) {
@@ -387,11 +387,11 @@ final class NanoFrameTimer extends FrameTimer {
             }
             return;
           }
-          var3_ref_r = (LobbyPlayerRow) (pd.field_Sb.beginBackward(-18110));
+          var3_ref_r = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.beginBackward(-18110));
           while (var3_ref_r != null) {
             var3_ref_r.unlink(-2193);
             var3_ref_r.unlinkSecondary(param0 ^ -18);
-            var3_ref_r = (LobbyPlayerRow) (pd.field_Sb.nextBackward((byte) -107));
+            var3_ref_r = (LobbyPlayerRow) (LobbyScrollbar.field_Sb.nextBackward((byte) -107));
           }
           var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.first(false));
           while (var3_ref_rLifetime1 != null) {
@@ -407,16 +407,16 @@ final class NanoFrameTimer extends FrameTimer {
             var3_ref_rLifetime1 = (LobbyPlayerRow) (d.field_Mb.next(0));
           }
           if (var2 == 1 &&
-            pd.field_Rb != null) {
-            i.field_c = pd.field_Rb.field_Gb;
+            LobbyScrollbar.field_Rb != null) {
+            i.field_c = LobbyScrollbar.field_Rb.field_Gb;
           }
           if (4 != var2) {
-            pd.field_Rb = null;
+            LobbyScrollbar.field_Rb = null;
           } else {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-            pd.field_Rb = new LobbyTableRow(qa.field_e);
-            pd.field_Rb.setSecondaryKey((long)var3Lifetime1, (byte) 71);
-            MidiPcmStream.a(var1, pd.field_Rb, false, 120);
+            LobbyScrollbar.field_Rb = new LobbyTableRow(qa.field_e);
+            LobbyScrollbar.field_Rb.setSecondaryKey((long)var3Lifetime1, (byte) 71);
+            MidiPcmStream.a(var1, LobbyScrollbar.field_Rb, false, 120);
             BoundedRandomAccessFile.field_e = 0L;
           }
           if (var2 != 2 &&
@@ -497,7 +497,7 @@ final class NanoFrameTimer extends FrameTimer {
           fd.loadLogoAudio((byte) -103, param3);
           ChessScreenController.loadChessLogoMeshes(-8428, param3);
           ChessReplayButton.loadLogoFinalFrame((byte) 127, param3);
-          tl.a(false);
+          LobbyTextIconWidget.a(false);
           ie.b(540);
           if (param0 > -121) {
             NanoFrameTimer.clearStaticReferences(115);

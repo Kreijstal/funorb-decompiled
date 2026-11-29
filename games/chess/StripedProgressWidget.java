@@ -64,13 +64,13 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Chess.field_G;
         try {
           var5_int = param3 + this.field_y;
-          LobbyContextMenu.b(param0 + this.field_C, -this.field_P.field_w + var5_int, param0, 80, param3 + this.field_P.field_w);
+          LobbyContextMenu.pushAndIntersectClip(param0 + this.field_C, -this.field_P.field_w + var5_int, param0, 80, param3 + this.field_P.field_w);
           for (var6 = param3 - this.field_G; var5_int > var6; var6 = var6 + param1.field_w) {
             param1.draw(var6, param0);
           }
           fd.restoreRasterTargetFromStack(param2 + 28773);
           if (SoftwareRasterizer.field_i <= param3 + this.field_P.field_w) {
-            tl.a((byte) -67, this.field_I);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_I);
             param1.draw(-this.field_G, 0);
             param1.draw(this.field_T * 2 - this.field_G, 0);
             this.field_N.drawMultiply(0, 0);
@@ -78,7 +78,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_I.draw(param3, param0);
           }
           if (-this.field_P.field_w + var5_int <= SoftwareRasterizer.field_j) {
-            tl.a((byte) -67, this.field_I);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_I);
             for (var7 = this.field_G - this.field_P.field_w + this.field_y; var7 > this.field_T * 2; var7 = var7 - this.field_T * 2) {
             }
             param1.draw(-var7, 0);
@@ -116,7 +116,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.field_r + param0;
         this.drawStripeTexture(var6, this.field_O[0], 0, var5);
         if (this.field_L < 65536) {
-          LobbyContextMenu.b(this.field_C + var6, this.field_y + var5, var6, 80, var5 + (this.field_y * this.field_L >> 16));
+          LobbyContextMenu.pushAndIntersectClip(this.field_C + var6, this.field_y + var5, var6, 80, var5 + (this.field_y * this.field_L >> 16));
           this.drawStripeTexture(var6, this.field_O[1], 0, var5);
           fd.restoreRasterTargetFromStack(28773);
         }
@@ -177,7 +177,7 @@ final class StripedProgressWidget extends UiWidget {
         }
         int var2 = this.field_C >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_C);
-        tl.a((byte) -67, var3);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var3);
         for (var4 = 0; var4 < this.field_C; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((this.field_C - var4) * var4);
@@ -254,7 +254,7 @@ final class StripedProgressWidget extends UiWidget {
         int var12Lifetime1;
         var13 = Chess.field_G;
         var14 = new RgbSprite(this.field_T * 2, this.field_C);
-        tl.a((byte) -67, var14);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var14);
         var5 = this.field_C >> 1;
         for (var6 = 0; this.field_C > var6; var6++) {
           var7 = (this.field_T * 2 - 1) * (var6 >> 1) % (this.field_T * 2);

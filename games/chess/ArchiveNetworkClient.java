@@ -35,9 +35,9 @@ abstract class ArchiveNetworkClient {
     }
 
     final static void a(String[] args, int param1, int param2, byte[] param3, String[] param4, ResourceArchive param5, int param6, String[][] param7, String[] param8, byte[] param9, String[][] param10, int param11, RgbSprite[][] param12, int[] param13, RgbSprite[][] param14) {
-        tl[] array$0 = null;
-        tl[] array$1 = null;
-        tl[] array$2 = null;
+        LobbyTextIconWidget[] array$0 = null;
+        LobbyTextIconWidget[] array$1 = null;
+        LobbyTextIconWidget[] array$2 = null;
         int var19 = 0;
         LobbyWidget stackIn_6_0;
         LobbyWidget stackIn_6_1;
@@ -109,7 +109,7 @@ abstract class ArchiveNetworkClient {
           gf.field_a[1] = LobbyOverlayState.field_c;
           gf.field_a[3] = uc.field_f;
           gf.field_a[2] = dn.field_a;
-          gf.field_a[0] = pd.field_Jb;
+          gf.field_a[0] = LobbyScrollbar.field_Jb;
           ArrayWidgetContainer.field_G = new LobbyWidget(0L, (LobbyWidget) null);
           IndexedSpriteState.field_c = new LobbyWidget(0L, bo.field_e, LobbyWidgetNode.field_s);
           ChessBoardState.field_c = new LobbyWidget(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
@@ -196,38 +196,38 @@ abstract class ArchiveNetworkClient {
           sc.field_f = new LobbyWidget(0L, DequeWidgetContainer.field_G);
           ce.field_d = new LobbyWidget(0L, DefaultTextWidgetRenderer.field_d);
           DisplayNameSelectionPanel.field_M = new LobbyWidget(0L, wc.field_B, SocketArchiveNetworkClient.field_r.toUpperCase());
-          RegistrationAgreementPane.field_P = new tl[param6 + 4][];
+          RegistrationAgreementPane.field_P = new LobbyTextIconWidget[param6 + 4][];
           hm.field_c = new LobbyWidget[4 + param6];
           hm.field_c[0] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, Bzip2State.field_w);
-          RegistrationAgreementPane.field_P[0] = new tl[6];
+          RegistrationAgreementPane.field_P[0] = new LobbyTextIconWidget[6];
           for (var17_int = 0; 5 > var17_int; var17_int++) {
-            RegistrationAgreementPane.field_P[0][1 + var17_int] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, sh.field_b[var17_int], gf.field_a[var17_int]);
+            RegistrationAgreementPane.field_P[0][1 + var17_int] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, sh.field_b[var17_int], gf.field_a[var17_int]);
           }
           if (2 <= SocketConnector.field_d.length) {
             hm.field_c[1] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, DisplayMode.field_h);
-            array$0 = new tl[1 + SocketConnector.field_d.length];
+            array$0 = new LobbyTextIconWidget[1 + SocketConnector.field_d.length];
             RegistrationAgreementPane.field_P[1] = array$0;
-            RegistrationAgreementPane.field_P[1][0] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
+            RegistrationAgreementPane.field_P[1][0] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var17_intLifetime1 = 0; var17_intLifetime1 < SocketConnector.field_d.length; var17_intLifetime1++) {
-              RegistrationAgreementPane.field_P[1][var17_intLifetime1 + 1] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, Integer.toString(SocketConnector.field_d[var17_intLifetime1]));
+              RegistrationAgreementPane.field_P[1][var17_intLifetime1 + 1] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, Integer.toString(SocketConnector.field_d[var17_intLifetime1]));
             }
           }
           hm.field_c[2] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, DebouncedFieldValidator.field_d);
-          RegistrationAgreementPane.field_P[2] = new tl[]{new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k), new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[0], fd.field_l), new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[1], pe.field_c)};
+          RegistrationAgreementPane.field_P[2] = new LobbyTextIconWidget[]{new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[0], fd.field_l), new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, gi.field_c[1], pe.field_c)};
           if (ChessMatchSession.field_q > 1) {
             hm.field_c[3] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, cl.field_a);
-            array$1 = new tl[ChessMatchSession.field_q + 1];
+            array$1 = new LobbyTextIconWidget[ChessMatchSession.field_q + 1];
             RegistrationAgreementPane.field_P[3] = array$1;
-            RegistrationAgreementPane.field_P[3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
+            RegistrationAgreementPane.field_P[3][0] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var17_intLifetime2 = 0; ChessMatchSession.field_q > var17_intLifetime2; var17_intLifetime2++) {
-              RegistrationAgreementPane.field_P[3][var17_intLifetime2 + 1] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, ContentTransitionDialog.field_pb[var17_intLifetime2]);
+              RegistrationAgreementPane.field_P[3][var17_intLifetime2 + 1] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, ContentTransitionDialog.field_pb[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param6; var17_intLifetime3++) {
             hm.field_c[4 + var17_intLifetime3] = new LobbyWidget(0L, LobbyPlayerRow.field_Tb, MidiNoteMask.field_n[var17_intLifetime3]);
-            array$2 = new tl[ce.bitwiseAnd((int) RegistrationAgreementPane.field_Q[var17_intLifetime3], 255) + 1];
+            array$2 = new LobbyTextIconWidget[ce.bitwiseAnd((int) RegistrationAgreementPane.field_Q[var17_intLifetime3], 255) + 1];
             RegistrationAgreementPane.field_P[var17_intLifetime3 + 4] = array$2;
-            RegistrationAgreementPane.field_P[4 + var17_intLifetime3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
+            RegistrationAgreementPane.field_P[4 + var17_intLifetime3][0] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var18 = 0; (255 & RegistrationAgreementPane.field_Q[var17_intLifetime3]) > var18; var18++) {
               if (GzipInflater.field_e == null) {
                 var19_ref = null;
@@ -247,7 +247,7 @@ abstract class ArchiveNetworkClient {
                   var20 = null;
                 }
               }
-              RegistrationAgreementPane.field_P[4 + var17_intLifetime3][var18 + 1] = new tl(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) (var19_ref), (String) (var20));
+              RegistrationAgreementPane.field_P[4 + var17_intLifetime3][var18 + 1] = new LobbyTextIconWidget(0L, BufferedRandomAccessFile.field_f, (LobbyWidget) null, sj.field_k, (RgbSprite) (var19_ref), (String) (var20));
             }
           }
           for (var17_intLifetime4 = 0; var17_intLifetime4 < 4 + param6; var17_intLifetime4++) {

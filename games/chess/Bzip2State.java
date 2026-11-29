@@ -23,7 +23,7 @@ final class Bzip2State {
     int field_s;
     boolean[] field_r;
     int field_a;
-    static pd field_o;
+    static LobbyScrollbar field_o;
     int[][] field_n;
     int field_m;
     byte field_A;
@@ -90,7 +90,7 @@ final class Bzip2State {
           var5 = param0.length();
           var6 = param1.length();
           if (param3 != 107) {
-            field_o = (pd) null;
+            field_o = (LobbyScrollbar) null;
           }
           if (var5 == 0) {
             throw new IllegalArgumentException("Key cannot have zero length");

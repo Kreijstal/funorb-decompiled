@@ -19,7 +19,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 == 100) {
           if (an.field_c) {
             SoftwareRasterizer.darkenRectangleHalf(SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -SoftwareRasterizer.field_i + SoftwareRasterizer.field_j, -SoftwareRasterizer.field_a + SoftwareRasterizer.field_b);
-            rh.field_c.a(false, false);
+            rh.field_c.drawWidgetFromRoot(false, false);
           }
           return;
         }

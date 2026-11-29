@@ -275,7 +275,7 @@ final class GrowableIntArray {
             var10 = MatchingFieldValidator.substituteIndexedPlaceholders(sl.field_h, new String[]{param0}, (byte) -43);
             var9.field_b.addContextMenuItem((byte) -12, var10, 10);
           }
-          pi.field_d.b((byte) -97);
+          pi.field_d.addInvitationAndTableActions((byte) -97);
           if (param3) {
             if (SecondaryNodeDeque.field_g == pi.field_d.field_d) {
               var13 = pi.field_d;
@@ -291,7 +291,7 @@ final class GrowableIntArray {
           var15 = pi.field_d;
           var6 = TextHotspotBounds.field_m;
           var7 = ag.field_f;
-          var15.field_b.a(true, var6, 0, var7, 0);
+          var15.field_b.layoutContextMenu(true, var6, 0, var7, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

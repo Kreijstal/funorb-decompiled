@@ -235,7 +235,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (0 == StripedProgressWidget.field_Q) {
                 discarded$2 = this.processAccountUiActions((byte) 110, false, false);
               } else {
-                LobbyContextMenu.a(ReflectionCheckRequest.field_p, (byte) -101);
+                LobbyContextMenu.processAccountDialogInput(ReflectionCheckRequest.field_p, (byte) -101);
               }
             }
           }

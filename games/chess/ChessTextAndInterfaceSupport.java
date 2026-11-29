@@ -541,7 +541,7 @@ final class ChessTextAndInterfaceSupport {
         }
     }
 
-    final static void a(di param0, int param1) {
+    final static void a(QuickChatMenu param0, int param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -636,7 +636,7 @@ final class ChessTextAndInterfaceSupport {
             return;
           }
           DebouncedFieldValidator.a((byte) -89);
-          AccountNameAvailabilityValidator.field_m.a(param2, (byte) 88);
+          AccountNameAvailabilityValidator.field_m.updateRootWidgetInput(param2, (byte) 88);
           if (AccountRegistrationPanel.field_O != null) {
             boolean decompiledSharedTail0 = !(!qf.field_b);
             if (!decompiledSharedTail0) {
@@ -673,7 +673,7 @@ final class ChessTextAndInterfaceSupport {
             stackIn_36_0 = ContentTransitionDialog.field_jb;
           }
           if (stackIn_36_0.field_L != 0) {
-            GzipInflater.field_h = new pc(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
+            GzipInflater.field_h = new ReportPlayerPanel(ContentTransitionDialog.field_jb.field_U, ContentTransitionDialog.field_jb.field_wb, ContentTransitionDialog.field_jb.field_M, ContentTransitionDialog.field_jb.field_pb, param3, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, (String) null, 0L);
           }
           var4 = TextLineMetrics.a(BirthDateValidator.field_g, param1, SoundCache.field_g, param0 ^ -6836);
           if (var4 != null) {
@@ -681,7 +681,7 @@ final class ChessTextAndInterfaceSupport {
           }
           var5_ref = NineSlicePanelSprites.b((byte) 93);
           if (var5_ref != null) {
-            pc.field_Mb = var5_ref;
+            ReportPlayerPanel.field_Mb = var5_ref;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

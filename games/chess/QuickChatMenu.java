@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di extends LobbyWidget {
+final class QuickChatMenu extends LobbyWidget {
     private char[] field_Lb;
     static String field_Qb;
-    private tl[] field_Nb;
-    private di field_Kb;
+    private LobbyTextIconWidget[] field_Nb;
+    private QuickChatMenu field_Kb;
     private int field_Sb;
     private int field_Ob;
     private int field_Eb;
-    private di[] field_Mb;
+    private QuickChatMenu[] field_Mb;
     private int field_Rb;
     private int field_Fb;
     private int[] field_Gb;
@@ -18,7 +18,7 @@ final class di extends LobbyWidget {
     private int field_Pb;
     static byte[][] field_Ib;
 
-    private final void a(int param0, byte param1) {
+    private final void setQuickChatAnimationStep(int param0, byte param1) {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -30,7 +30,7 @@ final class di extends LobbyWidget {
           this.field_Nb[var5].field_V = ((-var4 + 144) * var3 + var4 * (this.field_Fb - this.field_wb)) / 144;
         }
         if (param1 > -54) {
-          di.isAsciiDigit(58, '/');
+          QuickChatMenu.isAsciiDigit(58, '/');
         }
     }
 
@@ -147,7 +147,7 @@ final class di extends LobbyWidget {
             }
           }
           if (param0 <= 88) {
-            di.a(35, true);
+            QuickChatMenu.a(35, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -157,23 +157,23 @@ final class di extends LobbyWidget {
         }
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void processQuickChatPointerSelection(byte param0, int param1, int param2) {
         int var4_int = 0;
-        tl var5 = null;
+        LobbyTextIconWidget var5 = null;
         int var6 = 0;
         boolean stackIn_22_1 = false;
-        tl stackIn_23_0 = null;
-        di var4 = null;
-        di var7 = null;
+        LobbyTextIconWidget stackIn_23_0 = null;
+        QuickChatMenu var4 = null;
+        QuickChatMenu var7 = null;
         var6 = Chess.field_G;
         var4_int = 0;
         if (param0 != -44) {
-          this.n(-2);
+          this.closeQuickChatSubmenu(-2);
         }
         while (var4_int < this.field_Nb.length) {
           var5 = this.field_Nb[var4_int];
           if (1 == var5.field_L) {
-            this.a((byte) 24, param1, var4_int, param2);
+            this.activateQuickChatItem((byte) 24, param1, var4_int, param2);
             stackIn_23_0 = var5;
             stackIn_22_1 = (this.field_Jb == var4_int);
             stackIn_23_0.field_gb = stackIn_22_1;
@@ -184,11 +184,11 @@ final class di extends LobbyWidget {
           var7 = this.field_Mb[this.field_Jb];
           var4 = var7;
           if (var4 != null) {
-            var7.a((byte) -44, param1, param2);
+            var7.processQuickChatPointerSelection((byte) -44, param1, param2);
           }
         }
         if (this.field_Eb > 0) {
-          this.a(-1 + this.field_Eb, (byte) -77);
+          this.setQuickChatAnimationStep(-1 + this.field_Eb, (byte) -77);
         }
     }
 
@@ -200,23 +200,23 @@ final class di extends LobbyWidget {
         field_Ib = (byte[][]) null;
     }
 
-    private final void a(byte param0, int param1, int param2, int param3) {
+    private final void activateQuickChatItem(byte param0, int param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
         String var8;
         var7 = Chess.field_G;
         if (this.field_Jb == param2) {
-          this.n(param0 ^ 75);
-          this.a(0, (byte) -93);
+          this.closeQuickChatSubmenu(param0 ^ 75);
+          this.setQuickChatAnimationStep(0, (byte) -93);
         } else {
           if (this.field_Mb[param2] != null) {
-            this.n(-79);
-            this.a(0, (byte) -120);
+            this.closeQuickChatSubmenu(-79);
+            this.setQuickChatAnimationStep(0, (byte) -120);
             this.field_Jb = param2;
             this.field_Kb = this.field_Mb[this.field_Jb];
             ChessTextAndInterfaceSupport.a(this.field_Kb, 0);
-            this.field_Kb.a(12, (byte) -73);
+            this.field_Kb.setQuickChatAnimationStep(12, (byte) -73);
           } else {
             if (this.field_Gb[param2] == -1) {
               BufferedRandomAccessFile.a(103);
@@ -225,7 +225,7 @@ final class di extends LobbyWidget {
               var5 = this.field_Gb[param2] | 32768;
               var6 = vk.field_g;
               if (var6 == 0 &&
-                null != pd.field_Rb) {
+                null != LobbyScrollbar.field_Rb) {
                 var6 = 1;
               }
               if (lg.getChatVisibilityPreference(105, var6) == 2) {
@@ -240,11 +240,11 @@ final class di extends LobbyWidget {
           }
         }
         if (param0 != 24) {
-          di.isAsciiDigit(19, '6');
+          QuickChatMenu.isAsciiDigit(19, '6');
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void layoutQuickChatMenu(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var7 = 0;
         int var8 = 0;
         int var9 = Chess.field_G;
@@ -253,34 +253,34 @@ final class di extends LobbyWidget {
           return;
         }
         this.field_Hb = param4 * 2 + this.field_Ob;
-        this.a(param2, this.field_Hb, -2147483648, this.field_Rb, param3 - this.field_Rb);
+        this.setWidgetBounds(param2, this.field_Hb, -2147483648, this.field_Rb, param3 - this.field_Rb);
         if (param0 != this.field_Fb) {
           this.field_Fb = param0;
-          this.a(this.field_Eb, (byte) -100);
+          this.setQuickChatAnimationStep(this.field_Eb, (byte) -100);
         }
         for (var7 = 0; this.field_Sb > var7; var7++) {
-          this.field_Nb[var7].a(this.field_Hb, param1, this.field_Pb, 0, this.field_Nb[var7].field_V, (byte) -22, param4);
+          this.field_Nb[var7].setBoundsAndLayoutContents(this.field_Hb, param1, this.field_Pb, 0, this.field_Nb[var7].field_V, (byte) -22, param4);
         }
         if (-1 != this.field_Jb &&
           null != this.field_Mb[this.field_Jb]) {
           var7Lifetime1 = this.field_Mb[this.field_Jb].field_Sb;
           for (var8 = this.field_Pb * (var7Lifetime1 + this.field_Jb) + this.field_V; var8 > param3; var8 = var8 - this.field_Pb) {
           }
-          this.field_Mb[this.field_Jb].a(this.field_Nb[this.field_Jb].field_wb, param1, this.field_Hb + param2, var8, param4, 6);
+          this.field_Mb[this.field_Jb].layoutQuickChatMenu(this.field_Nb[this.field_Jb].field_wb, param1, this.field_Hb + param2, var8, param4, 6);
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setInterfaceCenter(int param0, int param1, int param2) {
         int var3 = -41 % ((param1 - 13) / 48);
         SocketArchiveNetworkClient.field_C = param0;
         kd.field_Hb = param2;
     }
 
-    final boolean m(int param0) {
+    final boolean hasActiveQuickChatSelection(int param0) {
         int var2;
-        tl[] var3;
+        LobbyTextIconWidget[] var3;
         int var4;
-        tl var5;
+        LobbyTextIconWidget var5;
         int var6;
         int stackIn_7_0 = 0;
         int stackIn_7_1 = 0;
@@ -308,34 +308,34 @@ final class di extends LobbyWidget {
         if (var2 == 0 &&
           -1 != this.field_Jb &&
           null != this.field_Mb[this.field_Jb]) {
-          stackIn_17_0 = (!this.field_Mb[this.field_Jb].m(-120)) ? 0 : 1;
+          stackIn_17_0 = (!this.field_Mb[this.field_Jb].hasActiveQuickChatSelection(-120)) ? 0 : 1;
           var2 = stackIn_17_0;
         }
         return var2 != 0;
     }
 
-    final void n(int param0) {
+    final void closeQuickChatSubmenu(int param0) {
         int var4 = 0;
-        tl var5 = null;
+        LobbyTextIconWidget var5 = null;
         int var6 = Chess.field_G;
         int var3 = -115 / ((4 - param0) / 56);
-        tl[] var7 = this.field_Nb;
-        tl[] var2 = var7;
+        LobbyTextIconWidget[] var7 = this.field_Nb;
+        LobbyTextIconWidget[] var2 = var7;
         for (var4 = 0; var7.length > var4; var4++) {
           var5 = var7[var4];
           var5.field_L = 0;
           var5.field_gb = false;
         }
         if (this.field_Kb != null) {
-          this.field_Kb.n(105);
+          this.field_Kb.closeQuickChatSubmenu(105);
           this.field_Kb.unlink(-2193);
         }
         this.field_Kb = null;
         this.field_Jb = -1;
-        this.a(12, (byte) -88);
+        this.setQuickChatAnimationStep(12, (byte) -88);
     }
 
-    di(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, di[] param4, int[] param5, String[] param6, char[] param7) {
+    QuickChatMenu(long param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, QuickChatMenu[] param4, int[] param5, String[] param6, char[] param7) {
         super(param0, param1);
         int var13 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -370,7 +370,7 @@ final class di extends LobbyWidget {
           var17 = param3.field_xb;
           var18 = var17;
           this.field_Pb = 2 + (var18.field_C + var18.field_t);
-          this.field_Nb = new tl[this.field_Sb];
+          this.field_Nb = new LobbyTextIconWidget[this.field_Sb];
           this.field_Rb = this.field_Sb * this.field_Pb;
           this.field_Ob = 0;
           var11 = "<col=999999>";
@@ -384,7 +384,7 @@ final class di extends LobbyWidget {
               this.field_Gb[var13] == -1) {
               var14 = mc.field_b;
             }
-            this.field_Nb[var13] = new tl(0L, param2, (LobbyWidget) null, param3, (RgbSprite) (var14), param6[var13]);
+            this.field_Nb[var13] = new LobbyTextIconWidget(0L, param2, (LobbyWidget) null, param3, (RgbSprite) (var14), param6[var13]);
             this.addChildWidget((byte) 127, this.field_Nb[var13]);
             var15 = var17.stringWidth(param6[var13]);
             if (this.field_Ob < var15) {
@@ -392,7 +392,7 @@ final class di extends LobbyWidget {
             }
           }
           this.field_Ob = this.field_Ob + (10 + mc.field_b.field_v);
-          this.a(12, (byte) -117);
+          this.setQuickChatAnimationStep(12, (byte) -117);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -444,14 +444,14 @@ final class di extends LobbyWidget {
         }
     }
 
-    final int l(int param0) {
+    final int getExpandedMenuWidth(int param0) {
         if (param0 <= 12) {
           return -9;
         }
-        return this.field_Hb + (null == this.field_Kb ? 0 : this.field_Kb.l(47));
+        return this.field_Hb + (null == this.field_Kb ? 0 : this.field_Kb.getExpandedMenuWidth(47));
     }
 
-    final boolean b(byte param0, int param1, int param2) {
+    final boolean handleQuickChatKeyboardShortcut(byte param0, int param1, int param2) {
         int var7 = 0;
         int var8 = Chess.field_G;
         int var5 = -41 / ((11 - param0) / 60);
@@ -459,13 +459,13 @@ final class di extends LobbyWidget {
         if (null != this.field_Kb) {
           if (var4 != 0 &&
             -1 == this.field_Kb.field_Jb) {
-            this.n(69);
-            this.a(0, (byte) -61);
+            this.closeQuickChatSubmenu(69);
+            this.setQuickChatAnimationStep(0, (byte) -61);
             return true;
           }
-          return this.field_Kb.b((byte) -88, param1, param2);
+          return this.field_Kb.handleQuickChatKeyboardShortcut((byte) -88, param1, param2);
         }
-        if (this.field_Kb == null && tl.field_Fb == this &&
+        if (this.field_Kb == null && LobbyTextIconWidget.field_Fb == this &&
           var4 != 0) {
           rc.b(0);
           return true;
@@ -479,7 +479,7 @@ final class di extends LobbyWidget {
         }
         for (var7 = 0; this.field_Lb.length > var7; var7++) {
           if (this.field_Lb[var7] == var6) {
-            this.a((byte) 24, param2, var7, param1);
+            this.activateQuickChatItem((byte) 24, param2, var7, param1);
             return true;
           }
         }
@@ -488,7 +488,7 @@ final class di extends LobbyWidget {
 
     final static void a(int param0, boolean param1) {
         if (param0 > -18) {
-          di.isAsciiDigit(42, 'ￖ');
+          QuickChatMenu.isAsciiDigit(42, 'ￖ');
         }
         if (lk.a((byte) 81)) {
           param1 = false;
@@ -496,7 +496,7 @@ final class di extends LobbyWidget {
         DefaultTextWidgetRenderer.a(-416228287, param1);
         if (fn.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(qa.field_f.field_a.field_mb, qa.field_f.field_a.field_V, qa.field_f.field_a.field_M, qa.field_f.field_a.field_pb);
-          qa.field_f.field_a.a(false, param1);
+          qa.field_f.field_a.drawWidgetFromRoot(false, param1);
         }
         SecondaryNodeDeque.a(16384, param1);
     }

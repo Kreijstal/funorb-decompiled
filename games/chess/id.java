@@ -22,17 +22,17 @@ final class id {
         int var7 = 5;
         this.field_a.a((byte) -86, param2, param0, param1, var7, var6, param3);
         if (param4) {
-          ChessMoveRecord.field_c.a(0, hb.field_a.field_M, -2147483648, SoundCache.field_g, 0);
-          NineSlicePanelSprites.field_e.a(0, -82 - sc.field_e + (hb.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
-          MusicPatch.field_t.a(-80 + (-2 + (-sc.field_e + hb.field_a.field_M)), 82 + sc.field_e, -2147483648, 18, SoundCache.field_g + 2);
+          ChessMoveRecord.field_c.setWidgetBounds(0, hb.field_a.field_M, -2147483648, SoundCache.field_g, 0);
+          NineSlicePanelSprites.field_e.setWidgetBounds(0, -82 - sc.field_e + (hb.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
+          MusicPatch.field_t.setWidgetBounds(-80 + (-2 + (-sc.field_e + hb.field_a.field_M)), 82 + sc.field_e, -2147483648, 18, SoundCache.field_g + 2);
           ValidationStatusWidget.field_bb.a(hb.field_a.field_M, 20, 20 + (2 + SoundCache.field_g), -20 + (hb.field_a.field_pb - SoundCache.field_g - 2), 28267, sc.field_e, 2, 0);
           fg.field_d.a(20, 2, sc.field_e, 0);
           return;
         }
         id.a((byte) 117);
-        ChessMoveRecord.field_c.a(0, hb.field_a.field_M, -2147483648, SoundCache.field_g, 0);
-        NineSlicePanelSprites.field_e.a(0, -82 - sc.field_e + (hb.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
-        MusicPatch.field_t.a(-80 + (-2 + (-sc.field_e + hb.field_a.field_M)), 82 + sc.field_e, -2147483648, 18, SoundCache.field_g + 2);
+        ChessMoveRecord.field_c.setWidgetBounds(0, hb.field_a.field_M, -2147483648, SoundCache.field_g, 0);
+        NineSlicePanelSprites.field_e.setWidgetBounds(0, -82 - sc.field_e + (hb.field_a.field_M - 2), -2147483648, 18, SoundCache.field_g + 2);
+        MusicPatch.field_t.setWidgetBounds(-80 + (-2 + (-sc.field_e + hb.field_a.field_M)), 82 + sc.field_e, -2147483648, 18, SoundCache.field_g + 2);
         ValidationStatusWidget.field_bb.a(hb.field_a.field_M, 20, 20 + (2 + SoundCache.field_g), -20 + (hb.field_a.field_pb - SoundCache.field_g - 2), 28267, sc.field_e, 2, 0);
         fg.field_d.a(20, 2, sc.field_e, 0);
     }

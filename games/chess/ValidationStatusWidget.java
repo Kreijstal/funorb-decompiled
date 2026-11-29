@@ -120,17 +120,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12 = var21.field_u << 1;
           if (null == this.field_T) {
             this.field_T = new RgbSprite(var11, var12);
-            tl.a((byte) -67, this.field_T);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
           } else {
             if (var11 > this.field_T.field_w) {
               this.field_T = new RgbSprite(var11, var12);
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
             } else {
               if (var12 > this.field_T.field_t) {
                 this.field_T = new RgbSprite(var11, var12);
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
               } else {
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -170,17 +170,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime1 = var26.field_u << 1;
           if (null == this.field_T) {
             this.field_T = new RgbSprite(var11Lifetime1, var12Lifetime1);
-            tl.a((byte) -67, this.field_T);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
           } else {
             if (var11Lifetime1 > this.field_T.field_w) {
               this.field_T = new RgbSprite(var11Lifetime1, var12Lifetime1);
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
             } else {
               if (var12Lifetime1 > this.field_T.field_t) {
                 this.field_T = new RgbSprite(var11Lifetime1, var12Lifetime1);
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
               } else {
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -221,15 +221,15 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_T &&
             var11Lifetime2 <= this.field_T.field_w) {
             if (var12Lifetime2 <= this.field_T.field_t) {
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
               SoftwareRasterizer.clearRaster();
             } else {
               this.field_T = new RgbSprite(var11Lifetime2, var12Lifetime2);
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
             }
           } else {
             this.field_T = new RgbSprite(var11Lifetime2, var12Lifetime2);
-            tl.a((byte) -67, this.field_T);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
           }
           var42.drawRotatedAboutBilinear(112, 144, var42.field_v << 4, var42.field_u << 4, -this.field_db << 10, 4096);
           fd.restoreRasterTargetFromStack(28773);
@@ -254,18 +254,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime3 = var29.field_u << 1;
           if (null == this.field_T) {
             this.field_T = new RgbSprite(var11Lifetime3, var12Lifetime3);
-            tl.a((byte) -67, this.field_T);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
           } else {
             if (var11Lifetime3 > this.field_T.field_w) {
               this.field_T = new RgbSprite(var11Lifetime3, var12Lifetime3);
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
             } else {
               if (var12Lifetime3 <= this.field_T.field_t) {
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
                 SoftwareRasterizer.clearRaster();
               } else {
                 this.field_T = new RgbSprite(var11Lifetime3, var12Lifetime3);
-                tl.a((byte) -67, this.field_T);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
               }
             }
           }
@@ -293,17 +293,17 @@ final class ValidationStatusWidget extends RichTextWidget {
         var12Lifetime4 = var31.field_u << 1;
         if (null == this.field_T) {
           this.field_T = new RgbSprite(var11Lifetime4, var12Lifetime4);
-          tl.a((byte) -67, this.field_T);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
         } else {
           if (var11Lifetime4 > this.field_T.field_w) {
             this.field_T = new RgbSprite(var11Lifetime4, var12Lifetime4);
-            tl.a((byte) -67, this.field_T);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
           } else {
             if (var12Lifetime4 > this.field_T.field_t) {
               this.field_T = new RgbSprite(var11Lifetime4, var12Lifetime4);
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
             } else {
-              tl.a((byte) -67, this.field_T);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, this.field_T);
               SoftwareRasterizer.clearRaster();
             }
           }

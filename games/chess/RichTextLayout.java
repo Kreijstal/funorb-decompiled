@@ -310,7 +310,7 @@ final class RichTextLayout extends TextLayout {
           for (var2_int = 0; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!b.a((char) var3, (byte) 104) &&
-              !di.isAsciiDigit(param1 - 20, (char) var3)) {
+              !QuickChatMenu.isAsciiDigit(param1 - 20, (char) var3)) {
               return true;
             }
           }
@@ -345,8 +345,8 @@ final class RichTextLayout extends TextLayout {
         if (lk.a((byte) 95)) {
           NumericDateInputWidget.a(param4, param2, param3, -1);
           if (pi.field_d != null &&
-            pi.field_d.a(param5, param2, param4, param1, -11)) {
-            fi.a(-393711775);
+            pi.field_d.dispatchSelectedContextAction(param5, param2, param4, param1, -11)) {
+            fi.closeLobbyContextMenu(-393711775);
             param2 = false;
           }
           WidgetAppearance.a(param2, 3, param4);

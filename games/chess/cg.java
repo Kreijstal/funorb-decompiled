@@ -52,7 +52,7 @@ final class cg {
             BitmapFont var5 = (BitmapFont) null;
             cg.a(-72, -128, (BitmapFont) null, (BitmapFont) null);
           }
-          di.a(SoftwareRasterizer.field_h / 2, -104, SoftwareRasterizer.field_c / 2);
+          QuickChatMenu.setInterfaceCenter(SoftwareRasterizer.field_h / 2, -104, SoftwareRasterizer.field_c / 2);
           DelegatingCanvas.a((byte) -116, param3.field_H, param2.field_t + param2.field_H, param3.field_t + param3.field_H, param2.field_H);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cg.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -169,7 +169,7 @@ final class cg {
             }
             bd.field_d = stackIn_38_0 + stackIn_39_1;
           }
-          id.field_c = pd.field_Fb - (bd.field_d >> 1);
+          id.field_c = LobbyScrollbar.field_Fb - (bd.field_d >> 1);
           StatefulWidgetRenderer.field_u.initializeSelection(0, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b), param4, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -48,7 +48,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             field_db = (String) null;
           }
           if (param1 ||
-            null == pd.field_Rb) {
+            null == LobbyScrollbar.field_Rb) {
             LobbyOverlayState.field_a = false;
           }
           if (param1) {
@@ -66,7 +66,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             AccountRequestState.field_c = AccountRequestState.field_c - 1;
             return;
           }
-          if (pd.field_Rb != null) {
+          if (LobbyScrollbar.field_Rb != null) {
             if (an.field_e > 0) {
               an.field_e = an.field_e - 1;
               return;

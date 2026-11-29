@@ -75,7 +75,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_Cb) {
-          LobbyWidget.j(-73);
+          LobbyWidget.openDefaultLoginPanel(-73);
           var2Lifetime1 = -90 % ((param0 + 67) / 41);
           return;
         }

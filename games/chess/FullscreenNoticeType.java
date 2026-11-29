@@ -11,7 +11,7 @@ final class FullscreenNoticeType {
 
     final static void a(ResourceArchive param0, boolean param1, ResourceArchive param2, byte param3) {
         try {
-          CachedArchiveSource.a(fi.field_b, LobbyPlayerRow.field_Tb, ic.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, GameConnectionStage.field_d, param1, false, sj.field_k, MatchPointerControl.field_a);
+          CachedArchiveSource.initializeChatWidgets(fi.field_b, LobbyPlayerRow.field_Tb, ic.field_c, ContentTransitionDialog.field_eb, Bzip2State.field_o, EditableTextField.field_P, ChessMatchState.field_o, GameConnectionStage.field_d, param1, false, sj.field_k, MatchPointerControl.field_a);
           StrongCacheEntry.field_z = ao.loadSpriteFramesByName(param2, "chatfilter", 2993, "lobby");
           BitPacketBuffer.field_x[2] = GuestPlayConfirmationForm.field_K;
           BitPacketBuffer.field_x[1] = ViewportSizingController.field_g;

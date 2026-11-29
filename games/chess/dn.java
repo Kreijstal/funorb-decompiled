@@ -18,10 +18,10 @@ final class dn {
         sh.a(-65);
     }
 
-    final static di a(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {
+    final static QuickChatMenu a(LobbyWidget param0, int[] param1, LobbyWidget param2, LobbyWidget param3, int param4) {
         int var10_int = 0;
         Object stackIn_9_0 = null;
-        di stackIn_11_0 = null;
+        QuickChatMenu stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -36,7 +36,7 @@ final class dn {
         RuntimeException var5 = null;
         String[] var6 = null;
         char[] var7 = null;
-        di[] var8 = null;
+        QuickChatMenu[] var8 = null;
         int var9 = 0;
         Exception var10 = null;
         dj var11 = null;
@@ -51,7 +51,7 @@ final class dn {
           var15 = new char[var5_int];
           var14 = var15;
           var7 = var14;
-          var8 = new di[var5_int];
+          var8 = new QuickChatMenu[var5_int];
           if (param4 != 13911) {
             var13 = (ResourceArchive) null;
             dn.a(21, -29, (byte) 51, (ResourceArchive) null, (ResourceArchive) null);
@@ -69,9 +69,9 @@ final class dn {
             decompiledCaughtException = decompiledCaughtParameter0;
             var10 = (Exception) (Object) decompiledCaughtException;
             stackIn_9_0 = null;
-            return (di) (stackIn_9_0);
+            return (QuickChatMenu) (stackIn_9_0);
           }
-          stackIn_11_0 = new di(0L, param0, param2, param3, var8, param1, var6, var15);
+          stackIn_11_0 = new QuickChatMenu(0L, param0, param2, param3, var8, param1, var6, var15);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

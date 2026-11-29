@@ -30,7 +30,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private long field_o;
     private boolean field_D;
 
-    final static void a(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, pd param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, boolean param8, boolean param9, LobbyWidget param10, BitmapFont param11) {
+    final static void initializeChatWidgets(LobbyWidget param0, LobbyWidget param1, LobbyWidget param2, LobbyWidget param3, LobbyScrollbar param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, boolean param8, boolean param9, LobbyWidget param10, BitmapFont param11) {
         String stackIn_27_0 = null;
         int stackIn_31_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -106,7 +106,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           BoundedRandomAccessFile.field_f = new LobbyWidget(0L, param5);
           BoundedRandomAccessFile.field_f.field_xb = sc.field_a;
           IntrusiveDequeIterator.field_e.addChildWidget((byte) 125, BoundedRandomAccessFile.field_f);
-          IntrusiveDequeIterator.field_e.h(0);
+          IntrusiveDequeIterator.field_e.hideDescendantAppearances(0);
           uc.field_c = new LobbyWidget(0L, (LobbyWidget) null);
           uc.field_c.field_Ab = var16;
           IntrusiveDequeIterator.field_e.addChildWidget((byte) 124, uc.field_c);
@@ -148,7 +148,7 @@ final class CachedArchiveSource extends ArchiveProvider {
                 DelegatingCanvas.field_d[var18].addChildWidget((byte) 125, NameSuggestionsPanel.field_K[var18]);
                 DelegatingCanvas.field_d[var18].addChildWidget((byte) 123, ig.field_i[var18]);
                 DelegatingCanvas.field_d[var18].addChildWidget((byte) 127, UiWidget.field_l[var18]);
-                DelegatingCanvas.field_d[var18].h(0);
+                DelegatingCanvas.field_d[var18].hideDescendantAppearances(0);
                 AccountNameAvailabilityValidator.field_m.addChildWidget((byte) 127, DelegatingCanvas.field_d[var18]);
                 qm.field_d = qm.field_d + 1;
               }
@@ -1370,7 +1370,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static void a(LobbyPlayerRow param0, int param1, int param2, int param3, int param4, ScrollableLobbyPanel param5, boolean param6) {
+    final static void openLobbyPlayerContextMenu(LobbyPlayerRow param0, int param1, int param2, int param3, int param4, ScrollableLobbyPanel param5, boolean param6) {
         LobbyContextMenuController var7 = null;
         int var8 = 0;
         int var9 = 0;
@@ -1385,9 +1385,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         RuntimeException var7_ref = null;
         try {
           DirectByteStorage.createPlayerActionContextWithIntGuard(param0.field_Yb, param0.field_Lb, -122, param5, -1, param0, (int[]) null, -1, param0.field_Rb);
-          pi.field_d.a(0, true);
-          pi.field_d.a(17, (int[]) null, 0);
-          pi.field_d.d(-32);
+          pi.field_d.addPlayerTableActions(0, true);
+          pi.field_d.addContactAndChatActions(17, (int[]) null, 0);
+          pi.field_d.addReportPlayerAction(-32);
           if (param6) {
             field_C = (String[]) null;
           }
@@ -1396,7 +1396,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           var9 = param1;
           var10 = param2;
           var11 = param3;
-          var7.field_b.a(true, var8, var11, var9, var10);
+          var7.field_b.layoutContextMenu(true, var8, var11, var9, var10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

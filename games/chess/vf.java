@@ -12,7 +12,7 @@ final class vf implements WidgetRenderer {
         LobbyPlayerRow var3 = null;
         int var2 = Chess.field_G;
         ud.field_b = false;
-        pd.field_Rb = null;
+        LobbyScrollbar.field_Rb = null;
         ib.field_d = null;
         if (!param0) {
           return;
@@ -28,9 +28,9 @@ final class vf implements WidgetRenderer {
             BitPacketBuffer.field_t = null;
           }
           ClientContextException.field_f = null;
-          if (null != pd.field_Sb) {
-            pd.field_Sb.clear(-31023);
-            pd.field_Sb = null;
+          if (null != LobbyScrollbar.field_Sb) {
+            LobbyScrollbar.field_Sb.clear(-31023);
+            LobbyScrollbar.field_Sb = null;
           }
           CacheEntry.field_v = null;
           if (null != d.field_Mb) {

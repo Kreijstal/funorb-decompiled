@@ -265,7 +265,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         if (this.field_R != 256) {
           var7 = new RgbSprite(this.field_M.field_y, this.field_M.field_C);
-          tl.a((byte) -67, var7);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, var7);
           this.field_M.drawWidget(0, param1, -110, 0);
           fd.restoreRasterTargetFromStack(28773);
           var7.drawWithOpacity(this.field_u + param3, param0 + this.field_r, this.field_R);
@@ -285,12 +285,12 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (0 < an.field_e &&
           ModalDialogHost.field_V) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, AccountNameAvailabilityValidator.field_m.field_wb);
-          la.field_c.a(false, param1);
+          la.field_c.drawWidgetFromRoot(false, param1);
         }
         if ((0 < AccountServiceResult.field_c || AccountRequestState.field_c > 0) &&
           LobbyOverlayState.field_a) {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_h, AccountNameAvailabilityValidator.field_m.field_wb);
-          RichTextLayout.field_i.a(false, param1);
+          RichTextLayout.field_i.drawWidgetFromRoot(false, param1);
         }
     }
 

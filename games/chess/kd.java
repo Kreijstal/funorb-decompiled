@@ -23,7 +23,7 @@ final class kd extends LobbyWidget {
         StringBuilder discarded$4 = null;
         int var4;
         var4 = Chess.field_G;
-        this.a(param1, (byte) 88);
+        this.updateRootWidgetInput(param1, (byte) 88);
         if (param0 != 3) {
           return -12;
         }
@@ -148,7 +148,7 @@ final class kd extends LobbyWidget {
             }
             return true;
           }
-          if (!di.isAsciiDigit(param0 ^ 48, (char) var2)) {
+          if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2)) {
             if (84 == vg.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
@@ -220,7 +220,7 @@ final class kd extends LobbyWidget {
             this.field_Gb = 1;
             return true;
           }
-          if (!di.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
+          if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
             if (84 == vg.field_a) {
               if (0 >= this.field_Jb.length()) {
                 this.field_Gb = 1;
@@ -267,7 +267,7 @@ final class kd extends LobbyWidget {
           this.field_Gb = 1;
           return true;
         }
-        if (!di.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
+        if (!QuickChatMenu.isAsciiDigit(param0 ^ 48, (char) var2Lifetime1)) {
           if (84 == vg.field_a) {
             if (0 >= this.field_Jb.length()) {
               this.field_Gb = 1;
@@ -336,14 +336,14 @@ final class kd extends LobbyWidget {
           this.addChildWidget((byte) 126, this.field_Fb);
           this.field_Fb.field_S = "|";
           this.field_Jb = new StringBuilder(12);
-          var9_int = this.field_Ib.e((byte) 94);
-          this.field_Ib.a(5, var9_int, -2147483648, SoundCache.field_g, 3);
-          this.field_Fb.a(5, var9_int, -2147483648, SoundCache.field_g, 3 + SoundCache.field_g);
+          var9_int = this.field_Ib.measureUnconstrainedWidth((byte) 94);
+          this.field_Ib.setWidgetBounds(5, var9_int, -2147483648, SoundCache.field_g, 3);
+          this.field_Fb.setWidgetBounds(5, var9_int, -2147483648, SoundCache.field_g, 3 + SoundCache.field_g);
           var10 = 5 + var9_int + 5;
           var11 = 3 + SoundCache.field_g * 2 + 3;
           var12 = ao.a(var10, true, param0, param2);
           var13 = sg.a(param1, var11, param3, 0);
-          this.a(var12, var10, -2147483648, var11, var13);
+          this.setWidgetBounds(var12, var10, -2147483648, var11, var13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

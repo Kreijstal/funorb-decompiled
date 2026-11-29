@@ -450,7 +450,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             var4.field_Lb != null) {
             return true;
           }
-          stackIn_12_0 = (pd.field_Rb != null) && (null != MusicPatchPcmStream.a(param2 ^ 134188015, param1));
+          stackIn_12_0 = (LobbyScrollbar.field_Rb != null) && (null != MusicPatchPcmStream.a(param2 ^ 134188015, param1));
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

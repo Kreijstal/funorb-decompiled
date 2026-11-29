@@ -81,8 +81,8 @@ final class tf extends IntrusiveNode {
         int var1 = (-640 + PcmOutputWorker.field_d) / 2;
         int var2 = LoginCredentialType.field_b * LoginCredentialType.field_b;
         int var3 = -(an.field_e * an.field_e) + var2;
-        ByteArrayPoolSupport.field_d.a(-(var3 * 199 / var2) + var1, 199, -2147483648, -4 + (-120 + (SoftwareRasterizer.field_c - param0)), 90);
-        rb.field_c.a(var3 * 438 / var2 + (var1 + 202), 438, -2147483648, -120 + SoftwareRasterizer.field_c - 4, 0);
+        ByteArrayPoolSupport.field_d.setWidgetBounds(-(var3 * 199 / var2) + var1, 199, -2147483648, -4 + (-120 + (SoftwareRasterizer.field_c - param0)), 90);
+        rb.field_c.setWidgetBounds(var3 * 438 / var2 + (var1 + 202), 438, -2147483648, -120 + SoftwareRasterizer.field_c - 4, 0);
     }
 
     final static RgbSprite[] a(int param0, byte param1, int param2) {

@@ -12,58 +12,58 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     private InteractiveWidget[] field_R;
 
     final static void a(LobbyTableRow param0, boolean param1, int param2, boolean param3) {
-        tl dupTemp$0 = null;
+        LobbyTextIconWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
         int stackIn_5_0 = 0;
         int stackIn_12_0 = 0;
-        tl stackIn_23_0 = null;
+        LobbyTextIconWidget stackIn_23_0 = null;
         boolean stackIn_24_1 = false;
-        tl stackIn_29_0 = null;
+        LobbyTextIconWidget stackIn_29_0 = null;
         boolean stackIn_30_1 = false;
         int stackIn_43_0 = 0;
         int stackIn_51_0 = 0;
         int stackIn_59_0 = 0;
-        tl stackIn_76_0 = null;
+        LobbyTextIconWidget stackIn_76_0 = null;
         boolean stackIn_76_1 = false;
         boolean stackIn_77_2 = false;
-        tl stackIn_79_0 = null;
+        LobbyTextIconWidget stackIn_79_0 = null;
         int stackIn_79_1 = 0;
         int stackIn_79_2 = 0;
         int stackIn_79_3 = 0;
         boolean stackIn_82_1 = false;
-        tl stackIn_85_0 = null;
+        LobbyTextIconWidget stackIn_85_0 = null;
         boolean stackIn_86_1 = false;
-        tl stackIn_90_0 = null;
+        LobbyTextIconWidget stackIn_90_0 = null;
         boolean stackIn_91_1 = false;
         int stackIn_95_0 = 0;
-        tl stackIn_109_0 = null;
+        LobbyTextIconWidget stackIn_109_0 = null;
         boolean stackIn_110_1 = false;
-        tl stackIn_114_0 = null;
+        LobbyTextIconWidget stackIn_114_0 = null;
         boolean stackIn_115_1 = false;
-        tl stackIn_118_0 = null;
+        LobbyTextIconWidget stackIn_118_0 = null;
         boolean stackIn_119_1 = false;
-        tl stackIn_122_0 = null;
+        LobbyTextIconWidget stackIn_122_0 = null;
         boolean stackIn_123_1 = false;
         String stackIn_141_0 = null;
-        tl stackIn_145_0 = null;
+        LobbyTextIconWidget stackIn_145_0 = null;
         boolean stackIn_146_1 = false;
-        tl stackIn_148_0 = null;
+        LobbyTextIconWidget stackIn_148_0 = null;
         boolean stackIn_149_1 = false;
         int stackIn_155_0 = 0;
         int stackIn_192_0 = 0;
         int stackIn_215_0 = 0;
-        tl stackIn_318_0 = null;
+        LobbyTextIconWidget stackIn_318_0 = null;
         boolean stackIn_318_1 = false;
         boolean stackIn_319_2 = false;
-        tl stackIn_321_0 = null;
+        LobbyTextIconWidget stackIn_321_0 = null;
         int stackIn_321_1 = 0;
         byte stackIn_321_2 = 0;
         int stackIn_321_3 = 0;
         boolean stackIn_324_1 = false;
-        tl stackIn_328_0 = null;
+        LobbyTextIconWidget stackIn_328_0 = null;
         boolean stackIn_329_1 = false;
-        tl stackIn_333_0 = null;
+        LobbyTextIconWidget stackIn_333_0 = null;
         boolean stackIn_334_1 = false;
         RuntimeException stackIn_343_0 = null;
         StringBuilder stackIn_343_1 = null;
@@ -76,7 +76,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         int var7 = 0;
         int var8_int = 0;
         String var8 = null;
-        tl[] var8_array = null;
+        LobbyTextIconWidget[] var8_array = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -85,7 +85,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         int var14 = 0;
         int var15 = 0;
         int var16 = 0;
-        tl var17 = null;
+        LobbyTextIconWidget var17 = null;
         int var18 = 0;
         Object var18_ref = null;
         Object var19 = null;
@@ -98,9 +98,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         String var25_ref = null;
         int var26 = 0;
         int var27 = 0;
-        tl var28 = null;
-        tl var29 = null;
-        tl[] var30 = null;
+        LobbyTextIconWidget var28 = null;
+        LobbyTextIconWidget var29 = null;
+        LobbyTextIconWidget[] var30 = null;
         String var31 = null;
         String var32 = null;
         String var33 = null;
@@ -117,7 +117,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         var26 = Chess.field_G;
         try {
           if (!param1) {
-            if (LobbyWidget.f(-48)) {
+            if (LobbyWidget.isLocalLobbyTableHost(-48)) {
               stackIn_12_0 = (!param0.field_Vb) ? 1 : 0;
             } else {
               stackIn_12_0 = 0;
@@ -148,10 +148,10 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               stackIn_29_0.field_gb = stackIn_30_1;
             }
             if (RegistrationAgreementPane.field_P[0][2].field_Db) {
-              if (LobbyWidget.f(-48)) {
-                pc.field_Mb = th.field_f;
+              if (LobbyWidget.isLocalLobbyTableHost(-48)) {
+                ReportPlayerPanel.field_Mb = th.field_f;
               } else {
-                pc.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(BrowserLoginMethod.field_e, new String[]{pd.field_Rb.field_Gb}, (byte) -54);
+                ReportPlayerPanel.field_Mb = MatchingFieldValidator.substituteIndexedPlaceholders(BrowserLoginMethod.field_e, new String[]{LobbyScrollbar.field_Rb.field_Gb}, (byte) -54);
               }
             }
           }
@@ -283,7 +283,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var8 = stackIn_141_0;
                 if (var8 != null) {
-                  pc.field_Mb = var8;
+                  ReportPlayerPanel.field_Mb = var8;
                 }
               }
               stackIn_145_0 = var29;
@@ -546,7 +546,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   }
                 }
                 if (var20 != null) {
-                  pc.field_Mb = (String) (var20);
+                  ReportPlayerPanel.field_Mb = (String) (var20);
                 }
               }
               if (!param1) {

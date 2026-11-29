@@ -49,8 +49,8 @@ final class ByteArrayPoolSupport {
             ArchiveNetworkClient.field_q > 0) {
             fieldTemp$2 = ArchiveNetworkClient.field_q - 1;
             ArchiveNetworkClient.field_q = ArchiveNetworkClient.field_q - 1;
-            var2 = di.field_Ib[fieldTemp$2];
-            di.field_Ib[ArchiveNetworkClient.field_q] = null;
+            var2 = QuickChatMenu.field_Ib[fieldTemp$2];
+            QuickChatMenu.field_Ib[ArchiveNetworkClient.field_q] = null;
             return var2;
           }
           if (param1 == 30000 &&
@@ -101,8 +101,8 @@ final class ByteArrayPoolSupport {
             if (ArchiveNetworkClient.field_q > 0) {
               fieldTemp$11 = ArchiveNetworkClient.field_q - 1;
               ArchiveNetworkClient.field_q = ArchiveNetworkClient.field_q - 1;
-              var2 = di.field_Ib[fieldTemp$11];
-              di.field_Ib[ArchiveNetworkClient.field_q] = null;
+              var2 = QuickChatMenu.field_Ib[fieldTemp$11];
+              QuickChatMenu.field_Ib[ArchiveNetworkClient.field_q] = null;
               return var2;
             }
             if (param1 != 30000) {

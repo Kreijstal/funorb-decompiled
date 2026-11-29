@@ -82,7 +82,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (!DefaultTextWidgetRenderer.field_h) {
           return MatchingFieldValidator.field_p;
         }
-        return pd.field_Lb;
+        return LobbyScrollbar.field_Lb;
     }
 
     final static int a(boolean param0, int param1) {

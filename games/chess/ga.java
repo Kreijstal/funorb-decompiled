@@ -13,12 +13,12 @@ final class ga {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        rh.field_c.a(param0, param1, -2147483648, param5, param2);
+        rh.field_c.setWidgetBounds(param0, param1, -2147483648, param5, param2);
         if (param3 != 22478) {
           field_a = (java.awt.Image) null;
         }
-        if (tl.field_Fb != null) {
-          tl.field_Fb.a(param5, param6, -hf.field_g + param4, param5, param4, 6);
+        if (LobbyTextIconWidget.field_Fb != null) {
+          LobbyTextIconWidget.field_Fb.layoutQuickChatMenu(param5, param6, -hf.field_g + param4, param5, param4, 6);
         }
     }
 

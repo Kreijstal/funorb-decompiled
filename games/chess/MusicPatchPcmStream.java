@@ -259,7 +259,7 @@ final class MusicPatchPcmStream extends PcmStream {
         if (param0 != -78) {
           MusicPatchPcmStream.a((byte) 66, true);
         }
-        if (pd.field_Rb == null) {
+        if (LobbyScrollbar.field_Rb == null) {
           var2 = 0;
           stackIn_5_0 = param0 - 46;
           stackIn_5_1 = 15;
@@ -275,7 +275,7 @@ final class MusicPatchPcmStream extends PcmStream {
           stackIn_11_11 = (ArchiveSourceManager.field_i) || (DefaultTextWidgetRenderer.field_h);
           ArrayWidgetContainer.a(stackIn_5_0, stackIn_5_1, stackIn_5_2, stackIn_5_3, stackIn_5_4, stackIn_5_5, stackIn_5_6, stackIn_5_7, stackIn_6_8, stackIn_9_9 != 0, stackIn_9_10, stackIn_11_11);
         } else {
-          if (DelegatingCanvas.a(param0 + 77, pd.field_Rb.field_Xb)) {
+          if (DelegatingCanvas.a(param0 + 77, LobbyScrollbar.field_Rb.field_Xb)) {
             var2 = 1;
             stackIn_36_0 = param0 - 46;
             stackIn_36_1 = 15;

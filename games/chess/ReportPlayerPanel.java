@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pc extends LobbyWidget {
+final class ReportPlayerPanel extends LobbyWidget {
     private LobbyWidget field_Eb;
     long field_Lb;
     private LobbyWidget field_Fb;
@@ -32,7 +32,7 @@ final class pc extends LobbyWidget {
             this.a(false);
           }
           var6_int = param4.field_xb.textHeight(param4.field_db, -(param4.field_z * 2) + param2, param4.field_K);
-          param4.a(0, param2, -2147483648, var6_int, param1);
+          param4.setWidgetBounds(0, param2, -2147483648, var6_int, param1);
           param0.addChildWidget((byte) 127, param4);
           param1 = param1 + (0 + var6_int);
           stackIn_3_0 = param1;
@@ -57,7 +57,7 @@ final class pc extends LobbyWidget {
         }
     }
 
-    pc(int param0, int param1, int param2, int param3, int param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, LobbyWidget param8, he param9, LobbyWidget param10, String param11, long param12) {
+    ReportPlayerPanel(int param0, int param1, int param2, int param3, int param4, LobbyWidget param5, LobbyWidget param6, LobbyWidget param7, LobbyWidget param8, he param9, LobbyWidget param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$1 = null;
         RuntimeException runtimeException = null;
@@ -239,7 +239,7 @@ final class pc extends LobbyWidget {
               }
               if (var27 == 0) {
                 if (this.field_Jb[var17Lifetime4] != null) {
-                  var18 = this.field_Jb[var17Lifetime4].e((byte) -88);
+                  var18 = this.field_Jb[var17Lifetime4].measureUnconstrainedWidth((byte) -88);
                   if (var18 > var16Lifetime2) {
                     var16Lifetime2 = var18;
                   }
@@ -280,7 +280,7 @@ final class pc extends LobbyWidget {
               var17Lifetime4 = var18Lifetime5;
             }
             var19 = 26 + 3 * var16Lifetime2;
-            var20 = this.field_Nb.e((byte) 122);
+            var20 = this.field_Nb.measureUnconstrainedWidth((byte) 122);
             if (var20 > var19) {
               var19 = var20;
             }
@@ -290,31 +290,31 @@ final class pc extends LobbyWidget {
                 var19 = var20Lifetime2;
               }
             }
-            this.field_Nb.a(0, 13 + (var19 + 13), -2147483648, 24, 0);
-            this.field_Fb.a(-20 + this.field_Nb.field_M, 15, -2147483648, 15, 5);
+            this.field_Nb.setWidgetBounds(0, 13 + (var19 + 13), -2147483648, 24, 0);
+            this.field_Fb.setWidgetBounds(-20 + this.field_Nb.field_M, 15, -2147483648, 15, 5);
             var21 = 10;
-            this.field_Hb.a(13, var19, -2147483648, SoundCache.field_g * 2, var21);
+            this.field_Hb.setWidgetBounds(13, var19, -2147483648, SoundCache.field_g * 2, var21);
             var21 = var21 + 2 * SoundCache.field_g;
-            this.field_Ob.a(13, var19, -2147483648, SoundCache.field_g * 2, var21);
+            this.field_Ob.setWidgetBounds(13, var19, -2147483648, SoundCache.field_g * 2, var21);
             var21 = var21 + (SoundCache.field_g * 2 + 10);
-            this.field_Ib.a(0, 0, -2147483648, SoundCache.field_g, var21);
+            this.field_Ib.setWidgetBounds(0, 0, -2147483648, SoundCache.field_g, var21);
             var21 = var21 + (10 + SoundCache.field_g);
             if (this.field_Kb != null) {
               var20Lifetime3 = this.field_Kb.a((byte) 123, 4);
               this.field_Kb.a(SoundCache.field_g, 13 + (-var20Lifetime3 + var19) / 2, (byte) 127, 4, var20Lifetime3, var21);
               var21 = var21 + (SoundCache.field_g + 10);
             }
-            var28[0].a(13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
-            var28[1].a(26 + var16Lifetime2, var16Lifetime2, -2147483648, var17Lifetime4, var21);
-            var28[2].a(26 + 2 * var16Lifetime2 + 13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
+            var28[0].setWidgetBounds(13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
+            var28[1].setWidgetBounds(26 + var16Lifetime2, var16Lifetime2, -2147483648, var17Lifetime4, var21);
+            var28[2].setWidgetBounds(26 + 2 * var16Lifetime2 + 13, var16Lifetime2, -2147483648, var17Lifetime4, var21);
             var22 = var21;
-            this.field_Eb.a(0, 13 + var19 + 13, -2147483648, var22 - (-var17Lifetime4 - 10), 24);
+            this.field_Eb.setWidgetBounds(0, 13 + var19 + 13, -2147483648, var22 - (-var17Lifetime4 - 10), 24);
             this.field_Eb.field_Ab = wh.a(-116, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
             var23 = var19 + 13 + 13;
             var24 = 24 + var22 + (var17Lifetime4 + 10);
             var25 = ao.a(var23, true, param0, param2);
             var26 = sg.a(param1, var24, param3, 0);
-            this.a(var25, var23, -2147483648, var24, var26);
+            this.setWidgetBounds(var25, var23, -2147483648, var24, var26);
             if (var27 == 0) {
               return;
             }
@@ -326,15 +326,15 @@ final class pc extends LobbyWidget {
           var15_int = 226;
           var16Lifetime1 = 10;
           var17Lifetime1 = this.field_Hb.field_xb.lineCount(this.field_Hb.field_db, var15_int);
-          this.field_Hb.a(13, var15_int, -2147483648, SoundCache.field_g * var17Lifetime1, var16Lifetime1);
+          this.field_Hb.setWidgetBounds(13, var15_int, -2147483648, SoundCache.field_g * var17Lifetime1, var16Lifetime1);
           var16Lifetime1 = var16Lifetime1 + SoundCache.field_g * var17Lifetime1;
-          this.field_Eb.a(0, 13 + var15_int + 13, -2147483648, var16Lifetime1 + 10, 24);
+          this.field_Eb.setWidgetBounds(0, 13 + var15_int + 13, -2147483648, var16Lifetime1 + 10, 24);
           this.field_Eb.field_Ab = wh.a(93, this.field_Eb.field_pb, 3, 11579568, 8421504, 2105376);
           var18Lifetime1 = 26 + var15_int;
           var19Lifetime1 = var16Lifetime1 + 34;
           var20Lifetime1 = ao.a(var18Lifetime1, true, param0, param2);
           var21Lifetime1 = sg.a(param1, var19Lifetime1, param3, 0);
-          this.a(var20Lifetime1, var18Lifetime1, -2147483648, var19Lifetime1, var21Lifetime1);
+          this.setWidgetBounds(var20Lifetime1, var18Lifetime1, -2147483648, var19Lifetime1, var21Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -449,7 +449,7 @@ final class pc extends LobbyWidget {
         int var4;
         boolean decompiledFrameCompleted0 = true;
         var4 = Chess.field_G;
-        this.a(param0, (byte) 88);
+        this.updateRootWidgetInput(param0, (byte) 88);
         if (this.field_Ib != null) {
           this.field_Ib.field_db = this.field_Pb.toString();
           this.field_Ib.field_mb = (this.field_M - this.field_Ib.field_xb.stringWidth(this.field_Ib.field_db)) / 2;
@@ -510,7 +510,7 @@ final class pc extends LobbyWidget {
     final boolean b(boolean param0) {
         boolean stackIn_6_0 = false;
         if (param0) {
-          pc.a(false, 126, false, false, 82);
+          ReportPlayerPanel.a(false, 126, false, false, 82);
         }
         stackIn_6_0 = (null != this.field_Kb) && (this.field_Kb.field_gb);
         return stackIn_6_0;
@@ -582,7 +582,7 @@ final class pc extends LobbyWidget {
         var19 = Chess.field_G;
         try {
           ByteStorage.a(AccountRequestState.field_c, true);
-          if (null != pd.field_Rb) {
+          if (null != LobbyScrollbar.field_Rb) {
             sc.field_d.field_tb = true;
             uj.field_j.field_pb = 0;
             var5 = uj.field_j;
@@ -593,11 +593,11 @@ final class pc extends LobbyWidget {
             tn.field_j.field_pb = 0;
             var7 = tn.field_j;
             var7.field_M = 0;
-            if (LobbyWidget.f(-12)) {
+            if (LobbyWidget.isLocalLobbyTableHost(-12)) {
               sc.field_f.field_db = FullscreenStatusDialog.field_cb.toUpperCase();
               var9 = (2 + BirthDateValidator.field_k.field_M) / 2;
-              uj.field_j.a(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
-              if (pd.field_Rb.field_Xb < pd.field_Rb.field_hc) {
+              uj.field_j.setWidgetBounds(0, var9 - 2, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
+              if (LobbyScrollbar.field_Rb.field_Xb < LobbyScrollbar.field_Rb.field_hc) {
                 uj.field_j.field_db = AccountNameAvailabilityValidator.field_v.toUpperCase();
                 uj.field_j.field_tb = true;
                 if (var19 != 0) {
@@ -624,7 +624,7 @@ final class pc extends LobbyWidget {
                   uj.field_j.field_Ab = StatefulWidgetRenderer.field_x.field_Q;
                 }
               }
-              ChessScreenController.field_g.a(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+              ChessScreenController.field_g.setWidgetBounds(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
               ChessScreenController.field_g.field_db = ReflectionCheckRequest.field_k.toUpperCase();
               var8 = ChessScreenController.field_g;
               stackIn_19_0 = ChessScreenController.field_g;
@@ -671,9 +671,9 @@ final class pc extends LobbyWidget {
                             stackIn_56_1 = -1;
                             if (stackIn_56_0 == stackIn_56_1) {
                               if (0 == var10) {
-                                stackIn_44_0 = pd.field_Rb.field_hc;
+                                stackIn_44_0 = LobbyScrollbar.field_Rb.field_hc;
                               } else {
-                                stackIn_44_0 = pd.field_Rb.field_Xb;
+                                stackIn_44_0 = LobbyScrollbar.field_Rb.field_Xb;
                               }
                               var17_int = stackIn_44_0;
                               if (~var16 != ~var17_int &&
@@ -681,7 +681,7 @@ final class pc extends LobbyWidget {
                                 break scanLoop2;
                               }
                             } else {
-                              if (~var16 != ~(255 & pd.field_Rb.field_sc[var15]) &&
+                              if (~var16 != ~(255 & LobbyScrollbar.field_Rb.field_sc[var15]) &&
                                 var19 == 0) {
                                 break scanLoop2;
                               }
@@ -745,7 +745,7 @@ final class pc extends LobbyWidget {
                 var16 = 0;
                 boolean decompiledNaturalLoopExit0 = false;
                 while (!(decompiledNaturalLoopExit0 = (!(var16 < qa.field_e)))) {
-                  var17_int = pd.field_Rb.field_sc[var16] & 255;
+                  var17_int = LobbyScrollbar.field_Rb.field_sc[var16] & 255;
                   if (var19 == 0) {
                     if (null != NameSuggestionsPanel.field_L &&
                       NameSuggestionsPanel.field_L[var16] != null &&
@@ -934,16 +934,16 @@ final class pc extends LobbyWidget {
                 field_Mb = "<col=A00000>" + var13_ref + "<br>" + var14;
               }
               if (var19 != 0) {
-                var9_ref_String = pd.field_Rb.field_Gb;
+                var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
                 sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
-                tn.field_j.a(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+                tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
                 tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
                 var8 = tn.field_j;
               }
             } else {
-              var9_ref_String = pd.field_Rb.field_Gb;
+              var9_ref_String = LobbyScrollbar.field_Rb.field_Gb;
               sc.field_f.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(InteractiveWidget.field_D, new String[]{var9_ref_String}, (byte) -88).toUpperCase();
-              tn.field_j.a(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+              tn.field_j.setWidgetBounds(0, BirthDateValidator.field_k.field_M, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
               tn.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(DraggableWidgetContainer.field_R, new String[]{var9_ref_String}, (byte) -93);
               var8 = tn.field_j;
             }
@@ -955,22 +955,22 @@ final class pc extends LobbyWidget {
               }
               var8.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(pa.field_n, new String[]{Integer.toString(var9)}, (byte) -119);
             }
-            PasswordLoginCredentials.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(pd.field_Rb.field_Xb), Integer.toString(pd.field_Rb.field_hc)}, (byte) -44);
+            PasswordLoginCredentials.field_j.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(SecondaryNodeHashTable.field_a, new String[]{Integer.toString(LobbyScrollbar.field_Rb.field_Xb), Integer.toString(LobbyScrollbar.field_Rb.field_hc)}, (byte) -44);
           }
           stackIn_184_0 = ModalDialogHost.field_T;
           stackIn_185_1 = (param0) && (!param3) && (!LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_184_0).a(stackIn_185_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_184_0).updateRootWidgetInput(stackIn_185_1, (byte) 88);
           stackIn_189_0 = BirthDateValidator.field_k;
           stackIn_190_1 = (param0) && (!param3) && (!LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_189_0).a(stackIn_190_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_189_0).updateRootWidgetInput(stackIn_190_1, (byte) 88);
           stackIn_194_0 = RichTextLayout.field_i;
           stackIn_195_1 = (param0) && (!param3) && (LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_194_0).a(stackIn_195_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_194_0).updateRootWidgetInput(stackIn_195_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           var5_int = -71 % ((-3 - param1) / 54);
-          if (null != pd.field_Rb) {
+          if (null != LobbyScrollbar.field_Rb) {
             if (sc.field_d.field_L != 0) {
-              ConfirmedEmailAvailabilityValidator.a(param4, pd.field_Rb.g((byte) -80), 28113);
+              ConfirmedEmailAvailabilityValidator.a(param4, LobbyScrollbar.field_Rb.g((byte) -80), 28113);
             }
             if (ChessScreenController.field_g.field_L != 0) {
               SocketArchiveNetworkClient.field_w = true;
@@ -981,7 +981,7 @@ final class pc extends LobbyWidget {
             if (BufferedSocket.field_d.field_L != 0) {
               LobbyOverlayState.field_a = false;
             }
-            NameSuggestionsPanel.a(pd.field_Rb, false, param4, true);
+            NameSuggestionsPanel.a(LobbyScrollbar.field_Rb, false, param4, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

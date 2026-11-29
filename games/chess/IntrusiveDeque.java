@@ -271,10 +271,10 @@ final class IntrusiveDeque {
         if (sl.field_a > 200) {
           var5 = (-sl.field_a + 250 << 8) / 50;
         }
-        tl.a((byte) -67, gf.field_f);
+        LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, gf.field_f);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        di.k(9);
+        QuickChatMenu.k(9);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, -var5 + 256);
         }

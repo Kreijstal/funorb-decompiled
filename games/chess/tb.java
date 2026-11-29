@@ -71,14 +71,14 @@ final class tb {
         if (0 > ModalDialogHost.field_W) {
           SoundCache.field_h.field_db = null;
           stackIn_7_0 = ByteArrayPoolSupport.field_d;
-          stackIn_8_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (pd.field_Rb == null) && (ib.field_d == null);
-          ((LobbyWidget) (Object) stackIn_7_0).a(stackIn_8_1, (byte) 88);
+          stackIn_8_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (LobbyScrollbar.field_Rb == null) && (ib.field_d == null);
+          ((LobbyWidget) (Object) stackIn_7_0).updateRootWidgetInput(stackIn_8_1, (byte) 88);
           stackIn_14_0 = rb.field_c;
-          stackIn_15_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (pd.field_Rb == null) && (null == ib.field_d);
-          ((LobbyWidget) (Object) stackIn_14_0).a(stackIn_15_1, (byte) 88);
+          stackIn_15_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (LobbyScrollbar.field_Rb == null) && (null == ib.field_d);
+          ((LobbyWidget) (Object) stackIn_14_0).updateRootWidgetInput(stackIn_15_1, (byte) 88);
           stackIn_19_0 = la.field_c;
           stackIn_20_1 = (param2) && (!param1) && (ModalDialogHost.field_V);
-          ((LobbyWidget) (Object) stackIn_19_0).a(stackIn_20_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_19_0).updateRootWidgetInput(stackIn_20_1, (byte) 88);
           LoginPanel.field_W.field_a.f((byte) 109);
           if (LobbyTableRow.field_cc.field_L != 0) {
             tg.field_p = true;
@@ -103,14 +103,14 @@ final class tb {
         }
         SoundCache.field_h.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(hh.field_m, new String[]{Integer.toString(ModalDialogHost.field_W)}, (byte) -108);
         stackIn_46_0 = ByteArrayPoolSupport.field_d;
-        stackIn_47_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (pd.field_Rb == null) && (ib.field_d == null);
-        ((LobbyWidget) (Object) stackIn_46_0).a(stackIn_47_1, (byte) 88);
+        stackIn_47_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (LobbyScrollbar.field_Rb == null) && (ib.field_d == null);
+        ((LobbyWidget) (Object) stackIn_46_0).updateRootWidgetInput(stackIn_47_1, (byte) 88);
         stackIn_53_0 = rb.field_c;
-        stackIn_54_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (pd.field_Rb == null) && (null == ib.field_d);
-        ((LobbyWidget) (Object) stackIn_53_0).a(stackIn_54_1, (byte) 88);
+        stackIn_54_1 = (param2) && (!param1) && (!ModalDialogHost.field_V) && (LobbyScrollbar.field_Rb == null) && (null == ib.field_d);
+        ((LobbyWidget) (Object) stackIn_53_0).updateRootWidgetInput(stackIn_54_1, (byte) 88);
         stackIn_58_0 = la.field_c;
         stackIn_59_1 = (param2) && (!param1) && (ModalDialogHost.field_V);
-        ((LobbyWidget) (Object) stackIn_58_0).a(stackIn_59_1, (byte) 88);
+        ((LobbyWidget) (Object) stackIn_58_0).updateRootWidgetInput(stackIn_59_1, (byte) 88);
         LoginPanel.field_W.field_a.f((byte) 109);
         if (LobbyTableRow.field_cc.field_L != 0) {
           tg.field_p = true;

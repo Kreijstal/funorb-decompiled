@@ -137,7 +137,7 @@ final class MenuSelectionInput {
           }
           var7 = hh.a(param3 - 15023, param0);
           if (var7 == null) {
-            stackIn_10_0 = MatchingFieldValidator.substituteIndexedPlaceholders(tl.field_Ib, new String[]{param0}, (byte) -90);
+            stackIn_10_0 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyTextIconWidget.field_Ib, new String[]{param0}, (byte) -90);
             return stackIn_10_0;
           }
           var7.unlink(-2193);

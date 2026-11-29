@@ -23,13 +23,13 @@ final class pg extends IntrusiveNode {
         int var1 = -24 % ((-47 - param0) / 56);
     }
 
-    final static void a(byte param0, di param1) {
+    final static void a(byte param0, QuickChatMenu param1) {
         if (param1 == null) {
           return;
         }
-        tl.field_Fb = param1;
+        LobbyTextIconWidget.field_Fb = param1;
         rh.field_c.field_I.clear(param0 ^ 31039);
-        rh.field_c.addChildWidget((byte) 126, tl.field_Fb);
+        rh.field_c.addChildWidget((byte) 126, LobbyTextIconWidget.field_Fb);
         if (param0 != -18) {
           return;
         }

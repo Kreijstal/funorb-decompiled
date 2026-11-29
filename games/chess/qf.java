@@ -127,7 +127,7 @@ final class qf {
           var5 = param1.field_wb;
           var6 = param1.field_M;
           var7 = param1.field_pb;
-          var39.field_b.a(true, var4, var7, var5, var6);
+          var39.field_b.layoutContextMenu(true, var4, var7, var5, var6);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "qf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

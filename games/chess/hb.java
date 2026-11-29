@@ -98,8 +98,8 @@ final class hb {
           var21 = param3[0] - param1[0];
           var22 = param3[1] - param1[1];
           var23 = -param1[2] + param3[2];
-          var9 = var23 * param1[5] + (var22 * param1[4] + param1[3] * var21) >> 16 - pd.field_Tb;
-          var10 = param1[6] * var21 - (-(var22 * param1[7]) - var23 * param1[8]) >> 16 - pd.field_Tb;
+          var9 = var23 * param1[5] + (var22 * param1[4] + param1[3] * var21) >> 16 - LobbyScrollbar.field_Tb;
+          var10 = param1[6] * var21 - (-(var22 * param1[7]) - var23 * param1[8]) >> 16 - LobbyScrollbar.field_Tb;
           var11 = param1[9] * var21 + param1[10] * var22 + var23 * param1[11] >> 16;
           var21 = TriangleRasterizer.field_n;
           var22 = TriangleRasterizer.field_f;
@@ -109,8 +109,8 @@ final class hb {
               var24 = param5.field_z[var23];
               var25 = param5.field_a[var23];
               var26 = param5.field_H[var23];
-              var27 = (var25 * var15 + (var24 * var12 + var18 * var26) >> 16 - pd.field_Tb) + var9;
-              var28 = var10 + (var16 * var25 + (var13 * var24 + var26 * var19) >> -pd.field_Tb + 16);
+              var27 = (var25 * var15 + (var24 * var12 + var18 * var26) >> 16 - LobbyScrollbar.field_Tb) + var9;
+              var28 = var10 + (var16 * var25 + (var13 * var24 + var26 * var19) >> -LobbyScrollbar.field_Tb + 16);
               var29 = (var26 * var20 + (var24 * var14 + var25 * var17) >> 16) + var11;
               stackIn_63_0 = ~var29;
               stackIn_63_1 = -51;
@@ -144,8 +144,8 @@ final class hb {
                 BrowserLoginMethod.field_i[var23] = -2147483648;
               }
               if (param0) {
-                ContactListRow.field_Gb[var23] = var27 >> pd.field_Tb;
-                SocketArchiveNetworkClient.field_u[var23] = var28 >> pd.field_Tb;
+                ContactListRow.field_Gb[var23] = var27 >> LobbyScrollbar.field_Tb;
+                SocketArchiveNetworkClient.field_u[var23] = var28 >> LobbyScrollbar.field_Tb;
                 AgeValidator.field_p[var23] = var29;
               }
               var23++;

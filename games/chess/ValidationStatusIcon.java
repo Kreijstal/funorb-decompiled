@@ -130,18 +130,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var10 = var16.field_u << 1;
             if (null == ca.field_a) {
               ca.field_a = new RgbSprite(var9, var10);
-              tl.a((byte) -67, ca.field_a);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
             } else {
               if (ca.field_a.field_w < var9) {
                 ca.field_a = new RgbSprite(var9, var10);
-                tl.a((byte) -67, ca.field_a);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
               } else {
                 if (var10 <= ca.field_a.field_t) {
-                  tl.a((byte) -67, ca.field_a);
+                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
                   SoftwareRasterizer.clearRaster();
                 } else {
                   ca.field_a = new RgbSprite(var9, var10);
-                  tl.a((byte) -67, ca.field_a);
+                  LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
                 }
               }
             }
@@ -169,11 +169,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null != ca.field_a &&
             ca.field_a.field_w >= var9Lifetime3 &&
             var10Lifetime3 <= ca.field_a.field_t) {
-            tl.a((byte) -67, ca.field_a);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
             SoftwareRasterizer.clearRaster();
           } else {
             ca.field_a = new RgbSprite(var9Lifetime3, var10Lifetime3);
-            tl.a((byte) -67, ca.field_a);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_v << 4, var15.field_u << 4, -this.field_N << 10, 4096);
           fd.restoreRasterTargetFromStack(28773);
@@ -194,18 +194,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10Lifetime1 = var20.field_u << 1;
           if (null == ca.field_a) {
             ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            tl.a((byte) -67, ca.field_a);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
           } else {
             if (ca.field_a.field_w < var9Lifetime1) {
               ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-              tl.a((byte) -67, ca.field_a);
+              LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
             } else {
               if (var10Lifetime1 <= ca.field_a.field_t) {
-                tl.a((byte) -67, ca.field_a);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
                 SoftwareRasterizer.clearRaster();
               } else {
                 ca.field_a = new RgbSprite(var9Lifetime1, var10Lifetime1);
-                tl.a((byte) -67, ca.field_a);
+                LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
               }
             }
           }
@@ -232,15 +232,15 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var10Lifetime2 = var19.field_u << 1;
         if (null == ca.field_a) {
           ca.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
-          tl.a((byte) -67, ca.field_a);
+          LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
         } else {
           if (ca.field_a.field_w >= var9Lifetime2 &&
             var10Lifetime2 <= ca.field_a.field_t) {
-            tl.a((byte) -67, ca.field_a);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
             SoftwareRasterizer.clearRaster();
           } else {
             ca.field_a = new RgbSprite(var9Lifetime2, var10Lifetime2);
-            tl.a((byte) -67, ca.field_a);
+            LobbyTextIconWidget.pushSpriteRasterTarget((byte) -67, ca.field_a);
           }
         }
         var19.drawRotatedAboutBilinear(112, 144, var19.field_v << 4, var19.field_u << 4, -this.field_N << 10, 4096);

@@ -14,9 +14,9 @@ final class LobbyContextMenuController {
     static String field_h;
     static int field_c;
 
-    private final boolean b(int param0, int param1, int param2) {
+    private final boolean openPlayerReportIfRequested(int param0, int param1, int param2) {
         if (17 == param1) {
-          GzipInflater.field_h = new pc(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
+          GzipInflater.field_h = new ReportPlayerPanel(this.field_k.field_U, this.field_k.field_wb, this.field_k.field_M, this.field_k.field_pb, param0, ki.field_P, dc.field_s, SectorCacheStore.field_b, EditableTextField.field_P, kj.field_g, sj.field_k, this.field_i, this.field_j);
           return true;
         }
         if (param2 == 13563) {
@@ -76,7 +76,7 @@ final class LobbyContextMenuController {
         field_g = null;
     }
 
-    final void a(int param0, boolean param1) {
+    final void addPlayerTableActions(int param0, boolean param1) {
         LobbyPlayerRow var4;
         String var5;
         int var6;
@@ -93,24 +93,24 @@ final class LobbyContextMenuController {
           if (this.field_j == NetworkGameClient.field_t) {
             return;
           }
-          if (pd.field_Rb == null) {
+          if (LobbyScrollbar.field_Rb == null) {
             return;
           }
-          if (LobbyWidget.f(-52)) {
+          if (LobbyWidget.isLocalLobbyTableHost(-52)) {
             var9 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
             var4 = MusicPatchPcmStream.a(134217727, this.field_j);
             var5 = this.getTargetDisplayName(28);
             if (var4 != null) {
-              if (pd.field_Rb.field_Vb &&
-                pd.field_Rb.field_pc < 0) {
+              if (LobbyScrollbar.field_Rb.field_Vb &&
+                LobbyScrollbar.field_Rb.field_pc < 0) {
                 return;
               }
               this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
               return;
             }
             if (var9 != null &&
-              pd.field_Rb.field_ac) {
-              if (pd.field_Rb.field_Xb >= pd.field_Rb.field_hc) {
+              LobbyScrollbar.field_Rb.field_ac) {
+              if (LobbyScrollbar.field_Rb.field_Xb >= LobbyScrollbar.field_Rb.field_hc) {
                 return;
               }
               if (var9.field_ac) {
@@ -138,10 +138,10 @@ final class LobbyContextMenuController {
         if (this.field_j == NetworkGameClient.field_t) {
           return;
         }
-        if (pd.field_Rb == null) {
+        if (LobbyScrollbar.field_Rb == null) {
           return;
         }
-        if (!LobbyWidget.f(-52)) {
+        if (!LobbyWidget.isLocalLobbyTableHost(-52)) {
           return;
         }
         var8 = LoginCredentialType.findLobbyPlayerById((byte) -86, this.field_j);
@@ -149,8 +149,8 @@ final class LobbyContextMenuController {
         var4Lifetime1 = MusicPatchPcmStream.a(134217727, this.field_j);
         var5 = this.getTargetDisplayName(28);
         if (var4Lifetime1 != null) {
-          if (pd.field_Rb.field_Vb &&
-            pd.field_Rb.field_pc < 0) {
+          if (LobbyScrollbar.field_Rb.field_Vb &&
+            LobbyScrollbar.field_Rb.field_pc < 0) {
             return;
           }
           this.field_b.addContextMenuItem((byte) -12, MatchingFieldValidator.substituteIndexedPlaceholders(am.field_b, new String[]{var5}, (byte) -124), 1);
@@ -159,10 +159,10 @@ final class LobbyContextMenuController {
         if (var8 == null) {
           return;
         }
-        if (!pd.field_Rb.field_ac) {
+        if (!LobbyScrollbar.field_Rb.field_ac) {
           return;
         }
-        if (pd.field_Rb.field_Xb >= pd.field_Rb.field_hc) {
+        if (LobbyScrollbar.field_Rb.field_Xb >= LobbyScrollbar.field_Rb.field_hc) {
           return;
         }
         if (var8.field_ac) {
@@ -181,7 +181,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final static void a(int param0, j param1) {
+    final static void setUnknownQuickChatPhrase(int param0, j param1) {
         try {
           int var2_int = 22 / ((35 - param0) / 41);
           param1.field_s = new char[]{(char)63};
@@ -282,14 +282,14 @@ final class LobbyContextMenuController {
         var1.unlink(-2193);
     }
 
-    final void b(int param0, boolean param1) {
-        this.field_b.a(false, param1);
+    final void drawContextMenuOverlay(int param0, boolean param1) {
+        this.field_b.drawWidgetFromRoot(false, param1);
         if (param0 > -58) {
           this.field_f = (String) null;
         }
     }
 
-    final void a(int param0, int[] param1, int param2) {
+    final void addContactAndChatActions(int param0, int[] param1, int param2) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -356,7 +356,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final boolean a(int param0, boolean param1, int param2, int param3, int param4) {
+    final boolean dispatchSelectedContextAction(int param0, boolean param1, int param2, int param3, int param4) {
         boolean discarded$3 = false;
         boolean discarded$4 = false;
         boolean discarded$5 = false;
@@ -364,29 +364,29 @@ final class LobbyContextMenuController {
         if (var6 == -2) {
           return false;
         }
-        boolean discarded$2 = this.a(5069, var6, param0);
+        boolean discarded$2 = this.handleLobbyTableAction(5069, var6, param0);
         if (param4 == -11) {
-          discarded$3 = this.a(false, var6, param2);
+          discarded$3 = this.handleContactListAction(false, var6, param2);
           discarded$4 = this.handleChatContextAction(var6, param4 + 120, param2);
-          discarded$5 = this.b(param3, var6, 13563);
+          discarded$5 = this.openPlayerReportIfRequested(param3, var6, 13563);
           return true;
         }
         j var7 = (j) null;
-        LobbyContextMenuController.a(113, (j) null);
-        boolean discarded$6 = this.a(false, var6, param2);
+        LobbyContextMenuController.setUnknownQuickChatPhrase(113, (j) null);
+        boolean discarded$6 = this.handleContactListAction(false, var6, param2);
         boolean discarded$7 = this.handleChatContextAction(var6, param4 + 120, param2);
-        boolean discarded$8 = this.b(param3, var6, 13563);
+        boolean discarded$8 = this.openPlayerReportIfRequested(param3, var6, 13563);
         return true;
     }
 
-    final void b(byte param0) {
+    final void addInvitationAndTableActions(byte param0) {
         LobbyTableRow var5 = null;
         String var3 = null;
         int var4 = Chess.field_G;
         if (param0 >= -67) {
           return;
         }
-        if (null == pd.field_Rb) {
+        if (null == LobbyScrollbar.field_Rb) {
           var5 = bk.a(-118, this.field_d);
           if (var5 == null) {
             return;
@@ -443,7 +443,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearMeshFaceDepthBuckets(byte param0) {
         int[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
@@ -494,7 +494,7 @@ final class LobbyContextMenuController {
         }
     }
 
-    final void d(int param0) {
+    final void addReportPlayerAction(int param0) {
         String var4 = null;
         String var2 = null;
         String var2Lifetime1;
@@ -508,7 +508,7 @@ final class LobbyContextMenuController {
           return;
         }
         j var3 = (j) null;
-        LobbyContextMenuController.a(57, (j) null);
+        LobbyContextMenuController.setUnknownQuickChatPhrase(57, (j) null);
         if (this.field_i != null &&
           this.field_j != NetworkGameClient.field_t) {
           var4 = this.getTargetDisplayName(72);
@@ -557,7 +557,7 @@ final class LobbyContextMenuController {
         field_g = (String) null;
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean handleLobbyTableAction(int param0, int param1, int param2) {
         int var5 = Chess.field_G;
         if (param0 != 5069) {
           return false;
@@ -594,20 +594,20 @@ final class LobbyContextMenuController {
         return true;
     }
 
-    final boolean b(int param0) {
+    final boolean shouldDismissContextMenu(int param0) {
         if (param0 != 4) {
           return true;
         }
         if (this.field_b == null) {
           return false;
         }
-        if (this.field_b.l(3)) {
+        if (this.field_b.checkContextMenuDismissal(3)) {
           return true;
         }
         return false;
     }
 
-    private final boolean a(boolean param0, int param1, int param2) {
+    private final boolean handleContactListAction(boolean param0, int param1, int param2) {
         Object var4;
         String var5;
         String var6;

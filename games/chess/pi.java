@@ -71,7 +71,7 @@ final class pi {
                 AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, sl.field_e);
               }
             }
-            pd.b(var5, -109);
+            LobbyScrollbar.b(var5, -109);
             dupTemp$0 = new String[2][var5];
             var3.field_t = dupTemp$0;
             var6 = dupTemp$0;

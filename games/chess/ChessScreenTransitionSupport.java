@@ -236,15 +236,15 @@ final class ChessScreenTransitionSupport {
           BitPacketBuffer var3 = (BitPacketBuffer) null;
           ChessScreenTransitionSupport.a((BitPacketBuffer) null, (byte) -114);
         }
-        if (pc.field_Mb != null) {
-          sj.a(pc.field_Mb, (byte) 85);
+        if (ReportPlayerPanel.field_Mb != null) {
+          sj.a(ReportPlayerPanel.field_Mb, (byte) 85);
         }
         if (null != pi.field_d) {
-          pi.field_d.b(-65, param1);
+          pi.field_d.drawContextMenuOverlay(-65, param1);
         }
         ResizableModalDialog.a(param1, param0 ^ 100);
         if (GzipInflater.field_h != null) {
-          GzipInflater.field_h.a(false, param1);
+          GzipInflater.field_h.drawWidgetFromRoot(false, param1);
         }
         vk.a(false, param1);
     }
@@ -276,7 +276,7 @@ final class ChessScreenTransitionSupport {
         if (DropTargetWidgetContainer.field_P) {
           TextLineMetrics.a(param0 + 31645);
           vf.a(true);
-          pd.field_Lb = null;
+          LobbyScrollbar.field_Lb = null;
           DropTargetWidgetContainer.field_P = false;
         }
     }

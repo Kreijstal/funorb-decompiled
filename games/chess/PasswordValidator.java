@@ -43,7 +43,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_12_0 = ChessTextAndInterfaceSupport.field_a;
             return stackIn_12_0;
           }
-          if (pd.a(var5, (byte) 90)) {
+          if (LobbyScrollbar.hasUniformCharacters(var5, (byte) 90)) {
             stackIn_16_0 = ChessScreenTransitionSupport.field_b;
             return stackIn_16_0;
           }

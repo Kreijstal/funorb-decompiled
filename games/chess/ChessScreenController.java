@@ -1964,7 +1964,7 @@ final class ChessScreenController {
             var16 = 460 + var5;
             var19.drawParagraph(WidgetAppearance.field_a[var13Lifetime1], var10Lifetime1, var11, -var10Lifetime1 + (-10 + var16), 480, 1, -1, 0, 0, var21.field_C);
             var11 += 7;
-            var21.drawString(pd.field_Ob + DequeWidgetContainer.field_J[var13Lifetime1], var10Lifetime1, var11 + 4 * var21.field_q, 1, -1);
+            var21.drawString(LobbyScrollbar.field_Ob + DequeWidgetContainer.field_J[var13Lifetime1], var10Lifetime1, var11 + 4 * var21.field_q, 1, -1);
             var11 = var11 + (-(ao.field_e.field_h / 4) + 128);
             var21.drawString(SecondaryNodeDequeIterator.field_d, var10Lifetime1, var21.field_C + var11, 1, -1);
             var17 = 0;

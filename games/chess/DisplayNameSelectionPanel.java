@@ -289,12 +289,12 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var6 = 0;
           var7 = 0;
           var8 = 0;
-          if (null != pd.field_Rb && (null != NameSuggestionsPanel.field_L ||
+          if (null != LobbyScrollbar.field_Rb && (null != NameSuggestionsPanel.field_L ||
             uj.field_k != null ||
             null != il.field_b ||
             null != BitPacketBuffer.field_r)) {
             for (var9 = 0; var9 < qa.field_e; var9++) {
-              var10_int = pd.field_Rb.field_sc[var9] & 255;
+              var10_int = LobbyScrollbar.field_Rb.field_sc[var9] & 255;
               if (null != NameSuggestionsPanel.field_L &&
                 NameSuggestionsPanel.field_L[var9] != null &&
                 NameSuggestionsPanel.field_L[var9][var10_int]) {
@@ -330,7 +330,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           }
           stackIn_40_0 = (ScrollableLobbyPanel) (param1);
           stackIn_41_1 = (ud.field_d == param1);
-          stackIn_44_0 = (!((ScrollableLobbyPanel) (Object) stackIn_40_0).a(stackIn_41_1, param2, 2, (4 * SoundCache.field_g + 8) * param4, (2 + SoundCache.field_g) * 2, 0)) ? 0 : 1;
+          stackIn_44_0 = (!((ScrollableLobbyPanel) (Object) stackIn_40_0).updateScrollablePanel(stackIn_41_1, param2, 2, (4 * SoundCache.field_g + 8) * param4, (2 + SoundCache.field_g) * 2, 0)) ? 0 : 1;
           var9Lifetime1 = stackIn_44_0;
           var10 = param1.field_Kb.field_I;
           var11 = null;
@@ -350,7 +350,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var12.field_Kb.field_fb = 2;
               var12.field_Xb = new LobbyWidget(0L, EditableTextField.field_P);
               var12.addChildWidget((byte) 123, var12.field_Xb);
-              var12.h(0);
+              var12.hideDescendantAppearances(0);
               var12.field_Gb = new LobbyWidget(0L, BrowserLoginMethod.field_b);
               var12.addChildWidget((byte) 125, var12.field_Gb);
               var12.field_Ub = new LobbyWidget(0L, bo.field_b);
@@ -438,26 +438,26 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   }
                 }
               } else {
-                if (!pd.field_Rb.field_Vb) {
+                if (!LobbyScrollbar.field_Rb.field_Vb) {
                   var12.field_Ub.field_db = ag.field_c;
                 }
               }
               var25_int = 0;
-              if (pd.field_Rb != null &&
-                LobbyWidget.f(-92) &&
+              if (LobbyScrollbar.field_Rb != null &&
+                LobbyWidget.isLocalLobbyTableHost(-92) &&
                 ~var12.field_Yb != ~NetworkGameClient.field_t) {
                 if (null != var12.field_Gb.field_db) {
-                  var26 = var12.field_Gb.e((byte) 113) + 2 * BirthDateValidator.field_g;
-                  var12.field_Gb.a(var25_int, var26, param0 ^ -2147462161, SoundCache.field_g, var19);
+                  var26 = var12.field_Gb.measureUnconstrainedWidth((byte) 113) + 2 * BirthDateValidator.field_g;
+                  var12.field_Gb.setWidgetBounds(var25_int, var26, param0 ^ -2147462161, SoundCache.field_g, var19);
                   var25_int = var25_int + var26;
                 }
                 if (var12.field_Ub.field_db != null) {
                   if (RichTextWidget.field_S == param1) {
                     var26Lifetime2 = 40;
                   } else {
-                    var26Lifetime2 = var12.field_Ub.e((byte) 39) + BirthDateValidator.field_g * 2;
+                    var26Lifetime2 = var12.field_Ub.measureUnconstrainedWidth((byte) 39) + BirthDateValidator.field_g * 2;
                   }
-                  var12.field_Ub.a(var25_int, var26Lifetime2, -2147483648, SoundCache.field_g, var19);
+                  var12.field_Ub.setWidgetBounds(var25_int, var26Lifetime2, -2147483648, SoundCache.field_g, var19);
                   var25_int = var25_int + var26Lifetime2;
                 }
               }
@@ -469,16 +469,16 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               } else {
                 stackIn_94_3 = 42;
               }
-              ((LobbyWidget) (Object) stackIn_93_0).a(stackIn_93_1, stackIn_93_2 - stackIn_94_3 - var25_int, -2147483648, SoundCache.field_g, var19);
+              ((LobbyWidget) (Object) stackIn_93_0).setWidgetBounds(stackIn_93_1, stackIn_93_2 - stackIn_94_3 - var25_int, -2147483648, SoundCache.field_g, var19);
               var12.field_Kb.field_db = Integer.toString(var12.field_Pb);
-              var12.field_Kb.a(-40 + var12.field_M, 40, -2147483648, SoundCache.field_g, var19);
+              var12.field_Kb.setWidgetBounds(-40 + var12.field_M, 40, -2147483648, SoundCache.field_g, var19);
               var19 = var19 + SoundCache.field_g;
               if (var12.field_Ob.field_F &&
                 var22 != 0) {
-                pc.field_Mb = var12.field_Lb;
+                ReportPlayerPanel.field_Mb = var12.field_Lb;
                 if (((PacketBuffer.field_m != null)) &&
                   ((null != PacketBuffer.field_m[var12.field_Vb]))) {
-                  pc.field_Mb = pc.field_Mb + " - " + PacketBuffer.field_m[var12.field_Vb];
+                  ReportPlayerPanel.field_Mb = ReportPlayerPanel.field_Mb + " - " + PacketBuffer.field_m[var12.field_Vb];
                 }
                 decompiledFrameRemainder0 = false;
               }
@@ -486,7 +486,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 if (var12.field_Ob.field_F &&
                   PacketBuffer.field_m != null &&
                   PacketBuffer.field_m[var12.field_Vb] != null) {
-                  pc.field_Mb = PacketBuffer.field_m[var12.field_Vb];
+                  ReportPlayerPanel.field_Mb = PacketBuffer.field_m[var12.field_Vb];
                 }
               }
             }
@@ -495,7 +495,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               var24_intLifetime1 = var12.field_Xb.field_xb.lineCount(var23, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Xb.field_eb = var12.field_Sb * 256 / ig.field_g;
               var12.field_Xb.field_db = var23;
-              var12.field_Xb.a(BirthDateValidator.field_g, -(BirthDateValidator.field_g * 2) + var12.field_M, param0 + 2147462161, SoundCache.field_g * var24_intLifetime1, var19);
+              var12.field_Xb.setWidgetBounds(BirthDateValidator.field_g, -(BirthDateValidator.field_g * 2) + var12.field_M, param0 + 2147462161, SoundCache.field_g * var24_intLifetime1, var19);
               var19 = var19 + SoundCache.field_g * var24_intLifetime1;
             }
             if (var9Lifetime1 == 0) {
@@ -508,7 +508,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               !var12.isOutsidePlayerList(param0 ^ 21486)) {
               if (var12.field_Gb.field_L == 0) {
                 if (0 == var12.field_Ub.field_L) {
-                  CachedArchiveSource.a(var12, ag.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
+                  CachedArchiveSource.openLobbyPlayerContextMenu(var12, ag.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
                 } else {
                   fd.a(param3, -109, var12.field_Yb);
                 }
@@ -538,7 +538,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                     if (1 == var25_int) {
                       var24 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyTableRow.field_bc, new String[]{var20}, (byte) -93);
                     }
-                    var24 = MatchingFieldValidator.substituteIndexedPlaceholders(tl.field_Eb, new String[]{var20, Integer.toString(var25_int)}, (byte) -61);
+                    var24 = MatchingFieldValidator.substituteIndexedPlaceholders(LobbyTextIconWidget.field_Eb, new String[]{var20, Integer.toString(var25_int)}, (byte) -61);
                   } else {
                     if (var6 <= var12.field_Pb) {
                       if (0 != (var8 & ~var12.field_Wb)) {
@@ -595,7 +595,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 var25 = null;
                 var26Lifetime1 = 0;
                 for (var27_int = 0; qa.field_e > var27_int; var27_int++) {
-                  var28 = pd.field_Rb.field_sc[var27_int] & 255;
+                  var28 = LobbyScrollbar.field_Rb.field_sc[var27_int] & 255;
                   var29 = 0;
                   if (null != NameSuggestionsPanel.field_L &&
                     null != NameSuggestionsPanel.field_L[var27_int] &&
@@ -648,7 +648,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   }
                 }
                 if (param1 == RichTextWidget.field_S &&
-                  LobbyWidget.f(-38)) {
+                  LobbyWidget.isLocalLobbyTableHost(-38)) {
                   if (var26Lifetime1 != 0) {
                     var24 = var34 + "<br>" + ca.field_f + (String) (var25);
                   } else {
@@ -662,11 +662,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   }
                 }
                 if (RichTextWidget.field_S == param1 &&
-                  !LobbyWidget.f(-125)) {
-                  var27 = pd.field_Rb.field_Gb;
+                  !LobbyWidget.isLocalLobbyTableHost(-125)) {
+                  var27 = LobbyScrollbar.field_Rb.field_Gb;
                   var24 = (String) (var24) + "<br>" + MatchingFieldValidator.substituteIndexedPlaceholders(fc.field_b, new String[]{var27}, (byte) -53);
                 }
-                pc.field_Mb = (String) (var24);
+                ReportPlayerPanel.field_Mb = (String) (var24);
               }
             }
             var11 = var12;

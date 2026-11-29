@@ -32,7 +32,7 @@ final class AccountServiceResult {
           RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
           dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
           dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
-          LobbyContextMenu.a(122, param0);
+          LobbyContextMenu.layoutLobbyInterface(122, param0);
           return;
         }
         AccountServiceResult.a(false, true);
@@ -41,7 +41,7 @@ final class AccountServiceResult {
         RichTextLayout.field_i.addChildWidget((byte) 126, dn.field_c);
         dn.field_c.addChildWidget((byte) 126, ArrayWidgetContainer.field_G);
         dn.field_c.addChildWidget((byte) 123, BufferedSocket.field_d);
-        LobbyContextMenu.a(122, param0);
+        LobbyContextMenu.layoutLobbyInterface(122, param0);
     }
 
     final static void a(byte param0) {

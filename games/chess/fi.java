@@ -18,7 +18,7 @@ final class fi {
         field_b = (LobbyWidget) null;
     }
 
-    final static void a(int param0) {
+    final static void closeLobbyContextMenu(int param0) {
         if (param0 != -393711775) {
           field_b = (LobbyWidget) null;
           if (pi.field_d != null) {

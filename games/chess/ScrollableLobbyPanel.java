@@ -7,7 +7,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
     static LobbyWidget field_Ib;
     LobbyWidget field_Kb;
     static String field_Hb;
-    pd field_Eb;
+    LobbyScrollbar field_Eb;
     static wg field_Fb;
 
     public static void f(byte param0) {
@@ -24,11 +24,11 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         field_Hb = null;
     }
 
-    ScrollableLobbyPanel(long param0, LobbyWidget param1, LobbyWidget param2, pd param3) {
+    ScrollableLobbyPanel(long param0, LobbyWidget param1, LobbyWidget param2, LobbyScrollbar param3) {
         super(param0, (LobbyWidget) null);
         try {
           this.field_Jb = new LobbyWidget(0L, param2);
-          this.field_Eb = new pd(0L, param3);
+          this.field_Eb = new LobbyScrollbar(0L, param3);
           this.addChildWidget((byte) 124, this.field_Jb);
           this.addChildWidget((byte) 123, this.field_Eb);
           this.field_Kb = param1;
@@ -38,7 +38,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         }
     }
 
-    private final boolean a(int param0, boolean param1, int param2, int param3, int param4, boolean param5, int param6) {
+    private final boolean layoutAndScrollContent(int param0, boolean param1, int param2, int param3, int param4, boolean param5, int param6) {
         int var8 = 0;
         int var8Lifetime1;
         int var8Lifetime2;
@@ -48,34 +48,34 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         }
         if (param5) {
           var8 = 1;
-          this.field_Kb.a(param0, this.field_Jb.field_pb, var8 != 0, -99);
+          this.field_Kb.layoutScrollableChildRows(param0, this.field_Jb.field_pb, var8 != 0, -99);
           this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8 != 0;
         }
         if (!this.field_F) {
           var8Lifetime1 = 0;
-          this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime1 != 0, -99);
+          this.field_Kb.layoutScrollableChildRows(param0, this.field_Jb.field_pb, var8Lifetime1 != 0, -99);
           this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8Lifetime1 != 0;
         }
         if (!param1) {
           var8Lifetime2 = 1;
-          this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime2 != 0, -99);
+          this.field_Kb.layoutScrollableChildRows(param0, this.field_Jb.field_pb, var8Lifetime2 != 0, -99);
           this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
           return var8Lifetime2 != 0;
         }
         var8Lifetime3 = 0;
-        this.field_Kb.a(param0, this.field_Jb.field_pb, var8Lifetime3 != 0, -99);
+        this.field_Kb.layoutScrollableChildRows(param0, this.field_Jb.field_pb, var8Lifetime3 != 0, -99);
         this.scrollAndClampLobbyContent(false, 50, param4, param2, param6);
         return var8Lifetime3 != 0;
     }
 
-    final boolean a(boolean param0, boolean param1, int param2, int param3, int param4, int param5) {
+    final boolean updateScrollablePanel(boolean param0, boolean param1, int param2, int param3, int param4, int param5) {
         if (param5 == 0) {
-          return this.a(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
+          return this.layoutAndScrollContent(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
         }
         this.updateLobbyScrollPosition((byte) -56, 102, false, -69);
-        return this.a(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
+        return this.layoutAndScrollContent(param2, param1, param3, ~param5, param4, param0, this.field_Jb.field_pb);
     }
 
     final static void updateReplayPositionAndResult(int param0, int param1) {
@@ -188,7 +188,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
         return;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void setScrollablePanelBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.field_V = param2;
         this.field_mb = param5;
         this.field_pb = param1;
@@ -284,7 +284,7 @@ final class ScrollableLobbyPanel extends LobbyWidget {
           this.field_Jb.field_pb = this.field_pb;
           this.field_Jb.field_M = this.field_M - param0 - param2;
           this.field_Kb.field_M = this.field_M - (param0 + param2);
-          this.field_Eb.a(this.field_pb, this.field_Kb.field_pb, -this.field_Kb.field_V, this.field_Jb.field_pb, -param0 + this.field_M, 0, (byte) -65, param0);
+          this.field_Eb.layoutScrollbar(this.field_pb, this.field_Kb.field_pb, -this.field_Kb.field_V, this.field_Jb.field_pb, -param0 + this.field_M, 0, (byte) -65, param0);
           return;
         }
     }
@@ -298,16 +298,16 @@ final class ScrollableLobbyPanel extends LobbyWidget {
 
     private final void scrollAndClampLobbyContent(boolean param0, int param1, int param2, int param3, int param4) {
         int var6;
-        if (this.field_Eb.k(3384)) {
+        if (this.field_Eb.shouldStepScrollUp(3384)) {
           this.field_Kb.field_vb = this.field_Kb.field_vb + param2;
         }
-        if (this.field_Eb.f((byte) -38)) {
+        if (this.field_Eb.shouldStepScrollDown((byte) -38)) {
           this.field_Kb.field_vb = this.field_Kb.field_vb - param2;
         }
-        if (this.field_Eb.o(25708)) {
+        if (this.field_Eb.shouldPageScrollUp(25708)) {
           this.field_Kb.field_vb = this.field_Kb.field_vb + param4;
         }
-        if (this.field_Eb.l(0)) {
+        if (this.field_Eb.shouldPageScrollDown(0)) {
           this.field_Kb.field_vb = this.field_Kb.field_vb - param4;
         }
         var6 = -78 / ((param1 + 45) / 38);
@@ -329,11 +329,11 @@ final class ScrollableLobbyPanel extends LobbyWidget {
             this.field_Kb.field_vb = -this.field_Kb.field_V;
           }
         }
-        if (this.field_Eb.m(2)) {
-          this.field_Kb.field_V = -this.field_Eb.b(-1, this.field_Kb.field_pb, param0, this.field_Jb.field_pb);
+        if (this.field_Eb.isScrollThumbHeld(2)) {
+          this.field_Kb.field_V = -this.field_Eb.getScrollOffsetFromThumb(-1, this.field_Kb.field_pb, param0, this.field_Jb.field_pb);
           this.field_Kb.field_vb = 0;
         }
-        this.field_Eb.a(true, this.field_Jb.field_pb, -this.field_Kb.field_V, this.field_Kb.field_pb);
+        this.field_Eb.layoutScrollThumb(true, this.field_Jb.field_pb, -this.field_Kb.field_V, this.field_Kb.field_pb);
     }
 
     static {

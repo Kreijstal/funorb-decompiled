@@ -286,7 +286,7 @@ final class SoftwareModelMesh extends kk {
                 this.isPointInTriangleBounds(tb.field_d + TriangleRasterizer.field_n, WeightedLruCache.field_m + TriangleRasterizer.field_f, field_G[var9], field_G[var10], field_G[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = MusicPatchPcmStream.field_v;
                 MusicPatchPcmStream.field_v = MusicPatchPcmStream.field_v + 1;
-                pd.field_Nb[fieldTemp$13] = param2;
+                LobbyScrollbar.field_Nb[fieldTemp$13] = param2;
                 param1 = false;
               }
               if ((var12 - var13) * (field_G[var11] - field_G[var10]) - (field_G[var9] - field_G[var10]) * (var14_int - var13) > 0) {

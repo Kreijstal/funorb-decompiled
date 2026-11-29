@@ -115,7 +115,7 @@ final class fn {
         if (an.field_c) {
           return vh.a(83, param3, param2);
         }
-        if (pd.a(-26057, param3, param2)) {
+        if (LobbyScrollbar.a(-26057, param3, param2)) {
           return true;
         }
         if (param1 != 23012) {

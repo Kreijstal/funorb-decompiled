@@ -28,7 +28,7 @@ final class kj {
               ng.a(param1, var4 != 0, GzipInflater.field_h.field_Lb, var3, GzipInflater.field_h.a(true), 79);
             }
             GzipInflater.field_h = null;
-            fi.a(-393711775);
+            fi.closeLobbyContextMenu(-393711775);
           }
           return;
         }
@@ -42,7 +42,7 @@ final class kj {
             ng.a(param1, var4Lifetime1 != 0, GzipInflater.field_h.field_Lb, var3Lifetime1, GzipInflater.field_h.a(true), 79);
           }
           GzipInflater.field_h = null;
-          fi.a(-393711775);
+          fi.closeLobbyContextMenu(-393711775);
         }
     }
 

@@ -77,8 +77,8 @@ final class vg {
             var6.field_M = 0;
             sc.field_f.field_db = n.field_h.toUpperCase();
             var7 = (2 + BirthDateValidator.field_k.field_M) / 2;
-            tn.field_j.a(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-            ChessScreenController.field_g.a(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
+            tn.field_j.setWidgetBounds(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+            ChessScreenController.field_g.setWidgetBounds(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
             if (SocketConnector.field_d.length == 1 &&
               2 == SocketConnector.field_d[0]) {
               var8 = 0;
@@ -169,7 +169,7 @@ final class vg {
                       }
                     }
                   }
-                  pc.field_Mb = "<col=A00000>" + sk.field_q + "<br>" + ChessBoardAndInterfaceAssets.field_b + (String) (var9);
+                  ReportPlayerPanel.field_Mb = "<col=A00000>" + sk.field_q + "<br>" + ChessBoardAndInterfaceAssets.field_b + (String) (var9);
                 }
               }
             } else {
@@ -202,16 +202,16 @@ final class vg {
           }
           stackIn_68_0 = ModalDialogHost.field_T;
           stackIn_69_1 = (param3) && (!param0) && (!LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_68_0).a(stackIn_69_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_68_0).updateRootWidgetInput(stackIn_69_1, (byte) 88);
           stackIn_73_0 = BirthDateValidator.field_k;
           stackIn_74_1 = (param3) && (!param0) && (!LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_73_0).a(stackIn_74_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_73_0).updateRootWidgetInput(stackIn_74_1, (byte) 88);
           if (param2 >= -28) {
             field_a = -76;
           }
           stackIn_80_0 = RichTextLayout.field_i;
           stackIn_81_1 = (param3) && (!param0) && (LobbyOverlayState.field_a);
-          ((LobbyWidget) (Object) stackIn_80_0).a(stackIn_81_1, (byte) 88);
+          ((LobbyWidget) (Object) stackIn_80_0).updateRootWidgetInput(stackIn_81_1, (byte) 88);
           qa.field_f.field_a.f((byte) 109);
           if (null != ib.field_d) {
             if (sc.field_d.field_L != 0) {

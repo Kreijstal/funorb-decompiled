@@ -170,7 +170,7 @@ final class DirectByteStorage extends ByteStorage {
           var7 = var5_int - 10;
           if (param0.field_j > 0 &&
             null != param0.field_y) {
-            LobbyContextMenuController.a((byte) 95);
+            LobbyContextMenuController.clearMeshFaceDepthBuckets((byte) 95);
           }
           ResourceArchive.field_a = 0;
           if (param2 >= -67) {

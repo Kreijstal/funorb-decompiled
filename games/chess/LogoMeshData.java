@@ -116,11 +116,11 @@ final class LogoMeshData {
         if (!param2 && (SoftwareRasterizer.field_h != PcmOutputWorker.field_d ||
           fn.field_c != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == EncodedNameLoginCredentials.field_j.field_i &&
           SoftwareRasterizer.field_h == EncodedNameLoginCredentials.field_j.field_e)) {
-          if (pd.field_Rb != null) {
-            LobbyContextMenu.a(127, false);
+          if (LobbyScrollbar.field_Rb != null) {
+            LobbyContextMenu.layoutLobbyInterface(127, false);
           } else {
             if (ib.field_d != null) {
-              LobbyContextMenu.a(122, true);
+              LobbyContextMenu.layoutLobbyInterface(122, true);
             } else {
               DialogMessagePane.g((byte) -127);
             }
@@ -144,10 +144,10 @@ final class LogoMeshData {
           vg.a(param2, param7, (byte) -84, param5);
         }
         if (0 < AccountRequestState.field_c) {
-          pc.a(param5, -91, param6, param2, param7);
+          ReportPlayerPanel.a(param5, -91, param6, param2, param7);
         }
         if (LobbyOverlayState.field_a &&
-          pd.field_Rb.field_hc <= pd.field_Rb.field_Xb) {
+          LobbyScrollbar.field_Rb.field_hc <= LobbyScrollbar.field_Rb.field_Xb) {
           ArrayWidgetContainer.field_G.field_tb = false;
           ib.field_c.field_Jb.field_db = ChessMoveRecord.field_b;
           ModalDialogHost.a(ib.field_c.field_Kb, -128);
