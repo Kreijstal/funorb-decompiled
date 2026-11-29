@@ -737,7 +737,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             StripedProgressWidget.field_Q = 10;
           }
           if (var4 == 7) {
-            ak.openServerListPage(false, ArrayWidgetContainer.i(81));
+            ChessMatchStatsSubmission.openServerListPage(false, ArrayWidgetContainer.i(81));
           }
           if (var4 == 8) {
             gh.a(ArrayWidgetContainer.i(81), -161);
@@ -752,7 +752,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             jd.reloadAppletPage((byte) -117, ArrayWidgetContainer.i(81));
           }
           if (12 == var4) {
-            sg.a(ArrayWidgetContainer.i(81), (byte) 125, ChessMatchSession.g(115));
+            sg.a(ArrayWidgetContainer.i(81), (byte) 125, ChessMatchSession.getPendingAccountPagePath(115));
           }
           if (var4 == 13) {
             try {

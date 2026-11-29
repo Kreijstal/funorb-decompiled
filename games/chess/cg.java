@@ -98,7 +98,7 @@ final class cg {
           if (!param3) {
             stackIn_4_0 = ph.field_m;
           } else {
-            stackIn_4_0 = aa.field_a;
+            stackIn_4_0 = ChessScreenController.field_a;
           }
           var6 = stackIn_4_0;
           if (TextLineMetrics.field_g == 0) {

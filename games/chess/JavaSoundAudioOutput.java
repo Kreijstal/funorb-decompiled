@@ -119,7 +119,7 @@ final class JavaSoundAudioOutput extends AudioOutput {
           this.field_z = param0;
         } catch (javax.sound.sampled.LineUnavailableException lineUnavailableException) {
           if (me.countSetBits(param0, -100) != 1) {
-            this.openDevice(ak.roundUpPowerOfTwo(param0, 1045));
+            this.openDevice(ChessMatchStatsSubmission.roundUpPowerOfTwo(param0, 1045));
             return;
           }
           this.field_v = null;

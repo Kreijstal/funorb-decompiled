@@ -34,7 +34,7 @@ final class hb {
         }
     }
 
-    final static void a(boolean param0, int[] param1, byte param2, int[] param3, boolean param4, em param5, boolean param6) {
+    final static void a(boolean param0, int[] param1, byte param2, int[] param3, boolean param4, LogoMeshData param5, boolean param6) {
         int stackIn_63_0 = 0;
         int stackIn_63_1 = 0;
         RuntimeException stackIn_73_0 = null;
@@ -261,7 +261,7 @@ final class hb {
             return;
           }
           SecondaryNodeDequeIterator.field_b = param0;
-          ChessBoardState.a(false, 12);
+          ChessBoardState.setAccountDialogAction(false, 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

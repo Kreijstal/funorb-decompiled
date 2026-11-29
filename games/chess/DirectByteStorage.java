@@ -107,7 +107,7 @@ final class DirectByteStorage extends ByteStorage {
         RuntimeException var3 = null;
         try {
           if (param1 != 199) {
-            DirectByteStorage.a((em) null, -70, (byte) -122, -75, true);
+            DirectByteStorage.a((LogoMeshData) null, -70, (byte) -122, -75, true);
           }
           this.buffer = java.nio.ByteBuffer.allocateDirect(param0.length);
           this.buffer.position(0);
@@ -127,7 +127,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(em param0, int param1, byte param2, int param3, boolean param4) {
+    final static void a(LogoMeshData param0, int param1, byte param2, int param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_14_0 = false;
         int stackIn_34_0 = 0;

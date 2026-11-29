@@ -10,7 +10,7 @@ final class ChessMoveRecord {
     int field_f;
     static String field_a;
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void setContactVisibilityPreference(int param0, byte param1, int param2, int param3) {
         if (0 == param0 &&
           sg.field_d != param2) {
           sg.field_d = param2;
@@ -42,7 +42,7 @@ final class ChessMoveRecord {
         field_g = null;
     }
 
-    final static sa a(String param0, byte param1) {
+    final static sa validateEmailDomain(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -110,7 +110,7 @@ final class ChessMoveRecord {
         }
     }
 
-    final static void a(int param0) {
+    final static void openDisplayNameSelectionPanel(int param0) {
         if (ArchiveProvider.field_d != null) {
           ArchiveProvider.field_d.closeDialog((byte) -112);
         }

@@ -75,9 +75,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
         String var4 = null;
         var3 = Chess.field_G;
         try {
-          if (-1 == ac.field_k &&
+          if (-1 == ChessAchievementSubmission.field_k &&
             kj.field_c == -1) {
-            ac.field_k = BufferedSocket.field_k;
+            ChessAchievementSubmission.field_k = BufferedSocket.field_k;
             kj.field_c = rf.field_b;
           }
           ei.field_u = ei.field_u + 1;
@@ -123,23 +123,23 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 ChessBoardState.field_e = true;
               }
             }
-            ModalDialogHost.field_S = ac.field_k;
+            ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
           }
           if (!ChessBoardState.field_e &&
             ei.field_u < be.field_f &&
             AlphaWidgetContainer.field_O) {
-            ModalDialogHost.field_S = ac.field_k;
+            ModalDialogHost.field_S = ChessAchievementSubmission.field_k;
             ei.field_u = 0;
             ProgressMessageDialog.field_Db = kj.field_c;
           }
           BoundedRandomAccessFile.field_j = param0;
           if (ChessBoardState.field_e &&
-            ei.field_u == ae.field_k) {
+            ei.field_u == ClientContextException.field_k) {
             ChessBoardState.field_e = false;
             ei.field_u = 0;
           }
           kj.field_c = -1;
-          ac.field_k = -1;
+          ChessAchievementSubmission.field_k = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -167,7 +167,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     }
 
     final static void d(int param0, int param1, int param2) {
-        ac.field_k = param2;
+        ChessAchievementSubmission.field_k = param2;
         kj.field_c = param1;
         if (param0 != 33) {
           String var4 = (String) null;

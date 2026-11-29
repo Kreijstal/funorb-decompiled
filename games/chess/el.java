@@ -53,7 +53,7 @@ final class el extends cm {
     }
 
     final static void h(int param0) {
-        ChessBoardState.a(false, 4);
+        ChessBoardState.setAccountDialogAction(false, 4);
         int var1 = 73 % ((-38 - param0) / 61);
     }
 

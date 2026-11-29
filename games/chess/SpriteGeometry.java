@@ -10,13 +10,13 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_s;
     static MidiPcmStream field_q;
 
-    final static ae wrapClientException(Throwable param0, String param1) {
-        ae var2 = null;
-        if (param0 instanceof ae) {
-          var2 = (ae) ((Object) param0);
+    final static ClientContextException wrapClientException(Throwable param0, String param1) {
+        ClientContextException var2 = null;
+        if (param0 instanceof ClientContextException) {
+          var2 = (ClientContextException) ((Object) param0);
           var2.field_h = var2.field_h + ' ' + param1;
         } else {
-          var2 = new ae(param0, param1);
+          var2 = new ClientContextException(param0, param1);
         }
         return var2;
     }

@@ -351,7 +351,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_gamelist_all_games", -122);
                 if (null != var2) {
-                  em.field_M = ad.a(-29410, var2);
+                  LogoMeshData.field_M = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_gamelist_status", -95);
                 if (var2 != null) {
@@ -379,7 +379,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_play_rated", -93);
                 if (var2 != null) {
-                  ae.field_c = ad.a(-29410, var2);
+                  ClientContextException.field_c = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_create_unrated", -117);
                 if (var2 != null) {
@@ -507,7 +507,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_chat_lobby_show_all", -74);
                 if (var2 != null) {
-                  ae.field_d = ad.a(-29410, var2);
+                  ClientContextException.field_d = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_chat_lobby_friends_only", -113);
                 if (null != var2) {
@@ -667,7 +667,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("x_wants_to_join", -115);
                 if (null != var2) {
-                  ak.field_x = ad.a(-29410, var2);
+                  ChessMatchStatsSubmission.field_x = ad.a(-29410, var2);
                 }
                 var2 = cd.a("accept", -83);
                 if (var2 != null) {
@@ -707,7 +707,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("players_in_game", -126);
                 if (null != var2) {
-                  ae.field_i = ad.a(-29410, var2);
+                  ClientContextException.field_i = ad.a(-29410, var2);
                 }
                 var2 = cd.a("you_are_invited_to_xs_game", -77);
                 if (var2 != null) {
@@ -1569,7 +1569,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("login_email", -105);
                 if (null != var2) {
-                  em.field_k = ad.a(-29410, var2);
+                  LogoMeshData.field_k = ad.a(-29410, var2);
                 }
                 var2 = cd.a("login_username_tooltip", -96);
                 if (var2 != null) {
@@ -1948,7 +1948,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("unpacking_soundeffects", -121);
                 if (null != var2) {
-                  ae.field_a = ad.a(-29410, var2);
+                  ClientContextException.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("unpacking_music", -108);
                 if (null != var2) {
@@ -2030,7 +2030,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("login_createaccount", -74);
                 if (null != var2) {
-                  aa.field_a = ad.a(-29410, var2);
+                  ChessScreenController.field_a = ad.a(-29410, var2);
                 }
                 var2 = cd.a("tohighscores", -115);
                 if (var2 != null) {

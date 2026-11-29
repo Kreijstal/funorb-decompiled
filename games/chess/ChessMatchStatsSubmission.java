@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak extends IntrusiveNode {
+final class ChessMatchStatsSubmission extends IntrusiveNode {
     static int field_j;
     static int[][] field_q;
     static kj field_u;
@@ -113,7 +113,7 @@ final class ak extends IntrusiveNode {
               var2 = new java.net.URL(param1.getCodeBase(), "toserverlist.ws");
               if (param0) {
                 var3 = (Object) null;
-                ak.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 6, (Object) null);
+                ChessMatchStatsSubmission.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 6, (Object) null);
               }
               param1.getAppletContext().showDocument(rh.a(var2, param1, (byte) -87), "_top");
               return;
@@ -175,7 +175,7 @@ final class ak extends IntrusiveNode {
         String[] var18 = null;
         try {
           if (param11 != 22193) {
-            ak.c((byte) -125);
+            ChessMatchStatsSubmission.c((byte) -125);
           }
           var18 = (String[]) null;
           Chess.configureSharedInterfaceResources(param8, (String[]) null, param1, param6, param14, param7, param2, param4, param12, param15, param9, param13, 1, param3, param10, param0, param16, 1, param5);
@@ -278,7 +278,7 @@ final class ak extends IntrusiveNode {
     final static boolean a(boolean param0) {
         if (!param0) {
           Object var2 = (Object) null;
-          ak.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 23, (Object) null);
+          ChessMatchStatsSubmission.postAwtWakeupEvent((PlatformTaskDispatcher) null, (byte) 23, (Object) null);
           if (!EmailFormatValidator.h(105)) {
             return false;
           }
@@ -314,7 +314,7 @@ final class ak extends IntrusiveNode {
         return 1 + param0;
     }
 
-    ak(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    ChessMatchStatsSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_w = param1;

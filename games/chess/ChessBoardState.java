@@ -18,7 +18,7 @@ class ChessBoardState {
     int field_o;
     ChessMoveRecord[] field_h;
 
-    final static void a(int param0, boolean param1, int param2, int param3) {
+    final static void switchChessScreen(int param0, boolean param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -35,7 +35,7 @@ class ChessBoardState {
           }
           if (CachedArchiveSource.a(AsyncUrlDownload.field_h, true)) {
             var4_int = 0;
-            ae.field_e[AsyncUrlDownload.field_h].a((byte) 123, param1, var4_int);
+            ClientContextException.field_e[AsyncUrlDownload.field_h].initializeScreenSelection((byte) 123, param1, var4_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -102,11 +102,11 @@ class ChessBoardState {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setAccountDialogAction(boolean param0, int param1) {
         try {
           rn.field_a = param1;
           if (param0) {
-            ChessBoardState.a(83, false, 26, 15);
+            ChessBoardState.switchChessScreen(83, false, 26, 15);
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "uk.RA(" + param0 + ',' + param1 + ')');
@@ -1132,7 +1132,7 @@ class ChessBoardState {
           this.field_m = param2;
           this.field_d = param1;
           if (param0 != 2) {
-            ChessBoardState.a(true, 82);
+            ChessBoardState.setAccountDialogAction(true, 82);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1360,7 +1360,7 @@ class ChessBoardState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 61) {
-            ChessBoardState.a(true, -111);
+            ChessBoardState.setAccountDialogAction(true, -111);
           }
           if (this.isKingInCheck(param1, 97) &&
             !this.hasAnyLegalMove(param1, -111)) {

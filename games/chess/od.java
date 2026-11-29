@@ -167,9 +167,9 @@ final class od extends InteractiveWidget {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_O[0][var0] = ak.bitwiseOr(ak.bitwiseOr(ak.bitwiseOr(var8 << 16, ak.bitwiseOr(var10 << 24, ak.bitwiseOr(ak.bitwiseOr(ak.bitwiseOr(var2 << 48, var2 << 56), var6 << 40), var2 << 32))), var4 << 8), var12);
+            field_O[0][var0] = ChessMatchStatsSubmission.bitwiseOr(ChessMatchStatsSubmission.bitwiseOr(ChessMatchStatsSubmission.bitwiseOr(var8 << 16, ChessMatchStatsSubmission.bitwiseOr(var10 << 24, ChessMatchStatsSubmission.bitwiseOr(ChessMatchStatsSubmission.bitwiseOr(ChessMatchStatsSubmission.bitwiseOr(var2 << 48, var2 << 56), var6 << 40), var2 << 32))), var4 << 8), var12);
             for (var14 = 1; 8 > var14; var14++) {
-                field_O[var14][var0] = ak.bitwiseOr(field_O[var14 - 1][var0] >>> 8, field_O[-1 + var14][var0] << 56);
+                field_O[var14][var0] = ChessMatchStatsSubmission.bitwiseOr(field_O[var14 - 1][var0] >>> 8, field_O[-1 + var14][var0] << 56);
             }
             var0++;
         }

@@ -254,7 +254,7 @@ final class de {
           return;
         }
         if (0 <= IntrusiveDeque.field_f) {
-          ae.field_e[IntrusiveDeque.field_f].c((byte) -57);
+          ClientContextException.field_e[IntrusiveDeque.field_f].c((byte) -57);
         }
         if (param0 != -31645) {
           return;

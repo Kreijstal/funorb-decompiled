@@ -99,8 +99,8 @@ final class CachedArchiveSource extends ArchiveProvider {
           AccountNameAvailabilityValidator.field_m.a((byte) 125, DropTargetWidgetContainer.field_N);
           var17 = new ci(0L, (ci) null);
           var17.field_I = new IntrusiveDeque();
-          ac.field_j = new nb(0L, var17, param1, param4);
-          DropTargetWidgetContainer.field_N.a((byte) 123, ac.field_j);
+          ChessAchievementSubmission.field_j = new nb(0L, var17, param1, param4);
+          DropTargetWidgetContainer.field_N.a((byte) 123, ChessAchievementSubmission.field_j);
           qj.field_e = new ci(0L, param2);
           DropTargetWidgetContainer.field_N.a((byte) 126, qj.field_e);
           BoundedRandomAccessFile.field_f = new ci(0L, param5);
@@ -414,7 +414,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (decompiledSharedTail0) {
               var9_ref_String = tk.field_h.readNullableString(true);
               if (null != var9_ref_String) {
-                aa.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var9_ref_String);
+                ChessScreenController.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var9_ref_String);
               }
             }
             ImageProducerRasterBuffer.d(65280);

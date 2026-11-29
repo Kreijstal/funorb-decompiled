@@ -658,7 +658,7 @@ final class ai {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          em.a(param4 + param3.field_r, this.field_e, param3.field_y, param0 + param3.field_u, 24599, param3.field_C);
+          LogoMeshData.a(param4 + param3.field_r, this.field_e, param3.field_y, param0 + param3.field_u, 24599, param3.field_C);
           if (null != this.field_k) {
             var6_int = this.field_g + (param3.field_u + param0);
             if (param1.field_l == 1) {

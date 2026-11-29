@@ -126,7 +126,7 @@ final class rb {
         if (param0 != 46) {
           field_b = (BitmapFont) null;
         }
-        return aa.field_i;
+        return ChessScreenController.field_i;
     }
 
     static {

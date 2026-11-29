@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class em {
+final class LogoMeshData {
     short[] field_J;
     short[] field_l;
     static String field_M;
@@ -47,7 +47,7 @@ final class em {
     int[] field_L;
     short[] field_g;
 
-    final void a(int param0, int param1, byte param2, int param3, int param4) {
+    final void scaleMeshVertices(int param0, int param1, byte param2, int param3, int param4) {
         int var6 = 0;
         int var7 = Chess.field_G;
         if (param2 != -70) {
@@ -381,7 +381,7 @@ final class em {
         }
     }
 
-    em() {
+    LogoMeshData() {
         this.field_c = false;
         this.field_j = (byte) 0;
     }

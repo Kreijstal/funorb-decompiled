@@ -49,7 +49,7 @@ final class qm {
         String var11;
         int var12;
         int var13;
-        ae var14;
+        ClientContextException var14;
         StringWriter var15;
         String var16;
         String var17;
@@ -75,8 +75,8 @@ final class qm {
         String var2Lifetime3Lifetime12;
         String var11Lifetime3Lifetime1;
         var13 = Chess.field_G;
-        if (param1 instanceof ae) {
-          var14 = (ae) ((Object) param1);
+        if (param1 instanceof ClientContextException) {
+          var14 = (ClientContextException) ((Object) param1);
           param1 = var14.field_g;
           var2 = var14.field_h + " | ";
           var11 = var2;
@@ -459,7 +459,7 @@ final class qm {
           if (6 == IntrusiveDeque.field_f &&
             vk.field_b == 0) {
             IntrusiveDeque.field_f = 0;
-            ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, 0);
+            ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, 0);
           }
         }
     }

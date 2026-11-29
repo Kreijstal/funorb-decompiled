@@ -108,7 +108,7 @@ final class SoundCache {
             field_e = (String) null;
           }
           var3_int = 0;
-          var4 = ak.field_j;
+          var4 = ChessMatchStatsSubmission.field_j;
           while (var3_int < ka.field_g.length) {
             var5 = cb.field_k[var3_int];
             if (var5 >= 0) {

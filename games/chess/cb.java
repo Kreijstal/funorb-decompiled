@@ -8,7 +8,7 @@ final class cb {
     static int[] field_k;
     static int field_a;
     int field_d;
-    static ak field_e;
+    static ChessMatchStatsSubmission field_e;
     static int field_c;
     static int[][] field_h;
     static int field_f;

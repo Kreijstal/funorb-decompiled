@@ -160,7 +160,7 @@ final class IntrusiveDeque {
             }
             if (param0 == 10) {
               var4 = 0;
-              ChessMoveRecord.a(124);
+              ChessMoveRecord.openDisplayNameSelectionPanel(124);
             }
             if (var4 != 0) {
               if (bc.field_d) {

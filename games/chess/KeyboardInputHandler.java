@@ -350,7 +350,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           var11 = new di[var7];
           if (null != param4.field_q) {
             for (var12 = 0; var12 < param4.field_q.length; var12++) {
-              var13_ref_j = ak.field_u.a(param4.field_q[var12], 0);
+              var13_ref_j = ChessMatchStatsSubmission.field_u.a(param4.field_q[var12], 0);
               var8[var12] = var13_ref_j.field_x;
               var9[var12] = param4.field_r[var12];
               var11[var12] = KeyboardInputHandler.a((byte) 88, param1, param2, param3, var13_ref_j);

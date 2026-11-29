@@ -587,8 +587,8 @@ final class pc extends ci {
             uj.field_j.field_pb = 0;
             var5 = uj.field_j;
             var5.field_M = 0;
-            aa.field_g.field_pb = 0;
-            var6 = aa.field_g;
+            ChessScreenController.field_g.field_pb = 0;
+            var6 = ChessScreenController.field_g;
             var6.field_M = 0;
             tn.field_j.field_pb = 0;
             var7 = tn.field_j;
@@ -624,10 +624,10 @@ final class pc extends ci {
                   uj.field_j.field_Ab = nj.field_x.field_Q;
                 }
               }
-              aa.field_g.a(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-              aa.field_g.field_db = fl.field_k.toUpperCase();
-              var8 = aa.field_g;
-              stackIn_19_0 = aa.field_g;
+              ChessScreenController.field_g.a(var9, BirthDateValidator.field_k.field_M - var9, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
+              ChessScreenController.field_g.field_db = fl.field_k.toUpperCase();
+              var8 = ChessScreenController.field_g;
+              stackIn_19_0 = ChessScreenController.field_g;
               stackIn_20_1 = (param2) && (0L == BoundedRandomAccessFile.field_e);
               stackIn_19_0.field_tb = stackIn_20_1;
               var10 = 2;
@@ -842,8 +842,8 @@ final class pc extends ci {
                 }
                 if ((var16 == 0) &&
                   (decompiledFrameRemainder0 = (var19 != 0))) {
-                  aa.field_g.field_tb = false;
-                  decompiledFrameRemainder0 = !(!aa.field_g.field_Db);
+                  ChessScreenController.field_g.field_tb = false;
+                  decompiledFrameRemainder0 = !(!ChessScreenController.field_g.field_Db);
                   if (decompiledFrameRemainder0) {
                     var11 = null;
                     var12 = 0;
@@ -860,8 +860,8 @@ final class pc extends ci {
                 if ((decompiledFrameRemainder3) &&
                   (decompiledFrameRemainder2) &&
                   (decompiledFrameRemainder0)) {
-                  aa.field_g.field_tb = false;
-                  if (aa.field_g.field_Db) {
+                  ChessScreenController.field_g.field_tb = false;
+                  if (ChessScreenController.field_g.field_Db) {
                     boolean decompiledSharedTail1 = (qa.field_f.field_a.field_Hb != 0);
                     if (!decompiledSharedTail1) {
                       field_Mb = gh.field_e;
@@ -877,8 +877,8 @@ final class pc extends ci {
               if ((decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder0)) {
-                aa.field_g.field_tb = false;
-                decompiledFrameRemainder0 = !(!aa.field_g.field_Db);
+                ChessScreenController.field_g.field_tb = false;
+                decompiledFrameRemainder0 = !(!ChessScreenController.field_g.field_Db);
                 if (decompiledFrameRemainder0) {
                   var11 = null;
                   var12 = 0;
@@ -972,7 +972,7 @@ final class pc extends ci {
             if (sc.field_d.field_L != 0) {
               ConfirmedEmailAvailabilityValidator.a(param4, pd.field_Rb.g((byte) -80), 28113);
             }
-            if (aa.field_g.field_L != 0) {
+            if (ChessScreenController.field_g.field_L != 0) {
               SocketArchiveNetworkClient.field_w = true;
             }
             if (uj.field_j.field_L != 0) {

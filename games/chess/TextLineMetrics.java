@@ -112,7 +112,7 @@ final class TextLineMetrics {
         int var8Lifetime1;
         int var9Lifetime1;
         var13 = Chess.field_G;
-        ac.field_j.field_Kb.field_I.clear(-31023);
+        ChessAchievementSubmission.field_j.field_Kb.field_I.clear(-31023);
         var4 = null;
         var5 = 0;
         if (param3 != 8) {
@@ -155,7 +155,7 @@ final class TextLineMetrics {
         for (var8 = 0; var8 < qf.field_c; var8++) {
           var9_ref_ld = NodeHashTableIterator.field_i[var8];
           if (var9_ref_ld.field_f != null) {
-            ac.field_j.field_Kb.a((byte) 124, var9_ref_ld.field_f);
+            ChessAchievementSubmission.field_j.field_Kb.a((byte) 124, var9_ref_ld.field_f);
             var9_ref_ld.field_f.a(param0, var9_ref_ld.field_f.e((byte) 89), param3 + 2147483640, param2, var7Lifetime1);
             var7Lifetime1 = var7Lifetime1 + param2;
             if (var9_ref_ld.field_f.field_L != 0) {
@@ -163,29 +163,29 @@ final class TextLineMetrics {
             }
           }
         }
-        var8Lifetime1 = ac.field_j.field_Kb.field_pb + ac.field_j.field_Kb.field_N - (-var6 + var7Lifetime1);
-        ac.field_j.field_Kb.field_V = ac.field_j.field_Kb.field_V + var8Lifetime1;
-        ac.field_j.field_Kb.field_pb = ac.field_j.field_Kb.field_pb - var8Lifetime1;
+        var8Lifetime1 = ChessAchievementSubmission.field_j.field_Kb.field_pb + ChessAchievementSubmission.field_j.field_Kb.field_N - (-var6 + var7Lifetime1);
+        ChessAchievementSubmission.field_j.field_Kb.field_V = ChessAchievementSubmission.field_j.field_Kb.field_V + var8Lifetime1;
+        ChessAchievementSubmission.field_j.field_Kb.field_pb = ChessAchievementSubmission.field_j.field_Kb.field_pb - var8Lifetime1;
         if (EmailFormatValidator.field_l) {
-          ac.field_j.field_Kb.field_pb = var7Lifetime1;
+          ChessAchievementSubmission.field_j.field_Kb.field_pb = var7Lifetime1;
         }
-        ac.field_j.field_Kb.field_N = var7Lifetime1 - ac.field_j.field_Kb.field_pb;
+        ChessAchievementSubmission.field_j.field_Kb.field_N = var7Lifetime1 - ChessAchievementSubmission.field_j.field_Kb.field_pb;
         if (EmailFormatValidator.field_l) {
           EmailFormatValidator.field_l = false;
-          ac.field_j.field_Kb.field_V = -ac.field_j.field_Kb.field_pb + ac.field_j.field_Jb.field_pb;
+          ChessAchievementSubmission.field_j.field_Kb.field_V = -ChessAchievementSubmission.field_j.field_Kb.field_pb + ChessAchievementSubmission.field_j.field_Jb.field_pb;
           fl.field_j = true;
-          ac.field_j.field_Kb.field_vb = 0;
+          ChessAchievementSubmission.field_j.field_Kb.field_vb = 0;
         }
         if (SingleChildWidgetContainer.field_L &&
-          ac.field_l != null) {
+          ChessAchievementSubmission.field_l != null) {
           fl.field_j = true;
         }
-        var9Lifetime1 = -ac.field_j.field_Kb.field_pb - ac.field_j.field_Kb.field_N + ac.field_j.field_Jb.field_pb;
+        var9Lifetime1 = -ChessAchievementSubmission.field_j.field_Kb.field_pb - ChessAchievementSubmission.field_j.field_Kb.field_N + ChessAchievementSubmission.field_j.field_Jb.field_pb;
         if (fl.field_j) {
-          ac.field_j.field_Kb.field_vb = var9Lifetime1 - ac.field_j.field_Kb.field_V;
+          ChessAchievementSubmission.field_j.field_Kb.field_vb = var9Lifetime1 - ChessAchievementSubmission.field_j.field_Kb.field_V;
         }
-        ac.field_j.a((byte) -109, param2, true, param1 * 2 * param2);
-        stackIn_50_0 = (ac.field_j.field_Kb.field_V + ac.field_j.field_Kb.field_vb == var9Lifetime1);
+        ChessAchievementSubmission.field_j.a((byte) -109, param2, true, param1 * 2 * param2);
+        stackIn_50_0 = (ChessAchievementSubmission.field_j.field_Kb.field_V + ChessAchievementSubmission.field_j.field_Kb.field_vb == var9Lifetime1);
         fl.field_j = stackIn_50_0;
         return (ld) (var4);
     }

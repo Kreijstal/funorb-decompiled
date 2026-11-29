@@ -211,7 +211,7 @@ final class nb extends ci {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        ac var11 = null;
+        ChessAchievementSubmission var11 = null;
         BitPacketBuffer var12 = null;
         bk var13 = null;
         int[] var14 = null;
@@ -263,7 +263,7 @@ final class nb extends ci {
               ImageProducerRasterBuffer.d(65280);
             }
           } else {
-            var11 = (ac) (ProgressMessageDialog.field_vb.beginBackward(-18110));
+            var11 = (ChessAchievementSubmission) (ProgressMessageDialog.field_vb.beginBackward(-18110));
             if (var11 == null) {
               ImageProducerRasterBuffer.d(65280);
               return;

@@ -97,7 +97,7 @@ abstract class ArchiveNetworkClient {
           MidiNoteMask.field_n = args;
           SocketConnector.field_d = param13;
           GzipInflater.field_e = param14;
-          ae.field_b = param12;
+          ClientContextException.field_b = param12;
           ConfirmedEmailAvailabilityValidator.field_m = param8;
           mk.field_c = param1;
           sh.field_b = ao.a(param5, "gameprivacy", param2 + 2993, "lobby");
@@ -127,7 +127,7 @@ abstract class ArchiveNetworkClient {
           SoundCache.field_h = new ci(0L, EditableTextField.field_P);
           SoundCache.field_h.field_fb = 1;
           ln.field_cc = new ci(0L, sc.field_h, qf.field_h.toUpperCase());
-          he.field_Hb = new ci((long)param2, DequeWidgetContainer.field_G, em.field_M.toUpperCase());
+          he.field_Hb = new ci((long)param2, DequeWidgetContainer.field_G, LogoMeshData.field_M.toUpperCase());
           oh.field_a = new ci(0L, DefaultTextWidgetRenderer.field_d);
           ue.field_d = new ci(0L, bo.field_e, ByteArrayPoolSupport.field_b);
           in.field_b = new ci(0L, DialogMessagePane.field_M, de.field_a);
@@ -136,7 +136,7 @@ abstract class ArchiveNetworkClient {
           lg.field_c = new ci(0L, DialogMessagePane.field_M, vh.field_d);
           vk.field_i = new ci(0L, DualLinkNode.field_j, RegistrationAgreementPane.field_R);
           ci.field_zb = new nb(0L, new ci(0L, (ci) null), FrameTimer.field_b, Bzip2State.field_o);
-          ImageProducerRasterBuffer.field_l = new ci(0L, nj.field_x, ae.field_c.toUpperCase());
+          ImageProducerRasterBuffer.field_l = new ci(0L, nj.field_x, ClientContextException.field_c.toUpperCase());
           ImageProducerRasterBuffer.field_l.field_tb = bo.field_c;
           stackIn_6_0 = null;
           stackIn_6_1 = null;
@@ -264,7 +264,7 @@ abstract class ArchiveNetworkClient {
             }
           }
           uj.field_j = new ci(0L, nj.field_x);
-          aa.field_g = new ci(0L, nj.field_x);
+          ChessScreenController.field_g = new ci(0L, nj.field_x);
           tn.field_j = new ci(0L, ic.field_c);
           tn.field_j.a(EditableTextField.field_P, -2147483648);
           var17 = tn.field_j;
@@ -287,7 +287,7 @@ abstract class ArchiveNetworkClient {
             }
           }
           BirthDateValidator.field_k.a((byte) 123, uj.field_j);
-          BirthDateValidator.field_k.a((byte) 123, aa.field_g);
+          BirthDateValidator.field_k.a((byte) 123, ChessScreenController.field_g);
           BirthDateValidator.field_k.a((byte) 126, tn.field_j);
           qf.field_f = new ci(0L, dc.field_s, AccountNameAvailabilityValidator.field_v.toUpperCase());
           BufferedSocket.field_d = new ci(0L, PacketBuffer.field_k, vk.field_f.toUpperCase());

@@ -46,7 +46,7 @@ final class sj implements WidgetRenderer {
         return true;
     }
 
-    final static void a(int param0, int param1, ak param2) {
+    final static void a(int param0, int param1, ChessMatchStatsSubmission param2) {
         BitPacketBuffer var7 = null;
         BitPacketBuffer var8 = null;
         int var4 = 0;
@@ -79,8 +79,8 @@ final class sj implements WidgetRenderer {
 
     final static ci a(byte param0) {
         if (param0 != -57) {
-          ak var2 = (ak) null;
-          sj.a(50, 74, (ak) null);
+          ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
+          sj.a(50, 74, (ChessMatchStatsSubmission) null);
         }
         return fl.c((byte) 70);
     }

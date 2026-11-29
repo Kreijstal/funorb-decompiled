@@ -78,7 +78,7 @@ final class hg {
           }
           BitPacketBuffer.field_t = param8.field_I;
           BitPacketBuffer.field_t.clear(-31023);
-          ae.field_f = new SecondaryNodeHashTable(param1);
+          ClientContextException.field_f = new SecondaryNodeHashTable(param1);
           if (param4.field_I == null) {
             param4.field_I = new IntrusiveDeque();
           }

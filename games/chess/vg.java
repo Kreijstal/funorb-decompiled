@@ -69,8 +69,8 @@ final class vg {
             var17 = var15;
             uj.field_j.field_pb = 0;
             var17.field_M = 0;
-            var5 = aa.field_g;
-            aa.field_g.field_pb = 0;
+            var5 = ChessScreenController.field_g;
+            ChessScreenController.field_g.field_pb = 0;
             var5.field_M = 0;
             var6 = tn.field_j;
             tn.field_j.field_pb = 0;
@@ -78,7 +78,7 @@ final class vg {
             sc.field_f.field_db = n.field_h.toUpperCase();
             var7 = (2 + BirthDateValidator.field_k.field_M) / 2;
             tn.field_j.a(0, -2 + var7, -2147483648, 40, BirthDateValidator.field_k.field_pb - 40);
-            aa.field_g.a(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
+            ChessScreenController.field_g.a(var7, BirthDateValidator.field_k.field_M - var7, -2147483648, 40, -40 + BirthDateValidator.field_k.field_pb);
             if (SocketConnector.field_d.length == 1 &&
               2 == SocketConnector.field_d[0]) {
               var8 = 0;
@@ -108,9 +108,9 @@ final class vg {
                 break;
               }
             }
-            aa.field_g.field_tb = true;
+            ChessScreenController.field_g.field_tb = true;
             if (!ud.field_b) {
-              stackIn_36_0 = aa.field_g;
+              stackIn_36_0 = ChessScreenController.field_g;
               if (var8 == 0) {
                 stackIn_37_1 = MusicPatch.field_m;
               } else {
@@ -123,7 +123,7 @@ final class vg {
               } else {
                 stackIn_40_1 = he.field_Jb;
               }
-              stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{aa.field_g.field_db}, (byte) -77);
+              stackIn_39_0.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(stackIn_40_1, new String[]{ChessScreenController.field_g.field_db}, (byte) -77);
               sc.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
               pk.field_g = true;
@@ -147,8 +147,8 @@ final class vg {
                 }
               }
               if (!pk.field_g) {
-                aa.field_g.field_tb = false;
-                if (aa.field_g.field_Db) {
+                ChessScreenController.field_g.field_tb = false;
+                if (ChessScreenController.field_g.field_Db) {
                   var9 = null;
                   if (d.field_Gb) {
                     var9 = "<col=A00000>" + DisplayMode.field_h + "</col>";
@@ -197,7 +197,7 @@ final class vg {
                 var9 = (String) (var9) + "...";
               }
               tn.field_j.field_db = (String) (var9);
-              aa.field_g.field_db = ue.field_b.toUpperCase();
+              ChessScreenController.field_g.field_db = ue.field_b.toUpperCase();
             }
           }
           stackIn_68_0 = ModalDialogHost.field_T;
@@ -217,7 +217,7 @@ final class vg {
             if (sc.field_d.field_L != 0) {
               SecondaryNodeDequeIterator.a(param1, (byte) -128);
             }
-            if (aa.field_g.field_L != 0) {
+            if (ChessScreenController.field_g.field_L != 0) {
               if (!ud.field_b) {
                 NetworkArchiveRequest.a((byte) 81, param1);
               } else {

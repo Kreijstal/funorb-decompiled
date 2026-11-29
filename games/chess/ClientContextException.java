@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ae extends RuntimeException {
+final class ClientContextException extends RuntimeException {
     static String field_c;
     static String field_a;
     String field_h;
-    static aa[] field_e;
+    static ChessScreenController[] field_e;
     static SecondaryNodeHashTable field_f;
     static java.security.SecureRandom field_j;
     static String field_d;
@@ -26,20 +26,20 @@ final class ae extends RuntimeException {
           field_f = null;
           return;
         }
-        ae.clearStaticReferences(83);
+        ClientContextException.clearStaticReferences(83);
         field_b = (RgbSprite[][]) null;
         field_d = null;
         field_f = null;
     }
 
-    ae(Throwable param0, String param1) {
+    ClientContextException(Throwable param0, String param1) {
         this.field_g = param0;
         this.field_h = param1;
     }
 
     static {
         field_a = "Unpacking sound effects";
-        field_e = new aa[12];
+        field_e = new ChessScreenController[12];
         field_d = "Show all lobby chat";
         field_k = 10;
         field_c = "Play rated game";

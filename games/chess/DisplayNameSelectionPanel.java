@@ -432,7 +432,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   if (!var12.field_Qb) {
                     var12.field_Gb.field_db = ok.field_Eb;
                   } else {
-                    var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ak.field_x, new String[]{var20}, (byte) -110);
+                    var12.field_Ob.field_db = MatchingFieldValidator.substituteIndexedPlaceholders(ChessMatchStatsSubmission.field_x, new String[]{var20}, (byte) -110);
                     var12.field_Gb.field_db = sk.field_s;
                     var12.field_Ub.field_db = qm.field_e;
                   }

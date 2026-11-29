@@ -412,11 +412,11 @@ final class mk {
                 var12.field_Wb.a(var34_int, var53_ref.field_v, -2147483648, var12.field_fc.field_pb, 0);
                 var34_int = var34_int + (var53_ref.field_v + qc.field_e);
               }
-              if (null != ae.field_b) {
+              if (null != ClientContextException.field_b) {
                 for (var36Lifetime1 = 0; qa.field_e > var36Lifetime1; var36Lifetime1++) {
-                  if (ae.field_b[var36Lifetime1] != null &&
+                  if (ClientContextException.field_b[var36Lifetime1] != null &&
                     (1 << BoundedRandomAccessFile.field_h + var36Lifetime1 & var14Lifetime1) != 0) {
-                    var42 = ae.field_b[var36Lifetime1][255 & var12.field_sc[var36Lifetime1]];
+                    var42 = ClientContextException.field_b[var36Lifetime1][255 & var12.field_sc[var36Lifetime1]];
                     var54 = var42;
                     var12.field_Ob[var36Lifetime1].field_jb = var42;
                     var12.field_Ob[var36Lifetime1].a(var34_int, var54.field_v, -2147483648, var12.field_fc.field_pb, 0);
@@ -456,7 +456,7 @@ final class mk {
               if (var12.field_ec != null) {
                 var31 += 2;
                 var37 = new StringBuilder(64);
-                discarded$1 = var37.append(ae.field_i);
+                discarded$1 = var37.append(ClientContextException.field_i);
                 discarded$2 = var37.append(var12.field_ec[0]);
                 for (var38_intLifetime1 = 1; var12.field_Xb > var38_intLifetime1; var38_intLifetime1++) {
                   discarded$3 = var37.append(", ");

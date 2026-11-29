@@ -242,7 +242,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (var7 == -1) {
               this.field_N.closeDialog((byte) -114);
             } else {
-              ChessBoardState.a(false, this.field_K[var6_int]);
+              ChessBoardState.setAccountDialogAction(false, this.field_K[var6_int]);
             }
             break;
           }

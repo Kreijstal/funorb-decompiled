@@ -43,7 +43,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void initializeGame(int param0);
 
-    final static void a(ac param0, int param1, int param2) {
+    final static void a(ChessAchievementSubmission param0, int param1, int param2) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var3 = null;
         int var4 = 0;
@@ -509,7 +509,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 bb.recordMaximumHeapMegabytes(75);
                 this.d((byte) 125);
-                ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, em.field_O, DisplayMode.field_c);
+                ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, LogoMeshData.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
                 v.field_e = dj.h(-13154);
                 do {
@@ -530,7 +530,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(hk.field_M > var3)) {
                       this.renderAppletFrame((byte) 119);
-                      ak.postAwtWakeupEvent(MatchingFieldValidator.field_l, (byte) 111, DirectByteStorage.field_h);
+                      ChessMatchStatsSubmission.postAwtWakeupEvent(MatchingFieldValidator.field_l, (byte) 111, DirectByteStorage.field_h);
                       break;
                     }
                     this.processClientTick(-120);
@@ -733,7 +733,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ka.field_c = 0;
               ConfirmedEmailAvailabilityValidator.field_p = 0;
               cg.field_a = param3;
-              em.field_O = param0;
+              LogoMeshData.field_O = param0;
               hk.field_H = param0;
               RegistrationAgreementPane.field_L = ArrayWidgetContainer.i(81);
               dupTemp$0 = new PlatformTaskDispatcher(param4, param2, param6, true);
@@ -841,7 +841,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (50 < fieldTemp$1) {
             MidiNoteMask.field_p = MidiNoteMask.field_p - 50;
             od.field_W = true;
-            DirectByteStorage.field_h.setSize(DisplayMode.field_c, em.field_O);
+            DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
             DirectByteStorage.field_h.setVisible(true);
             boolean decompiledSharedTail0 = (null != lk.field_a &&
               null == ec.field_e);
@@ -927,7 +927,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DirectByteStorage.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DirectByteStorage.field_h));
-          DirectByteStorage.field_h.setSize(DisplayMode.field_c, em.field_O);
+          DirectByteStorage.field_h.setSize(DisplayMode.field_c, LogoMeshData.field_O);
           DirectByteStorage.field_h.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == lk.field_a);
           if (!decompiledSharedTail0) {

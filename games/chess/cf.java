@@ -347,7 +347,7 @@ final class cf extends ci {
         } else {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, 192);
         }
-        ChessBoardRenderer.a((byte) -31, param1);
+        ChessBoardRenderer.drawChessOverlayLayers((byte) -31, param1);
     }
 
     final void a(byte param0, String param1, RgbSprite param2, int param3) {

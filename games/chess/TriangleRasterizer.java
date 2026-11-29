@@ -1761,7 +1761,7 @@ final class TriangleRasterizer {
         field_l = param3 - param1;
         TriangleRasterizer.centerProjection();
         if (field_p.length < field_l) {
-          field_p = new int[ak.roundUpPowerOfTwo(field_l, 1045)];
+          field_p = new int[ChessMatchStatsSubmission.roundUpPowerOfTwo(field_l, 1045)];
         }
         int var4 = param1 * SoftwareRasterizer.field_h + param0;
         for (var5 = 0; var5 < field_l; var5++) {

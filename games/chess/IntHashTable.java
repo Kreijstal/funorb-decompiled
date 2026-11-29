@@ -193,16 +193,16 @@ final class IntHashTable {
             }
             ArchiveSourceManager.field_l = new String[var4];
             ArrayBlockSupport.copyObjectRange(n.field_d, 0, ArchiveSourceManager.field_l, 0, var4);
-            em.field_m = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(n.field_d, 1 + var4, em.field_m, 0, -1 + (-var4 + var3_int));
+            LogoMeshData.field_m = new String[-1 - var4 + var3_int];
+            ArrayBlockSupport.copyObjectRange(n.field_d, 1 + var4, LogoMeshData.field_m, 0, -1 + (-var4 + var3_int));
             if (ArchiveSourceManager.field_l.length > NodeHashTableIterator.field_a.length) {
               stackIn_66_0 = ArchiveSourceManager.field_l.length;
             } else {
               stackIn_66_0 = NodeHashTableIterator.field_a.length;
             }
             var5 = stackIn_66_0;
-            if (em.field_m.length > EmailFormatValidator.field_p.length) {
-              stackIn_69_0 = em.field_m.length;
+            if (LogoMeshData.field_m.length > EmailFormatValidator.field_p.length) {
+              stackIn_69_0 = LogoMeshData.field_m.length;
             } else {
               stackIn_69_0 = EmailFormatValidator.field_p.length;
             }
@@ -239,12 +239,12 @@ final class IntHashTable {
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
               stackIn_81_0 = ka.field_g;
               stackIn_81_1 = var8Lifetime3 + 7 + var5;
-              stackIn_81_2 = ~em.field_m.length;
+              stackIn_81_2 = ~LogoMeshData.field_m.length;
               stackIn_81_3 = ~var8Lifetime3;
               if (stackIn_81_2 >= stackIn_81_3) {
                 stackIn_84_2 = "";
               } else {
-                stackIn_84_2 = em.field_m[var8Lifetime3];
+                stackIn_84_2 = LogoMeshData.field_m[var8Lifetime3];
               }
               stackIn_81_0[stackIn_81_1] = stackIn_84_2;
             }
@@ -293,10 +293,10 @@ final class IntHashTable {
             }
             in.field_i = stackIn_116_0 + stackIn_117_1;
           }
-          ak.field_j = kd.field_Hb - (in.field_i >> 1);
+          ChessMatchStatsSubmission.field_j = kd.field_Hb - (in.field_i >> 1);
           cb.field_h = new int[ka.field_g.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = ak.field_j;
+          var5Lifetime3 = ChessMatchStatsSubmission.field_j;
           while (var4Lifetime3 < ka.field_g.length) {
             var6Lifetime1 = cb.field_k[var4Lifetime3];
             if (var6Lifetime1 >= 0) {

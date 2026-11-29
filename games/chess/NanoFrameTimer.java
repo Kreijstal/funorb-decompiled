@@ -215,10 +215,10 @@ final class NanoFrameTimer extends FrameTimer {
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-              var4_ref_ln = (ln) (ae.field_f.get((long)var3, param0 + 2983));
+              var4_ref_ln = (ln) (ClientContextException.field_f.get((long)var3, param0 + 2983));
               if (var4_ref_ln == null) {
                 var4_ref_ln = new ln(qa.field_e);
-                ae.field_f.put(true, var4_ref_ln, (long)var3);
+                ClientContextException.field_f.put(true, var4_ref_ln, (long)var3);
               }
               MidiPcmStream.a(var1, var4_ref_ln, true, param0 ^ 101);
               fh.a((byte) -119, var4_ref_ln);
@@ -227,7 +227,7 @@ final class NanoFrameTimer extends FrameTimer {
             if (var2 == 9) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(param0 + 674914959);
               var4 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-96);
-              var12 = (ln) (ae.field_f.get((long)var3Lifetime4, 3000));
+              var12 = (ln) (ClientContextException.field_f.get((long)var3Lifetime4, 3000));
               var21 = var12;
               if (var12 == null) {
                 return;
@@ -255,7 +255,7 @@ final class NanoFrameTimer extends FrameTimer {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
                 var4Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-97);
-                var27_ref = (ln) (ae.field_f.get((long)var3Lifetime5, 3000));
+                var27_ref = (ln) (ClientContextException.field_f.get((long)var3Lifetime5, 3000));
                 if (var27_ref == null) {
                   return;
                 }
@@ -375,7 +375,7 @@ final class NanoFrameTimer extends FrameTimer {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort(674914976);
-            var14 = (ln) (ae.field_f.get((long)var3Lifetime6, 3000));
+            var14 = (ln) (ClientContextException.field_f.get((long)var3Lifetime6, 3000));
             var28 = var14;
             if (var14 != null) {
               if (11 != var2) {
@@ -495,7 +495,7 @@ final class NanoFrameTimer extends FrameTimer {
         try {
           BoundedRandomAccessFile.field_i = param2 * MusicPatchNode.d(-31137) / 1000;
           fd.a((byte) -103, param3);
-          aa.a(-8428, param3);
+          ChessScreenController.loadChessLogoMeshes(-8428, param3);
           cd.a((byte) 127, param3);
           tl.a(false);
           ie.b(540);

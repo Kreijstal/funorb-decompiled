@@ -66,11 +66,11 @@ final class ChessMatchSession {
           }
         }
         if (param0) {
-          this.a(true, -124);
+          this.updateMatchChatToggle(true, -124);
         }
     }
 
-    final void c(int param0, boolean param1) {
+    final void drawMatchChatToggle(int param0, boolean param1) {
         int stackIn_10_0 = 0;
         eb stackIn_12_0 = null;
         eb stackIn_12_1 = null;
@@ -125,7 +125,7 @@ final class ChessMatchSession {
         return (String) (var2);
     }
 
-    private final void a(int param0, int param1, boolean param2) {
+    private final void drawOnlineMatchIntro(int param0, int param1, boolean param2) {
         String[] array$0 = null;
         String stackIn_6_0;
         String[] stackIn_6_1;
@@ -207,14 +207,14 @@ final class ChessMatchSession {
           }
           this.field_C = stackIn_11_1;
           this.recordCheckDisplayTime((byte) 26);
-          this.a(param0, true, false);
+          this.recordSpecialMoveAchievements(param0, true, false);
         } else {
           EditableTextField.field_U.writeCipheredByte(58, -63);
           EditableTextField.field_U.writeByte(this.field_B.field_n, (byte) 98);
           EditableTextField.field_U.writeShort(this.field_t.getSelectedSquare(0), 100);
           EditableTextField.field_U.writeShort(param0, 93);
           EditableTextField.field_U.writeByte(this.field_l, (byte) 111);
-          this.a(param0, true, false);
+          this.recordSpecialMoveAchievements(param0, true, false);
           this.field_t.selectSquareAndGenerateMoves(-1, false, -1);
           this.field_l = 0;
         }
@@ -229,7 +229,7 @@ final class ChessMatchSession {
         this.field_z = this.field_z + param1;
     }
 
-    private final void d(byte param0) {
+    private final void drawMatchStatusPanels(byte param0) {
         int stackIn_3_0 = 0;
         int stackIn_8_0;
         int stackIn_8_1;
@@ -302,7 +302,7 @@ final class ChessMatchSession {
         int var19Lifetime1Lifetime1;
         var24 = Chess.field_G;
         var2 = -(DirectByteStorage.field_g.field_j / 2) + (8 + ph.field_l.field_j / 2);
-        if (this.c(25)) {
+        if (this.isMatchResultTransitionActive(25)) {
           stackIn_3_0 = this.field_d;
         } else {
           stackIn_3_0 = nc.field_T;
@@ -394,7 +394,7 @@ final class ChessMatchSession {
         var14 = stackIn_48_0;
         var15 = 127 + (int)(127.0 * Math.sin((double)qb.field_a / 7.9));
         if (this.field_B.field_f != -2 &&
-          !this.c(25)) {
+          !this.isMatchResultTransitionActive(25)) {
           BirthDateValidator.field_i = -5000 + qb.field_a;
         } else {
           if (this.field_g && (!(qb.field_a < 400) ||
@@ -491,13 +491,13 @@ final class ChessMatchSession {
         jj.field_b.drawParagraph(ViewportSizingController.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, jj.field_b.field_C);
         if (var3 != 0) {
           cl.field_g.bindAsRenderTarget();
-          if (this.c(param0 + 131)) {
+          if (this.isMatchResultTransitionActive(param0 + 131)) {
             stackIn_91_0 = -(255 * this.field_d / 75) + 255;
           } else {
             stackIn_91_0 = (var3 * 255 - 4080) / 16;
           }
           var15Lifetime1 = stackIn_91_0;
-          if (!this.c(25) &&
+          if (!this.isMatchResultTransitionActive(25) &&
             var3 < 16) {
             var15Lifetime1 = 255 - 255 * var3 / 16;
           }
@@ -505,23 +505,23 @@ final class ChessMatchSession {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void leaveLocalMatchScreen(int param0, boolean param1) {
         int var3 = 0;
         if (param0 < 28) {
-          this.a(-96, false, true);
+          this.recordSpecialMoveAchievements(-96, false, true);
         }
         if (!this.field_b) {
           if (0 != vk.field_b) {
             var3 = param1 ? 1 : 0;
-            ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, 6);
+            ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var3 != 0, 28333, 6);
           } else {
             var3 = param1 ? 1 : 0;
-            ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, 0);
+            ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var3 != 0, 28333, 0);
           }
         }
     }
 
-    final static String g(int param0) {
+    final static String getPendingAccountPagePath(int param0) {
         int var1 = 91 / ((param0 - 62) / 36);
         return SecondaryNodeDequeIterator.field_b;
     }
@@ -585,7 +585,7 @@ final class ChessMatchSession {
 
     }
 
-    final void b(boolean param0) {
+    final void sendDrawOfferAction(boolean param0) {
         if (!param0) {
           this.field_B = (ChessMatchState) null;
         }
@@ -598,13 +598,13 @@ final class ChessMatchSession {
     final boolean shouldFlipOnlineBoard(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
-          ChessMatchSession.a((byte) -36);
+          ChessMatchSession.clearMatchStaticReferences((byte) -36);
         }
         stackIn_6_0 = (this.field_b) && (0 != this.field_C);
         return stackIn_6_0;
     }
 
-    final boolean f(int param0) {
+    final boolean processMatchShortcutKey(int param0) {
         int var3;
         boolean stackIn_4_0 = false;
         int var2;
@@ -645,17 +645,17 @@ final class ChessMatchSession {
         return true;
     }
 
-    public static void a(byte param0) {
+    public static void clearMatchStaticReferences(byte param0) {
         field_i = null;
         field_h = null;
         if (param0 < 116) {
-          ChessMatchSession.g(115);
+          ChessMatchSession.getPendingAccountPagePath(115);
         }
     }
 
-    final void i(int param0) {
+    final void handleOnlineMatchResult(int param0) {
         if (!PcmOutputWorker.a(-3)) {
-          this.d(125);
+          this.queueMatchStatsSubmission(125);
         }
         int var3 = 16 % ((-38 - param0) / 55);
         ChessMatchSession var2 = AccountNameAvailabilityValidator.i(23156);
@@ -683,17 +683,17 @@ final class ChessMatchSession {
         }
     }
 
-    private final boolean c(int param0) {
+    private final boolean isMatchResultTransitionActive(int param0) {
         if (param0 != 25) {
           this.field_e = -42;
         }
         return this.field_d - 50 < 25 ? true : false;
     }
 
-    private final void d(int param0) {
+    private final void queueMatchStatsSubmission(int param0) {
         if (null == cb.field_e &&
           this.field_f > 0) {
-          cb.field_e = new ak(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
+          cb.field_e = new ChessMatchStatsSubmission(36, 65499, this.field_o, this.field_x, this.field_z, this.field_s, new int[]{this.field_f});
           if (!PcmOutputWorker.a(-3)) {
             RegistrationAgreementPane.a(cb.field_e, -124, 3);
           }
@@ -703,7 +703,7 @@ final class ChessMatchSession {
         }
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void updateMatchChatToggle(boolean param0, int param1) {
         boolean stackIn_23_0 = false;
         int var3;
         int var4;
@@ -801,11 +801,11 @@ final class ChessMatchSession {
           }
         }
         if (param0 != -126) {
-          this.h(28);
+          this.sendResignRequest(28);
         }
     }
 
-    final void b(int param0, boolean param1) {
+    final void drawChessMatchFrame(int param0, boolean param1) {
         int var8 = 0;
         int stackIn_54_0 = 0;
         int stackIn_57_0 = 0;
@@ -839,23 +839,23 @@ final class ChessMatchSession {
           ph.field_j.setAsRasterTarget(48);
         }
         if (-2 == this.field_B.field_f ||
-          this.c(25)) {
+          this.isMatchResultTransitionActive(25)) {
           if (!this.field_y) {
             if (!this.field_g) {
-              this.field_t.a(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, ec.c((byte) -63), (byte) -102, true);
+              this.field_t.drawFlatChessBoard(this.shouldFlipOnlineBoard(param0 ^ 16777215), param1, qb.field_a, ec.c((byte) -63), (byte) -102, true);
             } else {
-              this.field_t.h(-63);
+              this.field_t.drawProjectedChessBoard(-63);
             }
           } else {
-            this.field_t.h(-66);
+            this.field_t.drawProjectedChessBoard(-66);
           }
         }
         if (this.field_B.field_f != -2) {
-          if (this.c(param0 - 16777190)) {
-            this.d((byte) -106);
+          if (this.isMatchResultTransitionActive(param0 - 16777190)) {
+            this.drawMatchStatusPanels((byte) -106);
           }
         } else {
-          this.d((byte) -106);
+          this.drawMatchStatusPanels((byte) -106);
         }
         var6 = jj.field_b.field_C + (2 + jj.field_b.field_t);
         var7 = var6 / 2;
@@ -925,7 +925,7 @@ final class ChessMatchSession {
         }
         sf.b(param0);
         if (this.field_b) {
-          this.c(1, param1);
+          this.drawMatchChatToggle(1, param1);
           if (!DefaultTextWidgetRenderer.field_h) {
             if (qb.field_a >= 400) {
               if (qb.field_c) {
@@ -934,7 +934,7 @@ final class ChessMatchSession {
                 SoftwareRasterizer.setRasterBuffer(var24, var4, var5);
               }
             } else {
-              this.a(-104, qb.field_a, false);
+              this.drawOnlineMatchIntro(-104, qb.field_a, false);
               SoftwareRasterizer.setRasterBuffer(var24, var4, var5);
               ResourceArchive.field_c.drawWithOpacity(0, 0, 64);
             }
@@ -974,7 +974,7 @@ final class ChessMatchSession {
         }
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void queueChessAchievement(int param0, int param1, int param2) {
         if (param0 >= -1) {
           return;
         }
@@ -988,20 +988,20 @@ final class ChessMatchSession {
         vk.field_b = vk.field_b | var4;
         wc.field_w = wc.field_w | var4;
         IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
-        tg.field_e.addFirst((IntrusiveNode) (new ac(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
+        tg.field_e.addFirst((IntrusiveNode) (new ChessAchievementSubmission(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
     }
 
-    final void h(int param0) {
+    final void sendResignRequest(int param0) {
         if (!this.field_b) {
           throw new IllegalStateException();
         }
         EditableTextField.field_U.writeCipheredByte(59, -54);
         if (param0 < 2) {
-          this.c(-43, false);
+          this.drawMatchChatToggle(-43, false);
         }
     }
 
-    private final void a(int param0, boolean param1, boolean param2) {
+    private final void recordSpecialMoveAchievements(int param0, boolean param1, boolean param2) {
         int var4;
         if (!param1) {
           this.field_l = 49;
@@ -1011,12 +1011,12 @@ final class ChessMatchSession {
           !param2 &&
           this.field_t.getSelectedSquare(0) != -1 && param0 != -1) {
           if (5 == this.field_l) {
-            this.a(-76, 0, 255);
+            this.queueChessAchievement(-76, 0, 255);
           }
           var4 = this.field_t.getSelectedSquare(0);
           if ((-16773121 & this.field_t.field_f[var4]) == 6 && (Math.abs(var4 - param0) == 2 ||
             Math.abs(-param0 + var4) == 3)) {
-            this.a(-96, 1, 254);
+            this.queueChessAchievement(-96, 1, 254);
           }
         }
     }
@@ -1126,7 +1126,7 @@ final class ChessMatchSession {
           this.field_B.field_f = -3;
         }
         if (this.field_B.field_f != -2 &&
-          !this.c(25)) {
+          !this.isMatchResultTransitionActive(25)) {
           if (!this.field_B.field_d) {
             if (!this.field_b) {
               AsyncUrlDownload.field_h = 10;
@@ -1139,14 +1139,14 @@ final class ChessMatchSession {
         if (2 <= sk.field_t) {
         }
         boolean decompiledFrameRemainder0 = true;
-        this.a(param1, -2);
+        this.updateMatchChatToggle(param1, -2);
         if (this.field_b &&
           !DefaultTextWidgetRenderer.field_h &&
           qb.field_a >= 400 && (-1 == IntrusiveDeque.field_f ||
           -1 == AsyncUrlDownload.field_h)) {
           ec.field_d.field_C = true;
           if (!(!ec.field_d.field_d)) {
-            this.h(57);
+            this.sendResignRequest(57);
           }
           decompiledFrameRemainder0 = false;
         }

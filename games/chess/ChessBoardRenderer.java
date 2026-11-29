@@ -75,7 +75,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           IndexedSpriteState.field_f = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
           IndexedSpriteState.field_f.bindAsRenderTarget();
         }
-        this.a(param3, param1, 64, -13147);
+        this.renderBoardTileMesh(param3, param1, 64, -13147);
         if (rn.field_b != 0 &&
           NameSuggestionsPanel.field_Q) {
           this.field_A.bindAsRenderTarget();
@@ -188,7 +188,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
         SoftwareRasterizer.setRasterBuffer(AsyncUrlDownload.field_k.field_x, AsyncUrlDownload.field_k.field_w, AsyncUrlDownload.field_k.field_t);
         SoftwareRasterizer.resetClip();
-        this.g(-1, var8);
+        this.renderPieceShadowSprites(-1, var8);
         NameSuggestionsPanel.field_Q = false;
     }
 
@@ -362,7 +362,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           }
           if (param1 >= -85) {
             var14 = (int[]) null;
-            this.a((int[]) null, 52, 43, 116);
+            this.renderBoardTileMesh((int[]) null, 52, 43, 116);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -457,7 +457,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         this(true);
     }
 
-    private final void a(int[] param0, int param1, int param2, int param3) {
+    private final void renderBoardTileMesh(int[] param0, int param1, int param2, int param3) {
         int var11 = 0;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
@@ -500,7 +500,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             var6 -= 4;
             var5_int -= 4;
             var12 = new int[]{param2 + (var5_int << 7), param1 << 7, param2 + (var6 << 7), 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
-            var14 = this.a(var10, var11, -103) ? 1 : 0;
+            var14 = this.shouldHighlightBoardSquare(var10, var11, -103) ? 1 : 0;
             if (GzipInflater.field_b[var11] == 0) {
               if (var14 != 0) {
                 var13 = mm.field_a;
@@ -538,14 +538,14 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawChessOverlayLayers(byte param0, boolean param1) {
         jh.field_e.drawAllLayers(true, 0, 0);
         if (param0 != -31) {
           field_O = (String) null;
         }
     }
 
-    final void h(int param0) {
+    final void drawProjectedChessBoard(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -555,7 +555,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
         double[] var6 = new double[]{0.0, 1.0, 0.0};
         double[] var7 = new double[]{1.0, 0.0, 0.0};
-        int[] var11 = this.a(var7, var6, var5, (byte) -40);
+        int[] var11 = this.buildFixedPointCameraTransform(var7, var6, var5, (byte) -40);
         int[] var10 = var11;
         int[] var8 = var10;
         int var9 = -420 + (int)((-this.field_t + 3.141592653589793) * 400.0 / 3.141592653589793);
@@ -566,7 +566,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           vk.field_e = true;
         }
         if (vk.field_e) {
-          this.b(var11, var2, 0, var4);
+          this.renderBoardScenery(var11, var2, 0, var4);
         }
         this.field_F.drawOpaque(0, 0);
         this.renderBoardLayers(var2, var3, var4, var11);
@@ -584,7 +584,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         field_y = null;
     }
 
-    private final void b(int[] param0, int param1, int param2, int param3) {
+    private final void renderBoardScenery(int[] param0, int param1, int param2, int param3) {
         int var8 = 0;
         int stackIn_5_0 = 0;
         int stackIn_5_1 = 0;
@@ -691,7 +691,7 @@ final class ChessBoardRenderer extends ChessBoardState {
     private final String getPieceNotationSymbol(int param0, byte param1) {
         int var3 = -16773121 & param0;
         if (param1 <= 2) {
-          this.a(true, false, 105, 28, (byte) -18, false);
+          this.drawFlatChessBoard(true, false, 105, 28, (byte) -18, false);
         }
         return jf.field_c[var3];
     }
@@ -705,7 +705,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         }
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean shouldHighlightBoardSquare(int param0, int param1, int param2) {
         int var4;
         int stackIn_16_0 = 0;
         if (param2 >= -74) {
@@ -751,7 +751,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         return sj.chessFileLabels[var4] + (1 + var3);
     }
 
-    final int a(boolean param0, boolean param1, int param2, int param3, byte param4, boolean param5) {
+    final int drawFlatChessBoard(boolean param0, boolean param1, int param2, int param3, byte param4, boolean param5) {
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
         int stackIn_38_0 = 0;
@@ -864,7 +864,7 @@ final class ChessBoardRenderer extends ChessBoardState {
             }
             SoftwareRasterizer.fillRectangle(var11Lifetime1, var12Lifetime1, 45, 45, var20);
             if (var15 != this.field_m) {
-              stackIn_49_0 = (!this.a(var7, var15, -80)) ? 0 : 1;
+              stackIn_49_0 = (!this.shouldHighlightBoardSquare(var7, var15, -80)) ? 0 : 1;
               var22 = stackIn_49_0;
               stackIn_52_0 = (GzipInflater.field_b[var15] != 4096) ? 1 : 0;
               var23 = stackIn_52_0;
@@ -1112,14 +1112,14 @@ final class ChessBoardRenderer extends ChessBoardState {
         this.field_q.bindAsRenderTarget();
         int var7 = 0;
         if (this.field_K != null) {
-          var7 = this.field_K.a(false, false, param1, 0, (byte) -100, false);
+          var7 = this.field_K.drawFlatChessBoard(false, false, param1, 0, (byte) -100, false);
         }
         SoftwareRasterizer.setRasterBuffer(var8, var5, var6);
         this.field_q.drawWithOpacity(120, ec.c((byte) -63) / 2 - 21, 196);
         return var7;
     }
 
-    private final void g(int param0, int param1) {
+    private final void renderPieceShadowSprites(int param0, int param1) {
         int var6 = 0;
         int[] var3;
         int var4;
@@ -1148,7 +1148,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         SoftwareRasterizer.setRasterBuffer(var9, var4, var5);
     }
 
-    private final int[] a(double[] param0, double[] param1, double[] param2, byte param3) {
+    private final int[] buildFixedPointCameraTransform(double[] param0, double[] param1, double[] param2, byte param3) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int[] var8 = null;

@@ -30,8 +30,8 @@ final class ni {
         var10 = Chess.field_G;
         try {
           var7_int = AccountNameAvailabilityValidator.a(false, param1);
-          if (null == ae.field_j) {
-            ae.field_j = new java.security.SecureRandom();
+          if (null == ClientContextException.field_j) {
+            ClientContextException.field_j = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
@@ -40,7 +40,7 @@ final class ni {
             return;
           }
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = ae.field_j.nextInt();
+            var8[var9] = ClientContextException.field_j.nextInt();
           }
           if (n.field_g == null ||
             !(var7_int <= n.field_g.data.length)) {

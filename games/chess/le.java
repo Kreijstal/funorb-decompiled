@@ -53,7 +53,7 @@ final class le {
 
     final void a(int param0, int param1, int param2, boolean param3, int param4) {
         try {
-          em.a(param4, this.field_a, param1, param0, 24599, param2);
+          LogoMeshData.a(param4, this.field_a, param1, param0, 24599, param2);
           if (!param3) {
             field_c = (String) null;
           }
@@ -107,7 +107,7 @@ final class le {
           }
           if (var2 == null &&
             !fl.field_j &&
-            ac.field_l == null) {
+            ChessAchievementSubmission.field_l == null) {
             var2 = SecondaryNodeHashTable.field_e;
           }
           if (var2 != null) {

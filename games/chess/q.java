@@ -339,7 +339,7 @@ final class q {
           }
           var2Lifetime59 = vh.a((byte) 52, "MENU_TEXT_KING");
           if (null != var2Lifetime59) {
-            ac.field_p = ad.a(param0 ^ -29413, var2Lifetime59);
+            ChessAchievementSubmission.field_p = ad.a(param0 ^ -29413, var2Lifetime59);
           }
           if (param0 != 5) {
             return;
@@ -586,14 +586,14 @@ final class q {
         RuntimeException decompiledCaughtException = null;
         var3 = Chess.field_G;
         try {
-          var2 = (ac) (ProgressMessageDialog.field_vb.beginBackward(-18110));
+          var2 = (ChessAchievementSubmission) (ProgressMessageDialog.field_vb.beginBackward(-18110));
           do {
             if (null == var2) {
               var2 = ArrayWidgetContainer.field_D.beginBackward(-18110);
               break;
             }
-            GameAppletShell.a((ac) (var2), 15079, param0);
-            var2 = (ac) (ProgressMessageDialog.field_vb.nextBackward((byte) -106));
+            GameAppletShell.a((ChessAchievementSubmission) (var2), 15079, param0);
+            var2 = (ChessAchievementSubmission) (ProgressMessageDialog.field_vb.nextBackward((byte) -106));
           } while (var3 == 0);
           if (param1 < 30) {
             field_c = (String) null;

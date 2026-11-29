@@ -362,9 +362,9 @@ class ci extends ei {
         var21 = this.field_C + var19;
         var22 = var20 + this.field_H;
         if (this.field_w) {
-          em.a(param1, var16, param4, param10, 24599, param8);
+          LogoMeshData.a(param1, var16, param4, param10, 24599, param8);
         } else {
-          em.a(this.field_wb, var16, this.field_M, this.field_U, 24599, this.field_pb);
+          LogoMeshData.a(this.field_wb, var16, this.field_M, this.field_U, 24599, this.field_pb);
         }
         if (var17 != null) {
           var23_int = var21 + this.field_U;

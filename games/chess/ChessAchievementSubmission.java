@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac extends IntrusiveNode {
+final class ChessAchievementSubmission extends IntrusiveNode {
     int field_n;
     static ci field_l;
     int field_r;
@@ -20,7 +20,7 @@ final class ac extends IntrusiveNode {
         field_j = null;
     }
 
-    ac(int param0, int param1, int param2, int param3, int param4, int param5) {
+    ChessAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_n = param5;
         this.field_q = param0;
         this.field_m = param1;
@@ -29,9 +29,9 @@ final class ac extends IntrusiveNode {
         this.field_s = param3;
     }
 
-    final static em a(BitPacketBuffer param0, boolean param1) {
+    final static LogoMeshData readLogoMesh(BitPacketBuffer param0, boolean param1) {
         int var7 = 0;
-        em stackIn_24_0 = null;
+        LogoMeshData stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -40,7 +40,7 @@ final class ac extends IntrusiveNode {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        em var5 = null;
+        LogoMeshData var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = Chess.field_G;
@@ -51,7 +51,7 @@ final class ac extends IntrusiveNode {
           }
           var3 = r.a(true, param0) ? 1 : 0;
           var4 = r.a(true, param0) ? 1 : 0;
-          var5 = new em();
+          var5 = new LogoMeshData();
           var5.field_d = (short)param0.readBits(-58, 16);
           var5.field_z = GrowableIntArray.a(var5.field_z, 16, param0, 119);
           var5.field_a = GrowableIntArray.a(var5.field_a, 16, param0, 78);

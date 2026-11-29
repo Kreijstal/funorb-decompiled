@@ -27,7 +27,7 @@ final class vf implements WidgetRenderer {
             BitPacketBuffer.field_t.clear(-31023);
             BitPacketBuffer.field_t = null;
           }
-          ae.field_f = null;
+          ClientContextException.field_f = null;
           if (null != pd.field_Sb) {
             pd.field_Sb.clear(-31023);
             pd.field_Sb = null;

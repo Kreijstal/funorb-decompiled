@@ -101,7 +101,7 @@ final class ic {
         pc.field_Mb = null;
         IntrusiveDeque.a(-26285);
         param4 = RichTextLayout.a((byte) 111, param5, param4, param12, param6, param3, param8);
-        em.a(param13, 2, param0, param9, param11, param4, param7, param3, param1, param10);
+        LogoMeshData.a(param13, 2, param0, param9, param11, param4, param7, param3, param1, param10);
         ie.a(param10, (byte) -107, param9);
         q.a(-6844, param9, param4, param5);
         if (!param2) {

@@ -86,18 +86,18 @@ final class ka implements WidgetRenderer {
     final static void a(byte param0, int param1) {
         int var3 = 0;
         fd var4 = null;
-        ak var5 = null;
+        ChessMatchStatsSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Chess.field_G;
         try {
-          var5 = (ak) (nc.field_O.beginBackward(-18110));
+          var5 = (ChessMatchStatsSubmission) (nc.field_O.beginBackward(-18110));
           if (param0 > -31) {
             return;
           }
           while (var5 != null) {
             sj.a(0, param1, var5);
-            var5 = (ak) (nc.field_O.nextBackward((byte) -112));
+            var5 = (ChessMatchStatsSubmission) (nc.field_O.nextBackward((byte) -112));
           }
           var4 = (fd) (InteractiveWidget.field_L.beginBackward(-18110));
           while (var4 != null) {

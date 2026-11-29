@@ -66,7 +66,7 @@ final class di extends ci {
         int var8Lifetime1;
         var10 = Chess.field_G;
         try {
-          var1_int = ak.field_j;
+          var1_int = ChessMatchStatsSubmission.field_j;
           var2 = 0;
           if (FrameTimer.field_f == 2) {
             var3_long = -BirthDateChatEnableForm.field_M + ud.correctedCurrentTimeMillis(2);
@@ -104,10 +104,10 @@ final class di extends ci {
                 }
                 var6 = stackIn_23_0;
               }
-              if (EmailFormatValidator.field_p.length >= em.field_m.length) {
+              if (EmailFormatValidator.field_p.length >= LogoMeshData.field_m.length) {
                 stackIn_27_0 = EmailFormatValidator.field_p.length;
               } else {
-                stackIn_27_0 = em.field_m.length;
+                stackIn_27_0 = LogoMeshData.field_m.length;
               }
               var8 = stackIn_27_0;
               if (var3 >= 7 + var7 &&
@@ -229,7 +229,7 @@ final class di extends ci {
                 var6 = 1;
               }
               if (lg.a(105, var6) == 2) {
-                ChessMoveRecord.a(var6, (byte) -99, 1, param3);
+                ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param3);
               }
               var8 = (String) null;
               IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param1, var5, (String) null);
@@ -508,7 +508,7 @@ final class di extends ci {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        em var4_ref_em = null;
+        LogoMeshData var4_ref_em = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -527,7 +527,7 @@ final class di extends ci {
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        em var17 = null;
+        LogoMeshData var17 = null;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;

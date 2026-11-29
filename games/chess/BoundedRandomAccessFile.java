@@ -143,7 +143,7 @@ final class BoundedRandomAccessFile {
           }
           var17 = (int[]) null;
           var16 = (IndexedSprite[]) null;
-          ak.a(param5, param8, (int[]) null, param10, param12, param9, (IndexedSprite[]) null, param13, param1, param11, param0, 22193, param14, param4, param7, param3, param6);
+          ChessMatchStatsSubmission.a(param5, param8, (int[]) null, param10, param12, param9, (IndexedSprite[]) null, param13, param1, param11, param0, 22193, param14, param4, param7, param3, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

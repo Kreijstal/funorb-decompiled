@@ -683,8 +683,8 @@ final class ResourceArchive {
             stackIn_9_1 = var1_int;
             stackIn_9_2 = null;
             stackIn_9_3 = null;
-            stackIn_9_4 = 24 * var1_int + ak.field_k[3];
-            stackIn_9_5 = ak.field_m[3] - 28;
+            stackIn_9_4 = 24 * var1_int + ChessMatchStatsSubmission.field_k[3];
+            stackIn_9_5 = ChessMatchStatsSubmission.field_m[3] - 28;
             stackIn_9_6 = MouseWheelInput.field_c[var1_int];
             stackIn_9_7 = MouseWheelInput.field_c[5 + var1_int];
             stackIn_9_8 = null;
@@ -712,8 +712,8 @@ final class ResourceArchive {
             stackIn_9_0[stackIn_9_1] = new cd(stackIn_9_4, stackIn_9_5, stackIn_9_6, stackIn_9_7, (IndexedSprite) (stackIn_9_8), stackIn_10_9, stackIn_14_10);
           }
           var1_intLifetime1 = v.field_j.field_t + (v.field_j.field_H + 4);
-          ak.field_m[7] = v.field_j.field_C + (200 + v.field_j.field_t) + var1_intLifetime1;
-          ak.field_y[7] = 30 + 2 * var1_intLifetime1;
+          ChessMatchStatsSubmission.field_m[7] = v.field_j.field_C + (200 + v.field_j.field_t) + var1_intLifetime1;
+          ChessMatchStatsSubmission.field_y[7] = 30 + 2 * var1_intLifetime1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

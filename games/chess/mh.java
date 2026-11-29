@@ -14,7 +14,7 @@ final class mh {
     final static void b(int param0) {
         if (param0 == 13) {
           EmailFormatValidator.field_p = null;
-          em.field_m = null;
+          LogoMeshData.field_m = null;
           NodeHashTableIterator.field_a = null;
           ArchiveSourceManager.field_l = null;
           DraggableWidgetContainer.field_S = false;
@@ -22,7 +22,7 @@ final class mh {
         }
         mh.b(22);
         EmailFormatValidator.field_p = null;
-        em.field_m = null;
+        LogoMeshData.field_m = null;
         NodeHashTableIterator.field_a = null;
         ArchiveSourceManager.field_l = null;
         DraggableWidgetContainer.field_S = false;

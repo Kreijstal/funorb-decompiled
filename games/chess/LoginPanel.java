@@ -146,7 +146,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               var8 = ChessMoveRecord.field_a;
             }
           } else {
-            var8 = em.field_k;
+            var8 = LogoMeshData.field_k;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_r, this.field_y - 20, 25, this.field_N, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;

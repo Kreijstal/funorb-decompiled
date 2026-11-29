@@ -27,14 +27,14 @@ final class ki extends InteractiveWidget {
         int stackIn_37_0 = 0;
         boolean stackIn_38_1 = false;
         if (MatchingFieldValidator.field_p != null) {
-          MatchingFieldValidator.field_p.b(param0 ^ 16777215, param1);
+          MatchingFieldValidator.field_p.drawChessMatchFrame(param0 ^ 16777215, param1);
         }
         if (pd.field_Lb == null) {
           if (param0 == 0) {
             if (SocketConnector.field_e &&
               DequeWidgetContainer.field_D) {
               stackIn_29_0 = -7093;
-              stackIn_30_1 = (param1) && (ak.a(true));
+              stackIn_30_1 = (param1) && (ChessMatchStatsSubmission.a(true));
               DebouncedFieldValidator.a(stackIn_29_0, stackIn_30_1);
             }
             return;
@@ -43,17 +43,17 @@ final class ki extends InteractiveWidget {
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_37_0 = -7093;
-            stackIn_38_1 = (param1) && (ak.a(true));
+            stackIn_38_1 = (param1) && (ChessMatchStatsSubmission.a(true));
             DebouncedFieldValidator.a(stackIn_37_0, stackIn_38_1);
           }
           return;
         }
-        pd.field_Lb.b(16777215, param1);
+        pd.field_Lb.drawChessMatchFrame(16777215, param1);
         if (param0 == 0) {
           if (SocketConnector.field_e &&
             DequeWidgetContainer.field_D) {
             stackIn_10_0 = -7093;
-            stackIn_11_1 = (param1) && (ak.a(true));
+            stackIn_11_1 = (param1) && (ChessMatchStatsSubmission.a(true));
             DebouncedFieldValidator.a(stackIn_10_0, stackIn_11_1);
           }
           return;
@@ -66,7 +66,7 @@ final class ki extends InteractiveWidget {
           return;
         }
         stackIn_19_0 = -7093;
-        stackIn_20_1 = (param1) && (ak.a(true));
+        stackIn_20_1 = (param1) && (ChessMatchStatsSubmission.a(true));
         DebouncedFieldValidator.a(stackIn_19_0, stackIn_20_1);
     }
 

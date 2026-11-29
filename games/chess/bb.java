@@ -263,10 +263,10 @@ final class bb {
           var17 = ao.a(param0, "checkbox", 2993, "lobby");
           kj.field_g = new he(0L, var17[1], var17[0], 1, sj.field_k, (String) null);
           ContentTransitionDialog.field_ob = new ci(0L, (ci) null);
-          ContentTransitionDialog.field_ob.field_Ab = aa.a(wk.a(param0, 1, "slideregion", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_Q = aa.a(wk.a(param0, 1, "slideregion_mouseover", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_Z = aa.a(wk.a(param0, 1, "slideregion_mouseheld", "lobby"), 4);
-          ContentTransitionDialog.field_ob.field_D = aa.a(wk.a(param0, 1, "slideregion_disabled", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Ab = ChessScreenController.a(wk.a(param0, 1, "slideregion", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Q = ChessScreenController.a(wk.a(param0, 1, "slideregion_mouseover", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_Z = ChessScreenController.a(wk.a(param0, 1, "slideregion_mouseheld", "lobby"), 4);
+          ContentTransitionDialog.field_ob.field_D = ChessScreenController.a(wk.a(param0, 1, "slideregion_disabled", "lobby"), 4);
           DateInputWidget.field_K = new ci(0L, (ci) null);
           DateInputWidget.field_K.field_Ab = rh.a(ao.a(param0, "dragbar", 2993, "lobby"), -9568);
           DateInputWidget.field_K.field_Q = rh.a(ao.a(param0, "dragbar_mouseover", 2993, "lobby"), param3 - 9463);

@@ -4,7 +4,7 @@
 class ei extends DualLinkNode {
     static String field_r;
     static int field_u;
-    static em[] field_v;
+    static LogoMeshData[] field_v;
     static SoftwareModelMesh field_q;
     static String field_s;
     static ug field_t;

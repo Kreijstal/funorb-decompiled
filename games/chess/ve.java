@@ -79,7 +79,7 @@ final class ve extends ci {
           }
           if (rn.field_a != -1) {
             var1_int = rn.field_a;
-            ChessBoardState.a(false, -1);
+            ChessBoardState.setAccountDialogAction(false, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

@@ -48,7 +48,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, em param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void a(int param0, LogoMeshData param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -93,7 +93,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        em var44 = null;
+        LogoMeshData var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -270,8 +270,8 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           fd.a(28773);
           var7.drawWithOpacity(this.field_u + param3, param0 + this.field_r, this.field_R);
           if (param2 > -80) {
-            em var6 = (em) null;
-            AlphaWidgetContainer.a(-25, (em) null, -102, -7, -85, 43, 21, 65);
+            LogoMeshData var6 = (LogoMeshData) null;
+            AlphaWidgetContainer.a(-25, (LogoMeshData) null, -102, -7, -85, 43, 21, 65);
           }
           return;
         }
@@ -306,13 +306,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static int i(int param0) {
-        em var2;
+        LogoMeshData var2;
         if (il.field_a < 2) {
           return 0;
         }
         if (param0 < 90) {
-          var2 = (em) null;
-          AlphaWidgetContainer.a(40, (em) null, 32, -29, 40, -127, 89, -102);
+          var2 = (LogoMeshData) null;
+          AlphaWidgetContainer.a(40, (LogoMeshData) null, 32, -29, 40, -127, 89, -102);
         }
         if (RichTextWidget.field_V == 0) {
           if (!fl.field_m.ensureIndexLoaded((byte) 123)) {

@@ -11,7 +11,7 @@ final class bo {
     final static void a(byte param0) {
         SecondaryNodeHashTable.field_g = false;
         cf.field_Nb = false;
-        ChessBoardState.a(false, -1);
+        ChessBoardState.setAccountDialogAction(false, -1);
         DelegatingCanvas.field_a = DropTargetWidgetContainer.field_T;
         MidiPcmStream.field_A = DropTargetWidgetContainer.field_T;
         if (param0 <= 30) {

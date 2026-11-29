@@ -89,7 +89,7 @@ final class ViewportSizingController {
             if (DisplayMode.field_c != var2) {
               this.field_f.resizeViewport(var3, var2, (byte) 91);
             } else {
-              if (var3 != em.field_O) {
+              if (var3 != LogoMeshData.field_O) {
                 this.field_f.resizeViewport(var3, var2, (byte) 91);
               }
             }
@@ -112,7 +112,7 @@ final class ViewportSizingController {
               if (DisplayMode.field_c != var2) {
                 this.field_f.resizeViewport(var3, var2, (byte) 91);
               } else {
-                if (var3 != em.field_O) {
+                if (var3 != LogoMeshData.field_O) {
                   this.field_f.resizeViewport(var3, var2, (byte) 91);
                 }
               }
@@ -131,7 +131,7 @@ final class ViewportSizingController {
                     if (DisplayMode.field_c != var2) {
                       this.field_f.resizeViewport(var3, var2, (byte) 91);
                     } else {
-                      if (var3 != em.field_O) {
+                      if (var3 != LogoMeshData.field_O) {
                         this.field_f.resizeViewport(var3, var2, (byte) 91);
                       }
                     }
@@ -141,7 +141,7 @@ final class ViewportSizingController {
               }
               if (decompiledFrameRemainder0) {
                 if (DisplayMode.field_c == var2 &&
-                  var3 == em.field_O) {
+                  var3 == LogoMeshData.field_O) {
                   if (0 >= this.field_p) {
                     return;
                   }
@@ -184,7 +184,7 @@ final class ViewportSizingController {
           if (DisplayMode.field_c != var2) {
             this.field_f.resizeViewport(var3, var2, (byte) 91);
           } else {
-            if (var3 != em.field_O) {
+            if (var3 != LogoMeshData.field_O) {
               this.field_f.resizeViewport(var3, var2, (byte) 91);
             }
           }
@@ -226,7 +226,7 @@ final class ViewportSizingController {
                   }
                   return;
                 }
-                if (var3 != em.field_O) {
+                if (var3 != LogoMeshData.field_O) {
                   this.field_f.resizeViewport(var3, var2, (byte) 91);
                 }
                 if (0 >= this.field_p) {
@@ -241,7 +241,7 @@ final class ViewportSizingController {
         if (DisplayMode.field_c != var2) {
           this.field_f.resizeViewport(var3, var2, (byte) 91);
         } else {
-          if (var3 != em.field_O) {
+          if (var3 != LogoMeshData.field_O) {
             this.field_f.resizeViewport(var3, var2, (byte) 91);
           }
         }
@@ -287,7 +287,7 @@ final class ViewportSizingController {
           }
         }
         if (DisplayMode.field_c == this.field_r &&
-          this.field_s == em.field_O) {
+          this.field_s == LogoMeshData.field_O) {
           return;
         }
         this.field_f.resizeViewport(this.field_s, this.field_r, (byte) -9);
@@ -300,7 +300,7 @@ final class ViewportSizingController {
 
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         FullscreenFocusCanvas var2 = null;
-        this.field_A = em.field_O;
+        this.field_A = LogoMeshData.field_O;
         this.field_t = DisplayMode.field_c;
         this.field_f.resizeViewport(this.field_x, this.field_w, (byte) -101);
         if (param0 == 101) {

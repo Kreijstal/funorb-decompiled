@@ -178,7 +178,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     final static void h(int param0) {
         ModalDialogHost.field_R = new String[38];
         ModalDialogHost.field_R[16] = SecondaryNodeDeque.field_a;
-        ModalDialogHost.field_R[17] = aa.field_a;
+        ModalDialogHost.field_R[17] = ChessScreenController.field_a;
         ModalDialogHost.field_R[7] = BirthDateChatEnableForm.field_L;
         ModalDialogHost.field_R[27] = ec.field_g;
         ModalDialogHost.field_R[15] = qa.field_b;
@@ -210,7 +210,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[param0] = FullscreenNoticeType.field_d;
         ModalDialogHost.field_R[10] = oh.field_d;
         ModalDialogHost.field_R[5] = KeyboardInputHandler.field_c;
-        ModalDialogHost.field_R[25] = ac.field_p;
+        ModalDialogHost.field_R[25] = ChessAchievementSubmission.field_p;
         ModalDialogHost.field_R[1] = qa.field_a;
         ec.field_d = new eb(0, 0, 120, 24, ModalDialogHost.field_R[9]);
         IntHashTable.field_b = new eb(0, 0, 120, 24, AchievementNotification.field_l);

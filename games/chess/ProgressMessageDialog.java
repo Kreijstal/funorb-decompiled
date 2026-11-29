@@ -249,7 +249,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_tb) {
-            ChessBoardState.a(false, 3);
+            ChessBoardState.setAccountDialogAction(false, 3);
             this.closeDialog((byte) -121);
           } else {
             sg.a(ArrayWidgetContainer.i(param4 ^ -24270), (byte) 120, "tochangedisplayname.ws");

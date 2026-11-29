@@ -206,15 +206,15 @@ final class dh {
           return true;
         }
         if (param0 == 11) {
-          ChessMoveRecord.a(this.field_a, (byte) -99, 0, param2);
+          ChessMoveRecord.setContactVisibilityPreference(this.field_a, (byte) -99, 0, param2);
           return true;
         }
         if (param0 == 12) {
-          ChessMoveRecord.a(this.field_a, (byte) -99, 1, param2);
+          ChessMoveRecord.setContactVisibilityPreference(this.field_a, (byte) -99, 1, param2);
           return true;
         }
         if (13 == param0) {
-          ChessMoveRecord.a(this.field_a, (byte) -99, 2, param2);
+          ChessMoveRecord.setContactVisibilityPreference(this.field_a, (byte) -99, 2, param2);
           return true;
         }
         if (param0 == 14) {
@@ -523,7 +523,7 @@ final class dh {
         BitPacketBuffer var4 = null;
         BitPacketBuffer var4Lifetime1;
         if (param2 != SecondaryNodeDeque.field_g) {
-          var6 = (ln) (ae.field_f.get((long)SecondaryNodeDeque.field_g, 3000));
+          var6 = (ln) (ClientContextException.field_f.get((long)SecondaryNodeDeque.field_g, 3000));
           var7 = var6;
           SecondaryNodeDeque.field_g = param2;
           if (var7 != null) {

@@ -11,11 +11,11 @@ final class bk extends IntrusiveNode {
 
     final static ln a(int param0, int param1) {
         if (param0 <= -115) {
-          return null != ae.field_f ? (ln) (ae.field_f.get((long)param1, 3000)) : null;
+          return null != ClientContextException.field_f ? (ln) (ClientContextException.field_f.get((long)param1, 3000)) : null;
         }
         String var3 = (String) null;
         bk.a((byte) -107, true, (String) null, (AccountRegistrationPanel) null, (String) null, 55, (String) null);
-        return null != ae.field_f ? (ln) (ae.field_f.get((long)param1, 3000)) : null;
+        return null != ClientContextException.field_f ? (ln) (ClientContextException.field_f.get((long)param1, 3000)) : null;
     }
 
     final static void a(int param0) {

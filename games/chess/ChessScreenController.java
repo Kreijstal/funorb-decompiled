@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa {
+final class ChessScreenController {
     static ci field_g;
     private int field_d;
     private int field_h;
@@ -21,23 +21,23 @@ final class aa {
           if (param0 != -3) {
             this.field_e = (MenuSelectionInput) null;
           }
-          return ak.field_r[this.field_c];
+          return ChessMatchStatsSubmission.field_r[this.field_c];
         }
         return this.e(0, param1) + 140;
     }
 
-    private final int a(int param0, byte param1, int param2) {
+    private final int findMenuItemAtPointer(int param0, byte param1, int param2) {
         int var4;
         int var5;
         int var6;
         boolean stackIn_7_0 = false;
         var6 = Chess.field_G;
         if (param1 > -43) {
-          this.a(false, -21, 28);
+          this.handleScreenMenuAction(false, -21, 28);
         }
         var4 = 0;
         while (true) {
-          if (ak.field_q[this.field_c].length <= var4) {
+          if (ChessMatchStatsSubmission.field_q[this.field_c].length <= var4) {
             return -1;
           }
           var5 = this.a(var4, 210);
@@ -132,7 +132,7 @@ final class aa {
           (0 == AsyncUrlDownload.field_h ||
           pg.field_s == 0) ||
           var3 == 8) {
-          MusicPatchNode.field_w.h(param0 ^ -113);
+          MusicPatchNode.field_w.drawProjectedChessBoard(param0 ^ -113);
           var4 = 32;
           this.a(var4, -var2, 13551);
           decompiledFrameRemainder1 = (var10 != 0);
@@ -165,11 +165,11 @@ final class aa {
           (this.field_c == 1 ||
           2 == this.field_c ||
           this.field_c == 11)) {
-          MouseWheelInput.a(16777215, ak.field_m[this.field_c] - 50, -100 + (var2 + 320), 10, ak.field_m[this.field_c] - 25, 0, (byte) 63, 100 + var2 + 320);
+          MouseWheelInput.a(16777215, ChessMatchStatsSubmission.field_m[this.field_c] - 50, -100 + (var2 + 320), 10, ChessMatchStatsSubmission.field_m[this.field_c] - 25, 0, (byte) 63, 100 + var2 + 320);
           stackIn_51_0 = 16777215;
           stackIn_51_1 = pg.field_v;
           stackIn_51_2 = 320 + (var2 - 90);
-          stackIn_51_3 = ak.field_m[this.field_c] - 50;
+          stackIn_51_3 = ChessMatchStatsSubmission.field_m[this.field_c] - 50;
           stackIn_51_4 = 3;
           stackIn_51_5 = 60;
           stackIn_51_6 = 0;
@@ -186,7 +186,7 @@ final class aa {
           stackIn_57_0 = 16711680;
           stackIn_57_1 = pg.field_v;
           stackIn_57_2 = 10 + (320 + var2);
-          stackIn_57_3 = -50 + ak.field_m[this.field_c];
+          stackIn_57_3 = -50 + ChessMatchStatsSubmission.field_m[this.field_c];
           stackIn_57_4 = 3;
           stackIn_57_5 = 60;
           stackIn_57_6 = 0;
@@ -205,7 +205,7 @@ final class aa {
           dc.field_n[this.field_c].draw(var2, 0);
         }
         var8 = 0;
-        var9 = ak.field_m[this.field_c];
+        var9 = ChessMatchStatsSubmission.field_m[this.field_c];
         scanLoop1: while (true) {
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted0 = true;
@@ -217,7 +217,7 @@ final class aa {
               stackIn_70_0 = this;
               stackIn_71_4 = (this.field_e.field_h == var8);
               this.a(stackIn_92_1 != 0, stackIn_92_2, stackIn_92_3, stackIn_71_4, var2);
-              var9 = var9 + ak.field_y[this.field_c];
+              var9 = var9 + ChessMatchStatsSubmission.field_y[this.field_c];
               var8++;
               continue;
             }
@@ -252,7 +252,7 @@ final class aa {
                 if (this.field_c != 8) {
                   break scanLoop1;
                 }
-                MouseWheelInput.a(16777215, 155, 50 + var2, 10, ak.field_m[this.field_c] - 30, 0, (byte) 63, var2 + 590);
+                MouseWheelInput.a(16777215, 155, 50 + var2, 10, ChessMatchStatsSubmission.field_m[this.field_c] - 30, 0, (byte) 63, var2 + 590);
                 v.field_j.drawParagraph(ad.field_d, var2 + 50, 155, 540, 480, 16444375, -1, 0, 0, v.field_j.field_q);
                 if (var10 == 0) {
                   break scanLoop1;
@@ -296,13 +296,13 @@ final class aa {
     private final boolean a(int param0, byte param1) {
         if (param1 <= 111) {
           RgbSprite var4 = (RgbSprite) null;
-          aa.a((RgbSprite) null, 106);
+          ChessScreenController.a((RgbSprite) null, 106);
           return true;
         }
         return true;
     }
 
-    final void b(byte param0) {
+    final void processMenuKeyboardInput(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -312,7 +312,7 @@ final class aa {
         var4 = Chess.field_G;
         if (vg.field_a != 13) {
           if (IntrusiveDeque.field_f == 5) {
-            this.e(-36);
+            this.handleVerticalMenuNavigation(-36);
             if (var4 != 0) {
               this.field_e.handleVerticalNavigation((byte) 127);
             }
@@ -321,7 +321,7 @@ final class aa {
           }
           decompiledFrameRemainder0 = (this.field_e.field_h != -1);
           if (decompiledFrameRemainder0) {
-            this.a(false, 2, this.field_e.field_h);
+            this.handleScreenMenuAction(false, 2, this.field_e.field_h);
             decompiledFrameRemainder0 = (var4 != 0);
           }
         }
@@ -334,16 +334,16 @@ final class aa {
             var2 = stackIn_16_0;
             stackIn_19_0 = (var2 == 0) ? -1 : -5;
             var3 = stackIn_19_0;
-            ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var3);
+            ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var3);
             if ((var4 != 0) &&
               (7 != IntrusiveDeque.field_f)) {
               var2 = pg.field_s;
-              ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var2);
+              ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           } else {
             if (7 != IntrusiveDeque.field_f) {
               var2 = pg.field_s;
-              ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var2);
+              ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           }
         }
@@ -364,19 +364,19 @@ final class aa {
         var3 = 10;
         var4 = 0;
         var5 = 16777215;
-        var6 = param0 + ak.field_k[this.field_c];
-        var7 = ak.field_m[this.field_c];
-        var8 = param0 + ak.field_r[this.field_c];
+        var6 = param0 + ChessMatchStatsSubmission.field_k[this.field_c];
+        var7 = ChessMatchStatsSubmission.field_m[this.field_c];
+        var8 = param0 + ChessMatchStatsSubmission.field_r[this.field_c];
         var9 = -5;
         if (param1 != -7098) {
           this.field_h = 10;
         }
-        var10 = this.field_e.field_f * ak.field_y[this.field_c] + (var7 + var9);
+        var10 = this.field_e.field_f * ChessMatchStatsSubmission.field_y[this.field_c] + (var7 + var9);
         if (this.field_c == 5) {
-          var10 = var9 + (var7 + ak.field_y[this.field_c] * (-3 + this.field_e.field_f));
+          var10 = var9 + (var7 + ChessMatchStatsSubmission.field_y[this.field_c] * (-3 + this.field_e.field_f));
           MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
-          var7 = 2 * ak.field_y[this.field_c] + var10 - var9;
-          var10 = var7 + (var9 + ak.field_y[this.field_c]);
+          var7 = 2 * ChessMatchStatsSubmission.field_y[this.field_c] + var10 - var9;
+          var10 = var7 + (var9 + ChessMatchStatsSubmission.field_y[this.field_c]);
           MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
           if (Chess.field_G != 0) {
             MouseWheelInput.a(var5, var7, var6, var3, var10, var4, (byte) 63, var8);
@@ -393,14 +393,14 @@ final class aa {
         if (this.field_c == 4 &&
           !PcmOutputWorker.a(-3)) {
           if (param0 < 2) {
-            return ak.field_m[this.field_c];
+            return ChessMatchStatsSubmission.field_m[this.field_c];
           }
-          return ak.field_m[this.field_c] + ak.field_y[this.field_c];
+          return ChessMatchStatsSubmission.field_m[this.field_c] + ChessMatchStatsSubmission.field_y[this.field_c];
         }
         if (this.field_c == 5) {
-          return ak.field_m[this.field_c];
+          return ChessMatchStatsSubmission.field_m[this.field_c];
         }
-        return param0 * ak.field_y[this.field_c] + ak.field_m[this.field_c];
+        return param0 * ChessMatchStatsSubmission.field_y[this.field_c] + ChessMatchStatsSubmission.field_m[this.field_c];
     }
 
     final static void writeAppletSettingsCookie(java.applet.Applet param0, int param1, String param2) {
@@ -503,8 +503,8 @@ final class aa {
         if (param0) {
           field_f = -70;
         }
-        var6 = ak.field_k[this.field_c] + param4;
-        var7 = ak.field_q[this.field_c][param1];
+        var6 = ChessMatchStatsSubmission.field_k[this.field_c] + param4;
+        var7 = ChessMatchStatsSubmission.field_q[this.field_c][param1];
         var8 = ModalDialogHost.field_R[var7];
         if (35 == var7) {
           return;
@@ -590,7 +590,7 @@ final class aa {
           if (this.field_c != 9) {
             return;
           }
-          var11Lifetime2 = ak.field_m[this.field_c];
+          var11Lifetime2 = ChessMatchStatsSubmission.field_m[this.field_c];
           var12Lifetime1 = var6 + 160;
           stackIn_52_0 = (0 != MatchingFieldValidator.field_p.field_C) ? 0 : 1;
           var13Lifetime1 = stackIn_52_0;
@@ -749,7 +749,7 @@ final class aa {
         return;
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadChessLogoMeshes(int param0, ResourceArchive param1) {
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -757,7 +757,7 @@ final class aa {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        em var5 = null;
+        LogoMeshData var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -772,7 +772,7 @@ final class aa {
           var3 = var9.readUnsignedByte(param0 ^ 8372);
           var9.beginBitAccess(param0 ^ 18713);
           m.field_e = cl.a(param0 ^ 13190, var9);
-          ei.field_v = new em[var3];
+          ei.field_v = new LogoMeshData[var3];
           ByteArrayPoolSupport.field_a = new int[var3][];
           var4 = 0;
           do {
@@ -780,13 +780,13 @@ final class aa {
               var9.endBitAccess((byte) 67);
               break;
             }
-            ei.field_v[var4] = ac.a(var8, true);
+            ei.field_v[var4] = ChessAchievementSubmission.readLogoMesh(var8, true);
             var4++;
           } while (var7 == 0);
           var4 = 0;
           while (var4 < var3) {
             var5 = ei.field_v[var4];
-            var5.a(6, 6, (byte) -70, 6, 1);
+            var5.scaleMeshVertices(6, 6, (byte) -70, 6, 1);
             var5.a(param0 ^ -24341);
             var6 = new int[]{var5.field_K + var5.field_P >> 1, var5.field_I + var5.field_v >> 1, var5.field_x + var5.field_n >> 1};
             ByteArrayPoolSupport.field_a[var4] = var6;
@@ -815,7 +815,7 @@ final class aa {
         int var3 = 0;
         if (ArchiveSourceManager.field_i) {
           var3 = param1 ? 1 : 0;
-          ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, -5);
+          ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var3 != 0, 28333, -5);
         }
         if (DefaultTextWidgetRenderer.field_h) {
           la.a(11, (byte) -60, 0);
@@ -825,7 +825,7 @@ final class aa {
         }
     }
 
-    private final void e(int param0) {
+    private final void handleVerticalMenuNavigation(int param0) {
         if (!this.field_e.isPointerHeld(false) &&
           vg.field_a == 98) {
           do {
@@ -833,7 +833,7 @@ final class aa {
             if (0 > this.field_e.field_h) {
               this.field_e.field_h = -1 + this.field_e.field_f;
             }
-          } while (ak.field_q[IntrusiveDeque.field_f][this.field_e.field_h] == 35);
+          } while (ChessMatchStatsSubmission.field_q[IntrusiveDeque.field_f][this.field_e.field_h] == 35);
           this.field_e.field_e = false;
         }
         if (!this.field_e.isPointerHeld(false)) {
@@ -844,7 +844,7 @@ final class aa {
               if (this.field_e.field_f <= this.field_e.field_h) {
                 this.field_e.field_h = 0;
               }
-            } while (ak.field_q[IntrusiveDeque.field_f][this.field_e.field_h] == 35);
+            } while (ChessMatchStatsSubmission.field_q[IntrusiveDeque.field_f][this.field_e.field_h] == 35);
             this.field_e.field_e = false;
           }
         }
@@ -854,7 +854,7 @@ final class aa {
         this.field_e.captureCurrentKey((byte) -61);
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void handleScreenMenuAction(boolean param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -871,7 +871,7 @@ final class aa {
         if (param1 != 2) {
           field_f = -103;
         }
-        var4 = ak.field_q[this.field_c][param2];
+        var4 = ChessMatchStatsSubmission.field_q[this.field_c][param2];
         if (this.field_e.isClickOrConfirmRequested((byte) 91) &&
           var4 != 14 &&
           var4 != 15 &&
@@ -1060,7 +1060,7 @@ final class aa {
                           }
                           if (!PcmOutputWorker.a(-3)) {
                             var9 = param0 ? 1 : 0;
-                            ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, -4);
+                            ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, 28333, -4);
                             if (var11 == 0) {
                               break regionExit2;
                             }
@@ -1094,7 +1094,7 @@ final class aa {
                           break regionExit2;
                         }
                         var9 = param0 ? 1 : 0;
-                        ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, -1);
+                        ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, 28333, -1);
                         if (var11 == 0) {
                           break regionExit2;
                         }
@@ -1123,7 +1123,7 @@ final class aa {
                         break regionExit2;
                       }
                       var9 = param0 ? 1 : 0;
-                      ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
+                      ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
                       DequeWidgetContainer.field_D = false;
                       if (var11 == 0) {
                         break regionExit2;
@@ -1153,7 +1153,7 @@ final class aa {
                       break regionExit1;
                     }
                     var9 = param0 ? 1 : 0;
-                    ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
+                    ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
                     UiWidget.field_o = true;
                     if (var11 == 0) {
                       break regionExit2;
@@ -1183,7 +1183,7 @@ final class aa {
                     break regionExit1;
                   }
                   var9 = param0 ? 1 : 0;
-                  ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, param1 + 28331, 6);
+                  ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9 != 0, param1 + 28331, 6);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1210,7 +1210,7 @@ final class aa {
                     break regionExit1;
                   }
                   var9Lifetime3 = param0 ? 1 : 0;
-                  ChessBoardState.a(AsyncUrlDownload.field_h, var9Lifetime3 != 0, param1 ^ 28335, 5);
+                  ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9Lifetime3 != 0, param1 ^ 28335, 5);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1237,7 +1237,7 @@ final class aa {
                   }
                   var9Lifetime2 = pg.field_s;
                   var10 = param0 ? 1 : 0;
-                  ChessBoardState.a(AsyncUrlDownload.field_h, var10 != 0, 28333, var9Lifetime2);
+                  ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var10 != 0, 28333, var9Lifetime2);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1262,7 +1262,7 @@ final class aa {
                     break regionExit2;
                   }
                   var9Lifetime1 = param0 ? 1 : 0;
-                  ChessBoardState.a(AsyncUrlDownload.field_h, var9Lifetime1 != 0, 28333, 4);
+                  ChessBoardState.switchChessScreen(AsyncUrlDownload.field_h, var9Lifetime1 != 0, 28333, 4);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1476,7 +1476,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 63)) {
                     break regionExit1;
                   }
-                  MatchingFieldValidator.field_p.h(28);
+                  MatchingFieldValidator.field_p.sendResignRequest(28);
                   AsyncUrlDownload.field_h = -1;
                   if (var11 == 0) {
                     break regionExit2;
@@ -1494,7 +1494,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 92)) {
                     break regionExit2;
                   }
-                  MatchingFieldValidator.field_p.b(true);
+                  MatchingFieldValidator.field_p.sendDrawOfferAction(true);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1587,7 +1587,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 123)) {
                     break regionExit2;
                   }
-                  this.a((byte) 110, 5);
+                  this.commitPawnPromotion((byte) 110, 5);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1598,7 +1598,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 119)) {
                     break regionExit1;
                   }
-                  this.a((byte) 125, 4);
+                  this.commitPawnPromotion((byte) 125, 4);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1608,7 +1608,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 38)) {
                     break regionExit1;
                   }
-                  this.a((byte) 112, 2);
+                  this.commitPawnPromotion((byte) 112, 2);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1617,7 +1617,7 @@ final class aa {
                   if (!this.field_e.isClickOrConfirmRequested((byte) 114)) {
                     break regionExit2;
                   }
-                  this.a((byte) 118, 3);
+                  this.commitPawnPromotion((byte) 118, 3);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1682,7 +1682,7 @@ final class aa {
         }
     }
 
-    private final void a(byte param0, int param1) {
+    private final void commitPawnPromotion(byte param0, int param1) {
         if (param0 < 108) {
           this.field_d = 116;
         }
@@ -1744,28 +1744,28 @@ final class aa {
           !fi.field_a) {
           while (true) {
             if (MusicPatch.d(18954)) {
-              this.b((byte) 101);
+              this.processMenuKeyboardInput((byte) 101);
               if (var3 == 0) {
                 continue;
               }
             } else {
-              this.field_e.updatePointerSelectionFromBounds(61, ak.field_k[this.field_c], ak.field_r[this.field_c], ak.field_y[this.field_c], ak.field_m[this.field_c]);
+              this.field_e.updatePointerSelectionFromBounds(61, ChessMatchStatsSubmission.field_k[this.field_c], ChessMatchStatsSubmission.field_r[this.field_c], ChessMatchStatsSubmission.field_y[this.field_c], ChessMatchStatsSubmission.field_m[this.field_c]);
             }
             if (-1 == this.field_e.field_h) {
               break;
             }
-            this.a(true, 2, this.field_e.field_h);
+            this.handleScreenMenuAction(true, 2, this.field_e.field_h);
             break;
           }
         }
         MusicPatchNode.field_w.setCameraOrbit(-0.1, (double)r.field_Eb / 300.0, true);
     }
 
-    final void a(byte param0, boolean param1, int param2) {
+    final void initializeScreenSelection(byte param0, boolean param1, int param2) {
         if (this.field_e.field_h != -1) {
           param2 = this.field_e.field_h;
         }
-        this.field_e.initializeSelection(param2, this.a(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
+        this.field_e.initializeSelection(param2, this.findMenuItemAtPointer(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
         if (param0 >= 92) {
           ad.field_a = -1;
           qf.field_e = -1;
@@ -1782,11 +1782,11 @@ final class aa {
         }
     }
 
-    aa(int param0) {
+    ChessScreenController(int param0) {
         this.field_h = 19;
         this.field_d = th.field_d;
         this.field_c = param0;
-        this.field_e = new MenuSelectionInput(ak.field_q[this.field_c].length);
+        this.field_e = new MenuSelectionInput(ChessMatchStatsSubmission.field_q[this.field_c].length);
     }
 
     private final void a(int param0, boolean param1, int param2) {
@@ -2082,7 +2082,7 @@ final class aa {
         int var17Lifetime1;
         var29 = Chess.field_G;
         var31 = v.field_j;
-        ak.field_y[4] = ak.field_y[6];
+        ChessMatchStatsSubmission.field_y[4] = ChessMatchStatsSubmission.field_y[6];
         if (param0 != -481) {
           return;
         }
@@ -2270,9 +2270,9 @@ final class aa {
           return 2 > param1 ? 100 + 240 * param1 : 260;
         }
         if (this.field_c == 5) {
-          return 180 * param1 + ak.field_k[this.field_c];
+          return 180 * param1 + ChessMatchStatsSubmission.field_k[this.field_c];
         }
-        return ak.field_k[this.field_c];
+        return ChessMatchStatsSubmission.field_k[this.field_c];
     }
 
     private final void a(int param0) {
@@ -2379,7 +2379,7 @@ final class aa {
             }
           }
           var6 = ec.c((byte) -63) * 2 + 435;
-          var7 = ak.field_m[3] + this.field_e.field_f * ak.field_y[this.field_c];
+          var7 = ChessMatchStatsSubmission.field_m[3] + this.field_e.field_f * ChessMatchStatsSubmission.field_y[this.field_c];
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, 218, 198, var6 - var7, 9, 1, 170);
           var8 = AccountNameAvailabilityValidator.i(param0 + 5234).field_t.field_L;
           if (var8 == null ||
@@ -2423,7 +2423,7 @@ final class aa {
                   var10 = (var11 - var9Lifetime1) * v.field_j.field_q + var6;
                   var12 = 256 * (-var7 + var10) / (var6 - var7);
                   if (var12 >= 0) {
-                    v.field_j.drawStringAlpha(var8[var11], ak.field_k[10], var10 + v.field_j.field_C, 16777215, 1, var12);
+                    v.field_j.drawStringAlpha(var8[var11], ChessMatchStatsSubmission.field_k[10], var10 + v.field_j.field_C, 16777215, 1, var12);
                   }
                   var11--;
                   continue;
@@ -2436,14 +2436,14 @@ final class aa {
                 stackIn_51_0 = param0;
                 stackIn_51_1 = 7286;
               }
-              AccountNameAvailabilityValidator.i(stackIn_51_0 ^ stackIn_51_1).c(param0 - 17921, true);
+              AccountNameAvailabilityValidator.i(stackIn_51_0 ^ stackIn_51_1).drawMatchChatToggle(param0 - 17921, true);
               break;
             }
           }
         }
         if (param0 != 17922) {
           var16 = (String) null;
-          aa.writeAppletSettingsCookie((java.applet.Applet) null, -125, (String) null);
+          ChessScreenController.writeAppletSettingsCookie((java.applet.Applet) null, -125, (String) null);
         }
         nb.b(0, 25);
         IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
@@ -2466,14 +2466,14 @@ final class aa {
         }
         boolean decompiledSharedTail0 = !(AccountNameAvailabilityValidator.i(23156).field_g);
         if (!decompiledSharedTail0) {
-          AccountNameAvailabilityValidator.i(23156).field_t.h(-78);
+          AccountNameAvailabilityValidator.i(23156).field_t.drawProjectedChessBoard(-78);
           decompiledSharedTail0 = (Chess.field_G != 0);
         }
         if (decompiledSharedTail0) {
           stackIn_10_0 = AccountNameAvailabilityValidator.i(23156).field_t;
           stackIn_10_1 = AccountNameAvailabilityValidator.i(23156).shouldFlipOnlineBoard(0);
           stackIn_11_2 = (IntrusiveDeque.field_f == -1);
-          ((ChessBoardRenderer) (Object) stackIn_10_0).a(stackIn_10_1, stackIn_11_2, qb.field_a, 0, (byte) -104, true);
+          ((ChessBoardRenderer) (Object) stackIn_10_0).drawFlatChessBoard(stackIn_10_1, stackIn_11_2, qb.field_a, 0, (byte) -104, true);
         }
     }
 

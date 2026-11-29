@@ -16,11 +16,11 @@ final class sa {
           if (param6 != 27690) {
             field_e = -20L;
           }
-          ak.field_q[param4] = param0;
-          ak.field_k[param4] = param5;
-          ak.field_r[param4] = param1;
-          ak.field_m[param4] = param3;
-          ak.field_y[param4] = param2;
+          ChessMatchStatsSubmission.field_q[param4] = param0;
+          ChessMatchStatsSubmission.field_k[param4] = param5;
+          ChessMatchStatsSubmission.field_r[param4] = param1;
+          ChessMatchStatsSubmission.field_m[param4] = param3;
+          ChessMatchStatsSubmission.field_y[param4] = param2;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "sa.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }

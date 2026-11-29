@@ -54,8 +54,8 @@ final class tl extends ci {
         try {
           r.k(param0 ^ -2968);
           if (param0 != -67) {
-            ac var3 = (ac) null;
-            tl.a((ac) null, -55, (byte) 64);
+            ChessAchievementSubmission var3 = (ChessAchievementSubmission) null;
+            tl.a((ChessAchievementSubmission) null, -55, (byte) 64);
           }
           SoftwareRasterizer.setRasterBuffer(param1.field_x, param1.field_v, param1.field_u);
         } catch (RuntimeException runtimeException) {
@@ -115,7 +115,7 @@ final class tl extends ci {
         }
     }
 
-    final static void a(ac param0, int param1, byte param2) {
+    final static void a(ChessAchievementSubmission param0, int param1, byte param2) {
         try {
           ProgressMessageDialog.field_vb.addFirst((IntrusiveNode) (param0), (byte) 119);
           GameAppletShell.a(param0, param2 ^ 14994, param1);

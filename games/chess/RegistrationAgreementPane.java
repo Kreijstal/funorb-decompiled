@@ -32,8 +32,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           field_R = null;
           return;
         }
-        ak var2 = (ak) null;
-        RegistrationAgreementPane.a((ak) null, -29, 127);
+        ChessMatchStatsSubmission var2 = (ChessMatchStatsSubmission) null;
+        RegistrationAgreementPane.a((ChessMatchStatsSubmission) null, -29, 127);
         field_O = null;
         field_M = null;
         field_P = (tl[][]) null;
@@ -41,7 +41,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         field_R = null;
     }
 
-    final static void a(ak param0, int param1, int param2) {
+    final static void a(ChessMatchStatsSubmission param0, int param1, int param2) {
         try {
           nc.field_O.addFirst((IntrusiveNode) (param0), (byte) 114);
           if (param1 > -58) {
@@ -91,7 +91,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         var4 = 24 / ((param2 + 31) / 58);
         var3 = 1;
         if (!fl.field_j &&
-          ac.field_l == null) {
+          ChessAchievementSubmission.field_l == null) {
           var3 = 0;
         }
         if (vk.field_g == 0 &&
@@ -117,7 +117,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                   var6 = 1;
                 }
                 if (lg.a(-74, var6) == 2) {
-                  ChessMoveRecord.a(var6, (byte) -99, 1, param1);
+                  ChessMoveRecord.setContactVisibilityPreference(var6, (byte) -99, 1, param1);
                 }
                 IsaacCipher.a(9822, vk.field_g, FullscreenNoticeType.field_c, param0, -1, var5_ref_String);
               } else {
