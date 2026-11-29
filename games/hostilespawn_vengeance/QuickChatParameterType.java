@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd {
+final class QuickChatParameterType {
     static SoundCache field_e;
     int field_c;
     static bm field_d;
@@ -12,7 +12,7 @@ final class nd {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, WorldEntity param1, int param2) {
+    final static void updateAmbientSoundLoops(int param0, WorldEntity param1, int param2) {
         int var4 = 0;
         AmbientSoundLoop[] var3 = null;
         AmbientSoundLoop var5 = null;
@@ -28,7 +28,7 @@ final class nd {
         try {
           if (param2 != 18459) {
             var7 = (WorldEntity) null;
-            nd.a(78, (WorldEntity) null, -25);
+            QuickChatParameterType.updateAmbientSoundLoops(78, (WorldEntity) null, -25);
           }
           var8 = DirectByteStorage.field_g;
           var3 = var8;
@@ -61,24 +61,24 @@ final class nd {
         }
     }
 
-    final static ii a(int param0, String param1) {
+    final static EmailAvailabilityRequest getOrStartEmailAvailabilityRequest(int param0, String param1) {
         RuntimeException var2 = null;
-        ii stackIn_6_0 = null;
-        ii stackIn_8_0 = null;
+        EmailAvailabilityRequest stackIn_6_0 = null;
+        EmailAvailabilityRequest stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (KerrusDebriefAndSceneryResources.field_a.d((byte) -16) &&
-            !param1.equals(KerrusDebriefAndSceneryResources.field_a.a((byte) -34))) {
-            KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.a(false, param1);
+          if (KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -16) &&
+            !param1.equals(KerrusDebriefAndSceneryResources.field_a.getEmailAddress((byte) -34))) {
+            KerrusDebriefAndSceneryResources.field_a = StandardContentDialog.createEmailAvailabilityRequest(false, param1);
           }
           if (param0 == 3888) {
             stackIn_8_0 = KerrusDebriefAndSceneryResources.field_a;
             return stackIn_8_0;
           }
-          stackIn_6_0 = (ii) null;
+          stackIn_6_0 = (EmailAvailabilityRequest) null;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class nd {
         }
     }
 
-    nd(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_b = param3;
         this.field_c = param0;
     }

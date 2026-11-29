@@ -111,9 +111,9 @@ final class HostileRevenantMissionScript extends MissionScript {
           }
         }
         if (this.field_s) {
-          if (0 == (15 & ng.field_u) &&
+          if (0 == (15 & ReflectionCheckRequest.field_u) &&
             null != this.field_d) {
-            var4Lifetime1 = 3 & ng.field_u / 16;
+            var4Lifetime1 = 3 & ReflectionCheckRequest.field_u / 16;
             if (!kc.a((byte) -127, this.field_d[var4Lifetime1])) {
               var9 = new WorldEntity(this.field_d[var4Lifetime1], 18, MissionSelectionAndResourceAccess.field_c);
               var5_ref_oj = var9;
@@ -284,7 +284,7 @@ final class HostileRevenantMissionScript extends MissionScript {
           }
           var4Lifetime5Lifetime1 = SocketArchiveNetworkClient.manhattanDistance(this.field_q, (byte) -127, var3);
           if (var4Lifetime5Lifetime1 < 3) {
-            ng.field_k = true;
+            ReflectionCheckRequest.field_k = true;
             mf.a(false, 3);
             ti.a(225, (byte) -110, 30);
           }

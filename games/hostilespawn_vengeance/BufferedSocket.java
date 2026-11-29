@@ -117,14 +117,14 @@ final class BufferedSocket implements Runnable {
           if (!param1) {
             field_p = (String) null;
           }
-          if (param2.field_Mb == eg.field_w) {
+          if (param2.field_Mb == MissionBriefingScreen.field_w) {
             var3_int -= 200;
           } else {
             if (null == param2.field_Mb) {
               var3_int += 200;
             }
           }
-          if (param0.field_Mb != eg.field_w) {
+          if (param0.field_Mb != MissionBriefingScreen.field_w) {
             if (null == param0.field_Mb) {
               var3_int -= 200;
             }

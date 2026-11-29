@@ -27,7 +27,7 @@ final class ContactListEntry extends MenuWidget {
 
     final static int pollAccountScreen(int param0, int param1, int param2, boolean param3) {
         int var4 = -25 / ((param1 - 1) / 62);
-        return KeyboardInput.a(-84);
+        return KeyboardInput.processAccountScreenInput(-84);
     }
 
     static {

@@ -295,7 +295,7 @@ final class ProxySocketFactory extends SocketFactory {
                 if (param5) {
                   DualLinkNode.field_m[var23Lifetime2] = var27Lifetime1 >> SocketArchiveNetworkClient.field_w;
                   sj.field_f[var23Lifetime2] = var28Lifetime1 >> SocketArchiveNetworkClient.field_w;
-                  ii.field_c[var23Lifetime2] = var29Lifetime1;
+                  EmailAvailabilityRequest.field_c[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
                 continue;

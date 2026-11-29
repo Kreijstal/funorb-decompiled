@@ -231,7 +231,7 @@ final class vh {
           var2_int = 109 / ((param0 + 73) / 52);
           var3 = DelayedPacket.field_h.beginForward(-79);
           while (var3 != null) {
-            AccountCreationResultPanel.d(-9420, param1);
+            AccountCreationResultPanel.writeIntegerArrayRequest(-9420, param1);
             var3 = DelayedPacket.field_h.nextForward(12684);
           }
           return;

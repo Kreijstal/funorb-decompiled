@@ -193,7 +193,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                   }
                 }
                 if (var16 == 0) {
-                  var21Lifetime1 = 7 * param3.field_e - (-(3 * param3.field_g) - ng.field_u / 2) & 127;
+                  var21Lifetime1 = 7 * param3.field_e - (-(3 * param3.field_g) - ReflectionCheckRequest.field_u / 2) & 127;
                   if (var15 == 64 ||
                     var15 == 0) {
                     var21Lifetime1 = 127 - var21Lifetime1;

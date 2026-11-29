@@ -463,7 +463,7 @@ final class BridgeMissionScript extends MissionScript {
           } else {
             if (MissionSelectionAndResourceAccess.field_c == 3 &&
               bm.field_c == 0 &&
-              ng.field_u < 1500) {
+              ReflectionCheckRequest.field_u < 1500) {
               vg.field_e[0].field_a = 1;
               vg.field_e[0].drawIfVisible((byte) -71);
             }
@@ -645,7 +645,7 @@ final class BridgeMissionScript extends MissionScript {
         boolean decompiledFrameRemainder0 = true;
         if (~StatefulWidgetRenderer.field_t == param0) {
           if (LabeledWidgetContainer.field_E.field_g - 1 > var8.field_g) {
-            if ((((ng.field_u & 15) == 0)) &&
+            if ((((ReflectionCheckRequest.field_u & 15) == 0)) &&
               (!(this.field_g))) {
               this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
             }
@@ -653,7 +653,7 @@ final class BridgeMissionScript extends MissionScript {
           }
           else {
             if (1 + LabeledWidgetContainer.field_E.field_g < var8.field_g) {
-              if ((((ng.field_u & 15) == 0)) &&
+              if ((((ReflectionCheckRequest.field_u & 15) == 0)) &&
                 (!(this.field_g))) {
                 this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
               }
@@ -661,7 +661,7 @@ final class BridgeMissionScript extends MissionScript {
             }
             else {
               if (var8.field_e != 1 + LabeledWidgetContainer.field_E.field_e) {
-                if ((((ng.field_u & 15) == 0)) &&
+                if ((((ReflectionCheckRequest.field_u & 15) == 0)) &&
                   (!(this.field_g))) {
                   this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
                 }
@@ -673,7 +673,7 @@ final class BridgeMissionScript extends MissionScript {
             }
           }
         }
-        if ((decompiledFrameRemainder0) && ((ng.field_u & 15) == 0 &&
+        if ((decompiledFrameRemainder0) && ((ReflectionCheckRequest.field_u & 15) == 0 &&
           !this.field_g)) {
           this.placeAmmoPickupIfAbsent(this.field_k, param0 + 0);
         }

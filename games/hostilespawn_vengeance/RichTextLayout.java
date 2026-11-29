@@ -359,16 +359,16 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static nd c(int param0, int param1) {
+    final static QuickChatParameterType c(int param0, int param1) {
         int var3 = 0;
-        nd[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        nd[] var5;
+        QuickChatParameterType[] var5;
         var4 = HostileSpawn.field_I ? 1 : 0;
         var5 = StartupProgressAndMeshMaterials.listQuickChatParameterTypes(-17);
         var2 = var5;
         if (param0 != -22094) {
-          return (nd) null;
+          return (QuickChatParameterType) null;
         }
         for (var3 = 0; var5.length > var3; var3++) {
           if (param1 == var5[var3].field_c) {

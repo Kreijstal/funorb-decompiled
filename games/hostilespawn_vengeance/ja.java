@@ -103,7 +103,7 @@ final class ja {
           if (vh.a(param1, param2 ^ 29360, param0)) {
             return false;
           }
-          if (!eg.a(false, param1, param0)) {
+          if (!MissionBriefingScreen.containsNameOrReversedName(false, param1, param0)) {
             return true;
           }
           return false;

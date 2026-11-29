@@ -26,7 +26,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void a(boolean param0) {
         if (!param0) {
-          RegistrationAgreementPane.j(-69);
+          RegistrationAgreementPane.clearAgreementPaneStatics(-69);
           PendingIntegerArrayRequest.field_p.drawOpaque(0, 0);
           return;
         }
@@ -53,7 +53,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_I != param3) {
             return;
           }
-          ModalDialog.e((byte) -25);
+          ModalDialog.requestLoginAfterRegistration((byte) -25);
           this.field_H.closeDialog((byte) -120);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -70,7 +70,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    public static void j(int param0) {
+    public static void clearAgreementPaneStatics(int param0) {
         field_G = null;
         field_F = null;
         if (param0 == 0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ii {
+final class EmailAvailabilityRequest {
     private boolean field_a;
     static int[] field_c;
     private boolean field_b;
@@ -11,14 +11,14 @@ final class ii {
     static String[] field_f;
     static GridPoint field_d;
 
-    final String a(byte param0) {
+    final String getEmailAddress(byte param0) {
         if (param0 != -34) {
           return (String) null;
         }
         return this.field_e;
     }
 
-    final boolean a(int param0) {
+    final boolean isEmailAvailable(int param0) {
         if (param0 != 17539) {
           field_g = true;
           return this.field_a;
@@ -40,15 +40,15 @@ final class ii {
         field_f = null;
     }
 
-    final boolean d(byte param0) {
+    final boolean isComplete(byte param0) {
         if (param0 > -13) {
-          this.a((byte) 47);
+          this.getEmailAddress((byte) 47);
           return this.field_b;
         }
         return this.field_b;
     }
 
-    final void a(int param0, boolean param1) {
+    final void complete(int param0, boolean param1) {
         this.field_a = param1 ? true : false;
         if (param0 == 25957) {
           this.field_b = true;
@@ -58,9 +58,9 @@ final class ii {
         this.field_b = true;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean usesPlanetMissionSoundtrack(byte param0) {
         if (param0 != 30) {
-          ii.b((byte) -32);
+          EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) -32);
           if (bm.field_c != 0) {
             if (1 != bm.field_c) {
               return false;
@@ -102,7 +102,7 @@ final class ii {
         return false;
     }
 
-    final static String c(byte param0) {
+    final static String getVisibleTooltipText(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         int var1Lifetime2;
@@ -121,7 +121,7 @@ final class ii {
         return eb.field_d;
     }
 
-    ii(String param0) {
+    EmailAvailabilityRequest(String param0) {
         this.field_a = false;
         this.field_b = false;
         try {

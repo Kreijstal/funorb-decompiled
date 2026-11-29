@@ -17,7 +17,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_z;
     private static long[] field_D;
     boolean field_l;
-    static nd field_G;
+    static QuickChatParameterType field_G;
     static RgbSprite field_y;
     static ReverbPcmStream field_v;
     static boolean field_t;
@@ -675,7 +675,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           }
           field_D[var2] = var0;
         }
-        field_G = new nd(7, 0, 1, 1);
+        field_G = new QuickChatParameterType(7, 0, 1, 1);
         field_t = false;
         field_E = "I need to plant these charges to stop the influx of critters.";
         field_A = "IO error - unable to communicate reliably with the data server. Please check any firewall/antivirus/filtering software.";

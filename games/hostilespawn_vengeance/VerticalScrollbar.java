@@ -87,13 +87,13 @@ final class VerticalScrollbar extends MenuWidget {
     }
 
     final static Boolean k(int param0) {
-        Boolean var1 = ii.field_h;
+        Boolean var1 = EmailAvailabilityRequest.field_h;
         if (param0 != -11401) {
           field_Tb = (rc) null;
-          ii.field_h = null;
+          EmailAvailabilityRequest.field_h = null;
           return var1;
         }
-        ii.field_h = null;
+        EmailAvailabilityRequest.field_h = null;
         return var1;
     }
 

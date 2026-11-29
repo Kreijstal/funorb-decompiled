@@ -4,10 +4,10 @@
 import java.io.*;
 
 final class BoundedRandomAccessFile {
-    static nd field_a;
+    static QuickChatParameterType field_a;
     private long field_c;
     private RandomAccessFile field_i;
-    static nd field_h;
+    static QuickChatParameterType field_h;
     private long field_f;
     static AccountRequestState field_b;
     static RgbSprite field_g;
@@ -153,10 +153,10 @@ final class BoundedRandomAccessFile {
             }
             if (rc.field_a == TileLightingAndMenuResources.field_c) {
               if (!param0) {
-                AchievementNotification.field_i = AccountRegistrationPanel.a(false, param5, 113, param4);
+                AchievementNotification.field_i = AccountRegistrationPanel.createCredentialsFromIdentifier(false, param5, 113, param4);
               } else {
                 var11 = (String) null;
-                AchievementNotification.field_i = ModalDialog.a(false, (String) null, ib.field_d, param5, 112);
+                AchievementNotification.field_i = ModalDialog.createLoginCredentials(false, (String) null, ib.field_d, param5, 112);
               }
               s.field_b.field_i = 0;
               s.field_b.writeByte(94, 14);
@@ -373,8 +373,8 @@ final class BoundedRandomAccessFile {
     }
 
     static {
-        field_a = new nd(15, 0, 1, 0);
-        field_h = new nd(8, 0, 4, 1);
+        field_a = new QuickChatParameterType(15, 0, 1, 0);
+        field_h = new QuickChatParameterType(8, 0, 4, 1);
         field_b = new AccountRequestState();
         field_e = 0;
     }

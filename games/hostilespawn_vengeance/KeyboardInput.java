@@ -160,7 +160,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static int a(int param0) {
+    final static int processAccountScreenInput(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -194,7 +194,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_13_0 = 1;
             return stackIn_13_0;
           }
-          if (!KerrusDebriefAndSceneryResources.field_a.d((byte) -112)) {
+          if (!KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -112)) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
@@ -252,7 +252,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         if (param0 > -98) {
           field_e = (String) null;
           hn.field_b = param1;

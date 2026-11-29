@@ -87,7 +87,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           field_h.addFocusListener((java.awt.event.FocusListener) (this));
           field_h.requestFocus();
           PcmResampler.field_a = true;
-          i.field_i = true;
+          ReflectionCheckPacketReader.field_i = true;
           RoutefindingAndMeshBuckets.field_a = true;
           SocketArchiveNetworkClient.field_s = false;
           StartupLogoMeshRenderer.field_c = hn.correctedCurrentTimeMillis((byte) 80);
@@ -112,7 +112,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          i.field_i = true;
+          ReflectionCheckPacketReader.field_i = true;
           RoutefindingAndMeshBuckets.field_a = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -458,7 +458,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          i.field_i = false;
+          ReflectionCheckPacketReader.field_i = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -514,7 +514,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void a(BitmapFont param0, int param1, BitmapFont param2, vh param3, int param4, int param5, vh param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, vh param16, int param17, int param18, int param19, int param20) {
+    final static void configureSessionSelectionUi(BitmapFont param0, int param1, BitmapFont param2, vh param3, int param4, int param5, vh param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, vh param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -620,7 +620,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           oa.field_f = 31 & 1 + oa.field_f;
           var6 = this;
           synchronized (var6) {
-            PcmResampler.field_a = i.field_i;
+            PcmResampler.field_a = ReflectionCheckPacketReader.field_i;
           }
           if (!param0) {
             field_c = (String) null;

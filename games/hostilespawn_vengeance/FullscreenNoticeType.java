@@ -16,47 +16,47 @@ final class FullscreenNoticeType {
         if (2 < GuestPlayConfirmationForm.field_I) {
           GuestPlayConfirmationForm.field_I = 2;
           DualLinkNode.field_p = (12 & param1) >> 2;
-          eg.field_h = param1 & 3;
+          MissionBriefingScreen.field_h = param1 & 3;
           if (param0 == -1631279870) {
             if (!(DualLinkNode.field_p <= 2)) {
               DualLinkNode.field_p = 2;
             }
-            if (2 >= eg.field_h) {
+            if (2 >= MissionBriefingScreen.field_h) {
               return;
             }
-            eg.field_h = 2;
+            MissionBriefingScreen.field_h = 2;
             return;
           }
           FullscreenNoticeType.a(-111, -22);
           if (!(DualLinkNode.field_p <= 2)) {
             DualLinkNode.field_p = 2;
           }
-          if (2 < eg.field_h) {
-            eg.field_h = 2;
+          if (2 < MissionBriefingScreen.field_h) {
+            MissionBriefingScreen.field_h = 2;
             return;
           }
           return;
         }
         DualLinkNode.field_p = (12 & param1) >> 2;
-        eg.field_h = param1 & 3;
+        MissionBriefingScreen.field_h = param1 & 3;
         if (param0 != -1631279870) {
           FullscreenNoticeType.a(-111, -22);
           if (!(DualLinkNode.field_p <= 2)) {
             DualLinkNode.field_p = 2;
           }
-          if (2 >= eg.field_h) {
+          if (2 >= MissionBriefingScreen.field_h) {
             return;
           }
-          eg.field_h = 2;
+          MissionBriefingScreen.field_h = 2;
           return;
         }
         if (!(DualLinkNode.field_p <= 2)) {
           DualLinkNode.field_p = 2;
         }
-        if (2 >= eg.field_h) {
+        if (2 >= MissionBriefingScreen.field_h) {
           return;
         }
-        eg.field_h = 2;
+        MissionBriefingScreen.field_h = 2;
     }
 
     public static void clearStaticReferences(byte param0) {

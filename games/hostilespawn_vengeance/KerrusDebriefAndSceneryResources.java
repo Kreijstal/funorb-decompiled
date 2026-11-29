@@ -7,7 +7,7 @@ final class KerrusDebriefAndSceneryResources {
     static String field_b;
     static String field_e;
     static RgbSprite[] field_f;
-    static ii field_a;
+    static EmailAvailabilityRequest field_a;
     private static String field_z;
 
     public static void clearStaticReferences(boolean param0) {

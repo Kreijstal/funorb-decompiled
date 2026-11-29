@@ -24,10 +24,10 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 55 % ((param1 - 3) / 42);
-          stackIn_3_0 = (hj.b(param0, 11242) != null) ? 0 : 1;
+          stackIn_3_0 = (QuickChatPhraseDefinition.getEmailFormatError(param0, 11242) != null) ? 0 : 1;
           var4 = stackIn_3_0;
           if (var4 != 0) {
-            stackIn_7_0 = nd.field_d;
+            stackIn_7_0 = QuickChatParameterType.field_d;
             return stackIn_7_0;
           }
           stackIn_5_0 = bi.field_d;

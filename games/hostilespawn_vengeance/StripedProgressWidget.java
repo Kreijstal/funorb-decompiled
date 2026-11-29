@@ -119,7 +119,7 @@ final class StripedProgressWidget extends UiWidget {
             } else {
               GameAppletShell.field_g = InvasionMissionScript.field_u;
             }
-            GameAppletShell.field_g = AccountCreationResultPanel.a((byte) -21, new CharSequence[]{(CharSequence) ((Object) GameAppletShell.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ShadedMeshRenderer.field_a)});
+            GameAppletShell.field_g = AccountCreationResultPanel.joinTextFragments((byte) -21, new CharSequence[]{(CharSequence) ((Object) GameAppletShell.field_g), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ShadedMeshRenderer.field_a)});
           }
           AccountServiceResult.field_d.closeDialog((byte) 64);
           StartupLogoAndProgressDisplay.showProgressOverlay((byte) -116);

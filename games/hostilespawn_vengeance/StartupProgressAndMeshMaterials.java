@@ -56,11 +56,11 @@ final class StartupProgressAndMeshMaterials {
         field_b = null;
     }
 
-    final static nd[] listQuickChatParameterTypes(int param0) {
+    final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 != -17) {
           field_d = (RgbSprite) null;
         }
-        return new nd[]{DualLinkNodeDeque.field_c, QuickChatPhraseArchive.field_c, LogoMeshDecoder.field_b, MatchingFieldValidator.field_x, LoginPanel.field_N, CrossfadingMidiPcmStream.field_G, BoundedRandomAccessFile.field_h, MusicPatchEnvelope.field_q, NanoFrameTimer.field_e, ResourceArchive.field_f, GzipDecompressor.field_a, MidiNoteMask.field_j, oa.field_g, BoundedRandomAccessFile.field_a};
+        return new QuickChatParameterType[]{DualLinkNodeDeque.field_c, QuickChatPhraseArchive.field_c, LogoMeshDecoder.field_b, MatchingFieldValidator.field_x, LoginPanel.field_N, CrossfadingMidiPcmStream.field_G, BoundedRandomAccessFile.field_h, MusicPatchEnvelope.field_q, NanoFrameTimer.field_e, ResourceArchive.field_f, GzipDecompressor.field_a, MidiNoteMask.field_j, oa.field_g, BoundedRandomAccessFile.field_a};
     }
 
     final static LogoMeshMaterial[] decodeLogoMeshMaterials(boolean param0, CipherPacketBuffer param1) {

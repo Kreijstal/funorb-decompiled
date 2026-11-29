@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class i {
+final class ReflectionCheckPacketReader {
     static long[][] field_a;
     static long[] field_c;
     static int field_f;
@@ -24,7 +24,7 @@ final class i {
         field_e = null;
     }
 
-    final static void a(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, int param3) {
+    final static void readReflectionCheckRequest(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, int param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -54,7 +54,7 @@ final class i {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          ng var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -62,7 +62,7 @@ final class i {
           int var13Lifetime1;
           var14 = HostileSpawn.field_I ? 1 : 0;
           try {
-            var18 = new ng();
+            var18 = new ReflectionCheckRequest();
             var18.field_t = param1.readUnsignedByte(32270);
             if (param0 != 29821) {
               return;

@@ -210,7 +210,7 @@ final class InfestStationMissionScript extends MissionScript {
             SocketArchiveNetworkClient.manhattanDistance(var10, (byte) -93, this.field_j) <= 2) {
             this.field_n = true;
           }
-          if (0 == (ng.field_u & 15)) {
+          if (0 == (ReflectionCheckRequest.field_u & 15)) {
             this.placeAmmoPickupIfAbsent(this.field_f, param0 ^ 0);
           }
           super.updateMission(-1);

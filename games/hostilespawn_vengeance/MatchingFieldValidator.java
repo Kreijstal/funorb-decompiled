@@ -3,7 +3,7 @@
  */
 final class MatchingFieldValidator extends TextFieldValidator {
     static int[] field_u;
-    static nd field_x;
+    static QuickChatParameterType field_x;
     private EditableTextField field_w;
     static int field_s;
     static int field_p;
@@ -42,14 +42,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_w instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_w)).getInputHandler((byte) 111);
             if (var3 != null &&
-              var3.getValidationStatus(-71) != nd.field_d) {
+              var3.getValidationStatus(-71) != QuickChatParameterType.field_d) {
               stackIn_6_0 = bi.field_d;
               return stackIn_6_0;
             }
           }
           var3_int = 32 % ((param1 - 3) / 42);
           if (param0.equals(this.field_w.field_n)) {
-            stackIn_10_0 = nd.field_d;
+            stackIn_10_0 = QuickChatParameterType.field_d;
           } else {
             stackIn_10_0 = bi.field_d;
           }
@@ -206,7 +206,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_w instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_w)).getInputHandler((byte) 122);
             if (var3 != null) {
-              if (var3.getValidationStatus(-112) == nd.field_d &&
+              if (var3.getValidationStatus(-112) == QuickChatParameterType.field_d &&
                 !param1.equals(this.field_w.field_n)) {
                 stackIn_5_0 = SceneryObject.field_Q;
                 return stackIn_5_0;
@@ -238,7 +238,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static {
         field_s = -1;
         field_u = new int[]{0, 0, 64, 192, 128};
-        field_x = new nd(4, 1, 1, 1);
+        field_x = new QuickChatParameterType(4, 1, 1, 1);
         field_v = "Orb coins: ";
         field_p = 0;
         field_r = new boolean[2];

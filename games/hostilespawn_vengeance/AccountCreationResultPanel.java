@@ -15,7 +15,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          ModalDialog.e((byte) -25);
+          ModalDialog.requestLoginAfterRegistration((byte) -25);
           this.closeDialog((byte) -5);
           int var6_int = 22 % ((param4 + 63) / 52);
         } catch (RuntimeException runtimeException) {
@@ -112,7 +112,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_zb = null;
     }
 
-    final static String a(byte param0, CharSequence[] param1) {
+    final static String joinTextFragments(byte param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -145,7 +145,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         this.showAccountCreationResult(BreachMissionScript.createAccountErrorResult(248, -10, ProgressMessageDialog.field_sb), true, true);
         if (param0 >= -60) {
           CharSequence[] var3 = (CharSequence[]) null;
-          AccountCreationResultPanel.a((byte) -124, (CharSequence[]) null);
+          AccountCreationResultPanel.joinTextFragments((byte) -124, (CharSequence[]) null);
         }
     }
 
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         int var5 = (65487 & param1) >> 8;
         if (!param0) {
           CharSequence[] var13 = (CharSequence[]) null;
-          AccountCreationResultPanel.a((byte) -45, (CharSequence[]) null);
+          AccountCreationResultPanel.joinTextFragments((byte) -45, (CharSequence[]) null);
         }
         int var6 = param1 & 255;
         int var7 = (param2 & 16754703) >> 16;
@@ -187,7 +187,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return super.advanceDialogAnimation(65393);
     }
 
-    final static void d(int param0, int param1) {
+    final static void writeIntegerArrayRequest(int param0, int param1) {
         if (param0 != -9420) {
           field_yb = -95L;
         }

@@ -163,7 +163,7 @@ final class PcmResampler {
                   SoftwareRasterizer.addRadialGlow(var10 << 4, var11 << 4, Math.abs(-SectorCacheStore.field_e + 50) + 24 << 4, SectorCacheStore.field_e, VolumeRampingMidiPcmStream.field_bb);
                 }
                 if (0 < RasterAndMixerState.field_g) {
-                  var12_ref_bd__ = ng.field_p[LabeledWidgetContainer.field_H];
+                  var12_ref_bd__ = ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H];
                   if (var12_ref_bd__ != null) {
                     if (cg.field_b >= var12_ref_bd__.length) {
                       cg.field_b = 0;
@@ -271,7 +271,7 @@ final class PcmResampler {
                                                 PositionalAmbientSoundLoop.field_q.a(true, 128, (int)(64.0 + PacketBuffer.field_p[var11Lifetime1].field_c), 24 + var12Lifetime1 - 12, 24 + var13Lifetime1 - 12);
                                               }
                                             }
-                                            eg.field_v.a(true, 128, (int)(var8.field_c + 64.0), -12 + (var3 + 24), 12 + var4);
+                                            MissionBriefingScreen.field_v.a(true, 128, (int)(var8.field_c + 64.0), -12 + (var3 + 24), 12 + var4);
                                           }
                                         }
                                       } else {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MidiNoteMask extends IntrusiveNode {
-    static nd field_j;
+    static QuickChatParameterType field_j;
     byte[] field_h;
     static String field_k;
     static double field_i;
@@ -52,7 +52,7 @@ final class MidiNoteMask extends IntrusiveNode {
         var23 = HostileSpawn.field_I ? 1 : 0;
         try {
           rc.field_e = 0;
-          ng.field_u = ng.field_u + 1;
+          ReflectionCheckRequest.field_u = ReflectionCheckRequest.field_u + 1;
           ArchiveSourceManager.field_i = ArchiveSourceManager.field_i + 1;
           for (var14_int = 0; ProxySocketFactory.field_j > var14_int; var14_int++) {
             var15_ref_oj = TextHotspotBounds.field_m[var14_int];
@@ -87,7 +87,7 @@ final class MidiNoteMask extends IntrusiveNode {
             uj.field_p.field_g = uj.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
           }
           if (FullscreenNoticeType.field_c == 0) {
-            ii.field_d.setCoordinates((j.field_c + uj.field_p.field_e) / 24, 8360, (uj.field_p.field_g + CachedArchiveSource.field_m) / 24);
+            EmailAvailabilityRequest.field_d.setCoordinates((j.field_c + uj.field_p.field_e) / 24, 8360, (uj.field_p.field_g + CachedArchiveSource.field_m) / 24);
           }
           var16 = param6 - 25;
           var17Lifetime1 = 25 + param6;
@@ -122,7 +122,7 @@ final class MidiNoteMask extends IntrusiveNode {
           }
           ArchiveSourceManager.a(true);
           QuickChatPhraseArchive.collectNearbyPickups(param3, param8, param6, param4 - 5176, param9, param5);
-          ConfirmedEmailAvailabilityValidator.a((byte) 61, ii.field_d);
+          ConfirmedEmailAvailabilityValidator.a((byte) 61, EmailAvailabilityRequest.field_d);
           ConfirmedEmailAvailabilityValidator.a(param3, param6, param0, param5, 0);
           if (null != q.field_g) {
             q.field_g.updateMission(-1);
@@ -256,7 +256,7 @@ final class MidiNoteMask extends IntrusiveNode {
     }
 
     static {
-        field_j = new nd(13, 0, 1, 0);
+        field_j = new QuickChatParameterType(13, 0, 1, 0);
         field_k = "I will need energy weapons or explosives to get past these turrets.";
     }
 }

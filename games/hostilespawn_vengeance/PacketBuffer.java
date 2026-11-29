@@ -549,17 +549,17 @@ class PacketBuffer extends IntrusiveNode {
             var5 = var28.readUnsignedByte(32270);
             if (var5 != 0) {
               var6 = var4.field_q;
-              i.field_h[0].field_f = null;
-              i.field_h[0].field_b = false;
-              i.field_h[0].field_d = PositionalAmbientSoundLoop.field_r;
+              ReflectionCheckPacketReader.field_h[0].field_f = null;
+              ReflectionCheckPacketReader.field_h[0].field_b = false;
+              ReflectionCheckPacketReader.field_h[0].field_d = PositionalAmbientSoundLoop.field_r;
               var7 = var4.field_h;
               for (var8_int = 1; var8_int < var5; var8_int++) {
-                i.field_h[var8_int].field_d = var28.readString(param0 - 32);
-                i.field_h[var8_int].field_b = false;
+                ReflectionCheckPacketReader.field_h[var8_int].field_d = var28.readString(param0 - 32);
+                ReflectionCheckPacketReader.field_h[var8_int].field_b = false;
                 if (var28.readUnsignedByte(32270) == 1) {
-                  i.field_h[var8_int].field_f = var28.readString(param0 - 32);
+                  ReflectionCheckPacketReader.field_h[var8_int].field_f = var28.readString(param0 - 32);
                 } else {
-                  i.field_h[var8_int].field_f = null;
+                  ReflectionCheckPacketReader.field_h[var8_int].field_f = null;
                 }
               }
               dupTemp$0 = new String[3][var6];
@@ -582,12 +582,12 @@ class PacketBuffer extends IntrusiveNode {
               if (var18 > 0) {
                 for (var19 = 0; var18 > var19; var19++) {
                   var20 = var28.readUnsignedByte(32270);
-                  var21 = i.field_h[var20].field_d;
+                  var21 = ReflectionCheckPacketReader.field_h[var20].field_d;
                   var22 = var28.readLong(10818);
                   var24 = var28.field_i;
                   if (var6 > var19) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = i.field_h[var20].field_f;
+                    var9[0][var12] = ReflectionCheckPacketReader.field_h[var20].field_f;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var25 < var7; var25++) {
@@ -610,10 +610,10 @@ class PacketBuffer extends IntrusiveNode {
                     }
                   }
                   if (var14 < var6 &&
-                    !i.field_h[var20].field_b) {
-                    i.field_h[var20].field_b = true;
+                    !ReflectionCheckPacketReader.field_h[var20].field_b) {
+                    ReflectionCheckPacketReader.field_h[var20].field_b = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = i.field_h[var20].field_f;
+                    var9[2][var14] = ReflectionCheckPacketReader.field_h[var20].field_f;
                     var10[2][var14] = var22;
                     var28.field_i = var24;
                     var14++;

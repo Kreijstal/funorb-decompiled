@@ -25,7 +25,7 @@ final class hm extends IntrusiveNode {
         if (param0 != 8) {
           return false;
         }
-        return !KerrusDebriefAndSceneryResources.field_a.d((byte) -102) ? true : false;
+        return !KerrusDebriefAndSceneryResources.field_a.isComplete((byte) -102) ? true : false;
     }
 
     final static void a(int param0, RgbSprite[] param1, boolean param2, int param3, int param4, int param5) {

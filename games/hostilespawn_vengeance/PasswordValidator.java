@@ -65,7 +65,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = StartupLogoAndProgressDisplay.field_c;
             return stackIn_26_0;
           }
-          if (!eg.a(false, var7, var6)) {
+          if (!MissionBriefingScreen.containsNameOrReversedName(false, var7, var6)) {
             stackIn_31_0 = DelayedPacket.field_k;
             return stackIn_31_0;
           }
@@ -240,7 +240,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = -63 % ((3 - param1) / 42);
           if (!this.containsEmailComponent(123, param0)) {
-            stackIn_10_0 = nd.field_d;
+            stackIn_10_0 = QuickChatParameterType.field_d;
             return stackIn_10_0;
           }
           stackIn_8_0 = bi.field_d;

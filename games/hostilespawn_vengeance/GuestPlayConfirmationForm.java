@@ -11,7 +11,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static int field_I;
     static ModalDialogHost field_F;
 
-    final static int j(int param0) {
+    final static int getAccountUiResourceLoadPercent(int param0) {
         if (param0 > 13) {
           if (AxisScrollbar.field_Kb < 2) {
             return 0;

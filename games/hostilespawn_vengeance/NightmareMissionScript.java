@@ -129,7 +129,7 @@ final class NightmareMissionScript extends MissionScript {
           SocketArchiveNetworkClient.manhattanDistance(var4, (byte) -88, this.field_h) < 2) {
           this.field_y.field_a = 1;
         }
-        if ((ng.field_u & 15) == 0 &&
+        if ((ReflectionCheckRequest.field_u & 15) == 0 &&
           null != this.field_x) {
           this.placeAmmoPickupIfAbsent(this.field_A, -1);
         }
@@ -235,7 +235,7 @@ final class NightmareMissionScript extends MissionScript {
         this.field_p.field_l = (2 + this.field_u.field_e) * 24;
         this.field_w = new MissionTextPrompt(m.field_j, this.field_g.field_e * 24, 24 * this.field_g.field_g - 102);
         this.field_k = new MissionTextPrompt(bi.field_e, 0, 0);
-        this.field_i = new MissionTextPrompt(eg.field_p, 0, 24 * (this.field_G.field_g + 2));
+        this.field_i = new MissionTextPrompt(MissionBriefingScreen.field_p, 0, 24 * (this.field_G.field_g + 2));
         this.field_i.field_l = 24 * (this.field_G.field_e + 2);
         this.field_y = new MissionTextPrompt(TileLightingAndSpriteDecoding.field_a, 0, (this.field_h.field_g + 2) * 24);
         this.field_y.field_l = 48 + 24 * this.field_h.field_e;

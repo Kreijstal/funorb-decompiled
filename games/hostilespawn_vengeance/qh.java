@@ -411,7 +411,7 @@ final class qh {
           !(param0 <= ve.field_c.length)) {
           ve.field_c = new boolean[2 * param0];
         }
-        i.field_f = 2147483647;
+        ReflectionCheckPacketReader.field_f = 2147483647;
         rf.field_c = -2147483648;
         DualLinkNodeDeque.field_e = 2147483647;
         ConnectionAndRoutefindingState.field_a = -2147483648;
@@ -817,7 +817,7 @@ final class qh {
               var7 = var12;
               try {
                 var8_int = 60000;
-                NetworkGameClient.a((byte) -115, var7, new File(ArchiveProvider.a(param0 + 9362, this.field_v)), var8_int);
+                NetworkGameClient.readFilePrefix((byte) -115, var7, new File(ArchiveProvider.a(param0 + 9362, this.field_v)), var8_int);
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var8 = (Exception) (Object) decompiledCaughtException;

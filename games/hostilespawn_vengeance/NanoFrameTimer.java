@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class NanoFrameTimer extends FrameTimer {
-    static nd field_e;
+    static QuickChatParameterType field_e;
     static int[] field_g;
     private long field_i;
     private long field_j;
@@ -129,7 +129,7 @@ final class NanoFrameTimer extends FrameTimer {
                     }
                     if (0.0 != var8_double) {
                       if (64.0 == var8_double) {
-                        var10 = ng.field_u / 2 % 3;
+                        var10 = ReflectionCheckRequest.field_u / 2 % 3;
                         ie.field_b[var10].drawOpaque(var5 - 16, -56 + var6);
                         var10++;
                         if (var10 >= ie.field_b.length) {
@@ -138,7 +138,7 @@ final class NanoFrameTimer extends FrameTimer {
                         ie.field_b[var10].drawOpaque(var5 - 16, 23 + var6);
                       } else {
                         if (128.0 == var8_double) {
-                          var10 = ng.field_u / 2 % 3;
+                          var10 = ReflectionCheckRequest.field_u / 2 % 3;
                           ie.field_b[var10].drawOpaque(-56 + var5, -16 + var6);
                           var10++;
                           if (ie.field_b.length <= var10) {
@@ -147,7 +147,7 @@ final class NanoFrameTimer extends FrameTimer {
                           ie.field_b[var10].drawOpaque(23 + var5, -16 + var6);
                         } else {
                           if (192.0 == var8_double) {
-                            var10 = ng.field_u / 2 % 3;
+                            var10 = ReflectionCheckRequest.field_u / 2 % 3;
                             ie.field_b[var10].drawOpaque(var5 - 16, -55 + var6);
                             var10++;
                             if (var10 >= ie.field_b.length) {
@@ -158,7 +158,7 @@ final class NanoFrameTimer extends FrameTimer {
                         }
                       }
                     } else {
-                      var10 = ng.field_u / 2 % 3;
+                      var10 = ReflectionCheckRequest.field_u / 2 % 3;
                       ie.field_b[var10].drawOpaque(-54 + var5, var6 - 16);
                       var10++;
                       if (var10 >= ie.field_b.length) {
@@ -352,7 +352,7 @@ final class NanoFrameTimer extends FrameTimer {
 
     static {
         field_f = 0;
-        field_e = new nd(10, 2, 2, 0);
+        field_e = new QuickChatParameterType(10, 2, 2, 0);
         field_h = "Highscores";
         field_n = new String[]{"Ammo", "Fuel", "Cells", "Rockets"};
         field_l = "Start Game";

@@ -484,7 +484,7 @@ final class LockdownMissionScript extends MissionScript {
           stackIn_14_0 = (ClientLookupTables.field_d != WeightedObjectCache.field_i);
           return stackIn_14_0;
         }
-        if (100 >= ng.field_u) {
+        if (100 >= ReflectionCheckRequest.field_u) {
           return false;
         }
         var3 = this.field_h;
@@ -645,7 +645,7 @@ final class LockdownMissionScript extends MissionScript {
           this.field_k.field_l = -1;
         }
         var2Lifetime1 = 84 / ((param0 + 48) / 38);
-        if (ng.field_u > 50 &&
+        if (ReflectionCheckRequest.field_u > 50 &&
           this.field_f.field_l > 0 &&
           !this.field_f.drawIfVisible((byte) -120)) {
           this.field_f.field_l = -1;

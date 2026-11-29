@@ -114,7 +114,7 @@ final class AccountSessionSnapshot {
         field_j = null;
     }
 
-    final static void a(CipherPacketBuffer param0, byte param1) {
+    final static void writeReflectionCheckResponse(CipherPacketBuffer param0, byte param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -143,10 +143,10 @@ final class AccountSessionSnapshot {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          ng var13 = null;
+          ReflectionCheckRequest var13 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          ng var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           Object var19 = null;
           java.lang.reflect.Field var20 = null;
@@ -165,7 +165,7 @@ final class AccountSessionSnapshot {
           var23 = null;
           var12 = HostileSpawn.field_I ? 1 : 0;
           try {
-            var13 = (ng) (BufferedSocket.field_o.beginForward(-97));
+            var13 = (ReflectionCheckRequest) (BufferedSocket.field_o.beginForward(-97));
             var17 = var13;
             if (var17 == null) {
               return;

@@ -144,7 +144,7 @@ final class lb {
             return stackIn_9_0;
           }
           if (TileLightingAndMenuResources.field_c == rc.field_a) {
-            ii.field_h = null;
+            EmailAvailabilityRequest.field_h = null;
             s.field_b.field_i = 0;
             if (param5 != null) {
               var9 = 0;
@@ -219,7 +219,7 @@ final class lb {
               }
               if (99 == var9Lifetime1) {
                 GameMenuController.readPendingGameSocketBytes((byte) 33, NightmareMissionScript.c((byte) -79));
-                ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
+                EmailAvailabilityRequest.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
                 AsyncUrlDownload.field_g.field_i = 0;
               } else {
                 rc.field_a = sj.field_c;

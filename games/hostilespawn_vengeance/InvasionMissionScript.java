@@ -163,7 +163,7 @@ final class InvasionMissionScript extends MissionScript {
           if (param1 != 24) {
             field_s = -91;
           }
-          stackIn_3_0 = i.field_b.getFileByName(param0, "", param1 ^ 24);
+          stackIn_3_0 = ReflectionCheckPacketReader.field_b.getFileByName(param0, "", param1 ^ 24);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -342,7 +342,7 @@ final class InvasionMissionScript extends MissionScript {
             var8++;
           }
         }
-        if ((31 & ng.field_u) == 0) {
+        if ((31 & ReflectionCheckRequest.field_u) == 0) {
           var9 = 0;
           var4Lifetime1 = var9;
           while (var9 < this.field_k.length) {

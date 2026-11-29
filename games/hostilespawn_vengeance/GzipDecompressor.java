@@ -7,7 +7,7 @@ final class GzipDecompressor {
     private java.util.zip.Inflater field_g;
     static String field_i;
     static String field_e;
-    static nd field_a;
+    static QuickChatParameterType field_a;
     static int field_b;
     static int[] field_f;
     static String field_h;
@@ -82,7 +82,7 @@ final class GzipDecompressor {
     static {
         field_i = "Loading music";
         field_e = "Fullscreen";
-        field_a = new nd(12, 0, 1, 0);
+        field_a = new QuickChatParameterType(12, 0, 1, 0);
         field_f = new int[]{20, 0, 18, 4, 5, 7, 10, 22};
         field_h = "OK";
         field_c = new boolean[2];

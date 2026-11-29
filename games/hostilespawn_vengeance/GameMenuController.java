@@ -1273,10 +1273,10 @@ final class GameMenuController {
                 var10 = 90;
                 this.drawShadedMenuPanel(244, (byte) -55, 90, 56, 528);
                 var10 += 16;
-                ValidationStatusWidget.field_Z.drawString(ii.field_f[0].toUpperCase(), TextLayout.field_b[0], var10, 16776960, -1);
-                ValidationStatusWidget.field_Z.drawString(ii.field_f[1].toUpperCase(), TextLayout.field_b[1], var10, 16776960, -1);
-                ValidationStatusWidget.field_Z.drawString(ii.field_f[2].toUpperCase(), TextLayout.field_b[2], var10, 16776960, -1);
-                ValidationStatusWidget.field_Z.drawRightAligned(ii.field_f[3].toUpperCase(), TextLayout.field_b[3], var10, 16776960, -1);
+                ValidationStatusWidget.field_Z.drawString(EmailAvailabilityRequest.field_f[0].toUpperCase(), TextLayout.field_b[0], var10, 16776960, -1);
+                ValidationStatusWidget.field_Z.drawString(EmailAvailabilityRequest.field_f[1].toUpperCase(), TextLayout.field_b[1], var10, 16776960, -1);
+                ValidationStatusWidget.field_Z.drawString(EmailAvailabilityRequest.field_f[2].toUpperCase(), TextLayout.field_b[2], var10, 16776960, -1);
+                ValidationStatusWidget.field_Z.drawRightAligned(EmailAvailabilityRequest.field_f[3].toUpperCase(), TextLayout.field_b[3], var10, 16776960, -1);
                 var10 += 6;
                 var10 += 18;
                 var11 = 0;
@@ -2028,13 +2028,13 @@ final class GameMenuController {
               ClientLookupTables.field_h = null;
               if (1 == bm.field_c &&
                 MissionSelectionAndResourceAccess.field_c == 0) {
-                DelayedPacket.field_o = new eg();
-                DelayedPacket.field_o.a(LogoMeshDecoder.field_e, (byte) 118);
+                DelayedPacket.field_o = new MissionBriefingScreen();
+                DelayedPacket.field_o.setBriefingText(LogoMeshDecoder.field_e, (byte) 118);
               }
               if (((0 == bm.field_c)) &&
                 ((0 == MissionSelectionAndResourceAccess.field_c))) {
-                DelayedPacket.field_o = new eg();
-                DelayedPacket.field_o.a(il.field_a, (byte) -13);
+                DelayedPacket.field_o = new MissionBriefingScreen();
+                DelayedPacket.field_o.setBriefingText(il.field_a, (byte) -13);
                 DelayedPacket.field_o.field_g = false;
               }
               break regionExit1;
@@ -2715,7 +2715,7 @@ final class GameMenuController {
           }
         }
         if (MidiPcmStream.field_r > 0) {
-          var5Lifetime3 = var5Lifetime3 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(MidiPcmStream.field_r)}, 99, hj.field_s);
+          var5Lifetime3 = var5Lifetime3 + "<br>" + vg.substituteIndexedPlaceholders(new String[]{Integer.toString(MidiPcmStream.field_r)}, 99, QuickChatPhraseDefinition.field_s);
         }
         if (50 <= ArchiveSourceManager.field_i) {
           var6_ref_String = ArchiveSourceManager.d(24);
@@ -3663,7 +3663,7 @@ final class GameMenuController {
         String var5Lifetime1;
         String var5Lifetime2;
         LogoMeshMaterial.field_f[26] = FullscreenStatusDialog.field_bb;
-        AccountRegistrationPanel.field_L.drawCentred(i.field_e.toUpperCase(), 320, 95, 16724736, -1);
+        AccountRegistrationPanel.field_L.drawCentred(ReflectionCheckPacketReader.field_e.toUpperCase(), 320, 95, 16724736, -1);
         var4 = MissionStatisticsAndMenuDefaults.getTotalAlienKills(25685);
         var12 = vg.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, 74, bi.field_f);
         var5 = var12;
@@ -3993,7 +3993,7 @@ final class GameMenuController {
         var7 += 8;
         var12 = var4.toUpperCase();
         ValidationStatusWidget.field_Z.drawParagraph(var12, 60, var7, 288, 150, 16776960, -1, 0, 0, 12);
-        var8 = ng.field_u / 50;
+        var8 = ReflectionCheckRequest.field_u / 50;
         var9 = 60;
         var7Lifetime1 = 212;
         if (param0 != 152) {
@@ -4076,7 +4076,7 @@ final class GameMenuController {
         var16 = HostileSpawn.field_I ? 1 : 0;
         LogoMeshMaterial.field_f[26] = FullscreenNoticeType.field_e;
         if (bm.field_c != 0) {
-          stackIn_5_0 = (ng.field_k) ? 2 : 1;
+          stackIn_5_0 = (ReflectionCheckRequest.field_k) ? 2 : 1;
         } else {
           stackIn_5_0 = 0;
         }
@@ -5023,7 +5023,7 @@ final class GameMenuController {
             this.field_d == 17) {
             var3 = 256;
           }
-          MissionMap.field_A.drawRightAlignedAlpha(eg.field_j.toUpperCase(), 600, 55, 8421376, -1, var3);
+          MissionMap.field_A.drawRightAlignedAlpha(MissionBriefingScreen.field_j.toUpperCase(), 600, 55, 8421376, -1, var3);
         }
     }
 

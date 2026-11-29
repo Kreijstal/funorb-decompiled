@@ -5,7 +5,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private boolean field_J;
     static int[] field_M;
     private InteractiveWidget field_P;
-    static nd field_N;
+    static QuickChatParameterType field_N;
     private boolean field_G;
     private InteractiveWidget field_R;
     private EditableTextField field_O;
@@ -21,7 +21,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           PendingScoreSubmission.field_s.drawParagraph(this.field_I, 20 + param1 + this.field_v, 15 + (this.field_m + param0), -40 + this.field_s, this.field_x, 16777215, -1, 1, 0, PendingScoreSubmission.field_s.field_y);
         }
         if (param2 <= 42) {
-          LoginPanel.j(21);
+          LoginPanel.clearLoginPanelStatics(21);
         }
         if (this.field_P != null) {
           SoftwareRasterizer.drawHorizontalLine(param1 + 10, 134 + param0, -20 + this.field_s, 4210752);
@@ -130,7 +130,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    public static void j(int param0) {
+    public static void clearLoginPanelStatics(int param0) {
         if (param0 != 27219) {
           LoginPanel.l(-62);
         }
@@ -154,7 +154,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var2 = 0;
           var3 = var5.length;
           if (param0 < 71) {
-            LoginPanel.j(68);
+            LoginPanel.clearLoginPanelStatics(68);
           }
           while (var2 < var3) {
             var1[var2++] = 0;
@@ -174,7 +174,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(int param0, int param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11, RgbSprite[] param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, BitmapFont param20) {
+    final static void configureSessionSelectionUi(int param0, int param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11, RgbSprite[] param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, BitmapFont param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -189,9 +189,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          GameAppletShell.a(param20, param2, param3, new vh(param11), param6, param8, new vh(param12), param13, param1, param9, param18, param0, param19, param14, param5, param15 ^ 4686, new vh(param10), param17, param7, param16, param4);
+          GameAppletShell.configureSessionSelectionUi(param20, param2, param3, new vh(param11), param6, param8, new vh(param12), param13, param1, param9, param18, param0, param19, param14, param5, param15 ^ 4686, new vh(param10), param17, param7, param16, param4);
           if (param15 != 7662) {
-            field_N = (nd) null;
+            field_N = (QuickChatParameterType) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -459,6 +459,6 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         field_M = new int[8192];
         field_E = new String[]{"£3.20", "€4.25", "US$ 5.00", "Can$ 4.95", "Aus$ 6.50", "Krn 29.95", "", "Rp 160", "Rng 17.95", "NZ$ 7.95", "SG$ 6.95", "Krn 44.95", "R$ 7,00"};
         field_H = 0;
-        field_N = new nd(6, 0, 4, 2);
+        field_N = new QuickChatParameterType(6, 0, 4, 2);
     }
 }

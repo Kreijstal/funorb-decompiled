@@ -6,7 +6,7 @@ final class oa {
     static RgbSprite[] field_m;
     static PcmStreamMixer field_b;
     static int[] field_c;
-    static nd field_g;
+    static QuickChatParameterType field_g;
     static String field_h;
     static je field_k;
     static int field_f;
@@ -167,7 +167,7 @@ final class oa {
         field_j = "Total time: <col=ffffff>";
         field_c = new int[8192];
         field_h = "More suggestions";
-        field_g = new nd(14, 0, 4, 1);
+        field_g = new QuickChatParameterType(14, 0, 4, 1);
         field_k = new je();
         field_d = new WorldObject();
         field_a = 0;

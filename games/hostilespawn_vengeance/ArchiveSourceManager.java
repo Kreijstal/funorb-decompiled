@@ -341,7 +341,7 @@ final class ArchiveSourceManager {
                           }
                           break regionExit1;
                         }
-                        ng.a((byte) 78, var19, var3, var20, var29);
+                        ReflectionCheckRequest.a((byte) 78, var19, var3, var20, var29);
                         break regionExit1;
                     }
                   }
@@ -523,7 +523,7 @@ final class ArchiveSourceManager {
             }
             return true;
           }
-          var2Lifetime1 = i.field_g;
+          var2Lifetime1 = ReflectionCheckPacketReader.field_g;
           for (var3Lifetime1 = 0; var3Lifetime1 < var2Lifetime1.length; var3Lifetime1++) {
             var4Lifetime1 = var2Lifetime1[var3Lifetime1];
             if (param0 == var4Lifetime1) {

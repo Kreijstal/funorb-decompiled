@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg {
+final class MissionBriefingScreen {
     private int field_t;
     private int field_u;
     private int field_s;
@@ -29,21 +29,21 @@ final class eg {
     private int field_k;
     static String field_w;
 
-    final boolean b(byte param0) {
+    final boolean isExitFadeComplete(byte param0) {
         if (param0 != -66) {
           return false;
         }
         return this.field_z == 0 ? true : false;
     }
 
-    final void a(int param0) {
+    final void drawBriefing(int param0) {
         int var4 = HostileSpawn.field_I ? 1 : 0;
         if (param0 <= 39) {
           return;
         }
         if (bm.field_c == 0) {
           MedicalMissionScript.field_i[4].drawWithOpacity(0, 0, this.field_y);
-          this.b(-7068);
+          this.drawBriefingText(-7068);
           if (0 <= this.field_z) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 256 - this.field_z * 4);
             return;
@@ -52,7 +52,7 @@ final class eg {
         }
         vg.field_c.drawWithAlpha(0, 0, this.field_y / 2);
         if (0 > this.field_z) {
-          this.b(-7068);
+          this.drawBriefingText(-7068);
           return;
         }
         int var2 = -(736 * this.field_z / 50) + 480;
@@ -61,12 +61,12 @@ final class eg {
           SoftwareRasterizer.fillRectangle(0, 0, 640, var2, 0);
         }
         if (var3 > 0) {
-          hj.a(0, var2, 0, 256, -var2 + var3, 32101, 640);
+          QuickChatPhraseDefinition.drawBlackVerticalAlphaGradient(0, var2, 0, 256, -var2 + var3, 32101, 640);
           return;
         }
     }
 
-    final void a(byte param0) {
+    final void advanceBriefingAnimation(byte param0) {
         int var3;
         var3 = HostileSpawn.field_I ? 1 : 0;
         if ((TickCounterAndSoundEffects.field_c & 7) == 0) {
@@ -156,7 +156,7 @@ final class eg {
         return;
     }
 
-    final static boolean a(boolean param0, String param1, String param2) {
+    final static boolean containsNameOrReversedName(boolean param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -210,7 +210,7 @@ final class eg {
         field_p = null;
     }
 
-    final void a(String param0, byte param1) {
+    final void setBriefingText(String param0, byte param1) {
         ArrayIndexOutOfBoundsException arrayIndexOutOfBoundsException = null;
         RuntimeException runtimeException = null;
         int var3_int = 0;
@@ -249,7 +249,7 @@ final class eg {
         }
     }
 
-    final void d(int param0) {
+    final void startExitFade(int param0) {
         if (param0 == -868) {
           if (0 > this.field_z) {
             this.field_z = 50;
@@ -262,7 +262,7 @@ final class eg {
         }
     }
 
-    private final void b(int param0) {
+    private final void drawBriefingText(int param0) {
         int var2;
         int var3;
         int var4;
@@ -346,7 +346,7 @@ final class eg {
         }
     }
 
-    eg() {
+    MissionBriefingScreen() {
         this.field_r = 0;
         this.field_u = 0;
         this.field_i = 0;

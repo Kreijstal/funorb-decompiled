@@ -153,7 +153,7 @@ final class GridPoint {
             }
             DebouncedFieldValidator.field_b = 1;
             var3 = var1.readString(32);
-            eg.field_w = ((String) (var3)).intern();
+            MissionBriefingScreen.field_w = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(32270);
             FullscreenNoticeType.a(-1631279870, var4);
             return;

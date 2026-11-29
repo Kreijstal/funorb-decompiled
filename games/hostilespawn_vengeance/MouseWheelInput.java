@@ -71,8 +71,8 @@ abstract class MouseWheelInput {
     final static void b(byte param0) {
         if (im.field_e != null) {
           im.field_e.snapAndPruneDialogs(-115);
-          if (null != hj.field_t) {
-            hj.field_t.freezeNormalProgressAnimation((byte) -79);
+          if (null != QuickChatPhraseDefinition.field_t) {
+            QuickChatPhraseDefinition.field_t.freezeNormalProgressAnimation((byte) -79);
           }
           if (param0 == -43) {
             AudioPresetFader.a((byte) 115);
@@ -80,8 +80,8 @@ abstract class MouseWheelInput {
           }
           return;
         }
-        if (null != hj.field_t) {
-          hj.field_t.freezeNormalProgressAnimation((byte) -79);
+        if (null != QuickChatPhraseDefinition.field_t) {
+          QuickChatPhraseDefinition.field_t.freezeNormalProgressAnimation((byte) -79);
         }
         if (param0 == -43) {
           AudioPresetFader.a((byte) 115);

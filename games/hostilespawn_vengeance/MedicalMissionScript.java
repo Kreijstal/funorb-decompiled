@@ -35,7 +35,7 @@ final class MedicalMissionScript extends MissionScript {
             return;
           }
         } else {
-          if (70 >= ng.field_u) {
+          if (70 >= ReflectionCheckRequest.field_u) {
             if (vg.field_e[1].field_a == 1 &&
               !vg.field_e[1].drawIfVisible((byte) -121)) {
               vg.field_e[1].field_a = 0;

@@ -3,7 +3,7 @@
  */
 final class LogoMeshDecoder {
     static String field_e;
-    static nd field_b;
+    static QuickChatParameterType field_b;
     static boolean field_d;
     static int field_c;
     static int field_a;
@@ -11,7 +11,7 @@ final class LogoMeshDecoder {
     public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 != 16976) {
-          field_b = (nd) null;
+          field_b = (QuickChatParameterType) null;
           field_b = null;
           return;
         }
@@ -106,6 +106,6 @@ final class LogoMeshDecoder {
 
     static {
         field_e = "<col=ffff00>Date - uncertain</col><br><col=ffff00>Position - planet designated Kerrus</col><br><br>I was sent to investigate the loss of contact with the UFE Starship Hammerhead. I found out it had been taken over by hostile non-terrestrials. None of the crew survived.<br><br>I blew it up and escaped, but my shuttle crashed on the planet Kerrus.<br><br>Kerrus was infested by the creatures. I found the centre of their hive and destroyed the queen, but I barely got off the planet alive.<br><br>The nearest human colony is too far away to reach, but there's supposed to be a space station nearby. I don't know where it is, but maybe if I go into hypersleep the oxygen will last long enough to get there.<br><br>If not, whoever gets this message, please notify the UFE urgently that Kerrus is unsafe and must not be approached.";
-        field_b = new nd(2, 4, 4, 0);
+        field_b = new QuickChatParameterType(2, 4, 4, 0);
     }
 }

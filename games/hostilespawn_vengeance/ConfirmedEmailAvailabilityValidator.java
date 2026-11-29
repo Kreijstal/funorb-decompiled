@@ -258,8 +258,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                       if (MenuWidgetNode.field_q.length <= var39Lifetime2.field_z) {
                         var39Lifetime2.field_z = 0;
                       }
-                      if (ng.field_p[LabeledWidgetContainer.field_H] != null &&
-                        cg.field_b >= ng.field_p[LabeledWidgetContainer.field_H].length) {
+                      if (ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H] != null &&
+                        cg.field_b >= ReflectionCheckRequest.field_p[LabeledWidgetContainer.field_H].length) {
                         cg.field_b = 0;
                       }
                       WeightedObjectCache.field_b = WeightedObjectCache.field_b + 1;
@@ -754,7 +754,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final bm getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        ii var4 = null;
+        EmailAvailabilityRequest var4 = null;
         bm stackIn_3_0 = null;
         bm stackIn_8_0 = null;
         bm stackIn_13_0 = null;
@@ -769,16 +769,16 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_p)) {
-            var4 = nd.a(3888, param0);
-            if (!var4.d((byte) -22)) {
+            var4 = QuickChatParameterType.getOrStartEmailAvailabilityRequest(3888, param0);
+            if (!var4.isComplete((byte) -22)) {
               stackIn_8_0 = m.field_n;
               return stackIn_8_0;
             }
             this.field_p = param0;
-            this.field_s = var4.a(17539);
+            this.field_s = var4.isEmailAvailable(17539);
           }
           if (this.field_s) {
-            stackIn_13_0 = nd.field_d;
+            stackIn_13_0 = QuickChatParameterType.field_d;
           } else {
             stackIn_13_0 = bi.field_d;
           }
@@ -1198,7 +1198,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (GameMenuController.field_l) {
               wk.b(192);
             }
-            nd.a(AccountSessionSnapshot.field_a.field_h[param3], param2, param4 + 18459);
+            QuickChatParameterType.updateAmbientSoundLoops(AccountSessionSnapshot.field_a.field_h[param3], param2, param4 + 18459);
           }
           if (SectorCacheStore.field_e > 0 &&
             NameSuggestionsPanel.field_I != 4) {

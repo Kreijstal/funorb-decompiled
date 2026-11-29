@@ -33,7 +33,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_F.field_n);
         } catch (NumberFormatException numberFormatException) {
         }
-        return ng.a(this, var2, this.field_G.field_A, this.field_E.field_n, this.field_P.field_n, param0 ^ 3764, this.field_M.field_n);
+        return ReflectionCheckRequest.beginAccountRegistration(this, var2, this.field_G.field_A, this.field_E.field_n, this.field_P.field_n, param0 ^ 3764, this.field_M.field_n);
     }
 
     public final void onWidgetActivated(int param0, int param1, int param2, InteractiveWidget param3, byte param4) {
@@ -206,7 +206,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static LoginCredentials a(boolean param0, String param1, int param2, String param3) {
+    final static LoginCredentials createCredentialsFromIdentifier(boolean param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         long var5 = 0L;
@@ -229,7 +229,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           } else {
             var7 = param3;
           }
-          stackIn_4_0 = ModalDialog.a(param0, (String) (var7), var5, param1, -115);
+          stackIn_4_0 = ModalDialog.createLoginCredentials(param0, (String) (var7), var5, param1, -115);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -347,14 +347,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.setBounds(496, 0, 0, 0, var3 + 55 + var6);
     }
 
-    public static void l(int param0) {
+    public static void clearRegistrationPanelStatics(int param0) {
         field_L = null;
         field_O = null;
         field_Q = null;
         field_K = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          AccountRegistrationPanel.b((String) null, (byte) 119);
+          AccountRegistrationPanel.getRootArchiveFileByName((String) null, (byte) 119);
         }
     }
 
@@ -450,7 +450,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static byte[] b(String param0, byte param1) {
+    final static byte[] getRootArchiveFileByName(String param0, byte param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

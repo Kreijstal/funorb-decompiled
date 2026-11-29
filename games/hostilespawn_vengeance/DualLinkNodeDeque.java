@@ -5,7 +5,7 @@ final class DualLinkNodeDeque {
     static String[] field_g;
     static RgbSprite[] field_a;
     static int field_d;
-    static nd field_c;
+    static QuickChatParameterType field_c;
     static int field_e;
     private DualLinkNode field_f;
     private DualLinkNode field_i;
@@ -179,7 +179,7 @@ final class DualLinkNodeDeque {
           var5_int = param3 + param4;
           var6 = param1 + param0;
           if (param2 != 65) {
-            field_c = (nd) null;
+            field_c = (QuickChatParameterType) null;
           }
           if (SoftwareRasterizer.field_b < param3) {
             stackIn_6_0 = param3;
@@ -278,7 +278,7 @@ final class DualLinkNodeDeque {
           }
           return var2;
         }
-        field_c = (nd) null;
+        field_c = (QuickChatParameterType) null;
         var3Lifetime1 = this.field_f.field_j;
         while (this.field_f != var3Lifetime1) {
           var2++;
@@ -324,7 +324,7 @@ final class DualLinkNodeDeque {
     static {
         field_g = new String[]{"Complete the starship levels (Kerrus levels 1<nbsp>to<nbsp>3)", "Locate the spawn hive on Kerrus level 7 (Infiltration)", "Unlock Kerrus hard mode by completing the campaign", "Reach the rank of 'Lone<nbsp>Wolf'", "Reach the rank of 'Scourge<nbsp>Elite'", "Kill 30 aliens with the C.R.A.G.", "Kill 30 aliens with the flamethrower", "Kill 30 aliens with the rocket launcher or other explosives", "Kill 30 aliens with the railgun", "Kill 50 aliens with the plasma gun", "Kill 5 aliens with one shot from the railgun", "Complete Kerrus level 5 (Destruction) from an auto gun start", "Complete Kerrus level 6 (Security) from an auto gun start", "Complete Kerrus level 7 (Infiltration) from an auto gun start", "Complete Kerrus level 8 (The Hive) from an auto gun start", "Complete Kerrus level 9 (Regicide) from an auto gun start", "Complete Kerrus level 10 (Escape) from an auto gun start", "Destroy all enemies on Kerrus level 4 (Entrance)", "Rise from the ashes of a reactor meltdown", "Reach the bridge of the space station", "Defeat the Vengeance Queen", "Escape the medical facility", "Complete Vengeance level 2 (Lockdown) without the security pass", "Complete Vengeance level 3 (Breach) without breaking an egg", "Kill the Guard on Vengeance level 4 (Infest Station)", "Finish Vengeance level 5 (Bridge) holding every weapon", "Kill all three Guards and complete Vengeance level 6 (Nightmare)", "Complete Vengeance level 7 (Invasion) never holding more than one explosive charge", "Complete Vengeance level 8 (Torment) having destroyed every egg", "Complete Vengeance level 9 (Planet-side) without using energy weapons", "Escape the planet on Vengeance level 10 (Hostile Revenant)", "Complete Vengeance, unlocking hard mode", "Kill a Guard with the pistol", "Complete Vengeance level 2 (Lockdown) from a pistol start", "Complete Vengeance level 3 (Breach) from a pistol start", "Complete Vengeance level 4 (Infest Station) from a pistol start", "Complete Vengeance level 5 (Bridge) from a pistol start", "Complete Vengeance level 6 (Nightmare) from a pistol start", "Complete Vengeance level 7 (Invasion) from a pistol start", "Complete Vengeance level 8 (Torment) from a pistol start", "Complete Vengeance level 9 (Planet-side) from a pistol start", "Complete Vengeance in hard mode"};
         field_d = 0;
-        field_c = new nd(0, 2, 2, 1);
+        field_c = new QuickChatParameterType(0, 2, 2, 1);
         field_j = new int[]{5, 8, 9, 10};
     }
 }

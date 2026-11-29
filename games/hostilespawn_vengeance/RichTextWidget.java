@@ -373,7 +373,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param0 < 55) {
           field_I = 21;
         }
-        KerrusDebriefAndSceneryResources.field_a.a(25957, param1);
+        KerrusDebriefAndSceneryResources.field_a.complete(25957, param1);
     }
 
     boolean takeFocus(byte param0, UiWidget param1) {

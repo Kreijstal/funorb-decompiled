@@ -70,7 +70,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     final static void setAccountIdentifierAndOpenLogin(byte param0, String param1) {
         try {
           int var2_int = 40 / ((-19 - param0) / 41);
-          hj.a(param1, 91);
+          QuickChatPhraseDefinition.a(param1, 91);
           TileLightingAndSpriteDecoding.showLoginDialog(false, (byte) -62, AccountServiceResult.field_i);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ha.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

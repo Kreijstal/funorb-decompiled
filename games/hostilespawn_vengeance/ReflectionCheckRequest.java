@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ng extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     byte[][][] field_o;
     static int field_u;
     static boolean field_k;
@@ -18,7 +18,7 @@ final class ng extends IntrusiveNode {
     int field_t;
     int field_h;
 
-    final static boolean a(AccountRegistrationPanel param0, int param1, boolean param2, String param3, String param4, int param5, String param6) {
+    final static boolean beginAccountRegistration(AccountRegistrationPanel param0, int param1, boolean param2, String param3, String param4, int param5, String param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_15_0 = null;
@@ -33,7 +33,7 @@ final class ng extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param5 != -8625) {
-            ng.clearStaticReferences(-53);
+            ReflectionCheckRequest.clearStaticReferences(-53);
           }
           if (DropTargetWidgetContainer.field_I != MembershipExpansionPanel.field_q) {
             return false;
@@ -285,7 +285,7 @@ final class ng extends IntrusiveNode {
           }
           if (param0 != 78) {
             var49 = (String) null;
-            ng.a((AccountRegistrationPanel) null, -5, true, (String) null, (String) null, 31, (String) null);
+            ReflectionCheckRequest.beginAccountRegistration((AccountRegistrationPanel) null, -5, true, (String) null, (String) null, 31, (String) null);
           }
           param1.field_e = param1.field_e + 1;
           stackIn_85_0 = (param1.field_i != 28) ? 32 : 64;
@@ -313,7 +313,7 @@ final class ng extends IntrusiveNode {
         }
     }
 
-    ng() {
+    ReflectionCheckRequest() {
     }
 
     static {

@@ -40,7 +40,7 @@ final class TextLineMetrics {
         if (!(param1 <= rf.field_c)) {
           ConnectionAndRoutefindingState.field_a = param1;
         }
-        if (!(i.field_f <= param1)) {
+        if (!(ReflectionCheckPacketReader.field_f <= param1)) {
           DualLinkNodeDeque.field_e = param1;
         }
         StandardContentDialog.field_mb[SingleChildWidgetContainer.field_z] = param5;

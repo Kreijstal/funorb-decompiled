@@ -13,7 +13,7 @@ final class DelayedPacket extends IntrusiveNode {
     int field_s;
     static String field_k;
     static IntrusiveDeque field_h;
-    static eg field_o;
+    static MissionBriefingScreen field_o;
     static boolean field_t;
 
     final static void a(int param0, int param1, GridPoint param2, boolean param3, SubtilePosition param4, GridPoint param5, int param6, int param7, boolean param8, WorldEntity param9, int param10, int param11, int param12, int param13, int param14, int param15, GridPoint param16) {
@@ -879,7 +879,7 @@ final class DelayedPacket extends IntrusiveNode {
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
         if (param4 <= 101) {
-          field_o = (eg) null;
+          field_o = (MissionBriefingScreen) null;
         }
         RgbSprite dupTemp$1 = ProxySocketFactory.a(-122, param1, param0);
         var6[8] = dupTemp$1;

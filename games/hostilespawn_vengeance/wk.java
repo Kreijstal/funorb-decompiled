@@ -22,7 +22,7 @@ final class wk {
         Exception var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
-        hj var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = HostileSpawn.field_I ? 1 : 0;
         var8 = AsyncUrlDownload.field_g;
         var3 = var8.readUnsignedByte(32270);
@@ -66,7 +66,7 @@ final class wk {
         var5 = var8.readUnsignedShort(8);
         try {
           var9 = MenuWidget.field_ub.getPhrase(var5, 1);
-          DirectByteStorage.field_f = var9.d((byte) -53);
+          DirectByteStorage.field_f = var9.buildDisplayTemplate((byte) -53);
           if (!PositionalAmbientSoundLoop.field_o.equals(PositionalAmbientSoundLoop.field_r)) {
             stackIn_24_0 = var9.field_w;
           } else {
@@ -104,11 +104,11 @@ final class wk {
         PendingIntegerArrayRequest var2 = new PendingIntegerArrayRequest();
         DelayedPacket.field_h.addLast(var2, 88);
         if (param1 == -2178) {
-          AccountCreationResultPanel.d(param1 ^ 11338, param0);
+          AccountCreationResultPanel.writeIntegerArrayRequest(param1 ^ 11338, param0);
           return var2;
         }
         field_e = (String) null;
-        AccountCreationResultPanel.d(param1 ^ 11338, param0);
+        AccountCreationResultPanel.writeIntegerArrayRequest(param1 ^ 11338, param0);
         return var2;
     }
 

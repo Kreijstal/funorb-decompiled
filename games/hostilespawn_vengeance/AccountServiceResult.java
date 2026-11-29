@@ -15,7 +15,7 @@ final class AccountServiceResult {
     static PlatformTaskDispatcher field_k;
     String[] suggestions;
 
-    final static void a(byte param0, String[] param1) {
+    final static void updateDisplayNameSuggestions(byte param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

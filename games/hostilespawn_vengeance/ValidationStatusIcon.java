@@ -23,10 +23,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static void b(String param0, int param1) {
+    final static void onCountryListResponse(String param0, int param1) {
         try {
           if (param1 != -10603) {
-            ValidationStatusIcon.e((byte) -71);
+            ValidationStatusIcon.getSharedPcmMixer((byte) -71);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "wj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -61,7 +61,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var12.drawAdditive(var5 - (var12.field_z >> 1), -(var12.field_A >> 1) + var6, 256);
             return;
           }
-          if (var8 != nd.field_d) {
+          if (var8 != QuickChatParameterType.field_d) {
             return;
           }
           var13 = MenuWidgetNode.field_u[1];
@@ -71,24 +71,24 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var14 = MenuWidgetNode.field_u[0];
         var9 = var14.field_u << 1;
         var10 = var14.field_r << 1;
-        if (null != ng.field_s &&
-          var9 <= ng.field_s.field_z &&
-          var10 <= ng.field_s.field_A) {
-          RasterAndKeyboardOperations.pushSpriteRaster(ng.field_s, -127);
+        if (null != ReflectionCheckRequest.field_s &&
+          var9 <= ReflectionCheckRequest.field_s.field_z &&
+          var10 <= ReflectionCheckRequest.field_s.field_A) {
+          RasterAndKeyboardOperations.pushSpriteRaster(ReflectionCheckRequest.field_s, -127);
           SoftwareRasterizer.clearRaster();
         } else {
-          ng.field_s = new RgbSprite(var9, var10);
-          RasterAndKeyboardOperations.pushSpriteRaster(ng.field_s, -121);
+          ReflectionCheckRequest.field_s = new RgbSprite(var9, var10);
+          RasterAndKeyboardOperations.pushSpriteRaster(ReflectionCheckRequest.field_s, -121);
         }
         var14.drawRotatedAboutBilinear(112, 144, var14.field_u << 4, var14.field_r << 4, -this.field_M << 10, 4096);
         RasterAndMixerState.popRasterState(false);
-        ng.field_s.drawAdditive(-var14.field_u + var5, var6 - var14.field_r, 256);
+        ReflectionCheckRequest.field_s.drawAdditive(-var14.field_u + var5, var6 - var14.field_r, 256);
         return;
     }
 
-    final static PcmStreamMixer e(byte param0) {
+    final static PcmStreamMixer getSharedPcmMixer(byte param0) {
         if (param0 >= -59) {
-          ValidationStatusIcon.e((byte) 105);
+          ValidationStatusIcon.getSharedPcmMixer((byte) 105);
         }
         return oa.field_b;
     }
@@ -132,14 +132,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return new String(var6);
     }
 
-    public static void j(int param0) {
+    public static void clearValidationIconStatics(int param0) {
         field_L = null;
         field_G = null;
         field_N = null;
         field_K = null;
         if (param0 != 11460) {
           String var2 = (String) null;
-          ValidationStatusIcon.b((String) null, -4);
+          ValidationStatusIcon.onCountryListResponse((String) null, -4);
         }
         field_J = null;
         field_H = null;
@@ -345,7 +345,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var7 = var6.field_e;
           var8 = var6.field_g;
           var9 = var6.getClampedTileIndex(-4);
-          if ((15 & ng.field_u) == 0) {
+          if ((15 & ReflectionCheckRequest.field_u) == 0) {
             if (null != q.field_g) {
               stackIn_63_0 = q.field_g;
             } else {
@@ -363,7 +363,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               stackIn_69_0.field_w = stackIn_70_1;
             }
             if (!ni.field_e &&
-              ii.b((byte) 30)) {
+              EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) 30)) {
               SceneryObject.field_O = 0.5f;
               GameCanvas.field_a = 1.0f;
               ea.field_d = 0.6000000238418579f;

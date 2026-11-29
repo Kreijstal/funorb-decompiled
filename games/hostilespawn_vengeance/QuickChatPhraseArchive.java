@@ -8,14 +8,14 @@ final class QuickChatPhraseArchive {
     static IntrusiveDeque field_i;
     static String field_f;
     static int field_a;
-    static nd field_c;
+    static QuickChatParameterType field_c;
     static int[] field_j;
     static int field_g;
     static String field_e;
 
-    final hj getPhrase(int param0, int param1) {
+    final QuickChatPhraseDefinition getPhrase(int param0, int param1) {
         byte[] var4 = null;
-        hj var3 = (hj) (this.field_d.get(0, (long)param0));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_d.get(0, (long)param0));
         if (var3 != null) {
           return var3;
         }
@@ -27,12 +27,12 @@ final class QuickChatPhraseArchive {
         if (param1 != 1) {
           field_g = 52;
         }
-        var3 = new hj();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), 64);
+          var3.decode(new PacketBuffer(var4), 64);
         }
         if (param0 >= 32768) {
-          var3.c((byte) 64);
+          var3.markResponsesAsGlobal((byte) 64);
         }
         this.field_d.put((long)param0, param1 ^ -110, var3);
         return var3;
@@ -258,14 +258,14 @@ final class QuickChatPhraseArchive {
 
     final static boolean a(int param0) {
         int var2 = 0;
-        ng var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        ng var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var4 = (ng) (BufferedSocket.field_o.beginForward(-92));
+          var4 = (ReflectionCheckRequest) (BufferedSocket.field_o.beginForward(-92));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -306,7 +306,7 @@ final class QuickChatPhraseArchive {
         field_i = new IntrusiveDeque();
         field_j = new int[8192];
         field_f = "This level is locked down. Activate the five security consoles to reactivate the lift.";
-        field_c = new nd(1, 2, 2, 0);
+        field_c = new QuickChatParameterType(1, 2, 2, 0);
         field_e = "Unpacking sound effects";
     }
 }

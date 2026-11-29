@@ -136,7 +136,7 @@ final class sj {
             var2 = PcmOutputWorker.field_f;
             var1 = CipherPacketBuffer.field_u;
           }
-          if (ii.b((byte) 30)) {
+          if (EmailAvailabilityRequest.usesPlanetMissionSoundtrack((byte) 30)) {
             var1 = bb.field_b;
           }
           StatefulWidgetRenderer.field_w.field_F.playTrack(param0, (byte) 123, var1);

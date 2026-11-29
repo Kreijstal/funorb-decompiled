@@ -230,7 +230,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 this.var3 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                i.field_b = param1;
+                ReflectionCheckPacketReader.field_b = param1;
                 var2 = InvasionMissionScript.loadNamedMessageData("loginm3", 24);
                 if (var2 != null) {
                   DropTargetWidgetContainer.field_H = PcmResampler.a(124, var2);
@@ -3214,7 +3214,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 if (var2 != null) {
                   PcmResampler.a(126, var2);
                 }
-                i.field_b = null;
+                ReflectionCheckPacketReader.field_b = null;
             }
             void run() {
                 var3 = HostileSpawn.field_I ? 1 : 0;

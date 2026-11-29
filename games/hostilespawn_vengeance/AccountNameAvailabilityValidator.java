@@ -42,7 +42,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var3_int = -71 % ((param1 - 3) / 42);
           if (this.nameAvailable) {
-            stackIn_14_0 = nd.field_d;
+            stackIn_14_0 = QuickChatParameterType.field_d;
           } else {
             stackIn_14_0 = bi.field_d;
           }

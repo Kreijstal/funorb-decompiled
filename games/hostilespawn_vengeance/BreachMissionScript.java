@@ -223,7 +223,7 @@ final class BreachMissionScript extends MissionScript {
         this.field_m[1] = new GridPoint(AccountSessionSnapshot.field_a.field_v[12], AccountSessionSnapshot.field_a.field_v[13]);
         this.field_p = new MissionTextPrompt[2];
         for (var2 = 0; var2 < 2; var2++) {
-          this.field_p[var2] = new MissionTextPrompt(eg.field_l, 0, 0, 200, false);
+          this.field_p[var2] = new MissionTextPrompt(MissionBriefingScreen.field_l, 0, 0, 200, false);
           this.field_p[var2].field_l = 0;
         }
         this.field_i = new MissionTextPrompt[2];

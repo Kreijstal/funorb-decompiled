@@ -10,7 +10,7 @@ final class ResourceArchive {
     private boolean field_i;
     static String[] field_k;
     private Object[] field_d;
-    static nd field_f;
+    static QuickChatParameterType field_f;
     static RgbSprite field_l;
     private ArchiveProvider field_c;
     private Object[][] field_j;
@@ -312,7 +312,7 @@ final class ResourceArchive {
               var3_int = 1;
               RoutefindingAndMeshBuckets.field_a = false;
             }
-            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.j(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
+            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.getAccountUiResourceLoadPercent(96), StartupStatusAndCursorSupport.getStartupStatusMessage(74), GameMenuController.field_A, (byte) 44);
           } else {
             if (ArchiveProvider.a(27301)) {
               if (fa.field_c == 0) {
@@ -1025,6 +1025,6 @@ final class ResourceArchive {
         field_b = 49;
         field_k = new String[]{"Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"};
         field_h = 0;
-        field_f = new nd(11, 0, 1, 2);
+        field_f = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

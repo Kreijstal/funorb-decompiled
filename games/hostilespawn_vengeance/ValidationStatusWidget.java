@@ -187,7 +187,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 var20.drawAdditive(var9, -(var20.field_A >> 1) + var10, 256);
                 return;
               }
-              if (var6 != nd.field_d) {
+              if (var6 != QuickChatParameterType.field_d) {
                 return;
               }
               var19 = MenuWidgetNode.field_u[1];
@@ -221,7 +221,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var24.drawAdditive(var9Lifetime5, -(var24.field_A >> 1) + var10Lifetime5, 256);
               return;
             }
-            if (var6 != nd.field_d) {
+            if (var6 != QuickChatParameterType.field_d) {
               return;
             }
             var23 = MenuWidgetNode.field_u[1];
@@ -273,7 +273,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 var29.drawAdditive(var9Lifetime1, -(var29.field_A >> 1) + var10Lifetime1, 256);
                 return;
               }
-              if (var6 != nd.field_d) {
+              if (var6 != QuickChatParameterType.field_d) {
                 return;
               }
               var28 = MenuWidgetNode.field_u[1];
@@ -307,7 +307,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var33.drawAdditive(var9Lifetime1Lifetime1, -(var33.field_A >> 1) + var10Lifetime1Lifetime1, 256);
               return;
             }
-            if (var6 != nd.field_d) {
+            if (var6 != QuickChatParameterType.field_d) {
               return;
             }
             var32 = MenuWidgetNode.field_u[1];
@@ -361,7 +361,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var38 = MenuWidgetNode.field_u[2];
               var38.drawAdditive(var9Lifetime2, -(var38.field_A >> 1) + var10Lifetime2, 256);
             } else {
-              if (var6Lifetime1 != nd.field_d) {
+              if (var6Lifetime1 != QuickChatParameterType.field_d) {
                 return;
               }
               var37 = MenuWidgetNode.field_u[1];
@@ -412,7 +412,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var48.drawAdditive(var9Lifetime3, -(var48.field_A >> 1) + var10Lifetime3, 256);
               return;
             }
-            if (var6Lifetime2 != nd.field_d) {
+            if (var6Lifetime2 != QuickChatParameterType.field_d) {
               return;
             }
             var47 = MenuWidgetNode.field_u[1];
@@ -447,7 +447,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var44.drawAdditive(var9Lifetime4, -(var44.field_A >> 1) + var10Lifetime4, 256);
             return;
           }
-          if (var6Lifetime2 != nd.field_d) {
+          if (var6Lifetime2 != QuickChatParameterType.field_d) {
             return;
           }
           var43 = MenuWidgetNode.field_u[1];

@@ -6,7 +6,7 @@ final class ml {
     static RgbSprite field_a;
 
     final static void a(byte param0, int param1) {
-        KeyboardInput.a(23);
+        KeyboardInput.processAccountScreenInput(23);
         if (param0 != 112) {
           PacketBuffer var3 = (PacketBuffer) null;
           ml.a((PacketBuffer) null, (java.math.BigInteger) null, 8, (java.math.BigInteger) null, (PacketBuffer) null);

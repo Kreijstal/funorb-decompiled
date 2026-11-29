@@ -11,18 +11,18 @@ final class StartupLogoAndProgressDisplay {
     final static void showProgressOverlay(byte param0) {
         im.field_e.closeAllDialogs((byte) 32);
         if (param0 < -83) {
-          if (hj.field_t == null) {
-            hj.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
+          if (QuickChatPhraseDefinition.field_t == null) {
+            QuickChatPhraseDefinition.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
           }
-          im.field_e.showDialog(hj.field_t, 108);
+          im.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
         StartupLogoAndProgressDisplay.attachMouseListeners((java.awt.Component) null, (byte) 101);
-        if (hj.field_t == null) {
-          hj.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
+        if (QuickChatPhraseDefinition.field_t == null) {
+          QuickChatPhraseDefinition.field_t = new ProgressDialog(im.field_e, GameAppletShell.field_g);
         }
-        im.field_e.showDialog(hj.field_t, 108);
+        im.field_e.showDialog(QuickChatPhraseDefinition.field_t, 108);
     }
 
     final static void drawStartupLogoAnimation(byte param0, int param1, int param2) {

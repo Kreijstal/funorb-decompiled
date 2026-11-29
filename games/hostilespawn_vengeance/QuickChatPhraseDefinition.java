@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     private int[][] field_u;
     int[] field_w;
     static String field_s;
@@ -10,7 +10,7 @@ final class hj extends DualLinkNode {
     private String[] field_v;
     static ProgressDialog field_t;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawBlackVerticalAlphaGradient(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -22,7 +22,7 @@ final class hj extends DualLinkNode {
           var7_int = 0;
           var9 = param1;
           if (param5 != 32101) {
-            hj.clearStaticReferences(123);
+            QuickChatPhraseDefinition.clearStaticReferences(123);
           }
           while (var9 < param4 + param1) {
             var8 = param3 + (-param3 + param2) * (var9 - param1) / param4;
@@ -57,14 +57,14 @@ final class hj extends DualLinkNode {
         try {
           IntrusiveDequeCursor.field_b = param0;
           if (param1 < 37) {
-            hj.a(-85, -127, -125, -96, -52, -34, 65);
+            QuickChatPhraseDefinition.drawBlackVerticalAlphaGradient(-85, -127, -125, -96, -52, -34, 65);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "hj.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    private final void a(int param0, int param1, PacketBuffer param2) {
+    private final void decodeTag(int param0, int param1, PacketBuffer param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -75,7 +75,7 @@ final class hj extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        nd var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -130,7 +130,7 @@ final class hj extends DualLinkNode {
         }
     }
 
-    final static AccountValidationError b(String param0, int param1) {
+    final static AccountValidationError getEmailFormatError(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -181,7 +181,7 @@ final class hj extends DualLinkNode {
         }
     }
 
-    final static void a(String[] args, String param1, int param2, int param3) {
+    final static void handleAccountCreationResponse(String[] args, String param1, int param2, int param3) {
         int var5 = 0;
         String[] var6 = null;
         boolean stackIn_7_0 = false;
@@ -203,7 +203,7 @@ final class hj extends DualLinkNode {
             if (param3 >= 100 &&
               param3 <= 105) {
               var4 = args;
-              AccountServiceResult.a((byte) -112, var4);
+              AccountServiceResult.updateDisplayNameSuggestions((byte) -112, var4);
               nl.field_a = vf.createAccountSuggestionsResult(args, true);
               return;
             }
@@ -212,7 +212,7 @@ final class hj extends DualLinkNode {
             stackIn_7_0 = !(13 <= ia.field_h);
             nl.field_a = DialogMessagePane.createAccountSuccessResult(stackIn_7_0, false);
             var6 = (String[]) null;
-            AccountServiceResult.a((byte) -112, (String[]) null);
+            AccountServiceResult.updateDisplayNameSuggestions((byte) -112, (String[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -235,7 +235,7 @@ final class hj extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decode(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -248,13 +248,13 @@ final class hj extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(param1 ^ 32334);
             if (var3_int != 0) {
-              this.a(var3_int, 19711, param0);
+              this.decodeTag(var3_int, 19711, param0);
               continue;
             }
             break;
           }
           if (param1 != 64) {
-            this.d((byte) -9);
+            this.buildDisplayTemplate((byte) -9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -271,10 +271,10 @@ final class hj extends DualLinkNode {
         }
     }
 
-    hj() {
+    QuickChatPhraseDefinition() {
     }
 
-    final String d(byte param0) {
+    final String buildDisplayTemplate(byte param0) {
         int var4 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -293,7 +293,7 @@ final class hj extends DualLinkNode {
         return var2.toString();
     }
 
-    final void c(byte param0) {
+    final void markResponsesAsGlobal(byte param0) {
         int var2 = 0;
         int var3 = HostileSpawn.field_I ? 1 : 0;
         if (this.field_w != null) {
@@ -303,7 +303,7 @@ final class hj extends DualLinkNode {
         }
         if (param0 <= 61) {
           String var4 = (String) null;
-          hj.b((String) null, 23);
+          QuickChatPhraseDefinition.getEmailFormatError((String) null, 23);
         }
     }
 

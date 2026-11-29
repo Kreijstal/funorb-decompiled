@@ -26,7 +26,7 @@ final class TypeZeroEncodedNameCredentials extends EncodedNameCredentials {
             fieldTemp$0 = var1.field_i + 1;
             var1.field_i = var1.field_i + 1;
             var2 = fieldTemp$0;
-            AccountSessionSnapshot.a(var1, (byte) -111);
+            AccountSessionSnapshot.writeReflectionCheckResponse(var1, (byte) -111);
             s.field_b.patchByteLength(-var2 + var1.field_i, -19720);
           }
           return;

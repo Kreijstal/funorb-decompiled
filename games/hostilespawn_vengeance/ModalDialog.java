@@ -115,7 +115,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static LoginCredentials a(boolean param0, String param1, long param2, String param3, int param4) {
+    final static LoginCredentials createLoginCredentials(boolean param0, String param1, long param2, String param3, int param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         TypeZeroEncodedNameCredentials stackIn_5_0 = null;
@@ -163,7 +163,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     final void drawWidget(int param0, int param1, byte param2, int param3) {
         if (param2 < 42) {
           String var6 = (String) null;
-          ModalDialog.a(true, (String) null, 48L, (String) null, -128);
+          ModalDialog.createLoginCredentials(true, (String) null, 48L, (String) null, -128);
           if (0 == this.field_I) {
             return;
           }
@@ -262,7 +262,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         q.field_f.drawWithOpacity(param1 + this.field_v, param0 + this.field_m, this.field_I);
     }
 
-    final static void e(byte param0) {
+    final static void requestLoginAfterRegistration(byte param0) {
         PendingIntegerArrayRequest.setAccountNoticeAndShow((byte) 126, true, DialogMessagePane.field_G, VerticalScrollbar.field_Sb);
         DirectByteStorage.field_i = true;
         if (param0 != -25) {

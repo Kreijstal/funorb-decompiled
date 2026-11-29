@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MusicPatchEnvelope {
-    static nd field_q;
+    static QuickChatParameterType field_q;
     byte[] field_m;
     static RgbSprite field_p;
     int field_d;
@@ -210,7 +210,7 @@ final class MusicPatchEnvelope {
     }
 
     static {
-        field_q = new nd(9, 0, 4, 1);
+        field_q = new QuickChatParameterType(9, 0, 4, 1);
         field_l = false;
         field_k = false;
         field_a = "Friends can be added in multiplayer<nbsp>games";

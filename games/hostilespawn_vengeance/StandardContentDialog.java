@@ -55,7 +55,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         int var7Lifetime2;
         var10 = HostileSpawn.field_I ? 1 : 0;
         try {
-          ng.field_k = false;
+          ReflectionCheckRequest.field_k = false;
           Math.random();
           cg.field_b = 0;
           AccountNameAvailabilityValidator.field_o = false;
@@ -145,8 +145,8 @@ final class StandardContentDialog extends ContentTransitionDialog {
             ArrayBlockSupport.clearInts(ValidationStatusWidget.field_U, 0, 6);
             ArchiveSourceManager.field_i = 0;
           }
-          StartupCanvasAndEntityShadows.field_a = ng.field_u;
-          ng.field_u = 0;
+          StartupCanvasAndEntityShadows.field_a = ReflectionCheckRequest.field_u;
+          ReflectionCheckRequest.field_u = 0;
           TormentMissionScript.field_n.setAsRasterTarget((byte) -20);
           r.field_a = 1;
           ProxySocketFactory.field_j = 0;
@@ -378,9 +378,9 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static ii a(boolean param0, String param1) {
+    final static EmailAvailabilityRequest createEmailAvailabilityRequest(boolean param0, String param1) {
         RuntimeException var2 = null;
-        ii stackIn_3_0 = null;
+        EmailAvailabilityRequest stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -389,7 +389,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (param0) {
             field_lb = (String) null;
           }
-          stackIn_3_0 = new ii(param1);
+          stackIn_3_0 = new EmailAvailabilityRequest(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
